@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:00Z
-updated: 2026-10-07T22:39:57Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance/_proof
@@ -86,8 +86,7 @@ degenerate offsets, and by the argument above no exotic re-phasing
 can undo the degeneration. Note Ax5 does not need Ax4: the tight
 count of (b) applies to T_3 via theta = id regardless.
 
-## (d) Mixed offsets (j >= 2): failure as stated, and the Ax4^M
-## relaxation
+## (d) Mixed offsets (j >= 2): failure as stated, and the Ax4^M relaxation
 
 Let T_b have modulus 2^j, j >= 2, with offsets b(r) not all equal.
 The canonical phase gives theta(T_b n) = (3 theta(n) +

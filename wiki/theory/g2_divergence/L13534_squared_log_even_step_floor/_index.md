@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-03T08:24:06Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor
@@ -307,6 +307,7 @@ the proof page proves what it uses.
   [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (tier 0) carries the argument to positive rationals with odd denominator and to walks that may subtract one before halving]].
 - **No floor for the number of runs.**
   [[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|Clause (a) of L13557 (tier 0) gives one for a window with few even steps: more than `(log2 N)/100` blocks of even steps when there are at most `N^(4/5)/10^7` of them]].
+  [[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564 (tier 0) gives one for a window with one long block: the even steps of the block in which the window ends are not counted]].
 
 **How to verify.** Read the [proof page](_proof.md); it needs nothing
 else. Then run the evidence:
@@ -323,3 +324,16 @@ constant `1/400`: other choices of the mesh and of the two orders; the
 method cannot pass a multiple of `(log2 t)^2`. A floor that is a power
 of t needs an argument that reads more than a logarithm of even steps
 in a window.
+
+*Computed in an earlier work, not rerun here: the constant of clause
+(a) at small sizes.* The program is not in the repository. In fifteen
+cases with d and m between 4 and 12 and coefficients at most 1, 2 or
+3, it found the least `Z >= 1` with `Z + S(x)` in `2^(d m) Z_(2)`,
+over every S of degree at most m with such coefficients. The least
+`log2 Z / (d m)` runs from `0.62...`, at `d = m = 4` with `Z = 1007`
+and `S = 1 + X + X^2 + X^3`, to `0.93...`. Each value is within 0.17
+of what a count of the polynomials predicts, and far above the
+`0.2001` of the clause. These sizes are outside the clause, which
+asks for `m >= 100` and for its third condition, so the figures test
+nothing in the claim. They say only that `0.2001` is what the proof
+gives and not what small cases show.

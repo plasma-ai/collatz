@@ -1,16 +1,18 @@
 ---
 name: research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence
 title: "Exact source-height evidence"
-desc: "Twenty deterministic groups replay exact source cells, joint bounds, signed-shell envelopes, two complete anchor partitions, rational counterexamples and native controls."
+desc: "Twenty-six deterministic groups replay exact source cells, finite profiles, first crossings, complete anchor partitions and controls; a separate full census checks the finite anchor floor."
 tags: []
 sources: []
 created: 2026-10-27T09:49:39Z
-updated: 2026-10-27T16:03:29Z
+updated: 2026-10-27T18:14:49Z
 ---
 
 # Exact source-height evidence
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/_index|..]]
+
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/anchor_census.py|anchor_census.py]]: ...
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/main.py|main.py]]: ...
 
@@ -18,18 +20,18 @@ updated: 2026-10-27T16:03:29Z
 
 ***
 
-From the repository root, the default command runs all twenty groups:
+From the repository root, the default command runs all twenty-six groups:
 
 ```sh
 uv run --no-sync python wiki/research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/main.py
 ```
 
-Use `--select L5720`, `L5721`, `L5722`, `L5723`, `L5724`, `L5725`, `L5726`, `L5727`, `L5728`, `L5729`, `L5730`, `L5731`, `L5732`, or `transport` for a
-declared subset. The claim-local entry points select their own groups. L5733, L5734 and L5735 are aliases of the shared L5729 calibration group.
+Use `--select L5720`, `L5721`, `L5722`, `L5723`, `L5724`, `L5725`, `L5726`, `L5727`, `L5728`, `L5729`, `L5730`, `L5731`, `L5732`, `L5736`, `L5737`, `L5738`, `L5740`, `pinning`, or `transport` for a
+declared subset. The claim-local entry points select their own groups. L5733, L5734 and L5735 are aliases of the shared L5729 calibration group; L5741 selects the L5736 family checks.
 There is no reduced-range mode. All comparisons use integers or exact
 Fraction arithmetic; all obligations remain active under `python -O`.
 Expect about fifteen minutes and below 2 GiB; the full L5731 partition dominates runtime. A successful full run reports
-`ALL CHECKS PASS (20 checks)`, one named aggregate per group; a failed
+`ALL CHECKS PASS (26 checks)`, one named aggregate per group; a failed
 internal obligation raises an exception and produces nonzero exit status.
 
 ## Coverage and limitations
@@ -56,6 +58,12 @@ internal obligation raises an exception and produces nonzero exit status.
 | shell_checks | Signed-shell bounds on four large literal sources and native maps; both complete short gain trees; 1989 paired-profile inputs; L5013 annulus rejection and exact occupied source controls. |
 | anchor_certificates | Complete partitions for anchors 32428961494589 and 102328708446629: all 264259 and 25674322 visited cells, exact child-count conservation, every guard and all singleton ranks; a visit cap fails. |
 | rational_anchors | Four rational sources replayed from reduced fractions with actual valuations, full rank windows, exact fixed integer anchors, original binary rejection and neighboring integer rank checks. |
+| finite_profile_checks | Every required envelope query at four anchors; a 3000-bit source; one complete 51952-cell partition; five arbitrary-depth shell-family instances; budget exhaustion must fail. |
+| crossing_checks | Ten named nonimmediate first crossings, four actual common-profile window checks, both exact rational failures at their first integer crossing anchors, and four native controls. |
+| crossing_certificates | Complete partitions at three first-crossing anchors with gain cap 12: 139337, 222300 and 3251121 nonempty cells; every original source is accounted for and every singleton rank is checked. |
+| horizon_transport_checks | 724 exact carried-profile identities, two native-horizon reset and cap counterexamples, and five increasing budgets on the native minus cycle through 5. |
+| pinning_checks | Exact scalar comparisons, four free-prefix counts, a 10000-anchor slice, one complete anchor partition, an occupied joint CRT cylinder, three literal digit-count examples and eight flat-anchor shell tests. Floating values only illustrate the exact checks. |
+| block_height_checks | Six named literal sixteen-block tests, the exact failed original-window bridge at 2081751768559, and four native cycle controls. No uniform block contraction is claimed. |
 
 
 The twelve older sources used by the original groups are
@@ -63,7 +71,7 @@ The twelve older sources used by the original groups are
 13298559, 14960879, 15761255, 16408062403, and 10383226991. The source
 files expose the smaller finite ranges and every stopping condition.
 
-The general proofs of L5720, L5721, L5724, L5725, L5727, L5728, L5729 and L5730 are mathematical arguments on their
+The general proofs of L5720, L5721, L5724, L5725, L5727, L5728, L5729, L5730, L5736, L5737, L5740 and L5741 are mathematical arguments on their
 claim pages. These finite checks calibrate their implementations and
 examples. They do not prove integer P16, a universal transport rule, or
 universal c=32 coverage. Native \(3n-1\) and \(5n+1\) cycles are tested
@@ -103,6 +111,29 @@ Disposable JSON products go only to ignored `output/`, or an explicitly
 chosen `--outdir`. They are not retained premises. No external theorem,
 network access, private path, discovery log, or floating-point decision
 is required.
+
+## Complete finite anchor floor
+
+The separate `anchor_census.py` regenerates the full L5739 census:
+
+```sh
+uv run --no-sync python wiki/research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/anchor_census.py
+```
+
+It covers every odd anchor congruent to 2 modulo 3 below 2^29. The exact
+depth-40 reverse gain test, source-cap test and thirteen complete source
+partitions are implemented in `util/anchor_floor.py`. Its named anchor
+tuples are input checks, not substitutes for the census. Expect tens of
+minutes and below 2 GiB. The claim-local L5739 entry point runs this same
+full check. A `--quick` run covers only [4194304,4254304), exactly 10000
+eligible anchors, and cannot establish the full floor. The optional
+`--part p --parts P` covers one explicitly reported disjoint part; every
+part is required for the complete interval. Outputs go to ignored `output/`
+or an explicit `--outdir`. A cap or missing partition fails the check.
+
+All new original-source certificates use the finite budget
+max(H(z),17D); a tail-to-one oracle is not required. The retained `tail`
+helper is used only as a bounded calibration reference on named anchors.
 
 
 ## Calibrated inverse discovery probe

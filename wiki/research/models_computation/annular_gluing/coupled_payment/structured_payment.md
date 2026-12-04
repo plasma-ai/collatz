@@ -5,7 +5,7 @@ desc: "Parameterized finite-excursion payments, a horizon-independent expanding-
 tags: []
 sources: []
 created: 2026-10-28T08:40:00Z
-updated: 2026-10-28T08:40:00Z
+updated: 2026-10-28T12:12:59Z
 ---
 
 # Structured excursions, weighted carry and the unpaid clock
@@ -167,6 +167,8 @@ This identity supplies no uniform native loss. Neither the reciprocal-square
 estimate nor reversing horizon quantifiers closes the least-source gap.
 
 ## Integrality, controls and evidence scope
+
+The [[research/models_computation/annular_gluing/coupled_payment/mixed_motifs|source-clock repair analysis]] retains exact failures of a post-exhaustion allowance, all-prefix periodic comparisons and precision-based payment. Its mixed 12/1122 construction pays a stopped path under a separate source-clock premise; the finite mixed theorem does not close GSC3 or the post-exit continuation gap.
 
 The positive rational word (12)^7 2^3 has p=141723075/1015513,
 q=p-2 and E=440179919/129140163>3; it fails WC. The actual

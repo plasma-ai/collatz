@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:13:08Z
-updated: 2026-10-22T07:21:02Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence/evidence/verify
@@ -33,8 +33,8 @@ The [whole-conclusion review](report.md), examined on 2026-10-20, concludes
 The [separate contract grade](grade.md) is **PASS as an adverse examination**.
 It is not a whole-statement refutation-failed verdict, an acceptance of
 L765, or a tier promotion. L765 remains **open, with no tier**.
-The reviewer and grader were distinct independent GPT-6 Astra surveyors
-in fresh contexts, separate from authorship. Project mathematics is
+The reviewer and grader were distinct and independent, each using GPT-6 Astra
+in a fresh context, separate from authorship. Project mathematics is
 credited to Plasma AI.
 
 ## Exact conclusion boundary
@@ -101,7 +101,10 @@ operating-system file-read trace.
 All verdict-bearing reasoning and exact mathematical inputs are retained.
 The public editorial changes are wiki frontmatter, mechanical report-link
 rebasing, the reviewer README's ordinary-clone snapshot path, and a generic
-name for one private tool in the filed reading-depth record. No
+name for one private tool in the filed reading-depth record. The preserved
+copy of that record, `../assets/verification_2026_10_20/read_depth.md`, is
+edited in place under convention 9: one sentence names the reviewer's own
+operating instructions in place of two tools. No
 mathematical program, predicate, witness, scope or subject was changed.
 The five submitted grade texts are retained verbatim. References there
 to private custody or unchanged historical deliveries refer to the

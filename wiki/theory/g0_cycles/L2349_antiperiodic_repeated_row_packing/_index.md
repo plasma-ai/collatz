@@ -22,8 +22,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: ["L1069"]
-created: 2026-10-27T12:00:00Z
-updated: 2026-10-27T11:57:28Z
+created: 2026-10-27T11:57:28Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L2349_antiperiodic_repeated_row_packing

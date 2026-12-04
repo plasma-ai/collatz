@@ -80,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L772, L13535]
 created: 2026-12-02T11:55:00Z
-updated: 2026-12-02T11:57:52Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g2_divergence/L13540_neighbouring_row_repair_criterion
@@ -157,7 +157,9 @@ is complete on its page.
 **On file.**
 
 - **The same rows, their pinning and the open price, for one infinite
-  orbit.** Pages of 26 to 28 October treat the series of this claim
+  orbit.**
+  [[research/spine_potential/g1_tower_kill_l527/normalized_tail/_index|The research pages on the normalized tail]]
+  treat the series of this claim
   with cells of length 1, the rows that approximate it at $2/3$, and
   one start.
   [[research/spine_potential/g1_tower_kill_l527/normalized_tail/root_pinning|The page on root pinning]]
@@ -218,7 +220,8 @@ is complete on its page.
 - The budget: every finite word with one even letter in a hundred,
   every start of at most $T/10000$ bits, and rows supplied by a
   pigeonhole on one polynomial with cells of length $d$, in explicit
-  rectangles. The pages of October take one infinite orbit and one
+  rectangles. The research pages on the normalized tail take one
+  infinite orbit and one
   fixed start, and their rows from the kernel at orders that the
   orbit selects.
 - Clause (b): two short rows that are independent as polynomial
@@ -321,6 +324,37 @@ corpus's sense is filed, and no Lean declaration covers the claim.
   even on short rows with a simple root, as the page on image indexes
   shows; there the series has a negative coefficient and the line has
   positive slope.
+
+  *Reported, not derived here; a second reader judged the report and
+  repaired it.* The hypothesis of clause (d) becomes false at a fixed
+  number of even letters when its line is widened. Fix $s=700003$. In
+  each of the three rectangles and for every large $R$, let
+  $W_R=(1^R0)^s$, of length $T=s(R+1)$. Every row satisfies
+  $P(x)=-Z_*Q(x)$ with the one parameter
+  $Z_*=-3^d\,2^R/(3^R-2^{R+1})$, and on every admissible pair every
+  descent of L772 with centred relations has a relation step with
+  $\kappa>\beta$. $Z_*$ is negative, and for $R\ge99$ it is not an
+  integer. So the words $W_R$ are counterexamples when the line may
+  have any rational or real parameter, or when no line is asked for.
+  They are not counterexamples when only the sign of the integer $Z$
+  is dropped. For that reading the word is $0^s1^{T-s}$, for every
+  large $T$: its polynomial is the constant $3^d(2^s-1)$, every row
+  lies on the line of the integer $Z=-3^d(2^s-1)$, and no admissible
+  pair exists.
+
+  The repair is this. The first report gave one word, a prefix of
+  $(1^R0)^\infty$ with 700003 even letters in rectangle I, for the
+  form of clause (d) "without the sign". The reader found that the
+  parameter of that word is not an integer, so that it serves the
+  rational and real readings only, and supplied the second word for
+  the integer reading. Its statement takes $s$ whole periods and all
+  three rectangles, and its proof is its own, since it did not have
+  the argument of the first report. The reader adds that clause (d)
+  stands: each word contradicts a wider hypothesis, not the
+  implication, and that the example with one even letter above shows
+  one expensive pair on a word that also has a pair with independent
+  values.
+
 - **Dividing out content is not free.**
   [[theory/g1_tower/L782_binary_graded_image_delay/_index|L782 (tier 0) shows that an evaluated pair cannot be divided by a common prime without a loss of degree and contact]].
   A proof of the estimate that divides values must pay for it.
@@ -345,3 +379,20 @@ $\kappa\le\beta$ along one descent, and inequality (11) for the index
 of clause (f), which would give it. The identity of L11308 between
 that index and the distance between the layers of the pinned lattice
 is the first tool on file for (11).
+
+*Reported data, computed and not rerun: the programs are not in the
+repository.* A working text tried the hypothesis of clause (d) on 307
+words, one at each of 307 lengths $T$ from 100 to 550: a word with at
+most $T/100$ even letters whose least positive follower is the
+smallest at that length. The rectangles of the claim need far larger
+$T$, so the trial used cells of the same shape with a small $m$. On
+every one of the 307 words some row was off the line of the follower
+and no line $P(x)=-ZQ(x)$ with an integer $Z\ge1$ held every row. So
+the hypothesis was never met and no quotient $\kappa$ was measured.
+On each word one row gave a nonzero integer divisible by a power of
+2 that exceeds its height by more than $T/5$ bits; the least such
+margin was $91/400$ of $T$.
+
+[[research/spine_potential/g1_tower_kill_l527/kernel_rows_concordance|The concordance of kernel rows indexes the three places in research where the frame of short kernel rows, the line on which an integer start puts them and the cost of a row off that line is on file, with their open statements and the routes they record as failing]].
+It sets their words beside the words of this claim, as a reading; no
+equivalence is derived there.

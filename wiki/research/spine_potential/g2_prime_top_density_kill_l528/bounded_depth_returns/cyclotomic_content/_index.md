@@ -3,8 +3,8 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_retu
 desc: Conditional symbolic content certificates, exact limits of a cyclotomic classification, and the unresolved fixed-integer supplier.
 tags: []
 sources: []
-created: 2026-10-25T02:44:37Z
-updated: 2026-10-25T02:43:34Z
+created: 2026-10-25T02:43:34Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/cyclotomic_content

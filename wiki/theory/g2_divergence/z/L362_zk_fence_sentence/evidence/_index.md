@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:53:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/z/L362_zk_fence_sentence/evidence
@@ -31,5 +31,5 @@ intercepts. Exit 0 = all attacks survived.
 
 ***
 
-Run `python main.py --quick` (or full, no flag); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/z/L362_zk_fence_sentence/evidence/main.py --quick` (or full, no flag); exit 0 = green.
 Design notes and the ratio-pin provenance live in the module docstring.

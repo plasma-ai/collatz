@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T23:02:38Z
-updated: 2026-12-02T09:47:43Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier
@@ -174,7 +174,7 @@ unit `u = 2^m/3^K`, with `S = {2, 3, infinity}`, and the coprime pair
 `Delta/3^K` and `(Delta + rho)/3^K`, and outside S their common
 divisor is `gcd(Delta, rho)`. Theorem 1.2 of Grieve and Wang asks that
 the heights of f and g be `o` of the height of u (its statement, read
-on 2026-12-02 in arXiv:1902.09109v2). But `rho = 2^(j_K) mod 3`, so
+in arXiv:1902.09109v2). But `rho = 2^(j_K) mod 3`, so
 `rho/3^K` has reduced denominator `3^K` and `h(g) >= K ln 3`; and on a
 positive integer cycle `2^m` is the product of `3 + 1/x` over the odd
 terms x, at most `4^K`, so `h(u) = m ln 2 <= K ln 4`. On every

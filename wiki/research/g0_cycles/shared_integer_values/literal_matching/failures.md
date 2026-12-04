@@ -2,8 +2,10 @@
 name: research/g0_cycles/shared_integer_values/literal_matching/failures
 desc: Exact failure witnesses for local congruence, stopping-time ranks, periodic shifts, block compensation and greedy remainder deletion.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/g0_cycles/shared_integer_values/literal_matching/failures
 
 ***
 

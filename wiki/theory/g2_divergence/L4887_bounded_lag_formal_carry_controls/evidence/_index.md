@@ -5,7 +5,7 @@ desc: "Exhaustive finite certification, whole-prefix ordinary replay, and bounde
 tags: []
 sources: []
 created: 2026-10-28T05:50:00Z
-updated: 2026-10-28T05:59:44Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact controller and original-source evidence
@@ -44,3 +44,6 @@ summaries only. The finite certificate supports the all-lifts reduction
 in the proof; the infinite feedback conclusions use its analytic bounds.
 The finite ordinary sources vary with the horizon. Neither these checks
 nor the formal shadows give an infinite ordinary realization.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T21:27:07Z
+updated: 2026-12-04T03:15:28Z
 ---
 
 # research/g2_divergence/occupation_exponent_l980
@@ -82,8 +82,14 @@ and reals `V, W > 0`,
 The proof is L980(a)'s with `M` in place of `N`: a time `t` with `x_t <= V` is
 charged to the time `t + M` when `x_(t+M) < W`, an injective charge, and
 otherwise to its value, which lies in `G_M(V, W)` and determines `t` because a
-divergent orbit takes distinct values. L980(a) is the case `M = N`, where
-Terras's bijection counts `G_M` exactly by parity weight.
+divergent orbit takes distinct values. L980(a) is the case
+`M = N = floor(log_2 V)`. There a start of `G_N(V, W)` has a parity weight `O`
+with `3^(O+1) > W`, each parity class of length `N` holds at most two integers
+up to `V`, and Terras's bijection counts the classes of each weight exactly.
+So `#G_N(V, W)` is at most twice the sum of `binomial(N, O)` over the
+`O <= N` with `3^(O+1) > W`. This is an upper bound for `G_N` and not a count
+of it: at `(N, V, W) = (3, 15, 5)` the starts `1` and `9` have the same word
+`101`, and only `9` lies in `G_N`.
 
 **Step 1 (held, the induction).** If `#G_M(V, V/3) <= B V^beta` for every
 `V >= 3`, with `M` allowed to depend on `V` and `0 < beta < 1`, then
@@ -322,6 +328,435 @@ power of the modulus. Tao's Proposition 1.17 gives `n^(-A)` for `Geom(2)` at
 the frequencies prime to `3`; the corpus holds no estimate with an exponential
 rate.
 
+Three reports continue Step 3b. They come from one outside work on this
+sketch. They are not derived here and are not among the held items of
+"Standing of the sketch". The programs of that work are not in the
+repository.
+
+*(v) A majorant form of (ii) and (iii).* *Report, not derived here.* A second
+reader judged this bound correct after one repair, which follows the argument.
+The reader did not audit the theorem on the Selberg majorant that the argument
+cites, and proved the case `C = 1` in another way, given in (vii). For
+integers `1 <= L < M` and an integer `C` with `1 <= C <= 2^L`,
+
+\[
+ \Psi(L, M) \le 2^{L-M}\Bigl(1 + \frac1C\Bigr)(1 + 2S),
+ \qquad
+ S = \sum_{l=1}^{M}\ \sum_{u} |m_l(u)| ,
+\]
+
+where the inner sum is over the odd `u` with `0 < u < C 2^(l-L)`.
+
+*Argument.* Let `I` be the arc `[0, (2^L - 1)/2^M]` of the circle, of length
+less than `2^(L-M)`, and put `D = C 2^(M-L) - 1`. The argument uses the Selberg
+majorant of `I` of degree `D`: a trigonometric polynomial, the sum of
+`s_k e(k x)` over `|k| <= D`, that is at least the indicator of `I`, with
+`s_0 = |I| + 1/(D + 1)` and `|s_k| <= |I| + 1/(D + 1)` for every `k`. The
+source takes these properties from the literature, cited from memory, and
+names chapter 1 of Montgomery's *Ten Lectures*; the library holds no card for
+them. Since `1/(D + 1) = 2^(L-M)/C`, every `|s_k|` is at most
+`2^(L-M) (1 + 1/C)`. Evaluate the polynomial at `(x mod 2^M)/2^M` and integrate
+against `mu_theta`. The result is at least `Psi(L, M)`. A frequency `k != 0`
+has `|k| <= D < 2^M`, because `C <= 2^L`. So `k = 2^(M-l) u` with `u` odd and
+`1 <= l <= M`, its integral is `m_l(u)`, and `|k| < C 2^(M-L)` reads
+`|u| < C 2^(l-L)`. The two signs of `u` give the factor `2`, since `m_l(-u)` is
+the conjugate of `m_l(u)`. ∎
+
+*The repair.* The source states the bound for every integer `C >= 1`. For
+`C > 2^L` the polynomial has frequencies that are non-zero multiples of `2^M`.
+Their integrals are `1`, and they are not in `S`; at `L = 1`, `M = 3` and
+`C = 3` the frequency `8` is one. So the argument above needs `C <= 2^L`. For
+`C > 2^L` the second reader gets the same bound in another way: expand the
+indicator of the residues below `2^L` on the residues modulo `2^M`. Each
+coefficient has modulus at most `2^(L-M)`, and each non-zero residue is
+`2^(M-l) u` with `u` odd and `0 < u < 2^l`, which is within the cutoff. So the
+displayed bound holds for every integer `C >= 1`. The uses below take
+`C <= 4`.
+
+*Consequence for (iii).* Suppose `(D_(a,c))` holds for some `0 < a < 1` and
+`0 < c < 1`, with a constant `C_0`. Take `L = N + 1`, `M = N + j` and `C = 1`,
+with `j <= a N/(1 - a)`. A level `l` enters `S` only for `l >= N + 2`, through
+the `2^(l-N-2)` odd `u` below `2^(l-N-1)`. These are at most `2^(a l)`, because
+`(1 - a) l <= N + 1`. So
+
+\[
+ S \le C_0 \sum_{l=N+2}^{N+j} 2^{\,l-N-2-cl}
+   \le \frac{C_0}{4\,(1 - 2^{c-1})}\; 2^{\,j - c(N+j)},
+\]
+
+which is bounded when `j <= c N/(1 - c)`. Hence `(E_theta)` holds with a
+constant `K` at `j = floor(epsilon N)`, for every
+`epsilon <= min(c/(1 - c), a/(1 - a), 1/2)`, and Steps 3a, 0 and 1 give every
+exponent below `(1 + epsilon) eta*`. Against (iii), the condition
+`a > 2 lambda` is not needed, and `c` takes the place of `c'`.
+
+*What the count consumes.* Step 3a turns any bound
+`Psi(N+1, N+j) <= 2^(-(h + delta) j + o(N))` at `j = floor(epsilon N)` into
+the exponent `eta* + delta epsilon`. The fair value has `h + delta = 1`. Each
+letter past the first `N + 1` has weight at most `theta`, so
+`Psi(N+1, N+j) <= theta^(j-1)`, which has `log_2(1/theta) = 0.6644...` in the
+place of `h + delta`. So a bound for `Psi` moves the occupation exponent only
+when its rate per unit of `j` is above `h = 0.9499...`. A rate between
+`0.6644...` and `h` gives nothing.
+
+*(vi) The coefficients on a lattice.* *Report, not derived here.* A second
+reader read these arguments and did not verify the path bound of 3 below or
+the use of Ridout's theorem. Fix an odd `u`. For `j >= 0` and `k >= 0` let
+`M_j(k)` be `m_j` at the numerator `u 3^(-k)`, with the inverse of `3` taken
+modulo `2^j`, and for `K >= 0` put `phi(j, K) = (u 3^(-K) mod 2^j)/2^j`. So
+`M_l(0) = m_l(u)` and `M_0(k) = 1`. Splitting on the first parity bit as in
+(iv), at any numerator, gives the exact recursion
+
+\[
+ M_j(k) = (1-\theta)\, M_{j-1}(k) +
+   \theta\, e\bigl(-\varphi(j, k+1)\bigr)\, M_{j-1}(k+1),
+\]
+
+and, modulo `1`, `phi(j-1, K) = 2 phi(j, K)` and `phi(j, K-1) = 3 phi(j, K)`.
+Write `||y||` for the distance from `y` to the nearest integer. For `K >= 1`
+the *depth* of the site `(j, K)` is `d(j, K) = -log_3 ||phi(j, K)||`. If `r` is
+the residue of `u 3^(-K)` modulo `2^j` of least absolute value, then
+`3^K r - 2^j t = u` for an integer `t`, and `3^d = 2^j/|r|`. The source checked
+the recursion against enumeration at the levels `8` and `12`.
+
+Fix `0 < eps < 1/6` and put
+`q_eps = 1 - 2 theta (1 - theta)(1 - cos(pi eps))`, which is less than `1`.
+Call `(j, k)` *good* when `j >= 2` and `||phi(j, k+1)|| >= eps`, and *bad*
+otherwise. Define `g_j(k)` by `g_0(k) = 1`; at a bad site by one step of the
+recursion without its phase,
+`g_j(k) = (1 - theta) g_(j-1)(k) + theta g_(j-1)(k+1)`; and at a good site,
+with `y = phi(j, k+1)`, by two steps,
+
+\[
+ g_j(k) = (1-\theta)^2\, g_{j-2}(k) +
+   2\theta(1-\theta)\,|\cos \pi y|\; g_{j-2}(k+1) + \theta^2\, g_{j-2}(k+2).
+\]
+
+A *path* goes from a bad site to one of its two successors and from a good
+site to one of its three, down to level `0`. Let `N_l(u)` be the least number
+of good sites on a path from `(l, 0)`, and `D_max` the largest depth of a site
+`(j, K)` with `2 <= j <= l` and `1 <= K <= l`.
+
+1. For every `l >= 1`, `|m_l(u)| <= g_l(0) <= q_eps^(N_l(u))`.
+2. Along consecutive bad sites of a path with `j >= 2`, the quantity
+   `||phi(j, k+1)||` is multiplied by exactly `2` at a step that keeps `k`,
+   and by exactly `2/3` at a step that raises `k`.
+3. A run of consecutive bad sites with `j >= 2` has at most
+   `W = ceil(log_2 3 (D_max - log_3(1/eps))) + 1` sites, and so `N_l(u)` is
+   at least `floor((l - 1)/(W + 2))`.
+
+*Arguments.* For 1, two steps of the recursion write `M_j(k)` as a combination
+of `M_(j-2)(k)`, `M_(j-2)(k+1)` and `M_(j-2)(k+2)`. The coefficients have the
+moduli `(1 - theta)^2`,
+`theta (1 - theta) |e(-phi(j-1, k+1)) + e(-phi(j, k+1))|` and `theta^2`. Since
+`phi(j-1, k+1) = 2y` modulo `1`, the middle one is
+`theta (1 - theta) |1 + e(y)| = 2 theta (1 - theta) |cos(pi y)|`. Induction on
+`j` gives `|M_j(k)| <= g_j(k)`. The three coefficients at a good site sum to
+`1 - 2 theta (1 - theta)(1 - |cos(pi y)|)`, which is at most `q_eps`, and the
+two at a bad site sum to `1`. So induction also gives `g_j(k) <= q_eps^n`,
+with `n` the least number of good sites on a path from `(j, k)`.
+
+For 2, let `(j, k)` be bad with `j >= 2`, so `||y|| < eps`. The step to
+`(j-1, k)` replaces `y` by `2y` modulo `1`, and `||2y|| = 2 ||y||` because
+`||y|| < 1/4`. The step to `(j-1, k+1)` replaces it by a `y''` with
+`3 y'' = 2y` modulo `1`. If that site is bad too, `||y''|| < 1/6` gives
+`||3 y''|| = 3 ||y''||`, so `||y''|| = (2/3) ||y||`.
+
+For 3, let a run start at a site `(j_0, k_0)` with `||y|| = eps 3^(-d_0)`,
+`d_0 > 0`, and follow it through `n_0` steps that keep `k` and `n_1` steps
+that raise it. By 2 the last site has
+`||y|| = eps 3^(-d_0 - n_1) 2^(n_0 + n_1)`, and it is bad only if
+`(n_0 + n_1) log_3 2 < d_0 + n_1`. The source then uses that the site
+`(j_0, k_0 + 1 + n_1)`, which is `n_1` rows above the first site in its
+column, has the depth `log_3(1/eps) + d_0 + n_1`. That depth is at most
+`D_max`, and the two inequalities give
+`n_0 + n_1 < log_2 3 (D_max - log_3(1/eps))`. The source states the depth of
+that site without an argument. One reason, written for this page: in the
+argument for 2 the residues of least absolute value satisfy `r'' = r/3` as
+integers at a step that raises `k`, since the two sides are congruent modulo
+`2^(j-1)` and differ by less than `5 eps 2^(j-1)`, and `r' = r` at a step that
+keeps `k`. So `3^(n_1)` divides the residue `r_0` of the first site, and
+`r_0/3^(n_1)` is the residue of least absolute value of `u 3^(-(k_0+1+n_1))`
+modulo `2^(j_0)`. The count of good sites is routine and is compressed here:
+on a path a good site uses two levels and a bad site one, and at most `W` bad
+sites with `j >= 2` come in a row. ∎
+
+*Decay without a rate.* For a fixed odd `u` prime to `3`, `m_l(u)` tends to
+`0` as `l` grows. The source derives this from 3 and from Ridout's theorem,
+which it cites from memory and without a reference. The form used here is the
+one that
+[[../library/allouche_shallit_2003_automatic_sequences/_index|Allouche and
+Shallit's book states without proof as its Theorem 13.5.1]]. Let `xi` be a
+non-zero real algebraic number and `sigma, c_1, c_2, c_3 > 0`. Suppose
+infinitely many fractions `p/q` have `|p/q - xi| <= c_1 |q|^(-sigma)`, where
+`p = p' P` and `q = q' Q`, the integers `P` and `Q` are products of primes
+from two fixed finite sets, and `0 < |p'| <= c_2 |p|^(sigma_1)` and
+`0 < |q'| <= c_3 |q|^(sigma_2)` with `0 <= sigma_1, sigma_2 <= 1`. Then
+`sigma <= sigma_1 + sigma_2`; the fractions need not be in lowest terms. The
+card of that book records a check against the print for another theorem only.
+Apply the theorem at `xi = 1` to the fractions `3^K r/(2^j t)` of the sites,
+with the primes `3` and `2`. The relation `3^K r - 2^j t = u` gives
+`|3^K r/(2^j t) - 1| = |u|/|2^j t|`, so `sigma = 1`. Here `t` is not `0`,
+because `u` is prime to `3` and `K >= 1`. A site of depth `d` has
+`|r| = 2^j 3^(-d)`, and `|t|` is `3^(K-d)` up to a bounded factor once
+`2^j >= 2 |u|`. So `log |r| + log |t|` is `Lambda - d log 3 + O(1)`, where
+`Lambda = j log 2 + (K - d) log 3` is the logarithm of each of `|3^K r|` and
+`|2^j t|` up to `O(1)`, and `Lambda` tends to infinity with `j + K`. If
+infinitely many sites had `d >= eps' (j + K)` for one `eps' > 0`, then
+`d log 3 >= eps' Lambda`, and a subsequence of them would satisfy the
+hypotheses with `sigma_1 + sigma_2 <= 1 - eps'/2`. The theorem excludes this.
+So for every `eps' > 0`, `D_max <= 2 eps' l` for large `l`. By 3, `N_l(u)` is
+then at least `1/(3.2 eps') - 1` for large `l`, and by 1 the upper limit of
+`|m_l(u)|` is at most `q_eps^(1/(3.2 eps') - 1)`, for every `eps' > 0`. The
+source states the step as a bound for the part of `X (X - u)` composed of `2`
+and `3`, where `X = 3^K r`; the application to these fractions was written for
+this page and has not been read by a second reader. The result has no rate,
+is not effective, and gives nothing for `A(V)`.
+
+*Two sites.* Let `(j, K)` and `(j', K')` be sites with `j' <= j` and
+`K' >= K`, of depths `d` and `d'`, whose integers `X = 3^K r` differ. Then
+
+\[
+ 2^{\,j-j'}\, 3^{-d} + 3^{\,K'-K-d'} \ge 1 .
+\]
+
+Both integers are `0` modulo `3^K` and `u` modulo `2^(j')`, so they differ by
+at least `2^(j') 3^K`, and their absolute values are `2^j 3^(K-d)` and
+`2^(j') 3^(K'-d')`. The sites of one run of bad sites share one integer.
+Along a line `2^j 3^K = const`, the inequality keeps sites of depth at least
+`d` with different integers about `d` rows apart. It gives no more: it allows
+a positive share of deep sites.
+
+*What (vi) gives.* At the computed sizes `D_max` is about `2 log_3 l` ("Finite
+counts"). Even with `D_max = O(log l)` proved, which it is not, 3 gives at
+best `|m_l(u)| <= exp(-c l/log l)`. An exponential rate needs the count that
+"Attempts and post-mortem" describes.
+
+*(vii) The open claim L1162 implies `(D_(a,c))`.* *Report, not derived here.*
+A second reader judged this argument and repaired it. The statement and the
+argument below are the repaired ones, and the three repairs are listed after
+them.
+[[theory/models_computation/tao_power_rate/L1162_uniform_odd_core_decay/_index|L1162
+is the open claim of uniform twisted decay at odd integer cores]]. In its
+notation, with other letters where this page has used them: `b_1, b_2, ...`
+are independent with `P(b_i = b) = 2^(-b)` for `b >= 1`,
+`B_j = b_1 + ... + b_j`, `X_n` is the sum of `3^(j-1) 2^(-B_j)` over `j <= n`,
+modulo `3^n`, and `Phi_n(u, tau)` is the mean of
+`exp(-2 pi i u X_n/3^n + i tau B_n)`. Put `rho = log_2 3 - 1` and
+`nu_0 = -log rho/log 3 = 0.4880771320...`. L1162 says that some `C_1` and some
+`0 <= nu < nu_0` have `|Phi_n(u, tau)| <= C_1 u^nu rho^n` for every `n >= 1`,
+every positive odd `u` prime to `3` and every real `tau`. Its card writes
+`a_i`, `A_j`, `kappa` and `kappa_0` for `b_i`, `B_j`, `nu` and `nu_0`.
+
+*Statement.* Put `gamma = -log_2(2 (1 - theta)) = 0.4380326592...`,
+`zeta = -log_2(1 - 2 theta/3) = 0.7874178016...` and
+`Omega = theta/(3 - 4 theta) = 1.3247006966...`. Let `(C_1, nu)` be any pair
+with `0 <= nu < nu_0` for which the bound of L1162 holds. Three things follow.
+
+*(1)* For every `l >= 1` and every positive odd `u` prime to `3`,
+
+\[
+ |m_l(u)| \le (1-\theta)^l + 2 C_1\, l\, u^{\nu}\, \bigl(2(1-\theta)\bigr)^l +
+   2\pi u\, \omega_l ,
+ \qquad
+ \omega_l = \Omega \Bigl( \bigl(1 - \tfrac{2\theta}{3}\bigr)^l - 2^{-l} \Bigr)
+   \le 1.33 \cdot 2^{-0.787\, l} .
+\]
+
+*(2)* For every `l >= 1` and every odd integer `u`, with `3^k` the power of
+`3` in `u` and `u' = |u|/3^k`,
+
+\[
+ |m_l(u)| \le \bigl(1 + 2 C_1\, l\, (u')^{\nu}\bigr)\, z^k\, \bigl(2(1-\theta)\bigr)^l +
+   2\pi\, \Omega\, |u|\, \bigl(1 - \tfrac{2\theta}{3}\bigr)^l .
+\]
+
+So for every `0 < a <= 0.3` and every `0 < c < gamma - nu_0 a`, `(D_(a,c))`
+holds at every level `l >= 1`, with the constant
+`1 + 2 pi Omega + 2 C_1/(e ln 2 (gamma - nu_0 a - c))`. The choice
+`c = 0.4379 - 0.4881 a` is allowed.
+
+*(3)* Put `a* = gamma/(1 + nu_0) = 0.2943615286...`. For every real
+`eta < eta*/(1 - a*) = 0.0709208395...` there is a constant `D_eta` with
+`A(V) <= D_eta V^(1 - eta)` for every divergent positive orbit and every real
+`V > 0`. Here `1/(1 - a*) = 1.4171562925...`. The exponent `eta*/(1 - a*)`
+itself is not claimed.
+
+*The duality in these variables.* Let `v` be a word of length `l` with its odd
+letters at the positions `p_1 < ... < p_K`, counted from `0`, and put
+`B_j = l - p_(K-j+1)` for `1 <= j <= K`. The differences `b_j = B_j - B_(j-1)`,
+with `B_0 = 0`, are positive, and the words with `K` odd letters correspond
+one to one to the lists `b_1, ..., b_K >= 1` with `B_K <= l`. This is the gap
+list of (i) read backwards. In (i), `c_v` is the sum of `3^(j-1) 2^(l - B_j)`
+over `j <= K`. So `y_v = X_K` modulo `3^K`, and `c_v/(3^K 2^l)` is
+`w_v`, the sum of `3^(j-1-K) 2^(-B_j)` over `j <= K`. The identity of (i)
+becomes
+
+\[
+ m_l(u) = (1-\theta)^l + \sum_{K=1}^{l} \theta^K (1-\theta)^{l-K}
+   \sum_{B_K \le l} e\Bigl(\frac{u X_K}{3^K}\Bigr)\, e(-u\, w_v),
+\]
+
+the inner sum over the lists with `B_K <= l`, for every integer `u`.
+
+*Argument for (1).* Put `c_K(B; u)` for the mean of `e(-u X_K/3^K)` on the
+event `B_K = B`. Fourier inversion in `tau` over `[0, 2 pi]` gives
+`|c_K(B; u)| <= C_1 u^nu rho^K`. A list with `B_K = B` has probability
+`2^(-B)`, so the sum of `e(u X_K/3^K)` over those lists is `2^B` times the
+conjugate of `c_K(B; u)`. Replace each factor `e(-u w_v)` by `1`. The cost is
+at most `2 pi u w_v` for each word, and `2 pi u omega_l` in all, where
+`omega_l` is the mean of `w_v` under `mu_theta`: the `i`-th odd letter of `v`,
+at the position `p`, adds `3^(-i) 2^(p-l)` to `w_v`, a letter is odd with
+probability `theta`, and the mean of `3^(-O)` over the `p` letters before it,
+with `O` their number of odd letters, is `(1 - 2 theta/3)^p`. The geometric
+series over `p < l` gives the closed form of `omega_l`, and the bound for it
+holds because `Omega < 1.33` and `zeta > 0.787`. What is left of the sum is at
+most
+
+\[
+ \sum_{K=1}^{l} \theta^K (1-\theta)^{l-K} \sum_{B=K}^{l} 2^B\, C_1 u^{\nu} \rho^K
+ \le 2^{l+1} (1-\theta)^l\, C_1 u^{\nu} \sum_{K=1}^{l}
+   \Bigl(\frac{\theta \rho}{1-\theta}\Bigr)^K ,
+\]
+
+and `theta rho = 1 - theta`, because `theta log_2 3 = 1`. So the last sum is
+`l`. ∎
+
+*Argument for (2).* A negative `u` gives the conjugate, so let `u = 3^k u'` be
+positive. The splitting of (iv) on the first parity bit, at a numerator
+`3 u_1`, reads
+`m_l(3 u_1) = (1 - theta) m_(l-1)(3 u_1) + theta e(-u_1/2^l) m_(l-1)(u_1)`,
+with a phase of modulus `1`. Let `t_k` be the number of letters of a
+`theta`-Bernoulli word up to and with its `k`-th odd letter, with `t_0 = 0`.
+Iterating the splitting until that letter, or down to the level `0`, gives
+
+\[
+ |m_l(3^k u')| \le
+   \mathbb{E}\bigl[\, |m_{l-t_k}(u')| \,;\ t_k \le l \,\bigr] + \Pr(t_k > l) .
+\]
+
+On the event `t_k <= l` use (1) at the level `n = l - t_k`, which also holds
+at `n = 0`, with `(1 - theta)^n <= (2 (1 - theta))^n`,
+`omega_n <= Omega (1 - 2 theta/3)^n` and `n <= l`. On the event `t_k > l` use
+`1 <= (2 (1 - theta))^(l - t_k)`. Together,
+
+\[
+ |m_l(3^k u')| \le \bigl(1 + 2 C_1 l (u')^{\nu}\bigr)\,
+   \bigl(2(1-\theta)\bigr)^l\, \mathbb{E}\bigl[\bigl(2(1-\theta)\bigr)^{-t_k}\bigr] +
+   2\pi\, \Omega\, u'\, \bigl(1 - \tfrac{2\theta}{3}\bigr)^l\,
+   \mathbb{E}\bigl[\bigl(1 - \tfrac{2\theta}{3}\bigr)^{-t_k}\bigr] .
+\]
+
+A gap between odd letters has length `i` with probability
+`theta (1 - theta)^(i-1)`. So for `x > 1 - theta` the mean of `x^(-t_k)` is
+`(theta/(x - 1 + theta))^k`. At `x = 2 (1 - theta)` this is
+`z^k = (3^k)^(nu_0)`, and at `x = 1 - 2 theta/3` it is `3^k`. This is (2). For
+the numerators `|u| <= 2^(a l)`, `z^k (u')^nu <= |u|^(nu_0)`, and for
+`a <= 0.3`, `zeta - a >= gamma - nu_0 a`. So
+`|m_l(u)| <= (1 + 2 C_1 l + 2 pi Omega) 2^(-(gamma - nu_0 a) l)`, and
+`l 2^(-x l) <= 1/(e x ln 2)` at `x = gamma - nu_0 a - c` gives the constant of
+`(D_(a,c))`. ∎
+
+*The interval estimate at `C = 1`, without the majorant.* Clause (3) needs (v)
+at `C = 1` only, and the second reader proved that case without the theorem on
+the Selberg majorant. For `1 <= L < M` put `D = 2^(M-L)`, let
+`t_0 = (2^L - 1)/2^(M+1)` be the midpoint of the arc `I` of (v), and put
+`d_r = cos(pi (r - (D - 1)/2)/D)` for `0 <= r < D`. Let `P(t)` be the sum of
+`d_r e(r (t - t_0))` over `r`. On `I`, `|t - t_0| < 1/(2D)`. The product
+`e(-(D - 1)(t - t_0)/2) P(t)` has the modulus of `P(t)`, and its real part is
+the sum of `d_r cos(2 pi (r - (D - 1)/2)(t - t_0))`. On `I` each cosine is at
+least `d_r`, which is positive. So on `I`, `|P(t)|` is at least the sum of the
+`d_r^2`, which is `D/2` because the `D`-th roots of unity sum to `0`. Hence
+`Q = |P|^2/(D/2)^2` is a trigonometric polynomial of degree `D - 1` that is
+nowhere negative and is at least `1` on `I`. Its mean is `2/D`, and each of
+its coefficients has modulus at most its mean. Integrating `Q` at
+`(x mod 2^M)/2^M` against `mu_theta`, as in (v), gives
+`Psi(L, M) <= 2 * 2^(L-M) (1 + 2S)`, with `S` the sum of (v) at `C = 1`. ∎
+
+*Argument for (3).* Take `0 < a = c < a*`, so that `c < gamma - nu_0 a`, and
+`epsilon = a/(1 - a)`, which is below `1/2`. By (2), `(D_(a,c))` holds with a
+constant `C_0`. By the interval estimate and the computation of (v),
+`(E_theta)` holds at `j = floor(epsilon N)`, when `j >= 1`, with
+`K = 2 + C_0/(1 - 2^(c-1))`. Step 3a then gives
+`#G_(N+j)(V, V/3) <= 2 K z^2 V^h 2^(-j eta*)`, and Steps 0 and 1 give
+`A(V) <= D_eta V^(1 - eta)` at `eta = (1 + epsilon) eta*`. The second reader
+wrote the constant out. With `beta = 1 - (1 + epsilon) eta*` and
+`N_0 = max(4, ceil(1/epsilon))`, one may take `D_eta = B'/(1 - 3^(-beta))`,
+where `B'` is the larger of `2^(N_0 (1 - beta))` and
+`2 K z^2 2^((1 + epsilon) eta*)`. As `a` tends to `a*`, `(1 + epsilon) eta*`
+tends to `eta*/(1 - a*)` from below. ∎
+
+*The three repairs.* The source and the statement above differ in three
+places.
+
+- *Printed equalities between decimals.* The source prints
+  `2 (1 - theta) = 2^(-0.4379)`, and for the waiting time a mean equal to
+  `(3^k)^0.4881` at the exponent `0.4379`. These are not equalities. Exactly,
+  `2 (1 - theta) = 2^(-gamma)`, which is below `2^(-0.4379)`, and the mean of
+  `2^(gamma t_k)` is `(3^k)^(nu_0)`. The source's `0.294`, `1.417` and
+  `0.0709` are rounded in different directions; the exact values are in (3).
+- *The stopped walk.* The source bounds `|m_l(3^k u')|` by the mean of
+  `|m_(l - t_k)(u')|` over all words, plus the probability that `t_k > l`, so
+  that a negative level appears. The mean is taken on `t_k <= l` only. On
+  that event the bound used at the shortened level is (1), which holds for
+  every numerator, and not the window of `(D_(a,c))`: the numerator `u'` can
+  lie outside the window of the shortened level. At `l = 17` and `u = 15` the
+  word of `x = 2^13` has its first odd letter as its fourteenth letter, and
+  the numerator `5` is left at the level `3`.
+- *The frequency range of the interval estimate.* As the source states (v),
+  for every cutoff `C`, its argument misses the frequencies that are non-zero
+  multiples of `2^M`. At `L = 1`, `M = 3` and `C = 3` the frequency `8` is
+  one. The repair is given in (v). Clause (3) uses `C = 1`, which has the
+  separate proof above.
+
+*What the second reader checked.* Each step above was read and recomputed,
+with programs of the reader's own and no program of the source. By exact
+integer arithmetic, on every residue and one positive lift of it at every
+level `1 <= l <= 19`: the iterates, the word of each residue, the affine cap,
+the identity of the duality, the number of lists at each height `B_K`, and the
+mean of `w_v`. The reader also checked 22 positive lifts at the length `1537`.
+At `l = 17` and `u = 1, 5, 7, 31`: the largest `|c_K(B; u)|/rho^K` over all
+`1 <= K <= B <= 17` is below `0.877`, and with that finite input the steps of
+the argument for (1), and (1) itself, hold against direct sums. The stopped
+splitting of (2) was checked on all `2^18` words at `k = 4`. The interval
+estimate was checked against exact masses at `(L, M) = (15, 23)` and
+`(22, 27)`, and Step 3a on all `2^26` starts at `N = 25`. Certified values of
+`|m_l(u)|` were computed at the levels `1217` and `1231` for
+`u = 1, 5, 7, 11`, at `449` for two large numerators prime to `3`, and at
+`320` for four powers of `3` and for `5 * 3^35`. For `u = 1`, the largest
+`log_2` of the ratio of `|m_l(1)|` to `(l + 1) 2^(-0.4379 l)` lies between
+`-2.49524` and `-2.49523` for `l <= 50`, at `l = 1`, and between `-29.28987`
+and `-29.28986` for `800 <= l <= 1200`, at `l = 821`. The reader also ran the
+argument on objects it must not exclude: the cycle `1 <-> 2`, the cycles of
+`3x - 1`, the map `5x + 1`, a map whose residues do not correspond to parity
+words, and the models of L1163, L1156, L1158 and L1179. For each it names the
+hypothesis that fails, or checks that the identity holds.
+
+*What the second reader did not check.* L1162 itself: no finite computation
+verifies it. The theorem on the Selberg majorant that (v) cites: the reader
+did not audit it, and the case `C = 1` has the separate proof above. The path
+bound and the use of Ridout's theorem in (vi): the reader read them and did
+not verify them. The tables of "Reported counts at larger sizes": the reader
+did not reproduce them.
+
+*What this says, and what it does not.* L1162 implies `(D_(a,c))` for the
+critically tilted measure `mu_theta`, with no twist. The argument uses the
+lists of every pair `(K, B_K)` with `K <= B_K <= l`, with the weights
+`theta^K (1 - theta)^(l-K)`; it does not use one fiber of L1162. Its inputs
+from the corpus are L1162, which is open, as the hypothesis, and
+[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980
+(tier 0) for the parity bijection, the affine cap, the entropy identity and
+the charging of the times of an orbit]]. Steps 3a, 0 and 1 of this page are
+author-recorded. Not claimed: the converse; that `(D_(a,c))` asks strictly
+less than L1162; any decay, or any occupation exponent beyond `eta*`, without
+L1162; and the exponent `eta*/(1 - a*)` itself. The held (iii) would give a
+smaller exponent, because of its cutoff term. The number `gamma` is equal to
+the lower end `0.43803...` that
+[[theory/models_computation/tao_power_rate/L1167_joint_fourier_rate_ceiling/_index|L1167
+(tier 0) forces for the core exponent of L1162]]: both are
+`log_2(log_2 3/(2 (log_2 3 - 1)))`. L1167 gives a necessary condition and is a
+comparison only.
+
 **Step 4 (what `(K_kappa)` asks).** The integers below `2^N` fill the parity
 classes of length `N` exactly once each, but only one class in
 `2^((kappa-1)N)` of length `kappa N`. For a near-critical word `v`, with
@@ -422,6 +857,89 @@ At every level from `8` to `20` the largest coefficient sits at a power of `3`
 up to sign. The counts are calibration: they prove neither `(K_kappa)`, (E),
 `(E_theta)` nor `(D_(a,c))` at any length.
 
+**Reported counts at larger sizes.** The figures of this part come from the
+outside work behind Step 3b(v)-(vii). They were computed in ball arithmetic by
+programs that are not in the repository, and they were not rerun. They prove
+no asymptotic statement.
+
+*`(E_theta)` at `N = 60` and `N = 100`.* With Step 3b(v) at `C = 4` and
+`j = 8`, the sum `S` has 511 coefficients and is `9.7e-8` at `N = 60` and
+`1.7e-13` at `N = 100`. So `2^(j-1) Psi(N+1, N+j) <= 1.25 (1 + 2S)`, which is
+below `1.2500003`: `(E_theta)` holds with `K < 1.2500003` at these two sizes
+and this `j`. The probe of this page has `K = 1` for `N <= 22`. The outside
+work also compared the bound of (v) with exact values of `Psi` at
+`(L, M) = (8, 12), (10, 14), (12, 18), (14, 20)` and `C = 1, 2, 4`: it holds
+in the twelve cases, with the bound between `1.81` and `3.43` times the fair
+value and `Psi` between `0.965` and `1.001` times it.
+
+*The rate of `m_l(u)` at small numerators.* Each entry is `-log_2 |m_l(u)|/l`.
+The last column is the slope of `-log_2 |m_l(u)|` between `l/2` and `l` at the
+largest size of the row.
+
+| u | l = 50 | 100 | 200 | 400 | 800 | 1200 | slope |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0.4943 | 0.4985 | 0.4813 | 0.4716 | 0.4689 | 0.4690 | 0.4645 |
+| 5 | 0.5294 | 0.5004 | 0.4638 | 0.4819 | 0.4695 | | 0.4630 |
+| 7 | 0.5000 | 0.4914 | 0.5036 | 0.4646 | 0.4768 | | 0.4642 |
+| 11 | 0.5194 | 0.5116 | 0.4748 | 0.4809 | 0.4691 | | 0.4629 |
+
+The rate settles between `0.464` and `0.469`. That is above the rate
+`0.4521...` of the root mean square over all odd numerators (Step 3b(iv)):
+`log_2 |m_j(1)| + 0.4522 j` lies between `-27.8` and `-7.9` for
+`600 <= j <= 1200`. So `m_l(1)` is exponentially smaller than the root mean
+square, and the mean square is carried by rare large coefficients. It is also
+above the rate `gamma = 0.4380...` that L1162 would give by Step 3b(vii): the
+ratio of `|m_l(1)|` to `(l + 1) 2^(-0.4379 l)` is at most `2^(-2.5)` for
+`l <= 50` and falls to `2^(-29)` for `800 <= l <= 1200`, and the numerators
+`5`, `7` and `11` behave alike. So the consequence of L1162 for this measure
+holds at every computed size, with a margin of about `0.03` bits per level.
+
+*The slow family at larger levels, and a Hölder envelope.* One run at
+`u = 3^504` and `l = 800` gives `m_j(3^k)` for every `j <= 296` and every `k`.
+The second row is `j` times the largest `|m_j(3^k)|` over `k`; the largest
+sits at `j - k log_2 3` about `1.1 sqrt(j)`. The third row is `log_2` of the
+largest ratio of `|m_j(3^k)|` to `0.6 (3^k/2^j)^0.4522`, and the fourth says
+where it is attained.
+
+| j | 25 | 50 | 100 | 150 | 200 | 250 | 296 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| j times the largest coefficient | 0.609 | 0.512 | 0.464 | 0.454 | 0.447 | 0.446 | 0.443 |
+| log_2 of the largest ratio | -0.60 | -0.13 | 1.66 | 3.56 | 5.52 | 7.52 | 9.38 |
+| at `1 - k log_2 3/j` | 1.00 | 0.37 | 0.29 | 0.26 | 0.25 | 0.23 | 0.23 |
+
+So the family of Step 3b(iv) keeps its decay like `1/j` to the level `296`.
+An envelope `|m_l(u)| <= C (|u|/2^l)^0.4522` for every odd `u`, with the rate
+of the root mean square, is exceeded on this family at the prefactor `0.6`:
+the ratio grows by about `0.04` bits per level, and at `3^k` near `2^(j/2)`
+and `j = 296` it is already about `2^2.1`. A second reader certified two such
+excesses at the level `320`, at `3^100` and `3^155`. Finite values do not
+decide the envelope with an arbitrary constant; if the growth continues, no
+constant serves. The growth does not show for `l <= 25`. For numerators prime to
+`3` that work found no violation: six numerators chosen to start inside a deep
+site, at `l = 200` and `400`, gain at most `2^24` over `m_l(1)` and stay
+`2^11` to `2^17.5` below the envelope.
+
+*Depths on the lattice of Step 3b(vi), at `eps = 1/8`.* `D_max`, the longest
+run of bad sites, the least number `N` of good sites on a path, and the rates
+`-log_2(.)/l` of the majorant `g_l(0)` and of `q_eps^N`.
+
+| u | l | `D_max` | `2 log_3 l` | longest run | N | rate of `g_l(0)` | rate of `q_eps^N` |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 250 | 8.45 | 10.05 | 11 | 54 | 0.1465 | 0.0112 |
+| 1 | 500 | 11.35 | 11.31 | 15 | 114 | 0.1409 | 0.0119 |
+| 1 | 1000 | 11.35 | 12.58 | 15 | 225 | 0.1422 | 0.0117 |
+| 1 | 2000 | 11.71 | 13.84 | 16 | 434 | 0.1418 | 0.0113 |
+| 5 | 1000 | 11.40 | 12.58 | 16 | 213 | 0.1408 | 0.0111 |
+| 7 | 1000 | 12.06 | 12.58 | 17 | 224 | 0.1405 | 0.0117 |
+
+Among the sites that paths from `(l, 0)` can reach, the share of depth at
+least `b` is within 12 percent of `2 * 3^(-b)` for `b <= 5` at `l >= 500`. So
+at every computed size even the worst path meets a good site about every
+`4.5` steps. This is observed to `l = 2000` and says nothing beyond that
+size. The same work checked the inequalities
+`|m_l(u)| <= g_l(0) <= q_eps^N` in 21 cases, at the numerators
+`1, 5, 7, 11, 13, 9, 27` and `l = 16, 32, 48`.
+
 ## Attempts and post-mortem
 
 **Progress on the sketch.** Step 3 narrows the weak form of the gap to
@@ -502,6 +1020,51 @@ corpus does not hold. Entropy-increase theorems for `x -> 3x` on
 Hochman–Shmerkin's normality theorems, remain the other angle; they need
 quantitative versions with power savings, which the corpus does not hold.
 
+**Reported attempt on `(D_(a,c))`: a positive majorant on the lattice.**
+*Report, not derived here.* No second reader has judged it. The attempt is
+Step 3b(vi). It targeted `(D_(a,c))` at a fixed numerator, first `u = 1`, by
+a positive majorant that contracts at every site whose phase is at least `eps`
+from the integers. It reduces the decay to a statement about the depths
+`d(j, K)`: on all but a share `2^(-c l)` of the paths from `(l, 0)`, a positive
+proportion of the sites are good. A run of bad sites has one integer `X` and
+at most about `1.585 d` sites when its depth is `d`, and the site after a run
+is good. So the statement fails only if deep sites are packed along the path.
+*The quantity with no bound* is a count. For one fixed depth `d`, take the
+sites on the line `2^j 3^K = 2^l 3^d` with `K <= theta l`, and count those of
+depth at least `d`: the `K` for which the residue of `u 3^(-K)` modulo `2^j`
+has its top `1.585 d` binary digits equal. The fair value is `2 * 3^(-d)` for
+each site. The inequality for two sites in Step 3b(vi) is the only bound
+obtained, and it allows a positive share of such sites. The attempt needs any
+constant factor below that, at one depth, in a form that holds along almost
+every path. Ridout's theorem bounds the depth of one site and not the number
+of deep sites. On the 3-adic side of the same estimate,
+[[theory/models_computation/tao_power_rate/L1151_fixed_crossing_depth_budget/_index|L1151
+(tier 0) bounds the total depth of a fixed number of black-triangle
+crossings]], and
+[[theory/models_computation/tao_power_rate/L1152_sparse_crossing_budget/_index|L1152,
+which is open, is the budget for a number of crossings that grows linearly]].
+The attempt stops where the Fourier route above stops. By Step 3b(vii) the
+estimate it needs follows from the open claim L1162, and the corpus has no
+proof of either.
+
+Two more findings of the same work, reported and not derived here. First, an
+envelope `|m_l(u)| <= C (|u|/2^l)^gamma'` with one exponent for every odd `u`
+is in doubt at the rate of the root mean square: on `u = 3^k` the computed
+ratio grows with the level ("Finite counts"), and finite values do not decide
+it. If the growth continues, an envelope of this kind has to be restricted to
+numerators prime to `3`, or to carry a factor that grows with the power of
+`3` in `u`. Second, a certificate that checks a
+contraction inequality block by block on a finite quotient, the phases read
+modulo `3^q` together with real intervals, cannot certify decay. Where the
+known ternary digits are zero and the real coordinate is near `0`, the block
+operator is the Markov operator of the zero-drift walk of Step 3b(iv), with no
+phase and spectral radius `1`, and every cell reaches such a cell in boundedly
+many steps. The source gives this as an argument below the standard of a
+proof. It is the counterpart on this side of
+[[theory/models_computation/tao_power_rate/L1156_finite_profile_potential_obstruction/_index|L1156
+(tier 0), which excludes potentials built from a finite valuation profile for
+the 3-adic estimate]].
+
 ## Standing of the sketch
 
 Held, author-recorded: Steps 0 and 1 (the arguments of L980(a)-(b)), the case
@@ -517,3 +1080,16 @@ below `(1 + epsilon) eta*`; `(D_(a,c))` gives every exponent below
 the slow family of Step 3b(iv). Not attempted here: the window-uniform version
 for windows `[a, a + k)`, where Garcia–Tal's translation step blocks the
 iteration.
+
+Reported, not derived here. Step 3b(vii), that the open claim L1162 implies
+`(D_(a,c))` for `a <= 0.3` and every exponent below
+`eta*/(1 - a*) = 0.0709208395...`, was judged and repaired by a second reader,
+who also proved the interval estimate it needs. The majorant form of
+Step 3b(v), with its consequence that `(D_(a,c))` for any `a > 0` gives every
+exponent below `(1 + min(c/(1 - c), a/(1 - a), 1/2)) eta*`, was judged correct
+by that reader after one repair, without an audit of the theorem on the
+Selberg majorant. The lattice bound of Step 3b(vi) and the decay without a
+rate at a fixed numerator prime to `3` were read by that reader and not
+verified. The figures of "Reported counts at larger sizes" were not rerun.
+None of this changes what is open: L1162 is open, and no exponent beyond
+`eta*` is held.

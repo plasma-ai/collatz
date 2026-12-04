@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-02T00:45:28Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -418,7 +418,12 @@ work states, with an estimate on the letters of the integers of a
 progression that is not on file, that for `1 < A < 2` and
 `0 < L <= kappa` the count `E_(A,L)` has exponent one, so that no
 saving exists on that edge; that statement was read once and is not
-derived here.
+derived here. The same work reports four exact counts at the corner:
+`E_(2,kappa)(H)` is 6730, 91693, 1300549 and 17662935 at
+`H = 16, 20, 24, 28`. They were computed and not rerun; the program
+is not in the repository. Their successive ratios correspond to
+exponents between 0.94 and 0.96, and four values decide nothing about
+a saving.
 
 **The corpus's own route, for comparison.** The corpus has a
 predecessor count of its own, with exponent `21/32` in place of one:
@@ -461,14 +466,20 @@ the corpus's route at `21/32` would all remain.
   admissible.
 - [[research/g1_tower/power_saving_count_l13523/_index|A research page records the count as measured]],
   on every odd start below `2^40`, with a model of it.
+- [[research/g1_tower/power_saving_count_l13523/_index|The same research page files four reports on the slope bound of clause (a)]]:
+  why `7/3` is sharp, an open inequality on one prefix that would make
+  the slope `227/100` admissible, statements on determinants of anchor
+  rows, and a barrier for proofs that read local records. None has a
+  tier, and none shows a slope admissible.
 - [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 gets the slope `16/7` from another count]]:
   the starts with a core of at least 16 odd terms per bit that stays
   above half the bit length of the start. There an exponent below
   `21/64` is asked for in place of any saving, and
   [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 proves the exponent `0.9739`]],
   [[theory/spine_potential/L13532_block_energy_half_floor/_index|L13532 the exponent `0.96928`]],
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 the exponent `0.9654`]],
   and
-  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 the exponent `0.9654`]].
+  [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 the exponent `0.96446`]].
   The predecessors that copy one core, as in section 3 of the proof
   here, do not stay above such a floor in number: one target receives
   at most about `2^(H/2)` starts that are still above it.
@@ -508,4 +519,11 @@ The open step is the power saving: prove
 `a_c(A, L) < 7/3` serves in place of `(9/4, 32)`; at `A = 9/4` these
 are the `L >= 11`. To raise the standing of the reduction itself,
 sections 1, 3 and 4 need an independent review under the corpus's
-rules, or a formal proof.
+rules, or a formal proof. Clauses (c) and (e), which section 4 of the
+proof page gives, have no Lean check, in the corpus's tree or outside
+it; that check is work not done.
+
+Towards
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: clauses (a)
+and (d) conclude it, from an admissible slope at most `7/3` and from
+the power saving. The claim does not use L527.

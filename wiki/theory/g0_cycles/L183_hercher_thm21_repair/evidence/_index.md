@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:37:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L183_hercher_thm21_repair/evidence
@@ -23,6 +23,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (--quick skips the coverage sweep and the
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L183_hercher_thm21_repair/evidence/main.py` (--quick skips the coverage sweep and the
 m = 92 stall). Exact arithmetic only; exit 0 means every check
 passed.

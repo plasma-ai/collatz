@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-10-13T12:22:52Z
-updated: 2026-11-25T05:30:46Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sturmian_conjugacy_transcendence
@@ -101,7 +101,17 @@ slope only, the loss log2(9ℓ) is explicit, the bound holds at every
 prefix length, and it bounds numerator and denominator alike; it is
 the bound the Ridout step consumes. The threshold arithmetic also
 checks: (1 + φ)/2 exceeds 1, so the binding branch of A is γ log2 3,
-which gives γ* as stated.
+which gives γ* as stated. An earlier exact computation, not rerun here
+and with its program not in the repository, tested the two bounds at
+every prefix length from 2 to 3000 for five slopes (log3 2,
+(√5 − 1)/2, √2 − 1, √3 − 1, and 2√2 − 2, which is above γ*) and
+found no failure. At the 52 convergent lengths it reached, up to
+24727 at log3 2, the agreement length q_(k+1) + q_k − 2 and the
+isometry both held. The measured log2 H/ℓ is about 1.0005 at
+ℓ = 24727 at log3 2, where A = 1, and within 0.0002 of A at √3 − 1
+and at 2√2 − 2. So on these data A(γ) is the growth rate of the
+heights, and a better height bound for the same periodic words would
+not move γ*; the note says so in its §9.2.
 
 **The canonical slope.** At γ = log3 2 the product γ log2 3 is exactly
 1, so A = 1 and the hypothesis reads ice > 2, which the universal

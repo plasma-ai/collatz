@@ -5,7 +5,7 @@ desc: Reconstruct positive originals and check independent clocks, resets, primi
 tags: []
 sources: []
 created: 2026-10-28T08:40:00Z
-updated: 2026-10-28T10:32:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact original-source charge and reset evidence
@@ -69,3 +69,5 @@ and reset isometry have written proofs in L4695-L4697; primitive reset
 height, relative cost and the conditional product budget are proved in
 L4698-L4699. Finite replay does not supply an infinite summable source
 envelope or cofinal-H2 input, and is not independent verification.
+
+`util/README.md` describes the files in `util/`.

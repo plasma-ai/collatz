@@ -4,7 +4,7 @@ desc: "Portable exact reconstruction of sparse failures, folded images, paid min
 tags: []
 sources: []
 created: 2026-10-27T23:20:00Z
-updated: 2026-10-27T23:27:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/evaluated_kernel/folded_contacts/evidence
@@ -68,3 +68,5 @@ Every failure check survives Python's `-O` flag.
 These are author checks of finite instances and exact witnesses.
 They confer no independent tier and do not prove cofinal contraction
 or an arbitrary-H1 coefficient estimate.
+
+`assets/README.md` describes the files in `assets/`.

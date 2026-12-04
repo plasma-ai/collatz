@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:51:35Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/foundations/L211_solenoid_grade_blindness/evidence
@@ -22,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Check protocol: `python3 main.py --quick` sweeps odd seeds
+Check protocol, from the repository root:
+`uv run --no-sync python wiki/theory/wall/foundations/L211_solenoid_grade_blindness/evidence/main.py --quick` sweeps odd seeds
 |n_0| <= 201 to depth 10 and words to k = 4 (~0.1 s); default = full
 sweeps seeds to 401, depth 12 (9648 segments -- the identity, the
 general congruence face, and the INTO-1 face all run on the same

@@ -4,7 +4,7 @@ desc: "Exact original-word replay checks transport, all-content renewal and comp
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T02:57:39Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/center_renewal/evidence
@@ -92,3 +92,5 @@ T=2^(N-2), with T(m+1)<=(M+1)3^S checked. A listed minimum lies below
 that threshold, so the cover proves global minimality at that endpoint.
 No inference from the finite examples to a cofinal bound, no uniform
 loss in growing dimension, and no cycle exclusion is claimed.
+
+`util/README.md` describes the files in `util/`.

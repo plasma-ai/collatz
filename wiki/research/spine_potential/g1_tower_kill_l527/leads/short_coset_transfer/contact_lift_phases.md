@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/con
 desc: Complete-reset and residue metrics leave a guarded primitive supplier; cylinder counting restricts the nonsummable branch to shallow non-pd mass.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T11:51:44Z
-updated: 2026-10-27T20:12:53Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/contact_lift_phases

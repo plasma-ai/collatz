@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T19:34:02Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits
@@ -147,6 +147,16 @@ the work of the one before.
   An explicit bound on two runs at every height would remove the
   finite tests.
   [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (tier 1) has such a bound for any number of runs, with a constant that is not effective]].
+- **Not the excess 24 at every cutoff.** *Reported data, computed and
+  not rerun: the program is not in the repository.* The least excess
+  for which the lemma on two runs holds at a cutoff h was found to be
+  5, 9, 9, 11, 11, 14 and 12 at h = 500, 700, 1000, 1400, 2000, 2800
+  and 4000, within 3 of `log2 h` from 700 on. If that growth goes on,
+  the excess 24 of clause (a) fails at some cutoff between `2^18` and
+  `2^24` bits, which the report gives as the range that 105 to 112
+  circuits need, and a longer chain needs an excess of about
+  `log2 h + 16`. This is an extrapolation from seven values and was
+  not tested.
 - **Not a first.** Unrefereed claims to these rungs and beyond exist:
   [[problems/collatz/no_nontrivial_cycles/_index|the problem page lists them]].
   This is an independent certificate, with every step on file.

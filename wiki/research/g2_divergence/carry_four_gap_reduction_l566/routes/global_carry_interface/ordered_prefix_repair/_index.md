@@ -8,10 +8,8 @@ desc: |
   only two smaller same-horizon neighbors, not a global repair.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-21T12:39:23Z
-updated: 2026-10-21T12:39:23Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/ordered_prefix_repair

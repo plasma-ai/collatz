@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T20:50:19Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for paid signed source selection
@@ -49,3 +49,5 @@ The existing source-clock evidence supplies the unchanged original-prefix,
 signed and native-quinary arithmetic helpers. Its files resolve from this
 repository by path; no private scratch, network, cached archive or external
 workspace is required.
+
+`util/README.md` describes the files in `util/`.

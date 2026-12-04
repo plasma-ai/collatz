@@ -9,8 +9,8 @@ desc: |
   by an integer, with two controls.
 tags: []
 sources: []
-created: 2026-11-29T13:46:00Z
-updated: 2026-11-29T13:45:13Z
+created: 2026-11-29T13:45:13Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L13502_depth_change_deviation_count/evidence

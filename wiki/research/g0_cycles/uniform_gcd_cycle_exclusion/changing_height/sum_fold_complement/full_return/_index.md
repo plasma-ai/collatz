@@ -4,7 +4,7 @@ desc: "The full-return sum-integrality gap after strengthening the ordinary grid
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:03:59Z
+updated: 2026-10-28T05:35:05Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return
@@ -17,7 +17,13 @@ updated: 2026-10-26T23:03:59Z
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/identities|identities]]: Exact phase-ratio identities, the necessary entrance condition for a mass bound, and qualified size bounds for paired exchanges.
 
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/joint_particles/_index|joint_particles/]]: Integral joint particles, exact complete flag minima and full-conductor word operations, with the actual-source supplier still open.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/ordinary_phase_charge/_index|ordinary_phase_charge/]]: Ordinary phase descent, pair maxima and the complete-source compensating-gain gap at actual height.
+
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/_index|valuation_order/]]: Eligible valuations, fixed-core clocks, and the full reversal-unit conductor condition for the constant-height ordinary-source residual.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/word_event_constraints/_index|word_event_constraints/]]: Full-source obligations left by finite high-event controls and exact complete-word residue paths.
 
 ***
 
@@ -167,3 +173,10 @@ The hardest open link is unbounded full-return sum integrality on the
 admissible odd-reversal graph, including normal delays, or a global operation
 that preserves both complete conductors and decreases the original rank.
 The missing input is unknown. No construction retained here supplies it.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/joint_particles/_index|The joint-particle continuation]] keeps both conductors
+in one integral representation and tests complete original-rank changes.
+Its local vanishing-mass ray refutes only local substitutes; its global
+fixed-word minima and repeated-block escape are changed-forcing controls.
+The actual-source selector satisfying both full unit-forcing conductors
+remains open.

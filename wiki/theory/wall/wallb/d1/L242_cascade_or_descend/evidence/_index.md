@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:39:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L242_cascade_or_descend/evidence
@@ -21,5 +21,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (full) or `python main.py --quick`;
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L242_cascade_or_descend/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L242_cascade_or_descend/evidence/main.py --quick`;
 exit 0 with 16 checks is green. Quick ~1 s, full ~4 s.

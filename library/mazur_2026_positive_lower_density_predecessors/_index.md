@@ -15,7 +15,7 @@ sources:
   version 1.0, September 6, 2026, ProofAtlas, 8 pages.
 license: reserved
 created: 2026-10-13T12:01:07Z
-updated: 2026-11-10T22:11:42Z
+updated: 2026-12-04T02:04:50Z
 ---
 
 # Mazur (2026): positive lower density of Collatz predecessors
@@ -132,8 +132,8 @@ set the theorem's ineffective linear count beside the certified exponents
 they seek;
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]],
 which notes that the theorem reuses its construction without the clock;
-[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling
-research page, which derives from Theorem 1.1 a conditional zero-one law for the
+[[../wiki/research/g2_divergence/growth_ceiling_l984/counting_methods|the page
+on counting methods for the growth ceiling, which derives from Theorem 1.1 a conditional zero-one law for the
 starts whose orbit has upper odd density one]], and
 [[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984, which
 restates that law]]; and

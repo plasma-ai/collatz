@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:05:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L194_ra1_admission_bar/evidence
@@ -21,7 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (full, < 1 s) or `python3 main.py --quick`
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L194_ra1_admission_bar/evidence/main.py` (full, < 1 s) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L194_ra1_admission_bar/evidence/main.py --quick`
 (< 1 s); exit 0 = green, 17 checks. Full mode widens the W0 sweep
 and the anchor grid; both modes carry every witness the statement
 names. Every verdict path is an integer power comparison — response

@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L8943, L8945, L13350]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L8951_packet_excursion_implications
@@ -35,6 +35,14 @@ The conditional implications are proved. PACKET, EXC(55/2), EXC(180),
 and L529 remain open. No necessary polynomial bound for L529 is asserted.
 
 The [complete argument](_proof.md) gives the stated scope.
+
+- [ ] The converse half of the proof cites L8945 for the inequality
+  v(m)lambda_t(m)^(1/4)<=K(T^t(m)) for every m, and this page says L8945
+  supplies domination of every original source. L8945's statement does not
+  assert that inequality. It is the last step of L8945's proof; the statement
+  has only K>=v and the bound on lambda_t(m) when sum_y K(y)^2 is finite. A
+  proof of the inequality here, or a clause for it in L8945's statement,
+  would close this.
 
 ## Verification
 

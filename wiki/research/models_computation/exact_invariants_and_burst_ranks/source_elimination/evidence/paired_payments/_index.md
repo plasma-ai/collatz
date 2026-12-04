@@ -5,7 +5,7 @@ desc: Exact native payment fixtures, finite complete inverse searches and origin
 tags: []
 sources: []
 created: '2026-10-27T00:00:00Z'
-updated: 2026-10-27T18:20:36Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Guarded paired-payment evidence
@@ -207,3 +207,6 @@ Finally, the named $3x-1$ and $5x+1$ controls preserve the even branch and
 change only the odd branch. The code checks exact altered endpoints or the
 first failed physical parity guard, as appropriate. These controls do not
 inherit the $3x+1$ mergers.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

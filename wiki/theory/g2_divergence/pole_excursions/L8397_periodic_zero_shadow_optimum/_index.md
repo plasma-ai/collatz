@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: []
 created: "2026-10-28T00:20:00Z"
-updated: 2026-10-28T00:28:46Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # Every periodic zero-shadow prefix has its exact unrestricted inverse optimum
@@ -38,3 +38,6 @@ quantifiers; successful finite examples alone do not supply those reductions.
 ## Roadmap
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/_index|The source-descent sketch retains the missing actual-source occurrence link]].
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/mixed_start_rays|A research page reports the same optimum for the start 93 in place of 0, with 93 the least donor of every history into a value of that ray]].
+A second reader judged that the report stands. It is a report and has no tier.

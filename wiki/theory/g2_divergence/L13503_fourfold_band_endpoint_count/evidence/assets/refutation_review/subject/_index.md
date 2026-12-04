@@ -8,7 +8,11 @@ given:
   the Statement section of its card;
 - [`_proof.md`](_proof.md): the proof page;
 - [`evidence/_index.md`](evidence/_index.md) and `evidence/main.py`: the
-  evidence page and its program.
+  evidence page and its program;
+- `premises/subspace_theorem.md.txt`: the one premise, the library's
+  page
+  `library/corvaja_zannier_2005_continued_fractions_power_sums/subspace_theorem.md`,
+  whole, with `.txt` added to its name.
 
 This page was not part of that text. The kept pages link to the claim
 card by the relative paths they had in the claim's folder, and from this

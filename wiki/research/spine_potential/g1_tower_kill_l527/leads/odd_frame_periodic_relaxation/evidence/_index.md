@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T07:54:41Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/evidence
@@ -23,7 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` (`python3 main.py [--quick]`, under a second, `Fraction`
+`main.py` (`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/odd_frame_periodic_relaxation/evidence/main.py [--quick]`
+from the repository root, under a second, `Fraction`
 arithmetic plus the shared `tools.Checker`, deterministic; the full run is
 the default) prints one line per named check and the `ALL CHECKS PASS`
 summary, and exits 0 exactly when every one of the eighteen checks passes.

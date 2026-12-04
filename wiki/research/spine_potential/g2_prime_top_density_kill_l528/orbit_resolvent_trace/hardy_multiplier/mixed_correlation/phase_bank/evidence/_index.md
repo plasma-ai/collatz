@@ -5,7 +5,7 @@ desc: "Integer and rational checks reconstruct collision transport, collapsed-cy
 tags: []
 sources: []
 created: 2026-10-27T14:20:00Z
-updated: 2026-10-27T14:29:14Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for retained phase banks
@@ -60,3 +60,5 @@ These checks support
 all at author standing. They test the specified construction of
 [[theory/g2_divergence/L4817_retained_bank_mass_supplier/_index|L4817]]
 but do not establish its infinite supplier.
+
+`util/README.md` describes the files in `util/`.

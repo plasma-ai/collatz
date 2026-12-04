@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-27T09:00:21Z
-updated: 2026-10-27T09:00:21Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/cyclic_transport/evidence
@@ -66,3 +66,5 @@ exact input, not as a premise that another check passed.
 These computations are author checks. The general algebraic arguments
 remain in their claim proofs; finite execution does not certify their
 infinite quantifiers, and no independent tier is claimed.
+
+`util/README.md` describes the files in `util/`.

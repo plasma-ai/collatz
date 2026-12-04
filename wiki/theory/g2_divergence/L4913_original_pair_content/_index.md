@@ -27,7 +27,7 @@ tier: 0
 lean: Collatz.L4913.claim
 depends_on: []
 created: 2026-10-28T01:05:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-04T04:10:01Z
 ---
 
 # Exact content of a pair of original orbit rows
@@ -70,3 +70,17 @@ The stated pair calculation is complete at author standing. Its use toward
 L528 still requires a useful quality rate on one original orbit, together
 with the coverage hypotheses of the selected construction. No strictly
 weaker keystone or solution of L528 is claimed.
+
+The [proof](_proof.md) uses divergence only to exclude a repeated state.
+Its section "Nonvanishing on a divergent positive orbit" ends each case
+in a repeated state or in a contradiction with $O>0$. So $E$ is nonzero
+whenever no state of the orbit of $n$ repeats, that is, whenever the
+orbit is not eventually periodic. For an orbit of positive integers
+that is the hypothesis of the statement in other words: an orbit that
+repeats no state takes each value at most once, so it leaves every
+finite set for good.
+[[theory/models_computation/pair_trace/L6054_original_pair_content/_index|L6054 (tier 0) states the same content formula in another normalisation]]:
+it weights the two rows by $2^{K_j}$ and $2^{K_i}$ with
+$K_l=N_l-1+k_l$, keeps the factor $2^{\min(K_i,K_j)}$ in the content,
+and states the nonvanishing for an orbit that is not eventually
+periodic.

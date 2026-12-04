@@ -5,7 +5,7 @@ desc: "A portable exact replay of endpoint carries, original all-cut algebras, p
 tags: []
 sources: []
 created: 2026-10-27T23:19:21Z
-updated: 2026-10-27T23:23:38Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Carry and residue evidence
@@ -39,3 +39,5 @@ The exact witness scripts regenerate the rational comparisons under `python -O`;
 The proof pages establish the general identities and infinite formal estimates. Finite replay supplements their author standing; it does not prove the open permanent interior payment, validate a hypothetical divergent orbit, or award independent verification.
 
 The helper files use relative paths to the adjacent retained conditional-product and phase-bank evidence. No stored hash or machine-specific path is required. All outputs needed to reconstruct a decisive witness are derived from the exact source and cut constants.
+
+`util/README.md` describes the files in `util/`.

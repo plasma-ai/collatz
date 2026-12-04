@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T10:31:27Z
-updated: 2026-12-02T13:55:59Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g1_tower/L13539_alternating_ramp_exclusion
@@ -122,6 +122,19 @@ case $(d,\,c+d+1,\,2c)$. That page takes the printed theorem as a
 premise from outside: its statement was checked against the print and
 its proof was not read. So the irrationality in clauses (a) and (e),
 and with it clause (d), were known on that premise.
+
+**A second printed theorem, and where it applies.**
+[[../library/vaananen_wallisser_1989_tschakaloff_independence/satz|The Satz of Väänänen and Wallisser (1989) is a measure of linear independence for the values of one theta series at several points]].
+It does not reach the words of this claim. For the two points of
+clause (d) its window asks $\gamma=1-\log2/\log3=0.369...$ to be
+below $(5-\sqrt{17})/4=0.219...$; this was checked here against the
+library's page. *Reported, not derived here:* a reading of the print
+finds that the Satz does reach the word with the same increments at
+the fixed point $-5$, the blocks $(110)^{r_i}10$ with
+$r_i=4+i+(i\bmod2)$. There $\gamma=1-\tfrac32\log2/\log3=0.0536...$,
+the measure has the exponent $5.7143...$, and a positive integer that
+follows $k$ blocks has at least $k^2/4-O(1)$ bits. No second reader
+has checked that reading.
 
 **New here.**
 
@@ -269,3 +282,12 @@ $b(x_k)/k^2$, which the computed starts put near 2 for the word of
 clause (a); and a proof for bits $b_j$ with no period in $cj+d+b_j$,
 where the phase identity is not available. The ramp perturbed by the
 Thue–Morse sequence is the first case.
+
+*Reported, not written out and not checked: larger constants in
+clause (e).* A working note states that the larger common power of
+the variable, which L13541 uses at the slope 4, exists at every slope
+and offset, and that the cubic margin of section 7 of the proof page
+then rises from $(c/24)(52-31\log_23)$ to $(c/6)(13-7\log_23)$. The
+note has the numbers and an exact check at five pairs $(c,d)$ for
+sizes up to 6. The derivation is not on any page, and no second
+reader has checked it.

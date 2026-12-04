@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T05:10:19Z
+updated: 2026-10-28T11:39:39Z
 ---
 
 # research/spine_potential/pointwise_slack/trees
@@ -97,6 +97,14 @@ These are positive-summand lower bounds on individual subtotals. Any
 charging argument assembling them over a tree still has to retain the
 negative full-gcd term in (2). A large subtotal lower bound alone is
 not a theorem excluding every bounded-arity certificate.
+
+The [[theory/g1_tower/pointwise_slack/L8855_full_tree_prime_accounting/_index|primewise
+accounting identity]] controls the full negative gcd sum. Combined
+with a geometric lower bound, it proves a
+[[theory/g1_tower/pointwise_slack/L8857_slow_clock_full_tree_price/_index|complete-price
+limitation for every bounded-arity tree on the slow equal-clock slice]].
+The separate [[research/spine_potential/pointwise_slack/prices|price analysis]]
+states the exact scope and tests a selective repair.
 
 For arbitrary toll packets, the stronger
 [[theory/g1_tower/pointwise_slack/L8840_packet_floor_tax/_index|packet tax]]

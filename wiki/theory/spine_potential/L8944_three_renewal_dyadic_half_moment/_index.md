@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L8933, L8943]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L8944_three_renewal_dyadic_half_moment
@@ -40,6 +40,16 @@ uniform over the number of renewals, which SQPACK requires, is not
 established; the
 [[research/spine_potential/late_source_green/source_transport|source-transport sketch]]
 keeps that obligation explicit.
+
+- [ ] Dependency roles says L8933 supplies size bounds, positive carry and
+  the complete initial parity period. Of these, L8933's statement asserts
+  only the size bound of its clause (v), lambda_tau(x)(x)>=(6/7)R(x)/x. The
+  proof uses positive carry, and the fact that the first k parity digits run
+  through a complete binary period on [2^k,2^(k+1)), with no proof and no
+  citation. The parity fact is
+  [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras's Theorem 1.2 with Corollary 1.3, the coding of residue classes modulo 2^k by parity vectors]].
+  A proof or a citation of each fact, and a Dependency-roles sentence limited
+  to clause (v), would close this.
 
 ## Verification
 

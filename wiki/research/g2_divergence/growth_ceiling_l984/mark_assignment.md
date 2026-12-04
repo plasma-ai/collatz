@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T08:40:04Z
-updated: 2026-12-03T08:40:04Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # Assigning marks to binary digits, a matching form of the linear floor, and why it is closed
@@ -228,6 +228,16 @@ This section is read from the working texts and not derived here;
   clocks $b,b+\lfloor b/4\rfloor,\dots,4b$ in the full band,
   6,199,454 pairs with marks, and 8,677 pairs from structured
   integers of 96 and 300 bits.
+- **Narrower rules of payment fail (data, not rerun).** An earlier
+  outside work on the same assignment tried five rules that pay a
+  mark from fewer digits than its neighbourhood, among them its own
+  column and its four most recent digits; each fails on an explicit
+  integer of 270 to 3199 bits on which the neighbourhoods themselves
+  take one mark to a digit. On its table of 13,588,193 pairs
+  $(n,t)$, in the band of the route at $\delta=\tfrac1{100}$, the
+  largest ratio of a family of marks to the union of its
+  neighbourhoods is $13/41$, and a second reader of that work found
+  $18/55$ at one integer of 2108 bits.
 
 ## (P) is false
 
@@ -277,6 +287,32 @@ Both integers were found on 3 December 2026 in a working text written
 with the outside model `gpt-6.2-astra`, and a second session of that
 model reproduced them with a program of its own. The program of this
 page is a third one, written from the definitions above.
+
+**On both sides of the density $1-\log_32$ (report, not checked by
+this page's program).** The same working text has a third integer, of
+215 bits,
+
+    v = 29187250736492370403732261482740607347693047067143524496872686169 .
+
+At the clock 201 ten of its marks, at the heights 76 to 83, 89 and
+90, have their neighbourhoods inside the nine digits
+$\{2,3,7,8,\dots,13\}$. For $e=74$ and $e=75$ put
+$v_e=(v+1)\,2^{201}-2^e$. The first $e$ terms of $v_e$ are even and
+the next $201-e$ are odd, so $E_{201}(v_e)=e$. The rows of $v_e$ from
+201 on are the rows of $v$, and both full bands hold the ten heights.
+Since $3^{126}<2^{201}<3^{127}$, the densities $74/201$ and $75/201$
+lie on the two sides of $1-\log_32$. So (P) fails at capacity 1 for
+starts whose even steps are near that density, as it does for starts
+with few even steps. The second session reproduced these statements
+with its program, and found $10/9$ to be the largest ratio of a
+family of marks to the union of its neighbourhoods on both starts.
+
+The same text reports that two inequalities which the working texts
+proposed as steps toward (P) are false: a bound for a sum over the
+skipped rows by a multiple of the union, which fails on a family of
+integers at the clock 6, and an estimate for two rows, which fails at
+$n=2825$, $t=10$. Since (P) is false, nothing on this page rests on
+either.
 
 ## Why the route is closed
 

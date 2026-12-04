@@ -1,0 +1,154 @@
+{
+  "searches": [
+    {
+      "file": "two_3plus_256_127.json",
+      "kind": "two",
+      "q": 3,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "graph_3plus_511_256_127.json",
+      "kind": "graph",
+      "q": 3,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 511
+    },
+    {
+      "file": "graph_3plus_2047_256_127.json",
+      "kind": "graph",
+      "q": 3,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 2047
+    },
+    {
+      "file": "three_3plus_16_127.json",
+      "kind": "three",
+      "q": 3,
+      "sign": 1,
+      "modulus": 6,
+      "E": 16,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "two_3minus_256_127.json",
+      "kind": "two",
+      "q": 3,
+      "sign": -1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "graph_3minus_511_256_127.json",
+      "kind": "graph",
+      "q": 3,
+      "sign": -1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 511
+    },
+    {
+      "file": "graph_3minus_2047_256_127.json",
+      "kind": "graph",
+      "q": 3,
+      "sign": -1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 2047
+    },
+    {
+      "file": "three_3minus_16_127.json",
+      "kind": "three",
+      "q": 3,
+      "sign": -1,
+      "modulus": 6,
+      "E": 16,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "two_5plus_256_127.json",
+      "kind": "two",
+      "q": 5,
+      "sign": 1,
+      "modulus": 10,
+      "E": 256,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "graph_5plus_511_256_127.json",
+      "kind": "graph",
+      "q": 5,
+      "sign": 1,
+      "modulus": 10,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 511
+    },
+    {
+      "file": "graph_5plus_2047_256_127.json",
+      "kind": "graph",
+      "q": 5,
+      "sign": 1,
+      "modulus": 10,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 2047
+    },
+    {
+      "file": "three_5plus_16_127.json",
+      "kind": "three",
+      "q": 5,
+      "sign": 1,
+      "modulus": 10,
+      "E": 16,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "two_5plus_literal6_256_127.json",
+      "kind": "two",
+      "q": 5,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": null
+    },
+    {
+      "file": "graph_5plus_literal6_511_256_127.json",
+      "kind": "graph",
+      "q": 5,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 511
+    },
+    {
+      "file": "graph_5plus_literal6_2047_256_127.json",
+      "kind": "graph",
+      "q": 5,
+      "sign": 1,
+      "modulus": 6,
+      "E": 256,
+      "C": 127,
+      "bank_cap": 2047
+    }
+  ]
+}

@@ -7,10 +7,8 @@ desc: |
   events; the unbounded-repetition and mechanical-avoiding cases remain.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-21T05:17:07Z
-updated: 2026-10-21T05:17:07Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/linear_window_gcd

@@ -59,7 +59,7 @@ status: proved
 tier: 0
 depends_on: [L96, L97]
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T19:32:55Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # theory/g2_divergence/bx/L130_windowed_level3_engine
@@ -112,7 +112,8 @@ reason this rung is unconditional while all finer rungs (below) are
 not.
 
 **Honesty: the ladder is data, not claims.** Booking O-children at
-(2/3 + 2C1/T) is valid above the size threshold s~ >= T C1, and float
+(2/3 + 4/(3T)) is valid above the size threshold s~ >= T C1, by
+Lemma B's affine bound s~(Oz) <= (2/3) s~(z) + (4/3) C1, and float
 search puts the certified rate at ~0.495 (T = 6) rising toward the
 exact-(2/3) limit ~0.6055. None of that is claimed: each threshold
 rung needs genuine boundary machinery (descending edges reappear),

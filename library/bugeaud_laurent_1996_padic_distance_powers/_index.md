@@ -89,3 +89,9 @@ of three, and its height charges both the preceding time and the new period
 length. This gives an effective restricted bound while leaving arbitrary
 switching open. The published theorem remains an external premise; the
 finite checks verify its application algebra, not its proof.
+
+The [[../wiki/research/spine_potential/reachable_pair_potential/source_banks/cofactor_interface|source-bank cofactor interface specializes Theorem 3 to the rational coefficient delta/(d'u) at a guarded change of affine center]].
+It retains the changing coefficient height and treats signed powers of 3
+separately by exact LTE. This published, claims-checked input bounds one
+recharge; it does not pay the cumulative fixed-source bank or constitute
+a reconstruction of the published proof.

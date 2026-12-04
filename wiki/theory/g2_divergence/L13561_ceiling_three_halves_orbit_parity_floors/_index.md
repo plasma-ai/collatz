@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L13543]
 created: 2026-12-03T09:59:31Z
-updated: 2026-12-03T10:00:29Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors
@@ -183,6 +183,9 @@ corpus's sense is filed, and no Lean declaration covers the claim.
 - **How L13543 is used.** Clause (b) uses clause (c) of L13543 as
   stated, at tier 0. If it falls, (b) falls with it; (a) and (c) do
   not use it.
+- **L13516.** It is context and not a dependency: the statement
+  writes out the hypothesis of (c) in full and only names it as (T)
+  of L13516, and the proof uses no result of L13516.
 - **Checked by program.** The
   [[theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors/evidence/_index|evidence]]
   checks the steps of the proof on the starts up to 300, finds $d(m)$

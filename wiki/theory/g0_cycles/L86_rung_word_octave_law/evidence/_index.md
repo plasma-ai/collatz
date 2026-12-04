@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:29:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L86_rung_word_octave_law/evidence
@@ -23,4 +23,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L86_rung_word_octave_law/evidence/main.py` (or `--quick`); exit 0 = green.

@@ -5,7 +5,7 @@ desc: "Runnable whole-class inverse searches, literal merger inputs, excursion p
 tags: []
 sources: []
 created: 2026-10-26T19:35:00Z
-updated: 2026-10-26T19:37:36Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact inverse transport evidence
@@ -76,3 +76,5 @@ finite exceptions explicitly unresolved. The retained large tests have
 threshold zero, so their negative complements have no such holes.
 A `complete` field means the search was not node-capped; it is not by
 itself a negative verdict when a finite exception is listed.
+
+`assets/README.md` describes the files in `assets/`.

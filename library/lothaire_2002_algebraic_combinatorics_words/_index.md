@@ -210,6 +210,19 @@ complexity-n + 1 sense the corpus uses. Related cards on the shelf:
 and the survey
 [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]].
 
+The
+[[../wiki/research/record_depth_duality/annular_cycles/characteristic_composition|native block construction]]
+uses Corollaries 2.2.20--22 (pages 65–67), the characteristic-word
+morphisms: complement changes slope beta to 1-beta, G:0->0,1->01 changes
+it to beta/(1+beta), and theta_a=G^(a-1) E G changes it to 1/(a+beta). It
+uses the prefix identity of
+[[lothaire_2002_algebraic_combinatorics_words/proposition_2_2_24|Proposition 2.2.24]]
+only for n>=1, since s_0=0 is not a prefix when the first directive entry
+d_1=0, and reproduces the short morphism argument. The selected statements
+and Proposition 2.2.24's proof were read on the chapter-file page images for
+this use; no proof verification of the preceding standard-word lemmas is
+claimed.
+
 **Read status: claims checked.** The definitions of 2.1.1 and
 Propositions 2.1.2–2.1.3 (pages 42–43), Theorem 2.1.5 (page 43),
 Corollary 2.1.8 and Propositions 2.1.10–2.1.11 (pages 45–46), the

@@ -1,11 +1,15 @@
 """Exact evidence for guarded negative-template returns.
 
-Checks six explicit block families, full residue guards, all binary block
+Checks six initial block families, full residue guards, all binary block
 strings of lengths 1..10, finite affine minimum certificates, and named
-literal witnesses/controls. Integers and Fraction only; no external inputs.
+literal witnesses/controls. Also checks the fixed-content maximum returns,
+source-carry repair, expanding families at r=0..40, exact additional-return
+prefix inequalities, complete denominator censuses and all-exponent pair
+separation on the listed native phases. Integers and Fraction only; no
+external inputs. The evidence index states every census domain.
 The written arguments, not the census, supply the infinite conditional scope.
 No universal ordinary-source selection or unsearched catalogue is checked.
-Normally less than a minute. --quick retains the same full input domain.
+Normally a few minutes. --quick retains the same full input domain.
 From the repository root:
 uv run --no-sync python wiki/research/models_computation/finite_binary_carry_surgery/negative_template_returns/evidence/main.py
 """
@@ -15,6 +19,7 @@ from itertools import product
 from math import gcd
 
 from tools import Checker, evidence_parser
+from util.closed_returns import run as check_closed_returns
 
 
 # name, chart slope, reference, common following prefix, source/output pairs,
@@ -360,6 +365,7 @@ def main() -> int:
     check_prefixes_and_witnesses(checker)
     check_minimum_guards(checker)
     check_controls(checker)
+    check_closed_returns(checker)
     return checker.finish()
 
 

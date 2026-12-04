@@ -4,7 +4,7 @@ desc: "Integer-root cycle identities, repeated-factor calibration, and an exact 
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T15:38:18Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # research/g0_cycles/integer_root_arithmetic
@@ -13,11 +13,28 @@ updated: 2026-10-24T15:38:18Z
 
 [[research/g0_cycles/integer_root_arithmetic/calibration|calibration]]: The exact repeated-factor upper bound, its Rhin qualification, and complete one- and two-block calibration with integer tail comparisons.
 
+[[research/g0_cycles/integer_root_arithmetic/denominator_floor|denominator_floor]]: Reports, not derived here. The floor DEN asks that every primitive word
+in the narrow window have log2 q(w) >= c n / gcd(n, K) - C log2(2n). It
+would give L526 when C/c <= 2500: the least ratio a cycle allows is
+7445.3633... The form without the gcd is refuted by L13520. Also here:
+a quadratic form at q = 1, a norm lemma for words made of blocks of one
+cell, and an exclusion of balanced words with few seams moved. No floor
+is proved.
+
 [[research/g0_cycles/integer_root_arithmetic/evidence/_index|evidence/]]: Exact finite checks of carries, source-qualified tail arithmetic, small-block calibration, rational spacing controls, and every necklace in the (27,17) cell.
 
 [[research/g0_cycles/integer_root_arithmetic/residue_tests|residue_tests]]: Exact rational and affine controls for canonical carries, the complete (27,17) census rejecting independence, and the limits of the proposed repairs.
 
-[[research/g0_cycles/integer_root_arithmetic/roots_and_repeats|roots_and_repeats]]: Exact integer-root identities and repeated-factor separation, with a far rational witness and an unbounded family showing the scope of their relaxations.
+[[research/g0_cycles/integer_root_arithmetic/roots_and_repeats|roots_and_repeats]]: Exact integer-root identities and repeated-factor separation, with a far rational witness and an unbounded family showing the scope of their relaxations. A last section reports tests for a cycle word, on four phases and on small prime powers, that saturated words with denominator above one pass.
+
+[[research/g0_cycles/integer_root_arithmetic/run_boundary_test|run_boundary_test]]: On a cycle of integers the states at the two ends of a run of a
+ones are 2^a u - 1 and 3^a u - 1 with u odd. Switching adjacent
+unequal letters elsewhere moves the first state through an
+interval, and an interval with no such u excludes every word of
+the box. Arbitrarily long saturated primitive window words with
+coprime counts and q > 1 have exactly one box short at both ends,
+and it holds such a u. A second reader judged that it stands. No
+cycle is excluded.
 
 ***
 
@@ -35,6 +52,8 @@ form of the whole cycle problem with the source-qualified height input below.
 | Extract mixed resultants and anchored products | Proved | The minimum divides an odd integer resultant. No unit bound or decreasing factor process follows. |
 | Exclude a prime divisor of the minimum by local branch equations | False under the stated local relaxation | The rational cycles through 19/5 and 23/5 retain that relaxation. A global integer-root argument remains open. |
 | Use integer separation after a repeated factor | Proved | The amplified and initial separations are the same normalized difference. A rational witness passes the stronger combined forward/backward tests. |
+| Certify a denominator above one by a test on four phases or on the small prime powers of d | Reported, not derived here | Saturated words that are not cycle words pass each test. The reports and their standing are in the last section of roots_and_repeats.md. |
+| Certify a denominator above one by a test on the two states at the ends of a run of ones | Reported; a second reader judged that it stands | Saturated words with coprime counts that are not cycle words pass the test. The report is on run_boundary_test.md. |
 | Combine separation with the numerator window | Proved with the L328 input | Gives the exact repeated-factor upper bound and recovers the known one- and two-block exclusions. |
 | Force a sufficiently long, one-rich repeat in every nontrivial integer cycle | Open | No lower bound is supplied. The proved upper bound does not refute such a lower bound. |
 | Recover integer closure from canonical residues or nonnegative carries | Proved, L1140 | An elementary consumer of a residue condition, not a uniform exclusion. |
@@ -47,7 +66,11 @@ The closure consumer is [[theory/g0_cycles/L1140_nonnegative_carry_closure/_inde
 and [[theory/g0_cycles/L1141_uniform_dyadic_cycle_criterion/_index|L1141]] proves
 the qualified equivalence. [residue_tests.md](residue_tests.md) records the
 controls, full finite census, and precise failure of the independence model.
-All newly retained results here have author standing only.
+All newly retained results here have author standing only, except the
+reports in the last section of [roots_and_repeats.md](roots_and_repeats.md)
+and on the pages [denominator_floor.md](denominator_floor.md) and
+[run_boundary_test.md](run_boundary_test.md), which carry their own
+standing.
 
 ## Exact open input
 

@@ -4,7 +4,7 @@ desc: "Four exact obstructions to local carry potentials with positive whole-wor
 tags: []
 sources: []
 created: 2026-10-27T08:30:00Z
-updated: 2026-10-27T08:30:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/L5671_positive_word_local_potential_obstructions/_proof
@@ -43,7 +43,7 @@ that same word at that scale. The clock does not restore joint realizability.
 
 ## Finite contradictions
 
-The files in [assets](evidence/assets/_index.md) list each used initial word
+The files in [assets](evidence/_index.md) list each used initial word
 or transition row, its clock when present, and a nonnegative rational weight.
 The checker regenerates the overlap closure or reconstructs each actual-row
 witness, checks every initial word's conductor and primitivity, and verifies

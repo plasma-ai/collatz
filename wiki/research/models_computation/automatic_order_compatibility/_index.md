@@ -5,7 +5,7 @@ desc: "Exact block cores, complete sequential path synthesis and scoped obstruct
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-28T09:43:14Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # Finite comparisons with compatible integer carries
@@ -59,9 +59,15 @@ and its remaining obligations.
    binary edge, together with
    [[theory/models_computation/L5451_deterministic_comb_criterion/_index|the retained deterministic comb criterion]],
    would prove well-founded descent. This uses that criterion at its
-   author-recorded standing. **Gap A:** construct a relation passing
-   edge inclusion, irreflexivity, transitivity and the comb condition.
-   Containing reachability alone does not imply transitivity.
+   author-recorded standing. **Gap A is closed in the negative:**
+   [[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486 (tier 0, author-recorded) proves that no synchronous binary regular relation in numeric alignment passes edge inclusion, irreflexivity and transitivity together]],
+   whatever the comb condition says. Containing reachability alone does
+   not imply transitivity, and
+   [[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430 (tier 0, author-recorded) gives every synchronous relation in numeric alignment that contains every halted orbit pair a cycle through a positive integer not divisible by 3]].
+   What stays open, in the words of L9486's card: an escape must change
+   an explicit hypothesis, such as synchrony or the requirement that the
+   presented regular relation itself be transitive, and a synchronous
+   escape that drops transitivity must also omit some halted orbit pair.
 2. Literal affine records compose with every parity divisibility
    guard retained and a separate halt guard.
    [[research/models_computation/automatic_order_compatibility/block_budgets|Distinct blocks recharge primitive budgets]].
@@ -132,7 +138,8 @@ weights. It leaves other structures open. The
 [[theory/models_computation/L7706_fixed_window_coboundary_rigidity/_index|all-width additive-window theorem]]
 excludes local additive repairs without using a normality hypothesis.
 The [[theory/models_computation/L7707_automatic_finite_height_cut/_index|finite-height cut of an automatic comparison is sparse]];
-genuinely ordinal comparisons remain possible.
+by L9486 no relation meets that claim's hypotheses, whatever its
+ordinal height.
 
 The [[research/models_computation/automatic_order_compatibility/search_inputs/_index|finite tropical and synchronous inputs]]
 retain the exact undecided extensions. The earlier three-coordinate ordinary
@@ -173,8 +180,9 @@ and a selectable-support repair paying three corrected unit compositions
 but still failing an ordinary unit edge. It also supplies the
 missing-final certificate extension, higher-cycle comparison constraints
 and sparse finite-fibre deletion, with the countable-union gap explicit.
-The all-input whole-source cover and the full synchronous comparison
-remain unconstructed.
+The all-input whole-source cover remains unconstructed. The full
+synchronous comparison cannot be constructed as an irreflexive
+transitive relation in numeric alignment, by L9486.
 
 The
 [[research/models_computation/automatic_order_compatibility/centre_renewal/_index|literal-centre and renewal construction]]
@@ -196,7 +204,8 @@ On the synchronous alternative, permutation diagonal actions are excluded,
 and any fixed finite branch catalogue has bounded common high suffixes.
 These results leave a guarded lift through noninvertible components and
 variable branch words unresolved. They do not exclude arbitrary synchronous
-relations. A fixed sparse tuple also has an actual first-coordinate
+relations; L9486 and L13430 do, in the classes that item 1 states. A fixed
+sparse tuple also has an actual first-coordinate
 increase at 97->146, so that candidate needs a changed readout before any
 whole-source cover can certify it.
 

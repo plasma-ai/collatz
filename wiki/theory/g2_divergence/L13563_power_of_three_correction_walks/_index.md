@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T10:32:41Z
-updated: 2026-12-03T10:34:13Z
+updated: 2026-12-03T20:16:44Z
 ---
 
 # theory/g2_divergence/L13563_power_of_three_correction_walks
@@ -132,6 +132,9 @@ and have none there.
 
 - **Nothing about an orbit.** The walks of (b), (c) and (d) are not
   orbits of $T$: their corrections are chosen.
+- **Not the sharpest class.** In (b) and (c) the exponent may be far
+  below $j$.
+  [[theory/g2_divergence/L13566_slowly_displaced_correction_exponents/_index|L13566 (tier 0) has walks whose corrections are the powers $3^j$ themselves, displaced by at most $g(j)$ places for any unbounded $g$, with a share of payments that tends to 0]].
 - **No upper bound.** Whether $k^2$ and $k\log k$ are the true orders
   for the classes of (b) and (c) is not shown. The working text has
   an upper bound of the order $k^2$ for the class of (b) under (T),

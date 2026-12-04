@@ -53,7 +53,7 @@ lean: Collatz.L326.claim
 depends_on:
   - L325
 created: 2026-07-23T23:20:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap
@@ -208,6 +208,11 @@ certification.
   pricing note; pre-capped by
   [[theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327]] to
   constants-only yield.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 1. Open

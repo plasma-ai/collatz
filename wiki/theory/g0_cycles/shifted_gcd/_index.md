@@ -5,7 +5,7 @@ desc: "Exact cyclic denominator identities, block bounds, rotation defects and o
 tags: []
 sources: []
 created: 2026-10-27T10:24:13Z
-updated: 2026-10-29T21:53:04Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Shifted gcds of rational unit cycles
@@ -37,6 +37,52 @@ updated: 2026-10-29T21:53:04Z
 [[theory/g0_cycles/shifted_gcd/L10114_uniform_floor_spacing_barrier/_index|L10114_uniform_floor_spacing_barrier/]]: Closed rational controls for full pair spacing and uniform floors.
 
 [[theory/g0_cycles/shifted_gcd/L10115_zero_exit_return_reduction/_index|L10115_zero_exit_return_reduction/]]: Two rational-control signatures coalesce on ordinary inputs; a complete finite return component descends to two explicitly unhandled boundary states.
+
+[[theory/g0_cycles/shifted_gcd/L10116_centered_boundary_descent/_index|L10116_centered_boundary_descent/]]: Centered descent for boundary excursions with positive signed levels.
+
+[[theory/g0_cycles/shifted_gcd/L10117_universal_boundary_rank/_index|L10117_universal_boundary_rank/]]: Universal boundary first-return rank descent.
+
+[[theory/g0_cycles/shifted_gcd/L10118_crossing_component_covers/_index|L10118_crossing_component_covers/]]: Complete crossing consumers and a weighted finite component.
+
+[[theory/g0_cycles/shifted_gcd/L10119_common_coast_closing_divisor/_index|L10119_common_coast_closing_divisor/]]: Cyclic divisor for the common-coast return family.
+
+[[theory/g0_cycles/shifted_gcd/L10120_common_coast_normal_form/_index|L10120_common_coast_normal_form/]]: Valuation-coupled normal form of the common-coast family.
+
+[[theory/g0_cycles/shifted_gcd/L10121_common_coast_word_resultant/_index|L10121_common_coast_word_resultant/]]: A necessary resultant divisor retains the whole closing word; exact controls separate its norm, root and formal-factor losses.
+
+[[theory/g0_cycles/shifted_gcd/L10122_common_coast_binary_exclusions/_index|L10122_common_coast_binary_exclusions/]]: Whole-rotation defects and whole-divisor cancellation exclude two binary word classes at arbitrary length.
+
+[[theory/g0_cycles/shifted_gcd/L10123_common_coast_finite_places/_index|L10123_common_coast_finite_places/]]: Primitive rational closed words pass any fixed finite prime list and arbitrarily high real floors; selected-root cancellation at seven is unbounded.
+
+[[theory/g0_cycles/shifted_gcd/L10124_common_coast_phase_packing/_index|L10124_common_coast_phase_packing/]]: Exact context residues give ordinary phase packing, finite representative exclusions and qualified period and complexity bounds.
+
+[[theory/g0_cycles/shifted_gcd/L10125_common_coast_cyclic_carries/_index|L10125_common_coast_cyclic_carries/]]: Sliding context carries preserve the complete closing gcd; ordinary edge and closed minimum controls refute local descent and sign substitutes.
+
+[[theory/g0_cycles/shifted_gcd/L10126_common_coast_polynomial_ranks/_index|L10126_common_coast_polynomial_ranks/]]: High complete rational cycles can contain every fixed context while retaining finite-place integrality; unrestricted context-polynomial ranks must be constant.
+
+[[theory/g0_cycles/shifted_gcd/L10127_common_coast_discrepancy_norms/_index|L10127_common_coast_discrepancy_norms/]]: Exact small-prime valuations of whole-word resultants and a multiplicity-preserving selected-root encoding expose a false pair-partition induction.
+
+[[theory/g0_cycles/shifted_gcd/L10128_common_coast_reciprocal_floor/_index|L10128_common_coast_reciprocal_floor/]]: Ordinary two-sided packing bounds the reciprocal phase sum independently of period and forces m>2^3125 by certified continued fractions.
+
+[[theory/g0_cycles/shifted_gcd/L10129_projected_zero_source_ranks/_index|L10129_projected_zero_source_ranks/]]: Forgetting the fine radius still leaves unbounded ordinary sources on every fixed coarse edge, forcing every such polynomial rank to be constant.
+
+[[theory/g0_cycles/shifted_gcd/L10130_period_radius_closing_residue/_index|L10130_period_radius_closing_residue/]]: At radius m-1 the raw numerator lies below the context modulus, and the full carry is the negative canonical residue modulo the original closing divisor.
+
+[[theory/g0_cycles/shifted_gcd/L10131_single_swap_norm_bound/_index|L10131_single_swap_norm_bound/]]: A mechanical word with coprime counts has stripped resultant one; one adjacent unequal transposition has stripped resultant below 12^m at every length.
+
+[[theory/g0_cycles/shifted_gcd/L10132_three_residual_cylinder_exclusions/_index|L10132_three_residual_cylinder_exclusions/]]: Ten exact affine path certificates exclude three specified 90-bit cylinders; seven other first-test inputs retain their unresolved leaves.
+
+[[theory/g0_cycles/shifted_gcd/L10133_function_field_shifted_gcd_control/_index|L10133_function_field_shifted_gcd_control/]]: Explicit primitive polynomial cycles in characteristics two and three violate the proposed shifted-gcd degree bound; separability and integer transfer remain open.
+
+[[theory/g0_cycles/shifted_gcd/L10134_primitive_cyclic_gcd_factors/_index|L10134_primitive_cyclic_gcd_factors/]]: Primitive literal cycles of minimum at least 49/20 have cyclic gcd logarithmic ratio tending to one; one unit defect removes their displayed structural factor.
+
+[[theory/g0_cycles/shifted_gcd/L10135_periodic_zero_source_extension/_index|L10135_periodic_zero_source_extension/]]: The full-radius residue has an exact lap recursion and additional matching length; constant contexts have no outgoing zero edge at any radius.
+
+[[theory/g0_cycles/shifted_gcd/L10136_phase_floor_content/_index|L10136_phase_floor_content/]]: G/(2q) divides every phase-normalized value (x_j+1)/(2^(a_j+1)3^(b_j)); a failure must be high; its real rows and the stated phase lower bounds alone admit high words.
+
+[[theory/g0_cycles/shifted_gcd/L10137_adaptive_residue_reconstruction/_index|L10137_adaptive_residue_reconstruction/]]: Outgoing-height dyadic floors characterize ordinary cyclic closure; explicit high rational cycles defeat fixed coast floors and minimum-only mixed moduli.
+
+[[theory/g0_cycles/shifted_gcd/L10138_fixed_defect_closing_divisor/_index|L10138_fixed_defect_closing_divisor/]]: A full affine commutator bounds cyclic cancellation, computes a huge word's exact gcd, and leaves arbitrary-word factor selection open.
 
 [[theory/g0_cycles/shifted_gcd/L11906_adjacent_source_coordinates/_index|L11906_adjacent_source_coordinates/]]: Exact neighboring context coordinates retain ordinary integrality, the five-divisible source subset and the closing case.
 

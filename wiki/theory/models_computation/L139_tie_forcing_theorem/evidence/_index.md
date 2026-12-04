@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:32:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/models_computation/L139_tie_forcing_theorem/evidence
@@ -22,5 +22,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (full) or `python3 main.py --quick`; exit 0
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L139_tie_forcing_theorem/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/models_computation/L139_tie_forcing_theorem/evidence/main.py --quick`; exit 0
 iff every check passes. Exact integer arithmetic throughout.

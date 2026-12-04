@@ -5,7 +5,7 @@ desc: "Rational independent linear forms at finitely many places confine suffici
 tags: []
 sources: []
 created: 2026-10-24T10:51:30Z
-updated: 2026-11-30T02:14:07Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Finite-place rational Subspace Theorem
@@ -60,3 +60,9 @@ That application treats its threshold as not effective and leaves the
 source theorem's imported status unchanged.
 [[../wiki/theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504's count in bands of width five and eight]]
 uses the theorem in the same way, with the same forms.
+
+[[../wiki/research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|Reports 1 and 2 of the page on word classes excluded in the logarithmic-depth family apply the theorem at the places infinity, two and three]],
+to vectors with a bounded number of coordinates at a change of depth,
+and remove the exceptional subspaces one coordinate at a time. They
+are reports that the page does not derive, with no second reader's
+judgment on file, and their thresholds are not effective.

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:19:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/value_law/L264_spine_growth_skeleton/evidence
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (add `--quick` for the reduced fence
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/value_law/L264_spine_growth_skeleton/evidence/main.py` (add `--quick` for the reduced fence
 r <= 5, E_WIN = 28, E_HI = 26 -- the whole battery runs in both
 modes; full mode adds the r = 6, 7 law cells and pins and the
 widened (5, -1) window leg). Exit 0 = green; exact integer

@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/bin
 desc: Binary burst perturbations admit a nonvanishing parity class; explicit coordinate denominators repair finite uniform cost bounds, while a cofinal estimate remains open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T22:25:00Z
-updated: 2026-10-28T03:25:11Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/binary_burst_coset

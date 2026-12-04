@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T15:36:00Z
-updated: 2026-10-21T15:51:02Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence for the lower-degree scalar-image construction
@@ -78,3 +78,5 @@ not concern every pair-dependent multiplier or every actual output.
 The general lower-degree argument and conditional fixed-source
 implication are written proofs on the owning page, not consequences
 of these finite tests. Author checks confer no independent standing.
+
+`assets/README.md` describes the files in `assets/`.

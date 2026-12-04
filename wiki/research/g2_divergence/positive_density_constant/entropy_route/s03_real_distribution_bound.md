@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T22:38:09Z
-updated: 2026-12-02T22:38:09Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/positive_density_constant/entropy_route/s03_real_distribution_bound
@@ -18,8 +18,8 @@ updated: 2026-12-02T22:38:09Z
 
 **Section 3: A closed-form real distribution bound.** This is one section of
 [[research/g2_divergence/positive_density_constant/entropy_route/_index|the entropy route to an explicit density constant]]. The
-index page states the standing of the whole argument, author-recorded and not
-independently reviewed, and says which page holds each numbered equation and
+index page states the standing of the whole argument, author-recorded and
+reviewed claim by claim, and says which page holds each numbered equation and
 theorem.
 
 Let $F(x)=\mathbb P(Y_\infty\le x)$ for the real series, extended as zero for

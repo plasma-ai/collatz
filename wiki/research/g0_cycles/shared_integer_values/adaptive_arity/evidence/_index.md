@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T02:06:36Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_arity/evidence
@@ -43,3 +43,6 @@ success is reported by the shared Checker harness. No cached output,
 private scratch file or external download is read. `--quick` omits both
 large all-rank absence certificates and prints that reduced scope;
 it cannot certify L2185. No outputs need to be retained to rerun a check.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

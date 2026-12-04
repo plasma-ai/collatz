@@ -4,7 +4,7 @@ desc: "An exact whole-conjecture equivalence, its signed covariance and mixed-sc
 tags: []
 sources: []
 created: 2026-10-24T12:19:46Z
-updated: 2026-10-24T13:40:09Z
+updated: 2026-12-04T03:37:29Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/quadratic_trace
@@ -249,6 +249,20 @@ At this example sum p=3/2 and 2 sum Gamma=1. The failure occurs exactly
 beyond its one-bit prefix horizon. Adding a constant to the fair bound
 could avoid this example, but no all-time estimate with such a correction
 has been derived. The finite probes are not grounds for assigning one.
+
+The same horizon blocks a direct import from probability. The first k
+parities of n fix n modulo 2^k, and the N starts of the annulus are
+distinct modulo 2^k. So on the annulus the parity sequence generates a
+filtration that is complete at time k: every later z_t and d_t is a
+function of the first k parities. A central limit theorem for a
+stationary sequence that is proved by martingale approximation, such as
+the theorem of Maxwell and Woodroofe (2000) for additive functionals of
+a stationary Markov chain, which the library does not hold, has nothing
+to act on after time k. With respect to this filtration every later
+increment of d is already known at time k, so its martingale part is
+zero. The fair bound (PF) ends at k for this reason, and (EC) shows it
+failing one step later. This is a limit of that import, not of every
+comparison with a random model.
 
 The original exact recurrence for A also identifies the arithmetic term
 which an induction would have to estimate. For N>=2 put M=N/2. Since

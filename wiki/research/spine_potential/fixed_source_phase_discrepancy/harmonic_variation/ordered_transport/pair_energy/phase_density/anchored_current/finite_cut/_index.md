@@ -4,14 +4,22 @@ desc: "Fixed finite cuts and explicit endpoint window banks leave the signed est
 tags: []
 sources: []
 created: 2026-10-28T21:47:53Z
-updated: 2026-10-28T21:47:53Z
+updated: 2026-10-29T08:34:38Z
 ---
 
 # research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut
 
 [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/_index|..]]
 
-[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/evidence/_index|evidence/]]: Exact fixed-cut, shadow, block-interface and mandatory-even bank checks, with original-source controls.
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/arithmetic_boundary|arithmetic_boundary]]: Exact unpaid-region balance, original-source interfaces and pole-clock repairs retain an open signed arithmetic supplier.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/carry_rows|carry_rows]]: Structured Thue exclusion and charged quotient transport isolate the nonzero signed-row supplier.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/evidence/_index|evidence/]]: Exact fixed-cut, bank, original-source, terminal-entry and switched-pole checks, with controls.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/ordered_cones/_index|ordered_cones/]]: Positive ordered cones and exact source saturation reach a unit value; the strict signed-current supplier remains open.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/periodic_planes/_index|periodic_planes/]]: Determinant planes and complete source transitions give conditional class criteria; the full fixed-cut payment remains open.
 
 [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/phase_restrictions|phase_restrictions]]: Exact shadow phases and conditional fixed-ratio embeddings isolate the missing same-integer fractional restriction.
 
@@ -168,3 +176,39 @@ fixed-ratio repairs are tested but do not prove that input. The uniform root
 density L10700 and credited triangular time supplier L10695 also remain open.
 The value of the present constructions is their exact domain and failure
 point; no all-depth link to L529 has been discharged.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/arithmetic_boundary|The arithmetic boundary argument]]
+retains the complete original-source and terminal balances, proves the
+least-center finite-tie reduction L10709, and refutes the precise local
+slack-feature extension L10711. Its pole-clock repair keeps every switch and
+terminal height. L10710 pays growing repetitions and excludes the specified
+Thue–Morse switching tapes in all three block families; the general useful
+signed-relation input and arbitrary switching remain open.
+
+
+The [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/carry_rows|signed carry-row argument]]
+constructs the phase-weighted integer matrix, locates the zero-value
+obstruction, and retains both quotient boundaries. L10712 proves the
+restricted shifted two-word Thue exclusion; L10713 repairs singular windows
+with their precise inner frame; L10714 proves charged row and column
+transport. A source-dependent signed price for the nonzero quotient direction
+remains the open input to the full fixed-cut supplier.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/ordered_cones/_index|Positive ordered source cones give nonvanishing and a bounded real center while isolating the primitive arithmetic price]].
+L10715 proves that conditional construction. L10716 solves the sharp
+odd-denominator source lattice, L10718 prices single-cycle content by actual
+backward agreement, and L10717 reaches a unit divisibility value below the
+center on the three conditional native families. The normalized price tends
+to one from above. No strict gain for the full current or arbitrary-switching
+exclusion follows from these results.
+
+[[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/periodic_planes/_index|The periodic-plane argument preserves an elementary determinant criterion and complete source transitions]].
+L10719 excludes a connected unbounded family of certified planes;
+L10720 gives a finite period cutoff on each plane and prices a transition
+through one shared point. L10721 identifies dense prefix normals with
+the periodic-source forms, including their full common content and
+within-block departure phases. Bounded real variation does not pay the
+homogeneous current. The missing supplier must either connect the planes
+or control their signed source-phase transitions with every endpoint and
+source weight retained. The separate algebraic-centre route is explicitly
+conditional on algebraicity, quantitative tails and an external theorem.

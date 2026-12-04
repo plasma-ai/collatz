@@ -4,7 +4,7 @@ desc: Self-contained exact source reconstruction, saturated lattice transforms, 
 tags: []
 sources: []
 created: 2026-10-28T06:21:23Z
-updated: 2026-10-28T11:02:41Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3479_paid_common_factor_quotients/evidence
@@ -87,3 +87,5 @@ proof, six complete reset blocks and actual cyclic controls for three
 maps. The CRT bank is not claimed to realize the infinite tape. The
 [[theory/g1_tower/L3479_paid_common_factor_quotients/_coarea_capture|all-order volume argument]]
 supplies the cofinal result; the finite checks do not supply escape.
+
+`util/README.md` describes the files in `util/`.

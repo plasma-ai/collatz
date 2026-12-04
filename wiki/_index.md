@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # wiki
@@ -25,9 +25,9 @@ claimed about it.
 (g0_cycles), the deep-tower horn of divergence (g1_tower), the bounded-depth
 horn and the bad-set structure (g2_divergence), machine models of the iteration
 (models_computation), potential certificates and the three kill fronts
-(spine_potential), and the sign wall of methods that cannot decide the
-conjecture (wall). Approaches, experiments, obstructions, and open gaps, each
-linked to the precise claim it concerns.
+(spine_potential), the sign wall of methods that cannot decide the conjecture
+(wall), and collections that each hold one route. Approaches, experiments,
+obstructions, and open gaps, each linked to the precise claim it concerns.
 
 [[standing|standing]]: The compact claim standing table: one generated row per
 claim with a readable name, area, status, tier and Lean declaration. Regenerated

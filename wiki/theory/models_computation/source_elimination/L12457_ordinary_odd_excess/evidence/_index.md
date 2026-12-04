@@ -4,8 +4,8 @@ title: "Odd-count excess: exact checks"
 desc: "Replays the originally priced return counterexample, finite multiplier bounds and four complete signed control cycles."
 tags: []
 sources: []
-created: 2026-10-30T06:37:04Z
-updated: 2026-10-30T06:36:59Z
+created: 2026-10-30T06:36:59Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Odd-count excess: exact checks

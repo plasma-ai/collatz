@@ -4,8 +4,8 @@ title: "Priced-word evidence"
 desc: "Exact counted-grammar checks, original-price identities, native edit witnesses, finite charge certificates and control shadows."
 tags: []
 sources: []
-created: 2026-10-29T16:30:00Z
-updated: 2026-10-29T16:28:44Z
+created: 2026-10-29T16:28:44Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Priced-word evidence

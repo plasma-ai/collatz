@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/coe
 desc: Actual Gaussian size and released parameter polynomials leave precise root-escape and shallow-burst cost obligations.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-26T23:45:00Z
-updated: 2026-10-27T02:18:18Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/coefficient_suppliers

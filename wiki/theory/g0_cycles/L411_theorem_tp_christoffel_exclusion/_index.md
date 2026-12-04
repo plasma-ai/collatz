@@ -36,7 +36,7 @@ tier: 1
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -153,8 +153,8 @@ the complete statement field and its supplied fixed proof, gives
 **refutation-failed**, and a separate grade passes the whole review
 with that verdict accepted; under `docs/verification.md` that PASS is
 the tier-1 acceptance, and this card asserts no tier of its own. The
-reviewer and the grader were independent surveyors using gpt-6-astra
-in distinct fresh contexts. The proof of record is the one the review
+reviewer and the grader were independent, each using gpt-6-astra
+in a distinct fresh context. The proof of record is the one the review
 examined, on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/positive_block_cones/_index|the
 positive_block_cones route]], where it stands unchanged; the record
@@ -255,6 +255,10 @@ Christoffel pairs with |D(u) D(v)| >= 2]].
   consumption; the tier-1 record makes no comparison.
 - [ ] Verify UK-2's Rhin import against the French original (22x slack
   declared) if UK-2 is ever to become coverage of record.
+- [ ] `depends_on` declares L1, and no clause consumes L1: the statement is
+  self-contained on T_c, as Standing says, and this claim has no Lean proof.
+  The edge records context. Dropping it, and keeping the citation of L1 in
+  Significance, would close this.
 
 **Next:**
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-03T09:44:51Z
+updated: 2026-12-04T02:30:59Z
 ---
 
 # theory/g1_tower
@@ -275,6 +275,8 @@ many total three-exponents in a one-run equal-clock complement.
 [[theory/g1_tower/L11053_distinct_odd_source_price/_index|L11053_distinct_odd_source_price/]]: Distinct positive odd states give a one-sixth-power source bound and an exact degree-four scalar consumer with a separate selected-value requirement.
 
 [[theory/g1_tower/L11054_graded_specialization_indices/_index|L11054_graded_specialization_indices/]]: Evaluation of the full integer polynomial kernel has an exact rank sequence but can retain odd index; a cheap inverse basis preserves the unpaid scalar contact problem.
+
+[[theory/g1_tower/L11117_initial_phase_clock_counterexample/_index|L11117_initial_phase_clock_counterexample/]]: An unbounded family of complete globally pd rows refutes a finite clock bound without its initial depth.
 
 [[theory/g1_tower/L11118_quartic_complete_prices/_index|L11118_quartic_complete_prices/]]: A complete quartic circuit has negative signed credit but positive full return price, even at unrestricted degree in its enlarged lattice.
 
@@ -585,6 +587,16 @@ whose planar correction lattice is severely skewed.
 
 [[theory/g1_tower/L12415_rational_positive_image_ceiling/_index|L12415_rational_positive_image_ceiling/]]: Every fixed full-rank image lattice approaches the rational-height ceiling under complete binary value congruences and odd saturation.
 
+[[theory/g1_tower/L12483_sparse_prime_tail/_index|L12483_sparse_prime_tail/]]: A complete prime slice pays its negative logarithmic tail by its reduced degree and leading coefficient.
+
+[[theory/g1_tower/L12484_quadratic_circuit_width/_index|L12484_quadratic_circuit_width/]]: A complete quadratic head relation of fixed width has an explicit bound on its first even-input label.
+
+[[theory/g1_tower/L12485_four_head_circuit_grammar/_index|L12485_four_head_circuit_grammar/]]: Balanced multiplicative relations of degree at most three on four consecutive native heads occur only for originals 1, 2 and 4.
+
+[[theory/g1_tower/L12486_native_local_cost_floor/_index|L12486_native_local_cost_floor/]]: The first two complete native blocks have a uniform positive logarithmic insertion cost even when their depths and source height grow.
+
+[[theory/g1_tower/L12487_private_prime_peeling/_index|L12487_private_prime_peeling/]]: Bounded complete residual mass is equivalent to bounded private-prime peeling count and bounded remaining core mass.
+
 [[theory/g1_tower/L12553_normal_head_boundary_reduction/_index|L12553_normal_head_boundary_reduction/]]: The selected head dual reduces to a tail torus with only the complete coefficient-mass loss; full integer periods give explicit selected projector rows.
 
 [[theory/g1_tower/L12554_first_binary_source_character/_index|L12554_first_binary_source_character/]]: The full normal source image supplies a cofinally present binary character, an exact finite determination rule and a stronger ordinary integer consumer.
@@ -839,6 +851,15 @@ follower, the product of the two exceeds 2^L. And one letter 0
 changes the least positive height of 1^(2m) from 2^(2m-1) to below
 2^m, and the least negative height from 2 to above 2^m. Complete on
 the page; a floor of logarithmic order on the even steps, no more.
+
+[[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568_bounded_bend_block_tape_floor/]]: A positive integer that follows N letters of a word made of at most
+r powers of expanding blocks has log2(x + 1) at least lambda N
+minus 12 q a r minus a constant A(r). So on a tape of blocks
+1^(d+e) 0^(1+g), d >= 4, with at most h changes of block in every
+window [s, 4s), a positive integer that follows N >= N_0(h) letters
+has at least 3N/5 bits, for every d. Not effective: the constants
+come from a finiteness theorem of Evertse. A bounded number of
+changes only.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant
@@ -2074,6 +2095,20 @@ fiber-threading residual. Proved; map: T (plus).
 
 [[theory/g1_tower/L3872_pure_phase_reward_bound/_index|L3872_pure_phase_reward_bound/]]: Pure multiplier-power splits have bounded weighted reward at every fixed positive height price.
 
+[[theory/g1_tower/L3873_conditional_selection_floor/_index|L3873_conditional_selection_floor/]]: A fixed-dimensional norm premise bounds the reward of every sparse selection of primitive triples.
+
+[[theory/g1_tower/L3874_signed_cut_capacity/_index|L3874_signed_cut_capacity/]]: Signed binary cuts recover a finite ranked source resource when every rewarded piece has length at least two.
+
+[[theory/g1_tower/L3875_stair_phase_window/_index|L3875_stair_phase_window/]]: A formal determinant supplies a nonzero form in a finite stair phase window, with every phase priced at the original source.
+
+[[theory/g1_tower/L3876_two_phase_short_image/_index|L3876_two_phase_short_image/]]: Two shifted stair approximants make the adjacent determinant nontrivial, and three short image vectors give a paid nonzero pair.
+
+[[theory/g1_tower/L3877_native_cubic_transport/_index|L3877_native_cubic_transport/]]: A shared cubic realizes every pair of rational source forms on complete prefixes, with endpoints, residuals and primitive prices retained.
+
+[[theory/g1_tower/L3878_prefix_class_price/_index|L3878_prefix_class_price/]]: The best source-class-certified primitive gain is bounded above and below by the canonical positive residue, isolating the stabilization gap.
+
+[[theory/g1_tower/L3879_integer_state_occupation/_index|L3879_integer_state_occupation/]]: Integer state occupation makes additive source drift negligible compared with record-bank growth on H1.
+
 [[theory/g1_tower/L3880_two_run_inverse_minimum/_index|L3880_two_run_inverse_minimum/]]: The source of an initial parity word 1^d0 1^e0 with d>=3 and e>=2 is the least positive source of that endpoint at the same clock.
 
 [[theory/g1_tower/L3881_asynchronous_source_contraction/_index|L3881_asynchronous_source_contraction/]]: An explicit congruence family has a smaller positive source joining its future at a different clock, outside the original-source predecessor class.
@@ -2690,6 +2725,8 @@ time-indexed decoder series from satisfying a finite linear
 q-difference equation over rational functions. The obstruction does
 not concern a reindexed series or the arithmetic of one value.
 
+[[theory/g1_tower/L8380_power_lift_cycle_loss_decay/_index|L8380_power_lift_cycle_loss_decay/]]: A common integer power lift of a positive generalized cycle preserves the natural coprimality domain and strictly decreases its mean charged loss.
+
 [[theory/g1_tower/L838_ordered_reset_ancestry_preservation/_index|L838_ordered_reset_ancestry_preservation/]]: Complete positive integer reset grids preserve every live union
 origin and transport the forced low block into the next unit bit.
 Conservative colored mass has an exact multiplicative transport,
@@ -2705,6 +2742,32 @@ set. A deletion separates live labels from functional dependence.
 positive integer realization after the seed's binary support.
 A linear bound on the prelude and a bound on every later score
 certify its full-orbit pd flags; the terminal zero remains pd.
+
+[[theory/g1_tower/L8480_paid_three_edge_cycle/_index|L8480_paid_three_edge_cycle/]]: A three-edge generalized cycle has exponent floor nine and mean loss greater than 29/2.
+
+[[theory/g1_tower/L8481_endpoint_tree_completeness/_index|L8481_endpoint_tree_completeness/]]: Endpoint-only binary refinement trees do not always minimize the full toll product.
+
+[[theory/g1_tower/L8482_two_boundary_word_minimum/_index|L8482_two_boundary_word_minimum/]]: Fixed interior words admit exact bank-unrestricted minimization with two paid boundary tolls.
+
+[[theory/g1_tower/L8483_bounded_toll_radix_cycles/_index|L8483_bounded_toll_radix_cycles/]]: An explicit integral family reduces unbounded mean loss to sublinear radix length.
+
+[[theory/g1_tower/L8484_radix_height_lower_bound/_index|L8484_radix_height_lower_bound/]]: A height-proportional radix-length bound fails on unrestricted integral banks.
+
+[[theory/g1_tower/L8485_uniform_path_cycle_equivalence/_index|L8485_uniform_path_cycle_equivalence/]]: Uniform cycle loss is equivalent to a paid path bound at the same slack; repetition also proves P5 sufficiency.
+
+[[theory/g1_tower/L8486_rational_bank_loss_unbounded/_index|L8486_rational_bank_loss_unbounded/]]: Rational natural-unit cycles with every bank above one have unbounded mean loss at every exponent floor.
+
+[[theory/g1_tower/L8487_unrestricted_closure_toll_minima/_index|L8487_unrestricted_closure_toll_minima/]]: One or two free tolls at fixed exponents admit exact minimization over all positive integer banks.
+
+[[theory/g1_tower/L8488_clustered_correction_product_bound/_index|L8488_clustered_correction_product_bound/]]: Constant-exponent cycles with toll changes confined to one short block have a uniform product obstruction.
+
+[[theory/g1_tower/L8489_unit_toll_cycle_inclusion/_index|L8489_unit_toll_cycle_inclusion/]]: Constant-depth unit-toll generalized cycles are accelerated multiplier cycles with an exact mean lower bound.
+
+[[theory/g1_tower/L8490_order_free_smooth_sum_loss/_index|L8490_order_free_smooth_sum_loss/]]: Distinct smooth summands can express a difference of powers with unbounded binary exponent per summand.
+
+[[theory/g1_tower/L8491_aligned_binomial_path_finiteness/_index|L8491_aligned_binomial_path_finiteness/]]: A fixed smooth-binomial exponent cannot support an infinite aligned path under the pointwise toll floor.
+
+[[theory/g1_tower/L8492_pointwise_boundary_preservation/_index|L8492_pointwise_boundary_preservation/]]: The canonical closing edge of a legal finite growing-path prefix need not preserve its pointwise toll floor.
 
 [[theory/g1_tower/L849_chronological_height_supplier/_index|L849_chronological_height_supplier/]]: Every DIV* word has cofinally many integral chronological contact
 rows whose weighted global height saves at least N/400 bits.

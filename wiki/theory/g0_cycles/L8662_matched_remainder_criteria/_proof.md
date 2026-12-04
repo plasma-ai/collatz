@@ -2,8 +2,10 @@
 name: theory/g0_cycles/L8662_matched_remainder_criteria/_proof
 desc: Odd denominators and two-ended integrality retain every shared integer and propagate positivity.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# theory/g0_cycles/L8662_matched_remainder_criteria/_proof
 
 ***
 

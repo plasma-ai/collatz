@@ -14,7 +14,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories
@@ -290,6 +290,13 @@ formula is also stated, as a known result of Morse and Hedlund with a
 proof from the three distance and three gap theorems, as Theorem 11 of the survey [[alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
 (author-copy pages 17–18: φ(n) = n − 1 + q_k + q_{k−1} for
 q_{k−1} ≤ n < q_k).
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 35: in the second of two ratios the print has `D_{j+i}/D_{j+i−1}`,
+  with a continued-fraction expansion in the primed quotients d′. The
+  intended reading is `D′_{j+i}/D′_{j+i−1}`.
 
 **Read status: claims checked.** The definitions of § 2 and Theorem 2.1
 (page 3), Theorem 2.2 (page 4), the definitions of irrational and skew

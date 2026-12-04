@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T06:07:30Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/models_computation/pair_trace/L6002_maximal_first_dip_carry
@@ -43,3 +43,11 @@ Author-recorded; no independent tier is asserted. Read [the complete argument](_
 ## Roadmap
 
 The stated result is proved at author standing. [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/literal_survival_transport|The survival-transport sketch]] states the remaining all-horizon obligations.
+
+- [ ] Neither this page nor the proof credits Terras 1976. The maximal
+  first-dip intercept and the thresholds V_a and M(H) treat the same maximal
+  remainder and threshold as that paper: its Theorem 2.6 (Mini-Max), and its
+  Corollary 2.8 and Theorem 2.10, whose threshold m(k) has the form
+  beta_a/(2^t_a-3^a) of V_a.
+  [[../library/terras_1976_stopping_time_problem/_index|The Terras 1976 source card lists these statements as read on the print, with their proofs not audited]].
+  An attribution sentence here that says what is re-derived would close this.

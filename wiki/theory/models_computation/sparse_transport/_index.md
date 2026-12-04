@@ -5,7 +5,7 @@ desc: "Positive source reduction, countable literal head families, summable reco
 tags: []
 sources: []
 created: 2026-10-26T12:31:46Z
-updated: 2026-10-27T20:00:37Z
+updated: 2026-10-28T03:12:43Z
 ---
 
 # Exact sourced transport
@@ -149,6 +149,34 @@ updated: 2026-10-27T20:00:37Z
 [[theory/models_computation/sparse_transport/L8077_formal_independence_evaluation_failure/_index|L8077_formal_independence_evaluation_failure/]]: Formal independence does not ensure evaluated independence.
 
 [[theory/models_computation/sparse_transport/L8078_actual_detecting_kernel_rate/_index|L8078_actual_detecting_kernel_rate/]]: Affordable detecting kernels on one actual source.
+
+[[theory/models_computation/sparse_transport/L8079_prescribed_past_residue_coset/_index|L8079_prescribed_past_residue_coset/]]: Prescribed past residues with exact carry and coefficient costs.
+
+[[theory/models_computation/sparse_transport/L8080_saturated_window_deflation/_index|L8080_saturated_window_deflation/]]: Saturated window deflation and polynomial short primitive images.
+
+[[theory/models_computation/sparse_transport/L8081_quotient_coset_lift_bounds/_index|L8081_quotient_coset_lift_bounds/]]: Exact quotient selection with complete integer lift costs.
+
+[[theory/models_computation/sparse_transport/L8082_signed_window_propagation/_index|L8082_signed_window_propagation/]]: Signed window propagation and finite-height stopping.
+
+[[theory/models_computation/sparse_transport/L8083_primitive_zero_carry_cost/_index|L8083_primitive_zero_carry_cost/]]: Primitive source-line lower bounds and carry growth.
+
+[[theory/models_computation/sparse_transport/L8084_repeated_window_source_budget/_index|L8084_repeated_window_source_budget/]]: Repeated binary windows pay the original source height.
+
+[[theory/models_computation/sparse_transport/L8085_rational_affine_rank_bound/_index|L8085_rational_affine_rank_bound/]]: Quadratic rational affine-rank saturation bound.
+
+[[theory/models_computation/sparse_transport/L8086_paid_primitive_height_obstruction/_index|L8086_paid_primitive_height_obstruction/]]: Incompatibility of primitive-height forcing and its source budget.
+
+[[theory/models_computation/sparse_transport/L8087_source_line_gluing/_index|L8087_source_line_gluing/]]: Source-line covariance and content-aware gluing.
+
+[[theory/models_computation/sparse_transport/L8088_binary_hankel_defect_anisotropy/_index|L8088_binary_hankel_defect_anisotropy/]]: Exponential last-direction cost with a bounded determinant root.
+
+[[theory/models_computation/sparse_transport/L8089_unit_discrepancy_kernel_lift/_index|L8089_unit_discrepancy_kernel_lift/]]: Complete integral contact-kernel lift from a unit discrepancy.
+
+[[theory/models_computation/sparse_transport/L8090_native_endpoint_hankel_trapping/_index|L8090_native_endpoint_hankel_trapping/]]: Native endpoint trapping with terminal degree at least the contact width.
+
+[[theory/models_computation/sparse_transport/L8091_aligned_projection_localization/_index|L8091_aligned_projection_localization/]]: Native detecting projections and aligned saturation.
+
+[[theory/models_computation/sparse_transport/L8092_simple_stopped_occupation/_index|L8092_simple_stopped_occupation/]]: Sublinear occupation of finite simple stopped paths.
 
 ***
 

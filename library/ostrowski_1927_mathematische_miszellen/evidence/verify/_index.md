@@ -4,7 +4,7 @@ desc: |
   Independent mathematical review and distinct grading of the selected source
   proof.
 created: 2026-09-09T01:07:13Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T02:14:56Z
 ---
 
 # ostrowski_1927_mathematische_miszellen/evidence/verify
@@ -27,3 +27,10 @@ The selected Ostrowski proof survived whole-proof review. The historical
 endpoint formulation and the separate Kesten statement interface have only the
 coverage specified in that report. Retention confers no new verdict, numerical
 tier or formal verification.
+
+Where the record was made. The reviewed subject is the `erdos` repository, the
+record of the Erdős problems, as the review says, and the record is filed here
+as well, at the same path relative to the card. The record keeps that
+repository's paths: every path under `library/discrepancy/` and the page
+`wiki/problems/irrationality/E0998/_index.md` name files there. This repository
+holds no file at those paths.

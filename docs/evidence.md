@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-10-19T09:16:07Z
+updated: 2026-12-04T03:30:00Z
 ---
 
 # evidence
@@ -273,3 +273,9 @@ standing.
 A historical program here also carries the date of the text it read in its own
 declaration, `historical <YYYY-MM-DD>`, beside the date its page names. This
 governs here.
+
+Where no instance of a claim can be tested, the entry point and its page say so
+plainly. This happens when the claim is about objects that are not known to
+exist, such as a nontrivial cycle, or when it holds only beyond every size a
+program reaches. The finite checks then test steps of the proof, not instances
+of the claim, and the page names the clauses that no check reaches.

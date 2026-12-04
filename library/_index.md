@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-02T23:22:46Z
+updated: 2026-12-04T02:01:40Z
 ---
 
 # library
@@ -630,6 +630,8 @@ q_k + q_{k−1} for q_{k−1} <= n <= q_k − 1 restated with the paper's
 continuant conventions, which the retained L583 and L571 verification
 reports used as the external check of R_beta(N) = Lambda. The LNCS
 version is unread; no claim consumes the paper.
+
+[[berthe_et_al_2015_acyclic_connected_tree_sets/_index|berthe_et_al_2015_acyclic_connected_tree_sets/]]: Published return-word generation for uniformly recurrent connected languages and the basis theorem for tree sets.
 
 [[berthe_holton_zamboni_2006_initial_powers/_index|berthe_holton_zamboni_2006_initial_powers/]]: Berthé–Holton–Zamboni (2006): the initial critical exponent of a
 Sturmian sequence from its Ostrowski S-adic expansion; the
@@ -1342,6 +1344,8 @@ theorem on the {2,3}-smooth numbers.
 of x^x y^y = z^z share the same prime divisors, by a Baker-Feldman bound
 below 2^200 followed by numerical exclusion. Weak technique context for
 the bound-then-compute pattern of the cycle exclusion ladder.
+
+[[devos_2014_kneser_addition/_index|devos_2014_kneser_addition/]]: Published sumset bound, exact consumed statement and limited reading record.
 
 [[dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/_index|dias_da_silva_hamidoune_1994_cyclic_spaces_grassmann_derivatives_additive_theory/]]: The m-fold Erdős–Heilbronn theorem: the sums of the m-subsets of a finite A
 in a field of characteristic p number at least min(p, m|A| - m^2 + 1), by
@@ -5215,7 +5219,7 @@ the Bourgain-Glibichuk-Konyagin exponential sums modulo p.
 [[waldmann_2010_polynomially_bounded_matrix_interpretations/_index|waldmann_2010_polynomially_bounded_matrix_interpretations/]]: A criterion that exactly characterizes the matrix interpretations giving
 polynomially bounded derivational complexity, strictly containing upper
 triangular interpretations, expressible as a finite-domain and then a
-polynomial-size Boolean constraint system. Refereed (RTA 2010); unread.
+polynomial-size Boolean constraint system. Refereed (RTA 2010); Sections 4, 5 and 7 read for the stated use.
 
 [[waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires/_index|waldschmidt_1997_nature_arithmetique_valeurs_fonctions_modulaires/]]: Bourbaki exposé of Nesterenko's theorem: for complex or p-adic q with
 0 < |q| < 1, at least three of q, P(q), Q(q), R(q) are algebraically
@@ -5275,6 +5279,8 @@ when f satisfies P(z, f(z), f(z^d)) = 0 under two degree conditions and an
 orbit nonvanishing condition -- the source Bugeaud-Yao cite for their
 transcendence step (first-order equations meet the degree conditions
 outright).
+
+[[weber_seidl_1991_degree_ambiguity/_index|weber_seidl_1991_degree_ambiguity/]]: Published finite-ambiguity and polynomial-degree criteria; selected statements checked, full proof reconstruction not claimed.
 
 [[wegner_2021_collatz_problem_generalized_3x_k/_index|wegner_2021_collatz_problem_generalized_3x_k/]]: Limit cycles of the 3x+k map for k prime to 6 up to 9997, from starts in
 [-2·10^7, 2·10^7], and the relation P_{k,n}(x) = P_{1,n}(k^{-1}x)
@@ -5390,8 +5396,9 @@ Theorem 1 (pages 338–339) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} �
 ≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
 the constant (1.10), which page 339 says lets part I's n^{n−1} become
 c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Theorem 1 supplies
-native terminal-carry height bounds. Journal PDF held; claims checked,
-no proof verified.
+native terminal-carry height bounds and the rational 2-adic separation
+used in L10000 and L10004. Journal PDF held; claims checked, no proof
+verified.
 
 [[yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
 forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of

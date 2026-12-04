@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:39:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L308_tower_ledger/evidence
@@ -23,4 +23,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g1_tower/L308_tower_ledger/evidence/main.py` (or `--quick`); exit 0 = green.

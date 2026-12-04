@@ -5,7 +5,7 @@ desc: Rerunnable original-prefix calculations, complete threshold searches, full
 tags: []
 sources: []
 created: 2026-10-28T04:45:00Z
-updated: 2026-10-28T05:00:54Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for original pair selection
@@ -75,3 +75,5 @@ The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_retu
 states the exact consequences and exclusions. The $m=230$ non-pd result
 is checked explicitly to prevent inferring a uniform full-pd family from
 the $m=22$ counterexample.
+
+`util/README.md` describes the files in `util/`.

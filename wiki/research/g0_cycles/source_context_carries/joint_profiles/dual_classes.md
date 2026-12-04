@@ -3,8 +3,8 @@ name: research/g0_cycles/source_context_carries/joint_profiles/dual_classes
 desc: "Cyclic dual denominators, failed canonical lifts, and an exact joint residue decoder."
 tags: []
 sources: []
-created: 2026-10-29T23:55:00Z
-updated: 2026-10-29T23:54:08Z
+created: 2026-10-29T23:54:08Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/source_context_carries/joint_profiles/dual_classes

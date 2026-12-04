@@ -1,0 +1,79 @@
+[
+  {
+    "j": 85,
+    "source_clock": 26,
+    "guard_modulus": "4194304",
+    "source": {
+      "word": "11111010100000010110100101",
+      "odd": 13,
+      "constant": 79582517
+    },
+    "donor": {
+      "word": "00111010110111011011001100",
+      "odd": 15,
+      "constant": 79582517
+    },
+    "original_head_clock_offset": 62,
+    "donor_head_clock_offset": 27,
+    "old_bank_first_payment": null,
+    "d": -2,
+    "c": 5
+  },
+  {
+    "j": 150,
+    "source_clock": 50,
+    "guard_modulus": "70368744177664",
+    "source": {
+      "word": "11110110101101000011010011100011010011111000011101",
+      "odd": 28,
+      "constant": 4291369615095767
+    },
+    "donor": {
+      "word": "00110110011110101110111011111001010101010001111100",
+      "odd": 30,
+      "constant": 4291369615095767
+    },
+    "original_head_clock_offset": 86,
+    "donor_head_clock_offset": 51,
+    "old_bank_first_payment": null,
+    "d": -2,
+    "c": 5
+  },
+  {
+    "j": 155,
+    "source_clock": 26,
+    "guard_modulus": "4194304",
+    "source": {
+      "word": "11111111011000100100000001",
+      "odd": 13,
+      "constant": 19753109
+    },
+    "donor": {
+      "word": "00111111011010111100001100",
+      "odd": 15,
+      "constant": 19753109
+    },
+    "original_head_clock_offset": 62,
+    "donor_head_clock_offset": 27,
+    "old_bank_first_payment": null,
+    "d": -2,
+    "c": 5
+  },
+  {
+    "j": 68,
+    "source_clock": 31,
+    "guard_modulus": "134217728",
+    "d": -1,
+    "c": 10,
+    "source": {
+      "word": "1111001101001011100011001100100",
+      "odd": 16,
+      "constant": 397220071
+    },
+    "donor": {
+      "word": "1011110110110101011010100010001",
+      "odd": 17,
+      "constant": 397220071
+    }
+  }
+]

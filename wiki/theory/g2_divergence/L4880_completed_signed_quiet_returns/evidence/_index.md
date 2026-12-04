@@ -5,7 +5,7 @@ desc: "Exact finite identities and actual signed renewal controls, its exact dom
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:16:09Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact finite identities and actual signed renewal controls
@@ -43,3 +43,6 @@ controls preserve their respective positive integer histories.
 These are finite algebra and replay checks. The infinite completion and
 conditional consumer are justified in the written proof; no evidence run
 supplies Delta=0, bounded signed centers, or the Subspace Theorem premise.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

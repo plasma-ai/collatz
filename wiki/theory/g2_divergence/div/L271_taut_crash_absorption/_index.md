@@ -44,7 +44,7 @@ tier: 0
 lean: Collatz.L271.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-11-05T19:35:16Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption
@@ -236,6 +236,11 @@ as a reviewer leg, without a report or grade, so it confers no tier.
   [[research/g2_divergence/div/taut_crash_absorption_l271/doors/bs4_cadence/_index|bs4_cadence]]
   (dormant): the BS-4 cadence instrument row, named only, necessary-only rider
   attached.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 1. Push

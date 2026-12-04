@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T02:54:52Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L3710_depth_multiplier_criterion
@@ -63,3 +63,8 @@ The equivalence is proved at author standing. The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/_index|mixed-block application]]
 remains open at a uniform full-energy or logarithmic-mass bound on an
 actual source satisfying the tending-depth condition.
+
+- [ ] The attributions to Salem (1945) and to Kronecker's Hankel-determinant
+  criterion are unchecked against the primary texts, and neither source has a
+  library card, as Standing says. A source card for each, with the cited
+  statement read on the print, would close this.

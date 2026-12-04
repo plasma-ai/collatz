@@ -13,7 +13,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T18:45:00Z
-updated: 2026-10-27T18:57:20Z
+updated: 2026-10-27T21:14:19Z
 ---
 
 # theory/models_computation/L7963_no_aa_gap_cycles
@@ -51,3 +51,10 @@ retain the integer divisibility problem. Finite residue affine rankings
 fail; a return-specific valuation charge or another arithmetic cycle
 argument remains to be found. Strict weakness relative to boundedness is
 unknown and has not been referee-confirmed.
+
+The [[theory/models_computation/L7967_critical_square_gap_cycles/_index|critical-square supplier]]
+restricts the word language further. Its
+[[theory/models_computation/L7965_balanced_gap_annular_reduction/_index|annular sufficient condition]]
+retains a deterministic native map, its original minimum and every
+residue mask. Success at that restricted condition would not by itself
+prove the present no-$AA$ claim.

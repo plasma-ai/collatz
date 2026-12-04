@@ -6,7 +6,7 @@ desc: |
   receipt per record for the sixteen Conjectures.io solutions replayed in the
   kernel from an empty environment; all sixteen passed.
 created: 2026-10-14T02:00:00Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-12-04T00:17:07Z
 ---
 
 # Kernel replays of sixteen Conjectures.io solutions
@@ -117,9 +117,11 @@ reaches, are identical in `Challenge` and `Solution`. Last,
   packages folder, and support files whose Mathlib API changed, as
   Conjectures.io's later port of formal-conjectures changes them).
 - The proof-side port of a solution file, `solution_<record>/port.diff` under
-  `../assets/`, is held privately beside the solution file it quotes, for the
-  seven records `records.tsv` names; the driver applies it where it is held and
-  otherwise stops and names it.
+  `../assets/`, quotes the solution file and is not held, for the seven records
+  `records.tsv` names; the driver applies it where it is present and otherwise
+  stops and names it. The receipts of e0354, e0653, e0859 and e1062 are edited
+  in place under convention 9: each says of this diff that it is not held, and
+  their checks, scope, dates and verdicts are unchanged.
 
 **Toolchain.** The repository's `lean/lean-toolchain`,
 `leanprover/lean4:v4.34.1`, with Mathlib at the revision

@@ -1,0 +1,800 @@
+---
+name: research/kills_and_linear_floor/routes_tried
+title: Routes tried on the linear floor and on the three kills, and where each stopped
+desc: |
+  One paragraph for each route on the linear floor and on L526, L527
+  and L528 that the corpus records: the idea, the claims that hold
+  what is proved, the research page that holds the rest, and the
+  reason the route stopped, in the words of that page. Thirty-six
+  routes in four groups, and the reasons that recur. Closed means
+  that a statement on file shows that a class of arguments fails;
+  stopped means that the route ran out. The page reports and derives
+  nothing.
+tags: []
+sources: []
+created: 2026-12-04T03:05:49Z
+updated: 2026-12-04T07:11:29Z
+---
+
+# Routes tried on the linear floor and on the three kills, and where each stopped
+
+[[research/kills_and_linear_floor/_index|..]]
+
+***
+
+**This page lists the routes that the corpus records on the linear
+floor and on the three kills, with the reason each stopped, so that
+none is tried again in the same form. It derives nothing, and no
+route below moved a target.** The targets and their notation are on
+[[research/kills_and_linear_floor/targets|the page of targets]], and
+the objects that close whole classes of arguments on
+[[research/kills_and_linear_floor/barriers|the page of barriers]].
+
+**Words.** A route is **closed** when a statement on file, proved or
+reported, shows that every argument of a stated class fails; the
+paragraph names the class. It is **stopped** when the attempts ended
+at a missing estimate and nothing on file shows that the estimate is
+false. A stopped route is a tentative judgment, not an obstruction.
+
+**Standing.** A statement with a claim id is proved at the tier
+named. Everything else is a report on the research page that the
+paragraph links, which says what stands behind it: a second reader's
+judgment, or nobody's. A standing given below is that page's own. A
+second reader is a reader who did not write the text; no record of
+those readings is filed, and none is a review. No report has a tier,
+and a report must be derived or reviewed before it is used.
+
+## The linear floor
+
+### 1. Approximants at two orders on one grid
+
+**Idea.** Put the positions of the even steps of a window on a grid
+of stride d. The identity of the orbit then reads
+`Z + S((2/3)^d) in 2^(dm) Z_(2)`, with Z a positive integer multiple
+of `n + 1` and S a polynomial with small nonnegative integer
+coefficients, and two approximants of complementary degrees exclude
+it.
+**On file.**
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (tier 0): more than `(log2 N)/100` even steps among the first N, when `N >= 2^1000` and `N >= 5 (1 + b(n))`, and the squared logarithm on every orbit]].
+[[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543 (tier 0)]]
+and
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (tier 0) carry it to signed coefficients, to walks that may subtract one, to words that are products of powers of words, and to positive rationals by the size of numerator plus denominator]].
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|Clause (a) of L13557 (tier 0) gives the grid one point for each gap: more than `(log2 N)/100` gaps, or more than `2.25 * 10^(-7) N 2^(-20 rho)` even steps, with rho the number of gaps]];
+its clause (c) bounds from below the even elements of a cycle outside
+its longest gap.
+[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564 (tier 0) leaves the last gap out of the count, and treats one long gap that ends at least a quarter of the way in]].
+**Stopped.**
+[[research/g2_divergence/growth_ceiling_l984/counting_methods|The page on counting and digit methods]]
+records that the argument reaches the squared logarithm and no
+further: its hypotheses fail on a sparse set of positions that no
+grid fits. By L13555 it uses neither the sign of the correction nor
+that the start is an integer, which the page of barriers shows a
+floor above the constants `1/3` and `c_0` must use.
+
+### 2. A second grid for the even counts, and the cone clause
+
+**Idea.** Group the even steps by gaps. A gap with j even steps
+before it has a coefficient near `2^j`; a second grid, of stride
+`d'`, writes it as a small multiple of a power of `2^(d')`. The
+identity becomes a congruence for a polynomial in two variables whose
+second exponents increase strictly.
+**On file.**
+[[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the cone clause states the exclusion that would be needed, with a height h for the size of the integer Z]].
+Its reports:
+
+- *the transfer:* the clause at a height h would give the gap floor
+  at every entrance `C > 1/h`, so a height above `1/10` would give
+  the entrance 10. A second reader of the write-up found that it
+  stands;
+- *without the order of the second exponents the clause is false at
+  every height.* A second reader found that it stands and ran the
+  construction with exact integers;
+- *above the height `1/(1 + alpha) = 0.3868...` the clause is false,*
+  by a family with one column. The family is from a second reader;
+  it is filed there as a report and not as a claim;
+- *a lemma on the columns of a candidate,* confirmed by a second
+  reader's own proof, and three reports on ways of proving the clause
+  that give nothing: integer pairs with a constant or bounded-degree
+  determinant, fifteen lattice points against pairs of complementary
+  degrees, and grouped ends of gaps in an inequality of Evertse for
+  sums with no vanishing subsum.
+
+[[research/g2_divergence/growth_ceiling_l984/cone_clause_repeated_columns|A page beside it reports the clause for one kind of candidate, at every height up to `1/8`]]:
+for `w <= 1/10`, a candidate whose columns repeat one sum, moved by a
+fixed step in both exponents, has `log2 Z > d M/8`. A positive
+rational Z below 3 meets every condition but that Z is an integer. A
+second reader judged that the statements stand after one repair.
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has four reports on a second grid, and states two exclusions of this kind; the second is the cone clause at a height just above `1/10`]].
+[[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the clause reports that a statement on rows, posed as a step toward the clause at one pair `(w, h)`, is the clause in other words: every candidate has a row of every allowed order, so the statement is no step toward it; a second reader judged the equivalence and repaired two steps]].
+**Stopped.** At the heights up to `1/(1 + alpha)` the corpus has no
+proof and no refutation of the clause; the report on repeated columns
+proves it for no other candidate. The page on the clause records a
+remark, from a reader's summary that no second reader has read: the
+clause is sufficient for the gap floor and is not known to be
+necessary. It also says that solutions of the congruence at small
+sizes do not test the clause. A window with two or more long gaps is
+open.
+[[research/g2_divergence/growth_ceiling_l984/junction_tests_and_meeting_histories|Two ways to it are reported closed, each on one family of words and in the form that a second reader judged: polynomial tests that are small on every start below the entrance that follows a prefix of the word; and, on words with k long gaps and many short ones, small rows at a cut inside a long gap, which are 0 at one integer below the entrance, for that family and those cuts only]];
+entry 3 of the page of open statements has the rest.
+
+### 3. Rows and certificates on one word at one cut
+
+**Idea.** For a word with few even letters, build from the word alone
+a short integer row, an affine form, a polynomial, a pair of
+approximants or a determinant that is divisible by a high power of 2
+on the class of the word and is not zero at any small follower.
+**On file.**
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|The page of barriers for certificates records places where such certificates give nothing, in twelve numbered statements]]:
+determinants on named grids whose margin is negative, words that a
+rational of small height follows, polynomials of higher degree, which
+gain at most two bits a degree over affine forms, and others. Four
+pages beside it hold reports:
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_grid_recodings|two on recodings of the even positions on a bounded number of grids, which a second reader judged]],
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_row_limits|three on the rows of a word, one of them a lower bound for the coefficients of denominators chosen term by term with one common value, which a second reader judged to stand in its full form and whose short form is refuted there]],
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|reports on determinants of windows whose hops increase, on least starts of ramps and on block words with two free tapes]],
+and
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/one_sided_and_nonnegative_rows|two on rows with a one-sided ratio and on rows with nonnegative coefficients, which a second reader judged, the second after a repair]].
+[[research/spine_potential/g1_tower_kill_l527/kernel_rows_concordance|A concordance indexes the three places where the frame of short kernel rows is on file, with the open statements those pages name]].
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540 (tier 0) reduces the empty count (EC) to an open bound on the quotients of one root descent, on a pair of rows that it supplies from the word; by its clause (a), on a small follower n every row has `P(x) = -Z Q(x)` with one Z]].
+[[theory/g1_tower/L13546_sparse_gap_plateau_floor/_index|L13546 (tier 0)]]
+and
+[[theory/g1_tower/L13551_two_band_plateau_floor/_index|L13551 (tier 0) bound from below, by `2^(dM/25)`, the integers that enter M blocks whose counts stay near a line]].
+[[theory/g1_tower/L13560_word_follower_elementary_floors/_index|L13560 (tier 0) has the lattice of the pairs of a word and the elementary floors for rational followers]].
+**Closed** as a class by the report "One window has one invariant",
+which the page of barriers cites: a row that stays nonzero on a set
+of consecutive small integers exists exactly when the set holds no
+follower, so the existence of such a row is the floor, word by word.
+A row with small coefficients is a stronger demand, which that report
+leaves undecided.
+
+### 4. Counting the starts
+
+**Idea.** Count the starts below `2^h` that have few even steps, or
+many odd steps, among their first `D h`. A count that is zero at a
+clock past the bit length is (EC); a count that tends to 0 gives more
+by the criteria below.
+**On file.**
+[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536 (tier 0) counts the starts with few even steps on any set of `2^h` consecutive integers, and the integers that reach one endpoint]].
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538 (tier 0)]]
+and
+[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524 (tier 0) say what a count at a horizon would give: that every positive orbit reaches 1. Clauses (a) and (b) of L13524 are conditional on a preprint that its statement names]].
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0) reduces a slope between odd steps and runs, which gives L527, to a power saving for one count of starts]],
+and
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) to an exponent below `21/64` for the starts of h bits with a long core above the half floor, on two claims that its statement names]].
+[[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 (tier 0) has the exponent `48223/50000` for the count of the starts that stay above the half floor for `16 H` odd terms]].
+[[research/g1_tower/power_saving_count_l13523/_index|The page on the power saving]],
+[[research/g1_tower/starts_above_floor_l13528/_index|the page on the starts above a floor]]
+and
+[[research/g1_tower/mixed_mass_past_bit_length/_index|the page on the mixed mass]]
+hold the route.
+[[research/g2_divergence/growth_ceiling_l984/counting_methods|The page on counting methods reports a count at the clock `7h`: at most `(2^136 (s + 1)^2)^s` starts below `2^h` have s even steps among their first `7h`, whatever h is; a second reader judged that it stands, and it gives no bound `C^s` with a fixed base]].
+[[research/g2_divergence/growth_ceiling_l984/sparse_tilt_cut_forms_and_smaller_starts|A page of three reports on tools has, in a statement that a second reader judged to stand, the law of the endpoint of a random word when even steps have the probability `1/64`: no residue modulo `3^n` has a large mass, and the law is far from uniform within the classes modulo `3^(n/2)`]].
+No bound for an atom excludes a word.
+**Closed** for bounds that treat every interval alike: by clause (c)
+of L13538 no bound that holds on every set of `2^h` consecutive
+positive integers has a loss as small as the criterion needs, and the
+page on the mixed mass has the two limits of such arguments, from the
+start `-1` and from starts that merge. **Stopped** for a bound that
+uses that the interval is the first one: none is proved at the
+horizon 2 or beyond.
+
+### 5. Counts with a geometric saving
+
+**Idea.** Bound by `K^q lambda^t`, with `q = 1 + b(n) + E_t(n)`, a
+count attached to the orbit of n.
+**On file.**
+[[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_index|L13565 (tier 0): the multiplicity of the subset sums is at most `lambda^N C^(E_N(n))` with `lambda < 4/3` exactly when (LF) holds]].
+**Closed** as a route:
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|the page of equivalent forms reports that every such bound with a factor `K^q` is equivalent to (LF), and that (LF) gives it for a reason that uses nothing about the count]].
+No second reader has read that argument. Clause (c) of L13565 is not
+of that kind.
+
+### 6. A finite game, Fourier decay at the integers, one ratio
+
+**Idea.** Replace the orbit by a game on the integers with free moves
+`x -> 27x/8` and paid moves, and bound the largest state `M_k`
+reached with k paid moves; or bound the transform of one self-similar
+measure at the integers; or show that `m (2/3)^j` is far from the
+integers for `c ln m` indices j.
+**On file.**
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]],
+[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515]],
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516]]
+and
+[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_index|L13545 (all tier 0) state the bound, the hypothesis on one ratio and their forms]].
+[[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 (tier 0) proves `ln(2 + M_k) <= B e^(a k)` for every `a > 0`, and the floor `A ln t` for every A, with constants that are not effective]].
+[[research/g2_divergence/growth_ceiling_l984/finite_game_and_transform|The page on the game has what is proved toward the estimate and four limits of the route]].
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has three reports]]:
+the growth between two congruent ends of an orbit cannot be charged
+to the game; no estimate holds for the transform on a first stretch
+of its phases; and four statements, which a second reader found to
+stand, on phase scores invariant under the move from `2m` to `3m`.
+The card of L13545 reports one more form of the hard step, an
+inequality `p(4r) >= 2 p(r)` for the least cost of a path to a
+multiple of `6^r`; a second reader judged that the implication from
+it stands, and the inequality is not proved.
+[[research/g2_divergence/growth_ceiling_l984/orbit_rank_readers_and_path_costs|A page reports that this cost is not superadditive, since `p(10) = 14 < 2 p(5)`, and that this leaves the inequality where it was; a second reader judged that the statement stands]].
+[[research/g2_divergence/growth_ceiling_l984/one_ratio_numerals|A page has three reports on the numerals in base `-3/2` of L13545, each judged by a second reader: a multiple of `6^R` with a cofactor below about `2^(A R)`, `A = log 3/log(3/2)`, has no cut into two integer numerals, on the Subspace theorem; a residue of a root has at most one lift whose two or more consecutive squares share an empty interval, after a repair; and two such intervals can lie `O(log b)` occupied columns apart. None gives the hypothesis on one ratio]].
+**Stopped.** The page on the game: the route replaces the hard step
+and does not shorten it. The estimate bounds every walk of the game,
+of which the orbits are a thin set, and what is proved is
+`ln ln M_k = o(k)`.
+
+### 7. Ranks and certificates read by a machine of fixed size
+
+**Idea.** A function of `y = n + 1`, read from its binary digits by a
+fixed automaton or a fixed pair of matrices, that falls by 1 at every
+odd step and rises by a bounded amount at every even step; or a
+termination certificate for the rewriting system of the map.
+**On file.** The claims listed under "Readers of fixed size" on the
+page of barriers, and four reports on ranks on
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|the page of reported obstructions]].
+For its report on unitary products, that page gives the lemma behind
+the third stage in a second reader's form, with the projection onto
+the vectors that both matrices fix; the lemma as first stated is
+false, and alone it gives neither statement of the report.
+[[research/g2_divergence/growth_ceiling_l984/deletion_scores_and_digit_sums|A page has four reports on scores read from the digits with no machine of fixed size, by deleted digits and by binary digit sums]];
+the page of barriers has them under the same heading.
+[[research/g2_divergence/growth_ceiling_l984/orbit_rank_readers_and_path_costs|A page has two reports that a second reader judged to stand. A score read from the orbit itself, the largest `t - 49 E_t(n)` within `32 b(n)` steps, is not proved to be a rank, and a matrix reader of the digits that fits it needs a dimension of the order of `b(n)`. And no rank is a real matrix reader of the digits of `n + 1` whose least dimension is at most four; nothing is claimed in dimension five or more]].
+[[theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction/_index|L13508 (tier 0) is a statement of the same kind for the two-block systems: no affine interpretation over the naturals or the arctic semiring that is weak on the rules is strict on a block rule]].
+**Closed** class by class. The page of reported obstructions names
+what stays outside: a rank that compares in another way, a reader
+whose matrix products are unbounded on one side of its window, a
+recoding whose memory grows, and others.
+
+### 8. Weights on the starts
+
+**Idea.** Weight every start by `4^(-E_j(n))/(n + 1)^2` and show that
+the total mass decays exponentially, through the share of one residue
+class modulo 3 or through a contracting certificate on cells.
+**On file.**
+[[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|The page on the class of `n + 1` modulo 3 proves that the decay is (LF), and that constraints on the masses of cells of shell and residue give no rate]].
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has five reports on weights]]:
+cells with a counter, bounds by automaton weights, tests that carry
+powers of `n + 1`, stationary laws of the limiting step at the share
+`5/12`, two of them with a binary coordinate that is not a positive
+integer, in three statements given as a second reader repaired them,
+and a comparison of a start with the starts that reach its end point.
+The last: every n with `E_t(n) <= t/100` outweighs, by a
+factor `2^(t/50 - 1)`, all the starts that are at its end point after
+at most `15t/16` steps. A second reader judged that it stands.
+[[research/g2_divergence/growth_ceiling_l984/transfer_factor_and_merge_shares|A page has two reports beside the statement on cells: one weight read from cells has the transfer inequality of K steps only with a factor above `(3/2)^(K (beta - alpha))`, and the masses at the two parents of a merge differ by factors `2^(d/3)` either way at equal residues]];
+[[research/g2_divergence/growth_ceiling_l984/cell_tests_free_walks_and_forced_orbit|a page has two on the tests that carry powers of `n + 1`: a partition into cells of four or five integers on which every walk of odd steps and of moves to a smaller member of a cell ends, and that a system of such tests forces one orbit that never reaches 1. A second reader judged that each of the four stands]].
+**Closed** as a route: the page on the class calls the share of a
+class the floor under another name, and a proof that compares a start
+that has few even steps with the starts that reach its end point is
+closed by the last report.
+
+### 9. An assignment of marks to binary digits
+
+[[research/g2_divergence/growth_ceiling_l984/mark_assignment|The page on marks records the route as closed]].
+Each height of a band of even counts marks one binary prefix of n,
+and an integer with few even steps would carry more marks than
+digits. The assignment at a density is equivalent to the floor at
+that density, and the one statement of the route that is not the
+floor, on the marks below the top digit, is false: an integer of 60
+bits has ten marks on nine digits.
+
+### 10. A charge on the late binary digits
+
+**Idea.** Sum, over the odd steps, the changes of each late binary
+digit of `2^t (T^t(n) + 1)` under multiplication by 81, and bound the
+sum from above.
+**On file.**
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A report on the page of reported obstructions]]:
+a lower bound for the sum on every positive integer start, so that an
+upper bound would give (LF); and on positive rationals with odd
+denominator the quantity is unbounded, by a witness that changes with
+the clock. The statement was read there in a second reader's wording.
+**Stopped.** Nothing is shown for integers in either direction.
+
+### 11. A least violation that is edited to a smaller one
+
+**Idea.** Take the least pair `(n, t)` with
+`t > K (1 + b(n) + E_t(n))` and edit its word to get a smaller one.
+**On file.**
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|Clauses (a) and (b) of L13567 (tier 0) describe the least violation, if there is one]].
+[[research/g2_divergence/growth_ceiling_l984/gap_counts|The page on lower bounds for the number of gaps reports that the start n of a least violation, for every `K >= 1`, is odd with 3 not dividing `n + 1`, which a second reader judged to stand; a bound for that start is among its four statements without a proof file]].
+**Closed** as a reduction:
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|the page of equivalent forms reports that a statement which gives every least violation a start that does at least as well holds exactly when no violation exists]].
+What is proved about a least violation is about an object that exists
+only if the floor fails at that rate. That page recomputed the least
+violation for `K = 2`, which is `(n, t) = (27, 29)`, and no such start
+exists there.
+
+### 12. Two positive histories that meet
+
+**Idea.** Compare an orbit with a second positive start that reaches
+one of its terms, with fewer even steps or a larger multiplier.
+Another form pairs the starts n and `n + d` and asks that almost all
+pairs below `2^h` share a value within about `21 h` steps.
+**On file.**
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|Clauses (c) and (d) of L13567 (tier 0): two orbits that never meet at equal times and whose even counts stay within one are far apart, their weighted difference exceeding `2^(N/4)` when `N >= 1024 (1 + b(n) + E_N(n))`]].
+[[theory/g2_divergence/L4858_original_coalescent_descent/_index|L4858 (tier 0): for an odd x whose word begins `1^r 0 0`, the integer `(x - 1)/2` joins the orbit of x one step earlier]].
+[[theory/models_computation/sparse_transport/L5152_mixed_prime_merger_delay/_index|L5152 (tier 0): there is no universal radius within which an integer coalesces with a smaller one]].
+[[research/g2_divergence/growth_ceiling_l984/gap_counts|The page on lower bounds for the number of gaps reports three forms of a rejoining inequality]]:
+for a start m that reaches a term of the orbit of n with the same
+number of odd steps and D fewer even steps,
+`2^D (m + 1) <= n + 1` holds under a condition on a sum over the even
+steps of n, `2^D (m + 1) <= 2^r (n + 1)` always, with r the number of
+gaps, and the first form fails with no condition, at
+`(n, m) = (5, 1)` among others. A second reader confirmed this by a
+proof of its own.
+[[research/g2_divergence/growth_ceiling_l984/gap_counts|The same page reports that the starts 1 and 2 meet the hypotheses of the first part of clause (d) at every N, with a weighted difference of `-1` or `-3`: its second part needs the hypothesis on N, and no constant below 2 serves in the place of 1024; a second reader judged that it stands]].
+[[research/g2_divergence/growth_ceiling_l984/junction_tests_and_meeting_histories|A page has six more comparisons of two positive histories that reach one value, among them the exact difference of the two starts and what a history that saves two terms or more, if there is one, must lose in height; a second reader judged that they stand after a repair of two hypotheses]].
+[[research/g2_divergence/growth_ceiling_l984/sparse_tilt_cut_forms_and_smaller_starts|A page reports, in a statement that a second reader judged to stand, that a descent with a fixed number of even steps is closed for values without a bound]]:
+for every L and every positive multiple r of `2 * 3^(2L)`, no
+positive integer below `2^r - 1` reaches a term of its first run of
+odd steps with at most L even steps.
+[[research/g1_tower/shifted_pairs_meeting/_index|The page on shifted pairs has the paired form]]:
+its first step, tested on the map with `3x - 1`, is false there as far
+as the sample goes, so a proof of it must use the sign; and for a
+share of the pairs it is the statement that both starts reach 1.
+**Stopped.** No step of the paired form is proved. The forms in
+which a meeting is asked of every divergent orbit are L528 and L529
+again; see "The kills in other words" on the page of targets.
+
+### 13. The methods for multiplication by 3/2
+
+**Idea.** Carry over the arguments on the fractional parts of
+`xi (3/2)^n`.
+**Stopped.**
+[[research/g2_divergence/growth_ceiling_l984/approximation_methods|The page on approximation methods has the post-mortem: the real shadow of the 2-adic series has no confinement of fractional parts to import from Mahler's problem]].
+In the other direction,
+[[theory/g2_divergence/L10297_bounded_run_block_z_reductions/_index|L10297 (tier 0) records that L528 would exclude three block families, and with them Z-numbers at two bases; it proves no implication to the base `3/2`]].
+[[research/record_depth_duality/escaping_images/record_clocks/source_certificates/z_number_bridge|A page reports one route from L528 to the base `3/2` and where it stops]]:
+its first lemma, with a bounded wait, is equivalent to the
+nonexistence of Z-numbers itself. No second reader has read those
+arguments.
+
+### 14. Words with arithmetic structure: ramps
+
+**Idea.** For a word whose run lengths follow a rule, the 2-adic
+start is a value of a q-series, and an approximant with precision
+above `log2 3` times its height shows that it is irrational.
+**On file.** Arithmetic ramps
+([[theory/g1_tower/L3964_rectangular_single_component_certificates/_index|L3964]],
+[[theory/g1_tower/L3432_affine_depth_bank_irrationality/_index|L3432]],
+[[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|L10444]]),
+alternating and periodic phases
+([[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539]],
+[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541]]),
+and a floor `2^(s^(3/2)/40)` for the integers that follow a segment of
+any ramp `4j + 5 + w_j`
+([[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index|L13544]]),
+all tier 0.
+**Stopped.**
+[[research/g2_divergence/growth_ceiling_l984/surviving_class|The page on the surviving class records that the ramp perturbed by the Thue–Morse sequence is open, and that no claim or page decides it]].
+The page on the growth ceiling adds that the pairs recomputed for it
+lose their margin at every order tested.
+
+### 15. Words with repetition: balanced tapes and few bends
+
+**On file.**
+[[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346 (tier 0): no divergent orbit has a balanced parity word]].
+[[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558 (tier 0): a linear floor, at every length, for the rationals that follow a plateau word with a balanced tape]].
+[[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0): on a tape of blocks `1^(d+e) 0^(1+g)` with a bounded number of changes of block in every window `[s, 4s)`, a positive integer that follows N letters has at least `3N/5` bits, from a length that is not effective]].
+**Stopped.** Each of these needs a balanced word or a bounded number
+of changes. L13568 says so in its own description: a bounded number
+of changes only.
+
+### 16. Conditional inputs: abc and conjectures on linear forms
+
+[[research/g2_divergence/growth_ceiling_l984/approximation_methods|The page on approximation methods]]:
+the abc-type conjectures, applied window by window, give at most the
+laws for a fixed cluster of runs, and every word of the surviving
+class satisfies those.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth has a report on the same conjectures at a change of depth of the log-depth family]]:
+under abc, or under a conjecture of Lang and Waldschmidt, one
+hypothesis on two rational approximations would exclude a positive
+integer with the word, and the same conjecture shows that the
+hypothesis fails for most words. No second reader has read that
+argument. **Stopped.**
+
+### 17. Tools from outside
+
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms reports two theorems in print whose hypothesis can be counted, and each count comes out short]].
+The larger sieve needs upper bounds for the number of residue classes
+that the set of starts occupies, and the bounds at hand are short by
+a factor of the order of the length of the window. A rationality
+criterion of Borel and Dwork, applied to the series of the scaled
+values `3^(E_i) (T^i(n) + 1)`, needs three radii with product above
+1, and the three radii read from the parity word have product at most
+1. A second reader confirmed both, the first by a program and the
+second by a proof of its own. That page says that the two theorems
+are quoted from memory and were not read in print, and that the
+counts do not show that no sieve gives the floor.
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172 (tier 0) has the series of the values themselves: it is rational exactly when the orbit is eventually periodic]].
+[[research/g2_divergence/growth_ceiling_l984/outside_counts|A page reports two more: a count of the solutions of an equation in powers of 2 and 3, which bounds no length and excludes no window, and an inverse theorem for the concentration of signed sums, whose hypothesis holds on a window only if about `1/85` of its terms are even; a second reader judged and repaired each]].
+**Closed** for these uses, by their counts.
+
+## L527, the tower
+
+[[research/spine_potential/g1_tower_kill_l527/_index|The research collection of L527]]
+holds the routes of this group. Routes 18 to 20 are on
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|the pages of the log-depth family]],
+a family of words with the depth d held for `M = 2^(d-6)` blocks and
+one free bit in each gap. That no positive integer follows a word of
+the family is called Theorem A there. It is open, it is a case of
+L527, and no implication from it to L527 is known.
+
+### 18. The log-depth family at a change of depth
+
+**Idea.** At a change of depth the integer at the boundary is fixed
+modulo a power of 3 by the last blocks before it and modulo a power
+of 2 by the first blocks after it, and lies in a real interval. Show
+that at infinitely many depths no such integer exists.
+**On file.**
+[[theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502 (tier 0): for each k, at most `2^(160 (k + 2))` depths at which both windows are within k deviations of constant words]].
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth has reports with their arguments]]:
+a count of the pairs of windows that share an integer, exclusions for
+classes of words from a depth that is not known, effective statements
+at one depth, rows across the change with controls that pass every
+local test, and closed routes. Of the five statements of its section
+on exclusions for every word of a class, a second reader judged that
+four stand and repaired one: on windows near periodic words the
+exclusion holds for the integers Z of a stated interval only.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|A page of nine reports excludes classes of words]],
+at a change of depth and on one plateau.
+**Stopped.** In that page's words: every attempt ended at one
+candidate integer that no count excludes and that no row is forced to
+see. The step from the count of pairs to no pair needs cancellation
+in one signed sum, for which no bound is known, and a bound by
+absolute values is impossible there. Among its closed routes, which
+no second reader has read: an auxiliary polynomial in the boundary
+integer, and a residue test at the change.
+
+### 19. The entry inequality of a whole plateau
+
+**Idea.** Bound from below the first term of a positive integer that
+enters a plateau, for every word, by a surplus over the plateau's own
+multiplier.
+[[research/kills_and_linear_floor/open_statements|The page of open statements has the statement]].
+**On file.**
+[[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0), clause (a): a lower bound of about `a^2` bits for every word that is long enough]].
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/entry_price|The page on the entry inequality has reports]]:
+Theorem A from a surplus of order `M/d^2`; at most one cheap cut on a
+circular word; where that cut sits; and data.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|The page on amplification and a count has reports on which plateau words a count bounds]]:
+words with a long factor made of few pieces, and all but
+exponentially few words.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/boundary_sequence_control|A page reports a control: a sequence of positive integers, one at each change of depth, that starts on a true orbit and has true blocks on both sides of every later change, while no plateau takes one integer to the next, with an entry height below `Lambda + 32 M/(d (d + 1))` at every large depth. It is not an orbit; a second reader judged that the statement stands]].
+**Stopped.** In the first page's words: nothing shows that a fixed
+positive starting integer forces a larger first term, or a failure of
+the test that the page states, at the one cheap cut. The second page
+reports that its tests stop on words cut from a binary de Bruijn
+cycle, where every count fails or the bound is below the multiplier.
+
+### 20. Rows and the hop bound at a fixed depth
+
+**Idea.** The hop bound `HB(d, N, beta)`: every positive integer that
+follows N letters at depth d has more than `beta (N - d)` bits. The
+family page shows that `HB(d, 2^(d-6), 3)` at infinitely many depths
+gives Theorem A. Prove it by a row of the lattice of the word that
+passes a real test.
+**On file.**
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507 (tier 0)]],
+[[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513 (tier 0): the bound with 4 bits a letter for every word through `N <= a^2/8` letters, for words made of the pairs 01 and 10 through `2^(5d/3)` letters, and a bound above the plateau's multiplier for words of locally bounded spread]],
+[[theory/g1_tower/L13486_consecutive_convergent_criterion/_index|L13486]]
+and
+[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/_index|L13487 (tier 1)]].
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rows_of_high_degree|The page on rows of high degree states the open statement of one cheap row]],
+and
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rational_followers|the page on rational followers has the proved obstruction that positive rational followers of small height exist]].
+The first also reports a form of the open statement without the
+depth, on dominant rows. A second reader judged that its height lemma
+for words of two runs stands, and repaired the deduction of Theorem A
+from a dominant row; the two exclusions of orbits that follow are
+conditional on statements of that page that are not proved.
+**Stopped.** The family page: every one of these bounds a word only
+up to a length that is a power of d, or only when the word has a
+regularity, and the plateau has `2^(d-6)` letters. Nothing shows that
+a short row passes the test. Clause (f) of L13507 has a word on which
+no window pays by either of its two clauses.
+
+### 21. A clearance inequality on successive pd anchors
+
+**Idea.** For a list of successive pd anchors of one orbit with least
+clearance q, one constant C with
+`k log2(1 + q) <= 1.01 h + C (k + 1)`, h the height at the first
+anchor.
+**On file.**
+[[research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality/_index|The page on the clearance inequality shows that it would give L527, and files two reports]]:
+the inequality on plateaus of one depth up to about `(d/log2 d)^2`
+hops, with a rational control, which a second reader judged correct
+as written; and the inequality for all starts outside a set of
+exponent `95/96`, with no second reader.
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 1)]]
+and
+[[theory/g1_tower/L578_clearance_financing_cap/_index|L578 (tier 0) are the claims on the clearance]].
+[[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|A page reports a form (CL) with one constant C on chains of successive pd anchors, with an argument that it would give L527, which its second reader read and did not review, and two things that it forces: `log2 M(k) >= c k^2 - (600 + C)(k + 1)/1.01`, with `c = 1.114434622687...`, for the least integers `M(k)` of one ramp, and `C >= 1.930456557003...`; a second reader judged that these two stand, and whether (CL) holds is open]].
+**Stopped.** The inequality is open. The first report reaches a
+number of hops that is a power of the depth, and the second is a
+statement on almost every start, not on one orbit.
+
+### 22. A slope between odd steps and runs
+
+**Idea.**
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0)]]:
+if `O_t(n) <= a N_t(n) + Lambda log2(n + 1) + B_0` on every prefix
+without repeat, `N_t` the number of runs, with `a <= 7/3`, then L527
+holds; and such a slope follows from a power saving for one count of
+exceptional starts.
+**On file.** Route 4 for the counts.
+[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that no start has a long core above a half floor]].
+[[research/g1_tower/power_saving_count_l13523/_index|The page on the power saving files four reports on the slope bound]]:
+why `7/3` is sharp; an open inequality on one prefix that would make
+the slope `227/100` admissible, where a second reader judged that
+the implication stands; statements on determinants of anchor rows;
+and a barrier for proofs that read local records.
+**Stopped.** At the counts of route 4, and at the inequality on one
+prefix, which is open; the searches reported there found no start at
+which it fails.
+
+### 23. Residence below a level under the tower hypothesis
+
+**Idea.** A divergent orbit with pd depths tending to infinity cannot
+stay below X for about `sqrt(X)` consecutive steps.
+**On file.**
+[[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0): at most `X^(s* + eps)` steps, with `s* = 0.5768...`]].
+[[research/g2_divergence/band_residence/_index|The folder on residence in bands has the reports]]:
+the exponent can be lowered strictly, by an amount that is not
+effective, and a second reader judged that this stands; a route by
+densities of predecessors is reported closed; and reports on shallow
+records and on the finite lemma of L13495. No second reader has read
+the last two. Route 25 has what is proved under the same hypothesis
+for bands of width eight.
+[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/failed_edges_on_cyclic_lists|A page reports on controls: cyclic lists of N residues below `2^B`, with `log2 N/B` tending to `s*`, that pass every congruence test of a confined stretch and are not segments of an orbit. On them the number of edges at which the next term is not the image of the term before it exceeds every multiple of `N/B`; a second reader judged that the three statements stand]].
+**Stopped.** That folder: the count behind the strict saving bounds
+four collision probabilities separately and gives no exponent below
+`(4 s* - 3/5)/3 = 0.5691...`.
+
+### 24. Windows of hops counted by a quantitative Subspace theorem
+
+**On file.**
+[[theory/g1_tower/L13493_increasing_hop_window_count/_index|L13493 (tier 1)]]
+and
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/_index|L13494 (tier 1): a count of admissible windows with increasing hops, and `liminf a_t ln ln h_t/h_t <= 10^7` over pd times on a divergent orbit]].
+**Stopped.** The family page of route 18: the constants depend on the
+number of terms, and the count gives a statement in frequency. It
+also has a report, which a second reader judged to stand: the window
+vectors of all choices of k among M later cuts of one orbit, with one
+first cut, are covered by `M - k + 1` proper subspaces and by no
+fewer, so cutting one orbit in every way stays far inside what the
+theorem allows. That reader notes that the count excludes no orbit.
+
+## L528, bounded depth
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/_index|The research collection of L528]]
+holds the routes of this group.
+
+### 25. Residence in bands
+
+**Idea.** A divergent orbit cannot keep almost all of about
+`sqrt(X)` consecutive odd values in separated bands `[L, R L)` below
+X.
+**On file.**
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 (tier 1): width 4, at most `X^0.499` endpoints]];
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1): width 5 at the square root, and width 8 only above the exponent `0.6204...`]].
+The thresholds are not effective.
+[[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0) treats width 8: by clause (a), on an orbit whose pd depths tend to infinity a stretch of odd values almost wholly in the bands has length `O(log X)`; by clauses (b1) and (b2), on any orbit a stretch of about `sqrt(X)` distinct values almost wholly in the bands holds a fixed share of pd values of depth one]].
+Part of it is conditional on a published bound, through L328
+(tier 1); entry 6 of the page of open statements has the clauses.
+[[research/g2_divergence/band_residence/_index|The folder on residence in bands keeps the rest as reports]]:
+without the hypothesis on the depths, the four-piece estimate of
+L13504 gives no exponent below `0.5990...`, which a second reader
+judged correct as written.
+**Stopped.** That folder says where each later count stops, and that
+no reduction of L527 or of L528 to residence in bands is on file.
+
+### 26. Sharp returns with a free bit in each block
+
+**Idea.** Words whose consecutive shallow pd times are as close as
+the gap bound allows, with one free bit in each block; exclude every
+positive integer by combinations of boundary values.
+**On file.**
+[[theory/g2_divergence/L1012_shallow_pd_gap_depth_equivalence/_index|L1012 (tier 0) has the gap bound between shallow pd times]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/switched_sharp_returns|The page on sharp returns has the reports]]:
+any finite list of such returns occurs on integers that reach 1;
+words with regular peaks are excluded for every positive integer; and
+with one free bit in each block the exclusion is reduced to one
+rational boundary value at each scale. The statements on certificates
+and on templates are given there as a second reader repaired and
+judged them; the reports of its first two sections have had no second
+reader.
+**Stopped.** That page: nothing shows that the boundary value is not
+a small integer.
+
+### 27. Bounded depth at the pole -5
+
+**Idea.** Bound the number of steps of a positive integer that
+follows m blocks `(110)^r 10`, `r >= 3`, in the coordinate
+`u = x + 5`, by a polynomial in m times `log2 u`.
+**On file.**
+[[theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/_index|L13521 (tier 0): a stretch with at most k defects has at most `(1 + eta) log2(x_0 + 5) + C(k, eta)` steps, with a constant that is not effective]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|The page on blocks at the pole has the reports]]:
+two conditional routes to a polynomial bound, uniform forms that the
+reports refute, three closed sub-routes, and the rational followers
+that a floor for rationals must allow, on these blocks and on the
+two-block classes of route 28. The followers on the two-block classes
+are given there as a second reader repaired them: the scale of the
+coordinate must be a fixed positive odd integer, and a rational has
+at most one path forwards, while it can have two predecessors.
+**Stopped.** That page: the corpus has no proof of the polynomial
+bound for any degree.
+
+### 28. The two-block classes
+
+[[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960 (open): no positive integer has its parity word in `{110, 101}^infinity`]];
+[[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400 (open): none in `{1101110, 1110110}^infinity`]].
+[[theory/g2_divergence/L10297_bounded_run_block_z_reductions/_index|By L10297 (tier 0) L528 would exclude both families]].
+**On file.** L13508 of route 7,
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page of the second class, with its reports]],
+and the rational followers of both classes on the page of route 27.
+That research page poses an open statement for each pair: infinitely
+many j are disjoint cuts, at which the end of no word of j blocks
+meets the start of one modulo `Q^j`, so that no positive integer
+below `Q^j` starts 2j blocks. It would exclude the infinite positive
+paths of the pair, and it reports one count that is large at every
+large cut that is not disjoint.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin_cut_tests|A page beside it reports three more such counts, so that a small value of one of them at infinitely many cuts would give the open statement; a second reader judged that each of the four implications stands, and no upper bound for a count is known]].
+**Stopped.** Both statements are open.
+
+### 29. A late meeting with a history of larger multiplier
+
+The statement is L528 itself, by a report on the page of equivalent
+forms; see "The kills in other words" on the page of targets.
+**Closed** as a reduction. The bound on the depth is used there only
+to keep the second start in the same set.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/mixed_start_rays|A page reports, in two statements that a second reader judged to stand as written, two formal rays: sequences that apply the letters of a periodic word to a positive integer that does not follow it]].
+On each the values tend to infinity, no history into a value has a
+larger multiplier than the ray's own, and pd times of depth one
+recur. Neither is an orbit of T: the binary coordinate starts at one
+number and the real and ternary coordinates at another. So, as that
+page says, a proof that uses the three properties has to use that
+one integer is in all three places.
+
+## L526, cycles
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/_index|The research collection of L526]]
+holds the routes of this group.
+
+### 30. The estimates of Simons and de Weger and the number of circuits
+
+**Idea.** Bound the number K of odd elements of a cycle with m
+circuits.
+**On file.**
+[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116 (tier 0): the anatomy of the estimates, whose ceiling is exponential in m]].
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (tier 1): `ln K/m` tends to 0 along every sequence of distinct cycles, not effectively]].
+[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500]],
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501]]
+and
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0): `ln K < 1070 m/ln(2 + m)`, and `m > (ln K)(ln ln K)/(C + delta)` with `C < 48.96`, for large K]].
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (c) (tier 0): the even elements outside the longest gap number at least `(log2 K)^2/402 - 2500`]].
+[[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509]]
+and
+[[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) treat 92 to 98 circuits, conditionally on two published statements]].
+**Stopped.** The page of barriers has three reports that bear on
+this: what a law for a fixed number of consecutive circuits would
+give on a cycle; that cycles of positive rationals with every
+quotient at least 1 satisfy the same estimates; and that, given the
+bound of L328 (tier 1), such cycles are finitely many for each number
+of runs. No such law is proved, and the constant of L13499 is not
+effective.
+
+### 31. Confined cycles and spread
+
+**On file.**
+[[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505 (tier 0): every nontrivial cycle with least element z has an odd element above `5z/2`, and `n ln 2 - K ln 3 > 2^(-53) K^(-25/6)`]].
+Clause (c) of L13503 and of L13504: a cycle with all its odd elements
+in `[z, 4z)` or in `[z, 5z)` has `K <= (4z)^0.499` or
+`K <= z^0.4998`, for large z, with thresholds that are not effective.
+[[theory/g0_cycles/L2643_bounded_lift_rank_rotation/_index|L2643 (tier 0): a cycle whose largest odd element is below 8 times its smallest has `gcd(K, A) = 1`, with A the sum of its halving exponents]].
+[[research/g0_cycles/trace_integrality/source_arithmetic/_index|A page reports the same conclusion up to the ratio 9, in a statement that a second reader judged to stand: a primitive positive integer cycle with `gcd(K, A) > 1` has its largest odd element above 9 times its least]].
+It also reports, with the same standing, that for counts `K = 3w` and
+`A = 3p` the differences of three aligned states test one factor of
+`2^A - 3^K` only, and that rational cycles with K unbounded pass them.
+**Stopped.** No cycle is excluded by these. The card of L13505 has a
+control: a rational cycle of five odd points with spread below `5/2`,
+which shows that clause (a) needs integers already between the
+factors 2 and `5/2`. Its Roadmap says that a cycle with all its odd
+elements in `[z, 4z)` is not excluded, and has reports on such cycles
+and on clause (b); entry 4 of the page of open statements has them.
+
+### 32. Margins of all cycles together
+
+[[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496 (tier 1): the points of all nontrivial cycles below V number at most `10 V^(19/20)`, and under the verification below `2^68` the margins `n - K log2 3` of all nontrivial cycles sum to less than `1/4`]];
+[[theory/g0_cycles/L13497_odd_step_count_sparsity/_index|L13497 (tier 0): under the same verification, the odd-step counts of nontrivial cycles are sparse in every interval]];
+[[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498 (tier 0): explicit flat rational cycles at counts that are not convergents]].
+**Stopped.** No cycle is excluded by these.
+
+### 33. Cycle words on two circuits, and the integer join
+
+**Idea.** On the two circuits `110` and `10`, show that a word does
+not close at a positive integer.
+**On file.**
+[[research/g0_cycles/binary_circuit_tower/_index|A folder of reports on the cycle words made of the two circuits]]:
+what restricts an integer closure for every order of the letters, by
+arguments on five pages, and the one case that all of them leave, one
+irregular excursion. A second reader judged that the statement on the
+valleys of a word stands, and the count of low cuts after one repair;
+no second reader has read the other arguments, and no rerun of the
+exact checks is on file.
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|A page on rational towers and the integer join has four reports for general circuits, of which two are these]].
+Rational cycles whose ratio R of the largest run start to the least
+has `log2 R` of the order of `sqrt m` pass the divisibility tests at
+any prescribed finite set of primes, at every rotation; a second
+reader judged that this stands. For a tall word the outer part leaves
+one candidate integer for the least element, which is excluded in
+some classes of words only; the page lists the parts of that section
+that no second reader has read.
+[[research/g0_cycles/cycle_completion_separation/_index|A page has the statement that at most one integer can be the root when the outer part of a word is fixed, with an example in which that integer closes no cycle]];
+no second reader has read the whole argument.
+**Stopped.** No cycle is excluded outside the families those pages
+name. The folder says that the corpus has no proof that the irregular
+excursion does not occur.
+
+### 34. A floor for the reduced denominator of words in the window
+
+**Idea.** A word is in the window when `0 < n - K log2 3 < 1/4`, and
+saturated when its longest repeat is at most `log2 x_max`. An integer
+cycle has reduced denominator `q = 1`; bound q from below on a class
+of words that holds the word of every nontrivial cycle.
+**On file.**
+[[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519 (tier 0): `q (x_max - x_min) >= 2^(l_rep)`, so the word of an integer cycle has `2^(l_rep) < x_max`]].
+[[theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520 (tier 0): primitive saturated words in the window with `q > 1` and `log2 q` below every linear function of n]].
+Its card: a bound `q >= 2` for every primitive saturated word in the
+window would exclude the cycles whose words lie in the window, and
+whether it holds is open.
+[[research/g0_cycles/integer_root_arithmetic/denominator_floor|A page of reports on denominator floors for words in the window says what a floor of that kind would give]].
+The floor DEN, `log2 q >= c n/gcd(n, K) - C log2(2n)` on every
+primitive word in the window, would give L526 when `C/c <= 2500`,
+under the verification below `2^68`. The form without the greatest
+common divisor, on saturated words, is the one that L13520 refutes.
+A second reader rebuilt its implications and marked them true after
+one repair; no one has read that reconstruction.
+[[research/g0_cycles/integer_root_arithmetic/run_boundary_test|A page reports a fifth test for a cycle word, on the two states at the ends of a run of ones, and arbitrarily long saturated primitive words in the window, with coprime counts and `q > 1`, that pass it; a second reader judged that the statement stands, and no cycle is excluded]].
+**Stopped.** No lower bound for q is proved: the page says that DEN
+has no proof for any `c > 0` and no word on which it fails.
+
+### 35. Criteria in terms of densities
+
+[[research/g0_cycles/second_cycle_density_criteria/_index|A page has three statements that are each equivalent to L526]].
+In its words, none of the three excludes a cycle: each is a consumer
+whose supplier is the target.
+[[research/g0_cycles/second_cycle_density_criteria/cycle_word_reports|A page beside it has three more reports, on the exponent words of cycles]]:
+a barrier for certificates with bounded laps and labels, a bound
+`H_C(Y)^3 <= 16 q n^2` for a count of low odd elements, and a count
+of digit vectors that restates L526. Second readers judged the first
+two, the second after a repair; no one has judged the third.
+[[theory/g0_cycles/L13552_low_head_return_count/_index|L13552 (tier 0, conditional on a published theorem): in a nontrivial cycle with `K >= 2^4400` odd elements, fewer than `K^(24/25)` of them are followed, one run later, by a run whose first element is at most K]].
+**Stopped.** Neither excludes a cycle.
+
+### 36. A path from a set that reaches 1
+
+The statement is L526 itself, by a report on the page of equivalent
+forms; see "The kills in other words" on the page of targets. A
+second reader confirmed that argument by a proof of its own.
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The same page reports two relaxed kinds of path beside it, with a step `x -> 3x` added or with steps rounded upward: both exist where the conclusion is false, for the maps with `3x - 1` and `5x + 1`, so neither is a step toward L526; a second reader judged that both statements stand, and an inference to every map with `3x + q` is recorded there as refuted]].
+**Closed** as a reduction.
+
+## Reasons that recur
+
+Each of these stopped several routes. The pages cited above state
+them; the barriers of the page of barriers recur in the same way.
+
+- **One integer that a count leaves.** Routes 4, 18, 19. A count
+  bounds how many words or starts pass a test, and it does not
+  exclude the one start that a positive integer with the word would
+  be.
+- **The statement is the target.** Routes 3, 5, 11, 29, 36, and the
+  reported forms on the page of targets.
+- **Bounds stop at a power of the depth.** Routes 19, 20, 21: every
+  bound that holds for every word reaches a length that is a power of
+  d, against a plateau of `2^(d-6)` blocks.
+- **Separate moments stop above one half.** Routes 23, 25: counts
+  that bound each piece by a moment of its own give no exponent at
+  the square root.
+- **A number of terms that grows.** Routes 2, 24, 27, 30: the tools
+  on file have constants that depend on the number of terms, or that
+  are not effective.

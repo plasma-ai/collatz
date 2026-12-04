@@ -14,7 +14,7 @@ depends_on:
 - L10542
 - L10543
 created: 2026-10-28T20:00:00Z
-updated: 2026-10-28T20:01:00Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L10546_proportional_gap_quotient_layers
@@ -55,3 +55,10 @@ All-order bounds follow from the proof and its named premises, not finite tables
 The auxiliary statement is proved at author standing.
 [[research/spine_potential/g1_tower_kill_l527/proportional_gap/quotient_gluing|The end-to-end sketch retains the uniform integral A-lift bound and Q55 as open]].
 The fixed tape, the other X_c words, K_c and L527 remain open.
+
+- [ ] The proof cites L3699's display DIMAGE for the two-order of I60, and
+  "L3699's leftmost block" for the determinant lower bound, which is the
+  display GRAM there. Dependency roles credits L3699 with both. They are
+  displays of L3699's proof. L3699's statement asserts only its covolume
+  bound and log2 R_h=o(h^2). Clauses for the two displays in L3699's
+  statement, or derivations of them here, would close this.

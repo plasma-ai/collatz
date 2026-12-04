@@ -38,7 +38,7 @@ tier: 0
 depends_on:
   - L13486
 created: 2026-12-03T03:31:00Z
-updated: 2026-12-03T03:37:30Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L13551_two_band_plateau_floor
@@ -147,6 +147,7 @@ condition on the order of the letters is needed.
   tapes of spread at most one, L13546 (c) covers $d\ge12$ only when
   the odd runs are all equal.
 - **$M\le2^{d/2}$**, as in L13546.
+  [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0) has a floor of $3N/5$ bits for a tape of the four blocks $1^{d+e}0^{1+g}$ at every depth $d\ge4$ and every length $N\ge N_0(h)$, when the kind of block changes at most $h$ times in each window $[s,4s)$; the threshold $N_0(h)$ is not effective]].
 - **No statement on the constant.** $1/25$ is what the two ranges of
   the proof allow, and the second has little room. On six words with
   $d=600$ and $M=64$ the least positive follower has more than 38000
@@ -154,6 +155,14 @@ condition on the order of the letters is needed.
 - **Nothing for a sparse word in general.** The claim is for words
   that are plateaus in this sense. It is not a floor for every word
   with few even letters.
+- **No two independent rows at every cut, for free tapes.** A report,
+  in its own notation: when both tapes are $0^k1^m$ and the word is
+  cut between the two runs, every row of bidegree $(n,s)$ with both
+  contacts and $n+s\le k$ is a multiple of $(1-U)Z+U$. So two rows of
+  degree 1 are proportional at the point, and the descent of L772 has
+  no pair to start from. These words are a barrier for that method
+  and no counterexample to a floor for every pair of tapes.
+  [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports has this in its section on block words with two free tapes, judged by a second reader and not derived there, with a bound on the pasts of least followers that is equivalent to the floor for every pair of tapes]].
 
 ## What was on file and what is new
 

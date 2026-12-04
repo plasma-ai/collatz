@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-22T01:15:55Z
+updated: 2026-12-04T02:05:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -89,6 +89,14 @@ residue forcing, Mersenne-carry reset, two-hop congruence), the
 obstruction perimeter proving the lane exactly one theorem deep, and
 the exactly stated print gap (slowly-moving vs fully-coupled
 subspace technology).
+
+[[research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality/_index|clearance_inequality/]]: One inequality on chains of successive pd anchors of an orbit,
+k log2(1 + q) <= 1.01 h + C (k + 1) with q the least clearance, which
+would give L527. Two reports, not derived here: the inequality on
+plateaus of one depth up to about (d / log d)^2 hops, with a
+doubling schedule excluded and a rational control; and the
+inequality for all starts outside a set of exponent 95/96, with one
+estimate on a single orbit. The inequality is open.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,

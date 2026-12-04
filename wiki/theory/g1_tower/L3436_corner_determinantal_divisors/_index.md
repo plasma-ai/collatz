@@ -23,9 +23,9 @@ statement: |
   Each of their gcds with F_n is exactly |F_(n-1)|.
 status: proved
 tier: 0
-depends_on: [3435]
+depends_on: [L3435]
 created: 2026-10-26T17:20:00Z
-updated: 2026-10-26T17:31:37Z
+updated: 2026-12-04T00:21:21Z
 ---
 
 # theory/g1_tower/L3436_corner_determinantal_divisors

@@ -1,0 +1,206 @@
+[
+  {
+    "r": 41,
+    "A": 65,
+    "M": 12,
+    "n": 8,
+    "rank": 39,
+    "s0": 0,
+    "W": 2009,
+    "Q": "26873856",
+    "E2": 5,
+    "E3": 5,
+    "CRT_points": 1024,
+    "largest_translated_cluster": 2,
+    "points": [
+      {
+        "x": 1230689,
+        "f": 1889,
+        "g": 3782,
+        "left_mask": 12,
+        "right_mask": 10
+      },
+      {
+        "x": 1232491,
+        "f": 3691,
+        "g": 5584,
+        "left_mask": 7,
+        "right_mask": 31
+      }
+    ],
+    "pair_distances": [
+      {
+        "i": 0,
+        "j": 1,
+        "delta": 1802,
+        "hamming_left": 3,
+        "hamming_right": 3
+      }
+    ],
+    "any_joint_one_bit_pair": false,
+    "separation": {
+      "r": 41,
+      "A": 65,
+      "M": 12,
+      "n": 8,
+      "rank": 39,
+      "s0": 0,
+      "pairs": 50,
+      "min_distance": {
+        "p": 6,
+        "i": 5,
+        "q": 4,
+        "t": 8,
+        "sign": 1,
+        "d": 57024,
+        "u": "64/243",
+        "v": "-81/256",
+        "g": 5184
+      },
+      "least_cubic_ratio": "137703929"
+    }
+  },
+  {
+    "r": 306,
+    "A": 485,
+    "M": 18,
+    "n": 12,
+    "rank": 180,
+    "s0": 0,
+    "W": 167973,
+    "Q": "139314069504",
+    "E2": 7,
+    "E3": 8,
+    "CRT_points": 32768,
+    "largest_translated_cluster": 3,
+    "points": [
+      {
+        "x": 12727856123,
+        "f": 240635,
+        "g": 375614,
+        "left_mask": 47,
+        "right_mask": 110
+      },
+      {
+        "x": 12727895305,
+        "f": 17673,
+        "g": 414796,
+        "left_mask": 50,
+        "right_mask": 17
+      },
+      {
+        "x": 12728002043,
+        "f": 124411,
+        "g": 521534,
+        "left_mask": 71,
+        "right_mask": 152
+      }
+    ],
+    "pair_distances": [
+      {
+        "i": 0,
+        "j": 1,
+        "delta": 39182,
+        "hamming_left": 4,
+        "hamming_right": 7
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "delta": 145920,
+        "hamming_left": 3,
+        "hamming_right": 6
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "delta": 106738,
+        "hamming_left": 5,
+        "hamming_right": 3
+      }
+    ],
+    "any_joint_one_bit_pair": false,
+    "separation": {
+      "r": 306,
+      "A": 485,
+      "M": 18,
+      "n": 12,
+      "rank": 180,
+      "s0": 0,
+      "pairs": 112,
+      "min_distance": {
+        "p": 4,
+        "i": 4,
+        "q": 10,
+        "t": 18,
+        "sign": -1,
+        "d": 293827824,
+        "u": "16/81",
+        "v": "-59049/262144",
+        "g": 944784
+      },
+      "least_cubic_ratio": "6148780798598826111/1024"
+    }
+  },
+  {
+    "r": 15601,
+    "A": 24727,
+    "M": 30,
+    "n": 19,
+    "rank": 9127,
+    "s0": 0,
+    "W": 481073741,
+    "Q": "1247968747541495808",
+    "E2": 11,
+    "E3": 12,
+    "CRT_points": 8388608,
+    "largest_translated_cluster": 2,
+    "points": [
+      {
+        "x": 45525427711609,
+        "f": 921857657,
+        "g": 808310686,
+        "left_mask": 1076,
+        "right_mask": 3469
+      },
+      {
+        "x": 45525692056697,
+        "f": 112460921,
+        "g": 1072655774,
+        "left_mask": 940,
+        "right_mask": 1882
+      }
+    ],
+    "pair_distances": [
+      {
+        "i": 0,
+        "j": 1,
+        "delta": 264345088,
+        "hamming_left": 6,
+        "hamming_right": 8
+      }
+    ],
+    "any_joint_one_bit_pair": false,
+    "separation": {
+      "r": 15601,
+      "A": 24727,
+      "M": 30,
+      "n": 19,
+      "rank": 9127,
+      "s0": 0,
+      "pairs": 264,
+      "min_distance": {
+        "p": 20,
+        "i": 14,
+        "q": 10,
+        "t": 18,
+        "sign": 1,
+        "d": 3409974999908352,
+        "u": "1048576/4782969",
+        "v": "-59049/262144",
+        "g": 61917364224
+      },
+      "least_cubic_ratio": "961141031789665951736998333440"
+    }
+  }
+]

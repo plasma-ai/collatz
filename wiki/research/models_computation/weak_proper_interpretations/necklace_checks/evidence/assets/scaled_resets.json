@@ -1,0 +1,34 @@
+[
+  {
+    "scale": "1/8",
+    "p": 11,
+    "source_trace": "183/8388608",
+    "source_det2": "243/70368744177664",
+    "target_trace": "-2",
+    "target_det2": "39/256"
+  },
+  {
+    "scale": "1/4",
+    "p": 9,
+    "source_trace": "123/32768",
+    "source_det2": "81/268435456",
+    "target_trace": "-17/8",
+    "target_det2": "3/8"
+  },
+  {
+    "scale": "1/2",
+    "p": 9,
+    "source_trace": "123/1024",
+    "source_det2": "81/262144",
+    "target_trace": "-17/4",
+    "target_det2": "3/2"
+  },
+  {
+    "scale": "3/4",
+    "p": 3,
+    "source_trace": "27/32",
+    "source_det2": "243/1024",
+    "target_trace": "3/2",
+    "target_det2": "27/64"
+  }
+]

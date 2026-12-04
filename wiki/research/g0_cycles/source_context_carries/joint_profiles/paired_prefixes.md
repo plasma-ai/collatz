@@ -3,8 +3,8 @@ name: research/g0_cycles/source_context_carries/joint_profiles/paired_prefixes
 desc: "Unequal-tail forcing, exact ordinary prefix lattices, and the unresolved equal-count interleaving problem."
 tags: []
 sources: []
-created: 2026-10-29T23:55:00Z
-updated: 2026-10-29T23:54:08Z
+created: 2026-10-29T23:54:08Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/source_context_carries/joint_profiles/paired_prefixes

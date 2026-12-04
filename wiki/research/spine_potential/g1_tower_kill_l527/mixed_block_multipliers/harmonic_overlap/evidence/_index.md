@@ -4,7 +4,7 @@ desc: Exact rational polynomial witnesses, residue and arithmetic controls, with
 tags: []
 sources: []
 created: 2026-10-28T17:43:02Z
-updated: 2026-10-28T17:43:02Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/harmonic_overlap/evidence
@@ -54,3 +54,6 @@ them. No saved optimizer output is mathematical evidence. Sampled dual gaps
 certify only the finite training problem; validation prices and signs do
 not carry a Haar error enclosure. The exact continuous results are proved
 in [[theory/g1_tower/L3750_harmonic_logarithmic_corrections/_proof|L3750]].
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

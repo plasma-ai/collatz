@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-01T02:13:10Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # research/models_computation
@@ -66,7 +66,8 @@ via Lemma C.
 
 [[research/models_computation/automatic_order_exploration/_index|automatic_order_exploration/]]: Global finite-product relations cannot orient unbounded Collatz chains,
 but synchronous automatic orders escape that obstruction. A comb graph
-tests a presented strict order; an all-edge order remains missing.
+tests a presented strict order; L9486 excludes a synchronous regular
+strict transitive all-edge order.
 
 [[research/models_computation/b_blindness_theorem_l48/_index|b_blindness_theorem_l48/]]: Approaches around L48's sign-blindness of the survival counting
 structure. The doors map the scope boundary against the spine-side
@@ -135,6 +136,8 @@ source; the graded refutation of the (3, -1) piece clause and its
 repair are recorded on the claim card.
 
 [[research/models_computation/constructive_cycle_residuals/_index|constructive_cycle_residuals/]]: A constructive residual sketch with literal coefficient bounds; the unresolved condition is exact noncollision on positive integer cycles.
+
+[[research/models_computation/correlated_arithmetic_readouts|correlated_arithmetic_readouts]]: Coupled arithmetic products, an author-level finite natural binary payer barrier, and the open unrestricted whole-integer rank.
 
 [[research/models_computation/coupled_window_refutation/_index|coupled_window_refutation/]]: Two exact integers refute G3 at horizon parameter 8; complete inverse-graft tests and a residue criterion delimit the failed route.
 
@@ -256,6 +259,8 @@ would amend the statement of record. Also kept: the grid-count
 honesty door, whose inventory check enforces the count, and the
 walled attack brief against the cone.
 
+[[research/models_computation/moving_height_blocks/_index|moving_height_blocks/]]: Sixteen literal valuation-height blocks survive targeted rational-shadow and predecessor tests; thirteen blocks fail at an exact positive integer.
+
 [[research/models_computation/moving_scale_hubs/_index|moving_scale_hubs/]]: Fixed-root predecessor pressure, exact scale births and returns, and open complete quadratic or signed upper estimates.
 
 [[research/models_computation/ms_localization_theorem_l138/_index|ms_localization_theorem_l138/]]: Two lines of work around the MS localization theorem: a refutation
@@ -316,6 +321,8 @@ the verbatim-refinement step).
 [[research/models_computation/odd_normalized_binary_costs/_index|odd_normalized_binary_costs/]]: A conditional all-edge natural-tuple certificate separates halving
 from odd-part costs. Exact products test the missing universal cost;
 arbitrary finite additive binary and parity-window costs are excluded at author standing.
+
+[[research/models_computation/ordered_phase_cover/_index|ordered_phase_cover/]]: A complete original-unit cycle-exclusion sketch through ordered phase covers, with the dense arithmetic consumer explicitly open.
 
 [[research/models_computation/outside_lookout/_index|outside_lookout/]]: Exact tests of abelian stabilization and frieze mutation as operations on
 positive integer cycles; neither tested import supplies a cycle exclusion.
@@ -467,7 +474,7 @@ gap from the periodic truncated family to the true aperiodic words,
 where the missing periodic-vs-aperiodic comparison mechanism is the
 one L494 names.
 
-[[research/models_computation/unit_return_trace/_index|unit_return_trace/]]: A complete construction and repair account ending at the open uniform dyadic height-boundary correction.
+[[research/models_computation/unit_return_trace/_index|unit_return_trace/]]: Literal height and phase constructions, exact mechanical-word exclusions, and open signed arithmetic boundary estimates.
 
 [[research/models_computation/weak_proper_interpretations/_index|weak_proper_interpretations/]]: Weak proper numeral values, a general length-plus-counter obstruction, and the signed affine invariant construction, excluded through dimension three and open from dimension four.
 

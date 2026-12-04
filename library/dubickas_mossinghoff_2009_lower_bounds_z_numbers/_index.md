@@ -12,7 +12,7 @@ tags:
 sources: []
 license: reserved
 created: 2026-10-27T04:03:35Z
-updated: 2026-11-25T07:59:46Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Dubickas–Mossinghoff (2009): Lower bounds for Z-numbers
@@ -105,8 +105,27 @@ or classical three-halves implication for those exclusions, is asserted.
 This uses the definition and an in-tree integer coordinate proof, not
 Proposition 3.1 or a claimed transfer to Mahler's Z-number problem.
 
+The same definition is used by
+[[../wiki/theory/models_computation/source_elimination/L10059_short_block_survivors/_index|L10059 for p=9, q=8, S={0,7}]]
+and
+[[../wiki/theory/models_computation/source_elimination/L10060_long_block_survivors/_index|L10060 for p=2187, q=2048, S={0,221}]].
+Each has an exact native positive-integer correspondence, while its whole
+survivor exclusion remains open. Neither consumes an unexamined Z-number
+bridge or asserts a converse to the general conjecture.
+
+[[../wiki/research/models_computation/nonlinear_divisibility_reserves/inverse_history/root_reserves|The guarded-reserve construction also identifies its two added block exclusions with the cases (9,8,{0,6}) and (2187,2048,{0,1664}) of (1.1)]].
+Its integer coordinate proofs use the same definition. The source's
+termination question supplies none of the construction's stronger
+quadratic stopping bounds; no additional source theorem is consumed.
+
 The [[../wiki/theory/models_computation/L9570_negative_cycle_z_transfer/_index|negative-cycle transfer]]
 gives self-contained conditional implications from positive shortcut
 boundedness to absence of Z-numbers at bases $9/8$ and $2187/2048$.
 It uses this source for the published problem and definition, not for a
 stopping theorem. No implication to the original $3/2$ instance is claimed.
+
+[[../wiki/theory/g2_divergence/L11548_nearest_integer_dictionary/_index|L11548 identifies its integer path, for $3\le q<p<2q$, with map (1.1) at $S=\{0,q-1\}$]],
+so that an entire positive path is a non-terminating orbit of that map,
+and the 4/3 problem is the case $p/q=4/3$. It compares its equivalence
+with Proposition 3.1, which gives one direction only. The source is
+cited for the problem; no source theorem is a premise.

@@ -1,0 +1,42 @@
+{
+  "mode": "subsequence",
+  "block_length": 2,
+  "path_length": 4,
+  "certificate": [
+    {
+      "k": 7,
+      "endpoint": 27,
+      "weight": "959/10461"
+    },
+    {
+      "k": 23,
+      "endpoint": 66,
+      "weight": "2890/10461"
+    },
+    {
+      "k": 26,
+      "endpoint": 99,
+      "weight": "3427/20922"
+    },
+    {
+      "k": 40,
+      "endpoint": 152,
+      "weight": "1103/6974"
+    },
+    {
+      "k": 42,
+      "endpoint": 120,
+      "weight": "82/951"
+    },
+    {
+      "k": 63,
+      "endpoint": 180,
+      "weight": "2939/20922"
+    },
+    {
+      "k": 168,
+      "endpoint": 638,
+      "weight": "1745/20922"
+    }
+  ]
+}

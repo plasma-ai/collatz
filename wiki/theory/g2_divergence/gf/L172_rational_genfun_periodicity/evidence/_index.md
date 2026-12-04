@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence
@@ -30,7 +30,8 @@ the C1 identity). Exit 0 = all survived.
 
 ***
 
-Run `python3 main.py` (full, ~0.1 s) or `python3 main.py --quick`
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/main.py` (full, ~0.1 s) or
+`uv run --no-sync python wiki/theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/main.py --quick`
 (~0.05 s); exit 0 = green. The docstring's "What this checks" list
 is the check-by-check contract; every cited constant in _proof.md's
 realization table is certified here in exact arithmetic.

@@ -4,7 +4,7 @@ desc: "Proof of L7822 with complete source, interval and standing qualifications
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-10-27T17:49:18Z
 ---
 
 # theory/models_computation/pair_trace/L7822_causal_donor_repayment/_proof
@@ -103,4 +103,4 @@ It supplies \((9/64)q\) at 395, while \(S(1580)=1619\) joins the later
 record chain. This is a first test of an interval state with two
 endpoints. A global construction adding such terms must solve their
 coupled discounts: changing the later payment can change this donor's
-own \(q\). No coupled Bellman solution is claimed.
+own \(q\). [[theory/models_computation/pair_trace/L7826_coupled_paid_allocations/_index|L7826 gives a separate finite coupled construction]]; it does not extend the free-donor error bound of this claim.

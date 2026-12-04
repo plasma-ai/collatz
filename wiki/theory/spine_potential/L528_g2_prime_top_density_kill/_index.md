@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -73,6 +73,10 @@ effective, and it gives nothing at any explicit size.
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same theorem and on an exact finite count) gives the same exclusion for bands of width five]],
 with the same limits, and for bands of width eight only for stretches
 longer than about `X^0.6204`.
+[[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0), clause (b1), proves that at width eight such a stretch must hold a fixed share of pd values of depth one: among `N >= c sqrt(X)` pairwise distinct consecutive odd values of an orbit, with at most `delta N` of them outside bands `[L, 8L)` below X whose lower edges are a factor 16 apart, more than `lambda N` are pd of depth one, for every `lambda < 0.0585...`, some `delta > 0` and every large X]].
+Clause (b1) rests on an exact finite count and uses no other claim;
+clauses (b2), (c1) and (c2) of L13569, and (c3) for `n >= 65`, rest
+on L328. No threshold is computed.
 
 ## Roadmap
 

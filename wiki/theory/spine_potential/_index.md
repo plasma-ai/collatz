@@ -10,12 +10,68 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/spine_potential
 
 [[theory/_index|..]]
+
+[[theory/spine_potential/L10492_ge_binary_orbit_exclusion/_index|L10492_ge_binary_orbit_exclusion/]]: The open positive-source exclusion for the two specified seven-step blocks.
+
+[[theory/spine_potential/L10493_ge_finite_nonvanishing/_index|L10493_ge_finite_nonvanishing/]]: Exact residual valuation and source-congruence certificates, with the complete real height consumer.
+
+[[theory/spine_potential/L10494_ge_residual_quotient/_index|L10494_ge_residual_quotient/]]: An exact image theorem under integral onto-ness, separating the useful quotient from zero-form directions.
+
+[[theory/spine_potential/L10495_ge_unit_evaluation_cost/_index|L10495_ge_unit_evaluation_cost/]]: Small initial real evaluation is explicit; fitting actual digits forces a separately paid integer correction.
+
+[[theory/spine_potential/L10496_ge_fixed_norm_separation/_index|L10496_ge_fixed_norm_separation/]]: A root-free fixed-norm separation theorem and its carefully limited probabilistic consequence.
+
+[[theory/spine_potential/L10497_ge_small_centered_arc/_index|L10497_ge_small_centered_arc/]]: An elementary eight-pattern exclusion for a smaller centered arc.
+
+[[theory/spine_potential/L10498_ge_periodic_product_content/_index|L10498_ge_periodic_product_content/]]: Exact shared-prefix valuations of a positive periodic-root product, with its failed uniform height comparison.
+
+[[theory/spine_potential/L10499_ge_affine_cofactor_certificate/_index|L10499_ge_affine_cofactor_certificate/]]: A determinant supplies an exact coset escape condition, while its general size bound fails at large fitted length.
+
+[[theory/spine_potential/L10500_ge_terminal_shadow_rank/_index|L10500_ge_terminal_shadow_rank/]]: A sharper real error after a residual fit and a rational-rank criterion for nonvanishing on the integral kernel.
+
+[[theory/spine_potential/L10501_binary_normal_hankel_indices/_index|L10501_binary_normal_hankel_indices/]]: An elementary determinant-jump proof that non-eventual periodicity supplies arbitrarily large nonsingular leading Hankel blocks.
+
+[[theory/spine_potential/L10502_ge_all_difference_cone_supplier/_index|L10502_ge_all_difference_cone_supplier/]]: A normal binary prefix with distinct windows refutes simultaneous nonnegative selection from every degree-allowed finite-difference order.
+
+[[theory/spine_potential/L10503_ge_positive_tail_forms/_index|L10503_ge_positive_tail_forms/]]: A rational sign certificate for an integer auxiliary polynomial, with the complete terminal-shadow consumer and its zero-line exclusions.
+
+[[theory/spine_potential/L10504_ge_normal_tail_cone/_index|L10504_ge_normal_tail_cone/]]: Finite convex separation gives tail-positive integer forms at each normal block, with general degree and height bounds that do not pay for GE exclusion.
+
+[[theory/spine_potential/L10505_ge_tail_inverse_bound/_index|L10505_ge_tail_inverse_bound/]]: An exact seven-square binary Hankel witness refutes the relaxed 3/2 inverse estimate proposed to force degree twice the fit length.
+
+[[theory/spine_potential/L10506_ge_source_pencil/_index|L10506_ge_source_pencil/]]: Exact source evaluation, residual-kernel quotient and Wronskian identities, with a qualitative two-scalar sign certificate.
+
+[[theory/spine_potential/L10507_ge_short_nonroot_forms/_index|L10507_ge_short_nonroot_forms/]]: Pigeonhole supply and licensed root division give short nonroot forms; on a fixed hypothetical survivor their images eventually span exactly one line.
+
+[[theory/spine_potential/L10508_ge_difference_coset_escape/_index|L10508_ge_difference_coset_escape/]]: Finite-field normal Hankel blocks give unbounded cofactor forms with nonzero source residue; their primitive height remains unpaid.
+
+[[theory/spine_potential/L10509_ge_short_modular_lift/_index|L10509_ge_short_modular_lift/]]: A period with one changed final digit has full augmented rank modulo five but every height-33 kernel form has coefficient sum zero.
+
+[[theory/spine_potential/L10510_ge_cheap_core_coherence/_index|L10510_ge_cheap_core_coherence/]]: Two cheap primitive coprime formal pairs on one positive finite source share their virtual source but have a nonzero Wronskian with a simple rational root.
+
+[[theory/spine_potential/L10511_ge_thin_wrong_sign_images/_index|L10511_ge_thin_wrong_sign_images/]]: The zero-completed negative source confines wrong-sign images to a triangle; binary divisibility then forces collinearity below an exact threshold.
+
+[[theory/spine_potential/L10512_binary_polynomial_clearing_obstruction/_index|L10512_binary_polynomial_clearing_obstruction/]]: Reduction modulo a prime rules out coefficient decay after a nonzero polynomial multiplier, for aperiodic binary series and their affine state series.
+
+[[theory/spine_potential/L10513_ge_span_excess_exclusion/_index|L10513_ge_span_excess_exclusion/]]: Finite span exclusion for binary source forms.
+
+[[theory/spine_potential/L10514_binary_excess_scale_chains/_index|L10514_binary_excess_scale_chains/]]: Chains of Hankel excess scales force periodicity.
+
+[[theory/spine_potential/L10515_periodic_hankel_last_minimum/_index|L10515_periodic_hankel_last_minimum/]]: Exact last minimum of a periodic Hankel kernel.
+
+[[theory/spine_potential/L10516_ge_pointwise_hankel_height/_index|L10516_ge_pointwise_hankel_height/]]: A pointwise GE-rate bound on the last minimum.
+
+[[theory/spine_potential/L10517_ge_sparse_defect_repetition/_index|L10517_ge_sparse_defect_repetition/]]: A source bound for five-defect triple prefixes.
+
+[[theory/spine_potential/L10518_ge_eight_block_sign/_index|L10518_ge_eight_block_sign/]]: A dominant sign form from eight dependent blocks.
+
+[[theory/spine_potential/L10519_binary_repetition_block_supplier/_index|L10519_binary_repetition_block_supplier/]]: An automatic repetition-or-block-rank supplier.
 
 [[theory/spine_potential/L10835_complete_diagonal_green_consumer/_index|L10835_complete_diagonal_green_consumer/]]: Complete original diagonal Green finiteness alone implies no divergent orbit.
 
@@ -171,6 +227,38 @@ n_0 exact on prefixes. Proved; map: Syr.
 [[theory/spine_potential/L11977_residue_green_moment_limits/_index|L11977_residue_green_moment_limits/]]: An early collision criterion and finite Haar Green variance do not supply the late atomic comparison.
 
 [[theory/spine_potential/L11978_partial_sum_green_supplier/_index|L11978_partial_sum_green_supplier/]]: The complete Green partial-sum comparison is a sufficient alternative to the residual stopped supplier; its uniform bound is open.
+
+[[theory/spine_potential/L11979_guarded_residual_interval_transfer/_index|L11979_guarded_residual_interval_transfer/]]: Guarded residual blocks and shifted intervals retain every source, endpoint and earlier clock.
+
+[[theory/spine_potential/L11980_class_coarsening_consumer/_index|L11980_class_coarsening_consumer/]]: The uniform class-coarsening estimate would give a complete Green bound and polynomial nondivergence.
+
+[[theory/spine_potential/L11981_weighted_class_coarsening_supplier/_index|L11981_weighted_class_coarsening_supplier/]]: A uniform weighted coarsening bound for the actual residual image classes is open.
+
+[[theory/spine_potential/L11982_binary_ancestry_green_resolvent/_index|L11982_binary_ancestry_green_resolvent/]]: Guarded binary ancestry has a linear branching resolvent and leaves the residual Green input unpaid.
+
+[[theory/spine_potential/L11983_heavy_only_class_excess/_index|L11983_heavy_only_class_excess/]]: A signed coarsening excess cannot be paid only by atoms exceeding five pool means.
+
+[[theory/spine_potential/L11984_free_terminal_coarsening_cone/_index|L11984_free_terminal_coarsening_cone/]]: No finite cut makes the unrestricted shared terminal cone prove the coarsening bound at N=615.
+
+[[theory/spine_potential/L11985_paid_terminal_comparison_criteria/_index|L11985_paid_terminal_comparison_criteria/]]: Shared affine futures admit exact paid-polytope and signed-support comparison criteria.
+
+[[theory/spine_potential/L11986_scaled_green_base_and_charges/_index|L11986_scaled_green_base_and_charges/]]: The continuum of small shifted intervals and the exact uniform source charges have finite Green budgets.
+
+[[theory/spine_potential/L11987_priced_signed_support_consumer/_index|L11987_priced_signed_support_consumer/]]: Finite priced signed-support certificates would close the earlier-time Green induction and imply L529.
+
+[[theory/spine_potential/L11988_uniform_priced_coarsening_supplier/_index|L11988_uniform_priced_coarsening_supplier/]]: A finite fully priced signed-support certificate for every residual interval is the open uniform input.
+
+[[theory/spine_potential/L11989_finite_coarsening_certificates/_index|L11989_finite_coarsening_certificates/]]: Three exact all-horizon coarsening instances and two finite signed-support packets are certified.
+
+[[theory/spine_potential/L11990_flat_class_boundary_price/_index|L11990_flat_class_boundary_price/]]: The specified flat class-band singleton rule fails at the retained source 63728127.
+
+[[theory/spine_potential/L11991_band_green_allodd_consequence/_index|L11991_band_green_allodd_consequence/]]: A uniform unweighted band Green bound forces a quantitative bound on the actual all-odd image family.
+
+[[theory/spine_potential/L11992_capped_residue_price_barrier/_index|L11992_capped_residue_price_barrier/]]: A moving all-odd atom makes the capped homogeneous residue upper-price transfer unbounded.
+
+[[theory/spine_potential/L11993_upper_mass_early_cut_obstruction/_index|L11993_upper_mass_early_cut_obstruction/]]: Even complete Green upper-mass information cannot close the separate scalar support certificates at the specified early cuts.
+
+[[theory/spine_potential/L11994_compulsory_prefix_terminal_packet/_index|L11994_compulsory_prefix_terminal_packet/]]: Mandatory comparator prefixes give an exact translated support rule and a finite complete signed certificate.
 
 [[theory/spine_potential/L13350_distinct_prefix_carry_bound/_index|L13350_distinct_prefix_carry_bound/]]: On a distinct shortcut orbit prefix the odd-step carry factor satisfies E_t^6<=6(t+1), bounding each state by its coefficient times a slowly growing factor.
 
@@ -663,6 +751,8 @@ bounded by L683's standing. Map: T.
 
 [[theory/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient prices, positive primitive rank, exact carry calculus, and scoped certificate barriers.
 
+[[theory/spine_potential/record_incidence/_index|record_incidence/]]: Precise consumers, fixed-count arithmetic and scoped obstructions for the A/B positive-path problem.
+
 ***
 
 The spine-potential area asks the oldest question one can ask of the Collatz
@@ -750,6 +840,9 @@ and the keyhole and bare-spine rows
 carried on the claims' own pages: the three kill shells and the
 divergence shell (L526-L529), open statements by design; the
 keyhole iff (L714), open on its bridge obligation;
+the later open claims, numbered L8957 and above, which
+[[standing|the standing table]] lists, each open on the obligation
+its own card states;
 the honest doors out of the closed certificate family --
 adaptive rules over unbounded families reading non-symbol structure,
 positional and mixed-adic potentials, value-reading rules -- and the

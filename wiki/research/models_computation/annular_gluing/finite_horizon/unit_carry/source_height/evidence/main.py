@@ -36,10 +36,15 @@ GROUPS = {
     'L5730': ['shell_checks'],
     'L5731': ['anchor_certificates'],
     'L5732': ['rational_anchors'],
+    'L5736': ['finite_profile_checks'],
+    'L5737': ['crossing_checks'],
+    'L5738': ['crossing_certificates'],
+    'L5740': ['horizon_transport_checks'],
+    'pinning': ['pinning_checks', 'block_height_checks'],
 }
 
 
-ALIASES = {'L5733': 'L5729', 'L5734': 'L5729', 'L5735': 'L5729'}
+ALIASES = {'L5733': 'L5729', 'L5734': 'L5729', 'L5735': 'L5729', 'L5741': 'L5736'}
 
 
 def run(group=None):

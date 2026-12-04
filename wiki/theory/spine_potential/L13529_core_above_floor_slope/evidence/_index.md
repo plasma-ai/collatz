@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-01T15:27:57Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope/evidence
@@ -37,8 +37,8 @@ cores are computed at 18 bits only.
    four figures that the open claim
    [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]]
    sets side by side at the half floor: `1 - I/2 = 0.9854752972...`;
-   `eta = 1 - H_2(1/log2 3) = 0.0500447...`, so
-   `1 - eta = 0.9499552...`; and the cost, in the model of independent
+   `eta = 1 - H_2(1/log2 3) = 0.0500444...`, so
+   `1 - eta = 0.9499555...`; and the cost, in the model of independent
    parities, of 16 odd terms per bit above the half floor:
    `16 log2 3 + 1/2 = 25.8594...` steps per bit, a proportion
    `0.61873...` of them odd, and `1.062...` bits per bit.

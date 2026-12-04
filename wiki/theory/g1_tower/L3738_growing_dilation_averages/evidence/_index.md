@@ -4,7 +4,7 @@ desc: Exact rational Fourier convolutions check the correlation identity, long-c
 tags: []
 sources: []
 created: 2026-10-28T04:00:27Z
-updated: 2026-10-28T04:00:27Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3738_growing_dilation_averages/evidence
@@ -48,3 +48,5 @@ and the centered-log recurrence. Its numerical integrals are not Haar
 certificates or asymptotic evidence. The integer orbit and phase
 reductions are computed before conversion to floating point. The
 default is the full recorded test; `--quick` restricts to source 3.
+
+`util/README.md` describes the files in `util/`.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L187_rung_sum_completeness/evidence
@@ -21,5 +21,5 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (--quick for the reduced cross-check scan).
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L187_rung_sum_completeness/evidence/main.py` (--quick for the reduced cross-check scan).
 Exact arithmetic only; exit 0 means every check passed.

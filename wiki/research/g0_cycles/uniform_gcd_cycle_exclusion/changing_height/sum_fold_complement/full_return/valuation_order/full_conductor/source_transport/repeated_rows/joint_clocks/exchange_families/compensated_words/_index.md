@@ -4,7 +4,7 @@ desc: "Complete conductor compensation through mixed resets, with the original r
 tags: []
 sources: []
 created: 2026-10-27T20:45:00Z
-updated: 2026-10-27T20:57:03Z
+updated: 2026-10-27T23:27:13Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words
@@ -19,6 +19,8 @@ updated: 2026-10-27T20:57:03Z
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words/valuation_limits|valuation_limits]]: Bounded-defect decisions, exact growth and harmonic countercontrols, and the surviving source-conditioned gaps.
 
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words/word_transport/_index|word_transport/]]: Word-realized plus-factor transport, complete primitive-sum descent and the actual forcing-one residue gap.
+
 ***
 
 The target E_min remains open: exclude a globally least primitive nontrivial
@@ -30,9 +32,9 @@ part of GAP 4(ii); no K classification or whole-cycle exclusion follows.
 
 The proposed operation changes a complete exponent word together with its
 reversal flags, keeps the original forcing, clears both complete conductors,
-and compares the original primitive rank. It has uniform restricted examples
-and an exact long mixed-context example. Its universal existence on the
-actual-height source class is unknown.
+and compares the original primitive rank. It has uniform restricted examples, an exact long mixed-context example,
+and a complete primitive-sum descent using word-realized plus-factor
+transport. Its universal existence on the actual-height source class is unknown.
 
 ## Complete sketch and exact gaps
 
@@ -93,15 +95,21 @@ valuation/order supplier.
 
 ## Next construction
 
-Use the successful nonfolding mixed example as a complete-word template.
-Permit the paired replacement interval to grow until its exact unsigned
-range can meet the actual sum residual, and solve the two contextual residue
-conditions using the same replacement word. Retain all complementary letters,
-the actual mean denominator, every inverse phase and the original maximum.
-The next discriminating test is a nonfolding source with actual d_j dividing
-B-1; the long retained control has d_j of 1033 bits at H=4 and cannot supply
-that premise. Enlarging an interval is an admissible next construction, not
-a claimed existence theorem. Primitive-sum Gap A remains a separate obligation.
+[[theory/g0_cycles/L2372_word_realized_plus_factor_transport/_index|Word-pair transport]]
+cancels the complete plus factor by actual concatenated words.
+[[theory/g0_cycles/L2373_complete_primitive_sum_transport_descent/_index|Its complete construction]] changes both entire blocks of the retained source, and then gives a
+same-forcing original-rank decrease from a primitive-sum source. Every
+physical phase is reconstructed. These controls still fail actual d|B-1.
+
+The next source-conditioned input is a reachable word-generated residue
+state at the actual forcing-one qminus and qM, within the original clock
+budget and with a smaller original rank. The state retains the two actual
+words, their signed numerators and parities, and their complete complement.
+The common-fixed-residue shortcut is confined to a divisor of five;
+nonconstant residue paths and other generators remain unrefuted.
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words/word_transport/_index|The word-transport continuation]] specifies the tested construction, exact failures and remaining input.
+Primitive-sum Gap A at arbitrary clocks and the actual mixed-prefix
+obligations remain separate. Local rigidity does not retire global descent.
 
 ## Controls and standing
 

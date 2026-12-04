@@ -5,7 +5,7 @@ desc: "Exact valley construction, ordinary parity witnesses, lifted carry replay
 tags: []
 sources: []
 created: 2026-10-28T06:41:53Z
-updated: 2026-10-28T06:41:53Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Formal burst and ordinary-prefix controls
@@ -50,3 +50,6 @@ the analytic construction in this claim is self-contained. Numerical
 potential and ratio summaries use floating point for diagnostics;
 none is a logical pass condition. The proof establishes all infinite
 claims without treating a finite replay as an occurrence theorem.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

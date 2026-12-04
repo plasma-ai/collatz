@@ -15,8 +15,8 @@ statement: >-
 status: refuted
 tier: 0
 depends_on: []
-created: 2026-10-27T17:23:50Z
-updated: 2026-10-27T17:23:23Z
+created: 2026-10-27T17:23:23Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L2511_unrooted_opposite_anchor_bound

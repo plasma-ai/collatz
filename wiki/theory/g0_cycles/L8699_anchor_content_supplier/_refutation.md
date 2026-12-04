@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L8699_anchor_content_supplier/_refutation
 desc: "A complete 179-return witness has no strict anchor certificate but does have a strict internal physical certificate."
 created: 2026-10-28T21:41:38Z
-updated: 2026-10-28T21:41:38Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g0_cycles/L8699_anchor_content_supplier/_refutation
@@ -17,7 +17,7 @@ padding entries:
 ~~~
 
 The canonical full word is the field **anchor_counterexample** in
-[[research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/evidence/assets/_index|the exact fixture asset]].
+[[research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/evidence/assets/README|the exact fixture asset]].
 The checker reads that asset and requires exactly $N=179$ and
 $\sum a_i=508$. Its canonical totals are $(\ell,e)=(1224,1940)$.
 It verifies:

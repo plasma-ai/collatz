@@ -31,8 +31,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: [L1459]
-created: 2026-10-24T23:09:42Z
-updated: 2026-10-24T23:09:39Z
+created: 2026-10-24T23:09:39Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L1461_odd_carry_root_lattice

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-20T19:08:15Z
+updated: 2026-12-04T03:43:18Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315
@@ -36,6 +36,14 @@ back-tracing height, hereditary base change and continued fractions. The tested
 transfers fail; binary normalization and the full H1 future
 remain essential. Controlled pd-profile completion supplies
 exact natural witnesses, not a horn exclusion.
+
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_surveys_given_start_counts|outside_surveys_given_start_counts]]: Two surveys of 2026-12-01 asked whether outside mathematics helps
+finish the conjecture or one of L526, L527 and L528 once a count of
+exceptional starts (L13523 or L13524) is granted, or helps prove a
+count: the OpenAI mathematics release, and the Lean proof of the
+Riemann hypothesis for Dirichlet L-functions with the manuscripts
+around it. Neither found a use. The nearest misses are listed by
+claim, each with why it fails. A reading, not a proof of absence.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/_index|routes/]]: Developed approaches to the three-kill reduction L315, with their
 mathematical scope, prerequisites, and unresolved obligations.

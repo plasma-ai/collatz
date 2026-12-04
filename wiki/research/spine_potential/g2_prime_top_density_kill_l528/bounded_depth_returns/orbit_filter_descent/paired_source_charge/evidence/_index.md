@@ -5,7 +5,7 @@ desc: "Deterministic replay of ordinary source digits, forced finite pairs, rest
 tags: []
 sources: []
 created: 2026-10-27T20:40:00Z
-updated: 2026-10-27T20:52:49Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact paid-source checks
@@ -39,3 +39,6 @@ The predecessor test is bounded to inverse length 18; the all-length
 odd-surplus result rests on its written proof. The formal two-tape test
 does not claim the literal half-source coupling. The exact positive
 guard and native-control failures are verified on fixed integers.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -20,6 +20,7 @@ sys.path.insert(0,str(HERE/'util'))
 import width_tools
 import source_content
 import block_languages
+import shift_closure
 
 def main():
     evidence_parser(__doc__, quick=False).parse_args()
@@ -33,6 +34,8 @@ def main():
         residuals=width_tools.residual_tests()
         source_content.main()
         block_languages.main()
+        shifted=shift_closure.check_pairs()
+        (output/'shift_pairs.json').write_text(json.dumps(shifted,indent=2)+'\n')
         spec=importlib.util.spec_from_file_location('recovery',HERE/'util/recovery.py')
         module=importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -53,6 +56,7 @@ def main():
     c.check('63 adversarial kernels',sum(len(row['widths']) for row in families)==63)
     c.check('nine extracted representatives',len(extraction)==9 and all(row['missing_directions_upper']==1 and row['w_outside_rowspace'] for row in extraction))
     c.check('15 first-discrepancy tests',len(residuals)==15)
+    c.check('four retained shifted pairs and exact boundary terms',len(shifted)==4)
     c.check('moving-cutoff span counterexample',module.span_counter['initial_height']==14 and module.span_counter['final_short_span_rank']==0)
     blocks=json.loads((output/'block_languages.json').read_text())
     c.check('1020 literal block fixtures',sum(row['literal_fixtures'] for row in blocks)==1020)

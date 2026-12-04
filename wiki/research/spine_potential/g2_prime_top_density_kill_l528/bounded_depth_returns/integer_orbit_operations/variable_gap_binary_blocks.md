@@ -5,7 +5,7 @@ desc: "GE_bin remains open at aperiodic original-source prices, or at an unbound
 tags: []
 sources: []
 created: 2026-10-28T14:20:00Z
-updated: 2026-10-28T14:20:00Z
+updated: 2026-10-28T19:23:11Z
 ---
 
 # The binary-block ordinary-source target
@@ -59,3 +59,16 @@ the retained 14-level table is a check on any proposed invariant. Another
 line could attack the broader bounded-odd-run class directly, beginning
 with the first unbounded-lag case left by the proved half-source bound.
 Neither mechanism supplies a finished theorem here.
+
+The [fixed-source invariant analysis](binary_source_invariants/_index.md)
+tests this continuation while retaining both lifts. L4896 obstructs
+additive digit ranks and two window repairs; L4897 classifies universal
+finite-lookahead affine recodings; L4898 prices complete-run repairs;
+L4899 bounds the switch-correction budget and excludes bounded integer
+carry repair. All have author standing only. Their scoped failures leave
+nonlinear and infinite-source restrictions open, rather than supplying
+aperiodic exclusion. The linked sketch records the exact remaining
+integrality question, corrected real shadows, repetition restrictions,
+and additional block-language targets. Its published comparison is
+conditional: Dubickas's full factor-complexity conjecture at 243/128
+implies GE_bin; its proved linear complexity bound does not.

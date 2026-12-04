@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/value_law/L243_mu_equality_locus/evidence
@@ -31,7 +31,7 @@ both signs. Exit 0 = confirmed.
 
 ***
 
-Run `python3 main.py` (add `--quick` for the reduced E <= 18
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/main.py` (add `--quick` for the reduced E <= 18
 fence; the pinned E <= 30 data checks are full-mode only). Exit
 0 = green; exact integer arithmetic only. Quick ~0.1 s, full
 ~0.2 s.

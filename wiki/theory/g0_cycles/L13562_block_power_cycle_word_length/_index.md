@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-03T10:17:45Z
-updated: 2026-12-03T10:19:40Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g0_cycles/L13562_block_power_cycle_word_length
@@ -257,3 +257,11 @@ repository root:
 - [ ] The number of blocks between a multiple of $\ln n$ and
   $\ln n\,\ln\ln n$, where the method of L13501 would have to be
   carried from runs to blocks.
+
+*Reported, not derived here.* A working text states a bound of the
+kind of (b) for a segment of a positive orbit that is not a cycle. If
+the segment starts at $z$, repeats no start of a run, and has the word
+$J_1^{r_1}\cdots J_d^{r_d}$ with each $J_i$ made of whole circuits,
+then every term $x$ of it has $\log_2(x+1)\le\alpha^C\log_2(z+1)$,
+where $C$ is the sum over $i$ of the number of circuits of $J_i$, plus
+1 when $r_i>1$. No second reader has read that argument.

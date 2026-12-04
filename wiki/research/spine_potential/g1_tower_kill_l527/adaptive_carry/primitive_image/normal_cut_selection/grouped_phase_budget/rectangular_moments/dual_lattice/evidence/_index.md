@@ -4,7 +4,7 @@ desc: "Rational certificates for eighteen dual minima, seventy-two complete orig
 tags: []
 sources: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:23:21Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/grouped_phase_budget/rectangular_moments/dual_lattice/evidence
@@ -82,3 +82,6 @@ cases can take several minutes. `main.py` is the evidence entry point.
 **Standing.** These are author checks, not an independent adversarial
 review. The written proofs establish the universal finite-dimensional
 claims; the finite controls establish only their stated instances.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

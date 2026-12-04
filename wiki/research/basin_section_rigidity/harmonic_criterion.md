@@ -4,7 +4,7 @@ desc: A one-sided harmonic criterion. Every positive orbit reaches 1 exactly whe
 tags: []
 sources: []
 created: 2026-12-02T17:46:34Z
-updated: 2026-12-02T17:46:34Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # research/basin_section_rigidity/harmonic_criterion
@@ -206,6 +206,18 @@ $(5\cdot2^{2k+1}-1)/3$ that are prime to 3.
 - For $3x-1$ the conclusion is false, since it has three cycles.
   L13522 is a statement about $3x+1$, and the compression uses the
   coordinate $z+1$; neither is available there.
+- *Computed in an earlier work, not rerun here; its program is not in
+  the repository.* For $3x-1$ and the basin of its fixed point 1,
+  samples of $n$ from $[2^h,2^{h+1})$ at $h=16,64,256,1024$ gave the
+  shares 0.161, 0.119, 0.0705 and 0.0405 of starts that reach 1 while
+  $2n+1$ does not. At the larger sizes that is a decay of about
+  $h^{-0.4}$; if it continues, the harmonic sum of those losses
+  diverges. On $3x+1$ the same samples had no loss, and the share of
+  the pairs $2n$, $2n+1$ that had not reached a common term with
+  equal numbers of odd steps by the clock $h+1$ was 0.46, 0.38, 0.30
+  and 0.22. So the merging behind (1) bounds the losses of a block
+  only by a share that is not summable, and on $3x-1$ a part of that
+  share is lost.
 
 ## Evidence
 

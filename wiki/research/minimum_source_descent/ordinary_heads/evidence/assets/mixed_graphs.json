@@ -1,0 +1,1124 @@
+[
+  {
+    "alphabet": [
+      "010",
+      "0110110"
+    ],
+    "deposit_gcd": 7,
+    "amax": 2,
+    "deltas": [
+      "7/3",
+      "217/81"
+    ],
+    "graphs": [
+      {
+        "p": 1,
+        "q": 1,
+        "lower": 0,
+        "upper_exclusive": 4,
+        "entries": [],
+        "universal_kernel": [
+          0,
+          1
+        ],
+        "edges": {
+          "0": {
+            "010": {
+              "status": "edge",
+              "output": "010",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            },
+            "0110110": {
+              "status": "edge",
+              "output": "0110110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            }
+          },
+          "1": {
+            "010": {
+              "status": "edge",
+              "output": "000",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            },
+            "0110110": {
+              "status": "edge",
+              "output": "0010110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            }
+          },
+          "2": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          }
+        },
+        "recurrent_components": [
+          {
+            "states": [
+              0
+            ],
+            "labels": [
+              "010",
+              "0110110"
+            ]
+          }
+        ]
+      },
+      {
+        "p": 1,
+        "q": 7,
+        "lower": 1,
+        "upper_exclusive": 7,
+        "entries": [
+          {
+            "e": 0,
+            "a": -1,
+            "phi": 1,
+            "price": "2/7"
+          },
+          {
+            "e": 0,
+            "a": -2,
+            "phi": 2,
+            "price": "4/7"
+          },
+          {
+            "e": 1,
+            "a": 0,
+            "phi": 1,
+            "price": "3/7"
+          },
+          {
+            "e": 1,
+            "a": -1,
+            "phi": 2,
+            "price": "6/7"
+          },
+          {
+            "e": 2,
+            "a": 1,
+            "phi": 1,
+            "price": "9/14"
+          },
+          {
+            "e": 3,
+            "a": 2,
+            "phi": 1,
+            "price": "27/28"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "1": {
+            "010": {
+              "status": "edge",
+              "output": "0",
+              "target": 2,
+              "next_a": -2,
+              "next_e": 0
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "edge",
+              "output": "00",
+              "target": 2,
+              "next_a": -1,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "edge",
+              "output": "01000",
+              "target": 2,
+              "next_a": -2,
+              "next_e": 0
+            }
+          },
+          "4": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "edge",
+              "output": "00000",
+              "target": 2,
+              "next_a": -2,
+              "next_e": 0
+            }
+          },
+          "5": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          },
+          "6": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          }
+        },
+        "recurrent_components": [
+          {
+            "states": [
+              2
+            ],
+            "labels": [
+              "010"
+            ]
+          }
+        ]
+      },
+      {
+        "p": 5,
+        "q": 7,
+        "lower": 0,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 0,
+            "phi": 0,
+            "price": "5/7"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "0": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "edge",
+              "output": "0100",
+              "target": 0,
+              "next_a": 1,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "edge",
+              "output": "0000",
+              "target": 0,
+              "next_a": 1,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "cycle"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 11,
+        "q": 7,
+        "lower": -1,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 1,
+            "phi": -1,
+            "price": "11/14"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "edge",
+              "output": "01100",
+              "target": -1,
+              "next_a": 2,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "edge",
+              "output": "00100",
+              "target": -1,
+              "next_a": 2,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 13,
+        "q": 7,
+        "lower": -1,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 1,
+            "phi": -1,
+            "price": "13/14"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 17,
+        "q": 7,
+        "lower": -1,
+        "upper_exclusive": 3,
+        "entries": [],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "010": {
+              "status": "edge",
+              "output": "0110",
+              "target": -1,
+              "next_a": 1,
+              "next_e": 0
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "edge",
+              "output": "0010",
+              "target": -1,
+              "next_a": 1,
+              "next_e": 0
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": [
+          {
+            "states": [
+              -1
+            ],
+            "labels": [
+              "010"
+            ]
+          }
+        ]
+      },
+      {
+        "p": 19,
+        "q": 7,
+        "lower": -1,
+        "upper_exclusive": 3,
+        "entries": [],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 23,
+        "q": 7,
+        "lower": -1,
+        "upper_exclusive": 2,
+        "entries": [],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "010": {
+              "status": "below_one"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 25,
+        "q": 7,
+        "lower": -2,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 2,
+            "phi": -2,
+            "price": "25/28"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-2": {
+            "010": {
+              "status": "wall"
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "-1": {
+            "010": {
+              "status": "edge",
+              "output": "011100",
+              "target": -2,
+              "next_a": 3,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "010": {
+              "status": "edge",
+              "output": "001100",
+              "target": -2,
+              "next_a": 3,
+              "next_e": 1
+            },
+            "0110110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "010": {
+              "status": "cycle"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "010": {
+              "status": "zero_wall"
+            },
+            "0110110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      }
+    ],
+    "initial_state_count": 6,
+    "reachable_subsets": 3,
+    "subset_transitions": 4,
+    "dead_word": [
+      "0110110"
+    ],
+    "merge_depth_bound": 8,
+    "merge_potential_checks": [
+      {
+        "word": "010",
+        "value": "17357/6561"
+      },
+      {
+        "word": "0110110",
+        "value": "507347/177147"
+      }
+    ]
+  },
+  {
+    "alphabet": [
+      "01110110",
+      "01011110"
+    ],
+    "deposit_gcd": 5,
+    "amax": 2,
+    "deltas": [
+      "515/243",
+      "695/243"
+    ],
+    "graphs": [
+      {
+        "p": 1,
+        "q": 1,
+        "lower": 0,
+        "upper_exclusive": 4,
+        "entries": [],
+        "universal_kernel": [
+          0,
+          1
+        ],
+        "edges": {
+          "0": {
+            "01110110": {
+              "status": "edge",
+              "output": "01110110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "edge",
+              "output": "01011110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "edge",
+              "output": "00110110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "edge",
+              "output": "00011110",
+              "target": 0,
+              "next_a": 0,
+              "next_e": 0
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": [
+          {
+            "states": [
+              0
+            ],
+            "labels": [
+              "01011110",
+              "01110110"
+            ]
+          }
+        ]
+      },
+      {
+        "p": 1,
+        "q": 5,
+        "lower": 1,
+        "upper_exclusive": 6,
+        "entries": [
+          {
+            "e": 0,
+            "a": -1,
+            "phi": 1,
+            "price": "2/5"
+          },
+          {
+            "e": 0,
+            "a": -2,
+            "phi": 2,
+            "price": "4/5"
+          },
+          {
+            "e": 1,
+            "a": 0,
+            "phi": 1,
+            "price": "3/5"
+          },
+          {
+            "e": 2,
+            "a": 1,
+            "phi": 1,
+            "price": "9/10"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "edge",
+              "output": "0111000",
+              "target": 1,
+              "next_a": -1,
+              "next_e": 0
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "edge",
+              "output": "0011000",
+              "target": 1,
+              "next_a": -1,
+              "next_e": 0
+            }
+          },
+          "4": {
+            "01110110": {
+              "status": "cycle"
+            },
+            "01011110": {
+              "status": "cycle"
+            }
+          },
+          "5": {
+            "01110110": {
+              "status": "cycle"
+            },
+            "01011110": {
+              "status": "cycle"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 7,
+        "q": 5,
+        "lower": -1,
+        "upper_exclusive": 5,
+        "entries": [
+          {
+            "e": 0,
+            "a": 1,
+            "phi": -1,
+            "price": "7/10"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "01110110": {
+              "status": "wall"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "4": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 11,
+        "q": 5,
+        "lower": -1,
+        "upper_exclusive": 4,
+        "entries": [],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "0": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 13,
+        "q": 5,
+        "lower": -1,
+        "upper_exclusive": 3,
+        "entries": [],
+        "universal_kernel": [],
+        "edges": {
+          "-1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 17,
+        "q": 5,
+        "lower": -2,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 2,
+            "phi": -2,
+            "price": "17/20"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-2": {
+            "01110110": {
+              "status": "wall"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "-1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "01110110": {
+              "status": "edge",
+              "output": "0101101010",
+              "target": -2,
+              "next_a": 2,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "edge",
+              "output": "0001101010",
+              "target": -2,
+              "next_a": 2,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "cycle"
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "zero_wall"
+            },
+            "01011110": {
+              "status": "cycle"
+            }
+          }
+        },
+        "recurrent_components": []
+      },
+      {
+        "p": 19,
+        "q": 5,
+        "lower": -2,
+        "upper_exclusive": 4,
+        "entries": [
+          {
+            "e": 0,
+            "a": 2,
+            "phi": -2,
+            "price": "19/20"
+          }
+        ],
+        "universal_kernel": [],
+        "edges": {
+          "-2": {
+            "01110110": {
+              "status": "wall"
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "-1": {
+            "01110110": {
+              "status": "edge",
+              "output": "010111110",
+              "target": -1,
+              "next_a": 1,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "0": {
+            "01110110": {
+              "status": "edge",
+              "output": "000111110",
+              "target": -1,
+              "next_a": 1,
+              "next_e": 0
+            },
+            "01011110": {
+              "status": "below_one"
+            }
+          },
+          "1": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "2": {
+            "01110110": {
+              "status": "below_one"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          },
+          "3": {
+            "01110110": {
+              "status": "cycle"
+            },
+            "01011110": {
+              "status": "zero_wall"
+            }
+          }
+        },
+        "recurrent_components": [
+          {
+            "states": [
+              -1
+            ],
+            "labels": [
+              "01110110"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_state_count": 5,
+    "reachable_subsets": 3,
+    "subset_transitions": 2,
+    "dead_word": [
+      "01110110"
+    ],
+    "merge_depth_bound": 8,
+    "merge_potential_checks": [
+      {
+        "word": "01110110",
+        "value": "1191841/531441"
+      },
+      {
+        "word": "01011110",
+        "value": "1585501/531441"
+      }
+    ]
+  }
+]

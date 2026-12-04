@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T07:28:24Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/evidence
@@ -200,3 +200,5 @@ evidence entry point. L926's uniform value-tail rate and asymptotic
 cofactor alternative rest on its proof and source inputs, not these
 finite controls. All checks use exit-determining guards, including under
 Python -O.
+
+`assets/README.md` describes the files in `assets/`.

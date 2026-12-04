@@ -1,0 +1,245 @@
+[
+  {
+    "depth": 2,
+    "s": 1,
+    "valuation_cap": 2,
+    "words": 1,
+    "classes": 1,
+    "fraction": "1/6",
+    "first_moment": "1/6"
+  },
+  {
+    "depth": 2,
+    "s": 2,
+    "valuation_cap": 1,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 2,
+    "s": 3,
+    "valuation_cap": 0,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 3,
+    "s": 1,
+    "valuation_cap": 3,
+    "words": 1,
+    "classes": 1,
+    "fraction": "1/18",
+    "first_moment": "1/18"
+  },
+  {
+    "depth": 3,
+    "s": 2,
+    "valuation_cap": 2,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 3,
+    "s": 3,
+    "valuation_cap": 1,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 4,
+    "s": 1,
+    "valuation_cap": 5,
+    "words": 5,
+    "classes": 5,
+    "fraction": "5/54",
+    "first_moment": "5/54"
+  },
+  {
+    "depth": 4,
+    "s": 2,
+    "valuation_cap": 4,
+    "words": 1,
+    "classes": 1,
+    "fraction": "1/54",
+    "first_moment": "1/54"
+  },
+  {
+    "depth": 4,
+    "s": 3,
+    "valuation_cap": 3,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 5,
+    "s": 1,
+    "valuation_cap": 6,
+    "words": 6,
+    "classes": 6,
+    "fraction": "1/27",
+    "first_moment": "1/27"
+  },
+  {
+    "depth": 5,
+    "s": 2,
+    "valuation_cap": 5,
+    "words": 1,
+    "classes": 1,
+    "fraction": "1/162",
+    "first_moment": "1/162"
+  },
+  {
+    "depth": 5,
+    "s": 3,
+    "valuation_cap": 4,
+    "words": 0,
+    "classes": 0,
+    "fraction": "0",
+    "first_moment": "0"
+  },
+  {
+    "depth": 6,
+    "s": 1,
+    "valuation_cap": 8,
+    "words": 28,
+    "classes": 22,
+    "fraction": "11/243",
+    "first_moment": "14/243"
+  },
+  {
+    "depth": 6,
+    "s": 2,
+    "valuation_cap": 7,
+    "words": 7,
+    "classes": 7,
+    "fraction": "7/486",
+    "first_moment": "7/486"
+  },
+  {
+    "depth": 6,
+    "s": 3,
+    "valuation_cap": 6,
+    "words": 1,
+    "classes": 1,
+    "fraction": "1/486",
+    "first_moment": "1/486"
+  },
+  {
+    "depth": 7,
+    "s": 1,
+    "valuation_cap": 10,
+    "words": 120,
+    "classes": 85,
+    "fraction": "85/1458",
+    "first_moment": "20/243"
+  },
+  {
+    "depth": 7,
+    "s": 2,
+    "valuation_cap": 9,
+    "words": 36,
+    "classes": 29,
+    "fraction": "29/1458",
+    "first_moment": "2/81"
+  },
+  {
+    "depth": 7,
+    "s": 3,
+    "valuation_cap": 8,
+    "words": 8,
+    "classes": 8,
+    "fraction": "4/729",
+    "first_moment": "4/729"
+  },
+  {
+    "depth": 8,
+    "s": 1,
+    "valuation_cap": 11,
+    "words": 165,
+    "classes": 121,
+    "fraction": "121/4374",
+    "first_moment": "55/1458"
+  },
+  {
+    "depth": 8,
+    "s": 2,
+    "valuation_cap": 10,
+    "words": 45,
+    "classes": 37,
+    "fraction": "37/4374",
+    "first_moment": "5/486"
+  },
+  {
+    "depth": 8,
+    "s": 3,
+    "valuation_cap": 9,
+    "words": 9,
+    "classes": 9,
+    "fraction": "1/486",
+    "first_moment": "1/486"
+  },
+  {
+    "depth": 9,
+    "s": 1,
+    "valuation_cap": 13,
+    "words": 715,
+    "classes": 489,
+    "fraction": "163/4374",
+    "first_moment": "715/13122"
+  },
+  {
+    "depth": 9,
+    "s": 2,
+    "valuation_cap": 12,
+    "words": 220,
+    "classes": 166,
+    "fraction": "83/6561",
+    "first_moment": "110/6561"
+  },
+  {
+    "depth": 9,
+    "s": 3,
+    "valuation_cap": 11,
+    "words": 55,
+    "classes": 46,
+    "fraction": "23/6561",
+    "first_moment": "55/13122"
+  },
+  {
+    "depth": 10,
+    "s": 1,
+    "valuation_cap": 14,
+    "words": 1001,
+    "classes": 708,
+    "fraction": "118/6561",
+    "first_moment": "1001/39366"
+  },
+  {
+    "depth": 10,
+    "s": 2,
+    "valuation_cap": 13,
+    "words": 286,
+    "classes": 221,
+    "fraction": "221/39366",
+    "first_moment": "143/19683"
+  },
+  {
+    "depth": 10,
+    "s": 3,
+    "valuation_cap": 12,
+    "words": 66,
+    "classes": 56,
+    "fraction": "28/19683",
+    "first_moment": "11/6561"
+  }
+]

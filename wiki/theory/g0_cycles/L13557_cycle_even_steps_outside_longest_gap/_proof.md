@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T08:23:17Z
-updated: 2026-12-03T08:23:17Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_proof
@@ -101,10 +101,11 @@ $$
 alternative gives $e/d\le200\cdot2.25\cdot10^{-7}=0.000045$. With
 $\log_2(\rho+1)+1\le L+10$ and $(L+10)/d<\eta$,
 $\beta/d\le8/Q+0.00009+\eta$. As in Lemma 2.3 of the proof of L13555,
-with $K=\lceil m(\beta+\log_2(2m+2))+1\rceil$,
+with $K_0=\lceil m(\beta+\log_2(2m+2))+1\rceil$, the integer that
+L13534 calls $K$,
 
 $$
-\frac{K+\beta+\log_2(4(m+1))+2}{md}
+\frac{K_0+\beta+\log_2(4(m+1))+2}{md}
 \le1.01\,\frac\beta d+2\eta
 \le1.01\Bigl(\frac8Q+0.00009+\eta\Bigr)+2\eta<0.0000987<w .
 $$
@@ -137,7 +138,7 @@ n-K\log_23=\sum_{x\ \mathrm{odd}}\log_2\Bigl(1+\frac1{3x}\Bigr)
 \le\frac K{3\,x_{\min}\ln2}.
 $$
 
-The left side is positive, and by L328 with $p=n$ and $q=K$ it is
+The left side is positive, and by L328 for the fraction $n/K$ it is
 more than $1/(360\,K^{133/10})$. This gives the first bound. Then
 $x_{\min}+1<175\,K^{143/10}$, because $120/\ln2+1<175$, and
 $b(x_{\min})=\lceil\log_2(x_{\min}+1)\rceil<\log_2175+1+\tfrac{143}{10}\log_2K$

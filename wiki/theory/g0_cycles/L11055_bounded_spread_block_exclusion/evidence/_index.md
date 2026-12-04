@@ -3,8 +3,8 @@ name: theory/g0_cycles/L11055_bounded_spread_block_exclusion/evidence
 desc: "Exact paired-block reconstruction, every physical prefix coefficient and the complete positive one- and three-block finite base."
 tags: []
 sources: []
-created: 2026-10-28T22:40:00Z
-updated: 2026-10-28T22:36:17Z
+created: 2026-10-28T22:36:17Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L11055_bounded_spread_block_exclusion/evidence

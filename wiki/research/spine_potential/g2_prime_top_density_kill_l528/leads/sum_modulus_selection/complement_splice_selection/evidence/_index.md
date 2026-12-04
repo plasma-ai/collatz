@@ -7,8 +7,8 @@ desc: |
   The infinite statement rests on L798's proof, not these checks.
 tags: []
 sources: []
-created: 2026-10-20T02:48:00Z
-updated: 2026-10-20T02:47:00Z
+created: 2026-10-20T02:47:00Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/complement_splice_selection/evidence

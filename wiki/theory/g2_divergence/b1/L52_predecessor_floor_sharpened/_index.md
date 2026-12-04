@@ -29,7 +29,7 @@ tier: 0
 lean: Collatz.L52.claim
 depends_on: [L40]
 created: 2026-07-23T20:35:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened
@@ -108,8 +108,9 @@ capacity, let alone the truth. The certified value sits below the
 J = 2 truncated-window frontier (~0.4261: the evidence shows
 273/640 = 0.4265625 already infeasible for this class vector), which
 sits below the J = 3 frontier (~0.4350), which sits below the
-untruncated C-native k = 2 supremum — numerically indistinguishable
-from the shortcut-map value gamma_2 = 0.4365880 printed in Table 2
+untruncated C-native k = 2 supremum — about 0.4365884 in floats,
+agreeing to six of the seven printed decimal places
+with the shortcut-map value gamma_2 = 0.4365880 printed in Table 2
 (preprint page 16) of Krasikov-Lagarias 2003, which takes its k <= 9
 values from Applegate-Lagarias (arXiv math/0205002, Acta Arith. 109;
 [[../library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|the analytic shelf's Krasikov-Lagarias 2003 card grounds this frontier comparison --

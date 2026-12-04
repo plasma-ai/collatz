@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:15:01Z
-updated: 2026-10-07T19:32:55Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # theory/g2_divergence/bx/L130_windowed_level3_engine/_proof
@@ -144,7 +144,8 @@ contributes finitely many live positions). No size-descent
 bookkeeping is needed anywhere. Contrast: a finer booking that keeps
 the true (2/3)-contraction of an O-step would create height DESCENTS
 and a genuine boundary problem -- that is exactly why the
-threshold-rung ladder (section 8) is NOT claimed.
+threshold-rung ladder (search data, recorded on the claim card and
+in no section of this proof) is NOT claimed.
 
 ## 4. The certificate (T3R)
 

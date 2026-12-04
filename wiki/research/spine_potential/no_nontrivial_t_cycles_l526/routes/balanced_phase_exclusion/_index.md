@@ -8,10 +8,8 @@ desc: |
   strict inverse estimate and nonlinear branch bound remain open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-20T19:53:00Z
-updated: 2026-10-22T00:04:11Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion

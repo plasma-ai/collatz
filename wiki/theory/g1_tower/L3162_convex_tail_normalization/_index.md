@@ -32,7 +32,7 @@ tier: 0
 lean: Collatz.L3162.claim
 depends_on: []
 created: 2026-10-26T08:39:05Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L3162_convex_tail_normalization
@@ -72,3 +72,5 @@ negative controls and retains the same original bank throughout.
 The stated proposition is closed at author standing. The
 [[research/spine_potential/g1_tower_kill_l527/normalized_tail/_index|whole-target sketch]] keeps primitive-content growth,
 cofinal selection, and arbitrary-H1 coverage separate from this proposition.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports on the chain determinant has a windowed form of this evaluation, which reads L hops beyond each anchor and needs no convexity]];
+it is a report there, not derived, and no outside reader has read it.

@@ -16,8 +16,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-29T12:00:00Z
-updated: 2026-10-29T11:58:38Z
+created: 2026-10-29T11:58:38Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Counting integers admitting small smooth-value height

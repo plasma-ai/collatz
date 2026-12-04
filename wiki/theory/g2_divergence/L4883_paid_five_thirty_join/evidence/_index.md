@@ -5,7 +5,7 @@ desc: "Whole-original guard and paid common-future evidence, its exact domain an
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:16:09Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Whole-original guard and paid common-future evidence
@@ -35,3 +35,5 @@ Five inverse odd steps are computed with both signs; the positive signed
 cycle 5,7,10 and quinary positive projections are also checked. The guarded
 arithmetic operation is exact. Occurrence on an arbitrary least divergent
 H2 source is not asserted by these checks or by the theorem.
+
+`util/README.md` describes the files in `util/`.

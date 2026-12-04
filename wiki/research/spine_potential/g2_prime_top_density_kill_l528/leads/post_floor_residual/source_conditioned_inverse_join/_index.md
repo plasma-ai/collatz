@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T12:07:34Z
-updated: 2026-11-11T18:08:17Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join
@@ -28,6 +28,8 @@ extraction, full guards, shortest-word minima, period reductions,
 incoming-prefix failures and positive/negative splices. Periodic
 and quadratic formal controls remain separate from integer sources.
 Finite corroboration only; no H2 supplier is certified.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/finite_source_incidence|finite_source_incidence]]: Finite-source renewal and complete incoming-head pruning leave a fixed-integer incidence or exit theorem unpaid.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/fractional_carry|fractional_carry]]: Long unequal-count joins, guarded composition, source valuation, and exact losing branches isolate an unbounded fractional-carry choice problem.
 
@@ -66,6 +68,8 @@ must grow superlinearly. The small rounded terminal shadow cannot
 supply cofinal efficient joins, regardless of the initial anchor.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/source_order|source_order]]: Noncontracting transport and exact source-order exclusions leave two separate gaps: compare larger realized heads beyond the carry thresholds, then force a first strict gain.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/source_reduction/_index|source_reduction/]]: Guarded smaller divergent sources advance a global-minimum route, while physical first incidence, prehistory cost and class closure remain open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/wirsching_optimality_comparison|wirsching_optimality_comparison]]: Exact coefficient and conductor dictionary for Wirsching's predecessor
 counts. The checked density criterion is conditional and concerns a

@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-01T02:32:23Z
-updated: 2026-12-01T02:37:04Z
+updated: 2026-12-04T02:53:16Z
 ---
 
 # theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor
@@ -196,3 +196,16 @@ The open statement is the one this claim leaves: a prime power dividing
 `Delta` that does not divide `rho(w)`, for every primitive saturated
 word in the window, or a word with `Delta` dividing `rho(w)`. The case
 of coprime n and K is untouched by the constructions here.
+
+A report names the form of the floor that this claim does not refute:
+DEN, `log_2 q(w) >= c n / gcd(n, K) - C log_2(2n)` on every primitive
+word in the window. As reported, and not derived, DEN would give L526
+when `C/c <= 2500`, and a quadratic form at `q = 1` would give it for
+every constant up to 183.56;
+[[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on the denominator floor has both thresholds with their argument]].
+
+Further reports, not derived here, give primitive saturated words in
+the window with `q > 1` and coprime n and K that pass a test on four
+phases and a test on the small prime powers of `Delta`;
+[[research/g0_cycles/integer_root_arithmetic/roots_and_repeats|the last section of the research page on roots and repeats has the statements, their arguments and what a second reader judged]].
+None of this bounds q.

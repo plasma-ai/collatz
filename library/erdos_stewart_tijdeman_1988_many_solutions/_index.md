@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:55:36Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Erdős–Stewart–Tijdeman (1988): equations with many solutions
@@ -174,6 +174,18 @@ distinct from the [[stewart_1975_greatest_prime_factor/_index|Stewart (1975)]],
 [[stewart_1980_two_bases/_index|Stewart (1980)]] and
 [[tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang
 (1988)]] cards, none of which the consumers above relate to it.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 42: the print has `(1 + )(log k)(log w)`. The intended reading is
+  `(1 + ε)(log k)(log w)`.
+- Page 42: the print sets the quotient
+  `(1 + ε/2) log w/((1 + ε/2) log w)` on the line after k, as a factor, in
+  a bound that ends `= k`. The intended reading has the quotient as the
+  exponent of k.
+- Page 50: the print has `P(x_i, y_i) ≤ p_s`. The intended reading is
+  `P(x_i y_i) ≤ p_s`.
 
 **Read status: claims checked.** §0 (pages 37–38), the opening of §2 with
 Theorems 3 and 4 (pages 48–49), the proof of Theorem 4 (page 51), the

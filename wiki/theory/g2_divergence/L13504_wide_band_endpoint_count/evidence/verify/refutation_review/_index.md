@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T04:03:31Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review
@@ -83,7 +83,14 @@ evidence program imports. The reviewer read an extraction of exactly
 these. It is kept, with the reviewer's assignment, the grader's
 assignment and the two contract texts they were given, in the claim's
 folder `evidence/assets/refutation_review/`. The premise text is kept
-there under `subject/premises/` with `.txt` added to its name.
+there under `subject/premises/` with `.txt` added to its name. The
+hand-off message to the reviewer, which the report and the grade name
+`handoff_reviewer.md.txt`, and the message that handed the grader its
+assignment are not kept. The grade records what they carried: the
+reviewer's held only paths, the revision of the frozen checkout, the
+command, a scratch folder and operating rules; the grader's fixed the
+read set, the frozen checkout and its revision, the commands, the
+scratch folder and the operating rules, with no mathematical content.
 
 **What the record establishes.** Clauses (a), (b) and (c) survived the
 review, as theorems conditional on the published theorem: no

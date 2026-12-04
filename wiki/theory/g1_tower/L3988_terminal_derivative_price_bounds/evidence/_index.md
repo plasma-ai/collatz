@@ -4,7 +4,7 @@ desc: "Rebuild complete shifted pencils for N=2,3,4,6,10 and a=1,2,5, testing bo
 tags: []
 sources: []
 created: 2026-10-29T05:13:09Z
-updated: 2026-10-29T05:27:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3988_terminal_derivative_price_bounds/evidence
@@ -28,3 +28,6 @@ Rebuild complete shifted pencils for N=2,3,4,6,10 and a=1,2,5, testing both term
 The executable rebuilds its inputs and writes only to ignored `output/`.
 Its explicit failure checks survive `python -O`. The owning proof supplies
 the all-order argument; these checks do not replace it.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

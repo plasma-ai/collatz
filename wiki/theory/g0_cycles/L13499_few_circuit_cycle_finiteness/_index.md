@@ -32,7 +32,7 @@ tier: 1
 depends_on:
   - L328
 created: 2026-11-29T09:42:17Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g0_cycles/L13499_few_circuit_cycle_finiteness
@@ -312,3 +312,7 @@ bound in place of Evertse's constant.
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501]]
 supplies one through the quantitative Subspace Theorem of 2013, at the
 cost of a much longer published proof.
+
+- [ ] [[research/g2_divergence/growth_ceiling_l984/gap_counts|A reported lemma turns a law for `k + 1` consecutive runs with an added loss into `m >= (k + 1) log_alpha K (1 - o(1))` on cycles, with `alpha = log2 3`]];
+  the source of that report says that claim (i) is such a law, and
+  that relation is not derived.

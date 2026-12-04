@@ -139,6 +139,45 @@ additive logarithmic form in the printed corollary, not a carrier's
 multiplicative restatement. The statement and (2.4) were checked on
 printed page 1219; neither application reconstructs the source proof.
 
+The [[../wiki/theory/g0_cycles/unit_support/L10650_positive_conductor_gap/_index|positive conductor-gap proof]]
+uses Theorem 2.1 directly at n=2, K=Q, alpha_1=2, alpha_2=3,
+b_1=A,b_2=-k, and height parameters log 2 and log 3. Its nonzero form
+and independent logarithms follow from unique factorization. It specializes
+C(2,1)=387072 e^3 and derives a strict ceiling k<10^12 under a gap
+failure, then uses one exact rational logarithm certificate and 44 integer
+cases. This is an application of the published theorem, not a new
+verification grade for its proof. Its conductor gap applies to all positive
+2^A-3^k with k>=2; its cycle corollary additionally uses positive ordinary
+states and literal unit offset.
+
+[[../wiki/theory/g0_cycles/unit_support/L10642_matched_exponent_one_separation/_index|L10642's matched exponent-one separation]]
+uses the additive real Corollary 2.3 with degree at most four, heights
+32,32,8 and C_1(3)<=2^38 to bound both odd indices below 10^22 for
+5<=g<100000. Exact continued-fraction certificates close that finite range;
+a separate integer divided-difference construction handles larger g.
+This consumption adds no independent verification of Matveev's proof.
+
+[[../wiki/theory/g0_cycles/unit_support/L10643_proportional_junction_finite_bound/_index|L10643's uniform proportional-junction bound]]
+uses three nonzero additive forms: one in a field of degree at most four,
+one over Q, and one in a quadratic field. The forms control the indices,
+both core exponents and the dyadic exponent, respectively, using
+C_1(3)<=2^38 and C_1(4)<=2^44. The integer prime-to-3 core and
+proper-index hypotheses supply the rational form's nonvanishing.
+[[../wiki/theory/g0_cycles/unit_support/L10644_two_pell_calibrations/_index|L10644's two complete numerical classifications]]
+use degree at most four and height bounds 18,18,12 to obtain a global
+index ceiling before exact rational reduction. Both are author-recorded
+specializations of the published theorem, without reconstructing or
+independently verifying its internal proof.
+
+[[../wiki/theory/models_computation/moving_height_blocks/L9753_first_power_crossing_pays/_index|L9753 uses Corollary 2.3 to separate the first native power crossing from its carry allowance]].
+Its specialization is n=2,D=1,kappa=1, logarithms ln2,ln3, coefficients
+A,-T, height parameters 1,2 and B*=max(A,T). It uses
+ln|A ln2-T ln3|>-2^33(1+ln B*), together with a separate exact finite
+height bridge. The application checks the printed coefficient parameter,
+corollary hypotheses and rational-integer height conventions on pages
+1218,1219,1226. It imports the published theorem and does not reconstruct
+its proof or claim independent verification of the application.
+
 [[../wiki/theory/models_computation/tao_power_rate/L1170_effective_entry_bound/_index|The two-entry depth inequality]]
 applies Corollary 2.3 over Q to D log 2-N log 3+log(q/h), omitting the
 third logarithm when q=h. It uses the B-star option and the bound
@@ -307,3 +346,18 @@ this specialization on 2026-10-30; the imported proof remains unverified.
 The [[../wiki/research/spine_potential/g2_prime_top_density_kill_l528/source_divisor_exchange/price_constraints|source-exchange price discussion]]
 also uses Corollary 2.3 with one variable rational base to bound the necessary
 relative nonnative core. Neither application supplies an orbit recurrence.
+
+[[../wiki/theory/g0_cycles/L10887_strongly_separated_three_cluster_projection/_index|The strongly separated three-cluster deduction]]
+uses Corollary 2.3 (2.6) directly at this card's statement-level qualification.
+It specifies the real logarithms of 2,3,R over Q, proves nonvanishing by
+ternary valuation, and uses B*=max(|p|,q,1); R=1 uses two logarithms.
+Its conclusion is conditional on that bound, and does not accept or
+reconstruct the source proof or use the secondary multiplicative carrier.
+
+[[../wiki/theory/g0_cycles/L11482_conditional_long_mixed_word_exclusion/_index|The conditional long mixed-word exclusion]]
+uses the rational real specialization of Corollary 2.3 with its B-star option
+and the weaker constant 2^(6k+20), for k=2 or 3. The nonzero form is
+(r+j)log 3-d log 2+log((2^e-1)/(2^f-1)). Primitive exponents are bounded
+logarithmically in r, giving a finite cutoff followed by an exact interval
+and congruence reduction. This is a conditional statement-level use, with
+no source-proof acceptance or reconstruction.

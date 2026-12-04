@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T18:06:11Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence for source-clock selection
@@ -68,3 +68,5 @@ The universal algebra in L10256–L10258 is proved on their claim pages;
 these finite tests are refutation tests of its interfaces and examples, not
 an independent review or an infinite-source exclusion certificate. No cached
 success output supplies mathematical standing.
+
+`util/README.md` describes the files in `util/`.

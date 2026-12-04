@@ -1,10 +1,10 @@
 ---
 name: research/models_computation/nonlinear_divisibility_reserves/joint_energies
-desc: "Information returns exclude two-energy recovery; adjacent-profile and Q2 repairs retain natural lower bounds but lack all-input payment."
+desc: "Lossless core normalization pays every halving edge; a native counterexample refutes the paired finite-fit list, leaving complete-profile and finite-window payment open."
 tags: []
 sources: []
 created: 2026-10-28T12:55:00Z
-updated: 2026-10-28T17:57:18Z
+updated: 2026-10-29T02:54:22Z
 ---
 
 # research/models_computation/nonlinear_divisibility_reserves/joint_energies
@@ -18,6 +18,8 @@ updated: 2026-10-28T17:57:18Z
 [[research/models_computation/nonlinear_divisibility_reserves/joint_energies/failure_analysis|failure_analysis]]: Exact obstructions separate monotone profiles, two-energy recovery and arbitrary separable readouts from the open information repairs.
 
 [[research/models_computation/nonlinear_divisibility_reserves/joint_energies/information_refinements|information_refinements]]: Exact information and separability obstructions leave Q2 and adjacent-profile coupling open; a local product pays an infinite creation domain.
+
+[[research/models_computation/nonlinear_divisibility_reserves/joint_energies/odd_core/_index|odd_core/]]: Lossless halving normalization isolates all-input odd-core payment; the signed finite-fit list fails natively, while complete-profile and finite-window repairs remain open.
 
 [[research/models_computation/nonlinear_divisibility_reserves/joint_energies/switch_arithmetic|switch_arithmetic]]: A fixed-switch height theorem, exact incoming/outgoing constraints and integer clock payment leave switch-uniform lower bounds open.
 
@@ -73,7 +75,20 @@ additional moment or adjacent-profile interaction. The
 
 ## Live construction and its exact gap
 
-Two [tested repairs](information_refinements.md) remain open. One adds
+The [odd-core construction](odd_core/_index.md) pays all halving edges by
+the identity S(2^b m)=b+F(m). L9916 proves this normalization loses no
+existence. Its remaining inequality is F(m)>=F(U(m))+w(m), where U
+is the actual complete odd/even run. L9917's total natural signed
+paired-profile formula has a global quadratic floor and passes 334
+retained core inequalities, including the cores required by all 191
+packet edges; those inputs participated in construction. However,
+[[theory/models_computation/L9924_paired_reserve_counterexample/_index|the same list fails globally at 541->203]].
+The [[research/models_computation/nonlinear_divisibility_reserves/finite_windows/_index|finite-window construction]]
+has a total natural formula and an exact open tail comparison. General
+complete-profile recovery remains open; another larger finite fit is
+not an all-height certificate.
+
+The broader [information repairs](information_refinements.md) remain open. One adds
 Q2 and natural mixed pieces [v0 H^2 Q0+v1 H Q1+v2 Q2+v3 H^4]_+.
 The other uses natural-valued A(f)+sum g(H,h,P_h,P_(h+1)). Its finite
 2231-coefficient prototype pays 2792 compressed edges and 6482 native

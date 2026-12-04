@@ -6,15 +6,16 @@ desc: |
   zero triples; a uniform signed block bound and the H2 bridge remain open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T14:40:00Z
-updated: 2026-10-27T15:02:25Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Selected-zero matchings and signed ternary blocks
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/cross_scale_counts/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/cross_scale_counts/selected_zero/band_selection/_index|band_selection/]]: Geometric labels permit a weaker pair contraction while preserving
+every occupied zero band; the uniform carry bound and H2 bridge are open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/cross_scale_counts/selected_zero/evidence/_index|evidence/]]: Complete CRT reconstruction, literal triples, fixed phase assignments
 and native controls check the finite scope of the selected-zero route.
@@ -100,3 +101,27 @@ without the stronger uniform local assertion.
 The [re-runnable evidence](evidence/_index.md) reconstructs complete CRT
 cylinders, checks literal triples and preserves native controls. It
 neither enlarges an orbit census nor treats residues as independent.
+
+## An occupied-band consumer and a guarded repair
+
+The
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/cross_scale_counts/selected_zero/band_selection/_index|geometric-band construction]]
+retains the original full windows but counts occupied separated labels.
+L4967 proves conditional pair and triple consumers. The pair rate cancels
+a growing mixed-zero charge of the triple rate, while the geometric labels
+pay for its weaker contraction. The new allowance A J concerns the number
+of labels, not the largest band B. L4968 states that open arithmetic input;
+it does not follow from L4963 or from restricting its count.
+
+Native surviving phases refute automatic smallest-band death. Restricted
+word switches also lose real-interval or current-depth compensation.
+Restoring every legal current state repairs the tested two- and three-digit
+blocks, but summing over every guarded history family with one block choice
+remains open. The new evidence preserves complete words and regenerates
+the finite families.
+
+L4965 gives precise implications between all-band counts and ordinary
+run lengths, with different constants. L4966 rules out only a specified
+bounded exact streaming carry model. Neither supplies a frame-exhaustion
+argument. The original all-band suppliers remain open, as does the separate
+unrestricted-H2 obligation.

@@ -5,16 +5,20 @@ desc: "Affine transfer, exact comparison costs, a uniform resonant-support theor
 tags: []
 sources: []
 created: 2026-10-28T11:54:18Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Coherent short-interval occupancy and its remaining moment estimate
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/_index|..]]
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/actual_carriers/_index|actual_carriers/]]: A slow-beat comparison yields all-offset bounds for near-return clusters; complete-support coverage and the original source supplier remain open.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/evidence/_index|evidence/]]: Deterministic transfer enumeration, exact moving-window extrema and moments, spectral diagnostics, and original-source controls.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/moment_tests|moment_tests]]: Higher moments certify a local bound where variance does not; an explicit causal model prevents deriving the needed estimate from the one-point law.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/resonance_components|resonance_components]]: Closed Fourier moments, a vector carry model and a finite sufficient condition narrow the actual short-window problem without asserting its uniform input.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/weighted_repair|weighted_repair]]: Exact detuning and period costs, together with a Fourier sufficient condition whose all-support tail remains open.
 
@@ -52,3 +56,9 @@ coherent moments, or the full weighted Fourier tail, with rotation and
 higher-order resonance costs retained. The independent hardest gap is
 still S2. Binary arbitrary-source amplification and general-H2 extraction
 remain separate even after the finite source exclusion L9445.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/resonance_components|The direct maximum and finite Fourier reduction replace the moment hypothesis by a weaker sufficient input]].
+The one-relation and progression models pay complete sets of Fourier terms,
+but the complete actual-clock comparison is open. The binary source-height
+target is retained separately in
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/integer_defects/binary_exclusion_gap|the explicitly priced GE_bin account]].

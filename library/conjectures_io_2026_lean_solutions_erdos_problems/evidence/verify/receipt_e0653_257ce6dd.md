@@ -6,7 +6,7 @@ desc: |
   empty environment, on 2026-10-13: passed, with the axioms propext,
   Classical.choice and Quot.sound and the task's statement unchanged.
 created: 2026-10-14T02:00:00Z
-updated: 2026-10-14T02:00:00Z
+updated: 2026-12-04T00:17:29Z
 ---
 
 ***
@@ -43,8 +43,8 @@ comes from conjectures-validator commit
 renames, a restatement of the removed `isProbabilityMeasure_map` (Mathlib PR
 #42322) and one binder type. The target's statement is unchanged, and no
 `sorry` was introduced. The diff quotes the reserved solution file, so it is
-held privately beside that file; a reader rebuilds the port from the held diff,
-which the driver applies.
+not held; the driver applies it where it is present, and a reader without it
+rebuilds the port from the changes listed here.
 
 **Command.** [replay.sh](../util/replay.sh)
 `WORKDIR 257ce6dd-e3e5-4169-9d7e-2811092977ca`, which builds `Challenge` and

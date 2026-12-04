@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L7897]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T03:34:50Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/unit_support/L7899_smooth_spread_rigidity
@@ -55,3 +55,5 @@ The proposition is complete at author standing. The
 [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/block_normalization|global normalization gap]]
 remains outside the local-window theorem; no source-forced cycle or
 prime-rank excess follows from it.
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/block_norms_and_family_census|A report uses the criterion at a unit offset to show where a norm bound for block words stops, and gives the same rigidity for blocks that need not begin with an odd step]];
+that argument is not derived there and has no tier.

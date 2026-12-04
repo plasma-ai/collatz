@@ -5,7 +5,7 @@ desc: "Portable integer and rational checks for endpoint payment, shifted-cycle 
 tags: []
 sources: []
 created: 2026-10-27T17:05:33Z
-updated: 2026-10-27T17:05:33Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for the source budget
@@ -27,3 +27,5 @@ The seven helpers reconstruct 310 endpoint systems, 90 grid comparisons, six int
 All large cycle cuts use closed integer counts; the largest completed halving prefix checked directly has length 512. Runs are single-threaded. All finite tests have their explicit scopes; the proofs of L4819-L4821 supply the infinite reasoning. Neither these tests nor a successful repository gate proves L4822.
 
 The same-source bank helpers and formal marking generators are imported from their existing corpus homes. The witness checker receives freshly computed scale records in memory, never reading a success cache.
+
+`util/README.md` describes the files in `util/`.

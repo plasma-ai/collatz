@@ -4,7 +4,7 @@ desc: "Exact solver-free verification of five rational carry-potential infeasibi
 tags: []
 sources: []
 created: 2026-10-26T21:06:12Z
-updated: 2026-10-26T21:06:12Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/L5531_local_carry_potential_obstruction/evidence
@@ -32,3 +32,5 @@ or floating-point calculation is used. The same obligations run under
 The result concerns only the five finite local-potential systems in
 L5531. The checker does not establish exact reachability of the local
 language or exclude arbitrary global carry invariants.
+
+`assets/README.md` describes the files in `assets/`.

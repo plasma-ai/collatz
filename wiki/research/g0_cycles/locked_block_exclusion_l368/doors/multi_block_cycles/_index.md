@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-20T11:37:31Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles
@@ -49,7 +49,12 @@ richer than a rotation class, and the coprimality proposition would have
 to hold across all of it. An in-block cycle has ~0.58q falling runs; a
 two-block cycle interpolates toward the Hercher-side geometry, so any
 success here bites directly into the residual class from the opposite
-side to the m-graded window instruments.
+side to the m-graded window instruments. On the three-band class a
+computation reports that the coprimality proposition fails
+([[theory/g0_cycles/L368_locked_block_exclusion/_index|L368's Roadmap has the reported figures]]),
+so on that class the endgame would have to show that the determinant
+does not divide the numerator. The computation is not in the
+repository, and no second reader has read it.
 
 **A first-return induction that fails.** An attempted way to reach
 arbitrary excursions is to normalize each odd point x in [M,8M)

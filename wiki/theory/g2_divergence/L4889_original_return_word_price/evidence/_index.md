@@ -5,7 +5,7 @@ desc: "Complete finite histories, inverse record trees, fixed loop families, ori
 tags: []
 sources: []
 created: 2026-10-28T08:38:29Z
-updated: 2026-10-28T08:38:29Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact original preparation and return-word checks
@@ -45,3 +45,5 @@ tree fails the retained completeness check. Ordinary histories have a
 prove no divergent ordinary orbit or infinite H1/H2 occurrence.
 The universal divisibility and valuation assertions use the written proof.
 The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/variable_gap_original_preparations|research argument]] states each control's logical role.
+
+`util/README.md` describes the files in `util/`.

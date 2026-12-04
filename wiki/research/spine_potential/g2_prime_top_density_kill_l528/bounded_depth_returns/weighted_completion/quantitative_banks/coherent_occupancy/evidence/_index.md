@@ -5,7 +5,7 @@ desc: "Deterministic transfer enumeration, exact moving-window extrema and momen
 tags: []
 sources: []
 created: 2026-10-28T11:54:18Z
-updated: 2026-10-28T12:08:07Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact coherent occupancy evidence
@@ -45,3 +45,5 @@ retained assets under `research/spine_potential/g2_prime_top_density_kill_l528/b
 within the repository. Cached output is never a premise. The infinite
 arguments remain on L4575--L4579 and the research pages; finite checks do
 not establish a uniform growing-support estimate or L528.
+
+`util/README.md` describes the files in `util/`.

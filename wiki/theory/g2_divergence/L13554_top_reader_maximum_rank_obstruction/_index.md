@@ -35,7 +35,7 @@ depends_on:
   - L5348
   - L5983
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-03T06:29:43Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction
@@ -186,6 +186,9 @@ L5983 supplies that on fair words the run of a fixed automaton leaves
 its transient states after a vanishing share of the digits and uses
 each edge of a bottom component at its stationary frequency; it is
 used through its statement, in its case of one digit.
+L13542 is context and not a dependency: the statement writes out
+the two inequalities in full and only names them as (ii) and (iii)
+of L13542, and the proof uses no result of L13542.
 
 ## How to verify
 

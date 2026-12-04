@@ -4,7 +4,7 @@ desc: "Guarded negative-template return blocks give closed unit outputs on expli
 tags: []
 sources: []
 created: 2026-10-27T23:00:00Z
-updated: 2026-10-27T23:01:52Z
+updated: 2026-10-28T10:35:19Z
 ---
 
 # research/models_computation/finite_binary_carry_surgery/negative_template_returns
@@ -15,11 +15,23 @@ updated: 2026-10-27T23:01:52Z
 
 [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/chart_calculus|chart_calculus]]: Exact affine negative-template charts, cyclic type conservation, finite-catalogue limits, and original-source resonance guards.
 
-[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/evidence/_index|evidence/]]: Exact block guards, finite cyclic controls, minimum certificates, first-exit tests and literal splice witnesses.
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/cyclic_guards_and_expansion|cyclic_guards_and_expansion]]: A synchronous pointwise obstruction and exact cyclic divisor law delimit source-carry and expanding-chart maximum returns.
+
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/evidence/_index|evidence/]]: Exact cyclic guards, height inequalities, denominator censuses, all-exponent pair tests, and literal control witnesses for negative-template returns.
+
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/guarded_coincidences/_index|guarded_coincidences/]]: Native negative-template coincidences give a complete changed-clock control and literal unit guards; universal source occurrence and cyclic attachment remain open.
 
 [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/prefix_minimum_calculus|prefix_minimum_calculus]]: Prefix and endpoint inequalities certify complete negative-template returns; a native -1 language also gives strict whole-maximum descent.
 
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/prime_content_returns|prime_content_returns]]: Fixed slope content permits guarded maximum descent and denominator cancellation while a denominator-divisor obstruction still limits universal selection.
+
 [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/return_blocks|return_blocks]]: Reciprocal odd clocks and three source windings give two fully closed negative-template substitutions with strict minimum descent.
+
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/source_selection/_index|source_selection/]]: Exact first-crossing obstructions and conditional cyclic averaging, with original-source guards, full height controls and an open occurrence problem.
+
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/supplier_controls|supplier_controls]]: Exact minimum certificates, smooth-core separation and original-source first-exit guards delimit the missing universal return supplier.
+
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/template_pivots|template_pivots]]: Integer pivots prove three-run local descent and uniform two-winding descent for arbitrary negative rational templates; source coverage remains open.
 
 [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/type_and_minimum_barriers|type_and_minimum_barriers]]: An exact one-period extremum, a finite rational denominator obstruction, and ordinary-minimum guards delimit the return-block supplier.
 
@@ -37,23 +49,34 @@ universal selection step remains open.
 1. Choose a nonterminal positive integer cycle with least whole maximum.
    This extremal choice is valid if any counterexample exists.
 2. On that one original cycle, choose guarded charts
-   F(x)=v+(3^r/2^h)(x-v), allowing negative r,h, native negative phases,
+   F(x)=v+c*(3^r/2^h)(x-v), with fixed positive c coprime to six,
+   allowing negative r,h, native negative phases,
    changed output words, and unequal local source/output clocks.
    **Open:** a source-dependent rule must supply compatible choices
    around the whole cycle. Separate admissible residue lifts do not join.
 3. Require exact word identities and physical parities, including the
-   cyclic boundary. Closed chart identities preserve the total length
-   and odd count of the chosen source traversals. The
+   cyclic boundary. An identity-only closed chart chain preserves the
+   total length and odd count of the chosen source traversals. The
    [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/chart_calculus|chart calculus]]
    proves this implication, positivity after closure, and nonterminality
-   from the original ordinary source's positive excess.
+   from the original ordinary source's positive excess. Actual-point
+   chart switches have instead the
+   [[theory/models_computation/L8437_guarded_coincidence_clock_balance/_index|exact switch-excess ledger]];
+   their cumulative budget must keep output excess positive, or a
+   separate faithful terminal-input recovery must be proved.
 4. Prove every output row is below the original whole maximum.
    [[theory/models_computation/L8420_negative_one_return_descent/_index|L8420]]
-   supplies this step, including all joins, on the native -1 return
-   language. **Open:** height control for arbitrary compatible returns.
+   supplies this step, including all joins, on one native -1 return
+   language. The fixed-content and expanding languages below supply further
+   complete conditional instances. **Open:** height control for arbitrary compatible returns.
 5. The resulting smaller nonterminal cycle contradicts minimality.
-   This deduction is complete once steps 2 and 4 hold. It is not a
+   This deduction is complete once steps 2 and 4 and the applicable
+   nonterminality condition in step 3 hold. It is not a
    proof that they hold universally.
+
+The [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/guarded_coincidences/_index|source-conditioned coincidence sketch]]
+retains a complete changed-type offset control and actual unit guards.
+Universal source occurrence and compatible cyclic attachment remain open.
 
 A separate version chooses a cycle of least minimum. Five further
 languages provide strict minimum descent, with their complete cyclic
@@ -112,18 +135,71 @@ three-block window at source 42827 with source minimum 847 and output
 minimum 953. A longer neighboring-block argument is not refuted by that
 finite-window witness.
 
-The native -1 buffer has a concrete extension to test. The exact return
+The [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/prefix_minimum_calculus|six-zero/seven-zero union]] has full
+cyclic guards and both extrema decreasing under H=(x-1)/2. It still excludes
+the factor 111100 from its source language. A different content class is
+needed for the complete R return.
 
-    10100000001101 -> 00011101000100
+[[theory/models_computation/L8422_prime_content_maximum_returns/_index|L8422]]
+gives two complete maximum languages with fixed contents 53 and 1349. The
+second changes a rational denominator from 551 to 29. The
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/prime_content_returns|denominator-divisor analysis]] states the
+remaining obstruction and why choosing a slope after supplying an output
+cycle is not source selection.
 
-has source/output maps (243x+23741)/16384 and (243x+3800)/16384 under
-H(x)=(x-1)/2. Its pure rational source has minimum 319/16141 and output
-minimum 475/16141, so an unconditional rational minimum claim fails.
-Its suffix 1101 still gives the output endpoint (27m+7)/32 when m is
-the long-zero-run minimum. Full guards and height bounds for its union
-with the proved return, and coverage of all ordinary-source exits,
-remain to be established. The identity and rational failure are exact
-first tests, not an additional proved source language.
+[[theory/models_computation/L8423_source_carry_maximum_return/_index|L8423]]
+selects content 721 from the source carry at -37. Two actual incoming blocks
+pay its denominator 729. This closes the odd guard and whole-height argument
+on another explicit N/P language.
+
+[[theory/models_computation/L8424_expanding_negative_one_returns/_index|L8424]]
+uses F=(5x+1)/4, two infinite return families and two additional blocks.
+The complete R word is now accepted at a suitable phase: its whole maximum
+decreases even though its minimum increases. Future source peaks, including
+across joins, pay the expanding chart. The
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/cyclic_guards_and_expansion|synchronous pointwise obstruction]]
+explains why comparing every output row to its synchronized source row
+cannot replace this argument.
+
+The live next link is original-source selection of content, phase and a
+complete compatible return decomposition. A nonterminal ordinary minimum
+does give an integral F=(5x+1)/4 starter below its second source odd peak.
+But the input 43 disproves control of its entire output by its first source
+excursion. A return or a stronger global bound remains necessary. The
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/supplier_controls|exact supplier controls]] retain the surviving
+first-exit classes, complete finite denominator certificates, and the limits
+of run-count induction. No tested fixed content is supplied universally.
+
+The same negative phases also give a direct integer-pivot argument.
+[[theory/models_computation/L8425_negative_template_three_run_exclusion/_index|L8425 excludes the entire family of at most three negative-template runs with zero connectors]],
+with unbounded prefix lengths and windings, under L328's published
+logarithm input. The
+[[research/models_computation/finite_binary_carry_surgery/negative_template_returns/template_pivots|pivot recurrence]]
+retains arbitrary connectors and the unresolved unbounded-run step.
+[[theory/models_computation/L8427_negative_template_local_descent/_index|L8427 gives a local first-crossing descent theorem]]
+on the same three-run class.
+[[theory/models_computation/L8426_negative_rational_template_descent/_index|L8426 permits arbitrary negative rational cores with at least two full windings]],
+followed by a partial winding and a contracting zero tail. It keeps
+the source an ordinary integer and preserves the unit offset; its
+period and internal-run count are unrestricted. These conditional
+local languages still require an original-source coverage argument.
+
+
+## Source selection and complete cyclic averaging
+
+The [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/source_selection/_index|source-selection analysis]]
+identifies the unstructured first-crossing comparison with the coefficient
+stopping-time conjecture and retains counterexamples to coarse-window
+and monotone-guard shortcuts. Its cycle-minimum restriction is equivalent
+to cycle exclusion; no strictly weaker keystone is inferred.
+
+[[theory/models_computation/L8429_paired_word_cycle_surgery/_index|Paired-word cyclic surgery]]
+pays the original-source divisor and every output height for a changed-word
+grammar at clocks one and three. Its
+[[theory/models_computation/L8430_paired_word_winding_obstruction/_index|period obstruction]]
+blocks repeated windings as a universal supplier. An overlapping-phase
+first test gives a separate continuation outside that serial obstruction;
+the general ordinary-unit source supplier remains open.
 
 ## Controls and evidence
 
@@ -132,7 +208,7 @@ unit source supplies every factor of two or three and every join.
 Native 3x-1 cycles through 5 and 17 remain as sign-reversed templates;
 their strict unit inequalities fail. Multiplier five fails the ternary
 constant identities, retaining its native cycles through 13 and 17.
-Rational cycles through 19/5 and 5/7 keep their denominators; their
+Rational cycles through 19/5 and 5/7 remain rational controls; their
 integer numerators have scaled offsets. Terminal repeats have excess
 zero and are excluded only using the complete ordinary source's
 positive excess.

@@ -4,7 +4,7 @@ desc: "Exact checks for quadratic coordinates, signed transport, phase-gap repai
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:58:51Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/primitive_parity_bridge/evidence
@@ -81,3 +81,6 @@ not independent verification and not a universal ordinary-cycle exclusion.
 The proofs of L2380, L2381, L2382, L2385 and L2389-L2392 carry their universal quantifiers;
 finite examples do not certify those arguments. The ordinary-source selector
 needed for the parity bridge remains open.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

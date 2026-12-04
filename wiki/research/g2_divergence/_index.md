@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T08:22:06Z
+updated: 2026-12-04T03:54:25Z
 ---
 
 # research/g2_divergence
@@ -44,6 +44,14 @@ witness, the forced-phase procedure -- and the Tao consumption map,
 axiom compliance, and grade boundary locating what almost-all results
 consume. Obstruction: class-A statistics (Ax1-Ax3) are sign-blind,
 and no input up to Tao grade (Ax1-Ax5 with Tao's conclusion) bounds B.
+
+[[research/g2_divergence/band_residence/_index|band_residence/]]: Reports on how long consecutive values of one orbit of the 3x + 1 map
+can stay in bands of width eight, or below a ceiling under H1, around
+the claims L13504, L13569 and L13495. Without H1 the count of L13504
+cannot reach the square root at width eight, and the pages say where
+each later count stops. Under H1 the exponent of L13495 can be lowered
+strictly. Each report has its argument and is not derived here; no
+report has a tier.
 
 [[research/g2_divergence/bx/_index|bx/]]: The bx family, the backward-explosion (BX) line: backward-tree growth
 in class-A members with the BX package (for genuine T, the backward
@@ -189,19 +197,13 @@ radii; the research places L172 against the literature and carries
 L180's open doors. Open: an analytic input distinguishing divergent
 from convergent orbit series.
 
-[[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984 (no positive shortcut orbit has upper odd density one,
-the growth ceiling below log(3/2)): held links L982 and L983, the
-words the corpus excludes, the surviving density-one words with
-unboundedly many runs per bit-length window, seven methods with
-post-mortems, the base mismatch behind the log_2 3 and 0.9463...
-thresholds, which the unbalanced pairs of L3964 and L10444 pass on
-arithmetic ramps, and reformulations through Rozier's hypothesis, Mazur's
-predecessor theorem and the finite game of L13506. The best floor
-proved for the even steps is the squared logarithm of L13534, which
-is the reach of its argument. The uniform linear form has five
-equivalent open forms (L13535), and the starts with few even steps
-are counted, in an interval and at one endpoint (L13536). No link
-toward the target moved.
+[[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984: no positive shortcut orbit has upper odd density one,
+the growth ceiling below log(3/2). This page has the target and its
+uniform form, the sketch with its held links and its one gap, the
+table of the words already excluded, a paragraph on each page of the
+folder (the surviving class, and the methods tried with the reason
+each stops), what would reopen the target, and the next attacks. No
+link toward the target has moved.
 
 [[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
 KL counting machinery of density exponents: the KL-Count interlock,

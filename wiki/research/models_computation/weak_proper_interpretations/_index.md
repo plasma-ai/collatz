@@ -4,16 +4,20 @@ desc: "Weak proper numeral values, a general length-plus-counter obstruction, an
 tags: []
 sources: []
 created: 2026-10-26T16:30:00Z
-updated: 2026-12-01T02:13:10Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/models_computation/weak_proper_interpretations
 
 [[research/models_computation/_index|..]]
 
+[[research/models_computation/weak_proper_interpretations/affine_growth_boundaries|affine_growth_boundaries]]: Periodic finite numerals, residue phases, uniform expansion and orthogonal drift give exact filters without a general affine classification.
+
 [[research/models_computation/weak_proper_interpretations/affine_search/_index|affine_search/]]: Optional affine discovery searches; exact accepted witnesses live with their claims.
 
 [[research/models_computation/weak_proper_interpretations/arithmetic_compression|arithmetic_compression]]: Ternary-valuation suppression gives exact odd weakness, but every finite dyadic discounted even closure fails.
+
+[[research/models_computation/weak_proper_interpretations/arithmetic_continuations/_index|arithmetic_continuations/]]: Actual carry variance, literal readout-kernel identities and conditional expanding boundaries leave precise construction tests open.
 
 [[research/models_computation/weak_proper_interpretations/bounded_defect_and_support|bounded_defect_and_support]]: Finite lattice and sparse min-plus exclusions, their exact failed shortcuts, and the construction boundary.
 
@@ -41,6 +45,10 @@ the exclusion of the displayed strict-row-growth criterion.
 
 [[research/models_computation/weak_proper_interpretations/matrix_construction|matrix_construction]]: Signed matrix construction outside the full-algebra and complex two-state exclusions, with its exact invariant-cone gap.
 
+[[research/models_computation/weak_proper_interpretations/necklace_boundaries|necklace_boundaries]]: Odd-period padding and singular-group counterexamples delimit necklace rigidity; compact normalized quotients give a conditional persistent-prefix exclusion.
+
+[[research/models_computation/weak_proper_interpretations/necklace_checks/_index|necklace_checks/]]: Exact finite controls for singular constant-radius semigroups, odd-period padding, cyclic block frequencies and actual numeral transport.
+
 [[research/models_computation/weak_proper_interpretations/positive_core_reading/_index|positive_core_reading/]]: Focused independent reading of the positive-core carry obstruction,
 retaining the finite-phase profile, stable-image and rank-one arguments,
 exact stress tests, and the examined extraction.
@@ -50,6 +58,8 @@ exact stress tests, and the examined extraction.
 [[research/models_computation/weak_proper_interpretations/signed_affine_construction|signed_affine_construction]]: Signed affine states make properness structural; the construction is excluded through dimension three, and the four comparison invariants and full odd slack remain open from dimension four.
 
 [[research/models_computation/weak_proper_interpretations/sparse_support_geometry|sparse_support_geometry]]: Support and monomial-lane exclusions leave 175 specified profiles that would need weighted clock and phase comparisons on this route; L8281 excludes every profile without them.
+
+[[research/models_computation/weak_proper_interpretations/tilted_segments/_index|tilted_segments/]]: Exact tilted finite-segment inequalities, a positive-cone arithmetic estimate, and separate readout, normality and signed-growth gaps.
 
 [[research/models_computation/weak_proper_interpretations/transfer_barriers/_index|transfer_barriers/]]: Exact transfer obstructions, failed counting shortcuts, and a weighted clock-and-phase route that L8281's exclusion of the floored counters does not need.
 
@@ -79,6 +89,11 @@ alone does not construct a mixed-word interpretation.
 | Signed affine W=L+norm(z)^2 is proper | Immediate | Same actual maps must satisfy every weak edge |
 | Bounded odd powers; translation odd map and cyclically invertible zero map | Excluded at author standing, L8283 | Other spectral and singular cases remain |
 | Nilpotent and finite-period zero maps | Specified exclusions, L8284/L8285 | Period-three nonquadratic readouts remain open |
+| Subsequence states through degree four | Excluded, L8287 | Individual unipotence does not imply the degree bound |
+| Unipotent odd map with zero rank at most one, or state dimension at most two | Excluded, L8288/L8289 | Higher-rank nonidempotent maps remain |
+| Unipotent odd map and idempotent zero map | Specified exclusions, L8290/L8294 | A remaining construction needs dimension at least four and nonmaximal odd degree |
+| Orthogonal linear parts | Commuting, planar and three fixed pairs excluded, L8295 | Tail-only shared-drift inference is false, L8296 |
+| Periodic transport and expanding layers | Qualified rate comparisons and reductions, L8297/L8298 | General rigidity and the required uniform bounds remain open |
 | Four actual companion-state invariants for a signed affine map in dimension at most three | Excluded at author standing, L13518 | None within its statement; one adversarial reading is on record |
 | Four actual companion-state invariants for a surviving affine map in dimension at least four | **Open** | Supply maps, initialization, closed sets and full even/odd inequalities, or extend the exclusion |
 
@@ -106,6 +121,13 @@ expanding eigenvalue on the reached span, and a pair whose linear parts
 have bounded products is excluded. From dimension four the construction
 is open: critical nontranslation odd maps with unbounded products, and
 other singular zero actions, remain outside the exclusions there.
+
+The
+[[research/models_computation/weak_proper_interpretations/affine_growth_boundaries|affine growth boundaries]]
+retain actual residue visibility, singular-mode counterexamples, and the
+quantitative hypotheses of the expanding reductions. Higher-dimensional
+lower-degree projections, nonidempotent singular zero maps, and general
+noncommuting critical pairs still need a construction or a new argument.
 
 The [[research/models_computation/weak_proper_interpretations/counter_phase_completion|counter phase argument]]
 closes the L+p_0 format independently of the qualified support reductions.

@@ -2,8 +2,10 @@
 name: research/g0_cycles/shared_integer_values/literal_matching/source_sign
 desc: Exact source and displacement identities, conditional cyclic sign transport, and the remaining uniform comparison.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/g0_cycles/shared_integer_values/literal_matching/source_sign
 
 ***
 

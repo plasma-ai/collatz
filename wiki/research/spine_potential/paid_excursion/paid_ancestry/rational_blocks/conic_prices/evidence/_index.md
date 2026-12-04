@@ -5,7 +5,7 @@ desc: "Exact replay of single-vector slabs, quotient transport, positive periodi
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T16:46:16Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Conic-filter evidence
@@ -63,3 +63,6 @@ they do not assert optimality or absence of other vectors.
 The proof pages supply the general arguments. These finite checks
 confer author evidence only, no asymptotic upper bound, no infinite
 native exclusion and no independent verification tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

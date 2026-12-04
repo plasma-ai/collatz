@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T09:14:54Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-04T02:11:22Z
 ---
 
 # theory/g1_tower/L13495_h1_residence_exponent
@@ -209,6 +209,48 @@ what the proof would give under a hypothesis that is not known to hold
 for any orbit, not a result about orbits. Section 7 of the proof page
 derives it.
 
+**Reported: quadratic residence from few shallow weight-1 records.**
+*Report, not derived here.* No second reader has read the argument;
+only its author's text stands behind it.
+[[research/g2_divergence/band_residence/l13495_records_words_finite_lemma|A research page gives the argument, in its section on shallow weight-1 records]].
+With `D^mu_t = max_{h >= 0} (mu d_(t+h) - h)`, as in section 7 of the
+proof page, call
+
+    e^mu_t = D^mu_t + 1 - D^mu_(t+1)
+
+the **drop** at time t. It is at least 0 and at most `1 + mu`. It is
+positive exactly when `mu d_t > mu d_(t+h) - h` for every `h >= 1`,
+and t is then a **strict record** of weight mu. For an interval I of
+N times and an integer `r >= 1` put
+
+    Z^mu_r(I) = (1/N) sum of e^mu_t over the t in I with d_t < r.
+
+The report is about a divergent orbit satisfying H1.
+
+- **A necessary condition.** If intervals `I_i` of lengths
+  `N_i -> infinity` have all their values at most `C N_i^2`, for a
+  fixed C, then `liminf_i Z^1_4(I_i) >= 0.03052533...`.
+- **A sufficient condition.** If
+  `limsup_{N -> infinity} sup_b Z^1_4([b, b + N)) <= 0.030`, then
+  `R_n(X) <= X^(0.4994746675... + o(1))`, so the quadratic statement
+  holds for the orbit. It is enough that the strict records of weight
+  1 with `d_t <= 3` have upper Banach density at most 1.5 percent,
+  because each drop is at most 2.
+
+The sufficient condition is weaker than H1_mu at `mu = 1`, under which
+only finitely many strict records of weight 1 have depth at most 3.
+The report has the same two statements at weight `6/5` and depths
+below 10, with the constants `0.00073059...` and 0.0006. It also has
+two limits. On the formal word of section 9 of the proof page, with
+cells that hold no four consecutive ones, the mean of the drops of
+weight 1 at depths at most 3 is `0.17165157...`, above 0.030; so H1
+for words does not give the sufficient condition. And there are
+positive integers whose orbits reach 1 and hold windows, as long as
+wished, with pd depths as large as wished and with these shallow
+drops; so no rule that reads a finite window can derive the
+sufficient condition from H1. The corpus has no proof that H1 implies
+the sufficient condition.
+
 **Where the argument stops.** The quadratic statement is open. Section 8
 of the proof page states a finite lemma about the integers in
 `[1, 2^B]`, with no orbit hypothesis. It tests each such x against
@@ -223,6 +265,10 @@ holds for all `B >= B_0`. The proof page shows that the lemma would
 imply the quadratic statement. The lemma is open, and it could be false.
 It fails
 for every `B < 205`, so `B_0` is needed, and eta must not depend on B.
+Two reported remarks on the proof page, not derived there, say that
+any eta of the lemma is at most `0.08974...`, by an explicit family of
+passing integers, and that the formal word of section 9 is not the
+parity word of a positive integer.
 
 **How to verify.** Read [_proof.md](_proof.md): three lemmas that hold
 on every orbit, a price bound in which H1 is used once, and a collision
@@ -250,6 +296,21 @@ theorem is rerun.
   `R_n(X)/sqrt(X) -> 0`. Open. This claim gives the exponent s*, above
   1/2; the remark shows that the same proof gives an exponent below 1/2
   under H1_mu for `mu < mu*`, a hypothesis stronger than H1.
+  Reported, not derived here:
+  [[research/g2_divergence/band_residence/strict_saving_under_h1|a research page reports that under H1 the exponent s* can be lowered by a positive amount of unknown size]],
+  and that the count behind that saving, which bounds four collision
+  probabilities one by one, gives no exponent below
+  `(4 s* - 3/5)/3 = 0.56913423...`, so that count cannot reach 1/2.
+  A second reader judged that both statements stand; they are not
+  claims.
+  Also reported, not derived here:
+  [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|a report on the affine rigidity lead turns the quadratic statement into an upper bound for one Fourier coefficient of the binary digits of a confined segment]].
+  If the statement fails on an orbit, the first cosine coefficient of
+  the digits of its odd values differs between the low digit ranks
+  and all the ranks by at least `(2 alpha - 3)/4 = 0.04248...`, in the
+  part that a second reader judged correct, and by at least
+  `0.11352...` in a sharper part that no second reader has read. No
+  upper bound below either is proved on segments of orbits.
 - [ ] The finite lemma of section 8 of the proof page, with the
   quantifier "there exist `eta > 0` and `B_0` such that for all
   `B >= B_0`". Open, and it could be false; the proof page shows that

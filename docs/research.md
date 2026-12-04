@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-12-02T10:26:52Z
+updated: 2026-12-04T03:30:00Z
 ---
 
 # research
@@ -318,6 +318,21 @@ moves or renames a shelf, or rewrites the opening of its `desc`, updates that
 row in the same change, and the page's `find` command lists the shelves to check
 it against.
 
+A statement that a page's author did not derive is filed as a **report** on a
+research page, never as a claim. A report gives the statement exactly, in the
+page's notation, and the argument as its source gave it, complete enough to be
+checked without the source. Its standing says that the statement is reported and
+not derived here, and what stands behind it: who wrote the source text and who
+read it, by role and model; whether that reader is independent of the writer;
+how far this page's author read the text (the statement alone, the statement
+with named steps of the proof, or the whole); and that no record is filed and
+the report has no tier. A figure from a computation is reported as computed,
+with whether its program is in the repository and whether it was run again. A
+page of reports ends by saying what its reports do not give. A report becomes a
+claim card only as [[anatomy]] "Collatz-specific" states.
+`wiki/research/g2_divergence/growth_ceiling_l984/reported_obstructions.md` shows
+the form.
+
 A sentence that says a question is open, or that no claim or method on file
 decides it, is a claim about the corpus, and is written with the search that
 supports it: the terms searched, where, and the date of the search. The search
@@ -326,7 +341,15 @@ since a research page can settle a question on a published theorem without a
 claim of its own. It goes by the object's own formulas, in every notation the
 corpus uses for it and across every area, not by the area or the method of the
 page that asks. It is run again whenever the page is edited. A change that files
-a claim also corrects the pages that call its question open.
+a claim also corrects the pages that call its question open. From the repository
+root,
+`git grep -lF -e '<term>' -- wiki/lemmas.md 'wiki/research/*.md' 'wiki/theory/*.md' 'library/*.md'`
+lists the pages that hold a fixed string in those places; `-c` in place of `-l`
+counts the matching lines of each, and `-iE` in place of `-F` takes a regular
+expression without regard to case. A claim card that calls its statement new to
+the corpus records the same search, under the lead "The search behind "new"" in
+its section on what was on file, and says whether a search of the literature was
+run.
 
 The Collatz conjecture has resisted the known methods, and solving it will take
 a breakthrough. Every attack on the conjecture or one of its sub-problems works

@@ -1,10 +1,10 @@
 ---
 name: research/g0_cycles/trace_integrality/segment_filters/evidence
-desc: "Exact replay of centered substitution, full-D filters, balanced windows and complete positive-cone counterexamples."
+desc: "Exact replay of centered substitution, full-D signed filters, complete positive-cone failures and scoped balance counterexamples."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T10:29:46Z
+updated: 2026-10-28T11:33:09Z
 ---
 
 # research/g0_cycles/trace_integrality/segment_filters/evidence
@@ -21,7 +21,7 @@ From the repository root, run:
 uv run --no-sync python -O wiki/research/g0_cycles/trace_integrality/segment_filters/evidence/main.py
 ```
 
-The default executes all thirteen checking modules sequentially. Allow
+The default executes all sixteen checking modules sequentially. Allow
 five minutes and four GiB. Dependencies are Python, SymPy and the
 repository tools. All arithmetic is exact integer or rational, inputs are
 fixed words or the explicitly stated finite domains in the helpers, and
@@ -74,7 +74,28 @@ check consumes it. No cached success is accepted.
   all full-vector identities replayed. It does not exhaust arbitrary
   signed words outside that union family.
 
-The signed K=34 witness word is printed in L2670's refutation. Its
+* `balance_limits.py` checks every same-cell mechanical projection of
+  the six specified sources, bounded-spread examples and the n=4,16,64
+  no-adjacent-one family. It exhausts the 201-word balanced-neighborhood
+  repair at K=30: ten integral strict targets, none with a full-safe
+  virtual filter. Decimal logarithms are diagnostics, not certificates.
+* `signed_profiles.py` reconstructs the complete K=30 source and virtual
+  identities, factors the full bad inverse denominator, proves the
+  lifted-root and unit-factor inputs, and compares the full coefficient
+  signature with both polynomial congruences on all 1024 legal boundary
+  profiles. It reconstructs all seven strict targets, every full filter,
+  cofactor and literal row, and excludes every zero-union representation.
+  The two-change word and its exact sparse polynomial identity determine
+  the displayed witness without any saved coefficients.
+* `profile_controls.py` exhausts the stated fixed-radius prefix profiles
+  of the actual minus, negative and five-map cycles. It also reconstructs
+  the (306,485) rational balance counterexample, checks every row and all
+  306 mechanical intercepts, and proves B<11/10 with exact rational
+  inequalities. The written no-adjacent-one family proof is uniform in n;
+  the finite replay is not used to infer its infinite quantifier.
+
+The signed K=34 witness word is printed in L2670's refutation and the
+signed K=30 two-change witness is printed in L2672's proof. Their
 coefficients are uniquely reconstructed by the full polynomial quotient,
 so the retained word and source determine them without a saved output.
 The K=26 period-13 target and both complete positive-cone failures are

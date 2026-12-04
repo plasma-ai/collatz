@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/evidence
@@ -220,9 +220,11 @@ a verdict.
 
 ## Invocation
 
+From the repository root:
+
 ```sh
-python3 main.py --quick   # every check, period-control cap 20,000
-python3 main.py --full    # period-control cap 200,000
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/evidence/main.py --quick   # every check, period-control cap 20,000
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/planted_sunit_avoidance/evidence/main.py --full    # period-control cap 200,000
 ```
 
 Measured runtime on the repository host is about 3 s quick and 9 s full,

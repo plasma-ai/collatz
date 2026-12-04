@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:29:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L309_tower_forge/evidence
@@ -19,5 +19,5 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green. Runtime < 1 s
+From the repository root, run `uv run --no-sync python wiki/theory/g1_tower/L309_tower_forge/evidence/main.py` (or `--quick`); exit 0 = green. Runtime < 1 s
 in both modes.

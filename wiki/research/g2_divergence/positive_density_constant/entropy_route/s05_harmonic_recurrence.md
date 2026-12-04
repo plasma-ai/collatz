@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T22:38:09Z
-updated: 2026-12-02T22:38:09Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/positive_density_constant/entropy_route/s05_harmonic_recurrence
@@ -19,8 +19,8 @@ updated: 2026-12-02T22:38:09Z
 
 **Section 5: A harmonic-mean recurrence for the whole information profile.** This is one section of
 [[research/g2_divergence/positive_density_constant/entropy_route/_index|the entropy route to an explicit density constant]]. The
-index page states the standing of the whole argument, author-recorded and not
-independently reviewed, and says which page holds each numbered equation and
+index page states the standing of the whole argument, author-recorded and
+reviewed claim by claim, and says which page holds each numbered equation and
 theorem.
 
 The single-scale recurrence above uses only one lower bound for every ratio in a

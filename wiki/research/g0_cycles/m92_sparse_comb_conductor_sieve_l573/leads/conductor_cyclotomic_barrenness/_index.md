@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:25:00Z
-updated: 2026-10-07T21:11:25Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/conductor_cyclotomic_barrenness
@@ -98,8 +98,7 @@ the accessible 2-side, and none doubly-structured up to order 1200.
 Not an exclusion instrument -- it excludes instruments, not integers --
 and its cost ~ 0 against a whole speculative lane deleted.
 
-## The power-residue forced-class law (folded in; independent
-## convergence of two survey legs, both verified at 17218217)
+## The power-residue forced-class law (folded in; independent convergence of two survey legs, both verified at 17218217)
 
 From g = 2^s 3^r with g^K == 2 and g^A == 3 mod every p | Delta: for
 every d | K, 2 is a gcd(d, p-1)-th power residue mod p, and for every

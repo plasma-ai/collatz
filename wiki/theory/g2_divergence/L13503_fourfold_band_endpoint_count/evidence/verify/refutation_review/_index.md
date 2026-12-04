@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T01:32:53Z
-updated: 2026-11-30T01:34:45Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review
@@ -81,7 +81,15 @@ contract texts they were given, in the claim's folder
 `evidence/assets/refutation_review/`. The premise text is kept there
 under `subject/premises/` with `.txt` added to its name, so that its
 links, which are written for the library, are not read as links of this
-folder; its text is unchanged.
+folder; its text is unchanged. The two hand-off messages that opened
+the reviewer's and the grader's sessions are not kept; the grade names
+them `handoff_reviewer.md.txt` and `handoff_grader.md.txt`, and the
+report names the first. The grade records what they carried: the
+reviewer's held
+only reading rules, the location of the frozen checkout, the run
+commands and the rules for working on the machine, with no mathematics
+and no verdict; the grader's held reading rules, run commands and the
+fact on which section 2.3 of the grade rules.
 
 **What the record establishes.** Clauses (a), (b) and (c) survived the
 review, as theorems conditional on the published theorem: no

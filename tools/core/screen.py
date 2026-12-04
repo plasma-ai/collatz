@@ -30,7 +30,14 @@ from pathlib import Path
 from wiki.core import format
 
 import tools.core.files
-from tools.constants import DOCS_DIR, LEDGER_FILE, MATH_DIR, STANDING_FILE, WIKI_ROOTS
+from tools.constants import (
+    DOCS_DIR,
+    LEDGER_FILE,
+    MATH_DIR,
+    STANDING_FILE,
+    TOOLING_PATHS,
+    WIKI_ROOTS,
+)
 
 __all__ = [
     'Admission',
@@ -433,7 +440,7 @@ def run_screen(
         # cross-root link is reported on the root that holds the linking page,
         # so an untouched root can carry a candidate's break), reflint, and
         # display-gate always; the
-        # pytest runs on tools/, tests/, or root Python configuration changes;
+        # pytest runs on a touch of a tooling path (TOOLING_PATHS);
         # pre-commit runs on any touch its configuration covers (the
         # converter's sidecars and canonicals, the evidence records and lean/
         # apart from its README and gate scripts stay out); a lean/ touch is
@@ -452,8 +459,9 @@ def run_screen(
         if r3.returncode:
             c6_fail.append(f'display-gate: {_failure_detail(r3)}')
         if any(
-            p.startswith(('tools/', 'tests/')) or p in ('pyproject.toml', 'uv.lock')
+            p == tooling or (tooling.endswith('/') and p.startswith(tooling))
             for _, p in changed
+            for tooling in TOOLING_PATHS
         ):
             r4 = _run_tool(
                 'python',

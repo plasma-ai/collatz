@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-28T05:21:12Z
+updated: 2026-10-28T18:34:19Z
 ---
 
 # research/g0_cycles/outside_cycle_mechanisms/unit_support_completion
@@ -25,6 +25,8 @@ updated: 2026-10-28T05:21:12Z
 [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/generation_limits|generation_limits]]: Exact selector tests, dense rejected products and contraction repairs locate the missing use of positive ordinary cyclic incidence.
 
 [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/joint_neighbor_budget|joint_neighbor_budget]]: Conditional joint-sign neighbor budgets, complete control cosets, and the remaining positive-cycle supplier.
+
+[[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_constraints/_index|junction_constraints/]]: Exact source barriers, guarded cubic operations and approximation tests for integral Pell junction separation.
 
 [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_separation|junction_separation]]: Exact mixed-index equality survives local screens; its quartic representation retains the missing ordinary integrality and cyclic conditions.
 

@@ -18,7 +18,7 @@ sources:
   doi:10.5281/zenodo.21340151, 25 pages.
 license: CC-BY-4.0
 created: 2026-11-25T08:35:25Z
-updated: 2026-12-01T09:38:34Z
+updated: 2026-12-04T02:17:36Z
 ---
 
 # Allikvere (2026): almost all Collatz orbits attain almost bounded values in natural density
@@ -125,6 +125,41 @@ corpus's verification rules.
 - **The clock's second term is needed.** With C_K = 0 and N_0 fixed, the
   share of odd N without a witness tends to one half in the reading's data.
 
+**The imports, as the reading lists them.** From one reading; not checked a
+second time. The reading opened neither Tao's paper nor Rhin's. Each
+statement below is given as the preprint uses it, and the last column says
+what the reading did with it. Equation and result numbers in the first table
+are those of Tao's paper as the preprint cites them. Pages are those of
+version 2.
+
+| No. | Statement as the preprint uses it | Where it is used | How the preprint treats it | The reading's check |
+| --- | --- | --- | --- | --- |
+| T1 | (1.7): `Syr^n(N) = 3^n 2^(-s) N + F_n(a)`, with s the sum of the entries of the tuple a and `F_n(a)` the sum over i of `3^(n-i) 2^(-a_[i,n])` | throughout | restated as its display (1) | elementary |
+| T2 | Lemma 2.1: `a^(n)(N)` is the only tuple a for which `Aff_a(N)` is an odd positive integer | pages 13 and 15 | cited without proof | tested by enumeration in small cases |
+| T3 | (1.10): total variation as a supremum over events | pages 13, 22 and 25 | cited without proof | standard |
+| T4 | Proposition 1.9: if `N mod 2^(n')` is within `O(2^(-n'))` of uniform on the odd classes, and n' exceeds 2n by a fixed factor, then `a^(n)(N)` is within `O(2^(-c_1 n))` of `Geom(2)^n` | page 11 | cited without proof | not checked |
+| T5 | Definitions (5.1) `n_0 = floor(log x/(10 log 2))`, (5.2) `m_0 = floor((α - 1) log x/100)`, (5.9) the interval `I_y`, (5.10) the range of M between `e^(-log^0.7 x) (4/3)^(m_0) x` and `e^(log^0.7 x) (4/3)^(m_0) x`, and (5.11) the set `A^(n)` | Section 6 | quoted, with (5.11) not written out | (5.11) recalled from memory as the condition that each block sum `a_[i+1,j]` is within `log^0.6 x` of `2(j - i)` |
+| T6 | (5.12): the valuation event has probability `1 - O(log^(-10) x)`, and `Geom(2)^(n')` lies outside `A^(n')` with probability `O(exp(-c log^0.2 x))` | pages 11 and 13 | cited without proof | follows from the preprint's Lemma 2.1 and from T4 |
+| T7 | (5.13) to (5.15): on the valuation event `Syr^j(N) = N e^(-dj + O(log^0.6 x))` and `T_x(N) = log(N/x)/d + O(log^0.6 x)`, with `d = ln(4/3)` | pages 12 and 24 | cited without proof | derived again by the reading |
+| T8 | Lemma 5.3: `3^(n-m_0)` times the sum of `1/M` over the M in `E'` with `M = X mod 3^(n-m_0)` is `O(1)` | pages 16, 17 and 18 | cited without proof | the two consequences that the preprint uses were derived again |
+| T9 | Proposition 5.2 | not used | proved again as the preprint's Proposition 6.2 | checked |
+| T10 | Section 6: the event (6.2) with (6.3) `P(E^c) = O(n^(-B))`, the stopping time k, the ranges (6.5) and (6.7) to (6.8), (6.12), and Corollary 6.3, that each residue comes from at most one tuple | pages 6 to 8 | the definitions and Corollary 6.3 cited without proof, the Fourier argument run again | injectivity derived again when the upper coefficient of the range (6.7) to (6.8) exceeds 0.603 |
+| T11 | Section 7.1, Lemma 7.2 and Proposition 7.3: given the pair sums `b_j`, the conditional expectation of `χ(X_n)` is at most `exp(-ε^3 W_n)` in modulus, where `W_n` counts the j with `b_j = 3` at a white point, and the expectation of that bound is `O_A(n^(-A))` uniformly in ξ not divisible by 3 | pages 5 and 6 | cited without proof | not checked |
+| T12 | (1.22), (1.23), (1.27) and (1.29): the definitions of `Geom(2)`, `Syrac` and `Osc`, and the fact that `Syrac(Z/3^n)` reduces modulo `3^m` to `Syrac(Z/3^m)` | Sections 2 to 4 | used as definitions | the reading computed the law modulo 9 exactly from the preprint's definition: weights 8, 16, 11, 4, 2, 22 over 63 at the residues 1, 2, 4, 5, 7, 8; it compared them with Tao's values from memory |
+| T13 | The iteration of Section 3 | not used | run again in the preprint's Sections 7 and 8 | checked |
+
+| No. | Statement as the preprint uses it | Source the preprint names | How the preprint treats it | The reading's check |
+| --- | --- | --- | --- | --- |
+| R1 | The absolute value of `x_0 + x_1 log 2 + x_2 log 3` exceeds `H^(-7.616)` for integers `x_0, x_1, x_2` with H large, where H is the larger of the absolute values of `x_1` and `x_2` | Rhin, Progr. Math. 71 (1987), pages 155 to 164 | cited without proof | from memory only |
+| R2 | An effective irrationality measure is finite | Baker (1975) and Fel'dman (1968) | cited without proof; not needed once R1 is given | none |
+| K1 | The Erdős–Turán inequality | Kuipers and Niederreiter, Chapter 2, Theorem 2.5 | cited without proof | standard |
+| K2 | Koksma's inequality | Kuipers and Niederreiter, Chapter 2, Theorem 5.1 | cited without proof | standard |
+| S1 | Stirling's formula | Petrov (1975), Chapter VII, named as an alternative | proved again in the preprint | checked |
+
+The reading took on trust T4, T11, the exact form of the definitions in
+T5 and T10, R1, K1 and K2. It derived again T7, T8, T9, T13 and the
+injectivity part of T10, although the preprint cites them.
+
 A later reader should open Tao's Sections 6 and 7 and Rhin's paper, and read
 Lemma 6.3 and the remainder bounds of Section 6.2 a second time.
 
@@ -143,9 +178,10 @@ Proposition 8.1, the proofs of Theorem 1.3 and Corollary 1.4, Lemma 8.2 and
 Remark 8.3), page 27 (Section 9 and the Note added) and page 29 (the
 disclosures and references). Section 7 of version 2 (pages 22–24) was
 followed in the text layer only. Sections 3–6, which carry the Fourier,
-mixing, equidistribution and first-passage estimates, were not read in
-either version beyond the introduction's summary of them, and no proof is
-verified here.
+mixing, equidistribution and first-passage estimates, were not read for this
+digest in either version beyond the introduction's summary of them; the
+independent reading under "Checks on record" went through them in version 2.
+No proof is verified here.
 
 **Results.**
 
@@ -249,8 +285,10 @@ rate for a different event from its own;
 time near (3/log(4/3)) log n, shorter than Corollary 1.4's clock, so neither of
 the two implies the other. The result pages give the reason for each comparison.
 
-**Bearing on the corpus.** No corpus page consumes the paper, and its hooks
-are prospective. Like
+**Bearing on the corpus.**
+[[../wiki/theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525
+is conditional on Theorem 1.3, which it uses as stated]]. The paper's other
+hooks are prospective. Like
 [[mazur_2026_natural_density_log_time/theorem_1_1|Mazur's Theorem 1.1]],
 Theorem 1.2 and Corollary 1.4 concern thresholds tending to infinity, so
 they do not reach the constant-threshold bad set of

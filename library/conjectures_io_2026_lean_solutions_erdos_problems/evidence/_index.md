@@ -6,7 +6,7 @@ desc: |
   repository's pinned toolchain; the solution files themselves are fetched by
   URL.
 created: 2026-10-14T02:00:00Z
-updated: 2026-10-14T01:39:13Z
+updated: 2026-12-04T00:17:07Z
 ---
 
 # Evidence for the kernel replays of sixteen Conjectures.io solutions
@@ -22,7 +22,7 @@ kernel from an empty environment; all sixteen passed.
 `verify/` keeps one receipt per record and the kernel replay program
 `Replay.lean`, `util/replay.sh` is the driver, and `assets/` holds its exact
 inputs: the record and pin tables and the formal-conjectures ports to the pinned
-toolchain; a solution file's own port is held privately beside it. There is no
+toolchain; a solution file's own port quotes that file and is not held. There is no
 `main.py`. A replay needs elan, network access and dedicated machine time, so it
 is run by hand, one record at a time, with `util/replay.sh`. No solution file is
 held here; each is fetched from Conjectures.io by the URL its receipt names.

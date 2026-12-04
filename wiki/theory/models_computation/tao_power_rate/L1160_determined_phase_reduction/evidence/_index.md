@@ -5,7 +5,7 @@ desc: Global binary blocks, counterexamples, independent positive-word sums, and
 tags: []
 sources: []
 created: '2026-10-24T15:44:18Z'
-updated: 2026-10-24T15:50:50Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for the determined-phase reduction
@@ -45,3 +45,5 @@ bound and recurrence is given in that account.
 These are author-level exact finite checks of
 [[theory/models_computation/tao_power_rate/L1160_determined_phase_reduction/_index|the reduction's identities and examples]]. They do not
 establish an all-level exponential bound or independently review its proof.
+
+`assets/README.md` describes the files in `assets/`.

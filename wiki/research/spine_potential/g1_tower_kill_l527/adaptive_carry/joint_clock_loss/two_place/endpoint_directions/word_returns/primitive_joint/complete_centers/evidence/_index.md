@@ -4,7 +4,7 @@ desc: "Portable exact replay and exhaustive convergent/divisor enumeration check
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:16:23Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/complete_centers/evidence
@@ -64,3 +64,5 @@ beam described on the representation page. Its proposals also go only to
 output/. It is not a proof of actual-word realizability or a universal
 bound and is not required for the claimed finite minima. None of these
 computations proves the cofinal supplier, U, PC_h(b), or L527.
+
+`util/README.md` describes the files in `util/`.

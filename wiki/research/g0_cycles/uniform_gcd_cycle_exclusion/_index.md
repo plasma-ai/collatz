@@ -4,7 +4,7 @@ desc: "An editable uniform cycle-exclusion sketch using admissible carry operati
 tags: []
 sources: []
 created: 2026-10-24T10:53:50Z
-updated: 2026-10-25T02:43:02Z
+updated: 2026-12-04T02:53:16Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion
@@ -12,6 +12,14 @@ updated: 2026-10-25T02:43:02Z
 [[research/g0_cycles/_index|..]]
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/additive_norm_representatives/_index|additive_norm_representatives/]]: Exact additive norm certificates, the original-order ideal minimum, a repeated-word obstruction, and the open uniform primitive-word selector.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/block_norms_and_family_census|block_norms_and_family_census]]: Two reports, not derived here. A norm bound for the denominator of a
+word made of blocks of one cell is positive only when the numerators
+of the blocks lie in a narrow band, and a word of unequal blocks that
+is a cycle in the positive integers lies outside that band, by L7899
+and by a direct argument. A census of 7,894 cycles of the maps 3x + q
+with q <= 4999 separates the cycles with least element below q from
+those above. The census was not rerun.
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/certificates|certificates]]: S-integer cycle certificates: weighted-pair and bounded-positive-mass obstructions, exact repeat packing, and the missing arithmetic covering input.
 
@@ -41,6 +49,10 @@ number of blocks, establish a complete proof of L526, or refute every
 Diophantine cycle method. The small-block and motif exclusions import
 L328's qualified effective logarithm estimate; the proper-prefix theorem
 imports Levin's published theorem with its stated noneffective constant.
+
+[[research/g0_cycles/uniform_gcd_cycle_exclusion/block_norms_and_family_census|A page of reports, not derived here, has a norm certificate on words made of blocks of one cell with the place where it stops, and a census of the cycles of the maps `3x + q`]].
+Those reports are not author-recorded results of this folder and have
+no tier.
 
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/additive_norm_representatives/_index|The
 additive-norm argument]] constructs exact original-order representatives

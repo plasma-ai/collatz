@@ -40,7 +40,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T16:45:00Z
-updated: 2026-10-07T21:08:59Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion
@@ -203,6 +203,37 @@ conclusion and the evidence's branch leg are unchanged.
   (open on the ledger: candidate proof awaiting its own audit; inputs
   L328 and L372 at their ledger standing; letter-invalid above
   magnitude 1, so cycle-vacuous there).
+
+*Reported as an unchecked draft, not derived here.* A working text
+draws a corollary from
+[[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519 (tier 0), which bounds the longest repeated factor of a cycle word by its largest state]].
+Its hypotheses, as the text states them: `gcd(n, K) = 1`, and `w'` is
+a letter-valid word obtained from a rotation of the balanced word of
+the cell `(n, K)` by D seam moves at distinct seams. Its conclusions:
+the longest repeated factor of `w'` has length at least
+`(n - 4D)/(D + 1) - 2`; the largest state of `w'` is at most twice
+that of the balanced word; and so, with L328, `2^n - 3^K` of either
+sign does not divide `rho(w')` whenever
+`D + 1 <= n / (14.3 log2 n + 16)`. At `D = 2` that would cover the
+letter-valid two-defect words of this claim from the level `(65, 41)`
+on. None of it is checked. The text quotes from memory the count of
+factors of a balanced word, on which the first bound rests. It
+sampled the two bounds on a few words and proved neither. Its
+definitions of the balanced word, of a seam move and of letter
+validity were not compared with those of this claim. No second reader
+has read it.
+
+- [ ] A report, not derived, has the last conclusion of that draft
+  with a proof by a repeated factor and a height bound:
+  [[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on the denominator floor has the statement, its proof as reconstructed by a second reader, and a comparison of its definitions with those of this claim on four points]].
+  The reconstruction has its own count for the repeated factor, and it
+  replaces the draft's bound on the largest state, which it shows to
+  be false. Among the convergent cells the condition at `D = 2` first
+  holds at `(485, 306)`, the level 7, and not at `(65, 41)`. If the
+  statement stands and the four points are the whole dictionary, it
+  excludes the letter-valid two-defect words at every convergent level
+  `j >= 7`; that page claims neither. It covers no formal word and no
+  level below 7, and no one has read the reconstruction.
 
 ## Research
 

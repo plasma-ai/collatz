@@ -54,3 +54,9 @@ The [[../wiki/research/g2_native_remainder/transported_defects/arithmetic|correl
 retains the source-prefix residue and real-tail interval together. Its
 uniform dyadic scaling obstruction explains why that repair does not meet
 the stated small-interval hypothesis; it proves no binary-source exclusion.
+
+The
+[[../wiki/research/models_computation/native_quotient/_integer_survivors|signed native-survivor analysis]]
+uses the same width comparison only to diagnose a proposed transfer. Its
+integer repetition theorem is re-derived directly; this interval theorem
+is not used as a positive-survivor exclusion premise.

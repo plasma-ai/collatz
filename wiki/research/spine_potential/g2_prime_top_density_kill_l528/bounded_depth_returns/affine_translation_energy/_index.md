@@ -7,10 +7,8 @@ desc: |
   inequality, whose uniform arithmetic bound remains open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-26T07:07:59Z
-updated: 2026-10-27T09:49:46Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Full affine counts and the diagonal energy obstruction

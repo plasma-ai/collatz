@@ -2,7 +2,7 @@
 name: research/models_computation/finite_binary_carry_surgery/negative_template_returns/prefix_minimum_calculus
 desc: "Prefix and endpoint inequalities certify complete negative-template returns; a native -1 language also gives strict whole-maximum descent."
 created: 2026-10-27T22:25:00Z
-updated: 2026-10-27T23:01:52Z
+updated: 2026-10-28T01:35:28Z
 ---
 
 # research/models_computation/finite_binary_carry_surgery/negative_template_returns/prefix_minimum_calculus
@@ -161,3 +161,36 @@ They do not prove that every ordinary source admits enough compatible
 return blocks to close. That universal supply statement remains open.
 
 The local finite checks and their limits are described in [[research/models_computation/finite_binary_carry_surgery/negative_template_returns/evidence/_index|the evidence page]].
+
+## Union of the six-zero and seven-zero returns
+
+The extension P7=10100000001101 -> U7=00011101000100 has the complete
+following-one guard x=10353 mod 32768. Its maps are
+(243x+23741)/16384 and (243x+3800)/16384, so T_U7 H=H T_P7.
+The guard representative follows the output word; increasing it by
+32768 increases H(x) by 16384, preserving all fourteen output parities.
+Both P6 and P7 begin and end with one, as does N, so arbitrary cyclic
+concatenations supply every endpoint guard, including the last one.
+
+For P7 every output prefix after H is a*t+b with a<1, and the largest
+threshold b/(1-a) is 277/101, below its guard representative. Thus every
+output P7 row is below its source block start. For P6 the corresponding
+threshold is 343/71. N outputs H(t)<t. This gives strict whole-maximum
+descent for the complete N/P6/P7 language.
+
+The source minimum inside P_z, z=6 or 7, is the row after 101 followed
+by z zeros, namely (9t+7)/2^(z+3). The remaining suffix 1101 gives
+output endpoint (27m+7)/32<m for ordinary m>=3. An N run strictly
+increases its source rows, while a P endpoint exceeds its block minimum,
+so a global source minimum occurs at one of these marked P rows.
+The union therefore has both extrema decreasing. Closed type conservation
+and the original unit source's positive excess give a nonterminal output;
+positive carry and multiplier below one give positivity.
+
+The pure P7 rational minimum instead increases from 319/16141 to
+475/16141, below the minimum threshold. The complete rational words
+N^9 P7 and N^10 P7 have minima above 7/5 and both extrema decrease.
+This does not prove ordinary integrality of those rational examples.
+The extension still forbids the factor 111100, since a run of at least
+four ones must exit into the beginning 101 of a P block. It does not
+supply the twenty surviving minimum-prefix classes in general.

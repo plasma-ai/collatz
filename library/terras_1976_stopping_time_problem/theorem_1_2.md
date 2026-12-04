@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T01:29:51Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # terras_1976_stopping_time_problem/theorem_1_2
@@ -25,8 +25,8 @@ printed p. 241, PDF page 1, right half.
 checked by the author against page images. In [[terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|the separate source-fidelity review]],
 a separately commissioned reader found no required source-fidelity correction
 to the frozen extraction. The source proofs and consumer standing were not
-audited. The attribution references to L47, L379, L6000, L10429 and L7778
-under "Proof pointer and use" are not part of that review's frozen extraction
+audited. The attribution references to L47, L379, L6000, L10429, L7778 and
+L7950 under "Proof pointer and use" are not part of that review's frozen extraction
 and change none of its statements or source locations.
 
 ## Conventions
@@ -118,6 +118,11 @@ and
 [[../wiki/theory/models_computation/pair_trace/L7778_realizer_harmonic_transport/_index|L7778's realizer lifts]],
 Theorem 1.2 with Corollary 1.3 is an attribution reference; these claims
 re-derive the bijection.
+
+For
+[[../wiki/theory/models_computation/L7950_subrecord_word_complexity/_index|L7950's parity-cylinder injectivity]],
+Theorem 1.2 is an attribution reference; that claim derives the congruence
+directly for its odd multipliers and signs.
 
 For
 [[../wiki/theory/models_computation/L47_survival_sturmian_cocycle/_index|L47's encoding bridge (iii)]],

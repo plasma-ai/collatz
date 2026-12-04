@@ -43,7 +43,7 @@ status: proved
 tier: 0
 depends_on: [L13523, L13528, L5432, L13522]
 created: 2026-12-01T15:01:01Z
-updated: 2026-12-01T18:16:43Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/spine_potential/L13529_core_above_floor_slope
@@ -113,8 +113,10 @@ most `7/16` of a gap per term.
   `D_tau(h) <= 6300 h^2 2^((1 - I tau) h)`, with
   `I = 1 - H_2(3/5) = 0.0290494...` So `d_tau <= 1 - I tau`, which is
   `0.98547...` at the half floor.
-  [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 lowers the bound at the half floor]]:
-  `d_(1/2) <= 0.9739`.
+  [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531 lowers the bound at the half floor]]
+  to `0.9739`, and
+  [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537 lowers it to `0.96446`]]:
+  `d_(1/2) <= 0.96446`.
 
 The first term of the bound in (b) is conditional on
 [[theory/models_computation/moving_scale_hubs/L5432_boxed_floor_mod243/_index|L5432]]
@@ -259,8 +261,8 @@ core above their own floor: at least `2^((21/32)(1 - tau) h)` of them.
 **What must not be concluded.**
 
 - **L527 is not proved.** The hypothesis of clause (a) is open, and so
-  is every bound for `d_tau` below `1 - I tau`, and below the `0.9739`
-  of L13531 at the half floor.
+  is every bound for `d_tau` below `1 - I tau`, and below the `0.96446`
+  of L13537 at the half floor.
 - **The zero counts decide nothing.** `D_tau(h) = 0` for every
   `h <= 40` because no start below `2^40` has 16 odd terms per bit
   before its first 1. The claim concerns starts with more.
@@ -285,3 +287,7 @@ To raise the standing: an independent review of sections 3 to 6 of the
 proof page. To use the claim: prove
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530]],
 or an upper bound for `d_(1/2)` below `21/64`.
+
+Towards
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: the claim
+concludes it from either of those two, and does not use it.

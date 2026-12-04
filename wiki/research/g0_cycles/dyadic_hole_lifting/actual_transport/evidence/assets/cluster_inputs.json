@@ -1,0 +1,229 @@
+{
+  "provenance": "Exact witnesses from the declared literal-source comparison windows; source words are in literal_inputs.json and residual_inputs.json.",
+  "descent": [
+    {
+      "source": "long",
+      "labels": [
+        [
+          0,
+          144
+        ],
+        [
+          1,
+          145
+        ]
+      ],
+      "clusters": [
+        [
+          0,
+          1
+        ],
+        [
+          144,
+          145
+        ]
+      ]
+    },
+    {
+      "source": "long",
+      "labels": [
+        [
+          0,
+          144
+        ],
+        [
+          2,
+          146
+        ]
+      ],
+      "clusters": [
+        [
+          0,
+          2
+        ],
+        [
+          144,
+          146
+        ]
+      ]
+    },
+    {
+      "source": "large_low",
+      "labels": [
+        [
+          0,
+          7784
+        ],
+        [
+          1,
+          7785
+        ]
+      ],
+      "clusters": [
+        [
+          0,
+          1
+        ],
+        [
+          7784,
+          7785
+        ]
+      ]
+    },
+    {
+      "source": "large_low",
+      "labels": [
+        [
+          0,
+          7784
+        ],
+        [
+          2,
+          7786
+        ]
+      ],
+      "clusters": [
+        [
+          0,
+          2
+        ],
+        [
+          7784,
+          7786
+        ]
+      ]
+    },
+    {
+      "source": "long",
+      "labels": [
+        [
+          0,
+          144,
+          146
+        ],
+        [
+          9,
+          148,
+          150
+        ]
+      ],
+      "clusters": [
+        [
+          0,
+          9
+        ],
+        [
+          144,
+          146,
+          148,
+          150
+        ]
+      ]
+    },
+    {
+      "source": "large_low",
+      "labels": [
+        [
+          1,
+          7784,
+          7799
+        ],
+        [
+          2,
+          7784,
+          7799
+        ]
+      ],
+      "clusters": [
+        [
+          1,
+          2
+        ],
+        [
+          7784,
+          7799
+        ]
+      ]
+    },
+    {
+      "source": "long",
+      "labels": [
+        [
+          9,
+          153,
+          283
+        ],
+        [
+          5,
+          154,
+          284
+        ]
+      ],
+      "clusters": [
+        [
+          5,
+          9
+        ],
+        [
+          153,
+          154
+        ],
+        [
+          283,
+          284
+        ]
+      ]
+    },
+    {
+      "source": "large_low",
+      "labels": [
+        [
+          1,
+          7785
+        ],
+        [
+          8,
+          7797
+        ]
+      ],
+      "clusters": [
+        [
+          1,
+          8
+        ],
+        [
+          7785,
+          7797
+        ]
+      ]
+    }
+  ],
+  "relaxed_sign": {
+    "K": 306,
+    "labels": [
+      [
+        3,
+        145,
+        279
+      ],
+      [
+        11,
+        146,
+        280
+      ]
+    ],
+    "divisors": [
+      "1",
+      "1"
+    ],
+    "actual_units": [
+      "1/1944",
+      "1/48"
+    ],
+    "required_second_unit": "1/5832",
+    "delta": 1,
+    "beta": "-3753/16384",
+    "target": "3753/8192",
+    "scope": "literal source and primitive coefficients, but second unit is not its actual normalizer"
+  }
+}

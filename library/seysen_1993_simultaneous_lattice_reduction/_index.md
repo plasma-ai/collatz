@@ -1,13 +1,14 @@
 ---
 name: seysen_1993_simultaneous_lattice_reduction
+title: "Seysen (1993): Simultaneous reduction of a lattice basis and its reciprocal basis"
 desc: "Published simultaneous reduction bounds a lattice basis and its reciprocal basis; statement checked, proof not independently audited."
 tags: []
 sources: []
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T23:28:24Z
+updated: 2026-12-04T02:17:36Z
 ---
 
-# seysen_1993_simultaneous_lattice_reduction
+# Seysen (1993): Simultaneous reduction of a lattice basis and its reciprocal basis
 
 [[_index|..]]
 

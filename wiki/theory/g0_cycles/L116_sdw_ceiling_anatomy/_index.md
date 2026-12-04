@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T17:10:00Z
-updated: 2026-10-07T20:32:04Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g0_cycles/L116_sdw_ceiling_anatomy
@@ -95,6 +95,12 @@ weaker c* < 12.72). What no spread
 confinement can do is close the remaining window; part (C)
 quantifies that residual gap and names the only two inequality
 shapes that would close it.
+
+**The run condition on rational cycles.** A report says that the
+estimates use the run condition only as z_i + 1 >= 2^{k_i}.
+[[research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls|A report on the page of rational controls gives four cycles of positive rationals, with 2, 3, 4 and 6 runs, that have this inequality at every run start, are not cycles of integers, and satisfy K <= ((delta^m - 1)/(delta - 1)) log_2(z_min + 1)]].
+So an argument whose only arithmetic input is that inequality
+excludes none of those four cycles.
 
 **Provenance and constants.** The printed inputs are from the
 Simons-de Weger m-cycle theorem lineage (the paper's Lemma 4 /

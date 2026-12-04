@@ -24,8 +24,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-28T21:00:00Z
-updated: 2026-10-28T20:50:48Z
+created: 2026-10-28T20:50:48Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/nonlinear_supported_generation/L9118_positive_phase_mixture_descent

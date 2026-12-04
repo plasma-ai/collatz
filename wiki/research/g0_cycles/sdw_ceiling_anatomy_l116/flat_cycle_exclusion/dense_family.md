@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T19:44:28Z
-updated: 2026-11-29T10:07:53Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/flat_cycle_exclusion/dense_family
@@ -128,6 +128,9 @@ constructed family is needed or established here.
 with `floor(log2 K)` copies of the first circuit in place of about
 `sqrt K`, at cells whose quotient is reduced and is not a convergent,
 every member is flat and no point of it is an integer.
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|A report beside the tower-kill door builds, from the same two circuits, cycles that also pass the divisibility tests at any prescribed finite set of primes at every rotation, and reports a denominator bound for its large members from the inequality of L13519]].
+A second reader judged the first statement to stand; no second reader
+has read the denominator bound.
 
 The flat t=64 instance also tests a proposed structural bridge. It has
 4096 circuits of type A and 1677 of type B, so more than seventeen

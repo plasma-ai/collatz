@@ -75,7 +75,7 @@ depends_on:
   - L328
   - L343
 created: 2026-07-24T17:20:00Z
-updated: 2026-10-07T20:10:01Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap
@@ -202,6 +202,11 @@ the twin's inhabited cycle branch has occupants beyond {5, 7}.
   uniformly in j (tier 0 there, author-recorded); this claim's own
   census stays clean to j = 18, and the sparsity corollary's bound
   L*(j) is superseded by zero for j >= 3.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 

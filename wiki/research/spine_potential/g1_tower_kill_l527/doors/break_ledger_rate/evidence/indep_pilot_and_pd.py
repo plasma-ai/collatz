@@ -1,4 +1,4 @@
-"""Independent checks: (i) the scout's STRICT-regime pilot table,
+"""Independent checks: (i) the STRICT-regime pilot table of an earlier survey pass,
 (ii) the pd/clearance zero-access example (seed 94953).
 
 Strict regime (CENSUS.md's stated spec): g = 1, m' <= m, and

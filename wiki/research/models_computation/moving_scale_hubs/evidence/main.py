@@ -39,6 +39,15 @@ This portion is included in full and quick mode with the same finite domain.
 heavy-component reductions, exact scalar interval fits and their countertests.
 It uses only original sources below 4096; allow a few seconds. This fixed domain
 is also included in full and quick mode. It proves no uniform upper estimate.
+
+--residue-only checks exact shell/residue identities, finite Poisson equations,
+logarithmic-precision norm tests and complete root first-dip witnesses at A=512.
+It uses exact SymPy rational matrices and the original n<4096 paths. Allow one
+minute. Uniform suppliers are not verified.
+
+--credit-only checks complete first-coalescence banks, integer insertions and
+certified 5/3 prices on the same original sources below 4096. Complete tails
+are enclosed for every map. No uniform return or discrepancy bound follows.
 """
 
 from __future__ import annotations
@@ -65,6 +74,7 @@ from util import (
     exit_divergence,
     exit_partitions,
     exit_returns,
+    fractional_checks,
     graph,
     history_checks,
     maximal_checks,
@@ -76,6 +86,7 @@ from util import (
     primitive,
     repairs,
     residual_checks,
+    residue_checks,
     root_cap,
     selected,
     transport_checks,
@@ -137,6 +148,16 @@ def eventual_census(checker, q, c):
 def main():
     parser = evidence_parser(__doc__)
     parser.add_argument(
+        '--residue-only',
+        action='store_true',
+        help='Check the actual-source residue and root first-dip evidence.',
+    )
+    parser.add_argument(
+        '--credit-only',
+        action='store_true',
+        help='Check complete component credit and fractional-price certificates.',
+    )
+    parser.add_argument(
         '--pairs-only',
         action='store_true',
         help='Check complete pair potentials, finite-height reductions and exact counterexamples.',
@@ -188,6 +209,12 @@ def main():
     )
     args = parser.parse_args()
     checker = Checker()
+    if args.residue_only:
+        residue_checks.check(checker)
+        return checker.finish()
+    if args.credit_only:
+        fractional_checks.check(checker)
+        return checker.finish()
     if args.pairs_only:
         pair_checks.check(checker)
         return checker.finish()
@@ -226,6 +253,8 @@ def main():
     if args.transport_only:
         transport_checks.check(checker, args.quick)
         return checker.finish()
+    residue_checks.check(checker)
+    fractional_checks.check(checker)
     pair_checks.check(checker)
     for module in (exit_partitions, exit_returns, packet_schur, exit_divergence):
         module.check(checker)

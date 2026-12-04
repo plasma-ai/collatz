@@ -8,10 +8,8 @@ desc: |
   short-vector argument. The fixed-orbit arithmetic input remains open.
 tags: []
 sources: []
-research_state: blocked
-review_status: unreviewed
 created: 2026-10-21T07:33:41Z
-updated: 2026-10-26T08:32:37Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/run_end_reconstruction

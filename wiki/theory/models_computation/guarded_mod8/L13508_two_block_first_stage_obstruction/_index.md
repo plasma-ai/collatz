@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: ["L1201", "L1205", "L1209"]
 created: 2026-11-30T17:57:36Z
-updated: 2026-11-30T18:09:09Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/models_computation/guarded_mod8/L13508_two_block_first_stage_obstruction
@@ -182,7 +182,11 @@ falls with it.
   transports, with strictness as defined. It does not cover a
   certificate that drops or reorders transports, labels the letters
   by more context, uses another ordered algebra, or orients the
-  system differently.
+  system differently. *Reported, not verified by the corpus:* a
+  search for a certificate in max-plus with negative entries, in
+  min-plus, and with letters labelled by the value before them,
+  found none in the ranges tried;
+  [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page for the two block problems has the tables]].
 - **Not one block alone.** The proof uses both blocks: it pulls a
   fixed point of one back through the other. With either block rule of
   the first pair removed, the evidence finds an interpretation in

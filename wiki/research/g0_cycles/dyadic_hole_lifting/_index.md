@@ -4,7 +4,7 @@ desc: "An exact scale induction for positive integer cycles, with literal bounda
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-27T08:08:53Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/g0_cycles/dyadic_hole_lifting
@@ -12,6 +12,8 @@ updated: 2026-10-27T08:08:53Z
 [[research/g0_cycles/_index|..]]
 
 [[research/g0_cycles/dyadic_hole_lifting/absolute_contexts|absolute_contexts]]: Absolute arithmetic cylinders retain real placement, glue at sufficient depth, and expose the remaining strict exclusion beyond shallow ordered and balanced paths.
+
+[[research/g0_cycles/dyadic_hole_lifting/actual_transport/_index|actual_transport/]]: Actual affine transport, constant-scale cluster projection and scoped mixed-residual exclusions, with the integral supplier open.
 
 [[research/g0_cycles/dyadic_hole_lifting/affine_lattice|affine_lattice]]: An exact gcd criterion for zero-sum norm certificates of every height, and a literal residue-restricted map whose cycles would defeat them all.
 
@@ -88,6 +90,15 @@ separately refutes a specified local logarithmic-window exclusion;
 it does not refute all-boundary gluing. The
 [[research/g0_cycles/dyadic_hole_lifting/rotation_and_contexts|rotation and context qualifications]]
 retain the noncoprime cases and the exact remaining complexity gap.
+
+The [[research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/one_drop/mixed_drop/_index|mixed one-drop source analysis]] controls canonical prime carriers and genuine matched-top norm gaps at author standing. It leaves strictness for the complete bounded family and gaps on different highest labels open. Its exact bounded-wrap aliases motivate local cluster projection. These rational-source estimates decide parts of the stronger supplier question; they do not provide the uniform integer exclusion below.
+
+The [[research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/one_drop/mixed_drop/normalized_gaps/_index|normalized-gap argument]] gives exact mixed block
+responses, a complete closing polynomial and an actual-unit synchronization
+lemma at author standing. It pays genuine endpoint cancellations with two
+upper labels in each triangle and excludes mixed crossing types. Lower
+barycenter transport, long-terminal quiet residuals and unmatched aligned
+forms remain open; the rational supplier decision and L526 are unresolved.
 
 ## Exact finite maps and the complete boundary
 

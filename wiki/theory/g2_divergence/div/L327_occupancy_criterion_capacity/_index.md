@@ -46,7 +46,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity
@@ -171,6 +171,11 @@ carried on L325's program doors, not here. Open:
   independent fresh-context refutation review (subject date, paths,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 1. Route any new occupancy bound through clause (a): a

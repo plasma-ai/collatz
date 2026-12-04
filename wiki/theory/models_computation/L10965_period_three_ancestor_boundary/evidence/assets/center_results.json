@@ -1,0 +1,177 @@
+[
+  {
+    "center": "-1",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-1"
+  },
+  {
+    "center": "-29/31",
+    "depth": 2,
+    "valuations": [
+      2,
+      1
+    ],
+    "multiplier": "8/9",
+    "end": "-43/31"
+  },
+  {
+    "center": "-28/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-29/31"
+  },
+  {
+    "center": "-26/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-25/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-4/5",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-23/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-5/7",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-22/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-25/31"
+  },
+  {
+    "center": "-20/31",
+    "depth": 2,
+    "valuations": [
+      2,
+      1
+    ],
+    "multiplier": "8/9",
+    "end": "-35/31"
+  },
+  {
+    "center": "-19/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-23/31"
+  },
+  {
+    "center": "-4/7",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-5/7"
+  },
+  {
+    "center": "-17/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-16/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-14/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-13/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-19/31"
+  },
+  {
+    "center": "-2/5",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-11/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-10/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-17/31"
+  },
+  {
+    "center": "-2/7",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-8/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-7/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-1/5",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-5/31",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-1/7",
+    "unresolved_depth": 16
+  },
+  {
+    "center": "-4/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-13/31"
+  },
+  {
+    "center": "-2/31",
+    "depth": 2,
+    "valuations": [
+      2,
+      1
+    ],
+    "multiplier": "8/9",
+    "end": "-19/31"
+  },
+  {
+    "center": "-1/31",
+    "depth": 1,
+    "valuations": [
+      1
+    ],
+    "multiplier": "2/3",
+    "end": "-11/31"
+  }
+]

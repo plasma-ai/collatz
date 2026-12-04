@@ -4,8 +4,8 @@ desc: >-
   Exact witnesses, complete small necklace and rational-box tests, and deterministic primitive block perturbations.
 tags: []
 sources: []
-created: 2026-10-27T17:23:50Z
-updated: 2026-10-27T17:23:23Z
+created: 2026-10-27T17:23:23Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/shared_integer_values/paired_anchors/evidence

@@ -1,10 +1,10 @@
 ---
 name: theory/g0_cycles/L2670_positive_filter_coverage/_refutation
-desc: "Complete positive-filter coverage fails on actual paired integer sources, while one failure has a signed full-determinant repair."
+desc: "Complete positive-filter coverage fails on actual paired integer sources, while signed full-determinant repairs remain possible."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-10-28T11:33:09Z
 ---
 
 # theory/g0_cycles/L2670_positive_filter_coverage/_refutation
@@ -61,5 +61,8 @@ of rank (34,78765239576691403). The unique full quotient has all
 localization criterion. Both its forcing and actual cofactor identities
 are replayed. The [[research/g0_cycles/trace_integrality/segment_filters/positive_cone|complete positive-cone account]]
 also records the two representations of this single cycle and the K=30
-failure of the ten union-derived signed candidates. Signed words outside
-that finite family remain untested there.
+failure of the ten union-derived signed candidates.
+[[theory/g0_cycles/L2672_signed_prefix_filter_repair/_index|L2672's two-prefix-change construction]]
+repairs that period-30 source outside every such union, at target rank
+(30,464943055472735). Both signed repairs leave the displayed
+nonnegative-class refutation intact.

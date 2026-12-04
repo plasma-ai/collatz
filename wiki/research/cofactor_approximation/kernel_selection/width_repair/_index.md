@@ -5,7 +5,7 @@ desc: "Constructive discrepancy bounds, actual-source costs, and the unresolved 
 tags: []
 sources: []
 created: 2026-10-28T19:35:00Z
-updated: 2026-10-28T19:42:44Z
+updated: 2026-10-28T22:24:28Z
 ---
 
 # Width repair and source separation
@@ -13,6 +13,8 @@ updated: 2026-10-28T19:42:44Z
 [[research/cofactor_approximation/kernel_selection/_index|..]]
 
 [[research/cofactor_approximation/kernel_selection/width_repair/evidence/_index|evidence/]]: Exact finite constructions, conditional recovery and native guard checks.
+
+[[research/cofactor_approximation/kernel_selection/width_repair/normal_indices/_index|normal_indices/]]: Canonical nonzero certificates reduce the source-exclusion input to quantitative control along unbounded normal indices.
 
 ***
 
@@ -211,16 +213,169 @@ tested base is 4/3, and it recovers b'_0=1 and the actual ordinary endpoints.
 
 This is a successful **finite conditional recovery**, not a general
 closest-vector theorem. It still imposes the affine defect equation (10)
-and searches a finite list of bases. The existence, normalization and
-compatibility of such corrections for arbitrary partial spans remain open.
-Calling recurrence-free extraction alone a recovery theorem would be false.
+and searches a finite list of bases. Calling recurrence-free extraction
+alone a recovery theorem would be false.
+
+[[theory/models_computation/L9260_trapped_source_recovery/_index|L9260]] identifies the solutions of (10) for the true base. Let S be any set of kernel vectors
+annihilating w, and let one member gamma* have G(gamma*)!=0. Then the
+vectors of S^perp satisfying (10) form exactly row(M)+Qw. If w is outside
+row(M), each such vector outside row(M) has a unique normalization mu and
+its corrected vector is w itself. No codimension
+hypothesis is needed. The integer solutions of Dw=q Delta eps are w+Zg with
+g_i=p^i q^(d-i), and w=w~-(gamma*.w~/gamma*.g)g for any rational solution
+w~. Codimension one enters only the wrong-base criterion: a base
+p'/q'!=p/q recovers a vector outside row(M) only where eps satisfies a
+nonzero recurrence of degree at most m+1 whose polynomial takes the value -R
+at rho. This is a necessary condition; the finite tests separately exclude
+the other tested bases. The complementary
+labeling eps -> c0-eps recovers -w. For GE_bin this gives b'=-b-1 and
+v'=17/115-v, which is not ordinary, so positivity and the class
+b=-9 modulo 115 select the ordinary direction. Kernel vectors divisible by
+qX-p with a sufficiently small **integer** cofactor annihilate every solution
+and carry no source information. The integral hypothesis is essential;
+rational scaling refutes the unrestricted version.
+
+Recovery is therefore an identity within a prescribed affine solution
+family. Given the finite tape and recurrence, one useful trapped vector
+selects a member of w+Zg; the full infinite address already fixes the source.
+The identity
+holds equally for negative shadows and native 3x-1 cycles, so it excludes
+nothing by itself. It also does not imply (10) for every vector in S^perp.
+For example p=3,q=2,m=2,d=3, eps=(0,0,1,0,0), w=(4,6,10,14) and
+S={(-4,1,1,0)} satisfy its hypotheses, but z=(0,0,0,1) is in S^perp
+and fails (10). A codimension-one hypothesis would make the intersection
+all of S^perp; it is not supplied by the recovery identity.
 
 
 The precise moving-cutoff claim and refutation are
 [[theory/models_computation/L9259_moving_cutoff_short_spans/_index|L9259]].
-Fixed-cutoff nesting leaves codimension, integral representative
-compatibility, and the affine defect equation open. The equation imposed
-in the finite recovery check cannot be treated as a consequence of nesting.
+Fixed-cutoff nesting leaves codimension open. Once the affine recurrence
+is imposed, [[theory/models_computation/L9260_trapped_source_recovery/_index|L9260]] gives exact normalization and integral compatibility from a useful trapped
+vector. Deriving the recurrence on every annihilator class remains a
+separate obligation if that stronger conclusion is used.
+
+## Shift transport and the remaining supplier
+
+Neighboring windows make the missing affine condition explicit. Set
+M=M_(m,d), M+=M_(m+1,d-1), and D z_i=qz_(i+1)-pz_i. If r_j is row j of M
+and a_j is row j of M+, then
+
+~~~text
+D r_j = q a_(j+1)-p a_j-q a_1,
+row(M+) = D(row(M))+Q Delta eps.                         (11)
+~~~
+
+The second identity follows recursively from the first and a_1=Delta eps;
+it needs no rank hypothesis. Since D is onto, its inverse-image annihilator
+is D^T ker(M+). In polynomial coordinates D^T beta=(qX-p)beta. Thus a
+subspace S of ker(M) annihilating w satisfies the missing affine condition
+on every vector of S^perp if
+
+~~~text
+(qX-p)ker(M+) subset S.                                  (12)
+~~~
+
+If S also contains a relation nonzero at rho, L9260 then gives
+S^perp=row(M)+Qw. Inclusion (12) is an additional supplier hypothesis,
+not an automatic property of a partial short span. Directly multiplying
+by qX-p costs between (p-q)||beta||_1 and (p+q)||beta||_1.
+
+There is another way to construct enough directions. Choose 0<=k<=d and
+an integer f in ker M_(m+k,d-k). Its weighted digit columns
+B_j=sum f_i eps_(i+j) are constant for 0<=j<m+k. Consequently
+X^a f lies in ker M_(m,d) for every 0<=a<=k, without changing its norm.
+For the actual source let F_j=sum f_i w_(i+j). The identity
+
+~~~text
+qF_(j+1)-pF_j=q(B_(j+1)-B_j)                             (13)
+~~~
+
+shows that F_0=0 propagates through all shifts j<m+k. In particular an
+affordable seed at the longer window supplies k+1 relations annihilating
+the original w, even if none is affordable at the target window's cutoff.
+This does not assert inclusion between the two moving-cutoff short spans.
+At an offset J on the same actual source, the sufficient seed cutoff is
+
+~~~text
+T_seed=q^(m+k)/(kappa_0 rho^(J+d-k)+A),
+T_target=q^m/(kappa_0 rho^(J+d)+A),
+q^k <= T_seed/T_target <= p^k,                           (14)
+~~~
+
+where digits lie in [0,A] and the positive leading constant is that of
+this source. The real-tail estimate and integral trap are the
+alphabet-adjusted versions of (1)-(2). In particular no new original
+replaces kappa_0, and shifting the starting point still costs rho^J.
+
+A small supplier would suffice for recovery at certain widths. Put m=2k,
+d=4k+1, with k>=1, and take two trapped integer seeds f,g in
+ker M_(3k,3k+1). If h=gcd(f,g) over Q and
+
+~~~text
+max(deg f,deg g)-deg h > k,                              (15)
+~~~
+
+their 2(k+1)=m+2 shifts through degree k are linearly independent. Indeed
+Af+Bg=0 implies A=t(g/h), B=-t(f/h), which is impossible for nonzero t
+when deg A,deg B<=k. If rank M_(m,d)=m-1 and w is outside its row space,
+these shifts span exactly ker(M) intersect w^perp by dimension. Their
+annihilator is therefore row(M)+Qw. For coprime f,g at least one has
+nonzero geometric evaluation, so L9260 also supplies normalization.
+There is no proof here that every source supplies such affordable seeds;
+common factors and deficient ranks remain separate cases.
+
+Coprimality alone does not turn this recovery into exclusion. Write
+M_0=3k and suppose both seeds have degree M_0+1. A reduced Bezout identity
+Af+Bg=1 can require deg A=deg B=M_0. Equation (13) guarantees F_j=0 only
+through j=M_0-1. At the next shift put
+
+~~~text
+delta_f=sum f_i(eps_(M_0+i)-eps_i),
+delta_g=sum g_i(eps_(M_0+i)-eps_i).
+~~~
+
+Then F_(M_0)=delta_f, and the corresponding identity for g gives the exact
+boundary term
+
+~~~text
+w_0=A_(M_0) delta_f+B_(M_0) delta_g.                     (16)
+~~~
+
+This uses the next digit beyond the seed window. When the ordinary chain
+continues one further step, (13) implies q divides both discrepancies;
+it does not make them zero. Bezout coefficients are rational, so that
+divisibility alone cannot contradict (16).
+
+Four retained pairs test (11)-(16) on the ordinary ternary control
+3b'=4b+eps, eps in {0,1,2}, at b_0=1,106 and m=20,28, d=2m+1,
+k=m/2. Each pair is coprime, trapped at its seed cutoff, and supplies the
+full codimension-one span after shifting. In all four, the Bezout degrees
+equal M_0 and both boundary terms are nonzero; (16) recovers the actual
+positive w_0 exactly. For b_0=106 both seed norms exceed the target cutoff.
+These are exact finite recovery witnesses on a system with infinite
+positive sources, not a binary exclusion. A uniform affordable-pair or
+shift-image supplier, and any additional exclusion estimate on the boundary
+terms, remain open.
+
+[[theory/models_computation/L9261_narrow_relations_boundary/_index|L9261]]
+puts (16) in a complete integer normal form c w_0=t Delta_phi, using the
+lcm of all reduced Bezout coefficient denominators. Its finite gcd
+propagation also treats two degree-at-most-m relations with m zero
+shifts. The identity does not prevent a further binary-specific estimate
+from contradicting a hypothetical source; no such uniform estimate is
+supplied here.
+
+There is a conditional exclusion that bypasses classification of varying
+common factors: two independent narrow annihilators at every sufficiently
+large scale force eventual Hankel singularity and hence periodic digits,
+which a positive ordinary expanding source cannot have.
+[[theory/models_computation/L9262_normal_index_source_certificate/_index|L9262]]
+proves this and gives a canonical single relation at each nonsingular
+Hankel index. The
+[[research/cofactor_approximation/kernel_selection/width_repair/normal_indices/_index|normal-index supplier analysis]]
+keeps its complete primitive-minor quotient and the unchanged original
+clock. The quantitative input is a height or evaluation bound along
+unbounded normal indices; it remains open.
 
 ## A finite-index obstruction to unit-vector recovery
 
@@ -299,11 +454,53 @@ p=3125,q=128 and q^3/p^2<1. Their cycles are not excluded by this argument.
 ## Remaining link and recognized implications
 
 The remaining input is quantitative separation on the partial short span,
-allowing expensive complementary directions, or a source-recovery theorem
-deriving its affine equation and compatible ordinary representatives.
-The finite recovery tests support testing that implication; they do not
-prove it. No normalized original is newly paid, and the arithmetic eta
-estimate, actual successor transfer, and universal occurrence remain open.
+allowing expensive complementary directions. [[theory/models_computation/L9260_trapped_source_recovery/_index|L9260]] supplies conditional source recovery as
+an identity, so recovery supplies no selection. No normalized original is
+newly paid, and the arithmetic eta estimate, actual successor transfer, and
+universal occurrence remain open.
+
+In the source coordinate, with f_c(x)=(128x+c)/243 and c=9-eps_j, a GE_bin
+source is an integer v_0>=1 in the 2-adic attractor of {f_8,f_9}, a set of
+Hausdorff dimension 1/7 in which every binary address is admissible. The
+real attractor of the same maps lies in [8/115,9/115]. An eventually
+periodic address has the same rational value in both completions, so it
+gives no integer. Repetition supplies an elementary consumer. Suppose the
+address agrees on its first N blocks with an eventually periodic word
+U V V V..., and 128^N>243^(|U|+|V|)(v_0+1). Then v_0 equals that word's
+value, which lies in (0,1). The proof: the value is a/b with b odd and at
+most 243^(|U|+|V|), while v2(bv_0-a)>=7N and |bv_0-a|<=b(v_0+1). For a
+square VV at block J the exact sufficient inequality is
+
+~~~text
+|V| > J log(243/128)/log(128^2/243)
+      + log(v_0+1)/log(128^2/243).
+~~~
+
+The periodic-prefix selectors are instances of this consumer. They do not
+cover arbitrary binary tapes, even when all eventually periodic comparison
+prefixes are allowed. Here is a direct proof at v_0+1=128^8, without an
+external word-avoidance theorem. For t=|U|+|V|, let N_t be the least integer
+with 128^(N_t)>243^t*128^8. Since 243^8>128^9, one has
+N_t-t>=9+floor(t/8). A fair binary tape agrees through N_t with its own
+prefix U followed periodically by V with probability 2^(-(N_t-t)). There
+are t choices of |U|,|V| at this t. The union bound over all t gives
+
+~~~text
+sum_(t>=1) t*2^(-(N_t-t))
+ <= 2^(-9) sum_(t>=1) t*2^(-floor(t/8))
+ = 184/512 = 23/64 < 1.
+~~~
+
+Thus some binary tapes admit no comparison passing this sufficient price
+bound. This remains true at every larger v_0. It is an alphabet-only
+obstruction: these tapes have not been shown to arise from positive
+ordinary sources. It does not refute a repetition theorem restricted to
+such sources, nor every comparison exploiting a smaller reduced denominator.
+Universal selection on a hypothetical chain remains equivalent to GE_bin.
+The problem has the type of integer points in a 2-adic Cantor set together
+with a sign input. For the two additional block languages above, native
+3x-1 has the positive cycles through 5 and 17, respectively; a consumer for
+those languages must retain the sign and their own source normalization.
 
 Lagarias's Divergent Trajectories Conjecture implies GE_bin, and his
 Periodicity Conjecture implies that conjecture: see the corresponding
@@ -323,7 +520,8 @@ The three claims and this conditional argument are author-recorded.
 The finite evidence checks 680 small first-defect instances, larger
 arbitrary continuations, 15 general discrepancy examples, 63 adversarial
 kernels, nine conditional source recoveries, primitive-content and native
-controls, and 1020 additional block guard fixtures. Exact retained
+controls, 1020 additional block guard fixtures, and four retained shifted
+pairs with their exact Bezout boundary terms. Exact retained
 polynomials are checked directly. Lattice-reduced norms are only upper
 bounds, and no finite test supplies an infinite-source conclusion.
 

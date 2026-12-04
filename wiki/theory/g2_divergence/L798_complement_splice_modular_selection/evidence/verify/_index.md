@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-10-22T07:21:04Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/L798_complement_splice_modular_selection/evidence/verify
@@ -26,8 +26,8 @@ The [whole-conclusion review](report.md), examined on 2026-10-20, has verdict
 **refutation-failed** for the literal L798 construction and every stated
 consequence, and for the direct AC/SM positive-realizer exclusion. The
 [separate independent grade](grade.md) is **pass** at exactly those scopes.
-The reviewer and grader were separate surveyors using GPT-6 Astra in fresh
-isolated contexts, distinct from authorship. This filing records their
+The reviewer and grader were separate, each using GPT-6 Astra in a fresh
+isolated context, distinct from authorship. This filing records their
 judgments; it is not another review or an integrator's tier assertion.
 
 The direct composition checks cylinders and seed identification, I.1–I.5,
@@ -85,7 +85,9 @@ private client name beside the model; a generic name for one private tool; and
 replacement of unavailable historical operating-standard links by the named
 standards. No mathematical source, keeper, test predicate, JSON input or
 subject selection was edited. Submitted report copies receive only those
-disclosed public edits.
+disclosed public edits. The report and the grade are edited in place under
+convention 9: each names the reviewer and the grader by function and model,
+and no path, scope, date or verdict changes.
 The original runtime modules and environment bytes remain exact; their lockfile
 hashes are tool data, not per-file verification receipts.
 

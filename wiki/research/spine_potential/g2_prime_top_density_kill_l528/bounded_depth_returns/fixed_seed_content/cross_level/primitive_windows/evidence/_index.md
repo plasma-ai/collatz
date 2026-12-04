@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:48:26Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact finite evidence for primitive windows
@@ -59,3 +59,5 @@ These checks support author-recorded statements and scope failures. They
 are not an independent verification, a proof of the universal window theorem,
 or a useful-height theorem. The exact missing estimate is on
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/primitive_windows/_index|the supplier sketch]].
+
+`util/README.md` describes the files in `util/`.

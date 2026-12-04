@@ -5,7 +5,7 @@ desc: The batch fresh-context verification's five-claim batch report of record o
 tags: []
 sources: []
 created: 2026-07-31T18:18:16Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Batch fresh-context verification report — five-subject filing
@@ -1492,7 +1492,7 @@ of notation.
 | finite instances promoted to an infinite-family uniform bound | **Not found in the surviving fragment.** The page keeps toy censuses, the exact corner cell, and the posed \(m\ge92\) bulk instrument separate. |
 | consequence sentences as independent claim surfaces | **Two consequences fail independently.** “Every \(m=3\) corner word” does not follow under L370's rung definition, and the stated from-directory/exact witness rerun is false. The narrow \(m=92\) fence itself is scoped honestly. |
 | sequence quantifier missing an inventory bound | **Refuted.** “\(m=3\)” lacks the required inventory translation from L370 blocks to the checker's positive shortcut-profile blocks. The exact four-block corner profile in part (d) witnesses the omitted inventory. |
-| reproducibility note | **Refuted.** The evidence index says to run both scripts with `python3` from the directory, but the witness script reads a hard-coded external scout worktree. A cold frozen-only run exits 1. Its “Exact arithmetic” statement is also contradicted by `math.log2(...float...)`. |
+| reproducibility note | **Refuted.** The evidence index says to run both scripts with `python3` from the directory, but the witness script reads a hard-coded external worktree. A cold frozen-only run exits 1. Its “Exact arithmetic” statement is also contradicted by `math.log2(...float...)`. |
 | verdict words abbreviated ambiguously | **Satisfied here.** The verdict is written `refuted-as-stated` in full. |
 | capped bracket routine fails silently | **Not found in the main checker.** Its exact series has a proved tail and all normal-command failures raise. The witness script has no cap failure, but its floating-point enclosure is not a certificate as advertised. |
 | harness leg has no failing input | **Author corner gate survived; verifier controls all bite.** Making all 27 corner cases feasible triggers the existing assertion and exit 1. Each of the verifier's six controls fails exactly one named leg. |
@@ -1659,7 +1659,7 @@ the statement-fidelity gap load-bearing rather than terminological.
 
 Two evidence attacks also succeeded:
 
-- `walk_record_witness_test.py:27-28` names a machine-specific scout worktree.
+- `walk_record_witness_test.py:27-28` names a machine-specific worktree.
   In a frozen-only run, the first profile open raises `PermissionError` and
   exits 1. The evidence index's from-directory instruction is therefore false.
   Lines 71--78 also use binary floats despite the script's “Exact arithmetic”

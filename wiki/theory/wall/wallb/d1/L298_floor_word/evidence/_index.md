@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:06:41Z
-updated: 2026-10-07T21:34:09Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L298_floor_word/evidence
@@ -22,7 +22,8 @@ updated: 2026-10-07T21:34:09Z
 
 ***
 
-Run `python main.py` (full) or `python main.py --quick`; exit 0
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L298_floor_word/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L298_floor_word/evidence/main.py --quick`; exit 0
 with 12 checks (full) / 8 checks (quick) is green. Quick ~1 s;
 full ~2 min, dominated by the two exhaustive brutes (all
 C(26, 17) = 3,124,550 interior words at (17, 27), all

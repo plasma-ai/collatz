@@ -33,7 +33,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T09:40:00Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L13493_increasing_hop_window_count
@@ -229,3 +229,15 @@ limits are on record:
 - [ ] The finite checks never meet an admissible window with `k >= 2`.
 - [ ] The constant 1000 is not sharp. For windows taken from one orbit a
   smaller count may hold; the claim does not assert one.
+- [ ] [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports on the chain determinant has the inequality of sizes that goes with step (I) of the proof, its ceiling of about `d^(3/2)` bits on consecutive anchors, a form of the valuation with no convexity, and windows on which the determinant is zero for every start]];
+  none of it is derived or reviewed.
+
+On the third limit,
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|the page of the log-depth family has two reports, under "Counting exceptional subspaces", on what a count of subspaces cannot give for windows cut from one orbit]]:
+the window vectors of all choices of k among M later anchors, with
+one first anchor, are covered by `M - k + 1` proper subspaces and by
+no fewer, and at depths of the order of the square root of the height
+the windows whose loss is not negative lie in polynomially many
+hyperplanes. A second reader judged that the first report stands,
+without checking the proofs of the two published theorems it names; no
+second reader has read the second.

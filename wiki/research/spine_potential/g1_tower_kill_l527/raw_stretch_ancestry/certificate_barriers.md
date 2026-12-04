@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certifica
 title: Barriers for certificates on words
 desc: Where several ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. On every class, polynomials of higher degree gain at most two bits per degree over the best affine form with no root at a positive follower. Sparse words on which a guard at any prime from a pair of nearby even letters caps the margin near the square root of the length. A report of sparse words on which every form of high margin needs a prime that divides no number 3^o - 2^l or 3^o + 2^l of a block of the word. Heights estimated block by block, with absolute values added or with nonnegative pieces, which cannot certify a linear margin although a cheap form exists. Sparse staircase words on which every approximating row, of any height, has a denominator with as many changes of sign as its excess of order over degree allows. No tape is excluded.
 created: 2026-12-02T14:47:31Z
-updated: 2026-12-03T06:08:14Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # Barriers for certificates on words
@@ -18,9 +18,15 @@ height follows; a guard against integer roots that is stronger than
 what is needed; polynomials of higher degree, which gain at most two
 bits per degree over affine forms; guards at the primes of pairs of
 even letters; heights estimated block by block; and denominators with
-few changes of sign. It excludes no
-tape and proves nothing about an
-orbit.
+few changes of sign. Further statements of the same kind are filed as
+reports on four other pages, each with its argument and none
+derived here or there:
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_grid_recodings|recodings of the even positions on a bounded number of grids, which lose, and one grid with two terms that wins]];
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_row_limits|what the lattice of affine forms gives for nothing, and where its cheap rows lie, with rows of full contact whose coefficients are large and whose precision is small]];
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|the chain determinant on windows whose hops increase, least starts on ramps, and rows with two contacts on block words with two free tapes]];
+and
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/one_sided_and_nonnegative_rows|rows with a one-sided ratio from determinants of prefix sums, and rows from multipliers with nonnegative coefficients, which on a sparse periodic word exclude no integer from a fixed one on]].
+The page excludes no tape and proves nothing about an orbit.
 
 **Standing of what is here.** The statements were found and proved on
 2 December 2026 in six works with the outside model
@@ -41,6 +47,21 @@ of the same model, with its own programs, and found correct in the
 parts used here. Those readers are independent of the page's author by
 model family and not of the works. No record is filed, and nothing on
 this page has a tier.
+
+**Standing of the reports on the four other pages.** The first
+three restate further arguments: from four of the six works above,
+from one more work with the same outside model, and, for the chain
+determinant, from two working notes written with the model of
+this page's author. The fourth restates two working texts written
+with the same outside model, in the form in which a second reader
+judged them. None was derived for this page. Each of them says
+what stands behind it: the judgment of a second reader on the
+write-up, or that no second reader read it, and which figures come
+from computations that were not rerun. The paragraph above says of
+the reports that they were read once, and that another session read
+each of the six works. That is about the reports on this page, and it
+does not cover those. They have no tier, and they add nothing to the
+tier of any claim.
 
 ## The setting
 
@@ -313,6 +334,7 @@ named determinants lose. They do not say that grids lose.
   exact contact through the whole window and a lower bound for the
   start that is linear in $N$. So a barrier for one way of using a
   grid says nothing about another way.
+  [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_grid_recodings|The page of reports on recodings on grids gives both halves with their arguments, as reports that a second reader judged and that are not derived]].
 
 ## A floor read from the word alone
 
@@ -616,6 +638,9 @@ affine margin is found.
 [[theory/g1_tower/L12070_positive_polynomial_affine_ceiling/_index|L12070 (tier 0) proves this for polynomials with nonnegative coefficients against positive affine forms]];
 here the coefficients have either sign and the guard is the one of the
 last section.
+
+*Report, on another page.*
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_row_limits|The page of reports on the rows of a word has, as a report that is not derived, what the lattice of rows gives for nothing: half the length when the least follower is large, words on which that cannot be improved, and the fact that on a follower of few bits the cheapest rows from every cut agree]].
 
 ## Primes from pairs of even letters
 
@@ -927,7 +952,8 @@ b(n)>T-\bigl(dR+\tfrac12R(R-1)\bigr)\log_23-R-2 .
 $$
 
 *In rectangle I of L13540* the orders are $308000\le M\le m=700000$
-and $k=\lfloor4M/7\rfloor$. Take $R=3m/7$ and $d\ge100R$. The
+and $k=\lfloor4M/7\rfloor$. Take $R=3m/7$ and any $d$ that the
+staircase allows, $d>(R-1)(m-1)+Rm$; then $d\ge100R$. The
 staircase has $Rm\le T/100$ even letters, every row of the rectangle
 has at least $M-k-1$ changes of sign, which is more than 130000, and
 every positive follower has more than $0.32\,T$ bits. So rows with
@@ -1018,6 +1044,14 @@ base 3 of the height of the reduced value, has upper limit at most
 $3/2$, below $\log_23$, and that $3/2$ is attained. It was read once
 and is not derived here.
 
+*Two more reports, on another page.*
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_row_limits|The page of reports on the rows of a word has a row of full contact whose coefficients are large and whose precision is small, which a second reader judged and repaired, and a lower bound for the coefficients of denominators chosen term by term, which a second reader judged to stand in its full form and whose short form is refuted]].
+Neither is derived there or here.
+
+## Reports on another page
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports holds three sections that are not derived: the chain determinant on windows whose hops increase, with an inequality of sizes, its ceiling, a windowed form of the valuation of L3162 and L3165, and windows on which the determinant is zero for every start; least starts on ramps; and block words with two free tapes, on which rows with both contacts share a factor]].
+
 ## Two further statements, as reports
 
 Of the next two only the statements were read; their proofs were not.
@@ -1052,7 +1086,9 @@ exponents at most $K$, from a start $n\equiv s\pmod M$ with
 $3^{-d}y\le n\le2^{Kd}y$. So a bound proved for the starts of one
 class holds for all starts at the cost of a constant number of bits,
 and a hypothesis that excludes a fixed class of starts cannot be what
-makes a bound true.
+makes a bound true. The form with a modulus $2^{a_r}$ that grows,
+with $3^{a_r}=o(r)$, is reported on
+[[research/g1_tower/power_saving_count_l13523/_index|the research page on the count of L13523, with the inequality it was written for]].
 
 ## Evidence
 
@@ -1072,4 +1108,5 @@ staircase with seven cells of three even letters each, with the
 changes of sign of the rows of every order, the row with equality and
 the least start replayed letter by letter. The theorems of
 Propositions 10 and 11 are about long words and are not reached by
-these checks.
+these checks. The reports on the four other pages have no check in
+the repository.

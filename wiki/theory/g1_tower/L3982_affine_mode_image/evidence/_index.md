@@ -4,7 +4,7 @@ desc: Rebuild the complete finite subject with exact primitive coefficients, lit
 tags: []
 sources: []
 created: 2026-10-29T03:14:08Z
-updated: 2026-10-29T03:14:08Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3982_affine_mode_image/evidence
@@ -56,3 +56,5 @@ existing L3980 determinant/source helpers. The literal-letter replay
 uses a separate recurrence. Sign reflection, multiplier-five cycles
 and the actual seed-seven zero are tested without extending the TM
 coefficient formulas to those other multipliers.
+
+`util/README.md` describes the files in `util/`.

@@ -4,7 +4,7 @@ desc: "Shared exact implementations of the ordered-block claims and finite full-
 tags: []
 sources: []
 created: 2026-10-27T18:11:24Z
-updated: 2026-10-27T18:17:06Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/current_rows/ordered_blocks/evidence
@@ -43,3 +43,5 @@ Its supporting imports resolve from the repository. Checker obligations
 survive Python -O; logarithms and elapsed times are display data only.
 All products are written to ignored output/. The checks confer only
 author-recorded finite evidence, not an all-order size estimate.
+
+`util/README.md` describes the files in `util/`.

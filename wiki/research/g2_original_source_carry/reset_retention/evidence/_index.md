@@ -5,7 +5,7 @@ desc: Rerunnable guarded atlas, symbolic ordinary mixed-reset, ancestor-floor, w
 tags: []
 sources: []
 created: 2026-10-29T13:31:21Z
-updated: 2026-10-29T13:31:21Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact ordinary reset and retention evidence
@@ -65,3 +65,5 @@ assertion is a mathematical guard. Successful execution verifies the
 declared finite obligations, not the proof reductions, independent
 standing, infinite retention or the target. The all-length statements
 are justified in the written proofs of L11553--L11556.
+
+`assets/README.md` describes the files in `assets/`.

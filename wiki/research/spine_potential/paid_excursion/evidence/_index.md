@@ -4,7 +4,7 @@ desc: "Re-runnable exact finite witnesses and bounded source scans for the paid-
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-28T04:56:08Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/paid_excursion/evidence
@@ -75,3 +75,6 @@ by a deterministic seeded search and is now checked directly from its
 retained data, not by replaying or trusting a success output. Its source
 is not used as a realization of an infinite avoiding code. The independent
 infinite existence and computability arguments are on L8998's proof page.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

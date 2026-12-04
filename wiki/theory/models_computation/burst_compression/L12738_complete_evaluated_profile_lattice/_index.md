@@ -12,7 +12,7 @@ tier: 0
 lean: Collatz.L12738.claim
 depends_on: [L9978]
 created: 2026-10-30T01:34:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # Complete integral lifts for the evaluated profile lattice
@@ -44,3 +44,10 @@ carried out here for evaluated rows and both multipliers; L9981 is not a premise
 The proposition is closed at its stated scope. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/no33_arithmetic/real_gap_selection/original_images/profile_sections/_index|whole source-exclusion sketch]] keeps fixed-pin escape,
 source acquisition and the separate language exclusions open.
+
+- [ ] The proof's sentence "L9978 supplies the full original-map rank two on
+  the point kernel" serves no clause: this statement asserts no rank two.
+  L9978 is stated only at q=8/9, and this statement also covers b=5. Whether
+  `depends_on: [L9978]` records a consumed result or context is therefore
+  undecided. Naming the clause that consumes L9978 at both multipliers, or
+  moving the citation to prose and dropping the edge, would close this.

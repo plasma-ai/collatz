@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-09-09T23:13:06Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-04T04:00:35Z
 ---
 
 # Mazur (2026): natural-density almost-bounded orbits in logarithmic time
@@ -240,7 +240,10 @@ trace the architecture and the Lean declaration names, with no statement
 transcribed from them: Sections 3.2–3.6 and 4 (pages 7–14) and Appendices
 A–D (pages 17–24). Not read: the proofs of Lemmas 3.3–3.5 and Proposition
 3.6 and the appendix ledgers behind them. No proof is verified here, and no
-Lean was executed.
+Lean was executed. The Lean package has no card of its own in the library:
+the formalization page and the held archive are its record. The archive was
+inspected once, as text, and no record of the inspection is filed:
+[[mazur_2026_natural_density_log_time/formalization|the formalization page gives what a search of its 599 Lean files found, which is two attribute registrations that do nothing and one `sorry` at the statement of the Collatz conjecture as an open problem, and why nothing was built]].
 
 ## Extracted result
 

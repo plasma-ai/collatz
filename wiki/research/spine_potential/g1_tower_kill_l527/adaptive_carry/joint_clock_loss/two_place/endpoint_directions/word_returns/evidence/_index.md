@@ -4,7 +4,7 @@ desc: Portable exact checks of return prices, complete word restorations and ful
 tags: []
 sources: []
 created: 2026-10-28T12:50:00Z
-updated: 2026-10-28T13:04:48Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/evidence
@@ -50,3 +50,6 @@ success summary is not an input witness.
 These checks support L3803-L3806 at author standing. No finite calculation
 establishes a cofinal selector, an infinite realization or the exclusion of
 an infinite positive integer path.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

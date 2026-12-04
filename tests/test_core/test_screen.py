@@ -12,7 +12,7 @@ import sys
 import pytest
 
 import tools.core.screen
-from tools.constants import MATH_DIR, WIKI_ROOTS
+from tools.constants import MATH_DIR, TOOLING_PATHS, WIKI_ROOTS
 from tools.core.ledger import stale_views, write_views
 from tools.core.screen import Admission, run_screen
 
@@ -1063,19 +1063,22 @@ def test_precommit_does_not_follow_committed_symlinks(
 
 @pytest.mark.parametrize(
     'path',
-    ['tools/probe.py', 'tests/test_probe.py', 'pyproject.toml', 'uv.lock'],
+    [
+        f'{tooling}probe.py' if tooling.endswith('/') else tooling
+        for tooling in TOOLING_PATHS
+    ],
 )
 def test_python_surface_changes_run_the_relocated_suite(
     repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch, path: str
 ) -> None:
-    """Test source, tests, configuration and lock changes all run pytest."""
+    """Test that a change to any tooling path runs pytest."""
     write_page(repo / 'pyproject.toml', '[tool.pytest.ini_options]')
     run_git(repo, 'add', 'pyproject.toml')
     run_git(repo, 'commit', '-qm', 'Python configuration')
     run_git(repo, 'checkout', '-q', 'lane')
     run_git(repo, 'merge', '-q', 'main')
-    write_page(repo / path, 'changed Python input')
-    lane_commit(repo, 'change a Python input')
+    write_page(repo / path, '# a changed tooling input')
+    lane_commit(repo, 'change a tooling input')
 
     def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
         failed = name == 'python' and args[:2] == ('-m', 'pytest')
@@ -1093,11 +1096,11 @@ def test_python_surface_changes_run_the_relocated_suite(
     monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
     admissions = ()
     if '/' not in path:
-        admissions = (Admission('C1', path, 'root Python metadata'),)
+        admissions = (Admission('C1', path, 'root tooling file'),)
     result = run_screen(
         repo,
         owner='contributor',
-        docket='tools,tests',
+        docket=','.join(tooling for tooling in TOOLING_PATHS if tooling.endswith('/')),
         target='main',
         candidate='lane',
         admissions=admissions,

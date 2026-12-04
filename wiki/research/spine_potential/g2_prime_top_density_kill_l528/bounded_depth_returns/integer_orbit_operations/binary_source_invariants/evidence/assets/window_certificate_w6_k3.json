@@ -1,0 +1,383 @@
+{
+  "window": 6,
+  "admissible_blocks": 3,
+  "summed_weight": 53186648567,
+  "aggregate_window_change": [
+    0,
+    -1680729232,
+    -1680729232,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1680729232,
+    0,
+    0,
+    -1680729232,
+    0,
+    -20536325899
+  ],
+  "rows": [
+    {
+      "coefficient": 1110829192,
+      "source": 140071515,
+      "destination": 265917019,
+      "address": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 632146425,
+      "source": 320426587,
+      "destination": 608309851,
+      "address": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 1350661966,
+      "source": 322523739,
+      "destination": 612291163,
+      "address": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 3906448619,
+      "source": 435769947,
+      "destination": 827282011,
+      "address": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 3001814236,
+      "source": 34886235,
+      "destination": 66229339,
+      "address": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 7092181,
+      "source": 265572955,
+      "destination": 504173659,
+      "address": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 107114308,
+      "source": 280253019,
+      "destination": 532042843,
+      "address": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 5988575199,
+      "source": 334778971,
+      "destination": 635556955,
+      "address": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 1478716901,
+      "source": 244192347,
+      "destination": 463583911,
+      "address": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 1879160833,
+      "source": 328078427,
+      "destination": 622836391,
+      "address": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 812223244,
+      "source": 531502171,
+      "destination": 1009023655,
+      "address": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 2064550531,
+      "source": 44635227,
+      "destination": 84737191,
+      "address": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 3555905533,
+      "source": 128521307,
+      "destination": 243989671,
+      "address": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 123557589,
+      "source": 197727323,
+      "destination": 375372967,
+      "address": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 130193243,
+      "source": 430511195,
+      "destination": 817298599,
+      "address": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 78175441,
+      "source": 485037147,
+      "destination": 920812711,
+      "address": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 125593708,
+      "source": 264813223,
+      "destination": 502731355,
+      "address": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 4218983915,
+      "source": 380156583,
+      "destination": 721703515,
+      "address": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": 3314795474,
+      "source": 411286183,
+      "destination": 780801115,
+      "address": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 2496435120,
+      "source": 465812135,
+      "destination": 884315227,
+      "address": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "coefficient": 3925334158,
+      "source": 220036263,
+      "destination": 417725095,
+      "address": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 2813205964,
+      "source": 314408103,
+      "destination": 596884135,
+      "address": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 2083866859,
+      "source": 320699559,
+      "destination": 608828071,
+      "address": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 1360643817,
+      "source": 387808423,
+      "destination": 736230055,
+      "address": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 1235061482,
+      "source": 410877095,
+      "destination": 780024487,
+      "address": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "coefficient": 769448610,
+      "source": 30964903,
+      "destination": 58784935,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 1055038064,
+      "source": 64519335,
+      "destination": 122485927,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 1092926686,
+      "source": 148405415,
+      "destination": 281738407,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 362396606,
+      "source": 158891175,
+      "destination": 301644967,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 74751426,
+      "source": 246971559,
+      "destination": 468860071,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "coefficient": 2031001237,
+      "source": 374897831,
+      "destination": 711720103,
+      "address": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

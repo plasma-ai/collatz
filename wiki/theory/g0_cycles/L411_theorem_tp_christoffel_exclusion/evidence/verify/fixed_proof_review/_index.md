@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/fixed_proof_review
 desc: "L411 whole-statement review and PASS grade of 2026-10-21: refutation-failed, the tier-1 acceptance, with its stated limits."
 created: 2026-10-22T05:30:54Z
-updated: 2026-10-22T05:32:47Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/fixed_proof_review
@@ -16,8 +16,8 @@ updated: 2026-10-22T05:32:47Z
 ***
 
 The [complete review](review.md) and its [complete separate grade](grade.md)
-examined L411 on 2026-10-21. The reviewer and the grader were independent
-surveyors, both using gpt-6-astra, in distinct fresh contexts that neither
+examined L411 on 2026-10-21. The reviewer and the grader were independent,
+both using gpt-6-astra, in distinct fresh contexts that neither
 authored nor collaborated on the subject. Under a refutation charge on the
 complete statement and its supplied fixed proof, the review gives
 **refutation-failed**; the grade is **PASS** for the whole review, with that
@@ -68,3 +68,6 @@ skills). No verdict, adverse finding, mathematical reasoning or independence
 qualification is removed. The raw run, identity and isolation records are
 not filed: they name files by digest, and the reports quote what their
 rulings need. These editorial changes confer no further verification.
+The review and the grade are edited in place under convention 9: each names
+the reviewer and the grader by function and model, and no path, scope, date
+or verdict changes.

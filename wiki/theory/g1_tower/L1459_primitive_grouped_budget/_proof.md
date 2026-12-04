@@ -5,8 +5,8 @@ desc: |
   common-factor correction; finite integer witnesses delimit two repairs.
 tags: []
 sources: []
-created: 2026-10-24T23:09:42Z
-updated: 2026-10-24T23:09:39Z
+created: 2026-10-24T23:09:39Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L1459_primitive_grouped_budget/_proof

@@ -1,0 +1,31 @@
+{
+  "macros": {
+    "U": [4, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 2, 3],
+    "V": [1, 2, 2, 2, 3, 2, 1, 1, 1, 1, 2, 2, 1, 2, 1, 1, 2]
+  },
+  "weighted_cases": [
+    {"blocks": [[1, 2], [2]], "weights": [9, 7], "delta": [[-4, 5], [4, 5]], "mass": 16, "height": 9},
+    {"blocks": [[1, 1], [3]], "weights": [13, 5], "delta": [[-2, 5], [2, 5]], "mass": 18, "height": 13},
+    {"blocks": [[1, 2], [1, 2], [2]], "weights": [413, 359, 313], "delta": [[6, 13], [20, 13], [-2, 1]], "mass": 772, "height": 413}
+  ],
+  "native_cycles": [
+    {"multiplier": 3, "offset": -1, "word": [1, 2], "orbit": [5, 7]},
+    {"multiplier": 3, "offset": -1, "word": [1, 1, 1, 2, 1, 1, 4], "orbit": [17, 25, 37, 55, 41, 61, 91]},
+    {"multiplier": 5, "offset": 1, "word": [1, 1, 5], "orbit": [13, 33, 83]},
+    {"multiplier": 5, "offset": 1, "word": [1, 3, 3], "orbit": [17, 43, 27]},
+    {"multiplier": 3, "offset": 1, "word": [2], "orbit": [1]}
+  ],
+  "repetitions": [1, 2, 3, 5, 8, 20],
+  "finite_fibres": [
+    {"word": [1, 2, 3], "numerators": [23, 53, 49, 15, 43], "zero": 1, "band": 82},
+    {"word": [1, 3, 2], "numerators": [31, 65, 29, 17, 33], "zero": 1, "band": 76}
+  ],
+  "thin": {
+    "length": 41, "weight": 65,
+    "conductor": 420491770248316829,
+    "minimum_numerator": 91261381710885966691,
+    "minimum_positive_gap": 1558201490605080576,
+    "weights": [1301, 867],
+    "residual_numerator": -29335134002429596
+  }
+}

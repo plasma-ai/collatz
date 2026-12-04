@@ -6,7 +6,7 @@ tags: []
 sources:
   - https://arxiv.org/abs/1909.03562v7
 created: 2026-12-01T11:19:04Z
-updated: 2026-12-01T11:19:04Z
+updated: 2026-12-04T02:17:36Z
 ---
 
 # tao_2019_almost_all_orbits/proposition_1_11
@@ -87,8 +87,8 @@ Two points of the statement matter to a consumer.
 $T_x$ and $\operatorname{Pass}_x$, the convention at infinity, the
 constant (1.18) and the two displays (1.19) and (1.20), with their ranges
 and the dependence of the constants, were compared with the page images
-of pages 8 and 9 on 2026-12-01. This is author statement checking, not
-independent acceptance.
+of pages 8 and 9. This is author statement checking, not independent
+acceptance.
 
 The proof is in Section 5 of the paper, which derives the proposition
 from Proposition 1.9 and [Proposition 1.14](proposition_1_14.md). It was

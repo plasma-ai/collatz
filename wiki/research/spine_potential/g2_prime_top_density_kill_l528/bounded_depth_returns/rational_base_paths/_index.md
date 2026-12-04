@@ -5,7 +5,7 @@ desc: "Exact AFS and ceiling-map dictionaries retain one positive integer source
 tags: []
 sources: []
 created: 2026-10-26T11:30:22Z
-updated: 2026-10-26T11:30:22Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # Paired returns as restricted rational-base paths
@@ -178,6 +178,17 @@ span-set geometry and real confinement do not fill this link in the
 forms inspected. This failed import does not refute the target or all
 rational-base approaches. No unconditional source-backed replacement
 for the link is established here.
+
+*Report on rational followers, not derived here.* A statement about
+this map on rationals with odd denominator must allow families of small
+height.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|The page on blocks at the pole -5 reports, for this pair and for the pair with p=9 and q=8, a rational that follows exactly P(P+2) blocks and then stops, of height at most gamma*p^(2P+1) in the coordinate of that page, where gamma is 9 for this pair and 1 for the other]].
+Its first P^2 states lie in the interval of the periodic points, for
+every P at this pair and for P>=6 at the other, so a bound for the
+length of a path of rationals inside the interval that is linear in
+the logarithm of the denominator is false. These rationals are not
+integers, and they exclude no orbit. A second reader judged the report
+and repaired it; the page has the repaired statements.
 
 ## Finite applicability checks and controls
 

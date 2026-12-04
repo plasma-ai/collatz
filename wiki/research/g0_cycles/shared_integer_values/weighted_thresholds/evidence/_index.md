@@ -4,7 +4,7 @@ desc: Exact finite checks of weighted detectors, affine cut roots, closed antich
 tags: []
 sources: []
 created: 2026-10-27T09:07:01Z
-updated: 2026-10-27T16:42:13Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds/evidence
@@ -32,7 +32,7 @@ prime to six. All inequalities deciding a mathematical claim use integers
 or rational arithmetic. Switch-quality logarithms are descriptive only.
 
 The small cases and expected outcomes are retained in
-[[research/g0_cycles/shared_integer_values/weighted_thresholds/evidence/assets/_index|the
+[[research/g0_cycles/shared_integer_values/weighted_thresholds/evidence/assets/README|the
 input description]]. The larger word is read directly from the existing
 adaptive-arity input; there is no cached success dependency. Runtime is
 normally below four minutes and memory below 2 GiB. The checker depends on

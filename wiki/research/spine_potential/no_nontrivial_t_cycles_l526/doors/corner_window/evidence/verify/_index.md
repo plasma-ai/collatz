@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:15:00Z
-updated: 2026-10-03T02:46:41Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify
@@ -49,6 +49,7 @@ logs are provenance only — re-run before trusting.
 `report.md` is the verifier's own five-claim batch report, filed whole. It
 was edited in place under convention 9: the frozen commit, the read paths,
 the subject scope and every verdict are the filed ones; the reviewer is
-named by role; the rerun recipes for the verifier's unretained working
-directory are replaced by the statement that only subject 2's `audit.py`
-is adopted.
+named by role; the worktree that one witness script hard-codes is described
+as external and machine-specific, with no owner named; the rerun recipes for
+the verifier's unretained working directory are replaced by the statement
+that only subject 2's `audit.py` is adopted.

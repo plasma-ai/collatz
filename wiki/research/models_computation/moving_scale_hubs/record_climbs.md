@@ -3,7 +3,7 @@ name: research/models_computation/moving_scale_hubs/record_climbs
 title: "First-exit powers, records and dip-free climbs"
 desc: "Eventual hub powers imply polynomial records; dip-free record equivalence needs a finite base argument and supplies no converse to quadratic hub bounds."
 created: 2026-10-28T00:18:24Z
-updated: 2026-10-28T00:18:24Z
+updated: 2026-10-28T01:43:19Z
 ---
 
 # First-exit powers, records and dip-free climbs
@@ -37,6 +37,63 @@ There is no supplied converse from polynomial records to L8711 or L8715.
 uses a larger target-height exponent; it does not bound diagonal first-exit
 atoms or their quadratic energy. A cofinal little-o hub bound also has
 different quantifiers and supplies no polynomial rate through this comparison.
+
+## Pointwise rate transfer and effective records
+
+Let \(m(A)=\min\{n\ge1:M(n)\ge A\}\), which exists because \(n=A\)
+qualifies, and put \(c_*=2^{-46-2\theta}\). The boxed floor gives
+\[
+ m(A)\le A/256\quad\Longrightarrow\quad
+ \Phi(A)\ge c_*(A/m(A))^\theta.
+\]
+Indeed the orbit of \(m(A)\) reaches a fertile odd point
+\(w\le2m(A)\) through a prefix below \(A\). Its boxed predecessors
+at \(X=A/2\) lie in the same first-exit fibre. Thus at any supplied height
+where \(\Phi(A)\le A^\theta/g(A)\), \(g(A)>0\),
+\[
+ m(A)\ge\min\{A/256,(c_*g(A))^{1/\theta}\}.
+\]
+Monotonicity of \(g\) is unnecessary for this pointwise implication.
+Eventual dyadic powers permit the next-dyadic choice used above. Sparse
+cofinal supplied heights do not give the same polynomial record rate.
+
+Effectivity alone is not an obstruction to this route. For any computable
+deterministic map on positive integers, all orbits are bounded if and only
+if there is a total computable function bounding every orbit of each finite
+initial segment. In the forward direction, follow each of the finitely many
+starts until an actual repeated integer and return one plus the largest
+value seen. Boundedness guarantees termination. The converse is immediate.
+This proves no polynomial rate or useful complexity estimate.
+
+Even a rate-free cofinal condition \(\Phi(A)=o(A^\theta)\) supplies an
+effective search using the boxed constants. On input \(x\), enumerate
+dyadic \(A\ge256x\), compute its complete finite first-exit graph, and
+stop when
+\[
+ 2^{1514}x^{21}\Phi(A)^{32}<A^{21}.
+\]
+Cofinal little-o guarantees termination. If any \(n\le x\) reached
+\(A\), the floor would give
+\(\Phi(A)\ge c_*(A/x)^\theta\), contradicting the comparison.
+Hence all those orbits stay below \(A\). The large constant is theoretical;
+no practical search range is claimed.
+
+A polynomial record consequence is a separate quantitative assertion, and
+no converse from boundedness to that assertion is supplied. The existence
+of a sufficient record consequence does not prohibit a potential or counting
+argument from proving it. It supplies no general stopping theorem for the
+hub approach.
+
+For a fixed integer \(n\), define \(V_n(A)\) as its first-exit fibre
+size for \(A>n\), and zero if it never reaches \(A\). Then
+\(V_n(A)=o(A^\theta)\) for every \(n\) is equivalent to boundedness:
+bounded orbits eventually have zero fibres, whereas an unbounded one has
+the fixed-root boxed lower bound at all sufficiently large heights. Its
+fibres are nested only before absorption. This equivalence supplies no
+upper estimate and excludes no arithmetic way of proving one. Independent
+inverse-tree laws are heuristic here; they supply neither a conditional
+quenched lower law along an unbounded orbit nor an exhaustion of possible
+suppliers. No control-map boxed floor is imported in these plus arguments.
 
 ## Dip-free excursions
 

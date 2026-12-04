@@ -29,7 +29,7 @@ tier: 0
 depends_on:
 - L3663
 created: 2026-10-27T12:29:05Z
-updated: 2026-10-27T12:29:05Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L3664_proportional_gap_source_normal_form
@@ -51,3 +51,9 @@ whose success does not establish a cofinal height theorem.
 ## Roadmap
 
 The source kernel and normal form are closed at author standing. [[research/spine_potential/g1_tower_kill_l527/proportional_gap/rational_normalization|A norm estimate on the escaping rational image, beyond the cheap null directions, remains open]].
+
+- [ ] The proof takes two facts from L3663's proof that L3663's statement does
+  not assert: the coefficient identity, display (3) there, and the leading
+  coefficient of the first source, display (4) there. Dependency roles
+  credits L3663 with both. A pointer to each display where it is used, and a
+  clause for them in L3663's statement or a proof here, would close this.

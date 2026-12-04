@@ -3,8 +3,8 @@ name: research/g0_cycles/nonlinear_supported_generation/residue_transfers/eviden
 desc: "Re-runnable exact residue-transfer graphs, potential checks and fixed ordinary donor witnesses."
 tags: []
 sources: []
-created: 2026-10-28T09:28:51Z
-updated: 2026-10-28T09:26:18Z
+created: 2026-10-28T09:26:18Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/nonlinear_supported_generation/residue_transfers/evidence

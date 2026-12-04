@@ -3,7 +3,7 @@ name: research/models_computation/moving_scale_hubs
 title: "Moving-scale predecessor hub exclusion"
 desc: "Fixed-root predecessor pressure, exact scale births and returns, and open complete quadratic or signed upper estimates."
 created: 2026-10-26T17:05:24Z
-updated: 2026-10-28T00:18:24Z
+updated: 2026-10-28T03:23:11Z
 ---
 
 # Moving-scale predecessor hub exclusion
@@ -15,6 +15,8 @@ updated: 2026-10-28T00:18:24Z
 [[research/models_computation/moving_scale_hubs/cell_transport|cell_transport]]: Quarter-power transport pays small endpoints and complete arithmetic cells; the repeated weighted residual deficit remains open.
 
 [[research/models_computation/moving_scale_hubs/clocked_hubs|clocked_hubs]]: Fast boxed predecessors lead to a synchronous population consumer, with exact weighted first-dip obstructions and an open uniform upper estimate.
+
+[[research/models_computation/moving_scale_hubs/coalescence_credit|coalescence_credit]]: Exact signed merger banks and integer-insertion energies retain all original sources; component order and least-source weights do not provide a local payment rule.
 
 [[research/models_computation/moving_scale_hubs/complete_climbers|complete_climbers]]: A distinct-source consumer, a doubled parity horizon, and exact failures of level and block restart shortcuts.
 
@@ -29,6 +31,8 @@ updated: 2026-10-28T00:18:24Z
 [[research/models_computation/moving_scale_hubs/exit_returns|exit_returns]]: Explicit new-source births and complete return graphs reduce a hub bound to reinforced coalescence; finite potential failures preserve the open all-scale cost.
 
 [[research/models_computation/moving_scale_hubs/experiments|experiments]]: Complete finite graphs, explicit unresolved eventual-hit cases, and exact counterexamples for the hub sketch.
+
+[[research/models_computation/moving_scale_hubs/fractional_potential|fractional_potential]]: A 5/3-power price pays the entire remote future linearly and leaves two uniform arithmetic estimates open; exact controls reject sign and norm shortcuts.
 
 [[research/models_computation/moving_scale_hubs/inverse_limits|inverse_limits]]: Unbounded climbing-word collisions and boxed residue/valuation counterpaths leave the general small-source-window all-depth count open.
 
@@ -47,6 +51,10 @@ updated: 2026-10-28T00:18:24Z
 [[research/models_computation/moving_scale_hubs/predecessor_density|predecessor_density]]: An exact density-statistic construction and modest same-forest comparison distinguish natural density, depth order, diagonal counts and summable mass.
 
 [[research/models_computation/moving_scale_hubs/record_climbs|record_climbs]]: Eventual hub powers imply polynomial records; dip-free record equivalence needs a finite base argument and supplies no converse to quadratic hub bounds.
+
+[[research/models_computation/moving_scale_hubs/residue_forcing|residue_forcing]]: Boundary roots and a missing ternary digit prevent finite residue closure; an exact Poisson equation has logarithmic oscillation stability but leaves the actual mean price open.
+
+[[research/models_computation/moving_scale_hubs/root_first_dip|root_first_dip]]: An exact disjoint root partition retains landing multiplicities, later mergers and positive cross prices; its weighted-landing estimate is proved but has no uniform bound.
 
 [[research/models_computation/moving_scale_hubs/signed_cancellation|signed_cancellation]]: A finite certificate formulation preserves whole futures, with explicit affine cancellations and an open uniform residual construction.
 

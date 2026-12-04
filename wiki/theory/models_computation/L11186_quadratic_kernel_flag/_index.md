@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L11178, L13280]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # Exact local coordinate ideals in the quadratic kernel flag
@@ -65,3 +65,9 @@ for n=1,...,5 on four tapes and the corresponding profile controls.
 The local coordinate ideals and covolume identity are proved. A bound
 for the metric lift, the full dual distance, or the other-prime
 parts of these ideals remains open.
+
+- [ ] The proof's ternary pivot argument needs the 3-adic valuation of each
+  entry, v3(A_(t,j))=-8tj-30(J+t+j)-E_(J+t+j)-15. No statement carries that
+  formula. It is a step of L11178's proof, and L13280 states only the 2-adic
+  valuations. A derivation of the formula on this claim's proof page, or a
+  clause for it in a statement, would close this.

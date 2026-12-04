@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-26T22:11:59Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact phase and balanced-fork evidence
@@ -72,3 +72,5 @@ have their written proofs on the respective cards. No number of
 finite convergent controls proves divergence exclusion or supplies
 the missing moving-bank primitive-height bound. All standing is
 author-recorded, not independently verified.
+
+`util/README.md` describes the files in `util/`.

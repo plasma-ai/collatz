@@ -116,6 +116,156 @@ No feasible map or invariant sets are supplied. Finite unions of
 semialgebraic sets or an invariant cone on the quadratic lift are explicit
 languages for the remaining certificate, not established solutions.
 
+The critical class has a further exact boundary.
+[[theory/models_computation/weak_proper_interpretations/L8287_binary_subsequence_degree_four_obstruction/_index|Subsequence states through degree four]]
+cannot supply this quadratic readout, even if only the native odd
+comparisons are imposed. Positive rational covariance identities force
+the leading long-ones profile to be constant; sixteen weighted scalar
+comparisons then contradict the next coefficient. The result applies in
+particular when the homogeneous digit maps are I+N_b and every product
+of five N-matrices vanishes. Its proof avoids assumptions about the
+binary digit statistics of powers of three. [[theory/models_computation/weak_proper_interpretations/L8299_jointly_nilpotent_all_degree_obstruction/_index|The all-degree exclusion]] removes every finite subsequence degree by a
+different endpoint-moment argument. Its conclusion is failure of some
+native edge, which need not be odd. Individual unipotence does not imply
+joint nilpotency, and other critical affine maps remain open.
+
+The singular repair also has a dimension-independent boundary.
+[[theory/models_computation/weak_proper_interpretations/L8288_unipotent_rank_one_obstruction/_index|A unipotent odd linear part and rank-one zero linear part]]
+cannot supply the quadratic format, without joint triangularity or an
+aligned image assumption. An initialized carry and an explicitly visible
+suffix allow periodic-block growth to be compared despite singularity.
+The resulting polynomial identity forces the zero image to be fixed by
+the odd linear part. A transfer preserving the actual first-zero prefix
+then closes the remaining translation case. This removes a tested
+singular construction route; zero maps of higher rank and nonunipotent
+odd maps still need their own construction or argument.
+
+In dimension two,
+[[theory/models_computation/weak_proper_interpretations/L8289_two_dimensional_unipotent_obstruction/_index|every unipotent odd linear part is excluded]],
+with no rank restriction on the zero map. The mixing case reduces to one
+exceptional matrix pair, rejected by a five-bit block transition. The
+triangular case forces the odd drift onto a fixed point or a two-cycle,
+where an explicit state change reduces to the translation theorem.
+Thus a unipotent construction in this quadratic format requires at least
+three state dimensions and zero rank at least two. This is a necessary
+boundary, not a feasible construction or a solution of the four-row gap.
+
+The higher-rank projection test is also resolved under an explicit
+odd-orbit hypothesis.
+[[theory/models_computation/weak_proper_interpretations/L8290_cyclic_odd_idempotent_obstruction/_index|An idempotent zero linear part cannot coexist with maximal odd polynomial degree]].
+If (J-I)^(d-1)c1 is nonzero, the actual odd orbit spans the state space.
+That supplies singular spectral visibility, while adjacent block radii
+force a constant characteristic polynomial. A reset of rank below d
+then has insufficient polynomial degree on an actual native comparison.
+The rank-versus-degree conclusion still requires maximal odd degree;
+zero matrices that are not idempotent require a separate spectral argument.
+
+There is a sharper visibility statement for the reached space.
+[[theory/models_computation/weak_proper_interpretations/L8291_unipotent_mod_three_visibility/_index|Unipotent odd updates force both modulo-three prefix spans zero and one to equal the whole reached span]].
+The residue-two span may be smaller, but contains every mixed block's
+image. Explicit carry suffixes therefore give periodic spectral transfer
+on that reached span even for singular zero maps and lower-degree odd
+orbits. This visibility input does not by itself compare the odd degree with the
+reset rank. The exact covariance hierarchy below handles nilpotency orders
+through four without a visibility hypothesis; higher orders remain open.
+
+A lower-degree instance is also closed:
+[[theory/models_computation/weak_proper_interpretations/L8292_quadratic_odd_projection_obstruction/_index|three-dimensional idempotent zero maps with a rank-one odd shear and quadratic odd growth]].
+After exact normalization, eight parameter-independent features cover
+the remaining family. Twenty-eight positive rational native-edge
+weights remove its two quadratic features from any positive semidefinite
+readout; a transfer preserving the initial 10 then contradicts properness.
+The complementary zero-drift case is included in
+[[theory/models_computation/weak_proper_interpretations/L8293_three_dimensional_shear_projection_obstruction/_index|the three-dimensional square-zero shear exclusion]].
+Its scalar squared tails force a constant coordinate after the first
+zero. On that actual invariant affine hull the odd map is a translation,
+so the common-prefix transfer applies even if the initial all-ones
+states lie outside it.
+
+The size-three odd Jordan block is covered as well by
+[[theory/models_computation/weak_proper_interpretations/L8294_three_dimensional_unipotent_projection_obstruction/_index|the full three-dimensional unipotent projection exclusion]].
+Constant periodic trace forces the last coordinate to reset. Keeping
+the initial one run in the remaining coordinate formula makes two
+explicit numeral families incompatible with the scalar tail inequalities.
+The dimension-independent
+[[theory/models_computation/weak_proper_interpretations/L8303_projection_cube_zero_obstruction/_index|cube-zero projection exclusion]] also removes every dimension when
+(A_1-I)^3=0, even for a PSD readout. It uses three positive native
+covariance identities, with only literal readout-kernel substitutions.
+The same weights fail at order four; their reuse is not a justified
+induction. Different exact weights give the
+[[theory/models_computation/weak_proper_interpretations/L8308_projection_fourth_power_zero_obstruction/_index|fourth-power-zero projection exclusion]],
+again in every dimension and for arbitrary PSD readouts. Four positive
+native identities force the four odd binomial coefficients into the
+readout kernel, using starts at most 2047. Those weights have a positive
+covariance on an explicit size-five example. Nilpotency orders above four
+with an idempotent zero map, and general nonidempotent zero maps, remain
+open. No all-order induction is supplied.
+
+The nontriangular family with zero map
+((1,-1,0),(0,a,-1),(a-1,1-a,0)), 0<a<1, odd map I+J3
+and c1=e3 is
+[[theory/models_computation/weak_proper_interpretations/L8309_rotating_reset_obstruction/_index|excluded for every PSD readout and arbitrary affine initialization]].
+Its exact periodic obstruction includes the exceptional parameter
+a=2/3. Varying the zero translation or the readout rank does not
+repair this family; other nonidempotent maps remain open.
+
+The other critical and expanding branches have separate exact filters.
+[[theory/models_computation/weak_proper_interpretations/L8295_orthogonal_affine_obstructions/_index|Orthogonal affine obstructions]]
+exclude commuting pairs, all pairs in dimension at most two, and three
+specified higher-dimensional pairs by full native covariance certificates.
+The [[theory/models_computation/weak_proper_interpretations/L8296_complement_tail_shared_drift/_index|five-dimensional complement-tail counterexample]]
+shows that a shared fixed drift cannot be inferred from the leading
+complement-tail inequalities alone. The full native inequalities exclude that fixed pair.
+[[theory/models_computation/weak_proper_interpretations/L8301_native_carry_variance_obstruction/_index|The native carry-variance theorem]] excludes every pair with strict
+cross-moment contraction, and
+[[theory/models_computation/weak_proper_interpretations/L8302_three_dimensional_orthogonal_obstruction/_index|the O(3) classification]] excludes all pairs in dimension three.
+[[theory/models_computation/weak_proper_interpretations/L8306_common_fixed_mean_drift/_index|Nonzero mean translation on the common fixed space]] is excluded in every
+dimension. An exact dimension-four peripheral section shows that strict contraction
+cannot simply be assumed beyond dimension three. The
+[[theory/models_computation/weak_proper_interpretations/L8307_orthogonal_carry_martingale_obstruction/_index|balanced carry-martingale argument]]
+excludes these exceptional pairs in every finite dimension as well. Its
+initialized covariance support lemma makes every centered carry reward
+vanish, and a signed multiplication-by-three cycle contradicts nonzero odd
+drift. This is an author proof; the construction must leave the orthogonal
+class, whose peripheral sections remain valid counterexamples to strict
+contraction.
+
+[[theory/models_computation/weak_proper_interpretations/L8297_periodic_transport_and_phases/_index|Actual periodic transport and residue phases]]
+retain the prefix needed to expose a spectral mode. Equality follows on
+combined block/phase cycles, with residue blindness an additional condition.
+[[theory/models_computation/weak_proper_interpretations/L8298_uniform_expansion_reduction/_index|Uniform expansion and conformal-layer reduction]]
+exclude or reduce the format under quantitative bounds on products and
+all-ones source states. A common conformal layer with no such bounds is
+insufficient for the retained argument. The
+[[research/models_computation/weak_proper_interpretations/affine_growth_boundaries|growth-boundary sketch]]
+states the exact surviving rigidity, phase and orthogonal gaps, including
+the limits of the finite weighted-permutation test.
+[[theory/models_computation/weak_proper_interpretations/L8305_expanding_fourier_boundary/_index|The explicit Fourier-boundary theorem]] supplies the arithmetic lower
+bound under its separate decay and observability hypotheses, forcing its
+Perron radius into 1<rho<=2. It does not establish those hypotheses for
+every expanding pair. The
+[[research/models_computation/weak_proper_interpretations/arithmetic_continuations/_index|arithmetic continuation page]] retains the tested repairs, exact
+counterexamples and remaining construction inputs.
+
+[[theory/models_computation/weak_proper_interpretations/L8310_compact_normalized_prefix_obstruction/_index|A compact normalized irreducible quotient]] is also excluded when
+the full source has the stated exponential-polynomial upper bound,
+the normalized fair exponent is zero and the actual readout
+dominates that quotient. Singular maps are allowed. These
+hypotheses are not consequences of the presently held periodic
+filters: the
+[[research/models_computation/weak_proper_interpretations/necklace_boundaries|odd-period padding and readout counterexamples]] keep the general
+expanding branch open. Zero fair exponent alone also does not
+imply polynomial bounds on all products.
+
+[[theory/models_computation/weak_proper_interpretations/L8311_cyclic_phase_rate_rigidity/_index|Common cyclic weighted-permutation linear pairs]] are excluded
+in every dimension with arbitrary nonzero real signed weights,
+arbitrary seed and a positive-definite quadratic readout. Their
+actual support supplies visibility, and phase-compatible even
+periods yield a sparse digit-count rigidity argument. This uses
+no normality input. Different digit permutations, affine
+translations and singular readouts remain outside that result;
+general matrix products lack its additive phase-count formula.
+
 An attempted semidefinite completion by finitely many directional cuts
 fails for the exact reason in [[theory/models_computation/weak_proper_interpretations/L8286_finite_psd_direction_counterexample/_index|the constant-value escape]].
 The period-three proof instead uses a positive covariance identity and the

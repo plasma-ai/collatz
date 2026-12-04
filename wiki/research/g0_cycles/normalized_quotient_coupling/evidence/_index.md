@@ -4,7 +4,7 @@ desc: "Exact input words and optimized replay of the finite coupling witnesses; 
 tags: []
 sources: []
 created: 2026-10-29T18:17:06Z
-updated: 2026-10-29T18:32:47Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/normalized_quotient_coupling/evidence
@@ -121,3 +121,5 @@ Their infinite implications are proved on their claim pages; no success
 banner proves a missing supplier. The complete threshold cover and finite
 remainders were run with Python optimization enabled. The signed controls
 survive. All claim standing remains author-recorded.
+
+`util/README.md` describes the files in `util/`.

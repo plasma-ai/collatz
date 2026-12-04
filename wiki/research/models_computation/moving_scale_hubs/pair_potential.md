@@ -3,7 +3,7 @@ name: research/models_computation/moving_scale_hubs/pair_potential
 title: "Complete source-pair potentials and finite heavy components"
 desc: "A finite-height quadratic consumer pays remote and light costs, leaving a uniform actual-source heavy-pair comparison open."
 created: 2026-10-28T00:18:24Z
-updated: 2026-10-28T00:18:24Z
+updated: 2026-10-28T01:43:19Z
 ---
 
 # Complete source-pair potentials and finite heavy components
@@ -161,5 +161,12 @@ absorption; no quinary finite growth trace proves divergence.
 
 The [[research/models_computation/moving_scale_hubs/evidence/_index|retained checker]]
 reconstructs all witnesses and finite certificates in pairs-only mode.
+The [[research/models_computation/moving_scale_hubs/coalescence_credit|complete first-coalescence bank]]
+keeps merger gains and absorption losses jointly; their separate favorable
+sign fails. The
+[[research/models_computation/moving_scale_hubs/fractional_potential|fractional price]]
+offers a distinct conditional consumer with linear complete tails and two
+open uniform suppliers. Neither construction proves the quadratic estimate.
+
 The [[research/models_computation/moving_scale_hubs/record_climbs|record and dip-free comparisons]]
 retain only their proved implication directions.

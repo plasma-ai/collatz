@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: ["L1201"]
 created: 2026-12-02T20:55:00Z
-updated: 2026-12-03T09:44:51Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # theory/g2_divergence/L13542_discrete_digit_rank_obstruction
@@ -292,6 +292,7 @@ claim falls with it.
   of the proof is missing, and the unit drop too. The claim is silent
   on them.
   [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A page of reports has two statements for such readers, with matrix products bounded on both sides of a window or unitary on the prefix, read once and not derived]].
+  [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The same page has a report on ranks bounded by a prefix score of recoded binary digits: a recoding made by a machine with S states fails on inputs longer than a multiple of S, and when the weight of a zero in the score is $K+1$, with a constant term below it, the recoding is the parity itinerary]].
 - **Not readers that compare.** A rank that updates counters by
   comparisons, or takes a maximum of several readers, is not a digit
   reader. One case is within reach of the proof and is not claimed:
@@ -322,3 +323,4 @@ The stated claim has no open step. Two extensions are not attempted
 here: readers whose values have unbounded denominators, and a bound
 for the size of a reader that has (i), (ii) and (iii) only on the
 integers below $2^h$.
+[[research/g2_divergence/growth_ceiling_l984/orbit_rank_readers_and_path_costs|A report treats the first extension up to dimension four: no function returned by a real reader of the digits of $y$ below the top one, of dimension at most four, has (i), (ii) and (iii), whatever its values. A second reader judged that it stands. A derivation of it as a claim, and any dimension above four, are further steps]].

@@ -16,7 +16,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:30:56Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root
@@ -60,6 +60,11 @@ the Krasikov-Lagarias 2003 paper this claim consumes.
   positive target and any effective or numerical constant needed downstream.
   Neither bridge, nor recovery of a constant from the source computation,
   is established by the statement extraction.
+  For a positive target the counting bridge is one line, which a port
+  can carry: $T$ sends a negative integer to a negative integer and
+  fixes 0, so no start $n\le0$ reaches $a>0$, and $\pi_a(x)$ is the
+  number of positive starts $n\le x$ that reach $a$. The constant is
+  the part that takes work.
 - **Route 3 is executed on p. 417.** The door's off-cycle
   re-anchoring -- anchor the T-count at a non-cycle tree vertex
   hanging off the cycle -- is recorded there as "original to this

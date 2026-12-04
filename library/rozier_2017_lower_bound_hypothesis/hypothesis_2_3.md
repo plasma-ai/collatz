@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T18:03:29Z
-updated: 2026-12-03T08:58:24Z
+updated: 2026-12-04T02:04:50Z
 ---
 
 # Hypothesis 2.3: the Lower Bound Hypothesis, with Hypothesis 2.2
@@ -95,8 +95,8 @@ names it as the conjectural statement that would carry its occupation exponent
 further; and
 [[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984's
 explicit form follows from any weak form of LBH at ones-ratios near one]], which
-[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling
-research page]] derives, with nothing imported. That page also computes
+[[../wiki/research/g2_divergence/growth_ceiling_l984/counting_methods|the page
+on counting methods for the growth ceiling]] derives, with nothing imported. That page also computes
 a start with one even term among its first 643921, of 643878 bits, which
 forces C ≥ 1.15 if LBH holds, above the bound (19) that the integers
 below 10^9 force. Cautions: the exponent

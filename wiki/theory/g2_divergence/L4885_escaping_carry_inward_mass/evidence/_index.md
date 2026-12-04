@@ -5,7 +5,7 @@ desc: "Exact signed products and ordinary inward-event controls."
 tags: []
 sources: []
 created: 2026-10-28T03:35:00Z
-updated: 2026-10-28T03:46:07Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact signed products and ordinary inward-event controls
@@ -32,3 +32,6 @@ its total inward correction.
 
 All checks use tools.Checker and explicit exceptions active under
 `python -O`; there are no private inputs or cached success files.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

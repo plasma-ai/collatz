@@ -1,0 +1,116 @@
+[
+  {
+    "word": "AAABBBA",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBBA",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABBBABBB",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBBABBB",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABBBAAAAAAAA",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBBAAAAAAAA",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABBABABABAB",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBABABABAB",
+    "tag": "F",
+    "heads": [
+      {
+        "j": 15,
+        "length": 20,
+        "count": 1,
+        "head": "11110111110011110011",
+        "price": "885735/1048576",
+        "offset": "3116931/1048576"
+      }
+    ]
+  },
+  {
+    "word": "AAAABBBABBB",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAAABBBABBB",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABBBBBBBBA",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBBBBBBBA",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABBAABAABAA",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABBAABAABAA",
+    "tag": "F",
+    "heads": []
+  },
+  {
+    "word": "AAABABABBBAAA",
+    "tag": "own",
+    "heads": []
+  },
+  {
+    "word": "AAABABABBBAAA",
+    "tag": "F",
+    "heads": [
+      {
+        "j": 17,
+        "length": 23,
+        "count": 1,
+        "head": "11110111011011110110110",
+        "price": "98415/131072",
+        "offset": "310827/131072"
+      },
+      {
+        "j": 20,
+        "length": 28,
+        "count": 1,
+        "head": "1110111110011011011110110110",
+        "price": "3645/4096",
+        "offset": "11057/4096"
+      },
+      {
+        "j": 21,
+        "length": 29,
+        "count": 1,
+        "head": "11110111110011011011110110110",
+        "price": "1215/2048",
+        "offset": "3003/2048"
+      }
+    ]
+  }
+]

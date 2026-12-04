@@ -1,0 +1,34 @@
+[
+  {
+    "source": "OOOOEEEEEOEOEOOOOEE",
+    "donor": "EEEOEEOOEOOEEEEEEEO",
+    "terminal_clock": 19,
+    "offset": 4,
+    "Y_mod_2_19": 371993,
+    "A_residue": 118870,
+    "A_modulus": 131072,
+    "j_residue": 17096,
+    "j_modulus": 32768,
+    "original_A": 2146083413545046,
+    "original_N": 3219125120317566,
+    "c": 279679,
+    "K": 803967,
+    "unblocking": 11
+  },
+  {
+    "source": "OOOOEEEEEOEOEOOOOEO",
+    "donor": "EEEEEOOOOEOEEOOOOEE",
+    "terminal_clock": 19,
+    "offset": 2,
+    "Y_mod_2_19": 109849,
+    "A_residue": 53334,
+    "A_modulus": 131072,
+    "j_residue": 712,
+    "j_modulus": 32768,
+    "original_A": 89494291009622,
+    "original_N": 134241436514430,
+    "c": 1101181,
+    "K": 1625469,
+    "unblocking": 11
+  }
+]

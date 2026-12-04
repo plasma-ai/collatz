@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T12:16:17Z
-updated: 2026-10-26T12:16:17Z
+updated: 2026-10-28T03:18:55Z
 ---
 
 # L5202: terminal-word insertion gives conditional maximum descent
@@ -52,3 +52,12 @@ The conditional descent is closed at author standing.
 The [[research/models_computation/finite_binary_carry_surgery/arithmetic_repairs|whole-word repair analysis]]
 retains the open integer-selection obligation and the controls that
 defeat a parameter-independent selection argument.
+
+[[theory/models_computation/L9584_single_seam_cycle_descent_exclusion/_index|The source-size exclusion]]
+proves, with its qualified effective power-separation input, that under
+the nonterminal unit source hypothesis every displayed divisor condition
+fails. This conditional exclusion does not refute the universal supplier:
+the supplier is still equivalent to excluding such sources. The
+[[research/models_computation/finite_binary_carry_surgery/whole_word_selection/_index|long-window construction]]
+keeps this logical distinction and changes source letters to escape the
+complete-source-factor obstruction.

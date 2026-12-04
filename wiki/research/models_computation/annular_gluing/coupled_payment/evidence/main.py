@@ -18,6 +18,8 @@ sys.path.insert(0, str(HERE / 'util'))
 import payment_checks
 import interaction_checks
 import structured_checks
+import mixed_checks
+import extension_checks
 
 
 def run(owner=None):
@@ -49,6 +51,17 @@ def run(owner=None):
         'five_run_payment': structured_checks.five_run,
         'weighted_carry': structured_checks.weighted_carry,
         'expanding_clock': structured_checks.general_clock,
+        'source_clock_repairs': mixed_checks.source_repairs,
+        'mixed_families': mixed_checks.families,
+        'mixed_certificates': mixed_checks.certificates,
+        'mixed_finite_clock': mixed_checks.finite_clock,
+        'mixed_banks': mixed_checks.banks,
+        'falling_continuation': extension_checks.falling,
+        'binary_macros': extension_checks.binary,
+        'window_reduction': extension_checks.windows,
+        'window_boundary': extension_checks.boundary,
+        'window_period': extension_checks.period,
+        'window_crosscheck': extension_checks.crosscheck,
     }
     selections = {
         'L9283': ('joint', 'controls'),
@@ -70,6 +83,21 @@ def run(owner=None):
         'L9299': ('five_run_payment', 'cubic_scan', 'burst_examples', 'periodic_payment'),
         'L9300': ('weighted_carry',),
         'L9301': ('expanding_clock',),
+        'L9302': ('mixed_certificates', 'mixed_families'),
+        'L9303': ('mixed_families', 'mixed_certificates'),
+        'L9304': ('mixed_banks', 'mixed_families'),
+        'L9305': ('mixed_finite_clock',),
+        'L9306': ('falling_continuation',),
+        'L9307': ('binary_macros',),
+        'L9568': ('binary_macros',),
+        'L9309': ('window_reduction', 'window_boundary', 'window_crosscheck'),
+        'L9310': ('window_period',),
+        'L9311': ('falling_continuation',),
+        'L9312': ('binary_macros',),
+        'extensions': ('falling_continuation', 'binary_macros', 'window_reduction',
+                       'window_boundary', 'window_period', 'window_crosscheck'),
+        'mixed': ('source_clock_repairs', 'mixed_families', 'mixed_certificates',
+                  'mixed_finite_clock', 'mixed_banks'),
         'structured': ('adaptive_horizons', 'simple_payment', 'periodic_payment',
                        'burst_examples', 'burst_packing', 'five_run_payment',
                        'weighted_carry', 'expanding_clock'),

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-03T10:34:13Z
+updated: 2026-12-04T03:54:25Z
 ---
 
 # theory/g2_divergence
@@ -679,6 +679,54 @@ to be at most 3^j in absolute value, which reach the length
 free exponent it fails at one correction. So a proof of the floor
 in this form has to use the exact exponent of each correction.
 
+[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564_terminal_gap_even_step_floor/]]: The gap form of the squared-logarithm floor with the last block of
+even steps left out. Among the first N terms from n, with
+N >= 2^1000 and N >= 5 (1 + b(n)), and with rho blocks of even
+terms: rho > (log2 N)/100, or the even terms outside the block that
+holds the last term number more than 2.25e-7 N 2^(-20 rho). So a
+window with one long block that ends at least a quarter of the way
+in, and few even terms before it, has more than (log2 N)/101
+blocks; this covers every such window at the density 1 - log_3 2,
+from the original start. It uses clause (a) of L13555. Nothing for
+several long blocks in one window.
+
+[[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_index|L13565_subset_sum_multiplicity_form_of_linear_floor/]]: The linear floor for the even steps as a bound on coincidences of
+subset sums. For the values y_i = T^i(n) + 1, i < N, let M_N(n) be
+the largest number of subsets with one sum. Always
+M_N(n) >= (4/3)^N / (3 (n + 1)). By a theorem of Shmerkin on the
+Bernoulli convolution of ratio 2/3, M_N(n) is at most q^N K^E for
+every q > 4/3, with E the number of even steps. And the floor
+holds exactly when the base can be taken below 4/3, with no factor
+in n. An equivalent form; it proves no bound.
+
+[[theory/g2_divergence/L13566_slowly_displaced_correction_exponents/_index|L13566_slowly_displaced_correction_exponents/]]: The walk of an orbit, scaled by 3 to its number of even steps, adds
+3^j at its j-th payment. If the exponents may be permuted with a
+displacement at most g(j), for any g that tends to infinity however
+slowly, there is a walk of positive integers from 2 whose share of
+payments tends to 0; the same holds if the exponent may exceed j by
+at most g(j); and in both cases all the payments but a set of
+density 0 can keep their own exponent. So a proof of the linear
+floor has to use the exact exponent of almost every correction, up
+to a bounded displacement at most. No statement about an orbit.
+
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567_least_violation_suffix_and_matched_orbits/]]: Two statements on what a failure of the linear floor would look
+like. A least violation of t <= K (1 + b(n) + E_t(n)) ends one step
+past K times its charge with K odd terms, and for K >= 7 the word
+after its second block of even terms fixes the term there among
+all starts of no more bits. And for two orbits whose even counts
+stay within one and which do not meet, a weighted difference of the
+terms exceeds 2^(N/4) after N steps when the first orbit has few
+even terms for its length. Neither gives a second orbit or
+excludes a violation.
+
+[[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569_eightfold_band_pd_and_midpoint_counts/]]: Bands [L, 8L) with lower edges a factor 16 apart. (a) N consecutive odd
+values of any orbit, D_0 of them outside the bands, satisfy
+2N <= 35 D_0 + 3 log2(X+1) + 5K + 27, so an orbit with H1 stays only
+O(log X) odd steps almost wholly in such bands. (b) A stretch of about
+sqrt(X) distinct values almost wholly in the bands has a share above
+0.0585 of pd values of depth one. (c) Two counts of the integers at
+the middle of a path. Parts rest on L328 and on exact finite counts.
+
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
 tame, convergent run mass, divergent) is empty, with a
@@ -1200,6 +1248,24 @@ forward iterate. Compactness reduces the claim to finite-block rigidity.
 
 [[theory/g2_divergence/L4579_binary_rational_power_equivalence/_index|L4579_binary_rational_power_equivalence/]]: A positive growing binary residue orbit is equivalent to a nearest-integer rational-power window, with its boundary cases explicit.
 
+[[theory/g2_divergence/L4580_ternary_fourier_moments_and_relation_tori/_index|L4580_ternary_fourier_moments_and_relation_tori/]]: A complete fourth-moment carry formula bounds every six-digit parity atom on an affine torus with one primitive relation.
+
+[[theory/g2_divergence/L4581_affine_four_term_progression_digit_bound/_index|L4581_affine_four_term_progression_digit_bound/]]: A nine-preimage carry calculation bounds every parity-code atom of four affine progression forms on the full two-torus.
+
+[[theory/g2_divergence/L4582_finite_fourier_phase_occupancy_criterion/_index|L4582_finite_fourier_phase_occupancy_criterion/]]: A direct maximum suffices at a fully charged phase scale; a finite Fejer criterion implies that maximum with an explicit smoothing error.
+
+[[theory/g2_divergence/L4583_paid_two_cluster_clock_bound/_index|L4583_paid_two_cluster_clock_bound/]]: A uniform all-offset comparison pays the slow beat and yields a six-digit bound for two short clusters of arbitrary size.
+
+[[theory/g2_divergence/L4584_four_row_actual_beat_bound/_index|L4584_four_row_actual_beat_bound/]]: Four exact vector correlations cover every clock sector and interval offset for two adjacent near-return pairs.
+
+[[theory/g2_divergence/L4585_actual_carry_offset_bit_obstruction/_index|L4585_actual_carry_offset_bit_obstruction/]]: An exact event sweep avoids the full period, while two actual offsets show that low offset bits alone do not determine short-window mass.
+
+[[theory/g2_divergence/L4586_binary_repetition_primitive_consumer/_index|L4586_binary_repetition_primitive_consumer/]]: A repeated binary prefix gives a positive divisible integer and an odd-content original-source pullback, with no forced-repetition conclusion.
+
+[[theory/g2_divergence/L4587_paid_three_cluster_clock_bound/_index|L4587_paid_three_cluster_clock_bound/]]: A complete two-torus digit law and paid quadratic drift give all-offset six-digit bounds for three short clusters.
+
+[[theory/g2_divergence/L4588_squared_argument_prefix_obstruction/_index|L4588_squared_argument_prefix_obstruction/]]: An omitted cross term fixes the naive lift at bounded precision; its exact source-preserving repair is the ordinary prefix square.
+
 [[theory/g2_divergence/L4670_negative_carry_renewal/_index|L4670_negative_carry_renewal/]]: Cofinal negative carry transfers divergence; negative-interval returns with a whole-future gap bound transfer H2 without bounded count defect.
 
 [[theory/g2_divergence/L4671_finite_carry_transfer/_index|L4671_finite_carry_transfer/]]: Two conditional depth-envelope estimates for globally finite states or cofinal nonzero-state returns of one fixed pair.
@@ -1631,6 +1697,14 @@ odd runs, with an explicit smaller original source on its token language.
 
 [[theory/g2_divergence/L4895_binary_block_source_prices/_index|L4895_binary_block_source_prices/]]: Two expanding parity blocks give an exact least-source criterion; periodic addresses are excluded but aperiodic ordinary realization remains open.
 
+[[theory/g2_divergence/L4896_binary_digit_rank_obstruction/_index|L4896_binary_digit_rank_obstruction/]]: Digit sums fail at every fixed legal lookahead, even with the mod-115 phase; two exact certificates obstruct specified window rankings.
+
+[[theory/g2_divergence/L4897_binary_affine_recoding_classification/_index|L4897_binary_affine_recoding_classification/]]: Every universally valid finite-lookahead affine rule is a constant, shift or negative reflection; nonlinear and infinite-only rules remain outside the claim.
+
+[[theory/g2_divergence/L4898_binary_run_repair_prices/_index|L4898_binary_run_repair_prices/]]: The complete run and the original coset determine exact repair prices; finite witnesses defeat both a uniform first-switch contraction and its immediate continuation.
+
+[[theory/g2_divergence/L4899_binary_run_correction_budget/_index|L4899_binary_run_correction_budget/]]: Switch gains have a bounded exact product, and no bounded integer correction repairs the smaller difference into a binary source.
+
 [[theory/g2_divergence/L4900_balanced_excursion_two_period_supply/_index|L4900_balanced_excursion_two_period_supply/]]: Variable numbers of repeated deep blocks admit primitive original-seed certificates of unbounded surplus, despite quadratic prefix time.
 
 [[theory/g2_divergence/L4901_formal_tail_minimum_transfer_failures/_index|L4901_formal_tail_minimum_transfer_failures/]]: Balanced excursion tapes refute ordinary and depth-envelope-weighted transfers from shallow pd anchors to shallow future tail minima.
@@ -1749,6 +1823,66 @@ block, after preserving the selected zero phase and both diagonals.
 
 [[theory/g2_divergence/L4964_p5_selected_inverse_transport/_index|L4964_p5_selected_inverse_transport/]]: L4964: A shared integral inverse branch preserves matching quotients and
 phase polynomials but changes real intervals, windows and moduli.
+
+[[theory/g2_divergence/L4965_p5_run_count_comparison/_index|L4965_p5_run_count_comparison/]]: L4965: A long ordinary P5 run supplies many complete joint hits;
+sublinear total counts impose a uniform asymptotic run-length bound.
+
+[[theory/g2_divergence/L4966_p5_streaming_carry_obstruction/_index|L4966_p5_streaming_carry_obstruction/]]: L4966: Every depth word of a fixed shortcut cost has a different
+residual binary response to the common all-two continuation.
+
+[[theory/g2_divergence/L4967_p5_lacunary_selected_consumer/_index|L4967_p5_lacunary_selected_consumer/]]: L4967: Exact distinct-band polynomials and weighted path estimates
+reduce P5 exclusion to signed pair or triple block bounds.
+
+[[theory/g2_divergence/L4968_p5_lacunary_pair_block_bound/_index|L4968_p5_lacunary_pair_block_bound/]]: L4968: Open linear allowance for a two- or three-digit signed pair
+block on the complete original ordinary P5 windows.
+
+[[theory/g2_divergence/L4969_p5_complete_prefix_factorization/_index|L4969_p5_complete_prefix_factorization/]]: L4969: Terminal-twin removal gives unique ordinary past ownership;
+complete past prefixes have an exact four-state selected-pair formula.
+
+[[theory/g2_divergence/L4970_p5_shared_past_variance/_index|L4970_p5_shared_past_variance/]]: L4970: The exact current/depth determinant corrections share one
+canonical-tree variance budget per band across all modulus levels.
+
+[[theory/g2_divergence/L4971_p5_common_oldest_intervals/_index|L4971_p5_common_oldest_intervals/]]: L4971: Fixed depth counts share an exact oldest interval; interior hits retain eventual occupancy from one positive P5 source.
+
+[[theory/g2_divergence/L4972_unbounded_shallow_pd_centers/_index|L4972_unbounded_shallow_pd_centers/]]: L4972: Ordinary pd-to-pd unit-gap segments of endpoint depths at most three have unbounded centers and fixed-count deposit variation.
+
+[[theory/g2_divergence/L4973_p5_type_conditioned_variance/_index|L4973_p5_type_conditioned_variance/]]: L4973: Conditioning on complete counts preserves the signed factorization and lowers the total variance budget while changing its marginal.
+
+[[theory/g2_divergence/L4974_p5_bilateral_type_transfer/_index|L4974_p5_bilateral_type_transfer/]]: L4974: Every word order is summed by an exact two-dimensional character recurrence, paired with its literal past or future window.
+
+[[theory/g2_divergence/L4975_p5_packet_character_resonance/_index|L4975_p5_packet_character_resonance/]]: L4975: Mixed current and next-depth differences do not give a universal square-root bound for every character of exchange packets.
+
+[[theory/g2_divergence/L4976_positive_periodic_approximation/_index|L4976_positive_periodic_approximation/]]: L4976: Agreement with a negative eventually periodic parity point is bounded by its ordinary positive numerator.
+
+[[theory/g2_divergence/L4977_p5_long_path_zero_equivalence/_index|L4977_p5_long_path_zero_equivalence/]]: Long refinement paths and the actual zero-pair mass.
+
+[[theory/g2_divergence/L4978_p5_normalized_carry_decoder/_index|L4978_p5_normalized_carry_decoder/]]: The predecessor lattice and exact complete-carry decoding.
+
+[[theory/g2_divergence/L4979_ordinary_short_past_family/_index|L4979_ordinary_short_past_family/]]: Ordinary complete-future hits with logarithmic recent pasts.
+
+[[theory/g2_divergence/L4980_duration_sensitive_h2_cores/_index|L4980_duration_sensitive_h2_cores/]]: Duration-dependent inverse cores and bounded-amplification failures.
+
+[[theory/g2_divergence/L4981_p5_marked_run_bound/_index|L4981_p5_marked_run_bound/]]: A two-to-one oldest-point bound preserves the mark and exact run constants.
+
+[[theory/g2_divergence/L4982_p5_mixed_fibres/_index|L4982_p5_mixed_fibres/]]: Finite mixed cylinders have explicit real fibres, point counts and phase corrections.
+
+[[theory/g2_divergence/L4983_shallow_pd_small_cocycle/_index|L4983_shallow_pd_small_cocycle/]]: A parametric ordinary family refutes a depth-only positive charge per distinct pd checkpoint.
+
+[[theory/g2_divergence/L4984_p5_bilateral_periodic_precision/_index|L4984_p5_bilateral_periodic_precision/]]: Periodic rotations retain both places of divisibility and the terminal guard.
+
+[[theory/g2_divergence/L4985_p5_affine_run_irrationality/_index|L4985_p5_affine_run_irrationality/]]: Explicit Gaussian Padé forms give a nonzero two-adic remainder and a quadratic height surplus.
+
+[[theory/g2_divergence/L4986_p5_perturbed_auxiliary_forms/_index|L4986_p5_perturbed_auxiliary_forms/]]: A direct pigeonhole construction controls one integer auxiliary form; nonzero evaluation remains separate.
+
+[[theory/g2_divergence/L4987_pd_chains_without_p5/_index|L4987_pd_chains_without_p5/]]: An ordinary CRT family defeats local P5 extraction and bounded-overlap future charging.
+
+[[theory/g2_divergence/L4988_ramp_periodic_excess/_index|L4988_ramp_periodic_excess/]]: Classifying repeated overlaps gives an exact global maximum despite arbitrarily long periods.
+
+[[theory/g2_divergence/L4989_perturbed_two_image_bound/_index|L4989_perturbed_two_image_bound/]]: The open arithmetic input is two distinct small evaluated images, not two independent coefficient vectors.
+
+[[theory/g2_divergence/L4990_auxiliary_kernel_rank_escape/_index|L4990_auxiliary_kernel_rank_escape/]]: Shifted odd minors prove two-dimensional evaluated image and a nonzero remainder criterion; uniform height remains open.
+
+[[theory/g2_divergence/L4991_auxiliary_minor_content/_index|L4991_auxiliary_minor_content/]]: An antitone convex assignment gives a uniform minor divisor and a covolume bound, without a last-minimum bound.
 
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]: L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
 import cone, the recorded chain probe caps the short-gap spray
@@ -2879,9 +3013,10 @@ corner, the certified pinch band, and cofinal supercritical excursions —
 routing the face without closing it — what a composed closure still owes
 is priced on their doors.
 
-**What stands, what remains.** The area's ledger holds 1079 claims, at
-its top level and across fourteen theme lanes: 1022 proved, 32 open and
-25 refuted as stated. The open rows include L535--L540 and L545, of
+**What stands, what remains.** The area's claims sit at its top level and
+across fourteen theme lanes, each proved, open or refuted as stated;
+[[standing|the standing table]] gives the status and tier of every row.
+The open rows include L535--L540 and L545, of
 which nothing is proved in this tree. The refuted rows include
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]], the
 four registry-defective predecessors L416--L419, each kept on the ledger with
@@ -2891,7 +3026,7 @@ kept with its refutation and its remint
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]];
 L161's mathematical successor is
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]].
-Sixteen of the area's claims hold at tier 1 — an independent fresh-context
+These claims of the area hold at tier 1 — an independent fresh-context
 verification standing — the bad-set structure and parity-word rows
 ([[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] and
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]), the
@@ -2925,16 +3060,24 @@ run-count law
 its graded fresh-context review of the statement as frozen on 2026-11-11 is
 retained under its `evidence/verify/` as `refutation_review_4/`),
 the sign-run rational bound
-([[theory/g2_divergence/L797_sign_run_rational_bound/_index|L797]]) and the
+([[theory/g2_divergence/L797_sign_run_rational_bound/_index|L797]]), the
 complement-splice modular selection
 ([[theory/g2_divergence/L798_complement_splice_modular_selection/_index|L798]]),
+the fourfold and wide band endpoint counts
+([[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503]] and
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504]]),
+the entropy route's all-scale count and density constant
+([[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547]] and
+[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548]])
+and the common-total modular bridge
+([[theory/g2_divergence/L13549_common_total_modular_bridge/_index|L13549]]),
 each on the review and grade retained under its `evidence/verify/`,
 and one holds at tier 2 — a kernel proof with an independent, graded
 whole-statement fidelity audit and the non-author clean gate run at
 promotion — the explicit positive-density log-time theorem
 ([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
-while 1030 rows hold at tier 0: the 25 refuted rows and 1005
-author-recorded proved rows. Some of the author-recorded rows have not
+while every other row that is not open holds at tier 0: the refuted rows
+and the author-recorded proved rows. Some of the author-recorded rows have not
 been through the verification ceremony, among them the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],

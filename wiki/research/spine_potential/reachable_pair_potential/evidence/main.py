@@ -1,6 +1,6 @@
 """Exact finite evidence for first-hit and source-age potentials.
 
-Run from the repository root. Expected runtime is under two minutes.
+Run from the repository root. Allow several minutes for the full exact rational checks.
 All claim-bearing comparisons use integers or rational enclosures. Decimal
 summaries in the diagnostic modules are not proofs of asymptotic statements.
 The --quick option runs the same checks: no certificate is reduced.
@@ -12,6 +12,9 @@ from util import age_potential, finite_checks, green_certificate
 from util import finite_exit, record_checks, record_clocks, record_demand
 from util import record_discount, record_forest
 from util import refund_checks
+from util.paid import checks as paid_checks
+from util.paid import birth_prices, birth_expansion, birth_forcing
+from util import horizon_count, return_boundary, fourier_boundary
 
 
 def source_age_certificate():
@@ -83,6 +86,12 @@ def finite_record_demand_checks():
     record_demand.pure_donor_control()
 
 
+def original_birth_checks():
+    prices = birth_prices.prices()
+    birth_expansion.expansion(prices)
+    birth_forcing.forcing()
+
+
 def main():
     evidence_parser(__doc__).parse_args()
     checker = Checker()
@@ -109,6 +118,15 @@ def main():
         ('positive affine templates and arbitrarily deep refund first tests', refund_checks.deep_template_checks),
         ('causal donor repayments and the earlier-record interval fixture', refund_checks.repayment_checks),
         ('height reduction, approximation mesh, and signed-map controls', refund_checks.height_and_control_checks),
+        ('paid original-cohort cuts, exact prefix duals and antichains', paid_checks.fixed_cohorts),
+        ('endogenous coupled donors and nonmonotone proportional discounts', paid_checks.coupled_fixtures),
+        ('source-specific endpoint-band primal and dual witnesses', paid_checks.band_witnesses),
+        ('repeated input slack and nonfree original-source repayment', paid_checks.repeated_repayment),
+        ('complete escape optimum, physical columns and original-tail extension', paid_checks.complete_escape),
+        ('signed original births, uniform tails, quarter descents and negative complementary coefficient', original_birth_checks),
+        ('finite parity horizon and exact sign controls', horizon_count.certificate),
+        ('complete last-exit fibers and exact return-column obstructions', return_boundary.certificate),
+        ('correct Syracuse law and unrestricted Fourier block obstruction', fourier_boundary.certificate),
     ]
     for label, run in checks:
         try:

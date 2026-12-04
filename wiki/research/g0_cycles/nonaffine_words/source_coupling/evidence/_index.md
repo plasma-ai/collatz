@@ -4,7 +4,7 @@ desc: "Exact deterministic replay of formal-transfer controls, native pair class
 tags: []
 sources: []
 created: 2026-10-29T03:56:06Z
-updated: 2026-10-29T04:44:08Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_coupling/evidence
@@ -79,3 +79,5 @@ accepted as inputs. Guard exhaustion or a mismatched finite count fails the
 entry point, including under Python optimization. A full run normally takes
 under a minute; the full count-class enumeration dominates. This is author
 verification, with no ordinary-source or uniform-termination conclusion.
+
+`util/README.md` describes the files in `util/`.

@@ -4,7 +4,7 @@ desc: "Exact finite checks of ordered identities, actual reset compatibility, lo
 tags: []
 sources: []
 created: 2026-10-26T22:15:00Z
-updated: 2026-10-26T22:23:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/resonance_transport/ordered_packets/evidence
@@ -67,3 +67,5 @@ The unrestricted-width construction has its own
 None of these finite tests bounds an unsearched exponent or width,
 proves a pointwise resonance average, or supplies an infinite H1
 orbit from changing finite realizers.
+
+`util/README.md` describes the files in `util/`.

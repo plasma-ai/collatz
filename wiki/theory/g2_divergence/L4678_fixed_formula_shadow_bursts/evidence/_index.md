@@ -5,7 +5,7 @@ desc: Reconstructs positive originals, full depth cutoffs, finite floor failures
 tags: []
 sources: []
 created: 2026-10-27T21:20:00Z
-updated: 2026-10-27T21:26:31Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact fixed-original burst and center evidence
@@ -54,3 +54,6 @@ all-parameter family and preload charge. The negative-center theorem is an
 elementary arithmetic statement; the six centers test its proposed use.
 No computation supplies low-height centers or complete future return gaps
 for an arbitrary divergent H2 source. All standing is author-recorded.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

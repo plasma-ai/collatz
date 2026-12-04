@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T02:30:00Z
-updated: 2026-10-27T02:41:47Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/pade_images/evidence
@@ -56,3 +56,6 @@ checked exactly; the reduction proves neither shortestness nor an
 asymptotic bound. The universal statements of L3294-L3296 rest on
 their written proofs. This evidence is author evidence, not independent
 review, and supplies no positive integer realization or proof of L527.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

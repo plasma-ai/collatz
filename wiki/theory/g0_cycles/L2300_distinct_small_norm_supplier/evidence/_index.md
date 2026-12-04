@@ -3,8 +3,8 @@ name: theory/g0_cycles/L2300_distinct_small_norm_supplier/evidence
 desc: "Exact replay of two refuting words: every member passes, the two smallest distinct norms sum above six, and their unit combination still certifies."
 tags: []
 sources: []
-created: 2026-10-27T03:30:00Z
-updated: 2026-10-27T02:21:20Z
+created: 2026-10-27T02:21:20Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L2300_distinct_small_norm_supplier/evidence

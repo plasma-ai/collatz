@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:27:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/div/L271_taut_crash_absorption/evidence
@@ -31,6 +31,7 @@ L172. Exit 0 = all attacks survived.
 
 ***
 
-Run `python3 main.py --quick` (~0.1 s) or `python3 main.py` (~0.4 s;
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/div/L271_taut_crash_absorption/evidence/main.py --quick` (~0.1 s) or
+`uv run --no-sync python wiki/theory/g2_divergence/div/L271_taut_crash_absorption/evidence/main.py` (~0.4 s;
 the 10^6 descent grounding). Exit 0 = green; exact integer/Fraction
 arithmetic throughout, no floats, no re-run of the 2^32/2^40 sweeps.

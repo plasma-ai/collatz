@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T21:29:02Z
-updated: 2026-10-28T20:56:13Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Bounded-depth returns toward L528
@@ -20,6 +20,8 @@ updated: 2026-10-28T20:56:13Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/affine_translation_energy/_index|affine_translation_energy/]]: Exact P5 translation energies are already minimally flat on the small
 models. A scale-coupled diagonal subtraction gives a sufficient collision
 inequality, whose uniform arithmetic bound remains open.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/arithmetic_precision/_index|arithmetic_precision/]]: Periodic norm bounds, scoped irrationality, auxiliary lattices and ordinary pd controls retain both full counting obligations.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/balanced_excursions/_index|balanced_excursions/]]: Primitive periodic certificates exclude explicit unbounded-excursion tapes; exact countermodels keep the general-H2 supply and minimum-transfer gaps visible.
 
@@ -70,6 +72,14 @@ are kept separate from a structural height theorem.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pointwise_coasting/_index|pointwise_coasting/]]: A source-paid descent sketch with finite merger consumers, a complete descent-reset classification, quantitative future-floor control, and unresolved ordinary incidence.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|pole_five_blocks/]]: Reports on positive integers that follow the blocks (110)^r 10 at
+depth at most 2. The proved bound on their length grows exponentially
+with the number of blocks. The page gives two conditional routes to
+polynomial growth, the uniform forms that the reports refute, three
+closed sub-routes, and the rational followers that a floor for
+rationals must allow, here and on the two-block classes. No orbit is
+excluded.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/_index|positive_burst_compression/]]: Complete positive and signed group budgets leave the same-original cofinal supplier open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/_index|power_separation/]]: Two full-prefix arithmetic constructions are tested on fixed histories. Moving endpoint coefficients retain positive height proportion, while a transfer to restricted binary digits remains missing.
@@ -83,6 +93,14 @@ control-map identities, without an interior depth bound.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/shadow_limits|shadow_limits]]: Real seed identities, the quadratic-drift obstruction, the restricted
 positive-growth repair and the existing modulo-four P5 window.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/switched_sharp_returns|switched_sharp_returns]]: Reports on parity words whose consecutive shallow pd times are as
+close as L1012 allows. Any finite list of such returns occurs on
+integers that reach 1. Words with regular peaks are excluded for
+every positive integer. With one free bit in each block the
+exclusion is reduced to one rational boundary value at each scale,
+and nothing shows that it is not a small integer. No orbit of
+unbounded depth is excluded in general.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/terminal_bank/_index|terminal_bank/]]: The arbitrary-switch estimate remains open; exact denominator growth and fixed-integer countermodels identify what a power-specific repair must add.
 
@@ -216,6 +234,10 @@ It refutes a contradiction based on those finite patterns alone,
 without forbidding a growing surplus along the prefixes of one fixed
 seed. The [failure boundaries](failure_boundaries.md) distinguish the
 false all-index or unrestricted claims from the remaining open ones.
+
+Two pages hold reports on the two branches. Neither excludes an orbit.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|For depth at most 2, the page on blocks at the pole -5 reports two conditional routes from the proved exponential bound on the length of a stretch of blocks `(110)^r 10` to a polynomial one]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/switched_sharp_returns|For unbounded excursions, the page on sharp returns reports words whose consecutive shallow pd times are as close as L1012 allows, on integers that reach 1]].
 
 ## Alternative joint arithmetic consumer
 

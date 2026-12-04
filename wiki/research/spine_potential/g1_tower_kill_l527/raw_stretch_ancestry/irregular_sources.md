@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/irregular
 title: The irregular-source height gap
 desc: Exact tests of perturbed Gaussian pairs, phase-supported repair and complete primitive determinants locate the unresolved height estimate beyond arithmetic ramps; a count bounds the product denominator for increments of every period.
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-02T14:54:42Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # The irregular-source height gap
@@ -15,7 +15,9 @@ enough to contradict arbitrarily long such prefixes. Neither property
 has been transferred to general actual H1 words. This page records exact
 tests of that transfer, not an impossibility theorem for rational approximation.
 All tabulated integers are recomputed by the
-[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|retained evidence]].
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|retained evidence]],
+except those of the subsection "Reported orders up to (48, 30)", which
+are a report.
 
 ## Arithmetic ramps are not supplied by formal H1
 
@@ -79,6 +81,98 @@ The evidence also checks orders $(8,5)$ and $(16,10)$ in each family.
 These finite negative margins prevent inheriting the displayed ramp
 estimate at these orders. They prove neither rationality nor an all-order
 barrier for the irregular source series.
+
+### Reported orders up to (48, 30)
+
+*Report, not derived here.* The figures of this subsection come from an
+earlier computation of the same pairs at the orders $(m,n)=(8t,5t)$,
+$1\le t\le6$. They are computed; the program is not in the repository
+and the figures were not rerun. The retained evidence does not recompute
+them. At $(24,15)$ they are the rows of the table above. Each cell gives
+$V$, then $H$. The schedule $4+i^2$ was computed for $t\le3$ only.
+
+| Depth schedule | $t=1$ | $t=2$ | $t=3$ | $t=4$ | $t=5$ | $t=6$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $4+i$ | 160, 130 | 458, 400 | 900, 806 | 1486, 1360 | 2216, 2044 | 3090, 2883 |
+| $4+i+(i\bmod2)$ | 170, 154 | 480, 537 | 928, 1271 | 1523, 2435 | 2268, 4151 | 3145, 6482 |
+| $4+i+1_{i\equiv1\pmod3}$ | 163, 151 | 464, 565 | 924, 1422 | 1497, 2777 | 2230, 4795 | 3137, 7690 |
+| $4+i+t_i$ | 162, 156 | 467, 652 | 928, 1713 | 1499, 3445 | 2262, 6197 | 3145, 10061 |
+| $4+i^2$ | 760, 1277 | 4810, 13604 | 15100, 59358 | not computed | not computed | not computed |
+
+The same computation splits the complete rational denominator that
+clears each pair into a power of 3 and a part prime to 6. It has no
+factor 2 in any row. The exponent of 3 is:
+
+| Depth schedule | $t=1$ | $t=2$ | $t=3$ | $t=4$ | $t=5$ | $t=6$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $4+i$ | 83 | 255 | 516 | 866 | 1305 | 1833 |
+| $4+i+(i\bmod2)$ | 92 | 255 | 536 | 872 | 1338 | 1842 |
+| $4+i+1_{i\equiv1\pmod3}$ | 84 | 258 | 523 | 875 | 1316 | 1848 |
+| $4+i+t_i$ | 87 | 265 | 525 | 889 | 1318 | 1863 |
+| $4+i^2$ | 491 | 3375 | 10876 | not computed | not computed | not computed |
+
+For $4+i$ the part prime to 6 is 1 at all six orders. For the other
+schedules its bit length is:
+
+| Depth schedule | $t=1$ | $t=2$ | $t=3$ | $t=4$ | $t=5$ | $t=6$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $4+i+(i\bmod2)$ | 8 | 132 | 430 | 1059 | 2039 | 3572 |
+| $4+i+1_{i\equiv1\pmod3}$ | 18 | 155 | 596 | 1392 | 2719 | 4765 |
+| $4+i+t_i$ | 17 | 232 | 881 | 2036 | 4108 | 7108 |
+| $4+i^2$ | 498 | 8257 | 42127 | not computed | not computed | not computed |
+
+In every reported row $H$ is the bit length of the power of 3, plus the
+bit length of the part prime to 6 where that part is not 1, minus the
+bit length of the integer gcd removed, to within 3 bits. The gcd has at
+most 26 bits. So the height that the three schedules with bounded
+perturbations add to the ramp's is the part prime to 6.
+
+What the figures show for those three schedules:
+
+- The valuation stays near the ramp's. From $t=3$ on, each $V$ is within
+  3.2 percent of the ramp's. At $t=1$ and $t=2$ the difference is at most
+  6.25 percent.
+- The power of 3 stays near the ramp's. From $t=2$ on, each exponent of 3
+  is within 4 percent of the ramp's. At $t=1$ the difference is at most
+  10.9 percent.
+- The part prime to 6 grows faster than both. Divide its bit length by
+  $n^3$, where $n=5t$ is the degree of the denominator. At $t=6$ the
+  quotients are $0.1322...$ for $4+i+(i\bmod2)$, $0.1764...$ for the
+  schedule of period three and $0.2632...$ for $4+i+t_i$. At $t=4$ they
+  are $0.1323...$, $0.174$ and $0.2545$.
+
+The report reads the three quotients as tending to $(\log_23)/6$ times
+$1/2$, $2/3$ and $1$, that is to $0.1320...$, $0.1761...$ and
+$0.2641...$. This is a reading of six orders at the one ratio $5/8$ of
+the degrees. The corpus has no proof that the part prime to 6 grows like
+$n^3$, and none of the three constants. If it does grow so, the loss of
+the fully determined pair at one point is of a larger order than its
+valuation, which is quadratic in $n$, and is not a constant factor.
+
+The report gives a cause. The coefficients of the denominator
+normalized by $Q(0)=1$ solve the linear system with matrix
+$(c_{m+i-j})_{1\le i,j\le n}$. Each $c_k$ is a power of 2 over a power of
+3. By Cramer's rule the part prime to 6 of the denominator of each
+coefficient divides the numerator of the determinant of that matrix, and
+the numerator polynomial inherits the same bound. The report adds that
+this determinant is a product of powers of 2 and 3 on the arithmetic
+ramp. That sentence is not right as stated. On the ramp
+$c_k=q^{\binom{k+1}2}x^k$ with $q=2/3$ and $x=32/81$, and the identity
+$\binom{m+i-j+1}2=\binom{m+i+1}2+\binom j2-(m+i)j$ makes the determinant
+a monomial in $q$ and $x$ times the Vandermonde determinant of the nodes
+$q^{-j}$, which is a power of $q$ times
+$\prod_{1\le j<j'\le n}(1-q^{j'-j})$. Since $1-q^k=(3^k-2^k)/3^k$, the
+numerator has the factor $9-4=5$ from $n=3$ on. What holds on the ramp
+is that this factor cancels. The determinant is not zero, so the pair is
+unique, and it is the explicit Gaussian one of the
+[[theory/g1_tower/L10444_arithmetic_ramp_source_height/_index|arithmetic-ramp calibration]].
+The coefficients of that pair are polynomials in $q$ and $x$ with
+integer coefficients, so only powers of 3 occur in its denominators. On
+the other schedules the report's figures show that the part prime to 6
+does not cancel.
+Other constructions on this page behave differently: the mixed-grid
+determinants and the kernels that are not fully determined are not
+covered by this report.
 
 ## Phase-supported linear repair
 

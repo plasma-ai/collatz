@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:38:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L531_deficit_ledger_trichotomy/evidence
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` for the fast pass (40 checks, ~10 s) or
-`python3 main.py` for the full run (the per-rung m = 92..500 threshold
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L531_deficit_ledger_trichotomy/evidence/main.py --quick` for the fast pass (40 checks, ~10 s) or
+`uv run --no-sync python wiki/theory/g0_cycles/L531_deficit_ledger_trichotomy/evidence/main.py` for the full run (the per-rung m = 92..500 threshold
 monotonicity sweep and the larger Lemma T and trichotomy scans; ~1
 min). Exact integer and Fraction arithmetic wherever the clause is
 exact; floats appear only in base-2 logarithms of exact integers and

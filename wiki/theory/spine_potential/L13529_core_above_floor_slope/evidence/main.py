@@ -15,7 +15,7 @@ Checks:
    16/7 < 23/10 < 7/3; (21/32)/2 = 21/64 > 41/128; 1 - 25/22 < 0. In ball
    arithmetic, the four figures of the ladder at the half floor:
    1 - I/2 = 0.9854752972... with I = 1 - H_2(3/5);
-   eta = 1 - H_2(1/log2 3) = 0.0500447..., so 1 - eta = 0.9499552...;
+   eta = 1 - H_2(1/log2 3) = 0.0500444..., so 1 - eta = 0.9499555...;
    and the cost in the independent model of 16 odd terms per bit above the
    half floor: N = 16 log2 3 + 1/2 = 25.8594... steps per bit, a proportion
    16/N = 0.61873... of odd steps, N (1 - H_2(16/N)) = 1.062... > 1.
@@ -120,9 +120,9 @@ def check_constants(checker: Checker) -> None:
         bool(abs(proved - arb('0.9854752972')) < arb('1e-9')),
     )
     checker.check(
-        'the ceiling of one block of parities: eta = 0.0500447..., 1 - eta = 0.9499552...',
-        bool(abs(eta - arb('0.0500447')) < arb('1e-6'))
-        and bool(abs(1 - eta - arb('0.9499552')) < arb('1e-6')),
+        'the ceiling of one block of parities: eta = 0.0500444..., 1 - eta = 0.9499555...',
+        bool(abs(eta - arb('0.0500444')) < arb('1e-7'))
+        and bool(abs(1 - eta - arb('0.9499555')) < arb('1e-7')),
     )
     checker.check(
         'the model: 25.8594... steps per bit, odd proportion 0.61873..., cost 1.062... > 1',

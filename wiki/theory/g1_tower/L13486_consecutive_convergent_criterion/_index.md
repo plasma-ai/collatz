@@ -54,7 +54,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T08:19:07Z
-updated: 2026-11-29T11:30:44Z
+updated: 2026-12-04T02:30:43Z
 ---
 
 # theory/g1_tower/L13486_consecutive_convergent_criterion
@@ -326,3 +326,13 @@ the finite checks accompany the proof and do not replace it.
 
 No mathematical gap remains in the four clauses. Their standing is
 tier 1 by the filed review.
+
+- *Reported, not derived here.* No bound for the charge `h_N(Q)` of
+  section 4 of the proof that holds for every window is of smaller
+  order than the square of the degree. For coprime `k, l >= 2` and
+  `n = k + l`, on a window that begins
+  `(0^k 1^l)(0^k 1^(l-1) 0) b`, every integer pair of degree at most n
+  and contact at least `2n + 1` has `Q(0)` divisible by
+  `(2^(kl) - 1)/((2^k - 1)(2^l - 1))`, so `h_N(Q)` is of order `n^2`
+  at `N = 2n + 1` when k and l are close.
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth in the log-depth family has the argument, which no second reader has read]].

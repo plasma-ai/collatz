@@ -2,7 +2,7 @@
 name: theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify
 desc: Independent whole-conclusion review and separate grade of L823 and L821, retaining the adverse polynomial-growth finding and exact acceptance condition.
 created: 2026-10-20T17:44:40Z
-updated: 2026-10-22T07:21:05Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify
@@ -46,7 +46,7 @@ updated: 2026-10-22T07:21:05Z
 ***
 
 The independent adversarial reviewer and independent contract grader were
-separate surveyor agents using gpt-6-astra in fresh contexts. Both examined
+separate agents using gpt-6-astra in fresh contexts. Both examined
 the specified material on 2026-10-20. They were distinct from authorship
 and source preparation. Project mathematics is credited to Plasma AI.
 
@@ -112,9 +112,13 @@ the original relative paths under `inputs/`. The navigable record copies
 replace those input references by the new relative paths; the original
 `report.md` is named `review.md` here. Grading references to the frozen
 review and supplemental correction are similarly relocated. Operational
-model-configuration wording and private tool names are made generic. No
-mathematical finding, qualification, counterexample or grade condition is
-removed.
+model-configuration wording and private tool names are made generic. The
+preserved `review/reading_depth.md` is edited in place under convention 9:
+one sentence names the reviewer's own operating instructions in place of
+two tools. The grade and the isolation ruling are edited in place under
+convention 9: each names the reviewer and the grader by function and model,
+and no path, scope, date or verdict changes. No mathematical finding,
+qualification, counterexample or grade condition is removed.
 
 Administrative identity fields are omitted from the public source map.
 The submitted runtime code and mathematical programs remain unchanged.

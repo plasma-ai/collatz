@@ -4,7 +4,7 @@ desc: "Midpoint and returned-sum repairs fail; an exact exchanged valuation seam
 tags: []
 sources: []
 created: 2026-10-27T12:05:14Z
-updated: 2026-10-27T12:05:14Z
+updated: 2026-10-27T17:16:11Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/exchanged_seam
@@ -145,3 +145,68 @@ unit words and odd t, with both finite paths avoiding 1.
 The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/evidence/_index|retained checks]]
 preserve all stated finite domains without treating their success
 as the missing proof.
+
+## Exchanged values versus a returned finite sum
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/crossing_shift|crossing and defect account]]
+gives the exact identities
+$$\delta=x_0-y_t=2^H(x_t-y_0),\qquad
+Mk-g=D\delta,\qquad U_0U_t=\delta^2-k^2,$$
+where k=x_0-2^H*x_t. Ordinary finite paths give delta in
+2^(H+1) Z. Reversal means |delta|<|k|, while actual exchange
+means delta=0. The latter closes the whole source and is the
+condition imposed by the crossing-word census. It is not supplied
+for every reversing finite pair. The ordinary example with
+x_0=43,y_0=27,t=5,a=8,H=2 has k=-1,delta=-64,g=333;
+it returns its sum and endpoint valuations without exchanging values.
+It is nonreversing and does not refute L7906.
+
+## Finite paths after their odd cores coalesce
+
+The returned-sum problem need not end when the two odd cores first
+coincide. A complete bounded search retains every odd starting value
+3<=x,y<=100001 until its path reaches 1, for every odd t<=61.
+For each t it covers all a with
+$$3^t<2^a\le(10/3)^t,\qquad a<2t,$$
+and all 1<=H<=a-t. These a bounds are necessary for returned
+sum when all odd cores are at least 3: each normalized sum step
+multiplies S by a factor strictly above 3 and at most 10/3 before
+division by 2^alpha; the product returns S and the exponents total a.
+
+High paths are indexed by (a,H,x-2^H*x_t), low paths by
+(a,H,y_t-2^H*y). Matching these keys is exactly the returned-sum
+identity, with the two prescribed exponent totals. Every match is
+reconstructed, including all finite carry columns and its valuation
+seam. The search makes 2336717 high entries and 514402 low lookups.
+
+| (t,a) with matches | matches | with coalesced odd cores |
+|---|---:|---:|
+| (5,8) | 8 | 0 |
+| (17,27) | 117 | 2 |
+| (29,46) | 76 | 4 |
+| (41,65) | 137 | 0 |
+
+Every other cell in this declared range has zero matches. There are
+338 total matches and no reversal; 185 matches have both initial
+values coprime to three. The six coalesced cases are included.
+For example, x=98501,y=95,H=5,t=29,a=46 has first coalescence
+at phase 6 and x_t=y_t=3077. Its normalized endpoints are
+(98501,3040) and (98464,3077). This is a returned sum after
+coalescence, not an exchanged source.
+
+The inequality |k|<2L, which would simplify some residue tests, is
+false even on ordinary unit finite paths with returned sum and the
+exchanged valuation seam. Take
+$$t=17,\quad a=27,\quad H=1,\quad L=2,\quad
+x=457,\quad y=167,\quad x_t=233,\quad y_t=325.$$
+Both sums are 791, k=-9 and delta=132. Every odd core exceeds
+one and is coprime to three. The endpoint differences are 123 and
+141, so this is nonreversing: it refutes the narrow-k estimate,
+not L7906. All words and values follow by exact ordinary iteration
+from the two displayed starting values.
+
+The strongest remaining assertion is still the unit residue location
+|delta|>=|k| under the full finite-path hypotheses. The finite checks
+give neither a proof nor a counterexample to it. The separate
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/thirding_bounds|block and correction estimates]]
+do not impose the missing location condition.

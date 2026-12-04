@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-04T02:53:16Z
 ---
 
 # theory/g0_cycles/L368_locked_block_exclusion
@@ -163,6 +163,13 @@ exclusion that widens the front beyond the W92* crown]].
   [[research/g0_cycles/locked_block_exclusion_l368/doors/lock_frontier/_index|lock_frontier]].
 - [ ] Kernel-formalize the proof's planks (dormant):
   [[research/g0_cycles/locked_block_exclusion_l368/doors/lean_planks/_index|lean_planks]].
+- [ ] Neither this page nor the proof names Knight 2026 or L375. Proposition
+  S7 of the proof, gcd(rho(w),|D|)=1 for every rotation of the Christoffel
+  word, is the coprimality that L375(i) states. Its argument compares two
+  rotations that differ by one adjacent swap, which is the mechanism that
+  [[../library/knight_2026_high_cycles/theorem_5_4|the Knight 2026 source card records for the proof of Knight's Theorem 5.4, that no high cycle consists of integers; the proof was read there and not verified]].
+  A prior-art paragraph that states the relation to both, as L375 and L2636
+  carry for Knight, would close this.
 
 **Next:**
 
@@ -176,6 +183,19 @@ exclusion that widens the front beyond the W92* crown]].
 3. The afternoon-sized Lean planks (rotation-transport identity, mod-8
    closure) before the rank-rotation counting lemma, the plank that
    would certify the proof's novel step.
+
+**Reported on item 1.** *Report, not derived here.* A computation
+that is not in the repository, and was not rerun here, reports that
+the conclusion of Proposition S7 of the [proof page](_proof.md),
+`gcd(rho(w), D) = 1`, fails on the words of
+[[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/three_band_rank_rotation|the three-band class, where a cycle in three adjacent dyadic bands has the exponents `e_i = c_i + b_i - b_(i+1)`]]:
+of 1,719,116 such words with `K <= 12`, 125,565 have
+`gcd(rho(e), D) > 1` and none has D dividing `rho(e)`. The first
+failure is at `(K, t) = (7, 5)`, where `e = (2,1,3,1,1,1,3)`,
+`D = 1909 = 23 * 83` and `rho(e) = 6509 = 23 * 283`; this one example
+can be checked by hand. S7 itself, for the rotations of the
+Christoffel word, is not touched, and no second reader has read the
+computation.
 
 ## Research
 

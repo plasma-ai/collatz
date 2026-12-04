@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T02:52:10Z
-updated: 2026-11-30T04:28:01Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # theory/g0_cycles/L13505_cycle_spread_five_halves
@@ -190,7 +190,15 @@ factor 2 has the parity word of that theorem. For this card the
 library's page for the theorem was read, with its statement and
 definitions; the paper's proof was not verified. A literature search
 made through 2026-11-29 found the factor 2 and no larger factor. That
-is a statement about the search, not a claim that no one has one. The
+is a statement about the search, not a claim that no one has one. One
+precedent is not compared here: a paper of Cox, Ghosh and Sultanow
+(2022), which a search for this statement reported as bearing on the
+ratio of the odd extrema of a cycle. The corpus holds no card for it,
+so this card asserts nothing about what it proves. A small control
+shows that clause (a) needs integers already between the factors 2 and
+`5/2`: the odd points `283/13`, `431/13`, `653/13`, `493/13`,
+`373/13`, in this order, form a rational cycle with halving exponents
+1, 1, 2, 2, 2 and spread `653/283 = 2.3074...`. The
 construction of clause (b) follows Salikhov's for the irrationality
 measure of `ln 3`, which the proof takes from
 [[../library/wu_wang_2014_irrationality_measure_log3/_index|Wu and Wang's paper of 2014]].
@@ -222,3 +230,97 @@ this text is filed. It imports two published results whose proofs the
 corpus has not verified. And the proof stops at the factor `5/2`: a
 cycle whose odd elements lie in `[z, 4z)` is not excluded, and whether
 this method can pass about 2.5056 is open.
+
+**Reports on the band `[z, 4z)` and on one octave.** *Reports, not
+derived here.* None is part of the claim, and none changes what the
+claim excludes. The notation is that of the [proof page](_proof.md),
+where eta is `Lambda / ln 2`.
+
+- **Each octave is occupied.** Assume that every positive integer
+  below `2^68` reaches 1. If all K odd points of a cycle other than
+  `{1, 2}` lie in `[z, 4z)`, for a real `z > 0`, then more than
+  `K/20` of them lie in `[z, 2z)` and more than `K/20` in
+  `[2z, 4z)`. A second reader judged and repaired it: without the
+  exclusion the cycle `{1, 2}` is a counterexample, with one odd
+  point in the lower octave and none in the upper at `z = 1`, and
+  that reader supplied the proof, which weights each word of tolls
+  by the number of copies of the less frequent toll in it, in the
+  place of the count of Lemma 8.3.
+- **One uniform inequality is refuted.**
+  [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 (tier 1, on a published Subspace theorem), clause (c), has `K <= (4z)^0.499` for a cycle whose odd points lie in `[z, 4z)`, for z above a threshold that is not effective]],
+  so with Lemma 2.1 (iii) the proposed inequality
+  `Lambda >= (4/3) K^(-501/499)`, for all n and K from an explicit
+  point on, would exclude those cycles. It is false: at the
+  convergent `p/q` of alpha with index 1179, counted from the integer
+  part as index 0, q has 2018 bits, the next partial quotient is 565,
+  and a second reader encloses `q Lambda` between `1/1000` and
+  `1/800`; that reader was not given the text of the inequality, so
+  it confirms these figures and not the formula. The figures refute
+  the formula: at `K = q < 2^2018` one has `q^(2/499) < 2^8.09 < 273`,
+  so its right side exceeds `1/(205 q)`, and `Lambda < 1/(800 q)`.
+- **A reported limit of reweighting is refuted; the search behind it
+  stands as a narrower statement.** A search over reweightings of the
+  integrand of clause (b) was reported to give no exponent better
+  than `25/6`, and that conclusion is refuted. A second reader, who
+  had neither the weights nor the table, judged it false: it reports
+  that the two cases of the proof already give the exponent
+  `179/43`, and one unequal weighting `833/200`, both below `25/6`;
+  neither bound is derived or filed here, and clause (b) stands as
+  stated. A later second reader had the working text of the search
+  and its program, and judged that the search stands as what that
+  text asserts, which is less. The search takes the 2,156 integrands
+  `f(s) = (s - 49)^i (s - 25)^j s^l/(1225 - s)^d` with
+  `1 <= i, l <= 7`, j in `{1, 3, 5, 7}` and `1 <= d < N = i + j + l`.
+  Each is used as in the proof: odd powers `f^m`, the clearing factor
+  `70 Q^m lcm(1, ..., H m)` with `H = max(d, 2(N - d))` and
+  `Q = 58800^d/gcd(58800^d, 1176^i 1200^j 1225^l)`, and a bound for
+  the residue on a circle about 0. Let D, A and U be upper bounds for
+  the exponential rates in m of that factor, of the maximum of
+  `|f|` on the best circle, and of the two integrals. The method
+  gives a bound only when `D U < 1`, and then the exponent
+  `1 + ln(D A)/ln(1/(D U))` for the approximation of alpha by
+  rationals, one more than the exponent of clause (b). The
+  statement: for 1,685 of the integrands `D U >= 1` always, and for
+  each of the other 471 that exponent is above 5 whenever
+  `D U < 1`. So none reaches the exponent
+  `ln 3/ln(5/4) = 4.9233...` that the text set as its aim. This
+  agrees with the two exponents above: `222/43` and `1033/200` for
+  the approximation by rationals, both between 5 and `31/6`. The
+  argument is three lower bounds and a count. `D > Q (27/10)^H`,
+  because the logarithm of `lcm(1, ..., h)` is asymptotic to h, which
+  [[../library/dusart_2010_estimates_some_functions_over_primes_without_r_h/theorem_5_2|the two-sided bounds of Dusart for the sum of `ln p` over the primes, held in the library as a statement, give]],
+  and `e > 27/10`. At the negative real point of a circle,
+  `|f| >= (1176 + V)^N/V^d` for some `V > 0`, whose least value is
+  `A_0 = 1176^(N-d) N^N/(d^d (N - d)^(N-d))`, so `A >= A_0`. And
+  `U >= U_0`, the larger of `|f(53/5)|` and `|f(39)|`. With
+  `D_0 = Q (27/10)^H`, 1,685 integrands have `D_0 U_0 >= 1`, and
+  each of the other 471 has `D_0 A_0 (D_0 U_0)^4 > 1`, the least
+  value being `1.3049...` at `(i, j, l, d) = (1, 1, 1, 2)`; since
+  `D A (D U)^4` increases with D, A and U, the exponent is above 5.
+  The two bounds for A and U and the count were derived and
+  recomputed for this item; the integrality behind the clearing
+  factor and the form of the exponent are the reader's, who checked
+  the cleared coefficients of every integrand at `m = 1, 3`. The
+  statement is about this family, this clearing factor and this
+  circle. A smaller common denominator, cancellation in the residue
+  or another contour is outside it, and it gives no lower bound for
+  the irrationality exponent of alpha.
+- **Rational cycles in one octave with many odd points.** For
+  infinitely many coprime n and K there is a rational cycle whose K
+  odd points lie in `[z, 2z)`, with denominator `2^n - 3^K`, with K of
+  the order of `z^(20/39)` and with `K eta` tending to infinity.
+  Section 13 of the proof page has two single rational cycles as
+  controls; this is a family, with an exponent above `1/2`, and no
+  second reader has read it.
+- **A test for a convergent.** Let n and K be coprime with `K >= 2`
+  and `n/K > alpha`, and let u be the integer with `1 <= u < K` and
+  `u n = 1 (mod K)`; then `n/K` is a convergent of alpha exactly when
+  `(K + u) eta < 1`. No second reader has read it.
+- **A ceiling for z in a certified range.** Lemma 6.1, used with the
+  certificate of
+  [[theory/g0_cycles/L2920_dyadic_prv_cycle_exclusion/_index|L2920 (tier 0, with a Lean declaration), that every partial quotient of alpha after a convergent of denominator at most `(5/2) 2^327680` is below `2^32`]],
+  and Lemma 2.1 (iii) give `z < 2^31 K^2` for every cycle other than
+  `{1, 2}` with `K <= (5/2) 2^327680`. With L13503 (c), a cycle in
+  that range whose odd points lie in `[z, 4z)` has z below the larger
+  of that clause's threshold and `2^16500`; this is a deduction that
+  no one has read.

@@ -4,12 +4,14 @@ desc: "An editable whole-conjecture sketch using literal mixed-radix profiles, n
 tags: []
 sources: []
 created: 2026-10-28T09:00:00Z
-updated: 2026-10-28T17:57:18Z
+updated: 2026-10-29T07:25:08Z
 ---
 
 # research/models_computation/nonlinear_divisibility_reserves
 
 [[research/models_computation/_index|..]]
+
+[[research/models_computation/nonlinear_divisibility_reserves/compatible_continuations/_index|compatible_continuations/]]: Exact continuation domains, a level-search reserve, and fixed-core bounds leave uniform all-input payment open.
 
 [[research/models_computation/nonlinear_divisibility_reserves/compatible_domains|compatible_domains]]: The initial failed edges give exact compatible valuation classes, while terminal state and height remain literal predicates.
 
@@ -19,9 +21,15 @@ updated: 2026-10-28T17:57:18Z
 
 [[research/models_computation/nonlinear_divisibility_reserves/failed_recoveries|failed_recoveries]]: Exact scope corrections and retained counterexamples distinguish failed reserve formulas from unproved extensions.
 
-[[research/models_computation/nonlinear_divisibility_reserves/joint_energies/_index|joint_energies/]]: Information returns exclude two-energy recovery; adjacent-profile and Q2 repairs retain natural lower bounds but lack all-input payment.
+[[research/models_computation/nonlinear_divisibility_reserves/finite_windows/_index|finite_windows/]]: A total natural finite-window construction has an exact open tail inequality; fixed local successor records are excluded without excluding complete profiles.
+
+[[research/models_computation/nonlinear_divisibility_reserves/inverse_history/_index|inverse_history/]]: A whole-conjecture sketch retains the full-unit gap while isolating three native block floor obligations and their tested repairs.
+
+[[research/models_computation/nonlinear_divisibility_reserves/joint_energies/_index|joint_energies/]]: Lossless core normalization pays every halving edge; a native counterexample refutes the paired finite-fit list, leaving complete-profile and finite-window payment open.
 
 [[research/models_computation/nonlinear_divisibility_reserves/peak_reserves|peak_reserves]]: Natural complete-window peaks escape finite balances but face literal dominance witnesses; finite height exceptions require an explicit scope qualification.
+
+[[research/models_computation/nonlinear_divisibility_reserves/source_ordered/_index|source_ordered/]]: A total natural reserve reuses earlier literal certificates; global source coverage and a weighted root-rank construction remain open.
 
 ***
 
@@ -73,6 +81,32 @@ on positive ternary units. No paying global rank has been constructed.
    Well-founded descent then proves termination at 1.
 
 The all-input rank and compatible-domain payment certificate remain open.
+[[theory/models_computation/L9916_odd_core_rank_normalization/_index|Lossless odd-core normalization]]
+pays every halving edge and reduces the scalar construction to
+F(m)>=F(U(m))+w(m). The
+[[research/models_computation/nonlinear_divisibility_reserves/finite_windows/_index|total finite-window reserve]]
+pays every shorter-image core and leaves an exact literal extra-tail
+comparison. Its global payment is equivalent to score-peak capture.
+[[theory/models_computation/L9926_finite_successor_local_obstruction/_index|Fixed finite local successor records cannot supply a rank]],
+even with arbitrary nonlinear functions or natural lexicographic tuples;
+complete Q2 profiles and input-dependent-depth windows lie outside that
+obstruction. The signed finite-fit coefficient list fails at 541->203,
+while its finite statement and general complete-profile alternatives remain.
+
+
+The [[research/models_computation/nonlinear_divisibility_reserves/compatible_continuations/_index|compatible-continuation sketch]]
+keeps a second total level-exit reserve and its exact height-capture
+criterion. It determines the power-family second core and arbitrary
+finite subsequent parity words from one ordinary positive source. A
+published p-adic estimate bounds any fixed number of later cores, but
+its moving-coefficient cost leaves uniform payment open. Native
+counterexamples to positive run moments and history-credit quantizers
+exclude those formulas only; the full profile alternatives remain.
+
+The [[research/models_computation/nonlinear_divisibility_reserves/inverse_history/_index|actual inverse-history construction]]
+adds an invariant quadratic root credit and a total period guard. Its exit
+branch pays, while three separate native block floors remain open. This
+does not discharge the full-unit creation and switching inequalities.
 Their strength relative to the target is unknown; no weaker keystone
 claim is made. An unrestricted natural unit rank exists iff the target
 holds, using stopping time for necessity. This does not make the proposed

@@ -16,7 +16,7 @@ sources:
   Hexagon preprint hexagon:2610.00249, version 2, October 21, 2026, 71 pages.
 license: CC-BY-4.0
 created: 2026-11-02T19:52:09Z
-updated: 2026-12-02T23:22:46Z
+updated: 2026-12-04T02:17:36Z
 ---
 
 # Lau (2026): explicit positive lower density for the Collatz conjecture
@@ -177,6 +177,22 @@ Sections 4–6, 8, 15 and 16 and the finite computations of Appendix A were not
 checked in this reading; "Checks on record" lists what the Lean build and the
 two further readings cover.
 
+**Two residual points on the sizes read for the ledger.** From one reading;
+not checked a second time. Both concern figures that
+[[../wiki/research/g2_divergence/positive_density_constant/loss_ledger|the
+loss ledger, which traces each level of the density constant to the
+estimate that costs it]], quotes.
+
+- The constraint (6.6) as printed (page 18) needs `d0 >= 4.326 · 2^160`,
+  which is `402.2 k_j0` with `k_j0 = δ_j0/4` and `δ_j0 = 2^155.461`. The
+  smaller figure `4.31 · 2^160`, which is `401.04 k_j0`, is the bound inside
+  the proof of Lemma 6.4. The preprint's `d0 = 5 · 2^160` is `464.9 k_j0` and
+  meets both.
+- Proposition 6.9 (page 20) prints the exponent `2^352`. The reading
+  computed a bound of about `2^349.6` there, so the printed exponent is about
+  five times it, and the reading calls the description of `2^352` as near
+  5/12 of the word length loose.
+
 **Results.**
 
 - [[lau_2026_explicit_positive_lower_density/corollary_1_2|Corollary 1.2]]
@@ -258,8 +274,14 @@ status. From (5.8) and Proposition 6.7 it derives that the residues with
 Z_j0 > 6/7 + 2^−28 have density above 2^−131.13 among the unit residues mod
 3^d0, and its
 [[../wiki/research/g2_divergence/positive_density_constant/loss_ledger|loss
-ledger]] traces each level of D_A to the estimate that costs it. The other
-hooks are prospective.
+ledger]] traces each level of D_A to the estimate that costs it. Two claims
+use Theorem 1.3:
+[[../wiki/theory/g2_divergence/L13524_finite_horizon_criterion/_index|clauses
+(a) and (b) of L13524 are conditional on it as stated]], and
+[[../wiki/theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522
+is a statement about the counted paths themselves, checked by Lean against
+the formal development behind the paper]]. The two hooks that follow, for
+L715 and for L40's door, are prospective.
 [[../wiki/theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715,
 the corpus's adaptation of Mazur's Theorem 1.1]], keeps Mazur's constants, and
 Corollary 1.2 states the same clock with a far larger constant, as the

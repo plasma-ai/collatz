@@ -9,12 +9,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-03T10:18:01Z
+updated: 2026-12-04T03:10:46Z
 ---
 
 # theory/g0_cycles
 
 [[theory/_index|..]]
+
+[[theory/g0_cycles/L10203_integral_joint_particle_normal_form/_index|L10203_integral_joint_particle_normal_form/]]: An exact integral particle representation of a complete constant-height ordinary source, with both full conductors and a telescoping drift.
+
+[[theory/g0_cycles/L10204_fixed_denominator_two_flip_ray/_index|L10204_fixed_denominator_two_flip_ray/]]: A fixed-denominator family of ordinary two-flip windows has fixed valuation tags but unbounded scale and vanishing local harmonic mass.
+
+[[theory/g0_cycles/L10205_complete_flag_rank_minimum/_index|L10205_complete_flag_rank_minimum/]]: A full-residue dynamic program certifies a global flag-only original-rank minimum when its one-phase bound is attained.
+
+[[theory/g0_cycles/L10206_full_conductor_exponent_transfer/_index|L10206_full_conductor_exponent_transfer/]]: Exact full-conductor conditions for exponent transfers, their complete failure on three controls, and a successful repeated-block repair at unchanged forcing.
 
 [[theory/g0_cycles/L10315_shifted_gain_record_bounds/_index|L10315_shifted_gain_record_bounds/]]: Exact shifted-gain row criterion, a sharper ordinary excursion threshold, and quantitative limits on changing the homogeneous record.
 
@@ -204,6 +212,26 @@ updated: 2026-12-03T10:18:01Z
 
 [[theory/g0_cycles/L1084_constant_height_small_return_exclusion/_index|L1084_constant_height_small_return_exclusion/]]: At every constant height, returns between crossing seeds strictly decrease an ordinary positive integer source value; a cycle must leave that seed range.
 
+[[theory/g0_cycles/L10885_conditional_low_response_avoidance/_index|L10885_conditional_low_response_avoidance/]]: Conditional LOW avoidance from full affine responses, fixed-dimensional S-unit bounds and actual small carriers.
+
+[[theory/g0_cycles/L10886_quiet_lowest_slope_descent/_index|L10886_quiet_lowest_slope_descent/]]: A local bound on the lowest slope forces exact vanishing of all higher slopes in sufficiently separated quiet clusters.
+
+[[theory/g0_cycles/L10887_strongly_separated_three_cluster_projection/_index|L10887_strongly_separated_three_cluster_projection/]]: Conditional original-pair projection for actual three-cluster comparisons at strong separation, retaining every primitive divisor.
+
+[[theory/g0_cycles/L10888_unit_relaxed_carry_sign/_index|L10888_unit_relaxed_carry_sign/]]: Actual primitive geometry and arbitrary signed 2,3-unit amplitudes do not force the local carry target to be negative.
+
+[[theory/g0_cycles/L10889_actual_carry_sign/_index|L10889_actual_carry_sign/]]: Actual normalizers do not force a negative local carry target.
+
+[[theory/g0_cycles/L10890_constant_scale_three_cluster_projection/_index|L10890_constant_scale_three_cluster_projection/]]: All-divisor three-cluster projection at constant-ratio separation from internal quiet responses.
+
+[[theory/g0_cycles/L10891_internal_response_terminal_bound/_index|L10891_internal_response_terminal_bound/]]: The final cluster slope is locally bounded using internal quiet responses alone.
+
+[[theory/g0_cycles/L10892_mixed_leading_nonvanishing/_index|L10892_mixed_leading_nonvanishing/]]: Actual mixed leading cancellation does not force a nonzero first residual coefficient.
+
+[[theory/g0_cycles/L10893_forward_one_edge_mixed_exclusion/_index|L10893_forward_one_edge_mixed_exclusion/]]: Actual content and the residual amplitude exclude the forward exponent-one H/L class.
+
+[[theory/g0_cycles/L10894_forward_three_edge_mixed_exclusion/_index|L10894_forward_three_edge_mixed_exclusion/]]: A complete local prefix certificate bounds exponent-three H content and excludes a forward mixed class.
+
 [[theory/g0_cycles/L1090_full_tail_head_nonvanishing/_index|L1090_full_tail_head_nonvanishing/]]: Nonvanishing of every transformed head from the actual rational cycle, in coprime and noncoprime cells.
 
 [[theory/g0_cycles/L1091_adjacent_transform_denominators/_index|L1091_adjacent_transform_denominators/]]: Exact reduced-denominator recovery from two adjacent Bezout transforms, with a counterexample to one-transform recovery.
@@ -328,7 +356,27 @@ updated: 2026-12-03T10:18:01Z
 
 [[theory/g0_cycles/L1147_two_adic_tail_identity/_index|L1147_two_adic_tail_identity/]]: The negative integer cone forces the two natural dyadic and ternary residues of every shortcut word to have identical normalized tails.
 
+[[theory/g0_cycles/L11481_resonant_initial_numerator_exclusion/_index|L11481_resonant_initial_numerator_exclusion/]]: An exact initial-numerator obstruction excludes the resonant BOD barycenter identity.
+
+[[theory/g0_cycles/L11482_conditional_long_mixed_word_exclusion/_index|L11482_conditional_long_mixed_word_exclusion/]]: Conditional exclusion of long mixed-word rigidity parameters by explicit logarithmic and congruence bounds.
+
 [[theory/g0_cycles/L1148_compact_return_window/_index|L1148_compact_return_window/]]: The numerator height window gives a compact return band and excludes small-denominator rational phases, including the decorated forcing foil.
+
+[[theory/g0_cycles/L11491_terminal_anchor_uniqueness/_index|L11491_terminal_anchor_uniqueness/]]: For P={1,5,7,10,17,25,37,55,82,41,61,91,136,68,34} and S={1,5,7,11,13,19,23,31,35,43,83,137}, every integer x>181439 has at most one a in P for which core6(x+a) belongs to S, where core6 removes all factors 2 and 3.
+
+[[theory/g0_cycles/L11492_native_run_end_separation/_index|L11492_native_run_end_separation/]]: Let x_0,...,x_t be an actual positive unit shortcut Collatz segment, t>=1, with k odd steps. Suppose x_0+a=s*3^g and x_t+b=u*3^h for a,b in P, s,u in S as in L11491, and g,h>=0. If |2k-t-2(h-g)|<=6, then some x_j is at most 304641.
+
+[[theory/g0_cycles/L11493_native_terminal_output_exclusion/_index|L11493_native_terminal_output_exclusion/]]: For T(x)=x/2 on even integers and (3x+1)/2 on odd integers, no nonterminal positive integer cycle admits a finite closed terminal-output schedule of charts F(t)=-b+rho(t+a), a,b in P of L11491, with rho>0 rational of positive integer prime-to-six content, native transports satisfying both affine coefficients, zero-clock point switches, nonnegative clocks, and positive total source clock.
+
+[[theory/g0_cycles/L11494_mixed_anchor_offset_descent/_index|L11494_mixed_anchor_offset_descent/]]: For the shortcut map with odd branch (3x+71)/2, the cycle through 3985 admits a closed two-chart schedule with anchors in P of L11491 and content 5 to the cycle through 29, with one source winding and three output windings, all output rows at most 262<52174. The same clock jump 1/72 at any positive ordinary unit point using this palette requires input at most 2641.
+
+[[theory/g0_cycles/L11495_fixed_jump_integral_guards/_index|L11495_fixed_jump_integral_guards/]]: For charts F=-b+rho(t+a), G=-d+sigma(t+c), with a,b,c,d in P of L11491, at positive integer x,y, with positive integer prime-to-six contents and sigma/rho=3^k/2^h, h,k>0, all nondegenerate coincidences are covered by the finite divisor compiler in the proof. For (h,k)=(8,5),(19,12),(65,41),(84,53),(485,306),(1054,665), none has both x,y>304641, including degenerate anchor cases.
+
+[[theory/g0_cycles/L11496_unit_single_letter_slide_obstruction/_index|L11496_unit_single_letter_slide_obstruction/]]: Let U be the native cyclic parity word of a nonterminal positive integer unit shortcut Collatz cycle. Moving one odd letter through any nonempty consecutive block of even letters, or one even letter through any nonempty consecutive block of odd letters, in either direction and at any cyclic cut, yields a same-type word whose formal fixed point is not an integer.
+
+[[theory/g0_cycles/L11497_unit_prefix_boundary_avoidance/_index|L11497_unit_prefix_boundary_avoidance/]]: For every nonnegative integer H and every bound B, there is an actual positive integer unit shortcut Collatz prefix x_0,...,x_H, with every x_j>B and all H steps even, such that core6(x_j+a) is outside S for every a in P and every 0<=j<=H, with P,S as in L11491.
+
+[[theory/g0_cycles/L11498_relaxed_terminal_attachment/_index|L11498_relaxed_terminal_attachment/]]: Terminal attachment in two relaxed chart classes.
 
 [[theory/g0_cycles/L1149_bounded_path_collision_bound/_index|L1149_bounded_path_collision_bound/]]: The uniform collision certificate fails even for positive integer paths confined to their full numerator height window.
 
@@ -1212,6 +1260,22 @@ shortcut C.
 
 [[theory/g0_cycles/L2321_ps_response_small_ball/_index|L2321_ps_response_small_ball/]]: Exact PS Green response and a conditional lacunary small-ball bound isolate the remaining canonical norm-gap requirements.
 
+[[theory/g0_cycles/L2322_normalized_gap_reference/_index|L2322_normalized_gap_reference/]]: Exact affine normalization, alias spacing, denominator cost and a regional offset bound for canonical norm gaps.
+
+[[theory/g0_cycles/L2323_stable_canonical_gap_cylinders/_index|L2323_stable_canonical_gap_cylinders/]]: Three exact product cylinders preserve actual canonical close gaps under every remaining block completion.
+
+[[theory/g0_cycles/L2324_sunit_canonical_gap_separation/_index|L2324_sunit_canonical_gap_separation/]]: Restricted asymptotic canonical-gap separation from a relative S-unit bound, with actual divisors and vanishing subsums retained.
+
+[[theory/g0_cycles/L2325_long_one_run_strict_pair/_index|L2325_long_one_run_strict_pair/]]: Literal exponent-one divisibility gives a strict pair and, in a six-row run, an original canonical embedding.
+
+[[theory/g0_cycles/L2326_integer_content_cylinders/_index|L2326_integer_content_cylinders/]]: Integer endpoint identities and single-prime cylinder tails after deterministic content removal.
+
+[[theory/g0_cycles/L2327_narrow_band_gap_tails/_index|L2327_narrow_band_gap_tails/]]: Elementary close-gap decay for bounded integer vectors in narrow bottom or single-region height bands.
+
+[[theory/g0_cycles/L2328_canonical_content_alternative/_index|L2328_canonical_content_alternative/]]: Canonical constant-piece classification and coefficient-sensitive prime content with explicit exceptions.
+
+[[theory/g0_cycles/L2329_canonical_bottom_band_decay/_index|L2329_canonical_bottom_band_decay/]]: Conditional close-gap decay for original canonical forms through the bottom h/20 band.
+
 [[theory/g0_cycles/L232_corner_harmonic_mean_pin/_index|L232_corner_harmonic_mean_pin/]]: L232 (composite C3, harmonic-mean pin / forced spread): at the
 corner cell (q', p') over the C2 floor, Sum 1/x_i over the odd
 elements lies in (3 Lambda(q'), 3 Lambda(q') (1 + 2^-73)), pinning
@@ -1301,6 +1365,24 @@ least 65 bits internally. Proved; map: shortcut C.
 [[theory/g0_cycles/L2369_unrestricted_two_copy_replacement/_index|L2369_unrestricted_two_copy_replacement/]]: A complete changed-forcing counterexample to the unrestricted primitive-root two-copy replacement selector.
 
 [[theory/g0_cycles/L2370_harmonic_mass_event_charge/_index|L2370_harmonic_mass_event_charge/]]: A complete-source lower charge at an eligible reversal, without an upper bound after actual conductor cancellation.
+
+[[theory/g0_cycles/L2371_forcing_one_window_rigidity/_index|L2371_forcing_one_window_rigidity/]]: Forcing-one mirrored-window divisibility and equal-clock signed norm bounds, with their fixed-word limits.
+
+[[theory/g0_cycles/L2372_word_realized_plus_factor_transport/_index|L2372_word_realized_plus_factor_transport/]]: Actual word-pair concatenation cancels the complete plus factor while retaining the two remaining source conditions.
+
+[[theory/g0_cycles/L2373_complete_primitive_sum_transport_descent/_index|L2373_complete_primitive_sum_transport_descent/]]: A complete same-forcing primitive-sum descent and its uniform odd-flag family, with the actual-height failure explicit.
+
+[[theory/g0_cycles/L2374_half_denominator_reversal_output/_index|L2374_half_denominator_reversal_output/]]: Normal runs with endpoint sum at most the actual denominator decrease an ordinary source phase; three or more reversals force an output above half that denominator.
+
+[[theory/g0_cycles/L2375_actual_pair_maximum_escape/_index|L2375_actual_pair_maximum_escape/]]: An actual repeated-row pair has an expanding group or a flagged positive provisional mean; the contracting-group deduction retains the Rhin premise.
+
+[[theory/g0_cycles/L2376_unbounded_seed_return_gain/_index|L2376_unbounded_seed_return_gain/]]: A fixed difference graph has first seed returns of unbounded gain with unchanged eligible outputs and peak, including primitive positive rational closures.
+
+[[theory/g0_cycles/L2377_local_pair_maximum_countercontrols/_index|L2377_local_pair_maximum_countercontrols/]]: Finite positive forcing-one paired trajectories at actual height realize both expanding-group and positive-mean terminal escapes, without source closure.
+
+[[theory/g0_cycles/L2378_finite_ordinary_high_event_paths/_index|L2378_finite_ordinary_high_event_paths/]]: Finite ordinary paths with actual height denominators and closely spaced high letters, without full source closure.
+
+[[theory/g0_cycles/L2379_complete_word_residue_interval_obstruction/_index|L2379_complete_word_residue_interval_obstruction/]]: An exact residue-and-interval obstruction for complete word switches, with full conductor tests and endpoint repairs.
 
 [[theory/g0_cycles/L2380_quadratic_half_clock/_index|L2380_quadratic_half_clock/]]: The unique even clock for omitted parity totals carries both source states and the full conductor.
 
@@ -1797,9 +1879,17 @@ inputs, consumed as printed. Proved; map: shortcut C.
 
 [[theory/g0_cycles/L2669_balanced_zero_binomial/_index|L2669_balanced_zero_binomial/]]: Balanced virtual-zero windows supply fully admitted nonrotation binomials and exclude tails two through four for a least ordinary source.
 
-[[theory/g0_cycles/L2670_positive_filter_coverage/_index|L2670_positive_filter_coverage/]]: Complete positive-filter coverage fails on actual paired integer sources, while one failure has a signed full-determinant repair.
+[[theory/g0_cycles/L2670_positive_filter_coverage/_index|L2670_positive_filter_coverage/]]: Complete positive-filter coverage fails on actual paired integer sources, while signed full-determinant repairs remain possible.
 
 [[theory/g0_cycles/L2671_two_tail_fifth_absorption/_index|L2671_two_tail_fifth_absorption/]]: Two full-mode block substitutions absorb the fifth on tails two and three with an explicit strict maximum contraction.
+
+[[theory/g0_cycles/L2672_signed_prefix_filter_repair/_index|L2672_signed_prefix_filter_repair/]]: A full prime-power and derivative criterion constructs signed period-30 descents outside every virtual zero union.
+
+[[theory/g0_cycles/L2673_balance_shape_limits/_index|L2673_balance_shape_limits/]]: Strict prefix width below one implies mechanical shape, while small-slack balance and large-spread one-core implications fail for rational cycles.
+
+[[theory/g0_cycles/L2674_positive_inverse_run_descent/_index|L2674_positive_inverse_run_descent/]]: Whole one-run shifts have an exact full-valuation admission test and a source-conditioned strict-maximum bound.
+
+[[theory/g0_cycles/L2675_complementary_run_rank/_index|L2675_complementary_run_rank/]]: Complementary whole-pair shifts can both increase maximum despite positive literal closure and full polynomial certificates.
 
 [[theory/g0_cycles/L2680_sparse_carry_seed_completeness/_index|L2680_sparse_carry_seed_completeness/]]: An occupied ordinary forcing strip defeats translated folds, ternary splits and every bounded two-term smooth carry seed at every cut.
 
@@ -1828,6 +1918,62 @@ inputs, consumed as printed. Proved; map: shortcut C.
 [[theory/g0_cycles/L2692_fixed_cut_binary_supplier/_index|L2692_fixed_cut_binary_supplier/]]: A full-U occupied strip with normalized minimum above one has a crossing cut whose entire signed binary orbit misses every target.
 
 [[theory/g0_cycles/L2693_two_loop_ordinary_closure/_index|L2693_two_loop_ordinary_closure/]]: An explicit height-three, one-crossing full-U family has unbounded circuit count, but no member closes as an ordinary unit source.
+
+[[theory/g0_cycles/L2694_contracting_tail_ordinary_closure/_index|L2694_contracting_tail_ordinary_closure/]]: Four connector paths exclude ordinary closure with an arbitrary ordered tail in a contracting coefficient envelope.
+
+[[theory/g0_cycles/L2695_two_pole_reset_exclusion/_index|L2695_two_pole_reset_exclusion/]]: Two necessary ordinary divisors exclude an ordered return language with arbitrarily many separated expanding runs.
+
+[[theory/g0_cycles/L2696_recomputed_pole_ordinary_exclusion/_index|L2696_recomputed_pole_ordinary_exclusion/]]: Recomputing the second expanding center excludes positive ordinary closure for the macro B^5C and an arbitrary contracting tail.
+
+[[theory/g0_cycles/L2697_integer_u_contracting_returns/_index|L2697_integer_u_contracting_returns/]]: Full integer U and height three do not force every compatible return to contract or have exponent mean at least nine fifths.
+
+[[theory/g0_cycles/L2698_balanced_ordered_reset_growth/_index|L2698_balanced_ordered_reset_growth/]]: A single rational reference gives an exact integral ordered-reset recurrence, but bounded total slope permits linear reset growth.
+
+[[theory/g0_cycles/L2699_cyclic_cut_valuation_certificates/_index|L2699_cyclic_cut_valuation_certificates/]]: Both cyclic arcs give an exact cut determinant; full U and first-mismatch valuations give sufficient ordinary-S exclusion inequalities.
+
+[[theory/g0_cycles/L2700_full_u_local_cut_obstruction/_index|L2700_full_u_local_cut_obstruction/]]: A positive full-U source of minimum above one has no unit-sized U phase and no strict antipodal smooth-core cut, while an unrelated cut succeeds.
+
+[[theory/g0_cycles/L2701_complete_residue_gap_equivalence/_index|L2701_complete_residue_gap_equivalence/]]: Unbounded dyadic residue precision detects exactly nonintegral phase gaps and, with an exponent-one edge, exactly nonordinary sources.
+
+[[theory/g0_cycles/L2702_signed_u_path_encoding/_index|L2702_signed_u_path_encoding/]]: The unbounded signed-state graph exactly encodes primitive rational sources with full integer U; bounded graph samples imply no source coverage.
+
+[[theory/g0_cycles/L2703_literal_target_full_phase_displacement/_index|L2703_literal_target_full_phase_displacement/]]: Every legal periodic half target avoids both normalized source tracks at every phase; a carry leaving any source-minimum phase fixed cannot succeed.
+
+[[theory/g0_cycles/L2704_full_u_local_spacing_supplier/_index|L2704_full_u_local_spacing_supplier/]]: Full integer U and minimum above one do not force either a real phase gap below two or a useful cut at equal signed states.
+
+[[theory/g0_cycles/L2705_integral_u_return_centers/_index|L2705_integral_u_return_centers/]]: Integral signed return states impose an integral relation between the paired physical centers but do not make the centers integral.
+
+[[theory/g0_cycles/L2706_sum_spacing_half_target_relaxation/_index|L2706_sum_spacing_half_target_relaxation/]]: S-context spacing and full integer U do not replace ordinary S in the unit half-target supplier.
+
+[[theory/g0_cycles/L2707_proper_arc_center_supplier/_index|L2707_proper_arc_center_supplier/]]: Full integer U and normalized size do not force any nonfixed ordinary proper-arc center, even on an occupied half strip.
+
+[[theory/g0_cycles/L2708_primitive_u_pair_cut_supplier/_index|L2708_primitive_u_pair_cut_supplier/]]: A full-U size-qualified source defeats every primitive two-phase U cancellation; a three-phase combination repairs that restriction.
+
+[[theory/g0_cycles/L2709_twisted_u_carry_remainders/_index|L2709_twisted_u_carry_remainders/]]: An integer half-target carry has periodic Euclidean remainders and odd antiperiodic centered U coefficients, with an explicit S-reset term for local lifts.
+
+[[theory/g0_cycles/L2710_local_u_multiple_target_supplier/_index|L2710_local_u_multiple_target_supplier/]]: Even an occupied full-U strip with normalized minimum above one can require a nonzero remainder in every target carry.
+
+[[theory/g0_cycles/L2711_full_u_height_divisor/_index|L2711_full_u_height_divisor/]]: The gcd of nonzero half heights forces a divisor of every integer U coordinate and restricts crossing heights.
+
+[[theory/g0_cycles/L2712_crossing_amplitude_descent/_index|L2712_crossing_amplitude_descent/]]: Consecutive difference crossings can increase absolute U on positive ordinary local paired paths.
+
+[[theory/g0_cycles/L2713_zero_block_carry_transfer/_index|L2713_zero_block_carry_transfer/]]: A complete zero-height block transports an exact dyadic entrance lattice to a ternary exit lattice, with a terminal valuation exclusion.
+
+[[theory/g0_cycles/L2714_proximity_signed_return_supplier/_index|L2714_proximity_signed_return_supplier/]]: Full integer U, source values above one and the exact relative proximity bound do not force a repeated signed state.
+
+[[theory/g0_cycles/L2715_exact_literal_branch_cylinder/_index|L2715_exact_literal_branch_cylinder/]]: A fixed positive height branch is one exact dyadic entrance cylinder, including every intermediate literal valuation.
+
+[[theory/g0_cycles/L2716_size_preserving_shorter_cycle_supplier/_index|L2716_size_preserving_shorter_cycle_supplier/]]: Full unit U and source values above the forcing do not guarantee any shorter cycle whose minimum remains above that forcing.
+
+[[theory/g0_cycles/L2717_positive_cyclic_carry_normalization/_index|L2717_positive_cyclic_carry_normalization/]]: Positive cyclic integer carries terminate at the greatest bounded-forcing fixed vector in the seed residue class.
+
+[[theory/g0_cycles/L2718_monotone_carry_target_preservation/_index|L2718_monotone_carry_target_preservation/]]: A terminating positive carry normalization can destroy every literal target in the lower box beneath its terminal vector.
+
+[[theory/g0_cycles/L2719_unit_return_bracketing/_index|L2719_unit_return_bracketing/]]: Ordinary unit return defects can straddle zero at consecutive integer entrances without any fixed point.
+
+[[theory/g0_cycles/L2720_complementary_full_u_targets/_index|L2720_complementary_full_u_targets/]]: An occupied size-qualified full-U strip need not contain two complementary legal targets, even with every interior height allowed.
+
+[[theory/g0_cycles/L2721_local_pair_sum_descent/_index|L2721_local_pair_sum_descent/]]: Two literal unit paths can cross above an ordinary source sum after starting strictly below it.
 
 [[theory/g0_cycles/L2722_full_u_physical_pair_obstruction/_index|L2722_full_u_physical_pair_obstruction/]]: An exact primitive even-even full-U rational cycle defeats every physical-difference cut; weighted differences and positive sums still detect it.
 
@@ -1993,6 +2139,26 @@ restores DEATH.
 [[theory/g0_cycles/L2840_cyclic_residue_phase_identity/_index|L2840_cyclic_residue_phase_identity/]]: A linear cyclic-residue weight is exactly the full return lift and preserves the unresolved M divisibility.
 
 [[theory/g0_cycles/L2841_variable_sum_half_reversal_exclusion/_index|L2841_variable_sum_half_reversal_exclusion/]]: Halving a positive integer sum cycle with forcing one plus a height power can reverse its normalized difference.
+
+[[theory/g0_cycles/L2842_virtual_unit_phase_separation/_index|L2842_virtual_unit_phase_separation/]]: A sign-preserving virtual unit pair with positive complementary sum has phase below zero or above two.
+
+[[theory/g0_cycles/L2843_even_even_zero_full_carries/_index|L2843_even_even_zero_full_carries/]]: The square conductor bounds every rational full candidate and forces every ordinary unit source to have zero full canonical carries.
+
+[[theory/g0_cycles/L2844_negative_virtual_phase_gap/_index|L2844_negative_virtual_phase_gap/]]: A nearest virtual unit lattice point can have negative phase strictly between minus one and zero.
+
+[[theory/g0_cycles/L2845_half_numerator_conductor_filling/_index|L2845_half_numerator_conductor_filling/]]: Even a midpoint in the same exact conductor residue class need not be a legal half-word numerator.
+
+[[theory/g0_cycles/L2846_exchanged_half_quotient_pinning/_index|L2846_exchanged_half_quotient_pinning/]]: Canonical endpoint bounds pin the two half quotients to one quotient and a bounded digit, while retaining the zero case.
+
+[[theory/g0_cycles/L2847_unit_inverse_digit_coding/_index|L2847_unit_inverse_digit_coding/]]: Unit inverse digits encode canonical endpoints exactly and give a positive half-displacement energy on every primitive ordinary full source.
+
+[[theory/g0_cycles/L2848_balanced_unit_gap_contraction/_index|L2848_balanced_unit_gap_contraction/]]: Strict gap contraction fails on filtered sum-closed ordinary unit paths even when the complete half cell is empty.
+
+[[theory/g0_cycles/L2849_strict_separated_trit_potential/_index|L2849_strict_separated_trit_potential/]]: A unit equality rectangle prevents every separated positional trit potential from being strictly monotone on all filtered sum-closed pairs.
+
+[[theory/g0_cycles/L2850_zero_quotient_target_transfer/_index|L2850_zero_quotient_target_transfer/]]: Zero canonical arrays, pinned endpoint bounds and either one full normalized conductor do not force a half target at changed forcing.
+
+[[theory/g0_cycles/L2851_joint_seam_content_split/_index|L2851_joint_seam_content_split/]]: The gcds of the periodic sum and antiperiodic difference split the forcing between the two conductors, up to explicit height contents.
 
 [[theory/g0_cycles/L2880_fixed_block_cut_compression/_index|L2880_fixed_block_cut_compression/]]: Fixed-block reciprocity compresses segment-numerator cut symbols and
 both gcds to fixed moduli, giving exact contradictory cuts on two
@@ -2559,6 +2725,74 @@ Proved.
 
 [[theory/g0_cycles/L7906_ordinary_unit_seam_nonreversal/_index|L7906_ordinary_unit_seam_nonreversal/]]: Open exclusion of the unique possible reversing point for ordinary positive unit paths with a returned sum and exchanged valuations.
 
+[[theory/g0_cycles/L7907_crossing_shift_reconstruction/_index|L7907_crossing_shift_reconstruction/]]: Crossing coordinates retain both conductors; ordinary low blocks and full D closure reconstruct exactly the ordinary source.
+
+[[theory/g0_cycles/L7908_literal_absolute_fold_obstruction/_index|L7908_literal_absolute_fold_obstruction/]]: Absolute folding changes the antiperiodic conductor to D but cannot itself be a literal unit target below total 2t.
+
+[[theory/g0_cycles/L7909_binary_window_label_ambiguity/_index|L7909_binary_window_label_ambiguity/]]: Overlapping binary windows determine two rows only up to independent label swaps across separated disagreement components.
+
+[[theory/g0_cycles/L7910_normalized_source_flow_obstruction/_index|L7910_normalized_source_flow_obstruction/]]: A primitive two-traversal source supports a fractional vertex after one-unit-per-phase normalization, blocking source-face rounding.
+
+[[theory/g0_cycles/L7911_positive_equal_total_half_words/_index|L7911_positive_equal_total_half_words/]]: Every positive even-length word of even total admits two positive equal-total half words by changing only their last letters.
+
+[[theory/g0_cycles/L7912_ordinary_ternary_quotient/_index|L7912_ordinary_ternary_quotient/]]: The joint ordinary source gives a positive periodic ternary quotient, with exact D closure but generally variable forcing.
+
+[[theory/g0_cycles/L7913_half_cell_minimum_and_gcd_floor/_index|L7913_half_cell_minimum_and_gcd_floor/]]: Fixed half-word cells, a joint minimum bound and an explicitly conditional reduced-period floor.
+
+[[theory/g0_cycles/L7914_complete_canonical_target_envelope/_index|L7914_complete_canonical_target_envelope/]]: Every canonical target is dominated by one of finitely many explicit extreme words, giving exact complete phase bounds.
+
+[[theory/g0_cycles/L7915_forcing_general_source_box_completeness/_index|L7915_forcing_general_source_box_completeness/]]: An ordinary changing-height forcing source with an inhabited half cell need not have any target below its source sum.
+
+[[theory/g0_cycles/L7916_finite_seam_start_bound/_index|L7916_finite_seam_start_bound/]]: An exact numerator maximum bounds every starting value in a fixed returned-sum seam cell.
+
+[[theory/g0_cycles/L7917_cyclic_correction_compatibility/_index|L7917_cyclic_correction_compatibility/]]: Cyclic integer corrections have one conductor obstruction; local forcing surgeries have explicit residue classes and conditional positive paths.
+
+[[theory/g0_cycles/L7918_one_factor_source_controls/_index|L7918_one_factor_source_controls/]]: Eight complete cells separate each conductor condition from ordinary unit target existence.
+
+[[theory/g0_cycles/L7919_own_denominator_signed_rectification/_index|L7919_own_denominator_signed_rectification/]]: A primitive changing-height D-full source need not supply a literal negative-multiplier half target at its own denominator.
+
+[[theory/g0_cycles/L7920_large_ordinary_sum_control/_index|L7920_large_ordinary_sum_control/]]: Ordinary sum traces, large rational source values and a signed-trace magnitude floor do not imply a unit half target.
+
+[[theory/g0_cycles/L7921_source_denominator_seam_lattice/_index|L7921_source_denominator_seam_lattice/]]: An ordinary sum source gives an exact denominator-sensitive seam lattice and a conditional non-reversal bound.
+
+[[theory/g0_cycles/L7922_literal_gap_shadow_prefix/_index|L7922_literal_gap_shadow_prefix/]]: A source sign crossing gives an ordinary literal gap step; its finite shadow ends at an exact dyadic boundary, without a closure theorem.
+
+[[theory/g0_cycles/L7923_attached_literal_component_obstruction/_index|L7923_attached_literal_component_obstruction/]]: Literal block repairs attached to an exchanged source stay in its functional component and cannot produce a half-period cycle.
+
+[[theory/g0_cycles/L7924_native_rounding_graph_completeness/_index|L7924_native_rounding_graph_completeness/]]: A source-built whole-phase rounding graph can close without reaching any of nine available native half targets.
+
+[[theory/g0_cycles/L7925_adjacent_unit_strip_collapse/_index|L7925_adjacent_unit_strip_collapse/]]: A cyclic strip of adjacent positive integers that is total under literal unit phase maps contains a periodic row.
+
+[[theory/g0_cycles/L7926_cyclic_binary_rounding_criterion/_index|L7926_cyclic_binary_rounding_criterion/]]: Literal floor-or-ceiling correction of a nonintegral cyclic root is exactly a two-state cyclic edge-product problem.
+
+[[theory/g0_cycles/L7927_unit_supersolution_descent/_index|L7927_unit_supersolution_descent/]]: An ordinary positive unit supersolution can be componentwise minimal in the full canonical box without being literal.
+
+[[theory/g0_cycles/L7928_local_binary_edge_completion/_index|L7928_local_binary_edge_completion/]]: Separately feasible literal unit edges around one cyclic root need not admit a simultaneous cyclic binary rounding.
+
+[[theory/g0_cycles/L7929_exact_source_mode_denominators/_index|L7929_exact_source_mode_denominators/]]: The reduced denominators of the two unit-scaled source modes are exactly the complementary conductor factors of the native forcing.
+
+[[theory/g0_cycles/L7930_detached_prefix_translation/_index|L7930_detached_prefix_translation/]]: An exact affine square root remains attached to its primitive source; retaining an exponent prefix gives a precise detached correction equation.
+
+[[theory/g0_cycles/L7931_nontrivial_unit_diagonal_bracketing/_index|L7931_nontrivial_unit_diagonal_bracketing/]]: Adjacent ordinary unit paths can bracket the diagonal with all odd cores greater than one while the corresponding fixed-point cell is empty.
+
+[[theory/g0_cycles/L7932_five_tail_native_completeness/_index|L7932_five_tail_native_completeness/]]: An inhabited native half cell can require more than five final exponent changes; a six-tail correction repairs the retained example.
+
+[[theory/g0_cycles/L7933_scheduled_half_target_supplier/_index|L7933_scheduled_half_target_supplier/]]: Variable odd multipliers and full joint-mode closure do not force a half target.
+
+[[theory/g0_cycles/L7934_total_integer_interval_collapse/_index|L7934_total_integer_interval_collapse/]]: A cyclic total chain of positive integer intervals contains a literal periodic row.
+
+[[theory/g0_cycles/L7935_common_prefix_local_nonemptiness/_index|L7935_common_prefix_local_nonemptiness/]]: Large ordinary unit pairs need not admit a common dyadic prefix with nontrivial odd core.
+
+[[theory/g0_cycles/L7936_finite_ordinary_difference_return/_index|L7936_finite_ordinary_difference_return/]]: Arbitrarily long ordinary unit paths can retain the complete difference return without the sum return.
+
+[[theory/g0_cycles/L7937_two_power_scalar_rigidity/_index|L7937_two_power_scalar_rigidity/]]: A nonconstant height set permits a nondyadic two-power dilation only at heights zero and one.
+
+[[theory/g0_cycles/L7938_unit_midpoint_drift/_index|L7938_unit_midpoint_drift/]]: Nearest integer midpoints of ordinary unit edges can require unbounded next-step corrections.
+
+[[theory/g0_cycles/L7939_returned_sum_correction_minima/_index|L7939_returned_sum_correction_minima/]]: Exact native and scheduled controls separate conservative splitting from unrestricted phase corrections.
+
+[[theory/g0_cycles/L7940_signed_quotient_decoder_failure/_index|L7940_signed_quotient_decoder_failure/]]: All signed source quotient residues can miss an inhabited half cell, while dyadic corrections repair the two controls.
+
 [[theory/g0_cycles/L79_per_prime_window_collinearity/_index|L79_per_prime_window_collinearity/]]: L79 (per-prime window collinearity; positive-side T-cycle window
 W_B, cone form): any two window pairs have
 2079 B |n1 k2 - n2 k1| < 1000 k1 k2; if 1000 K^2 <= 2079 B all
@@ -2586,6 +2820,86 @@ ray asymmetry, and the spike corollary yields the two-sided
 avoider criterion. Map-free, sign-indifferent; excludes nothing
 itself. Proved.
 
+[[theory/g0_cycles/L8560_global_canonical_content/_index|L8560_global_canonical_content/]]: Global formal-constant and binary leading-content bounds for original canonical forms.
+
+[[theory/g0_cycles/L8561_actual_canonical_prime_tails/_index|L8561_actual_canonical_prime_tails/]]: Width-independent actual binary tails, logarithmic-onset ternary tails, and simultaneous logarithmic branches.
+
+[[theory/g0_cycles/L8562_whole_response_small_ball/_index|L8562_whole_response_small_ball/]]: Cyclic-closure response and a valid fixed-branch sparse-coin small-ball estimate.
+
+[[theory/g0_cycles/L8563_largest_height_gap_separation/_index|L8563_largest_height_gap_separation/]]: Maximum-height amplitude bounds and conditional all-width separation when amplitude survives.
+
+[[theory/g0_cycles/L8564_matched_top_gap_decay/_index|L8564_matched_top_gap_decay/]]: Elementary all-width control for matched highest-label cancellations with equal actual units.
+
+[[theory/g0_cycles/L8565_support_local_gap_certificate/_index|L8565_support_local_gap_certificate/]]: A whole product cylinder refutes a support-local certificate for quiet close gaps.
+
+[[theory/g0_cycles/L8566_logarithmic_survival_loss/_index|L8566_logarithmic_survival_loss/]]: Actual canonical pairs refute a uniform four-log-period optimal deletion-loss bound.
+
+[[theory/g0_cycles/L8567_localized_canonical_gap_bands/_index|L8567_localized_canonical_gap_bands/]]: Elementary canonical H/120 decay and wider conditional regional and mixed-end bands.
+
+[[theory/g0_cycles/L8568_mixed_window_gap_decay/_index|L8568_mixed_window_gap_decay/]]: Qualified real-linear-form forcing for narrow mixed windows, retaining the closing defect.
+
+[[theory/g0_cycles/L8569_one_drop_literal_sources/_index|L8569_one_drop_literal_sources/]]: Literal one-drop product sources and their exact virtual boundary orbit.
+
+[[theory/g0_cycles/L8570_normalized_primitive_gluing/_index|L8570_normalized_primitive_gluing/]]: Actual normalized cancellation with at most three active labels gives an original strict member.
+
+[[theory/g0_cycles/L8571_repunit_quotient_classification/_index|L8571_repunit_quotient_classification/]]: Elementary classification of geometric repunit quotients that are powers of three.
+
+[[theory/g0_cycles/L8572_one_drop_local_prime_tails/_index|L8572_one_drop_local_prime_tails/]]: Single-prime tails for fixed local forms with the complete closing drop retained.
+
+[[theory/g0_cycles/L8573_one_drop_binary_reset/_index|L8573_one_drop_binary_reset/]]: A width-independent binary tail for nonaligned original canonical forms.
+
+[[theory/g0_cycles/L8574_one_drop_shifted_bound/_index|L8574_one_drop_shifted_bound/]]: An exact positive rational source refutes the shifted ternary bound seven.
+
+[[theory/g0_cycles/L8575_matched_top_height_uniqueness/_index|L8575_matched_top_height_uniqueness/]]: Equal actual top coefficients and units do not force equal lower heights.
+
+[[theory/g0_cycles/L8576_wrap_linear_common_factor/_index|L8576_wrap_linear_common_factor/]]: After coefficient-content removal, wrap polynomials have at most one simple rational nonzero common root.
+
+[[theory/g0_cycles/L8577_one_drop_matched_top_gaps/_index|L8577_one_drop_matched_top_gaps/]]: Low-branch matched-top close gaps are rare jointly with absence of original strict members.
+
+[[theory/g0_cycles/L8578_realized_wrap_root_classification/_index|L8578_realized_wrap_root_classification/]]: Open classification of common wrap roots compatible with actual one-drop heights.
+
+[[theory/g0_cycles/L8579_one_drop_ternary_localization/_index|L8579_one_drop_ternary_localization/]]: High ternary carriers reduce to a short wrap arc with large joint leading and constant content.
+
+[[theory/g0_cycles/L8580_one_drop_equal_unit_gaps/_index|L8580_one_drop_equal_unit_gaps/]]: Equal-unit matched-top gap decay at the larger branch threshold J/8.
+
+[[theory/g0_cycles/L8581_mixed_one_drop_sources/_index|L8581_mixed_one_drop_sources/]]: Literal mixed one-drop sources with a random closing exponent.
+
+[[theory/g0_cycles/L8582_one_drop_properness/_index|L8582_one_drop_properness/]]: Positive proper-rational probability for both one-drop laws.
+
+[[theory/g0_cycles/L8583_polynomial_closing_entropy/_index|L8583_polynomial_closing_entropy/]]: A degree bound on highly resonant closing-exponent counts.
+
+[[theory/g0_cycles/L8584_mixed_wrap_content/_index|L8584_mixed_wrap_content/]]: Simultaneous full-affine wrap content control on the mixed law.
+
+[[theory/g0_cycles/L8585_mixed_canonical_carriers/_index|L8585_mixed_canonical_carriers/]]: Simultaneous canonical carriers and transported local prime tails.
+
+[[theory/g0_cycles/L8586_mixed_matched_top_gaps/_index|L8586_mixed_matched_top_gaps/]]: All branches of genuine matched-top gaps on the mixed law.
+
+[[theory/g0_cycles/L8587_one_drop_ordinary_size/_index|L8587_one_drop_ordinary_size/]]: Uniform ordinary size or a finite local constant exception for original forms.
+
+[[theory/g0_cycles/L8588_bounded_wrap_root_classification/_index|L8588_bounded_wrap_root_classification/]]: A literal bounded-member counterexample to dyadic common-root classification.
+
+[[theory/g0_cycles/L8589_bounded_cluster_norm_projection/_index|L8589_bounded_cluster_norm_projection/]]: A vanished same-fixed-point cluster projects strictness to one local event.
+
+[[theory/g0_cycles/L8590_mixed_short_bounded_wrap/_index|L8590_mixed_short_bounded_wrap/]]: Logarithmically short bounded wrap arcs have controlled joint content.
+
+[[theory/g0_cycles/L8591_single_gap_decoding/_index|L8591_single_gap_decoding/]]: Exact single-gap response, joint block decoding and valid fiber invariance.
+
+[[theory/g0_cycles/L8592_gap_invariance_cutoffs/_index|L8592_gap_invariance_cutoffs/]]: Literal counterexamples to two stronger gap-fiber invariance cutoffs.
+
+[[theory/g0_cycles/L8593_growing_nonclosing_support/_index|L8593_growing_nonclosing_support/]]: Strict rarity for original members in one growing nonclosing interval.
+
+[[theory/g0_cycles/L8594_growing_fixed_point_projection/_index|L8594_growing_fixed_point_projection/]]: Growing local-word fixed points admit one surviving-state probability bound.
+
+[[theory/g0_cycles/L8595_short_closing_wrap_rarity/_index|L8595_short_closing_wrap_rarity/]]: Full polynomial content and one binary deflation pay short closing wraps.
+
+[[theory/g0_cycles/L8596_separate_endpoint_payers/_index|L8596_separate_endpoint_payers/]]: Different active gaps may pay the binary and ternary strictness tails.
+
+[[theory/g0_cycles/L8597_pair_based_bounded_rarity/_index|L8597_pair_based_bounded_rarity/]]: The full pair-based bounded subclass is summably rare, including inactive anchors.
+
+[[theory/g0_cycles/L8598_conditional_bounded_strict_rarity/_index|L8598_conditional_bounded_strict_rarity/]]: Conditional full bounded strict rarity on BOD from an explicit local S-unit premise.
+
+[[theory/g0_cycles/L8599_mixed_block_response/_index|L8599_mixed_block_response/]]: Exact mixed-source block response and stride-eight small-ball separation.
+
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85_two_shift_normal_form/]]: L85 (two-shift normal form): the staircase coefficients of the
 cycle-equation congruence frame factor through the cyclic joint
 group H = <2,3> with two shift parameters and coordinatewise
@@ -2594,6 +2908,26 @@ S_k(p) with tiling formulas; the k = 2 avoider criterion
 collapses to one congruence and then to the (d,T)-parity
 dichotomy (admission impossible for d > 2); ray primes have
 d | K. Map-free, sign-indifferent. Proved.
+
+[[theory/g0_cycles/L8600_endpoint_closing_polynomial/_index|L8600_endpoint_closing_polynomial/]]: Complete quadratic closing-polynomial representation for actual canonical norm gaps.
+
+[[theory/g0_cycles/L8601_actual_unit_synchronization/_index|L8601_actual_unit_synchronization/]]: Actual signed normalizers force a literal lower word and an original-pair projection.
+
+[[theory/g0_cycles/L8602_endpoint_return_classification/_index|L8602_endpoint_return_classification/]]: Classification of genuine endpoint cancellations involving two terminal labels.
+
+[[theory/g0_cycles/L8603_actual_lower_barycenter_projection/_index|L8603_actual_lower_barycenter_projection/]]: Actual lower-barycenter cancellation is zero or projects a close gap to an original pair.
+
+[[theory/g0_cycles/L8604_all_lower_transport_gaps_zero/_index|L8604_all_lower_transport_gaps_zero/]]: Actual matched lower-barycenter gaps need not vanish, even at arbitrarily large periods.
+
+[[theory/g0_cycles/L8605_unit_slope_canonical_support/_index|L8605_unit_slope_canonical_support/]]: A pure-unit canonical slope forces an absolute bound on active support.
+
+[[theory/g0_cycles/L8606_conditional_pair_terminal_rarity/_index|L8606_conditional_pair_terminal_rarity/]]: A finite-core transport argument pays all crossing-pair/terminal close gaps, conditional on explicit local tails.
+
+[[theory/g0_cycles/L8607_mixed_barycenter_exclusion/_index|L8607_mixed_barycenter_exclusion/]]: Genuine mixed H/L higher cancellation is impossible on sufficiently large BOD sources.
+
+[[theory/g0_cycles/L8608_uniform_single_state_tails/_index|L8608_uniform_single_state_tails/]]: Uniform single-state binary and ternary tails for the literal mixed-block law.
+
+[[theory/g0_cycles/L8609_conditional_low_affine_bound/_index|L8609_conditional_low_affine_bound/]]: Adaptive primitive expansion isolates the full affine-constant hypothesis needed for conditional LOW exclusion.
 
 [[theory/g0_cycles/L8610_seventeen_zero_run_descent/_index|L8610_seventeen_zero_run_descent/]]: A three-state count transfer gives strict ordinary descent when every zero run ends at label one.
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T18:15:00Z
-updated: 2026-10-26T20:21:53Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact relation-coset evidence
@@ -88,7 +88,9 @@ expressions rather than approximate logarithms.
 
 Disposable output is written only under the ignored output directory.
 The retained input provenance and roles are described in
-[assets](assets/_index.md).
+[assets](assets/README.md).
 The full replay reports all checks passing, including under Python
 optimization. This is author evidence, not an independent verification
 or a proof of the target.
+
+`util/README.md` describes the files in `util/`.

@@ -11,7 +11,7 @@ predecessor, the corner prefix-budget cut, and the mod-9 predecessor sieve.
 No floating-point value enters a pruning decision.
 
 The path-merging predicate and recurrence are attributed to Angeltveit,
-arXiv:2602.10466v1, Lemmas 2.3 and 2.7--2.8, and to the scout port of
+arXiv:2602.10466v1, Lemmas 2.3 and 2.7--2.8, and to the earlier survey port of
 2026-07-30.  The corner-budget predicate is the new object tested here.
 """
 

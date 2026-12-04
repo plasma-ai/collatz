@@ -15,7 +15,7 @@ license:
   rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
   rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
-updated: 2026-11-10T22:11:42Z
+updated: 2026-12-04T02:04:50Z
 ---
 
 # Rozier (2017): the 3x+1 problem, a lower bound hypothesis
@@ -161,8 +161,8 @@ names LBH as the conjectural statement that would carry its occupation exponent
 further]]; and
 [[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984's
 explicit form follows from any weak form of LBH at ones-ratios near one]].
-[[../wiki/research/g2_divergence/growth_ceiling_l984/_index|The growth-ceiling
-research page]] derives that weak-form consequence and sets LBH among L984's
+[[../wiki/research/g2_divergence/growth_ceiling_l984/counting_methods|The page
+on counting methods for the growth ceiling]] derives that weak-form consequence and sets LBH among L984's
 reformulations.
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation/_index|L527's deficit_ceiling_reformulation route]]
 lists Hypotheses 2.2/2.3, Theorem 2.6, Lemma 6.1 and display (36) as its

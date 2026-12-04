@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/leads
@@ -201,9 +201,9 @@ The shelf folder is
   Delta) splits Delta, witnessed at (8,13), Delta = 1631 = 7 * 233 — but the
   branch is the elementary root-splitting lemma.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/shmerkin_flattening_ceiling/_index|shmerkin_flattening_ceiling]]:
-  Open lead through balanced conditional convolution: the literal
-  top-peel two-point convolution is refuted by the carry support
-  {1,2,4}.
+  Open lead through balanced conditional convolution: the literal top-peel
+  convolution is refuted by {1,2,4}, and the specified folded source cover
+  stops at its norm-flat root.
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/signed_schreier_geometry/_index|signed_schreier_geometry]]:
   Open lead: Kohl's three-involution Collatz group turns reaching one into
   transitivity, and the section map s bijects its orbits on Z with the
@@ -2321,7 +2321,8 @@ its shelf folder is
   Open source audit of Neklyudov's Hardy-space cycle-index bound. The
   author-recorded L1130 construction proves an infinite fixed space and
   nonclosed range for the identity difference, ruling out a finite
-  Fredholm index. The whole-paper audit remains open.
+  Fredholm index. The whole-paper sign-covariance audit remains open; no
+  source theorem is independently verified.
 
 ## models_computation: machine models of the iteration
 

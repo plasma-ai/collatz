@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9
@@ -44,3 +44,38 @@ These approaches concern [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L
 The claim card owns its precise statement, proof or refutation, evidence, and
 verification standing. This collection retains useful observations, candidate
 constructions, and obstructions; each entry states its own support and limits.
+
+**A reduction through the families `3^a m - 1` (report).** From a
+working text; a second reader derived the implication again. Nothing
+here is proved about a tree. Write G for the set of the positive
+integers that reach 1 under T, and `P(x)` for the set of the positive
+integers whose orbit under T passes through x; clause (d) of L9 writes
+the bad set as a union of such trees. Two statements:
+
+- (EQ) for every `x_0 >= 1` with `x_0 = 2 (mod 3)` there is B such
+  that, for infinitely many `a >= 1`, some `m <= B` has `3^a m - 1`
+  in `P(x_0)`;
+- (S) for every `m >= 1` there is `a_0` with `3^a m - 1` in G for
+  every `a >= a_0`.
+
+Together they give that every positive integer reaches 1. If n does
+not, its orbit has an odd term x, and the next term
+`x_0 = (3x + 1)/2` is 2 modulo 3 and does not reach 1. Then no member
+of `P(x_0)` reaches 1, and by (EQ) one `m <= B` has `3^a m - 1`
+outside G for infinitely many a, against (S). The families are where
+the starts `2^a m - 1` land: `T^a(2^a m - 1) = 3^a m - 1`. (S) is the
+conjecture on those families. (EQ) asks a tree to meet a set with
+about `B log X` members below X, and the working text names no method
+for it.
+
+Data, computed in that work and by its second reader and not rerun;
+the programs are not in the repository. For the twelve targets tried,
+the least m with `x_0` on the orbit of `3^a m - 1` stays bounded for
+`a <= 160`: it is at most 4 for `x_0 = 5` and at most 2633 for
+`x_0 = 1013`. For `3x - 1`, where the families are `3^a m + 1`, each of
+the three basins holds some `3^a m + 1` with `m <= 23` at every
+`a <= 160`. For `5x + 1` the same implication holds with the families
+`(5^a m - 1)/3`, and the analogue of (EQ) fails in the data: for every
+a from 13 to 36 no `m <= 3000` lands in a known cycle. The second
+reader's reading is that (EQ) holds where the trees have positive
+density and fails where they are thin.

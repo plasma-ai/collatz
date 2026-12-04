@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-10-20T18:08:03Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/verify
@@ -26,8 +26,8 @@ The [whole-conclusion review](report.md), examined on 2026-10-20, has verdict
 **refutation-failed**. The [separate independent grade](grade.md) is **pass**
 for the literal cascade seed's irrationality, nonintegrality and exclusion
 of a nonnegative integer shortcut orbit with exactly that parity word.
-The reviewer and grader were separate GPT-6 Astra surveyors in fresh isolated
-contexts, distinct from authorship. This filing records their judgments.
+The reviewer and grader were separate, each using GPT-6 Astra in a fresh isolated
+context, distinct from authorship. This filing records their judgments.
 
 The proof uses Corvaja–Zannier (2002), Theorem 4 at its published rational
 exact-unit specialization. No project theorem is a premise. The L823

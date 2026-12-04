@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L1_cycle_bijection/evidence
@@ -26,4 +26,4 @@ load-bearing; an earlier VOID grade; the PASS grade that L1's tier 1 cites).
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L1_cycle_bijection/evidence/main.py` (or `--quick`); exit 0 = green.

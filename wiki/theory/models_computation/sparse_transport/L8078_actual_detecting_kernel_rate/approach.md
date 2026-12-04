@@ -5,7 +5,7 @@ desc: "Open construction of affordable detecting kernels on one actual source."
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-27T20:01:35Z
+updated: 2026-10-27T21:37:56Z
 ---
 
 # Affordable detecting kernels on one actual source — approach
@@ -41,3 +41,15 @@ rate, not a proof of that rate. It only targets the balanced-pair
 grammar. The complete positive exit occupation, resets with their
 original-source price, and unequal-time mergers remain open. No
 strictly weaker keystone classification is asserted.
+
+## A smaller exact obstruction
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/affine_quotient_selection|The affine quotient identifies the full source-independent kernel and the remaining actual-source zero line]].
+L8080 removes zero affine factors without additional digits and with
+polynomial coefficient cost. This proves no evaluated nonvanishing:
+nonzero images may lie on k(M,-Y_t/d). Two independent affordable
+image directions would force one actual nonzero form. The native
+finite pools and the same-constant enlarged-alphabet rank-one
+affordable control test this proposed repair. L8081 also gives a
+complete two-dimensional coset selector, but its distance and lift
+costs have no sufficient uniform rate. The claim remains open.

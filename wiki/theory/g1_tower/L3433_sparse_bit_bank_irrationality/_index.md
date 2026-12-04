@@ -16,9 +16,9 @@ statement: |
   family or for irrationality. [map: shortcut T]
 status: proved
 tier: 0
-depends_on: [3432]
+depends_on: [L3432]
 created: 2026-10-26T15:40:00Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-04T00:21:21Z
 ---
 
 # theory/g1_tower/L3433_sparse_bit_bank_irrationality

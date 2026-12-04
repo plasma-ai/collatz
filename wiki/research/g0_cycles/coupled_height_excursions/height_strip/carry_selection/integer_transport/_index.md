@@ -4,7 +4,7 @@ desc: "Integer carry transport, exact endpoint selection and joint-path rigidity
 tags: []
 sources: []
 created: 2026-10-27T09:28:50Z
-updated: 2026-10-27T17:47:49Z
+updated: 2026-10-28T07:03:39Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport
@@ -15,9 +15,13 @@ updated: 2026-10-27T17:47:49Z
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/boundary_compensation|boundary_compensation]]: Local unit envelopes and integer bracketing fail; noncontracting boundary reversal reduces to an exact interval whose closed-source endpoint remains open.
 
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/cyclic_selection/_index|cyclic_selection/]]: Exact carry composition, finite cell exclusions and terminating normalization retain an open ordinary-source legal selection gap.
+
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/endpoint_selection|endpoint_selection]]: Exact endpoint cylinders and full-numerator middle extraction decide a supplied strip; source-conditioned acceptance remains open.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/evidence/_index|evidence/]]: Exact source and return words, integer transport, signed arc counts, joint lattices and full-numerator endpoint witnesses.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/full_phase_carries|full_phase_carries]]: A legal half target must avoid both source tracks everywhere; equal-state cuts and integral return centers fail as shortcuts to the open arbitrary-cut supplier.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/joint_returns|joint_returns]]: Ordinary height-three excursions and return cylinders preserve the full U seam while their global ordinary S closure remains open.
 
@@ -25,13 +29,29 @@ updated: 2026-10-27T17:47:49Z
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/modular_transport|modular_transport]]: Source-centered binary edits, their exact cyclic correction, and literal transport with both conductor gates retained.
 
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/ordered_cuts|ordered_cuts]]: Single-reference resets and exact cyclic-cut certificates for arbitrary words; selecting a strict cut from an admitted ordinary source remains open.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/paired_selection/_index|paired_selection/]]: Unit bracketing and paired contraction fail as selectors; exact signed pair transport retains the simultaneous periodic conductor gap.
+
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/periodic_correction|periodic_correction]]: Exact periodic minimum carries, both conductor entry tests, and finite failures of cyclic legalization and conductor correction.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/phase_lattice/_index|phase_lattice/]]: Sum-context cuts, proper-arc limits and exact U quotient-remainder carries retain the ordinary-source selection gap.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/reset_compensation|reset_compensation]]: Joint prime-to-six center equations retain ordinary cyclic reset constraints after product and fixed-weight local potentials fail.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/residue_join|residue_join]]: A complete finite legal-height residue join preserves the target seam and leaves source-conditioned nonemptiness explicit.
 
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/return_envelopes|return_envelopes]]: Ordered affine returns, exact ordinary divisors, and the unresolved source-dependent elimination step.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/signed_bridge_tests|signed_bridge_tests]]: Exact unbounded signed-path encoding and 300 finite graph controls with full U, size above one, and explicit shorter changed-forcing targets.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/target_counts|target_counts]]: Exact target-cycle lifts and finite controls; a small word-to-modulus ratio is not a source-conditioned probability.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/twin_signed_sums|twin_signed_sums]]: The source conductors and target share one signed-sum formulation, but corner, sign-side and endpoint-order selectors fail at changed forcing.
+
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/two_loop_returns|two_loop_returns]]: A one-crossing return family with two free loop counts, and an exact ordinary-S exclusion without a coverage claim.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/zero_blocks/_index|zero_blocks/]]: Full-U height divisibility and exact zero-block carries refine local operations while compatible ordinary-source target selection remains open.
 
 ***
 
@@ -47,6 +67,20 @@ retains both conductors of the same source. This construction uses its actual
 integer S and unoriented U, not independently selected residues or a rounded
 source flow. All new finite conclusions and elementary deductions here are
 author-recorded; none has independent verification.
+
+[[theory/g0_cycles/L2703_literal_target_full_phase_displacement/_index|L2703 requires every legal periodic target to avoid both source tracks at every phase]].
+This excludes a source-relative carry that leaves any phase fixed. The
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/full_phase_carries|full-phase continuation]]
+corrects the cyclic seam transfer, records the failed return-based cut
+shortcuts, and retains arbitrary cuts as an open alternative supplier.
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/cyclic_selection/_index|complete cyclic selection analysis]]
+composes exact branch cylinders and zero blocks before any target is supplied.
+It retains L2715-L2718: exact literal branches, an all-shorter
+size-preserving counterexample, terminating positive normalization and its
+unit failure to preserve a target below the terminal state. Simultaneous
+signed repairs retain all legal powers and the original seam. Their
+ordinary-source nonemptiness remains open.
 
 ## Source and target seams
 
@@ -262,13 +296,22 @@ All three claims remain author-recorded, tier 0.
    step 2 is supplied. It excludes only the admitted source class, not
    constant-height or omitted primitive-parity cases.
 
+An alternative to step 2 is the [ordered cyclic-cut argument](ordered_cuts.md).
+It computes x_j-x_i=J_ij/(D*M) from both arcs; full U makes J_ij/M
+integral, and the exact first-mismatch valuation gives a sufficient
+ordinary-S exclusion inequality. The consumer applies to arbitrary words.
+**Open:** force a strict cut for every admitted source. The
+[unbounded signed-graph encoding](signed_bridge_tests.md) supplies full-U
+test words, not finite coverage or a theorem selecting those cuts.
+
 The [boundary compensation attempt](boundary_compensation.md) and
 [joint ordinary reset cores](reset_compensation.md) are alternatives to
 step 2. Local envelope preservation and fixed active-center weights fail;
 their cyclic replacements remain open. The reset alphabet fails to cover all
 ordinary local returns and still lacks coverage restricted to arbitrary
-admitted closed sources. The two-loop S exclusion addresses one explicit
-larger family, not that missing coverage theorem.
+admitted closed sources. The [ordered return envelopes](return_envelopes.md) give larger infinite
+languages with arbitrary interleaving and recomputed expanding centers.
+They still do not supply the missing source-dependent coverage or coefficient theorem.
 
 No impossibility theorem for integer-U constructions follows merely from
 gcd(D,M)=1 or localization at 2,3,D. Those identities cannot distinguish
@@ -277,3 +320,38 @@ legal-word correlations contain additional information. Likewise the number
 binomial(a-1,t-1) divided by D is not a conditional probability of a target
 given an actual ordinary source without a proved conditional distribution.
 These observations remove unsupported barriers; they supply no selector.
+
+
+[Ordered return envelopes](return_envelopes.md) retain L2694-L2697: four
+connector-specific exclusions, two necessary ordinary divisor identities,
+an infinite interleaving language and the exact counterexample to deriving
+contraction from full U. [Target-cycle counting](target_counts.md) gives
+the exact height-lift formula and explains why a small word-to-modulus ratio
+does not refute the source-conditioned acceptance link.
+
+The [twin signed-sum form](twin_signed_sums.md) puts the source's M sign
+condition and the target's D condition on one weight vector. Its corner,
+sign-side and endpoint-order restrictions have exact changed-forcing
+counterexamples. L2698-L2702 retain the single-reference reset law and
+balanced growth, cyclic-cut certificates, a full-U local-supplier
+counterexample, the complete-residue equivalence and the unbounded signed
+path encoding. All are author-recorded, tier 0. The universal legal-target
+or strict-cut supplier remains the hardest open link.
+
+
+## Sum cuts and exact U remainders
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/phase_lattice/_index|sum/U lattice analysis]]
+retains four exact limits on the supplier: S-context spacing cannot replace
+ordinary S; all proper physical arcs can miss every ordinary nonfixed
+center; primitive U-pair cuts can all fail while a triple succeeds; and
+local U multiples can exclude every target of an occupied size-qualified
+strip. These are L2706-L2708 and L2710, not refutations of the complete
+ordinary unit source implication.
+
+[[theory/g0_cycles/L2709_twisted_u_carry_remainders/_index|L2709 supplies the exact remainder and coefficient seams]]:
+for k=R-fP=A U+eta, eta is periodic and A_t=-A_0-f. The centered odd
+coefficient 2A+f is antiperiodic. A local S reset contributes fDelta/2
+to the coefficient seam. These identities repair the representation on
+all retained targets, but choosing legal powers and the target conductor
+remains the original open supply link.

@@ -9,7 +9,7 @@ statement: Let rho=log_2(3)-1 and kappa_0=-log(rho)/log(3). There exist C<infini
 status: open
 depends_on: []
 created: '2026-10-24T15:42:17Z'
-updated: 2026-10-24T19:49:20Z
+updated: 2026-12-04T03:15:28Z
 ---
 
 # L1162: uniform twisted decay at odd integer cores
@@ -78,3 +78,42 @@ A useful next estimate must use the compatible within-depth phases on
 reachable heights, with quantitative core dependence. The
 [[research/models_computation/tao_power_rate/_index|research sketch]] keeps the positive-kernel route as
 a separate alternative.
+
+**A consequence for the critically tilted parity measure.** *Report, not
+derived here; a second reader judged and repaired it.*
+[[research/g2_divergence/occupation_exponent_l980/_index|Step 3b(vii) of the occupation-exponent sketch reports that this assertion, with any admissible constants, bounds the Fourier coefficients of the critically tilted parity measure at every odd numerator, gives their exponential decay at numerators up to `2^(0.3 ell)`, which is the open step of that sketch, and through it gives every occupation exponent of a divergent orbit below `0.0709208395...`]].
+The repairs were to printed equalities between decimals, to the treatment of
+a stopped walk, and to the frequency range of an interval estimate; that page
+lists them, with what the reader checked. The converse is not claimed, and
+it is not shown that the consequence asks strictly less than this assertion.
+
+**What a proof must deliver at a fixed core.** At `u=1` the assertion asks
+`|Phi_ell(1,tau)|<=C rho^ell` for every real `tau`. The words of depth `ell`
+have collision probability `(sum_(a>=1)4^(-a))^ell=3^(-ell)`, so a sum of
+their weights with independent random phases has size about `3^(-ell/2)`,
+and `rho sqrt(3)=1.0131...`. So at a fixed core the assertion lies within a
+factor `1.0132^ell` of square-root cancellation, uniformly in the twist: a
+margin of about 1.3 percent per level, `-log rho=0.5362...` against
+`(log 3)/2=0.5493...`. The white-mark bound
+`|Phi_n|<=G_n^(epsilon^3/log 2)` of the
+[[theory/models_computation/tao_power_rate/L1157_white_mark_kernel/_index|exact positive kernel for white marked points]]
+cannot reach that rate: `W_n` counts at most `n/2+1` points, so the bound is
+at least `exp(-epsilon^3(n/2+1))`, a rate below `10^(-6)` per level, since
+`epsilon<1/100`. This remark
+concerns that majorant; the source gives it as reasoning, not as a proved
+obstruction to other methods.
+
+*Reported data, not rerun.* A floating-point computation with the coefficient
+recurrence above, on a grid of 8192 twists and with heights truncated at
+`3 ell+100`, took the supremum `S` of `|Phi_ell(u,tau)|` over the grid. For
+the 16 cores `u<=47` and `ell<=48`, the largest `S 3^(ell/2)` over the cores
+lies between `1.55` and `8.41` and does not trend upward; at `u=1`,
+`S/rho^ell` lies between `0.20` and `2.35` and is `0.84` at `ell=48`. For the
+6667 odd cores below 20000 prime to three and `12<=ell<=32`, the largest
+`S/(u^kappa rho^ell)` is about `1` at `kappa=0.44`, `0.47` and `0.48`, is
+attained at small cores, and does not rise. Two families of cores that grow
+with `ell` reach effective exponents `log(S/rho^ell)/log u` of `0.346` and
+`0.29` at `ell=44`, below `kappa_0`. The program is not in the repository.
+Floating point, a finite grid of twists and a finite depth certify nothing
+about this assertion: the margin is 1.3 percent per level against
+fluctuations of a factor of about `8`.

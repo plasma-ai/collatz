@@ -4,7 +4,7 @@ desc: "Exact reproducible checks for L5670."
 tags: []
 sources: []
 created: 2026-10-27T08:30:00Z
-updated: 2026-10-27T08:49:43Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/L5670_synchronized_carry_height_alternative/evidence
@@ -28,3 +28,5 @@ and replays the four native cycles for `3x-1` and `5x+1`. It also checks the
 formal-row boundary examples. Expected runtime is below one second. Default
 and optimized Python have the same obligations. The general theorem is the
 adjacent written proof, not an inference from finite testing.
+
+`assets/README.md` describes the files in `assets/`.

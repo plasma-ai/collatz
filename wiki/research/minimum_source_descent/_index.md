@@ -4,16 +4,20 @@ desc: "Minimum-restricted Z9 exclusion and H1 scaling descent, with exact head c
 tags: []
 sources: []
 created: 2026-10-29T12:42:19Z
-updated: 2026-10-29T17:07:35Z
+updated: 2026-10-29T22:33:34Z
 ---
 
 # research/minimum_source_descent
 
 [[research/_index|..]]
 
+[[research/minimum_source_descent/conditioned_heads/_index|conditioned_heads/]]: Conditioned inverse heads, rare paid cylinders and the remaining first-event estimate.
+
 [[research/minimum_source_descent/evidence/_index|evidence/]]: Exact reproducible head, compiler, switching and native-incidence checks, with explicit finite scope.
 
 [[research/minimum_source_descent/finite_tests|finite_tests]]: Reproducible finite tests of switching, pure scaling, native head incidence and source-zero reservoirs.
+
+[[research/minimum_source_descent/ordinary_heads/_index|ordinary_heads/]]: Ordinary inverse energy, fully paid short entrances and the remaining minimum-coverage obligation.
 
 [[research/minimum_source_descent/paid_families/_index|paid_families/]]: Paid return grammars, unbounded B-run entrances and rational H1 chains, with the remaining ordinary-source incidence gap.
 
@@ -25,6 +29,11 @@ least pair cannot start in the parity language {110,101}^omega. This is a
 minimum-restricted exclusion, not the assertion that this language has no
 positive integer source. A separate domain reduction and cycle exclusion
 would still be needed for the whole conjecture.
+
+[[research/minimum_source_descent/ordinary_heads/_index|The ordinary-head sketch]]
+retains complete short F entrances, the positive-ancestor cut-energy bound,
+and the bounded-merge obstruction for two recurrent H1 alphabets. It states
+the exact unpaid-clock and actual-admission gaps that remain after them.
 
 The accompanying H1 route seeks an admitted contracting shadow of a minimum
 whose word has long initial odd stretches. Its head classifications are complete in the stated ranges;

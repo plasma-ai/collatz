@@ -22,7 +22,7 @@ standing: stale
 tier: 0
 depends_on: ["L4368", "L4367", "L4361"]
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # Uniform odd firing for bounded-span return banks
@@ -58,3 +58,9 @@ The proposition is proved at author standing. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/_index|whole-target sketch retains the selected primitive-height gap]].
 
 Lifting the stale mark needs an independent re-verification of the whole card, with L4358's clauses taken from [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250, which states them with their divergence hypotheses]], once L4361 and L4367 are re-verified.
+
+- [ ] The statement takes the canonical quotient u_t from L4358, the proof
+  takes its canonical quotient data from L4358, and Standing says this claim
+  rests on L4358, but `depends_on` does not list L4358. Declaring the edge
+  would close this: to L4358, or to L13250 once the text cites L13250
+  instead.

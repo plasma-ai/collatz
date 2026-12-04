@@ -4,7 +4,7 @@ desc: "Exact reconstruction of packet identities, full affine peak certificates,
 tags: []
 sources: []
 created: 2026-10-29T00:19:34Z
-updated: 2026-10-29T00:22:30Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/joint_mixtures/reset_packets/evidence
@@ -41,3 +41,5 @@ source-integrality intersection, cyclic joins and full affine guards.
 Finite cyclic examples are rational/native controls, not ordinary
 countercycles. The evidence is author checking and confers no independent
 verification tier.
+
+`util/README.md` describes the files in `util/`.

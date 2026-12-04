@@ -73,7 +73,7 @@ depends_on:
   - L330
   - L335
 created: 2026-07-24T11:39:02Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem
@@ -241,6 +241,11 @@ clause.
   distinct grader's grade retained under `evidence/verify/`; the
   described pass left neither its report nor a grade shown distinct
   from the author.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 

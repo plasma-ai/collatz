@@ -3,7 +3,7 @@ name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/fix
 title: Independent grade of the L411 examination
 desc: "Complete independent PASS grade of the L411 review of 2026-10-21."
 created: 2026-10-22T05:30:41Z
-updated: 2026-10-22T05:32:47Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Independent grade of the L411 examination
@@ -33,10 +33,10 @@ Halbeisen–Hungerbuhler / Knight source-comparison debt remain open.
 
 ## Subject, attribution and evidence
 
-**Grader:** independent surveyor, configured model gpt-6-astra, distinct from
+**Grader:** independent grader, configured model gpt-6-astra, distinct from
 both the author and the reviewer. This grading context began with only its own
 assignment and authorized frozen packet; it neither constructed nor collaborated
-on the mathematical subject or review. **Reviewer:** independent surveyor,
+on the mathematical subject or review. **Reviewer:** independent reviewer,
 configured model gpt-6-astra, in a separate earlier fresh context. Shared model
 identity is not shared working context. Project mathematics and keeper artifacts
 are credited to Plasma AI; reviewer and grader attribution is by role/model.

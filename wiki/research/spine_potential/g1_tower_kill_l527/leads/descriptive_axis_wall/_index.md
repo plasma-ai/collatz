@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:30:00Z
-updated: 2026-12-02T14:57:50Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall
@@ -177,7 +177,7 @@ s bits of the word fix about `2s^2` letters.
   is about `sqrt(b/2)` run bits. The words left to exclude are the
   ones whose bits a short prefix determines.
 
-**The classes exist, in print.** Read on 2 December 2026 in the
+**The classes exist, in print.** Read in the
 version arXiv:2204.00394v3 (its page 20), not in the journal: M.
 Rosenfeld, *Finding lower bounds on the growth and entropy of
 subshifts over countable groups* (Groups, Geometry, and Dynamics 19

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-27T00:03:55Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -18,7 +18,7 @@ updated: 2026-10-27T00:03:55Z
 [[research/spine_potential/g1_tower_kill_l527/_index|..]]
 
 [[research/spine_potential/g1_tower_kill_l527/leads/alpha_log23_unimodular_equivalence/_index|alpha_log23_unimodular_equivalence/]]: Tier-0 lead: the transducer rotation alpha = 2 - log_(3/2)(2) is the
-image of lam = log2(3) under the integer Moebius map [[2,-3],[1,-1]]
+image of lam = log2(3) under the integer Moebius map `[[2,-3],[1,-1]]`
 (det +1), so (Serret) their CF tails splice —
 alpha[3+k] = lam[5+k], certified for 100 terms. One
 Diophantine object serves three fronts: arm 1's alpha ladder, the

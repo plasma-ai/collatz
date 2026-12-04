@@ -4,7 +4,7 @@ desc: "Source-centered binary edits, their exact cyclic correction, and literal 
 tags: []
 sources: []
 created: 2026-10-27T17:47:49Z
-updated: 2026-10-27T17:47:49Z
+updated: 2026-10-27T19:48:21Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/modular_transport
@@ -218,3 +218,41 @@ is algebraic and does not prove global sign or multiplier separation.
 
 All exact inputs and scope are retained with the
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/evidence/_index|shared evidence]].
+
+
+## Exact reverse edges and further construction witnesses
+
+A reverse search uses precisely the predecessors of the two original
+operations. For a state (i,V), reverse binary edges solve 2R=V modulo S_i:
+there is one candidate when S_i is odd, and either zero or two when S_i is
+even. Retain only 0<R<S_i. For a reverse literal edge, j=i-1 modulo t,
+enumerate 0<=q<=H_j and form
+
+```text
+R=(2^alpha_j*V-f*2^q)/3.
+```
+
+Retain a positive integer R<S_j with v_2(R)=q only if the original literal
+operation maps (j,R) to (i,V). These are reverse edges for finding a
+forward path, not additional mathematical moves.
+
+Twenty-four further occupied full-U sources have retained forward traces
+from the phase-zero minimum to a target. The final six traces have lengths
+60,51,37,43,56,46 and were obtained using target paths as reverse goals.
+Every trace is replayed using only the forward operations and ends at an
+unedited literal t-step fixed point. Using an already known target as a
+reverse goal establishes reachability, not target existence.
+
+The missing-M invariant of L2691 also holds for these predecessors: d=f_M
+divides f and every S_i, the dyadic and ternary coefficients are units
+modulo each prime of d, and unit source endpoints stay units under every
+forward or reverse edge. A target is zero modulo d. The new enumeration
+is checked in both directions on all thirteen native closed-source controls.
+The operation does not admit the denominator-11/24917/1753 near-sources
+by silently dropping their missing integrality premise.
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/evidence/_index|shared evidence owner]] retains the 24 complete forward traces.
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/target_counts|exact target-cycle count]] explains the limits of finite occupancy
+statistics. Neither these traces nor the reverse search prove the universal
+ordinary-source acceptance statement or even reachability for every occupied
+changed-forcing full-U strip.

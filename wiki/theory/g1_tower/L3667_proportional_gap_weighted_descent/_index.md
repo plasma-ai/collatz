@@ -22,7 +22,7 @@ depends_on:
 - L3663
 - L3650
 created: '2026-10-27T16:00:00Z'
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L3667_proportional_gap_weighted_descent
@@ -49,3 +49,10 @@ Finite lattice successes do not establish a cofinal height or basis theorem.
 ## Roadmap
 
 [[research/spine_potential/g1_tower_kill_l527/proportional_gap/weighted_escape|The weighted escape sketch isolates the missing ordinary basis bound and its exact finite tests]].
+
+- [ ] The proof takes two facts from L3663's proof that L3663's statement does
+  not assert. The first is the multiplier-leading term, display (4) there,
+  used for the rank of the five equations. The second is the coefficientwise
+  multiplier divisibility of its section "Complete common denominator", used
+  to make those equations integral. A proof of both facts on this page, or a
+  clause for them in L3663's statement, would close this.

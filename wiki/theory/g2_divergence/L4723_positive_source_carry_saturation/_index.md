@@ -14,8 +14,8 @@ statement: >-
 status: proved
 tier: 0
 depends_on: [L4715]
-created: 2026-10-28T07:20:21Z
-updated: 2026-10-28T07:18:17Z
+created: 2026-10-28T07:18:17Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Positive F sources force eventual carry saturation at specified caps

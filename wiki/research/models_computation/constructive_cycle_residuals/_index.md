@@ -4,7 +4,7 @@ desc: "A constructive residual sketch with literal coefficient bounds; the unres
 tags: []
 sources: []
 created: 2026-10-26T21:06:12Z
-updated: 2026-10-27T08:49:43Z
+updated: 2026-10-29T16:07:52Z
 ---
 
 # research/models_computation/constructive_cycle_residuals
@@ -14,6 +14,10 @@ updated: 2026-10-27T08:49:43Z
 [[research/models_computation/constructive_cycle_residuals/carries|carries]]: Synchronized base-three carries encode the exact collision gap; specified short-range monotone potentials fail.
 
 [[research/models_computation/constructive_cycle_residuals/evidence/_index|evidence/]]: Re-runnable exact tests of literal residual coefficients, a finite word cell, native controls, fixed large witnesses, and reset obstructions.
+
+[[research/models_computation/constructive_cycle_residuals/nonlocal_energy/_index|nonlocal_energy/]]: Complete-source energy residuals, exact zero fibres, source-dependent selection tests, and the unresolved ordinary-cycle case.
+
+[[research/models_computation/constructive_cycle_residuals/periodic_comparisons/_index|periodic_comparisons/]]: Exact periodic comparisons, complete witnesses and source-prefix fibres retain the ordinary-source forcing gap.
 
 [[research/models_computation/constructive_cycle_residuals/selection_failures|selection_failures]]: Exact guard and escape obstructions, their repairs, and the scope left open by conditional residual completeness.
 
@@ -146,3 +150,17 @@ It supplies a sharp counterexample to overshoot at the physical height and
 proves a one-extra-digit alternative that still permits integer collision.
 Its exact local, height-rank, and shifted-valuation obstructions state the
 tested scope; prescribed initial-class nonvanishing remains open.
+
+The
+[[research/models_computation/constructive_cycle_residuals/nonlocal_energy/_index|complete-source energy argument]]
+constructs literal even-sum residuals from strict overlap of weighted
+fixed-point intervals and unequal fixed points. It supplies uniform mixed-block
+and finite-graph families, with exact coefficient costs. Its selection tests
+also show why unrestricted odd weights recover the gcd criterion, why a common
+geometric scale can fail at every height, and why a fixed finite graph cannot
+cover all thin words. A universal selector on the ordinary integral fibre
+remains open.
+
+The [[research/models_computation/constructive_cycle_residuals/periodic_comparisons/_index|periodic comparison construction provides an exact inverse catalogue and literal witnesses]].
+Its source-prefix fibres and recentering counterexamples retain the
+ordinary-source forcing gap and do not justify a general nonlocal barrier.

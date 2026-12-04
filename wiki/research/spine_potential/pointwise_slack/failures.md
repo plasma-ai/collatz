@@ -1,12 +1,12 @@
 ---
 name: research/spine_potential/pointwise_slack/failures
 desc: |
-  Exact scopes of failed compression, positive-flag, interpolation, window
-  cancellation and real-tail deductions, with the surviving repairs.
+  Exact scopes of failed compression, source depletion, local potentials,
+  window cancellation and real-tail deductions, with the surviving repairs.
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T02:39:59Z
+updated: 2026-10-28T13:12:21Z
 ---
 
 # research/spine_potential/pointwise_slack/failures
@@ -180,12 +180,80 @@ D_i=K_i eventually. This identifies a valid special slice and does
 not reformulate the whole path model as a fractional-part problem.
 No exhaustive claim about classical fractional-part theorems is made.
 
+## Geometric cuts pay banks but do not supply arithmetic
+
+The [[theory/g1_tower/pointwise_slack/L8858_shifted_geometric_bank_ledger/_index|shifted
+geometric stopping rule]] pays every joining bank at completed stops.
+For L equal to the sum of the internal log banks, the identities are
+Lambda=sum Lambda_k+L and sum log X_k=log X+L. Thus local terminal
+slack costs (1+delta)L. This proves bookkeeping only. The
+[[theory/g1_tower/pointwise_slack/L8859_finite_small_source_supplier/_index|source-small
+finite supplier]] remains open and already implies the target directly
+on whole fixed-source prefixes. The assertion that geometric cutting alone
+narrows that arithmetic gap is unsupported.
+
+Refining the retained 256-edge path into blocks of at most 64 edges pays
+8656.1785 bits in boundary charges before any local arithmetic constant,
+against 2468.7326 available bits. Shorter regular blocks cost still more.
+This refutes the literal tested refinement as a useful certificate, not
+all partitions or all arithmetic uses of long blocks. A fixed-dimensional
+constant c_r is additive, not log c_r; no needed uniform growth bound in r
+is supplied. The [[research/spine_potential/pointwise_slack/spans|full prices]]
+retain all sources, leaves and cut banks.
+
+## High-clock depletion without a ternary budget is false
+
+[[theory/g1_tower/pointwise_slack/L8860_unbounded_ternary_floor_edges/_index|Every
+K>=3 admits a source-one toll-seven edge]] when D is unrestricted. Its
+terminal height pays for the large exponent, so it is not a supplier
+counterexample. Even at D=K=300 an exact finite scan finds three floor
+sources at most 2^20: 74237, 375473 and 980089. Zero counts at selected
+other sources do not establish a uniform obstruction.
+
+The repair must retain the entire cumulative D budget and its actual
+historical banks. The target envelope gives E_j<=B_j+c/log2(3), not a
+uniform per-edge bound D_i<=K_i+constant. The finite supplier's own
+possible failures have E<N/(.01log2(3)); this still permits individual
+large D_i. Source-space density is not pointwise control at one integer.
+
+## A local clock-debt and log-bank potential cannot pay the gain
+
+[[theory/g1_tower/pointwise_slack/L8861_linear_clock_bank_potential/_index|L8861]]
+refutes every fixed A,beta,kappa>=0 in the proposed inequality
+
+```text
+.99K-log C-.01(log n-log m)
+ <=A(1+log(D+K))+beta(D-K)+kappa(log m-log n).
+```
+
+Take D=K,C=1 and an ordinary unit source satisfying
+3^K m+1=2^K modulo 2^(K+1). Then n>m, D-K=0, and the left side grows
+linearly while the right side is at most A(1+log(2K)). These changing
+sources do not refute the small-source or fixed-source statements. The
+local ingredient is false even when no ternary debt is incurred.
+A source-specific history budget remains possible only with an independent
+arithmetic lower bound; defining it as allowance minus accumulated gain
+would restate the open supplier.
+
 ## Exact open obligation
+
+The [[research/spine_potential/pointwise_slack/places|source-space analysis]]
+retains three further distinctions: a null exceptional set can contain a
+specified ordinary source; a finite CRT realization need not have a large
+canonical source; and changing sources do not preserve B_(M,c,phi).
+The changed-multiplier control has the same source count and constant-bank
+paths through every ordinary unit. It is not a positive-three counterpath.
+
+The [[research/spine_potential/pointwise_slack/prices|complete-price analysis]]
+adds an exact prime ledger controlling every negative gcd term. On D=K
+and max K=o(N), every bounded-arity full fixed-slack tree has a superlinear
+price. Selective trees are outside that theorem; the internal-113
+example tests why. The selective bank-creation arithmetic remains open.
 
 The failed local deductions have counterexamples or proofs of their
 specific limitations. The [[theory/g1_tower/pointwise_slack/L8833_uniform_pointwise_slack/_index|uniform
-supplier (T)]] is still unknown. The strongest surviving tree reduction
-is to record joins with the actual internal-bank divisors retained.
+supplier (T)]] is still unknown. The selective tree interface remains
+record joins with the actual internal-bank divisors retained.
 There is no estimate here making their complete price sublinear in N.
 Small finite gains, a positive-subtotal lower bound before gcd credits,
 or a separate constant for each number of terms cannot fill that gap.

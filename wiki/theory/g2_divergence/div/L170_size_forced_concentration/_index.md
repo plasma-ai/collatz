@@ -51,7 +51,7 @@ tier: 0
 depends_on:
   - L169
 created: 2026-07-24T01:45:00Z
-updated: 2026-11-11T18:08:17Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L170_size_forced_concentration
@@ -196,6 +196,11 @@ retained record of its own.
   [[research/g2_divergence/div/size_forced_concentration_l170/doors/realizability_direction/_index|realizability_direction]]
   (open): the sign-carrying half of the record dialectic -- which letter words
   are realized by integer orbits of a given driver.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 1. Push

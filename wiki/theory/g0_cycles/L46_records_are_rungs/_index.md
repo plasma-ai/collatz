@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L6]
 created: 2026-07-23T16:30:00Z
-updated: 2026-10-07T19:29:11Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # theory/g0_cycles/L46_records_are_rungs
@@ -185,6 +185,12 @@ the vocabulary the counting stratum runs on]].
 - [ ] Killing R* itself -- beyond the product-form pinch by proof;
   needs residue-class machinery of the Hercher kind (L119/L183 hold
   that frontier) or the floor raise priced on silent_block.
+- [ ] The endpoint of H(2^68). "How the conditional enters" asks for
+  the convergence of the endpoint and for an identification of the
+  source's conventions with T. Both are on file:
+  [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9 (tier 1) states that descent below each start gives convergence for every n < 2^68 by strong induction and that 2^68, a power of two, reaches 1 by 68 halvings, and proves in its clause (0) that a start reaches 1 under the charter map exactly when it does under T]].
+  Citing L9 in that paragraph would leave H(2^68) resting on the
+  reported computation alone; it stays a named hypothesis here.
 
 **Next:**
 

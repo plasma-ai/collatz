@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-09-14T09:17:23Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence
@@ -21,4 +21,4 @@ with their exact subjects, keepers and disclosed filing editions.
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L3_cycle_product_identity/evidence/main.py` (or `--quick`); exit 0 = green.

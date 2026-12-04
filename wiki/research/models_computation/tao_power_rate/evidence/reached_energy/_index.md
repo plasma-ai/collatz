@@ -6,7 +6,7 @@ desc: Exact accepted phase and staircase witnesses, independent phase recursions
 tags: []
 sources: []
 created: '2026-10-24T19:43:05Z'
-updated: 2026-10-24T19:49:20Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Actual reached-energy diagnostics
@@ -52,3 +52,5 @@ message is not an input. Optional `produce.py` reruns the bounded lattice
 search and writes only to ignored output/. The main check does not need
 to repeat that discovery. Regenerated JSON observations also stay in
 ignored output/.
+
+`assets/README.md` describes the files in `assets/`.

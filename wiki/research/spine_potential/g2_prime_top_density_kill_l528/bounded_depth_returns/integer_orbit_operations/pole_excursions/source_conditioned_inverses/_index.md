@@ -5,7 +5,7 @@ desc: "Paid refills beyond integer contact, a complete known-cycle bridge exclus
 tags: []
 sources: []
 created: "2026-10-28T00:20:00Z"
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # Actual-source inverse guards and finite-quota barriers
@@ -15,6 +15,14 @@ updated: 2026-10-31T22:10:48Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/contact_accounting|contact_accounting]]: The exact bridge exclusion, primitive-cofactor bounds, paid refill, and limits of fixed integer shadows.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/evidence/_index|evidence/]]: Complete known-cycle endpoint decision, retained contact words, actual-source refills and finite inverse certificates.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/mixed_start_rays|mixed_start_rays]]: Two sequences that apply the letters of a periodic binary word to a
+positive integer that does not follow the word: (110) repeated from
+93, with binary start -5, and 1 then (110) repeated from 63, with
+binary start -11/3. Neither is an orbit of T. On each the values
+grow, no history into a value has a larger multiplier, and pd times
+of depth one recur. Reports with their arguments, as a second
+reader judged them. Nothing here bounds an orbit.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/shadow_quota|shadow_quota]]: Complete inverse optimization for the zero shadow of 110 repetition, its ordinary finite realizations, and two tested departures.
 
@@ -67,6 +75,15 @@ gain within the quota. They do not satisfy a perpetual minimum-source floor.
 Conversely the departure (110)^10 0 still has no strict formal gain. Thus
 neither a bounded extra quota nor the rule that every departure helps supplies
 the missing input.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/mixed_start_rays|A page reports two formal rays on which the values grow, no history has a larger multiplier at any prefix, and pd times of depth one recur]].
+On the first the word 110110... is applied to 93 while the binary
+coordinate starts at -5; on the second the word 1 110110... is applied
+to 63 while the binary coordinate starts at -11/3. Neither is an orbit
+of T: each is an orbit of a map on Z_2 x R x Z_3 that its first
+coordinate drives. The statements are reports that a second reader
+judged to stand, and they have no tier. So the missing input has to use
+that one integer gives the letters and the values.
 
 ## Next mathematical link
 

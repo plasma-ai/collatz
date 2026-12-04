@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T23:23:26Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact source-price transport evidence
@@ -53,3 +53,6 @@ Generated tables go only to ignored `output/` and are never warrants.
 
 No finite result excludes an infinite positive orbit. The only all-length
 claims are the proofs with their stated hypotheses and author standing.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

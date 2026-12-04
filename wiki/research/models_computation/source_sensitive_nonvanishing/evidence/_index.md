@@ -5,7 +5,7 @@ desc: "A deterministic entry point retains positive zero fixtures, every short G
 tags: []
 sources: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-29T09:18:19Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact finite evidence for the source-sensitive tool
@@ -136,3 +136,5 @@ Exact witnesses and deterministic family generators are in their util
 modules; neither reads cached output or a private source. Expected additional
 runtime is under a minute on the tested host. Their scoped statements are
 [the coupled and periodic-comparison prices](../coupled_prices.md).
+
+`util/README.md` describes the files in `util/`.

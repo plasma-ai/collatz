@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:11:17Z
-updated: 2026-11-30T21:36:57Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Evertse (1984): sums of S-units and linear recurrences
@@ -147,11 +147,43 @@ using its display (14) (page 228) at this card's standing, claims checked
 and proof unverified, at its published qualitative strength with ineffective
 constants and onset, and its page discloses that the underlying proof of
 Schlickewei's theorem is unread.
+[[../wiki/theory/g0_cycles/L2324_sunit_canonical_gap_separation/_index|L2324]]
+uses the same display (14) over Q with S={infinity,2,3}, T={infinity}
+and at most 24 signed unit terms. Its
+[[../wiki/theory/g0_cycles/L2324_sunit_canonical_gap_separation/_proof|specialization]]
+scales to primitive integer coordinates, removes leading zero subsums
+while retaining their affine constants, and keeps the ineffective constant
+explicit. The resulting canonical-gap separation is restricted to its
+stated height/normalization band. This is another use at the source card's
+claims-checked, proof-unverified standing, not a new audit of the source.
+[[../wiki/theory/g0_cycles/L8598_conditional_bounded_strict_rarity/_index|L8598]]
+uses display (14) with K=Q, S={infinity,2,3}, T={3} and at most ten signed
+pure-unit terms as an explicit premise for conditional bounded-member rarity.
+Its argument bounds the ternary content of a nonzero cluster after exact
+zero-subsum deletion, retaining every affine constant in the original form.
+This additional specialization is not a source-proof reconstruction or an
+independent examination; it retains the claims-checked, proof-unverified scope.
 The coefficient-uniform count successors have their own cards,
 [[evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry
 1988]] and
 [[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt
 2002]].
+
+The
+[[../wiki/theory/g0_cycles/L8609_conditional_low_affine_bound/_index|conditional LOW affine bound]]
+states an archimedean fixed-dimension S-unit hypothesis explicitly.
+Its
+[[../wiki/research/g0_cycles/dyadic_hole_lifting/actual_transport/low_residuals|statement specialization]]
+uses (2), (3), (13), (14), rational primitive coordinates,
+S={infinity,2,3} and T={infinity}. It does not accept or reconstruct
+Theorem 2's source proof or its Schlickewei input; those qualifications
+remain conditions of the consuming argument.
+[[../wiki/theory/g0_cycles/L10885_conditional_low_response_avoidance/_index|The conditional LOW response theorem]]
+uses the same fixed-arity archimedean specialization of Theorem 2 (14),
+and Corollary 1 with S0={2,3}, c=1,d=0 after primitive denominator
+clearing, to bound ternary exponent ranges in minimal zero relations.
+These are explicit hypotheses of that deduction; the source proof and
+Schlickewei input remain unverified there. No effective onset is inferred.
 
 Against the print, L580's paraphrase departs in two harmless places. It
 states the import for "a finite set of places S", where Theorem 1 requires S
@@ -164,6 +196,22 @@ convention, the projective scaling, the fixed term count, and the qualitative
 scope are as printed; the ineffectivity L580 attributes to the Subspace lineage
 matches the method the paper declares on page 225 and the existential constant
 of Theorem 2, though the paper prints no effectivity remark.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 230: the print has `σ_O^{(i)}`. The intended reading is
+  `σ_D^{(i)}`.
+- Page 231, twice: the print has `|σ_j^{(i)}(α)|_p` and `[K_v : Q_p]`. The
+  intended reading has `p_i` for p in both.
+- Page 235: the print has `ỹ = (y_v, …, y_n)`. The intended reading is
+  `ỹ = (y_1, …, y_n)`.
+- Page 237: the print has `Σ_{j=1}^{1} f_j = n`. The intended reading is
+  `Σ_{j=1}^{q} f_j = n`.
+- Page 238, in (34): the print has `∏_{v∈S} s − b_{1v}`. The intended
+  reading is `∏_{v∈S} ‖s − b_1‖_v`.
+- Page 243: the print has `q_0^{r^{v−1}} − s^{v−1}`. The intended reading
+  has the whole difference in the exponent, `q_0^{r^{v−1} − s^{v−1}}`.
 
 **Read status: claims checked.** The definitions on page 226, Theorem 1 and
 Corollary 1 on page 227, and Theorem 2 on page 228 were read clause by clause
@@ -252,3 +300,35 @@ depend on R and are not computed.
 [[../wiki/theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512 consumes it through L13511]]
 for a floor on the even steps of an orbit that is uniform in the seed.
 Both have author standing only, and the source read status is unchanged.
+
+[[../wiki/theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 uses Corollary 1 as a lower bound for the product of the parts prime to 6 of a relation of gcd 1]],
+at S_0 = {2, 3} and at each fixed number of coordinates, for a floor on
+the integers that follow a tape of blocks with a bounded number of
+changes of block. Its constants are not computed.
+[[../wiki/theory/g1_tower/L913_fixed_dimension_carry_compression/_index|L913]]
+and
+[[../wiki/theory/g1_tower/L914_windowed_chain_finiteness/_index|L914]]
+apply Corollary 1 to tuples of fixed length, with the parameters that
+[[evertse_1984_sums_of_s_units/corollary_1|the Corollary 1 page]] gives.
+All three have author standing only, and the source read status is
+unchanged.
+
+Six more claims apply Theorem 2, display (14), over Q with
+S = {∞, 2, 3}, each at a fixed number of coordinates and with no
+constant uniform in that number.
+[[../wiki/theory/g1_tower/L3531_clock_bounded_signed_packets/_index|L3531 applies it with T = {2} to signed packets with bounded exponent clocks]]
+and
+[[../wiki/theory/g1_tower/L3532_envelope_signed_packets/_index|L3532 applies it with T = {2} to signed packets with a charged ternary envelope]];
+both keep the factors outside 2 and 3 and the height, and prove
+finiteness at each fixed width.
+[[../wiki/theory/g1_tower/L3612_sparse_bank_packing_sublinearity/_index|L3612 applies it with T = {2} to the three positive coordinates 3^a, 3^a 2^L and c]]
+of the banks 1 + 2^L.
+[[../wiki/theory/g1_tower/pointwise_slack/L8837_subexponential_path_clocks/_index|L8837 assumes it with T = {2}, at each fixed dimension, for positive coordinates of gcd one]],
+and derives that the cumulative clocks of its path model are
+subexponential.
+[[../wiki/theory/g1_tower/L10445_signed_block_debt/_index|L10445 applies displays (13)–(14) with T = {3} to the signed expansion of the zero blocks of a carry]],
+with a constant that depends on the number of blocks.
+[[../wiki/theory/g2_divergence/L926_actual_bridge_core_escape/_index|L926 applies it with T = {∞} to a vector of two coordinates]],
+keeping the exact primitive cofactors. All six have author standing
+only; each takes the theorem as an external premise at its qualitative
+strength, and the source read status is unchanged.

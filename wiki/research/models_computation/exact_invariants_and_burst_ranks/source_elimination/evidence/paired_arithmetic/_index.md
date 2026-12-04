@@ -5,7 +5,7 @@ desc: Deterministic exact checks for the finite-height bound and its scoped arit
 tags: []
 sources: []
 created: '2026-10-27T00:00:00Z'
-updated: 2026-10-27T18:20:36Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Paired-return arithmetic evidence
@@ -30,3 +30,6 @@ conclusion of
 [[theory/models_computation/source_elimination/L5296_paired_return_finite_height_bound/_index|L5296]]
 rests on its full written proof. No finite panel, cached output or
 successful process exit supplies an all-height statement or a new tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

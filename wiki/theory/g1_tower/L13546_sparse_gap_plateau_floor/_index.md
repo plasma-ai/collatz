@@ -46,7 +46,7 @@ status: proved
 tier: 0
 depends_on: ["L13486", "L13487"]
 created: 2026-12-02T23:48:00Z
-updated: 2026-12-03T09:11:21Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g1_tower/L13546_sparse_gap_plateau_floor
@@ -154,6 +154,7 @@ hypothesis.
   [[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558 (tier 0) has the balanced plateaus at every length, for $d\ge4$ and for rational followers, by a repetition in the word of gap choices]];
   a word of spread exactly one need not be balanced, and those stay
   with this claim.
+  [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0) has a floor of $3N/5$ bits for a tape of the blocks $1^{d+e}0^{1+g}$ at every depth $d\ge4$ and every length $N\ge N_0(h)$, when the kind of block changes at most $h$ times in each window $[s,4s)$; the threshold $N_0(h)$ is not effective]].
 - **No statement on the constant.** $1/25$ is what the five ranges of
   the proof allow. On three plateaus with $d=12$ and $M=64$ the least
   positive follower has 832 bits or more, against $dM/25<31$.

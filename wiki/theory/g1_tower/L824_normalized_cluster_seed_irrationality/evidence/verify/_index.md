@@ -4,7 +4,7 @@ desc: "Whole-conclusion L824 review, complete independent grade, exact subjects 
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T18:08:03Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/verify
@@ -58,7 +58,7 @@ apart from trailing whitespace at one extraction boundary. The prospective
 pass is therefore applied after its premise, with the original temporal
 void verdict retained rather than rewritten.
 
-The reviewer and grader were distinct independent surveyor agents, each
+The reviewer and grader were distinct independent agents, each
 configured as `gpt-6-astra`, with separate isolated assignments and neither
 an author or collaborator on the subject. The grader found no material
 excluded exposure on the supplied actual-reading and communication
@@ -106,7 +106,9 @@ reduced to their substantive identity/scope finding. Source custody
 sentences say explicitly that licensed material is omitted. The original
 review's closing delivery sentence is restated to distinguish its original
 handoff from this later filing. All mathematical source excerpts are
-unchanged.
+unchanged. The review and the grade are edited in place under convention 9:
+each names the reviewer and the grader by function and model, and no path,
+scope, date or verdict changes.
 
 The three keeper programs and the twenty-five runtime modules are
 unchanged. Only invocation paths in the maintained evidence description

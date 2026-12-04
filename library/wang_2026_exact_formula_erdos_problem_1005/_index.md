@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-18T16:10:00Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Wang, Xie and Zhao (2026): An exact formula for Erdős' problem 1005
@@ -136,7 +136,9 @@ on the cycle side:
 [[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
 proves, at reviewed tier 1, that no rotation of $u^mv^n$ is an integer
 cycle word for a
-same-sign Farey-adjacent pair $u,v$ of lower Christoffel words, and
+same-sign Farey-adjacent pair $u,v$ of lower Christoffel words with
+$|D(u)D(v)|\ge2$, where $D(w)=2^N-3^b$ for a word $w$ of length $N$
+with $b$ ones, and
 [[../wiki/theory/g0_cycles/L375_c1_kernel/_index|L375]] proves
 $\gcd(\rho,2^p-3^q)=1$ for every rotation of the Christoffel word of a reduced
 slope $p/q$ in $[1,2]$, by induction along the Stern-Brocot tree through the

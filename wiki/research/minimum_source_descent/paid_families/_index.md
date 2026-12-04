@@ -4,7 +4,7 @@ desc: "Paid return grammars, unbounded B-run entrances and rational H1 chains, w
 tags: []
 sources: []
 created: 2026-10-29T17:07:35Z
-updated: 2026-10-29T17:07:35Z
+updated: 2026-10-29T21:14:16Z
 ---
 
 # research/minimum_source_descent/paid_families
@@ -146,3 +146,10 @@ to the positive finite-L divergent-minimum hypothesis.
 checks the families, finite failures and native controls without any
 scratch dependency. The retained proofs, rather than finite success
 counts, justify each unbounded parameter and the infinite concatenations.
+
+
+[[research/minimum_source_descent/conditioned_heads/_index|The conditioned-head continuation]]
+retains switched-reservoir cylinders with unrestricted future, the K27
+conditional continuation, and the counterexample to raw mean-kernel
+summability. Its clipped first-event estimate and ordinary-source coverage
+remain open; finite reservoir rates do not establish either.

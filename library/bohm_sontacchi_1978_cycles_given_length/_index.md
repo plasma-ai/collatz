@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Böhm–Sontacchi (1978): cycles of given length
@@ -110,6 +110,13 @@ and
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/_index|integrality_floor_sufficiency]]
 compare their integrality conditions with this criterion and claim no
 novelty for the classical shape.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Proposition 7, in Section 2 (pages 263–264): the print quantifies the
+  tuple ⟨v_0, …, v_m⟩ over `N^{m−1}`. The tuple has m + 1 entries, and the
+  intended reading is `N^{m+1}`.
 
 **Read status: claims checked.** The map definition and Propositions 4–7
 were read clause by clause on the page images of pages 263–264;

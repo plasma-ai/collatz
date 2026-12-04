@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:55:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/value_law/L272_cycle_dichotomy_mechanism/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (add `--quick` for the reduced fences
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/value_law/L272_cycle_dichotomy_mechanism/evidence/main.py` (add `--quick` for the reduced fences
 r <= 5, E <= 24/22, inventory minima <= 10^4 and q = 21 sweep
 <= 4 x 10^3 -- the whole battery runs in both modes; full mode
 adds the exact count pins 46,925 / 4,106 and the q = 21 abort

@@ -8,10 +8,8 @@ desc: |
   near-critical family. The graph grows; fixed-orbit selection remains open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-20T23:44:35Z
-updated: 2026-10-21T02:19:38Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/number_wall_certificates/state_reopen

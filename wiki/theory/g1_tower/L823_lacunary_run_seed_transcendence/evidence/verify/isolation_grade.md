@@ -2,12 +2,12 @@
 name: theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/isolation_grade
 desc: "Record-based independence ruling and temporal custody limits."
 created: 2026-10-20T17:44:40Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/isolation_grade
 
-The grader is a separate independent surveyor, with model gpt-6-astra
+The grader is separate and independent, with model gpt-6-astra
 as disclosed by the recorded model configuration. This grading context
 has neither authored nor collaborated on the mathematical subject,
 the original review, or the prepared grading packet. It began from

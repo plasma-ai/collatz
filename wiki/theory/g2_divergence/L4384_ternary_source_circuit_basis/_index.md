@@ -27,7 +27,7 @@ standing: stale
 tier: 0
 depends_on: ["L4358", "L13250"]
 created: 2026-10-27T08:30:00Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # A small saturated basis for the ternary source clock
@@ -59,3 +59,10 @@ The infinite statements rest on the written deductions, not on finite samples.
 The saturated basis and carry-row bound are complete at author standing. Affordable representatives of the selected sourceful odd-next coset remain open.
 
 Lifting the stale mark needs an independent re-verification of the whole card, with L4358's clauses taken from [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250, which states them with their divergence hypotheses]].
+
+- [ ] The proof uses the quotient recurrence at refinement level h,
+  2u_(t+1)^h=mu_t u_t^h+epsilon_t with -1<=epsilon_t<=3, and calls it the
+  normalization of L4358. L4358 and L13250 state the recurrence only for
+  u_t=(z_t-r_t)/M_t, which is the level h=0. That re-verification has to
+  supply the recurrence at level h, by a proof here or by a clause in
+  L13250's statement.

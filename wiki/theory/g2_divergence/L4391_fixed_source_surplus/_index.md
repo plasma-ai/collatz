@@ -21,7 +21,7 @@ standing: stale
 tier: 0
 depends_on: ['L4358']
 created: 2026-10-27T11:13:00Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # Complete surplus bound in a fixed source fiber
@@ -51,3 +51,9 @@ The stated fixed-source bound is complete at author standing.
 The source-varying primitive-height saving remains open.
 
 Lifting the stale mark needs an independent re-verification of the whole card, with L4358's clauses taken from [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250, which states them with their divergence hypotheses]].
+
+- [ ] The fixed-source corollary uses "the actual column bound"
+  |A|/2^T<3^(h+1)||gamma_0||_1 at refinement level h. No clause of L4358 or
+  of L13250 states a column bound at level h. Their source-weight bound
+  omega_t<4 is stated at the level h=0. That re-verification has to supply
+  the bound at level h, by a proof here or by a clause in L13250's statement.

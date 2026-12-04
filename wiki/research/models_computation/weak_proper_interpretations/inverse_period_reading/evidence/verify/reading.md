@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T01:42:33Z
-updated: 2026-10-27T01:42:33Z
+updated: 2026-12-04T00:34:49Z
 ---
 
 # research/models_computation/weak_proper_interpretations/inverse_period_reading/evidence/verify/reading
@@ -73,7 +73,7 @@ The reviewer began without the authors' working context and did not help
 construct the subject. Mathematical reading was confined to these seven
 extracts and their identifying manifest and README. Operating instructions
 were read separately. Subscriptions were empty, the mailbox remained
-sealed, and no radio message bodies, notebooks, prior verdicts, live subject
+sealed, and no message bodies, notebooks, prior verdicts, live subject
 cards or downstream L5336–L5339 proofs were read. No excluded mathematical
 communication or search exposure occurred. The retained extracts were
 copied without changing their bytes.

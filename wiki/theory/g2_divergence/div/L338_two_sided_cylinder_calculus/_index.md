@@ -60,7 +60,7 @@ depends_on:
   - L329
   - L335
 created: 2026-07-24T00:44:26Z
-updated: 2026-10-07T22:41:51Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/div/L338_two_sided_cylinder_calculus
@@ -248,6 +248,11 @@ named here and on that leg.
   [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/exceedance_tail_census/_index|exceedance_tail_census]]
   (open): extend the max-dwell census past j = 4096 and state the block-form
   coupling conjecture.
+- [ ] The evidence page gives the rerun line as bare `python3 main.py` from
+  the evidence folder. `main.py` imports the shared `tools` package, so that
+  line runs only where the repository environment is active. Giving it as
+  `uv run --no-sync python <path to main.py>` from the repository root, as
+  L325's evidence page does, would close this.
 
 **Next:**
 1. Land

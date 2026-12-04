@@ -1,0 +1,62 @@
+{
+  "projection": {
+    "seed": 10,
+    "triangle": [
+      5216,
+      5217,
+      3
+    ],
+    "pair": [
+      4,
+      3
+    ],
+    "p": -2,
+    "q": 1,
+    "canonical_orientation": -1,
+    "heights": [
+      1806,
+      1805,
+      17,
+      17
+    ],
+    "m": 1,
+    "d": 1788,
+    "A_formula": "2^(d+1)-2",
+    "lower_slope": 0,
+    "lower_constant": -1,
+    "lower_fixed_point": "-1",
+    "upper_fixed_point": "1/5",
+    "projection": "T=((5*A-3)/3)*x_mid-(A+3)/3",
+    "shift": "(A+3)/(5*A-3)",
+    "strict": false,
+    "actual_norm_numerator_bits": 28303,
+    "denominator_bits": 24712
+  },
+  "large_nonzero_post": {
+    "seed": 10,
+    "triangle": [
+      15595,
+      4265,
+      3
+    ],
+    "pair": [
+      4,
+      3
+    ],
+    "p": 2,
+    "q": 1,
+    "heights": [
+      5349,
+      1472,
+      17
+    ],
+    "post": [
+      3,
+      4
+    ],
+    "post_span": 1,
+    "post_v2": 3878,
+    "middle_v2": 0,
+    "middle_v3": 1
+  }
+}

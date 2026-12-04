@@ -15,7 +15,7 @@ license:
   yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
   yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
-updated: 2026-10-24T11:27:49Z
+updated: 2026-12-04T02:21:21Z
 ---
 
 # Yolcu–Aaronson–Heule (2021): an automated approach to Collatz
@@ -156,6 +156,14 @@ termination sketch]] retains exact interpretation witnesses for the four
 mod-4 calibration systems, the class-3 mod-8 system and the natural
 {1,5} and {1,7} variants, together with the remaining proof gap. These
 replays concern the specified variants; they do not establish Conjecture 4.13.
+Conjecture 4.12 (page 34 of the arXiv copy: every nonconvergent C-trajectory
+contains some n ≡ 5 modulo 8) would imply two open claims of the corpus,
+[[../wiki/theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960, that no positive integer has a parity word in the blocks 110 and 101]],
+and
+[[../wiki/theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400, the same for the blocks 1101110 and 1110110]]:
+an odd n is 5 modulo 8 exactly when its next two steps of T are even, these
+words have no two even steps in a row, and such an orbit diverges; Theorem
+4.10, on the classes 2, 3, 4 and 6, does not give either claim.
 [[../wiki/research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/_index|L568's yah_termination_certificates route]]
 docks its windowed-minimum door bar onto SAT-searched exact-string
 rewriting termination certificates of this genre; its "Theorem 6" is the

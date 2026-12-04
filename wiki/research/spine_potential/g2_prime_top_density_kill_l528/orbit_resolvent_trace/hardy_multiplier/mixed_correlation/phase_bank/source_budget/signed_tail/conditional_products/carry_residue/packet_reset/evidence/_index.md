@@ -5,7 +5,7 @@ desc: "Integer Laurent coefficients and rational remainder bounds verify mixed c
 tags: []
 sources: []
 created: 2026-10-28T00:47:37Z
-updated: 2026-10-28T00:49:07Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact reset and packet evidence
@@ -39,3 +39,5 @@ These checks support author-recorded L4841-L4843 and the corresponding
 proof reductions. They neither certify the open infinite supplier nor
 award independent verification. The complete scope and the meanings of
 the original and formal controls are on the claim pages.
+
+`util/README.md` describes the files in `util/`.

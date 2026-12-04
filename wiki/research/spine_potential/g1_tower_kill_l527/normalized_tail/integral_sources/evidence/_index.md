@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T09:00:00Z
-updated: 2026-10-27T09:30:38Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/evidence
@@ -63,7 +63,7 @@ reduced scope. Generated rows and exact transformations go only to ignored
 `output/`. They are reconstructed on each run; cached success is not evidence.
 
 The polynomial-image translation fixture is explained in
-[assets](assets/_index.md). The main entry point also reconstructs every
+[assets](assets/README.md). The main entry point also reconstructs every
 uniform, altered-step, shifted and offset grid in `assets/grid_cases.json`,
 and the twelve finite-field confluence cases in the scalar notes. It does not claim to
 independently reconstruct every minor of the supplied pencil-image fixture
@@ -72,3 +72,5 @@ or an unlisted diagnostic grid.
 No computation proves a cofinal bound, a shortestness claim, an arbitrary-H1
 supplier, or an ordinary integer realization of an infinite formal ramp.
 The proofs of L3297 and L3298 are mathematical arguments on their claim pages.
+
+`util/README.md` describes the files in `util/`.

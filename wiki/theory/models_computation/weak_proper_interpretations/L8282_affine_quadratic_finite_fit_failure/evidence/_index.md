@@ -4,7 +4,7 @@ desc: "Solver-free exact replay with finite coverage and explicit mathematical l
 tags: []
 sources: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:13:17Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8282_affine_quadratic_finite_fit_failure/evidence
@@ -27,3 +27,5 @@ The required leg `fixture.py` checks The exact rational model, 41 native edges a
 Failure raises an exception or fails a shared Checker obligation, returning
 nonzero even under optimized Python. The proof has author standing only;
 successful execution is not independent review or a whole-target result.
+
+`assets/README.md` describes the files in `assets/`.

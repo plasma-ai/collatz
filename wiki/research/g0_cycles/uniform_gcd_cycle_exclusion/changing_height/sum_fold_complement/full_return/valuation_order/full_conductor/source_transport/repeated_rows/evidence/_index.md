@@ -3,8 +3,8 @@ name: research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_co
 desc: "Rerunnable ordinary-source packing and mean identities, nine complete seed unions, shortening and companion controls, and all H31 phases."
 tags: []
 sources: []
-created: 2026-10-27T12:00:00Z
-updated: 2026-10-27T11:57:28Z
+created: 2026-10-27T11:57:28Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/evidence

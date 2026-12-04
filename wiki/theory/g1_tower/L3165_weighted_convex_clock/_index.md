@@ -21,7 +21,7 @@ tier: 0
 lean: Collatz.L3165.claim
 depends_on: [L3162]
 created: 2026-10-26T12:10:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L3165_weighted_convex_clock
@@ -41,3 +41,5 @@ updated: 2026-11-25T01:24:40Z
 ## Roadmap
 
 The interface is proved at author standing. Useful primitive heights and root escape remain inputs to the [[research/spine_potential/g1_tower_kill_l527/nonperiodic_lattices/_index|whole-target sketch and remaining suppliers]]. The ordinary cost of choosing the clock is quantified on the binary calibration in [[theory/g1_tower/L3166_binary_h1_content_norm/_index|L3166]].
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports on the chain determinant has a windowed form of this evaluation, which reads L hops beyond each anchor and needs no convexity]];
+it is a report there, not derived, and no outside reader has read it.

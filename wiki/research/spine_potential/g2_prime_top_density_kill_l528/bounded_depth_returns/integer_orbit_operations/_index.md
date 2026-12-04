@@ -5,12 +5,14 @@ desc: "A whole-P5 descent, paired filters, exact limits of uniform repairs, and 
 tags: []
 sources: []
 created: 2026-10-26T14:49:48Z
-updated: 2026-10-29T07:47:36Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Integer orbit operations and original-source descent
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/binary_source_invariants/_index|binary_source_invariants/]]: The joint source-state obligation remains open after additive rankings, affine recodings and complete-run repairs meet exact obstructions.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/evidence/_index|evidence/]]: Reconstruct the graph and exhaustive reductions, replay literal positive histories, and check the selected-height calibration.
 

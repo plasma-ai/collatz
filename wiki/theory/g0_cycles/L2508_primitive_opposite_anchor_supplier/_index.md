@@ -14,8 +14,8 @@ statement: >-
   Then the certificate C_pm0 of L2507 satisfies C_pm0<D.
 status: open
 depends_on: [L2507]
-created: 2026-10-27T17:23:50Z
-updated: 2026-10-27T17:23:23Z
+created: 2026-10-27T17:23:23Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L2508_primitive_opposite_anchor_supplier

@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-29T08:34:44Z
 ---
 
 # Adamczewski–Bugeaud (2007): algebraic digit complexity
@@ -37,7 +37,13 @@ and the card cites the edition it names above.
 block-complexity definition in the introduction. Theorem 6's statement and
 proof outline (printed p. 562) were consulted for the proof pointer, but its
 combinatorial criterion, Condition (∗)_w, is not extracted here. No proof is
-verified.
+verified. Theorem E's statement, printed p. 555, is also checked in this
+published edition. It supplies the algebraic-coefficient, several-place
+Subspace Theorem used conditionally in
+[[../wiki/research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/periodic_planes/algebraic_centres|the periodic-approximant argument]].
+That use retains the theorem as an external premise: neither its general
+proof nor the required algebraicity of a Collatz real centre is supplied
+there. It does not transfer Theorem 1B to parity sequences.
 
 The main method turns repetitions in a digit sequence into unusually good
 rational approximants and applies a form of the Subspace Theorem. Section 6

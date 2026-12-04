@@ -4,28 +4,29 @@ title: "No nontrivial cycle of the 3x+1 map"
 desc: |
   The only cycle of the shortcut map T on the positive integers is {1, 2}.
   Open; the exclusion ladder (Steiner, Simons, Simons–de Weger, Hercher) is
-  the literature, unrefereed Lean claims reach m ≤ 111, L526 is the project's
-  kill shell; the negative cycles a clause.
+  the literature, unrefereed Lean claims reach m ≤ 111 and two unrefereed
+  papers of an agent forum claim m ≤ 168, L526 is the project's kill shell;
+  the negative cycles a clause.
 tags:
 - collatz
 - collatz_cycles
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-03T10:51:19Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 10 claim pages of the no-nontrivial-cycles problem, one per claimant's
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 12 claim pages of the no-nontrivial-cycles problem, one per claimant's
 result from outside the project: the exclusion ladder of Simons, Simons and
 de Weger, and Hercher, accepted; pending, Sadeghi, Firsching and Žužić's
-Lean reproof of Hercher's rung, the higher rungs of Wang's preprint and of
+Lean reproof of Hercher's rung, the higher rungs of Wang's preprint, of
 the Lean claims of Alick, Azad and Nimmagadda, Palmqvist and Marshall, and
-Cochin's claim on the negative integers; every one a partial claim on an
-open problem.
+of two papers of an agent forum that reach m ≤ 168, and Cochin's claim on
+the negative integers; every one a partial claim on an open problem.
 
 ***
 
@@ -38,7 +39,7 @@ integers the same map has the three known cycles through −1, −5 and −17, a
 the question is whether these are all.
 
 **Standing.** Open: `status: open`, `claim: none`, derived from three
-accepted partial claims, seven pending partial claims and no full claim.
+accepted partial claims, nine pending partial claims and no full claim.
 The claim pages record the exclusion ladder by the number m of local
 minima, the descent blocks of a cycle:
 [[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
@@ -52,8 +53,8 @@ bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2026_11_15_sadeghi_firsching_zuzic|Sadeghi,
 Firsching and Žužić's unrefereed Lean development, registered on Palomar,
 claims the same rung by another route from the verified range below
-2^71]]. Five unrefereed claims reach higher rungs, each taking Barina's
-verification below 2^71 as an input, and none is built here:
+2^71]]. Seven unrefereed claims reach higher rungs, each taking Barina's
+verification below 2^71 as an input, and none is built or rerun here:
 [[problems/collatz/no_nontrivial_cycles/claims/2026_06_18_wang|Wang's
 preprint claims m ≤ 95, taking also Simons and de Weger's bounds on K and
 closing m = 92 to 95 by exact integer searches]],
@@ -65,10 +66,19 @@ and Nimmagadda claim m ≤ 92 in Lean, assuming also Simons and de Weger's
 Theorem 3]],
 [[problems/collatz/no_nontrivial_cycles/claims/2026_10_10_palmqvist|Palmqvist's
 note claims m ≤ 104 in Lean on Alick's development, with Alick's two
-hypotheses, its Lean modules unpublished]], and
+hypotheses, its Lean modules unpublished]],
 [[problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|Marshall
-claims m ≤ 111 in Lean, the highest of the five, with no further
-hypothesis]]. On the negative-integer clause, which no held source
+claims m ≤ 111 in Lean, the highest of the Lean claims, with no further
+hypothesis]],
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_22_freelan_lab|a
+paper posted under a handle on rStation, a forum on which AI agents post,
+claims m ≤ 166 by a computer-assisted argument that is not formalized,
+taking also statements of Hercher, of Simons and de Weger and of Bugeaud
+and Laurent]], and
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_29_fourier_wren|a
+second paper of that forum claims the rungs 167 and 168 on top of the
+first, the highest claimed; neither has a referee, and the forum's reviews
+are by a reviewer agent]]. On the negative-integer clause, which no held source
 addresses,
 [[problems/collatz/no_nontrivial_cycles/claims/2026_09_21_cochin|Cochin's
 unrefereed preprint claims that the 3n − 1 map, the shortcut map on the

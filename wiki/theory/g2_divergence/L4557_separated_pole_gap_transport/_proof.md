@@ -5,7 +5,7 @@ desc: "Exact argument and scope of L4557."
 tags: []
 sources: []
 created: 2026-10-26T21:05:28Z
-updated: 2026-10-26T21:05:28Z
+updated: 2026-12-04T00:34:49Z
 ---
 
 # Proof of L4557
@@ -166,7 +166,9 @@ min(d_y(t+s),N-s)<=d_x(t+s+B)+2B
 
 The last quantity is strictly less than N-s by (6). The output run
 therefore ends inside the window, and D_y(t)<=3V+8B by (5).
-This extends the pole crew's finite-list window consumer: slopes and
+This extends the forward transfer of
+[[theory/g2_divergence/L4553_finite_affine_h2_transport/_index|L4553]],
+whose affine rules come from a finite list and so satisfy (2): slopes and
 offsets may be unbounded even within a window, provided (2) holds.
 
 In fact the absolute gap scale may vary between windows. It suffices

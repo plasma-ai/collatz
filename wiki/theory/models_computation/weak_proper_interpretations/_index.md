@@ -4,7 +4,7 @@ desc: "Weak values on finite numerals: the boundedness consumer, certificate bar
 tags: []
 sources: []
 created: 2026-10-26T16:30:00Z
-updated: 2026-12-01T02:13:10Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # theory/models_computation/weak_proper_interpretations
@@ -151,6 +151,56 @@ Dimension four and higher are open.
 [[theory/models_computation/weak_proper_interpretations/L8285_period_three_covariance_obstruction/_index|L8285_period_three_covariance_obstruction/]]: An exact 34-edge covariance certificate excludes quadratic length-plus-state values with F^4=F and an odd translation.
 
 [[theory/models_computation/weak_proper_interpretations/L8286_finite_psd_direction_counterexample/_index|L8286_finite_psd_direction_counterexample/]]: Finite quadratic directions and finite numeral tests admit an indefinite constant-value escape.
+
+[[theory/models_computation/weak_proper_interpretations/L8287_binary_subsequence_degree_four_obstruction/_index|L8287_binary_subsequence_degree_four_obstruction/]]: Subsequence states through degree four cannot make length plus a squared norm weak on every odd Collatz edge.
+
+[[theory/models_computation/weak_proper_interpretations/L8288_unipotent_rank_one_obstruction/_index|L8288_unipotent_rank_one_obstruction/]]: A unipotent odd linear part and a zero linear part of rank at most one cannot supply a weak length-plus-quadratic value.
+
+[[theory/models_computation/weak_proper_interpretations/L8289_two_dimensional_unipotent_obstruction/_index|L8289_two_dimensional_unipotent_obstruction/]]: No two-dimensional affine binary state with unipotent odd linear part has a weak length-plus-positive-quadratic value.
+
+[[theory/models_computation/weak_proper_interpretations/L8290_cyclic_odd_idempotent_obstruction/_index|L8290_cyclic_odd_idempotent_obstruction/]]: An idempotent zero linear part cannot combine with a unipotent odd affine orbit spanning the state space.
+
+[[theory/models_computation/weak_proper_interpretations/L8291_unipotent_mod_three_visibility/_index|L8291_unipotent_mod_three_visibility/]]: Unipotent odd updates determine actual modulo-three spans and make every mixed block mode visible for spectral transfer.
+
+[[theory/models_computation/weak_proper_interpretations/L8292_quadratic_odd_projection_obstruction/_index|L8292_quadratic_odd_projection_obstruction/]]: An exact covariance certificate excludes three-dimensional idempotent zero maps with a rank-one odd shear and quadratic odd growth.
+
+[[theory/models_computation/weak_proper_interpretations/L8293_three_dimensional_shear_projection_obstruction/_index|L8293_three_dimensional_shear_projection_obstruction/]]: No three-dimensional affine interpretation with an idempotent zero map and square-zero odd shear has a weak length-plus-quadratic value.
+
+[[theory/models_computation/weak_proper_interpretations/L8294_three_dimensional_unipotent_projection_obstruction/_index|L8294_three_dimensional_unipotent_projection_obstruction/]]: Every three-dimensional unipotent odd map is incompatible with an idempotent zero map and a weak length-plus-positive-quadratic value.
+
+[[theory/models_computation/weak_proper_interpretations/L8295_orthogonal_affine_obstructions/_index|L8295_orthogonal_affine_obstructions/]]: Commuting and two-dimensional orthogonal affine maps, and three exact noncommuting pairs, cannot supply a weak length-plus-squared-norm value.
+
+[[theory/models_computation/weak_proper_interpretations/L8296_complement_tail_shared_drift/_index|L8296_complement_tail_shared_drift/]]: Modulo-five permutations refute the inference from every orthogonal complement-tail inequality to a common fixed drift.
+
+[[theory/models_computation/weak_proper_interpretations/L8297_periodic_transport_and_phases/_index|L8297_periodic_transport_and_phases/]]: Actual periodic numerals transport by multiplication three; invertible finite-dimensional digit representations have finitely stabilized 3-adic residue spans.
+
+[[theory/models_computation/weak_proper_interpretations/L8298_uniform_expansion_reduction/_index|L8298_uniform_expansion_reduction/]]: Uniform inverse contraction excludes sufficiently expanding affine formats; a dominated conformal top layer forces an exact smaller reached affine hull.
+
+[[theory/models_computation/weak_proper_interpretations/L8299_jointly_nilpotent_all_degree_obstruction/_index|L8299_jointly_nilpotent_all_degree_obstruction/]]: Every finite-degree binary subsequence state fails some native weak comparison for a length-plus-PSD-quadratic readout.
+
+[[theory/models_computation/weak_proper_interpretations/L8300_isometric_arithmetic_boundary/_index|L8300_isometric_arithmetic_boundary/]]: Uniform contraction of phased orthogonal averages gives an exact actual-prefix arithmetic limit and a necessary suffix-gain inequality.
+
+[[theory/models_computation/weak_proper_interpretations/L8301_native_carry_variance_obstruction/_index|L8301_native_carry_variance_obstruction/]]: A strict three-carry cross-moment contraction excludes orthogonal affine weak quadratic formats in any finite dimension.
+
+[[theory/models_computation/weak_proper_interpretations/L8302_three_dimensional_orthogonal_obstruction/_index|L8302_three_dimensional_orthogonal_obstruction/]]: Every real three-dimensional orthogonal affine digit pair fails the native weak length-plus-squared-norm inequalities.
+
+[[theory/models_computation/weak_proper_interpretations/L8303_projection_cube_zero_obstruction/_index|L8303_projection_cube_zero_obstruction/]]: Positive native covariance identities exclude idempotent zero maps and cube-zero odd increments in every dimension, even for PSD readouts.
+
+[[theory/models_computation/weak_proper_interpretations/L8304_fixed_cycle_gain_averaging/_index|L8304_fixed_cycle_gain_averaging/]]: A fixed balanced rational cycle can have quadratic affine-isometry gain at all its points, so averaging that cycle does not force linear gain.
+
+[[theory/models_computation/weak_proper_interpretations/L8305_expanding_fourier_boundary/_index|L8305_expanding_fourier_boundary/]]: A positive Perron form with explicit twisted Fourier decay supplies the actual-offset expanding boundary and forces its radius at most two.
+
+[[theory/models_computation/weak_proper_interpretations/L8306_common_fixed_mean_drift/_index|L8306_common_fixed_mean_drift/]]: A nonzero average translation in the common fixed space excludes an orthogonal affine weak quadratic value in every dimension.
+
+[[theory/models_computation/weak_proper_interpretations/L8307_orthogonal_carry_martingale_obstruction/_index|L8307_orthogonal_carry_martingale_obstruction/]]: Balanced native carry martingales and signed multiplication cycles exclude every finite-dimensional orthogonal affine quadratic format.
+
+[[theory/models_computation/weak_proper_interpretations/L8308_projection_fourth_power_zero_obstruction/_index|L8308_projection_fourth_power_zero_obstruction/]]: Four exact native covariance identities exclude every idempotent-zero affine quadratic format with fourth-power-zero odd increment.
+
+[[theory/models_computation/weak_proper_interpretations/L8309_rotating_reset_obstruction/_index|L8309_rotating_reset_obstruction/]]: A nontriangular rank-two rotating reset fails every PSD quadratic weak completion, including its exceptional three-bit parameter.
+
+[[theory/models_computation/weak_proper_interpretations/L8310_compact_normalized_prefix_obstruction/_index|L8310_compact_normalized_prefix_obstruction/]]: A compact normalized irreducible quotient with zero fair exponent supplies a persistent leading cylinder and excludes a comparable expanding weak value.
+
+[[theory/models_computation/weak_proper_interpretations/L8311_cyclic_phase_rate_rigidity/_index|L8311_cyclic_phase_rate_rigidity/]]: Phase-compatible multiplication-three cycles exclude every common cyclic weighted-permutation linear digit pair with a positive-definite quadratic readout.
 
 ***
 

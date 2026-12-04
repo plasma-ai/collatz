@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/positive_contact/evidence
 desc: Exact checks of 38 complete integer contact kernels, 50 fibre witnesses, finite parameter inequalities, and signed and quinary controls.
 created: 2026-10-27T01:05:27Z
-updated: 2026-10-27T01:05:27Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/positive_contact/evidence
@@ -93,3 +93,5 @@ global optimality, minimum over quotient directions, growing-order
 estimate, cofinal gain, or infinite integer realization. The all-parameter
 lemmas have separate written proofs and remain author-recorded. Passing
 this program awards no independent verification tier.
+
+`assets/README.md` describes the files in `assets/`.

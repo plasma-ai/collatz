@@ -2,7 +2,7 @@
 name: research/models_computation/finite_binary_carry_surgery/negative_template_returns/chart_calculus
 desc: "Exact affine negative-template charts, cyclic type conservation, finite-catalogue limits, and original-source resonance guards."
 created: 2026-10-27T21:34:28Z
-updated: 2026-10-27T23:01:52Z
+updated: 2026-10-28T10:35:19Z
 ---
 
 # research/models_computation/finite_binary_carry_surgery/negative_template_returns/chart_calculus
@@ -73,7 +73,7 @@ slope conditions would not do so.
 ## Full cyclic boundary
 
 Retain source phase a modulo its primitive period p in each chart state.
-A closed chain that advances the source by Np returns to the exact same
+An identity-only closed chain that advances the source by Np returns to the exact same
 chart applied to the exact same original x_a. It closes the output
 label, with no residual left unpaid. Summing the two slope equations gives
 
@@ -84,6 +84,13 @@ Every nonempty chain has positive length on both sides: otherwise the
 nonnegative edge lengths and their equal totals would force every edge
 to be empty. Thus unequal local clocks and unequal local odd counts do
 not change the type ratio of a closed identity chain.
+
+An actual-point chart coincidence is a different kind of edge and may
+change the total type. The
+[[theory/models_computation/L8437_guarded_coincidence_clock_balance/_index|switch clock balance law]]
+gives the corresponding correction and an explicit complete offset-five
+witness. Its source-conditioned unit attachment remains open; type
+conservation here applies only to the identity edges just specified.
 
 If the source is a positive cycle, its homogeneous period multiplier
 is A=3^k/2^p<1. A closed output word of the same total type has positive

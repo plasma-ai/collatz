@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/evidence
 desc: "Exact exhaustive inverse-basin carries, finite chart identities, closed source words, selected-phase sections and native controls."
 created: 2026-10-29T17:40:00Z
-updated: 2026-10-29T17:52:25Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/evidence
@@ -42,3 +42,5 @@ The full replay passes with 53 grouped checks. All failures remain failures
 under Python optimization. The infinite implications require the prose
 reductions, which remain author-recorded without independent review. The
 replay gives no uniform integer-source supplier or proof of L526.
+
+`util/README.md` describes the files in `util/`.

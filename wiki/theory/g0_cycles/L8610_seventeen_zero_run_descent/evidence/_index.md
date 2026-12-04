@@ -3,8 +3,8 @@ name: theory/g0_cycles/L8610_seventeen_zero_run_descent/evidence
 desc: "Exact replay of the seven identities, arbitrary-run generators, V7 target and native cycle controls."
 tags: []
 sources: []
-created: 2026-10-27T23:15:00Z
-updated: 2026-10-27T23:02:02Z
+created: 2026-10-27T23:02:02Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L8610_seventeen_zero_run_descent/evidence

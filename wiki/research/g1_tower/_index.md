@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T17:25:58Z
+updated: 2026-12-04T02:14:57Z
 ---
 
 # research/g1_tower
@@ -94,11 +94,11 @@ beyond is proved.
 
 [[research/g1_tower/power_saving_count_l13523/_index|power_saving_count_l13523/]]: The measured state of the count E_(A,L)(H) of L13523, whose power
 saving at one pair (A, L) would give L527: an exact census of every
-odd start below 2^40 on a grid of slopes and horizons, the bound that
-the confirmed delay records give up to 4.66 x 10^19, and the
-independent-letter model, which is the random-walk model of Lagarias
-and Weiss read for this count. The census and the model agree; no
-bound for the count is proved.
+odd start below 2^40, the bound from the confirmed delay records up
+to 4.66 x 10^19, and the independent-letter model of Lagarias and
+Weiss. They agree; no bound for the count is proved. Then reports on
+the slope bound of clause (a): sharpness of 7/3, an open inequality
+on one prefix, determinants of anchor rows, a barrier for records.
 
 [[research/g1_tower/recycling_funnel_l427/_index|recycling_funnel_l427/]]: Approaches around L427's reduction of G1's return side to
 fiber-threading plus (t1): its own gap (leg (b)'s discreteness glue and the

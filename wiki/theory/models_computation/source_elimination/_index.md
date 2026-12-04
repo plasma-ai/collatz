@@ -4,12 +4,90 @@ desc: "Summable source transport with exact positive-integer merger obstructions
 tags: []
 sources: []
 created: 2026-10-26T17:30:00Z
-updated: 2026-10-30T14:07:07Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # theory/models_computation/source_elimination
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/source_elimination/L10000_center_family_shadow_bound/_index|L10000_center_family_shadow_bound/]]: A terminal source shadows each negative O^kE center for fewer than N/70 letters, by a resonance identity, a finite lift and Yu's 2-adic bound.
+
+[[theory/models_computation/source_elimination/L10001_monotone_floor_blocking/_index|L10001_monotone_floor_blocking/]]: An E-sum identity makes the pure-exponent floor one monotone threshold: changing centers cannot re-block, and blocking forbids factor-18 descent.
+
+[[theory/models_computation/source_elimination/L10002_center_exit_mergers/_index|L10002_center_exit_mergers/]]: Eight fixed originals have guarded native mergers with positive integral donors below their unchanged original rank.
+
+[[theory/models_computation/source_elimination/L10003_negative_grammar_obstructions/_index|L10003_negative_grammar_obstructions/]]: The exact negative companion grammar excludes two rational zero tails for every offset and clock, even after the source floor clears.
+
+[[theory/models_computation/source_elimination/L10004_changing_center_transport/_index|L10004_changing_center_transport/]]: A finite floor crossing gives positive carry within O(b log A), using bounded rational heights throughout that native phase; successor-center bounds keep the original exponent.
+
+[[theory/models_computation/source_elimination/L10005_unblocking_without_descent/_index|L10005_unblocking_without_descent/]]: One fixed positive original clears its affine floor with no multiplicative or value descent, and remains without a formal meeting through 212 terminal letters.
+
+[[theory/models_computation/source_elimination/L10006_cumulative_center_height/_index|L10006_cumulative_center_height/]]: A repeated seven-letter block makes the sum of successive pulled-back center heights quadratic while log A is linear; grouping that period repairs this example.
+
+[[theory/models_computation/source_elimination/L10007_rational_separation_blockers/_index|L10007_rational_separation_blockers/]]: A positive-dimensional blocked 2-adic set obeys uniform logarithmic rational separation, including a localized first-exit version; it contains no rational source.
+
+[[theory/models_computation/source_elimination/L10008_one_child_capture/_index|L10008_one_child_capture/]]: Both children of an unmerged native positive-original prefix can merge; their union is a guarded affordable payment at clock 19.
+
+[[theory/models_computation/source_elimination/L10009_positive_height_cap/_index|L10009_positive_height_cap/]]: The original-coordinate cap H<=A^32 fails before any formal merger on j=68, although that same original later pays.
+
+[[theory/models_computation/source_elimination/L10010_relative_bank_coverage/_index|L10010_relative_bank_coverage/]]: A finite bank of originally affordable native donors yields recurrent one-sided and subcritical growth-rate payment consumers; the required upper bounds remain open.
+
+[[theory/models_computation/source_elimination/L10011_binary_block_reduction/_index|L10011_binary_block_reduction/]]: Infinite positive concatenations of two seven-letter shortcut blocks are equivalent to an exact two-residue integer map; finite lifts and periodic exclusions leave the aperiodic case open.
+
+[[theory/models_computation/source_elimination/L10012_binary_block_exclusion/_index|L10012_binary_block_exclusion/]]: GE_bin: exclude a positive integer that remains forever in the two-residue binary-block map; an all-depth least-lift bound is missing.
+
+[[theory/models_computation/source_elimination/L10013_positive_bank_formal_nonmerger/_index|L10013_positive_bank_formal_nonmerger/]]: The terminating source 71 has eventual positive carry but no same-clock formal merger with any positive power donor 3^B-1; a terminal invariant makes the exclusion finite.
+
+[[theory/models_computation/source_elimination/L10014_finite_formal_guard_obstruction/_index|L10014_finite_formal_guard_obstruction/]]: The blocked parameter set is closed and uncountable, so no finite clopen formal guard cover can cover all nonnegative original parameters; positive-integer avoidance remains open.
+
+[[theory/models_computation/source_elimination/L10015_binary_block_repetition/_index|L10015_binary_block_repetition/]]: Positive survivors of the 243/128 two-residue map obey strict rational-power windows and a linear factor-complexity lower bound; the converse retains residue and window data.
+
+[[theory/models_computation/source_elimination/L10016_haar_affine_absorption/_index|L10016_haar_affine_absorption/]]: Almost-sure formal absorption of an affine companion, with a density-one originally affordable merger specialization; no prescribed-integer exclusion follows.
+
+[[theory/models_computation/source_elimination/L10017_mixed_finite_guard_obstruction/_index|L10017_mixed_finite_guard_obstruction/]]: An exact 34-level inverse cut and its all-depth continuation obstruct finite ternary and mixed binary/ternary payment catalogues for the original family.
+
+[[theory/models_computation/source_elimination/L10018_additional_block_reductions/_index|L10018_additional_block_reductions/]]: Two exact integer block conjugacies, finite lifts and periodic exclusion, with a one-way generalized Z-number implication; positive aperiodic survival remains open.
+
+[[theory/models_computation/source_elimination/L10019_nine_eighths_block_exclusion/_index|L10019_nine_eighths_block_exclusion/]]: The open positive aperiodic exclusion for the 9/8 native two-block recurrence.
+
+[[theory/models_computation/source_elimination/L10020_long_block_exclusion/_index|L10020_long_block_exclusion/]]: The open positive aperiodic exclusion for the 2187/2048 native two-block recurrence.
+
+[[theory/models_computation/source_elimination/L10021_discounted_native_entrances/_index|L10021_discounted_native_entrances/]]: Two uniformly cheaper native entrances for the prescribed exponential family, an exact first-exit chart, and four paid binary guards.
+
+[[theory/models_computation/source_elimination/L10022_joint_formal_nonabsorption/_index|L10022_joint_formal_nonabsorption/]]: A positive-dimensional irrational fast-grammar set avoids formal merger with all power donors and two additional donor formulas.
+
+[[theory/models_computation/source_elimination/L10023_signed_entrance_price/_index|L10023_signed_entrance_price/]]: A full-head entrance-price bound outside four integer germs, and an early moving-cut classification.
+
+[[theory/models_computation/source_elimination/L10024_odd_reserve_departure_window/_index|L10024_odd_reserve_departure_window/]]: Exact necessary first-departure windows for odd reserve, including all canonical normalization letters.
+
+[[theory/models_computation/source_elimination/L10025_unbounded_canonical_clock/_index|L10025_unbounded_canonical_clock/]]: Canonical normalization is unbounded even on one fixed paid binary guard.
+
+[[theory/models_computation/source_elimination/L10026_early_ternary_donation/_index|L10026_early_ternary_donation/]]: A native four-step merger with an exact ternary discount, including j=25 modulo 27 in the prescribed family.
+
+[[theory/models_computation/source_elimination/L10027_normalized_ancestor_cover/_index|L10027_normalized_ancestor_cover/]]: Compulsory complete O normalization misses genuine affordable native ancestors.
+
+[[theory/models_computation/source_elimination/L10028_bounded_inverse_price_components/_index|L10028_bounded_inverse_price_components/]]: Complete finite inverse components with full ternary units and exact unchanged-original price bounds.
+
+[[theory/models_computation/source_elimination/L10029_bounded_error_meeting/_index|L10029_bounded_error_meeting/]]: An unrestricted-clock meeting bound with explicit absolute base errors and canonical-clock transport.
+
+[[theory/models_computation/source_elimination/L10030_nonidentity_germ_avoidance/_index|L10030_nonidentity_germ_avoidance/]]: A closed uncountable set avoiding four nonidentity germ shapes, with identity entrances and ordinary integers kept separate.
+
+[[theory/models_computation/source_elimination/L10031_early_full_carry_payment/_index|L10031_early_full_carry_payment/]]: A cheaper full-carry entrance at original clock four, with the full normalization and excursion retained.
+
+[[theory/models_computation/source_elimination/L10032_unbounded_early_inverse_peak/_index|L10032_unbounded_early_inverse_peak/]]: No fixed excursion cap covers cheaper donors at source cut four, even within an actually paid binary re-entry guard.
+
+[[theory/models_computation/source_elimination/L10033_shallow_meeting_delayed_descent/_index|L10033_shallow_meeting_delayed_descent/]]: Shallow cheaper meetings with unbounded own-descent delay.
+
+[[theory/models_computation/source_elimination/L10034_native_quotient_cycle_transport/_index|L10034_native_quotient_cycle_transport/]]: Actual quotient donors transported through the binary drain.
+
+[[theory/models_computation/source_elimination/L10035_first_digit_unbounded_early_peak/_index|L10035_first_digit_unbounded_early_peak/]]: A first ternary departure does not bound an early inverse excursion.
+
+[[theory/models_computation/source_elimination/L10036_negative_cycle_defect_height/_index|L10036_negative_cycle_defect_height/]]: Negative-cycle defect height and complete additive-center exclusion.
+
+[[theory/models_computation/source_elimination/L10037_positive_center_donor/_index|L10037_positive_center_donor/]]: A cheaper canonical head above the raw original and its exact positive terminal.
+
+[[theory/models_computation/source_elimination/L10038_compact_return_rank_growth/_index|L10038_compact_return_rank_growth/]]: Exact growing compact returns, finite original witnesses, and a nonexact periodic bound.
 
 [[theory/models_computation/source_elimination/L10050_native_meeting_cells/_index|L10050_native_meeting_cells/]]: Exact native affine meeting cells retain numerical roots, independent clocks and original canonical prices.
 
@@ -20,6 +98,26 @@ updated: 2026-10-30T14:07:07Z
 [[theory/models_computation/source_elimination/L10053_native_pair_haar_coalescence/_index|L10053_native_pair_haar_coalescence/]]: Every fixed integral exponent-carry state absorbs under fair source bits almost surely, but the prescribed four-odd-prefix pair has infinite mean absorption time.
 
 [[theory/models_computation/source_elimination/L10054_binary_ceiling_survivors/_index|L10054_binary_ceiling_survivors/]]: The open positive-integer two-block survivor question is exactly a two-residue stopped approximate-multiplication problem.
+
+[[theory/models_computation/source_elimination/L10055_signed_binary_survivors/_index|L10055_signed_binary_survivors/]]: Exact signed coordinates for the two-block survivor, positive finite lifts and a repetition bound that leaves infinite integer survival open.
+
+[[theory/models_computation/source_elimination/L10056_one_even_original_price/_index|L10056_one_even_original_price/]]: The complete one-even inverse minimum pays a continuing boundary at its own rank but cannot newly beat a fixed original price during persistent two-block continuation.
+
+[[theory/models_computation/source_elimination/L10057_guarded_native_exit_payments/_index|L10057_guarded_native_exit_payments/]]: Three exact positive donor progressions beat the unchanged original rank, with native clocks and explicit limits on repeating their entry guards.
+
+[[theory/models_computation/source_elimination/L10058_complete_pre_exit_obstruction/_index|L10058_complete_pre_exit_obstruction/]]: Source 603 has no meeting with any smaller-rank positive original before its actual binary-language exit; its first possible payment is its rank drop at clock 14.
+
+[[theory/models_computation/source_elimination/L10059_short_block_survivors/_index|L10059_short_block_survivors/]]: GE_9_8: the open ordinary-positive block-survivor exclusion, with an exact stopped-ceiling correspondence.
+
+[[theory/models_computation/source_elimination/L10060_long_block_survivors/_index|L10060_long_block_survivors/]]: GE_2187_2048: the open ordinary-positive block-survivor exclusion, with an exact stopped-ceiling correspondence.
+
+[[theory/models_computation/source_elimination/L10061_uniform_signed_band/_index|L10061_uniform_signed_band/]]: Uniform signed native maps and their exact nearest-integer correspondence, with the necessary ceiling-offset range.
+
+[[theory/models_computation/source_elimination/L10062_unpaid_ge_reentries/_index|L10062_unpaid_ge_reentries/]]: Original 27 has successive full binary-language entries before any eligible donor payment; rank stopping characterizes eventual payment under induction.
+
+[[theory/models_computation/source_elimination/L10063_native_carry_pole_defect/_index|L10063_native_carry_pole_defect/]]: Exact rational carry approximants acquire poles whose vanishing residues leave a nonzero value defect; pole removal loses the required rational value.
+
+[[theory/models_computation/source_elimination/L10064_unit_native_hankel_minors/_index|L10064_unit_native_hankel_minors/]]: Arbitrarily large Hankel matrices of finite native ceiling carries have odd determinants, including all three specified block languages.
 
 [[theory/models_computation/source_elimination/L10283_pure_even_original_terminal_payment/_index|L10283_pure_even_original_terminal_payment/]]: The original ternary valuation forces every pure-even half-companion terminal to have a smaller canonical forward price.
 

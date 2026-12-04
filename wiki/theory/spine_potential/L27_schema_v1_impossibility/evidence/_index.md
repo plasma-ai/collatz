@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:36:11Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/spine_potential/L27_schema_v1_impossibility/evidence
@@ -26,4 +26,4 @@ declined, no Lean declaration existing); the record L27's tier 1 cites.
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/spine_potential/L27_schema_v1_impossibility/evidence/main.py` (or `--quick`); exit 0 = green.

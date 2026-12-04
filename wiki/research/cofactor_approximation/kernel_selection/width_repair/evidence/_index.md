@@ -5,7 +5,7 @@ desc: "Exact finite constructions, conditional recovery and native guard checks.
 tags: []
 sources: []
 created: 2026-10-28T19:35:00Z
-updated: 2026-10-28T19:42:44Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence
@@ -17,3 +17,6 @@ updated: 2026-10-28T19:42:44Z
 ***
 
 The owning argument states each check and its finite scope. Generated output is disposable.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -3,8 +3,8 @@
 
 Read the lead page (`../_index.md`) first.  The C5 identities below, the bridge's
 remaining direction, and the C6(c) twin-blindness conclusion are ALL ALREADY ON
-THE TREE: L31(i)-(ii), L44(v) and L63(i),(ii),(v) at tier 0, L189(2),(2b),(3)
-at tier 1, and the `nonsingular_category_twin_blindness` lead at tier 0.  This
+THE TREE: L31(i)-(ii) and L63(i),(ii),(v) at tier 1, L44(v) and L189(2),(2b),(3)
+at tier 0, and the `nonsingular_category_twin_blindness` lead at tier 0.  This
 script is therefore two things at once: a replay of recorded mathematics in the
 frame's coordinates (which is what licenses the redundancy verdict), and
 evidence for the one additive part -- the locally-finite half of the
@@ -312,8 +312,8 @@ def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
         "pairs_checked": checked,
         "packing_cap_cuts_checked": capped,
         "correspondence": "m T-steps with r odd  <->  C-cut k = m + r, a = r, e = m",
-        "identity": "n_p = n_0 M_p P_p  (L63(i), tier 0)  ==  n_k = E_k e^{D_k}",
-        "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 0)",
+        "identity": "n_p = n_0 M_p P_p  (L63(i), tier 1)  ==  n_k = E_k e^{D_k}",
+        "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 1)",
     }
 
 
@@ -324,7 +324,7 @@ def l189_corridor(starts: list[int], p_max: int) -> list[dict[str, Any]]:
     B_p > p^{5/6} / (3 e^{1/2} x_0).  Here the C-side prefix multiplier
     M_p = 3^{k_p}/2^{e_p} is used as the window family's diagonal, which is a
     lower bound on B_p, so confirming the corridor on M-maxima is the
-    conservative direction.  This CITES L189 (tier 1); it does not re-prove it.
+    conservative direction.  This CITES L189 (tier 0); it does not re-prove it.
     """
     import math
 

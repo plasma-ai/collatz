@@ -2,8 +2,10 @@
 name: theory/g0_cycles/L8663_periodic_shift_obstruction/_proof
 desc: A same-residue expanding edge and a locally realizable contracting residue cycle force contradictory shifts.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# theory/g0_cycles/L8663_periodic_shift_obstruction/_proof
 
 ***
 

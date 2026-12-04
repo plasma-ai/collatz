@@ -1,0 +1,144 @@
+---
+name: research/models_computation/ordered_phase_cover/languages
+desc: "Positive native edges sharpen several-block prefix counts; asymptotic convergent forcing still leaves a full-conductor tail."
+tags: []
+sources: []
+created: 2026-10-29T08:05:00Z
+updated: 2026-10-29T08:05:00Z
+---
+
+# research/models_computation/ordered_phase_cover/languages
+
+***
+
+This is an author-recorded research argument and its first tests. Its
+exact binary-label counting lemma is
+[[theory/models_computation/ordered_phase_cover/L11019_positive_native_label_counts/_index|L11019]]; the asymptotic
+consequences do not close the full cycle target. The base source is
+[[theory/models_computation/ordered_phase_cover/L10995_dyadic_successor_cover/_index|the complete normalized successor cover]],
+whose actual order is fixed for M<8h. The integer separation consumer is
+[[theory/models_computation/ordered_phase_cover/L11014_native_prefix_language_bounds/_index|L11014]].
+
+## A sharper several-block language for 3 <= K <= 4
+
+Here M<=Kh, so all levels are 0 or 1 (at K=4, an odd phase cannot equal
+4h). The normalized successor has fixed order by the held M<8h theorem.
+Native positivity is the extra correlation:
+
+    a_i=b_i+k_i-k_(i+1)>=1.
+
+At b_i=1, a level may not rise. The b=1 positions are nonconsecutive,
+since t/r>1/2. Suppose a signature allows a lift at E positions among a
+length-n path's n+1 vertices, and B of its b=1 edges have both endpoints
+eligible. These B edges are disjoint. Their pair of label choices has
+3 possibilities, not 4. Consequently the number of positive native
+label paths is at most
+
+    2^(E-2B) 3^B.
+
+Forcing from an ineligible vertex can only reduce the count. Mapping
+label paths to native words can identify words and also only reduces
+the count. This is an exact combinatorial upper bound. The evidence checks it
+on 9950 signatures, with arc representatives compared against all ranks.
+The general automaton retains the initial and current level of each
+consistent signature and enforces every native exponent's positivity.
+It supports arbitrary finite lists of eligible levels; no independent
+binary digits are silently assigned to a three-level label.
+
+### Uniform discrepancy repair and bootstrap
+
+For any rational p/q and step theta, eta=|theta-p/q|, visits to an
+interval of length ell along n successive rotations obey
+
+    |visits-n ell| <= n(2q eta+2/q)+q.
+
+In a block of q steps, compare the orbit with the q equally spaced
+points of step p/q (take p,q coprime). Each moves by at most q eta;
+only points within that distance of the interval's two endpoints can
+change membership. Divide n into complete blocks and a final remainder.
+This gives the displayed bound and requires no bounded partial quotients.
+The evidence checks a declared family of 144 exact rational cases.
+
+The coarse all-binary count already gives exponent
+
+    H_4=1-(2-alpha)^2=0.8277438741... < alpha.
+
+Indeed b=1 edges contribute their 3/4 saving on
+(1-t/r)n+O(1) disjoint pairs. There are only O(n) base signatures.
+Together with distinctness at n=log_3 h+O(1), this first gives
+h >= r^(alpha/H_4-o(1)), hence delta=O(r/h)=o(1).
+This bootstrap is necessary: one cannot discard delta in the rank
+eligibility bound before proving it small.
+
+Starting at the minimum, positivity gives for rank q_i=iA mod r
+
+    u_(q_i) >= h*2^(q_i/r-i delta/r) >= h*2^(q_i/r-delta).
+
+Thus level 1 is allowed only below beta+delta in normalized rank, where
+beta=log_2(K/2). Take theta=t/r. The eligible b=1 pairs occupy the
+rank interval of asymptotic length beta-rho. Apply the uniform visit
+bound above, choosing a fixed sufficiently good rational approximation
+to rho, then large r. It follows that for every epsilon>0 the language
+has at most
+
+    C_epsilon (n+1) 2^((H_K+epsilon)n),
+    H_K = beta-(2-alpha)(beta-rho)
+        = rho*(beta+1-rho).
+
+Endpoint and rank-zero corrections contribute O(n/r+1), absorbed into
+epsilon*n and the constant once r is large. This gives
+
+    h >= c_epsilon (r/log r)^(alpha/(H_K+epsilon)),
+    |A/r-alpha| <= C_epsilon (r/log r)^(-alpha/(H_K+epsilon)).
+
+No O(log n) interval-discrepancy assertion is used. The constants and
+threshold depend on epsilon and the selected rational approximation.
+
+| K | H_K | alpha/H_K |
+| --- | ---: | ---: |
+| 3 | 0.5849625007 | 2.7095112914 |
+| 3.2 | 0.6394280108 | 2.4787192210 |
+| 3.46 | 0.7053533622 | 2.2470474879 |
+| 3.8 | 0.7844563090 | 2.0204598809 |
+| 4 | 0.8277438742 | 1.9147982246 |
+
+The threshold H_K=alpha/2 is
+
+    K_*=2*2^(alpha/(2rho)-1+rho)=3.83630692003033....
+
+For any fixed K<K_*, this forces a sufficiently large ordinary source
+to be an upper convergent with an unusually large next partial quotient.
+It does not prove that such a convergent cannot carry the original unit
+profile. The word-language first tests at cells (41,65), (306,485) and
+(15601,24727), for K=3.2,3.46,3.8,4,6,8, are regenerated by `util/band_language.py` under the shared evidence owner.
+The displayed exploratory cutoffs there use numerical logarithms and
+are not finite exclusion premises; the exact finite theorem uses separate
+certified enclosures. None of those finite wider cells is excluded
+by the count alone. For example, at (306,485), K=3.8 has 8424 allowed
+length-12 factors, which exceeds r=306.
+
+### Why K=8 is not a proved entropy barrier
+
+Even without fixed normalized order, a fixed finite ratio K bounds the
+native exponent sum of a length-n factor, for n<=r, by
+
+    n alpha-log_2 K <= V <= n alpha+log_2 K+delta.
+
+The original positive offset supplies this by telescoping log heights.
+If the separating depth exceeds r, h is already exponential in r and
+the weak polynomial conclusion below is automatic. Do not apply the
+single-cycle delta bound to arbitrarily long repeated factors.
+Ordinary spacing bounds delta by a constant depending on K. The number
+of positive compositions with sum at most n alpha+O_K(1) is at most
+binomial(floor(n alpha+O_K(1)),n), with exponential rate
+
+    H_comp=alpha log_2 alpha-rho log_2 rho=1.5056438879... < alpha.
+
+Thus a proposed entropy barrier at K=8 is false. This gives a
+weak polynomial constraint for every fixed finite K. It does not give
+uniform useful constants when K grows with the source, and it is far
+too weak to close the Diophantine tail. It does not resolve the remaining arbitrary-height gap.
+The bounded-level transfer tests at length 512 also show the defect in
+the free-label entropy: levels 0..2 give about 1.124 bits per time at
+(190537,301994), rather than log_2 3. This finite value is not claimed
+as an exact asymptotic entropy.

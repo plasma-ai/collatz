@@ -4,7 +4,7 @@ desc: "Exact complete-source reconstruction, fixed-core exhaustion, symbolic cou
 tags: []
 sources: []
 created: 2026-10-27T15:44:50Z
-updated: 2026-10-27T15:44:50Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/evidence
@@ -80,3 +80,6 @@ Written proofs supply all infinite claims, including fixed-core exhaustion
 outside the derived finite ranges. Neither the finite controls nor their
 successful replay prove a uniform supplier, construct a forcing-one high
 seed event, or settle E_min.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

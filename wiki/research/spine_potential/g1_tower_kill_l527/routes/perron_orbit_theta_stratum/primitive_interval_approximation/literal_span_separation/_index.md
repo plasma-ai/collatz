@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T12:34:00Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Literal annihilation of an entire priced span
@@ -30,6 +30,14 @@ No uniform binary supplier is asserted.
 integral and priced. Its two projected evaluation functionals either
 separate every literal value or give one exact scalar to bound.
 Uniform control of the binary collinear branch remains open.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/literal_span_separation/ternary_past_rows|ternary_past_rows]]: A report with its derivation, for the log-depth family of L527. Rows
+that cancel the ternary past of a plateau predict its last integer.
+All but 2^(O(M/sqrt d)) of the 2^M words of a plateau have a row
+whose prediction is too small for a positive integer. On the others
+neighbouring predictions agree exactly, with no bound on their
+value. A residue test at the change of depth is defeated by legal
+words. It excludes no orbit.
 
 ***
 
@@ -249,6 +257,9 @@ same-generator implication, but no uniform theorem for this branch.
 Whole-plateau application keeps its own weight price, as detailed there;
 its selecting gap and the extension to nonlimiting DIV*/TENDING profiles
 remain open.
+
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/literal_span_separation/ternary_past_rows|A report with its derivation reaches the same collinear branch from rows built on the ternary past of a plateau, and counts the words of a plateau that can lie in it]].
+It excludes no orbit.
 
 The [evidence](evidence/_index.md) retains the finite literal cylinder,
 bounded signed model, complete binary border lattices, projected-error

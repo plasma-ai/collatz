@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-27T00:03:24Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g0_cycles/L2184_fixed_rank_linear_core_obstruction/evidence
@@ -53,3 +53,5 @@ Runtime is a few seconds and memory below 256 MiB. All comparisons
 are exact integers or fractions. The finite checks calibrate the
 construction; the all-fixed-family quantifier is supplied by the
 separate noncomputational proof, not by this census or a cached result.
+
+`assets/README.md` describes the files in `assets/`.

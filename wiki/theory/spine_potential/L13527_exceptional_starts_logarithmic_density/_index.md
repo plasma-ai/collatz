@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L13522, L13523]
 created: 2026-12-01T11:21:17Z
-updated: 2026-12-01T11:21:17Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/spine_potential/L13527_exceptional_starts_logarithmic_density
@@ -345,3 +345,8 @@ a statement of them from the published edition. To use the claim:
 prove that the exceptional starts have lower logarithmic density zero.
 [[research/g1_tower/power_saving_count_l13523/_index|The census of the count and its model]]
 record what is measured.
+
+Towards
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: clause (a)
+concludes it when `M_H(EXC) / H` tends to 0 along one sequence of H.
+The claim does not use L527.

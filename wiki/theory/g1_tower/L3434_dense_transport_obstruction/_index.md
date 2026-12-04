@@ -23,9 +23,9 @@ statement: |
   has bounded margin and cannot supply a cofinal unbounded-gain family.
 status: proved
 tier: 0
-depends_on: [3433]
+depends_on: [L3433]
 created: 2026-10-26T16:50:00Z
-updated: 2026-10-26T17:00:05Z
+updated: 2026-12-04T00:21:21Z
 ---
 
 # theory/g1_tower/L3434_dense_transport_obstruction

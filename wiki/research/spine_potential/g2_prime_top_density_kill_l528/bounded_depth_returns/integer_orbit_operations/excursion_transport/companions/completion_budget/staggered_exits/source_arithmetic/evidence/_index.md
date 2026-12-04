@@ -6,7 +6,7 @@ desc: Replay literal paired charges, complete guarded inverse trees, original-so
 tags: []
 sources: []
 created: '2026-10-27T03:43:21Z'
-updated: 2026-10-27T03:58:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for original-source arithmetic
@@ -44,3 +44,6 @@ prefix-price caps. Their mathematical finiteness has a separate written
 proof. Convergence observations are confined to the checked ordinary
 fixtures. No successful run proves an infinite supplier, an all-parameter
 convergence claim, a normalization rate, or a full-depth exit theorem.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

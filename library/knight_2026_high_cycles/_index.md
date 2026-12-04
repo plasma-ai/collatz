@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Knight (2026): Collatz High Cycles Do Not Exist
@@ -81,8 +81,8 @@ well-known (upper) Christoffel word, citing Berstel et al. (printed page 6);
 the results connecting that word to the fixed-(k, x) high cycle are unread,
 and the reading neither establishes the correspondence nor audits L375's
 novelty. The high-cycle statement is not recorded as a proof dependency. The
-broader literature pass associated with
-[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's previously recorded literature obligation]]
+broader pass associated with
+[[../wiki/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's owed literature pass]]
 remains open.
 
 The paper is also prior art for

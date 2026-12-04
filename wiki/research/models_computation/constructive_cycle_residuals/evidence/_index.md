@@ -4,7 +4,7 @@ desc: "Re-runnable exact tests of literal residual coefficients, a finite word c
 tags: []
 sources: []
 created: 2026-10-26T21:06:12Z
-updated: 2026-10-26T21:06:12Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/models_computation/constructive_cycle_residuals/evidence
@@ -89,3 +89,6 @@ These finite tests confer no independent tier and prove no noncollision
 statement outside their declared range. The carry-potential obstruction
 has its own
 [[theory/models_computation/L5531_local_carry_potential_obstruction/evidence/_index|rational-certificate entry point]].
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

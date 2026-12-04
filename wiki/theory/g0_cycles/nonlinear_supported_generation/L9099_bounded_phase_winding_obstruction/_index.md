@@ -21,8 +21,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-28T09:28:51Z
-updated: 2026-10-28T09:26:18Z
+created: 2026-10-28T09:26:18Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/nonlinear_supported_generation/L9099_bounded_phase_winding_obstruction

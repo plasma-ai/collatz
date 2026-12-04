@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T08:00:00Z
-updated: 2026-10-28T08:04:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/full_fibers/priced_images/evidence
@@ -67,3 +67,5 @@ The author run passes every declared check, including under python -O.
 This records executable coverage, not independent proof verification. The written infinite arguments of
 L3320 and L3321 do not follow from the finite table. No cofinal positive
 price bound, H1 selector, or Collatz conclusion is certified here.
+
+`assets/README.md` describes the files in `assets/`.

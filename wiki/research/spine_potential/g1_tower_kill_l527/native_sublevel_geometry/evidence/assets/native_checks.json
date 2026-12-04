@@ -1,0 +1,5412 @@
+{
+  "native_cuts": [
+    {
+      "source": 2386,
+      "cut": 27,
+      "blocks": 11,
+      "deleted": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "core": [
+        0,
+        2,
+        9
+      ],
+      "head_ledger": [
+        {
+          "tau": 0,
+          "d": 0,
+          "L": 1,
+          "m": 2387,
+          "v": 2387,
+          "factorization": {
+            "7": 1,
+            "11": 1,
+            "31": 1
+          }
+        },
+        {
+          "tau": 1,
+          "d": 1,
+          "L": 2,
+          "m": 597,
+          "v": 1194,
+          "factorization": {
+            "3": 1,
+            "199": 1
+          }
+        },
+        {
+          "tau": 3,
+          "d": 7,
+          "L": 8,
+          "m": 7,
+          "v": 896,
+          "factorization": {
+            "7": 1
+          }
+        },
+        {
+          "tau": 11,
+          "d": 0,
+          "L": 1,
+          "m": 7655,
+          "v": 7655,
+          "factorization": {
+            "5": 1,
+            "1531": 1
+          }
+        },
+        {
+          "tau": 12,
+          "d": 2,
+          "L": 3,
+          "m": 957,
+          "v": 3828,
+          "factorization": {
+            "3": 1,
+            "11": 1,
+            "29": 1
+          }
+        },
+        {
+          "tau": 15,
+          "d": 0,
+          "L": 1,
+          "m": 4307,
+          "v": 4307,
+          "factorization": {
+            "59": 1,
+            "73": 1
+          }
+        },
+        {
+          "tau": 16,
+          "d": 1,
+          "L": 2,
+          "m": 1077,
+          "v": 2154,
+          "factorization": {
+            "3": 1,
+            "359": 1
+          }
+        },
+        {
+          "tau": 18,
+          "d": 4,
+          "L": 5,
+          "m": 101,
+          "v": 1616,
+          "factorization": {
+            "101": 1
+          }
+        },
+        {
+          "tau": 23,
+          "d": 0,
+          "L": 1,
+          "m": 4091,
+          "v": 4091,
+          "factorization": {
+            "4091": 1
+          }
+        },
+        {
+          "tau": 24,
+          "d": 1,
+          "L": 2,
+          "m": 1023,
+          "v": 2046,
+          "factorization": {
+            "3": 1,
+            "11": 1,
+            "31": 1
+          }
+        },
+        {
+          "tau": 26,
+          "d": 0,
+          "L": 1,
+          "m": 1535,
+          "v": 1535,
+          "factorization": {
+            "5": 1,
+            "307": 1
+          }
+        }
+      ],
+      "all_full_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3,
+            10
+          ],
+          "occurrence": [
+            3,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "1": [
+              3,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            9
+          ],
+          "occurrence": [
+            0,
+            4,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "1": [
+              0,
+              4,
+              9
+            ]
+          },
+          "exp_tail_price": 12
+        },
+        {
+          "prime": 29,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4
+          ],
+          "occurrence": [
+            4
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              4
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 31,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 59,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 73,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 101,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            7
+          ],
+          "occurrence": [
+            7
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              7
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 199,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              1
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 307,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            10
+          ],
+          "occurrence": [
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "1": [
+              10
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 359,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6
+          ],
+          "occurrence": [
+            6
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              6
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1531,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3
+          ],
+          "occurrence": [
+            3
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "1": [
+              3
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 4091,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8
+          ],
+          "occurrence": [
+            8
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10
+            ],
+            "1": [
+              8
+            ]
+          },
+          "exp_tail_price": 4
+        }
+      ],
+      "core_depths": [
+        0,
+        7,
+        1
+      ],
+      "core_marks": [
+        2387,
+        7,
+        1023
+      ],
+      "best_tail_slice": {
+        "prime": 7,
+        "exponents": [
+          0,
+          1
+        ],
+        "step": 1,
+        "min_exponent": 0,
+        "degree": 1,
+        "top": [
+          0,
+          2
+        ],
+        "occurrence": [
+          0,
+          2
+        ],
+        "coefficient_blocks": {
+          "0": [
+            9
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "exp_tail_price": 8
+      },
+      "all_core_slices": [
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              9
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              2
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 31,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              2
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        }
+      ]
+    },
+    {
+      "source": 2386,
+      "cut": 36,
+      "blocks": 12,
+      "deleted": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "core": [
+        0,
+        2,
+        9,
+        11
+      ],
+      "head_ledger": [
+        {
+          "tau": 0,
+          "d": 0,
+          "L": 1,
+          "m": 2387,
+          "v": 2387,
+          "factorization": {
+            "7": 1,
+            "11": 1,
+            "31": 1
+          }
+        },
+        {
+          "tau": 1,
+          "d": 1,
+          "L": 2,
+          "m": 597,
+          "v": 1194,
+          "factorization": {
+            "3": 1,
+            "199": 1
+          }
+        },
+        {
+          "tau": 3,
+          "d": 7,
+          "L": 8,
+          "m": 7,
+          "v": 896,
+          "factorization": {
+            "7": 1
+          }
+        },
+        {
+          "tau": 11,
+          "d": 0,
+          "L": 1,
+          "m": 7655,
+          "v": 7655,
+          "factorization": {
+            "5": 1,
+            "1531": 1
+          }
+        },
+        {
+          "tau": 12,
+          "d": 2,
+          "L": 3,
+          "m": 957,
+          "v": 3828,
+          "factorization": {
+            "3": 1,
+            "11": 1,
+            "29": 1
+          }
+        },
+        {
+          "tau": 15,
+          "d": 0,
+          "L": 1,
+          "m": 4307,
+          "v": 4307,
+          "factorization": {
+            "59": 1,
+            "73": 1
+          }
+        },
+        {
+          "tau": 16,
+          "d": 1,
+          "L": 2,
+          "m": 1077,
+          "v": 2154,
+          "factorization": {
+            "3": 1,
+            "359": 1
+          }
+        },
+        {
+          "tau": 18,
+          "d": 4,
+          "L": 5,
+          "m": 101,
+          "v": 1616,
+          "factorization": {
+            "101": 1
+          }
+        },
+        {
+          "tau": 23,
+          "d": 0,
+          "L": 1,
+          "m": 4091,
+          "v": 4091,
+          "factorization": {
+            "4091": 1
+          }
+        },
+        {
+          "tau": 24,
+          "d": 1,
+          "L": 2,
+          "m": 1023,
+          "v": 2046,
+          "factorization": {
+            "3": 1,
+            "11": 1,
+            "31": 1
+          }
+        },
+        {
+          "tau": 26,
+          "d": 0,
+          "L": 1,
+          "m": 1535,
+          "v": 1535,
+          "factorization": {
+            "5": 1,
+            "307": 1
+          }
+        },
+        {
+          "tau": 27,
+          "d": 8,
+          "L": 9,
+          "m": 3,
+          "v": 768,
+          "factorization": {
+            "3": 1
+          }
+        }
+      ],
+      "all_full_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3,
+            10
+          ],
+          "occurrence": [
+            3,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11
+            ],
+            "1": [
+              3,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            9
+          ],
+          "occurrence": [
+            0,
+            4,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "1": [
+              0,
+              4,
+              9
+            ]
+          },
+          "exp_tail_price": 12
+        },
+        {
+          "prime": 29,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4
+          ],
+          "occurrence": [
+            4
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              4
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 31,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 59,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 73,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 101,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            7
+          ],
+          "occurrence": [
+            7
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              7
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 199,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              1
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 307,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            10
+          ],
+          "occurrence": [
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11
+            ],
+            "1": [
+              10
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 359,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6
+          ],
+          "occurrence": [
+            6
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              6
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1531,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3
+          ],
+          "occurrence": [
+            3
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              3
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 4091,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8
+          ],
+          "occurrence": [
+            8
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11
+            ],
+            "1": [
+              8
+            ]
+          },
+          "exp_tail_price": 4
+        }
+      ],
+      "core_depths": [
+        0,
+        7,
+        1,
+        8
+      ],
+      "core_marks": [
+        2387,
+        7,
+        1023,
+        3
+      ],
+      "best_tail_slice": {
+        "prime": 7,
+        "exponents": [
+          0,
+          1
+        ],
+        "step": 1,
+        "min_exponent": 0,
+        "degree": 1,
+        "top": [
+          0,
+          2
+        ],
+        "occurrence": [
+          0,
+          2
+        ],
+        "coefficient_blocks": {
+          "0": [
+            9,
+            11
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "exp_tail_price": 8
+      },
+      "all_core_slices": [
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              9,
+              11
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              2,
+              11
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 31,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            9
+          ],
+          "occurrence": [
+            0,
+            9
+          ],
+          "coefficient_blocks": {
+            "0": [
+              2,
+              11
+            ],
+            "1": [
+              0,
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        }
+      ]
+    },
+    {
+      "source": 1934,
+      "cut": 63,
+      "blocks": 24,
+      "deleted": [
+        3,
+        5,
+        7,
+        14,
+        18,
+        19,
+        21,
+        23
+      ],
+      "core": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        20,
+        22
+      ],
+      "head_ledger": [
+        {
+          "tau": 0,
+          "d": 0,
+          "L": 1,
+          "m": 1935,
+          "v": 1935,
+          "factorization": {
+            "3": 2,
+            "5": 1,
+            "43": 1
+          }
+        },
+        {
+          "tau": 1,
+          "d": 3,
+          "L": 4,
+          "m": 121,
+          "v": 968,
+          "factorization": {
+            "11": 2
+          }
+        },
+        {
+          "tau": 5,
+          "d": 1,
+          "L": 2,
+          "m": 817,
+          "v": 1634,
+          "factorization": {
+            "19": 1,
+            "43": 1
+          }
+        },
+        {
+          "tau": 7,
+          "d": 1,
+          "L": 2,
+          "m": 613,
+          "v": 1226,
+          "factorization": {
+            "613": 1
+          }
+        },
+        {
+          "tau": 9,
+          "d": 3,
+          "L": 4,
+          "m": 115,
+          "v": 920,
+          "factorization": {
+            "5": 1,
+            "23": 1
+          }
+        },
+        {
+          "tau": 13,
+          "d": 0,
+          "L": 1,
+          "m": 1553,
+          "v": 1553,
+          "factorization": {
+            "1553": 1
+          }
+        },
+        {
+          "tau": 14,
+          "d": 0,
+          "L": 1,
+          "m": 777,
+          "v": 777,
+          "factorization": {
+            "3": 1,
+            "7": 1,
+            "37": 1
+          }
+        },
+        {
+          "tau": 15,
+          "d": 0,
+          "L": 1,
+          "m": 389,
+          "v": 389,
+          "factorization": {
+            "389": 1
+          }
+        },
+        {
+          "tau": 16,
+          "d": 0,
+          "L": 1,
+          "m": 195,
+          "v": 195,
+          "factorization": {
+            "3": 1,
+            "5": 1,
+            "13": 1
+          }
+        },
+        {
+          "tau": 17,
+          "d": 1,
+          "L": 2,
+          "m": 49,
+          "v": 98,
+          "factorization": {
+            "7": 2
+          }
+        },
+        {
+          "tau": 19,
+          "d": 1,
+          "L": 2,
+          "m": 37,
+          "v": 74,
+          "factorization": {
+            "37": 1
+          }
+        },
+        {
+          "tau": 21,
+          "d": 3,
+          "L": 4,
+          "m": 7,
+          "v": 56,
+          "factorization": {
+            "7": 1
+          }
+        },
+        {
+          "tau": 25,
+          "d": 0,
+          "L": 1,
+          "m": 95,
+          "v": 95,
+          "factorization": {
+            "5": 1,
+            "19": 1
+          }
+        },
+        {
+          "tau": 26,
+          "d": 4,
+          "L": 5,
+          "m": 3,
+          "v": 48,
+          "factorization": {
+            "3": 1
+          }
+        },
+        {
+          "tau": 31,
+          "d": 1,
+          "L": 2,
+          "m": 61,
+          "v": 122,
+          "factorization": {
+            "61": 1
+          }
+        },
+        {
+          "tau": 33,
+          "d": 2,
+          "L": 3,
+          "m": 23,
+          "v": 92,
+          "factorization": {
+            "23": 1
+          }
+        },
+        {
+          "tau": 36,
+          "d": 3,
+          "L": 4,
+          "m": 13,
+          "v": 104,
+          "factorization": {
+            "13": 1
+          }
+        },
+        {
+          "tau": 40,
+          "d": 4,
+          "L": 5,
+          "m": 11,
+          "v": 176,
+          "factorization": {
+            "11": 1
+          }
+        },
+        {
+          "tau": 45,
+          "d": 1,
+          "L": 2,
+          "m": 223,
+          "v": 446,
+          "factorization": {
+            "223": 1
+          }
+        },
+        {
+          "tau": 47,
+          "d": 0,
+          "L": 1,
+          "m": 335,
+          "v": 335,
+          "factorization": {
+            "5": 1,
+            "67": 1
+          }
+        },
+        {
+          "tau": 48,
+          "d": 3,
+          "L": 4,
+          "m": 21,
+          "v": 168,
+          "factorization": {
+            "3": 1,
+            "7": 1
+          }
+        },
+        {
+          "tau": 52,
+          "d": 2,
+          "L": 3,
+          "m": 71,
+          "v": 284,
+          "factorization": {
+            "71": 1
+          }
+        },
+        {
+          "tau": 55,
+          "d": 6,
+          "L": 7,
+          "m": 5,
+          "v": 320,
+          "factorization": {
+            "5": 1
+          }
+        },
+        {
+          "tau": 62,
+          "d": 0,
+          "L": 1,
+          "m": 1823,
+          "v": 1823,
+          "factorization": {
+            "1823": 1
+          }
+        }
+      ],
+      "all_full_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            8,
+            12,
+            19,
+            22
+          ],
+          "occurrence": [
+            0,
+            4,
+            8,
+            12,
+            19,
+            22
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              23
+            ],
+            "1": [
+              0,
+              4,
+              8,
+              12,
+              19,
+              22
+            ]
+          },
+          "exp_tail_price": 24
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            9
+          ],
+          "occurrence": [
+            6,
+            9,
+            11,
+            20
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              10,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              6,
+              11,
+              20
+            ],
+            "2": [
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1,
+            17
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              17
+            ],
+            "2": [
+              1
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 13,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8,
+            16
+          ],
+          "occurrence": [
+            8,
+            16
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              8,
+              16
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 19,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            2,
+            12
+          ],
+          "occurrence": [
+            2,
+            12
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              2,
+              12
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 23,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4,
+            15
+          ],
+          "occurrence": [
+            4,
+            15
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              4,
+              15
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 37,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6,
+            10
+          ],
+          "occurrence": [
+            6,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              6,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 43,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 61,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            14
+          ],
+          "occurrence": [
+            14
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              14
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 67,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            19
+          ],
+          "occurrence": [
+            19
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              19
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 71,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            21
+          ],
+          "occurrence": [
+            21
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22,
+              23
+            ],
+            "1": [
+              21
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 223,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            18
+          ],
+          "occurrence": [
+            18
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              18
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 389,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            7
+          ],
+          "occurrence": [
+            7
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              7
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 613,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3
+          ],
+          "occurrence": [
+            3
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              3
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1553,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1823,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            23
+          ],
+          "occurrence": [
+            23
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "1": [
+              23
+            ]
+          },
+          "exp_tail_price": 4
+        }
+      ],
+      "core_depths": [
+        0,
+        3,
+        1,
+        3,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        4,
+        2,
+        3,
+        4,
+        3,
+        6
+      ],
+      "core_marks": [
+        1935,
+        121,
+        817,
+        115,
+        777,
+        195,
+        49,
+        37,
+        7,
+        95,
+        3,
+        23,
+        13,
+        11,
+        21,
+        5
+      ],
+      "best_tail_slice": {
+        "prime": 7,
+        "exponents": [
+          0,
+          1,
+          2
+        ],
+        "step": 1,
+        "min_exponent": 0,
+        "degree": 2,
+        "top": [
+          9
+        ],
+        "occurrence": [
+          6,
+          9,
+          11,
+          20
+        ],
+        "coefficient_blocks": {
+          "0": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            17,
+            22
+          ],
+          "1": [
+            6,
+            11,
+            20
+          ],
+          "2": [
+            9
+          ]
+        },
+        "exp_tail_price": 8
+      },
+      "all_core_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            8,
+            12,
+            22
+          ],
+          "occurrence": [
+            0,
+            4,
+            8,
+            12,
+            22
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              6,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              20
+            ],
+            "1": [
+              0,
+              4,
+              8,
+              12,
+              22
+            ]
+          },
+          "exp_tail_price": 20
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            9
+          ],
+          "occurrence": [
+            6,
+            9,
+            11,
+            20
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              10,
+              12,
+              13,
+              15,
+              16,
+              17,
+              22
+            ],
+            "1": [
+              6,
+              11,
+              20
+            ],
+            "2": [
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1,
+            17
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              20,
+              22
+            ],
+            "1": [
+              17
+            ],
+            "2": [
+              1
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 13,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8,
+            16
+          ],
+          "occurrence": [
+            8,
+            16
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              17,
+              20,
+              22
+            ],
+            "1": [
+              8,
+              16
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 19,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            2,
+            12
+          ],
+          "occurrence": [
+            2,
+            12
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22
+            ],
+            "1": [
+              2,
+              12
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 23,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4,
+            15
+          ],
+          "occurrence": [
+            4,
+            15
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              20,
+              22
+            ],
+            "1": [
+              4,
+              15
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 37,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6,
+            10
+          ],
+          "occurrence": [
+            6,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              9,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22
+            ],
+            "1": [
+              6,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 43,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        }
+      ]
+    },
+    {
+      "source": 1934,
+      "cut": 70,
+      "blocks": 27,
+      "deleted": [
+        3,
+        5,
+        7,
+        14,
+        18,
+        19,
+        21,
+        23,
+        25
+      ],
+      "core": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        20,
+        22,
+        24,
+        26
+      ],
+      "head_ledger": [
+        {
+          "tau": 0,
+          "d": 0,
+          "L": 1,
+          "m": 1935,
+          "v": 1935,
+          "factorization": {
+            "3": 2,
+            "5": 1,
+            "43": 1
+          }
+        },
+        {
+          "tau": 1,
+          "d": 3,
+          "L": 4,
+          "m": 121,
+          "v": 968,
+          "factorization": {
+            "11": 2
+          }
+        },
+        {
+          "tau": 5,
+          "d": 1,
+          "L": 2,
+          "m": 817,
+          "v": 1634,
+          "factorization": {
+            "19": 1,
+            "43": 1
+          }
+        },
+        {
+          "tau": 7,
+          "d": 1,
+          "L": 2,
+          "m": 613,
+          "v": 1226,
+          "factorization": {
+            "613": 1
+          }
+        },
+        {
+          "tau": 9,
+          "d": 3,
+          "L": 4,
+          "m": 115,
+          "v": 920,
+          "factorization": {
+            "5": 1,
+            "23": 1
+          }
+        },
+        {
+          "tau": 13,
+          "d": 0,
+          "L": 1,
+          "m": 1553,
+          "v": 1553,
+          "factorization": {
+            "1553": 1
+          }
+        },
+        {
+          "tau": 14,
+          "d": 0,
+          "L": 1,
+          "m": 777,
+          "v": 777,
+          "factorization": {
+            "3": 1,
+            "7": 1,
+            "37": 1
+          }
+        },
+        {
+          "tau": 15,
+          "d": 0,
+          "L": 1,
+          "m": 389,
+          "v": 389,
+          "factorization": {
+            "389": 1
+          }
+        },
+        {
+          "tau": 16,
+          "d": 0,
+          "L": 1,
+          "m": 195,
+          "v": 195,
+          "factorization": {
+            "3": 1,
+            "5": 1,
+            "13": 1
+          }
+        },
+        {
+          "tau": 17,
+          "d": 1,
+          "L": 2,
+          "m": 49,
+          "v": 98,
+          "factorization": {
+            "7": 2
+          }
+        },
+        {
+          "tau": 19,
+          "d": 1,
+          "L": 2,
+          "m": 37,
+          "v": 74,
+          "factorization": {
+            "37": 1
+          }
+        },
+        {
+          "tau": 21,
+          "d": 3,
+          "L": 4,
+          "m": 7,
+          "v": 56,
+          "factorization": {
+            "7": 1
+          }
+        },
+        {
+          "tau": 25,
+          "d": 0,
+          "L": 1,
+          "m": 95,
+          "v": 95,
+          "factorization": {
+            "5": 1,
+            "19": 1
+          }
+        },
+        {
+          "tau": 26,
+          "d": 4,
+          "L": 5,
+          "m": 3,
+          "v": 48,
+          "factorization": {
+            "3": 1
+          }
+        },
+        {
+          "tau": 31,
+          "d": 1,
+          "L": 2,
+          "m": 61,
+          "v": 122,
+          "factorization": {
+            "61": 1
+          }
+        },
+        {
+          "tau": 33,
+          "d": 2,
+          "L": 3,
+          "m": 23,
+          "v": 92,
+          "factorization": {
+            "23": 1
+          }
+        },
+        {
+          "tau": 36,
+          "d": 3,
+          "L": 4,
+          "m": 13,
+          "v": 104,
+          "factorization": {
+            "13": 1
+          }
+        },
+        {
+          "tau": 40,
+          "d": 4,
+          "L": 5,
+          "m": 11,
+          "v": 176,
+          "factorization": {
+            "11": 1
+          }
+        },
+        {
+          "tau": 45,
+          "d": 1,
+          "L": 2,
+          "m": 223,
+          "v": 446,
+          "factorization": {
+            "223": 1
+          }
+        },
+        {
+          "tau": 47,
+          "d": 0,
+          "L": 1,
+          "m": 335,
+          "v": 335,
+          "factorization": {
+            "5": 1,
+            "67": 1
+          }
+        },
+        {
+          "tau": 48,
+          "d": 3,
+          "L": 4,
+          "m": 21,
+          "v": 168,
+          "factorization": {
+            "3": 1,
+            "7": 1
+          }
+        },
+        {
+          "tau": 52,
+          "d": 2,
+          "L": 3,
+          "m": 71,
+          "v": 284,
+          "factorization": {
+            "71": 1
+          }
+        },
+        {
+          "tau": 55,
+          "d": 6,
+          "L": 7,
+          "m": 5,
+          "v": 320,
+          "factorization": {
+            "5": 1
+          }
+        },
+        {
+          "tau": 62,
+          "d": 0,
+          "L": 1,
+          "m": 1823,
+          "v": 1823,
+          "factorization": {
+            "1823": 1
+          }
+        },
+        {
+          "tau": 63,
+          "d": 4,
+          "L": 5,
+          "m": 57,
+          "v": 912,
+          "factorization": {
+            "3": 1,
+            "19": 1
+          }
+        },
+        {
+          "tau": 68,
+          "d": 0,
+          "L": 1,
+          "m": 2309,
+          "v": 2309,
+          "factorization": {
+            "2309": 1
+          }
+        },
+        {
+          "tau": 69,
+          "d": 0,
+          "L": 1,
+          "m": 1155,
+          "v": 1155,
+          "factorization": {
+            "3": 1,
+            "5": 1,
+            "7": 1,
+            "11": 1
+          }
+        }
+      ],
+      "all_full_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            8,
+            12,
+            19,
+            22,
+            26
+          ],
+          "occurrence": [
+            0,
+            4,
+            8,
+            12,
+            19,
+            22,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              23,
+              24,
+              25
+            ],
+            "1": [
+              0,
+              4,
+              8,
+              12,
+              19,
+              22,
+              26
+            ]
+          },
+          "exp_tail_price": 28
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            9
+          ],
+          "occurrence": [
+            6,
+            9,
+            11,
+            20,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              10,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "1": [
+              6,
+              11,
+              20,
+              26
+            ],
+            "2": [
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1,
+            17,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "1": [
+              17,
+              26
+            ],
+            "2": [
+              1
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 13,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8,
+            16
+          ],
+          "occurrence": [
+            8,
+            16
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              8,
+              16
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 19,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            2,
+            12,
+            24
+          ],
+          "occurrence": [
+            2,
+            12,
+            24
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              25,
+              26
+            ],
+            "1": [
+              2,
+              12,
+              24
+            ]
+          },
+          "exp_tail_price": 12
+        },
+        {
+          "prime": 23,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4,
+            15
+          ],
+          "occurrence": [
+            4,
+            15
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              4,
+              15
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 37,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6,
+            10
+          ],
+          "occurrence": [
+            6,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              6,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 43,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 61,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            14
+          ],
+          "occurrence": [
+            14
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              14
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 67,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            19
+          ],
+          "occurrence": [
+            19
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              19
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 71,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            21
+          ],
+          "occurrence": [
+            21
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              21
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 223,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            18
+          ],
+          "occurrence": [
+            18
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              18
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 389,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            7
+          ],
+          "occurrence": [
+            7
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              7
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 613,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            3
+          ],
+          "occurrence": [
+            3
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              3
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1553,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            5
+          ],
+          "occurrence": [
+            5
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              5
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 1823,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            23
+          ],
+          "occurrence": [
+            23
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              24,
+              25,
+              26
+            ],
+            "1": [
+              23
+            ]
+          },
+          "exp_tail_price": 4
+        },
+        {
+          "prime": 2309,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            25
+          ],
+          "occurrence": [
+            25
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              26
+            ],
+            "1": [
+              25
+            ]
+          },
+          "exp_tail_price": 4
+        }
+      ],
+      "core_depths": [
+        0,
+        3,
+        1,
+        3,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        4,
+        2,
+        3,
+        4,
+        3,
+        6,
+        4,
+        0
+      ],
+      "core_marks": [
+        1935,
+        121,
+        817,
+        115,
+        777,
+        195,
+        49,
+        37,
+        7,
+        95,
+        3,
+        23,
+        13,
+        11,
+        21,
+        5,
+        57,
+        1155
+      ],
+      "best_tail_slice": {
+        "prime": 7,
+        "exponents": [
+          0,
+          1,
+          2
+        ],
+        "step": 1,
+        "min_exponent": 0,
+        "degree": 2,
+        "top": [
+          9
+        ],
+        "occurrence": [
+          6,
+          9,
+          11,
+          20,
+          26
+        ],
+        "coefficient_blocks": {
+          "0": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            17,
+            22,
+            24
+          ],
+          "1": [
+            6,
+            11,
+            20,
+            26
+          ],
+          "2": [
+            9
+          ]
+        },
+        "exp_tail_price": 8
+      },
+      "all_core_slices": [
+        {
+          "prime": 5,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            4,
+            8,
+            12,
+            22,
+            26
+          ],
+          "occurrence": [
+            0,
+            4,
+            8,
+            12,
+            22,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              2,
+              6,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              20,
+              24
+            ],
+            "1": [
+              0,
+              4,
+              8,
+              12,
+              22,
+              26
+            ]
+          },
+          "exp_tail_price": 24
+        },
+        {
+          "prime": 7,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            9
+          ],
+          "occurrence": [
+            6,
+            9,
+            11,
+            20,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              10,
+              12,
+              13,
+              15,
+              16,
+              17,
+              22,
+              24
+            ],
+            "1": [
+              6,
+              11,
+              20,
+              26
+            ],
+            "2": [
+              9
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 11,
+          "exponents": [
+            0,
+            1,
+            2
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 2,
+          "top": [
+            1
+          ],
+          "occurrence": [
+            1,
+            17,
+            26
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              20,
+              22,
+              24
+            ],
+            "1": [
+              17,
+              26
+            ],
+            "2": [
+              1
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 13,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            8,
+            16
+          ],
+          "occurrence": [
+            8,
+            16
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              17,
+              20,
+              22,
+              24,
+              26
+            ],
+            "1": [
+              8,
+              16
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 19,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            2,
+            12,
+            24
+          ],
+          "occurrence": [
+            2,
+            12,
+            24
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22,
+              26
+            ],
+            "1": [
+              2,
+              12,
+              24
+            ]
+          },
+          "exp_tail_price": 12
+        },
+        {
+          "prime": 23,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            4,
+            15
+          ],
+          "occurrence": [
+            4,
+            15
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              20,
+              22,
+              24,
+              26
+            ],
+            "1": [
+              4,
+              15
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 37,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            6,
+            10
+          ],
+          "occurrence": [
+            6,
+            10
+          ],
+          "coefficient_blocks": {
+            "0": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              9,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22,
+              24,
+              26
+            ],
+            "1": [
+              6,
+              10
+            ]
+          },
+          "exp_tail_price": 8
+        },
+        {
+          "prime": 43,
+          "exponents": [
+            0,
+            1
+          ],
+          "step": 1,
+          "min_exponent": 0,
+          "degree": 1,
+          "top": [
+            0,
+            2
+          ],
+          "occurrence": [
+            0,
+            2
+          ],
+          "coefficient_blocks": {
+            "0": [
+              1,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15,
+              16,
+              17,
+              20,
+              22,
+              24,
+              26
+            ],
+            "1": [
+              0,
+              2
+            ]
+          },
+          "exp_tail_price": 8
+        }
+      ]
+    }
+  ],
+  "rectangle": {
+    "ids": [
+      0,
+      2,
+      9,
+      11
+    ],
+    "depths": [
+      0,
+      7,
+      1,
+      8
+    ],
+    "coefficient_determinant": "-w*(w - 1)**2*(w**6 + w**5 + w**4 + w**3 + w**2 + w + 1)",
+    "ratio_rank": 2
+  },
+  "native_relation_polynomials": [
+    {
+      "source": 2386,
+      "cut": 36,
+      "heads": [
+        0,
+        2,
+        9,
+        11
+      ],
+      "times": [
+        0,
+        3,
+        24,
+        27
+      ],
+      "time_offset": 0,
+      "full_expression": "220947*(X - 2386)/134217728",
+      "denominator": "134217728",
+      "content": "220947",
+      "primitive_coefficients": [
+        1,
+        -2386
+      ],
+      "primitive_factorization": "X - 2386",
+      "rational_roots": [
+        "2386"
+      ]
+    },
+    {
+      "source": 1934,
+      "cut": 70,
+      "heads": [
+        0,
+        2,
+        22,
+        24
+      ],
+      "times": [
+        0,
+        5,
+        55,
+        63
+      ],
+      "time_offset": 3,
+      "full_expression": "463459709870119653*(X - 1934)/9223372036854775808",
+      "denominator": "9223372036854775808",
+      "content": "463459709870119653",
+      "primitive_coefficients": [
+        1,
+        -1934
+      ],
+      "primitive_factorization": "X - 1934",
+      "rational_roots": [
+        "1934"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "gap": 0,
+      "rungs": 2,
+      "bits": 10,
+      "source_bits": 9,
+      "first_odd_part_bits": 6,
+      "endpoint_odd_part_bits": 5,
+      "source": "359",
+      "depths": [
+        3,
+        5
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 0,
+      "rungs": 4,
+      "bits": 36,
+      "source_bits": 36,
+      "first_odd_part_bits": 33,
+      "endpoint_odd_part_bits": 28,
+      "source": "41778703719",
+      "depths": [
+        3,
+        5,
+        9,
+        15
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 0,
+      "rungs": 6,
+      "bits": 105,
+      "source_bits": 104,
+      "first_odd_part_bits": 101,
+      "endpoint_odd_part_bits": 90,
+      "source": "12640048868555217560682775211367",
+      "depths": [
+        3,
+        5,
+        9,
+        15,
+        25,
+        42
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 0,
+      "rungs": 8,
+      "bits": 294,
+      "source_bits": 293,
+      "first_odd_part_bits": 290,
+      "endpoint_odd_part_bits": 268,
+      "source": "11072413040962457183502702720621396119006073022685621858387781641877239687885407240088935",
+      "depths": [
+        3,
+        5,
+        9,
+        15,
+        25,
+        42,
+        70,
+        117
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 0,
+      "rungs": 10,
+      "bits": 816,
+      "source_bits": 815,
+      "first_odd_part_bits": 812,
+      "endpoint_odd_part_bits": 762,
+      "source": "137334925273886197886019593816929785745566374952332698234296123203218814420920829042967156450493531457778860153328654466552911169557480037356287273783132506333831722499488959488353324186752579140358310444976420289932447386937348017514144284831079",
+      "depths": [
+        3,
+        5,
+        9,
+        15,
+        25,
+        42,
+        70,
+        117,
+        195,
+        325
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 0,
+      "rungs": 12,
+      "bits": 2264,
+      "source_bits": 2264,
+      "first_odd_part_bits": 2261,
+      "endpoint_odd_part_bits": 2138,
+      "source": "2938470167598576153283619003764240711225571824392341288185630638574172085729579197922513540764092562688793592313620066934742744852195763347728189251060980864781055936695804835534418014647792991865264131303099593868416409172191221414255656905554132307614361029188467111807482797185530843660448319266831795630008983632893024790715369516037891985099869001837215161191257737756018576047682737769945514590997322228758529354877302347325231928181688143302466523291919098649498436324619359696157863122216292459493883161397257919654053051866434199135981198258377939223393221723312046234339326086811990815958719016356028337769562084275150589435148004321868368180929038335467184344876457422183",
+      "depths": [
+        3,
+        5,
+        9,
+        15,
+        25,
+        42,
+        70,
+        117,
+        195,
+        325,
+        542,
+        904
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 2,
+      "bits": 13,
+      "source_bits": 11,
+      "first_odd_part_bits": 8,
+      "endpoint_odd_part_bits": 5,
+      "source": "1591",
+      "depths": [
+        3,
+        6
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 4,
+      "bits": 47,
+      "source_bits": 45,
+      "first_odd_part_bits": 42,
+      "endpoint_odd_part_bits": 32,
+      "source": "26131479692855",
+      "depths": [
+        3,
+        6,
+        11,
+        19
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 6,
+      "bits": 140,
+      "source_bits": 138,
+      "first_odd_part_bits": 135,
+      "endpoint_odd_part_bits": 114,
+      "source": "208870125337414567153492009808526012614199",
+      "depths": [
+        3,
+        6,
+        11,
+        19,
+        33,
+        56
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 8,
+      "bits": 396,
+      "source_bits": 396,
+      "first_odd_part_bits": 393,
+      "endpoint_odd_part_bits": 354,
+      "source": "97985139427481572620252417470922102066559445139205076116471462884065744732930364355471883555957835057078124081654564407",
+      "depths": [
+        3,
+        6,
+        11,
+        19,
+        33,
+        56,
+        94,
+        158
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 10,
+      "bits": 1105,
+      "source_bits": 1104,
+      "first_odd_part_bits": 1101,
+      "endpoint_odd_part_bits": 1022,
+      "source": "176976118589079705563492026795165793607641267627547018969473558411910581096373421567126374093604225268121815886189595887834515482305960427670823229213998768142653566304971020761283719873563128017533496980336024932147127114448612267516760106818724902472908884317816865698238061465210562549035385539810326185644984053949787919652783671",
+      "depths": [
+        3,
+        6,
+        11,
+        19,
+        33,
+        56,
+        94,
+        158,
+        264,
+        441
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 1,
+      "rungs": 12,
+      "bits": 3073,
+      "source_bits": 3069,
+      "first_odd_part_bits": 3066,
+      "endpoint_odd_part_bits": 2884,
+      "source": "620078278006864851642208754563517372527594661880719313908041628567530169777475647342149918098803053200049294283569342247085305471356962016260074522355177840285337142544336581929747514828354657716528167618230002321282848152959195316211912420498632781069525833458984582750800942606764149243788987667267123343994084266507982957158356069380780623288994758340305187093243847357835499599776409145660584248027970655184482681507982940750731293465560059216707251101362289670304835528157170683202592612483403942073132500102232203880231926739969032558355361847880284392811402573834173826829273647071175967249110972317309051641276702695750503261358667157693469621115081261396877428960373829746660859880070976798073571935123882839590385375941345311115177097133178401855487814299815053894411426475721493258733325354465708353401324829974941572921692972245803441314657663547877810036012509914074476108349735919343015482708613140885755954743",
+      "depths": [
+        3,
+        6,
+        11,
+        19,
+        33,
+        56,
+        94,
+        158,
+        264,
+        441,
+        736,
+        1228
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 2,
+      "bits": 16,
+      "source_bits": 15,
+      "first_odd_part_bits": 12,
+      "endpoint_odd_part_bits": 7,
+      "source": "27607",
+      "depths": [
+        3,
+        7
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 4,
+      "bits": 58,
+      "source_bits": 56,
+      "first_odd_part_bits": 53,
+      "endpoint_odd_part_bits": 37,
+      "source": "52026378031360983",
+      "depths": [
+        3,
+        7,
+        13,
+        23
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 6,
+      "bits": 172,
+      "source_bits": 172,
+      "first_odd_part_bits": 169,
+      "endpoint_odd_part_bits": 139,
+      "source": "3076992521102446303889477415284442331552382282001367",
+      "depths": [
+        3,
+        7,
+        13,
+        23,
+        40,
+        68
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 8,
+      "bits": 486,
+      "source_bits": 486,
+      "first_odd_part_bits": 483,
+      "endpoint_odd_part_bits": 429,
+      "source": "148297004074552986174747968699558279855959801006408328510249427980656193000969229042076743547736626140205391297348477080370166308951186026946259927",
+      "depths": [
+        3,
+        7,
+        13,
+        23,
+        40,
+        68,
+        115,
+        193
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 10,
+      "bits": 1355,
+      "source_bits": 1352,
+      "first_odd_part_bits": 1349,
+      "endpoint_odd_part_bits": 1244,
+      "source": "81498283391148368936088741761729016856765938140498834903355761170890002645939561496489739953355991867504798049858054831767343240582275538033245776380979800533179109381135199231132490231255081314013143657103381821099009957515518199685130602528959157399756653433012043732014482009929995700844527570395223008101365150973930780330079536089652275023843217922230230222246527292981251611714782680010586325134765015",
+      "depths": [
+        3,
+        7,
+        13,
+        23,
+        40,
+        68,
+        115,
+        193,
+        323,
+        540
+      ],
+      "changed_from_previous": true
+    },
+    {
+      "gap": 2,
+      "rungs": 12,
+      "bits": 3768,
+      "source_bits": 3768,
+      "first_odd_part_bits": 3765,
+      "endpoint_odd_part_bits": 3533,
+      "source": "1211892947888654070063588136416415343534833580955388412567209319333596350988950340825654293038606834348116963912173080496484554315131682601964299352390598285754579150481425045121971538347226527343041230332654603042257328248133481754171529390344001624633845080376479602335912104816994187148626621042089786574995692000221102918484524013402322980380599662629767009737105354073009184678934283124364788188153302716100889747187774607098566367343990521017517110843236103076353414003305023829475113662017900768927177767909380611072877580149423410984582651378342004204041011471088608741738920101387221907919095146877569317799926973905537370475004534512574311807432021545217399516110690379418492376782773130008522232675058632869582168339290079973377184516586411331299021953060549505385179540807311542128080818014291660738787278765400484947248494807244447745731885290603653042058533681912257950498595714073876680612004452521691648766008102309146726793560748940889158903640453489830253561658059556540016821995615214271035811447029924609130999149724406993743103005405126353380179439800679397065386441945974790517346299057697697149011453010352696279",
+      "depths": [
+        3,
+        7,
+        13,
+        23,
+        40,
+        68,
+        115,
+        193,
+        323,
+        540,
+        902,
+        1505
+      ],
+      "changed_from_previous": true
+    }
+  ],
+  "periodic_quantifiers": [
+    {
+      "cut": 4,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 17,
+      "changed_peeling": 1,
+      "changed_private": 1,
+      "blocks": 2
+    },
+    {
+      "cut": 8,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 257,
+      "changed_peeling": 4,
+      "changed_private": 4,
+      "blocks": 4
+    },
+    {
+      "cut": 12,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 4097,
+      "changed_peeling": 6,
+      "changed_private": 6,
+      "blocks": 6
+    },
+    {
+      "cut": 16,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 65537,
+      "changed_peeling": 8,
+      "changed_private": 7,
+      "blocks": 8
+    },
+    {
+      "cut": 20,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 1048577,
+      "changed_peeling": 10,
+      "changed_private": 10,
+      "blocks": 10
+    },
+    {
+      "cut": 24,
+      "fixed_source": 1,
+      "fixed_peeling": 0,
+      "changed_source": 16777217,
+      "changed_peeling": 12,
+      "changed_private": 12,
+      "blocks": 12
+    }
+  ],
+  "private_drops": [
+    {
+      "before": {
+        "J": 8,
+        "cut": 26,
+        "U": 7,
+        "P": 7
+      },
+      "after": {
+        "J": 9,
+        "cut": 30,
+        "U": 6,
+        "P": 6
+      },
+      "inserted_mark": 21
+    },
+    {
+      "before": {
+        "J": 14,
+        "cut": 47,
+        "U": 10,
+        "P": 11
+      },
+      "after": {
+        "J": 15,
+        "cut": 48,
+        "U": 9,
+        "P": 9
+      },
+      "inserted_mark": 1155
+    },
+    {
+      "before": {
+        "J": 20,
+        "cut": 56,
+        "U": 13,
+        "P": 13
+      },
+      "after": {
+        "J": 21,
+        "cut": 58,
+        "U": 12,
+        "P": 12
+      },
+      "inserted_mark": 31
+    },
+    {
+      "before": {
+        "J": 23,
+        "cut": 63,
+        "U": 13,
+        "P": 13
+      },
+      "after": {
+        "J": 24,
+        "cut": 64,
+        "U": 12,
+        "P": 12
+      },
+      "inserted_mark": 41
+    }
+  ],
+  "hankel": {
+    "sizes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "identity": true
+  },
+  "countermodels": {
+    "product": [
+      {
+        "r": 1,
+        "terms": 2,
+        "incidence": 1
+      },
+      {
+        "r": 2,
+        "terms": 4,
+        "incidence": 2
+      },
+      {
+        "r": 3,
+        "terms": 8,
+        "incidence": 4
+      },
+      {
+        "r": 4,
+        "terms": 16,
+        "incidence": 8
+      },
+      {
+        "r": 5,
+        "terms": 32,
+        "incidence": 16
+      },
+      {
+        "r": 6,
+        "terms": 64,
+        "incidence": 32
+      },
+      {
+        "r": 7,
+        "terms": 128,
+        "incidence": 64
+      },
+      {
+        "r": 8,
+        "terms": 256,
+        "incidence": 128
+      }
+    ],
+    "bounded_tail_unbounded_mass_pairs": [
+      {
+        "r": 1,
+        "heads": 2,
+        "second": 2,
+        "fourth": 6,
+        "core_size": 2,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 2,
+        "heads": 4,
+        "second": 4,
+        "fourth": 28,
+        "core_size": 4,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 3,
+        "heads": 6,
+        "second": 6,
+        "fourth": 66,
+        "core_size": 6,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 4,
+        "heads": 8,
+        "second": 8,
+        "fourth": 120,
+        "core_size": 8,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 5,
+        "heads": 10,
+        "second": 10,
+        "fourth": 190,
+        "core_size": 10,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 6,
+        "heads": 12,
+        "second": 12,
+        "fourth": 276,
+        "core_size": 12,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 7,
+        "heads": 14,
+        "second": 14,
+        "fourth": 378,
+        "core_size": 14,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      },
+      {
+        "r": 8,
+        "heads": 16,
+        "second": 16,
+        "fourth": 496,
+        "core_size": 16,
+        "peel": 0,
+        "slice_degree": 2,
+        "top_blocks": 1
+      }
+    ],
+    "coprime_chunk_marks": [
+      5,
+      7,
+      25,
+      49,
+      11,
+      13,
+      121,
+      169,
+      17,
+      19,
+      289,
+      361,
+      23,
+      29,
+      529,
+      841
+    ]
+  },
+  "pd_and_tolls": {
+    "lag_two_depths": 201,
+    "lag_three_pairs": 1681,
+    "pd_transitions": 45,
+    "witnesses": [
+      {
+        "source": 2386,
+        "r": 3,
+        "q": 12,
+        "d": 7,
+        "j": 6,
+        "e": 1,
+        "g": 1,
+        "next_depth": 2,
+        "score_loss": 3,
+        "odd_part": 7,
+        "next_odd_part": 957
+      },
+      {
+        "source": 2386,
+        "r": 27,
+        "q": 36,
+        "d": 8,
+        "j": 7,
+        "e": 1,
+        "g": 0,
+        "next_depth": 1,
+        "score_loss": 4,
+        "odd_part": 3,
+        "next_odd_part": 4921
+      }
+    ]
+  },
+  "controls": [
+    {
+      "source": 1,
+      "a": 3,
+      "c": 1,
+      "period": 2,
+      "energies": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "source": 5,
+      "a": 3,
+      "c": -1,
+      "period": 3,
+      "energies": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "source": 17,
+      "a": 3,
+      "c": -1,
+      "period": 11,
+      "energies": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "source": 13,
+      "a": 5,
+      "c": 1,
+      "period": 7,
+      "energies": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "source": 17,
+      "a": 5,
+      "c": 1,
+      "period": 7,
+      "energies": [
+        16,
+        16,
+        16
+      ]
+    }
+  ]
+}

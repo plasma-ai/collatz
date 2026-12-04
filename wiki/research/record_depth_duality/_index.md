@@ -7,12 +7,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T13:35:37Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/record_depth_duality
 
 [[research/_index|..]]
+
+[[research/record_depth_duality/annular_cycles/_index|annular_cycles/]]: Native annular induction, failed carry relaxations and spatial compatibility of ordered cycle gaps.
+
+[[research/record_depth_duality/ascent_chains|ascent_chains]]: Exact ordered record excursions, a top-half start normalization and the unpriced cumulative endpoint charge.
 
 [[research/record_depth_duality/band_state|band_state]]: Full endpoint-preserving crossing state, harmonic denominator clearing,
 and exact failures of per-crossing, per-excursion and lane-only charges.
@@ -22,11 +26,18 @@ and exact failures of per-crossing, per-excursion and lane-only charges.
 [[research/record_depth_duality/escaping_images/_index|escaping_images/]]: Open boundedness routes through escaping images, signed dyadic deficits or cofinal cutoff windows, with matching FAST and exact native barriers.
 
 [[research/record_depth_duality/evidence/_index|evidence/]]: Exact finite checks for native languages, odd-count and mechanical
-windows, full guarded maps, gap autocorrelation, and pole resets.
+windows, guarded maps, return exclusions, native annular reductions,
+spatial gap controls and real-shadow counterexamples.
 
 [[research/record_depth_duality/fast|fast]]: The coefficient-three record-rate gap: parity tails do not control
 one fixed start, and local residue or rational-pole drift potentials
 encounter explicit native reset families.
+
+[[research/record_depth_duality/fast_shadow|fast_shadow]]: Every divergent orbit has one finite real shadow; quantitative tails and an all-time approximation floor leave the original-integer FAST exclusion open.
+
+[[research/record_depth_duality/finite_shadows|finite_shadows]]: Finite suffix-minimum shadows repair the analytic selection step in
+FAST, while a symbolic record-rate example and the varying terminal
+source leave the arithmetic exclusion open.
 
 [[research/record_depth_duality/fixed_blocks|fixed_blocks]]: Fixed-count forward blocks distinguish endpoint depth from lifetime. Exact interval overlap and native restricted-pole resets expose two failed FAST suppliers.
 
@@ -45,7 +56,28 @@ zero-growth plateaus and the remaining renormalization inequality.
 language guards and the weighted suffix-language rate. The missing
 least-residue estimate remains separate from density.
 
+[[research/record_depth_duality/return_spacing|return_spacing]]: Same-future return counts, finite exclusions, exact-return cancellation and the unresolved weighted visit estimate.
+
+[[research/record_depth_duality/shadow_repairs|shadow_repairs]]: Fixed-shadow good times under pointwise growth, native divisibility for expanding powers, and the open signed-defect extension to arbitrary FAST words.
+
 ***
+
+The [[research/record_depth_duality/annular_cycles/correction_memory|finite-memory and signed-defect construction]]
+proves boundedness only when one fixed finite phase rule controls a native
+integer trajectory's corrections (L7974). The five-state policy of L7975
+has arbitrarily long finite positive lifts with no quotient shadow but
+no infinite positive integer lift. The
+[[research/record_depth_duality/annular_cycles/source_descent|source-descent analysis]]
+retains shortened rank certificates and the failed quotient repairs.
+The open cumulative defect estimate remains separate from wide-path
+coverage and the [[research/record_depth_duality/fast_shadow|single-shadow FAST exclusion]].
+L6000 already excludes the divergent-reciprocal-sum alternative on every
+divergent orbit. The
+[[research/record_depth_duality/annular_cycles/digit_graphs|exact native two-endpoint graph]]
+retains one shared integer parameter; independent marginal-density
+multiplication cannot price its last source. The
+[[research/record_depth_duality/shadow_repairs|fixed-shadow and imperfect-repetition repairs]]
+preserve the separate original-integer FAST obligation.
 
 The target is that every positive integer shortcut Collatz orbit is bounded.
 The frame is record-time duality: the entire past of a new record is one
@@ -107,6 +139,11 @@ classes is equivalent to boundedness. A depth bound $D(y)\le g(y)$
 at sufficiently large divergent endpoints excludes the first class.
 The eventual cutoff and the liminf definition of FAST above are distinct;
 the latter is a sufficient stronger exclusion at $g(y)=C\log_2 y$.
+For unbounded orbits the union over C of eventual logarithmic record
+bounds is exactly positive lower exponential rate of the running maximum:
+consecutive records satisfy R'<=(3R+1)/2, so the bound transfers across
+each interval between records. The complementary class has lower rate
+zero. This normalization does not discharge either required estimate.
 
 ## What the depth argument holds
 
@@ -167,7 +204,7 @@ leave this supplier live. No coverage theorem for all wide paths follows.
 ## What the rate argument lacks
 
 The [[research/record_depth_duality/fast|FAST calculation]] identifies the
-coefficient-three distinction: positive record rate requires an odd density
+coefficient-three distinction: positive record rate requires, at record times, an odd density
 strictly above $1/\log_2 3>1/2$, whereas coefficient five has
 $1/\log_2 5<1/2$. The binomial rarity over a full parity period does
 not imply extinction at one fixed starting integer.
@@ -190,11 +227,72 @@ that expanding family still permits the native resets proved in
 Neither repair supplies the original-integer FAST input.
 
 The [[research/record_depth_duality/gap_returns|gap-return continuation]]
-proves the bounded case through L7959 and gives L7960's conditional
-visit-count bound. The open no-$AA$ cycle exclusion L7963 would give
-qualitative positive-gap termination, still short of logarithmic survival.
-L7961 rules out substituting arbitrary bounded-height drivers for critical
-mechanical ones. Neither result closes the all-wide coverage gap.
+records L7959's bounded-cocycle argument at author standing and gives
+L7960's conditional visit-count bound. The finite-fibre, continuous-rank
+and circle-jump steps of L7959 remain provisional and need independent
+scrutiny before wider reliance. L7961 rules out substituting arbitrary
+bounded-height drivers for critical mechanical ones.
+
+The [[research/record_depth_duality/return_spacing|return-spacing analysis]]
+gives the finite exclusions
+[[theory/models_computation/L7964_critical_return_exclusions/_index|L7964]]:
+critical fixed returns below period 14936 are excluded above three, as
+are primitive critical-square periodic points below period 190537.
+The open square supplier
+[[theory/models_computation/L7967_critical_square_gap_cycles/_index|L7967]]
+is narrower than the no-$AA$ language of L7963; no logical strictness
+relative to the full target is claimed.
+
+For primitive nonconstant circularly balanced words of period greater than one,
+[[theory/models_computation/L7965_balanced_gap_annular_reduction/_index|L7965]]
+places every integer cycle in a prescribed annulus and gives two exact
+induced maps, retaining every native residue guard. The one-letter $B$
+fixed point at 1 is separate. The
+[[research/record_depth_duality/annular_cycles/_index|annular continuation]]
+is equivalent to the corresponding native annular cycle problem; acyclicity
+of every annulus is only a sufficient strengthening of L7967. These
+finite order arguments do not consume L7959. The
+[[research/record_depth_duality/annular_cycles/anchored_windows|signed-cut supplier]]
+requires only termination from each cycle's own minimum. L7968 gives
+exact exceptional source windows and complete finite cut agreement,
+but their all-scale exclusion remains open. L7969 shows why even
+coherent pair differences cannot give a size-independent lifetime.
+The tested replacement is
+[[research/record_depth_duality/annular_cycles/characteristic_composition|composition of full native relations at the characteristic phase]],
+retaining relative cycles and zero lifts.
+[[theory/models_computation/L7971_characteristic_relative_return_exclusion/_index|Complete cyclic carry kernels]]
+exclude relative triple returns at every diameter for four fixed
+characteristic blocks, including all periodic powers of three blocks.
+The [[research/record_depth_duality/annular_cycles/carry_kernels|open-endpoint transfer]]
+retains the boundary defect left by changing blocks. Its cumulative
+bound, quantitative survival, all-wide coverage, logarithmic
+depth and FAST remain open.
+
+The [[research/record_depth_duality/ascent_chains|record-chain analysis]]
+shows why a maximal-depth path can start in its endpoint's top half while
+still making arbitrarily many record excursions. A separate FAST repair
+is refuted by
+[[theory/models_computation/L7966_global_growth_bounded_shadow/_index|L7966]]:
+global exponential prefix growth does not force a bounded real shadow.
+That symbolic counterexample does not select one infinite integer orbit.
+[[theory/models_computation/L7970_finite_shadow_good_times/_index|L7970]]
+repairs the analytic selection step with linearly many bounded finite
+shadows. The
+[[research/record_depth_duality/finite_shadows|finite-shadow continuation]]
+keeps their terminal-dependent source parameter explicit; it gives
+no original-integer FAST exclusion.
+
+The [[theory/models_computation/L7972_native_a_return_maps/_index|exact A-return reduction]]
+replaces branching pair endpoints by two deterministic partial maps with
+true phase. Their full triple masks retain shared-base compatibility.
+The [[research/record_depth_duality/annular_cycles/return_rank|finite rank-loss repair]]
+uses a published first-return theorem to prove a bounded-path statement
+already recorded in L7959, with an explicit but weak recurrence bound.
+The missing arithmetic rate still permits unrestricted escape. The
+[[theory/models_computation/L7973_local_return_potential_obstruction/_index|local potential obstruction]]
+explains why log size, two valuations and bounded memory do not price
+that rate. These are restricted suppliers; neither original-endpoint
+coverage nor the independent coefficient-three FAST gap is resolved.
 
 ## Standing and evidence
 

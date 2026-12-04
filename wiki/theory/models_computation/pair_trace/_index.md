@@ -4,7 +4,7 @@ desc: "Positive integer witnesses and scoped obstructions for adjacent odd-count
 tags: []
 sources: []
 created: 2026-10-24T14:56:03Z
-updated: 2026-10-28T21:47:53Z
+updated: 2026-12-04T03:10:46Z
 ---
 
 # theory/models_computation/pair_trace
@@ -84,6 +84,36 @@ updated: 2026-10-28T21:47:53Z
 [[theory/models_computation/pair_trace/L10707_mandatory_even_window_bank/_index|L10707_mandatory_even_window_bank/]]: Bounded endpoint corrections from mandatory even inputs give nonnegative time banks on explicit fixed-cut regions.
 
 [[theory/models_computation/pair_trace/L10708_generalized_z_block_embedding/_index|L10708_generalized_z_block_embedding/]]: Generalized Z-number bands for 9/8 and 2187/2048 embed into two positive shortcut block families.
+
+[[theory/models_computation/pair_trace/L10709_least_finite_center_ties/_index|L10709_least_finite_center_ties/]]: Conditional least-center reduction to finitely many divergent ties, all outside every finite endpoint-window bank.
+
+[[theory/models_computation/pair_trace/L10710_source_priced_growing_repetitions/_index|L10710_source_priced_growing_repetitions/]]: An original-source bound on growing repeated words excludes Thue–Morse switching in three shortcut block families.
+
+[[theory/models_computation/pair_trace/L10711_local_slack_feature_obstruction/_index|L10711_local_slack_feature_obstruction/]]: A positive ordinary source defeats every finite homogeneous potential using odd-run depth, fixed ternary residue and exact slack.
+
+[[theory/models_computation/pair_trace/L10712_shifted_morphic_thue_exclusion/_index|L10712_shifted_morphic_thue_exclusion/]]: Positive carry histories exclude every fixed shifted Thue–Morse tape when Q squared exceeds P.
+
+[[theory/models_computation/pair_trace/L10713_framed_hankel_recurrence/_index|L10713_framed_hankel_recurrence/]]: Consecutive zero Hankel determinants give a proper recurrence on an explicit inner frame.
+
+[[theory/models_computation/pair_trace/L10714_phase_weighted_quotient_transport/_index|L10714_phase_weighted_quotient_transport/]]: Actual parity phases give exact divisibility and charged integer-kernel quotient updates.
+
+[[theory/models_computation/pair_trace/L10715_positive_ordered_source_cone/_index|L10715_positive_ordered_source_cone/]]: Positive ordered phase rows attain a bounded real center; their primitive arithmetic price remains open.
+
+[[theory/models_computation/pair_trace/L10716_localized_source_saturation/_index|L10716_localized_source_saturation/]]: Two sharp source forms generate the full congruence lattice over rationals with odd denominator.
+
+[[theory/models_computation/pair_trace/L10717_native_near_unit_certificates/_index|L10717_native_near_unit_certificates/]]: Under infinite native realization, positive ordered rows reach the unit floor below the center and approach price one from above.
+
+[[theory/models_computation/pair_trace/L10718_periodic_pole_content/_index|L10718_periodic_pole_content/]]: Complete source content for a single native periodic pole is exactly paid by backward carry agreement.
+
+[[theory/models_computation/pair_trace/L10719_periodic_approximant_plane_criterion/_index|L10719_periodic_approximant_plane_criterion/]]: A complete two-place determinant bound and connected rational planes give an elementary conditional exclusion criterion.
+
+[[theory/models_computation/pair_trace/L10720_fixed_source_plane_transitions/_index|L10720_fixed_source_plane_transitions/]]: Primitive planes retain a finite original-source cutoff and an integer payment at each one-point transition.
+
+[[theory/models_computation/pair_trace/L10721_native_prefix_plane_transport/_index|L10721_native_prefix_plane_transport/]]: Native prefix planes equal periodic-source certificates with exact backward content, forward departure phase and switch transport.
+
+[[theory/models_computation/pair_trace/L10722_native_phase_confinement/_index|L10722_native_phase_confinement/]]: A narrow phase band has a source-dependent duration bound on one positive integral native history.
+
+[[theory/models_computation/pair_trace/L10723_sparse_gap_source_exchange/_index|L10723_sparse_gap_source_exchange/]]: Adjacent sparse-gap exchanges retain a nonzero integer source lift and a terminal debit that can cross a fixed cut without an exit.
 
 [[theory/models_computation/pair_trace/L1400_finite_pole_budget/_index|L1400_finite_pole_budget/]]: Positive integer shadows exclude a uniform linear-time discrepancy bound paid by a budget small away from finitely many negative anchors.
 
@@ -184,6 +214,96 @@ updated: 2026-10-28T21:47:53Z
 [[theory/models_computation/pair_trace/L6036_projective_head_transport/_index|L6036_projective_head_transport/]]: Projective head costs transport exactly across original endpoints and converge uniformly on gaining heads; bounded cost still permits an infinite unit inverse ray.
 
 [[theory/models_computation/pair_trace/L6037_dense_relaxed_tightness/_index|L6037_dense_relaxed_tightness/]]: A periodic binary backbone with genuine even steps has a positive-measure all-head no-gain set in an independent ternary model, including unit original coordinates.
+
+[[theory/models_computation/pair_trace/L6038_dense_word_geodesics/_index|L6038_dense_word_geodesics/]]: Variable blocks with at least two odd symbols between even symbols admit no shorter guarded low-count head; their exact discrepancy boundary retains higher incoming conductors.
+
+[[theory/models_computation/pair_trace/L6039_variable_dense_relaxed_tightness/_index|L6039_variable_dense_relaxed_tightness/]]: One ternary set of conditional measure at least 3/16 is tight for every variable dense word and every incoming count; fixed ternary integers three and seven also work but fail forward integer parity.
+
+[[theory/models_computation/pair_trace/L6040_dense_boundary_joins/_index|L6040_dense_boundary_joins/]]: Two full-conductor unequal-count families join dense positive-integer prefixes from smaller sources; a complete source pool refutes universal coverage by doubled boundaries.
+
+[[theory/models_computation/pair_trace/L6041_terminal_digit_cutoff/_index|L6041_terminal_digit_cutoff/]]: The ternary digit length of a bounded physical source does not bound the excess odd count of an existing gaining head, even at the natural terminal lift.
+
+[[theory/models_computation/pair_trace/L6042_geometric_word_tightness/_index|L6042_geometric_word_tightness/]]: Geometric clock growth alone does not leave a positive-measure fully guarded relaxed tight set: the prefix 111100 forces a same-count gain for every ternary coordinate.
+
+[[theory/models_computation/pair_trace/L6043_ladder_entry_ledger/_index|L6043_ladder_entry_ledger/]]: Every entry to a nonperiodic odd-source orbit is a spine or a 4x+1 ladder rung, with exact relative clocks; finite completion makes reciprocal clocks summable.
+
+[[theory/models_computation/pair_trace/L6044_conditioned_rung_hazard/_index|L6044_conditioned_rung_hazard/]]: Uniform inverse-square rung hazards fail even after prior survival: dense words can release a fixed positive ternary class at arbitrarily large clocks.
+
+[[theory/models_computation/pair_trace/L6045_integer_conditioning_bound/_index|L6045_integer_conditioning_bound/]]: Actual positive sources give summable conditional excess-count bounds and ternary density one at an attained incoming envelope.
+
+[[theory/models_computation/pair_trace/L6046_negative_boundary_offset/_index|L6046_negative_boundary_offset/]]: A fully tight actual prefix has the negative boundary 4n-1; retaining it gives a restricted unequal-count early-head family.
+
+[[theory/models_computation/pair_trace/L6047_dense_forward_coherence/_index|L6047_dense_forward_coherence/]]: Aperiodic words built from 110 and 1110 can have integer real affine value without the same 2-adic value.
+
+[[theory/models_computation/pair_trace/L6048_guarded_gain_neighborhoods/_index|L6048_guarded_gain_neighborhoods/]]: Actual excess classes never vanish at a unit endpoint, and nearby fully guarded gains coexist with a tight positive integer.
+
+[[theory/models_computation/pair_trace/L6049_residual_run_price/_index|L6049_residual_run_price/]]: Positive integer source height bounds the price payable by a fixed number of odd runs; one endpoint requires at least fourteen.
+
+[[theory/models_computation/pair_trace/L6050_orbit_point_repetition/_index|L6050_orbit_point_repetition/]]: Actual integer residues give forward repetition bounds and full backward prime-power bounds; arbitrary incoming complexity remains unbounded.
+
+[[theory/models_computation/pair_trace/L6051_structured_dense_exclusion/_index|L6051_structured_dense_exclusion/]]: Elementary substitution tilings force increasing repetition margins for two dense coded subshifts.
+
+[[theory/models_computation/pair_trace/L6052_square_defect_irrationality/_index|L6052_square_defect_irrationality/]]: A computable square-defect dense word has bounded repetition margin but an irrational 2-adic realizer, by an explicit classical Padé construction.
+
+[[theory/models_computation/pair_trace/L6053_source_mass_bias/_index|L6053_source_mass_bias/]]: Exact actual-source mass and slack identities retain a strict ternary deficit and the exit-root flux.
+
+[[theory/models_computation/pair_trace/L6054_original_pair_content/_index|L6054_original_pair_content/]]: Two actual original rows have explicit complete coefficient content and nonzero evaluation on a nonperiodic orbit.
+
+[[theory/models_computation/pair_trace/L6055_same_landing_sum_nonvanishing/_index|L6055_same_landing_sum_nonvanishing/]]: A guarded same-landing three-row sum at original 27 is nonzero as a coefficient row and vanishes at that unchanged source.
+
+[[theory/models_computation/pair_trace/L6056_paired_pade_criterion/_index|L6056_paired_pade_criterion/]]: Adjacent canonical approximants prevent simultaneous evaluated vanishing; a simultaneous integer-height estimate remains necessary.
+
+[[theory/models_computation/pair_trace/L6057_computable_bounded_margin/_index|L6057_computable_bounded_margin/]]: A positive-measure closed class of dense words has bounded repetition margin and admits a computable element.
+
+[[theory/models_computation/pair_trace/L6058_original_source_positive_forms/_index|L6058_original_source_positive_forms/]]: Fixed-width positive forms for an unchanged integer source.
+
+[[theory/models_computation/pair_trace/L6059_integral_carry_countermodel/_index|L6059_integral_carry_countermodel/]]: Positive integral carries do not supply the actual-source price.
+
+[[theory/models_computation/pair_trace/L6060_paired_digit_coordinate/_index|L6060_paired_digit_coordinate/]]: Exact paired digits and a conditional rectangular price criterion.
+
+[[theory/models_computation/pair_trace/L6061_constrained_carry_image/_index|L6061_constrained_carry_image/]]: Exact cancellation changes carry images; fixed width eventually has full projective image.
+
+[[theory/models_computation/pair_trace/L6062_integer_cone_price/_index|L6062_integer_cone_price/]]: The exact dominant integer constant at degree twenty for 27 is two or eight.
+
+[[theory/models_computation/pair_trace/L6063_inverse_mass_escape/_index|L6063_inverse_mass_escape/]]: Pointwise inverse-clock decay coexists with escaping completion mass.
+
+[[theory/models_computation/pair_trace/L6064_original_joint_guard/_index|L6064_original_joint_guard/]]: Endpoint ternary guards pull back with only the excess original conductor.
+
+[[theory/models_computation/pair_trace/L6065_joint_integer_cone_hole/_index|L6065_joint_integer_cone_hole/]]: A fixed primitive pair has a rational cone realization at content eight but no integral one.
+
+[[theory/models_computation/pair_trace/L6066_green_source_flux/_index|L6066_green_source_flux/]]: The full integer Green function is finite; its signed source flux and first-exit bounds isolate escaping completion mass.
+
+[[theory/models_computation/pair_trace/L6067_finite_state_dual_obstruction/_index|L6067_finite_state_dual_obstruction/]]: A strict sub-power dual certificate cannot identify integers by fixed logarithmic bins and ternary moduli smaller than their height.
+
+[[theory/models_computation/pair_trace/L6068_haar_mean_transfer/_index|L6068_haar_mean_transfer/]]: Literal transfer of the subcritical ternary Haar Green mean to every positive integer interval fails.
+
+[[theory/models_computation/pair_trace/L6069_changing_label_forest/_index|L6069_changing_label_forest/]]: A backward-complete changing-label forest has an exact minus-map boundary selector; its size price retains the original positive-integer heads.
+
+[[theory/models_computation/pair_trace/L6070_deep_occupation_split/_index|L6070_deep_occupation_split/]]: Summing by odd count pays the shallow entry errors and isolates a positive all-depth occupation sum.
+
+[[theory/models_computation/pair_trace/L6071_one_count_occupation_contraction/_index|L6071_one_count_occupation_contraction/]]: An exact all-length offset law has positive deep one-count increments at s=3/2.
+
+[[theory/models_computation/pair_trace/L6072_finite_source_renewal/_index|L6072_finite_source_renewal/]]: Finite original sources suffice for the occupation consumer; shallow counts and unpropagated wrap entries admit explicit bounds.
+
+[[theory/models_computation/pair_trace/L6073_stopped_source_atlas/_index|L6073_stopped_source_atlas/]]: For a nonrepeating binary GE prefix, all strict incoming-clock gains occur in the complete pre-contraction walks of lower odd sources.
+
+[[theory/models_computation/pair_trace/L6074_guarded_source_shadows/_index|L6074_guarded_source_shadows/]]: Two expanding block languages give smaller actual divergent sources, with full integer guards and exact completion ratios, but neither constructed source joins its original.
+
+[[theory/models_computation/pair_trace/L6075_fixed_affine_shadow_classification/_index|L6075_fixed_affine_shadow_classification/]]: A finite cycle reduction classifies fixed affine copies of the compressed GE language for every common block length.
+
+[[theory/models_computation/pair_trace/L6076_guarded_two_block_trigger/_index|L6076_guarded_two_block_trigger/]]: A 72-symbol two-block cylinder has a literal gain-four joining head, and every pure-110 prehistory has an explicit stronger head.
+
+[[theory/models_computation/pair_trace/L6077_aperiodic_macro_shadows/_index|L6077_aperiodic_macro_shadows/]]: Four fixed affine contractions give actual smaller divergent sources on the aperiodic macro code {110,110101}, with a complete fixed-form extension test.
+
+[[theory/models_computation/pair_trace/L6078_late_shadow_head_barrier/_index|L6078_late_shadow_head_barrier/]]: All incoming lengths with odd count at most the original count fail to normalize four shadows after a specified long mixed prefix.
+
+[[theory/models_computation/pair_trace/L6079_surplus_head_subcylinders/_index|L6079_surplus_head_subcylinders/]]: Unbounded extra odd steps give strict incoming heads into a shadow on selected ternary subcylinders of the long mixed-prefix family.
+
+[[theory/models_computation/pair_trace/L6080_inverse_first_crossing/_index|L6080_inverse_first_crossing/]]: A prefix-free inverse-clock crossing gives a sign-neutral K^-2 residue bound for the three-map and K^-1 for the five-map.
+
+[[theory/models_computation/pair_trace/L6081_finite_source_completion_consumer/_index|L6081_finite_source_completion_consumer/]]: A bounded finite pool of actual donors supplies a completion-minimum contradiction; strict source-minimum separation and a two-donor budget are sufficient inputs.
+
+[[theory/models_computation/pair_trace/L6082_fixed_shadow_prefix_budget/_index|L6082_fixed_shadow_prefix_budget/]]: A fully specified positive integer refutes the fixed quarter-shadow completion budget before first descent.
 
 [[theory/models_computation/pair_trace/L7000_quarter_horizon_reference_decay/_index|L7000_quarter_horizon_reference_decay/]]: Revealing any quarter-horizon prefix preserves exponential decay of the killed fair reference at each fixed original time.
 
@@ -354,6 +474,88 @@ updated: 2026-10-28T21:47:53Z
 [[theory/models_computation/pair_trace/L7823_interval_refund_coercivity/_index|L7823_interval_refund_coercivity/]]: Open coercivity of the complete physical-interval refund recurrence, equivalently an exact fixed-source product test.
 
 [[theory/models_computation/pair_trace/L7824_record_height_reductions/_index|L7824_record_height_reductions/]]: The prescribed record boundary has conditional height consequences without an established strictness separation.
+
+[[theory/models_computation/pair_trace/L7825_ancestor_pinning/_index|L7825_ancestor_pinning/]]: Endpoint pinning retains the same positive integer ancestor and does not prohibit a constructive paid potential.
+
+[[theory/models_computation/pair_trace/L7826_coupled_paid_allocations/_index|L7826_coupled_paid_allocations/]]: Actual nonfree donors yield finite rational paid-source polytopes, exact noncyclic stock aggregation and source-prefix duals.
+
+[[theory/models_computation/pair_trace/L7827_nonfree_refund_repayment/_index|L7827_nonfree_refund_repayment/]]: Nonfree sibling charges and repeated odd-input slack repay at the same original source past maximum.
+
+[[theory/models_computation/pair_trace/L7828_paid_escape_characterization/_index|L7828_paid_escape_characterization/]]: A finite paid escape charge and its untouched original-source tail give a monotone target-equivalent boundary.
+
+[[theory/models_computation/pair_trace/L7829_causal_escape_optimality/_index|L7829_causal_escape_optimality/]]: Causal maximal refunds minimize complete outgoing stock under explicit noncyclic physical-census hypotheses.
+
+[[theory/models_computation/pair_trace/L7830_paid_escape_decay/_index|L7830_paid_escape_decay/]]: The tail-completed paid escape optimum has an open zero-limit obligation equivalent to no divergence.
+
+[[theory/models_computation/pair_trace/L7831_finite_horizon_escape_count/_index|L7831_finite_horizon_escape_count/]]: The first log2(N) shortcut steps admit a parity-martingale escape count with the affine carry retained.
+
+[[theory/models_computation/pair_trace/L7832_averaged_inverse_power_window/_index|L7832_averaged_inverse_power_window/]]: The averaged inverse-power coefficient has critical exponents one and two; its interpretation is strictly averaged.
+
+[[theory/models_computation/pair_trace/L7833_conditional_last_exit_reduction/_index|L7833_conditional_last_exit_reduction/]]: An explicitly assumed integer ancestor thickness plus a smaller escape count rules out divergence; last exits retain the thick atom.
+
+[[theory/models_computation/pair_trace/L7836_positive_birth_price_tail/_index|L7836_positive_birth_price_tail/]]: Positive endpoint birth charges have a uniform inverse-linear tail; fixed complementary prices remain unestimated.
+
+[[theory/models_computation/pair_trace/L7837_quarter_descent_reduced_cost/_index|L7837_quarter_descent_reduced_cost/]]: A complete quarter descent transmits one reduced cost and explicit nonnegative physical-guard corrections.
+
+[[theory/models_computation/pair_trace/L7838_signed_original_birth_boundary/_index|L7838_signed_original_birth_boundary/]]: The complete dual resolves into signed original births with uniform absolute tail at most 69/(64R).
+
+[[theory/models_computation/pair_trace/L7839_negative_complementary_birth/_index|L7839_negative_complementary_birth/]]: Local integer donor certificates force a negative original birth coefficient at an actual complementary optimum.
+
+[[theory/models_computation/pair_trace/L7840_return_power_contraction_failure/_index|L7840_return_power_contraction_failure/]]: Actual first-high-hit return trees defeat every endpoint power in the averaged exponent window and fixed loss per return.
+
+[[theory/models_computation/pair_trace/L7841_syracuse_block_norm_obstruction/_index|L7841_syracuse_block_norm_obstruction/]]: The correct Syracuse affine-offset recursion has unrestricted fixed-block Fourier norms approaching one.
+
+[[theory/models_computation/pair_trace/L7842_top_window_ancestor_concentration/_index|L7842_top_window_ancestor_concentration/]]: A divergent fixed integer orbit forces a top-window endpoint with at least N^(21/25) original ancestors, using the stated single-target literature theorem.
+
+[[theory/models_computation/pair_trace/L7843_top_window_moment_consumer/_index|L7843_top_window_moment_consumer/]]: A subcritical top-window ancestor moment, or a sufficient source-conditioned late-incidence moment, rules out divergence.
+
+[[theory/models_computation/pair_trace/L7844_inverse_block_early_moment/_index|L7844_inverse_block_early_moment/]]: A complete depth-12 inverse congruence census yields a 2^(8t/15) multiplicity bound and a subcritical logarithmic-horizon second moment.
+
+[[theory/models_computation/pair_trace/L7845_first_exit_pair_activation_bank/_index|L7845_first_exit_pair_activation_bank/]]: Growing first-exit components give exact original-pair birth and absorption charges; a finite weighted birth bank bounds the second moment.
+
+[[theory/models_computation/pair_trace/L7846_unbounded_first_exit_insertion_charge/_index|L7846_unbounded_first_exit_insertion_charge/]]: An explicit escaping-tree family has unbounded unary insertion charges, defeating every fixed per-insertion root-potential budget.
+
+[[theory/models_computation/pair_trace/L7847_complete_return_trace_certificate/_index|L7847_complete_return_trace_certificate/]]: Complete guarded returns give a rational original-source trace envelope and a buffered paid cut; its zero infimum remains target-equivalent.
+
+[[theory/models_computation/pair_trace/L7848_maximal_run_arithmetic_limits/_index|L7848_maximal_run_arithmetic_limits/]]: Exact maximal runs have finite fixed-word fuel, but convergent families require unbounded return-block counts and defeat two local mixed-word budgets.
+
+[[theory/models_computation/pair_trace/L7849_rate_free_finite_source_escape/_index|L7849_rate_free_finite_source_escape/]]: The original inverse-square finite-cut escape statistic characterizes boundedness without imposing a polynomial excursion rate.
+
+[[theory/models_computation/pair_trace/L9183_changing_center_resonance/_index|L9183_changing_center_resonance/]]: Exact changing-center arithmetic and counterexamples to history deletion.
+
+[[theory/models_computation/pair_trace/L9184_squared_clock_affine_law/_index|L9184_squared_clock_affine_law/]]: The exact squared-clock law and its adjacent-digit entropy obstruction.
+
+[[theory/models_computation/pair_trace/L9185_positive_folded_trace_head/_index|L9185_positive_folded_trace_head/]]: Exact positive folding and a finite head equivalent to no divergent orbit.
+
+[[theory/models_computation/pair_trace/L9186_matched_power_trace_limits/_index|L9186_matched_power_trace_limits/]]: Matched powers preserve the original trace while exposing exact closure failures.
+
+[[theory/models_computation/pair_trace/L9187_fixed_root_conditioning_limit/_index|L9187_fixed_root_conditioning_limit/]]: Fixed-root offsets and original-source Fourier laws cannot be replaced by unconditional mixing.
+
+[[theory/models_computation/pair_trace/L9188_source_exhaustion_balance/_index|L9188_source_exhaustion_balance/]]: Least-source exhaustion has an exponential remainder and summable entry, but aggregate killing remains open.
+
+[[theory/models_computation/pair_trace/L9189_recharge_occupation_comparison/_index|L9189_recharge_occupation_comparison/]]: Single-branch recharges occur at every valuation switch and have the same finiteness as weighted occupation.
+
+[[theory/models_computation/pair_trace/L9190_cofactor_payment_obstructions/_index|L9190_cofactor_payment_obstructions/]]: Actual guarded families refute determinant-only funding, linear prime escrow and a two-run descent payment.
+
+[[theory/models_computation/pair_trace/L9191_exponential_trace_cycle_bound/_index|L9191_exponential_trace_cycle_bound/]]: An exponential trace rate bounds positive cycle minima; the matched-power rate would prove the whole conjecture.
+
+[[theory/models_computation/pair_trace/L9192_centered_cofactor_balance/_index|L9192_centered_cofactor_balance/]]: Real center-shift errors have a uniformly bounded weighted total; the odd-step cofactor creation remains explicit.
+
+[[theory/models_computation/pair_trace/L9193_prefix_recharge_boundary/_index|L9193_prefix_recharge_boundary/]]: Finite recharge prefixes require an explicit terminal-fuel payment.
+
+[[theory/models_computation/pair_trace/L9194_posterior_credit_obstruction/_index|L9194_posterior_credit_obstruction/]]: Vanishing full-cylinder uncertainty cannot pay the next original-source recharge.
+
+[[theory/models_computation/pair_trace/L9195_integrable_adjoint_certificate/_index|L9195_integrable_adjoint_certificate/]]: A finite-cost strict adjoint account is a rate-free no-divergence certificate.
+
+[[theory/models_computation/pair_trace/L9196_renewal_account_obstructions/_index|L9196_renewal_account_obstructions/]]: Integrable full-run accounts and their fixed positive horizon mixtures fail strict surplus.
+
+[[theory/models_computation/pair_trace/L9197_source_power_account_obstruction/_index|L9197_source_power_account_obstruction/]]: Every source-power waiting account with the displayed finite-cost bound has negative surplus.
+
+[[theory/models_computation/pair_trace/L9198_integrable_green_reconstruction/_index|L9198_integrable_green_reconstruction/]]: Every integrable nonnegative inverse-clock superaccount is exactly the Green account of its defect.
+
+[[theory/models_computation/pair_trace/L9199_matched_power_green_account/_index|L9199_matched_power_green_account/]]: A matched-power Green function gives an unconditional pointwise finite strict superaccount whose original cost is the time sum of the source trace.
+
+[[theory/models_computation/pair_trace/L9200_completion_window_obstruction/_index|L9200_completion_window_obstruction/]]: Least-source exhaustion equals positive endpoint folding; completion slacks have unbounded residue-window occupancy and generally rational normalized shadows.
 
 ***
 

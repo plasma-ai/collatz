@@ -5,7 +5,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-27T12:01:00Z
-updated: 2026-10-27T12:01:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/cyclic_norms/evidence
@@ -68,3 +68,6 @@ against direct enumeration in thirteen small cells and then exhausts
 the two half-lists for (41,65), covering 5,509,980,288 admissible choices.
 These checks test their stated finite claims; none supplies a uniform
 strict cyclic norm estimate or independent proof tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

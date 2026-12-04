@@ -71,7 +71,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-12-01T02:19:48Z
+updated: 2026-12-04T05:27:58Z
 ---
 
 # theory/g1_tower/L13507_plateau_contact_row_lattice
@@ -299,3 +299,21 @@ statements stay open, and either would give the log-depth case.
   `|Q(q)| >= 2 ||Q|| (2q)^n` and
   `a n - (m + 1) h - log2 ||Q|| - log2(m + 1) - 3 i_0 >= 3N`; or a
   family of words on which every such row fails the test.
+- *Reported, not derived here.* The test of clause (c) has a
+  sufficient form with no depth in it. Call a row dominant when its
+  first non-zero coefficient `Q_j` has
+  `|Q_j| >= 2 sum_(i>j) |Q_i| 4^(-(i-j))` and
+  `||Q|| <= 2^(N-2j-2) |Q_j|`. A dominant row passes the test for
+  every real q with `0 < q <= 1/4`. It need not pass for every
+  `q <= 1/4`: for the row `Q = 1` of a word of two letters and
+  `q = -1` the right side of the test is 8. Dominance is sufficient
+  and not necessary: on the word of eight ones `(1 - 2z)^2` passes
+  the test and is not dominant. A second reader judged both
+  sentences in this form.
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/rows_of_high_degree|The page on rows of high degree has the open statement that every word has a dominant row of at most kappa N log2 N bits with kappa below (log2 3)/4, which would give the log-depth case, with the lower bound ceil(N/4) - 2 for that number of bits and exact data]].
+- *Reported, not derived here.* The divisor of clause (e) can also land
+  on `Q(0)`. For coprime `k, l >= 2`, on a word that begins
+  `(0^k 1^l)(0^k 1^(l-1) 0) b`, every integer row of degree at most
+  `k + l` and contact at least `2 (k + l) + 1` has `Q(0)` divisible by
+  `(2^(kl) - 1)/((2^k - 1)(2^l - 1))`.
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth has the argument, which no second reader has read]].

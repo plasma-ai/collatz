@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:07:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/adelic/L221_deep_agreement_rigidity/evidence
@@ -23,6 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (full) or `python3 main.py --quick`. Exact
+From the repository root, run `uv run --no-sync python wiki/theory/wall/adelic/L221_deep_agreement_rigidity/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/adelic/L221_deep_agreement_rigidity/evidence/main.py --quick`. Exact
 integer/rational arithmetic only; deterministic; exit 0 = green.
 Measured runtimes: ~0.10 s quick, ~0.10 s full.

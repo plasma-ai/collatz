@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-10-22T07:21:04Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 Package-relative code paths in this historical grade resolve under `../assets/verification_2026_10_20/`. References to unchanged deliveries describe the original frozen delivery; the public editorial changes are enumerated in the [filing account](../assets/verification_2026_10_20/../../verify/_index.md).
@@ -24,9 +24,9 @@ reproducibility without changing the mathematical subject. The custody finding
 and its effect are specified below.
 
 **Subject and eligibility.** Examination date: **2026-10-20 UTC**.
-Independent grader: surveyor, gpt-6-astra, in a fresh sealed
+Independent grader: gpt-6-astra, in a fresh sealed
 context, distinct from the author, reviewer and packet preparer. The reviewer
-was a separate surveyor using the same disclosed model. The project's
+was separate and used the same disclosed model. The project's
 mathematics is credited to Plasma AI. This is a contract grade, not a second
 review cycle, a repair of the theorem, or a tier assertion.
 

@@ -29,7 +29,7 @@ tier: 0
 lean: Collatz.L8973.claim
 depends_on: [L8972, L13350, L529]
 created: 2026-10-28T00:00:00Z
-updated: 2026-11-23T16:45:28Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L8973_calendar_window_green_consumer
@@ -66,3 +66,8 @@ The finite checks establish neither an infinite source-band bound nor an indepen
 ## Roadmap
 
 The stated conditional or structural result is established at author scope. The linked research sketch retains the unresolved full-source estimate.
+
+- [ ] The statement's sentence "Every fixed finite core has uniformly bounded
+  mass and a uniformly bounded positive part of its flux defect" does not
+  define "core". The proof reads it as the set of x<N0 for a cutoff N0. A
+  definition of the term in the statement would close this.

@@ -1,11 +1,11 @@
 ---
 name: research/models_computation/native_offset_descent/closed_decoders/transient_states
 title: "Transient cut states and the remaining ordinary-source selector"
-desc: "Compatible unbounded decoder families, exact recurring-state limits and tested gaps in resonant ordinary-source coverage."
+desc: "Compatible unbounded decoder families and exact recurring-state limits, with full A/B coverage supplied by a separate constructor."
 tags: []
 sources: []
 created: 2026-10-28T15:47:34Z
-updated: 2026-10-28T15:47:34Z
+updated: 2026-10-28T22:29:40Z
 ---
 
 # Transient cut states and the remaining ordinary-source selector
@@ -77,16 +77,22 @@ $23/101$ to $265/101$. The correct requirement is that the two fixed
 points correspond under the cut map. An affine identity alone supplies
 neither ordinary-source coverage nor a smaller complete maximum.
 
-## The actual uncovered A/B domain
+## Scope of the restricted A/B dictionaries
+
+[[theory/models_computation/L9703_complete_ab_descent/_index|A separate two-state construction supplies every ordinary A/B source]],
+including resonance, with exact maximum $(71M-200)/81<M$. The
+restrictions below describe the older dictionaries themselves, not an
+uncovered domain of the combined construction.
 
 The [[research/models_computation/native_offset_descent/closed_decoders/delayed_limits|prime-eleven repair]]
 $H_{11}=(534/11)w-5$ gives a complete ordinary descent whenever
 $11\mid w$. Closure forces this condition if $11\nmid D$.
 For u copies of A and v copies of B,
 $11\mid D$ exactly when $u-v\equiv0\pmod{10}$.
-The uncovered ordinary case therefore requires that resonance and w
-an eleven-adic unit at every cut, as well as failure of the currently
-certified compatible parses. In fact ordinary A/B closure forces $u>10v$
+A source outside this prime-eleven map and the restricted compatible
+parses would require that resonance and w an eleven-adic unit at every
+cut. L9703 does not require either residue restriction.
+In fact ordinary A/B closure forces $u>10v$
 by the multiplier estimate on the linked page, not merely $u>v$.
 
 The word AABABAB is a rotation of $(BA)^2BA^2$, already covered by
@@ -178,13 +184,15 @@ At $j=5,6,7,8$ the count difference is $(7,11)$, and at $j=15,16$
 it is $(60,95)$; neither equals $(2t,3t)$. Every other tested j
 enters the signed fixed point one. There is no all-j assertion.
 
-The next useful input is a different B-containing exit returning from
-the transient ladder to a compatible state, with exact counts and
-every production bounded. The finite successful H/K bridges establish
-that transient offsets can work; the failed pure-A return and middle-gap
-tests delimit this repair rather than refuting every transient construction.
-Splicing the incompatible scale cores 17 and 23 or counting more rational
-trajectories does not supply the missing input.
+A different B-containing exit could enlarge this particular family,
+but a forced K placement at an A-run of length at least three ending at
+the greatest source cut already exceeds the whole source height. The
+[[research/models_computation/native_offset_descent/closed_decoders/ordinary_constructors/limits|exact ladder calculation]]
+states this placement hypothesis; it does not refute every source-dependent
+selector in core 17. The successful H/K bridges establish that transient
+offsets can work. L9703 uses separate A and B recurring states in another
+slope class and supplies full ordinary A/B coverage. Splicing incompatible
+cores or counting rational trajectories alone supplies no such theorem.
 
 ## Standing of the whole sketch and controls
 

@@ -4,8 +4,8 @@ desc: |
   Exact primitive pencils, compatible-bank valuations, q-difference identities, and multiplier and sign controls.
 tags: []
 sources: []
-created: 2026-10-26T12:00:00Z
-updated: 2026-10-26T11:26:24Z
+created: 2026-10-26T11:26:24Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L3335_three_phase_mixed_grid_supplier/evidence

@@ -5,12 +5,18 @@ desc: "Finite-budget propagation, sourceful first carries and paid repair limits
 tags: []
 sources: []
 created: 2026-10-28T06:16:58Z
-updated: 2026-10-28T12:08:07Z
+updated: 2026-10-28T16:48:20Z
 ---
 
 # Integer defects of sourceful binary relations
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/_index|..]]
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/integer_defects/auxiliary_methods|auxiliary_methods]]: Complete height and rank correct a polynomial exclusion inference; a two-sided skew system and explicit CRT lifts locate the lost fixed-source hypothesis.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/integer_defects/binary_exclusion_gap|binary_exclusion_gap]]: The binary exclusion target stays open; a long actual normal-order gap is priced against the same original source and its positive geometric component.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/integer_defects/binary_scope_and_repetition|binary_scope_and_repetition]]: The necessary binary instance retains its conductor; repetition has a complete source price, while alternating defects do not strengthen the formal-tail window.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/integer_defects/evidence/_index|evidence/]]: Direct literal replay of the fixed sourceful carry, all local repairs, the triple construction, finite source bounds and scope controls.
 

@@ -4,8 +4,8 @@ title: "Exact generated-moment evidence"
 desc: "Rational cyclic laws and finite branch witnesses; separate optional floating diagnostics reproduce larger finite tests."
 tags: []
 sources: []
-created: 2026-10-25T02:30:00Z
-updated: 2026-10-25T02:27:30Z
+created: 2026-10-25T02:27:30Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Exact generated-moment evidence

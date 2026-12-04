@@ -4,7 +4,7 @@ desc: "Exact source and return words, integer transport, signed arc counts, join
 tags: []
 sources: []
 created: 2026-10-27T09:28:50Z
-updated: 2026-10-27T17:47:49Z
+updated: 2026-10-27T23:57:30Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/evidence
@@ -22,8 +22,8 @@ uv run --no-sync python -O wiki/research/g0_cycles/coupled_height_excursions/hei
 ```
 
 The full deterministic check uses Python integers and fractions and the shared
-Checker harness. Runtime is ordinarily seconds; allow a few minutes on a busy
-host. It requires no downloaded material, cached output, external
+Checker harness. Allow several minutes for the full finite enumerations;
+busy-host runtime can be longer. It requires no downloaded material, cached output, external
 process or Lean build, and remains effective under Python optimization.
 
 `assets/controls.json` retains the exact source words, forcings and third
@@ -168,3 +168,146 @@ All legs run from this entry point with explicit Checker calls, including
 under `python -O`. General modular acceptance, coverage of arbitrary U
 return connectors, and the ordinary-unit half-target implication remain
 open. No verification tier is awarded by this computation.
+
+
+## Ordered return envelopes and continuation controls
+
+L2694-L2697 and the corresponding research arguments use two additional
+input files. `assets/return_envelopes.json` contains the four exact paired
+prefixes, the fixed blocks, and the two new compatible returns. It stores
+words, not sampled proof outcomes. `assets/transport_continuation.json`
+contains 24 full forward construction traces, ten sources with seventeen
+complete target words, 135 crossing-classification source words and 25
+empty-cell controls. These are explicit selected sets, not an unbounded
+coverage claim or a probability model.
+
+The entry point runs these additional legs:
+
+- `util/contracting_tail_checks.py` derives every connector coefficient from
+  its affine map, checks the four complete finite remainders and the exact
+  integer base and ratio inequalities for the Rhin tail, and verifies 96
+  independently composed words. It also checks the counterexamples to
+  commutation and decreasing-ratio shortcuts.
+- `util/short_return_checks.py` enumerates the complete first-return paths
+  of length at most six, with both exponents in 1..5, |h|<=6 and |U|<=5000,
+  and checks all 107 returned loops. It independently reconstructs both
+  height-three full-U source counterexamples from their paired words.
+- `util/return_envelope_checks.py` checks the five reset macros, the complete
+  logarithm grid 1<=t<=33620 and all 117 remaining triples. It composes 256
+  actual tails and 2048 exact identities, including 27 full source checks.
+- `util/recomputed_pole_checks.py` derives the B^5C center and its four new
+  coefficients, checks both logarithmic tails and the empty finite
+  remainder, and composes 100 identities and eight positive full-U sources.
+- `util/continuation_checks.py` replays the 24 traces and verifies their
+  final unedited literal half seam. It checks every enumerated reverse
+  edge against the original forward operation on the thirteen native
+  controls; reconstructs all seventeen target cycles and their exact height
+  lifts; corrects the distinction between h and U crossings; and completes
+  all 25 empty-cell joins. The two above-one empty controls are checked
+  against explicit shorter cycles at the same forcing.
+
+All checks use the shared explicit Checker callback and remain active under
+`python -O`. No leg imports disposable discovery code or reads a private
+path. The finite remainders and identities support the mathematical proofs
+on the claim pages; the infinite exclusions additionally consume Rhin's
+published inequality with its stated qualification. No new independent
+verification tier or complete ordinary-source acceptance theorem is claimed.
+
+
+## Ordered cuts and signed bridge inputs
+
+L2698-L2702 have elementary written arguments and the following finite
+interface checks. They consume no logarithmic estimate.
+
+- `assets/cut_controls.json` holds the four long-arc loop counts, eight
+  balanced sample counts, seven small qualified leastness words, and
+  thirty-two additional discovered source words. The list of discovered
+  words is not a completeness claim for their discovery domain.
+- `assets/signed_bridges.json` holds 300 exact source words and their
+  shorter target height words, together with the three finite graph
+  restrictions. These 300 records contain 299 distinct rooted words;
+  the last group repeats one length-82 word. These are mathematical witness inputs, not cached
+  computed values or pass records. The full list is a selected set,
+  not a complete enumeration of the bounded graphs.
+- `util/ordered_reset_checks.py` derives the two balanced macro slopes,
+  checks all reset concatenations through 128 macros and the linear
+  bounds, reconstructs eight positive primitive full-U completions,
+  and checks three ordinary local cylinders that fail physical closure.
+  It also checks four large-width sources and their local context cuts.
+- `util/cut_spacing.py` reconstructs source values in linear time and
+  computes each selected determinant independently from its two arcs.
+  `util/cut_checks.py` checks sixteen native controls, all 135 retained
+  full-U words and 25 empty cells, the seven small controls and the
+  thirty-two additional words. It pins the named cut quotients and
+  M-denominators, every antipodal quotient of the denominator-233
+  counterexample, its shorter target, and the distinct-context example.
+  The first-mismatch and smooth-core bounds are also checked on all
+  six ordinary sign/multiplier cycles.
+- `util/signed_bridge_checks.py` reconstructs all 300 words, every signed
+  graph edge and all declared bounds. It replays every retained target
+  as an unedited literal half seam at the actual reduced forcing.
+  All have context cuts; twelve selected words also undergo the stronger
+  dyadic and mixed-core tests and the complete residue-gap detector.
+- `util/twin_selection_checks.py` checks the twin signed-sum identities
+  on all native sources and exhaustively enumerates the seven named
+  corner, sign-side and endpoint-order counterexample strips.
+
+Every check is called by `main.py` through the explicit Checker callback,
+including under optimization. Inputs never come from scratch or generated
+output. Diagnostics are written under ignored `output/`. The extra legs
+ordinarily take tens of seconds; busy-host runtime can be longer. None of
+these finite tests supplies a universal strict cut, ordinary unit target,
+global leastness, sign separation or finite source coverage.
+
+## Full-phase carries and arbitrary-cut samples
+
+The written argument for L2703 and the exact refutations L2704-L2705
+use the following additional retained inputs and checks:
+
+- `assets/full_phase_controls.json` contains the three exact counterexample
+  words, two shorter actual-forcing cycles, and five balanced F/E sequences
+  with selected arbitrary cuts. It contains inputs, not computed success
+  records. `util/phase_displacement_checks.py` reconstructs all phases,
+  tests every repeated signed-state pair in the two local-cut controls,
+  and checks their minimum real gaps and the nonintegral return centers.
+  It also checks the cyclic coefficient defect and every successful target
+  in the selected small native strips: 6502 targets from the 14 one-switch
+  cases among the 16 native words, retaining only strips of at most 20000
+  legal words for enumeration. Every target avoids both source tracks at
+  every phase. The five balanced completions have the exact large totals
+  and successful cuts stated in full_phase_carries.
+  The helper also reads L1057's retained `evidence/assets/word.json` and
+  checks every unweighted phase-pair core, its large minimum and amplitude
+  using integer arithmetic alone; it does not rerun or consume that
+  claim's stronger weighted-pair proof. The existing continuation helper
+  checks the one-switch property of both size-qualified empty strips.
+- `assets/cut_supplier_sources.json` contains 13230 conductor-source
+  inputs, 2174 trajectory-source inputs and 82 near-critical inputs.
+  Each row gives reduced forcing, ordinary starting phase, period, total,
+  optional dyadic cut pair and mixed cut pair. Integers are decimal
+  strings where needed. `util/supplier_sample_checks.py` reconstructs
+  each primitive closed word, both conductors and every U phase; it
+  recomputes each selected cut from the two complete arcs. It checks the
+  stated size-qualified subsets, all return-restricted and real-spacing
+  counts on the first set, and distinct rotation classes within each set.
+  Overlap between sets is permitted. No discovery-domain completeness is
+  asserted.
+- `assets/target_selection_sources.json` contains 2538 forcing, start,
+  period and total tuples. The same helper verifies full U, changing H,
+  exactly one U sign switch and nontrivial actual-forcing gate for every
+  source. It streams every legal periodic height word and its residue,
+  checking the legal count independently by dynamic programming. The
+  totals are 23781604 legal words, 2407751 accepted words and four empty
+  strips; all empty strips fail minimum>1. The largest strip has at most
+  20000 legal words. These are finite counts, not an existence theorem.
+- The helper also derives an exact cyclic-product minimum bound and
+  enumerates all cycles of primitive period at most 28 at forcings 61
+  and 107. The only results are the two fixed phases 1,61 at forcing 61
+  and the fixed phase 107 at forcing 107. Counting all period-one cycles
+  as fixed is essential; this bounded census supports no claim about
+  longer periods or other forcings.
+
+The source lists retain only exact mathematical inputs. Discovery scripts,
+resource-capped searches and broader experimental census summaries are not
+dependencies of the evidence. The main entry point invokes both new
+helpers under the explicit Checker callback, including with `python -O`.

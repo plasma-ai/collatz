@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T00:00:00Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # Rank rotation in three dyadic bands and its induction boundary
@@ -109,6 +109,15 @@ has height-dependent coefficients. Adjacent intercepts no longer differ
 by the one smooth monomial used in L368. Proving something about these
 decorations could be useful, but stopping at the finite-height subclass
 would leave the program's hardest global link open.
+
+A computation that is not in the repository, and was not rerun here,
+reports that the coprimality conclusion is false on these decorated
+words. Write \(D=2^A-3^K\). Of 1,719,116 words of this class with
+\(K\le12\), 125,565 have \(\gcd(\rho(e),D)>1\) and none has
+\(D\mid\rho(e)\). The first is at \((K,t)=(7,5)\):
+\(e=(2,1,3,1,1,1,3)\), \(D=1909=23\cdot83\),
+\(\rho(e)=6509=23\cdot283\). No second reader has read the computation.
+[[theory/g0_cycles/L368_locked_block_exclusion/_index|L368's Roadmap records the same report beside Proposition S7 of its proof, which is for the rotations of the Christoffel word and is not touched]].
 
 ## The inexpensive global test already fails
 

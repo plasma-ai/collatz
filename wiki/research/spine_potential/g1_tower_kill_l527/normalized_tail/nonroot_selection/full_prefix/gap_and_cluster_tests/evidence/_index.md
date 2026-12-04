@@ -4,7 +4,7 @@ desc: "Portable exact finite tests for gap-aligned contact, canonical directions
 tags: []
 sources: []
 created: 2026-10-28T08:00:00Z
-updated: 2026-10-28T08:00:46Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection/full_prefix/gap_and_cluster_tests/evidence
@@ -74,3 +74,5 @@ L3350's exact arithmetic core. No private path or scratch import is needed.
 The general proofs are on the owning mathematical pages. This program does
 not establish the qualified cluster selector, any asymptotic optimum, a
 cofinal actual-H1 supplier, a contact/reciprocal transfer or L527.
+
+`util/README.md` describes the files in `util/`.

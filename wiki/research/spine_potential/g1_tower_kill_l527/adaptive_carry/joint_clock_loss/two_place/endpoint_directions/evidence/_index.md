@@ -3,8 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_los
 desc: Portable exact replay of primitive endpoint prices, transported directions, correction counterexamples and complete finite convergent covers.
 tags: []
 sources: []
-created: 2026-10-28T11:10:47Z
-updated: 2026-10-28T11:07:20Z
+created: 2026-10-28T11:07:20Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/evidence

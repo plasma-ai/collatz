@@ -8,8 +8,9 @@ desc: |
   ≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
   the constant (1.10), which page 339 says lets part I's n^{n−1} become
   c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Theorem 1 supplies
-  native terminal-carry height bounds. Journal PDF held; claims checked,
-  no proof verified.
+  native terminal-carry height bounds and the rational 2-adic separation
+  used in L10000 and L10004. Journal PDF held; claims checked, no proof
+  verified.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
@@ -216,7 +217,14 @@ with modified heights log 3 and the logarithm of the carry.
 [[../wiki/theory/models_computation/source_elimination/L10367_fixed_odd_count_terminal_finiteness/_index|The fixed-odd-count finiteness theorem]]
 iterates the same specialization for the native changing carry.
 These are explicit statement-level applications, with no independent
-reconstruction of Yu's proof. The following links are bibliographic
+reconstruction of Yu's proof.
+[[../wiki/theory/models_computation/source_elimination/L10000_center_family_shadow_bound/_index|L10000 consumes Theorem 1 for a resonant family of rational centers]],
+and [[../wiki/theory/models_computation/source_elimination/L10004_changing_center_transport/_index|L10004 consumes Theorem 1 for actual changing rational targets]].
+Both use K=Q(ζ_3), the inert prime above 2, n=2, rational unit inputs,
+integer exponents (A,-1), and a nonzero form. They retain every height
+factor and use a bound C(2,2,𝔭)<1.1×10^9 from (1.10); this is
+statement-level consumption, not a verification of the theorem's proof.
+The following links are bibliographic
 or comparative uses:
 [[yu_1998_padic_logarithmic_forms_i/_index|The Yu (1998) card]]
 records part I's page-33 announcement that part II replaces the n^{n−1} of

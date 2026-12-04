@@ -59,7 +59,7 @@ to read, contribute to, and verify the corpus.
   evidence harness, and repository checks behind the `collatz` command; start
   with [tools/README.md](tools/README.md)
 - `tests/` — all Python tooling and repository tests, outside the mathematical
-  corpus
+  corpus; start with [tests/README.md](tests/README.md)
 - `scripts/` — standalone maintenance programs run from the repository root,
   such as the tier-2 carry-forward check; start with
   [scripts/README.md](scripts/README.md)

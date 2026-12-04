@@ -43,7 +43,7 @@ tier: 1
 lean: Collatz.L798.claim
 depends_on: []
 created: 2026-10-20T02:30:00Z
-updated: 2026-11-05T19:35:16Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g2_divergence/L798_complement_splice_modular_selection
@@ -82,8 +82,8 @@ source of its infinite quantifiers.
 the literal construction and every stated consequence, together with the
 direct AC/SM positive-realizer exclusion, on 2026-10-20; its verdict was
 **refutation-failed**. A separate [independent grade](evidence/verify/grade.md)
-passed those exact scopes. The reviewer and grader were distinct
-gpt-6-astra surveyors in fresh contexts, separate from authorship.
+passed those exact scopes. The reviewer and grader were distinct, each
+using gpt-6-astra in a fresh context, separate from authorship.
 The [filing account](evidence/verify/_index.md) retains their exact subjects,
 keepers and custody limitation: the historical assertion that the original
 delivery contained `uv.lock` is rejected, and its exact reconstruction

@@ -41,7 +41,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T23:41:52Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g2_divergence/L13503_fourfold_band_endpoint_count
@@ -271,8 +271,8 @@ orbit inside such a set. So the visits of one orbit to any interval
 have a power saving, with no confinement to bands. That is a bound for
 one orbit, not a count of endpoints over all starts, and its exponent
 is not shown to be below `1/2`. Verger-Gaugry, *Divergent trajectories
-in the 3x + 1 problem and a S-units equation* (arXiv:2611.14569v1, read
-on 2026-11-29), uses an S-unit equation on a hypothetical divergent
+in the 3x + 1 problem and a S-units equation* (arXiv:2611.14569v1),
+uses an S-unit equation on a hypothetical divergent
 trajectory for a conclusion about primes. The published theorem named
 under Standing is the only outside input of the proof; the
 fourth-moment count and Hölder's inequality on a cyclic group are
@@ -305,3 +305,11 @@ verified. Its threshold is not effective, so it gives nothing at any
 explicit size. And the tolerance `eps_0` is about `10^-9`; whether a
 different coding of the schedules gives a tolerance of practical size
 is open.
+
+- [ ] [[research/g2_divergence/band_residence/count_of_l13504_at_width_eight|A research page reports, without deriving it, a lower bound at a shorter clock at width four]]:
+  for arbitrarily large X the band `[X/4, X)` holds at least
+  `X^(0.52224... - o(1))` endpoints of paths of `floor(log3(X/4))`
+  steps that stay in the band. No second reader has read that
+  argument. It does not conflict with this claim, whose clock is
+  longer; section 12 of the proof page has one computed case at the
+  shorter clock.

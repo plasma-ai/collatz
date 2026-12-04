@@ -4,7 +4,7 @@ desc: "Exact finite payment, GE, inverse-word and transport checks with all orig
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T17:05:38Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/paid_excursion/paid_ancestry/evidence
@@ -65,3 +65,6 @@ declared state cap is an error. Analytic statements and uniform
 counterfamilies have their author proofs on L9019-L9023. Passing this
 entry point grants no independent tier and proves neither GAP M,
 GE avoidance nor L529.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

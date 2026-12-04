@@ -11,7 +11,7 @@ depends_on:
 - L3693
 - L10557
 created: 2026-10-29T04:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L10562_proportional_gap_rational_parameter_price
@@ -55,3 +55,9 @@ statement of the proof's section 4 and the scalar escape of its section 5
 cannot be combined by dropping their qualifications.
 [[research/spine_potential/g1_tower_kill_l527/proportional_gap/polynomial_descent|The research sketch]]
 keeps scalar escape and its complete price as a joint open obligation.
+
+- [ ] This page has no Dependency-roles paragraph. `depends_on` lists L3693
+  and L10557, and their roles are labeled only on the proof page: L3693's
+  safe-source identities, exact valuations and complete heights, and L10557's
+  scalar rank and original-source consumer. A Dependency-roles paragraph here
+  with one labeled edge to each would close this.

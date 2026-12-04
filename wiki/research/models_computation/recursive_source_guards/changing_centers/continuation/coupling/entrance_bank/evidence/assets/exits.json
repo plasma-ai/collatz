@@ -1,0 +1,58 @@
+[
+  {
+    "j": 8,
+    "word": "111100000",
+    "e": -3,
+    "g": 37,
+    "source_relation_constant": -11
+  },
+  {
+    "j": 24,
+    "word": "111100001",
+    "e": -5,
+    "g": 234,
+    "source_relation_constant": 8
+  },
+  {
+    "j": 16,
+    "word": "111100010",
+    "e": -3,
+    "g": 52,
+    "source_relation_constant": -26
+  },
+  {
+    "j": 0,
+    "word": "111100011",
+    "e": -5,
+    "g": 279,
+    "source_relation_constant": -37
+  },
+  {
+    "j": 12,
+    "word": "111100100",
+    "e": -3,
+    "g": 42,
+    "source_relation_constant": -16
+  },
+  {
+    "j": 28,
+    "word": "111100101",
+    "e": -5,
+    "g": 249,
+    "source_relation_constant": -7
+  },
+  {
+    "j": 4,
+    "word": "111100110",
+    "e": -3,
+    "g": 67,
+    "source_relation_constant": -41
+  },
+  {
+    "j": 20,
+    "word": "111100111",
+    "e": -5,
+    "g": 324,
+    "source_relation_constant": -82
+  }
+]

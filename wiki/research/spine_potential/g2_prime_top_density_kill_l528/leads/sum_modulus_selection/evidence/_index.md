@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:44:39Z
-updated: 2026-10-20T01:44:39Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/evidence
@@ -25,3 +25,5 @@ wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_s
 from the repository root (`--quick` stops at `r* <= 24`). Both modes take a
 few seconds. python-flint proposes the reduced bases; membership, rank and
 covolume are certified in exact integer arithmetic.
+
+`assets/README.md` describes the files in `assets/`.

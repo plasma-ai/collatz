@@ -4,8 +4,8 @@ desc: |
   Exact finite checks of paired and complementary Thue sources, original-bank series, and doubling identities.
 tags: []
 sources: []
-created: 2026-10-26T16:50:00Z
-updated: 2026-10-26T16:44:47Z
+created: 2026-10-26T16:44:47Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L3342_paired_thue_source_obstruction/evidence

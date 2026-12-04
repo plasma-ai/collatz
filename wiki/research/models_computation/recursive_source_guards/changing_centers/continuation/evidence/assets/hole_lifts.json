@@ -1,0 +1,29 @@
+[
+  {
+    "h": 0,
+    "j": 1560,
+    "A": 195938845203350,
+    "second_actual_exit": 17,
+    "unblocking": 13,
+    "constant": 33095,
+    "source_prefix": "OOOOEEEEOOEEEEOOEO"
+  },
+  {
+    "h": 16,
+    "j": 164423192,
+    "A": 20639096078049450902,
+    "second_actual_exit": 32,
+    "unblocking": 13,
+    "constant": 33095,
+    "source_prefix": "OOOOEEEEOOEEEEOOEEEEEEEEEEEEEEEEO"
+  },
+  {
+    "h": 64,
+    "j": 16011219118393066841624,
+    "A": 2009796086268213035397417458703254,
+    "second_actual_exit": 82,
+    "unblocking": 13,
+    "constant": 33095,
+    "source_prefix": "OOOOEEEEOOEEEEOOEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEO"
+  }
+]

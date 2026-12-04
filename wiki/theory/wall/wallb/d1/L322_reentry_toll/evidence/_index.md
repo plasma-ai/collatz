@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:37Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L322_reentry_toll/evidence
@@ -33,7 +33,8 @@ rungs letter-audited). Exit 0 = green.
 
 ***
 
-Run `python main.py` (full) or `python main.py --quick`; exit 0 with
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L322_reentry_toll/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L322_reentry_toll/evidence/main.py --quick`; exit 0 with
 30 checks in either mode is green. Quick ~0.15 s; full ~0.2 s,
 running the complete 30-member anchor grid (t up to 241), the 27-
 and 18-member jump grids, and the 10^5 shift-exclusion scan (quick

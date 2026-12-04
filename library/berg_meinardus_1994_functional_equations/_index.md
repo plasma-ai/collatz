@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-10-26T06:51:02Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -237,6 +237,13 @@ with their printed ranges of m, Corollary 3, the Remarks (48)–(51) and page
 12's lacunary polynomials). No proof was read for any grade; the proofs of
 Theorems 2–5 and of Lemmas 3, 5 and 6 were passed over. The reference list
 (page 12, eleven items) was read to resolve [1], [2], [7], [8], [10] and [11].
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 2: the print cites Terras as [10]. In the reference list [10] is
+  Meinardus's preprint and Terras is [11], so the intended citation is
+  [11].
 
 **Read status: claims checked** for the map t, its iterates and Conjecture 1
 (page 1); the fixed points, the three cycles and the generalized conjecture

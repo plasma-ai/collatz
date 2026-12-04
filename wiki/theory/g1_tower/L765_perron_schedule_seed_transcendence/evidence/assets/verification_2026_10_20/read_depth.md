@@ -99,7 +99,7 @@ The current operating readings comprised:
 The supplied administrative manifests, access roles, transport maps,
 launch policy and identity records were examined before their corresponding
 inputs were used. Own accepted configuration, steps and charter established
-the current task. Own radio and memory skills were read for the narrow
+the current task. Own operating instructions were read for the narrow
 outbound and continuation procedures. No spawning instruction was used.
 Other seed material was checked for identity without becoming mathematical
 source.

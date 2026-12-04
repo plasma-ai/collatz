@@ -12,7 +12,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-09T17:59:05Z
-updated: 2026-10-07T19:24:43Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Beukers (1981): the generalized Ramanujan–Nagell equation I
@@ -144,6 +144,18 @@ through the unit group of Q(√d) (Lemma 7), not through a 2-adic argument.
 All three concern x² − D = 2^n with a fixed D, so the route's congruence
 shape, powers of 3 near −a modulo 2^k, is a different object; the route
 itself draws that line by saying its statement is unlocated.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 398: the print has "by (8)" followed by `2^{l−2} < 2^{2l}`. The
+  intended right side is `2^{21}`, with the digits 2 and 1.
+- Page 400: the print has `α = (r′, n′ − 2/e)` and `β = (r, n − 2/e)`. The
+  intended reading is `α = (r′, (n′ − 2)/e)` and `β = (r, (n − 2)/e)`.
+- Page 401: the print has `−2^{k+l} − 2^{k+1}`. The intended reading is
+  `−2^{k+l+1} − 2^{k+1}`.
+- Page 402: the print has `2^n = 1 − D ≢ 0 (mod 8)` with an equality sign.
+  The intended reading is the congruence `2^n ≡ 1 − D ≢ 0 (mod 8)`.
 
 **Read status: claims checked.** Lemmas 1–4 (pages 390–392), Theorem 1
 (page 392), Corollaries 1–2 (pages 394–395), Theorem 2 (page 395), Lemmas

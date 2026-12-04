@@ -16,7 +16,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-01T13:50:11Z
+updated: 2026-12-04T04:03:30Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
@@ -66,9 +66,11 @@ this one reaching every scale: *Ordinary two-point correlations of
 multiplicative functions*, OpenAI Math Release preprint, September 24, 2026,
 at <https://github.com/openai/math> under
 `preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026`
--- an unrefereed manuscript for which the corpus holds no card and keeps no
-read record; the statements below were read, unrecorded, on its pages 3-6,
-and no proof is verified. Its
+-- an unrefereed manuscript that the library holds, with its claims checked
+and no proof verified
+([[../library/openai_2026_ordinary_two_point_correlations_multiplicative_functions/_index|the card of the manuscript, which has a page for each of Theorem 1.1 and Theorem 1.2]]);
+the statements below are on its pages 3-6, and those of the two theorems
+agree with the card's pages. Its
 Theorem 1.1 (page 3) claims an absolute `c > 0` such that for fixed integers
 `a_1, a_2 >= 1` and `b_1, b_2 >= 0` with `a_1 b_2 - a_2 b_1 != 0`,
 `|sum_{n <= X} lambda(a_1 n + b_1) lambda(a_2 n + b_2)| <= C X / (log X)^c`
@@ -97,7 +99,8 @@ near-independence are not the ceiling of the published genre, but the input
 it leans on -- the dilation `n -> dn`, which transports the correlation
 between scales and makes the divisor graph -- is exactly the multiplicative
 transport the fence says Collatz orbit data lacks. No import and no standing
-change; a card would be needed before any adaptation is scoped.
+change: the card checks the manuscript's claims and verifies none of its
+proofs.
 
 **What it rests on.** Two in-tree records bear on an adaptation:
 
@@ -151,6 +154,16 @@ them is missing here.
   `x_t mod 3^k` is a function of the letters back to the `k`-th last odd
   step; so with powers of 3 the cost is a correlation between the past and
   the future of the parity word itself.
+
+**One outside argument with the same split.** An unrefereed manuscript
+of the OpenAI mathematics release, on walks with bounded steps through
+the Gaussian primes, runs the budget half on one fixed deterministic
+walk, with no law on the walk, a uniform offset in time and no
+dilation, and takes its cost half from the walk's confinement to a
+sieved set, where at many primes the walk must avoid the class 0. That
+is the split stated above, and it supplies no cost here, since the
+class 0 modulo 3 is the only class a Collatz orbit is known to avoid;
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_surveys_given_start_counts|a survey of that release, which read the manuscript in its main sections and checked no proof, has the comparison]].
 
 This lead asserts the shape match, the frame of L31 and this narrowed
 fence, and nothing more.

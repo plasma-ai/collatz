@@ -25,7 +25,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor
@@ -184,3 +184,10 @@ the letters beyond the bit length can take it is not known. A search
 for a y of the claim is a search for an orbit with at least 16 odd
 terms per bit of which the first `16 b(y)` stay above half the bits;
 the delay records are the natural candidates, and none is close.
+
+*Reported, not derived here.* A statement that asks less and still
+gives L527, `W'(L)`, is on
+[[research/g1_tower/starts_above_floor_l13528/_index|the research page on starts above a floor, under "A weaker statement that still gives L527"]].
+A second reader judged the reduction behind it right. The form
+`W'(L)`, which this claim implies at `L = 16`, was written for that
+page and has had no second reader. Nothing is proved toward it.

@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T17:10:00Z
-updated: 2026-10-27T17:16:24Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # An original-source budget for finitely many expanding phases
@@ -46,6 +46,7 @@ The stated result is complete at author standing. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/variable_gap_returns|source-preserving sketch]] retains the separate original-price,
 actual-occurrence and terminal obligations. Its hardest open supplier is not
 claimed to be strictly weaker than L528.
+[[theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/_index|L13521 (tier 0) states one case of the last clause, the expanding word `110` with the fixed words `10` and `0` between its repeats, at most k of them, and derives it from a theorem on sums of S-units, not from this claim]].
 
 ## How to verify
 

@@ -11,8 +11,8 @@ depends_on:
 - L10554
 - L10555
 - L10557
-created: 2026-10-29T02:00:00Z
-updated: 2026-10-29T01:57:53Z
+created: 2026-10-29T01:57:53Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L10559_proportional_gap_projected_polynomial_lift

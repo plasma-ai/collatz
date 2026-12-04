@@ -4,7 +4,7 @@ desc: "A one-crossing return family with two free loop counts, and an exact ordi
 tags: []
 sources: []
 created: 2026-10-27T17:47:49Z
-updated: 2026-10-27T17:47:49Z
+updated: 2026-10-27T19:48:21Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/integer_transport/two_loop_returns
@@ -102,3 +102,10 @@ no general sign separation.
 local seeds, the symbolic coefficients and the exact finite remainder
 checker. It reconstructs these data from mathematical inputs without
 discovery scripts or cached successful output.
+
+
+The [ordered return envelopes](return_envelopes.md) extend this elimination
+to arbitrary tails under explicit coefficient bounds, four prefixes and
+additional expanding centers. The equations are recomputed for each changed
+connector or center. The coverage gap is a uniform source-dependent bound
+for arbitrary placements, not the already solved two-loop parameter family.

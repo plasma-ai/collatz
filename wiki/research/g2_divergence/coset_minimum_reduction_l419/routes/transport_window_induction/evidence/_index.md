@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T13:47:16Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence
@@ -215,18 +215,11 @@ No randomness, seed, float, logarithm, factorization package, or external
 data table enters a verdict. Modular inverses use exact gcd checks and
 `pow(x,-1,m)`.
 
-From this evidence directory:
+From the repository root:
 
 ```sh
-python main.py --quick
-python main.py --full
-```
-
-From repository root:
-
-```sh
-python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence/main.py --quick
-python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence/main.py --full
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence/main.py --quick
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l419/routes/transport_window_induction/evidence/main.py --full
 ```
 
 ## Ten checks and failure meanings

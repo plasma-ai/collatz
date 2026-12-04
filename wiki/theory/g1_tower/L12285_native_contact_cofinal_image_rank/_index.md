@@ -20,8 +20,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-29T10:03:00Z
-updated: 2026-10-29T09:59:37Z
+created: 2026-10-29T09:59:37Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Cofinal full rank of the native contact image

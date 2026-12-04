@@ -4,7 +4,7 @@ desc: "Exact trace cells, convex-cone certificates, rational counterwords, affin
 tags: []
 sources: []
 created: 2026-10-26T06:06:41Z
-updated: 2026-10-26T06:06:41Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/changing_mass_trace/evidence
@@ -41,3 +41,6 @@ The scope and mathematical bridges are on
 [[research/g0_cycles/changing_mass_trace/_index|whole-target sketch]]. The infinite trace construction
 and unbounded-family theorem rest on their written proofs. This is author
 evidence and does not award an independent tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

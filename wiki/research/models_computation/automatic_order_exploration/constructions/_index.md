@@ -3,12 +3,12 @@ name: research/models_computation/automatic_order_exploration/constructions
 title: "Automatic Collatz orders: construction tests and structural limits"
 desc: |
   Exact checks of finite-centre, bounded-offset, affine and discordance
-  comparisons; local and endpoint-window obstructions; the open gap of
-  a single transitive well-founded automatic relation containing all edges.
+  comparisons; local and endpoint-window obstructions. L9486 excludes a
+  single irreflexive transitive synchronous relation containing all edges.
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:10:52Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # Automatic Collatz orders: construction tests and structural limits
@@ -21,10 +21,13 @@ updated: 2026-10-26T23:10:52Z
 
 No comparison here satisfies every obligation for a Collatz certificate.
 Two structural obstructions and exact counterexamples delimit the tested
-constructions. The obstructions do not exclude all synchronous automatic
-relations. All new arguments and computations are author-recorded.
+constructions. These two obstructions do not exclude all synchronous
+automatic relations.
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486 (tier 0, author-recorded) does exclude every synchronous binary regular relation in numeric alignment that is irreflexive, transitive and contains every edge]],
+so no comparison of this class is a certificate. All new arguments and
+computations are author-recorded.
 
-## Complete conditional sketch and remaining gap
+## Complete conditional sketch and the construction it needs
 
 The target is that every positive integer reaches one under the shortcut
 map \(T(n)=n/2\) for even \(n\), \(T(n)=(3n+1)/2\) for odd \(n\),
@@ -62,11 +65,20 @@ This proves the target conditionally on the certificate and on L5451 at its
 retained author standing. Every value is one ordinary positive integer;
 no sequence of changing finite realizers is substituted for a single orbit.
 
-**Open construction gap.** A single relation passing all four obligations
-is not known here. Existence is sufficient for the target; no converse is
-established. If the conjecture holds, strict reachability for the halted map
-is well founded and contains its edges, but its automaticity is unknown.
-This gap is not asserted to be a strictly weaker keystone.
+**The construction is excluded.** No single relation passes O1, O2 and
+O3: that is the statement of L9486, for a synchronous binary regular
+relation in numeric alignment with zero or end-marker padding, with no
+well-foundedness assumed. So the conditional proof above has no
+instance in this class. If the conjecture holds, strict reachability for
+the halted map is well founded, transitive and contains its edges, so by
+L9486 it is not a synchronous regular relation in numeric alignment.
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430 (tier 0, author-recorded) proves that every relation recognized by a finite synchronous automaton in numeric alignment that contains every halted orbit pair has a cycle through a positive integer not divisible by 3]],
+whether or not it is transitive. What stays open, in the words of
+L9486's card: an escape must change an explicit hypothesis, such as
+synchrony or the requirement that the presented regular relation itself
+be transitive, and by L13430 a synchronous escape that drops
+transitivity must also omit some halted orbit pair. No terminating
+certificate in either larger class is supplied.
 
 **Checking link.** The evidence implements O1--O3 as exact finite
 reachability problems, including canonical-domain and unequal-length guards.
@@ -347,7 +359,8 @@ does not repair a total order's rejected pairs. Arbitrary middle-state
 steering has an unhandled integer-compatibility constraint. Discordance
 gluing and its closure fail on a three-cycle.
 
-What remains unknown is a finite comparison rule handling compositions
-across different parity blocks with transitivity and global well-foundedness.
-None of these first tests supplies such a rule. The conditional whole-proof
-sketch remains open at construction, not at the decidability of its checks.
+By L9486 no synchronous regular comparison rule in numeric alignment
+handles compositions across different parity blocks with irreflexivity
+and transitivity on every edge. None of these first tests supplies such a
+rule, and none can. The conditional whole-proof sketch is closed at
+construction for this class, not at the decidability of its checks.

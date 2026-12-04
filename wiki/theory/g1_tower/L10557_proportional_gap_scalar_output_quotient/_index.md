@@ -16,7 +16,7 @@ depends_on:
 - L10551
 - L10543
 created: 2026-10-29T02:00:00Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L10557_proportional_gap_scalar_output_quotient
@@ -54,3 +54,9 @@ uv run --no-sync python -O wiki/research/spine_potential/g1_tower_kill_l527/prop
 ## Roadmap
 
 The auxiliary statement is proved at author standing. [[research/spine_potential/g1_tower_kill_l527/proportional_gap/scalar_output|The scalar-output sketch]] keeps the remaining shape, actual phase and source-lift obligations separate. The fixed tape and L527 remain open.
+
+- [ ] The proof bounds the normalized shear volume below by "the weighted
+  leftmost determinant in L3699, formula GRAM", and Dependency roles says
+  L3699 supplies that determinant. GRAM is a display of L3699's proof.
+  L3699's statement does not assert it. A clause for the determinant bound in
+  L3699's statement, or a derivation of it here, would close this.

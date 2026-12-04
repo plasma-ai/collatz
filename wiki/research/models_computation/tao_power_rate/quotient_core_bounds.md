@@ -5,7 +5,7 @@ desc: "An exact hypergeometric restart narrows the actual growing-core question;
 tags: []
 sources: []
 created: "2026-10-25T02:00:00Z"
-updated: 2026-10-25T02:14:24Z
+updated: 2026-12-04T03:37:29Z
 ---
 
 # Actual quotient cores and endpoint-preserving restarts
@@ -355,6 +355,20 @@ column argument must exploit the oscillating gauges against the actual
 coefficient rows; smooth weights and column sums alone do not do so.
 Alternatively, the positive kernel needs a bound for its entire compatible
 chain. No new uniform inequality for either operator is established.
+
+A third mechanism for FH_delta is a kernel for the carry across a late
+cut. Take a uniform composition of height h, cut it at the first index j
+with A_j>=h-w, where w=floor(h/4), and compare the joint law of j, A_j,
+the dyadic carry at the cut and the remaining composition with the
+product of its marginals. Its first test is the exact enumeration for
+h<=18. The test was recorded when the route was planned. It is not
+derived or carried out here. The carry is not defined beyond this
+description; in A10 a prefix of height b hands the remainder the
+frequency eta 2^(-b), which is the natural reading with b=A_j.
+Independence of the two sides of the cut is not a premise: after a cut
+the remainder has its remaining height fiber, as the stopped kernel
+above shows. A product law at small h would also say nothing uniform
+in M.
 
 Negation conjugates all coefficients, preserving the 3x-1 control. The
 favorable crossing parameters use log_2(3)<2; base five loses that drift.

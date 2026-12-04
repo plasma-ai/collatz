@@ -4,12 +4,20 @@ desc: Three statements, each equivalent to the absence of a second positive cycl
 tags: []
 sources: []
 created: 2026-12-02T21:13:00Z
-updated: 2026-12-02T21:16:47Z
+updated: 2026-12-04T02:53:16Z
 ---
 
 # research/g0_cycles/second_cycle_density_criteria
 
 [[research/g0_cycles/_index|..]]
+
+[[research/g0_cycles/second_cycle_density_criteria/cycle_word_reports|cycle_word_reports]]: Three reports on the exponent words of positive cycles, none derived
+here. A barrier: on a family of words with no integer cycle, no closed
+path of the digit graph with bounded laps and with labels bounded by a
+multiple of the least numerator carries an interior mark. A bound
+H_C(Y)^3 <= 16 q n^2 on the low odd elements of one least period
+that follow a string of unit exponents. A count of digit vectors by
+residue, which restates L526. Second readers judged the first two.
 
 [[research/g0_cycles/second_cycle_density_criteria/evidence/_index|evidence/]]: Exact checks for the density criteria for a second cycle. The table of the pair kernel on literal pairs, the fair law of the first digits, the prefix of odd steps, the constants, the branch product, a sample of starts at three heights with no flag, and a start on a cycle of a neighbouring map that passes the test.
 
@@ -40,6 +48,9 @@ nothing here has a tier.
 The library card records that its formal statement was checked by a
 local Lean build outside the corpus's Lean tree. The other direction
 uses no outside result.
+
+**Beside this page.**
+[[research/g0_cycles/second_cycle_density_criteria/cycle_word_reports|Three more reports from the same outside work, on the exponent words of cycles, have a page of their own: a barrier for certificates with bounded laps and labels, a bound on a count of low odd elements, and a count of digit vectors that restates L526]].
 
 ## The statement
 

@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-01T02:28:29Z
-updated: 2026-12-01T02:37:04Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/L13519_cycle_repeat_separation
@@ -144,6 +144,14 @@ positions of the word begin with n different words of
 - [[theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520 builds words with `q > 1` whose repeats are shorter than `log2 x_max`]],
   so the property this claim gives to integer cycles does not single
   them out among rational ones.
+- [[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|The section "A repeated context inside a plateau" of the page on amplification and a count has reports that apply this principle to one plateau of a realizer of the logarithmic-depth family]];
+  no second reader has read them.
+- [[research/g0_cycles/binary_circuit_tower/valleys_and_cut_count|A page on the binary circuit tower uses the same subtraction for words in the circuits `110` and `10`]],
+  where two valleys differ by a multiple of `24/q` in the
+  coordinate `(x - 1)/6`; a second reader judged that statement to
+  stand.
+  [[research/g0_cycles/binary_circuit_tower/limits_of_later_methods|Another page of that folder reports rational cycles at coprime n and K on which every pair of cuts passes the test]];
+  no second reader has read that report.
 
 **What must not be concluded.**
 
@@ -153,6 +161,10 @@ positions of the word begin with n different words of
   power, positions one period apart have the same state.
 - **Not a criterion for `q = 1`.** Rational cycles with `q > 1` can have
   `2^(l_rep) < x_max` too; see L13520.
+  Reports, not derived here, of saturated words with `q > 1` that pass
+  further tests (on four phases, on the small prime powers of `Delta`)
+  are in the section "What a proof at saturation must use" of
+  [[research/g0_cycles/integer_root_arithmetic/roots_and_repeats|the research page on roots and repeats]].
 
 **How to verify.** The proof is the four paragraphs above. Rerun the
 evidence from the repository root:

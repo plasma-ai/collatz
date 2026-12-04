@@ -41,7 +41,7 @@ tier: 0
 depends_on:
   - L13496
 created: 2026-12-03T05:50:30Z
-updated: 2026-12-03T05:50:54Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/L13552_low_head_return_count
@@ -128,13 +128,13 @@ with its whole depth.
 - **No cycle is excluded that is known to be open elsewhere.** Clause
   (c) excludes the cycles with $K\ge2^{4400}$ and
   $N(K)\ge K^{24/25}$, whatever their number of runs. It is not shown
-  that a cycle of that class escapes the other claims on file. The
-  working text offers one family of words in the class, with more runs
+  that a cycle of that class escapes the other claims on file. One
+  family of words in the class is reported, with more runs
   than
   [[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510]]
   and
   [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (c3)]]
-  reach; its second reader found that
+  reach; the reading named under Standing found that
   [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (i)]]
   already rules those words out as integer cycles, from their first
   three runs, and proposed a changed family that no one else has read.
@@ -143,13 +143,13 @@ with its whole depth.
   heads exceed $K$ has $N(K)=0$ and is not touched.
 - **Not unconditional.** Clauses (a) to (c) use the published theorem,
   whose proof is not verified in the corpus.
-- **Nothing for rational cycles.** The working text has the same
-  bound for a primitive word with reduced denominator $q$, with a
+- **Nothing for rational cycles.** The same bound is reported
+  for a primitive word with reduced denominator $q$, with a
   factor $q$, and from it a lower bound $q\gg K^{1/100}/(\ln K)^2$ on
   the class of (c). That needs the count of L13496 (a) for the maps
   with $3x+q$, which is not on file. It is not derived here.
-- **Nothing for several runs at once.** The working text has a
-  statement for the elements one of whose next $r$ heads is low, with
+- **Nothing for several runs at once.** A statement is reported
+  for the elements one of whose next $r$ heads is low, with
   no rate, from a theorem on sums of $S$-units. It is not derived
   here.
 
@@ -241,4 +241,11 @@ proof and not instances of the claim.
   theorem on sums of $S$-units checked.
 - [ ] A cycle word in the class of (c) that no other claim on file
   excludes, or a proof that there is none.
+- [ ] A claim for the reported bound $H_C(Y)^3\le16\,q\,n^2$, where
+  $H_C(Y)$ counts odd elements of one least period of a positive
+  rational cycle with reduced denominator $q$, each once. A second
+  reader found the statement false when the count runs over a
+  traversal that is not least, repaired it to one least period, and
+  judged the repaired statement correct:
+  [[research/g0_cycles/second_cycle_density_criteria/cycle_word_reports|the report, its argument, and a family of rational cycles that fails its integer form $H_C(Y)\le4K^{2/3}$ while passing the numerical conditions of this claim]].
 - [ ] Yu's theorem in the library, which removes one logarithm.

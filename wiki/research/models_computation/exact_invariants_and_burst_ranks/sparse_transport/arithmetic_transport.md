@@ -5,14 +5,14 @@ desc: "Complete mixed decoding, full-source admission, all-height increasing-run
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-27T17:43:34Z
+updated: 2026-10-28T03:12:43Z
 ---
 
 # Arithmetic suppliers for exact positive transport
 
 ***
 
-The target is convergence of every positive integer. Exact positive transport retains an atom of mass alpha_n=4/(n+1)^2 on each original in a fixed progression; bounded source reassignment covers every global integer. Restricted arithmetic suppliers control parts of the occupation. The full positive exit measure remains unestimated. All results below are author-recorded at tier 0.
+The target is convergence of every positive integer. Exact positive transport retains an atom of mass alpha_n=4/(n+1)^2 on each original in a fixed progression; bounded source reassignment covers every global integer. Restricted arithmetic suppliers control parts of the occupation. The full positive residual remains unestimated. All results below are author-recorded at tier 0.
 
 ## Complete sketch and its exact open links
 
@@ -26,6 +26,33 @@ The target is convergence of every positive integer. Exact positive transport re
 
 Here P* has least source 101188011517965070184929521047699451 and modulus 3*2^116. Every source keeps n,R=n+1,m=(3n+11)/4, its valuation guards and alpha_n. The path splitting includes the actual arrival time of every exit; positivity bounds it by the full exit occupation with all unequal-time mergers. A signed prefix correction never deletes the remaining positive atom.
 
+The sources a(j,v)=2^-j v^-2 and c(j,v)=(2^j v)^-2 are distinct.
+Each gives the qualitative convergence criterion, but the displayed global
+admission theorem is for c. On P*, j=2 and alpha_n=4/R^2 equals a(2,v).
+No global equality of the two source measures is used.
+
+The residual in step 7 follows a grammar whose full stopped occupation G
+is already summable. It includes every untouched source. The raw exits of
+a possibly surviving grammar are different: a survivor never exits, and
+its internal diagonal still needs an estimate. An injective infinite ray
+with no exits has zero exit measure and linear internal energy. Thus the
+exit estimate alone cannot replace both terms of the mixed-path split.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/window_propagation|The propagation and gluing construction extends finite-height stopping and identifies the remaining paid source-line escape problem]].
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/kernel_lifts|The contact-kernel construction gives a conditional all-width consumer for every terminal degree D>=w and an aligned two-filter saturation repair]].
+Its native filter supply, aligned degree and independent coefficient prices
+remain unproved. The exact full-kernel calculations retain every original
+source cost and do not supply the residual estimate in step 7.
+
+There is also an alternative to the summable correction used in step 7.
+[[theory/models_computation/sparse_transport/L8092_simple_stopped_occupation/_index|L8092 proves that pointwise finite simple stopped paths already give sublinear squared stopped occupation for a summable source]].
+With their actual positive exit measure b, the exact split gives
+w_N(a)<=U_N+w_N(b). Thus pointwise extinction and the full exit occupation
+estimate would suffice even without a finite first moment of stopping.
+Both premises remain required; a possibly surviving internal ray is not
+paid by its zero exit measure.
+
 ## Mixed decoding and the least atom
 
 For a finite mixed word with reserves r_0,...,r_k and b B returns,
@@ -35,11 +62,13 @@ For a finite mixed word with reserves r_0,...,r_k and b B returns,
 
 The extra B states are 54w-5 and (81w-7)/2. Their valuations distinguish them from internal chain states and completed-chain exits; both recover w, then 16w-1=9^r t. Initial and later marker parities distinguish their unique ancestral sections. Thus all states, not just return sections, have a unique source and time in the stopped grammar.
 
-For p=1,2, L8060 gives 0<=S_k^(p)-H_k^(p)<=C_p s_p theta_p^k, with theta_1=1025/264241152 and theta_2=1048577/72040001851883520. The nonleast contribution weighted by the phase length r+3 is also summable. Nevertheless
+For p=1,2, L8060 gives 0<=S_k^(p)-H_k^(p)<=C_p s_p theta_p^k, with theta_1=1025/264241152 and theta_2=1048577/72040001851883520. The nonleast contribution weighted by the phase length r+3 is also summable. The exact source diagonal and dominated convergence give
 
-    lim_N ||U_N||_2^2/N = lim_k H_k^(2)
+    lim_N ||U_N||_2^2/N
+      =sum_(tau_n=infinity) alpha_n^2
+      =lim_k S_k^(2)=lim_k H_k^(2).
 
-remains unknown. Every fixed surviving original eventually is the least representative of its cylinder. A density, dimension or omitted-tail argument cannot erase it.
+The equality is proved; whether this common value is zero remains unknown. Every fixed surviving original eventually is the least representative of its cylinder. A density, dimension or omitted-tail argument cannot erase it.
 
 ## Arithmetic suppliers and unpaid exits
 

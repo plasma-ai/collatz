@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/literal_matching/evidence
 desc: Reconstruct literal matching witnesses, native controls, Boolean invariants, full graph closure and eight exact capped-path cells.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/literal_matching/evidence
@@ -81,3 +81,5 @@ The general arguments for
 their written proofs. This evidence reconstructs
 [[theory/g0_cycles/L8664_short_boundary_sign/_index|L8664's refutation]]
 and finite calibrations; it does not prove the open N9 or R9 statements.
+
+`util/README.md` describes the files in `util/`.

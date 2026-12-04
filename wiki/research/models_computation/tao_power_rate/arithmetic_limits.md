@@ -5,7 +5,7 @@ desc: An effective pairwise depth bound, a fixed-description count and exact sta
 tags: []
 sources: []
 created: '2026-10-24T15:50:03Z'
-updated: 2026-10-24T19:49:20Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Limits of capacity and logarithm estimates
@@ -114,7 +114,7 @@ at epsilon=1/128. Its three-entry part gave the following finite data:
 
 All these attained sums are below sigma n. The search is not exhaustive
 over geometries or lattice points and proves no asymptotic budget. The
-[[research/models_computation/tao_power_rate/evidence/reached_energy/assets/_index|accepted frequencies and positive words]]
+[[research/models_computation/tao_power_rate/evidence/reached_energy/assets/README|accepted frequencies and positive words]]
 are checked directly by the evidence entry point; its optional producer
 repeats the bounded discovery search. Thus no absence claim relies on LLL.
 
@@ -136,7 +136,7 @@ They are respectively black, white and black. The two black points belong
 to the same core-one triangle with top 25. This is a sloping exit and
 reentry below the top, not two entries under the stopped rule. Mean
 negative drift does not make the relative phase monotone at every step.
-The [[research/models_computation/tao_power_rate/evidence/reached_energy/assets/_index|exact word and phases]]
+The [[research/models_computation/tao_power_rate/evidence/reached_energy/assets/README|exact word and phases]]
 are replayed by the evidence. Keep exploring until the top is crossed,
 retaining actual colors; this is the convention used in L1152--L1154.
 

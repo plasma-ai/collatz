@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522, L13523, L13534]
 created: 2026-12-02T00:43:51Z
-updated: 2026-12-02T11:59:36Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g2_divergence/L13535_linear_even_floor_equivalent_forms
@@ -321,6 +321,20 @@ readings below is a filed review, and they give no tier.
   the numerical remark beside it, which is left out here. Its verdict
   on the text as a whole was negative: the text does not reach the
   bound it set out to prove. That part is not used here.
+
+**Two further forms, on other cards.**
+[[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_index|L13565 (tier 0) has (LF) as a bound for the largest number of subsets of the values `T^i(n) + 1` with one sum, one direction resting on a theorem in print]],
+and
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567 (tier 0) has it as the absence, for some K, of a pair with `t > K (1 + b(n) + E_t(n))`, and describes a least such pair]].
+
+**One word has one invariant.** For a word of N parities, every
+congruence that holds at all the integers that follow the word holds
+because they are one class modulo `2^N`. A pair of integers `(a, b)`
+with `0 < |a + b y| < 2^N` on a set of consecutive integers y exists
+exactly when no member of the set follows the word; the pair has no
+bound on its size. So a test on one word, by congruences or by such a
+pair, says no more than (SV) says for that word, by clause (f).
+[[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms has the argument, as a report, with further statements that are (LF) in other words]].
 
 **What must not be concluded.**
 

@@ -45,7 +45,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-30T02:06:34Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-12-04T03:54:25Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count
@@ -282,3 +282,60 @@ published theorem whose proof the corpus has not verified. Its
 thresholds are not effective. And at width eight the exponent 0.6204 is
 above `1/2`: whether residence of length about `sqrt(X)` in bands of
 width eight can be excluded is open.
+
+**Width eight in another claim.** With pd times and H1 as
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527 defines them for the shortcut map]],
+[[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0, author-recorded) settles the question above for an orbit with H1 and says what is left without it]].
+
+- *Width eight under H1.* By clause (a) of L13569, on an orbit with
+  H1 a stretch of N consecutive odd values with at most `N/20` of them
+  outside a band system of width 8 below X has
+  `N <= 12 log2(X + 1) + 20 K_0 + 108`, where `K_0` is the number of
+  odd pd times of depth at most 6, finite by H1.
+- *Width eight on any orbit.* By clauses (b1) and (b2) of L13569, a
+  stretch of `N >= c sqrt(X)` consecutive distinct odd values, almost
+  all in the bands, has more than `lambda N` values that are pd of
+  depth exactly one, for each
+  `lambda < (alpha/2 - 67/120)/4 = 0.0585...`, and at least `N/20`
+  such values at which the halving sums of the n steps before and the
+  n steps after differ, for every shift, at more than `n/10` indices.
+  So the open question above is equivalent to its restriction to such
+  stretches. Clause (b2) is conditional on a published bound, through
+  L328.
+
+**Reported, not derived here.** The items below are reports on
+[[research/g2_divergence/band_residence/count_of_l13504_at_width_eight|the page on the count of this claim at width eight, which gives each statement with its argument and says what stands behind it]].
+None is a claim, none has a tier, and none changes this card's
+statement or standing.
+
+- *The limit of this count.* With `h = 133/120`, the estimate of this
+  proof (four pieces, a fourth moment for each, and the size test of
+  Lemma 7.1) gives no exponent below `(4h/alpha - 1)/3 = 0.59904...`
+  at width eight, at any clock and for any lengths of the pieces. So
+  it cannot reach `1/2`, and `d_8 = 0.62041...` is close to its limit.
+  An estimate that uses the four pieces jointly is not covered. A
+  second reader judged the write-up correct as written.
+- *A lower bound at a shorter clock.* For arbitrarily large X the one
+  band `[X/8, X)` holds at least `X^(133/(120 alpha) - o(1))`
+  endpoints of clean paths of `floor(log3(X/4))` steps, three quarters
+  of the clock of clause (a); the exponent is `0.69928...`. So no
+  count of endpoints at that clock excludes residence of length about
+  `sqrt(X)`. This does not conflict with clause (a), which counts at
+  the longer clock. A second reader judged the write-up correct as
+  written; it rests on a computed count whose program is not in the
+  repository.
+- *Heights, and a next lemma.* If `N >= c sqrt(X)` consecutive
+  distinct values have `o(N)` outside bands of width eight, then for
+  each `tau < 30 alpha/59 = 0.80591...` only `o(N)` of them are at
+  most `X^tau`; the argument uses clause (a) and section 10 of the
+  proof page. A bound `P^(1/2 - delta)`, with `P = 3^n`, for the
+  integers that pass two residue tests at one middle value, against
+  the n steps before it and the n steps after it, would exclude such
+  stretches; the corpus has no proof of that bound. A second reader
+  judged the consequence correct and the lemma correct as a sufficient
+  condition.
+- *Precedents.* The paragraph on the literature above does not name
+  two published counts of numbers confined to an interval or to a set
+  of digits, by Flatto, Lagarias and Pollington (1995) and by Abram
+  and Lagarias (2014). That research page names them with the
+  library's pages for their theorems.

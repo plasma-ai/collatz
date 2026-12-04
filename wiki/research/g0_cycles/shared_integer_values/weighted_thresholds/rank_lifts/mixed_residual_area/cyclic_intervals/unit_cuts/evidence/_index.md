@@ -4,7 +4,7 @@ desc: Exact author replay of finite graph cuts, compact counterprofiles, summabl
 tags: []
 sources: []
 created: 2026-10-28T02:23:43Z
-updated: 2026-10-28T02:23:43Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/mixed_residual_area/cyclic_intervals/unit_cuts/evidence
@@ -59,3 +59,6 @@ The check's scope is these statements and witnesses. A successful run
 does not prove either uniform supplier, propagation, primitive central
 exclusion, or the ordinary cycle target. It is author evidence and supplies
 no independent review tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

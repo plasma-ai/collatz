@@ -1,7 +1,10 @@
 """Exact evidence for coherent ternary occupancy and its scope limits.
 
 Run: uv run --no-sync python -O <this file> [--outdir PATH].
-Default and --quick run the same suite, normally under two minutes.
+Default and --quick run the same full suite, normally under three minutes.
+Checks include fourth Fourier moments through depth six, all affine AP4
+one-digit fibers, all-offset triple cosets, dense actual windows, exact HP
+rank, two-sided CRT lifts, and the retained source and transfer controls.
 The interval and transfer computations use exact integers and fractions.
 The optional spectral outputs are floating diagnostics, never enclosures.
 Dependencies are the repository tools and python-flint for existing source
@@ -18,7 +21,7 @@ import types
 from pathlib import Path
 
 sys.dont_write_bytecode = True
-from util import controls, intervals, local, moments, spectrum, transfer
+from util import auxiliary, controls, dense, intervals, local, moments, resonance, spectrum, transfer
 from util.checks import CHECK, need
 
 from tools import evidence_parser
@@ -43,6 +46,9 @@ def main():
     args = parser.parse_args()
     data = {}
     for name, function in [
+        ('resonance_models', resonance.run),
+        ('auxiliary_source_audits', auxiliary.run),
+        ('dense_actual_windows', dense.run),
         ('transfer', transfer.run),
         ('source_scope', controls.run),
         ('six_digit_windows', intervals.run),

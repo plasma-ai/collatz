@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:11:17Z
-updated: 2026-11-30T21:36:57Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Corollary 1: the integer form over Q
@@ -98,3 +98,20 @@ removed. The two end coordinates have parts outside S_0 that need not
 be 1. The constants depend on the number of coordinates and are not
 computed. For this use the statement was read again on the page image
 of page 227; the proof of the corollary was not checked.
+
+[[../wiki/theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 uses the corollary as a lower bound for the product of the parts prime to 6]],
+at c = 1 and S_0 = {2, 3} and at each number of coordinates, for a
+relation whose first term is a power of 3 times an integer and whose
+last is a power of 2 times an integer. On its own page it passes to a
+least set of terms with sum zero that holds the first term, which has no
+vanishing proper subsum, and divides that tuple by its gcd. Its
+constants depend on the number of coordinates and are not computed. The
+statement was taken from this page; the print was not read again.
+
+[[../wiki/theory/g1_tower/L913_fixed_dimension_carry_compression/_index|L913 applies the corollary to its carry tuples of fixed length]],
+with n = h + 2, S_0 = {2, 3}, c = 9 m_0 and d = 1 − η, and
+[[../wiki/theory/g1_tower/L914_windowed_chain_finiteness/_index|L914 applies it to its passage tuples with a fixed number E of even steps]],
+with n = E + 1, S_0 = {2, 3}, c = 1 and d = 1 − η. Clause (a) of each
+claim proves the vanishing sum, the gcd 1 and the absence of vanishing
+proper subsums. Each conclusion is conditional on the corollary and
+ineffective, and both claims are author-recorded at tier 0.

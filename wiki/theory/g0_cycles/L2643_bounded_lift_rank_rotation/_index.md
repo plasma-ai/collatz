@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:18:24Z
+updated: 2026-12-04T05:46:56Z
 ---
 
 # theory/g0_cycles/L2643_bounded_lift_rank_rotation
@@ -57,3 +57,6 @@ infer such reductions from a census.
 The proposition is complete at author standing. The
 [[research/g0_cycles/trace_integrality/source_arithmetic/_index|source-arithmetic sketch]] records the remaining
 ordinary target-existence problem and the tested repairs.
+A reported extension of the coprimality clause from `M<8m` to `M<=9m`, which a second reader judged to stand, is on
+[[research/g0_cycles/trace_integrality/source_arithmetic/_index|the source-arithmetic sketch, beside its item 2]].
+The rank rotation is not extended there.

@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/evidence
 desc: "Exact full-source segment and rectangle coverage, matched congruences, bounded integer return trees, and native forcing controls."
 created: 2026-10-28T21:41:38Z
-updated: 2026-10-29T00:49:17Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/evidence
@@ -105,3 +105,5 @@ matching supplier is refuted; a replacement ordinary-source supplier is
 not a checked conclusion. In particular L8705, the all-depth minimum
 survival exclusion, is open; the finite tables neither prove it nor
 classify all positive unit cycle grammars.
+
+`assets/README.md` describes the files in `assets/`.

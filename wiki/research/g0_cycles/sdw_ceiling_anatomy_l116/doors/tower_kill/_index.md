@@ -12,12 +12,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:10:00Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill
 
 [[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/_index|..]]
+
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|rational_towers_and_integer_join/]]: Four reports beside the tower-kill door, none derived here. Rational
+cycles with spread 2^(c sqrt m) pass the divisibility tests at any
+prescribed finite set of primes, at every rotation; a second reader
+judged that this stands. In one range the kill reduces to one
+candidate integer at a halfway cut, with an exact criterion and two
+finite failures. A divisibility between two circuits of one orbit
+extends a display of L1450. A table of the reach of a ceiling
+against a floor.
 
 ***
 
@@ -66,3 +75,18 @@ log_2 R <= exp(O(m / ln m)), which is not a partial kill in the sense
 above.
 [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0) lowers the constant 1070 to below 49 at large m, and is below m ln(log_2 3) from ln m >= 159]];
 it gives no more for the spread.
+
+**Reports beside this door.**
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|A page of reports restates four working results that bear on this door, none derived there]]:
+rational cycles with `log2 R` of order `sqrt m` that pass the test of
+D(w) | rho(w) at any prescribed finite set of primes, at every
+rotation, which a second reader judged to stand; a reduction of the
+kill, for cycles with at most two odd steps per circuit on average
+and height at least `m^(1/3)`, to one candidate integer at a halfway
+cut, with an exact criterion and two finite failures; a divisibility
+between two circuits of one orbit that extends display (1) of the
+proof of L1450; and a table of how far a ceiling against a floor can
+reach.
+[[research/g0_cycles/cycle_completion_separation/_index|A second page reports the separation of the completions of a cycle word, which leaves that one candidate]].
+For cycles whose circuits are all `110` or `10`,
+[[research/g0_cycles/binary_circuit_tower/_index|the pages on the binary circuit tower report what restricts an integer closure for every order of the letters, and the one case those reports leave]].

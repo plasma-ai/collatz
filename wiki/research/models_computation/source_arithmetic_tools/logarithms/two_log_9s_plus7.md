@@ -5,7 +5,7 @@ desc: "Bugeaud--Laurent Theorem 3 applies to the fixed independent rational unit
 tags: []
 sources: []
 created: 2026-10-29T04:29:51Z
-updated: 2026-10-29T04:29:51Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # An explicit bound for the valuation of 9^s+7
@@ -16,9 +16,10 @@ Standing: author-derived specialization of a published theorem. The general
 theorem is an external premise, not independently verified here. All logarithms
 in this page are natural. The source is Bugeaud--Laurent, *Minoration effective
 de la distance p-adique entre puissances de nombres algebriques*, J. Number
-Theory 61 (1996), 311--342, Theorem3; the held author copy's setting is on
-pages2--3 and the theorem on page4. Its library home is
-[[../library/bugeaud_laurent_1996_padic_distance_powers/theorem_3|the held Theorem3, used here as an external premise]].
+Theory 61 (1996), 311--342, Theorem3; in the author copy that the library
+card records reading, the setting is on pages2--3 and the theorem on page4.
+Its library home is
+[[../library/bugeaud_laurent_1996_padic_distance_powers/theorem_3|the statement of Theorem3 as the library records it, used here as an external premise]].
 
 For any integer s>=1 set alpha1=9, alpha2=-7, b1=s, b2=1 and p=2. Both
 rational algebraic numbers are units congruent to1 modulo8, so they are

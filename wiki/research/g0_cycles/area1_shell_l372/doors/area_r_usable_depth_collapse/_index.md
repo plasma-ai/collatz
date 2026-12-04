@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -292,6 +292,8 @@ audit of the repaired text outstanding), and its
 coalescence mechanism generalizes to any CONSECUTIVE-support defect
 cluster (the adjacent_cluster_transport lead) — the three-unit
 component's genuinely open part is its NON-adjacent support.
+
+**A reported exclusion by another route.** [[research/g0_cycles/integer_root_arithmetic/denominator_floor|A report, not derived, excludes the letter-valid words with r signed unit seams moved at every coprime cell with `r + 1 <= n / (14.3 log_2 n + 16)`, by a repeated factor and a height bound from L328]]. Among convergent cells the condition holds from level 8 on for r = 3. The report is a reconstruction that no one has read, its definitions were compared with this door's on four points only, and it gives nothing for formal words or for the depth collapse. It does not change the state of this door.
 
 ## Program
 

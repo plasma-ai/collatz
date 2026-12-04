@@ -14,7 +14,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T12:05:14Z
-updated: 2026-10-27T12:05:14Z
+updated: 2026-10-27T18:54:03Z
 ---
 
 # theory/g0_cycles/L7906_ordinary_unit_seam_nonreversal
@@ -39,6 +39,10 @@ interval is unproved.
 find no counterexample in their stated domains. They do not prove
 this statement.
 
+[[theory/g0_cycles/L7916_finite_seam_start_bound/_index|The exact numerator maximum supplies a proved start cutoff]] for the entire (17,27) cell,
+all H=1,...,10. Its complete census has 117 seams and zero reversals.
+The general residue-location question remains open.
+
 A primitive source in
 [[theory/g0_cycles/L7902_ordinary_unit_rectification_supplier/_index|L7902]]
 can be rotated so h_0=H>0. Its two halves give the paths here, with
@@ -55,3 +59,11 @@ Prove the unit-specific location of the one possible residue point,
 or produce an ordinary positive unit counterexample satisfying
 the exchanged valuation condition. Returned sum alone has an
 explicit counterexample and cannot replace that condition.
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/crossing_shift|finite-path defect identity]] separates reversal,
+where U_0*U_t<0, from actual exchanged values, where delta=0.
+The latter imposes M*U_0=g. A complete crossing-word census that
+imposes delta=0 does not cover all finite paired paths in this claim.
+For nonexchanged reversal, the identity gives the necessary bound
+|g|>4*3^t*2^H, without excluding the exchanged case. A rotation
+inside a nonclosed pair need not retain its returned-sum seam.

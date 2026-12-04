@@ -9,8 +9,8 @@ statement: "For the halted shortcut map, U={n>=1:oddpart(3*oddpart(n)+1) lies in
 status: proved
 tier: 0
 depends_on: ["L7713"]
-created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:43:54Z
+created: 2026-10-27T17:43:54Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # A regular invariant and its partial well-founded comparison

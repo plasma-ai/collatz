@@ -5,7 +5,7 @@ desc: "A conditional convergence sketch with exact cofactor arithmetic, Haar com
 tags: []
 sources: []
 created: 2026-10-28T03:46:30Z
-updated: 2026-10-28T18:13:52Z
+updated: 2026-10-28T22:24:28Z
 ---
 
 # Approximation to an exact cofactor center
@@ -102,7 +102,11 @@ proof or independently verified keystone is asserted.
    \(1110110\), or pay that same original. This explicit additional target is
    [[theory/models_computation/L9252_binary_block_positive_exclusion/_index|GE_bin]].
    Its eventually periodic subclass is excluded; arbitrary aperiodic codes
-   remain open.
+   remain open. The
+   [[research/cofactor_approximation/kernel_selection/width_repair/normal_indices/_index|normal-index
+   approach]] supplies a conditional consumer using one primitive digit-minor
+   relation at each nonsingular Hankel index. A quantitative height or
+   evaluation bound along unbounded such indices remains an additional gap.
 9. **Held conditionally:** once every original has a smaller literal endpoint,
    strong induction completes the target.
 

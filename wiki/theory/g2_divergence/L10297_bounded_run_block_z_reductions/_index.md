@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T19:50:00Z
-updated: 2026-10-28T20:04:18Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Bounded-run block families and generalized Z-number implications
@@ -51,4 +51,7 @@ integer orbits. It does not infer an infinite bound from sampled prefixes.
 The stated result is complete at author scope. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/mixed_correlation/phase_bank/source_budget/signed_tail/conditional_products/carry_residue/source_corrections/endpoint_curvature/mixed_roots/signed_transport/_index|signed transport sketch]] locates its role and the remaining
 quantitative supplier. No result here proves L528 or an ordinary-source
-block exclusion.
+block exclusion. The statement proves no implication to the classical
+base 3/2.
+[[research/record_depth_duality/escaping_images/record_clocks/source_certificates/z_number_bridge|The research page on the Z-number bridge reports one route to such an implication and the lemma at which it stops]];
+no second reader has read those reports, and none gives the implication.

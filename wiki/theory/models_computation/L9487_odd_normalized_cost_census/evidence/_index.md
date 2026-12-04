@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T04:22:53Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for the binary-cost census
@@ -69,3 +69,6 @@ The mathematical bridge from finite products and costs to convergence is
 the [conditional research argument](../../../../research/models_computation/odd_normalized_binary_costs/argument.md).
 No all-input paying machine is retained, and the computation is not an
 independent review of that argument or of L9486.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -64,7 +64,7 @@ status: proved
 tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:45:00Z
-updated: 2026-10-31T21:40:00Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger
@@ -254,6 +254,11 @@ tier 2 is not in question.
   [[research/wall/drift/depth_capacity_ledger_l134/doors/which_spans_occur/_index|which_spans_occur]]
   (open): the occurrence law the accounting cannot supply — which spans real
   orbits realize (L65, L94 terrain).
+- [ ] The Conventions sentence says that every inequality carries an integer
+  or rational certificate and that the classical harmonic bound is evidenced
+  on the L63 page. L63's Conventions say that this bound, H_m <= 1 + log m, is
+  cited, not certified. Wording the sentence as L63's reads would close this.
+  It is an edit to a reviewed byte, disclosed on the standing line when made.
 
 **Next:**
 

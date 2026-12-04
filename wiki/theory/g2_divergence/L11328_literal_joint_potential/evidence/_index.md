@@ -4,7 +4,7 @@ desc: "Exact original-source replays of literal joint charges, complete finite m
 tags: []
 sources: []
 created: 2026-10-29T04:22:11Z
-updated: 2026-10-29T04:29:01Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g2_divergence/L11328_literal_joint_potential/evidence
@@ -81,3 +81,6 @@ The full evidence covers:
 The exact formulas, source integers and tuple witnesses are in the program
 and its asset. The finite search domains and admissibility tests are defined
 in the implementation; enlarging a domain would be a different experiment.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

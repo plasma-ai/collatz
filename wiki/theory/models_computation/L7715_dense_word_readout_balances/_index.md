@@ -9,8 +9,8 @@ statement: "Let Phi(n) contain transition counts and the final-state indicator o
 status: proved
 tier: 0
 depends_on: ["L7710"]
-created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:43:54Z
+created: 2026-10-27T17:43:54Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Exact balances against dense word readouts

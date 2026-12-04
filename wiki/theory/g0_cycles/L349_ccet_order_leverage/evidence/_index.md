@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L349_ccet_order_leverage/evidence
@@ -22,5 +22,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (full) or `python3 main.py --quick` (reduced
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L349_ccet_order_leverage/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/g0_cycles/L349_ccet_order_leverage/evidence/main.py --quick` (reduced
 ranges). Both modes green: 15 checks quick, 16 full.

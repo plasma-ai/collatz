@@ -6,10 +6,8 @@ desc: |
   conditional P5 count; the uniform carry estimate and H2 bridge remain open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T12:10:00Z
-updated: 2026-10-27T15:02:25Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Modular matchings of complete P5 histories

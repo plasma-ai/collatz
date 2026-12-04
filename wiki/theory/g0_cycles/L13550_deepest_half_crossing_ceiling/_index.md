@@ -41,7 +41,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-12-03T03:05:06Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g0_cycles/L13550_deepest_half_crossing_ceiling
@@ -287,3 +287,15 @@ it.
   the grid and `eps`, with the three places counted separately.
 - [ ] A count `e^(o(r))` of the fast crossings, which is the question
   of the research page named above and is not touched here.
+
+*Reported, not derived here: a count that ignores the shallow
+circuits.* Let t be the number of odd terms of a crossing and s the
+least number of its circuits that hold at least `3t/4` of them. A
+working text states that on one orbit segment the crossings with
+`s <= r` number `O(e^(c r))`, for an absolute constant c that it does
+not compute, however many circuits each crossing takes; it keeps the
+s deepest circuits where claim (a) keeps the deepest half. The text
+adds that this gives `J ln J << s_0 + ... + s_(J-1) + J` for J
+crossings and, by itself, no ceiling of lower order. No second reader
+has checked the argument.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|The Roadmap of L13501 states, from the same text, what a ceiling of lower order needs of the total length of the crossings]].

@@ -17,12 +17,13 @@ desc: |
   is a bound on the starts of at most beta j bits at the clock j; the
   step alone has almost invariant weights of share 5/12 away from any
   finite set; and no family of constraints on the masses of cells of
-  shell and residue gives a rate. All of it is proved here; none of
-  it proves the floor.
+  shell and residue gives a rate. All of that is proved here. A
+  report adds a criterion for the class 1 modulo 4 at the odd
+  terms. None of it proves the floor.
 tags: []
 sources: []
 created: 2026-12-03T04:41:58Z
-updated: 2026-12-03T10:34:13Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # The class of n + 1 modulo 3 and the linear floor
@@ -37,8 +38,9 @@ congruence. Proposition 2 shows that, above a constant under
 $10^{-6}$, it is the uniform linear floor itself, with constants on
 both sides. Proposition 3 is an implication whose hypothesis is open.
 Propositions 4 to 6 say what a proof of the saving in the mean share
-has to use, and two shapes that it cannot have. Nothing here bounds an
-orbit.
+has to use, and two shapes that it cannot have. A last section
+reports a neighbouring criterion, for the class 1 modulo 4 at the
+odd terms. Nothing here bounds an orbit.
 
 **Standing of what is here.** The statements have two sources, both of
 3 December 2026.
@@ -57,6 +59,16 @@ orbit.
   Proposition 5 is stated here for weights of finite support, where
   the text has it for limits of such weights. No model of another
   family has read that text.
+- One implication, reported after Proposition 4 and not among the
+  propositions, is from the notes of the work that wrote the first
+  source. That report says what a second reader did with it.
+- One equivalence, reported after Proposition 3 and not among the
+  propositions, is from a third working text. That report says what
+  stands behind it.
+- The criterion for the class 1 modulo 4 at the odd terms, in the
+  section of that name, is a report from another working text,
+  which a second reader judged to stand. That section says what the
+  reader checked.
 
 The propositions are stated in this page's author's form, and every
 proof below is that author's own derivation (Claude Fable 5.2), made
@@ -387,6 +399,38 @@ $\tfrac23(n+1)$, and a third sufficient condition, a sign condition on
 what the pairing leaves. That variant was read in statement only and
 is not derived here.
 
+**The same sum in the variable of the even count (report, not derived
+here).** Proposition 3 (c) is about a series in the clock. A third
+working text takes the other variable. For a complex $u$ put
+$Z_j(u)=\sum_{n\ge1}u^{E_j(n)}(n+1)^{-2}$, which is $S_j(u)$ with the
+exponent 2 in the place of $\sigma$: a polynomial of degree at most
+$j$ with non-negative coefficients and $Z_j(1)=\zeta(2)-1$. The text
+states that the following are equivalent:
+
+- there are $r>0$ and $j_0$ with $Z_j(u)\ne0$ for every complex $u$
+  with $|u-1|<r$ and every $j\ge j_0$;
+- there is $C$ such that every $n\ge1$ reaches 1 within
+  $C\log(n+1)$ steps.
+
+From the first to the second the text argues in full. Without zeros,
+$\tfrac1j\log|Z_j|$ is harmonic on the disk and bounded above, so by
+Harnack's inequality and Cauchy's estimates the second derivative of
+$\tfrac1j\log Z_j$ is bounded near 1, uniformly in $j$. The term of
+$n=1$ then gives a derivative of at least $\tfrac12-o(1)$ at $u=1$.
+The single term of any $n$ then gives
+$E_j(n)\ge(\tfrac12-\varepsilon)j$ once
+$j\ge C_\varepsilon\log(n+2)$, and that forces every orbit into the
+cycle $1\to2\to1$ in logarithmic time. The converse is in outline
+only. A second reader, charged to refute the text, reports that it
+followed both directions and names the converse as the part to read
+again. No one else has read the text.
+
+So a disk without zeros is no way to (LF) alone. It is the conjecture
+with a logarithmic time, which gives (LF) and is not known to follow
+from it. The second reader notes why: two starts of fixed weight
+with different even densities, as two of the known cycles of $5n+1$
+have, put zeros within a distance of order $1/j$ of 1.
+
 ## What a proof of the saving has to use
 
 The three propositions of this section say what a proof of a saving
@@ -441,6 +485,67 @@ the starts of at most $\beta j$ bits at the clock $j$, with an error
 $2^{-\beta j}$: starts whose clock is far beyond their length. That
 is where the weight is, by Proposition 1 (a), and nothing about
 larger starts enters.
+
+**A sufficient condition on single orbits (report).** The same
+starts can be named one by one. For a clock $j$ put
+$q_j=\lceil-\log_2S_j\rceil$, $m_j=8(q_j+1)$ and
+$K_j=\lceil5m_j/32\rceil$, and consider
+
+$$
+(\ast\ast)\qquad E_{j+m_j}(n)-E_j(n)\ge\frac{m_j}{40}
+\quad\text{for every }j\text{ with }j\ge5m_j,\ m_j\ge1680
+\text{ and every }n\ge1\text{ with }b(n)+E_j(n)\le K_j .
+$$
+
+The statement: $(\ast\ast)$ implies $S_t\le C\,2^{-t/48}$ for some
+$C$ and every $t\ge0$. Then $\rho\le2^{-1/48}<4^{-1/100}$, so (H)
+holds by Proposition 1 (c), and every $n$ with $E_t(n)\le t/100$ has
+$\log_2(n+1)\ge t/2400-\tfrac12\log_2C$, because
+$4^{-t/100}(n+1)^{-2}\le w_t(n)\le S_t$.
+
+*The argument*, in three steps.
+
+1. *The starts that are not cheap carry little.* For an integer $K$,
+   the $n$ with $b(n)+E_j(n)>K$ carry less than $2^{1-K}$ of the
+   weight at the clock $j$. Those with $n<2^K$ are fewer than $2^K$,
+   and each has $(n+1)\,2^{E_j(n)}>2^K$, so $w_j(n)<2^{-2K}$; the
+   others sum to less than $\sum_{y>2^K}y^{-2}<2^{-K}$. Since
+   $K_j=q_j+1+\lceil m_j/32\rceil$ and $2^{-q_j}\le S_j$, at $K=K_j$
+   this is at most $2^{-m_j/32}S_j$.
+2. *One block.* At a clock $j$ of $(\ast\ast)$, each $n$ with
+   $b(n)+E_j(n)\le K_j$ has $w_{j+m_j}(n)\le4^{-m_j/40}w_j(n)$. With
+   step 1,
+   $S_{j+m_j}\le\bigl(2^{-m_j/20}+2^{-m_j/32}\bigr)S_j\le2^{-m_j/33}S_j$,
+   because $3\cdot2^{-m/32}\le2^{-m/33}$ for $m\ge1680$.
+3. *All clocks.* Put $F(t)=-\log_2S_t$. It is positive, it does not
+   decrease, and it tends to infinity: no start has only odd terms
+   from some time on, so every $w_t(n)$ tends to 0, and
+   $w_t(n)\le(n+1)^{-2}$. So $m_j\ge1680$ from some clock $j_0$
+   on. From $j_0$ go from a clock $j$ to $j+m_j$ if $j\ge5m_j$, and
+   to $j+1$ otherwise, and let $c=\max(j_0,81)$. Every clock $j$ that
+   is met has $j\le40F(j)+c$. In the second case
+   $j+1\le5m_j\le40F(j)+80$. In the first case
+   $j+m_j\le40F(j)+c+m_j\le40F(j+m_j)+c$, by step 2. A clock $t$
+   between $j$ and $j+m_j$ has
+   $t\le j+m_j\le40F(j)+c+8F(j)+16\le48F(t)+c+16$. So
+   $t\le48F(t)+c+16$ for every $t$, which is the bound for $S_t$.
+
+*Report, not derived here.* The implication is from the notes of the
+work that wrote the first source of this page. A second session of
+that model put it in this form, on single orbits, and computed one
+figure: at the clock $j=33$, where $m_j=224$ and $K_j=35$, the least
+value of $E_{j+m_j}(n)-E_j(n)$ over the 2,582,167 starts with
+$b(n)+E_j(n)\le35$ is 81, at $n=10507503$, where $(\ast\ast)$ would
+ask for $5.6$. That clock is not one of $(\ast\ast)$, whose clocks
+are at least 8400, and the figure is not rerun here. No second
+reader has judged the argument. The notes give step 3 in one
+sentence; the three steps are written out here by this page's
+author. What it does not give:
+$(\ast\ast)$ implies (LF), which is not proved, so $(\ast\ast)$ is
+not proved either. It asks every start that is cheap at the clock
+$j$ to meet an even term in one step out of 40 for the next $m_j$
+steps, where $m_j$ is about eight times the number of binary digits
+of $1/S_j$.
 
 ### Proposition 5: the step alone has almost invariant weights of share 5/12
 
@@ -609,6 +714,9 @@ of cells: a bound for each start, weights that vary inside a cell,
 and cells so fine that each holds one integer, where a certificate is
 a rank along orbits.
 [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has two further statements from the same working text, read and not derived: the conclusion of Proposition 6 for cells that also read the exact power of 2 dividing $n+1$, and a bound for the rate of a bound for each start that is read from ternary digits by nonnegative matrices]].
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|A third report there, from another working text, is about weights that vary inside a cell by a power of $n+1$: tests of that kind give a rate only on cells of at most six integers in infinitely many shells, and then only if some orbit never reaches 1]].
+[[research/g2_divergence/growth_ceiling_l984/cell_tests_free_walks_and_forced_orbit|A page derives the one orbit that such a system forces, and has a partition of the kind left for $k=2$ on which every walk of odd steps and of moves to a smaller member of a cell ends; a second reader judged that both stand]].
+[[research/g2_divergence/growth_ceiling_l984/transfer_factor_and_merge_shares|Another page has two reports that a second reader judged to stand: one weight that is a coefficient of the cell times a power of $n+1$ has the transfer inequality of $K$ steps only with a factor above $(3/2)^{K(\beta-\alpha)}$, on cells of $2^{\beta h}$ consecutive integers and a class modulo an odd number up to $2^{\alpha h}$; and the true masses at the two parents of a merge differ by factors $2^{d/3}$ in either direction at equal residues]].
 
 ## What the shares look like
 
@@ -634,6 +742,128 @@ $\tfrac5{12}-\bar c_{61}$ is $0.192$: between $0.2404$ and $0.4757$
 times that rate, as (d) has it in the limit. These are values at
 clocks that small starts dominate; they say nothing of the limit.
 
+## A neighbour: the class 1 modulo 4 at the odd terms
+
+*Report.* This criterion has another sum, over the odd starts and
+with a clock that counts odd steps, and another class. It is not one
+of the propositions above; its standing is at the end of the
+section.
+
+For an odd $x\ge1$ put $Y_0(x)=x$ and $K_0(x)=0$, and for $j\ge0$,
+with $y=Y_j(x)$ and $k=v_2(3y+1)-1$,
+
+$$
+Y_{j+1}(x)=\frac{3y+1}{2^{k+1}},\qquad K_{j+1}(x)=K_j(x)+k .
+$$
+
+So $Y_j(x)$ is the odd term of the orbit of $x$ after $j$ odd steps,
+$K_j(x)$ is the number of even steps before it, and
+$Y_j(x)=T^{\,j+K_j(x)}(x)$. Put
+
+$$
+u_j(x)=\Bigl(\frac{15}{16}\Bigr)^j\frac{16^{-K_j(x)}}{(Y_j(x)+1)^2},\qquad
+U_j=\sum_{x\ \mathrm{odd}}u_j(x),\qquad
+\phi_j=\frac1{U_j}\sum_{Y_j(x)\equiv1\ (\mathrm{mod}\ 4)}u_j(x).
+$$
+
+**Statement.** (a) $0<U_j<\infty$ and
+$U_{j+1}\le\tfrac5{12}\bigl(1-\tfrac34\phi_j\bigr)U_j$ for every
+$j\ge0$.
+
+(b) (LF) holds if and only if $\limsup_jU_j^{1/j}<\tfrac5{12}$.
+
+(c) If $\phi_j\ge\tfrac4{75}$ for every $j\ge0$, then
+$U_j\le U_0\,(2/5)^j$ for every $j$, and (LF) holds.
+
+*Argument.* (a) One transition takes $y$ to $y'=(3y+1)/2^{k+1}$, and
+$2^{k+1}(y'+1)-3(y+1)=2^{k+1}-2\ge0$. So it multiplies the weight by
+at most $\tfrac{15}{16}\cdot16^{-k}\cdot\tfrac{4^{k+1}}9
+=\tfrac5{12}\,4^{-k}$. Here $k=0$ exactly when $y\equiv3$ modulo 4.
+So the factor is at most $\tfrac5{12}$ on that class and at most
+$\tfrac5{48}$ on the class $y\equiv1$, and the sum over $x$ gives the
+inequality. Also $y'+1\le\tfrac32(y+1)$, so for every odd $x$
+
+$$
+\Bigl(\frac32\Bigr)^j\frac{x+1}{2^{K_j(x)}}\le Y_j(x)+1\le
+\Bigl(\frac32\Bigr)^j(x+1),\qquad
+\Bigl(\frac5{12}\Bigr)^j\frac{16^{-K_j(x)}}{(x+1)^2}\le u_j(x)\le
+\Bigl(\frac5{12}\Bigr)^j\frac{4^{-K_j(x)}}{(x+1)^2}.\tag{N}
+$$
+
+The upper bound is summable over $x$, and the term of $x=1$ is
+positive.
+
+(b) Suppose that $U_j\le C\,(\tfrac5{12}\vartheta)^j$ for every $j$,
+with $\vartheta<1$ and $C\ge1$; a limit superior below $\tfrac5{12}$
+gives such numbers. One term of the sum and the lower bound of (N)
+give, with $\lambda=\log_2(1/\vartheta)$,
+
+$$
+4K_j(x)+2\log_2(x+1)+\log_2C\ge\lambda j\qquad(x\ \text{odd},\ j\ge0).
+$$
+
+Take $n\ge1$ and $t\ge0$, and let $q=t-E_t(n)$ be the number of odd
+terms among the first $t$. If $q=0$ then $E_t(n)=t$. Otherwise let
+$x$ be the odd part of $n$. The $q$-th odd term of $n$ is
+$Y_{q-1}(x)$, so $K_{q-1}(x)\le E_t(n)$, and $\log_2(x+1)\le b(n)$.
+The display at $j=q-1$ gives
+
+$$
+(4+\lambda)\,E_t(n)\ge\lambda t-\lambda-2\,b(n)-\log_2C ,
+$$
+
+which is (LF). Conversely let (LF) hold with $c$ and $B$; its case
+$n=t=1$ gives $B>0$. At the time $t=j+K_j(x)$ it gives
+$K_j(x)\ge cj-B\,(1+b(x))$, so $K_j(x)\ge cj/2$ or
+$b(x)>cj/(2B)-1$. The sum of $(x+1)^{-2}$ over the odd $x$ is below
+1, and over the $x\ge X$ it is at most $1/X$. So by (N)
+
+$$
+U_j\le\Bigl(\frac5{12}\Bigr)^j\Bigl(4^{-cj/2}+2^{\,2-cj/(2B)}\Bigr),
+$$
+
+and the limit superior is at most
+$\tfrac5{12}\max\bigl(2^{-c},2^{-c/(2B)}\bigr)$.
+
+(c) $\tfrac5{12}\bigl(1-\tfrac34\cdot\tfrac4{75}\bigr)=\tfrac25$, so
+(a) gives the bound, and (b) gives (LF).
+
+**What it says.** The factor $\tfrac5{12}$ is the largest factor of
+one transition, and a share of the class $1$ modulo 4 lowers it. By
+(b) the decay of $U_j$ beyond that factor is the floor again, as the
+decay of $S_j$ is in Proposition 1. A share of the class that is
+bounded below by $\tfrac4{75}$ at every clock would give the floor,
+by (c). The corpus has no proof of such a bound.
+
+**What it does not give.**
+
+- **(c) is one way.** Nothing here derives a lower bound for
+  $\phi_j$ from (LF), at any clock, and nothing shows that there is
+  none. The working text calls the condition "sufficient, not
+  equivalent"; only "sufficient" is shown.
+- **No strict gain at one transition.** The start $x=2^{h+1}-1$ has
+  $K_j(x)=0$ for $j\le h$, and the factor is exactly $\tfrac5{12}$
+  at each of those $h$ transitions.
+- **Values at small clocks only.** $\phi_0=\tfrac34$ exactly, since
+  $x\equiv1$ modulo 4 says that $(x+1)/2$ is odd. A second reader
+  enclosed the sums over all odd $x$ and found
+  $\phi_j\ge\tfrac4{75}$ for $0\le j\le33$, with
+  $0.08241\le\phi_{23}\le0.08385$. These were computed by a program
+  that is not in the repository and were not computed again here.
+  They give no rate and no bound at every clock.
+
+**Standing.** *Report.* The statement is from a working text, which
+has the three parts with a shorter argument. A second reader, who
+did not write it, judged that it stands. That reader made explicit
+the passage in (b) from the odd starts at the clock of odd steps to
+every start and every time, and the constants of the converse. It
+checked the transitions and the bounds (N) on every odd
+$x<2^{17}$ for 32 transitions, and the passage on every
+$n\le4096$ for 150 steps. The argument above is this page's
+author's derivation from the statement, as for the propositions;
+the transitions were computed again for the odd $x<2^{12}$ and six
+transitions. No record is filed.
+
 ## What this does and does not give
 
 - **No floor.** Proposition 2 ties two open statements together and
@@ -649,6 +879,9 @@ clocks that small starts dominate; they say nothing of the limit.
   of those starts. A proof of the bound has to say which they are.
 - **No converse for the signed sum.** Whether (LF) gives the decay of
   $d_t$ is not shown here.
+- **No share for the class 1 modulo 4.** The report of the section
+  before this one gives the floor from a share of at least
+  $\tfrac4{75}$ at every clock, and no such share is shown.
 - **Nothing for other maps.** The proof of Proposition 3 needs the
   cost $2^{-\sigma}(1+3^{\sigma-1})$ of the two parents of a large
   $m$ to be below 1, which it is at $\sigma=3/2$. With $5n+1$ in place

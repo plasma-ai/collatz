@@ -4,7 +4,7 @@ desc: Deterministic exact replay of signed prefix prices, depth changes, free ch
 tags: []
 sources: []
 created: 2026-10-28T02:10:00Z
-updated: 2026-10-28T02:14:50Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms/evidence
@@ -35,3 +35,5 @@ Output goes only to ignored output/. No cached result is a premise. The
 written proofs carry the infinite ramp conclusion and the scoped price
 limitation; the finite suite establishes neither arbitrary-H1 exclusion nor
 an independent verification tier.
+
+`assets/README.md` describes the files in `assets/`.

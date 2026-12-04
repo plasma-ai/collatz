@@ -5,7 +5,7 @@ desc: "Finite integer seams, conditional extraction and exact source-row rewrite
 tags: []
 sources: []
 created: 2026-10-26T12:16:17Z
-updated: 2026-10-27T23:01:52Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Finite binary carry surgery for integer cycles
@@ -53,6 +53,8 @@ updated: 2026-10-27T23:01:52Z
 [[research/models_computation/finite_binary_carry_surgery/terminal_placements|terminal_placements]]: Automatic complete height for 01 insertions, safe mixed clusters, exact centered arithmetic, and witnesses separating power cancellation from unit integrality.
 
 [[research/models_computation/finite_binary_carry_surgery/transfer_and_repetition|transfer_and_repetition]]: A common-divisor lemma has a limited scope; repeated-word and common-arc tests identify the remaining arithmetic and height costs without a general impossibility claim.
+
+[[research/models_computation/finite_binary_carry_surgery/whole_word_selection/_index|whole_word_selection/]]: Native affine block descents, full-modulus height and window certificates, and the open source-coverage step for a smaller nonterminal integer cycle.
 
 ***
 
@@ -174,6 +176,14 @@ remain conditional constructions. The
 keeps the common-divisor lemma without a prohibition on structured coprime transfer.
 
 ## Integrality, controls and next link
+
+The [[research/models_computation/finite_binary_carry_surgery/whole_word_selection/_index|whole-word period selection analysis]]
+derives a qualified unit size bound and an all-r single-seam exclusion,
+then constructs an exact long-window offset repair. Its valuation decoder
+is equivalent to actual orbit realization, and its bounded quotient tests
+leave a closed-unit-source continuation supplier open. The conditional
+single-seam exclusion does not refute the universal supplier or the cycle
+conjecture.
 
 The native 3x-1 cycles change injection, and the 5x+1 cycles change the
 balanced contraction multiplier. The least native nonterminal controls

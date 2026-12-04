@@ -5,7 +5,7 @@ desc: "Complete finite cofactor descent, rational and signed words, literal sour
 tags: []
 sources: []
 created: 2026-10-27T12:50:00Z
-updated: 2026-10-27T13:03:38Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for original source selectors
@@ -39,7 +39,7 @@ written mathematical proofs; finite fixtures alone cannot establish them.
 
 The [exact input record](assets/nine_inputs.json) contains the constants,
 rational word and signed words. The checker derives them again from the
-stated rational and integer inputs. [Implementation helpers](util/_index.md)
+stated rational and integer inputs. [Implementation helpers](util/README.md)
 contain the literal arithmetic and exhaustive finite descent, without
 private paths or input from disposable output.
 

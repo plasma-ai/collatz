@@ -12,6 +12,7 @@ import bisect
 from util.critical_supports import iroot, CORE
 from util.source_cells import analyse, step
 from util.deep_sources import require
+from util.integer_profiles import profile
 
 
 def strict_log_ratio(p, q):
@@ -99,23 +100,41 @@ def suffixes(z):
     return leaves
 
 
-def envelope(z, G):
-    _, aa = tail(z)
+def finite_profile(z, budget):
+    """Actual literal profile through a finite budget; no convergence premise."""
+    require(z > 0 and z % 2 and budget >= 0, 'finite profile domain')
     A = [0]
     w = 0
     mx = [0]
-    for a in aa:
+    n = z
+    while A[-1] < budget and n != 1:
+        n, a = step(n)
         A.append(A[-1] + a)
         w += 19 - 10 * a
         mx.append(max(mx[-1], w))
 
     def F(q):
+        require(0 <= q <= budget, ('finite profile query domain', q, budget))
         return mx[bisect.bisect_right(A, q) - 1]
 
+    return F
+
+
+def envelope(z, G, first_crossing=False):
+    require(4 <= G <= 99, 'literal gain cap domain')
+    if first_crossing:
+        require(G <= 12, 'first-crossing gain cap')
+    Hz = (z**16).bit_length() - 1
+    lam = profile(z, Hz)
+    D = (lam + G - 1) // 3
+    F = finite_profile(z, max(Hz, 17 * D))
+    require(F(Hz) == lam, 'finite and run-block profiles agree')
     options = []
     for rows in suffixes(z):
         for h in range(1, 12):
             gh = min(G, min(c for B, c in rows if B >= h))
+            if first_crossing:
+                gh = min(gh, min(c + 3 for B, c in rows))
             if gh >= 4:
                 options.append((h, gh, rows))
 
@@ -145,15 +164,14 @@ def occupied(lo, hi, P, C, A, inverse=None):
     return first, last, (last - first) // mod + 1
 
 
-def search(z, G, limit=30000000, singleton_ranks=True):
-    bound, options, F = envelope(z, G)
+def search(z, G, limit=30000000, singleton_ranks=True, first_crossing=False):
+    bound, options, F = envelope(z, G, first_crossing=first_crossing)
     Hz = (z**16).bit_length() - 1
     lam = F(Hz)
     M = iroot(((1 << (8 * (lam + G))) - 1) // z**15, 225)
     D = (lam + G - 1) // 3
-    # At most 26 additional shifted-boundary units per positive core step.
-    # This is only a cache range: out-of-range queries call the exact bound.
-    curve = [bound(d) for d in range(26 * D + 30)]
+    # Occupancy makes P+C/l a product of factors at most 4, so dmax<=17D+1.
+    curve = [bound(d) for d in range(17 * D + 2)]
     out = dict(
         z=str(z),
         gain_cap=G,

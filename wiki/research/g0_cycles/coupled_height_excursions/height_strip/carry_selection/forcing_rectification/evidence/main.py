@@ -7,10 +7,23 @@ from pathlib import Path
 
 from tools import Checker, evidence_parser
 from util.joint_sources import check_joint_sources
+from util.cyclic_compatibility import check_cyclic_compatibility
+from util.packet_repairs import check_packet_repairs
+from util.factor_sources import check_factor_sources
 from util.finite_correction import check_finite_correction
 from util.seams import check_seam_witnesses
 from util.seam_census import check_word_cells
 from util.path_census import check_bounded_paths, check_pair_traces
+from util.crossing_shift import check_crossings
+from util.absolute_fold import check_folds
+from util.carry_rounding import check_carry_rounding
+from util.normal_form_quotients import check_normal_form_quotients
+from util.normal_form_transport import check_normal_form_transport
+from util.thirding_bounds import check_thirding_bounds
+from util.finite_unit_bounds import check_finite_unit_bounds
+from util.complete_bounds import (check_box_counterexample, check_envelopes,
+                                  check_minimum_floor, check_seam_bounds,
+                                  check_compiled_censuses)
 
 from util.arithmetic import (
     band_values, compositions, digit_prefix, inverse_options, low,
@@ -482,6 +495,31 @@ def main():
          lambda: check_seam_witnesses(joint)),
         ("nine complete exponent-word seam cells, without an input-size cutoff",
          lambda: check_word_cells(joint)),
+    ])
+    jobs.extend([
+        ("crossing reconstruction, exact cycle and crossing-word censuses, finite seam defect", check_crossings),
+        ("absolute folds, every constant translation and all canonical cyclic corrections", check_folds),
+        ("ordinary carry-rounding counterexamples, block labels, normalized flow and least edits", check_carry_rounding),
+        ("universal-cut calibrations, germ controls, ternary seeds and complete good-edge repairs",
+         lambda: check_normal_form_quotients(joint)),
+        ("normal-form unit transport and reduced gcd classes on all seven source controls",
+         lambda: check_normal_form_transport(joint)),
+        ("stable thirding, complete strip minima, finite shadow failures and integer block amplitudes",
+         lambda: check_thirding_bounds(joint)),
+        ("unit defect family, narrow-quotient counterexample and bounded seams through coalescence",
+         check_finite_unit_bounds),
+    ])
+    jobs.extend([
+        ("complete ordinary box counterexample, all 12870 targets and finite upper carries", check_box_counterexample),
+        ("extreme-word envelope maxima and all retained small target cells", lambda: check_envelopes(joint, data)),
+        ("exact joint minimum bound and descent for all odd t through 401", check_minimum_floor),
+        ("exact numerator maxima and complete seam starting-value bounds", check_seam_bounds),
+        ("all-forcing calibrations, complete (17,27) seams and declared bounded slices", check_compiled_censuses),
+    ])
+    jobs.extend([
+        ("full cyclic corrections, wrapped blocks and literal forcing failures", check_cyclic_compatibility),
+        ("modular packet classes, positive paths and the complete bounded forcing cone", check_packet_repairs),
+        ("complete one-factor matching in eight declared cells", check_factor_sources),
     ])
     if args.quick:
         print("QUICK: omitting the two explicitly bounded large paired-path censuses.")

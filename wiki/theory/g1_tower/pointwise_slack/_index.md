@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:39:59Z
-updated: 2026-10-28T08:51:00Z
+updated: 2026-10-28T20:02:16Z
 ---
 
 # theory/g1_tower/pointwise_slack
@@ -54,7 +54,45 @@ updated: 2026-10-28T08:51:00Z
 
 [[theory/g1_tower/pointwise_slack/L8853_ordinary_source_tail_supplier/_index|L8853_ordinary_source_tail_supplier/]]: An open ordinary-source bound for finite real tails in the equal-clock slice.
 
-[[theory/g1_tower/pointwise_slack/evidence/_index|evidence/]]: Exact fixtures, counterexamples, and finite tree diagnostics for the pointwise-slack claims.
+[[theory/g1_tower/pointwise_slack/L8854_equal_clock_place_separation/_index|L8854_equal_clock_place_separation/]]: Exact equal-clock source fibres, a null exceptional set, and its 2-adic Hausdorff dimension.
+
+[[theory/g1_tower/pointwise_slack/L8855_full_tree_prime_accounting/_index|L8855_full_tree_prime_accounting/]]: Every internal gcd credit has an exact binary imbalance price and an arbitrary-arity lower bound.
+
+[[theory/g1_tower/pointwise_slack/L8856_tree_diameter_price/_index|L8856_tree_diameter_price/]]: Separated leaf positions force a harmonic total of proper subtree diameters in any bounded-arity tree.
+
+[[theory/g1_tower/pointwise_slack/L8857_slow_clock_full_tree_price/_index|L8857_slow_clock_full_tree_price/]]: All bounded-arity complete fixed-slack tree prices are superlinear on equal-clock slow-clock families.
+
+[[theory/g1_tower/pointwise_slack/L8858_shifted_geometric_bank_ledger/_index|L8858_shifted_geometric_bank_ledger/]]: Geometric cuts of the shifted cumulative clock retain every boundary bank at a fixed fractional total price.
+
+[[theory/g1_tower/pointwise_slack/L8859_finite_small_source_supplier/_index|L8859_finite_small_source_supplier/]]: Open uniform finite-path inequality with a fixed linear allowance and a source smaller than its clock span.
+
+[[theory/g1_tower/pointwise_slack/L8860_unbounded_ternary_floor_edges/_index|L8860_unbounded_ternary_floor_edges/]]: Every dyadic clock admits a source-one toll-seven floor edge when the ternary exponent is unrestricted.
+
+[[theory/g1_tower/pointwise_slack/L8861_linear_clock_bank_potential/_index|L8861_linear_clock_bank_potential/]]: Linear clock-debt and nonnegative log-bank potentials cannot bound every floor edge by a logarithmic clock price.
+
+[[theory/g1_tower/pointwise_slack/L8862_small_source_supplier_consequences/_index|L8862_small_source_supplier_consequences/]]: The small-source supplier implies growing-path exclusion directly and a stronger uniform floor-cycle mean bound.
+
+[[theory/g1_tower/pointwise_slack/L8863_fixed_length_clock_threshold/_index|L8863_fixed_length_clock_threshold/]]: A fixed number of positive affine edges admits a uniform minimum-clock threshold, conditional on the published Subspace Theorem.
+
+[[theory/g1_tower/pointwise_slack/L8864_uniform_clock_threshold/_index|L8864_uniform_clock_threshold/]]: Open length-independent clock threshold for finite positive floor paths, stronger than the finite small-source supplier at the same slack.
+
+[[theory/g1_tower/pointwise_slack/L8865_uniform_threshold_consumers/_index|L8865_uniform_threshold_consumers/]]: A uniform clock threshold implies the small-source supplier and growing-path exclusion, and forbids cycles at its joint cutoffs.
+
+[[theory/g1_tower/pointwise_slack/L8866_local_joining_height_bound/_index|L8866_local_joining_height_bound/]]: A reduced joining numerator cannot be paid locally by less than half its rational height and logarithmic clock costs.
+
+[[theory/g1_tower/pointwise_slack/L8867_repeated_block_source_divisibility/_index|L8867_repeated_block_source_divisibility/]]: Repetition of one affine block forces a single shifted ordinary source to absorb all dyadic divisibility, except on the cycle branch.
+
+[[theory/g1_tower/pointwise_slack/L8868_joint_prefix_prices/_index|L8868_joint_prefix_prices/]]: Joint reduced-prefix identities retain the full gcd credit, strict valuation branches, and the bank cost of tied levels.
+
+[[theory/g1_tower/pointwise_slack/L8869_two_pivot_source_cost/_index|L8869_two_pivot_source_cost/]]: Exact two-pivot recovery of every original toll has a complete source price that grows linearly on a fixed-cycle counterfamily.
+
+[[theory/g1_tower/pointwise_slack/L8870_equal_clock_approximants/_index|L8870_equal_clock_approximants/]]: The reduced equal-clock fixed-point approximants have a lower product bound of exponent log2(3), not a free simultaneous exponent two.
+
+[[theory/g1_tower/pointwise_slack/L8871_signed_edge_refinement/_index|L8871_signed_edge_refinement/]]: Equal-clock edges admit an exact signed unit-step refinement, while translation to nonnegative digits destroys the original toll floor.
+
+[[theory/g1_tower/pointwise_slack/L8872_commuting_tail_obstruction/_index|L8872_commuting_tail_obstruction/]]: An eventually commuting positive affine path consumes a fixed source valuation or lies on the constant-bank branch.
+
+[[theory/g1_tower/pointwise_slack/evidence/_index|evidence/]]: Exact fixtures, counterexamples, complete joint-history and pivot prices, and finite tree diagnostics for the pointwise-slack claims.
 
 ***
 
@@ -73,6 +111,14 @@ but unbounded minimum-K cycles through a fixed bank do.
 The analytic tail stopping price and signed denominator/index identities
 are author results. Their remaining source-sensitive arithmetic bounds
 are open; neither is a proof of the commissioned exclusion.
+
+The equal-clock source-fibre theorem describes a null exceptional set
+of dimension .951, without excluding a prescribed ordinary source.
+Primewise accounting and the harmonic diameter bound imply an
+all-tree complete-price limitation on a specified equal-clock,
+slow-clock regime. Selective certificates retain a separate open
+arithmetic interface; no general stopping theorem follows from the
+existence of finite CRT lifts.
 
 [[research/spine_potential/pointwise_slack/_index|The research account gives
 the complete conditional exclusion sketch and the remaining uniform-price gap]].

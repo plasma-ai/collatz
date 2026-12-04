@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry
 title: Complete raw ancestry and the original-source charge
 desc: A full actual-word L527 sketch with charged normalization, paid integer companions, exact failed local suppliers and an open cumulative source bound.
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-03T05:22:10Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # Complete raw ancestry and the original-source charge
@@ -38,6 +38,15 @@ updated: 2026-12-03T05:22:10Z
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/normal_selection_limits|normal_selection_limits]]: Weighted homogeneous shortness, a pure-power change of series and truncation products retain exact limitations; signed affine lifts still owe their integral price.
 
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/one_sided_and_nonnegative_rows|one_sided_and_nonnegative_rows]]: Two reports, not derived here, beside the page on barriers for
+certificates. Determinants of prefix sums of a word give affine
+rows; in one symmetric family the ratio lies between 0 and a prefix
+sum, and on a sparse periodic word no such row excludes one fixed
+integer. Rows from a truncated product: an index bound, a short
+signed row that vanishes at small followers, a cutoff for
+nonnegative rows, two divisions. A second reader judged both and
+repaired the second.
+
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/one_sided_source_lifts|one_sided_source_lifts]]: A fixed real source mass makes the weighted consumer uniform; harmful corrections determine sign and helpful corrections retain their entire size cost.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/ordered_prefixes|ordered_prefixes]]: Source residues decode the entire finite word; exact numerator updates and a native counterexample delimit a local lattice-turn repair.
@@ -45,6 +54,32 @@ updated: 2026-12-03T05:22:10Z
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/prefix_preserving_lifts|prefix_preserving_lifts]]: An odd anchor supplies a positive source value when its late correction is small; both its integral image index and correction price remain payable at the same normal orders.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/quadratic_normal_squares|quadratic_normal_squares]]: Squaring normal linear or quadratic contact pays sign without an initial gap; an elementary weighted pigeonhole bound pays homogeneous quadratic price but leaves source escape at the same orders open.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|reported_determinants_ramps_free_tapes]]: Reports, not derived here. The chain determinant on windows
+whose hops increase: an inequality of sizes, a ceiling near
+d^(3/2) bits, a windowed form of the valuation of L3162 and
+L3165, and windows on which it is zero for every start. On ramps,
+a least start that persists is a shortest lattice vector, and a
+row of the arithmetic ramp loses after one changed bit. On block
+words with two free tapes, rows with two contacts share a factor.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_grid_recodings|reported_grid_recodings]]: Two reports, not derived here, on words of N letters with of the
+order of log N even letters. On one family, collecting the even
+positions on at most k grids costs more coefficient bits than a
+window allows, and a multiplier on k sparse grids has no contact.
+On a second family no recoding on k grids matches the 2-adic
+valuation alone, and a multiplier with two terms on one grid
+still gives a linear lower bound for the start. A second reader
+judged both.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_row_limits|reported_row_limits]]: Three reports, not derived here, beside Propositions 8 and 12 of
+the page on barriers for certificates. The lattice of affine rows
+of a word gives half the length for nothing when the least
+follower is large, and on a small follower its cheapest rows from
+every cut agree. On one family of block words the row of full
+contact has large coefficients and little precision. A second
+reader judged a bound for denominators chosen term by term to
+stand; its short form is refuted.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/selected_source_characters|selected_source_characters]]: Adjacent normal approximants supply escape on every H1 word, Gaussian transference pays only polynomial rank factors, and exact tail transport retains the source; the literal selected distance remains open.
 
@@ -279,3 +314,13 @@ Every positive conclusion above is at author standing. Finite experiments
 support their stated formulas and counterexamples; the infinite conclusions
 rest on the written proofs. The open source charge, and therefore L527,
 has no proof or refutation here.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|The page on barriers for certificates records where several ways of certifying that no small integer follows a word give nothing]],
+and four pages of reports stand beside it.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/one_sided_and_nonnegative_rows|One of them reports two families of affine rows that give nothing on a sparse periodic word]]:
+determinants of prefix sums in a symmetric family, whose ratio lies
+between 0 and a prefix sum, and rows from multipliers with
+nonnegative coefficients. On that word no row of either family
+excludes the integer $3^{d-1}$, while one signed row does. A second
+reader judged both reports and repaired the second. They exclude no
+word.

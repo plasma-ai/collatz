@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T23:19:32Z
-updated: 2026-10-20T23:19:32Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/conditional_flattening/evidence
@@ -170,3 +170,5 @@ local research pages. No finite enumeration proves the all-length
 claims; their general proofs are retained beside the claim cards.
 No source proof, independent verification tier or signed central
 closing estimate is certified by this driver.
+
+`assets/README.md` describes the files in `assets/`.

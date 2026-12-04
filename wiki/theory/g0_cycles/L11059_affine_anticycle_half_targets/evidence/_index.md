@@ -3,8 +3,8 @@ name: theory/g0_cycles/L11059_affine_anticycle_half_targets/evidence
 desc: "Exact template data, common affine factors, boxed profiles, ordinary finite windows, and rational cyclic controls."
 tags: []
 sources: []
-created: 2026-10-29T02:00:00Z
-updated: 2026-10-29T01:58:43Z
+created: 2026-10-29T01:58:43Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L11059_affine_anticycle_half_targets/evidence

@@ -3,8 +3,8 @@ name: research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_co
 desc: "Exact reset duals, analytic-tail bases, full-source reconstruction and cyclic correction controls."
 tags: []
 sources: []
-created: 2026-10-27T08:30:00Z
-updated: 2026-10-27T08:24:36Z
+created: 2026-10-27T08:24:36Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/evidence

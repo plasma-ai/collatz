@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L1201", "L1202", "L1205"]
 created: 2026-10-26T16:30:00Z
-updated: 2026-10-26T16:48:23Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L5301_natural_weak_properness_obstruction
@@ -35,7 +35,9 @@ The selected live-copy pairs of L1204 are not required for this specialization.
 Author-recorded conditional proof, tier 0. The named corpus premises retain
 their own standing. The unrefereed source behind those premises is not used
 as a theorem. The result does not assert that the unmasked value has polynomial
-growth or is globally constant.
+growth or is globally constant. One adversarial reading of the proof,
+charged to break it, found no fault. It was not a review under the
+verification rules, no record of it is filed, and it gives no tier.
 
 ## How to verify
 

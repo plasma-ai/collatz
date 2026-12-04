@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:35:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/foundations/L66_no_affine_linearization/evidence
@@ -22,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Check protocol: `python3 main.py --quick` runs the subgroup fill to
+Check protocol, from the repository root:
+`uv run --no-sync python wiki/theory/wall/foundations/L66_no_affine_linearization/evidence/main.py --quick` runs the subgroup fill to
 k = 12, the one-cylinder words of length 8 over Z/2^12, and the
 proxy chain to k = 14 (~0.1 s); default = full runs k = 16, length
 10 over Z/2^16, and the chain to k = 20 (~0.2 s). Both modes cover

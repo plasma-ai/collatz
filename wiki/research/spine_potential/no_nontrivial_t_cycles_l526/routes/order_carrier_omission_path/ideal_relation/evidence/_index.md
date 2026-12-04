@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:32:10Z
-updated: 2026-10-20T19:32:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact moment, cofactor, trace and original-gcd controls
@@ -319,3 +319,5 @@ cannot pass in place of actual divisibility. The original gcd and
 signed cofactor remain explicit, and every norm uses the whole
 rank-\(K\) rational algebra. The tests do not establish the
 unproved conductor estimate or a binomial consequence of a zero norm.
+
+`util/README.md` describes the files in `util/`.

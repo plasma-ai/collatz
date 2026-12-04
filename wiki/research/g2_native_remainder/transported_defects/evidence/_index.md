@@ -5,7 +5,7 @@ desc: Optimization-safe finite replays of native returns, actual coupled credits
 tags: []
 sources: []
 created: 2026-10-28T20:43:00Z
-updated: 2026-10-28T21:03:33Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for transported defects and prices
@@ -52,3 +52,5 @@ separates their finite coverage from the analytic proofs of L9156–L9161
 and the open infinite renewal. The checker proves no K-sign theorem,
 infinite ordinary realization, arbitrary-H2 extraction, or claim beyond
 the stated denominator grids.
+
+`util/README.md` describes the files in `util/`.

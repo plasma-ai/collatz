@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-11-26T20:22:47Z
+updated: 2026-12-04T03:30:00Z
 ---
 
 # verification
@@ -193,7 +193,16 @@ named by path. Filed records, preserved snapshots included, may be edited in
 place to remove the names of people, agents, sessions and tool harnesses, and
 any commit id or hash this page does not allow. A removed commit is replaced by
 its UTC date where a sentence needs one, and the paths, scope, dates and verdict
-are kept. The record's index page lists each such edit.
+are kept. A filed record may also be edited in place where a sentence says where
+a file is kept and the repository does not hold that file: the sentence then
+says that the file is not held, and no check, scope, date or verdict changes.
+The record's index page lists each such edit.
+
+Before 2026-09-05 the mathematical areas lived directly under the mathematics
+wiki as `<area>/`, theory and research together. A record dated before then
+names such paths under the root's name of its day, `math`, and they resolve
+under `theory/<area>/` or `research/<area>/`; this paragraph stands as the
+record of that move for every page that names such a path.
 
 On 2026-10-05 the library moved from `collatz/library/` to `library/` at the
 repository root, and the mathematics wiki root `collatz/` was renamed `math/`.
@@ -206,8 +215,8 @@ as received, and no index page lists these edits. No statement, check or verdict
 changed.
 
 Later on 2026-10-05 the conventions folder `wiki/` became `docs/` and the
-mathematics wiki root `math/` became `wiki/`; the campaign folder of the captain
-guide became the captain's folder; the repository's `campaign/` kept its name:
+mathematics wiki root `math/` became `wiki/`; the repository's `campaign/` kept
+its name:
 
 <!-- swap note 2026-10-05 -->
 
@@ -233,8 +242,6 @@ guide became the captain's folder; the repository's `campaign/` kept its name:
 | `--path math`                    | `--path wiki`               |
 | the gate leg `wiki wiki`         | `wiki docs`                 |
 | the gate leg `wiki math`         | `wiki wiki`                 |
-| `<campaign folder>`              | `<captain folder>`          |
-| `RUN_CAMPAIGN`                   | `RUN_CAPTAIN`               |
 
 In text that the swap did not rewrite (commit messages, receipts, transcripts,
 and the mentions kept below), a `wiki/` name dated before this note means the
@@ -310,9 +317,9 @@ toolchain in `lean-toolchain` and the dependency revisions in
 digests the statement's definitional closure within the corpus (every definition
 the statement reaches, a theorem by its type alone, Mathlib's boundary recorded
 by name and type and not expanded; `lean/Audit/Surface.lean`).
-`scripts/claim_carry_forward.py <L-id> <bound-revision> [<head>]` computes
-conditions (1), (3) and (4) between two trees without Lean, and condition (2),
-`--check`, is the gate's part, where `<bound-revision>` is
+`uv run --no-sync python scripts/claim_carry_forward.py <L-id> <bound-revision> [<head>]`
+computes conditions (1), (3) and (4) between two trees without Lean, and
+condition (2), `--check`, is the gate's part, where `<bound-revision>` is
 `git rev-list -1 --first-parent --before='<bound>' main`. A warrant bound before
 the surface field existed has a bound row without a surface, and its addition is
 no change in meaning: the check then runs in two legs, from the bound tree to
@@ -889,3 +896,90 @@ on sight like the rest and taking its own verdict under report part (b):
 
 The finite verification the checklist names is the verified range of starts
 (~2^71); the actual objects are the integer orbits.
+
+### Running and filing a review
+
+The sections above are the contract. The steps below are how a whole-claim
+review that seeks tier 1 is run and filed here. The newest filed records have
+the layout shown after the steps. Records filed before it differ in their folder
+names and in what they keep, and they stay as they are.
+
+1. **Commission.** "When to verify" states when a review is worth commissioning.
+   The commissioner is whoever requests it; the author may, since an author may
+   request a review and assemble its inputs ("Independence and the assignment").
+   The commissioner prepares the inputs below, starts the reviewer and then the
+   grader, each in a fresh context with only its own assignment, and files the
+   record. A preparer distinct from the reviewer may build the extraction in the
+   commissioner's place.
+2. **Freeze.** After the author's own checks, note the UTC time
+   (`date -u +%Y-%m-%dT%H:%M:%SZ`). The subject is the named paths as they stood
+   at that time, and the review is about that text whatever changes later. Keep
+   one checkout at the frozen text until the grade is in: the reviewer may run
+   the frozen evidence there without opening its files.
+3. **Build the reviewer's folder outside the checkout.** It holds three things.
+   `assignment.md` carries the seven items of "Independence and the assignment",
+   what the reviewer may read and run, where its work is kept and the form of
+   the report. `contract.md` is copied whole from this page: "Report contract",
+   "Independent routes and repeated review", "Grading and claim standing",
+   "Audit checklist" and this section's addition to the checklist. `subject/` is
+   the frozen extraction, cut as item 3 of the assignment requires: the
+   `statement:` field with the card's Statement section as `statement.md`, the
+   proof page or pages, the evidence without `evidence/verify/`, and each
+   premise's statement with its standing under `premises/`. The reviewer is
+   given this folder and nothing else.
+4. **Review.** The reviewer returns its report as one text. Each program it
+   relies on is in a fenced block under a line that gives its file name, with
+   the command that reruns it.
+5. **Grade.** Once the report is in, the commissioner adds three files to the
+   folder: `grading_assignment.md`, `independence.md` (the section "Independence
+   and the assignment", copied whole) and the report as returned. The grader,
+   started separately, returns the grade, with its own programs in the same
+   form.
+6. **File the record** in the claim's folder, in the two places the layout
+   shows. The report and the grade are filed as returned, with mechanical edits
+   only: a page header, and what the page format and the gate's checks need.
+   Each program is copied from its fenced block into a file of its own. The two
+   assignments, the two copied texts and the extraction are kept as they were
+   given; a premise page kept under `subject/premises/` has `.txt` added to its
+   name, and one page, `subject/_index.md`, is added to say what the folder is.
+7. **Write the record's index page.** Below its generated rows it says, in this
+   order: the files and whose each is; the subject, by its paths and the UTC
+   time of the freeze; what the record establishes; the findings and the grade's
+   rulings on them; what the tier is conditional on; what the tier does not
+   cover; the independence facts, with each exposure and the grade's ruling on
+   it; the assignment defects the grade names; the filing edits; and how to
+   rerun each program.
+8. **Update the card in the same change.** The front matter records tier 1 when
+   the grade is a pass on the verdict refutation-failed and the grade's
+   conditions hold; otherwise the tier stays as it was. The standing gives the
+   date of the review, the reviewer and the grader by role and model, the
+   verdict and the grade in full words, a link to the record, and each exposure
+   with its ruling. It says what the tier does not cover. Under "Where the text
+   differs from the reviewed text" it lists each correction that was made, as
+   the grade gave it; none touches the `statement:` field ("Grading and claim
+   standing"). The Roadmap is reconciled as [[anatomy]] "Claims" states.
+9. **Run the checks** of [[math_authoring]] "Filing a claim", step 7, from
+   `collatz ledger` on.
+
+```
+wiki/theory/<area>/L<id>_<slug>/evidence/
+├── verify/
+│   ├── _index.md               # one line per record
+│   └── refutation_review/      # the record
+│       ├── _index.md           # the record's index page
+│       ├── report.md           # the reviewer's report
+│       ├── grade.md            # the grade
+│       └── <name>.py           # the reviewer's and the grader's programs
+└── assets/
+    └── refutation_review/      # what the reviewer and the grader were given
+        ├── assignment.md
+        ├── contract.md
+        ├── independence.md
+        ├── grading_assignment.md
+        └── subject/            # the frozen extraction, as it was read
+```
+
+A record folder is named by its role, with an ordinal for a later one of the
+same role (`refutation_review_2`), as [[anatomy]] "Naming" states. A fidelity
+audit for tier 2 is filed as `statement_fidelity/` and its clean gate as
+`clean_gate/`.

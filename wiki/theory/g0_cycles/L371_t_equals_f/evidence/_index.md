@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:54:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L371_t_equals_f/evidence
@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` for the fast pass (177 checks, ~0.2 s) or
-`python3 main.py` for the full run (the K <= 10^5 reduced sweep, the
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L371_t_equals_f/evidence/main.py --quick` for the fast pass (177 checks, ~0.2 s) or
+`uv run --no-sync python wiki/theory/g0_cycles/L371_t_equals_f/evidence/main.py` for the full run (the K <= 10^5 reduced sweep, the
 K <= 60 all-A reduction audit, and the two exhaustive determinant-prime
 sweeps to 2e7; a few minutes). Exact integer and Fraction arithmetic
 throughout; the window parameters and corner constants are certified by

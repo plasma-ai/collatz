@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-07-24T14:00:00Z
-updated: 2026-10-08T01:49:39Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_div_carry
@@ -79,10 +79,13 @@ are recorded-only measurement data.
   min-cut certificate in the class considered contracts the face
   (same-model verification only; never adversarially passed).
   What survives: the composition harness is a correct INSTRUMENT
-  SPEC -- it closes the face the moment either band's
-  2^j/j^{2+eps} cap is minted. Reopens on: any band cap of that
-  shape, or a cut functional whose binding certificate
-  distinguishes 3n+1 from 5n+1.
+  SPEC -- it closes the face the moment both bands'
+  2^j/j^{2+eps} caps are minted; a cap on either band alone
+  leaves the LP unbounded, as
+  [[research/g2_divergence/div/entry_crossing_run_ledger_l330/doors/capacity_composition_lp/_index|the capacity_composition_lp door records for this harness]].
+  Reopens on: caps of that shape on both bands, or a cut
+  functional whose binding certificate distinguishes 3n+1 from
+  5n+1.
 - **The twin-calibrated extinction ledger.** Mech: the
   independence expectation is an exact rational numerically
   identical across signs -- the twin as control at EQUAL model

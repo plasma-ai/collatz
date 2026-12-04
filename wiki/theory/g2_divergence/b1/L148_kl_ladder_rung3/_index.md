@@ -30,7 +30,7 @@ tier: 0
 lean: Collatz.L148.claim
 depends_on: [L52, L40]
 created: 2026-07-23T21:00:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g2_divergence/b1/L148_kl_ladder_rung3
@@ -230,6 +230,14 @@ prose. The verification record and the doors:
   open: the advanced-term truncation (~0.0268 of exponent) is the entire
   effectivity price, and the gamma_k identity conjecture is a provable-lemma
   target.
+- [ ] Neither this page nor the proof credits Krasikov 1989. The functions
+  phi_n^m of that paper, and its Lemma 4 system (2.4) with the three-lift
+  minimum (2.5), are the shortcut-map originals of the class system that this
+  claim builds on the charter map at k = 3, with roots tracked mod 27. L52
+  (k = 2) and L149 (k = 4) carry that credit.
+  [[../library/krasikov_1989_how_many_numbers/_index|The Krasikov 1989 source card records the system at claims-checked depth, with every proof unread]].
+  A credit sentence here, marked as credit and not consumption, would close
+  this.
 
 **Next:**
 

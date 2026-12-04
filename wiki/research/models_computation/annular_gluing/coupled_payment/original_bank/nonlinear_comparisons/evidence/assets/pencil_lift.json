@@ -1,0 +1,3841 @@
+[
+  {
+    "name": "actual_56",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          0
+        ],
+        "T": "865",
+        "constant_not_in_span": false,
+        "price_squared": "4096/865"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          0,
+          1,
+          1
+        ],
+        "D": [
+          -136,
+          -665,
+          648
+        ],
+        "T": "1577",
+        "constant_not_in_span": false,
+        "price_squared": "4096/1577"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          72,
+          64
+        ],
+        "T": "1352",
+        "constant_not_in_span": false,
+        "price_squared": "512/169"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          136,
+          729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -136,
+          -729,
+          64
+        ],
+        "T": "929",
+        "constant_not_in_span": false,
+        "price_squared": "4096/929"
+      }
+    ]
+  },
+  {
+    "name": "actual_1927",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          8,
+          144,
+          648
+        ],
+        "T": "800",
+        "constant_not_in_span": false,
+        "price_squared": "1024/25"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          1,
+          -127,
+          -648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          9,
+          17,
+          0
+        ],
+        "T": "154",
+        "constant_not_in_span": false,
+        "price_squared": "16384/77"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          1,
+          -127,
+          -648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          17,
+          161,
+          648
+        ],
+        "T": "954",
+        "constant_not_in_span": false,
+        "price_squared": "16384/477"
+      }
+    ]
+  },
+  {
+    "name": "actual_3640",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          1,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          64,
+          72,
+          0
+        ],
+        "T": "1288",
+        "constant_not_in_span": false,
+        "price_squared": "32768/161"
+      }
+    ]
+  },
+  {
+    "name": "actual_9664",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          512
+        ],
+        "T": "1817",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1817"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          512
+        ],
+        "T": "1817",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1817"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          0
+        ],
+        "T": "1305",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1305"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          512
+        ],
+        "T": "1817",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1817"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          1,
+          -1
+        ],
+        "D": [
+          -64,
+          -153,
+          729
+        ],
+        "T": "2098",
+        "constant_not_in_span": false,
+        "price_squared": "1048576/1049"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          512
+        ],
+        "T": "1817",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1817"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          1,
+          1
+        ],
+        "D": [
+          64,
+          281,
+          729
+        ],
+        "T": "2098",
+        "constant_not_in_span": false,
+        "price_squared": "1048576/1049"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          1,
+          -1
+        ],
+        "D": [
+          -64,
+          -153,
+          729
+        ],
+        "T": "2098",
+        "constant_not_in_span": false,
+        "price_squared": "1048576/1049"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          -64,
+          -217,
+          512
+        ],
+        "T": "1817",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1817"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          3
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          64,
+          217,
+          0
+        ],
+        "T": "1305",
+        "constant_not_in_span": false,
+        "price_squared": "2097152/1305"
+      }
+    ]
+  },
+  {
+    "name": "actual_63608",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -64,
+          1536,
+          11745
+        ],
+        "T": "14641",
+        "constant_not_in_span": false,
+        "price_squared": "16777216/14641"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          2
+        ],
+        "D": [
+          -64,
+          2696,
+          18306
+        ],
+        "T": "22362",
+        "constant_not_in_span": true,
+        "price_squared": "8388608/11181"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -64,
+          376,
+          5184
+        ],
+        "T": "6920",
+        "constant_not_in_span": true,
+        "price_squared": "2097152/865"
+      },
+      {
+        "prime": 11,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -64,
+          376,
+          5184
+        ],
+        "T": "6920",
+        "constant_not_in_span": true,
+        "price_squared": "2097152/865"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -64,
+          1536,
+          11745
+        ],
+        "T": "14641",
+        "constant_not_in_span": false,
+        "price_squared": "16777216/14641"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -64,
+          376,
+          5184
+        ],
+        "T": "6920",
+        "constant_not_in_span": true,
+        "price_squared": "2097152/865"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -64,
+          376,
+          5184
+        ],
+        "T": "6920",
+        "constant_not_in_span": true,
+        "price_squared": "2097152/865"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -64,
+          376,
+          5184
+        ],
+        "T": "6920",
+        "constant_not_in_span": true,
+        "price_squared": "2097152/865"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          -2
+        ],
+        "D": [
+          -64,
+          -1944,
+          -7938
+        ],
+        "T": "22362",
+        "constant_not_in_span": true,
+        "price_squared": "8388608/11181"
+      },
+      {
+        "prime": 31,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          -2
+        ],
+        "D": [
+          -64,
+          -1944,
+          -7938
+        ],
+        "T": "22362",
+        "constant_not_in_span": true,
+        "price_squared": "8388608/11181"
+      }
+    ]
+  },
+  {
+    "name": "actual_198535",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -1024,
+          -26217,
+          -64881
+        ],
+        "T": "185434",
+        "constant_not_in_span": false,
+        "price_squared": "67108864/92717"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -1024,
+          -26217,
+          -64881
+        ],
+        "T": "185434",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/92717"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -1024,
+          -26217,
+          -64881
+        ],
+        "T": "185434",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/92717"
+      },
+      {
+        "prime": 11,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          145,
+          2251,
+          3330
+        ],
+        "T": "26334",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/13167"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -1024,
+          -26217,
+          -64881
+        ],
+        "T": "185434",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/92717"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          2,
+          0,
+          1
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          440,
+          14481,
+          48033
+        ],
+        "T": "192554",
+        "constant_not_in_span": false,
+        "price_squared": "67108864/96277"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          145,
+          2251,
+          3330
+        ],
+        "T": "26334",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/13167"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          145,
+          2251,
+          3330
+        ],
+        "T": "26334",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/13167"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          2,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -1024,
+          -26217,
+          -64881
+        ],
+        "T": "185434",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/92717"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          145,
+          2251,
+          3330
+        ],
+        "T": "26334",
+        "constant_not_in_span": true,
+        "price_squared": "67108864/13167"
+      }
+    ]
+  },
+  {
+    "name": "random_24",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -860266270,
+          8453657532,
+          16023024666
+        ],
+        "T": "126078591560",
+        "constant_not_in_span": false,
+        "price_squared": "590295810358705651712/15759823945"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          1,
+          2,
+          0
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          1316922594,
+          -22637210964,
+          -40444515702
+        ],
+        "T": "457553223912",
+        "constant_not_in_span": false,
+        "price_squared": "590295810358705651712/57194152989"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -585471860,
+          -11410873866,
+          -17188850214
+        ],
+        "T": "138227156612",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/34556789153"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          2
+        ],
+        "D": [
+          -2031209990,
+          -14368090200,
+          -18354675762
+        ],
+        "T": "402532904784",
+        "constant_not_in_span": true,
+        "price_squared": "295147905179352825856/25158306549"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -1445738130,
+          -2957216334,
+          -1165825548
+        ],
+        "T": "264305748172",
+        "constant_not_in_span": false,
+        "price_squared": "1180591620717411303424/66076437043"
+      },
+      {
+        "prime": 17,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -585471860,
+          -11410873866,
+          -17188850214
+        ],
+        "T": "138227156612",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/34556789153"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -585471860,
+          -11410873866,
+          -17188850214
+        ],
+        "T": "138227156612",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/34556789153"
+      },
+      {
+        "prime": 23,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -585471860,
+          -11410873866,
+          -17188850214
+        ],
+        "T": "138227156612",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/34556789153"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -1445738130,
+          -2957216334,
+          -1165825548
+        ],
+        "T": "264305748172",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/66076437043"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -860266270,
+          8453657532,
+          16023024666
+        ],
+        "T": "126078591560",
+        "constant_not_in_span": true,
+        "price_squared": "590295810358705651712/15759823945"
+      }
+    ]
+  },
+  {
+    "name": "thue_morse_24",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          100977856,
+          -1815733608,
+          -4036221432
+        ],
+        "T": "44148657956",
+        "constant_not_in_span": false,
+        "price_squared": "1180591620717411303424/11037164489"
+      },
+      {
+        "prime": 5,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -57805256,
+          -1010134345,
+          -1789210953
+        ],
+        "T": "20669655274",
+        "constant_not_in_span": true,
+        "price_squared": "2361183241434822606848/10334827637"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          158783112,
+          -805599263,
+          -2247010479
+        ],
+        "T": "23479002682",
+        "constant_not_in_span": false,
+        "price_squared": "2361183241434822606848/11739501341"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          0,
+          1,
+          4
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -4633835512,
+          -9495066559,
+          -3314647017
+        ],
+        "T": "259964340656",
+        "constant_not_in_span": false,
+        "price_squared": "295147905179352825856/16247771291"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          100977856,
+          -1815733608,
+          -4036221432
+        ],
+        "T": "44148657956",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/11037164489"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -57805256,
+          -1010134345,
+          -1789210953
+        ],
+        "T": "20669655274",
+        "constant_not_in_span": true,
+        "price_squared": "2361183241434822606848/10334827637"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          1,
+          2
+        ],
+        "D": [
+          259760968,
+          -2621332871,
+          -6283231911
+        ],
+        "T": "67627660638",
+        "constant_not_in_span": true,
+        "price_squared": "2361183241434822606848/33813830319"
+      },
+      {
+        "prime": 23,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          158783112,
+          -805599263,
+          -2247010479
+        ],
+        "T": "23479002682",
+        "constant_not_in_span": true,
+        "price_squared": "2361183241434822606848/11739501341"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          100977856,
+          -1815733608,
+          -4036221432
+        ],
+        "T": "44148657956",
+        "constant_not_in_span": true,
+        "price_squared": "1180591620717411303424/11037164489"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -57805256,
+          -1010134345,
+          -1789210953
+        ],
+        "T": "20669655274",
+        "constant_not_in_span": true,
+        "price_squared": "2361183241434822606848/10334827637"
+      }
+    ]
+  },
+  {
+    "name": "alternating_24",
+    "lifts": [
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          8,
+          17,
+          0
+        ],
+        "T": "153",
+        "constant_not_in_span": false,
+        "price_squared": "4722366482869645213696/153"
+      }
+    ]
+  },
+  {
+    "name": "random_48",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          2,
+          8
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -9248759726519527,
+          2989812136664609319,
+          7106001625294733430
+        ],
+        "T": "197175409836616370806",
+        "constant_not_in_span": false,
+        "price_squared": "11150372599265311570767859136324180752990208/98587704918308185403"
+      },
+      {
+        "prime": 5,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          601208981555809933,
+          9088035889102709879,
+          18029325148905926034
+        ],
+        "T": "89148387676946722966",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/44574193838473361483"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          601208981555809933,
+          9088035889102709879,
+          18029325148905926034
+        ],
+        "T": "89148387676946722966",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/44574193838473361483"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          2,
+          8
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -610457741282329460,
+          -6098223752438100560,
+          -10923323523611192604
+        ],
+        "T": "108027022159669647840",
+        "constant_not_in_span": true,
+        "price_squared": "696898287454081973172991196020261297061888/3375844442489676495"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          2,
+          8
+        ],
+        "combination": [
+          1,
+          2
+        ],
+        "D": [
+          -619706501008848987,
+          -3108411615773491241,
+          -3817321898316459174
+        ],
+        "T": "305202431996286018646",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/152601215998143009323"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          601208981555809933,
+          9088035889102709879,
+          18029325148905926034
+        ],
+        "T": "89148387676946722966",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/44574193838473361483"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          601208981555809933,
+          9088035889102709879,
+          18029325148905926034
+        ],
+        "T": "89148387676946722966",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/44574193838473361483"
+      },
+      {
+        "prime": 23,
+        "rank": 2,
+        "indices": [
+          2,
+          8
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -9248759726519527,
+          2989812136664609319,
+          7106001625294733430
+        ],
+        "T": "197175409836616370806",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/98587704918308185403"
+      },
+      {
+        "prime": 29,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          601208981555809933,
+          9088035889102709879,
+          18029325148905926034
+        ],
+        "T": "89148387676946722966",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/44574193838473361483"
+      },
+      {
+        "prime": 31,
+        "rank": 2,
+        "indices": [
+          2,
+          8
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -610457741282329460,
+          -6098223752438100560,
+          -10923323523611192604
+        ],
+        "T": "108027022159669647840",
+        "constant_not_in_span": true,
+        "price_squared": "696898287454081973172991196020261297061888/3375844442489676495"
+      }
+    ]
+  },
+  {
+    "name": "thue_morse_48",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -43750580629079176,
+          -281940234573991473,
+          -388980905465483955
+        ],
+        "T": "20116547646379608220",
+        "constant_not_in_span": false,
+        "price_squared": "5575186299632655785383929568162090376495104/5029136911594902055"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          0,
+          4
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          3083742070743819528,
+          11634083309342452113,
+          10932485879909591901
+        ],
+        "T": "149471850284413626366",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/74735925142206813183"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -43750580629079176,
+          -281940234573991473,
+          -388980905465483955
+        ],
+        "T": "20116547646379608220",
+        "constant_not_in_span": true,
+        "price_squared": "5575186299632655785383929568162090376495104/5029136911594902055"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          0,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          3127492651372898704,
+          11916023543916443586,
+          11321466785375075856
+        ],
+        "T": "129355302638034018146",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/64677651319017009073"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          0,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          3127492651372898704,
+          11916023543916443586,
+          11321466785375075856
+        ],
+        "T": "129355302638034018146",
+        "constant_not_in_span": true,
+        "price_squared": "11150372599265311570767859136324180752990208/64677651319017009073"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          0,
+          4,
+          3
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -840267036497862704,
+          -4267832809175125110,
+          -5175468929280095640
+        ],
+        "T": "133118976817059398210",
+        "constant_not_in_span": false,
+        "price_squared": "11150372599265311570767859136324180752990208/66559488408529699105"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -43750580629079176,
+          -281940234573991473,
+          -388980905465483955
+        ],
+        "T": "20116547646379608220",
+        "constant_not_in_span": true,
+        "price_squared": "5575186299632655785383929568162090376495104/5029136911594902055"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -43750580629079176,
+          -281940234573991473,
+          -388980905465483955
+        ],
+        "T": "20116547646379608220",
+        "constant_not_in_span": true,
+        "price_squared": "5575186299632655785383929568162090376495104/5029136911594902055"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          0,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          3127492651372898704,
+          11916023543916443586,
+          11321466785375075856
+        ],
+        "T": "129355302638034018146",
+        "constant_not_in_span": false,
+        "price_squared": "11150372599265311570767859136324180752990208/64677651319017009073"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -43750580629079176,
+          -281940234573991473,
+          -388980905465483955
+        ],
+        "T": "20116547646379608220",
+        "constant_not_in_span": true,
+        "price_squared": "5575186299632655785383929568162090376495104/5029136911594902055"
+      }
+    ]
+  },
+  {
+    "name": "alternating_48",
+    "lifts": [
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          8,
+          17,
+          0
+        ],
+        "T": "153",
+        "constant_not_in_span": false,
+        "price_squared": "22300745198530623141535718272648361505980416/153"
+      }
+    ]
+  },
+  {
+    "name": "random_84",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          4,
+          3
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          526122543928973196737576341010624,
+          1274445392923653090228857922677937,
+          694841083580063339488058792252913
+        ],
+        "T": "10992650071709415140935606830387938",
+        "constant_not_in_span": false,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/5496325035854707570467803415193969"
+      },
+      {
+        "prime": 5,
+        "rank": 1,
+        "indices": [
+          4
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          73387962299680504500560261933751,
+          409433264321239821375051614031395,
+          466122455179331572223011122695532
+        ],
+        "T": "4474044128080719448767654555867718",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/2237022064040359724383827277933859"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          4,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          126556222588415290947690571306098,
+          604591735961070689498949291465792,
+          642105444419531758468889143181262
+        ],
+        "T": "9092523599039563798594246599373008",
+        "constant_not_in_span": true,
+        "price_squared": "452312848583266388373324160190187140051835877600158453279131187530910662656/568282724939972737412140412460813"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          4,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          126556222588415290947690571306098,
+          604591735961070689498949291465792,
+          642105444419531758468889143181262
+        ],
+        "T": "9092523599039563798594246599373008",
+        "constant_not_in_span": true,
+        "price_squared": "452312848583266388373324160190187140051835877600158453279131187530910662656/568282724939972737412140412460813"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          4,
+          1
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          53168260288734786447130309372347,
+          195158471639830868123897677434397,
+          175982989240200186245878020485730
+        ],
+        "T": "4618479470958844349826592043505290",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/2309239735479422174913296021752645"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          4,
+          1,
+          3
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          599510506228653701238136602944375,
+          1683878657244892911603909536709332,
+          1160963538759394911711069914948445
+        ],
+        "T": "15466694199790134589703261386255656",
+        "constant_not_in_span": false,
+        "price_squared": "904625697166532776746648320380374280103671755200316906558262375061821325312/1933336774973766823712907673281957"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          4
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          73387962299680504500560261933751,
+          409433264321239821375051614031395,
+          466122455179331572223011122695532
+        ],
+        "T": "4474044128080719448767654555867718",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/2237022064040359724383827277933859"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          4
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          73387962299680504500560261933751,
+          409433264321239821375051614031395,
+          466122455179331572223011122695532
+        ],
+        "T": "4474044128080719448767654555867718",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/2237022064040359724383827277933859"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          4,
+          1
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          126556222588415290947690571306098,
+          604591735961070689498949291465792,
+          642105444419531758468889143181262
+        ],
+        "T": "9092523599039563798594246599373008",
+        "constant_not_in_span": true,
+        "price_squared": "452312848583266388373324160190187140051835877600158453279131187530910662656/568282724939972737412140412460813"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          4
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          73387962299680504500560261933751,
+          409433264321239821375051614031395,
+          466122455179331572223011122695532
+        ],
+        "T": "4474044128080719448767654555867718",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/2237022064040359724383827277933859"
+      }
+    ]
+  },
+  {
+    "name": "thue_morse_84",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          0,
+          5
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -201253174689928990109868578584,
+          -514343576669682252602563499043,
+          -223387947502182540045835877205
+        ],
+        "T": "192308138043309853695886765259888",
+        "constant_not_in_span": false,
+        "price_squared": "452312848583266388373324160190187140051835877600158453279131187530910662656/12019258627706865855992922828743"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          1,
+          -1
+        ],
+        "D": [
+          26018162761503374542119868032,
+          -450120216695571520812903744560,
+          -1004858554262800427651058619824
+        ],
+        "T": "140785245155427567626845945953828",
+        "constant_not_in_span": true,
+        "price_squared": "1809251394333065553493296640760748560207343510400633813116524750123642650624/35196311288856891906711486488457"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          1035971588951736935831106257040,
+          4637581797539100843073047453234,
+          5131762132457485634210527063986
+        ],
+        "T": "140785245155427567626845945953828",
+        "constant_not_in_span": true,
+        "price_squared": "1809251394333065553493296640760748560207343510400633813116524750123642650624/35196311288856891906711486488457"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          504976713095116780644493194504,
+          2543851007117336181942975598897,
+          3068310343360143030930792841905
+        ],
+        "T": "102345215824334499696997602678938",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/51172607912167249848498801339469"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          1,
+          -1
+        ],
+        "D": [
+          26018162761503374542119868032,
+          -450120216695571520812903744560,
+          -1004858554262800427651058619824
+        ],
+        "T": "140785245155427567626845945953828",
+        "constant_not_in_span": true,
+        "price_squared": "1809251394333065553493296640760748560207343510400633813116524750123642650624/35196311288856891906711486488457"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          0,
+          4,
+          5
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -201253174689928990109868578584,
+          -514343576669682252602563499043,
+          -223387947502182540045835877205
+        ],
+        "T": "192308138043309853695886765259888",
+        "constant_not_in_span": false,
+        "price_squared": "452312848583266388373324160190187140051835877600158453279131187530910662656/12019258627706865855992922828743"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          1035971588951736935831106257040,
+          4637581797539100843073047453234,
+          5131762132457485634210527063986
+        ],
+        "T": "140785245155427567626845945953828",
+        "constant_not_in_span": true,
+        "price_squared": "1809251394333065553493296640760748560207343510400633813116524750123642650624/35196311288856891906711486488457"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          530994875856620155186613062536,
+          2093730790421764661130071854337,
+          2063451789097342603279734222081
+        ],
+        "T": "38440029331093067929848343274890",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/19220014665546533964924171637445"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          504976713095116780644493194504,
+          2543851007117336181942975598897,
+          3068310343360143030930792841905
+        ],
+        "T": "102345215824334499696997602678938",
+        "constant_not_in_span": true,
+        "price_squared": "3618502788666131106986593281521497120414687020801267626233049500247285301248/51172607912167249848498801339469"
+      },
+      {
+        "prime": 31,
+        "rank": 2,
+        "indices": [
+          0,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          1035971588951736935831106257040,
+          4637581797539100843073047453234,
+          5131762132457485634210527063986
+        ],
+        "T": "140785245155427567626845945953828",
+        "constant_not_in_span": true,
+        "price_squared": "1809251394333065553493296640760748560207343510400633813116524750123642650624/35196311288856891906711486488457"
+      }
+    ]
+  },
+  {
+    "name": "alternating_84",
+    "lifts": [
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          0
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          8,
+          17,
+          0
+        ],
+        "T": "153",
+        "constant_not_in_span": false,
+        "price_squared": "7237005577332262213973186563042994240829374041602535252466099000494570602496/153"
+      }
+    ]
+  },
+  {
+    "name": "delayed_overlap",
+    "lifts": [
+      {
+        "prime": 11,
+        "rank": 1,
+        "indices": [
+          22
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          16308645880219554537,
+          54995955043750848809,
+          0
+        ],
+        "T": "188601060052453460534499660706/2351234953",
+        "constant_not_in_span": false,
+        "price_squared": "8507950234239779706027460625908313050407861977863378509506485708760599343657432121344/94300530026226730267249830353"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          22
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          16308645880219554537,
+          54995955043750848809,
+          0
+        ],
+        "T": "188601060052453460534499660706/2351234953",
+        "constant_not_in_span": false,
+        "price_squared": "8507950234239779706027460625908313050407861977863378509506485708760599343657432121344/94300530026226730267249830353"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          22
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          16308645880219554537,
+          54995955043750848809,
+          0
+        ],
+        "T": "188601060052453460534499660706/2351234953",
+        "constant_not_in_span": false,
+        "price_squared": "8507950234239779706027460625908313050407861977863378509506485708760599343657432121344/94300530026226730267249830353"
+      }
+    ]
+  },
+  {
+    "name": "zero_tail",
+    "lifts": []
+  },
+  {
+    "name": "one_tail",
+    "lifts": []
+  },
+  {
+    "name": "other_native_243_24",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -50008960406902538240,
+          -1892795247745333724883,
+          -4067368515022512644352
+        ],
+        "T": "1822680791345738060494537/115",
+        "constant_not_in_span": false,
+        "price_squared": "43026608203021781911916481475167372098670654065213440/1822680791345738060494537"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -50008960406902538240,
+          -1892795247745333724883,
+          -4067368515022512644352
+        ],
+        "T": "1822680791345738060494537/115",
+        "constant_not_in_span": true,
+        "price_squared": "43026608203021781911916481475167372098670654065213440/1822680791345738060494537"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -5994172185834631987200,
+          -215374581594769607378643,
+          -77811868338171926379831
+        ],
+        "T": "483113716952515847396315924/115",
+        "constant_not_in_span": true,
+        "price_squared": "10756652050755445477979120368791843024667663516303360/120778429238128961849078981"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -5994172185834631987200,
+          -215374581594769607378643,
+          -77811868338171926379831
+        ],
+        "T": "483113716952515847396315924/115",
+        "constant_not_in_span": true,
+        "price_squared": "10756652050755445477979120368791843024667663516303360/120778429238128961849078981"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -50008960406902538240,
+          -1892795247745333724883,
+          -4067368515022512644352
+        ],
+        "T": "1822680791345738060494537/115",
+        "constant_not_in_span": true,
+        "price_squared": "43026608203021781911916481475167372098670654065213440/1822680791345738060494537"
+      },
+      {
+        "prime": 19,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -50008960406902538240,
+          -1892795247745333724883,
+          -4067368515022512644352
+        ],
+        "T": "1822680791345738060494537/115",
+        "constant_not_in_span": true,
+        "price_squared": "43026608203021781911916481475167372098670654065213440/1822680791345738060494537"
+      },
+      {
+        "prime": 29,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -50008960406902538240,
+          -1892795247745333724883,
+          -4067368515022512644352
+        ],
+        "T": "1822680791345738060494537/115",
+        "constant_not_in_span": true,
+        "price_squared": "43026608203021781911916481475167372098670654065213440/1822680791345738060494537"
+      },
+      {
+        "prime": 31,
+        "rank": 2,
+        "indices": [
+          1,
+          2
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -5994172185834631987200,
+          -215374581594769607378643,
+          -77811868338171926379831
+        ],
+        "T": "483113716952515847396315924/115",
+        "constant_not_in_span": true,
+        "price_squared": "10756652050755445477979120368791843024667663516303360/120778429238128961849078981"
+      }
+    ]
+  },
+  {
+    "name": "other_native_243_48",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": false,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          1,
+          0
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -274013240492614212566797928112990017944485888,
+          -4399200642606199684263302009021173293334122204,
+          -12916869736255987396571545054896591151109298309
+        ],
+        "T": "7385581711788088079858340799261238738454069918103/115",
+        "constant_not_in_span": true,
+        "price_squared": "16098165334402967763381616391585693248999327011374043532093671663177254074107406794925056982889676144640/7385581711788088079858340799261238738454069918103"
+      },
+      {
+        "prime": 7,
+        "rank": 2,
+        "indices": [
+          1,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -288947541554906962839973218869609203152977920,
+          -4478683013896953922007005121401385208288862848,
+          -13000862970849683548767105920909547186082305111
+        ],
+        "T": "7302553326431872432279494415698246708105959842709/115",
+        "constant_not_in_span": true,
+        "price_squared": "16098165334402967763381616391585693248999327011374043532093671663177254074107406794925056982889676144640/7302553326431872432279494415698246708105959842709"
+      },
+      {
+        "prime": 11,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": true,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      },
+      {
+        "prime": 13,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": true,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      },
+      {
+        "prime": 17,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": true,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          1,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -288947541554906962839973218869609203152977920,
+          -4478683013896953922007005121401385208288862848,
+          -13000862970849683548767105920909547186082305111
+        ],
+        "T": "7302553326431872432279494415698246708105959842709/115",
+        "constant_not_in_span": true,
+        "price_squared": "16098165334402967763381616391585693248999327011374043532093671663177254074107406794925056982889676144640/7302553326431872432279494415698246708105959842709"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": true,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          1,
+          0
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -288947541554906962839973218869609203152977920,
+          -4478683013896953922007005121401385208288862848,
+          -13000862970849683548767105920909547186082305111
+        ],
+        "T": "7302553326431872432279494415698246708105959842709/115",
+        "constant_not_in_span": false,
+        "price_squared": "16098165334402967763381616391585693248999327011374043532093671663177254074107406794925056982889676144640/7302553326431872432279494415698246708105959842709"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          1
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          14934301062292750273175290756619185208492032,
+          79482371290754237743703112380211914954740644,
+          83993234593696152195560866012956034973006802
+        ],
+        "T": "83028385356215647578846383562992030348110075394/115",
+        "constant_not_in_span": true,
+        "price_squared": "8049082667201483881690808195792846624499663505687021766046835831588627037053703397462528491444838072320/41514192678107823789423191781496015174055037697"
+      }
+    ]
+  },
+  {
+    "name": "other_native_2187_24",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          1,
+          -1
+        ],
+        "D": [
+          10256392270125237096528776329216,
+          -348753093603462415686275433267627,
+          -988050294974945385236912820284133
+        ],
+        "T": "2323478789223229526552256659738474822/139",
+        "constant_not_in_span": false,
+        "price_squared": "2060172851710329748976174965274575256525379567171076915390029334668790402553741312/1161739394611614763276128329869237411"
+      },
+      {
+        "prime": 5,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -10167104124215076413452297699328,
+          349712287019466867517384296089600,
+          989919119592927013809109166729190
+        ],
+        "T": "16484171650280631391783730878214118",
+        "constant_not_in_span": false,
+        "price_squared": "14821387422376473014217086081112052205218558037201992197050570753012880593911808/8242085825140315695891865439107059"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          89288145910160683076478629888,
+          959193416004451831108862821973,
+          1868824617981628572196346445057
+        ],
+        "T": "32178929834221763094318067666712420/139",
+        "constant_not_in_span": true,
+        "price_squared": "1030086425855164874488087482637287628262689783585538457695014667334395201276870656/8044732458555440773579516916678105"
+      },
+      {
+        "prime": 11,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          89288145910160683076478629888,
+          959193416004451831108862821973,
+          1868824617981628572196346445057
+        ],
+        "T": "32178929834221763094318067666712420/139",
+        "constant_not_in_span": true,
+        "price_squared": "1030086425855164874488087482637287628262689783585538457695014667334395201276870656/8044732458555440773579516916678105"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -10167104124215076413452297699328,
+          349712287019466867517384296089600,
+          989919119592927013809109166729190
+        ],
+        "T": "16484171650280631391783730878214118",
+        "constant_not_in_span": true,
+        "price_squared": "14821387422376473014217086081112052205218558037201992197050570753012880593911808/8242085825140315695891865439107059"
+      },
+      {
+        "prime": 17,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -10077815978304915730375819069440,
+          350671480435471319348493158911573,
+          991787944210908642381305513174247
+        ],
+        "T": "2323478789223229526552256659738474822/139",
+        "constant_not_in_span": false,
+        "price_squared": "2060172851710329748976174965274575256525379567171076915390029334668790402553741312/1161739394611614763276128329869237411"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          1,
+          -1
+        ],
+        "D": [
+          10256392270125237096528776329216,
+          -348753093603462415686275433267627,
+          -988050294974945385236912820284133
+        ],
+        "T": "2323478789223229526552256659738474822/139",
+        "constant_not_in_span": true,
+        "price_squared": "2060172851710329748976174965274575256525379567171076915390029334668790402553741312/1161739394611614763276128329869237411"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          89288145910160683076478629888,
+          959193416004451831108862821973,
+          1868824617981628572196346445057
+        ],
+        "T": "32178929834221763094318067666712420/139",
+        "constant_not_in_span": true,
+        "price_squared": "1030086425855164874488087482637287628262689783585538457695014667334395201276870656/8044732458555440773579516916678105"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          2,
+          4
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -10167104124215076413452297699328,
+          349712287019466867517384296089600,
+          989919119592927013809109166729190
+        ],
+        "T": "16484171650280631391783730878214118",
+        "constant_not_in_span": true,
+        "price_squared": "14821387422376473014217086081112052205218558037201992197050570753012880593911808/8242085825140315695891865439107059"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          2
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          89288145910160683076478629888,
+          959193416004451831108862821973,
+          1868824617981628572196346445057
+        ],
+        "T": "32178929834221763094318067666712420/139",
+        "constant_not_in_span": true,
+        "price_squared": "1030086425855164874488087482637287628262689783585538457695014667334395201276870656/8044732458555440773579516916678105"
+      }
+    ]
+  },
+  {
+    "name": "other_native_2187_48",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 1,
+        "indices": [
+          3
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -346156380788008714235140274051932003056850207424955652536714010624,
+          -5609221441760046624288999263336856211077642186609598052138497015788,
+          -10655618898473728380035373092326847588661883918105834061385156872172
+        ],
+        "T": "155308388541889661718232346410547289263099095644803642127798587254744",
+        "constant_not_in_span": false,
+        "price_squared": "109836762562089755439710412785302291476310964802292886550311415346968690934362496833960954250583272879636740982263693728593951807995466301001184452657840914432/19413548567736207714779043301318411157887386955600455265974823406843"
+      },
+      {
+        "prime": 5,
+        "rank": 1,
+        "indices": [
+          3
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -346156380788008714235140274051932003056850207424955652536714010624,
+          -5609221441760046624288999263336856211077642186609598052138497015788,
+          -10655618898473728380035373092326847588661883918105834061385156872172
+        ],
+        "T": "155308388541889661718232346410547289263099095644803642127798587254744",
+        "constant_not_in_span": true,
+        "price_squared": "109836762562089755439710412785302291476310964802292886550311415346968690934362496833960954250583272879636740982263693728593951807995466301001184452657840914432/19413548567736207714779043301318411157887386955600455265974823406843"
+      },
+      {
+        "prime": 7,
+        "rank": 1,
+        "indices": [
+          3
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -346156380788008714235140274051932003056850207424955652536714010624,
+          -5609221441760046624288999263336856211077642186609598052138497015788,
+          -10655618898473728380035373092326847588661883918105834061385156872172
+        ],
+        "T": "155308388541889661718232346410547289263099095644803642127798587254744",
+        "constant_not_in_span": true,
+        "price_squared": "109836762562089755439710412785302291476310964802292886550311415346968690934362496833960954250583272879636740982263693728593951807995466301001184452657840914432/19413548567736207714779043301318411157887386955600455265974823406843"
+      },
+      {
+        "prime": 11,
+        "rank": 2,
+        "indices": [
+          3,
+          5
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -19512381602494219485852620371774846220010052427821732712971528192,
+          -5706297263498668674730528430914833014833553611023251323545648867855,
+          -12946849642788983166356771009767653893051067363746527277118503551950
+        ],
+        "T": "164578633915393372613485215014689478763088597825552491297236217135551",
+        "constant_not_in_span": true,
+        "price_squared": "878694100496718043517683302282418331810487718418343092402491322775749527474899974671687634004666183037093927858109549828751614463963730408009475621262727315456/164578633915393372613485215014689478763088597825552491297236217135551"
+      },
+      {
+        "prime": 13,
+        "rank": 2,
+        "indices": [
+          3,
+          5
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -19512381602494219485852620371774846220010052427821732712971528192,
+          -5706297263498668674730528430914833014833553611023251323545648867855,
+          -12946849642788983166356771009767653893051067363746527277118503551950
+        ],
+        "T": "164578633915393372613485215014689478763088597825552491297236217135551",
+        "constant_not_in_span": true,
+        "price_squared": "878694100496718043517683302282418331810487718418343092402491322775749527474899974671687634004666183037093927858109549828751614463963730408009475621262727315456/164578633915393372613485215014689478763088597825552491297236217135551"
+      },
+      {
+        "prime": 17,
+        "rank": 2,
+        "indices": [
+          3,
+          5
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          -19512381602494219485852620371774846220010052427821732712971528192,
+          -5706297263498668674730528430914833014833553611023251323545648867855,
+          -12946849642788983166356771009767653893051067363746527277118503551950
+        ],
+        "T": "164578633915393372613485215014689478763088597825552491297236217135551",
+        "constant_not_in_span": true,
+        "price_squared": "878694100496718043517683302282418331810487718418343092402491322775749527474899974671687634004666183037093927858109549828751614463963730408009475621262727315456/164578633915393372613485215014689478763088597825552491297236217135551"
+      },
+      {
+        "prime": 19,
+        "rank": 2,
+        "indices": [
+          3,
+          5
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -365668762390502933720992894423706849276860259852777385249685538816,
+          -11315518705258715299019527694251689225911195797632849375684145883643,
+          -23602468541262711546392144102094501481712951281852361338503660424122
+        ],
+        "T": "319887022457283034331717561425236768026187693470356133425034804390295",
+        "constant_not_in_span": true,
+        "price_squared": "878694100496718043517683302282418331810487718418343092402491322775749527474899974671687634004666183037093927858109549828751614463963730408009475621262727315456/319887022457283034331717561425236768026187693470356133425034804390295"
+      },
+      {
+        "prime": 23,
+        "rank": 1,
+        "indices": [
+          3
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -346156380788008714235140274051932003056850207424955652536714010624,
+          -5609221441760046624288999263336856211077642186609598052138497015788,
+          -10655618898473728380035373092326847588661883918105834061385156872172
+        ],
+        "T": "155308388541889661718232346410547289263099095644803642127798587254744",
+        "constant_not_in_span": true,
+        "price_squared": "109836762562089755439710412785302291476310964802292886550311415346968690934362496833960954250583272879636740982263693728593951807995466301001184452657840914432/19413548567736207714779043301318411157887386955600455265974823406843"
+      },
+      {
+        "prime": 29,
+        "rank": 2,
+        "indices": [
+          3,
+          5
+        ],
+        "combination": [
+          1,
+          1
+        ],
+        "D": [
+          -365668762390502933720992894423706849276860259852777385249685538816,
+          -11315518705258715299019527694251689225911195797632849375684145883643,
+          -23602468541262711546392144102094501481712951281852361338503660424122
+        ],
+        "T": "319887022457283034331717561425236768026187693470356133425034804390295",
+        "constant_not_in_span": true,
+        "price_squared": "878694100496718043517683302282418331810487718418343092402491322775749527474899974671687634004666183037093927858109549828751614463963730408009475621262727315456/319887022457283034331717561425236768026187693470356133425034804390295"
+      },
+      {
+        "prime": 31,
+        "rank": 1,
+        "indices": [
+          3
+        ],
+        "combination": [
+          1
+        ],
+        "D": [
+          -346156380788008714235140274051932003056850207424955652536714010624,
+          -5609221441760046624288999263336856211077642186609598052138497015788,
+          -10655618898473728380035373092326847588661883918105834061385156872172
+        ],
+        "T": "155308388541889661718232346410547289263099095644803642127798587254744",
+        "constant_not_in_span": true,
+        "price_squared": "109836762562089755439710412785302291476310964802292886550311415346968690934362496833960954250583272879636740982263693728593951807995466301001184452657840914432/19413548567736207714779043301318411157887386955600455265974823406843"
+      }
+    ]
+  },
+  {
+    "name": "positive_integer_control_48",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          -80766122937953,
+          -264962840655040,
+          -217220989828319
+        ],
+        "T": "85187546781504224/117",
+        "constant_not_in_span": false,
+        "price_squared": "1029142883598336/2662110836922007"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          80766127047293,
+          264962843149484,
+          217220983224535
+        ],
+        "T": "85187546781504224/117",
+        "constant_not_in_span": false,
+        "price_squared": "1029142883598336/2662110836922007"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          1,
+          2,
+          8
+        ],
+        "combination": [
+          1,
+          0,
+          -1
+        ],
+        "D": [
+          -80766122937953,
+          -264962840655040,
+          -217220989828319
+        ],
+        "T": "85187546781504224/117",
+        "constant_not_in_span": false,
+        "price_squared": "1029142883598336/2662110836922007"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          80766127047293,
+          264962843149484,
+          217220983224535
+        ],
+        "T": "85187546781504224/117",
+        "constant_not_in_span": false,
+        "price_squared": "1029142883598336/2662110836922007"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          1,
+          7,
+          8
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          80766124992623,
+          264962841902262,
+          217220986526427
+        ],
+        "T": "728098672653080",
+        "constant_not_in_span": false,
+        "price_squared": "35184372088832/91012334081635"
+      }
+    ]
+  },
+  {
+    "name": "positive_integer_control_84",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 3,
+        "indices": [
+          6,
+          9,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939663549072233302,
+          -9120597615763422647350492,
+          -7419858558407095075715022
+        ],
+        "T": "2352093397783783081823334560/103",
+        "constant_not_in_span": false,
+        "price_squared": "62259679710153402497368064/73502918680743221306979205"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          1,
+          1,
+          -1
+        ],
+        "D": [
+          2802356938823446766178208,
+          9120597615253465289384064,
+          7419858559757154739736544
+        ],
+        "T": "7056280200794610039625245964/309",
+        "constant_not_in_span": false,
+        "price_squared": "1494232313043681659936833536/1764070050198652509906311491"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939663549072233302,
+          -9120597615763422647350492,
+          -7419858558407095075715022
+        ],
+        "T": "2352093397783783081823334560/103",
+        "constant_not_in_span": false,
+        "price_squared": "62259679710153402497368064/73502918680743221306979205"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          6,
+          4,
+          11
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          -2802356939644534421278264,
+          -9120597615751880408870970,
+          -7419858558437651965149582
+        ],
+        "T": "22835858229631492561063648",
+        "constant_not_in_span": false,
+        "price_squared": "604462909807314587353088/713620569675984142533239"
+      }
+    ]
+  },
+  {
+    "name": "positive_integer_control_128",
+    "lifts": [
+      {
+        "prime": 3,
+        "rank": 2,
+        "indices": [
+          39,
+          90
+        ],
+        "combination": [
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      },
+      {
+        "prime": 5,
+        "rank": 3,
+        "indices": [
+          39,
+          63,
+          90
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          18859851031935899182476008578020775893,
+          141973778933776908668001146597367111004,
+          179448736955225655612897452256380324559
+        ],
+        "T": "13591228719531587164504667918139108083880/37",
+        "constant_not_in_span": false,
+        "price_squared": "1573805947009340393518107559371927977984/1698903589941448395563083489767388510485"
+      },
+      {
+        "prime": 7,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      },
+      {
+        "prime": 11,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      },
+      {
+        "prime": 13,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      },
+      {
+        "prime": 17,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          1,
+          0,
+          1
+        ],
+        "D": [
+          18859851031935899182476008578020775893,
+          141973778933776908668001146597367111004,
+          179448736955225655612897452256380324559
+        ],
+        "T": "13591228719531587164504667918139108083880/37",
+        "constant_not_in_span": false,
+        "price_squared": "1573805947009340393518107559371927977984/1698903589941448395563083489767388510485"
+      },
+      {
+        "prime": 19,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          1,
+          1
+        ],
+        "D": [
+          18860501425154786101835672733538336317,
+          141974173734273410440039623912488625226,
+          179447691761510266921499310785741249913
+        ],
+        "T": "40039218887470073813778378558443871386188/109",
+        "constant_not_in_span": false,
+        "price_squared": "9272694498595573129376958052515683762176/10009804721867518453444594639610967846547"
+      },
+      {
+        "prime": 23,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          1,
+          1
+        ],
+        "D": [
+          18860501425154786101835672733538336317,
+          141974173734273410440039623912488625226,
+          179447691761510266921499310785741249913
+        ],
+        "T": "40039218887470073813778378558443871386188/109",
+        "constant_not_in_span": false,
+        "price_squared": "9272694498595573129376958052515683762176/10009804721867518453444594639610967846547"
+      },
+      {
+        "prime": 29,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      },
+      {
+        "prime": 31,
+        "rank": 3,
+        "indices": [
+          39,
+          26,
+          90
+        ],
+        "combination": [
+          0,
+          0,
+          1
+        ],
+        "D": [
+          18860094809443000889929441160605927960,
+          141973926911151279866262339590807249325,
+          179448345200344182707182826680355034171
+        ],
+        "T": "367328373356666979592411284766106788864",
+        "constant_not_in_span": false,
+        "price_squared": "332306998946228968225951765070086144/358719114606120097258214145279401161"
+      }
+    ]
+  }
+]

@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13534]
 created: 2026-12-02T02:43:25Z
-updated: 2026-12-02T02:44:08Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # theory/g2_divergence/L13536_few_even_steps_counts_and_fibers
@@ -292,3 +292,5 @@ the fibers between `log2(3/2)` and `gamma`; and a bound for the number
 of short intervals of endpoints that the starts of `[0, 2^h)` with few
 even steps reach at the clock `7h`, which with (e) would bound the
 whole sum at the tilt `8/5`.
+[[research/g2_divergence/growth_ceiling_l984/counting_methods|A report on the page of counting methods has a count at that clock with no h in it, at most `(2^136 (s + 1)^2)^s` starts below `2^h` with exactly s even steps, and from it the first sum of (e) at every tilt `h^sigma` with `sigma > 2/7`; a second reader judged that both stand]].
+A derivation of them as clauses here is a further step.

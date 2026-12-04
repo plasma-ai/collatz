@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L5196]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T03:17:18Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # L11381: Uniform height growth from fixed-run budgets
@@ -53,3 +53,7 @@ Finite tests do not verify an ineffective estimate or an infinite quantifier.
 The stated implication has no open proof obligation at author standing; its premises retain their qualifications. The
 [[research/spine_potential/paid_excursion/paid_ancestry/asymptotic/new_lows/_index|native-interface sketch]] identifies
 what this result supplies and the remaining original-source bound.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|Clause (i) of L13501 (tier 0) gives the conclusion with explicit constants and without the premise: over `M + 1` consecutive runs the bit height `log2(z + 1)` of a run's first term grows by a factor of at most `exp(530 M / ln(2 + M))`]].
+A term of a run that starts at z, or an even term after it, has bit
+height at most `(log2 3) log2(z + 1)`, which carries that bound from
+the first terms of the runs to the largest state of the prefix.

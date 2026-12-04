@@ -4,7 +4,7 @@ desc: "Independent whole-conclusion review of the fixed normalized-cluster crite
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/verify/review
@@ -19,7 +19,7 @@ under attack does not itself assert an accepted verification tier.
 reading found L823 at tier zero. This report supplies no unconditional
 tier-one warrant under that reading.
 
-Reviewer attribution: independent surveyor agent, configured model
+Reviewer attribution: independent agent, configured model
 `gpt-6-astra`. The reviewer did not author, collaborate on, or previously
 build on this subject. Project mathematics is credited to Plasma AI.
 This is a whole-conclusion examination, not a grade of another review, a

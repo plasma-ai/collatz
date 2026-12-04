@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T22:38:09Z
-updated: 2026-12-02T22:38:09Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/positive_density_constant/entropy_route/s08_fixed_length_prefixes
@@ -19,8 +19,8 @@ updated: 2026-12-02T22:38:09Z
 
 **Section 8: Fixed-length prefixes and a depth-twenty-two initialization.** This is one section of
 [[research/g2_divergence/positive_density_constant/entropy_route/_index|the entropy route to an explicit density constant]]. The
-index page states the standing of the whole argument, author-recorded and not
-independently reviewed, and says which page holds each numbered equation and
+index page states the standing of the whole argument, author-recorded and
+reviewed claim by claim, and says which page holds each numbered equation and
 theorem.
 
 The fixed-length selected-block framework and its arithmetic packing bound
@@ -221,8 +221,8 @@ V_j\le34001\sqrt j\,h^{j/2},\qquad
 \tag{36}
 $$
 
-At320, the width bound is at most $\delta_j/10$; this persists because
-$(j+1)/j<h$. Also $S_j\ge9.99\delta_j$ at320 and the scale recurrence preserves
+At 320, the width bound is at most $\delta_j/10$; this persists because
+$(j+1)/j<h$. Also $S_j\ge9.99\delta_j$ at 320 and the scale recurrence preserves
 this inequality. These two bounds establish (33) at every later generation.
 
 Since $d^6>2^{110}$, the late mixing term in (35) is at most

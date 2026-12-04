@@ -6,7 +6,8 @@
 # gold files, logs, patches, excerpts and runnable checks; the hand-written
 # report pages under verify/ keep the fixers), and the Lean project apart from
 # its README and the three gate scripts. The gate and the screen read this
-# exclude and the hooks' own filters from this file.
+# exclude from this file, and a top-level files pattern when one is set;
+# pre-commit itself applies each hook's own filters.
 exclude: |
   (?x)
   (^|/)\.(tex|html|arxiv|convert)/

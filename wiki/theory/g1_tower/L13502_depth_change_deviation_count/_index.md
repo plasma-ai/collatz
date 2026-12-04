@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-29T13:46:00Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g1_tower/L13502_depth_change_deviation_count
@@ -238,6 +238,16 @@ tends to infinity, that a followed word has more than `phi(d)`
 deviations at every late depth. A followed word must have
 `h(u_d, v_d)` tending to infinity, but at no rate the claim makes
 explicit.
+
+**Reports beside this claim.**
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth has reported exclusions of single words of some classes, from an unknown depth, and reported effective statements at one depth]].
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|A page of reports has nine excluded classes of words, each set beside this claim or beside clause (c) of L13513: at a change of depth, windows made of few periodic pieces and this count with switches in place of deviations; on one plateau, few changes of letter, few periodic factors, at most `floor(d/4)` deviations, few minority letters and balanced plateaus]].
+They are reports, and neither page derives them. Of the nine, second
+readers judged that the two on few changes of letter and on few
+periodic factors stand, and that the two main results of the one on
+balanced plateaus are correct as written; the other six have no second
+reader's judgment on file. The page on the change of depth says what
+stands behind each of its reports.
 
 **Where it starts to say anything.** For constant windows (`k = 0`) the
 count is `2^320`: the claim is consistent with every depth from 1024 to

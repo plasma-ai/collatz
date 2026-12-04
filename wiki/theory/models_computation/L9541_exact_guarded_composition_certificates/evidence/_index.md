@@ -4,7 +4,7 @@ desc: "Complete small-word successor, signed-cylinder and rounding checks, the f
 tags: []
 sources: []
 created: 2026-10-28T03:33:10Z
-updated: 2026-10-28T03:33:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/L9541_exact_guarded_composition_certificates/evidence
@@ -34,3 +34,5 @@ the default check. Expected runtime is under a minute per entry point on a
 typical development host, with the complete row and bounded-cylinder checks
 the largest. Accepted inputs in `assets/`, where present, are reconstructed
 and compared by the checker rather than trusted as cached successes.
+
+`util/README.md` describes the files in `util/`.

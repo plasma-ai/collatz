@@ -1,0 +1,1538 @@
+[
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 1,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 1,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "100110010100101101001110100111110111101011001111010",
+      "n": 51,
+      "k": 30,
+      "comparison_D": 2045908681590599,
+      "comparison_rho": 40760796040920395,
+      "N": 6,
+      "valuation": 1,
+      "normalized_residual": "3/13",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 1022954340795298,
+      "constant": -20380398020460198,
+      "odd_vector": [
+        62164148402175892,
+        -40760796040920395,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 102924944443096287,
+      "odd_bound": 102924944443096289,
+      "even_vector": [
+        -62164148402175895,
+        40760796040920397,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 102924944443096292,
+      "even_height": 62164148402175895,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "100110010100101101001110100111110111101011001111010",
+      "n": 51,
+      "k": 30,
+      "comparison_D": 2045908681590599,
+      "comparison_rho": 40760796040920395,
+      "N": 6,
+      "valuation": 1,
+      "normalized_residual": "3/13",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 1022954340795298,
+      "constant": -20380398020460198,
+      "odd_vector": [
+        62164148402175892,
+        -40760796040920395,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 102924944443096287,
+      "odd_bound": 102924944443096289,
+      "even_vector": [
+        -62164148402175895,
+        40760796040920397,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 102924944443096292,
+      "even_height": 62164148402175895,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      2,
+      2
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 3,
+    "first_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "10011110001000011001001111111010001110",
+      "n": 38,
+      "k": 20,
+      "comparison_D": 271391122543,
+      "comparison_rho": 1248399163699,
+      "N": -6,
+      "valuation": 1,
+      "normalized_residual": "-3/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 135695561270,
+      "constant": -624199581850,
+      "odd_vector": [
+        2008294306820,
+        -1248399163699,
+        0
+      ],
+      "odd_mass": 3256693470519,
+      "odd_bound": 3256693470521,
+      "even_vector": [
+        -2008294306823,
+        1248399163701,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 3256693470524,
+      "even_height": 2008294306823,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "10011110001000011001001111111010001110",
+      "n": 38,
+      "k": 20,
+      "comparison_D": 271391122543,
+      "comparison_rho": 1248399163699,
+      "N": -6,
+      "valuation": 1,
+      "normalized_residual": "-3/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 135695561270,
+      "constant": -624199581850,
+      "odd_vector": [
+        2008294306820,
+        -1248399163699,
+        0
+      ],
+      "odd_mass": 3256693470519,
+      "odd_bound": 3256693470521,
+      "even_vector": [
+        -2008294306823,
+        1248399163701,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 3256693470524,
+      "even_height": 2008294306823,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 11,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "1001110",
+      "n": 7,
+      "k": 4,
+      "comparison_D": 47,
+      "comparison_rho": 179,
+      "N": -2,
+      "valuation": 1,
+      "normalized_residual": "-1/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 22,
+      "constant": -90,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 473,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "1001110",
+      "n": 7,
+      "k": 4,
+      "comparison_D": 47,
+      "comparison_rho": 179,
+      "N": -2,
+      "valuation": 1,
+      "normalized_residual": "-1/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 22,
+      "constant": -90,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 473,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 1,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 0
+  },
+  {
+    "word": [
+      1,
+      2,
+      2
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 0
+  },
+  {
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "raw",
+    "hit_count": 4,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "111101100011010010100001011101101010110110",
+      "n": 42,
+      "k": 23,
+      "comparison_D": 4303903332277,
+      "comparison_rho": 16354832662651,
+      "N": 8,
+      "valuation": 3,
+      "normalized_residual": "1/5",
+      "forward_steps": 3,
+      "forward_E": 5,
+      "forward_S": 19,
+      "u": -1,
+      "v": 537987916538,
+      "constant": -2044354082829,
+      "odd_vector": [
+        6671050165021,
+        -4088708165658,
+        0
+      ],
+      "odd_mass": 10759758330679,
+      "odd_bound": 10759758330687,
+      "even_vector": [
+        -6671050165024,
+        4088708165660,
+        0
+      ],
+      "even_value": "4/5",
+      "even_mass": 10759758330684,
+      "even_height": 6671050165024,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "111101100011010010100001011101101010110110",
+      "n": 42,
+      "k": 23,
+      "comparison_D": 4303903332277,
+      "comparison_rho": 16354832662651,
+      "N": 8,
+      "valuation": 3,
+      "normalized_residual": "1/5",
+      "forward_steps": 3,
+      "forward_E": 5,
+      "forward_S": 19,
+      "u": -1,
+      "v": 537987916538,
+      "constant": -2044354082829,
+      "odd_vector": [
+        6671050165021,
+        -4088708165658,
+        0
+      ],
+      "odd_mass": 10759758330679,
+      "odd_bound": 10759758330687,
+      "even_vector": [
+        -6671050165024,
+        4088708165660,
+        0
+      ],
+      "even_value": "4/5",
+      "even_mass": 10759758330684,
+      "even_height": 6671050165024,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 13,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11110100111101001111010011110100111101001111010011100001001011011001000001110000101011011001111101111011100",
+      "n": 107,
+      "k": 61,
+      "comparison_D": 162132103354387714781035126988525,
+      "comparison_rho": 2831075958572770096041505721949187,
+      "N": 6755399441055744,
+      "valuation": 51,
+      "normalized_residual": "3/13",
+      "forward_steps": 33,
+      "forward_E": 51,
+      "forward_S": 40982900223002995,
+      "u": -22876792454961,
+      "v": 72057594037927936,
+      "constant": -1256833926386387504,
+      "odd_vector": [
+        3842559373197090448,
+        -2513667852772775008,
+        0,
+        -22876792454961,
+        0
+      ],
+      "odd_mass": 6356250102762320417,
+      "odd_bound": 6356250102762320417,
+      "even_vector": [
+        -3842559373197090451,
+        2513667852772775010,
+        0,
+        22876792454961,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356250102762320422,
+      "even_height": 3842559373197090451,
+      "even_support": 3
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 14,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "100110010100101101001110100111110111101011001111010",
+      "n": 51,
+      "k": 30,
+      "comparison_D": 2045908681590599,
+      "comparison_rho": 40760796040920395,
+      "N": 6,
+      "valuation": 1,
+      "normalized_residual": "3/13",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 1022954340795298,
+      "constant": -20380398020460198,
+      "odd_vector": [
+        62164148402175892,
+        -40760796040920395,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 102924944443096287,
+      "odd_bound": 102924944443096289,
+      "even_vector": [
+        -62164148402175895,
+        40760796040920397,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 102924944443096292,
+      "even_height": 62164148402175895,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "100110010100101101001110100111110111101011001111010",
+      "n": 51,
+      "k": 30,
+      "comparison_D": 2045908681590599,
+      "comparison_rho": 40760796040920395,
+      "N": 6,
+      "valuation": 1,
+      "normalized_residual": "3/13",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 1022954340795298,
+      "constant": -20380398020460198,
+      "odd_vector": [
+        62164148402175892,
+        -40760796040920395,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 102924944443096287,
+      "odd_bound": 102924944443096289,
+      "even_vector": [
+        -62164148402175895,
+        40760796040920397,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 102924944443096292,
+      "even_height": 62164148402175895,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      2,
+      2
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 279,
+    "first_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "11010110",
+      "n": 8,
+      "k": 5,
+      "comparison_D": 13,
+      "comparison_rho": 367,
+      "N": -1536,
+      "valuation": 9,
+      "normalized_residual": "-3/5",
+      "forward_steps": 6,
+      "forward_E": 10,
+      "forward_S": 1357,
+      "u": 85,
+      "v": -121,
+      "constant": -226,
+      "odd_vector": [
+        727,
+        -452,
+        0
+      ],
+      "odd_mass": 1179,
+      "odd_bound": 1421,
+      "even_vector": [
+        -730,
+        454,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 1184,
+      "even_height": 730,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "11010110",
+      "n": 8,
+      "k": 5,
+      "comparison_D": 13,
+      "comparison_rho": 367,
+      "N": -1536,
+      "valuation": 9,
+      "normalized_residual": "-3/5",
+      "forward_steps": 6,
+      "forward_E": 10,
+      "forward_S": 1357,
+      "u": 85,
+      "v": -121,
+      "constant": -226,
+      "odd_vector": [
+        727,
+        -452,
+        0
+      ],
+      "odd_mass": 1179,
+      "odd_bound": 1421,
+      "even_vector": [
+        -730,
+        454,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 1184,
+      "even_height": 730,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "strong": false,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 332,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "1001110",
+      "n": 7,
+      "k": 4,
+      "comparison_D": 47,
+      "comparison_rho": 179,
+      "N": -2,
+      "valuation": 1,
+      "normalized_residual": "-1/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 22,
+      "constant": -90,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 473,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "1001110",
+      "n": 7,
+      "k": 4,
+      "comparison_D": 47,
+      "comparison_rho": 179,
+      "N": -2,
+      "valuation": 1,
+      "normalized_residual": "-1/5",
+      "forward_steps": 1,
+      "forward_E": 1,
+      "forward_S": 1,
+      "u": 1,
+      "v": 22,
+      "constant": -90,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 473,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      2,
+      3
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 13,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11100001001011011001000001110000101011011001111101111011100",
+      "n": 59,
+      "k": 31,
+      "comparison_D": 575843078907139541,
+      "comparison_rho": 10055106070147744291,
+      "N": 24,
+      "valuation": 3,
+      "normalized_residual": "3/13",
+      "forward_steps": 3,
+      "forward_E": 3,
+      "forward_S": 19,
+      "u": -1,
+      "v": 71980384863392446,
+      "constant": -1256888258768468034,
+      "odd_vector": [
+        3842645161168796548,
+        -2513776517536936068,
+        0,
+        -1,
+        0
+      ],
+      "odd_mass": 6356421678705732617,
+      "odd_bound": 6356421678705732617,
+      "even_vector": [
+        -3842645161168796551,
+        2513776517536936070,
+        0,
+        1,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356421678705732622,
+      "even_height": 3842645161168796551,
+      "even_support": 3
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_D": 13,
+      "source_rho": [
+        227,
+        347,
+        527,
+        797,
+        601
+      ],
+      "rotation": 0,
+      "bits": "11110100111101001111010011110100111101001111010011100001001011011001000001110000101011011001111101111011100",
+      "n": 107,
+      "k": 61,
+      "comparison_D": 162132103354387714781035126988525,
+      "comparison_rho": 2831075958572770096041505721949187,
+      "N": 6755399441055744,
+      "valuation": 51,
+      "normalized_residual": "3/13",
+      "forward_steps": 33,
+      "forward_E": 51,
+      "forward_S": 40982900223002995,
+      "u": -22876792454961,
+      "v": 72057594037927936,
+      "constant": -1256833926386387504,
+      "odd_vector": [
+        3842559373197090448,
+        -2513667852772775008,
+        0,
+        -22876792454961,
+        0
+      ],
+      "odd_mass": 6356250102762320417,
+      "odd_bound": 6356250102762320417,
+      "even_vector": [
+        -3842559373197090451,
+        2513667852772775010,
+        0,
+        22876792454961,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 6356250102762320422,
+      "even_height": 3842559373197090451,
+      "even_support": 3
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 13,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "11110010100110010100101101001110100111110111101011001111010",
+      "n": 59,
+      "k": 35,
+      "comparison_D": 526429207204423781,
+      "comparison_rho": 10488089589688135211,
+      "N": 1536,
+      "valuation": 9,
+      "normalized_residual": "3/13",
+      "forward_steps": 6,
+      "forward_E": 9,
+      "forward_S": 1033,
+      "u": 109,
+      "v": 1028182045320985,
+      "constant": -20484549979859859,
+      "odd_vector": [
+        62481831984900562,
+        -40969099959719609,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 103450931944620171,
+      "odd_bound": 103450931944620389,
+      "even_vector": [
+        -62481831984900565,
+        40969099959719611,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 103450931944620176,
+      "even_height": 62481831984900565,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      "source_D": 13,
+      "source_rho": [
+        259,
+        395,
+        599,
+        905,
+        341
+      ],
+      "rotation": 0,
+      "bits": "111100101111001011110010111100101111001011110010100110010100101101001110100111110111101011001111010",
+      "n": 99,
+      "k": 60,
+      "comparison_D": 591434141838898497234057169487,
+      "comparison_rho": 11783187902790362238059303587169,
+      "N": 1688849860263936,
+      "valuation": 49,
+      "normalized_residual": "3/13",
+      "forward_steps": 31,
+      "forward_E": 49,
+      "forward_S": 4799063227990459,
+      "u": -68630377364883,
+      "v": 1125899906842624,
+      "constant": -20346082831777756,
+      "odd_vector": [
+        62164148402175892,
+        -40760796040920395,
+        0,
+        0,
+        0
+      ],
+      "odd_mass": 102924944443096287,
+      "odd_bound": 102924944443096287,
+      "even_vector": [
+        -62164148402175895,
+        40760796040920397,
+        0,
+        0,
+        0
+      ],
+      "even_value": "10/13",
+      "even_mass": 102924944443096292,
+      "even_height": 62164148402175895,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      2,
+      2
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 276,
+    "first_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "11010110",
+      "n": 8,
+      "k": 5,
+      "comparison_D": 13,
+      "comparison_rho": 367,
+      "N": -1536,
+      "valuation": 9,
+      "normalized_residual": "-3/5",
+      "forward_steps": 6,
+      "forward_E": 10,
+      "forward_S": 1357,
+      "u": 85,
+      "v": -121,
+      "constant": -226,
+      "odd_vector": [
+        727,
+        -452,
+        0
+      ],
+      "odd_mass": 1179,
+      "odd_bound": 1421,
+      "even_vector": [
+        -730,
+        454,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 1184,
+      "even_height": 730,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        2,
+        2
+      ],
+      "source_D": 5,
+      "source_rho": [
+        23,
+        37,
+        29
+      ],
+      "rotation": 0,
+      "bits": "11010110",
+      "n": 8,
+      "k": 5,
+      "comparison_D": 13,
+      "comparison_rho": 367,
+      "N": -1536,
+      "valuation": 9,
+      "normalized_residual": "-3/5",
+      "forward_steps": 6,
+      "forward_E": 10,
+      "forward_S": 1357,
+      "u": 85,
+      "v": -121,
+      "constant": -226,
+      "odd_vector": [
+        727,
+        -452,
+        0
+      ],
+      "odd_mass": 1179,
+      "odd_bound": 1421,
+      "even_vector": [
+        -730,
+        454,
+        0
+      ],
+      "even_value": "8/5",
+      "even_mass": 1184,
+      "even_height": 730,
+      "even_support": 2
+    }
+  },
+  {
+    "word": [
+      1,
+      1,
+      3
+    ],
+    "strong": true,
+    "cap": 160,
+    "family": "normalized",
+    "hit_count": 325,
+    "first_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "111001001110",
+      "n": 12,
+      "k": 7,
+      "comparison_D": 1909,
+      "comparison_rho": 7267,
+      "N": -64,
+      "valuation": 6,
+      "normalized_residual": "-1/5",
+      "forward_steps": 4,
+      "forward_E": 6,
+      "forward_S": 89,
+      "u": -27,
+      "v": 64,
+      "constant": -76,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 471,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    },
+    "cheapest_literal": {
+      "word": [
+        1,
+        1,
+        3
+      ],
+      "source_D": 5,
+      "source_rho": [
+        19,
+        31,
+        49
+      ],
+      "rotation": 0,
+      "bits": "111001001110",
+      "n": 12,
+      "k": 7,
+      "comparison_D": 1909,
+      "comparison_rho": 7267,
+      "N": -64,
+      "valuation": 6,
+      "normalized_residual": "-1/5",
+      "forward_steps": 4,
+      "forward_E": 6,
+      "forward_S": 89,
+      "u": -27,
+      "v": 64,
+      "constant": -76,
+      "odd_vector": [
+        292,
+        -179,
+        0
+      ],
+      "odd_mass": 471,
+      "odd_bound": 471,
+      "even_vector": [
+        -295,
+        181,
+        0
+      ],
+      "even_value": "6/5",
+      "even_mass": 476,
+      "even_height": 295,
+      "even_support": 2
+    }
+  }
+]

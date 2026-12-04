@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T01:42:33Z
-updated: 2026-10-27T01:42:33Z
+updated: 2026-12-04T00:34:49Z
 ---
 
 # research/models_computation/weak_proper_interpretations/inverse_period_reading/evidence/verify
@@ -30,3 +30,7 @@ multiplicative residue orbits and reconstructs inverse segments.
 word enumeration and checks all-entrance averaging on explicit reducible
 matrices. Both are deterministic, use exact integer or rational arithmetic,
 and keep their checks active under optimization.
+
+The report is edited in place under convention 9: its sentence on what the
+reviewer did not read no longer names a messaging tool. Its question, date,
+scope and verdict are unchanged.

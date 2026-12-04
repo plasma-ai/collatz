@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/source_boundaries/evidence
 desc: "Deterministic exact replay of normal forms, finite chart components, modular run obstructions and actual-source boundary returns."
 created: 2026-10-29T19:22:28Z
-updated: 2026-10-29T19:22:28Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/source_boundaries/evidence
@@ -29,3 +29,5 @@ transition. Infinite statements use the accompanying algebraic proofs;
 passing the finite replay does not prove the uniform full-determinant
 ordinary-source supplier. Failures remain nonzero under Python optimization.
 The expected run uses one process, under three minutes and less than 4 GiB.
+
+`util/README.md` describes the files in `util/`.

@@ -9,7 +9,7 @@ statement: "For every positive odd integer p>1 and every finite initial string o
 status: open
 depends_on: []
 created: 2026-10-28T08:40:00Z
-updated: 2026-10-28T08:54:25Z
+updated: 2026-10-28T12:12:59Z
 ---
 
 # Clock for arbitrary fresh expanding bursts
@@ -56,3 +56,5 @@ The [[research/models_computation/annular_gluing/coupled_payment/evidence/_index
 ## Roadmap
 
 The [[research/models_computation/annular_gluing/coupled_payment/structured_payment|structured-payment sketch]] states the missing native-source input and the tested repairs. Arbitrary censored paths remain a separate obligation.
+
+The [[research/models_computation/annular_gluing/coupled_payment/mixed_motifs|exact source-clock failures and signed repair]] show why a post-exhaustion allowance and a finite family of periodic comparisons do not supply this clock. Restoring the least integer dividend is exact, but its uniform estimate remains open. The mixed-motif clock has a different restricted domain and is not substituted for GSC3.

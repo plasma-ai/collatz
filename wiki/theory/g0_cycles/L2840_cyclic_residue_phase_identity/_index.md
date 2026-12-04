@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T13:00:00Z
-updated: 2026-10-27T13:11:42Z
+updated: 2026-10-27T16:03:19Z
 ---
 
 # theory/g0_cycles/L2840_cyclic_residue_phase_identity
@@ -45,6 +45,11 @@ $k_i=3p_i-2^{w_i}p_{i+1}$ with $p_i\ge0$. Their linear weighted sum
 therefore tests the conductor; it has no proved nonzero or target
 count consequence. The proof is self-contained, using the ordinary
 residue convention of L2830.
+
+[[theory/g0_cycles/L2843_even_even_zero_full_carries/_index|L2843 bounds the full candidate and forces every ordinary unit source to have zero full carries]].
+In the even-even unit domain its source criterion is therefore exactly
+$\lambda=0$. This case remains unexcluded; positive-degree weights
+in these carries cannot supply a nonzero source term.
 
 **Standing.** Complete author-recorded arithmetic proof, tier 0. The [proof](_proof.md)
 contains the argument. The

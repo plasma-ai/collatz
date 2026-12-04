@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L8948, L8946, L8933]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L8949_first_defect_packet_identity
@@ -26,6 +26,12 @@ The [[theory/spine_potential/L8948_eligible_packet_retirement/_index|eligible co
 ## Roadmap
 
 The maximum identity, the equivalence with bounded K^4/w and the two-renewal head bound are proved at author scope. Finiteness of P and the sufficient amplification bound are not established; the [[research/spine_potential/late_source_green/packet_envelope/_index|packet sketch]] states the remaining PACKET gap.
+
+- [ ] The two-renewal head bound cites "the complete-segment height bound
+  proved in L8946". That bound says that every state through tau(x) steps from
+  x is below 3x^d, with d=log_2 3. It is a step of L8946's proof and no clause
+  of L8946's statement. A proof of the bound here, or a clause for it in
+  L8946's statement, would close this.
 
 ## Verification
 

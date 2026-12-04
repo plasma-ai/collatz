@@ -22,8 +22,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: ["L4368"]
-created: 2026-10-26T22:00:00Z
-updated: 2026-10-26T21:58:37Z
+created: 2026-10-26T21:58:37Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # A bounded-depth formal pd phase-rank obstruction

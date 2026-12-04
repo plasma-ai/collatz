@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: CC-BY-3.0
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Krasikov (1989): How many numbers satisfy the 3x+1 conjecture?
@@ -67,7 +67,10 @@ of c_2. The introduction (page 792) says the proof gives more: for every
 v ≡ 1 or 2 (mod 3) that lies on no cycle and every x ≥ 1, the number of
 n ≤ vx that reach v at some step k ≥ 1 (v itself is not counted, whereas
 θ's definition allows k = 0) is at least c_0 x^{3/7}, with c_0 a positive
-constant independent of v. The proof (page 795) records the exponent
+constant independent of v. As printed the bound fails for x near 1, because
+v itself is not counted: for v = 7 the least n that reaches 7 at a step
+k ≥ 1 is 9, so no n ≤ 7x does when x < 9/7. The proof (page 795) records
+the exponent
 log_2 λ ≈ 0.436, λ ≈ 1.3534 being the greatest root of the equation
 1 = λ^{−6} + λ^{α−5} + λ^{α−4} in which α = log_2 3, and weakens it to the
 round 3/7 ≈ 0.4286; the root and its logarithm recompute as printed, which

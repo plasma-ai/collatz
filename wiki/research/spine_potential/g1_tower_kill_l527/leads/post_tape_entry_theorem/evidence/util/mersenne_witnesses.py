@@ -2,7 +2,7 @@
 witnesses, and the hijack window bound.
 
 The seed brief names constructed k=2 witnesses at V=1 (n = 2^2366 - 1, from
-COROLLARY C on post_tape_entry_theorem) and, from the parent's scout, at V=5
+COROLLARY C on post_tape_entry_theorem) and, from the parent's earlier survey pass, at V=5
 (2^35598 - 1) and V=7 (2^360686 - 1).  The brief says: verify on arrival, cite
 only what you can read.  This script reads them by exact computation, with the
 same independent implementation used for A1.

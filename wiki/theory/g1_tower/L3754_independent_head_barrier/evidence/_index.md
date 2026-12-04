@@ -4,7 +4,7 @@ desc: Exact private-divisor, finite-word, complete-energy, lattice-order and per
 tags: []
 sources: []
 created: 2026-10-28T19:54:03Z
-updated: 2026-10-28T19:54:03Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3754_independent_head_barrier/evidence
@@ -46,3 +46,6 @@ The finite correction and lattice tests also support the linked
 They do not certify any asymptotic H1 estimate, the whole symbolic proofs,
 or a sampled logarithmic integral. The optional `produce.py` writes only
 exploratory Haar samples to ignored `output/`.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

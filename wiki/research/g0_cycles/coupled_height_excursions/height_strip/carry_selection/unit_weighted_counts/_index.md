@@ -4,18 +4,24 @@ desc: "Exact interior target weights and complementary integer path counts, with
 tags: []
 sources: []
 created: 2026-10-27T10:00:13Z
-updated: 2026-10-27T13:11:42Z
+updated: 2026-10-27T20:20:44Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/_index|..]]
 
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/canonical_phase/_index|canonical_phase/]]: Virtual separation and zero full carries sharpen the positive source gap; explicit half-residue and word-root repairs retain exact limits.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/closed_counts/_index|closed_counts/]]: Closed-source splices, trace and seam weights retain exact limits; joint contents split the forcing without supplying a half target.
+
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/defect_phase/_index|defect_phase/]]: Joint integer defects and cyclic residue weights isolate a last unit candidate; two proposed exclusions are refuted.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/evidence/_index|evidence/]]: Exact complete cell checks, ordinary path witnesses, signed interior weights, recursive residues and least-period controls.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/failures|failures]]: Exact failures of parity, boundary complementation, crossing, ordinary order, centered rounding and quadratic-character repairs.
+
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/inverse_digits/_index|inverse_digits/]]: Exact inverse digits give a positive source weight, but local digit descent fails and the target-forcing identity remains open.
 
 ***
 
@@ -30,6 +36,11 @@ or whole-cycle-exclusion result is claimed here.
 The source normalization, its full conductor and the existing consumer
 are set out in
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/full_m_transfer|the full-conductor transfer formulation]].
+The
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/closed_counts/_index|closed-source count tests]]
+retain exact CRT splice counts, a unit parity counterexample and the
+literal-unit trace-weight cancellation. They leave the source-to-target
+implication open and do not rule out arbitrary arithmetic weights.
 The two explicit count formulas below are proved. Their required
 nonzero or zero evaluation is open. All new closed results are
 author-recorded; there is no independent strength ruling for the open
@@ -282,3 +293,5 @@ whereas
 [[theory/g0_cycles/L1078_common_one_padding_obstruction/_index|L1078 refutes a different padding rule]].
 Neither yields arbitrary half-word coverage. These are scope controls,
 not omitted premises silently supplied to the count.
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/canonical_phase/_index|canonical-phase argument]] proves virtual sign separation and zero full carries for ordinary unit sources. It retains exact counterexamples to negative virtual separation and conductor-class filling, while leaving the positive exact-closure target count open.

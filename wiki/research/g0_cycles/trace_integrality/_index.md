@@ -4,7 +4,7 @@ desc: "Full-prime-power trace criteria, a partial source-rotation supplier, and 
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-28T10:29:46Z
+updated: 2026-10-28T14:01:42Z
 ---
 
 # research/g0_cycles/trace_integrality
@@ -22,6 +22,8 @@ updated: 2026-10-28T10:29:46Z
 [[research/g0_cycles/trace_integrality/evidence/_index|evidence/]]: Re-runnable exact trace, rank, singular-source and finite conditional-residue evidence.
 
 [[research/g0_cycles/trace_integrality/finite_tests|finite_tests]]: Exact signed-target, conditional-residue, equal-half and literal-window tests, with their finite domains.
+
+[[research/g0_cycles/trace_integrality/joint_run_shifts/_index|joint_run_shifts/]]: Whole-run polynomial factors and positive-inverse rank bounds give full-admitted signed examples while ordinary selection remains open.
 
 [[research/g0_cycles/trace_integrality/ordinary_cofactor/_index|ordinary_cofactor/]]: Ordinary integer-cofactor returns, exact failures of forcing-uniform mechanical selection, and the remaining source-dependent descent.
 
@@ -48,6 +50,13 @@ The [[research/g0_cycles/trace_integrality/segment_filters/_index|centered subst
 supply full-admission shape exclusions, a positive-filter rank theorem,
 and a signed repair of an exhaustive positive-cone failure. General
 ordinary-source selection and source-shape coverage remain open.
+
+The [[research/g0_cycles/trace_integrality/joint_run_shifts/_index|whole-run continuation]]
+preserves simultaneous legality and factors the full polynomial charges.
+Its positive cyclic inverse proves a source-conditioned rank region,
+while the full coefficient tests certify signed descents at two fixed
+sources. Ordinary joint admission in that region remains open; finite
+grammar, size and sparse-relation tests do not supply a stopping theorem.
 
 ## Argument and standing
 

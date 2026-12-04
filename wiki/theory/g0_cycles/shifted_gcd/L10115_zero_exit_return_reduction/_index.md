@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L2758", "L2766", "L10112", "L10113"]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T09:03:42Z
+updated: 2026-10-28T12:14:26Z
 ---
 
 # L10115: A finite zero-exit reduction with two open boundary states
@@ -46,5 +46,7 @@ check, not an independent examination. No Lean warrant is claimed.
 
 The stated reduction is complete. The
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/zero_exit_returns|ordinary return argument]]
-retains the complete boundary-return rank obligation, the separate
-zero-offset levels 6 and 8, and the unrestricted cyclic divisor.
+retains the separate zero-offset levels 6 and 8 and the unrestricted
+cyclic divisor. The universal boundary-return rank extension is refuted
+by [[theory/g0_cycles/shifted_gcd/L10117_universal_boundary_rank/_index|an exact increasing original-source return]];
+the present complete finite reductions remain valid.

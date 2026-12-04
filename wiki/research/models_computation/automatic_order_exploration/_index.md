@@ -4,11 +4,12 @@ title: "Automatic orders: product obstruction and finite well-foundedness tests"
 desc: |
   Global finite-product relations cannot orient unbounded Collatz chains,
   but synchronous automatic orders escape that obstruction. A comb graph
-  tests a presented strict order; an all-edge order remains missing.
+  tests a presented strict order; L9486 excludes a synchronous regular
+  strict transitive all-edge order.
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:10:52Z
+updated: 2026-12-04T05:14:11Z
 ---
 
 # Automatic orders: product obstruction and finite well-foundedness tests
@@ -16,8 +17,8 @@ updated: 2026-10-26T23:10:52Z
 [[research/models_computation/_index|..]]
 
 [[research/models_computation/automatic_order_exploration/constructions/_index|constructions/]]: Exact checks of finite-centre, bounded-offset, affine and discordance
-comparisons; local and endpoint-window obstructions; the open gap of
-a single transitive well-founded automatic relation containing all edges.
+comparisons; local and endpoint-window obstructions. L9486 excludes a
+single irreflexive transitive synchronous relation containing all edges.
 
 [[research/models_computation/automatic_order_exploration/evidence/_index|evidence/]]: Exact DFA comparisons, comb graphs, unbounded-family samples, and four finite-cycle guard controls.
 
@@ -38,8 +39,9 @@ construction of Bergsträßer, Ganardi, Lin, and Zetzsche gives such a test;
 [[theory/models_computation/L5451_deterministic_comb_criterion/_index|L5451]]
 re-derives an implemented deterministic specialization. Thus global
 well-foundedness need not be guessed from a finite-state presentation.
-The unfilled obligation is to construct a relation passing this test
-and containing every required Collatz edge simultaneously.
+The other obligation, a relation that passes this test and contains
+every required Collatz edge, cannot be met in the intended class:
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486 (tier 0, author-recorded) proves that no synchronous binary regular relation in numeric alignment is irreflexive, transitive and contains the edge from n to T(n) for every n above 1]].
 
 ## Domain, reading direction, and padding
 
@@ -97,9 +99,11 @@ every infinite decreasing path is an infinite directed clique, so its
 absence gives well-foundedness. Any nonterminating positive-integer
 Collatz trajectory would contradict it by the third obligation.
 
-**Missing bridge:** no automaton satisfying all four obligations is
-provided. Existence of such an automatic order is sufficient for the
-conjecture; a converse is not established. Decidability of checking a
+**No such automaton exists.** By L9486 the first three obligations
+cannot hold together for a synchronous binary regular relation in
+numeric alignment, whether or not the fourth holds. So the implication
+above has no instance in the class of this page, and it gives nothing
+for the conjecture. Decidability of checking a
 presented relation supplies neither its existence nor a bound on the
 number of states. The calibration implementation tests the fourth
 obligation. The
@@ -254,12 +258,40 @@ a small-state bound. Its census was not rerun for this exploration.
 The finite-product route is closed by L5450. Reopening it requires
 leaving global finite unions of rectangles or changing the certificate
 notion; a claim that all synchronous relations have that decomposition
-is false. The broader automatic-order route remains open. A useful
-next construction must address the failed even edges of a specified
-candidate, or propose a different relation, and retain proofs of all
-four obligations. The comb construction makes that a testable finite
-certificate request; increasing an undirected automaton census alone
-does not supply the missing mathematical construction.
+is false. The broader automatic-order route is closed for synchronous
+relations in numeric alignment.
+[[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486 proves that no synchronous binary regular relation in numeric alignment, with zero or end-marker padding, is irreflexive, transitive and contains every edge (n,T(n)), with no well-foundedness assumed]],
+and
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430 proves that every relation recognized by a finite synchronous automaton in numeric alignment that contains every halted orbit pair has a cycle through a positive integer not divisible by 3, so that it is not well founded, transitive or not]].
+Both are author-recorded at tier 0. Neither covers relations aligned
+at the leading digits of words of unequal length, asynchronous
+relations or general rational relations. In the words of L9486's
+card, an escape must change an explicit hypothesis, such as synchrony
+or the requirement that the presented regular relation itself be
+transitive; by L13430, a synchronous escape that drops transitivity
+must also omit some halted orbit pair. No terminating certificate in
+either larger class is supplied. The comb test gives
+well-foundedness only after irreflexivity and transitivity, so it
+does not certify a relation that is not transitive, and a larger
+automaton census does not supply a construction.
+
+Numerals in base 3 or base 6 are a class that neither L9486 nor
+L13430 covers: there doubling is not a shift of the numeral, and the
+proof of L9486 does not apply as written. *Computed in an earlier work and not rerun
+here; its program is not in the repository.* An irreflexive
+transitive relation that contains every edge contains the pair
+\((n,T^k(n))\) up to the first visit to 1 and excludes the reversed
+pair, so an automaton that recognizes it agrees with that finite
+sample. A satisfiability solver found no complete deterministic
+synchronous automaton of at most six states that agrees with the
+sample of the starts up to 300, in base 3 and in base 6, with the
+lowest or the highest digit first, and with a pad letter or zeros for
+the shorter numeral. In base 3 with the lowest digit first it found
+none of eight states with zeros, on the starts up to 300 and up to
+1000, and none of nine states with a pad letter, already on the
+starts up to 24. The verdicts rest on the solver and on one encoding,
+with no proof log. They say nothing of automata that are not
+deterministic, or of more states.
 
 A stronger orbit-specific obstruction needs a separate argument. Repeating
 an automaton state after an initial padding phase fixes a residual

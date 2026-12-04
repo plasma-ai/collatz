@@ -6,7 +6,7 @@ desc: Portable exact replay of complete scalar identities, finite image equaliti
 tags: []
 sources: []
 created: '2026-10-29T11:17:03Z'
-updated: 2026-10-29T11:24:46Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence for scalar gluing and real selection
@@ -88,3 +88,5 @@ L11433, L11434 and L11436. Computation checks their finite applications;
 it does not replace those arguments. Likewise the finite selector census
 uses the uniform real-tail and integer-source bounds on the real-selection
 page, and gives no unbounded-order conclusion.
+
+`util/README.md` describes the files in `util/`.

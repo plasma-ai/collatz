@@ -1,4 +1,4 @@
-"""Replay centered substitutions, virtual filters and complete positive cones.
+"""Replay centered substitutions, virtual filters, signed repairs and balance limits.
 
 Exact integer/rational arithmetic, fixed words and explicitly bounded families.
 Checks full forcing/cofactor rows, all-prime-power certificates, literal odd
@@ -27,6 +27,7 @@ MODULES = (
     "scalar_absorption", "tail_pair", "local_filters", "source_filters",
     "three_tail_local", "two_tail_maps", "virtual_binomial",
     "positive_supports", "positive_cone",
+    "balance_limits", "signed_profiles", "profile_controls",
 )
 
 
@@ -92,6 +93,40 @@ def main():
             require(f["support"] == 34 and f["negative"] == 14 and
                     f["target_rank"] == [34, "78765239576691403"] and f["gcd_with_D"] == 1,
                     "complete signed repair witness at the full source determinant")
+
+    balanced = data["balance_limits"]["signed_escape"]
+    require((balanced["candidate_count"], balanced["admitted"], balanced["strict"],
+             balanced["full_safe"]) == (201, 10, 10, 0),
+            "complete balanced-neighborhood scalar successes miss the full filter")
+    require(all((r["coefficient_denominator_gcd"], r["fifth_gcd"]) == (5, 5)
+                for r in balanced["failed_certificates"]), "both missing fifth conditions")
+    signed = data["signed_profiles"]
+    require((signed["count"], signed["full_safe"], signed["strict"]) == (1024, 10, 7),
+            "complete legal boundary-swap domain and strict full-D successes")
+    require(signed["bad_inverse_denominator"] == 25 and signed["beta"] == 8 and
+            signed["modulo_five_source_gcd"] == "Y + 2", "full local quotient constants")
+    require(signed["source_maximum"] == "474609512712287" and
+            signed["minimal_pair"]["target_maximum"] == "464943055472735",
+            "displayed original-rank comparison")
+    pair = next(r for r in signed["hits"] if r["heights"][6] == -1 and
+                r["heights"][21] == 1 and sum(t != 0 for t in r["heights"]) == 2)
+    require(pair["coefficient_denominator"] == "69242844270821376" and
+            pair["at_minus_two_over_five"] == "39945/1048576" and
+            (pair["support"], pair["negative"], pair["period"]) == (30, 13, 30) and
+            not pair["contained_shifts"], "displayed signed witness and union escape")
+    require(all(r["outside_all_zero_unions"] and r["period"] == 30 and
+                all(int(x) > 0 and int(x) % 2 for x in r["states"])
+                for r in signed["hits"]), "all seven strict positive odd witnesses")
+    require(min(int(r["maximum"]) for r in signed["hits"]) == 353412285984959,
+            "best maximum in the specified signed family")
+    controls = data["profile_controls"]["controls"]
+    require([(r["valid"], r["admitted"], len(r["strict_hits"])) for r in controls]
+            == [(2, 2, 0), (22, 1, 0), (2, 2, 0), (22, 1, 0), (6, 3, 2), (12, 5, 0)],
+            "complete fixed-radius minus, negative and five-map control domains")
+    small = data["profile_controls"]["small_balance"]
+    require(small["bumped_prefixes"] == [29, 82, 123, 147, 188, 229, 253, 294] and
+            small["closest_mechanical_hamming"] == 14 and not small["ordinary_integrality"],
+            "exact rational balance counterexample and its nonordinary scope")
     print("Elapsed seconds:", round(time.monotonic() - start, 1), flush=True)
     return CHECKER.finish()
 

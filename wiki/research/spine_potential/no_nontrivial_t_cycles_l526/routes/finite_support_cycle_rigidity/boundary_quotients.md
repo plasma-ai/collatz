@@ -6,9 +6,8 @@ desc: >-
   all normalized cycle sums; complex-span faithfulness remains essential.
 tags: []
 sources: []
-status: open
 created: 2026-10-24T13:06:49Z
-updated: 2026-10-24T13:06:49Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/boundary_quotients

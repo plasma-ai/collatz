@@ -4,8 +4,10 @@ desc: The positive Gram output interval reduces primitive optimization to an exa
 tags: []
 sources: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-10-27T08:16:24Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/spine_potential/g1_tower_kill_l527/positive_source/quadratic_image
 
 All deductions here are author-recorded. The rational representation step
 uses the published Meyer premise recorded by L3596; it is not an independent

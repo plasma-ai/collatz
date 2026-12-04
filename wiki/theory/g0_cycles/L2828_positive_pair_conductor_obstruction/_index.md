@@ -20,9 +20,9 @@ statement: |
   These statements concern the specified rational domain only.
 status: proved
 tier: 0
-depends_on: [2392]
+depends_on: [L2392]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:53:02Z
+updated: 2026-12-04T00:21:21Z
 ---
 
 # theory/g0_cycles/L2828_positive_pair_conductor_obstruction

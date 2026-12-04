@@ -4,7 +4,7 @@ desc: "Strict-member avoidance has an author argument; canonical norm-gap respon
 tags: []
 sources: []
 created: 2026-10-27T16:52:22Z
-updated: 2026-10-27T16:52:22Z
+updated: 2026-10-27T18:42:13Z
 ---
 
 # research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/remaining_links
@@ -40,23 +40,27 @@ Fixing signs and candidate prime valuations gives a rational coefficient
 form on finitely many original labels, but its coefficients need not have
 the O(log H) rational heights used in the narrow-height proof.
 
-The next tested route is to stratify by these valuation branches before
-conditioning on free blocks, then use the
-[[theory/g0_cycles/L2321_ps_response_small_ball/_index|exact block response]].
-A complete bound must control the number of relevant branches and prove
-that every nonconstant branch has either enough fresh responses at the
-gap scale or a classified residual exception. Nonzero response alone is
-insufficient; both amplitude and usable arc length are missing inputs.
-Formal constants in Z[1/6], when they are normalized norm differences,
-are even integers and harmless at a strict gap threshold of two.
-Nonconstant close gaps cannot be discarded as aliases.
+The [[research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/canonical_gaps/_index|canonical-gap construction]]
+fixes actual coefficients, signs and normalization branches. L2322 proves
+the reference and alias identities. L2323 gives three finite product
+cylinders on which every free completion preserves an actual close gap;
+the conditional gap probability is one. Thus nonzero response and many
+free blocks do not suffice without the response scale and recipe weights.
 
-The first test is exact and positive: on the retained period-190537
-words, canonical triangles (1,20,28) and (7,38,51) have distinct norms
-about 0.493 apart on the first word; (9,15,32) and (10,12,28) have norms
-about 1.181 apart on the fifth word. A repaired estimate must account for
-these branches and their actual prime valuations. The evidence recomputes
-their values and strict gap inequalities from the full literal words.
+L2324 imports Evertse's published relative S-unit bound and clears both
+actual primitive divisors into at most 24 pure units. With
+h=floor(log2 xmin), active height width W and actual normalization cost
+V, it excludes distinct close gaps eventually when W<=a*h,V<=b*h and
+b+4a<1. A stronger band requires a stated surviving-amplitude fraction.
+Zero leading subsums are allowed in the first result, and their affine
+constants are retained. The threshold is not effective here.
+
+The remaining input is a summable all-height estimate on realized recipes,
+including coefficient content, large normalization, overlapping prime
+cylinders and exceptional leading cancellations. The
+[[research/g0_cycles/dyadic_hole_lifting/unit_selection/block_completion/parity_sources/canonical_gaps/remaining_links|precise gap statement]]
+also records the tested repairs. L2320 supplies no joint branch estimate
+for two separately normalized canonical forms.
 
 The complete common-phase exponent-one pencil, arbitrary unit combinations,
 two-member ideals, iterative canonical arithmetic, the full-alphabet

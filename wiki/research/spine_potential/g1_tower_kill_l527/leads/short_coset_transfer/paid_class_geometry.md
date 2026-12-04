@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/pai
 desc: Uniform paid volumes and complete-plateau contacts isolate short-class prices; a same-clock Gaussian countermodel shows that valuation data alone do not supply them.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-28T01:30:00Z
-updated: 2026-10-28T11:02:41Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/paid_class_geometry

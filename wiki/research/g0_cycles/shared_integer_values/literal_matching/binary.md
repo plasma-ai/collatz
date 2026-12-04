@@ -2,8 +2,10 @@
 name: research/g0_cycles/shared_integer_values/literal_matching/binary
 desc: Literal Boolean transport retains every phase; a terminating dominating state defeats monotone support, while signed charges remain detectors.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/g0_cycles/shared_integer_values/literal_matching/binary
 
 ***
 

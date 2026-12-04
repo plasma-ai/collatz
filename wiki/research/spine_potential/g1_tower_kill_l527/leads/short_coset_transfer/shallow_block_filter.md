@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/sha
 desc: A fixed shallow-run annihilator preserves paid original-bank certificates and yields a two-component irrationality theorem; arbitrary H1 still needs a bounded-cost replacement.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T21:30:00Z
-updated: 2026-10-27T22:40:12Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/shallow_block_filter

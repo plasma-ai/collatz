@@ -4,7 +4,7 @@ desc: "Exact source, difference-form, equal-slope and positive-cone evidence."
 tags: []
 sources: []
 created: 2026-10-27T17:43:34Z
-updated: 2026-10-27T17:43:34Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/selection
@@ -20,3 +20,6 @@ The entry point `main.py` reconstructs every retained witness in `assets/witness
 ```sh
 uv run --no-sync python wiki/research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/selection/main.py
 ```
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

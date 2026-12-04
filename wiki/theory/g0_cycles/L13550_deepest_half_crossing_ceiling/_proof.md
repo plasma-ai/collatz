@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T03:05:06Z
-updated: 2026-12-03T03:05:06Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_proof
@@ -637,7 +637,7 @@ before division, on windows of orbits whose retained runs are chosen by
 the rule of Section 2, with deep and shallow omitted runs between them;
 the determinant and its valuation on families of windows with separated
 hops; and (F3) and (F4) at every circuit start of the orbits of the odd
-numbers below `2^18`. In ball arithmetic it checks the values of A',
+numbers below `2^16`. In ball arithmetic it checks the values of A',
 A, C and `c_g`, the bound of Section 9 with its steps for
 `2 <= r <= 400`, the numbers of (T1), and `psi(159) > 0 > psi(158)`.
 It does not rerun Theorem 3.1. No orbit it follows crosses a factor 16

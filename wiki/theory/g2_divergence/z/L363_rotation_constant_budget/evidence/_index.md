@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:38:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/z/L363_rotation_constant_budget/evidence
@@ -29,7 +29,8 @@ rotation. Exit 0 = all attacks survived.
 
 ***
 
-One harness, exact integers only: `python3 main.py --quick` (~0.6 s)
+One harness, exact integers only, run from the repository root:
+`uv run --no-sync python wiki/theory/g2_divergence/z/L363_rotation_constant_budget/evidence/main.py --quick` (~0.6 s)
 verifies every clause with exhaustive rotations through rung
 (84, 53); the default full mode (~45 s) extends every exhaustive
 scan to rung (1054, 665), including the 706-kilobit upper-margin

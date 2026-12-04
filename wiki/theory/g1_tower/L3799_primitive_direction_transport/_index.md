@@ -28,8 +28,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: [L3798]
-created: 2026-10-28T11:10:47Z
-updated: 2026-10-28T11:07:20Z
+created: 2026-10-28T11:07:20Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L3799_primitive_direction_transport

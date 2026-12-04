@@ -4,7 +4,7 @@ desc: "Exact complete-word witnesses, finite exhaustive refutation, uniform-alge
 tags: []
 sources: []
 created: 2026-10-27T20:45:00Z
-updated: 2026-10-27T20:57:03Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words/evidence
@@ -52,3 +52,6 @@ their complete algorithm retained in [[research/g0_cycles/uniform_gcd_cycle_excl
 uses the original complete word; an actual-height property is checked, never
 inferred from rational positivity or a coarse gcd. No forcing-one countercycle,
 independent review, complete denominator census or Lean verification is claimed.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

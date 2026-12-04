@@ -5,13 +5,14 @@ desc: |
   deep-tower horn of divergence (g1_tower), the bounded-depth horn and
   the bad-set structure (g2_divergence), machine models of the iteration
   (models_computation), potential certificates and the three kill fronts
-  (spine_potential), and the sign wall of methods that cannot decide the
-  conjecture (wall). Approaches, experiments, obstructions, and open
-  gaps, each linked to the precise claim it concerns.
+  (spine_potential), the sign wall of methods that cannot decide the
+  conjecture (wall), and collections that each hold one route.
+  Approaches, experiments, obstructions, and open gaps, each linked to
+  the precise claim it concerns.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-30T04:24:24Z
+updated: 2026-12-04T03:26:19Z
 ---
 
 # research
@@ -58,6 +59,14 @@ kill.
 
 [[research/g2_original_source_carry/_index|g2_original_source_carry/]]: A fixed-J9 route to L528: conditional carry consumers, completed coordinates, exact finite failures, and an open charge for changing rational centers.
 
+[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: A map of the open kills L526, L527, L528 and of the linear floor for
+the even steps, which reports and derives nothing: the targets and
+the implications between them, with the constant 1 - log_3 2; what
+a proof must use; the routes tried and where each stopped; open
+statements that are not the floor; proposed next steps. Proved
+statements cite their claims, and the rest is reported on the
+research pages linked. No target has moved.
+
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the
 shell or door folder that holds it, one line per shelf quoted from
@@ -74,6 +83,8 @@ languages, sign-blindness falsifiers on the 3n-1 cousin rig, and the
 survival spectra of cousin-map families. Open: the carry-atom
 converse, the bounded-excess window frontier, exact non-regularity
 tools.
+
+[[research/moving_height_block_potential/_index|moving_height_block_potential/]]: Native power-crossing guards, original-source windows and discrete carry support; uniform sixteen-boundary exit remains open.
 
 [[research/record_depth_duality/_index|record_depth_duality/]]: An open bounded-orbit sketch through literal sub-record inverse depth
 and a complementary record-rate exclusion. Exact endpoint languages,

@@ -4,7 +4,7 @@ desc: "Deterministic exact checks for complete contact arithmetic, symmetric pow
 tags: []
 sources: []
 created: 2026-10-28T04:10:04Z
-updated: 2026-10-28T06:19:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection/full_prefix/evidence
@@ -84,3 +84,5 @@ real envelope is never asserted to be an integer realization.
 The strict mismatch certificates are checked by rational norm inequalities;
 no actual tested bank is excluded. The full-source mechanism remains
 distinct from nonlinear three-phase moments and normalized affine tails.
+
+`util/README.md` describes the files in `util/`.

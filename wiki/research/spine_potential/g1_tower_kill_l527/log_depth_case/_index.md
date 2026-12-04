@@ -8,12 +8,69 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-11-30T22:04:39Z
+updated: 2026-12-04T06:56:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/log_depth_case
 
 [[research/spine_potential/g1_tower_kill_l527/_index|..]]
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|amplification_and_count]]: A route to the hop bound of the log-depth family of L527 that counts
+the objects one small follower forces against the candidates, and why
+it stops: the followers have unit dilates with as many small elements
+as the trivial count allows. One proved obstruction, and reports: the
+plateau words the count does bound, how few words it leaves, a monoid
+form of the hop bound with a second reader's table, and the barrier
+for spacings.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/boundary_sequence_control|boundary_sequence_control]]: A control for the entry inequality of the log-depth family of L527.
+For any plateau words, one sequence of positive integers starts on
+a true orbit, has true blocks on about M/d letters on both sides
+of every later change of depth, and grows as the plateaus ask; yet
+no plateau takes one integer to the next, and with the weights of
+the entry inequality its entry height is below
+Lambda + 32 M/(d (d + 1)) at every large depth. A second reader
+judged that it stands.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|change_of_depth]]: A route to the log-depth family of L527 through the integer at a
+change of depth, which a window of blocks on each side fixes: what
+L13502 bounds, and reports with their arguments: exclusions for
+classes of words, effective statements at one depth, two boundary
+integers across a plateau, the integer that starts the word, rows
+across the change with controls, and closed routes. It stops at one
+candidate integer.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/entry_price|entry_price]]: A route to the log-depth family of L527 through the entry inequality
+of a plateau: the head that enters exceeds the plateau's own
+multiplier by a surplus. Reports: Theorem A follows from a surplus of
+order M/d^2 at all large depths; at most one cut of a circular
+plateau word is cheap; where that cut sits and the open test it must
+pass; exact and certified data. Why it stops: nothing excludes the
+one cheap cut.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|excluded_word_classes]]: Reports that exclude classes of words of the log-depth family of
+L527: few periodic pieces at a change of depth, few changes or few
+minority letters on a plateau, few periodic factors at one depth, and
+balanced plateaus. Each is set beside L13502 or L13513 (c), with what
+is effective and what rests on Evertse's theorem or on the Subspace
+theorem. None is derived here, and none reaches a word that is
+irregular at every scale.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rational_followers|rational_followers]]: A route to the hop bound of the log-depth family of L527 through
+rational followers of small height, and why it stops: positive rational
+followers of small height exist, so a proof cannot pass through
+rational followers of all signs. One proved obstruction, and reports:
+a family of positive followers at every depth, certificates against
+followers, an exact finite test for the hop bound at fixed depth,
+periodic completions, and mechanisms that act on one integer.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rows_of_high_degree|rows_of_high_degree]]: A route to the hop bound of the log-depth family of L527 through the
+lattice of rows of L13507: the two bounds, the open statement of one
+cheap row, why it stops, the proved obstructions to the form with the
+last minimum, a reported reduction of a failure to a path of rational
+numbers, a reported search, what L13507's evidence computed, and a
+reported form with no depth in it, dominant rows, with its lower
+bound and data.
 
 ***
 
@@ -153,182 +210,212 @@ increase, and L13502 applies a count of that kind at changes of depth.
 plateau of `2^(d-6)` blocks the number of terms grows with the depth,
 and the count gives a statement in frequency, not one for every word.
 
+*Report, not derived here.* A second reader judged that the argument
+stands. That reader did not check the proofs of the two published
+theorems it names, and notes that the count is of a least cover of
+one stated set: it does not identify the exceptional subspaces of
+those theorems, and it excludes no orbit. The report says that
+choosing the cuts of one orbit in every possible way forces few
+exceptional subspaces. Use the notation of the
+proof of
+[[theory/g1_tower/L1452_fixed_term_run_concentration/_index|L1452, which has the hop identity for any choice of anchors]].
+An anchor c of a positive orbit `x_t` is the start of a maximal run of
+odd values, with depth `d_c`, the exponent of 2 in `x_c + 1`, bank
+`m_c = (x_c + 1)/2^(d_c)` and exit `e_c = c + d_c`. For two anchors
+`c < c'` put `K(c, c') = e_c' - e_c`, and let `D(c, c')` be the number
+of odd steps from c up to `c'`, not included. Then
+`2^(K(c,c')) m_c' = 3^(D(c,c')) m_c + A(c, c')`, with a positive
+integer `A(c, c')`, the toll. For a choice of anchors
+`c_(i_0) < ... < c_(i_k)` the k identities compose to
+`2^K m_(c_(i_k)) = z_0 + z_1 + ... + z_k`, where `z_0` is a power of 3
+times the first bank and each other `z_l` is a power of 2 times a
+power of 3 times one toll. The point `[z_0 : ... : z_k]` of projective
+space is the **window vector** of the choice, as in L13493's proof.
+Its coordinates are the terms of display (3) of L1452's proof.
+
+> Fix an anchor `c_0` and M later anchors `c_1 < ... < c_M` of one
+> orbit, and let `1 <= k <= M`. The window vectors of the
+> `binomial(M, k)` choices of k of the later anchors, each with `c_0`
+> as its first anchor, are covered by `M - k + 1` proper rational
+> subspaces and by no fewer. If the last anchor is fixed as well, one
+> hyperplane holds them all. If both ends move among J anchors,
+> `binomial(J, 2)` hyperplanes suffice.
+
+*Argument.* Put `u_j = 2^(K(c_0, c_j)) 3^(-D(c_0, c_j)) m_(c_j)`, so
+that `u_0 = m_(c_0)`. The identity for two consecutive anchors gives
+`u_(j+1) > u_j`. For a choice `i_0 < ... < i_k`, composing the
+identities up to the r-th cut gives
+
+    z_0 + ... + z_r = 2^(-K(c_0, c_(i_0))) 3^(D(c_0, c_(i_k))) u_(i_r).
+
+So one invertible linear map, the partial sums, sends every window
+vector to `[u_(i_0) : ... : u_(i_k)]`. With the two ends `s = i_0` and
+`t = i_k` fixed, these points lie on the hyperplane
+`u_s X_k = u_t X_0`. This gives the three upper bounds; for the first,
+the last index runs from k to M. For the lower bound, work in the
+chart `X_0 = u_0`, where the points are the
+`(u_(i_1), ..., u_(i_k))` with `1 <= i_1 < ... < i_k <= M`. A
+polynomial in k variables of total degree at most `M - k` that
+vanishes at all of them is 0. For `k = 1` this is the count of roots,
+and for `M = k` the polynomial is a constant. Otherwise set the last
+variable to `u_M`. By induction on M, with `k - 1` variables, the
+restriction is 0, so `X_k - u_M` divides the polynomial. The quotient
+has degree at most `M - 1 - k` and vanishes at the points with
+`i_k <= M - 1`, so it is 0 by induction. A product of at most `M - k`
+linear forms, none of them 0, restricts to the chart as a non-zero
+polynomial of degree at most `M - k`, because `u_0` is not 0. So
+`M - k` proper subspaces do not cover the points.
+
+The count that the Subspace theorem supplies allows a number of
+subspaces that is exponential in k: L13493 uses fewer than
+`exp(98 (k + 1))`. So cutting one orbit in every way, which makes
+exponentially many vectors, stays far inside that allowance, whatever
+conditions are put on the windows.
+
+*Report, not derived here; no second reader has read it.* The same
+source bounds the windows of one orbit that can matter. Take a window
+of k hops with depths `d_i`, banks `m_i`, gaps `G_i`, hop lengths
+`K_i = G_i + d_(i+1)` of sum K and tolls `A_i`, and suppose that for
+a fixed `0 < eps < 1`
+
+    K - log2 m_0 - sum_i log2 A_i - eps log2(2^K m_k) >= 0.
+
+Suppose also that its depths satisfy `d_i <= c (1 + h_i)^delta`, with
+`h_i` the binary logarithm of `x + 1` at the anchor and c and
+`delta < 1` fixed. Then `max_i h_i + K = O(k^(1/(1 - delta)))`. The
+reason: the last step before an anchor is even, so
+`log2 A_i >= G_i - 1`, and the inequality gives
+`log2 m_0 + eps K <= d_1 + ... + d_k + k`. A step raises the height by
+at most `alpha - 1`, so the largest height H is at most
+`alpha d_0 + log2 m_0 + (alpha - 1) K`. Together these bound
+`1 + H + K` by a constant times `(k + 1)(1 + c (1 + H)^delta)`.
+So take one orbit whose anchors of height at most H number `O(H^p)`
+and have depths at most `c sqrt(1 + h)`. Every window of k hops that
+satisfies the inequality uses anchors among `O(k^(2p))`, and by the
+report above all these windows, with both ends moving, lie in
+`O(k^(4p))` hyperplanes. So a count of exceptional subspaces, for
+windows cut from one orbit, gives no bound that is uniform in the
+number of hops at depths of the order of the square root of the
+height.
+
+The Subspace theorem tests the vector divided by the greatest common
+divisor g of its coordinates, and a large g could let a window with a
+large first bank pass. A second note of the source answers this for
+windows whose gaps are single even steps and whose depths lie between
+`sqrt(h)/2` and `5 sqrt(1 + h)`. There g divides every toll, so
+`log2 g <= alpha K/k`, and for `k >= 400` a window that passes the
+test with the exponent 1/100 has `log2 m_0 <= 199 K/200`. The word of
+the window fixes `m_0` modulo `2^(K+1)`. So only the least positive
+integer with that word can pass, and moving the start within its
+residue class to make g large adds no window.
+
 ### Rational followers of small height
 
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rational_followers|A page has this route]].
 A window with no cheap certificate was expected to have a rational
-follower of small height, and that follower was expected to be a
-negative periodic point, as in clause (d) of L13507.
-**Proved obstruction to the second half:** positive rational followers
-of small height exist. L13507's evidence has one below 2 for the word
-`0101` at depth 12, where the least positive integer follower has 69
-bits. So "the rational follower of least height is negative" is false,
-and a proof cannot pass through rational followers of all signs.
-*Report:* a census of several hundred thousand windows at depths 7 to
-12 found positive rational followers below the natural cutoff at the
-rate of the uniform model, and found that the converse "no cheap
-certificate implies a small rational follower" fails for the word
-`0^(L-1) 1`.
+follower of small height, and that follower to be negative. The page
+has the proved obstruction to the second half: positive rational
+followers of small height exist, by an example in L13507's evidence.
+It also has reports: a census in which the first half fails for one
+word, a family of positive rational followers at every depth, what the
+absence of a cheap certificate gives, an exact finite test for the hop
+bound at one depth with one open inequality, periodic completions of a
+prefix, and five mechanisms that act on one integer. **Why it stops:**
+a proof cannot pass through rational followers of all signs.
 
 ### Amplification and a count
 
-One small follower of a plateau forces many objects: the heads of its
-`O(M^2)` windows, and integer combinations of them. A count of those
-objects against a count of candidates was tried in two forms.
-**Proved obstruction:** Remark 5.3 of L13507's proof. For each of the
-`2^j` words v of j letters, the least follower of `v 0^(k-j)`
-multiplied by the unit `-D^j (D - A)` is below `2 D^j (D - A)` modulo
-its modulus. So the set of followers has unit dilates with as many
-small elements as the trivial count allows, up to the factor
-`(a/h) j/(j+1)` in the exponent. A bound that is unchanged under
-multiplication by units (spacing, a large sieve, a norm of the Fourier
-transform, non-concentration) therefore gives nothing. The dilates are
-the negative periodic and preperiodic rationals.
-*Reports:* both forms of the count were reduced, with proofs that an
-adversarial reader accepted, to the hop bound again at a shorter
-length; a model in which the constant C varies from block to block
-admits a cheap plateau, so a proof must use that C is the same at every
-block; and a route through the spacings of blocks common to two
-followers was reported closed by a barrier of its own.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|A page has this route]].
+One small follower of a plateau forces many objects, and a count of
+them against the candidates was tried in two forms. The page has the
+proved obstruction, Remark 5.3 of L13507's proof: the set of followers
+has unit dilates with as many small elements as the trivial count
+allows. It also has reports. Both forms of the count reduce to the hop
+bound at a shorter length; with the constant C varying from block to
+block a cheap plateau exists; and a route through spacings was
+reported closed. Further reports say which plateau words a count of
+this kind does bound: a word with a long factor made of two words of
+one length, in a form that a second reader repaired and judged
+correct, and all but exponentially few words, in a report that no
+second reader has read. De Bruijn words are not reached, except for
+one explicit family of cycles. **Why it stops:** a bound that is
+unchanged under multiplication by units gives nothing.
 
 ### Rows of high degree
 
-L13507 replaces the convergents by the whole lattice of rows of degree
-at most m and contact N. It bounds a positive integer follower y in two
-ways, with `q = A/D`.
-
-- **Through the last minimum.** If the word has full rank,
-  `(m + 1)(y + 2) lambda D^(m+1) >= A^N`, with `lambda` the last
-  successive minimum. At `m = 3N/4` the log-depth case would follow
-  from `log2 lambda <= kappa N log2 N` with `kappa < alpha/4`, on the
-  words that the sign does not cover.
-- **Through one row.** If one non-zero row Q has
-  `|Q(q)| >= 2 ||Q|| (2q)^N`, then
-  `(m + 1)(y + 2) ||Q|| D^(m+1) >= A^N`, with no condition on the rank.
-  The forced value of a row is an affine function of the follower with
-  slope `Q(q)`, and the test puts its zero below 0.
-
-So the log-depth case follows from this statement, by the growth bound
-at the blocks before the window:
-
-> **One cheap row (open).** For every large depth d and every word of
-> `N = 2^(d-6)` letters there are a window of n letters starting at
-> letter `i_0`, an `m < n` and a non-zero row Q of the window with
-> `|Q(q)| >= 2 ||Q|| (2q)^n` and
-> `a n - (m + 1) h - log2 ||Q|| - log2(m + 1) - 3 i_0 >= 3N`.
-
-The box principle supplies short rows: the `N - m - 1` conditions have
-entries at most `2^(N-1)`, so at `m = 3N/4` some non-zero row has sup
-norm below `sqrt(N) 2^(N/2)`, which is inside the budget at every large
-depth. A row fails the test only when its value at q is smaller than
-its sup norm by the factor `2 (2q)^N`, below `2^(1-N)`.
-
-**Why it stops:** nothing shows that a short row passes the test. The
-rows divisible by `D z - A` vanish at q, and multiplying a row of
-degree at most `m - 1` by `D z - A` costs a factor `2D` in sup norm,
-which at log depth is a power of N. So the short rows include a cheap
-family that fails, and a row must be shown to stay away from it by more
-than `2^(1-N)` in relative size. The same step is open in the corpus's
-earlier work on contact lattices for L527
-([[research/spine_potential/g1_tower_kill_l527/trace_contact_balance/_index|the trace-contact balance]],
-its first gap), where the missing object is called one cheap row off
-the root line, and
-[[theory/g1_tower/L11761_cheap_trace_root_families/_index|L11761 has cheap saturated families that all lie on the forced line]].
-
-Two things that look like steps and are not.
-
-- *"A row forced at a small follower passes the test."* By (4.2) of
-  L13507's proof, a row with `Q(q)` not 0 has `|E(q)| <= |Q(q)|`
-  exactly when its zero lies within `C/D` of the real number
-  `-(C/D) H(q)`, with `H(q) = sum_(i<N) c_i q^i`. For a row forced at a
-  follower y that reads `|y + (C/D) H(q)| <= C/D`, which is false for
-  every `y >= 0`. So the sentence is the statement to be proved, not a
-  step toward it.
-- *Continuing past the contact range.* For a row Q and a follower put
-  `I_n = sum_g Q_g t_(n-g)`, with `t_i = c_i y_i`, so that the forced
-  value is `I_(m+1)`. The block law gives
-  `A I_(n+1) = D I_n + C e_n`, with `e_n` the coefficient of `z^n` in
-  `Q(z) sum_i c_i z^i`. In the contact range `e_n = 0`. Past it the
-  values `I_n` obey a block law whose constant changes at each block.
-  A descent on the carries `e_n` therefore runs in the model with a
-  different constant at each block, where, by a report in the section
-  on amplification above, a cheap plateau exists. *Report:* a row for the series of the
-  `e_n` is an ordinary row of the word with a longer numerator, so the
-  descent builds nothing that the rows did not allow.
-
-**Proved obstructions to the form with the last minimum:**
-
-- a bound uniform in the word is false: for the periodic words of
-  clause (e) of L13507, `log2 lambda > N^2/64 - 5N/8` up to a
-  logarithm;
-- full rank together with periodic windows does not cover every word:
-  for the word of clause (f), at every depth from 17, every window
-  either lacks full rank at a useful size or is not periodic enough,
-  while the word as a whole has a rational series of degree about
-  `4 sqrt(N)`;
-- in the chart with one odd step for each coefficient,
-  [[theory/g1_tower/L3683_proportional_gap_second_minimum/_index|L3683]]
-  and
-  [[theory/g1_tower/L3899_maximal_degree_shadow_quotient/_index|L3899]]
-  show that the smallness of the last minimum of the rank-two image is
-  equivalent to the irrationality of the seed. A bound for every word is
-  as strong as what it would prove.
-
-Neither family is an obstruction to the form with one row. On the
-periodic words the period row `1 - 2^u z^p` passes the test, and on the
-word of clause (f) the denominator of its series does (section 7 of
-L13507's proof). No word is known on which every short row of every
-window fails the test.
-
-*Report:* a failure of the one-cheap-row statement on a word was
-reduced to a path. Take, on each window of about `10 N/d` letters
-inside the word, a row of least sup norm and its zero, a rational
-number. If no window has a row that passes, consecutive zeros were
-shown to obey the block law exactly, so they are the heads of one
-rational orbit of height below `2^(9N)`, and a repeated head would give
-a periodic row that passes. So failure would force `floor(N/16)`
-distinct rational heads of bounded height in a row, each the image of
-the one before under a block. Whether such a path can exist was left
-open, and the reduction has had no independent reading.
-
-*Computed in L13507's evidence,* at `m = 3N/4` and `N = 64` and 96:
-for random words the largest sup norm of a reduced basis has between
-`N/20` and `N/4` bits; for a long run of ones it is exactly
-`2^(m-1)`; for the periodic words with runs `N/8 - 1` and `N/8 + 1` it
-has more than `N/2 - 1` bits, and 97 bits at `N = 96`; one changed
-letter in the middle of such a word brings it down to at most `N/4`
-bits. *Report:* runs to `N = 160` gave the same picture. The random
-range is far inside the budget `0.4 N log2 N`, but no proof covers it.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rows_of_high_degree|A page has this route]].
+The lattice of rows of L13507 bounds a positive integer follower
+through its last minimum and through one row that passes a real test.
+The page states the open statement of one cheap row, from which the
+log-depth case would follow, two arguments that look like steps toward
+it and are not, the proved obstructions to the form with the last
+minimum, a reported reduction of a failure to a path of rational
+numbers, a reported search that found no defeating word, what L13507's
+evidence computed, and a reported form of the open statement with no
+depth in it, with its lower bound and exact data. **Why it stops:**
+nothing shows that a short row passes the test.
 
 ### The change of depth
 
-Between two plateaus the depth goes from `d - 1` to d. The integer at
-the change is fixed by a window of blocks of depth `d - 1` before it
-and a window of blocks of depth d after it.
-[[theory/g1_tower/L13502_depth_change_deviation_count/_index|L13502 (tier 0)]]
-bounds the number of late depths at which both windows are within k
-deviations of constant words. *Reports* on attempts to exclude that
-integer for every word:
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|A page has this route]].
+The integer at a change of depth is fixed by a window of blocks on
+each side. The page says what L13502 bounds there and has three
+reports, in short, on attempts to exclude that integer for every word:
+a count of pairs of flanks, a chart of rows across the change, and a
+census. It also has reports with their arguments: exclusions for
+classes of words, effective statements at one depth, two boundary
+integers across a plateau, the integer that starts the word, rows
+across the change with controls, and closed routes.
+**Why it stops:** every attempt ended at one candidate integer that no
+count excludes and that no row is forced to see.
 
-- a count of the pairs of flanks that share an integer: for flanks of
-  `kappa M/d` blocks every pair was reported to share one when
-  `kappa <= 1.42195`, and above that the share of such pairs to decay
-  exponentially in `M/d` at convergent depths. It is a count, and the
-  step from it to no pair needed cancellation in one signed sum;
-- a chart of rows across the change, with two rows whose determinant is
-  a non-zero monomial, and pairs of words on which no row is forced to
-  pass the test;
-- a census: in the windows computed, up to 262,144 windows with nine
-  blocks on each side at depths 7 then 8, no rational with denominator
-  prime to 6 and height below `P^0.42` follows a window with at least
-  two blocks on each side, P being the modulus of the window. With one
-  block of the lower depth in front, the periodic points of depth d do
-  follow.
+### The entry inequality
 
-So at a change of depth the negative periodic rationals drop out. What
-is left is the hop bound with about twice as many phases, and no
-mechanism came with it. **Why it stops:** every attempt ended at one
-candidate integer that no count excludes and that no row is forced to
-see.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/entry_price|A page has this route]].
+The head that enters a plateau is compared with the plateau's own
+multiplier `2^Lambda`, and the entry inequality asks for a surplus over
+`Lambda`. The page has reports only. One reduces Theorem A to a surplus
+of `32 M_d/(d (d + 1))` at every large depth, by a recurrence for the
+normalized height and a lemma on the rotation by alpha; a second reader
+judged that it stands. One, which a second reader judged and repaired,
+says that on a circular plateau word at most one cut has a least
+entering integer of height at most `3M + M/d`; so a positive integer
+with the word w enters every late plateau at that one cut. Four
+describe that cut, with no second reader, and the page states the open
+test that it must pass on a bridge of about `2M/d` letters. A table has
+exact and certified figures from computations that were not rerun.
+**Why it stops:** nothing shows that a fixed positive starting integer
+forces a larger head, or a failure of the test, at the one cheap cut.
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/boundary_sequence_control|A page has a control for this route]].
+For any plateau words, one sequence of positive boundary integers
+starts on a true orbit, has true blocks on about `M/(4 alpha d)`
+letters on each side of every later change of depth, and grows as
+the plateaus ask, while no plateau takes one integer to the next;
+with the weights of the entry inequality its entry height is below
+`Lambda + 32 M/(d (d + 1))` at every large depth. A second reader
+judged that it stands. It is not an orbit. It shows that the entry
+inequality does not follow from the two ends of a plateau alone.
+
+### Word classes excluded by reports
+
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|A page has these reports]].
+It proves nothing by itself. It has nine reports, with their
+arguments, that exclude classes of words, each set beside L13502 or
+clause (c) of L13513. At a change of depth: two windows made of few
+periodic pieces, by the Subspace theorem or by Evertse's theorem, from
+a depth that is not effective, and L13502's count with switches in
+place of deviations. On a plateau: few changes of letter, few periodic
+factors at one depth, at most `floor(d/4)` deviations from a constant,
+fewer than about `(alpha^2/72) d^2` minority letters, and factors of
+equal length with nearly equal numbers of ones, where the threshold is
+`(alpha - 1)/2` times d. Second readers judged that the reports on
+few changes of letter and on few periodic factors stand, and that the
+last of these is correct as written; the others have had no second
+reader.
+**Why it stops:** each report needs a bounded number of periodic
+pieces or a spread of the counts of order d, and a word whose plateaus
+are irregular at every scale has neither.
 
 ## What a proof must use
 
@@ -347,13 +434,22 @@ forms in logarithms and rows of bounded degree, and each is limited by
 the number of terms. No tool on file uses all three with a number of
 terms that grows with the depth.
 
+A report adds a fourth thing: **the exponents of 2 rise by a or
+`a + 1` from one block to the next**. With those exponents free, an
+integer in the tested interval matches both windows at a change of
+depth.
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|The page on the change of depth has the construction among its closed routes, as a report that no second reader has read]].
+
 ## What would reopen each route
 
 - **One row:** a proof of the one-cheap-row statement, or a family of
   words on which every short row of every window fails the test. A
   proof must separate a short row from the multiples of `D z - A` in
   the real embedding; the reported reduction says it would be enough to
-  exclude long paths of distinct rational heads of bounded height.
+  exclude long paths of distinct rational heads of bounded height. A
+  proof of the statement DR on dominant rows would also do, by a
+  reported deduction that a second reader judged to stand after a
+  repair of its first step.
 - **Convergents and the last minimum:** a bound
   `log2 lambda <= kappa N log2 N`,
   `kappa < alpha/4`, for the lattice of rows at `m = 3N/4`, on words
@@ -370,3 +466,6 @@ terms that grows with the depth.
   words that are not rational. None is known.
 - **Counting:** an estimate that is not invariant under multiplication
   by units.
+- **The entry inequality:** a proof of the bridge test, or of the entry
+  inequality with surplus `32 M_d/(d (d + 1))` at the cheap cut of every
+  circular word of every large depth.

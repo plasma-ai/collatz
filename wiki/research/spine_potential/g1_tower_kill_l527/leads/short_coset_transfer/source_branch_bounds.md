@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/sou
 desc: Correct source normalization, released capture, finite-tail and content constraints, and the remaining convergent-source original-bank supplier.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T21:49:45Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/source_branch_bounds

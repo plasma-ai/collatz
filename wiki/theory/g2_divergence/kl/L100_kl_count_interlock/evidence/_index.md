@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/kl/L100_kl_count_interlock/evidence
@@ -30,8 +30,8 @@ range. Exit 0 = all attacks survived.
 
 ***
 
-Run `python main.py` (about a second; m-range 10^4, BFS cap 10^5) or
-`python main.py --quick` (bounds 10^3, well under a second). Exit 0
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/kl/L100_kl_count_interlock/evidence/main.py` (about a second; m-range 10^4, BFS cap 10^5) or
+`uv run --no-sync python wiki/theory/g2_divergence/kl/L100_kl_count_interlock/evidence/main.py --quick` (bounds 10^3, well under a second). Exit 0
 means every check passed. All arithmetic is exact integer arithmetic;
 the floor checks use the cleared forms (4 cnt)^4 s >= x and
 (4 cnt)^40 s^9 >= x^9, so no real-number exponentiation ever occurs.

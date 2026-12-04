@@ -77,3 +77,9 @@ and an exhaustive finite remainder. It does not strengthen this source's
 recorded reading depth.
 
 [[../wiki/theory/models_computation/annular_gluing/L9298_burst_carry_packing/_index|L9298 uses display (7) to bound expanding-burst affine parameters]], and [[../wiki/theory/models_computation/annular_gluing/L9299_five_run_price/_index|L9299 uses the same all-height bound to reduce a finite-excursion payment problem to exact coefficient checks]]. These consumers retain the source's claims-checked, proof-not-verified rider; neither uses the asymptotic companion.
+
+[[../wiki/theory/models_computation/L9723_three_jump_exclusion/_proof|The three-jump cycle-word exclusion]]
+uses (7) with (u_0,u_1,u_2)=(0,E,-n), H=E<2n. Its elementary
+comparison reduces the conductor-versus-norm question to n<600.
+That argument imports this published bound as a statement; it does not
+supply a verification of Rhin's logarithm estimate.

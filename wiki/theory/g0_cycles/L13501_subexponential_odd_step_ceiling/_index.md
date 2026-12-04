@@ -29,7 +29,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-03T08:24:06Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling
@@ -101,9 +101,16 @@ a positive cycle with `m < c ln K` has `ln(2 + m) < 1070 c`. L13499
 reaches its conclusion from the 1984 theorem of Evertse alone, without
 explicit bounds. Apart from L13499 and
 [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0), which has the same two bounds with smaller constants at large m]],
-no claim of the corpus bounds K,
-the ratio of bit heights of circuit starts, or the spread of a cycle by
-a function of m that grows more slowly than every exponential. In
+no claim of the corpus bounds K
+or the spread of a cycle by
+a function of m that grows more slowly than every exponential. For
+the ratio of bit heights on a segment there is one more:
+[[theory/spine_potential/paid_excursion/L11381_uniform_run_height_consumer/_index|L11381 (tier 0) has the bound of claim (i) without constants, from the fixed-run budget of L5196: for every `eta > 0` a finite `D_eta` with `log2(M + 1) <= D_eta log2(y + 1) e^(eta R)`, M the largest state of a prefix from an odd y that meets R runs]].
+Claim (i) gives that conclusion with explicit constants and without
+that premise. A term of a run that starts at z, or an even term after
+it, has bit height at most `(log2 3) h(z)`, since the run has at most
+`h(z)` terms and each multiplies `x + 1` by 3/2; and
+`530 M / ln(2 + M) <= eta M + C_eta` for every `eta > 0`. In
 [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116 (tier 0)]], the
 factor `(log2 3)^m` of the published ceiling is the m-fold chaining of
 the one-circuit estimate (F4) of the proof page. Claim (i) replaces
@@ -199,6 +206,9 @@ neither: it does not even give `log2 R = o(m)`. The corpus's other
 tower statement,
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]], concerns
 divergent orbits, not cycles, and this claim says nothing about it.
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|Reports beside the tower-kill door give rational cycles with a spread above every power of m that have far fewer fast first crossings than L13500 allows]],
+so a count of fast first crossings cannot by itself give the door's
+bound.
 
 **What it is not.** It excludes no cycle. Claim (i) bounds the ratio
 of bit heights on a segment, not the ratio of values:
@@ -246,3 +256,19 @@ r for the crossings of one closed orbit; nothing here decides whether
 such a bound holds.
 [[research/g0_cycles/fast_crossing_count_l13500/_index|A research page records what a count `e^(o(r))` of the fast crossings would give here, a ceiling of lower order, and one route to such a count that is closed by a missing step]].
 [[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (tier 0) reaches the order `(ln K)^2` by another method, for the even elements of a cycle outside its longest gap, and for the circuits when those elements are few]].
+
+*Reported, not derived here: what a lower order needs.* For a segment
+as in claim (i), let `t_J` be the number of circuits it takes to reach
+`16^J` times its starting bit height `h(z_0)`, and let `C(J)` be the
+least `h(z_0) + t_J` over the segments of positive orbits with no
+repeated term. Let `psi(K)` be the largest number of odd terms among
+the first t terms of an orbit, over the starts n and times t with
+`N_t + h(n) <= K`; claim (i) gives `ln psi(K) = O(K / ln K)`. A working
+text states that `ln psi(K) = J ln 16 + O(ln K)` for the largest J with
+`C(J) <= K`, up to a bounded shift of K, and so that the orders
+`o(K / ln K)`, `O(K / ln^2 K)`,
+`O(K^(1-c))` and `O(ln K)` for `ln psi(K)` are equivalent, in that
+order, to `C(J) / (J ln J) -> infinity`, `C(J) >> J ln^2 J`,
+`C(J) >> J^(1/(1-c))` and `C(J) >= e^(c' J)` for some `c' > 0`. These
+are conditions on the total, not on each crossing. No second reader
+has checked the argument.

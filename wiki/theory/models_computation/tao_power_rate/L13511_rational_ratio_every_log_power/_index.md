@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T21:27:00Z
-updated: 2026-12-02T22:12:29Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power
@@ -167,7 +167,15 @@ constant is in print. A survey of 2023 poses the characterisation of
 the bases with decay faster than every power of the logarithm as an
 open problem. Neither reading found clause (c) or clause (d) in print;
 a search cannot prove absence. Section 8 of the
-[proof page](_proof.md) names the sources.
+[proof page](_proof.md) names the sources. *Reported, not checked
+here:* the reading of the literature also looked for examples of slow
+decay and found none in print at a rational non-integer base with
+integer digits; those it lists have contraction ratios that are
+reciprocals of integers, in one case with an irrational digit, or a
+Salem base. For one run of phases it names Schleischitz
+(2017), Theorem 2.7: if `t beta^n, ..., t beta^(n+l)` are all within
+`1/(p + q)` of the integers, then `l <= n ln(beta)/ln q + O(1)`. The
+library holds no card for these papers.
 
 **What must not be concluded.**
 

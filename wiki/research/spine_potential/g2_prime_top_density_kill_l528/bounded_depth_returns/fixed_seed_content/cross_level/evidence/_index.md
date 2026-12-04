@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T11:47:25Z
-updated: 2026-10-26T15:10:20Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for cross-level content and occurrence
@@ -80,3 +80,6 @@ sums. They are regenerated and checked against those inputs on each run.
 No cached success output is read. The probability-one claims use their
 written proofs; the tests assert no infinite positive divergent orbit and
 no fixed-source asymptotic conclusion from varying positive lifts.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -19,7 +19,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-02T11:26:03Z
+updated: 2026-12-04T02:19:09Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length
@@ -58,7 +58,9 @@ remark of "Separation far past the bit length" are proved on this
 page, in a few lines each; no review of them is filed. One statement
 of "Two limits" is read once and marked so there.
 The readings named under "Arguments that treat every interval alike"
-are not filed reviews. Nothing on this page has a tier.
+are not filed reviews. The section "The typical path, with a
+square-root tolerance" is a report of an outside work and is not
+derived here. Nothing on this page has a tier.
 
 ## The sum
 
@@ -563,6 +565,105 @@ every chunk that the step treats has `3^(a_t) > M`. The remark does
 not apply there and makes no part of its clauses effective. The remark
 was noticed in the second reading named above and is derived again
 here.
+
+## The typical path, with a square-root tolerance
+
+*Report, not derived here.* The statement and its argument are from an
+outside work on a route through paired starts. A second reader proved
+the count of its step 3 again in outline and found the estimate sound.
+No review is filed.
+
+**Statement.** Write `b(m)` for the bit length of m, and
+`beta = log2 3`, `kappa = 1/(2 - beta)` as above. For a bit length h
+put `K = ceil((log2(h + 2))^4)`. As h grows, for every `1 <= n < 2^h`
+outside a set of `o(2^h)` starts there is a time `t = t(n)` with
+
+    b(T^t(n)) < K,
+    |t - 2 kappa h| <= C sqrt(h) log2 h,
+    |a_i(n) - i/2| <= C sqrt(h) log2 h   for every 0 <= i <= t,
+
+with an absolute constant C.
+
+**Beside the path on file.** The typical path on file is section 1 of
+the proof of
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0)]],
+which clause (c) of L13524 and "Starts that merge" above use. It
+follows the odd terms, its tolerance is `O(eps h)` for a fixed small
+`eps`, and its exceptional set has a power saving. The statement here
+follows the steps of T, has a tolerance of the order of
+`sqrt(h) log h`, and has an exceptional set that is only `o(2^h)`:
+the starts below `2^h/h^2`, and `C h^C 2^h exp(-2 (log2 h)^2)` others.
+
+**Argument.**
+
+1. *Small starts.* Discard the starts below `2^h/h^2`. The others have
+   `log2 n = h + O(log h)`.
+2. *Bad words.* Call an integer m of `b >= K` bits *bad* when
+   `|a_i(m) - i/2| > sqrt(b) log2 h` for some `i <= b`. By clause (A)
+   of L118 the first b letters of the integers of `[0, 2^b)` are every
+   word once. A binomial tail, from Markov's inequality for the
+   exponential of the centred count with `cosh(v/2) <= exp(v^2/8)`,
+   and a union over `i <= b` give at most
+   `2^b 2b exp(-2 (log2 h)^2)` bad integers of b bits.
+3. *Few starts have a bad running minimum.* Let `m = T^s(n)` be a
+   running minimum of the orbit of n, that is, at most every earlier
+   term, with `s <= 20h`, and put `d = a_s(n)`. The exact product of
+   the steps is `m = n (3^d/2^s) Z`, where Z is the product of
+   `1 + 1/(3x)` over the d odd terms x before the time s. Each such x
+   is at least m, so `1 <= Z <= exp(s/(3m))`, and n lies in
+   `[A exp(-s/(3m)), A]` with `A = 2^s m/3^d`. If `b(m) >= K` and this
+   interval meets `[1, 2^h)`, then `A <= 2^(h+1)` for large h and the
+   interval holds `O(1 + h 2^(h - b(m)))` integers. Sum over the bad m
+   of each bit length up to h, over `s <= 20h` and over `d <= s`. At
+   most `C h^C 2^h exp(-2 (log2 h)^2)` starts below `2^h` have a bad
+   running minimum of at least K bits within `20h` steps. This is the
+   count of clause (a) of
+   [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0)]],
+   made at a clock of T and with the odd count recorded.
+4. *Stages.* Take a start n that is left. From a running minimum m of
+   `b >= K` bits, which is not bad, follow the orbit to its first
+   term at most `2^(0.9 b)`. This takes at most b steps. Otherwise
+   the product and the test of step 2 at `i = b` give
+   `log2 T^b(m) <= beta b/2 + O(sqrt(b) log h + b 2^(-0.9 b))`, which
+   is below `0.9 b` for large h, because `sqrt(b) >= (log2 h)^2`. The
+   term reached is again a running minimum of the orbit of n, of at
+   most `0.91 b` bits. Repeat from it, until a running minimum has
+   fewer than K bits; let t be its time. The bit lengths of the
+   stages fall geometrically from at most h. So the stages take fewer
+   than `20h` steps in all, as step 3 needs, and the square roots of
+   their bit lengths sum to `O(sqrt(h))`.
+5. *The three properties.* Inside a stage from m the count of odd
+   letters is within `sqrt(b(m)) log2 h` of half the number of steps.
+   Adding over the earlier stages gives
+   `|a_i(n) - i/2| = O(sqrt(h) log h)` for every `i <= t`. In a stage
+   every term before the cut exceeds `2^(0.9 b)`, so the factors
+   `1 + 1/(3x)` change `log2` by `O(b 2^(-0.9 b))`, and by `O(1)` in
+   all. So `log2 T^t(n)` is
+   `log2 n - (1 - beta/2) t + O(sqrt(h) log h)`, by the product and
+   the count of odd letters. Since `0 <= log2 T^t(n) < K`,
+   `K = o(sqrt(h) log h)` and `log2 n = h + O(log h)`, this gives that
+   t is `2 kappa h + O(sqrt(h) log h)`. ∎
+
+**What it is not.** It is a statement about `[1, 2^h)` and it has no
+power saving. So it is not the estimate that "Two limits for a bound
+on every interval" calls not on file, which is asked on every set of
+`2^h` consecutive integers and outside a power saving. It bounds no
+mixed mass.
+
+**The route it comes from.** *Report, not derived here.* The same work
+proposes a route through paired starts at this clock. For
+`h <= j < h + w`, with w even and about `h^(2/3)`, it pairs each
+`r < 2^j` with `r + 2^j`, takes the difference of their counts of odd
+minus even letters in the w steps after the time `floor(2 kappa h)`,
+sums it over the r with a given `a_j(r)`, and asks that the positive
+parts of these sums, divided by `w 2^(j+1)` and summed, tend to 0;
+with L13522 that would give the conjecture. Its first step, the same
+for the row `a_j(r) = floor(j/2)` alone, is not proved. What the work
+has is an exact cancellation among the three places `i`, `i + 2`,
+`i + 4` of one odd letter in a block of five letters, which covers a
+share `3/80` of the pairs of a word and a ternary digit level of that
+row. The square-root tolerance above is what lets a window of
+`h^(2/3)` steps be placed at the clock.
 
 ## The claims on file
 

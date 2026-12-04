@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-02T21:16:47Z
+updated: 2026-12-04T02:56:32Z
 ---
 
 # research/g0_cycles
@@ -43,6 +43,14 @@ coset-minimum gate as one 4-term S-unit family, a premise the
 two-defect door records as unsupported.
 
 [[research/g0_cycles/base_six_boundary/_index|base_six_boundary/]]: Exact base-six boundaries preserve literal forcing and finite integer support, but the declared single digit and two-column additive laws have no nontrivial boundary observable.
+
+[[research/g0_cycles/binary_circuit_tower/_index|binary_circuit_tower/]]: Cycle words made of the two circuits 110 and 10. Reports, with their
+arguments, of what restricts an integer closure for every order of
+the letters (valley spacing, low cuts, column sums, phase
+predictions, sparse odd-step counts, exact checks), of where each
+method stops, and of the case they all leave, one irregular
+excursion. A second reader judged the first two to stand, one after
+a repair; no second reader has read the others.
 
 [[research/g0_cycles/c1_kernel_l375/_index|c1_kernel_l375/]]: L375 is proved and kernel-declared but tier 0 (no independent
 fidelity audit is retained), so this collection holds no open
@@ -79,6 +87,14 @@ verification obligations. The bounded-start threshold supplement is
 author-recorded; the repaired L620 phase law remains provisional.
 
 [[research/g0_cycles/coupled_height_excursions/_index|coupled_height_excursions/]]: A coupled selector with exact height-strip transport, boundary-pair order gaps, macro exclusions and forcing controls; ordinary unit-source occupancy remains open.
+
+[[research/g0_cycles/cycle_completion_separation/_index|cycle_completion_separation/]]: A report. Fix the outer part of a cycle word of the shortcut map and
+the step counts of a missing middle part that starts high above the
+root. The root then lies in one explicit interval and in one class
+modulo a product of powers of 2 and 3, and two different middles give
+roots whose denominators have a large product. So at most one integer
+can be the root. An example, recomputed here, shows that it need not
+close a cycle. No second reader has read the whole argument.
 
 [[research/g0_cycles/cycle_margin_block_balances/_index|cycle_margin_block_balances/]]: The margins of all nontrivial cycles of the shortcut map sum to less
 than 0.085 once no cycle point lies at or below a floor under 2^65, by
@@ -251,6 +267,8 @@ on all-ones windows; relaxed schedules use unbounded window lengths,
 vanishing thresholds, or measure-relaxed decrease. State-gated
 JSR/Barabanov floors in the pole coordinate are walled: diag(1/c, 1)
 conjugates the matrix family at every odd c to the c = +1 family.
+
+[[research/g0_cycles/native_boundary_occupation/_index|native_boundary_occupation/]]: Terminal run rigidity, exact native repairs, and the unresolved smaller-output supplier for positive cycle exclusion.
 
 [[research/g0_cycles/necklace_gcd_package_l337/_index|necklace_gcd_package_l337/]]: L337's (rho, D) package has one open direction: the fair shortcut
 recursion is a Kesten perpetuity at E[A] = 1 with twin primitive

@@ -11,8 +11,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-30T11:27:00Z
-updated: 2026-10-30T11:26:58Z
+created: 2026-10-30T11:26:58Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # A fourfold scale disjunction for the literal price budget

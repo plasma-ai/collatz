@@ -5,7 +5,7 @@ desc: "Exact source-relative native guards, unbounded-template cutoff certificat
 tags: []
 sources: []
 created: 2026-10-29T10:40:00Z
-updated: 2026-10-29T10:41:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Native inverse-template evidence
@@ -71,3 +71,5 @@ power. Without a ceiling, every reported exponent is exact. With a ceiling,
 entries after the first certified cutoff are only lower bounds and are used
 only to exclude the corresponding tail. Insufficient precision raises an
 error. The shared controls compare those lower bounds with full exact lifts.
+
+`util/README.md` describes the files in `util/`.

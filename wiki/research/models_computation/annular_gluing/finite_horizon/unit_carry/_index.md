@@ -5,7 +5,7 @@ desc: "A whole-conjecture rank sketch with uniform necessary word bounds, tested
 tags: []
 sources: []
 created: 2026-10-26T15:00:00Z
-updated: 2026-10-27T16:03:29Z
+updated: 2026-10-27T18:14:49Z
 ---
 
 # Unit carry and the remaining integer source constraint
@@ -14,7 +14,7 @@ updated: 2026-10-27T16:03:29Z
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/evidence/_index|evidence/]]: Complete finite core, named integer controls, rational repair examples, and a compact 797-letter witness defeating every primitive periodic height certificate.
 
-[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/_index|source_height/]]: Exact mixed-base source cells, signed-shell envelopes and two complete fixed-anchor exclusions, with the all-anchor P16 induction still open.
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/_index|source_height/]]: Exact mixed-base source cells, finite first-crossing anchor constructions and scoped exclusions, with uniform original-source closure still open.
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/transfer|transfer]]: Exact occupied cylinders and a scaled positive integer cycle refute two proposed transfers; the absolute unit carry removes only the second control.
 

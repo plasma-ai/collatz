@@ -13,7 +13,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-25T09:17:17Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
@@ -37,7 +37,7 @@ problem, since T skips the halving that follows every odd step of C.
 [[problems/collatz/collatz_conjecture/claims/2025_10_27_cain|Cain's pending
 full-proof preprint]], whose primary metadata and abstract have been read but
 whose proof is unexamined. These values record a claim, not its acceptance. The
-other sixteen claim pages concern partial results. Accepted on refereed
+other nineteen claim pages concern partial results. Accepted on refereed
 publication:
 [[problems/collatz/collatz_conjecture/claims/1976_01_01_terras|Terras 1976, the
 natural density of starts whose stopping time is at least k exists for every k
@@ -60,7 +60,7 @@ Lean proof:
 positive natural lower density of starts reach 1 within (523/50) log n ordinary
 steps, the theorem the project adapted natively as L715]]. Claimed, unrefereed
 preprints, whose Lean developments, where they have one, the corpus has not
-built:
+built, except Lau's, which it built once outside its own Lean tree:
 [[problems/collatz/collatz_conjecture/claims/2026_07_13_allikvere|Allikvere
 2026, natural density one of starts fall below any threshold tending to
 infinity, within fewer than 12 ln N ordinary steps for large N in its second
@@ -68,10 +68,19 @@ version]];
 [[problems/collatz/collatz_conjecture/claims/2026_07_21_mazur|Mazur 2026,
 natural density one of starts fall below any threshold tending to infinity
 within C_Coll log N ordinary steps]];
+[[problems/collatz/collatz_conjecture/claims/2026_07_28_muller|Müller 2026,
+at least 1.591 · 10^{−6} x^{0.93756} starts up to x reach 1 for every x ≥ 5,
+from a feasible point of the Krasikov–Lagarias linear program at level 25]];
+[[problems/collatz/collatz_conjecture/claims/2026_08_01_allikvere|Allikvere
+2026, at least x^{0.9145} starts up to x reach each positive target not
+divisible by 3 for all large x, from the same program at level 20]];
 [[problems/collatz/collatz_conjecture/claims/2026_08_14_shaik|Shaik 2026,
 natural density one of starts reach a common shortcut and ordinary value below
 (log n)^{A_FP} U(n), A_FP ≈ 9.9911, for every U tending to infinity, within
 (3/log(4/3)) log n + O(√(log n log log n)) ordinary steps]];
+[[problems/collatz/collatz_conjecture/claims/2026_08_29_ni_yang|Ni and Yang
+2026, at least x^{0.9294} starts up to x reach each positive target not
+divisible by 3 for all large x, from the same program at level 23]];
 [[problems/collatz/collatz_conjecture/claims/2026_09_06_mazur|Mazur 2026, the
 predecessors of each positive target not divisible by 3 have positive lower
 natural density, so the starts that never reach 1 are either none or of positive

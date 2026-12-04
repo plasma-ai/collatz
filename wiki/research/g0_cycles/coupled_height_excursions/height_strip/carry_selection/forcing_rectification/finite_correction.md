@@ -4,7 +4,7 @@ desc: "A complete finite correction procedure keeps both source modes, all carry
 tags: []
 sources: []
 created: 2026-10-27T12:05:14Z
-updated: 2026-10-27T12:05:14Z
+updated: 2026-10-27T18:54:03Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/finite_correction
@@ -24,6 +24,14 @@ independent sign row or rationally reconstructed coordinate is
 substituted for this input.
 
 ## A finite partial operation
+
+The source box below defines a restricted partial operation. The
+[[theory/g0_cycles/L7915_forcing_general_source_box_completeness/_index|forcing-general completeness implication is false]] even when the half cell
+is inhabited. For a complete finite operation, replace its upper bounds by
+the inclusive integer bounds from
+[[theory/g0_cycles/L7914_complete_canonical_target_envelope/_index|the extreme-word envelope]],
+and retain every ordinary edge, closure, canonical-height and rank check.
+This repairs completeness of the range without supplying nonemptiness.
 
 Use alpha, ell, A_i, c_i and D from
 [[theory/g0_cycles/L7900_cyclic_unit_rectification_identity/_index|the exact reconstruction]].
@@ -154,3 +162,27 @@ bounded procedure gives the acceptance test for such an exchange.
 The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/exchanged_seam|exchanged-seam exclusion question]]
 is a separate tested route to source exclusion and does not fill
 this construction's nonemptiness gap.
+
+## Canonical targets and source-bit edits
+
+The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/carry_rounding|complete canonical edit construction]]
+enumerates all positive t-words of total a, solves their rational
+targets, and tests full D divisibility before scoring them. Its
+canonical heights satisfy q_i<=K=a-t, giving the sharper bound
+$$R_i\le d\,2^K\rho(\operatorname{rot}_i(\alpha))/D.$$
+This follows by bounding each shifted forcing by d*2^K in the
+positive cyclic sum. It permits targets outside R<S.
+
+Its lexicographic score counts changed source agreement bits, then
+new complete adder tuples, then R_0. This is a different score from
+the boundary-preferring correction norm above. It gives the same
+5063 choice and a 2617 choice with R_0=37397, k=-7083 and
+I=-92681055. Both minima lie inside the source box; neither creates
+a literal unit target on the changed-forcing controls.
+
+The [[theory/g0_cycles/L7910_normalized_source_flow_obstruction/_index|source-face flow obstruction]]
+rules out generic normalized-flow rounding restricted to existing
+source rows. It does not rule out introducing the new rows permitted
+here. No theorem forces the finite corrected set to be nonempty
+for an ordinary unit source, and no completeness claim is made for
+the positive-box restriction.

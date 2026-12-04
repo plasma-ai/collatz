@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:12:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge/evidence
@@ -23,7 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (full) or `python main.py --quick`; exit 0 with
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L307_schedule_cycle_bridge/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L307_schedule_cycle_bridge/evidence/main.py --quick`; exit 0 with
 34 checks in either mode is green. Quick ~0.2 s; full ~0.4 s, adding
 the O = 7 brute uniqueness scan (2^13 points), the denominator-floor
 induction to M = 200, and the 200001-point in-vivo scan (quick fences

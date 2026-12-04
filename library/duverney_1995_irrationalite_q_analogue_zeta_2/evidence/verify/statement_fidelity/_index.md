@@ -5,7 +5,7 @@ desc: |
   Accepted independent comparison of the frozen Duverney extraction and
   E0250 specialization with the primary note; full proof review is excluded.
 created: 2026-09-17T12:29:42Z
-updated: 2026-10-15T23:40:39Z
+updated: 2026-12-04T02:14:56Z
 ---
 
 # Focused statement-fidelity review
@@ -111,6 +111,13 @@ as the date 2026-09-17 and the PDF's SHA-256 values removed. This index and
 dropping their own hash lines and the seat identifiers. The snapshots
 preserve the older statement that review was outstanding; the present
 acceptance does not rewrite that historical subject.
+
+Where the record was made. The record was made in the campaign working
+repository described above and keeps its paths. The Problem 250 page that the
+record and this page name, `wiki/problems/irrationality/E0250/_index.md`, is a
+page of the `erdos` repository, the record of the Erdős problems, which holds
+this card and this record as well. This repository holds no file at that path
+and none under `erdos/library/`.
 
 ## Acceptance and independence
 

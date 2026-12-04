@@ -1,10 +1,10 @@
 ---
 name: research/g0_cycles/trace_integrality/segment_filters/positive_cone
-desc: "Complete positive-filter failures on two actual sources and a full-determinant signed repair on one of them."
+desc: "Complete positive-filter failures on two actual sources and full-determinant signed repairs beyond the positive class."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-10-28T11:33:09Z
 ---
 
 # research/g0_cycles/trace_integrality/segment_filters/positive_cone
@@ -96,8 +96,10 @@ to use more coefficients.
 For the K=30 E=25 source, none of the ten union-derived words gives a
 full-D-safe strict signed descent. Direct actual admission and rank also
 find no such signed descent; this is not just a failed sufficient certificate.
-This rules out that finite source-derived
-candidate family, not arbitrary signed target profiles. The exact remaining
-input is a different literal word and a signed full-algebra certificate
-with source-derived full-D admission and lower original rank. Signed words
-outside the union family have not been exhausted.
+This rules out that finite source-derived candidate family, not arbitrary
+signed target profiles. [[theory/g0_cycles/L2672_signed_prefix_filter_repair/_index|L2672 supplies a different literal word with a full-D-safe signed certificate]]:
+two source-relative prefix changes lower the maximum to464943055472735
+at primitive period 30. All seven strict witnesses in its complete
+1024-profile family lie outside every virtual zero union. Arbitrary
+signed profiles are not exhausted, and an ordinary-source supplier
+remains open.

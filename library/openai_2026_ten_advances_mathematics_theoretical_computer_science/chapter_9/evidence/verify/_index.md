@@ -5,7 +5,7 @@ desc: |
   Records reviews and distinct grades for the lower-bound route and the
   premise-relative elementary factorial upper implication.
 created: 2026-09-09T01:21:03Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T02:14:56Z
 ---
 
 # Independent verification of Chapter 9's lower and upper routes
@@ -58,3 +58,11 @@ Edits to the filed records: on 2026-10-13 the snapshots
 edited in place to name the reviewer and grader by their model, GPT-6,
 without the tool harness, as `docs/verification.md` allows; no path, scope,
 date or verdict changed.
+
+Where the records were made. The reviewed subject is the copy of this card in
+the `erdos` repository, the record of the Erdős problems, where the card sits
+under `library/ramsey_theory/`, and the records are filed here as well, at the
+same paths relative to the card. The records keep that repository's paths:
+every path under `library/ramsey_theory/` names that copy or that repository's
+category index, and `wiki/problems/ramsey_theory/E0183/_index.md` is its page
+of Erdős Problem 183. This repository holds no file at those paths.

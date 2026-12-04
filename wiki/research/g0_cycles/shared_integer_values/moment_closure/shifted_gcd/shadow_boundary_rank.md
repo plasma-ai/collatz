@@ -1,11 +1,11 @@
 ---
 name: research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/shadow_boundary_rank
 title: "Shadow precision, coalescing covers and the remaining boundary rank"
-desc: "Exact shadow horizons, nonzero rational returns, two sibling absorptions and 98 unresolved ordinary cylinders."
+desc: "Exact shadow horizons, nonzero rational returns, two sibling absorptions and complete exclusions of three residual cylinders."
 tags: []
 sources: []
 created: 2026-10-27T20:32:49Z
-updated: 2026-10-28T00:02:01Z
+updated: 2026-10-28T18:36:03Z
 ---
 
 # Shadow precision, coalescing covers and the remaining boundary rank
@@ -83,7 +83,17 @@ Every possible sibling reduction at every synchronous prefix of each residual wo
     107219026083844020660774022,
     726189045726534158110336134,
 
-have signature S(7,805327) at synchronous row 36. Since 805327=64*12583+15, they reduce to the retained strong exclusion S(5,12583). No other such reduction reaches the retained set or an odd zero-offset terminal. The remainder is exactly 98 cylinders, with masses 37/2^90, 36/2^90 and 25/2^90 in the three roots. Their prefixes, residues and affine coefficients are in `evidence/assets/residual_pair_frontier.json`; the complete partitions supporting them are in `partial_pair_covers.json` in the same directory.
+have signature S(7,805327) at synchronous row 36. Since 805327=64*12583+15, they reduce to the retained strong exclusion S(5,12583). No other such reduction reaches the retained set or an odd zero-offset terminal. This sibling-only remainder consists of 98 cylinders, with masses 37/2^90, 36/2^90 and 25/2^90 in the three roots. Their prefixes, residues and affine coefficients are in `evidence/assets/residual_pair_frontier.json`; the complete partitions supporting them are in `partial_pair_covers.json` in the same directory.
+
+The [[theory/g0_cycles/shifted_gcd/L10132_three_residual_cylinder_exclusions/_index|complete ten-leaf affine certificates]]
+exclude three of those 90-bit cylinders, one at each root. Their low
+residues are 48316505212346850350113926 at offset8048,
+65892202892652735983540870 at offset11176, and
+80519321870048552395243684 at offset10472. Thus 95 of the
+original parent cylinders remain not wholly excluded. The exact
+first covers of the ten smallest inputs retain 9468 open finer
+leaves in the other seven inputs, together with all rejecting and
+consumer leaves. No cutoff or missing mass is treated as exclusion.
 
 This is a finite remainder for three of the nineteen unexcluded fifth-level roots. It is not an exclusion of those three roots, a test of all nineteen, or an all-level covering theorem. The ordinary integer closing row remains essential.
 
@@ -102,7 +112,7 @@ The offset is integral because 64=1 modulo 21, and (21a+5)/8^l is invariant. But
 
 Both paths are nonzero modulo five. The canonical levels are 5,5,6 and their actual maxima grow. This refutes a rowwise decreasing canonical-level or maximum rank. It does not refute a rank on complete returns. A sibling replacement changes the predecessor and lowers its next exponent by six; its apparent level drop cannot be counted as progress of the actual future orbit, which is unchanged.
 
-The tested repair is a rank on complete returns or recurrent switches at the precision boundary, allowing these transient increases and retaining nonzero rational return components. The complete S(4,2586) cover and the two sibling absorptions show that this mechanism can close components; the 98 exact residual cylinders are its unfinished inputs. Neither an exhaustive continuation classification nor a uniform rank across unbounded levels is supplied. Increasing a bit cutoff alone would not prove either implication.
+The tested repair is a rank on complete returns or recurrent switches at the precision boundary, allowing these transient increases and retaining nonzero rational return components. The complete S(4,2586) cover and the two sibling absorptions show that this mechanism can close components; the 95 parent cylinders not wholly excluded, including the retained finer open leaves, are its unfinished inputs. Neither an exhaustive continuation classification nor a uniform rank across unbounded levels is supplied. Increasing a bit cutoff alone would not prove either implication.
 
 The separate [[theory/g0_cycles/shifted_gcd/L2761_mixed_return_nondivisibility/_index|integer-cell mixed-closing problem]] and [[theory/g0_cycles/shifted_gcd/L2750_crossing_free_rotation/_index|crossing-free height reduction]] retain their own open inputs. The present partial cover resolves neither. All conclusions here have author standing, with exact replays under [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/evidence/_index|the shared evidence entry point]].
 

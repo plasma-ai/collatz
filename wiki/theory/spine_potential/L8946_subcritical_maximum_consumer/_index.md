@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L8945, L8943, L8933]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T20:24:32Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L8946_subcritical_maximum_consumer
@@ -26,6 +26,14 @@ The [[theory/spine_potential/L8945_dominant_stream_partition/_index|transported 
 ## Roadmap
 
 The conditional implication, the beta=0 prefix count and the seven-renewal bound are proved at author scope. The maximum bound K(y)<=A(y+1)^beta with beta<5/24 is not established, and no all-time growth bound is claimed. The [[research/spine_potential/late_source_green/packet_envelope/_index|packet-envelope sketch]] and the [[research/spine_potential/late_source_green/remaining_gap|remaining gap]] keep that obligation explicit.
+
+- [ ] This page says the size-renewal convention and positive carry of L8933
+  supply the finite initial bound. L8933's statement does not assert positive
+  carry; the proof derives the carry identity itself, as its display (1). What
+  `depends_on` then takes from L8933 is the renewal clock alone, and this
+  statement defines that clock in full. Rewording the sentence, and deciding
+  whether a definition that the statement restates warrants the edge, would
+  close this.
 
 ## Verification
 

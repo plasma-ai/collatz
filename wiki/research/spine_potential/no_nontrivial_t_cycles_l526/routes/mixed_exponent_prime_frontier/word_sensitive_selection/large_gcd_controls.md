@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:33:33Z
-updated: 2026-10-20T19:33:33Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Primitive words can saturate the large cyclotomic part
@@ -133,3 +133,6 @@ zero-residual family is excluded by a complementary prime, and also
 by the coefficient-width argument on the two-channel page.
 What (1)--(2) defeat is the stated primitivity-only
 large-component argument and the relaxed all-word sublinear bound.
+
+[[research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls|A page of rational controls for the linear floor of the even steps uses a superposition of the same kind, with any number of progressions and cells of even density near 1 - log_3 2, to give cycles of long period, pairwise distinct phases and small height]].
+It is a report there, with an argument that a second reader checked.

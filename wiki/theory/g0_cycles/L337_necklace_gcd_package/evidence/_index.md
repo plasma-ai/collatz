@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:50:04Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L337_necklace_gcd_package/evidence
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` for the trimmed pass (19 checks) or
-`python3 main.py` for the full run (more mod-p ladder primes, more
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L337_necklace_gcd_package/evidence/main.py --quick` for the trimmed pass (19 checks) or
+`uv run --no-sync python wiki/theory/g0_cycles/L337_necklace_gcd_package/evidence/main.py` for the full run (more mod-p ladder primes, more
 random pairs, and the j <= 8 exhaustive rotation sweep); ~30 s in
 either mode. Exact integer arithmetic throughout — the only
 real-number object is the exact rational enclosure of log2 3 that

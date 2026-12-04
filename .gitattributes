@@ -87,3 +87,4 @@ wiki/research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_retur
 wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/assets/odd_descent/x_kernel_h12.json.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/assets/flat_lattice/full_flat_h6_d15_g36.json.gz filter=lfs diff=lfs merge=lfs -text
 wiki/research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence/assets/real_selection/full_kernel_h6_d14.json.gz filter=lfs diff=lfs merge=lfs -text
+wiki/research/models_computation/nonlinear_divisibility_reserves/joint_energies/evidence/assets/w_strong.json filter=lfs diff=lfs merge=lfs -text

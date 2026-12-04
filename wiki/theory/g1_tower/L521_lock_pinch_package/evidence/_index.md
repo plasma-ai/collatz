@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:04:34Z
-updated: 2026-10-03T01:41:48Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/evidence
@@ -30,7 +30,7 @@ and model.
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green. Checks LP0
+From the repository root, run `uv run --no-sync python wiki/theory/g1_tower/L521_lock_pinch_package/evidence/main.py` (or `--quick`); exit 0 = green. Checks LP0
 (named integer certificates), LP1-LP2 (the primitives), LP3-LP6
 (clauses (a), (b) data + the necessity witness, (d), (e)), LP7
 (the 5x+1 control), LP9 (committed witnesses).

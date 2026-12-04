@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T11:06:09Z
-updated: 2026-11-29T12:43:37Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Theorem 2: a lower bound for a sum with no vanishing subsum
@@ -81,3 +81,9 @@ at each fixed number of consecutive odd runs of an orbit; its proof page
 checks each hypothesis against this statement. The other consumers of
 Theorem 2 are named on the
 [[evertse_1984_sums_of_s_units/_index|source digest]].
+
+[[../wiki/research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|Reports 3 and 5 of the page on word classes excluded in the logarithmic-depth family apply the theorem over Q at the places ∞, 2 and 3]],
+at a fixed number of terms, after the terms that are 0 and the subsums
+that vanish are removed. They are reports that the page does not
+derive. A second reader judged that report 5 stands, and report 3 has
+no second reader's judgment on file. Their constants are not computed.

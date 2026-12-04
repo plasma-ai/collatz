@@ -5,7 +5,7 @@ desc: "A fixed-switch height theorem, exact incoming/outgoing constraints and in
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-10-28T21:45:32Z
 ---
 
 # Switch arithmetic and the uniform clock gap
@@ -138,3 +138,14 @@ The height arguments require ordinary positive integers. The primitive
 integer normalization has no analog for unrestricted 2-adic points.
 The clock concerns the particular partial map above, not every edge of
 3x-1 or 5x+1; no claim is made that it descends on their cycles.
+
+The [[research/models_computation/nonlinear_divisibility_reserves/inverse_history/root_reserves|root-compensated guarded reserve]]
+keeps this common-floor problem open while replacing it in one construction
+by an invariant root-dependent floor. Its bounded period check proves
+payment on exit components; positivity on the remaining components is a
+separate open condition. The
+[[research/models_computation/nonlinear_divisibility_reserves/inverse_history/joint_arithmetic|joint cylinder identity]]
+explains why incoming and outgoing residues cannot be counted as independent
+extra constraints, and the
+[[research/models_computation/nonlinear_divisibility_reserves/inverse_history/periodic_defects|periodic-credit counterfamily]]
+exhibits an unpaid creation jump on an actual root edge.

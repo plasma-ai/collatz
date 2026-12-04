@@ -5,7 +5,7 @@ desc: "Actual signed centers and complete quiet-window evidence, its exact domai
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:16:09Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Actual signed centers and complete quiet-window evidence
@@ -38,3 +38,5 @@ are checked. The large original is iterated completely to its first one
 at clock 1558. Backward recursion from the known 1,2 cycle checks D=1
 at input clocks 251,263,275. Cap exhaustion is a failure. No search is run,
 and no finite window is labeled divergent or an infinite source selector.
+
+`util/README.md` describes the files in `util/`.

@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Positive Lower Density of Collatz Predecessors, manuscript
   version 1.0, Theorem 1.1, display (1.3), Section 4 and Remark 4.3.
 created: 2026-10-13T12:01:07Z
-updated: 2026-11-25T15:23:08Z
+updated: 2026-12-04T02:04:50Z
 ---
 
 # Theorem 1.1: positive lower density of the predecessors of a fixed target
@@ -97,8 +97,8 @@ No claim card consumes this theorem; the
 page on the Collatz conjecture]] records it as claimed. Its consequence for
 the bad set of starts that never reach 1 is recorded on the
 [[mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2
-page]]. [[../wiki/research/g2_divergence/growth_ceiling_l984/_index|The
-growth-ceiling research page]] uses the theorem conditionally: the starts whose
+page]]. [[../wiki/research/g2_divergence/growth_ceiling_l984/counting_methods|The
+page on counting methods for the growth ceiling]] uses the theorem conditionally: the starts whose
 orbit has upper odd density one form an empty set or one of positive lower
 natural density, and
 [[../wiki/theory/g2_divergence/L984_no_odd_density_one_orbit/_index|L984]]

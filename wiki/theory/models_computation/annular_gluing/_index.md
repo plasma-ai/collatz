@@ -5,12 +5,34 @@ desc: "Exact first-exit potentials, non-return escrow, integer shadow transport,
 tags: []
 sources: []
 created: 2026-10-26T06:28:43Z
-updated: 2026-10-28T08:54:25Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Annular gluing claims
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/annular_gluing/L12832_native_repeat_clock/_index|L12832_native_repeat_clock/]]: Repeated factors of one positive integer native path force a source-height bound; low finite complexity gives an explicit clock.
+
+[[theory/models_computation/annular_gluing/L12833_low_complexity_stopped_payment/_index|L12833_low_complexity_stopped_payment/]]: The finite repeat clock funds one initial low-complexity binary body, its exit, falling tail and at most one rise.
+
+[[theory/models_computation/annular_gluing/L12834_small_height_comparison_supplier/_index|L12834_small_height_comparison_supplier/]]: An exact 384-digit word excludes all coefficient-norm-at-most-seven comparisons through degree288; a larger-height row repairs the same word.
+
+[[theory/models_computation/annular_gluing/L12835_arithmetic_comparison_completeness/_index|L12835_arithmetic_comparison_completeness/]]: Affordable adjacent comparisons with an integer-root guard are complete for per-word native exclusion; stable positive integer alignment remains the exclusion itself.
+
+[[theory/models_computation/annular_gluing/L12836_sharp_newton_tail/_index|L12836_sharp_newton_tail/]]: An exact binomial-tail norm and a positive integer counterexample to source-scale rounding.
+
+[[theory/models_computation/annular_gluing/L12837_finite_digit_reserve/_index|L12837_finite_digit_reserve/]]: Exact rational duals refute unit descent from fixed nonnegative digit windows of widths one through three, even with free phase and leading-digit terms.
+
+[[theory/models_computation/annular_gluing/L12838_nonlinear_source_comparisons/_index|L12838_nonlinear_source_comparisons/]]: Polynomial comparisons of binary prefixes give exact integral source prices; cheap rows exist without a guaranteed arithmetic root guard.
+
+[[theory/models_computation/annular_gluing/L12839_quadratic_joint_guards/_index|L12839_quadratic_joint_guards/]]: A quadratic image space has a root-free member exactly when it has no common finite-field root; at most three source rows give a joint integer-root guard.
+
+[[theory/models_computation/annular_gluing/L12840_localized_native_kernel/_index|L12840_localized_native_kernel/]]: An explicit positive kernel excludes a finite native source under a coupled residue-separation condition; a multiscale count gives its exact tail price.
+
+[[theory/models_computation/annular_gluing/L12841_centered_native_hankel/_index|L12841_centered_native_hankel/]]: Centering halves the native error while charging only one factor two in determinant integrality; the resulting bound has a finite order ceiling.
+
+[[theory/models_computation/annular_gluing/L12842_native_exception_rank_obstruction/_index|L12842_native_exception_rank_obstruction/]]: The actual native edge 7 to 8 prevents any fixed depth-plus-log-size potential from being both bounded below and strictly decreasing.
 
 [[theory/models_computation/annular_gluing/L5000_cardinality_escrow/_index|L5000_cardinality_escrow/]]: A scale-dependent boundary value pays all finite non-return excursions, while retaining exact return deficits.
 
@@ -74,6 +96,18 @@ updated: 2026-10-28T08:54:25Z
 
 [[theory/models_computation/annular_gluing/L5735_greedy_reverse_dominance/_index|L5735_greedy_reverse_dominance/]]: A smallest-cost and smallest-height inverse selector loses a literal strict-ballot continuation at anchor 137.
 
+[[theory/models_computation/annular_gluing/L5736_finite_anchor_profile/_index|L5736_finite_anchor_profile/]]: Every exact occupied source cell through depth D queries the actual anchor profile only through max(H(z),17D), without a convergence assumption.
+
+[[theory/models_computation/annular_gluing/L5737_first_crossing_anchor/_index|L5737_first_crossing_anchor/]]: Every P16 failure has a first gain-four crossing with gain 4 through 12, a common actual profile for all earlier failed comparisons, and exact finite source and depth caps.
+
+[[theory/models_computation/annular_gluing/L5738_three_crossing_exclusions/_index|L5738_three_crossing_exclusions/]]: Exact signed-shell source partitions exclude three specified integer anchors from the first-crossing class of a P16 failure.
+
+[[theory/models_computation/annular_gluing/L5739_finite_anchor_floor/_index|L5739_finite_anchor_floor/]]: A complete exact census of eligible anchors below 2^29 uses literal gain trees, finite source caps and thirteen complete source partitions.
+
+[[theory/models_computation/annular_gluing/L5740_carried_horizon_transport/_index|L5740_carried_horizon_transport/]]: Carrying a horizon gives an exact profile identity, but two explicit smaller predecessors lose profile and source-cap control when reset to their native heights.
+
+[[theory/models_computation/annular_gluing/L5741_unbounded_reverse_shell/_index|L5741_unbounded_reverse_shell/]]: An explicit positive integer family survives arbitrarily long all-one reverse shells with strict ballot and the tested common-gain floors, outside critical original height.
+
 [[theory/models_computation/annular_gluing/L9283_coupled_net_reserve/_index|L9283_coupled_net_reserve/]]: An original-anchored net reserve lifts to compatible positive odd centers with matched liabilities and conditionally pays the exact annular debit.
 
 [[theory/models_computation/annular_gluing/L9284_paid_prefix_families/_index|L9284_paid_prefix_families/]]: A fixed 10m net bank pays a linear censored first-excursion window, renewed bursts, literal 112 repeats, and all twice-repeated mixed 12/21 periods.
@@ -111,6 +145,62 @@ updated: 2026-10-28T08:54:25Z
 [[theory/models_computation/annular_gluing/L9300_weighted_endpoint_carry/_index|L9300_weighted_endpoint_carry/]]: An open endpoint-dependent carry bound that repairs false constant and one-drop caps.
 
 [[theory/models_computation/annular_gluing/L9301_expanding_body_clock/_index|L9301_expanding_body_clock/]]: An open original-dependent source clock for a single expanding body with no bound on changes of burst.
+
+[[theory/models_computation/annular_gluing/L9302_mixed_motif_clock/_index|L9302_mixed_motif_clock/]]: An open integer-source bound for arbitrary concatenations of two commensurate native valuation motifs.
+
+[[theory/models_computation/annular_gluing/L9303_signed_source_reconstruction/_index|L9303_signed_source_reconstruction/]]: Integer separation yields a source lower bound; the proposed short-vector condition is equivalent to the mixed clock.
+
+[[theory/models_computation/annular_gluing/L9304_mixed_motif_payment/_index|L9304_mixed_motif_payment/]]: A coupled carry cap and an explicit source-clock premise pay every accepted prefix and the first incompatible native edge.
+
+[[theory/models_computation/annular_gluing/L9305_mixed_motif_finite_clock/_index|L9305_mixed_motif_finite_clock/]]: Exact exhaustive pruning proves the mixed clock through weight 84 and bounds every initial mixed word from p+5 below 2^84.
+
+[[theory/models_computation/annular_gluing/L9306_mixed_falling_continuation/_index|L9306_mixed_falling_continuation/]]: A conditional mixed bank extends through any following falling tail and one rise, including a terminal liability.
+
+[[theory/models_computation/annular_gluing/L9307_binary_macro_reserve_bounds/_index|L9307_binary_macro_reserve_bounds/]]: Two native block maps have uniformly bounded normalized carry and total positive W variation despite arbitrarily long finite integral realizations.
+
+[[theory/models_computation/annular_gluing/L9309_mixed_real_window_reduction/_index|L9309_mixed_real_window_reduction/]]: An infinite native 12/1122 path forces one positive real power orbit into explicit closed windows; the unrestricted positive-digit formulation is false.
+
+[[theory/models_computation/annular_gluing/L9310_mixed_positive_survivor_exclusion/_index|L9310_mixed_positive_survivor_exclusion/]]: An open positive-real power-orbit exclusion sufficient for qualitative native mixed termination.
+
+[[theory/models_computation/annular_gluing/L9311_mixed_bank_renewal/_index|L9311_mixed_bank_renewal/]]: The proposed sufficient renewal inequality fails at the actual native path 9 to 7 to 11.
+
+[[theory/models_computation/annular_gluing/L9312_fixed_affine_exchange_payment/_index|L9312_fixed_affine_exchange_payment/]]: No fixed real coefficients in S, W and x, even with an arbitrary original offset, pay every native binary block.
+
+[[theory/models_computation/annular_gluing/L9313_binary_source_height/_index|L9313_binary_source_height/]]: Open quantitative supplier GH for binary integer escape; tested exhaustively only through 41 signed steps.
+
+[[theory/models_computation/annular_gluing/L9314_finite_binary_source_height/_index|L9314_finite_binary_source_height/]]: Complete exact minimization proves k>=64^t for every native binary prefix with0<=t<=41 signed steps.
+
+[[theory/models_computation/annular_gluing/L9315_local_binary_digit_bank/_index|L9315_local_binary_digit_bank/]]: Exact native rational duals refute nonnegative base 128 digit banks and globally lower-bounded ordered binary window banks of widths 4 and 8.
+
+[[theory/models_computation/annular_gluing/L9316_conditional_binary_payment/_index|L9316_conditional_binary_payment/]]: Conditional on GH, an explicit original bank pays the binary exit, a maximal falling tail and one rise, with no reset of scale or source.
+
+[[theory/models_computation/annular_gluing/L9317_climb_tail_unit_price/_index|L9317_climb_tail_unit_price/]]: A sufficient original-scale price for one maximal climb and falling tail, including the terminal endpoint.
+
+[[theory/models_computation/annular_gluing/L9318_comparison_module_dichotomy/_index|L9318_comparison_module_dichotomy/]]: A basis-degree identity separates full evaluated rank two from a low-degree collapsed generator.
+
+[[theory/models_computation/annular_gluing/L9319_root_radius_orientation/_index|L9319_root_radius_orientation/]]: A radius-4/5 root exclusion orients a rational generator throughout the collapsed degree range.
+
+[[theory/models_computation/annular_gluing/L9320_uniform_bounded_comparison_height/_index|L9320_uniform_bounded_comparison_height/]]: A 4096-digit native word forces comparison height at least 129 at degree 3072.
+
+[[theory/models_computation/annular_gluing/L9321_positive_realization_poles/_index|L9321_positive_realization_poles/]]: A binary prefix of length 4s-1 rules out productive branching in a positive integer realization of size s.
+
+[[theory/models_computation/annular_gluing/L9322_weighted_comparison_price/_index|L9322_weighted_comparison_price/]]: Exact coefficient weights price nonzero dividends; shifting a reused comparison preserves its source bound.
+
+[[theory/models_computation/annular_gluing/L9323_uniform_future_window_height_four/_index|L9323_uniform_future_window_height_four/]]: A 256-digit native word has no nonzero height-four annihilator on its specified future window.
+
+[[theory/models_computation/annular_gluing/L9326_native_comparison_sign_certificates/_index|L9326_native_comparison_sign_certificates/]]: Localization and nonnegative completion give sufficient sign guards and a general strict integer-dividend price.
+
+[[theory/models_computation/annular_gluing/L9327_native_nearest_integer_equivalence/_index|L9327_native_nearest_integer_equivalence/]]: An exact equivalence retains positive native sources, their cosets and strict nearest-integer windows.
+
+[[theory/models_computation/annular_gluing/L9328_cofinal_balanced_comparisons/_index|L9328_cofinal_balanced_comparisons/]]: Infinite positive native paths force cofinal balanced windows; integer comparison costs remain a separate sufficient input.
+
+[[theory/models_computation/annular_gluing/L9329_defect_comparison_constructions/_index|L9329_defect_comparison_constructions/]]: Saturated defect-family bases and positive middle-band rows give parameterized native source prices.
+
+[[theory/models_computation/annular_gluing/L9330_balanced_robust_supplier/_index|L9330_balanced_robust_supplier/]]: An exact balanced 48-digit word excludes every robust comparison at three-quarter degree, while a sign row still pays.
+
+[[theory/models_computation/annular_gluing/L9331_one_positive_comparison_supplier/_index|L9331_one_positive_comparison_supplier/]]: A balanced 192-digit antichain word excludes every one-positive-coefficient denominator; mixed-sign pairs still pay.
+
+[[theory/models_computation/annular_gluing/L9332_rate_relaxed_binary_payment/_index|L9332_rate_relaxed_binary_payment/]]: Any positive uniform source-clock rate funds the stated stopped binary path, with no automatic renewal.
 
 ***
 

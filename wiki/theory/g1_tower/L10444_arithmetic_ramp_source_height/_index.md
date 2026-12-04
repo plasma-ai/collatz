@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-02T08:13:47Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # Original-source height for arithmetic-depth unit-stretch prefixes
@@ -44,9 +44,41 @@ no novelty of method is asserted. Those results are context, not premises
 for the self-contained proof here.
 
 For orbits of odd density one,
-[[research/g2_divergence/growth_ceiling_l984/_index|the growth-ceiling page reads this claim at $d=r=1$ with unit stretches, the word $1\,0\,11\,0\,111\,0\cdots$]].
+[[research/g2_divergence/growth_ceiling_l984/surviving_class|the page on the surviving class of the growth ceiling reads this claim at $d=r=1$ with unit stretches, the word $1\,0\,11\,0\,111\,0\cdots$]].
 The irrationality of $F_q(x)$ in the proof makes the 2-adic integer with
 that word irrational, so no rational number with odd denominator has it.
+
+**A remark: a cost linear in the number of steps, uniform in $r$ and
+$d$.** This remark was rederived here from inequality (7) of the proof
+page and the display after it. It is not part of the statement, and
+no second reader has checked it. Let
+
+$$
+N=(k+1)\,d+\frac{r\,k(k+1)}2+k
+$$
+
+be the number of letters of the word $1^d0\,1^{d+r}0\cdots0\,1^{d+rk}$
+of the claim. For $t\ge3$ and $k\ge13t+1$ the proof gives
+
+$$
+\log_2M>\frac{4r}5\,t^2+\Bigl(\frac{33r}5+13\Bigr)t+\frac{d\,(t-3)}5+r-2 .
+$$
+
+For $k\ge40$ take $t=\lfloor(k-1)/13\rfloor\ge3$, so that
+$k\le13t+13$. Comparing the terms in $r$, the terms in $d$ and the
+rest, one by one, gives $d+\log_2M>\tfrac8{845}N$. So the start
+$2^dM-1$ has more than $N/105.625$ bits, for all $r,d\ge1$ and all
+$k\ge40$.
+
+The constant is a quotient of quadratic parts: at $k=13t$ the margin
+has $72-\tfrac85\cdot\tfrac{89}2=\tfrac45$ and $N$ has $\tfrac{169}2$.
+With $\log_23$ in the place of $8/5$ the same pair of degrees gives
+$0.01738...$ of $N$ in the limit. With $k$ as small as $K_k>V$
+allows, about $12t$, it gives $0.02040...$. No pair of degrees
+$(m,n)$ of this construction gives more than
+$1-\tfrac12(\sqrt5-1)\log_23=0.02043...$ of $N$ in the limit.
+*Computed, and not rerun:* a working note reports twelve cases in
+which the least start has between $N-3$ and $N$ bits.
 
 Standing is author-recorded, tier 0. The
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/_index|shared exact evidence]]

@@ -5,7 +5,7 @@ desc: "Reconstructs both exact prefix words, solves their full guards and prices
 tags: []
 sources: []
 created: 2026-10-30T02:00:00Z
-updated: 2026-10-30T02:24:45Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for L12452
@@ -29,3 +29,5 @@ relative to these files. Default execution runs the complete stated check;
 expected runtime under ten seconds. Failed obligations raise even under Python -O.
 The code writes no files. The infinite reductions are in the proof page,
 not inferred from finite success. No independent review is claimed.
+
+`assets/README.md` describes the files in `assets/`.

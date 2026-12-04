@@ -26,7 +26,7 @@ status: proved
 tier: 1
 depends_on: [L823]
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T09:30:47Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g1_tower/L821_primitive_matrix_seed_transcendence
@@ -89,7 +89,7 @@ the infinite transcendence statement nor the published arithmetic input.
 ## Current standing
 
 Proved, tier 1. The whole-conclusion independent review and its separate
-grade, both examined on 2026-10-20 by distinct gpt-6-astra surveyors in fresh
+grade, both examined on 2026-10-20 by distinct gpt-6-astra readers in fresh
 contexts, gave **refutation-failed** for the stated matrix class and
 every supplied consequence. The
 [[theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/_index|complete

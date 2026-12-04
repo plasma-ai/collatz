@@ -1,20 +1,38 @@
 ---
 name: research/models_computation/unit_return_trace
 title: "Integer-height literal unit-return traces"
-desc: "A complete construction and repair account ending at the open uniform dyadic height-boundary correction."
+desc: "Literal height and phase constructions, exact mechanical-word exclusions, and open signed arithmetic boundary estimates."
 created: 2026-10-27T16:48:27Z
-updated: 2026-10-27T16:48:27Z
+updated: 2026-10-28T05:34:54Z
 ---
 
 # Integer-height literal unit-return traces
 
 [[research/models_computation/_index|..]]
 
+[[research/models_computation/unit_return_trace/arithmetic_boundary/_index|arithmetic_boundary/]]: A literal height refinement, exact correction barriers and an open subcritical inverse-word moment.
+
 [[research/models_computation/unit_return_trace/evidence/_index|evidence/]]: Complete finite construction clauses, rational certificates and explicit limits.
+
+[[research/models_computation/unit_return_trace/height_carry/_index|height_carry/]]: Restricted cycle exclusions, exact wide rational witnesses, and the unresolved signed boundary separator.
+
+[[research/models_computation/unit_return_trace/height_depth/_index|height_depth/]]: A contracting source-height tail, an open finite-source limit, and exact word and first-visit boundary tests.
+
+[[research/models_computation/unit_return_trace/word_boundaries/_index|word_boundaries/]]: Phase separation, commuting radix chains, and exact rotation divisors, with the remaining cycle-exclusion gaps.
 
 ***
 
-The literal firing construction is complete at author-recorded standing; it does not exclude a nonterminal positive integer Collatz cycle. The remaining input is a uniform arithmetic control of the ordinary-height boundary. An independently derived formal trace is insufficient, because height truncation changes that trace on every genuine return control.
+The literal firing constructions retain their stated author-recorded scope;
+they do not exclude every nonterminal positive integer Collatz cycle. The
+remaining input is a uniform arithmetic control of the ordinary-height
+boundary. An independently derived formal trace is insufficient, because
+height truncation changes that trace on every genuine return control.
+
+[[research/models_computation/unit_return_trace/word_boundaries/_index|The word-boundary argument supplies exact mechanical-word exclusions and a tested sparse signed-divisor repair]].
+It also constructs commuting radix chains, exposes the rank-one unit-map
+obstruction and retains its phase-quotient repair with the missing ordinary
+height compatibility. The open density route remains a separate sufficient
+approach with its own scope.
 
 ## Target and end-to-end argument
 
@@ -78,3 +96,7 @@ The test uses finite graph elimination. The missing input is a uniform identity 
 ## Evidence and standing
 
 The [[research/models_computation/unit_return_trace/evidence/_index|exact executable evidence]] defines all finite ranges, certificates and ordinary-clone dependencies. The native and raw traces are derived independently of the fixed-state enumerations used for calibration. All new results are author-recorded at tier 0; the uniform correction is open. The work supplies constructions, refutations of named repairs, and an explicit remaining arithmetic gap, not a proof of the Collatz conjecture.
+
+[[research/models_computation/unit_return_trace/arithmetic_boundary/_index|The arithmetic boundary argument retains the density construction and exact failed repairs]].
+
+[[research/models_computation/unit_return_trace/height_depth/_index|The height-and-depth continuation supplies a contracting source remainder and records the still-open finite-source return bound]].

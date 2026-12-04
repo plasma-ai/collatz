@@ -5,7 +5,7 @@ desc: "The ordinary binary macro exclusion is a restricted 243/128 ceiling stopp
 tags: []
 sources: []
 created: 2026-10-28T13:45:00Z
-updated: 2026-11-30T18:25:42Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # GE_bin: the ordinary binary macro exclusion remains open
@@ -209,11 +209,101 @@ shows that h repetitions force `M^h` to divide `(A - M) x + B`.
   cancellation; and the counts were reported to fit a model of random
   translates with a thin margin.
 
+- the count of that condition, with its constants. A second reader
+  judged the implication correct as written and computed the table.
+  For the pair of L9960 and the pair of GE_bin, in that order, take
+  `(p, Q, gamma) = (9, 8, 1)` or `(243, 128, 9)`,
+  `n = 2 ceil(4j/5)` or `2 ceil(3j/5)`, `h = min(n, 2 ceil(9j/16))`,
+  `m = (n - h)/2`, `M = Q^n` and
+  `w_i = -gamma (p - Q) Q^i p^(-i-1)` modulo M. For a binary array
+  `S_0, ..., S_n` and a non-zero array T in `{-1, 0, 1}^m` put
+  `t_(h+2k) = T_k`, `t_(h+2k+1) = -T_k` and `t_i = 0` for `i < h`.
+  `I_j` is the number of pairs made of
+  `D = sum (S_(i+1) - S_i) w_i` and `N = sum t_i w_i` for which the
+  digits `S_(i+1) - S_i + t_i` take both signs and `D + N` is within
+  H of 0 modulo M, where H is `2^floor(j/32)` times
+  `ceil((8^j + 6)/16)` or `ceil((13225 * 128^j + 19780)/512)`. At
+  every large j that is not a disjoint cut,
+  `I_j >= 2 (floor(j/64) - t_0 + 1)(2^m - 1)` with `t_0 = 18` or 4.
+  So `liminf I_j/(j 2^m) < 1/32` gives infinitely many disjoint cuts.
+  Computed, and not rerun: for the first pair and `j <= 52`, `I_j` is
+  32, 32, 144, 32, 128, 128, 32 at `j = 27, 28, 30, 32, 40, 45, 52`
+  and 0 elsewhere; for the second pair and `j <= 58` it is
+  2, 2, 6, 2, 6, 2 at `j = 16, 23, 30, 33, 35, 40` and 0 elsewhere.
+  The quotient `I_j/(j 2^m)` exceeds `1/32` at `j = 30` for the first
+  pair and at `j = 16, 23, 30, 35` for the second, at cuts that are
+  disjoint: one count above the threshold does not make a collision.
+  [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin_cut_tests|A neighbouring page reports three further tests that a cut passes when it is not disjoint, with their arguments: a count of residues whose continued fractions have a convergent from below before a large digit, a cube of sums in a set of integers, and small gaps on circles at `floor(j/64) + 1` periods; a second reader judged that each implication stands]].
+
+*Report on rational followers, not derived here; a second reader
+judged and repaired it.* A statement about these block maps on
+rationals with odd denominator must allow families of small height.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|The page on blocks at the pole -5 reports, for both pairs, a rational that follows exactly `P (P + 2)` blocks and then stops, of height at most `gamma p^(2P + 1)` in the coordinate with `Q y' = p y + (p - Q) gamma e`, where gamma is 1 for the pair of L9960 and 9 for the pair of GE_bin; and for the pair of L9960 a second family outside the interval of the periodic points]].
+For large P the first `P^2` states of that rational lie inside the
+interval, so a floor for rationals that is linear in the number of
+blocks is false there. The repaired report needs gamma to be odd, and
+it uses only that a rational has one path forwards: a rational can
+have two predecessors. The values of the family are not integers, and
+they exclude no orbit and no disjoint cut.
+
 **What would reopen the route through certificates.** A certificate
 outside the scope of L13508: one that is not weak on all nine
 transports, that labels the letters by more context, that uses another
 ordered algebra, or that orients the system differently. Within the
 scope there is nothing left to search.
+
+*Reported search outside that scope; computed, the programs are not in
+the repository and the figures were not rerun.* A first stage was
+looked for in three classes that L13508 does not cover, for both
+pairs: an interpretation that is weak on the nine transports and on
+both block rules and strict on one block rule. Two classes are other
+ordered algebras: max-plus with negative entries allowed, every first
+offset finite and at least 0; and min-plus with entries from 0 up, in
+which every symbol has a finite top-left entry or a finite first
+offset. A rule is weak when every entry of its left side is at least
+that of its right side, and strict when, in addition, every entry of
+the first row is larger on the left or infinite on both sides. The
+control is the contracting pair `fffR -> 0R`, `tttR -> 2R`, which has
+a certificate.
+
+In dimension one every interpretation was tried. The counts are of
+the interpretations that are weak on all eleven rules.
+
+| Class | Entries | Pair of L9960 | Pair of GE_bin | Control |
+|---|---|---|---|---|
+| Max-plus, negative entries allowed | -3 to 3 | no first stage among 26,202,828 | none among 42,440,888 | 222,800 strict on both rules |
+| Min-plus | 0 to 4 | none among 28,826,559 | none among 36,513,782 | 350 strict on both rules |
+
+In dimension two a solver was given 15 minutes for each case. "None"
+is its answer that no interpretation with those entries exists.
+
+| Class | Entries | Pair of L9960 | Pair of GE_bin |
+|---|---|---|---|
+| Max-plus, negative entries allowed | up to 1 | none | not decided |
+| Max-plus, negative entries allowed | up to 2 | not decided | not run |
+| Min-plus | up to 1 | none | none |
+| Min-plus | up to 2 | none | not run |
+
+The control has a certificate in both classes with entries up to 2.
+
+The third class labels the letters by more context. Each letter is
+labelled by the value of the numeral before it modulo M, and the
+right marker by the value of the whole numeral modulo M. A weight is
+a real number, not negative, for each labelled letter; a labelled
+rule is weak when the weight of its left side is at least that of its
+right side, and strict when it is larger by at least 1. One stage of
+such weights makes most labelled block rules strict, and after those
+are removed no further block rule can be made strict. For the pair of
+L9960 the rules left are 4 of 16 at `M = 8`, 4 of 18 at `M = 9`,
+8 of 128 at `M = 64` and 8 of 144 at `M = 72`. For the pair of GE_bin
+they are 2 of 18 at `M = 9`, 4 of 32 at `M = 16` and 4 of 256 at
+`M = 128`. At `M = 8` the labels left for the first pair are 0 and 7,
+the values after which a second block can follow.
+
+So no certificate was found in these classes. The search is finite.
+It says nothing about larger entries, about dimension three, or about
+the two cases the solver left undecided, and it does not extend
+L13508.
 
 **What would settle the arithmetic form.** A proof of infinitely many
 disjoint cuts for one pair, which would need an estimate with
@@ -251,3 +341,4 @@ No converse from $S$ or GE_bin exclusion to either classical
 conjecture is established. No implication to or from the classical
 Mahler $3/2$ Z-number problem is known here. Similar rational-base
 notation does not establish such a relation.
+[[research/record_depth_duality/escaping_images/record_clocks/source_certificates/z_number_bridge|The page on the Z-number bridge reports one route from L528 to that problem, through the pair of L9960, and the lemma at which it stops]].

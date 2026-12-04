@@ -13,7 +13,7 @@ sources:
   natural density, Zenodo preprint, version 2 (July 22, 2026), Theorem 1.3,
   Remark 6.7 and Section 8.
 created: 2026-11-25T08:35:25Z
-updated: 2026-12-01T09:38:34Z
+updated: 2026-12-04T02:17:36Z
 ---
 
 # Theorem 1.3: a timed fixed-target rate
@@ -98,8 +98,9 @@ is the timed step from scale z to z^α, and the proof of Theorem 1.3
 least 1 − O((log N_0)^{−c}) on the top window with a witness k ≤ K(N), and
 passes to [1, x] at the cost O(x^{−1/2000}); c exceeds 1/29 by Remark 6.7.
 These steps were read on the page images and are not verified here; the
-estimates of Sections 3–6, Section 6.1 among them, were not read. Claims
-checked against the print.
+estimates of Sections 3–6, Section 6.1 among them, were not read for this
+page; the independent reading below went through them. Claims checked
+against the print.
 
 An independent reading of 2026-12-01, recorded on the
 [[allikvere_2026_almost_bounded_natural_density/_index|source digest]] under

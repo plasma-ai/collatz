@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-30T17:24:16Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -52,6 +52,14 @@ modular auxiliary forms toward excluding a positive integer H1 orbit.
 
 [[research/spine_potential/g1_tower_kill_l527/gap_energy/_index|gap_energy/]]: Whole-H1 proof sketch using binary run envelopes, with finite rank-weighted resources and open accumulation of reset losses.
 
+[[research/spine_potential/g1_tower_kill_l527/kernel_rows_concordance|kernel_rows_concordance]]: An index of one frame that this research area holds in three places:
+short kernel rows of a word series, the line on which an integer start
+puts them, and the cost of a row off that line. It lists the open
+suppliers the pages name, the one statement behind seven labels of the
+two-place tree, the kinds of routes recorded as failing with the pages'
+reasons, a dictionary to L13540, and a refuted two-variable form with
+its refutation. It derives nothing.
+
 [[research/spine_potential/g1_tower_kill_l527/leads/_index|leads/]]: The kill shell's lead folder: durable observations on the tower
 horn, each at its own recorded standing — for example the
 cut-criterion wall (type-(19) two-completion cut criteria are
@@ -62,6 +70,8 @@ construction; one directory per idea.
 [[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|linear_loss_strength/]]: The full actual-chain linear-loss supplier implies L527. Its converse
 requires extracting one integer H1 orbit from unbounded normalized finite
 losses and remains unresolved; no strict weakening or counterexample is proved.
+A reported form on successive pd anchors forces a size for the least
+integers of one ramp and a constant of at least 1.93.
 
 [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|log_depth_case/]]: The logarithmic-depth family of L527: the target, the hop bound that
 would give it, what is proved, and the routes tried with the reason
@@ -73,6 +83,8 @@ corpus has not verified. The family is open.
 [[research/spine_potential/g1_tower_kill_l527/native_image_fibers|native_image_fibers]]: A complete original-source argument with cheap nonzero images and cofinal qualitative escape established separately; full integral root-division fibers and literal controls leave their joint affordable nonroot selection open.
 
 [[research/spine_potential/g1_tower_kill_l527/native_root_repairs|native_root_repairs]]: Exact root modules, differential and direct elimination, fixed and joint quotient fibers, positivity rates and literal approximation controls locate the remaining same-source quantitative selection step.
+
+[[research/spine_potential/g1_tower_kill_l527/native_sublevel_geometry/_index|native_sublevel_geometry/]]: Native source equations pay several local sublevel tails and restrict circuit geometry, while cofinal joint Mahler and tail acquisition under H1 remains open.
 
 [[research/spine_potential/g1_tower_kill_l527/nonautonomous_height_and_trace/_index|nonautonomous_height_and_trace/]]: Exact source-interface obstructions for G1: degree-one affine words
 cannot use nonlinear dynamical height finiteness, rational-base

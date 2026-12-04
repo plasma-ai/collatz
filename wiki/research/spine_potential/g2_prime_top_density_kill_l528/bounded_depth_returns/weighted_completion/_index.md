@@ -342,3 +342,19 @@ The formal staircase uses one positive seed for its entire 9269-step
 prefix and genuinely unequal row profiles. Normal-order selection, full
 pullback, all scalar content, and the ordinary-prefix comparison are
 checked on that same seed. No infinite ordinary realization is asserted.
+
+## Paid carrier geometry and nonlinear source cost
+
+[[theory/g2_divergence/L4587_paid_three_cluster_clock_bound/_index|A three-cluster actual-clock theorem]]
+pays the complete offsets and quadratic drift at its explicit near-return
+price. This extends the occurrence input while leaving all-support coverage
+and the selected nonzero source-height estimate distinct and open.
+
+[[theory/g2_divergence/L4588_squared_argument_prefix_obstruction/_index|The squared-argument source calculation]]
+retains the extra evaluation and its cross term. Substituting the source
+square gives bounded precision; paying the cross term returns the ordinary
+prefix square with complete content and a degree-two consumer. Nonlocal
+extra-value relations and auxiliary-polynomial nonvanishing remain unproved.
+The normalization account keeps vanishing drift separate from finite
+deposit mass and critical raw odd density; neither stronger assertion is
+an input to the unconditional bank construction.

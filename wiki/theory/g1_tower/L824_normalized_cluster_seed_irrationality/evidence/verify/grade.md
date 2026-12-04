@@ -4,7 +4,7 @@ desc: "Separate complete-contract grade: historical void solely for L823 standin
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L824_normalized_cluster_seed_irrationality/evidence/verify/grade
@@ -34,11 +34,11 @@ This report gives no current whole-claim pass or tier promotion.
 
 ## Subject, attribution and independence
 
-The grader is an independent surveyor agent, configured model
+The grader is an independent agent, configured model
 `gpt-6-astra`, distinct from the subject author, original reviewer and
 packet preparer. This grading context did not construct, collaborate on
 or previously build upon the mathematical subject. The original reviewer
-was a separate independent surveyor agent, also configured
+was a separate independent agent, also configured
 `gpt-6-astra`; a shared model does not replace the required separation.
 Project mathematics is credited to Plasma AI.
 

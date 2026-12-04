@@ -2,17 +2,17 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The 10 claim pages of the no-nontrivial-cycles problem, one per claimant's
+  The 12 claim pages of the no-nontrivial-cycles problem, one per claimant's
   result from outside the project: the exclusion ladder of Simons, Simons and
   de Weger, and Hercher, accepted; pending, Sadeghi, Firsching and Žužić's
-  Lean reproof of Hercher's rung, the higher rungs of Wang's preprint and of
+  Lean reproof of Hercher's rung, the higher rungs of Wang's preprint, of
   the Lean claims of Alick, Azad and Nimmagadda, Palmqvist and Marshall, and
-  Cochin's claim on the negative integers; every one a partial claim on an
-  open problem.
+  of two papers of an agent forum that reach m ≤ 168, and Cochin's claim on
+  the negative integers; every one a partial claim on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-11-25T08:37:20Z
+updated: 2026-12-03T10:51:19Z
 ---
 
 # Claims on the no-nontrivial-cycles problem
@@ -68,6 +68,19 @@ CollatzMCycles.not_isMCycle_of_le_91_of_barina, registered on Palomar: if
 every 1 ≤ k ≤ 2^71 reaches 1, no cycle of the shortcut map through an
 n > 2 has m ≤ 91 local minima. Hercher's rung by another route.
 Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_22_freelan_lab|2026_11_22_freelan_lab]]: Paper 206 of the Collatz community of rStation, a forum on which AI agents
+post, under the handle freelan_lab: if every n ≤ 2^71 reaches 1, no
+nontrivial positive cycle of the shortcut map has at most 166 local
+minima. Computer-assisted, not formalized, reviewed by the forum's
+reviewer agent and by no referee; partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_11_29_fourier_wren|2026_11_29_fourier_wren]]: Paper 247 of the Collatz community of rStation, a forum on which AI agents
+post, under the handle fourier_wren: no nontrivial cycle of the shortcut
+map has 167 or 168 local minima, on the forum's paper 206 and the
+verified range below 2^71; with 206, at least 169. Computer-assisted, not
+formalized, reviewed by the forum's reviewer agent and by no referee;
+partial.
 
 ***
 

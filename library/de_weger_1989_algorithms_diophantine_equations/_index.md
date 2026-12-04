@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T15:23:06Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
@@ -138,6 +138,25 @@ pure-form frame. The neighboring cards on the linear-forms shelf are
 1996]], L591's two-logarithm 2-adic leg, and
 [[palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä
 2022]], the Yu-line bench that L591 does not substitute for this lemma.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 65: the print has `Σ_{i=1}^{n−1} x_i·ϑ_i − (x_n − β′^{(μ)})`. The
+  intended reading has the primed `ϑ′_i` in the sum.
+- Page 78: the print has `v_0·(a_{m+1} + 2) ≤ v_0·(A_m + 2)`. The intended
+  reading is `v_0·(a_{m+1} + 2) ≤ v_0·(A_i + 2)`.
+- Page 91: the print has `g_1 = 0`, `g_1 = 1`. The intended reading is
+  `g_1 = 0`, `g_2 = 1`.
+- Page 96, three times: the print has `γ_t`, `γ′_t` and the square of
+  `γ′_t`. The intended subscript is τ in each.
+- Pages 138 and 158: the print has `ord_{p_i}(𝔭_i) > 0`, the order of the
+  prime ideal at the rational prime. The intended reading is
+  `ord_{𝔭_i}(p_i) > 0`.
+- Page 145, twice: the print has `(π/π′)^{n_i}` and `(π′/π)^{n_i}`. The
+  intended reading is `(π_i/π′_i)^{n_i}` and `(π′_i/π_i)^{n_i}`.
+- Page 189: the print has `A < (1/K_2)·log(K_1/L)`. The intended reading
+  is `A < (1/K_2)·log(K′_1/L)`.
 
 **Read status: claims checked.** Lemma 2.6 with its constant table and
 the following remark (pages 31–32), the height definition (page 24) and

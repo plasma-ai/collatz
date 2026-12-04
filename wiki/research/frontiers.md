@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-04T04:16:31Z
 ---
 
 # research/frontiers
@@ -106,6 +106,33 @@ Its exact annihilator and absolute Fourier bounds defeat specified estimates,
 while repetition gives a complexity floor without a ceiling for the unknown
 ordinary word. These are scoped limits, not an exhaustion theorem for
 real, nonlinear, Fourier or certificate methods.
+
+## Record depth, anchored cuts and coherent spatial paths
+
+The [[research/record_depth_duality/_index|record-depth sketch]] splits
+boundedness into a logarithmic literal depth estimate at divergent
+endpoints and a matching coefficient-three record-rate exclusion.
+Both are open; the restricted mechanical family has no proved
+coverage theorem for arbitrary wide paths. The native annular route
+keeps the original minimum, moving cut and full residues.
+[[theory/models_computation/L7968_anchored_cut_windows/_index|Exact exceptional cut windows]]
+reduce a coding error to a polynomially bounded original source,
+with all-parameter agreement certified only through a finite length.
+[[theory/models_computation/L7969_common_cut_pair_survival/_index|Coherent bounded pairs survive arbitrary finite lengths]],
+even with a common original cut, so pair size alone cannot supply descent.
+The [[research/record_depth_duality/annular_cycles/relative_paths|three-point repair]]
+also permits individual critical-square relative cycles. Its tested
+continuation composes the actual characteristic block stack.
+[[theory/models_computation/L7971_characteristic_relative_return_exclusion/_index|Complete carry kernels]]
+exclude relative returns for four fixed blocks at every diameter,
+including all powers for three blocks. The
+[[research/record_depth_duality/annular_cycles/carry_kernels|open-endpoint interface]]
+is exact, but the all-scale compatibility estimate for the mixed stack
+remains open. Separately,
+[[theory/models_computation/L7970_finite_shadow_good_times/_index|finite shadow selection]]
+repairs an analytic step in FAST but leaves the original-integer
+arithmetic exclusion unresolved. These results are author-recorded;
+no boundedness proof or strict-weakness warrant follows.
 
 ## Positive occupation on exact burst states
 
@@ -208,10 +235,10 @@ small-entry panel. A changing two-wait guard retains a completed finite
 first test, but its ordinary-height bound, later-cut acquisition and the
 arbitrary-original bridge remain open. These results are author-recorded.
 
-[[theory/models_computation/source_elimination/L13122_nonminimal_joint_lift_bound/_index|Nonminimal joint lifts retain every first wait and force the first odd block of a two-wait payer to be at most4702]].
+[[theory/models_computation/source_elimination/L13122_nonminimal_joint_lift_bound/_index|Nonminimal joint lifts retain every first wait and force the first odd block of a two-wait payer to be at most 4702]].
 Their exact ternary permutation gives no ordinary-height bound across changing
 second waits. The [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/native_frontiers/later_fibers|complete later-fiber calculation]]
-extends the26-extra-even exclusion through full source clock N+131081,
+extends the 26-extra-even exclusion through full source clock N+131081,
 without excluding larger allowances or all future cuts.
 
 The [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/terminal_arithmetic|native terminal arithmetic construction]]
@@ -295,7 +322,7 @@ charges and larger values with smaller canonical rank are not excluded.
 
 The [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/even_budget_grammar|complete even-budget minimum]]
 retains arbitrary odd work. Greedy saturation fails at every budget on
-the progression through111, and a fixed last-two-position rule fails at
+the progression through 111, and a fixed last-two-position rule fails at
 59273317. [[theory/models_computation/source_elimination/L5270_adaptive_shadow_pruning/_index|Adaptive shadow pruning safely compares complete branches]],
 with unbounded required shadow width. Restricting siblings to canonical
 heads also loses entire incoming classes; using every fiber head gives
@@ -401,7 +428,7 @@ inputs; unrestricted rational recentering fails on a terminating-head
 smaller native OOE predecessor pays the specified t=7429 source, while
 the distinct t*=7429+2^2048 preserves its tested binary history and has
 no smaller predecessor at clock zero. Its complete inverse trees through
-depth16 at source cuts0..16 also miss, only within that finite range.
+depth 16 at source cuts 0..16 also miss, only within that finite range.
 Universal variable-length original-price acquisition remains open.
 
 The [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/source_conditioned_completion|source-conditioned numerical completion account]]
@@ -559,7 +586,7 @@ The [[research/spine_potential/g1_tower_kill_l527/proportional_gap/scalar_output
 removes irrelevant field characters while retaining the original norm.
 [[theory/g1_tower/L10558_proportional_gap_scalar_vertical_content/_index|Paid cyclic jets and scalar determinant content]]
 give an all-prime vertical interval and a useful ordinary volume bound.
-Pure dyadic saturation is false at order18. Volume and the two-sided real
+Pure dyadic saturation is false at order 18. Volume and the two-sided real
 metric still admit an integer-root model; the actual HNF phase is essential.
 [[theory/g1_tower/L10560_proportional_gap_scalar_shape_supplier/_index|The cofinal scalar shape supplier remains open]],
 and [[theory/g1_tower/L10559_proportional_gap_projected_polynomial_lift/_index|the projected polynomial lift is finite]].
@@ -691,7 +718,16 @@ require retaining both arithmetic ends.
 The remaining
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/critical|uniform critical-cell cover]]
 must control the unbounded family of actual profiles and original horizons.
-Neither fixed-anchor finiteness nor the two complete certificates gives that uniform conclusion.
+The [[theory/models_computation/annular_gluing/L5737_first_crossing_anchor/_index|first-crossing normal form]]
+reduces its common gain to 4 through 12 and shares one actual profile across
+all pre-anchor failed comparisons. A
+[[theory/models_computation/annular_gluing/L5736_finite_anchor_profile/_index|finite valuation budget]]
+constructs every envelope without assuming convergence. The
+[[theory/models_computation/annular_gluing/L5740_carried_horizon_transport/_index|failed native-horizon reset]]
+leaves an unbounded overhang in the attempted decreasing-height induction;
+the [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/closure|closure analysis]]
+records the precise joint-residue and carried-horizon gap. Finite anchor
+exclusions do not supply the uniform conclusion.
 
 ## Positive-source inverse height and conductor precision
 
@@ -924,6 +960,22 @@ The [remaining arithmetic input](models_computation/nonlinear_divisibility_reser
 is a lower bound uniform as the number of switches grows. Neither result
 excludes the aperiodic language or constructs a full unit rank.
 
+[[theory/models_computation/L9916_odd_core_rank_normalization/_index|Lossless odd-core normalization]]
+pays all halving by identity. The
+[[theory/models_computation/L9924_paired_reserve_counterexample/_index|149-term signed paired list fails at 541->203]],
+without negating its stated finite test. The
+[[research/models_computation/nonlinear_divisibility_reserves/finite_windows/_index|finite orbit-window construction]]
+has a proved natural lower bound and quartic upper bound, pays all
+shorter-image cores, and retains exact quotient-tail domination as its
+unproved all-input step. Global payment is exactly global score-peak
+capture, not stopping inside each source window. The
+[[theory/models_computation/L9926_finite_successor_local_obstruction/_index|joint fixed-successor obstruction]]
+excludes arbitrary functions of finitely many actual q/H/valuation
+records, including finite natural lex tuples. It does not preserve full
+Q2 or growing-depth orbit readouts. All three native block exclusions
+and their separate signed/Newton floors remain open; the window's
+explicit block-prefix bounds are only conditional consequences.
+
 ## The reduction and its kernel interfaces
 
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:
@@ -937,6 +989,7 @@ no-divergence shell
 two horn kills conjoin to in the kernel assembly. These four
 kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
+[[research/kills_and_linear_floor/_index|A folder of research pages follows the three kills through one question, a linear floor for the number of even steps: what such a floor would give at each constant, what a proof must use, the routes tried with the reason each stopped, and what is open; it reports and derives nothing]].
 
 The kernel-declared structural results provide the following entry points.
 Each carries a `Collatz.L<n>.claim` declaration that passes the axiom audit;
@@ -955,6 +1008,8 @@ the ledger links each to its card and records its tier.
 | L582 | Every finite nonzero word has a convergent completion |
 | L683 | Reciprocal sums converge on divergent orbits (FLOOR) |
 
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_surveys_given_start_counts|Two surveys of outside mathematics found nothing that helps finish the conjecture or one of the three kills when a count of exceptional starts is granted, and nothing that helps prove a count; the page lists the nearest misses by claim]].
+
 ## G0: no nontrivial cycles
 
 The [[research/g0_cycles/source_context_carries/profile_selection/_index|normalized
@@ -971,6 +1026,31 @@ The ordinary supplier must jointly pay the sum and difference congruences,
 including the new plus modulus, and leave the stable height range if it
 needs a new carry period. This supplier remains L526-equivalent, with no
 referee-confirmed weaker keystone.
+
+The [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_separation|integral Pell-junction approach]]
+separates classification from actual cyclic extraction. L10642's matched
+separation and L10643's finite parameter bound are provisional author results
+without independent examination; L10644 classifies two numerical pairs.
+The [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_constraints/return_arithmetic|source repairs]]
+have exact limits: L10646 permits all-fundamental ordinary representatives
+of every finite repeated itinerary, L10647 makes reduced return norm ideals
+automatic even for nonordinary rational cycles, and L10648 rules out mixing
+distinct fundamental row units by monomials. These results do not forbid a
+nonlinear consequence of exact ordinary return. L10650's uniform conductor
+gap closes single adjacent swaps as a descent operation. Longer block
+commutators escape that obstruction but still need an ordinary source
+selector, complete conductor payment and strict minimum decrease.
+
+The [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_constraints/integral_lattice|integral-module repair]]
+passes saturation and independence through degree eight at the matched and
+unequal fixtures. Weighted bases certify only finite height intervals.
+L10649's signed approximation tube is equivalent to the integer conic
+equations with the divisibility guards; a coarse unsigned tube contains
+arbitrarily large false candidates as parameters vary. The remaining
+consumer needs a uniform arithmetic exclusion of admissible signed dual
+vectors. Actual extraction must still use the return of one ordinary
+integer. Conditional on L10642, the sharpened matched exponent-one supplier
+is equivalent to cycle exclusion, not a confirmed weaker keystone.
 
 The [[research/g0_cycles/ordinary_cycle_surgery/_index|ordinary-cycle
 surgery sketch]] separates exact construction from source-conditioned
@@ -2113,7 +2193,10 @@ occupancy bound of L609 at every scale. Counts of parity classes of a single
 length stop at `eta*`. The
 [[research/g2_divergence/occupation_exponent_l980/_index|occupation-exponent
 page]] records that barrier and the multi-window non-descent link `(K_kappa)`
-that would pass it.
+that would pass it. A report on that page, not derived there, which a second
+reader judged and repaired, obtains the Fourier decay to which the first open
+step of its sketch reduces from
+[[theory/models_computation/tao_power_rate/L1162_uniform_odd_core_decay/_index|L1162, the open claim of uniform twisted decay at odd integer cores]].
 
 [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503 (tier 1, conditional on a published Subspace theorem) excludes one residence pattern for every orbit with distinct values]]:
 for large X, no such orbit has about `sqrt(X)` consecutive odd steps of
@@ -2132,6 +2215,14 @@ on blocks of 120 steps. Its margin below the square root is about
 0.0005 in the exponent. For bands `[L, 8L)` the same count gives the
 exponent 0.6204, so residence of length about `sqrt(X)` in bands of
 width eight is not excluded.
+[[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0), clause (a), proves that on an orbit with H1 residence in bands of width eight is logarithmic: N consecutive odd values, with at most `N/20` of them outside bands `[L, 8L)` below X whose lower edges are a factor 16 apart, have `N <= 12 log2(X + 1) + 20 K_0 + 108`, where `K_0` is the number of pd odd values of depth at most 6 on the orbit]].
+Clause (a) uses no other claim. Without H1, by clause (b1) a stretch
+of `N >= c sqrt(X)` distinct values almost wholly in the bands holds
+more than `lambda N` pd values of depth one, for every
+`lambda < 0.0585...` and large X; that clause rests on an exact
+finite count. Clauses (b2), (c1) and (c2), and (c3) for `n >= 65`,
+rest on L328.
+[[research/g2_divergence/band_residence/_index|The pages on residence in bands report, without deriving them, where each count stops without H1]].
 
 The residual consists of never-cofinally-tame orbits with cofinal bounded-depth
 pd times. The
@@ -2695,9 +2786,10 @@ lexicographic descent in \((v_2(n+1),n)\), which fails at \(6\to3\).
 Adding that edge creates a two-cycle with an existing comparison.
 [[theory/models_computation/L5451_deterministic_comb_criterion/_index|L5451's finite comb graph]]
 tests well-foundedness once irreflexivity and transitivity are established;
-finite cousin cycles show why those guards cannot be omitted. A relation
-that simultaneously passes these tests and contains every nonterminal
-Collatz edge is still missing. The two claims are author-recorded, tier 0.
+finite cousin cycles show why those guards cannot be omitted. No
+synchronous binary regular relation in numeric alignment is irreflexive
+and transitive and contains every nonterminal Collatz edge: that is
+L9486, cited below. L5450, L5451 and L9486 are author-recorded, tier 0.
 
 The
 [[research/models_computation/automatic_order_exploration/constructions/_index|specified replacement comparisons]]
@@ -2713,13 +2805,16 @@ state. These are author-recorded structural obstructions. Bounded-offset
 valuation orders and even a length-parity key escape the latter class, so
 it does not exclude arbitrary middle-run states. The exact affine relation
 \(8y=9x+10\) exhibits an integer divisibility budget that prevents free
-suffix steering. A finite comparison handling compositions across different
-parity blocks, with global transitivity and well-foundedness, remains missing.
+suffix steering. By L9486 no synchronous regular comparison in numeric
+alignment handles compositions across different parity blocks with
+irreflexivity and transitivity on every edge.
 
 **Regular invariant and additive-cost boundaries.**
 [[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486]]
 excludes the specified synchronous binary regular strict transitive
-extension of every shortcut edge. The
+extension of every shortcut edge.
+[[theory/models_computation/L13430_orbit_pair_relation_cycles/_index|L13430 gives every synchronous relation that contains the halted orbit pairs a cycle through a positive integer not divisible by 3, transitive or not]].
+The
 [[research/models_computation/odd_normalized_binary_costs/_index|odd-normalized cost construction]]
 replaces that comparison with accumulated finite-state costs, but
 [[theory/models_computation/L9488_additive_binary_cost_obstruction/_index|L9488]]
@@ -2746,6 +2841,39 @@ diagonal matrix readouts. General sparse non-diagonal registers with
 remain open. Finite sample fits have actual counterexamples; solver
 timeouts remain UNKNOWN, distinct from the analytic obstructions. All these claims have
 author-recorded standing.
+
+The binary
+[[research/models_computation/correlated_arithmetic_readouts|correlated arithmetic-readout construction]]
+has a complete source and double-image product but no all-unit payer or
+complete paying cones. Its exact joint finite fits have ordinary
+counterexamples; its selected-bank duals leave explicitly priced escapes.
+[[theory/models_computation/L10954_payer_periodic_growth/_index|L10954 forces a putative payer's periodic growth to its uniform exponent]]
+and yields a necessary constant-spectral-radius productive component.
+[[theory/models_computation/L10955_binary_positive_product_obstruction/_index|L10955 excludes a positive product of the whole binary core]],
+including a halted constant offset.
+[[theory/models_computation/L10956_zero_exponent_natural_payers/_index|L10956 extends the positive-exponent obstruction to general sparse and reducible payers]],
+forcing polynomial growth in binary length and a regular marked-path form.
+[[theory/models_computation/L10957_payer_polynomial_degree_transfer/_index|L10957 transfers maximal degree to complete components and full-matrix collisions]],
+using an explicit published ambiguity premise.
+[[theory/models_computation/L10958_linear_natural_payer_obstruction/_index|L10958 excludes all linear natural readers, including terminal gates]].
+Unconditional leading-mass equality and unrestricted progression averaging
+are false. Degree alone does not control the next-order maximum.
+[[theory/models_computation/L10960_correlated_collision_moments/_index|Two exact guarded quadratic moment calculations]]
+are first tests of the remaining coefficient comparison, not a universal
+drift theorem. [[theory/models_computation/L10959_polynomial_reader_bank_separators/_index|Five exact finite sub-cone duals]]
+leave the full ordinary-gated product bank undecided; raw factor growth
+cannot exclude masked products.
+[[theory/models_computation/L10967_finite_natural_binary_payer_obstruction/_index|L10967 gives a general finite natural binary payer obstruction]]
+using capped degree layers, residue-preserving junction edits, exact
+canonical rational strips and a shrinking-density telescoping argument.
+It covers arbitrary finite noninvertible diagonal monoids and the scalar
+readouts in the complete arithmetic closure, with independent scrutiny
+still outstanding for its author proof and named premises.
+[[theory/models_computation/L10968_ternary_pattern_bank_separator/_index|An eleven-row exact dual excludes a specified 1561-column ternary bank]];
+arbitrary ternary readers remain outside both exclusions. The unrestricted
+natural payer and all three ordinary survivor targets remain open. These
+results are author-recorded, tier 0, and give no ordinary infinite-survivor
+exclusion.
 
 The [sparse matrix boundaries and binary repair](models_computation/base_six_costs/sparse_and_binary.md)
 retain positive-product and irreducible weighted-track exclusions
@@ -2850,3 +2978,25 @@ tested least-period-five and least-period-ten words passes. The cofinal
 choice of such a useful paid subspace remains open. All these results
 are author-recorded, with exact replayable witnesses and no independent
 review claimed.
+
+## Native phases at moving-height block boundaries
+
+The [[research/moving_height_block_potential/weighted_population|native weighted block sketch]]
+retains one original integer, every changing height and the full affine
+carry. Its [[theory/models_computation/moving_height_blocks/L9782_native_phase_reduction/_index|clock and first-congruence reduction]]
+pays all first-height changes caused by carry, and the Fourier projection
+already determined by the native first block, with unbounded bounds.
+The remaining signed high-conductor estimate would prove an absolute
+two-block core inequality. Relative continuation through later boundaries
+remains a separate open step; neither that estimate nor D16 is proved.
+
+[[research/moving_height_block_potential/local_phase_failures|Exact high-height cell and reflected-cell counterexamples]]
+exclude local phase compensation. The
+[[research/moving_height_block_potential/certificate_scope|invariant-certificate obstruction]]
+requires validity under arbitrary rearrangements and does not cover
+native source/carry-dependent identities. Its two-slack support premise
+is false, while a three-slack repair follows from a complete finite tail
+cover. The [[research/moving_height_block_potential/native_phase|signed interval construction]]
+retains phases outside that obstruction's domain; its aggregate bound
+and the whole Collatz conclusion remain open. These results are
+author-recorded, without independent verification.

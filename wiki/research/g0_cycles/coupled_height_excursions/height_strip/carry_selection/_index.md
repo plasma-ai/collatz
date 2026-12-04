@@ -4,7 +4,7 @@ desc: "Full signed cyclic carries preserve the target problem; nonnegative carri
 tags: []
 sources: []
 created: 2026-10-27T03:11:31Z
-updated: 2026-10-27T12:20:09Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection
@@ -15,7 +15,7 @@ updated: 2026-10-27T12:20:09Z
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/flow_rounding|flow_rounding]]: The complete integer strip has a fractional extreme source flow; component structure, signed flows and value costs do not provide the missing target.
 
-[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/_index|forcing_rectification/]]: Exact nonzero-charge corrections, complementary ordinary-mode controls and the open unit-source existence step.
+[[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/_index|forcing_rectification/]]: Source-built branch and ordinary-orbit constructions retain the open unit supplier and the exact obstruction to attached literal repairs.
 
 [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/full_m_transfer|full_m_transfer]]: Twisted source signs and periodic target heights isolate the full ordinary-source gap; cofactor, size, parity and negative-multiplier repairs retain exact limits.
 

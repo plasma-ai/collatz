@@ -1,13 +1,14 @@
 ---
 name: bousch_mairesse_2006_uniformly_topical
+title: "Bousch–Mairesse (2006): Finite-range topical functions and uniformly topical functions"
 desc: "Published backward spectral theorem for uniformly topical random maps; only specified stochastic clauses are consumed."
 tags: []
 sources: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:13:56Z
+updated: 2026-12-04T02:17:36Z
 ---
 
-# bousch_mairesse_2006_uniformly_topical
+# Bousch–Mairesse (2006): Finite-range topical functions and uniformly topical functions
 
 [[_index|..]]
 

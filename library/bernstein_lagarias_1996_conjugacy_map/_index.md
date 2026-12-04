@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-10-28T21:56:20Z
 ---
 
 # Bernstein–Lagarias (1996): The 3x+1 conjugacy map
@@ -71,3 +71,9 @@ machine-checked identification nu(w) = Phi(w)) and at attribution grade by
 L219/L218, whose proofs re-derive the isometry self-contained rather than
 checking the paper's. Proofs not verified; the Phi_n cycle-structure theorems
 are not consumed.
+
+[[../wiki/research/models_computation/nonlinear_divisibility_reserves/inverse_history/root_reserves|The guarded-reserve construction records the Periodicity Conjecture's conditional implication to three positive-integer block exclusions]].
+It uses the page 3 conjecture statement and the parity convention (1.5),
+and re-derives the required eventually-periodic-parity implication by
+integer affine composition. It consumes none of the source's cycle-structure
+theorems and obtains no quantitative stopping estimate from the conjecture.

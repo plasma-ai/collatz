@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T09:14:54Z
-updated: 2026-11-29T09:14:54Z
+updated: 2026-12-04T02:11:22Z
 ---
 
 # theory/g1_tower/L13495_h1_residence_exponent/_proof
@@ -519,10 +519,35 @@ congruences with the pair `(u_t, v_t)`. And
 `2^((1/2 - eta) B)` for large B. Since `B >= B_0` for large i, this
 contradicts the finite lemma. ∎
 
+**Remark (reported; not part of the proof).** *Report, not derived
+here.* No second reader has read the arguments behind this remark;
+only their author's text stands behind them. They are not part of the
+proof of the claim, and the claim's standing does not cover them. Call
+an integer x in `[1, X]` **passing** when it satisfies the two
+congruences of the finite lemma for some pair (u, v) with
+`J(u, v) >= (41/100) 2k`. The report has three statements.
+
+- For `B = 8k/5`, with k a multiple of `128 * 800`, at least
+  `2^((0.41025618... - o(1)) B)` integers in `[1, X]` are passing. So
+  the finite lemma can hold only with `eta <= 0.08974...`. The family
+  does not refute the lemma.
+- For one divergent orbit satisfying H1, the quadratic statement is
+  equivalent to this: in an interval of the orbit with values at most
+  `2^B`, the times t at which `x_t` is passing with its own pair
+  `(u_t, v_t)` number `o(2^(B/2))`, uniformly in the interval.
+- The passing integers whose pair has `alpha |u|_1 <= 0.61 k`, and
+  those whose pair has `|u|_1 >= 7k/8`, are fewer than `2^(B/2)` by a
+  power, without the lemma. So the finite lemma follows from its
+  restriction to the pairs between these two ranges.
+
+[[research/g2_divergence/band_residence/l13495_records_words_finite_lemma|A research page gives the three arguments, in its section on the finite lemma of this claim]].
+
 ## 9. A formal word on which H1 holds
 
 This section concerns binary words, not orbits; whether the word below
-is the parity word of an integer is not considered. It supplies the
+is the parity word of an integer is not considered. The remark at the
+end of this section reports an argument, not derived on this page,
+that it is not. It supplies the
 evidence with a word on which the H1 step of (5.4) can be exercised,
 since H1 fails on every orbit a computer can follow.
 
@@ -639,6 +664,45 @@ the evidence finds margins `Delta_i` at most 111 and pd positions of
 depth at most 2. So on that word the H1 step "every pd position starts
 the block `1^r`" fails already at `r = 3` in the first segments, where pd
 positions of depth below 3 occur.
+
+**Remark (reported; not part of the proof).** *Report, not derived
+here.* No second reader has read the argument of this remark; only
+its author's text stands behind it. It is not part of the proof of
+the claim, and the claim's standing does not cover it. It uses the
+finite-place rational Subspace theorem with two variables, which this
+proof does not use, and a bound that a program computed in exact
+integers. The program is not in the repository, and its figures were
+not rerun.
+
+The report says that, for every choice of the cells, at base depth
+4000 and at base depth 1000, the word of this section is not the
+parity word of the orbit of a positive integer under T. It rests on a
+count. Call an **ordinary start** of a binary word of length L a
+positive integer whose first L parity letters form the word. Take
+`L = floor(4B/3)`, and consider words of length L made of runs of ones
+and of cells, in `2^(o(B))` arrangements, in which every prefix has
+the share `1/alpha` of ones and the share
+`gamma/(100 (1 + gamma))` of cells, up to `o(B)`. Then the words with
+an ordinary start in `[1, 2^B]` number at most
+`2^((0.51268997... + o(1)) B)`. If the cells hold no four consecutive
+ones, they number at most `2^((0.49849757... + o(1)) B)`. The computed
+input is that two sums of two numerators `C_z` of independent uniform
+cells z agree modulo `2^100` with probability at most `2^(-97.95)`,
+and at most `2^(-97.25)` for cells with no four consecutive ones.
+
+If the word were the parity word of the orbit of an integer `n >= 1`,
+the orbit would have `x_t = t^(beta + o(1))`, by the schedule of the
+word, so its values would be distinct. For a large N put
+`B = ceil(log2(1 + max_{N <= t <= 2N} x_t))`, which is
+`(beta + o(1)) log2 N`. The N values `x_t` with `N <= t < 2N` are
+distinct ordinary starts in `[1, 2^B]` of the words of length L read
+from these times, and these words are of the kind counted. So
+`N <= 2^((0.51268997... + o(1)) B)`. But `N = 2^((1/beta - o(1)) B)`,
+and `1/beta = 20/39 = 0.51282051...`.
+[[research/g2_divergence/band_residence/l13495_records_words_finite_lemma|A research page gives the argument, in its section on the formal words of this claim]],
+with the limit of the count: for these cells it cannot go below the
+exponent `0.50868683...`, so it does not prove the quadratic
+statement.
 
 ## 10. Relation to filed results
 

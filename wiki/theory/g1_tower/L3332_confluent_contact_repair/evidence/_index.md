@@ -3,8 +3,8 @@ name: theory/g1_tower/L3332_confluent_contact_repair/evidence
 desc: Exact initial-jet reconstruction checks multiplicities through twenty, complete confluent content and original-bank margins in both controls.
 tags: []
 sources: []
-created: 2026-10-29T02:20:00Z
-updated: 2026-10-29T02:19:46Z
+created: 2026-10-29T02:19:46Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L3332_confluent_contact_repair/evidence

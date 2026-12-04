@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Wu (2000): Mesure d'indépendance linéaire de logarithmes et diamètre transfini entier
@@ -45,6 +45,12 @@ corpus's effective irrationality measure claim
 ([[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]])
 consumes. Openly hosted by the Université de Lorraine repository
 (docnum.univ-lorraine.fr, record 2000METZ011S via theses.fr).
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 32: in the last sum of a display the print has the upper limit
+  `α_1 n`, as `Σ_{l_k=0}^{α_1 n}`. The intended upper limit is `α_k n`.
 
 Read status: claims checked — Proposition III-1.1 (p. 82) read against the
 printed page by L328's source ledger, the statement quoted verbatim (H =

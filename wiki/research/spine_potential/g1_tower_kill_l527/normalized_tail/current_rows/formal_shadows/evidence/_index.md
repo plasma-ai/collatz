@@ -4,7 +4,7 @@ desc: "Reproducible exact shadow and root-specific direction comparisons."
 tags: []
 sources: []
 created: 2026-10-27T15:56:59Z
-updated: 2026-10-27T15:56:59Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/current_rows/formal_shadows/evidence
@@ -32,3 +32,5 @@ The bank-free identity, corrected one-deposit shadow and exact backward
 source-price scaling are also checked by
 [[theory/g1_tower/L3359_formal_h1_source_price/evidence/_index|the retained identity battery]].
 Their universal statements use the displayed algebra.
+
+`util/README.md` describes the files in `util/`.

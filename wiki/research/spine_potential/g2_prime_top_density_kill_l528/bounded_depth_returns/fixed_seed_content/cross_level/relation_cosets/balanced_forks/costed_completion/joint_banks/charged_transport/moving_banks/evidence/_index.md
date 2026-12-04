@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T08:19:05Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for moving exit banks
@@ -85,3 +85,6 @@ The proof pages carry the universal arguments. This finite evidence
 does not establish DIV+H2 occurrence, a useful asymptotic height law,
 independent verification or Lean standing. See [the sketch](../_index.md)
 and [the failure scopes](../scope.md).
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

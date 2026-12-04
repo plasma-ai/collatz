@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-12-02T21:29:29Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/wall/wallb/connector
@@ -93,9 +93,10 @@ priced by a y-form ledger, exactly linear along climbs, whose only
 funding channel is deep arrivals (the undercut ledger, L336); and the
 AM-3 arrival-mantissa lock (L402) rides the same anchored lane, typing
 that lane's residual — every arrival mantissa is word-determined
-and, if the recorded canonicalization holds past an explicit
-threshold, canonical, so that the open recurrence question would be
+and, past an explicit threshold, canonical, so that the open typing
+clause reads the open recurrence question as
 x2-x3 coset equidistribution, never exotic mantissas
-(word-determination is proved in-tree at tier 0; the canonicalization
-and the typing are open there, quoted at author-recorded standing with
-no derivation held here).
+(word-determination and the canonicalization are proved in-tree at
+tier 0; the typing, the GRQ-3 widening and the sentence on riders of
+supercritical words are open there, quoted at author-recorded standing
+with no derivation held here).

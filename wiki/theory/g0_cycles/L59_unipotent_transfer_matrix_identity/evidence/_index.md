@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:41:12Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L59_unipotent_transfer_matrix_identity/evidence
@@ -21,4 +21,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L59_unipotent_transfer_matrix_identity/evidence/main.py` (or `--quick`); exit 0 = green.

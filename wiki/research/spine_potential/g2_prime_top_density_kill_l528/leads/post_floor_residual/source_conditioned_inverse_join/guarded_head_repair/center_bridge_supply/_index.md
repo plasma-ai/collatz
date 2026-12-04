@@ -4,7 +4,7 @@ desc: "Exact early heads and projective transport isolate new integer-source ent
 tags: []
 sources: []
 created: 2026-10-27T09:30:02Z
-updated: 2026-10-27T15:25:15Z
+updated: 2026-10-27T17:59:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply
@@ -25,7 +25,7 @@ updated: 2026-10-27T15:25:15Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/rational_excursions|rational_excursions]]: Complete dyadic ancestry, paired rational anchors and a two-cell excess-odd macro distinguish representation from forced coverage.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/_index|source_entry/]]: Exact projective transport leaves new integer-source entry open; finite mass, a dense relaxed obstruction and variable-block guards isolate the missing joint estimate.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/_index|source_entry/]]: Exact transport and dense-word discrepancy isolate a paid fixed-integer boundary-entry gap; actual unequal-count families retain every conductor without universal coverage.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/unequal_tail_lifts|unequal_tail_lifts]]: Equal-anchor tail overlaps lift to actual early heads with unequal global counts and lengths; the first-reset overlap does not cover every source.
 
@@ -95,8 +95,13 @@ supplier, independent verification tier or solution of Collatz here.
    or lower forcing estimate for newly entering sources, allowing moving endpoints,
    unbounded intermediate heights and the complete incoming conductor.
    It must produce a strict unit gain or a smaller unit tie on every
-   unresolved minimum-completion backbone. No such estimate is proved
-   or refuted. On this normalized domain the first-gain assertion is
+   unresolved minimum-completion backbone. The
+   [dense discrepancy reduction](source_entry/dense_boundary.md) excludes
+   every low-count gain for variable dense words and retains all higher
+   counts at explicit boundaries. Its two actual joining families have
+   restricted coverage and need not have unit donors. A paid estimate on
+   actual exits from this language, or another full-guard source selector,
+   remains unknown. On this normalized domain the first-gain assertion is
    no-divergence-equivalent; it is not a certified weaker keystone.
 9. Combine that missing input with **[GAP CYCLE]**, still separate, to
    reach Collatz. **[GAP CUT]**, the signed survival transport on the
@@ -124,13 +129,15 @@ Conditional no-gain at a hypothetical minimum does not refute a
 construction of a contradictory gain. The universal supplier remains
 unknown, rather than false.
 
-The concrete next test is a paid estimate on actual variable odd-run
-blocks and their changing conductor. The
+The concrete next test is a paid estimate on actual transitions out of
+the dense odd-run language, retaining every changing conductor. The
 [[theory/models_computation/pair_trace/L6036_projective_head_transport/_index|complete projective transport theorem]]
 handles the old boundary geometry, but old relative clocks are invariant.
 [[theory/models_computation/pair_trace/L6037_dense_relaxed_tightness/_index|Dense relaxed tightness with unit original coordinates]]
 shows why bounded shadows and full ternary guards alone do not force
-arrival. The next estimate must use the same positive integer for its
+arrival. L6038-L6039 extend the word obstruction to arbitrary variable
+dense blocks, including aperiodic words; the proof is linked through
+the dense discrepancy reduction above. The next estimate must use the same positive integer for its
 binary, ternary and physical coordinates, allow all run lengths, and
 pay a new source rather than count repeated suffixes. The source-entry
 page gives the exact variable-block identity, the source-27 failure of

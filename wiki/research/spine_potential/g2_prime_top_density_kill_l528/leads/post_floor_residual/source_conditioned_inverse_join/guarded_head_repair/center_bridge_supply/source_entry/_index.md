@@ -1,17 +1,27 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry
-desc: "Exact projective transport leaves new integer-source entry open; finite mass, a dense relaxed obstruction and variable-block guards isolate the missing joint estimate."
+desc: "Exact transport and dense-word discrepancy isolate a paid fixed-integer boundary-entry gap; actual unequal-count families retain every conductor without universal coverage."
 tags: []
 sources: []
 created: 2026-10-27T15:22:09Z
-updated: 2026-10-27T15:22:09Z
+updated: 2026-10-28T02:22:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/_index|..]]
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/arithmetic_selection/_index|arithmetic_selection/]]: Fixed-width positive original forms and paired real escape isolate growing-width price and source-selection gaps.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/dense_boundary|dense_boundary]]: The dense discrepancy theorem moves all possible gains to an explicit high-count boundary; actual parity and paid transitions out of the dense language remain the missing supplier.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/dense_diagonal|dense_diagonal]]: Dense coding, nearby guarded gains and residual-run prices leave the same positive integer selection problem; their exact failures do not refute JOIN.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/evidence/_index|evidence/]]: Complete finite integer-source pools, guarded AP preludes and literal variable blocks calibrate the still-open first-entry implication.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/ladder_conditioning|ladder_conditioning]]: Exact ladder entries and reciprocal summability leave a word-conditioned boundary release; absolute-clock hazards fail even after prior survival.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/source_digits|source_digits]]: Positive integer source classes repair conditional upper bounds; actual non-dense words require signed boundaries and still lack a paid release selector.
 
 ***
 
@@ -21,6 +31,15 @@ positive orbit. This addresses no divergence; positive-cycle exclusion
 and the original-annulus signed CUT estimate remain separate gaps.
 All results below retain author standing. No universal supplier or
 positive-integer counterexample is asserted.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/dense_diagonal|Dense coding and the fixed-integer selector]]
+separately treats the unrestricted minimum-completion normalization.
+It refutes forward real-to-2-adic coherence and finite fixed-excess
+pools, constructs nearby fully guarded gains at changed starts, and
+proves a necessary source-height versus residual-run bound. Neither
+that construction nor its finite endpoint obstructions supply a gain
+at every unchanged integer. Unit and unrestricted minima are not
+interchangeable.
 
 ## What transports, and what must arrive
 
@@ -163,6 +182,16 @@ lower bound. It requires that the latter actually use this coupling.
 
 ## Variable blocks: the next precise input
 
+The [dense-boundary argument](dense_boundary.md) resolves the variable
+blocks with every run length at least two: L6038 excludes all low-count
+gains and L6039 gives a common all-count relaxed survivor set. Actual
+families in L6040 can nevertheless gain through the reachable boundary
+$2n+1$. None of these statements supplies coverage for a fixed integer.
+The next construction must pay transitions outside the dense language,
+or force a reachable higher-count boundary using the actual forward
+parities. The unrestricted families do not automatically provide unit
+donors for a separately unit-normalized minimum.
+
 At an actual block start write $z=x+1$ and $d=v_2(z)$. The next
 maximal odd run followed by one even step has word $1^d0$ and
 
@@ -204,8 +233,11 @@ is only the prefix affine identity. It supplies no contradiction.
 **[GAP VARIABLE CONDUCTOR]** A bound paying the growth of the changing
 conductor, coupled to the same physical source and ternary head guard,
 is unknown. A paid estimate here could force a new side donor and
-would fall outside the fixed-period obstruction. This is the next
-live attack, with actual 27 and the deep 1567 side as first tests.
+would fall outside the fixed-period obstruction. The paid dense-exit
+formulation makes this next attack more precise, with actual 27 and the
+deep 1567 side as first tests. Immediate gain on first exit is false
+at 27; the missing input must account for accumulated exits and the
+original clock.
 
 ## Other attempted repairs and control scope
 
@@ -278,3 +310,6 @@ expanding periodic zero-saving controls. The stopped three-minus
 energy has $Z_4(H)/H^2\to1/36$, and five-plus has
 $\liminf Z_8(H)/H^2\geq1/9800$. No estimate here claims a linear
 energy bound for either control or for the original three-map target.
+
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/source_conditioned_inverse_join/guarded_head_repair/center_bridge_supply/source_entry/arithmetic_selection/_index|The arithmetic-selection sketch]] retains the ordinary-integer repetition exclusions, the bounded-margin square-defect Padé exclusion, exact source-mass bias and complete original-row content. Its canonical-height, signed-discrepancy and cofinal-content inputs remain open at the same original integer; none supplies universal JOIN or CUT.

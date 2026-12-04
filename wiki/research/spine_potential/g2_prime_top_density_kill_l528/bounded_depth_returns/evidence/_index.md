@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T21:29:02Z
-updated: 2026-10-26T04:24:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for bounded-depth returns
@@ -116,3 +116,6 @@ the declared cuts through 97, and each CRT enumeration has a state cap.
 The helpers under `util/` are local arithmetic, not independent review.
 The source choices and integer lift data are mathematical inputs; cached
 success transcripts are neither required nor used.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

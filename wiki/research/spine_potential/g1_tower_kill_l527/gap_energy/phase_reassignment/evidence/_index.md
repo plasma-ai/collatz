@@ -4,7 +4,7 @@ desc: Exact regenerations of integral phase reversals, paid signed splits, all-s
 tags: []
 sources: []
 created: 2026-10-27T09:30:00Z
-updated: 2026-10-27T09:51:15Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/evidence
@@ -123,3 +123,5 @@ verifies it directly against regenerated terms. Disposable JSON, logs
 and exponent-pair expansions are written only to ignored `output/`.
 They are never read as evidence. The accompanying claim proofs and
 research pages state the infinite reasoning and the exact unproved gaps.
+
+`assets/README.md` describes the files in `assets/`.

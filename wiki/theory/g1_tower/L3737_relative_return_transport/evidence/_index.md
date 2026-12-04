@@ -4,7 +4,7 @@ desc: Exact quadratic-field Fourier coefficients and retained rational cosine tr
 tags: []
 sources: []
 created: 2026-10-28T04:00:27Z
-updated: 2026-10-28T04:00:27Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3737_relative_return_transport/evidence
@@ -35,3 +35,5 @@ shared `tools` harness; the driver writes nothing. The continuum
 normalization, variational inequality and cumulative scope are proved
 in the owning proof, not inferred from these finite checks. This is
 author evidence, not independent verification.
+
+`assets/README.md` describes the files in `assets/`.

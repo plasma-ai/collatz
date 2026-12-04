@@ -5,7 +5,7 @@ desc: Exact checks for carry forms, projected image minima, return-word moments,
 tags: []
 sources: []
 created: 2026-10-27T08:58:52Z
-updated: 2026-10-28T04:31:12Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact checks for seed residues and carry forms
@@ -506,3 +506,5 @@ and the [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_c
 The infinite price asymptotic follows from the written lattice argument,
 not finite extrapolation. Neither large precision nor cap-approaching
 quality supplies a cofinal H2 exclusion.
+
+`util/README.md` describes the files in `util/`.

@@ -3,7 +3,7 @@ name: research/models_computation/moving_scale_hubs/evidence
 title: "Finite evidence for moving-scale predecessor hubs"
 desc: "Exact first-exit graphs, preserved counterexamples, and finite cohort tests with declared domains."
 created: 2026-10-26T17:05:24Z
-updated: 2026-10-28T00:18:24Z
+updated: 2026-10-28T03:23:11Z
 ---
 
 # Finite evidence for moving-scale predecessor hubs
@@ -21,13 +21,27 @@ uv run --no-sync python wiki/research/models_computation/moving_scale_hubs/evide
 ~~~
 
 Allow several minutes for the full check on a contemporary workstation, using
-one Python process and standard-library exact arithmetic with the repository
-`Checker` harness. It needs no solver, external data or network. Integer
+one Python process and exact arithmetic with the repository `Checker`
+harness. The residue portion also uses the installed SymPy package for
+exact rational matrices; no external data or network is needed. Integer
 comparisons and rational arithmetic decide every checked obligation;
 floating ratios returned by helpers are diagnostics only. Failure is
 nonzero, including under `python -O`.
 
 The entry point checks:
+
+- Exact shell and boundary-root identities, interval refinement forcing,
+  finite rational residue operators, full-box Poisson equations and
+  first-dip root partitions on the existing source set below 4096, with
+  comparisons at A=512. The `--residue-only` option runs this portion
+  alone, including the same checks in quick mode. Allow about one minute.
+  It verifies the actual omitted-root and omitted-forcing witnesses,
+  complete ternary landing and cross prices, the weighted-landing bound,
+  explicit unresolved quinary roots and their geometric future-price
+  bound. The general coupling proof and uniform estimates are not
+  conclusions of these finite computations. Helpers under `util/residue_*`,
+  `util/root_dip.py` and `util/fractional_return_bank.py` reconstruct
+  disposable output under `output/residue/`; no cached output is evidence.
 
 - Complete discounted and finite-height source-pair potentials, the
   heavy/light and root-corrected identities, and their exact finite
@@ -847,3 +861,59 @@ The general identities and conditional consumers are proved in prose.
 No computation here proves
 [[theory/models_computation/moving_scale_hubs/L8715_finite_heavy_pair_bound/_index|the uniform heavy-component supplier]],
 L8711, a polynomial record bound, quinary divergence, or an independent tier.
+
+## Complete coalescence and fractional prices
+
+From the repository root, the isolated portion is:
+
+~~~sh
+uv run --no-sync python wiki/research/models_computation/moving_scale_hubs/evidence/main.py --credit-only
+~~~
+
+This portion is also included in full and quick modes, with unchanged finite
+scope. Allow a few seconds in one process, within 4 GiB. The standard-library
+helpers are `first_coalescence.py`, `vertex_balance.py`, `fractional_price.py`,
+`fractional_center.py` and `fractional_checks.py`. The entry point uses
+`tools.Checker`; helper obligations raise explicit errors and remain active
+under `python -O`. No saved success output is read.
+
+- Original sources are exactly the 4095 positive integers below 4096.
+  Complete pair and fractional energies use source cutoffs
+  256,512,1024,2048,4096. Two-cohort birth and discrepancy panels stop at
+  2048. All ternary futures end at actual repetition. The quinary control
+  has 407 completed and 3688 unresolved sources at declared height
+  \(2^{22}\); complete geometric price tails are retained.
+- First-coalescence banks keep all original birth pairs, merger gains and
+  absorption losses. Each finite telescoping identity includes its endpoint
+  term. The positive complete plus net charge at 256 and its sign reversal
+  at 2048 are reconstructed exactly.
+- Integer insertion runs through vertex 4095 and includes self-loops,
+  two-cycle closures, annexation and absorption. Its quadratic and
+  least-source-weighted energies are independently compared with first-exit
+  partitions at all five cutoffs. The mass-order and zero rank credit
+  witnesses at insertion 62, and maxima over every exit atom, are checked.
+- Fractional powers \(v^{5/3}\) use integer cube-root enclosures of width
+  at most \(2^{-32}\), with exact comparisons on both cube and noncube
+  masses. Rational interval arithmetic checks the complete scale identity,
+  gain/absorption bank, centered decomposition, root correction, Taylor
+  remainder and the finite-height \(10A/11\), \(12A\) tail bounds.
+- Finite complete return constants 3,0,4 and complete discrepancy constants
+  11,5,7 are checked for plus, minus and quinary maps respectively on the
+  domains just stated. They are calibrated finite constants. The positive
+  corrected plus covariance and the zero-additive-error failures are checked
+  by strict rational enclosures. Quinary centered signs concern the evaluated
+  part only, while its full price intervals include all unresolved futures.
+- The eighteen inhabited labels in `assets/pair_witnesses.json`, field
+  `norm`, are resolved again from the integer map. Their common return gives
+  a fractional arbitrary-input norm greater than four by an exact cubed
+  comparison. No duplicate source or assumed independence enters the test.
+
+These computations reproduce the finite comparisons in
+[[research/models_computation/moving_scale_hubs/coalescence_credit|the signed-bank and vertex account]]
+and [[research/models_computation/moving_scale_hubs/fractional_potential|the fractional-price account]].
+The general theorem and conditional boundedness implication of
+[[theory/models_computation/moving_scale_hubs/L8718_fractional_component_consumer/_index|L8718]]
+are prose arguments. Neither the tests nor the complete tail bounds prove
+[[theory/models_computation/moving_scale_hubs/L8719_fractional_uniform_suppliers/_index|L8719's uniform hypotheses]],
+the quadratic supplier, boundedness, a control-map divergence theorem, or
+an independent verification tier.

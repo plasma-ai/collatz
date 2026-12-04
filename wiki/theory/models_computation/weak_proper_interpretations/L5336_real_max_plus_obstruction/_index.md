@@ -11,7 +11,7 @@ tier: 0
 lean: Collatz.L5336.claim
 depends_on: ["L5334"]
 created: 2026-10-27T00:20:00Z
-updated: 2026-11-10T01:57:08Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L5336_real_max_plus_obstruction
@@ -43,6 +43,9 @@ contradiction uses a finite segment of an actual positive integer.
 Author-recorded, tier 0. The [proof](_proof.md) has no independent
 whole-statement examination. Its finite evidence tests the explicitly
 described identities and examples; it does not verify the asymptotic proof.
+One adversarial reading of the proof, charged to break it, found no
+fault. It was not a review under the verification rules, no record of
+it is filed, and it gives no tier.
 From the repository root run
 `uv run --no-sync python wiki/theory/models_computation/weak_proper_interpretations/L5336_real_max_plus_obstruction/evidence/main.py`.
 The checker also works under `python -O` and resolves inputs relative to

@@ -4,7 +4,7 @@ desc: "Portable exact reconstruction of full images, guarded finite certificates
 tags: []
 sources: []
 created: 2026-10-27T21:00:00Z
-updated: 2026-10-27T21:16:40Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/evaluated_kernel/evidence
@@ -56,3 +56,5 @@ The all-order proofs are the written claim arguments. These are
 author checks, not independent mathematical review, and no cofinal
 height theorem is tested or inferred. The input families and finite
 surplus tables are in [the guarded-height account](../guarded_height.md).
+
+`assets/README.md` describes the files in `assets/`.

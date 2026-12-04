@@ -23,8 +23,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-27T23:15:00Z
-updated: 2026-10-27T23:02:02Z
+created: 2026-10-27T23:02:02Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L8610_seventeen_zero_run_descent

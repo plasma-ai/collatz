@@ -4,7 +4,7 @@ desc: "Paid record refunds, exact donor repayment, and the open coupled interval
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-10-27T17:49:18Z
 ---
 
 # research/spine_potential/reachable_pair_potential/refund_boundary
@@ -102,14 +102,15 @@ physical path and the subsequent affine edge. A construction using this
 term must couple the Bellman budgets at 395 and 1580/1619, because changing
 the discounts changes the measured donor term itself.
 
-The next hard input is an exact two-ended interval inequality that pays
-its own later liability and controls one original source. No such global
-inequality is proved. The first test supplies a positive term outside the
-free-donor hypothesis and exposes its dependence; it does not justify
-inserting a frozen measured term into a new recurrence. A useful next
-calculation is to close this finite dependency for all donor sources in
-a chosen physical interval, then test whether its boundary contribution
-remains summable as the interval grows.
+[[theory/models_computation/pair_trace/L7826_coupled_paid_allocations/_index|The complete finite source polytope closes this endogenous dependency]]
+without inserting a frozen donor term. Its noncyclic causal construction
+and [[theory/models_computation/pair_trace/L7829_causal_escape_optimality/_index|complete escape optimum]]
+retain every source's actual prior-record discount. The coupled discount
+of 1053 differs from the displayed free-scheme measurement, as it must.
+[[theory/models_computation/pair_trace/L7827_nonfree_refund_repayment/_index|The marked arrival through 1580 repays the later sibling and input liabilities]].
+The still-open input is a uniform arithmetic estimate controlling one
+original source as the physical boundary grows, precisely the zero limit
+in L7830. Finite dependency closure alone does not give that estimate.
 
 ## Declared failures and scope
 
@@ -189,3 +190,14 @@ Sources 19 and 56 stay distinct at endpoint 11, with clocks \(9/16,3/16\)
 and physical maxima 44,56; their rectangle overlap \(1/48\) is not removed.
 The pair 27/82 still has clock ratio three at 4616. These are statements
 about actual positive integer sources, not a density or a word family.
+
+
+## Coupled paid extension
+
+[[theory/models_computation/pair_trace/L7826_coupled_paid_allocations/_index|The cap-64 finite source polytope includes endogenous nonfree donor discounts]].
+[[theory/models_computation/pair_trace/L7827_nonfree_refund_repayment/_index|Grouped repayment retains their earlier maxima and repeated input charges]].
+[[theory/models_computation/pair_trace/L7828_paid_escape_characterization/_index|Its tail-completed optimal escape charge has a target-equivalent zero-limit criterion]],
+and [[theory/models_computation/pair_trace/L7829_causal_escape_optimality/_index|causal maximal refunds optimize the complete charge at noncyclic finite scope]].
+The [[research/spine_potential/reachable_pair_potential/paid_escape|complete coupled sketch]] ends at the still-open arithmetic decay,
+not at existence of a finite payment allocation. This is a separate supplier
+from the cubic free recurrence in L7823, whose standing is unchanged.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:03:15Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L4_conditional_cycle_length_floor/evidence
@@ -19,4 +19,5 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (or `python main.py --quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/evidence/main.py` (or
+`uv run --no-sync python wiki/theory/g0_cycles/L4_conditional_cycle_length_floor/evidence/main.py --quick`); exit 0 = green.

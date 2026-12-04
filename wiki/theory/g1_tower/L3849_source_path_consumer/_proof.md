@@ -4,7 +4,7 @@ desc: Proof and exact scope of L3849.
 tags: []
 sources: []
 created: 2026-10-27T21:30:00Z
-updated: 2026-10-27T21:30:00Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g1_tower/L3849_source_path_consumer/_proof
@@ -35,8 +35,6 @@ P_i=sum_(r<i)t_r=2^bi 3^p_(i-1) u_i for i<=m,
 P_(m+1)=z, b_(m+1)=N, p_m=0 and u_(m+1)=u.
 These prefix valuations follow by subtracting the remaining tolls from
 the endpoint and using the unique least dyadic and ternary valuations.
-
-## Exact source-path consumer
 
 ## Exact negative-node elimination
 

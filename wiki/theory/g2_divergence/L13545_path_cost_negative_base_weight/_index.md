@@ -57,7 +57,7 @@ status: proved
 tier: 0
 depends_on: ["L13516", "L13543"]
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-02T23:40:48Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # theory/g2_divergence/L13545_path_cost_negative_base_weight
@@ -168,10 +168,12 @@ square needs many digits.
   places for $H$ squares. S($\eta$) asks for a power of $b$.
 - **Not a sharp constant.** The 5 of (a) is what the carries allow.
   Over $m\le2\cdot10^5$ the largest $w(m)/(d(m)+1)$ is 2, at $m=3$.
-- **Reported, not derived here.** The source of clauses (c), (d) and
-  (f) goes further, and its reader checked what follows. A single
-  empty interval can be long: it gives a 749-bit root divisible by
-  $6^{50}$ whose 749 consecutive squares share 100 consecutive empty
+- **Reported, not derived here.** More is reported than clauses (c),
+  (d) and (f), and the reader named under Standing checked what
+  follows. A single
+  empty interval can be long: a 749-bit root divisible by
+  $6^{50}$ is reported whose 749 consecutive squares share 100
+  consecutive empty
   places in the middle of the array. So an argument that charges each
   empty interval $O(\ln b)$ fails, and S($\eta$) needs a count across
   the whole array. The reader's census of the least $U(m,b(m))$ gives
@@ -179,7 +181,45 @@ square needs many digits.
   77, 83, 92 at $b=19,24,28,29,32,36$ over the roots divisible by
   $6^{\lceil\sqrt b\rceil}$. The
   [[theory/g2_divergence/L13545_path_cost_negative_base_weight/evidence/_index|evidence]]
-  recomputes the row $b=19$ and no other.
+  recomputes the row $b=19$ and no other. A later census of the
+  source, over the 16,941,954 roots $m<2^{42}$ divisible by
+  $6^{\lceil\sqrt{b(m)}\rceil}$, gives 103 and 106 at $b=41$ and 42,
+  and $103/41$ as the least $U(m,b(m))/b(m)$ in that range. The
+  census was computed and not rerun; a second reader reproduced the
+  value $103/41$ at its root and did not repeat the census.
+
+**Reported, not derived here: the hard step as one inequality.** The
+source leaves the hard step in one more form, and a second reader,
+another session of the model that wrote the source, judged that the
+implication below stands. It is a report: the implication is not
+derived on this page. Let $p(r)$ be the least cost of a path that
+ends at a positive multiple of $6^r$. Without any hypothesis,
+$p(1)=2$ and $d(6^ru)=d(4^ru)$ for all integers $r,u\ge1$, because
+every edge into a multiple of 3 has $a_i=0$. Suppose that
+$p(4r)\ge2\,p(r)$ for every integer $r\ge1$. Then:
+
+- $p(r)\ge2^{1+\lfloor\log_4r\rfloor}>\sqrt r$ for every $r\ge1$;
+- a state $x$ of a path that is reached with $k\ge1$ non-zero $a_i$
+  has $v_2(x)\le2k^2-1$, and $v_2(x)=0$ when $k=0$;
+- a path of cost $k$ has at most $k(k+1)(2k+1)/3$ edges;
+- $D_\varepsilon(m)\ge\tfrac12\bigl((\log_\rho m)^{1/3}-1\bigr)$ for
+  every integer $m\ge1$ and every $0<\varepsilon\le1/10$;
+- $t^{1/3}\le90\,E_t(n)^2+3+2\log_\rho(n+2)$ for every integer
+  $n\ge1$ and $t\ge0$, where $E_t(n)$ is the number of even terms
+  among the first $t$ terms of the orbit of $n$ under the shortcut
+  map.
+
+The third line gives P($1/3$), since a path with $J$ edges ends
+below $3\rho^J$. The reader takes the fourth line from L13516 (c) and
+the fifth from L13516 (e). The inequality $p(4r)\ge2\,p(r)$ is not
+proved, and neither is any of its consequences. The source reports
+$p(1),\dots,p(14)=2,4,5,7,8,9,12,13,14,14,18,20,20,21$ and the
+inequality for $r\le10$, from an exhaustive search that was not
+rerun here. The second reader's own search reproduced
+$p(1),p(2),p(4),p(8)=2,4,7,13$, found $11\cdot6^8$ to be the only
+multiple of $6^8$ of cost 13, with $d(2^{16})=15$ against
+$d(11\cdot2^{16})=13$, and confirmed the inequality for $r\le4$; it
+did not rerun $5\le r\le10$.
 
 ## What was on file and what is new
 
@@ -231,7 +271,7 @@ consecutive squares.
   with its own constants. The constant 5 of (a), clause (b), clause
   (e), the explicit bound of (c) and the explicit form of (d) are the
   author's.
-- **Read once, not derived.** The rest of the source: an identity for
+- **Read once, not derived.** Also reported: an identity for
   the squares at the middle of a free run, a discriminant carried
   between affine rows, and the constructions of long empty intervals
   quoted above.
@@ -254,7 +294,12 @@ repository root:
 - [ ] Decide S($\eta$) for some $\eta>0$ on the roots divisible by
   $6^{\lceil\sqrt b\rceil}$, or find such roots with
   $\ln U(m,b)/\ln b\to0$.
+  [[research/g2_divergence/growth_ceiling_l984/one_ratio_numerals|Three reports limit the ways to it: a numeral of a multiple of $6^R$ has no cut into two integers unless its cofactor is about $2^{2.7095...R}$; an empty interval common to two or more consecutive squares fixes one lift of the root and forces no new ternary digit; and two joint empty intervals can be $O(\ln b)$ occupied columns apart. A second reader judged each]].
 - [ ] Find the best constant in (a). The search finds no ratio above 2.
+- [ ] Prove or refute $p(4r)\ge2\,p(r)$, the inequality of the report
+  under "What it does not give". The stronger
+  $p(a+b)\ge p(a)+p(b)$ is false, since $p(10)=14<16=2\,p(5)$.
+  [[research/g2_divergence/growth_ceiling_l984/orbit_rank_readers_and_path_costs|A report has the lists by cost and by weight behind these values, a path of cost 14 to $6^{10}$, and the same failure for two neighbouring costs; a second reader judged that it stands, computed $p(1),\dots,p(14)$ again and verified the inequality for $r\le10$]].
 - [ ] Read and card two papers that the reader of the source cites
   for averages of digit patterns in rational bases and for sparse
   values of polynomials: Morgenbesser, Steiner and Thuswaldner,

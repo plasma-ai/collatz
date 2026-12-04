@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T09:56:58Z
-updated: 2026-10-28T08:12:46Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss
@@ -19,6 +19,8 @@ updated: 2026-10-28T08:12:46Z
 
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/cut_inventory|cut_inventory]]: Exact joint cut capacities, their bridge overlaps, and the original-source root in the cross-endpoint congruence repair.
 
+[[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/cycle_refinement/_index|cycle_refinement/]]: Exact generalized-cycle constructions and the unresolved transfer to pointwise-restricted growing integer paths.
+
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/evidence/_index|evidence/]]: Exact complete-word witnesses for source normalization, grouping and cut charges, paid rational centers, and the remaining primitive-output obligation.
 
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/moving_forms|moving_forms]]: Exact primitive moving forms, their residual dyadic clock, and the limits of smooth rescaling and fixed cuts.
@@ -30,6 +32,8 @@ updated: 2026-10-28T08:12:46Z
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/separated_loss/_index|separated_loss/]]: Paid separation reduces the H1 closing argument to one uniform generalized-cycle loss bound; that bound remains open.
 
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/signed_carry_image|signed_carry_image]]: Exact signed carry synthesis with local coefficient bounds, a paid endpoint-content quotient, and its remaining primitive-output height.
+
+[[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/small_toll_cycles/_index|small_toll_cycles/]]: Exact finite small-toll generalized-cycle extrema, bank-unbounded closure tests, multiplier and sign controls, and the unresolved uniform loss gap.
 
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/_index|two_place/]]: One-source two-place arithmetic, joint height charges, and exact limits of complete products and signed predictor forms.
 

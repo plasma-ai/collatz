@@ -4,7 +4,7 @@ desc: "Recompute exact cutoff envelopes, maximum classes, narrow cylinders and n
 tags: []
 sources: []
 created: 2026-10-28T13:15:00Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/record_depth_duality/escaping_images/cutoff_windows/evidence
@@ -63,3 +63,6 @@ These checks support the finite examples and interfaces of L9559--L9564.
 The infinite arguments are the claim proofs. The suite does not prove
 LI, a uniform class-mass bound, hard-factor supply, wide-path coverage,
 matching FAST, or Collatz boundedness.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

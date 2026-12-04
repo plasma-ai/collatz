@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-29T15:00:36Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # research/spine_potential
@@ -65,6 +65,8 @@ orbit injectivity to show that a divergent orbit's sorted values
 satisfy y_n/n -> infinity (counting function o(X)). A counting
 statement, not a pointwise growth bound; the leads are
 author-recorded (tier 0).
+
+[[research/spine_potential/ge_bin_source_forms/_index|ge_bin_source_forms/]]: Source pencils, finite span exclusion, exact Hankel skew and separated sign certificates, with source-conditioned selection still open.
 
 [[research/spine_potential/germ_channel_lockin_l112/_index|germ_channel_lockin_l112/]]: Attempts to break or extend L112's germ channel lock-in: refuting the
 lock-in identities and tie dichotomy by independent recomputation,
@@ -120,7 +122,7 @@ the cycle front's other attacks with recorded obstructions.
 
 [[research/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient excursion: a primitive predecessor rank, open arithmetic prices and exact certificate barriers.
 
-[[research/spine_potential/pointwise_slack/_index|pointwise_slack/]]: A conditional integer-path exclusion sketch with profile-dependent arithmetic, complete banks and signed indices.
+[[research/spine_potential/pointwise_slack/_index|pointwise_slack/]]: Open fixed-source arithmetic after complete joint-history and pivot prices, with scoped failures and all original-toll obligations retained.
 
 [[research/spine_potential/reachable_pair_potential/_index|reachable_pair_potential/]]: Exact source-record refunds and interval donors isolate an open fixed-source coercivity boundary for the unchanged inverse-square trace.
 
@@ -132,6 +134,8 @@ tape-coordinate restatements of the conjecture; and leads that
 classify no-go mechanisms and conditional external inputs. All of it
 is tier-0 research that inherits nothing from the equivalence's
 own standing (kernel-proved, tier 2).
+
+[[research/spine_potential/record_incidence/_index|record_incidence/]]: A complete conditional sketch, fixed-source consumers, fixed-count clearance and exact limits of tested counting repairs.
 
 [[research/spine_potential/renormalized_value_identity_l92/_index|renormalized_value_identity_l92/]]: Approaches around L92's renormalized value identity: the dormant
 all-window sharpening (strengthen the prefix-band hypothesis to every

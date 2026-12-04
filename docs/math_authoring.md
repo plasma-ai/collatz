@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-10-19T19:45:34Z
+updated: 2026-12-04T04:14:31Z
 ---
 
 # math_authoring
@@ -38,7 +38,11 @@ before exploring an idea. Shared provisional work and editable arguments follow
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
   depends_on, and the optional standing and assumes) coexist in one block;
   `wiki update` preserves the anatomy fields and re-stamps `updated:` only on a
-  page it rewrites; a hand edit leaves the stamp as it was.
+  page it rewrites; a hand edit leaves the stamp as it was. `tags` and `sources`
+  are optional, on a claim card and on every other page: the wiki tool writes
+  both empty on a page it creates, and neither `wiki lint` nor the ledger
+  requires them. A problem page's `tags` is the one exception ([[anatomy]]
+  "Problems and claims").
 - **Generated stubs.** `wiki update --path wiki` creates `_index.md` stubs for
   new directories (e.g. `evidence/`) with `desc: ...` placeholders and generates
   the link blocks in every `_index.md`. Fill the stub descs yourself -- lint
@@ -115,6 +119,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
   (it is a wiki node), and running `main.py` leaves `util/__pycache__/` behind
   -- so gate the layout over tracked files (`git ls-files`), never a filesystem
   walk, or runtime artifacts and the generated index read as violations.
+  `wiki update` generates no `_index.md` inside `util/` or `assets/`, which the
+  wiki tool does not read, and either folder may hold one tracked `README.md`
+  that says what its files are.
 - **Generated descs propagate.** The link-row descriptions in an area
   `_index.md` are generated from each claim's own frontmatter `desc:`. Editing a
   link row by hand is silently overwritten on the next `wiki update` -- put the
@@ -287,9 +294,98 @@ governs here.
   it down without adding the marker keeps the gate red, and counting ROUND-UP
   lines undercounts offenses. Check a proposed fix against the parser directly
   (`tools.core.display_extinction.scan_text('x.md', text)` -- read
-  `hit.offending`) before recording or reporting it.
+  `hit.offending`) before recording or reporting it. The gate reads an ellipsis
+  only as three dots or the single character `…` directly after the digits, and
+  a truncation marker only as the words `(truncated)`, `truncated to` or
+  `lower bound` after the display: the LaTeX commands `\ldots` and `\dots` do
+  not count, so write `0.403...` inside mathematics too.
+- **A blank line inside a list item ends the list for lint.** The wrapped-marker
+  check counts a list as open only since the last blank line. When an item holds
+  a second paragraph or a displayed formula after a blank line, the next `- `
+  item written directly under that paragraph is reported as a "Wrapped list
+  marker". Put a blank line before the next item.
+- **What a claim page may link under Depends on.** The problem claims check
+  accepts, in a claim page's **Depends on.** paragraph, a wikilink to a page of
+  the mathematics wiki or to a library result page. It refuses a link to a
+  library card, the `_index` of a source folder ("name the result page"), and a
+  link to a folder without `/_index`.
 - **Older drivers writing outside `output/`.** Some older evidence drivers here
   still default to a folder beside themselves (for example `aggregate_output/`,
   `instrument_output/` or `out/`); each moves under its owner's `output/` when
   its claim is next edited, and until then run it with an explicit output folder
   under the owner's `output/` and clear its residue before `wiki update`.
+
+### Filing a claim
+
+The steps below file one new claim. [[anatomy]] "Claims" states what each part
+of a claim folder must hold; this list gives the order and the commands, which
+run from the repository root.
+
+1. **Find the ID.** The next free ID is one more than the highest in the ledger;
+   [[anatomy]] "Claims" states the rule and how a reserved block is asked for.
+   `grep -o '^| L[0-9]* ' wiki/lemmas.md | tr -dc '0-9\n' | sort -n | tail -n 1`
+   prints the highest number.
+2. **Make the folder.** It is `wiki/theory/<area>/L<id>_<slug>/`, in the area or
+   in one of its organizing subtrees, with a slug of lowercase words joined by
+   underscores. A recent claim folder holds four files: the card `_index.md`,
+   the proof page `_proof.md`, the program `evidence/main.py` and its page
+   `evidence/_index.md`. A claim whose proof is a research route has no
+   `_proof.md`: its card links the route's pages, and the evidence stays with
+   the route.
+3. **Write the card.** The front matter of `_index.md` carries, in this order,
+   `name` (the folder's path from the wiki root, `theory/<area>/L<id>_<slug>`),
+   `desc`, `tags`, `sources`, `id`, `statement`, `status`, `tier`, `depends_on`,
+   `created` and `updated`; `assumes` and `lean`, when the claim has them, sit
+   between `tier` and `depends_on`. [[anatomy]] "Claims" states what `id`,
+   `statement`, `status`, `tier`, `lean`, `depends_on` and the optional keys
+   hold. `desc` says what the claim gives and what it does not, since the area
+   index repeats it; lint notes a `desc` past 500 characters. `statement` is the
+   exact claim, whole, with its conventions; recent statements end with a tag
+   that names the map, such as `[map: shortcut T]`. A proof recorded by its
+   author is `status: proved` with `tier: 0`. `depends_on` lists claim IDs, or
+   is `[]`. `created` and `updated` are UTC stamps of the form
+   `2026-12-03T20:16:44Z`: write the clock's value
+   (`date -u +%Y-%m-%dT%H:%M:%SZ`) in both, or leave both out and `wiki update`
+   writes them. Never write a guessed time. Below the generated rows and the
+   `***`, recent cards open with one bold sentence that says what the claim is,
+   and then carry the sections `## Statement`, `## What it says`,
+   `## What it does not give`, `## What was on file and what is new` with the
+   search behind it ([[research]] "Collatz-specific"), `## Standing` with the
+   dependency roles ([[weaving]] "The dependency-row duty"), `## How to verify`
+   and `## Roadmap`. Older cards carry the same matter under bold paragraph
+   leads. [[anatomy]] "Collatz-specific" states what the standing says when the
+   card's author did not find the proof, and how a published theorem is named.
+4. **Write the proof page.** `_proof.md` carries `name`
+   (`theory/<area>/L<id>_<slug>/_proof`) and a `desc` that sketches the
+   argument, with stamps as on the card. Its first lines link the card and say
+   what the proof uses.
+5. **Write the evidence.** `evidence/main.py` follows [[evidence]] "Local
+   executable evidence" and the bullets on exit codes and checks above.
+   `wiki update` creates `evidence/_index.md` with a placeholder `desc`; fill
+   the `desc`, and below the `***` give the command, the runtime, the arithmetic
+   model, what is checked and what is not.
+6. **Write the Roadmap and reconcile.** [[anatomy]] "Claims" states what the
+   Roadmap holds. In the same change, correct every page that calls the claim's
+   question open ([[research]] "Collatz-specific").
+7. **Run the checks, in this order.**
+
+```sh
+uv run --no-sync collatz ledger
+uv run --no-sync wiki update --path wiki
+uv run --no-sync wiki lint --path wiki
+uv run --no-sync python wiki/theory/<area>/L<id>_<slug>/evidence/main.py
+uv run --no-sync python wiki/theory/<area>/L<id>_<slug>/evidence/main.py --quick
+uv run --no-sync collatz display-gate
+uv run --no-sync collatz reflint
+uv run --no-sync collatz gate
+```
+
+`collatz ledger` writes the claim's row into `wiki/lemmas.md` and
+`wiki/standing.md`, and fails on a malformed card. The first `wiki update` adds
+the stamps, the stub pages and the link rows; fill each `desc: ...` it leaves,
+then repeat `wiki update` and `wiki lint` until lint prints "No issues found".
+The evidence runs in both modes, and each run must exit 0. The display gate and
+the reference linter read the whole tree; they are legs of the gate too, and
+running them first finds their failures sooner. A change that also touches the
+library or these conventions runs `wiki update` and `wiki lint` on that root as
+well.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
-updated: 2026-11-30T03:05:56Z
+updated: 2026-12-04T02:18:48Z
 ---
 
 # tools
@@ -29,9 +29,13 @@ below with `uv run --no-sync` to use that environment. Verify the suite with
 `pyproject.toml` holds the tooling block: the dependency groups (`evidence`,
 `test`, `lint`, `type`, `docs`, `security`) and the four-worker pytest default
 (`-n 4`). The block is shared with the sibling repository; change it on both
-sides. Everything computes with exact integer and `fractions.Fraction`
-arithmetic -- no floats anywhere. `tools/README.md` documents the package
-itself; this page records the contracts contributors build against.
+sides. The package's own primitives and checks compute with exact integer and
+`fractions.Fraction` arithmetic and no floats; its one float is the evidence
+runner's polling interval. Evidence programs are not all exact: some use floats,
+in printed diagnostics and also in comparisons that decide a check, under
+[[evidence]] "Local executable evidence" (exact arithmetic or justified error
+bounds where the conclusion requires them). `tools/README.md` documents the
+package itself; this page records the contracts contributors build against.
 
 ## Library surface
 
@@ -767,20 +771,20 @@ included, and the notes) prints on stdout with nothing on stderr, and a failed
 baseline is told apart from a command error by its `FINAL: BASELINE` line on
 stdout, where a command error prints only `Error: <message>` on stderr. C6 runs
 the binding gates on the rehearsed tree: wiki lint on every wiki root, the
-reference linter, the display gate, plus the conditional legs — pytest when
-`tools/`, `tests/`, root `pyproject.toml`, or root `uv.lock` is touched,
-pre-commit on the touched paths the configuration's top-level `files` and
-`exclude` patterns cover, read from `.pre-commit-config.yaml` as the gate reads
-them; a `lean/` touch is FLAGGED (build, audit, self-test stamp validation, and
-kernel replay owed, never silently certified). A recorded waiver —
-`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
-`[WAIVED]` verdict line carrying the warrant, so the screen's output is the
-complete decision record: re-running with the recorded waivers reproduces the
-decision, not just the blocks. Unused admissions are disclosed as notes. C6 and
-the baseline lint every wiki root present and read `wiki lint --json` as the
-gate's wiki legs do, failing on an issue or a stale-wikilink note; a stale
-cross-root link shows on the root that holds the linking page, so a candidate
-can break a root it never touches.
+reference linter, the display gate, plus the conditional legs — pytest when a
+touched path is tooling, by the list the gate's `--light` uses (`TOOLING_PATHS`
+in `tools/constants.py`), pre-commit on the touched paths the configuration's
+top-level `files` and `exclude` patterns cover, read from
+`.pre-commit-config.yaml` as the gate reads them; a `lean/` touch is FLAGGED
+(build, audit, self-test stamp validation, and kernel replay owed, never
+silently certified). A recorded waiver — `--admit CHECK:path` paired in order
+with `--warrant '<text>'` — prints a `[WAIVED]` verdict line carrying the
+warrant, so the screen's output is the complete decision record: re-running with
+the recorded waivers reproduces the decision, not just the blocks. Unused
+admissions are disclosed as notes. C6 and the baseline lint every wiki root
+present and read `wiki lint --json` as the gate's wiki legs do, failing on an
+issue or a stale-wikilink note; a stale cross-root link shows on the root that
+holds the linking page, so a candidate can break a root it never touches.
 
 The CLI rejects malformed allocation blocks, empty docket/custody components,
 and unpaired admissions before inspecting the repository. Malformed candidate

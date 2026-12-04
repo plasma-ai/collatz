@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L7701", "L7600"]
 created: 2026-10-27T12:10:11Z
-updated: 2026-10-27T12:10:43Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # The finite-height part of an automatic Collatz comparison is sparse
@@ -45,3 +45,11 @@ The necessary condition is closed at author standing. It prevents extracting
 a finite longest-chain height from a hypothetical automatic certificate.
 The [[research/models_computation/automatic_order_compatibility/_index|full comparison construction]]
 remains open, including relations with genuinely ordinal height.
+
+- [ ] The paragraph above calls the full comparison construction open,
+  "including relations with genuinely ordinal height". That construction is
+  excluded:
+  [[theory/models_computation/L9486_no_automatic_strict_extension/_index|L9486 proves that no synchronous regular relation that is irreflexive and transitive contains every edge (n,T(n))]],
+  in this claim's encoding among others and with no well-foundedness
+  assumed, at author-recorded tier 0. So no relation meets this claim's
+  hypotheses. A Roadmap that says so would close this.

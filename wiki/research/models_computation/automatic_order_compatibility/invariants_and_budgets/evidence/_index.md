@@ -4,8 +4,8 @@ title: "Exact comparison and budget evidence"
 desc: "Portable integer witnesses, complete finite products, solver cores and rational rank failures."
 tags: []
 sources: []
-created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:43:54Z
+created: 2026-10-27T17:43:54Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Exact comparison and budget evidence

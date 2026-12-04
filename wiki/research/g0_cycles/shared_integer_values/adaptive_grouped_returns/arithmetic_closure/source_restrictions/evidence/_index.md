@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/source_restrictions/evidence
 desc: "Exact constants, complete finite boxes, compressed-source arithmetic and native controls."
 created: 2026-10-29T05:11:14Z
-updated: 2026-10-29T05:11:14Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/source_restrictions/evidence
@@ -38,3 +38,6 @@ read in the proofs, not certified by this executable. The prime scan is
 bounded by 5000 and the first 28 physical steps. The native tests comprise
 412 actual prefix/complementary-content sections. No universal supplier,
 independent tier or whole-conjecture claim follows from a successful replay.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -1,0 +1,599 @@
+[
+  {
+    "modulus": 5,
+    "rowspace_certificate": [
+      {
+        "row": 0,
+        "coefficient": "-3/5"
+      },
+      {
+        "row": 3,
+        "coefficient": "-2/5"
+      },
+      {
+        "row": 4,
+        "coefficient": "-1/5"
+      },
+      {
+        "row": 5,
+        "coefficient": "1/5"
+      },
+      {
+        "row": 6,
+        "coefficient": "-2/5"
+      },
+      {
+        "row": 8,
+        "coefficient": "-1/5"
+      },
+      {
+        "row": 10,
+        "coefficient": "1/5"
+      },
+      {
+        "row": 12,
+        "coefficient": "-1/5"
+      },
+      {
+        "row": 13,
+        "coefficient": "-3/5"
+      },
+      {
+        "row": 16,
+        "coefficient": "1/5"
+      },
+      {
+        "row": 17,
+        "coefficient": "-2/5"
+      },
+      {
+        "row": 21,
+        "coefficient": "1/5"
+      },
+      {
+        "row": 30,
+        "coefficient": "1/5"
+      }
+    ]
+  },
+  {
+    "modulus": 7,
+    "rowspace_certificate": [
+      {
+        "row": 0,
+        "coefficient": "-2/7"
+      },
+      {
+        "row": 2,
+        "coefficient": "-2/7"
+      },
+      {
+        "row": 4,
+        "coefficient": "1/7"
+      },
+      {
+        "row": 6,
+        "coefficient": "2/7"
+      },
+      {
+        "row": 7,
+        "coefficient": "-2/7"
+      },
+      {
+        "row": 8,
+        "coefficient": "1/7"
+      },
+      {
+        "row": 10,
+        "coefficient": "-3/7"
+      },
+      {
+        "row": 12,
+        "coefficient": "5/7"
+      },
+      {
+        "row": 13,
+        "coefficient": "-3/7"
+      },
+      {
+        "row": 14,
+        "coefficient": "-2/7"
+      },
+      {
+        "row": 16,
+        "coefficient": "3/7"
+      },
+      {
+        "row": 18,
+        "coefficient": "2/7"
+      },
+      {
+        "row": 19,
+        "coefficient": "-2/7"
+      },
+      {
+        "row": 21,
+        "coefficient": "2/7"
+      },
+      {
+        "row": 22,
+        "coefficient": "-3/7"
+      },
+      {
+        "row": 23,
+        "coefficient": "3/7"
+      },
+      {
+        "row": 24,
+        "coefficient": "5/7"
+      },
+      {
+        "row": 42,
+        "coefficient": "1/7"
+      }
+    ]
+  },
+  {
+    "modulus": 11,
+    "rowspace_certificate": [
+      {
+        "row": 2,
+        "coefficient": "2/11"
+      },
+      {
+        "row": 3,
+        "coefficient": "-2/11"
+      },
+      {
+        "row": 4,
+        "coefficient": "-3/11"
+      },
+      {
+        "row": 5,
+        "coefficient": "-3/11"
+      },
+      {
+        "row": 6,
+        "coefficient": "-8/11"
+      },
+      {
+        "row": 7,
+        "coefficient": "6/11"
+      },
+      {
+        "row": 8,
+        "coefficient": "-3/11"
+      },
+      {
+        "row": 10,
+        "coefficient": "5/11"
+      },
+      {
+        "row": 11,
+        "coefficient": "-8/11"
+      },
+      {
+        "row": 12,
+        "coefficient": "-8/11"
+      },
+      {
+        "row": 14,
+        "coefficient": "-1/11"
+      },
+      {
+        "row": 15,
+        "coefficient": "7/11"
+      },
+      {
+        "row": 16,
+        "coefficient": "6/11"
+      },
+      {
+        "row": 17,
+        "coefficient": "-9/11"
+      },
+      {
+        "row": 18,
+        "coefficient": "-1/11"
+      },
+      {
+        "row": 20,
+        "coefficient": "1"
+      },
+      {
+        "row": 21,
+        "coefficient": "-1"
+      },
+      {
+        "row": 22,
+        "coefficient": "-8/11"
+      },
+      {
+        "row": 24,
+        "coefficient": "-2/11"
+      },
+      {
+        "row": 29,
+        "coefficient": "-1/11"
+      },
+      {
+        "row": 30,
+        "coefficient": "-4/11"
+      },
+      {
+        "row": 32,
+        "coefficient": "6/11"
+      },
+      {
+        "row": 34,
+        "coefficient": "2/11"
+      },
+      {
+        "row": 35,
+        "coefficient": "-1"
+      },
+      {
+        "row": 36,
+        "coefficient": "-5/11"
+      },
+      {
+        "row": 37,
+        "coefficient": "4/11"
+      },
+      {
+        "row": 38,
+        "coefficient": "-1/11"
+      },
+      {
+        "row": 39,
+        "coefficient": "1/11"
+      },
+      {
+        "row": 40,
+        "coefficient": "-8/11"
+      },
+      {
+        "row": 41,
+        "coefficient": "8/11"
+      },
+      {
+        "row": 42,
+        "coefficient": "-1"
+      },
+      {
+        "row": 66,
+        "coefficient": "1/11"
+      }
+    ]
+  },
+  {
+    "modulus": 13,
+    "rowspace_certificate": [
+      {
+        "row": 2,
+        "coefficient": "-2/13"
+      },
+      {
+        "row": 3,
+        "coefficient": "2/13"
+      },
+      {
+        "row": 4,
+        "coefficient": "-4/13"
+      },
+      {
+        "row": 5,
+        "coefficient": "2/13"
+      },
+      {
+        "row": 6,
+        "coefficient": "-4/13"
+      },
+      {
+        "row": 7,
+        "coefficient": "2/13"
+      },
+      {
+        "row": 8,
+        "coefficient": "-1/13"
+      },
+      {
+        "row": 9,
+        "coefficient": "-2/13"
+      },
+      {
+        "row": 10,
+        "coefficient": "2/13"
+      },
+      {
+        "row": 12,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 16,
+        "coefficient": "-1/13"
+      },
+      {
+        "row": 17,
+        "coefficient": "7/13"
+      },
+      {
+        "row": 18,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 19,
+        "coefficient": "-3/13"
+      },
+      {
+        "row": 20,
+        "coefficient": "5/13"
+      },
+      {
+        "row": 21,
+        "coefficient": "-3/13"
+      },
+      {
+        "row": 22,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 23,
+        "coefficient": "-1/13"
+      },
+      {
+        "row": 25,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 26,
+        "coefficient": "-2/13"
+      },
+      {
+        "row": 28,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 32,
+        "coefficient": "-1/13"
+      },
+      {
+        "row": 34,
+        "coefficient": "7/13"
+      },
+      {
+        "row": 37,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 38,
+        "coefficient": "-1/13"
+      },
+      {
+        "row": 39,
+        "coefficient": "-2/13"
+      },
+      {
+        "row": 41,
+        "coefficient": "5/13"
+      },
+      {
+        "row": 42,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 45,
+        "coefficient": "1/13"
+      },
+      {
+        "row": 46,
+        "coefficient": "4/13"
+      },
+      {
+        "row": 47,
+        "coefficient": "-4/13"
+      },
+      {
+        "row": 53,
+        "coefficient": "-2/13"
+      },
+      {
+        "row": 78,
+        "coefficient": "1/13"
+      }
+    ]
+  },
+  {
+    "modulus": 17,
+    "rowspace_certificate": [
+      {
+        "row": 0,
+        "coefficient": "-1"
+      },
+      {
+        "row": 2,
+        "coefficient": "-8/17"
+      },
+      {
+        "row": 3,
+        "coefficient": "-8/17"
+      },
+      {
+        "row": 4,
+        "coefficient": "9/17"
+      },
+      {
+        "row": 5,
+        "coefficient": "-1"
+      },
+      {
+        "row": 6,
+        "coefficient": "5/17"
+      },
+      {
+        "row": 7,
+        "coefficient": "-13/17"
+      },
+      {
+        "row": 8,
+        "coefficient": "3/17"
+      },
+      {
+        "row": 10,
+        "coefficient": "-9/17"
+      },
+      {
+        "row": 11,
+        "coefficient": "-10/17"
+      },
+      {
+        "row": 12,
+        "coefficient": "4/17"
+      },
+      {
+        "row": 13,
+        "coefficient": "5/17"
+      },
+      {
+        "row": 14,
+        "coefficient": "-6/17"
+      },
+      {
+        "row": 15,
+        "coefficient": "-7/17"
+      },
+      {
+        "row": 16,
+        "coefficient": "5/17"
+      },
+      {
+        "row": 17,
+        "coefficient": "1/17"
+      },
+      {
+        "row": 20,
+        "coefficient": "-1/17"
+      },
+      {
+        "row": 22,
+        "coefficient": "-5/17"
+      },
+      {
+        "row": 23,
+        "coefficient": "-5/17"
+      },
+      {
+        "row": 24,
+        "coefficient": "8/17"
+      },
+      {
+        "row": 25,
+        "coefficient": "-4/17"
+      },
+      {
+        "row": 28,
+        "coefficient": "-4/17"
+      },
+      {
+        "row": 29,
+        "coefficient": "-2/17"
+      },
+      {
+        "row": 30,
+        "coefficient": "-1"
+      },
+      {
+        "row": 31,
+        "coefficient": "5/17"
+      },
+      {
+        "row": 32,
+        "coefficient": "4/17"
+      },
+      {
+        "row": 33,
+        "coefficient": "-3/17"
+      },
+      {
+        "row": 34,
+        "coefficient": "1/17"
+      },
+      {
+        "row": 37,
+        "coefficient": "4/17"
+      },
+      {
+        "row": 38,
+        "coefficient": "3/17"
+      },
+      {
+        "row": 39,
+        "coefficient": "-3/17"
+      },
+      {
+        "row": 40,
+        "coefficient": "-1/17"
+      },
+      {
+        "row": 42,
+        "coefficient": "3/17"
+      },
+      {
+        "row": 45,
+        "coefficient": "-5/17"
+      },
+      {
+        "row": 47,
+        "coefficient": "-5/17"
+      },
+      {
+        "row": 48,
+        "coefficient": "8/17"
+      },
+      {
+        "row": 50,
+        "coefficient": "-4/17"
+      },
+      {
+        "row": 52,
+        "coefficient": "1/17"
+      },
+      {
+        "row": 53,
+        "coefficient": "-5/17"
+      },
+      {
+        "row": 57,
+        "coefficient": "-4/17"
+      },
+      {
+        "row": 58,
+        "coefficient": "-2/17"
+      },
+      {
+        "row": 61,
+        "coefficient": "-1"
+      },
+      {
+        "row": 64,
+        "coefficient": "-6/17"
+      },
+      {
+        "row": 65,
+        "coefficient": "3/17"
+      },
+      {
+        "row": 67,
+        "coefficient": "1/17"
+      },
+      {
+        "row": 74,
+        "coefficient": "-1/17"
+      },
+      {
+        "row": 102,
+        "coefficient": "1/17"
+      }
+    ]
+  }
+]

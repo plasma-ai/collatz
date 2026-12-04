@@ -5,7 +5,7 @@ desc: "The literal signed reverse shell and actual anchor profile give a sound f
 tags: []
 sources: []
 created: 2026-10-27T16:00:00Z
-updated: 2026-10-27T16:00:00Z
+updated: 2026-10-27T18:14:49Z
 ---
 
 # A signed reverse-shell envelope for original source cells — proof
@@ -82,8 +82,9 @@ with its native suffix set and profile when its hypotheses hold.
 Native \(3n-1\) cycle failures are not cut. The \(5n+1\) cycles fail
 the literal drift/shell hypotheses; their actual singleton source
 cells remain occupied. An arbitrary \(F_z\) is a finite profile,
-not an assumed trajectory to 1. The concrete certificates use checked
-terminal tails only for their two specified anchors.
+not an assumed trajectory to 1. The
+[[theory/models_computation/annular_gluing/L5736_finite_anchor_profile/_index|finite valuation-budget construction]]
+implements every required query without following an unknown orbit to 1.
 
 **Verification.** Author proof. Finite evidence checks the bound on
 actual source trajectories, native envelopes, exact singleton

@@ -1,0 +1,79 @@
+[
+  {
+    "core": 7,
+    "dead_word": "BBBABBAABBABBABAABB",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 11,
+    "dead_word": "ABABBABBAABAAABBAAB",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 13,
+    "dead_word": "BBABBABBABBABABBAABBB",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 17,
+    "dead_word": "BBBBABBBBAABBAAAABBBBAA",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 19,
+    "dead_word": "BBABBAAABAABABAABABBB",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 23,
+    "dead_word": "BABBAABBABABBBABAAABBAB",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  },
+  {
+    "core": 29,
+    "dead_word": "BABAABBBAABBABABBBBAABBA",
+    "box": {
+      "A": 7,
+      "E": 3,
+      "emin": -3,
+      "M": 10,
+      "L": 6
+    }
+  }
+]

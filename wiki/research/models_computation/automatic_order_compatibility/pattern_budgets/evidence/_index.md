@@ -5,7 +5,7 @@ desc: "Portable integer and rational checks replay guarded closures, polynomial 
 tags: []
 sources: []
 created: "2026-10-28T07:00:00Z"
-updated: 2026-10-28T07:27:03Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact pattern-budget evidence
@@ -51,3 +51,6 @@ The proofs and scope are in
 [[research/models_computation/automatic_order_compatibility/pattern_budgets/_index|the construction]]
 and its linked claim cards. These finite checks do not certify the
 general proofs, complete edge coverage or the Collatz conjecture.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -1,0 +1,7 @@
+# Literal ordinary signed-return inputs
+
+Literal ordinary signed-return inputs, its exact domain and finite limitations.
+
+The JSON file retains eleven exact original integers with the finite
+prefix length, lag bound K and complete-depth threshold W used by the
+checker. Every complete future and signed return is recomputed.

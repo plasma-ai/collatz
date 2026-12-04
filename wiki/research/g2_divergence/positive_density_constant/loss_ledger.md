@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:45:00Z
-updated: 2026-11-10T22:46:13Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # research/g2_divergence/positive_density_constant/loss_ledger
@@ -63,7 +63,8 @@ assembles D_A in eight steps; the tower is read off at the end.
 5. **Period.** Lemma 6.4 (p. 18): words of generation j0 have length near
    100 δ_j0. The 100 is 1/(g − 1), from the growth rate 1.01 that Section 8's
    clock needs. So Z_j0 has period 3^d0 with d0 = 5·2^160; the constraints
-   (6.6)–(6.7) allow 4.31·2^160 to 5.05·2^160 (computed).
+   (6.6)–(6.7) as printed allow 4.326·2^160 to 5.05·2^160; the proof of
+   Lemma 6.4 needs only 4.31·2^160 (computed).
 6. **Main term.** Proposition 6.7 (p. 19): the mean of Z_j0 over the residues
    t ≡ 6275 (mod 3^8) is at least 6561 m_8 ≈ 0.8731 (computed), above
    13/15 + 2^−28. The mean over all residues is only about 0.217, the selected

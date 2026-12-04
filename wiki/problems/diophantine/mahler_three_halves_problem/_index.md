@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-25T05:22:30Z
+updated: 2026-12-04T02:20:16Z
 ---
 
 # Mahler's 3/2 problem: do Z-numbers exist?
@@ -116,6 +116,13 @@ Mahler's decoupled Z-number integer-part map and quarries the published
 Z-number counting for a sparse-confinement instrument, a finitization currency
 and never the kill]]; the relation runs from this problem's methods to the
 Collatz divergence problem, not back.
+[[research/record_depth_duality/escaping_images/record_clocks/source_certificates/z_number_bridge|The
+research page on the Z-number bridge reports one route from the open claim
+L528 to this problem and where it stops: its first lemma, that every Z-number
+$\lambda$ has within a bounded wait a phase $s$ with
+$\|\lambda(3/2)^s(9/8)^j\|\le1/9$ for all large $j$, is equivalent to the
+nonexistence of Z-numbers]]; the report is not derived by the corpus, no
+second reader has read it, and it gives no implication in either direction.
 
 ## Sources
 

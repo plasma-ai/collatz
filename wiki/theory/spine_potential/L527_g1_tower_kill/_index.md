@@ -22,7 +22,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T21:10:00Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/spine_potential/L527_g1_tower_kill
@@ -142,6 +142,12 @@ mathematics lives in the tower-descent corpus it names]].
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_tower/_index|unexplored_leads_tower]],
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_collapse_class/_index|unexplored_leads_collapse_class]],
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
+- [ ] Reported, not derived:
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|Report 9 of a page of reports states an inequality on sequences of successive present-dominated anchors from which this claim would follow]]:
+  an upper bound for the loss with a coefficient below `alpha/5` on
+  the sum of the clearances `Q_i`. A second reader judged the matching
+  lower bound and the implication correct as written; the upper bound
+  is not proved.
 
 L577 has independent verification at tier 1; L579 reads tier 1 on the record
 filed under its `evidence/verify/refutation_review/`; L578 reads tier 0

@@ -4,7 +4,7 @@ desc: "Exact complete-content certificate, direct-family comparisons and endpoin
 tags: []
 sources: []
 created: 2026-10-27T15:56:59Z
-updated: 2026-10-27T15:56:59Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3360_direct_source_congruence/evidence
@@ -36,3 +36,6 @@ primitive direction, original bank and exact prices. The optional
 `produce.py` writes a freshly constructed candidate only under ignored
 `output/`; it cannot overwrite the retained asset. The proof, rather
 than the finite grid, establishes the universal formulas.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

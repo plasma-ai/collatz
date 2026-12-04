@@ -15,7 +15,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T13:45:00Z
-updated: 2026-11-30T18:09:09Z
+updated: 2026-12-04T02:20:16Z
 ---
 
 # GE_bin: exclude an ordinary infinite binary macro path
@@ -50,3 +50,10 @@ survival length; the
 do not yet prove that stopping condition.
 The shared
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/evidence/_index|evidence checks only the exact maps and finite block junctions]].
+A published conjecture contains this exclusion:
+[[../library/yolcu_aaronson_heule_2021_automated_collatz/_index|Conjecture 4.12 of Yolcu, Aaronson and Heule says that every nonconvergent Collatz trajectory contains a value 5 modulo 8]],
+and it implies the claim, because an odd n is 5 modulo 8 exactly when
+its next two shortcut steps are even, while a word in the blocks
+`1101110` and `1110110` has no two even steps in a row and its orbit
+diverges; the paper's Theorem 4.10, on the classes 2, 3, 4 and 6, does
+not give it.

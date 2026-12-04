@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 
 from tools import evidence_parser
-from util import finite_centers, window_banks
+from util import arithmetic_boundary, finite_centers, prefix_filters, window_banks
 from util.checks import checker
 
 
@@ -17,7 +17,9 @@ def main():
     evidence_parser(__doc__, quick=False).parse_args()
     output = Path(__file__).resolve().parent / "output"
     output.mkdir(exist_ok=True)
-    for name, module in (("finite_centers", finite_centers), ("window_banks", window_banks)):
+    for name, module in (("finite_centers", finite_centers), ("window_banks", window_banks),
+                         ("arithmetic_boundary", arithmetic_boundary),
+                         ("prefix_filters", prefix_filters)):
         capture = StringIO()
         with redirect_stdout(capture):
             module.main()

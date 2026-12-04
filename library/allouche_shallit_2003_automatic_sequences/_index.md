@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:24:57Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T04:00:35Z
 ---
 
 # Allouche–Shallit (2003): Automatic Sequences: Theory, Applications, Generalizations
@@ -58,3 +58,8 @@ integer `N` is uniquely `N = sum_{0 <= i <= j} b_i q_i` with integer digits
 `beta` recurrence named by L187 are not part of Theorem 3.9.1 or of the carrier
 pages read (printed 106–107); they remain outside this source check. Proofs not
 verified.
+
+Theorem 13.5.1 (printed page 391) is Ridout's theorem, which the book states
+without proof. It is the form that
+[[../wiki/research/g2_divergence/occupation_exponent_l980/_index|Step 3b(vi) of the occupation-exponent sketch applies, in a report that is not derived there, to get decay without a rate at a fixed numerator prime to 3]].
+The read status above does not cover it.

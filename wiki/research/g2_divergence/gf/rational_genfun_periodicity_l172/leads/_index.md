@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -86,8 +86,9 @@ attribution section, Cor. 2.1b and the dichotomy recorded on the
 scan's shelf card, the refreshed sweep recorded -- that lets the door
 close under its own law. The scan is held on
 [[../library/lagarias_1990_rational_cycles/_index|the Lagarias 1990
-card]], which records Theorem 2.1 but neither Cor. 2.1b nor the
-dichotomy.
+card]], which records Theorem 2.1, the page-37 dichotomy and
+Cor. 2.1b at claims-checked depth, the corollary's proof read and not
+verified.
 
 The Cor. 2.1a sibling reading stands open. It records that the same
 scan carries, directly above the dichotomy at the bottom of p. 37,

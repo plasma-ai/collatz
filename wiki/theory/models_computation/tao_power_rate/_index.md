@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-01T02:37:04Z
+updated: 2026-12-04T02:19:09Z
 ---
 
 # Power rates in the density frame
@@ -127,6 +127,15 @@ cannot supply that input. Independently,
 [[theory/models_computation/tao_power_rate/L1159_stationary_collision_growth/_index|stationary collision growth]]
 rules out L2 fine-level energy decay while leaving L1 and
 largest-coefficient mixing open.
+
+At a fixed core the open core estimate has a narrow margin. It asks for the
+decay $\rho^\ell$ with $\rho=\log_23-1$, where the word weights with
+independent random phases would give about $3^{-\ell/2}$, and
+$\rho\sqrt3=1.0131...$. A proof must therefore come within a factor
+$1.0132^\ell$ of square-root cancellation, uniformly in the size twist, and
+a positive majorant through white marked points certifies less than
+$10^{-6}$ per level.
+[[theory/models_computation/tao_power_rate/L1162_uniform_odd_core_decay/_index|The Roadmap of the open core estimate gives this margin with reported floating-point data on a finite grid of twists, which certify nothing, and a reported consequence of the estimate for the occupation exponent of a divergent orbit]].
 
 The [[theory/models_computation/tao_power_rate/L1164_height_transfer_countermodel/_index|height-transfer countermodel]]
 shows that superpolynomial decay and linear formal energy still do not

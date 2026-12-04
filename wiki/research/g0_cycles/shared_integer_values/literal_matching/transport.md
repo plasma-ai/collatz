@@ -2,8 +2,10 @@
 name: research/g0_cycles/shared_integer_values/literal_matching/transport
 desc: Exact source-dominance propagation and bounded ternary costs retain every integer successor; the uniform lower bound is open.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/g0_cycles/shared_integer_values/literal_matching/transport
 
 ***
 

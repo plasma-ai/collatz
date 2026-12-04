@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/adelic/L220_anti_collision_place_two/evidence
@@ -22,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (full) or `python3 main.py --quick`. Exact
+From the repository root, run `uv run --no-sync python wiki/theory/wall/adelic/L220_anti_collision_place_two/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/adelic/L220_anti_collision_place_two/evidence/main.py --quick`. Exact
 integer arithmetic only; deterministic; exit 0 = green. Measured
 runtimes: ~0.1 s quick, ~1.9 s full (the exhaustive 1,307,504-word
 census).

@@ -4,8 +4,10 @@ desc: Positive finite-source Gram projections exclude positive roots but need an
 tags: []
 sources: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-10-27T08:16:24Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/spine_potential/g1_tower_kill_l527/positive_source/moments
 
 All results here are author-derived. L527 remains open, with tending
 depth at every sufficiently late pd time. Fix one original positive

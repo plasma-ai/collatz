@@ -1,0 +1,204 @@
+{
+  "terminal": {
+    "m": 3,
+    "Q": [
+      4
+    ],
+    "D": 1,
+    "fix": {
+      "tau": 1,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 1,
+      "tau_G": 1,
+      "GF_tau": 3,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 3
+    }
+  },
+  "r19_5": {
+    "m": 3,
+    "Q": [
+      8,
+      2,
+      2
+    ],
+    "D": 5,
+    "fix": {
+      "tau": 0,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 0,
+      "tau_G": 0,
+      "GF_tau": 0,
+      "FG_tau": 1,
+      "tau_FG": 1,
+      "Ftau_sq": 13
+    }
+  },
+  "r5_7": {
+    "m": 3,
+    "Q": [
+      8,
+      2
+    ],
+    "D": 7,
+    "fix": {
+      "tau": 0,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 0,
+      "tau_G": 0,
+      "GF_tau": 0,
+      "FG_tau": 1,
+      "tau_FG": 1,
+      "Ftau_sq": 11
+    }
+  },
+  "p5_13": {
+    "m": 5,
+    "Q": [
+      32,
+      2,
+      2
+    ],
+    "D": 3,
+    "fix": {
+      "tau": 3,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 3,
+      "tau_G": 3,
+      "GF_tau": 3,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 89
+    }
+  },
+  "p5_17": {
+    "m": 5,
+    "Q": [
+      8,
+      2,
+      8
+    ],
+    "D": 3,
+    "fix": {
+      "tau": 3,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 3,
+      "tau_G": 3,
+      "GF_tau": 3,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 77
+    }
+  },
+  "thr10": {
+    "m": 3,
+    "Q": [
+      10,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      2,
+      4
+    ],
+    "D": 797,
+    "fix": {
+      "tau": 797,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 797,
+      "tau_G": 797,
+      "GF_tau": 797,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 2515
+    }
+  },
+  "term2": {
+    "m": 3,
+    "Q": [
+      4,
+      4
+    ],
+    "D": 7,
+    "fix": {
+      "tau": 7,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 7,
+      "tau_G": 7,
+      "GF_tau": 9,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 11
+    }
+  },
+  "d2": {
+    "m": 3,
+    "Q": [
+      2,
+      8
+    ],
+    "D": 7,
+    "fix": {
+      "tau": 0,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 0,
+      "tau_G": 0,
+      "GF_tau": 0,
+      "FG_tau": 1,
+      "tau_FG": 1,
+      "Ftau_sq": 11
+    }
+  },
+  "d3": {
+    "m": 3,
+    "Q": [
+      4,
+      2,
+      4
+    ],
+    "D": 5,
+    "fix": {
+      "tau": 0,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 0,
+      "tau_G": 0,
+      "GF_tau": 0,
+      "FG_tau": 0,
+      "tau_FG": 0,
+      "Ftau_sq": 13
+    }
+  },
+  "d5": {
+    "m": 3,
+    "Q": [
+      16,
+      2,
+      2,
+      2
+    ],
+    "D": 47,
+    "fix": {
+      "tau": 0,
+      "F_tau": 1,
+      "tau_F": 1,
+      "G_tau": 0,
+      "tau_G": 0,
+      "GF_tau": 0,
+      "FG_tau": 1,
+      "tau_FG": 1,
+      "Ftau_sq": 63
+    }
+  }
+}

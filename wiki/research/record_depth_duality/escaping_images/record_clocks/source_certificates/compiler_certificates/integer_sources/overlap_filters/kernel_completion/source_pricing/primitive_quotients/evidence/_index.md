@@ -4,7 +4,7 @@ desc: "Exact primitive-coordinate, native-source, paired-column and Newton trans
 tags: []
 sources: []
 created: 2026-10-30T01:53:42Z
-updated: 2026-10-30T01:53:42Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/record_depth_duality/escaping_images/record_clocks/source_certificates/compiler_certificates/integer_sources/overlap_filters/kernel_completion/source_pricing/primitive_quotients/evidence
@@ -26,3 +26,6 @@ uv run --no-sync python wiki/research/record_depth_duality/escaping_images/recor
 ```
 
 The exact input periods were constructed by the symbolic cyclic, complementary and clock formulas in the owning arguments. They are inputs to the checker, not cached success records. Primitive inverse matrices are recomputed rather than retained.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

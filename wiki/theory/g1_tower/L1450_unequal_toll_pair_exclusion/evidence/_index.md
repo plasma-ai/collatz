@@ -6,8 +6,8 @@ desc: |
   and reset identities on the cyclic comparison maps.
 tags: []
 sources: []
-created: 2026-10-24T17:12:54Z
-updated: 2026-10-24T17:11:30Z
+created: 2026-10-24T17:11:30Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L1450_unequal_toll_pair_exclusion/evidence

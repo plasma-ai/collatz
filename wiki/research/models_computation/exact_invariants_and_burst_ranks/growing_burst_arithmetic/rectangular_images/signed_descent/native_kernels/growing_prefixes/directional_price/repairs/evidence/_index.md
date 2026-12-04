@@ -4,8 +4,8 @@ title: "Exact evidence for native and binary repairs"
 desc: "Reconstructible source bounds, mixed determinants, period inverse certificates, primitive rows, and affine controls."
 tags: []
 sources: []
-created: 2026-10-28T20:54:43Z
-updated: 2026-10-28T20:53:04Z
+created: 2026-10-28T20:53:04Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Exact evidence for native and binary repairs

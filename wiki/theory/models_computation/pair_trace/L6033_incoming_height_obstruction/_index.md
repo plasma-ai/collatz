@@ -17,8 +17,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-27T09:30:02Z
-updated: 2026-10-27T09:28:00Z
+created: 2026-10-27T09:28:00Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/models_computation/pair_trace/L6033_incoming_height_obstruction

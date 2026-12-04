@@ -206,3 +206,63 @@ formal hidden-level stages and rank collapse. No finite quinary test
 is a proof of divergence. Signed positive cycles and the full-digit
 seed-four zero line remain controls. The infinite normalization and
 counterexample results rest on their written arguments.
+
+## What vanishing drift does and does not imply
+
+In z=x+1 coordinates let epsilon_t=x_t mod2 and use
+
+    2z_(t+1)=3^epsilon_t z_t+1-epsilon_t,
+    2^t z_t=3^O(t)z0+E_t,
+    c_t=E_t/3^O(t)=sum_(j<t,epsilon_j=0)2^j/3^O(j),
+    Q_t=log_3(1+c_t),
+    log_3 w_t=O(t)-rho t+Q_t,
+    k_t=O(t)-floor(log_3 w_t)=ceil(rho t-Q_t).
+
+[[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|The adaptive normalization]]
+gives w_t tending to infinity under DIV and
+Q_(t+1)-Q_t=log_3(1+(1-epsilon_t)/w_t) tending to zero.
+Consequently Q_t=o(t) and k_t/t tends to rho. Neither finite c_infinity
+nor O(t) asymptotic to rho t follows from those identities. Those stronger
+assertions for an ordinary integer H2 orbit are unproved here.
+
+The formal mechanical tape O(t)=floor(rho t) distinguishes the assertions:
+lambda_t=3^O(t)/2^t lies in (1/3,1], and each even deposit increases c_t
+by between one and three. There are linearly many even letters, so c_t
+and w_t grow without bound while normalized drift vanishes. Conversely,
+any formal 23/32 macro tape has O(7n)=5n and exponential raw multiplier
+(243/128)^n, again with vanishing normalized drift. These are controls on
+deductions from the identities, not infinite ordinary integer counterexamples.
+
+For a finite horizon M>=t the exact useful tail is
+
+    Xi_M=z0+c_M,
+    tau_(t,M)=lambda_t(c_M-c_t)
+      =sum_(t<=j<M,epsilon_j=0)2^(j-t)/3^(O(j)-O(t)),
+    z_t+tau_(t,M)=lambda_t Xi_M.
+
+An infinite version requires finite c_infinity. Deposits are even letters
+in these coordinates: the single even step x0=2 has z0=3,c1=1, so
+an odd-letter tail would already give the wrong identity.
+
+No limit is needed for a finite source pullback. For integer gamma_i and
+t_i<=T,
+
+    2^T sum_i gamma_i z_(t_i)=a z0+b,
+    a=sum_i gamma_i 3^O(t_i)2^(T-t_i),
+    b=sum_i gamma_i E_(t_i)2^(T-t_i).
+
+If a=0, the sum is a dyadic rational constant that is in Z_2 on legal
+prefixes, hence is an ordinary integer. If a is nonzero, both coefficients
+of the original-source form remain. This dichotomy does not prohibit a
+linear supplier; selecting and pricing such forms is the open target link.
+
+Vanishing normalized drift alone does not distinguish multiplier three
+from five. For odd a>=3, Z=(a-2)x+1 gives 2Z'=aZ on odd steps and
+2Z'=Z+1 on even steps. The ternary code bounds additionally use the
+plateau inequality 2log_3(2)>1. In base five a lowest group 1,2,4 has
+conditional parity counts (3,2),(1,4),(1,4),(3,2) at future arguments
+1/8,3/8,5/8,7/8; the ternary constants cannot be transported unchanged.
+
+The exact finite normalization controls and these quinary fibers are
+recomputed by
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/quantitative_banks/coherent_occupancy/actual_carriers/_index|the actual-carrier evidence entry point]].

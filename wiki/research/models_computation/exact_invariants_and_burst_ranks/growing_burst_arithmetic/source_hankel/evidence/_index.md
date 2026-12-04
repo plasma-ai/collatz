@@ -5,7 +5,7 @@ desc: "Exact integer and rational checks of signed bases, primitive affine Hanke
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-27T19:52:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence for signed burst bases and source Hankel rows
@@ -72,3 +72,6 @@ The computational coverage is finite. Universal matrix identities, the degree
 bound, the two-place recurrence lemma and cofinal nonvanishing are supported by
 the linked author proofs, not enumeration. The checker proves no uniform height
 bound, infinite native tape, convergence theorem or independent verification tier.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

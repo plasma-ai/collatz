@@ -4,7 +4,7 @@ desc: A paid Padé consumer excludes arithmetic depth ramps while general H1 hei
 tags: []
 sources: []
 created: 2026-10-28T02:10:00Z
-updated: 2026-10-28T05:10:46Z
+updated: 2026-10-28T18:45:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms
@@ -19,9 +19,17 @@ updated: 2026-10-28T05:10:46Z
 
 [[research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms/moving_bank|moving_bank]]: Cheap-price finiteness remains open after exact clock telescoping and complete carry recognition.
 
+[[research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms/phase_windows/_index|phase_windows/]]: Paid mixed phases with exact source ledgers, a repaired signed-cut resource, and a stair phase-window nonvanishing theorem.
+
 [[research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms/unit_refills|unit_refills]]: A plateau potential drops by its exact clock but a one-unit depth change can refill it arbitrarily.
 
 ***
+
+The [[research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/paid_prefix_forms/phase_windows/_index|paid phase-window construction]]
+retains the complete original norm, repairs the signed-cut length boundary,
+and proves nonvanishing in a finite stair window. Its uniform height estimate
+and its extension to arbitrary H1 remain open; the finite comparisons pay
+every source connector and both residuals.
 
 The target is [[theory/spine_potential/L527_g1_tower_kill/_index|L527's
 exclusion of divergent positive orbits with tending pd depths]]. One positive

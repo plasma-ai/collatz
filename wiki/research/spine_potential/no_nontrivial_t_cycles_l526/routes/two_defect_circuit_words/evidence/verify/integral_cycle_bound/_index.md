@@ -2,7 +2,7 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/verify/integral_cycle_bound
 desc: "Complete integral-cycle review and passing grade with the Hercher floor explicitly conditional."
 created: 2026-10-20T17:44:40Z
-updated: 2026-10-20T18:08:03Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/verify/integral_cycle_bound
@@ -84,6 +84,9 @@ packets, launch records and held copyrighted source pages are not published.
 The maintained replay and Checker programs change only their asset paths;
 the independent arithmetic and control programs are unchanged. Every
 verdict, premise qualification and independence limitation is preserved.
+The review and the grade are edited in place under convention 9: each names
+the reviewer and the grader by function and model, and no path, scope, date
+or verdict changes.
 
 The [input transport record](transport.md) identifies the reversible
 publication adaptations and preserves their exact original source data.

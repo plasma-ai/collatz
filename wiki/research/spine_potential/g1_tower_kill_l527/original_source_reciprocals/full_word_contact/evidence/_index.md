@@ -4,7 +4,7 @@ desc: Exact finite two-point contact determinants, saturated integer kernels, or
 tags: []
 sources: []
 created: 2026-10-28T13:29:20Z
-updated: 2026-10-28T14:22:26Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/full_word_contact/evidence
@@ -51,3 +51,5 @@ there is no reduced mode and no cached input. It neither verifies an infinite
 ordinary H1 source nor proves normality or a height estimate beyond the
 specified finite domain. The universal identities have written proofs in the
 owning mathematical page. These are author checks, not independent review.
+
+`util/README.md` describes the files in `util/`.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:55:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g2_divergence/kl/L99_sw_full_package/evidence
@@ -30,8 +30,9 @@ Exit 0 = all attacks survived.
 
 ***
 
-Run `python main.py` (about a second; exhaustive raw-value scans to
-10^5, label transport to 10^4) or `python main.py --quick` (bounds
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/kl/L99_sw_full_package/evidence/main.py` (about a second; exhaustive raw-value scans to
+10^5, label transport to 10^4) or
+`uv run --no-sync python wiki/theory/g2_divergence/kl/L99_sw_full_package/evidence/main.py --quick` (bounds
 10^3, well under a second). Exit 0 means every check passed. All
 arithmetic is exact integer arithmetic; the checks re-verify each
 finite leg of the claim independently of the proof text: sections 1-4

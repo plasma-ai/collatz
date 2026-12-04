@@ -4,7 +4,7 @@ desc: "Exact integer replay of phase-pair and sparse-combination failures, succe
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T08:04:40Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/nonaffine_words/phase_certificates/evidence
@@ -59,3 +59,6 @@ The [[research/g0_cycles/nonaffine_words/phase_certificates/finite_reduction|fin
 The infinite algebraic statements are proved on their claim pages; these
 finite runs do not prove source coverage, a uniform sparse supplier, or L526.
 No independent verification standing is inferred from this replay.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

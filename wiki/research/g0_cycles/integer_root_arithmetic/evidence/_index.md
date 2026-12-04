@@ -4,7 +4,7 @@ desc: "Exact finite checks of carries, source-qualified tail arithmetic, small-b
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T15:33:02Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/integer_root_arithmetic/evidence
@@ -62,3 +62,6 @@ unbounded theorem by enumeration, verify Rhin's theorem, or exclude all
 nontrivial integer cycles. The analytic proofs and their qualifications are
 on the owning pages. L1140 and L1141 provide local entry points selecting
 the relevant sections of this same checker.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

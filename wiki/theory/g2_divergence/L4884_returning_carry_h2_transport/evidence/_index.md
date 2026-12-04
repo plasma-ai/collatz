@@ -5,7 +5,7 @@ desc: "Complete ordinary histories and last-departure interfaces."
 tags: []
 sources: []
 created: 2026-10-28T03:35:00Z
-updated: 2026-10-28T03:46:07Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Complete ordinary histories and last-departure interfaces
@@ -34,3 +34,6 @@ It refutes no source-dependent eventual bound.
 Checks use exact integers and fractions, tools.Checker and explicit
 exceptions active under `python -O`. They neither evaluate the ineffective
 phase constant nor assert a divergent original or an infinite selection.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

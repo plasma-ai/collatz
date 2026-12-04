@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/reachable_pair_potential/proof_sketch
-desc: "A paid physical-interval refund construction isolates fixed-source coercivity; harmonic record and age demands remain alternative open routes."
+desc: "Positive affine traces and source cofactor balances retain the original boundary; accumulated cofactor creation and reachable weighted excursions remain open."
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:25:34Z
+updated: 2026-10-28T05:10:30Z
 ---
 
 # research/spine_potential/reachable_pair_potential/proof_sketch
@@ -30,45 +30,263 @@ loss alone is insufficient, and the operator norm of every power is one.
 
 
 
-## Paid interval-refund route
 
-The [[research/spine_potential/reachable_pair_potential/refund_boundary|refund construction retains actual donors, full affine guards, and their later liabilities]].
-It gives the following complete conditional argument.
+## Positive affine laws and matched powers
 
-1. **Proved.** Construct the finite exact record forest of L7809 and preserve
-   every original source label and first-record interval.
-2. **Proved.** L7818 allows selective record-only discounts with birth one.
-   Any guarded sibling budget \(R_z\) pays
-   \(W_z=1+\max(0,g_z^6A_z-R_z)\), giving Bellman at noncyclic inputs
-   and initial charge at most \(\zeta(3/2)\).
-3. **Proved.** L7821 constructs \(\widehat R_z\) from the complete free-donor
-   census in \([1,\max(128z,z^3)]\), plus exact dyadic tails. Its error from
-   the full free supplier is at most \(1/z\), without an excursion-rate
-   assumption or a time cutoff.
-4. **Proved.** L7819 and L7820 identify positive unaged comparisons for the
-   constant-cap, own-slack and first guarded constructions. L7821's
-   arbitrarily deep noncyclic reset family disproves such a uniform
-   comparison for the full interval construction.
-5. **[GAP REFUND].**
-   [[theory/models_computation/pair_trace/L7823_interval_refund_coercivity/_index|Prove the exact fixed-source coercivity limit \(W_z/z^2\to0\)]].
-   Equivalently every original source with infinitely many records must
-   suffer a reset or an infinite cumulative relative refund. The changing
-   sources in step 4 do not provide this estimate.
-6. **Proved constraint on step 5.**
-   [[theory/models_computation/pair_trace/L7822_causal_donor_repayment/_index|Every free donor below a later record is repaid by its actual side-parent birth]].
-   The missing estimate must keep these returns and the inherited boundary.
-   The actual nonfree donor \(1053\to1580\to790\to395\), whose upper
-   record returns at 1619, is a first-tested two-ended interval extension.
-   Its global coupled payment is **[GAP COUPLED]**.
-7. **Proved conditional on GAP REFUND.** L7818 gives coercivity of
-   \(\Phi =f^{-1/4}\). L6000 bounds completion along a hypothetical divergent
-   fixed source, contradicting Bellman. Bounded-source maxima and the
-   unchanged \(y^{-2}\) tail then give tightness of the original trace.
+The [[research/spine_potential/reachable_pair_potential/trace_laws/_index|positive-law construction]]
+keeps the same original-source boundary while replacing an invalid mixing
+supplier by an exact positive physical kernel.
+
+1. [[theory/models_computation/pair_trace/L9184_squared_clock_affine_law/_index|L9184 identifies the squared-clock law]]
+   with exponent probabilities 3/4^a. Its adjacent-digit oscillation does
+   not tend to zero. This excludes that specific mixing supplier only.
+2. [[theory/models_computation/pair_trace/L9185_positive_folded_trace_head/_index|L9185 expresses the original odd trace by positive representatives]]
+   and supplies the head A_k=ceil(sqrt(k*3^k)), with remainder at most
+   1/k+1/(2*3^k). Every fixed source is eventually retained; the all-source
+   limiting boundary is 4/3 times the odd one.
+3. [[theory/models_computation/pair_trace/L9186_matched_power_trace_limits/_index|L9186 dominates the squared trace by the same-source p-trace]]
+   for 1<p<2. At p=log_2(5/2) its normalized law has high input entropy
+   and subcritical mean, without an omitted clock correction.
+4. **[GAP POSITIVE HEAD].** Prove decay of this actual positive head,
+   or bound its reachable weighted cumulative excursions. The global
+   norm, pointwise cumulative domination and scalar-only inductive state
+   have exact failures. Their failures do not refute the full reachable law.
+5. The positive-head limit is equivalent to L529 at L6000/L7552 scope.
+   It is not a weaker keystone and no rate is imposed as a premise.
+
+[[theory/models_computation/pair_trace/L9187_fixed_root_conditioning_limit/_index|L9187 separates fixed-root and unconditional affine laws]]:
+the conditioned offset is a point mass; changing to a normalized law on
+original sources leaves a fixed-source concentration bound. Its absolute
+normalizing mass remains unpaid. Matched endpoint and clock powers repair
+the separate unbounded-factor obstruction, not this conditioning issue.
+
+[[theory/models_computation/pair_trace/L9183_changing_center_resonance/_index|L9183 preserves the changing-center route at its exact scope]].
+The displayed valuation is a current-state function but arbitrary paired
+histories are not thereby irrelevant. A contracting E block can recharge
+W fuel without height gain. The exact two-center identity leaves a
+cumulative resonance charge for one fixed original source open.
+
+## Source exhaustion and cofactor payment
+
+The [[research/spine_potential/reachable_pair_potential/source_banks/_index|source-bank construction]]
+retains original prices and gives a second exact expression for the
+unpaid boundary.
+
+1. [[theory/models_computation/pair_trace/L9188_source_exhaustion_balance/_index|L9188 pays all future least-source entries]]
+   by a geometric original-source tail. The remaining aggregate killing
+   criterion is target-equivalent. Finite-source approximation does not
+   prohibit a direct aggregate proof.
+2. [[theory/models_computation/pair_trace/L9189_recharge_occupation_comparison/_index|L9189 proves that every valuation switch is a recharge]]
+   and compares its original-square bank with weighted occupation within
+   a factor 9/2 in one direction and an exact Abel identity in the other.
+   Fixed-cohort boundedness is equivalent to L529; no bound uniform in
+   cohort size is imposed.
+3. [[theory/models_computation/pair_trace/L9190_cofactor_payment_obstructions/_index|L9190 refutes determinant-only funding, linear prime escrow and a two-run descent payment]]
+   on actual positive integer families. These failures preserve the
+   nonlinear source-conditioned question.
+4. [[theory/models_computation/pair_trace/L9192_centered_cofactor_balance/_index|L9192 pays real center-shift and Abel errors]]
+   uniformly on nonrepeating segments at L6000 scope. **[GAP COFACTOR].**
+   Pay the remaining log2(3) times weighted odd occupation minus the
+   terminal cofactor term. A two-logarithm estimate for one recharge
+   retains a variable coefficient height and does not pay the sum.
+5. The original aggregate excursion remains a parallel supplier.
+   [[theory/models_computation/pair_trace/L9191_exponential_trace_cycle_bound/_index|L9191 shows that bounded matched-power normalized trace would also exclude cycles]].
+   That stronger rate is not an assumed requirement. Its fixed-factor
+   remainder repair fails after removing the original atoms through 63.
+
+The [[research/spine_potential/reachable_pair_potential/source_banks/history_accounts|history-account repair]]
+retains the terminal prefix fuel (L9193) and defeats the displayed
+posterior, run-mixture and source-power payments (L9194,L9196,L9197).
+L9195 gives a rate-free supplier: construct V>=0 with V-PV>0 and finite
+original cost sum_x V(x)/x^2. **[GAP HISTORY PAYMENT].** Prove both
+properties for one explicit source/history allocation. Target equivalence
+is not a prohibition on this construction. In parallel, W0 means the
+actual L9186(11.12), Z_p^k G_k->0; bounded G is the separate stronger
+Wexp candidate, not a premise imposed on W0.
+
+The hard link is sustained creation of cofactor credit along one fixed
+source, not local real motion of the centers. Resonance occurrence cannot
+be counted as an additional rare event after adjacent valuations are fixed.
+All source prices, affine coordinates and full interval guards remain in
+the state. Neither construction proves L529.
+
+## Green reconstruction and completion windows
+
+The [[research/spine_potential/reachable_pair_potential/source_banks/green_accounts|Green-account continuation]]
+separates three estimates that must not be conflated.
+
+1. L9198 proves that every integrable nonnegative P-superaccount is
+   exactly the Green account of its defect. The resulting defect is
+   not the original reward in a history allocation; minimality at fixed
+   defect does not prohibit constructing a cheaper defect.
+2. L9199 constructs W_p=sum_n Q_p^n 1, finite at every positive odd
+   endpoint, including cyclic ones. For beta=2-p, V=x^beta W_p has
+   strict positive squared-clock surplus. Its original cost equals
+   sum_n H_(p,n). **[GAP UNIFORM].** Prove this sum finite. The
+   pointwise bound and the contracted Haar mean do not prove it.
+3. W0 only requires H_(p,n)->0. The exact reachable signed kernel
+   increment of L9186 remains the separate rate-free supplier. A
+   concrete history-dependent bound on its accumulated expectation is
+   still missing. Neither summability nor bounded G is imposed on it.
+4. L9200 retains the complete affine identity and moving cap interval.
+   Its [[research/spine_potential/reachable_pair_potential/source_banks/completion_windows|completion-window tests]]
+   prove least-source and least-endpoint minimality equivalent, refute
+   raw integer-slack descent at source 3 and cap 4, and give actual
+   families with unbounded partial-residue occupancy. The normalized
+   minus-map shadow is rational. **[GAP SOURCE-LATE].** A full-prefix
+   estimate forcing later exit from every fixed cap remains open.
+
+All three filed results are author-recorded. The window failures exclude
+only the displayed repairs. They neither refute L529 nor exhaust the
+actual history-dependent weighted-excursion construction.
+
+## Original-source counting routes
+
+The [[research/spine_potential/reachable_pair_potential/boundary_counts/_index|counting construction]]
+offers two additional sufficient consumers. They do not impose a
+polynomial excursion rate on the unchanged paid trace.
+
+1. **Proved with its stated literature import.** L7842 chooses one
+   fixed anchor on a hypothetical divergent integer orbit. The
+   single-target Krasikov-Lagarias Theorem 6.1 forces a noncyclic
+   top-window endpoint with at least N^(21/25) original ancestors.
+2. **Proved conditional implication.** L7843 shows that an upper
+   q-moment below N^(21q/25) on arbitrarily large boundaries suffices
+   for no divergence. Necessity and strict weakness are not established.
+3. **Proved.** L7844's exact depth-12 congruence census gives
+   at most 64*2^(8t/15) inverse sources at time t. Through log2 N,
+   the early second moment is at most 64(log2 N+1)^2 N^(23/15).
+4. **[GAP LATE].** After the exact horizon, retain every actual image
+   z, its original multiplicity m_z and its future incidence b_pz.
+   L7843 gives pi_p=a_p+sum_z m_z b_pz on noncyclic endpoints and
+   the Holder bound R G_2, or R^2 G_3. Their required uniform
+   subcritical estimates remain open. The image can reach 3^k-1
+   from 2^k-1; the common anchor-to-boundary suffix cannot be omitted.
+5. **Proved alternative finite construction.** L7845 identifies exact
+   first-exit source trees and ordered-pair activation charges
+   Q_n=1+2(a+b)+2ab, with closed-component absorption kept separately.
+   A finite bank sum_j 2^(-floor(8j/5)) sum_(2^j<=n<2^(j+1))Q_n
+   would give a uniform first-exit second moment O(N^(8/5)).
+6. **[GAP BANK/THICKNESS].** Prove this bank finite by the actual
+   coupled component arithmetic 4u-3v=1, and supply a warranted
+   confined predecessor exponent greater than 4/5. L83(c)'s
+   contextual-index and numerical-LP qualifications remain. The
+   unconfined Theorem 6.1 does not remove them. L7846 refutes the
+   fixed per-insertion charge but leaves the full bank live.
+
+Both open estimates have finite first tests, documented in the
+[[research/spine_potential/reachable_pair_potential/boundary_counts/renewal|renewal account]]
+and [[research/spine_potential/reachable_pair_potential/boundary_counts/forest|first-exit account]].
+They are not asymptotic proofs. The first consumer needs only the
+stated unconfined source theorem; the second has the additional
+qualified confined-thickness premise. Ordinary positive cycles remain
+separate in both routes.
+
+## Complete return certificates
+
+[[research/spine_potential/reachable_pair_potential/boundary_counts/returns/_index|The complete return-graph construction]] provides an
+explicit finite compression of the source-conditioned boundary.
+
+1. **Proved, L7847.** Keep each original first-exit component. Every
+   certified exterior return carries its full affine path to the next
+   component; it is not absorption. Unresolved rows retain price one.
+2. **Proved, L7847.** Back-substitution gives rational prices and
+   H_infinity<=R_(N,H). A buffer M=ceil((3P+1)/2) above all certified
+   physical maxima gives the full paid comparison D_M<=R_(N,H).
+3. **[GAP RETURN].** Establish inf_(N,H)R_(N,H)=0 for these exact states.
+   This is target-equivalent, with no imposed horizon or excursion rate.
+4. **Proved at declared scope, L7848.** Maximal-run formulas handle
+   unrestricted individual odd/even runs. A convergent family refutes
+   a fixed number of runs or fixed loss per return. Fixed expanding
+   words have finite positive-integer divisibility fuel.
+5. **Open arithmetic repair.** Charge changes of word while retaining
+   the original-label numerator, both affine coordinates and coupled
+   physical merger intervals. Height descent already fails for
+   36857->39361; a contracting E block can replenish the simple
+   valuation budget without bound. Neither failure excludes the full
+   nonlocal state space.
+
+[[research/spine_potential/reachable_pair_potential/boundary_counts/consumer_scope|The scope account]] retains the conditional
+polynomial consequence of the counting bank, its qualified thickness
+premise and the noncyclic endpoint condition of the good-scale moment.
+L7849 refutes only the structural inference that every qualitative
+finite-level consumer must impose a polynomial height rate. GAP BANK,
+GAP LATE and the stopped joint affine-law estimate remain open.
+
+## Paid original-source escape route
+
+The [[research/spine_potential/reachable_pair_potential/paid_escape|paid escape construction]] gives the current complete conditional argument.
+
+1. **Proved.** L7809 constructs the finite exact record forest, retaining
+   full integer guards, both affine coordinates, original labels and
+   first-record physical intervals.
+2. **Proved.** L7826 couples all actual donor discounts in one finite
+   rational source polytope. Its complete physical census includes nonfree
+   sibling donors and nonrecord odd-input slack. Each feasible allocation
+   has first-hit Bellman at noncyclic inputs and finite initial charge.
+3. **Proved at noncyclic scope.** L7826 factors every source column by its
+   exact prefix clock and expands every stock back into individual source
+   discounts. L7829 proves that causal maximal refunds minimize the
+   complete outgoing stock. Unknown cyclic components retain their
+   uncompressed source columns in the general definition.
+4. **Proved.** L7828 sets E_N to the minimum pre-exit charge of all original
+   sources at most N. Adding the unchanged original tail t_N gives
+   D_N=E_N+t_N, a nonnegative nonincreasing sequence.
+5. **Proved at the adjoint's noncyclic scope.**
+   [[theory/models_computation/pair_trace/L7836_positive_birth_price_tail/_index|L7836 bounds the positive endpoint-birth tail uniformly]].
+   [[theory/models_computation/pair_trace/L7838_signed_original_birth_boundary/_index|L7838 resolves the complete dual into original births]]
+   as \(D_N=\sum_yB_y^{(N)}\), with
+   \(\sum_{y>R}|B_y^{(N)}|\le69/(64R)\). The coefficients retain
+   each actual source, its physical history and the exact dyadic birth tails.
+6. **[GAP DECAY].**
+   [[theory/models_computation/pair_trace/L7830_paid_escape_decay/_index|Prove D_N tends to zero]].
+   Its exact remaining input is a uniform arithmetic estimate of the
+   finitely many fixed original-source terms as the physical boundary grows.
+   Fixed-price vanishing or fixed-source reduced-cost vanishing would suffice;
+   neither is proved. Uniform source-label tails, finite optimality, strict
+   loss and monotonicity do not supply this local limit.
+7. **Proved conditional on GAP DECAY.** L7828 gives arbitrarily small paid
+   cuts and a proper endpoint envelope. Along a hypothetical divergent fixed
+   source \(y\), birth, Bellman and L6000 give the aggregate bound
+   \(f_q(x)\ge B^{-8}/y^2\), contradicting the cut. This is not a
+   positive lower bound for that label's individual discounted summand.
+   L7552 then gives tightness of the original inverse-square trace.
    Positive cycles remain a separate obligation.
 
-The refund limit is equivalent to L529, not a weaker keystone. All new
-proved claims are author-recorded. The original scalar, full record and
-odd-clock Bellman assertions remain open at their retained scopes.
+This limit is equivalent to L529, not a weaker keystone. No polynomial
+excursion rate, logarithmic time cutoff or monotone discount limit is
+assumed. All new proved claims have author standing only.
+
+The [[research/spine_potential/reachable_pair_potential/birth_boundary|signed birth account]]
+records the two exact failed closures: a complete even debit can transmit
+the reduced cost at a zero-stock point (L7837), and original birth
+coefficients can be negative at the actual complementary optimum (L7839).
+Grouping those signed terms by actual prefix and earlier-maximum repayment
+remains possible; no adequate bound is proved. The aggregate divergent
+floor does not assign positive charge to any specified original label
+or finite group. It only forces C(Y,N;q)>=c_y-1/Y for a sufficiently
+large fixed prefix Y. On the noncyclic adjoint domain, if
+S_R(N)=sum_(y<=R)B_y^(N), then |D_N-S_R(N)|<=69/(64R).
+Thus D_N->0 is equivalent to: for every epsilon>0 there is
+R>=69/(64epsilon) with limsup_N S_R(N)<=epsilon. The sufficient
+direction uses D_N<=S_R+epsilon; the necessary direction uses the
+same tail inequality. No source-by-source equivalence is asserted.
+The L7829 adjoint and L7826 aggregation remain author-recorded premises.
+
+The [[research/spine_potential/reachable_pair_potential/return_boundary|alternative last-exit and stopped-law route]]
+keeps its thickness hypothesis explicit. L7831-L7833 supply the elementary
+horizon bound, averaged scalar identity and conditional reduction; L7840
+and L7841 refute the tested power-return and unrestricted Fourier-block
+closures. The full return resolvent and stopped joint affine-law bounds
+remain open. No polynomial height rate is imported into the paid route.
+
+The [[research/spine_potential/reachable_pair_potential/refund_boundary|free-donor recurrence remains a separate construction]]:
+L7821 escapes uniform unaged comparison by deep noncyclic reset families,
+but its fixed-source coercivity assertion L7823 stays open. L7822 proves
+free-donor repayment; L7827 extends accounting to nonfree sources and
+repeated input slack. These constraints are conditional on a hypothetical
+chain and do not refute either coercivity route. L7825's ancestor pinning
+likewise identifies the boundary without prohibiting a construction.
 
 ## Finite record-boundary route
 

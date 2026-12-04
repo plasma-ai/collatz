@@ -11,7 +11,7 @@ tier: 0
 lean: Collatz.L5342.claim
 depends_on: [L5354]
 created: 2026-10-27T03:07:43Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L5342_sparse_real_min_plus_obstruction
@@ -38,7 +38,7 @@ guarded theorem's hypotheses.
 
 ## Standing and verification
 
-Author-recorded, tier 0. The [proof](_proof.md) has no independent whole-statement examination. No proof of orbit boundedness or refutation of it is claimed.
+Author-recorded, tier 0. The [proof](_proof.md) has no independent whole-statement examination. No proof of orbit boundedness or refutation of it is claimed. One adversarial reading of the proof, charged to break it, found no fault. It was not a review under the verification rules, no record of it is filed, and it gives no tier.
 
 The declaration named in the `lean:` field, `Collatz.L5342.claim`, exists in the Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no independent whole-statement fidelity audit of that declaration are retained, so the card stays author-recorded (tier 0). The Lean proof follows the proof's sections 1 to 6 and 8 but draws the parity words from independent bits that are odd with probability 3/4, using [[theory/models_computation/non_well_founded_loop_exclusion/L5354_biased_parity_block_mixing/_index|claim L5354]] for the near-uniformity of their high residue bits in place of the section 7 smoothing.
 

@@ -5,7 +5,7 @@ desc: "Recomputes the repaired joint-lift panels and the ordinary first-merger c
 tags: []
 sources: []
 created: 2026-10-30T02:00:00Z
-updated: 2026-10-30T02:24:45Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Finite evidence for coupled suffix selection
@@ -34,3 +34,5 @@ All inputs are mathematical constants in the local helpers. Paths resolve
 relative to the entry point; the code writes no files and reads no success
 caches. Failed obligations remain errors under Python -O. Claim-local
 entry points carry the separate theorem certificates.
+
+`util/README.md` describes the files in `util/`.

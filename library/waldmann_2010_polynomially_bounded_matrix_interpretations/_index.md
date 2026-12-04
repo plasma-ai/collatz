@@ -5,12 +5,12 @@ desc: |
   A criterion that exactly characterizes the matrix interpretations giving
   polynomially bounded derivational complexity, strictly containing upper
   triangular interpretations, expressible as a finite-domain and then a
-  polynomial-size Boolean constraint system. Refereed (RTA 2010); unread.
+  polynomial-size Boolean constraint system. Refereed (RTA 2010); Sections 4, 5 and 7 read for the stated use.
 tags: []
 sources: []
 license: CC-BY-NC-ND-3.0
 created: 2026-10-24T00:01:50Z
-updated: 2026-10-24T00:01:50Z
+updated: 2026-10-29T05:22:16Z
 ---
 
 # Waldmann (2010): Polynomially bounded matrix interpretations
@@ -49,5 +49,14 @@ strict. The criterion is a finite-domain constraint system and translates to
 a Boolean constraint system of size polynomial in the dimension; the paper
 reports on an implementation.
 
-Read status: unread. Nothing here is consumed yet; the statements above follow
-the abstract and were not checked against the body.
+Read status: Sections 4, 5 and 7 read. Theorem 7.1 (printed p.365)
+is used only as a pointer to the polynomial ambiguity criterion, not as an
+independently reconstructed premise. Its displayed condition omits that
+the two states of each ambiguity pair must be distinct; the transcription
+follows the print. The exact premise consumed by
+[[../wiki/theory/models_computation/L10957_payer_polynomial_degree_transfer/_index|L10957's degree transfer]]
+and [[../wiki/theory/models_computation/L10958_linear_natural_payer_obstruction/_index|L10958's additive path representation]]
+is the original published statement in
+[[weber_seidl_1991_degree_ambiguity/_index|Weber–Seidl, Theorems 3.1 and 4.2]].
+The application of matrix interpretations to rewriting is background here;
+no termination conclusion is imported into the Collatz argument.

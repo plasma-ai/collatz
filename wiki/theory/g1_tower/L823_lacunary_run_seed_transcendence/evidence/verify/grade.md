@@ -2,7 +2,7 @@
 name: theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/grade
 desc: "Independent complete-contract grade of the frozen L823/L821 review, with exact adverse and conditional acceptance scopes."
 created: 2026-10-20T17:44:40Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L823_lacunary_run_seed_transcendence/evidence/verify/grade
@@ -55,7 +55,7 @@ The original subject paths and exact mathematical cuts are:
 - The evidence, definitions and primary-source regions listed exactly in
   `../assets/verification_2026_10_20/review/inputs/manifest.json` and `dependency_depth.md`.
 
-The reviewer and grader are separate independent adversarial surveyors,
+The reviewer and grader are separate, independent and adversarial,
 both with model gpt-6-astra disclosed. This grader is distinct from the
 subject author, reviewer and preparer, with no earlier authorship,
 collaboration or substantive use of this subject in its context.

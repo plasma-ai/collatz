@@ -4,8 +4,10 @@ desc: A same-source reciprocal supplier pays its initial dyadic pole; shifted-so
 tags: []
 sources: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-10-27T08:16:24Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/spine_potential/g1_tower_kill_l527/positive_source/reciprocal_budget
 
 The target is L527 on one original positive integer, with tending depth at
 every sufficiently late pd time. The following is an author derivation of

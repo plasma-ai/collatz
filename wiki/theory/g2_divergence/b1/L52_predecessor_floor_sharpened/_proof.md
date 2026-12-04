@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-31T21:00:00Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_proof
@@ -510,13 +510,15 @@ x >= m. QED
    near 0.4261 (the evidence certifies that 273/640 = 0.4265625 already
    fails feasibility with this class vector, and 28/64 = 0.4375
    fails in every class), extending to J = 3 would cap near 0.4350,
-   and the untruncated C-native k = 2 supremum matches the
+   and the untruncated C-native k = 2 supremum, about 0.4365884 in
+   floats, agrees with the
    shortcut-map value gamma_2 = 0.4365880 printed in Table 2
    (preprint page 16, k <= 9 values taken there from
    Applegate-Lagarias) of Krasikov-Lagarias 2003 (Bounds for the 3x+1
    problem using difference inequalities, Acta Arith. 109; arXiv
-   math/0205002) to the printed precision -- the ~0.4261 and ~0.4350
-   caps and that match are estimates the evidence does not reproduce
+   math/0205002) to six of the seven printed decimal places -- the
+   ~0.4261 and ~0.4350 caps and that comparison are estimates the
+   evidence does not reproduce
    (it certifies only the two failures with this class vector). The
    tradeoffs bought by certifying below the supremum: charter-map
    nativeness, an EFFECTIVE constant (explicit c_*), no cycle

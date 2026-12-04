@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-10-07T19:52:57Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # Proof of L154 (stress-test verdict)
@@ -127,8 +127,7 @@ when handed it. The term's content again sits at closure, which
 congruence data cannot express (side-of-line and positivity are
 not mod-p facts).
 
-## 3. Leg W3 (the cycle-exclusion family): full absorption --
-## the refuting instance
+## 3. Leg W3 (the cycle-exclusion family): full absorption -- the refuting instance
 
 The family (L116 context) excludes cycles through a chain whose
 inputs are named: the correction-product upper bound (L3), the
@@ -208,8 +207,7 @@ which the term cannot supply through any admissible channel. This
 cannot work -- the candidate names a datum, and the block is the
 absence of an input TYPE.
 
-## 4. Leg W4 (window-lattice hunts): the term-conditioned
-## prediction, confirmed
+## 4. Leg W4 (window-lattice hunts): the term-conditioned prediction, confirmed
 
 **Prediction.** In the delta-lattice hunt formalism (L125
 context), the objective |rho(u) mod D| / D reads only the shared

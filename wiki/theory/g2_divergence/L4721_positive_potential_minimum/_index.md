@@ -18,8 +18,8 @@ statement: >-
 status: proved
 tier: 0
 depends_on: [L4706]
-created: 2026-10-28T07:20:21Z
-updated: 2026-10-28T07:18:17Z
+created: 2026-10-28T07:18:17Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Positive divergent components have attained potential minima

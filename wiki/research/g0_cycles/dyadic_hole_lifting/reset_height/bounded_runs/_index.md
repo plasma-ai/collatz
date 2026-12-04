@@ -4,7 +4,7 @@ desc: "Uniformly bounded runs do not repair rational height control; grouped ord
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T07:12:28Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # research/g0_cycles/dyadic_hole_lifting/reset_height/bounded_runs
@@ -128,6 +128,11 @@ successful repair must use the actual coupled integer kernel, or
 construct a different literal ordinary target with a fixed strict
 rank decrease. Consecutive ones and exponents above two also remain
 outside this subclass.
+
+[[research/g0_cycles/binary_circuit_tower/_index|The pages on the binary circuit tower report restricted cases of this exclusion for the same alphabet]],
+with the blocks P^4 E and P E in the place of U and V and the
+coordinate y-1. They are reports, and they leave one irregular
+excursion.
 
 The unrestricted context/height supplier is equivalent to L526
 when coupled to the exact representation and consumer: it excludes

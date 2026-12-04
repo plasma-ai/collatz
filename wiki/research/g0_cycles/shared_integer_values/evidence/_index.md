@@ -5,7 +5,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T19:44:25Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/evidence
@@ -36,3 +36,6 @@ Run `uv run --no-sync python wiki/research/g0_cycles/shared_integer_values/evide
 The full run takes seconds to a minute and uses below 512 MiB. No output
 files are written. Passing these finite checks does not prove a uniform
 nonintegrality theorem or integer-preserving compression.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

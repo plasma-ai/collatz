@@ -73,7 +73,7 @@ tier: 0
 lean: Collatz.L112.claim
 depends_on: [L92, L93]
 created: 2026-07-23T12:55:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/spine_potential/L112_germ_channel_lockin
@@ -208,10 +208,16 @@ LP hook]].
   by theorem,
   [[research/spine_potential/germ_channel_lockin_l112/doors/window_budget_cap/_index|window_budget_cap]]
   by exact counterexample; the prefix-only scope is fenced in the claim.
+- [ ] `evidence/main.py` checks with 34 bare `assert` statements and keeps no
+  explicit pass or fail record. Under `python -O` every check is removed, and
+  the program still prints its pass line and exits 0. Recording each check
+  through the shared `Checker`, and ending with its exit status, would close
+  this.
 
 Closed on the mathematics -- every door is walled and the sound
 window-start form is already carried in the statement; open only on
-standing, where no verification record is filed.
+standing, where no verification record is filed, and on the evidence
+item above.
 
 ## Research
 

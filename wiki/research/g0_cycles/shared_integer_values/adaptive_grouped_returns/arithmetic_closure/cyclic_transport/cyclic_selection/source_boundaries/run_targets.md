@@ -2,8 +2,10 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/source_boundaries/run_targets
 desc: "Whole-source integral companions, an exact two-run obstruction modulo 3655, and three-run repairs on retained rational sources."
 created: 2026-10-29T19:22:28Z
-updated: 2026-10-29T19:22:28Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/source_boundaries/run_targets
 
 ***
 

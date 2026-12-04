@@ -2,8 +2,10 @@
 name: theory/g0_cycles/L8664_short_boundary_sign/_refutation
 desc: A complete capped word has two genuine integer boundary paths at 41 but a rational fixed point above 5361.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# theory/g0_cycles/L8664_short_boundary_sign/_refutation
 
 ***
 

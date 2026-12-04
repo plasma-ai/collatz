@@ -5,7 +5,7 @@ desc: "Relative lifts and native arithmetic detect nonzero forms; the quantitati
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: "2026-10-27T00:00:00Z"
+updated: 2026-10-27T23:18:50Z
 ---
 
 # Window lattices, carry detection and original-source height
@@ -160,3 +160,15 @@ The 3x-1 cycles 5 and (17,41), 5x+1 cycles 13 and (17,27), and the
 infinite ray retain their quadratic and linear energy obstructions.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/windows/_index|The retained evidence reconstructs the exact witnesses, original paths and controls]].
+
+## Deflation and the exact source-specific obstruction
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/affine_quotient_selection|The affine quotient construction removes source-independent zero factors with polynomial norm and gives exact projected-distance bounds with full lift costs]].
+L8079 constructs prescribed past residues; L8080 gives saturated
+deflation and a short form with nonzero affine image; L8081 pays
+the quotient distance and the integer lift separately. The remaining
+zero set is the exact line k(M,-Y_t/d), not merely the origin.
+Affordable escape from that line on unbounded widths remains open,
+as does the full positive exit estimate.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/window_propagation|The propagation analysis gives signed finite-height stopping, primitive carry costs, rational-rank saturation and content-aware gluing while retaining the open actual-source rate]].

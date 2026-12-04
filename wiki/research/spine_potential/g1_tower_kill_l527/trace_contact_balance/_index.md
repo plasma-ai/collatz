@@ -4,7 +4,7 @@ desc: Complete trace-contact separation has quotient, Padé and fixed-fiber redu
 tags: []
 sources: []
 created: 2026-10-29T06:20:51Z
-updated: 2026-11-30T18:25:42Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/trace_contact_balance
@@ -110,7 +110,7 @@ has a sufficient form in one inequality.
 with no condition on the rank. It also proves that the last minimum of
 that lattice has no bound uniform in the word, and that full rank
 together with periodic windows does not cover every word.
-[[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|The research page on the logarithmic-depth family says why no short row is known to pass for a general word]].
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rows_of_high_degree|The page on rows of high degree in the logarithmic-depth family says why no short row is known to pass for a general word]].
 
 ## Failure log
 
@@ -122,7 +122,7 @@ together with periodic windows does not cover every word.
 | Orthogonal projection gives a cheap integer repair | Membership holds after complete denominator/content payment; cofinal o(kT) height is unknown | Cancellation in the actual full numerator/denominator or another integral lift |
 | Clean subfield inverse gives new directions | For every proper subfield and k>=7, F L=pK and L=D_s K exactly, by L11750; the round-trip has zero cross | A quantitative geometric bound or a different operator |
 | Clean-sign Schur closure | False for the tested order: the first T=255 block has zero rows and a rank-five correction | A larger class with its complete content controlled |
-| Fixed rank-two Schur correction | False for the tested order; ranks reach14 at T=1023 | Paid growth control or another pivot rule |
+| Fixed rank-two Schur correction | False for the tested order; ranks reach 14 at T=1023 | Paid growth control or another pivot rule |
 | Many-vector counting removes the residual root cheaply | False generically, even with R_k-1 cheap vectors and balanced full minimum grades | Trace-sign arithmetic absent from the sparse countermodel |
 | Full dual coset minima have lower bound 2^(-o(kT)) | Unknown; exact finite brackets do not supply it | A source-specific lower bound in the full pair metric |
 | Primitive coefficients force small evaluated content | False on the same source: U=(1+X)V has g_U=(A+B)g_V | Select a good anchor; do not assert a universal bound on cheap pairs |

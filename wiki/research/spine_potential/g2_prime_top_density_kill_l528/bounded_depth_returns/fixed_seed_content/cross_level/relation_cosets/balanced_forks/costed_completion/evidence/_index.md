@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T23:00:00Z
-updated: 2026-10-27T00:10:49Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact costed-completion evidence
@@ -47,3 +47,6 @@ The infinite statements are proved on the claim pages L4317--L4320.
 No computation asserts divergence, an infinite H2 property of a comparison
 map, or a useful-height selector on a fixed positive divergent source.
 Outputs go only to ignored `output/`; cached output is not evidence.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

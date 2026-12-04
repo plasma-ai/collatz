@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs
 title: "Moving-scale predecessor hubs"
 desc: "Exact reductions, counterexamples and open estimates for first-exit predecessor cohorts."
 created: 2026-10-26T17:05:24Z
-updated: 2026-10-28T00:18:24Z
+updated: 2026-10-28T01:43:19Z
 ---
 
 # Moving-scale predecessor hubs
@@ -155,6 +155,10 @@ updated: 2026-10-28T00:18:24Z
 [[theory/models_computation/moving_scale_hubs/L8716_quadratic_interval_envelope/_index|L8716_quadratic_interval_envelope/]]: An exact supremum envelope characterizes coherent scalar weights and gives a finite rational fitting benchmark.
 
 [[theory/models_computation/moving_scale_hubs/L8717_uniform_pair_norm_four/_index|L8717_uniform_pair_norm_four/]]: Eighteen actual boundary labels merge at the next scale, refuting a norm bound for arbitrary masses.
+
+[[theory/models_computation/moving_scale_hubs/L8718_fractional_component_consumer/_index|L8718_fractional_component_consumer/]]: A complete 5/3-power potential has linear finite-height tails and an explicit centered birth inequality; two uniform actual-source estimates would imply boundedness.
+
+[[theory/models_computation/moving_scale_hubs/L8719_fractional_uniform_suppliers/_index|L8719_fractional_uniform_suppliers/]]: Two open finite-height estimates for actual first-exit components would close the fractional boundedness consumer.
 
 ***
 

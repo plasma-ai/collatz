@@ -5,7 +5,7 @@ desc: "Exact approximants, endpoint comparisons, later-tail witnesses, controls,
 tags: []
 sources: []
 created: 2026-10-28T14:01:31Z
-updated: 2026-10-28T16:28:02Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Finite separation and comparison checks
@@ -89,3 +89,6 @@ comparison, or GE_bin exclusion is asserted.
 The relation data establish only the listed finite certificates. They
 give no uniform coefficient bound or nonvanishing selection on increasing
 prefixes of one fixed positive integer.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

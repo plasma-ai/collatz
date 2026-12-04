@@ -3,10 +3,8 @@ name: research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/tra
 desc: Exact shifted-pair identities, original-bank window costs, and finite content and bilateral-completion tests.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-26T23:45:00Z
-updated: 2026-10-26T23:45:00Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/transported_forms

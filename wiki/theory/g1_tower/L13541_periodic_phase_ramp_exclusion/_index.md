@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T13:20:00Z
-updated: 2026-12-02T13:55:59Z
+updated: 2026-12-04T02:03:09Z
 ---
 
 # theory/g1_tower/L13541_periodic_phase_ramp_exclusion
@@ -287,7 +287,7 @@ determinant on a window that starts in the middle of a word.
 
 - **Nothing for a word with no period**, the Thue–Morse bits among
   them.
-  [[research/g2_divergence/growth_ceiling_l984/_index|The page on the growth ceiling names that word as the first not excluded]].
+  [[research/g2_divergence/growth_ceiling_l984/surviving_class|The page on the surviving class of the growth ceiling names that word as the first not excluded]].
 - **Nothing at period four or more.** The bound is negative there; the
   true margin of $P_n$ after division by its whole content is not
   computed.

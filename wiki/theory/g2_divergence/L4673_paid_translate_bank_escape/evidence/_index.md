@@ -6,7 +6,7 @@ desc: Deterministic integer and rational replays of guards, fixed source prices,
 tags: []
 sources: []
 created: '2026-10-27T18:00:00Z'
-updated: 2026-10-27T18:21:31Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for original-source carry arguments
@@ -53,3 +53,6 @@ same actual carry recurrence. All other inputs are defined in code and
 recomputed deterministically. Finite experiments do not establish an
 infinite supplier. The proofs identify every extension to a quantified
 statement and the hypotheses it needs.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

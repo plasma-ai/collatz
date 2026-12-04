@@ -4,10 +4,12 @@ desc: |
   The full actual-chain linear-loss supplier implies L527. Its converse
   requires extracting one integer H1 orbit from unbounded normalized finite
   losses and remains unresolved; no strict weakening or counterexample is proved.
+  A reported form on successive pd anchors forces a size for the least
+  integers of one ramp and a constant of at least 1.93.
 tags: []
 sources: []
 created: 2026-10-24T21:56:23Z
-updated: 2026-10-24T21:56:23Z
+updated: 2026-12-04T06:52:07Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/linear_loss_strength
@@ -294,6 +296,163 @@ S-adic error. Finally,
 refutes linear loss for unrestricted positive smooth sums]], which need not
 satisfy the common reset clock, word-derived tolls or integer-bank conditions.
 None proves (E), falsifies U on its domain, or establishes strictness.
+
+## A reported form on successive pd anchors, and two things it forces
+
+*Report.* The statement and its argument are from a working text. A
+second reader judged that both numbered statements below stand as
+worded. The argument was derived again for this page, step by step;
+that is one reading and not a review, and nothing here has a tier.
+
+**The form.** Keep the chain of anchors `c_0<...<c_k` and the notation
+above, with `epsilon=1/100` and logarithms to the base 2. For the
+stretch l let `z_l=G_l-o_l` be its number of even steps and
+`Q_l=3d_(l+1)-2G_l`, and put
+
+```text
+Z=sum_(l<k) z_l,   S=sum_(l<k) Q_l,   delta=1-61*alpha/100,
+E_k=R_epsilon-delta*K-(1+2*epsilon)*(alpha-1)*Z-alpha*S/10.
+(CL): there is a real C with E_k<=C(k+1) for every n>=1, every k>=1
+      and every chain of k+1 successive pd anchors with every Q_l>0.
+```
+
+Successive means that no pd anchor lies between two of them. On such
+chains the three terms taken from `R_epsilon` are positive, so U gives
+(CL). And (CL) gives L527: by the identity below
+`E_k>=alpha*S/10+epsilon*alpha*(d_k-d_0)-(1+epsilon)*log2(m_0)`, so on
+the chains from one fixed pd anchor `S/k` is bounded; but in the run
+of `c_l` the time of depth a has the score 5a above the exit, so it
+is pd exactly when `5a>=Q_l`, and under H1 this makes `Q_l` tend to
+infinity. The working text has this implication; the second reader
+read it and did not review it.
+
+**Statement.**
+
+1. *The least integers of one ramp.* Put `b_i=16+i`, `d_i=b_i^2` and
+   `v_i=floor((3b_i-1)/2)`. Write 1 for an odd step and 0 for an even
+   one, let `w_i` be 0 followed by `v_i` copies of `1^(b_i) 0`, and
+   let `M(k)` be the least odd `m>=1` for which `2^256*m-1` follows
+   the word `1^(d_0) w_0 1^(d_1) w_1 ... w_(k-1) 1^(d_k) 0`. If (CL)
+   holds with the constant C, then for every `k>=1`,
+   `log2(M(k)) >= c*k^2-(600+C)(k+1)/1.01`, where
+   `c=(306+91*alpha)/404=1.114434622687...` The same bound holds for
+   every odd m that follows the word.
+2. *A lower bound for the constant.* Every C of (CL) is at least
+   `(489*alpha+591-100*log2(679)-log2(644136294209))/200`, which is
+   `1.930456557003...`
+
+**The identity.** Let `D=sum_(l<k)(d_l+o_l)` be the number of odd
+steps in `[c_0,c_k)`, and J the sum of `log2((x_t+2)/(x_t+1))` over
+the even `x_t` with `c_0<=t<c_k`. In `y=x+1` an odd step is `3y/2` and
+an even step is `(y+1)/2`, so `2^K m_k=3^D m_0 2^J`; and counting
+steps, `D=K+d_0-d_k-Z` and `5 sum G_l=3K-S`. The toll is the sum,
+over the even steps of the stretch at the positions s, of `2^s` times
+3 to the number of odd steps after s. Its first term is `3^o_l`, and
+the estimate `log2(A_l/2^G_l)<=(alpha-1)o_l` above is
+`A_l<=2^z_l 3^o_l`. So `lambda_l=log2(2^z_l 3^o_l/A_l)` lies in
+`[0,z_l]`. Substituting,
+
+```text
+E_k=alpha*S/10+sum lambda_l+epsilon*((2-alpha)Z-J)
+    +epsilon*alpha*(d_k-d_0)-(1+epsilon)*log2(m_0).           (3)
+```
+
+Each even `x_t` is at least 2, so `0<=J<=(2-alpha)Z`. Hence, with
+`gamma=1+epsilon*(2-alpha)` and
+`W=alpha*S/10+gamma*Z+epsilon*alpha*(d_k-d_0)`,
+
+```text
+alpha*S/10+epsilon*alpha*(d_k-d_0)-(1+epsilon)*log2(m_0)
+   <= E_k <= W-(1+epsilon)*log2(m_0),
+```
+
+and the upper bound exceeds `E_k` by
+`sum log2(A_l/3^o_l)+epsilon*J`. All of this holds for any chain of
+anchors of a positive integer, pd or not.
+
+**The ramp.** In the stretch `w_i`, with `b=b_i`, `p=2^(b+1)` and
+`q=3^b`: `G=1+(b+1)v`, `o=bv`, `z=v+1` and
+`A=(q^(v+1)-p^(v+1))/(q-p)`. For even b this gives `Q=5b+3` and
+`z=3b/2`; for odd b, `Q=4b+2` and `z=(3b+1)/2`. With `k=2h+r`, r in
+`{0,1}`, the totals are `S=9h^2+144h+r(83+10h)` and
+`Z=3h^2+47h+r(24+3h)`, and `d_k-d_0=k^2+32k`. So `W>=w*k^2` with
+`w=153/200+91*alpha/400`. Here `log2(A/3^o)` is at most
+`-log2(1-p/q)`, and these add to less than 1 over all `b>=16`; and
+`J<1`, because the values of y at the even steps grow by a factor
+above 2 from one to the next and the first is `3^256 m_0`. So for
+every integer that
+follows the word, on the prescribed anchors,
+
+```text
+E_k >= w*k^2-1.01*log2(m_0)-2.
+```
+
+On this word the prescribed anchors have decreasing scores, since
+`Q<5b^2`, and an anchor inside `w_i` has a score at most `3b-2` above
+the exit, below Q.
+
+**The future may displace the last anchors.** The prescribed anchors
+need not be pd on the orbit of the least integer. Let a positive
+integer follow a word through `e_k`, with prescribed anchors whose
+scores do not increase, with every anchor between `c_l` and
+`c_(l+1)` strictly below `c_(l+1)` in score, and with every
+`Q_l>0`. Put
+`u_l=alpha*Q_l/10+gamma*z_l` and `mu=4*epsilon*alpha/15`, and let
+`A>=0` have `u_l<=mu*d_(l+1)+A` for every l. If the number `E_k` of
+the prescribed anchors exceeds `A*k`, then some chain of successive pd
+anchors from `c_0`, with `1<=h<=k` hops and positive `Q`, has
+`E_h>=E_k-A*k`. Take `c_0=0`. By (3) `E_k` is the sum of the
+`ell_l=alpha*Q_l/10+lambda_l+epsilon*((2-alpha)z_l-J_l)`, which lie in
+`[0,u_l]`, plus `epsilon*alpha*(d_k-d_0)-(1+epsilon)*log2(m_0)`.
+
+- *The first anchor is pd.* A step multiplies y by at most `3/2`, so
+  the score at t is at most `3(d_0+log2(m_0))-beta*t` with
+  `beta=5-3*alpha>1/5`. A time that beats `c_0` comes after `e_k`,
+  so `log2(m_0)>beta*e_k/3`, and `e_k` is at least the sum of the
+  `d_l`, `1<=l<=k`. Since `mu+epsilon*alpha<(1+epsilon)*beta/3`, this
+  gives `E_k<=A*k`.
+- *If `c_k` is pd*, the prescribed anchors are successive pd anchors.
+- *If not*, let `t` be the first time from `e_k` on with the largest
+  score F; it is an anchor, of depth `d'`. Let j be the last index
+  with the score of `c_j` at least F. Then `c_0,...,c_j,t` are
+  successive pd anchors, and the new last `Q` exceeds `Q_j`. With
+  `M=d_(j+1)+...+d_k`, comparing t with `c_k` gives
+  `d'-d_k>2*d_k/3`, and comparing it with `c_(j+1)` gives
+  `d'-d_k>2M/3-d_k`; so `d'-d_k>=4M/15`. The new chain gains
+  `epsilon*alpha*(d'-d_k)>=mu*M` and loses at most `mu*M+A*(k-j)`.
+
+On the ramp `u_l<=3b`, `mu>1/250` and `3b-(b+1)^2/250<600`, so
+`A=600` serves.
+With (CL), `E_k<=600k+C(k+1)` on the prescribed anchors, and the
+bound of the ramp gives statement 1.
+
+**The constant.** The orbit of `2^35-1` reaches 1 after 338 steps.
+Its first two pd anchors are at the times 0 and 44, with the depths
+35 and 12 and the scores 105 and `-52`; the anchors between them, at
+36, 39 and 42, have the scores `-69`, `-75` and `-81`. The stretch is
+`010010010`, so `K=21`, `Z=6`, `Q=18`, the toll is 679, and
+`2^21*644136294209=3^38+679`. From the definition,
+`100*E_1=489*alpha+591-100*log2(679)-log2(644136294209)`, and
+`E_1<=2C`.
+
+**What it does not give.** Whether (CL) holds, and whether the least
+integers of the ramp are as large as statement 1 asks, are both open:
+the working text poses the second as its next question. An unbounded
+shortfall `(c*k^2-log2(M(k)))/(k+1)` would refute (CL), and with it U.
+The witness of statement 2 is an orbit that reaches 1, so it bounds
+a constant that is asked of all orbits, and says nothing of one asked
+of divergent orbits only. On the cycle `1,2` the first k hops give
+`E_k=(1+alpha/10)k`.
+
+**What the second reader checked.** It followed each step, rebuilt
+the least integers of the ramp for k up to 24 from the whole word,
+and replayed them; it checked the displacement on 8,274 chains of
+odd starts below 8192, of which 746 lost their last anchor. It used
+a theorem of Evertse only for two side estimates of the working text
+that are not restated here. For this page the least integers were
+rebuilt for `k=1,2,4,8`, where the floor of `100*E_k` is `-64949`,
+`-139403`, `-314564` and `-787621`, and the orbit of `2^35-1` was
+followed to 1; the program is not in the repository.
 
 ## Controls and remaining standing
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T21:26:17Z
-updated: 2026-10-21T21:26:17Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact checks for paired parity conductors
@@ -49,3 +49,5 @@ uniqueness and two-period bounds are proved in the prose. Finite
 checks confer no independent tier, no integer-transfer theorem and
 no unrestricted-cycle exclusion. The analytic tail retains the
 owning page's L328/Rhin qualification.
+
+`assets/README.md` describes the files in `assets/`.

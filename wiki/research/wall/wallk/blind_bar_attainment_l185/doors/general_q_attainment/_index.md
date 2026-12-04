@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T20:56:00Z
-updated: 2026-10-07T21:16:46Z
+updated: 2026-12-04T02:09:24Z
 ---
 
 # research/wall/wallk/blind_bar_attainment_l185/doors/general_q_attainment
@@ -46,7 +46,69 @@ verbatim at general q, so only all-ones-prefix words reach the bar
 and (V)'s reduction is exact. A failure is a finite residue
 computation mod q^r; turning it into a gap g(q, r) > 0 needs only
 some realized INTO-1 chain of length r at q, so that the minimum
-exists.
+exists. The failure is exhibited below at (21, 2). The realized chain
+is what is missing: none exists at any pair recorded below.
+
+**The obstructive half at q = 21, r = 2.** The bar is
+(441 - 4)/19 = 23. By (V) of
+[[theory/wall/wallk/L185_blind_bar_attainment/_index|L185, whose part (V) reduces attainment to this congruence]],
+a chain of length 2 in M_{21,c} that attains the bar has
+2^E == 23c mod 441. No exponent E satisfies it, for either sign c.
+Take c = +1. Modulo 9 the bar is 5, and the powers of 2 are
+1, 2, 4, 8, 7, 5 in order, so E == 5 mod 6 and hence E == 2 mod 3.
+Modulo 7 the bar is 2, and the powers of 2 are 1, 2, 4 in order, so
+E == 1 mod 3. The two disagree. Take c = -1. Modulo 7 the residue
+-23 is 5, which is not a power of 2. So the power-residue condition
+fails at (q, r) = (21, 2) for both signs, and the bar 23 is not
+attained there. This computation was made by hand on this page. No
+second reader has read it.
+
+**Further pairs.** *Report, not derived here.* An earlier computation
+reported that the condition fails at q = 21, 39, 55, 57 with r = 2
+and r = 3, and at the Wieferich prime q = 1093 with r = 2, where the
+bar is 1095. A second computation, made independently, agrees. It
+finds no solution E of 2^E == c (q^r - 2^r)/(q - 2) mod q^r for
+either sign c at each of these pairs, and it adds the Wieferich prime
+q = 3511 with r = 2. Neither program is in the repository, and the
+figures were not rerun here.
+
+**What the failures do not give.** No gap follows at any of these
+pairs, because no INTO-1 chain of length 2 or more is realized at any
+of these q, for either sign. The reason is one divisibility. Let a
+prime p divide q, with p^a the exact power of p in q, and suppose
+that p^(a+1) divides 2^e - c whenever q divides 2^e - c. The last
+step of a chain into 1 is q v_(r-1) + c = 2^e, so p divides v_(r-1).
+The step before it is q v_(r-2) + c = 2^(e') v_(r-1), which then
+reads c == 0 mod p. That is false, since c is +1 or -1. If q divides
+no 2^e - c, there is no chain of any length. The hypotheses hold as
+follows.
+
+- At q = 21 and c = +1, 21 divides 2^e - 1 exactly when 6 divides e,
+  and then 9 divides 2^e - 1. At c = -1, 7 divides no 2^e + 1.
+- At q = 39 and c = +1, 39 divides 2^e - 1 exactly when 12 divides e,
+  and then 9 divides 2^e - 1. At c = -1, 3 divides 2^e + 1 only for
+  odd e and 13 divides it only for e == 6 mod 12, so 39 never does.
+- At q = 55 and c = +1, 55 divides 2^e - 1 exactly when 20 divides e,
+  and then 25 divides 2^e - 1. At c = -1, 5 divides 2^e + 1 only for
+  e == 2 mod 4 and 11 divides it only for e == 5 mod 10, so 55 never
+  does.
+- At q = 57 and c = +1, 57 divides 2^e - 1 exactly when 18 divides e,
+  and then 9 divides 2^e - 1. At c = -1, 57 divides 2^e + 1 exactly
+  when e == 9 mod 18, and then 27 divides 2^e + 1.
+- At a Wieferich prime q, where q^2 divides 2^(q-1) - 1, the order of
+  2 modulo q^2 equals its order modulo q. So q^2 divides 2^e - 1
+  whenever q does. If q divides 2^e + 1, then q^2 divides
+  2^(2e) - 1 = (2^e - 1)(2^e + 1) and q is prime to 2^e - 1, so q^2
+  divides 2^e + 1.
+
+So at each of these pairs the bar is unattained because no chain of
+length r into 1 exists. The minimum of rho over realized chains does
+not exist there, and g(q, r) is not defined. A pair that separates
+the bar from realized chains must fail the power-residue condition
+and also carry a realized INTO-1 chain of length r. The corpus has no
+such pair: part (V) of L185 leaves open which pairs they are. These
+divisibility arguments were derived on this page. No second reader
+has read them.
 
 **What survives.** Any outcome refines the wall picture: universal
 attainment would extend "the blind bar is sharp" beyond q = 3, while

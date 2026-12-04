@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:43Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/evidence
@@ -29,6 +29,7 @@ check -- the record the card's tier 1 cites.
 
 ***
 
-All checks are exact integer/Fraction arithmetic; run
-`python main.py` (full, ~2 s) or `python main.py --quick` (~0.2 s);
+All checks are exact integer/Fraction arithmetic; from the repository root run
+`uv run --no-sync python wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/main.py` (full, ~2 s) or
+`uv run --no-sync python wiki/theory/g1_tower/L379_break_rewrite_dissolved/evidence/main.py --quick` (~0.2 s);
 exit 0 is green. The docstring lists the twelve check groups.

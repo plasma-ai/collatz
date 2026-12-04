@@ -13,8 +13,8 @@ tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
-created: 2026-10-20T03:40:00Z
-updated: 2026-10-20T01:45:08Z
+created: 2026-10-20T01:45:08Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/sign_run_exclusion

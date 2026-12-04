@@ -43,7 +43,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-20T01:15:00Z
-updated: 2026-10-20T12:59:25Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g1_tower/L765_perron_schedule_seed_transcendence
@@ -146,7 +146,7 @@ examined on 2026-10-20, gives the submitted proof the verdict **proof
 defective; statement unresolved**. A separate [independent contract
 grade](evidence/verify/grade.md) passes the review as an adverse examination;
 it supplies no whole-statement acceptance. The reviewer and grader were
-distinct gpt-6-astra surveyors in fresh contexts, separate from authorship.
+distinct, each using gpt-6-astra in a fresh context, separate from authorship.
 The initial statement and proof snapshots, exact source counterexamples,
 keeper closure and [materiality ruling](evidence/verify/isolation.md) are
 retained in the [verification account](evidence/verify/_index.md).

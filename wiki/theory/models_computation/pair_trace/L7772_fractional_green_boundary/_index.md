@@ -22,8 +22,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: ["L6001", "L7501"]
-created: 2026-10-27T18:40:00Z
-updated: 2026-10-27T18:38:12Z
+created: 2026-10-27T18:38:12Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/models_computation/pair_trace/L7772_fractional_green_boundary

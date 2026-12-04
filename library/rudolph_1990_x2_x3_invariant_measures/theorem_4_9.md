@@ -9,7 +9,7 @@ tags: []
 sources:
   - "D. J. Rudolph, ×2 and ×3 invariant measures and entropy, ETDS 10 (1990), 395–406, Theorem 4.9, p. 405."
 created: 2026-09-13T00:00:00Z
-updated: 2026-10-07T19:41:26Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Theorem 4.9 — zero entropy outside the Lebesgue lift
@@ -180,6 +180,12 @@ does not supply. This circle result accepts joint multiplier invariance, not
 that balance relation. It does not establish the consumer's proposed AIR+
 statement, its integer-origin bridge, or its separate nonlocal H1 avoidance
 condition. Those mathematical obligations remain on the consumer page.
+
+A report on that page, not derived there, applies the circle statement to
+limits of circle measures built from the binary digits of the values of a
+confined orbit segment. By the report those limits are invariant under both
+maps. The report also uses the ergodic decomposition for the joint action and
+the affinity of entropy over it, which this page does not state.
 
 ## Reading and proof scope
 

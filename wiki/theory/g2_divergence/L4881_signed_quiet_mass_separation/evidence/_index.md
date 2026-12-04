@@ -5,7 +5,7 @@ desc: "Literal formal bridge and finite ordinary-prefix evidence, its exact doma
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:16:09Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Literal formal bridge and finite ordinary-prefix evidence
@@ -35,3 +35,6 @@ parity, every companion carry, the whole displayed original floor and the
 399,1262,2725-bit original sizes. Their inputs are retained literally;
 no search or cached success output is consumed. These are varying originals,
 not an occurrence theorem for the formal infinite word.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

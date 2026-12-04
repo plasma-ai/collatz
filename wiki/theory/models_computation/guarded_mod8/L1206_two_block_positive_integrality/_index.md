@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-11-29T08:26:14Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality
@@ -45,3 +45,7 @@ or a periodic-code calculation does not settle that requirement.
 fails in its degenerate branch as first stated: a degenerate window need
 not repeat a long factor. Its corrected lemma and its bound for
 nondegenerate windows are open.
+[[research/models_computation/guarded_mod8_termination/controls|The controls page lists cycles of the maps `(3x + D)/2` and `(3x - D)/2` that a proof must respect]],
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|the page on blocks at the pole -5 reports two conditional routes to a bound polynomial in the number of blocks, for runs of length at least 3]].
+Both are reports and exclude no orbit.

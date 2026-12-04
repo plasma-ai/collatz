@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:00:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/adelic/L218_adelic_dichotomy_void/evidence
@@ -23,6 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` (~0.3 s) or `python3 main.py` (~16 s;
+From the repository root, run `uv run --no-sync python wiki/theory/wall/adelic/L218_adelic_dichotomy_void/evidence/main.py --quick` (~0.3 s) or
+`uv run --no-sync python wiki/theory/wall/adelic/L218_adelic_dichotomy_void/evidence/main.py` (~16 s;
 the full K <= 10 census). Exit 0 = green; exact integer/Fraction
 arithmetic throughout, no floats.

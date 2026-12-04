@@ -5,7 +5,7 @@ desc: "Joint rank bounds and signed-shell source certificates, two closed fixed-
 tags: []
 sources: []
 created: 2026-10-27T13:06:13Z
-updated: 2026-10-27T16:03:29Z
+updated: 2026-10-27T18:14:49Z
 ---
 
 # Critical inverse cells and the actual endpoint profile
@@ -189,12 +189,16 @@ source interval. A finite problem and a terminating exact evaluator
 for each fixed \(z\) do not show that every evaluation returns
 exclusion, and do not bound the family of possible \(F_z\).
 
-The next same-frame attempt is a height-parameterized comparison of
-the signed shell curves, common gain/overshoot options and exact
-source residues, seeking a well-founded family closed under the
-proved extension rules. Its first complete fixed-anchor tests are
-the two certificates above. Both arithmetic ends must be preserved;
-the known rational and greedy counterexamples defeat dropping either.
+The [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/closure|first-crossing height-induction attempt]]
+retains common gain at most 12 and a single actual anchor profile.
+Its decreasing-predecessor move leaves the gain class, and native-horizon
+reset loses profile and source-cap control. Carrying the exact horizon
+repairs the profile identity but supplies no well-founded relation or
+source-conditioned payment for the overhang. Three first-crossing anchor
+partitions close, and every fixed-anchor envelope has a convergence-free
+finite constructor. Uniform rejection remains the missing implication.
+Neither the rational controls nor these scoped local failures rule out a
+future symbolic family retaining both arithmetic ends.
 
 Complete original-cell exclusion is P16 in these coordinates.
 P16 is sufficient for convergence through

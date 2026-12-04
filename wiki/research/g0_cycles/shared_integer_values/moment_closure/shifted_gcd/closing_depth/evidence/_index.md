@@ -5,7 +5,7 @@ desc: "Large primitive rational controls, a complete logarithm certificate, and 
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T05:49:39Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for cyclic depth and complete-return tests
@@ -70,3 +70,5 @@ and [[theory/g0_cycles/shifted_gcd/L10106_two_sided_length_floor/_index|L10106 s
 [[theory/g0_cycles/shifted_gcd/L10108_zero_shadow_root_reduction/_index|L10108 uses the complete cylinder partition and the held coalescence theorem]].
 The program does not prove the global shifted-gcd bound, arbitrary mixed
 closing, or exclusion of the consumer components beyond first repeats.
+
+`assets/README.md` describes the files in `assets/`.

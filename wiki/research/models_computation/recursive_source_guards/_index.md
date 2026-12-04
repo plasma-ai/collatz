@@ -4,7 +4,7 @@ desc: "Parameterized literal merger certificates, finite-cap mass transport and 
 tags: []
 sources: []
 created: 2026-10-26T19:36:00Z
-updated: 2026-10-28T04:57:54Z
+updated: 2026-10-28T15:45:36Z
 ---
 
 # research/models_computation/recursive_source_guards
@@ -56,6 +56,8 @@ updated: 2026-10-28T04:57:54Z
 [[research/models_computation/recursive_source_guards/_terminal_switch|_terminal_switch]]: A terminal companion exposes an unpaid ternary-power source, allowing a strictly smaller-rank companion and an early merger on an exact exponent guard.
 
 [[research/models_computation/recursive_source_guards/_uniform_palettes|_uniform_palettes]]: An exact obstruction for one uniform palette, and a variable companion prelude that escapes its completeness premise.
+
+[[research/models_computation/recursive_source_guards/changing_centers/_index|changing_centers/]]: Conditional original-rank coverage by rational shadows or a finite relative donor bank; exact guarded payments and the remaining pointwise and binary-block gaps.
 
 [[research/models_computation/recursive_source_guards/evidence/_index|evidence/]]: Exact cut decisions, closed relative graphs, recursive merger families, fractional guard failure and native controls.
 

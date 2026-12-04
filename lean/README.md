@@ -450,17 +450,17 @@ CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's
 standing prose and `docs/lean_wall_layout.md` name the folder.
 `SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary kernel-proved
 content for the open claim L527 — no `claim`, as its header says — and is
-imported by L315's `Proof.lean` and L601's `Minimal.lean`; as everywhere, the
-presence of `claim`, not a file name, warrants `proved`. Shared vocabulary lives
-in plain `namespace Collatz` with mathlib naming conventions: `Collatz/Core/`
-corpus-wide (frozen; extending it is a corpus-level decision), area
-`Common.lean` when a third claim in the area needs it, and area-level interface
-modules in plain `namespace Collatz` that connect landed fragments to the filed
-vocabulary without adding a claim surface — in `G2Divergence/`,
-`OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence` and
-`L581OrbitInstance` serve the L393 and L581 fragments, the L325 package and the
-L683 triple, and each module's header states what it bridges and what it does
-not prove.
+imported by L315's `Proof.lean`, L577's `Proof.lean`, L601's `Minimal.lean`,
+L607's `Restatement.lean` and L686's `Proof.lean`; as everywhere, the presence
+of `claim`, not a file name, warrants `proved`. Shared vocabulary lives in plain
+`namespace Collatz` with mathlib naming conventions: `Collatz/Core/` corpus-wide
+(frozen; extending it is a corpus-level decision), area `Common.lean` when a
+third claim in the area needs it, and area-level interface modules in plain
+`namespace Collatz` that connect landed fragments to the filed vocabulary
+without adding a claim surface — in `G2Divergence/`, `OddPointExtraction`,
+`OddPointFullOrbit`, `OrbitDivergence` and `L581OrbitInstance` serve the L393
+and L581 fragments, the L325 package and the L683 triple, and each module's
+header states what it bridges and what it does not prove.
 
 A `Fidelity.lean` may include conditional checks whose hypotheses name a
 correspondence the pins do not prove. Such a theorem establishes only its stated
@@ -602,21 +602,22 @@ replay takes longer at fewer threads, while a fresh full build takes longer as
 well.
 
 The kernel replay is not incremental: every run but a partial one replays every
-built module, each from a fresh import of its dependencies. On the corpus's
-roughly 1,200 modules it takes about 25 minutes at `LEAN_NUM_THREADS=4` and
-about 12 at 12, and at four threads it needs about 15 GiB (a measured peak
-footprint of 15.08 GiB). Its resident size reads far higher, about 41 GiB,
-because that figure counts the shared mappings of the Mathlib binaries once for
-every worker thread.
+built module, each from a fresh import of its dependencies. The corpus holds
+roughly 1,600 modules, and the times and memory figures in the rest of this
+section were measured on about 1,200. On those the replay takes about 25 minutes
+at `LEAN_NUM_THREADS=4` and about 12 at 12, and at four threads it needs about
+15 GiB (a measured peak footprint of 15.08 GiB). Its resident size reads far
+higher, about 41 GiB, because that figure counts the shared mappings of the
+Mathlib binaries once for every worker thread.
 
 A partial replay ("Before the build") takes about a minute and a half for a few
 changed modules. At four threads one module replays in 67 seconds at 4.8 GiB and
 three in 86 seconds at 13.7 GiB; loading the library's built files takes about a
 minute of that, however few the modules.
 
-The source pass is not incremental either: every run reads every source. On the
-corpus's roughly 1,200 files, which reach 320 different sets of modules, it
-takes about 3 minutes at `LEAN_NUM_THREADS=4` and about 2.5 at 8.
+The source pass is not incremental either: every run reads every source. On
+about 1,200 files, which reach 320 different sets of modules, it takes about 3
+minutes at `LEAN_NUM_THREADS=4` and about 2.5 at 8.
 
 ## Deriving the list of refused forms
 

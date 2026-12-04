@@ -1,16 +1,18 @@
 ---
 name: research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height
 title: "Exact source-height induction"
-desc: "Exact mixed-base source cells, signed-shell envelopes and two complete fixed-anchor exclusions, with the all-anchor P16 induction still open."
+desc: "Exact mixed-base source cells, finite first-crossing anchor constructions and scoped exclusions, with uniform original-source closure still open."
 tags: []
 sources: []
 created: 2026-10-27T09:49:39Z
-updated: 2026-10-27T16:03:29Z
+updated: 2026-10-27T18:14:49Z
 ---
 
 # Exact source-height induction
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/_index|..]]
+
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/closure|closure]]: A first-crossing normal form, finite profile construction, exact failed height and residue transfers, and the remaining original-source exclusion problem.
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/coarse|coarse]]: Infinite matched-prefix certificates, the refuted c=16 guard supplier, and the explicit logarithmic stopping consequence of a c=32 replacement.
 
@@ -18,7 +20,7 @@ updated: 2026-10-27T16:03:29Z
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/deep|deep]]: Exact larger-exit and delayed-record examples, limits of free rational completions, and the surviving integer profile question.
 
-[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/_index|evidence/]]: Twenty deterministic groups replay exact source cells, joint bounds, signed-shell envelopes, two complete anchor partitions, rational counterexamples and native controls.
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/evidence/_index|evidence/]]: Twenty-six deterministic groups replay exact source cells, finite profiles, first crossings, complete anchor partitions and controls; a separate full census checks the finite anchor floor.
 
 [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/transport|transport]]: First-mismatch and signed-carry identities, counterexamples to simple height and record budgets, and the remaining two-horizon transport input.
 
@@ -63,6 +65,18 @@ complete failing source cells is open.
    [[theory/models_computation/annular_gluing/L5011_shifted_window_descent_sixteen/_index|held finite rank-jump consumer]]
    then gives convergence by strictly decreasing positive integer ranks.
    No additional infinite-climb assertion is needed.
+
+The [[theory/models_computation/annular_gluing/L5737_first_crossing_anchor/_index|earliest gain-four crossing]]
+sharpens the anchor class to gain 4 through 12 and shares one actual profile
+across all pre-anchor failed comparisons. Its
+[[theory/models_computation/annular_gluing/L5736_finite_anchor_profile/_index|finite construction]]
+requires no convergence premise. The
+[[theory/models_computation/annular_gluing/L5738_three_crossing_exclusions/_index|three complete crossing-anchor partitions]]
+and [[theory/models_computation/annular_gluing/L5739_finite_anchor_floor/_index|maximizing-anchor floor at 2^29]]
+are conditional finite exclusions. The
+[[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/closure|closure analysis]]
+records the failed decreasing-height comparison, its carried-horizon repair,
+and the exact remaining source-conditioned input.
 
 With every original constraint retained, complete source-cell exclusion
 is P16 in these coordinates. P16 is sufficient for Collatz; no converse

@@ -1,0 +1,729 @@
+{
+  "mixed": [
+    {
+      "name": "source15601",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_ascending",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_descending",
+      "minimum": 9206,
+      "selected": [
+        {
+          "mass": "191765470",
+          "mass_bits": 28,
+          "height": "95560257",
+          "height_bits": 27,
+          "support": 5,
+          "forward": 3,
+          "backward": 16,
+          "exponent": 3,
+          "coefficients": {
+            "9209": "3",
+            "9190": "-322486",
+            "9206": "32175886",
+            "0": "95560257",
+            "1": "-63706838"
+          },
+          "r": "602654095",
+          "modulus": "688747536",
+          "kind": "upper"
+        },
+        {
+          "mass": "4681852",
+          "mass_bits": 23,
+          "height": "2256978",
+          "height_bits": 22,
+          "support": 5,
+          "forward": 14,
+          "backward": 10,
+          "exponent": 14,
+          "coefficients": {
+            "9220": "2849",
+            "9196": "4567",
+            "9206": "-912806",
+            "0": "2256978",
+            "1": "-1504652"
+          },
+          "r": "1040089087",
+          "modulus": "1934917632",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_swap2",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_swap3",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_swap4",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source15601_swap5",
+      "minimum": 160,
+      "selected": [
+        {
+          "mass": "91853160988",
+          "mass_bits": 37,
+          "height": "69702847264",
+          "height_bits": 37,
+          "support": 4,
+          "forward": 4,
+          "backward": 15,
+          "exponent": 5,
+          "coefficients": {
+            "164": "-13",
+            "145": "3808909",
+            "160": "-69702847264",
+            "161": "22146504802"
+          },
+          "r": "878794223",
+          "modulus": "918330048",
+          "kind": "upper"
+        },
+        {
+          "mass": "1778406",
+          "mass_bits": 21,
+          "height": "1376267",
+          "height_bits": 21,
+          "support": 4,
+          "forward": 11,
+          "backward": 11,
+          "exponent": 13,
+          "coefficients": {
+            "171": "1065",
+            "149": "994",
+            "160": "-1376267",
+            "161": "400080"
+          },
+          "r": "1196241647",
+          "modulus": "2902376448",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_ascending",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_descending",
+      "minimum": 97025,
+      "selected": [
+        {
+          "mass": "440980556130734",
+          "mass_bits": 49,
+          "height": "220434940797450",
+          "height_bits": 48,
+          "support": 5,
+          "forward": 1,
+          "backward": 25,
+          "exponent": 1,
+          "coefficients": {
+            "97026": "1",
+            "97000": "55337267915",
+            "97025": "-73533650867068",
+            "2": "-220434940797450",
+            "3": "146956627198300"
+          },
+          "r": "1694577218887",
+          "modulus": "3389154437772",
+          "kind": "upper"
+        },
+        {
+          "mass": "420401376",
+          "mass_bits": 29,
+          "height": "209512671",
+          "height_bits": 28,
+          "support": 5,
+          "forward": 18,
+          "backward": 14,
+          "exponent": 18,
+          "coefficients": {
+            "97043": "385",
+            "97011": "-1256621",
+            "97025": "69956585",
+            "2": "209512671",
+            "3": "-139675114"
+          },
+          "r": "1570258288639",
+          "modulus": "2507653251072",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_swap2",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_swap3",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_swap4",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    },
+    {
+      "name": "source190537_swap5",
+      "minimum": 2,
+      "selected": [
+        {
+          "mass": "403326282316",
+          "mass_bits": 39,
+          "height": "250949864934",
+          "height_bits": 38,
+          "support": 4,
+          "forward": 4,
+          "backward": 21,
+          "exponent": 6,
+          "coefficients": {
+            "6": "11",
+            "190518": "-4415654447",
+            "2": "250949864934",
+            "3": "-147960762924"
+          },
+          "r": "1230000489415",
+          "modulus": "1338925209984",
+          "kind": "upper"
+        },
+        {
+          "mass": "19511850",
+          "mass_bits": 25,
+          "height": "11239860",
+          "height_bits": 24,
+          "support": 4,
+          "forward": 15,
+          "backward": 13,
+          "exponent": 22,
+          "coefficients": {
+            "17": "293329",
+            "190526": "-243515",
+            "2": "11239860",
+            "3": "-7735146"
+          },
+          "r": "10677167803207",
+          "modulus": "13374150672384",
+          "kind": "upper"
+        }
+      ]
+    }
+  ],
+  "repeats": [
+    {
+      "name": "source15601",
+      "candidates": 6915,
+      "strict_candidates": 0,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537",
+      "candidates": 171490,
+      "strict_candidates": 22,
+      "zero_fibre": 0,
+      "certificate": {
+        "start": 2,
+        "period": 4,
+        "repeats": 5,
+        "block": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "coefficients": {
+          "2": "76689249431",
+          "22": "2983615617",
+          "3": "-57585338104"
+        },
+        "mass": "137258203152",
+        "height": "76689249431",
+        "support": 3
+      }
+    },
+    {
+      "name": "source15601_ascending",
+      "candidates": 104397,
+      "strict_candidates": 65618,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source15601_descending",
+      "candidates": 104380,
+      "strict_candidates": 65671,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source15601_swap2",
+      "candidates": 6916,
+      "strict_candidates": 0,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source15601_swap3",
+      "candidates": 6915,
+      "strict_candidates": 0,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source15601_swap4",
+      "candidates": 6921,
+      "strict_candidates": 0,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source15601_swap5",
+      "candidates": 6917,
+      "strict_candidates": 0,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_ascending",
+      "candidates": 1491476,
+      "strict_candidates": 940359,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_descending",
+      "candidates": 1491472,
+      "strict_candidates": 940542,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_swap2",
+      "candidates": 171476,
+      "strict_candidates": 22,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_swap3",
+      "candidates": 171473,
+      "strict_candidates": 22,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_swap4",
+      "candidates": 171480,
+      "strict_candidates": 22,
+      "zero_fibre": 0
+    },
+    {
+      "name": "source190537_swap5",
+      "candidates": 171473,
+      "strict_candidates": 22,
+      "zero_fibre": 0
+    }
+  ]
+}

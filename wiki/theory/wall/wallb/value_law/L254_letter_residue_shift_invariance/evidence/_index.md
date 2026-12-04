@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:53:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (add `--quick` for the reduced battery
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/value_law/L254_letter_residue_shift_invariance/evidence/main.py` (add `--quick` for the reduced battery
 fence E <= 12, anchors 1 and 5, r <= 3; the pinned fence-wide
 strip/tail, agreement, width, collapse, and periodicity checks
 are full-mode only). Exit 0 = green; exact integer arithmetic

@@ -5,7 +5,7 @@ desc: Re-runnable exact checks for primitive center transport, whole-word signs,
 tags: []
 sources: []
 created: 2026-10-27T23:40:00Z
-updated: 2026-10-27T23:43:51Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Original-center transport evidence
@@ -67,3 +67,5 @@ Finite exits and finite forward floors do not certify a divergent H2
 minimum. Late input-word probes are not assertions of output bursts.
 All-round implications are proved on the claim pages, with their exact
 remaining scope stated there.
+
+`util/README.md` describes the files in `util/`.

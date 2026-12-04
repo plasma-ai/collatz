@@ -10,7 +10,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-11-25T12:29:11Z
-updated: 2026-11-25T12:29:11Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Bondareva–Luchin–Salikhov (2018): Symmetrized polynomials in a problem of estimating of the irrationality measure of number ln 3
@@ -85,6 +85,15 @@ L_1 = 2h_1 + 3h_2, L_2 = h_1 + 2h_2. That display on p. 23 is missing the
 minus sign of the exponent, which Theorem 1 and Lemma 5 carry. The quotient
 of the six-place values printed for λ and τ is 4.1161998..., and the page
 gives no further digits.
+
+**A gap between Lemma 5 and Theorem 1.** From one reading; not checked a
+second time. Lemma 5 measures the height over (L_1, L_2), and Theorem 1
+measures it over (h_1, h_2). With L_1 = 2h_1 + 3h_2 and L_2 = h_1 + 2h_2 the
+two heights can differ by a factor of up to 5. Lemma 5 concludes with ≥, and
+Theorem 1 states >. Page 23 discusses neither point, and the reading did not
+check the proof. A strict inequality λ/τ < μ would give both, with a larger
+H_0, since Lemma 5 could then be used at an exponent between λ/τ and μ; the
+printed six-place values do not decide whether it holds.
 
 No page prints a value of H_0 or calls it effectively computable. All eleven
 page images were read for this, and a search of the PDF's text layer agrees:

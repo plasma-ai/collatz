@@ -4,7 +4,7 @@ desc: "Exact failures of age, scalar, and refund closures, including donor repay
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:25:34Z
+updated: 2026-10-28T05:10:30Z
 ---
 
 # research/spine_potential/reachable_pair_potential/failed_closures
@@ -18,6 +18,38 @@ An obstruction below excludes only the stated construction, not this target.
 
 | Link attempted | Exact failure or missing input | Standing and surviving repair |
 | --- | --- | --- |
+| Green minimality makes history allocation useless | The resulting defect differs from the original birth reward | Invalid inference; L9198 reconstructs at fixed defect, and a diagonal auxiliary operator separates the two rewards |
+| Pointwise finite strict Green account has finite original cost | Cost is exactly sum_n H_(p,n) | Open by L9199; neither Haar contraction nor per-source finiteness bounds this sum |
+| Rate-free decay is the same pending estimate as time summability | Summability implies decay; the converse for the actual map is unproved | Retain actual W0 separately; an auxiliary diagonal array disproves the generic inference |
+| Double minimality adds an independent condition after exhaustion | Full positive inverse guards make the two conditions equivalent | False interpretation by L9200; retain an estimate involving full future prefixes |
+| Integer cap slack decreases | Source 3, cap 4 has D_0,D_1,D_2=1,2,4 | False on actual states; normalized descent has a vanishing mesh |
+| Completion window has uniformly few residue points | Actual all-odd prefixes have occupancy floor((3^k+2^k)/2^(k+1)) | False for the partial congruence by L9200; the full prefix still fixes one actual point |
+| Normalized cap slack is an integer minus-map orbit | Source 3, cap 4 has d_1=1,d_2=1/8 | False; the full denominator grows as 2^(A_n-v2(Lambda)) |
+| Stopped occupation dominates full lifetime pointwise | At source 1 it is zero while T_2(1)=16/7 | False; compare finiteness after separately paying the cycle tail |
+| Whole-run recharge comparison applies to every truncated prefix | At y=3,N=1 the bank is 9/20 but (9/2)O_N=81/200; no universal prefix constant works | False; L9193 adds terminal fuel (9/4)w_NF_N |
+| Remaining full-cylinder uncertainty pays recharge | Convergent inverse chains into 11 have uncertainty and entropy tending to zero, with positive original-price recharge | False at every fixed coefficient by L9194; retained history credit is outside this class |
+| Past information at price 9/2 pays the bank | Source 27,N=40 has normalized bank above 60, proposed budget below 103/2 | False at this coefficient; L9194 does not exclude arbitrary source pricing |
+| Target equivalence prohibits a nonlinear account | An equivalence gives a construction problem, not a no-go theorem | Invalid inference; the explicit L9195 adjoint supplier remains open |
+| Any fixed positive mixture of full-run horizons pays | Common endpoint 2*9^r-5 receives guarded paths whose debt exceeds the total birth reward | False by L9196; source/history allocations are outside this class |
+| Summing both growing words makes the first descending block pay | Source 27 to 91 has squared clock above ten; an exact family has unbounded liability | False by L9196; variable accumulated payment is still needed |
+| Power-dependent source waiting repairs the account | Finite cost holds, but sources 255 and 27 cover all p,s>=0 with s-p<1 and force negative surplus | False for the displayed family by L9197; other source functions and histories remain open |
+| The rate-free excursion requires bounded normalized G | W0 is Z_p^k G_k->0; Wexp is the additional fixed-rate assertion | False identification; retain the actual reachable W0 supplier |
+| Source freezing prohibits direct aggregate decay | Summably dominated arrays can have directly computable aggregate decay | Unsupported method prohibition; L9188 keeps both aggregate and source-conditioned suppliers |
+| Every exponential rate excludes all nontrivial cycles | A general rate only gives a finite upper bound on cycle minima | L9191 gives the exact bound; the specific matched-power rate does imply the whole conjecture |
+| Removing known atoms restores remainder contraction | The actual remainder after removing odd sources through 63 has Q_1/Q_0>Z_* | False by L9191; a cumulative reachable-law estimate remains open |
+| Single-branch resonances occur as extra rare events | Every change of adjacent valuations forces the resonance | False sparsity premise; L9189 compares the bank with weighted occupation |
+| Determinant-only incremental credit pays growth | The actual U V^r family has fixed initial fuel and determinant, vanishing reciprocal charge and unbounded relative growth | False at the uniform incremental scope of L9190; source-dependent credit is not excluded |
+| Adding 3-adic fuel repairs a linear cofactor escrow | Actual 1-to-2 and 2-to-1 switches force alpha<=gamma<=beta while repeated 1 needs alpha>beta log2(3) | False by L9190; nonlinear complete-history pricing remains outside the class |
+| The next full contracting run pays a large growing-run recharge | The guarded word (2,1^(h-1),2), h=8m+3, has unbounded final/source ratio | False by L9190; later stopping needs its own fixed-source proof |
+| Bounded real center shifts pay the whole recharge bank | L9192 leaves log2(3) times weighted odd occupation minus a terminal cofactor term | Unproved; the real correction is bounded, sustained cofactor creation is not |
+| Squared clocks use Tao's Geom(2) law | The correct branch law is 3/4^a; its entropy defect forces nonvanishing adjacent-digit oscillation | False identification by L9184; retain the positive weighted kernel |
+| A fixed-root offset retains its unconditional law | B/Q=e modulo every available 3-power | False by L9187; the absolute source-conditioned mass remains open |
+| Temper only the clock exponent | The omitted c^(2-p) is unbounded on actual all-odd words | False comparison; L9186 matches clock and endpoint powers and dominates the original trace |
+| A global residue norm bounds the positive trace by a decaying quantity | The negative fixed source forces the proposed norm bound to grow at least (3/2)^(pk) | False supplier; keep the positive physical lift |
+| Positive cumulative mass is bounded by the uniform law | At b=5/2,k=3,x<=17 the exact excess is 337616967/141285074203 | False by L9186; weighted cumulative excursions remain open |
+| The scalar positive-kernel sublevel set is invariant | A two-atom periodic law at q=2187 supported on 101 and 4373 leaves the sublevel set | False for arbitrary laws; that auxiliary law is not asserted reachable |
+| Fixed-word height bounds pay changes of word | E sends 2^(h+2)-7 to 3*2^h-5 while W fuel rises from 1 to h | False height-gain inference; L9183 retains the exact resonant-switch equation |
+| One left source and time determine a singleton pair | Sources 19,56,18 all reach 26 at time six with different full histories | False by L9183; retain both original labels and coordinates |
 | Strict positive trace loss implies vanishing | The affine ray \(U(x)=2x+1\) has positive loss and surviving mass \(\zeta(2)-1\) | False; a coercive paid observable is still needed |
 | Unaged first-hit potential closes the trace | Its coercivity is equivalent to L529 | Open; source-dependent ages move the missing step to an exact demand |
 | Unit-factor Green sampling by the conditional mean | The actual record pair 27/82 gives \(\Gamma_{\rm record}(4616)>2367>2277>J_8(4616)\) | False by L7802; a different constant or qualitative tail estimate is not refuted |
@@ -28,6 +60,39 @@ An obstruction below excludes only the stated construction, not this target.
 | A finite raw demand budget pays the potential | The map \(f\mapsto f^{-1/4}\) amplifies defects by \(f^{-5/4}\) | Unproved; the same raw budget exists on the growing affine control |
 | Free forward/backward CRT windows become fixed-source independence | The full original-source conductor satisfies \(3^{O_M}/x_M=2^M/L_M\to\infty\) on a divergent orbit | Invalid passage; an estimate on the actual moving integer interval is still needed |
 | Pair-energy growth alone excludes escape | No uniform upper bound for \(\Pi_M\), and no supplier for a divergent accumulated phase-zero gain | Open at both inputs; the exact identity alone does not supply either |
+| A paid lower bound belongs to each original summand | The feasible cut has \(q_{27,395}=q_{31,395}=0\) although both sources cross 395 to 593 | False on finite prefixes; the L6000/L7828 lower bound is on the whole observable, not each paid label |
+| A zero price at any future active point kills an earlier price | At boundary 512, \(p_{188}=d_{47}/16>0\) while \(p_{47}=U_{47}=0\) | False by L7837; retain the reduced cost and exact history-guard corrections |
+| An original birth has the inherited-stock column | Separate pure-dyadic birth tails lie outside the physical stock census | False without L7838's explicit correction \(\Delta_y\) |
+| Complementarity makes all original birth coefficients nonnegative | Local complete supplier inequalities force \(B_{37748480}<0\) at boundary 37748480 | False by L7839; signed regrouping remains possible but unbounded here |
+| Uniform original-source tails give vanishing | L7838 bounds the absolute tail but does not control any fixed low label as the boundary grows | Open; a fixed-label estimate or another upper bound for the complete signed boundary is needed |
+| The averaged inverse-power window contracts a return tree | Actual nine-parent columns exceed 6.84 and 7.31 for every exponent in [1,2] | False by L7840; full source-history weights remain outside this class |
+| Every high-climbing return loses a fixed positive fraction | The family \(N=(4(2^k-1)-1)/3\) returns and then climbs, with multiplier tending to one | False for \(1<A<\log_2 3\); no exclusion at \(A=2\) or for a fixed source |
+| Descending powers with prefix exponent sums give the Syracuse offset | Exact mod-nine laws differ by half-L1 distance \(472/1323\) | False object identification; use L7841's affine-composition recursion |
+| A fixed unrestricted Fourier block contracts uniformly | Constant functions at frequencies \(2^M\) have block norms approaching one | False by L7841; the particular correlated Fourier sequence is not refuted |
+| Marginal offset decay decides a stopped high excursion | Sources 3 and 13 share the offset modulo three but have slopes 3/2 and 3/8 | Missing stopped joint law, actual source-conductor comparison and conditional error bound |
+| L83(b)'s bad-set floor bounds a chosen merger basin | Its stated conclusion concerns the whole bad set | Unsupported inference; use the direct single-target Theorem 6.1 with L7842's fixed anchor |
+| A specified finite paid source group survives exactly when one of its orbits diverges | Aggregate floors cannot be assigned to chosen labels | Unproved here; sufficiently large prefix cohorts retain the aggregate floor, not arbitrary groups |
+| Unit contraction of late image energy | At N=1024, late second moment 245013 exceeds active image energy 2015 | False; L7843 retains actual future incidence in R G_2 |
+| The renewed image is a smaller interval | T^k(2^k-1)=3^k-1 | False; retain all image values and original multiplicities |
+| A logarithmic depth bound to a fixed anchor pays its top-window endpoint | The common suffix is omitted; 41 takes 43 steps to 3077 before exiting [1,4096] | False omission; a suitable bound for the entire passage remains open |
+| A scalar first-exit supersolution C_N*x^beta pays both parents | The escaping branch 82,27 -> 41 requires 1>=2^beta+(27/41)^beta | False for every real beta; use actual nonlocal component states |
+| A constant C/N^s pays every root-potential insertion | The family n=2(4*3^h-1) has unary charge at least 2h+5 | False by L7846; the full growing charge bank remains unrefuted |
+| Monotone connectivity and unique pair births imply a subquadratic bank | V(x)=x+1 has Q_n=2n-1 | False generic closure; use the three-map coupling 4u-3v=1 and complete interval guards |
+
+The [[research/spine_potential/reachable_pair_potential/birth_boundary|signed original-birth account]]
+gives the exact repairs and surviving fixed-source gap. The
+[[research/spine_potential/reachable_pair_potential/return_boundary|return-tree and Fourier account]]
+keeps its thickness and stopped-law gaps explicit. Neither collection of
+failures is a no-go theorem for all nonlocal arithmetic potentials.
+
+The [[research/spine_potential/reachable_pair_potential/boundary_counts/_index|counting repair]]
+proves the early horizon bound but leaves uniform late incidence and
+summability of the actual first-exit merger charges open.
+
+The [[research/spine_potential/reachable_pair_potential/source_banks/_index|source-bank account gives the complete recharge and cofactor balances]].
+Its single-branch resonance is automatic at every valuation switch, so
+the open payment concerns charge sizes and their original-source weights.
+The local two-logarithm coefficient height cannot be treated as fixed.
 
 The first-descent stopping boundary has a further unpaid term: a divergent
 orbit's global minimum never stops below its starting value. Its renewal
@@ -192,3 +257,57 @@ The signed-map cycles, affine growing ray, complete singleton guards and
 19/56 overlap remain controls. No finite five-map growth test is a
 claim of divergence. No finite mechanical-word test is an irrationality
 or structured-class exclusion theorem.
+
+## Coupled source allocations and the paid escape boundary
+
+The complete argument is in
+[[research/spine_potential/reachable_pair_potential/paid_escape|paid escape]],
+with exact claims L7825-L7830. The following failures concern specific
+closures, not the target or every nonlocal potential.
+
+| Proposed step | Exact missing input and standing | Repair retained |
+| --- | --- | --- |
+| Ancestor pinning excludes every coupled supplier | Unsupported: target equivalence is not a construction barrier; endpoint and birth-one hypotheses cannot be removed. | L7825 keeps only the proved inequalities; L7826 constructs actual coupled payments. |
+| Record-basin rank is the least monotone function below identity | False: the constant function one is smaller; the rank is the greatest such function. | Use its exact order characterization, without inferring an explicit properness bound. |
+| Fixed power times a finite residue/lookahead profile gives a decreasing rank | False on the convergent all-odd-to-power-of-two family in paid escape. | Retain original-source or physical-history dependence outside that declared class. |
+| Increasing the active boundary decreases every proportional discount | False at record 59: zero at boundary 128, greater than 1/10 at boundary 8192. | Optimize source variables jointly; only the tail-completed optimal value is proved monotone. |
+| Nonfree donor refunds give permanent drift | False accounting: source 1053 returns through its previous maximum 1580 at 1619. | L7827 groups liabilities by original label and earlier maximum. |
+| Repeated nonrecord input slack avoids that repayment | False accounting: its charges telescope to the same marked repayment. | Group all charges of each label before applying its single inverse-square tail bound. |
+| Exact aggregation holds on every unknown cyclic component | Not proved: prior endpoint visits can break first-hit concatenation. | Keep original source columns there; L7829 has explicit noncyclic scope. |
+| Complete escape E_N decreases without a source tail | False: exact optima give E_2048 greater than E_512. | L7828 proves monotonicity of D_N=E_N+sum_(y>N)y^(-2). |
+| A physical boundary equal to the original-source cutoff always suffices | False at Y=N=4096 by paid pinning from 27 to 4616. | Permit adaptive N; the unaged cut already succeeds at Y=4096,N=8192. |
+| Positive births, strict loss, a causal forest and nonnegative dual prices force decay | False on the growing affine ray, where every CUT with Y at least 180 fails. | Retain the actual 3x+1 physical coefficients and seek a new arithmetic boundary estimate. |
+| A finite optimal paid cut proves original-source termination | False inference: at Y=32,N=512, two sources cross while their auxiliary charge is zero. | Use arbitrarily small cuts and the common fixed-source Bellman lower bound. |
+
+The remaining open step is exactly L7830: the tail-completed paid optimum
+must tend to zero. Finite feasibility, exact optimality and causal
+repayment have proofs at their stated scopes. No estimate uniform in the
+original cohort or physical boundary is established. The source-prefix
+dual and explicit causal optimum are first-tested tools for that next
+arithmetic estimate; no change of frame or excursion-rate assumption is
+needed to state it.
+
+
+## Full returns and changing-word budgets
+
+The [[research/spine_potential/reachable_pair_potential/boundary_counts/returns/_index|complete return construction]] keeps the surviving
+source boundary explicit. The [[research/spine_potential/reachable_pair_potential/boundary_counts/consumer_scope|scope account]]
+separates valid conditional height consequences from unsupported universal
+prohibitions.
+
+| Proposed link | Exact failure or missing input | Repair or remaining scope |
+| --- | --- | --- |
+| Every finite-level consumer imposes a polynomial excursion rate | False structurally: L7849 gives a qualitative finite-cut criterion, and its auxiliary map has superpolynomial finite maxima | No prescribed modulus; no Collatz-specific upper estimate follows |
+| Equal basin lower bounds imply indistinguishable exact states | Unsupported: labels, full guards, affine pairs and futures can differ | Keep exact source-conditioned states |
+| A source-weighted finite pair bank implies absorption | False on U(n)=2n+1 although total pair activation is at most zeta(2)^2 | Pay the surviving fixed component, not just its birth |
+| First reentry kills its charge | False: 27 returns to 31 at N=32 with trace 81/61504 and exits again | L7847 composes every certified return |
+| A finite return envelope pays the last-record cut at the same peak | Missing ordering of the unresolved root and the charged record | L7847 uses M=ceil((3P+1)/2) above the certified peak P |
+| A uniform number of maximal runs certifies all returns | False on the convergent family p=8^r*b-5, 9^r*b=2^h+5 | Variable source-dependent certificates remain possible |
+| Each maximal-run return loses a uniform fraction | False on that family, whose relative loss is less than 10/p | Finite loss must be coupled to a coercive source budget |
+| Every E-boundary return decreases height | False on E W^3: 36857->39361 | The guarded s<=2 descent class remains valid |
+| Bounded contraction pays bounded valuation recharge | False: E raises v2(p+1)+v2(p+5) from 2 to h+2 | Charge changes of word using original-label affine numerators |
+| Fixed-word divisibility excludes arbitrary mixed infinite words | Unknown cumulative budget when the word changes | Retain 139*(A*n+B)+5069*Q and exact merger intervals |
+| A marginal FFT diagnostic proves or excludes stopped joint-law control | Uncertified marginal numerical law and missing source/slope/offset correlation | L7841 retains only its declared obstruction; the joint bridge stays open |
+
+These failures do not refute L529, the full bank, the actual late-incidence
+bound, or every nonlocal reachable-interval potential.

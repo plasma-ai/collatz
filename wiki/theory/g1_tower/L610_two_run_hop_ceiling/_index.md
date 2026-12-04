@@ -307,7 +307,7 @@ status: proved
 tier: 1
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -453,7 +453,12 @@ fixpoint", though L595's crossover is linear against the first power of the
 log and L610's against its square; and §6's marginal content against L580
 and L579 is, read together, effectivity plus a gap-free form. A fix would
 edit the statement field and so make a new frozen subject; the grade
-requires none. The report also files six evidence-side findings, E1 to E6.
+requires none. A fifth point waits for the same reason: the statement's last
+sentence names a prior-art check that was pending when it was written and the
+party that was to make it, which the acceptance does not decide (above). The
+next review of this claim drops that clause from the statement and from the
+two lines of `evidence/main.py` that repeat it. The report also files six
+evidence-side findings, E1 to E6.
 The grade confirms them, with one correction to E5: the eight `probe_*`
 certificates of `resolve_recheck.py` can fail and are legs outside L610's
 scope, not decoration. No sentence of the statement rests on these
@@ -648,6 +653,17 @@ calibration `7.5*10^13 * ln M`. This page makes no claim of priority.
 - [ ] The remaining non-binding repair of the 2026-10-07 grade's section 9,
   item 5: correct the docstring run time of that record's
   `independent_leg.py` to about four minutes.
+- [ ] `evidence/resolve_recheck.py` guards its logarithm brackets and its
+  `sqrt 3` bracket with four bare `assert` statements, which `python -O`
+  removes. Explicit checks that fail the run would close this. The change
+  touches a reviewed program and is disclosed in Standing when made.
+- [ ] Two legs of `evidence/main.py` compare on the wrong side of an
+  enclosure. The seed-dominance check compares the crossover with the upper
+  enclosure of the displayed seed Psi_0, so both sides are upper bounds. The
+  (C.2) constant-branch leg compares with `10 - DELTA_LO`, the upper enclosure
+  of 10 - delta, as the evidence page says. A lower enclosure on that side of
+  each comparison would close this. The change touches a reviewed program and
+  is disclosed in Standing when made.
 - [ ] Position on L427's `bounded_type_hop_ceiling` route once the
   sharpened route text lands.
 - [ ] The open half: WHEN low landings occur. Nothing here touches it.

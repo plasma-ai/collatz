@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Krasikov–Lagarias (2003): Bounds for the 3x+1 Problem using Difference Inequalities
@@ -122,7 +122,9 @@ construction nor a broader residue-class bridge is verified here.
 [[../wiki/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] use Table 2's
 gamma digits as consistency data, not proof dependencies. The canonical
 table page identifies the printed numbers without promoting numerical
-agreement to an exact supremum identity. The
+agreement to an exact supremum identity.
+[[../wiki/theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52 compares the step from a feasible class vector to exponential growth in its proof with Theorem 2.2, and its float estimate of the k = 2 supremum with Table 2's gamma_2]];
+both are comparisons, not proof dependencies. The
 [[../wiki/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index|exact-LP certification door]]
 retains the open obligation to supply exact feasible-point support for
 an effective floor. No such certificate or LP solve accompanies this

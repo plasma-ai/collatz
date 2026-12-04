@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-27T21:54:49Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Bugeaud–Corvaja–Zannier (2003): An upper bound for the G.C.D. of a^n - 1 and b^n - 1
@@ -61,6 +61,12 @@ issue in display (1) on page two was checked visually: the later
 linear forms give the consistent signs. This is an application with
 author standing, not an independent verification of the source proof
 and not an expansion of the scoped source-statement verdict below.
+
+[[../wiki/theory/g1_tower/L3699_proportional_gap_quotient_covolume/_index|L3699 takes the theorem as stated as an external premise of its bound for a residual index]],
+for the fixed pair $(a^3,8)$, and
+[[../wiki/theory/g1_tower/L10542_proportional_gap_first_source_ideal/_index|L10542 takes it as an external premise in the same way]],
+for the fixed pairs $(a^9,2^{117})$ and $(a^{15},2^{39})$; in both,
+$a=3$ or $5$. Both claims are author-recorded at tier 0.
 
 Read status: claims checked — the Theorem (multiplicatively independent integers
 a, b >= 2, every epsilon > 0, n sufficiently large, gcd(a^n - 1, b^n - 1) <

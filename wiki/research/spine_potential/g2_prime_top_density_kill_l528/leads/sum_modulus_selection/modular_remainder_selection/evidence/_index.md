@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T19:24:30Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact modular-remainder height checks
@@ -98,3 +98,5 @@ importantly, the final section columns for the actual sign inputs
 are checked against every original convolution equation before
 any height conclusion is used. The recurrence is a computation
 method, with no inferred primitive-content or height estimate.
+
+`assets/README.md` describes the files in `assets/`.

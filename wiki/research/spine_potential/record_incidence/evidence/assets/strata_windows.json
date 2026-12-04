@@ -1,0 +1,7448 @@
+{
+  "strata": {
+    "2": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 4,
+        "first_two": [
+          [
+            4,
+            "AA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 4,
+          "last_word": "AA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 2,
+        "modulus": 16,
+        "first_two": [
+          [
+            7,
+            "BA"
+          ],
+          [
+            10,
+            "AB"
+          ]
+        ],
+        "max_prefix_discrepancy": "3/4",
+        "discrepancy_witness": {
+          "Y": 10,
+          "last_word": "AB",
+          "count": 2
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 1,
+        "modulus": 64,
+        "first_two": [
+          [
+            63,
+            "BB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/64",
+        "discrepancy_witness": {
+          "Y": 63,
+          "last_word": "BB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "3": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 8,
+        "first_two": [
+          [
+            8,
+            "AAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 8,
+          "last_word": "AAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 3,
+        "modulus": 32,
+        "first_two": [
+          [
+            7,
+            "BAA"
+          ],
+          [
+            26,
+            "ABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "3/8",
+        "discrepancy_witness": {
+          "Y": 28,
+          "last_word": "AAB",
+          "count": 3
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 3,
+        "modulus": 128,
+        "first_two": [
+          [
+            23,
+            "BAB"
+          ],
+          [
+            42,
+            "ABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "195/128",
+        "discrepancy_witness": {
+          "Y": 63,
+          "last_word": "BBA",
+          "count": 3
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 1,
+        "modulus": 512,
+        "first_two": [
+          [
+            511,
+            "BBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/512",
+        "discrepancy_witness": {
+          "Y": 511,
+          "last_word": "BBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "4": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 16,
+        "first_two": [
+          [
+            16,
+            "AAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 16,
+          "last_word": "AAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 4,
+        "modulus": 64,
+        "first_two": [
+          [
+            7,
+            "BAAA"
+          ],
+          [
+            26,
+            "ABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "9/16",
+        "discrepancy_witness": {
+          "Y": 7,
+          "last_word": "BAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 6,
+        "modulus": 256,
+        "first_two": [
+          [
+            23,
+            "BABA"
+          ],
+          [
+            28,
+            "AABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "323/128",
+        "discrepancy_witness": {
+          "Y": 63,
+          "last_word": "BBAA",
+          "count": 4
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 4,
+        "modulus": 1024,
+        "first_two": [
+          [
+            151,
+            "BABB"
+          ],
+          [
+            511,
+            "BBBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "321/256",
+        "discrepancy_witness": {
+          "Y": 703,
+          "last_word": "BBAB",
+          "count": 4
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 1,
+        "modulus": 4096,
+        "first_two": [
+          [
+            4095,
+            "BBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/4096",
+        "discrepancy_witness": {
+          "Y": 4095,
+          "last_word": "BBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "5": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 32,
+        "first_two": [
+          [
+            32,
+            "AAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 32,
+          "last_word": "AAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 5,
+        "modulus": 128,
+        "first_two": [
+          [
+            40,
+            "AAABA"
+          ],
+          [
+            60,
+            "AABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "5/8",
+        "discrepancy_witness": {
+          "Y": 112,
+          "last_word": "AAAAB",
+          "count": 5
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 10,
+        "modulus": 512,
+        "first_two": [
+          [
+            23,
+            "BABAA"
+          ],
+          [
+            28,
+            "AABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "447/128",
+        "discrepancy_witness": {
+          "Y": 282,
+          "last_word": "ABAAB",
+          "count": 9
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 10,
+        "modulus": 2048,
+        "first_two": [
+          [
+            511,
+            "BBBAA"
+          ],
+          [
+            703,
+            "BBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "535/512",
+        "discrepancy_witness": {
+          "Y": 1834,
+          "last_word": "ABBAB",
+          "count": 10
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 5,
+        "modulus": 8192,
+        "first_two": [
+          [
+            1535,
+            "BBBAB"
+          ],
+          [
+            2730,
+            "ABBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "19725/8192",
+        "discrepancy_witness": {
+          "Y": 4247,
+          "last_word": "BABBB",
+          "count": 5
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 1,
+        "modulus": 32768,
+        "first_two": [
+          [
+            32767,
+            "BBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/32768",
+        "discrepancy_witness": {
+          "Y": 32767,
+          "last_word": "BBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "6": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 64,
+        "first_two": [
+          [
+            64,
+            "AAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 64,
+          "last_word": "AAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 6,
+        "modulus": 256,
+        "first_two": [
+          [
+            40,
+            "AAABAA"
+          ],
+          [
+            60,
+            "AABAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "57/64",
+        "discrepancy_witness": {
+          "Y": 218,
+          "last_word": "ABAAAA",
+          "count": 6
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 15,
+        "modulus": 1024,
+        "first_two": [
+          [
+            28,
+            "AABBAA"
+          ],
+          [
+            42,
+            "ABBAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "613/128",
+        "discrepancy_witness": {
+          "Y": 424,
+          "last_word": "AAABAB",
+          "count": 11
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 20,
+        "modulus": 4096,
+        "first_two": [
+          [
+            511,
+            "BBBAAA"
+          ],
+          [
+            554,
+            "ABBAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "95/128",
+        "discrepancy_witness": {
+          "Y": 3944,
+          "last_word": "AAABBB",
+          "count": 20
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 15,
+        "modulus": 16384,
+        "first_two": [
+          [
+            831,
+            "BBAABB"
+          ],
+          [
+            1303,
+            "BABABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "52007/16384",
+        "discrepancy_witness": {
+          "Y": 5271,
+          "last_word": "BABBAB",
+          "count": 8
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 6,
+        "modulus": 65536,
+        "first_two": [
+          [
+            3775,
+            "BBABBB"
+          ],
+          [
+            17919,
+            "BBBABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "36411/32768",
+        "discrepancy_witness": {
+          "Y": 53399,
+          "last_word": "BABBBB",
+          "count": 6
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 1,
+        "modulus": 262144,
+        "first_two": [
+          [
+            262143,
+            "BBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/262144",
+        "discrepancy_witness": {
+          "Y": 262143,
+          "last_word": "BBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "7": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 128,
+        "first_two": [
+          [
+            128,
+            "AAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 128,
+          "last_word": "AAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 7,
+        "modulus": 512,
+        "first_two": [
+          [
+            40,
+            "AAABAAA"
+          ],
+          [
+            316,
+            "AABAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "133/256",
+        "discrepancy_witness": {
+          "Y": 474,
+          "last_word": "ABAAAAA",
+          "count": 7
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 21,
+        "modulus": 2048,
+        "first_two": [
+          [
+            28,
+            "AABBAAA"
+          ],
+          [
+            42,
+            "ABBAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "7469/2048",
+        "discrepancy_witness": {
+          "Y": 327,
+          "last_word": "BAAAABA",
+          "count": 7
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 35,
+        "modulus": 8192,
+        "first_two": [
+          [
+            167,
+            "BAABAAB"
+          ],
+          [
+            935,
+            "BAABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "665/1024",
+        "discrepancy_witness": {
+          "Y": 8040,
+          "last_word": "AAABBBA",
+          "count": 35
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 35,
+        "modulus": 32768,
+        "first_two": [
+          [
+            554,
+            "ABBAABB"
+          ],
+          [
+            831,
+            "BBAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "96929/16384",
+        "discrepancy_witness": {
+          "Y": 14122,
+          "last_word": "ABBABAB",
+          "count": 21
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 21,
+        "modulus": 131072,
+        "first_two": [
+          [
+            11946,
+            "ABBBABB"
+          ],
+          [
+            21655,
+            "BABBABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "123805/131072",
+        "discrepancy_witness": {
+          "Y": 118935,
+          "last_word": "BABBBBA",
+          "count": 20
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 7,
+        "modulus": 524288,
+        "first_two": [
+          [
+            98303,
+            "BBBBBAB"
+          ],
+          [
+            174762,
+            "ABBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "543711/524288",
+        "discrepancy_witness": {
+          "Y": 446615,
+          "last_word": "BABBBBB",
+          "count": 7
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 1,
+        "modulus": 2097152,
+        "first_two": [
+          [
+            2097151,
+            "BBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/2097152",
+        "discrepancy_witness": {
+          "Y": 2097151,
+          "last_word": "BBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "8": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 256,
+        "first_two": [
+          [
+            256,
+            "AAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 256,
+          "last_word": "AAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 8,
+        "modulus": 1024,
+        "first_two": [
+          [
+            316,
+            "AABAAAAA"
+          ],
+          [
+            368,
+            "AAAABAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "19/64",
+        "discrepancy_witness": {
+          "Y": 986,
+          "last_word": "ABAAAAAA",
+          "count": 8
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 28,
+        "modulus": 4096,
+        "first_two": [
+          [
+            28,
+            "AABBAAAA"
+          ],
+          [
+            160,
+            "AAAAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1807/1024",
+        "discrepancy_witness": {
+          "Y": 327,
+          "last_word": "BAAAABAA",
+          "count": 4
+        },
+        "R25over16_window_count": 1
+      },
+      {
+        "b": 3,
+        "size": 56,
+        "modulus": 16384,
+        "first_two": [
+          [
+            858,
+            "ABAAABAB"
+          ],
+          [
+            1287,
+            "BAAABABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "663/128",
+        "discrepancy_witness": {
+          "Y": 8432,
+          "last_word": "AAAABBAB",
+          "count": 34
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 70,
+        "modulus": 65536,
+        "first_two": [
+          [
+            554,
+            "ABBAABBA"
+          ],
+          [
+            831,
+            "BBAABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "272931/32768",
+        "discrepancy_witness": {
+          "Y": 45567,
+          "last_word": "BBBAAAAB",
+          "count": 57
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 56,
+        "modulus": 262144,
+        "first_two": [
+          [
+            7079,
+            "BAABBBAB"
+          ],
+          [
+            7964,
+            "AABBBABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "72365/16384",
+        "discrepancy_witness": {
+          "Y": 166570,
+          "last_word": "ABBBBAAB",
+          "count": 40
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 28,
+        "modulus": 1048576,
+        "first_two": [
+          [
+            91647,
+            "BBBABABB"
+          ],
+          [
+            98303,
+            "BBBBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "436551/262144",
+        "discrepancy_witness": {
+          "Y": 312127,
+          "last_word": "BBAABBBB",
+          "count": 10
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 8,
+        "modulus": 4194304,
+        "first_two": [
+          [
+            396991,
+            "BBABBBBB"
+          ],
+          [
+            831487,
+            "BBBBABBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "786433/524288",
+        "discrepancy_witness": {
+          "Y": 2883583,
+          "last_word": "BBBBBBAB",
+          "count": 7
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 1,
+        "modulus": 16777216,
+        "first_two": [
+          [
+            16777215,
+            "BBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/16777216",
+        "discrepancy_witness": {
+          "Y": 16777215,
+          "last_word": "BBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "9": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 512,
+        "first_two": [
+          [
+            512,
+            "AAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 512,
+          "last_word": "AAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 9,
+        "modulus": 2048,
+        "first_two": [
+          [
+            368,
+            "AAAABAAAA"
+          ],
+          [
+            455,
+            "BAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "683/1024",
+        "discrepancy_witness": {
+          "Y": 986,
+          "last_word": "ABAAAAAAA",
+          "count": 5
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 36,
+        "modulus": 8192,
+        "first_two": [
+          [
+            218,
+            "ABAAAABAA"
+          ],
+          [
+            327,
+            "BAAAABAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "49/32",
+        "discrepancy_witness": {
+          "Y": 5568,
+          "last_word": "AAAAAABBA",
+          "count": 26
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 84,
+        "modulus": 32768,
+        "first_two": [
+          [
+            572,
+            "AABAAABAB"
+          ],
+          [
+            858,
+            "ABAAABABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "14629/2048",
+        "discrepancy_witness": {
+          "Y": 7356,
+          "last_word": "AABAABAAB",
+          "count": 26
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 126,
+        "modulus": 131072,
+        "first_two": [
+          [
+            554,
+            "ABBAABBAA"
+          ],
+          [
+            1706,
+            "ABBBAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "353813/32768",
+        "discrepancy_witness": {
+          "Y": 30378,
+          "last_word": "ABBBAAAAB",
+          "count": 40
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 126,
+        "modulus": 524288,
+        "first_two": [
+          [
+            14122,
+            "ABBABABAB"
+          ],
+          [
+            15511,
+            "BABBAAABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "884567/262144",
+        "discrepancy_witness": {
+          "Y": 181527,
+          "last_word": "BABABBAAB",
+          "count": 47
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 84,
+        "modulus": 2097152,
+        "first_two": [
+          [
+            7079,
+            "BAABBBABB"
+          ],
+          [
+            32767,
+            "BBBBBAAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1554631/262144",
+        "discrepancy_witness": {
+          "Y": 401194,
+          "last_word": "ABBABBABB",
+          "count": 22
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 36,
+        "modulus": 8388608,
+        "first_two": [
+          [
+            396991,
+            "BBABBBBBA"
+          ],
+          [
+            411135,
+            "BBBABBBAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "2433737/2097152",
+        "discrepancy_witness": {
+          "Y": 7652159,
+          "last_word": "BBAABBBBB",
+          "count": 34
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 9,
+        "modulus": 33554432,
+        "first_two": [
+          [
+            4081151,
+            "BBBABBBBB"
+          ],
+          [
+            6213783,
+            "BABBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "60456969/33554432",
+        "discrepancy_witness": {
+          "Y": 26836991,
+          "last_word": "BBBBBABBB",
+          "count": 9
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 1,
+        "modulus": 134217728,
+        "first_two": [
+          [
+            134217727,
+            "BBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/134217728",
+        "discrepancy_witness": {
+          "Y": 134217727,
+          "last_word": "BBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "10": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 1024,
+        "first_two": [
+          [
+            1024,
+            "AAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 1024,
+          "last_word": "AAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 10,
+        "modulus": 4096,
+        "first_two": [
+          [
+            455,
+            "BAAAAAAAAA"
+          ],
+          [
+            1792,
+            "AAAAAAAABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "295/256",
+        "discrepancy_witness": {
+          "Y": 3624,
+          "last_word": "AAABAAAAAA",
+          "count": 10
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 45,
+        "modulus": 16384,
+        "first_two": [
+          [
+            218,
+            "ABAAAABAAA"
+          ],
+          [
+            327,
+            "BAAAABAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "3093/1024",
+        "discrepancy_witness": {
+          "Y": 14192,
+          "last_word": "AAAABAABAA",
+          "count": 42
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 120,
+        "modulus": 65536,
+        "first_two": [
+          [
+            572,
+            "AABAAABABA"
+          ],
+          [
+            1148,
+            "AABABAAABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "9279/2048",
+        "discrepancy_witness": {
+          "Y": 40124,
+          "last_word": "AABAABAABA",
+          "count": 78
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 210,
+        "modulus": 262144,
+        "first_two": [
+          [
+            1706,
+            "ABBBAABAAA"
+          ],
+          [
+            1820,
+            "AABBBBAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1176097/131072",
+        "discrepancy_witness": {
+          "Y": 21255,
+          "last_word": "BAAABBAABA",
+          "count": 26
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 252,
+        "modulus": 1048576,
+        "first_two": [
+          [
+            4095,
+            "BBBBAAAAAB"
+          ],
+          [
+            10263,
+            "BABAABBAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "2234087/262144",
+        "discrepancy_witness": {
+          "Y": 147623,
+          "last_word": "BAABAABBAB",
+          "count": 44
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 210,
+        "modulus": 4194304,
+        "first_two": [
+          [
+            32767,
+            "BBBBBAAABA"
+          ],
+          [
+            40732,
+            "AABBBABABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "7895083/1048576",
+        "discrepancy_witness": {
+          "Y": 408858,
+          "last_word": "ABAABBBBAB",
+          "count": 28
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 120,
+        "modulus": 16777216,
+        "first_two": [
+          [
+            274090,
+            "ABBBABBBAB"
+          ],
+          [
+            307199,
+            "BBBBABBAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "24507303/2097152",
+        "discrepancy_witness": {
+          "Y": 5915927,
+          "last_word": "BABABBABBB",
+          "count": 54
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 45,
+        "modulus": 67108864,
+        "first_two": [
+          [
+            4142522,
+            "ABABBBBBBB"
+          ],
+          [
+            6213783,
+            "BABBBBBBBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "83886095/33554432",
+        "discrepancy_witness": {
+          "Y": 11184810,
+          "last_word": "ABBBBBBBBA",
+          "count": 10
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 10,
+        "modulus": 268435456,
+        "first_two": [
+          [
+            23855103,
+            "BBBBBBABBB"
+          ],
+          [
+            39768215,
+            "BABBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "150994949/134217728",
+        "discrepancy_witness": {
+          "Y": 184549375,
+          "last_word": "BBBBBBBBAB",
+          "count": 8
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 1,
+        "modulus": 1073741824,
+        "first_two": [
+          [
+            1073741823,
+            "BBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/1073741824",
+        "discrepancy_witness": {
+          "Y": 1073741823,
+          "last_word": "BBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "11": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 2048,
+        "first_two": [
+          [
+            2048,
+            "AAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 2048,
+          "last_word": "AAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 11,
+        "modulus": 8192,
+        "first_two": [
+          [
+            1792,
+            "AAAAAAAABAA"
+          ],
+          [
+            1984,
+            "AAAAAABAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "649/1024",
+        "discrepancy_witness": {
+          "Y": 7720,
+          "last_word": "AAABAAAAAAA",
+          "count": 11
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 55,
+        "modulus": 32768,
+        "first_two": [
+          [
+            218,
+            "ABAAAABAAAA"
+          ],
+          [
+            794,
+            "ABAABAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "2071/512",
+        "discrepancy_witness": {
+          "Y": 14272,
+          "last_word": "AAAAAABAAAB",
+          "count": 28
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 165,
+        "modulus": 131072,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAA"
+          ],
+          [
+            2522,
+            "ABAAAAABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "8007/4096",
+        "discrepancy_witness": {
+          "Y": 127136,
+          "last_word": "AAAAABBAABA",
+          "count": 162
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 330,
+        "modulus": 524288,
+        "first_two": [
+          [
+            1722,
+            "ABABAAABAAB"
+          ],
+          [
+            1820,
+            "AABBBBAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "112341/16384",
+        "discrepancy_witness": {
+          "Y": 432368,
+          "last_word": "AAAABBAAABB",
+          "count": 279
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 462,
+        "modulus": 2097152,
+        "first_two": [
+          [
+            2730,
+            "ABBBBAAAAAB"
+          ],
+          [
+            4095,
+            "BBBBAAAAABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "5093093/524288",
+        "discrepancy_witness": {
+          "Y": 300890,
+          "last_word": "ABAAABBBABA",
+          "count": 76
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 462,
+        "modulus": 8388608,
+        "first_two": [
+          [
+            40732,
+            "AABBBABABBA"
+          ],
+          [
+            44060,
+            "AABBAABBABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "131421607/4194304",
+        "discrepancy_witness": {
+          "Y": 2118335,
+          "last_word": "BBABABABABA",
+          "count": 148
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 330,
+        "modulus": 33554432,
+        "first_two": [
+          [
+            262143,
+            "BBBBBBAAAAB"
+          ],
+          [
+            274090,
+            "ABBBABBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "121245471/8388608",
+        "discrepancy_witness": {
+          "Y": 19578138,
+          "last_word": "ABAABBBABBB",
+          "count": 207
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 165,
+        "modulus": 134217728,
+        "first_two": [
+          [
+            307199,
+            "BBBBABBAABB"
+          ],
+          [
+            411135,
+            "BBBABBBABAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1643128933/134217728",
+        "discrepancy_witness": {
+          "Y": 11191103,
+          "last_word": "BBAABBBABBB",
+          "count": 26
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 55,
+        "modulus": 536870912,
+        "first_two": [
+          [
+            15903402,
+            "ABBBBBBABBB"
+          ],
+          [
+            23855103,
+            "BBBBBBABBBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "2818572343/536870912",
+        "discrepancy_witness": {
+          "Y": 134217727,
+          "last_word": "BBBBBBBBBAA",
+          "count": 19
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 11,
+        "modulus": 2147483648,
+        "first_two": [
+          [
+            402653183,
+            "BBBBBBBBBAB"
+          ],
+          [
+            715827882,
+            "ABBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "3823108107/2147483648",
+        "discrepancy_witness": {
+          "Y": 1214251007,
+          "last_word": "BBBBBBBABBB",
+          "count": 8
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 1,
+        "modulus": 8589934592,
+        "first_two": [
+          [
+            8589934591,
+            "BBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/8589934592",
+        "discrepancy_witness": {
+          "Y": 8589934591,
+          "last_word": "BBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "12": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 4096,
+        "first_two": [
+          [
+            4096,
+            "AAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 4096,
+          "last_word": "AAAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 12,
+        "modulus": 16384,
+        "first_two": [
+          [
+            3034,
+            "ABAAAAAAAAAA"
+          ],
+          [
+            6656,
+            "AAAAAAAAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "315/256",
+        "discrepancy_witness": {
+          "Y": 10608,
+          "last_word": "AAAABAAAAAAA",
+          "count": 9
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 66,
+        "modulus": 65536,
+        "first_two": [
+          [
+            2416,
+            "AAAABAAAAAAB"
+          ],
+          [
+            3112,
+            "AAABAAABAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "55627/16384",
+        "discrepancy_witness": {
+          "Y": 51242,
+          "last_word": "ABBAAAAAAAAA",
+          "count": 55
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 220,
+        "modulus": 262144,
+        "first_two": [
+          [
+            2522,
+            "ABAAAAABBAAA"
+          ],
+          [
+            3624,
+            "AAABAAAAAABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1181/128",
+        "discrepancy_witness": {
+          "Y": 158208,
+          "last_word": "AAAAAAAAABBB",
+          "count": 142
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 495,
+        "modulus": 1048576,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAAB"
+          ],
+          [
+            1722,
+            "ABABAAABAABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1743759/262144",
+        "discrepancy_witness": {
+          "Y": 1015420,
+          "last_word": "AABABBAAAAAB",
+          "count": 486
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 792,
+        "modulus": 4194304,
+        "first_two": [
+          [
+            1820,
+            "AABBBBAAAAAB"
+          ],
+          [
+            2730,
+            "ABBBBAAAAABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "6772601/262144",
+        "discrepancy_witness": {
+          "Y": 445722,
+          "last_word": "ABAABBABABAA",
+          "count": 110
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 924,
+        "modulus": 16777216,
+        "first_two": [
+          [
+            4095,
+            "BBBBAAAAABAB"
+          ],
+          [
+            40732,
+            "AABBBABABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "170775359/4194304",
+        "discrepancy_witness": {
+          "Y": 2238487,
+          "last_word": "BABAABBAAABB",
+          "count": 164
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 792,
+        "modulus": 67108864,
+        "first_two": [
+          [
+            144295,
+            "BAABBABABBAB"
+          ],
+          [
+            174762,
+            "ABBBBBBAAAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "144488483/8388608",
+        "discrepancy_witness": {
+          "Y": 16673471,
+          "last_word": "BBABAABABBAB",
+          "count": 214
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 495,
+        "modulus": 268435456,
+        "first_two": [
+          [
+            274090,
+            "ABBBABBBABAB"
+          ],
+          [
+            363962,
+            "ABABBABBBBAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "3622861103/268435456",
+        "discrepancy_witness": {
+          "Y": 13288255,
+          "last_word": "BBAABBBABABB",
+          "count": 38
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 220,
+        "modulus": 1073741824,
+        "first_two": [
+          [
+            6213783,
+            "BABBBBBBBAAB"
+          ],
+          [
+            8275455,
+            "BBBABBBBABAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "3383227959/268435456",
+        "discrepancy_witness": {
+          "Y": 494880255,
+          "last_word": "BBBABBABABBB",
+          "count": 114
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 66,
+        "modulus": 4294967296,
+        "first_two": [
+          [
+            23855103,
+            "BBBBBBABBBAB"
+          ],
+          [
+            402653183,
+            "BBBBBBBBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "13958643745/2147483648",
+        "discrepancy_witness": {
+          "Y": 1073741823,
+          "last_word": "BBBBBBBBBBAA",
+          "count": 23
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 12,
+        "modulus": 17179869184,
+        "first_two": [
+          [
+            2898661055,
+            "BBABBBBBBBBB"
+          ],
+          [
+            5509218303,
+            "BBBBBBBABBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "9450106371/4294967296",
+        "discrepancy_witness": {
+          "Y": 14029833727,
+          "last_word": "BBBABBBBBBBB",
+          "count": 12
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 12,
+        "size": 1,
+        "modulus": 68719476736,
+        "first_two": [
+          [
+            68719476735,
+            "BBBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/68719476736",
+        "discrepancy_witness": {
+          "Y": 68719476735,
+          "last_word": "BBBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "13": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 8192,
+        "first_two": [
+          [
+            8192,
+            "AAAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 8192,
+          "last_word": "AAAAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 13,
+        "modulus": 32768,
+        "first_two": [
+          [
+            6656,
+            "AAAAAAAAABAAA"
+          ],
+          [
+            6784,
+            "AAAAAAABAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "47333/32768",
+        "discrepancy_witness": {
+          "Y": 29127,
+          "last_word": "BAAAAAAAAAAAA",
+          "count": 13
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 78,
+        "modulus": 131072,
+        "first_two": [
+          [
+            3112,
+            "AAABAAABAAAAA"
+          ],
+          [
+            3496,
+            "AAABABAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "84727/16384",
+        "discrepancy_witness": {
+          "Y": 113980,
+          "last_word": "AABAAAAAAAABA",
+          "count": 73
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 286,
+        "modulus": 524288,
+        "first_two": [
+          [
+            2416,
+            "AAAABAAAAAABB"
+          ],
+          [
+            3624,
+            "AAABAAAAAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "4965/512",
+        "discrepancy_witness": {
+          "Y": 158208,
+          "last_word": "AAAAAAAAABBBA",
+          "count": 96
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 715,
+        "modulus": 2097152,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAABA"
+          ],
+          [
+            1722,
+            "ABABAAABAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "13194129/1048576",
+        "discrepancy_witness": {
+          "Y": 649434,
+          "last_word": "ABAAAABBAAAAB",
+          "count": 234
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 1287,
+        "modulus": 8388608,
+        "first_two": [
+          [
+            1820,
+            "AABBBBAAAAABA"
+          ],
+          [
+            2583,
+            "BABAAABAABAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "57558359/2097152",
+        "discrepancy_witness": {
+          "Y": 5380924,
+          "last_word": "AABAAAABBBABA",
+          "count": 853
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 1716,
+        "modulus": 33554432,
+        "first_two": [
+          [
+            2730,
+            "ABBBBAAAAABAB"
+          ],
+          [
+            10263,
+            "BABAABBAABAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "293644397/8388608",
+        "discrepancy_witness": {
+          "Y": 2385471,
+          "last_word": "BBAAABBABAAAB",
+          "count": 157
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 1716,
+        "modulus": 134217728,
+        "first_two": [
+          [
+            116508,
+            "AABBBBBBAAAAB"
+          ],
+          [
+            144295,
+            "BAABBABABBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1591816309/33554432",
+        "discrepancy_witness": {
+          "Y": 50883863,
+          "last_word": "BABABAABABBAB",
+          "count": 698
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 1287,
+        "modulus": 536870912,
+        "first_two": [
+          [
+            1101436,
+            "AABABBBBAABBB"
+          ],
+          [
+            1862167,
+            "BABAAABBABBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "12150789343/536870912",
+        "discrepancy_witness": {
+          "Y": 187870359,
+          "last_word": "BABBAABBABABB",
+          "count": 473
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 715,
+        "modulus": 2147483648,
+        "first_two": [
+          [
+            4142522,
+            "ABABBBBBBBAAB"
+          ],
+          [
+            4414375,
+            "BAABBBBBAABBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "19908963225/1073741824",
+        "discrepancy_witness": {
+          "Y": 1521134250,
+          "last_word": "ABBBBBBBBBAAA",
+          "count": 525
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 286,
+        "modulus": 8589934592,
+        "first_two": [
+          [
+            15903402,
+            "ABBBBBBABBBAB"
+          ],
+          [
+            23855103,
+            "BBBBBBABBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "39728447631/4294967296",
+        "discrepancy_witness": {
+          "Y": 1073741823,
+          "last_word": "BBBBBBBBBBAAA",
+          "count": 45
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 78,
+        "modulus": 34359738368,
+        "first_two": [
+          [
+            423612415,
+            "BBBBAABBBBBBB"
+          ],
+          [
+            445142167,
+            "BABBABBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "46687584295/17179869184",
+        "discrepancy_witness": {
+          "Y": 564920319,
+          "last_word": "BBBBBBABABBBB",
+          "count": 4
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 12,
+        "size": 13,
+        "modulus": 137438953472,
+        "first_two": [
+          [
+            8345354239,
+            "BBBBBBABBBBBB"
+          ],
+          [
+            9388523519,
+            "BBBBBABBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "470447190541/137438953472",
+        "discrepancy_witness": {
+          "Y": 48389572095,
+          "last_word": "BBBABBBBBBBBB",
+          "count": 8
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 13,
+        "size": 1,
+        "modulus": 549755813888,
+        "first_two": [
+          [
+            549755813887,
+            "BBBBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/549755813888",
+        "discrepancy_witness": {
+          "Y": 549755813887,
+          "last_word": "BBBBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "14": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 16384,
+        "first_two": [
+          [
+            16384,
+            "AAAAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 16384,
+          "last_word": "AAAAAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 14,
+        "modulus": 65536,
+        "first_two": [
+          [
+            7072,
+            "AAAAABAAAAAAAA"
+          ],
+          [
+            10240,
+            "AAAAAAAAAAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "13/4",
+        "discrepancy_witness": {
+          "Y": 40960,
+          "last_word": "AAAAAAAAAAAAAB",
+          "count": 12
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 91,
+        "modulus": 262144,
+        "first_two": [
+          [
+            3112,
+            "AAABAAABAAAAAA"
+          ],
+          [
+            18368,
+            "AAAAAABAAAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "214209/131072",
+        "discrepancy_witness": {
+          "Y": 248794,
+          "last_word": "ABAAAAAAAAAAAB",
+          "count": 88
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 364,
+        "modulus": 1048576,
+        "first_two": [
+          [
+            2416,
+            "AAAABAAAAAABBA"
+          ],
+          [
+            3624,
+            "AAABAAAAAABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "246827/16384",
+        "discrepancy_witness": {
+          "Y": 178416,
+          "last_word": "AAAABBAAAABAAA",
+          "count": 77
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 1001,
+        "modulus": 4194304,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAABAA"
+          ],
+          [
+            4904,
+            "AAABAABAABBAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "3035593/65536",
+        "discrepancy_witness": {
+          "Y": 1787840,
+          "last_word": "AAAAAABAAAABBB",
+          "count": 473
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 2002,
+        "modulus": 16777216,
+        "first_two": [
+          [
+            1722,
+            "ABABAAABAABAAB"
+          ],
+          [
+            2906,
+            "ABAAABAABAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "42985017/2097152",
+        "discrepancy_witness": {
+          "Y": 8669372,
+          "last_word": "AABAABBAAABBAA",
+          "count": 1055
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 3003,
+        "modulus": 67108864,
+        "first_two": [
+          [
+            1820,
+            "AABBBBAAAAABAB"
+          ],
+          [
+            2583,
+            "BABAAABAABAABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "6224245555/67108864",
+        "discrepancy_witness": {
+          "Y": 45616407,
+          "last_word": "BABABAAAABBABA",
+          "count": 2134
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 3432,
+        "modulus": 268435456,
+        "first_two": [
+          [
+            77672,
+            "AAABBBBBBAAAAB"
+          ],
+          [
+            144295,
+            "BAABBABABBABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "739359605/33554432",
+        "discrepancy_witness": {
+          "Y": 211179031,
+          "last_word": "BABAAAABAABBBB",
+          "count": 2722
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 3003,
+        "modulus": 1073741824,
+        "first_two": [
+          [
+            2019479,
+            "BABBBBBBAABAAA"
+          ],
+          [
+            2317223,
+            "BAABBBBBABBAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "32449256675/1073741824",
+        "discrepancy_witness": {
+          "Y": 866280199,
+          "last_word": "BAAABBBBAAABBB",
+          "count": 2453
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 2002,
+        "modulus": 4294967296,
+        "first_two": [
+          [
+            3023359,
+            "BBBAAABBBBABAB"
+          ],
+          [
+            3677980,
+            "AABBBABBBBABAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "8415192739/1073741824",
+        "discrepancy_witness": {
+          "Y": 3681749674,
+          "last_word": "ABBBBAAABBABBB",
+          "count": 1724
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 1001,
+        "modulus": 17179869184,
+        "first_two": [
+          [
+            10602268,
+            "AABBBBBBABBBAB"
+          ],
+          [
+            15903402,
+            "ABBBBBBABBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "251785653737/17179869184",
+        "discrepancy_witness": {
+          "Y": 1567712767,
+          "last_word": "BBBABABBBABBBA",
+          "count": 106
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 364,
+        "modulus": 68719476736,
+        "first_two": [
+          [
+            51252927,
+            "BBABBBBABBBABB"
+          ],
+          [
+            376613546,
+            "ABBBBBBABABBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "224822979491/17179869184",
+        "discrepancy_witness": {
+          "Y": 46237178791,
+          "last_word": "BAABBBBBBBBBBA",
+          "count": 258
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 12,
+        "size": 91,
+        "modulus": 274877906944,
+        "first_two": [
+          [
+            423612415,
+            "BBBBAABBBBBBBB"
+          ],
+          [
+            7426714282,
+            "ABBBBBBBBBABBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1574692978779/274877906944",
+        "discrepancy_witness": {
+          "Y": 197160861695,
+          "last_word": "BBBBBBAABBBBBB",
+          "count": 71
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 13,
+        "size": 14,
+        "modulus": 1099511627776,
+        "first_two": [
+          [
+            8345354239,
+            "BBBBBBABBBBBBB"
+          ],
+          [
+            132070244351,
+            "BBBBBBBBBBABBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1305670057991/549755813888",
+        "discrepancy_witness": {
+          "Y": 755914244095,
+          "last_word": "BBBBBBBBBBBBAB",
+          "count": 12
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 14,
+        "size": 1,
+        "modulus": 4398046511104,
+        "first_two": [
+          [
+            4398046511103,
+            "BBBBBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/4398046511104",
+        "discrepancy_witness": {
+          "Y": 4398046511103,
+          "last_word": "BBBBBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "15": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 32768,
+        "first_two": [
+          [
+            32768,
+            "AAAAAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 32768,
+          "last_word": "AAAAAAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 15,
+        "modulus": 131072,
+        "first_two": [
+          [
+            7072,
+            "AAAAABAAAAAAAAA"
+          ],
+          [
+            10608,
+            "AAAABAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "15/8",
+        "discrepancy_witness": {
+          "Y": 114688,
+          "last_word": "AAAAAAAAAAAAAAB",
+          "count": 15
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 105,
+        "modulus": 524288,
+        "first_two": [
+          [
+            28672,
+            "AAAAAAAAAAAABAB"
+          ],
+          [
+            31232,
+            "AAAAAAAAABABAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "14577/2048",
+        "discrepancy_witness": {
+          "Y": 308992,
+          "last_word": "AAAAAAAABABAAAA",
+          "count": 69
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 455,
+        "modulus": 2097152,
+        "first_two": [
+          [
+            2416,
+            "AAAABAAAAAABBAA"
+          ],
+          [
+            3624,
+            "AAABAAAAAABBAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "13063877/1048576",
+        "discrepancy_witness": {
+          "Y": 113114,
+          "last_word": "ABAAAAABABAAAAA",
+          "count": 37
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 1365,
+        "modulus": 8388608,
+        "first_two": [
+          [
+            18176,
+            "AAAAAAAABAABBBA"
+          ],
+          [
+            26410,
+            "ABBABAAAAAAABAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "280957421/8388608",
+        "discrepancy_witness": {
+          "Y": 1680839,
+          "last_word": "BAAAAAAABAAAABB",
+          "count": 307
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 3003,
+        "modulus": 33554432,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAABAAB"
+          ],
+          [
+            2906,
+            "ABAAABAABAABBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "671439265/16777216",
+        "discrepancy_witness": {
+          "Y": 25442138,
+          "last_word": "ABAAABBAABBAAAA",
+          "count": 2317
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 5005,
+        "modulus": 134217728,
+        "first_two": [
+          [
+            1722,
+            "ABABAAABAABAABB"
+          ],
+          [
+            2583,
+            "BABAAABAABAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "4595042551/67108864",
+        "discrepancy_witness": {
+          "Y": 112912602,
+          "last_word": "ABAAAABBAABBBAA",
+          "count": 4279
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 7,
+        "size": 6435,
+        "modulus": 536870912,
+        "first_two": [
+          [
+            144295,
+            "BAABBABABBABAAA"
+          ],
+          [
+            147623,
+            "BAABAABBABBAAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "17618378715/536870912",
+        "discrepancy_witness": {
+          "Y": 515361303,
+          "last_word": "BABAAABABBABABA",
+          "count": 6210
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 6435,
+        "modulus": 2147483648,
+        "first_two": [
+          [
+            1028095,
+            "BBBBABAAAABAABB"
+          ],
+          [
+            1419327,
+            "BBAAAABBAABBBAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "61203784289/1073741824",
+        "discrepancy_witness": {
+          "Y": 189886122,
+          "last_word": "ABBBABAABAABBAB",
+          "count": 626
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 5005,
+        "modulus": 8589934592,
+        "first_two": [
+          [
+            3677980,
+            "AABBBABBBBABABA"
+          ],
+          [
+            6324223,
+            "BBBBBAAABBAAABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "77268194253/8589934592",
+        "discrepancy_witness": {
+          "Y": 137309887,
+          "last_word": "BBABBABABBAABAB",
+          "count": 89
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 3003,
+        "modulus": 34359738368,
+        "first_two": [
+          [
+            6680255,
+            "BBABBAABBABBBAB"
+          ],
+          [
+            10602268,
+            "AABBBBBBABBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "778357021051/34359738368",
+        "discrepancy_witness": {
+          "Y": 19947033279,
+          "last_word": "BBABABBBBBBAAAB",
+          "count": 1766
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 1365,
+        "modulus": 137438953472,
+        "first_two": [
+          [
+            34168618,
+            "ABBABBBBABBBABB"
+          ],
+          [
+            51252927,
+            "BBABBBBABBBABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1042313391751/68719476736",
+        "discrepancy_witness": {
+          "Y": 52944942890,
+          "last_word": "ABBABABBABBBBBB",
+          "count": 541
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 12,
+        "size": 455,
+        "modulus": 549755813888,
+        "first_two": [
+          [
+            423612415,
+            "BBBBAABBBBBBBBA"
+          ],
+          [
+            476563967,
+            "BBBAABBBBBBBBAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "4868951152583/549755813888",
+        "discrepancy_witness": {
+          "Y": 479850350079,
+          "last_word": "BBBABBABBBBBABB",
+          "count": 406
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 13,
+        "size": 105,
+        "modulus": 2199023255552,
+        "first_two": [
+          [
+            8345354239,
+            "BBBBBBABBBBBBBA"
+          ],
+          [
+            22689087487,
+            "BBBBBBBABBBBBAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "7360596922473/2199023255552",
+        "discrepancy_witness": {
+          "Y": 2003263860735,
+          "last_word": "BBBBABBABBBBBBB",
+          "count": 99
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 14,
+        "size": 15,
+        "modulus": 8796093022208,
+        "first_two": [
+          [
+            146827476991,
+            "BBBBBABBBBBBBBB"
+          ],
+          [
+            560895885311,
+            "BBBBBBBBBABBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "62890132373519/8796093022208",
+        "discrepancy_witness": {
+          "Y": 3430605127679,
+          "last_word": "BBBBBBBBBBABBBB",
+          "count": 13
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 15,
+        "size": 1,
+        "modulus": 35184372088832,
+        "first_two": [
+          [
+            35184372088831,
+            "BBBBBBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/35184372088832",
+        "discrepancy_witness": {
+          "Y": 35184372088831,
+          "last_word": "BBBBBBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ],
+    "16": [
+      {
+        "b": 0,
+        "size": 1,
+        "modulus": 65536,
+        "first_two": [
+          [
+            65536,
+            "AAAAAAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "0",
+        "discrepancy_witness": {
+          "Y": 65536,
+          "last_word": "AAAAAAAAAAAAAAAA",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 1,
+        "size": 16,
+        "modulus": 262144,
+        "first_two": [
+          [
+            7072,
+            "AAAAABAAAAAAAAAA"
+          ],
+          [
+            19418,
+            "ABAAAAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "20025/16384",
+        "discrepancy_witness": {
+          "Y": 29127,
+          "last_word": "BAAAAAAAAAAAAAAA",
+          "count": 3
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 2,
+        "size": 120,
+        "modulus": 1048576,
+        "first_two": [
+          [
+            26368,
+            "AAAAAAAABAAAAAAB"
+          ],
+          [
+            33562,
+            "ABAABAAAAAAAAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1586519/131072",
+        "discrepancy_witness": {
+          "Y": 217543,
+          "last_word": "BAAAAAAAAAABAAAA",
+          "count": 37
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 3,
+        "size": 560,
+        "modulus": 4194304,
+        "first_two": [
+          [
+            2416,
+            "AAAABAAAAAABBAAA"
+          ],
+          [
+            3624,
+            "AAABAAAAAABBAAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1315659/262144",
+        "discrepancy_witness": {
+          "Y": 82247,
+          "last_word": "BAAAABAAAAAAABAA",
+          "count": 16
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 4,
+        "size": 1820,
+        "modulus": 16777216,
+        "first_two": [
+          [
+            16327,
+            "BAAAAAABAAAABAAB"
+          ],
+          [
+            27552,
+            "AAAAABAAAABAABAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "40243813/2097152",
+        "discrepancy_witness": {
+          "Y": 2026266,
+          "last_word": "ABAABAABAAAAABAA",
+          "count": 239
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 5,
+        "size": 4368,
+        "modulus": 67108864,
+        "first_two": [
+          [
+            2906,
+            "ABAAABAABAABBAAA"
+          ],
+          [
+            16544,
+            "AAAAABBABAABBAAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "145710281/4194304",
+        "discrepancy_witness": {
+          "Y": 58908615,
+          "last_word": "BAAAAAABABBABAAA",
+          "count": 3869
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 6,
+        "size": 8008,
+        "modulus": 268435456,
+        "first_two": [
+          [
+            1148,
+            "AABABAAABAABAABB"
+          ],
+          [
+            1722,
+            "ABABAAABAABAABBA"
+          ]
+        ],
+        "max_prefix_discrepancy": "947311275/16777216",
+        "discrepancy_witness": {
+          "Y": 202517786,
+          "last_word": "ABAABBAABBAAABAA",
+          "count": 6098
+        },
+        "R25over16_window_count": 1
+      },
+      {
+        "b": 7,
+        "size": 11440,
+        "modulus": 1073741824,
+        "first_two": [
+          [
+            144295,
+            "BAABBABABBABAAAA"
+          ],
+          [
+            162332,
+            "AABBABABBABAAAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "321959835/4194304",
+        "discrepancy_witness": {
+          "Y": 584104176,
+          "last_word": "AAAABBAAAABBBABB",
+          "count": 6300
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 8,
+        "size": 12870,
+        "modulus": 4294967296,
+        "first_two": [
+          [
+            147623,
+            "BAABAABBABBAAABB"
+          ],
+          [
+            365719,
+            "BABBABAABAABAABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "21296046283/536870912",
+        "discrepancy_witness": {
+          "Y": 126590748,
+          "last_word": "AABBBABAABAABBAB",
+          "count": 419
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 9,
+        "size": 11440,
+        "modulus": 17179869184,
+        "first_two": [
+          [
+            2019479,
+            "BABBBBBBAABAAAAB"
+          ],
+          [
+            4090559,
+            "BBABAABABBBABAAB"
+          ]
+        ],
+        "max_prefix_discrepancy": "18626965259/1073741824",
+        "discrepancy_witness": {
+          "Y": 140641087,
+          "last_word": "BBAABBAABABBABBA",
+          "count": 111
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 10,
+        "size": 8008,
+        "modulus": 68719476736,
+        "first_two": [
+          [
+            6680255,
+            "BBABBAABBABBBABA"
+          ],
+          [
+            26394472,
+            "AAABBBABBABBBABB"
+          ]
+        ],
+        "max_prefix_discrepancy": "198654307345/8589934592",
+        "discrepancy_witness": {
+          "Y": 19658795543,
+          "last_word": "BABAAABBBBBBAABB",
+          "count": 2314
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 11,
+        "size": 4368,
+        "modulus": 274877906944,
+        "first_two": [
+          [
+            34168618,
+            "ABBABBBBABBBABBA"
+          ],
+          [
+            176107671,
+            "BABBBAAABABBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "626681776889/17179869184",
+        "discrepancy_witness": {
+          "Y": 171705701527,
+          "last_word": "BABBABABBABBABBB",
+          "count": 2765
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 12,
+        "size": 1820,
+        "modulus": 1099511627776,
+        "first_two": [
+          [
+            51252927,
+            "BBABBBBABBBABBAB"
+          ],
+          [
+            476563967,
+            "BBBAABBBBBBBBABA"
+          ]
+        ],
+        "max_prefix_discrepancy": "1241954110087/274877906944",
+        "discrepancy_witness": {
+          "Y": 1077449985727,
+          "last_word": "BBABBBBBABBBBABA",
+          "count": 1788
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 13,
+        "size": 560,
+        "modulus": 4398046511104,
+        "first_two": [
+          [
+            423612415,
+            "BBBBAABBBBBBBBAB"
+          ],
+          [
+            8345354239,
+            "BBBBBBABBBBBBBAA"
+          ]
+        ],
+        "max_prefix_discrepancy": "2895293276707/274877906944",
+        "discrepancy_witness": {
+          "Y": 726203746815,
+          "last_word": "BBBAABBABBBBBBBB",
+          "count": 103
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 14,
+        "size": 120,
+        "modulus": 17592186044416,
+        "first_two": [
+          [
+            146827476991,
+            "BBBBBABBBBBBBBBA"
+          ],
+          [
+            149737049791,
+            "BBABBBBBABBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "12877929194191/2199023255552",
+        "discrepancy_witness": {
+          "Y": 13508423323327,
+          "last_word": "BBABBBBBBBBABBBB",
+          "count": 98
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 15,
+        "size": 16,
+        "modulus": 70368744177664,
+        "first_two": [
+          [
+            984761761791,
+            "BBBBBBBABBBBBBBB"
+          ],
+          [
+            3049426780159,
+            "BBBBBBBBBBBABBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "8040178778113/4398046511104",
+        "discrepancy_witness": {
+          "Y": 18348100288511,
+          "last_word": "BBBBBBBBBBBBABBB",
+          "count": 6
+        },
+        "R25over16_window_count": 0
+      },
+      {
+        "b": 16,
+        "size": 1,
+        "modulus": 281474976710656,
+        "first_two": [
+          [
+            281474976710655,
+            "BBBBBBBBBBBBBBBB"
+          ]
+        ],
+        "max_prefix_discrepancy": "1/281474976710656",
+        "discrepancy_witness": {
+          "Y": 281474976710655,
+          "last_word": "BBBBBBBBBBBBBBBB",
+          "count": 1
+        },
+        "R25over16_window_count": 0
+      }
+    ]
+  },
+  "retained": [
+    {
+      "K": 28,
+      "t": 9,
+      "by_total_B": {
+        "6": [
+          {
+            "k": 18620,
+            "y": 1148,
+            "word": "AABABAAABAABAABBAA"
+          },
+          {
+            "k": 27930,
+            "y": 1722,
+            "word": "ABABAAABAABAABBAAA"
+          }
+        ]
+      }
+    },
+    {
+      "K": 300,
+      "t": 7,
+      "by_total_B": {
+        "6": [
+          {
+            "k": 9840,
+            "y": 1820,
+            "word": "AABBBBAAAAABAB"
+          },
+          {
+            "k": 18620,
+            "y": 2583,
+            "word": "BABAAABAABAABB"
+          },
+          {
+            "k": 49319,
+            "y": 6842,
+            "word": "ABABAABBAABAAB"
+          }
+        ],
+        "4": [
+          {
+            "k": 11034,
+            "y": 1148,
+            "word": "AABABAAABAABAA"
+          },
+          {
+            "k": 47132,
+            "y": 4904,
+            "word": "AAABAABAABBAAA"
+          }
+        ],
+        "5": [
+          {
+            "k": 16551,
+            "y": 1722,
+            "word": "ABABAAABAABAAB"
+          },
+          {
+            "k": 27930,
+            "y": 2906,
+            "word": "ABAAABAABAABBA"
+          },
+          {
+            "k": 41895,
+            "y": 4359,
+            "word": "BAAABAABAABBAA"
+          }
+        ],
+        "3": [
+          {
+            "k": 30960,
+            "y": 2416,
+            "word": "AAAABAAAAAABBA"
+          },
+          {
+            "k": 46440,
+            "y": 3624,
+            "word": "AAABAAAAAABBAA"
+          },
+          {
+            "k": 69660,
+            "y": 5436,
+            "word": "AABAAAAAABBAAA"
+          }
+        ],
+        "2": [
+          {
+            "k": 39879,
+            "y": 3112,
+            "word": "AAABAAABAAAAAA"
+          }
+        ]
+      }
+    }
+  ],
+  "sharp_swap": [
+    {
+      "j": 0,
+      "t": 2,
+      "n": 4,
+      "points": [
+        {
+          "k": 279,
+          "y": 124,
+          "word": "AABA",
+          "B": 1
+        },
+        {
+          "k": 282,
+          "y": 167,
+          "word": "BAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 1,
+      "t": 4,
+      "n": 8,
+      "points": [
+        {
+          "k": 15228,
+          "y": 3008,
+          "word": "AAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 15336,
+          "y": 4039,
+          "word": "BAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 2,
+      "t": 6,
+      "n": 12,
+      "points": [
+        {
+          "k": 174960,
+          "y": 15360,
+          "word": "AAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 178848,
+          "y": 20935,
+          "word": "BAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 3,
+      "t": 8,
+      "n": 16,
+      "points": [
+        {
+          "k": 13017024,
+          "y": 507904,
+          "word": "AAAAAAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 13156992,
+          "y": 684487,
+          "word": "BAAAAAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 4,
+      "t": 10,
+      "n": 20,
+      "points": [
+        {
+          "k": 710477568,
+          "y": 12320768,
+          "word": "AAAAAAAAAAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 715516416,
+          "y": 16544199,
+          "word": "BAAAAAAAAAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 5,
+      "t": 12,
+      "n": 24,
+      "points": [
+        {
+          "k": 8162933760,
+          "y": 62914560,
+          "word": "AAAAAAAAAAAAAAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 8344332288,
+          "y": 85750215,
+          "word": "BAAAAAAAAAAAAAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 6,
+      "t": 14,
+      "n": 28,
+      "points": [
+        {
+          "k": 607322271744,
+          "y": 2080374784,
+          "word": "AAAAAAAAAAAAAAAAAAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 613852618752,
+          "y": 2803659207,
+          "word": "BAAAAAAAAAAAAAAAAAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    },
+    {
+      "j": 7,
+      "t": 16,
+      "n": 32,
+      "points": [
+        {
+          "k": 33148041412608,
+          "y": 50465865728,
+          "word": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA",
+          "B": 1
+        },
+        {
+          "k": 33383133904896,
+          "y": 67765039559,
+          "word": "BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB",
+          "B": 2
+        }
+      ]
+    }
+  ],
+  "critical_windows": [
+    {
+      "n": 14,
+      "K": 1,
+      "Y": 291,
+      "count": 0,
+      "sum_translated_max": 25,
+      "positive_excess": "0",
+      "unit_failures": [],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "291/16384",
+          "excess": "-291/16384",
+          "translated_max": 1,
+          "translated_start": 16383,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "2037/32768",
+          "excess": "-2037/32768",
+          "translated_max": 2,
+          "translated_start": 39423,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "26481/262144",
+          "excess": "-26481/262144",
+          "translated_max": 2,
+          "translated_start": 256454,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 0,
+          "main": "26481/262144",
+          "excess": "-26481/262144",
+          "translated_max": 3,
+          "translated_start": 105305,
+          "first_points": []
+        },
+        {
+          "b": 4,
+          "count": 0,
+          "main": "291291/4194304",
+          "excess": "-291291/4194304",
+          "translated_max": 3,
+          "translated_start": 2713385,
+          "first_points": []
+        },
+        {
+          "b": 5,
+          "count": 0,
+          "main": "291291/8388608",
+          "excess": "-291291/8388608",
+          "translated_max": 2,
+          "translated_start": 16687343,
+          "first_points": []
+        },
+        {
+          "b": 6,
+          "count": 0,
+          "main": "873873/67108864",
+          "excess": "-873873/67108864",
+          "translated_max": 2,
+          "translated_start": 66614846,
+          "first_points": []
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "124839/33554432",
+          "excess": "-124839/33554432",
+          "translated_max": 2,
+          "translated_start": 218717819,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "873873/1073741824",
+          "excess": "-873873/1073741824",
+          "translated_max": 2,
+          "translated_start": 1059679913,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "291291/2147483648",
+          "excess": "-291291/2147483648",
+          "translated_max": 1,
+          "translated_start": 4292969278,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "291291/17179869184",
+          "excess": "-291291/17179869184",
+          "translated_max": 1,
+          "translated_start": 17175553534,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "26481/17179869184",
+          "excess": "-26481/17179869184",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "26481/274877906944",
+          "excess": "-26481/274877906944",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "2037/549755813888",
+          "excess": "-2037/549755813888",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "291/4398046511104",
+          "excess": "-291/4398046511104",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "K": 2,
+      "Y": 583,
+      "count": 0,
+      "sum_translated_max": 28,
+      "positive_excess": "0",
+      "unit_failures": [],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "583/16384",
+          "excess": "-583/16384",
+          "translated_max": 1,
+          "translated_start": 16383,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "4081/32768",
+          "excess": "-4081/32768",
+          "translated_max": 2,
+          "translated_start": 39423,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "53053/262144",
+          "excess": "-53053/262144",
+          "translated_max": 3,
+          "translated_start": 216991,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 0,
+          "main": "53053/262144",
+          "excess": "-53053/262144",
+          "translated_max": 3,
+          "translated_start": 960774,
+          "first_points": []
+        },
+        {
+          "b": 4,
+          "count": 0,
+          "main": "583583/4194304",
+          "excess": "-583583/4194304",
+          "translated_max": 3,
+          "translated_start": 3742235,
+          "first_points": []
+        },
+        {
+          "b": 5,
+          "count": 0,
+          "main": "583583/8388608",
+          "excess": "-583583/8388608",
+          "translated_max": 3,
+          "translated_start": 4065790,
+          "first_points": []
+        },
+        {
+          "b": 6,
+          "count": 0,
+          "main": "1750749/67108864",
+          "excess": "-1750749/67108864",
+          "translated_max": 3,
+          "translated_start": 66614511,
+          "first_points": []
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "250107/33554432",
+          "excess": "-250107/33554432",
+          "translated_max": 2,
+          "translated_start": 262123518,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "1750749/1073741824",
+          "excess": "-1750749/1073741824",
+          "translated_max": 2,
+          "translated_start": 1059679913,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "583583/2147483648",
+          "excess": "-583583/2147483648",
+          "translated_max": 1,
+          "translated_start": 4292969278,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "583583/17179869184",
+          "excess": "-583583/17179869184",
+          "translated_max": 1,
+          "translated_start": 17175553534,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "53053/17179869184",
+          "excess": "-53053/17179869184",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "53053/274877906944",
+          "excess": "-53053/274877906944",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "4081/549755813888",
+          "excess": "-4081/549755813888",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "583/4398046511104",
+          "excess": "-583/4398046511104",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "K": 7,
+      "Y": 2043,
+      "count": 3,
+      "sum_translated_max": 32,
+      "positive_excess": "146110431/67108864",
+      "unit_failures": [],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "2043/16384",
+          "excess": "-2043/16384",
+          "translated_max": 1,
+          "translated_start": 16383,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "14301/32768",
+          "excess": "-14301/32768",
+          "translated_max": 3,
+          "translated_start": 39423,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "185913/262144",
+          "excess": "-185913/262144",
+          "translated_max": 3,
+          "translated_start": 239046,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 0,
+          "main": "185913/262144",
+          "excess": "-185913/262144",
+          "translated_max": 4,
+          "translated_start": 959942,
+          "first_points": []
+        },
+        {
+          "b": 4,
+          "count": 1,
+          "main": "2045043/4194304",
+          "excess": "2149261/4194304",
+          "translated_max": 4,
+          "translated_start": 1428507,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 1,
+          "main": "2045043/8388608",
+          "excess": "6343565/8388608",
+          "translated_max": 4,
+          "translated_start": 7899177,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 1,
+          "main": "6135129/67108864",
+          "excess": "60973735/67108864",
+          "translated_max": 3,
+          "translated_start": 66614511,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "876447/33554432",
+          "excess": "-876447/33554432",
+          "translated_max": 2,
+          "translated_start": 266997531,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "6135129/1073741824",
+          "excess": "-6135129/1073741824",
+          "translated_max": 2,
+          "translated_start": 1059679913,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "2045043/2147483648",
+          "excess": "-2045043/2147483648",
+          "translated_max": 1,
+          "translated_start": 4292969278,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "2045043/17179869184",
+          "excess": "-2045043/17179869184",
+          "translated_max": 1,
+          "translated_start": 17175553534,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "185913/17179869184",
+          "excess": "-185913/17179869184",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "185913/274877906944",
+          "excess": "-185913/274877906944",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "14301/549755813888",
+          "excess": "-14301/549755813888",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "2043/4398046511104",
+          "excess": "-2043/4398046511104",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "K": 28,
+      "Y": 8174,
+      "count": 14,
+      "sum_translated_max": 48,
+      "positive_excess": "196983083/33554432",
+      "unit_failures": [
+        {
+          "b": 3,
+          "count": 4,
+          "main": "371917/131072",
+          "excess": "152371/131072",
+          "translated_max": 8,
+          "translated_start": 36118,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBA"
+            ],
+            [
+              3624,
+              "AAABAAAAAABBAA"
+            ],
+            [
+              5436,
+              "AABAAAAAABBAAA"
+            ],
+            [
+              8154,
+              "ABAAAAAABBAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 3,
+          "main": "4091087/4194304",
+          "excess": "8491825/4194304",
+          "translated_max": 6,
+          "translated_start": 7894255,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 3,
+          "main": "12273261/33554432",
+          "excess": "88390035/33554432",
+          "translated_max": 4,
+          "translated_start": 53321497,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "4087/8192",
+          "excess": "-4087/8192",
+          "translated_max": 1,
+          "translated_start": 16383,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 1,
+          "main": "28609/16384",
+          "excess": "-12225/16384",
+          "translated_max": 4,
+          "translated_start": 26367,
+          "first_points": [
+            [
+              7072,
+              "AAAAABAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 2,
+          "count": 1,
+          "main": "371917/131072",
+          "excess": "-240845/131072",
+          "translated_max": 6,
+          "translated_start": 239046,
+          "first_points": [
+            [
+              3112,
+              "AAABAAABAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 4,
+          "main": "371917/131072",
+          "excess": "152371/131072",
+          "translated_max": 8,
+          "translated_start": 36118,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBA"
+            ],
+            [
+              3624,
+              "AAABAAAAAABBAA"
+            ],
+            [
+              5436,
+              "AABAAAAAABBAAA"
+            ],
+            [
+              8154,
+              "ABAAAAAABBAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 2,
+          "main": "4091087/2097152",
+          "excess": "103217/2097152",
+          "translated_max": 7,
+          "translated_start": 804294,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAA"
+            ],
+            [
+              4904,
+              "AAABAABAABBAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 3,
+          "main": "4091087/4194304",
+          "excess": "8491825/4194304",
+          "translated_max": 6,
+          "translated_start": 7894255,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 3,
+          "main": "12273261/33554432",
+          "excess": "88390035/33554432",
+          "translated_max": 4,
+          "translated_start": 53321497,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "1753323/16777216",
+          "excess": "-1753323/16777216",
+          "translated_max": 3,
+          "translated_start": 217433350,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "12273261/536870912",
+          "excess": "-12273261/536870912",
+          "translated_max": 2,
+          "translated_start": 1059679913,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "4091087/1073741824",
+          "excess": "-4091087/1073741824",
+          "translated_max": 2,
+          "translated_start": 4257619753,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "4091087/8589934592",
+          "excess": "-4091087/8589934592",
+          "translated_max": 1,
+          "translated_start": 17175553534,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "371917/8589934592",
+          "excess": "-371917/8589934592",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "371917/137438953472",
+          "excess": "-371917/137438953472",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "28609/274877906944",
+          "excess": "-28609/274877906944",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "4087/2199023255552",
+          "excess": "-4087/2199023255552",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "K": 100,
+      "Y": 29192,
+      "count": 40,
+      "sum_translated_max": 93,
+      "positive_excess": "74159933/8388608",
+      "unit_failures": [
+        {
+          "b": 1,
+          "count": 9,
+          "main": "25543/4096",
+          "excess": "11321/4096",
+          "translated_max": 9,
+          "translated_start": 19417,
+          "first_points": [
+            [
+              7072,
+              "AAAAABAAAAAAAA"
+            ],
+            [
+              10240,
+              "AAAAAAAAAAABAA"
+            ],
+            [
+              10608,
+              "AAAABAAAAAAAAA"
+            ],
+            [
+              15912,
+              "AAABAAAAAAAAAA"
+            ],
+            [
+              19418,
+              "ABAAAAAAAAAAAA"
+            ],
+            [
+              26368,
+              "AAAAAAAABAAAAA"
+            ],
+            [
+              26560,
+              "AAAAAABAAAAAAA"
+            ],
+            [
+              28672,
+              "AAAAAAAAAAAABA"
+            ],
+            [
+              29127,
+              "BAAAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 7,
+          "main": "3652649/1048576",
+          "excess": "3687383/1048576",
+          "translated_max": 10,
+          "translated_start": 8380742,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBA"
+            ],
+            [
+              20252,
+              "AABBBAAAABAAAB"
+            ],
+            [
+              24816,
+              "AAAABBABAABBAA"
+            ],
+            [
+              26887,
+              "BAAABAAAAABBAB"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 3,
+          "main": "10957947/8388608",
+          "excess": "14207877/8388608",
+          "translated_max": 7,
+          "translated_start": 29914686,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 1,
+          "main": "3649/2048",
+          "excess": "-1601/2048",
+          "translated_max": 2,
+          "translated_start": 16383,
+          "first_points": [
+            [
+              16384,
+              "AAAAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 1,
+          "count": 9,
+          "main": "25543/4096",
+          "excess": "11321/4096",
+          "translated_max": 9,
+          "translated_start": 19417,
+          "first_points": [
+            [
+              7072,
+              "AAAAABAAAAAAAA"
+            ],
+            [
+              10240,
+              "AAAAAAAAAAABAA"
+            ],
+            [
+              10608,
+              "AAAABAAAAAAAAA"
+            ],
+            [
+              15912,
+              "AAABAAAAAAAAAA"
+            ],
+            [
+              19418,
+              "ABAAAAAAAAAAAA"
+            ],
+            [
+              26368,
+              "AAAAAAAABAAAAA"
+            ],
+            [
+              26560,
+              "AAAAAABAAAAAAA"
+            ],
+            [
+              28672,
+              "AAAAAAAAAAAABA"
+            ],
+            [
+              29127,
+              "BAAAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 2,
+          "count": 3,
+          "main": "332059/32768",
+          "excess": "-233755/32768",
+          "translated_max": 17,
+          "translated_start": 192022,
+          "first_points": [
+            [
+              3112,
+              "AAABAAABAAAAAA"
+            ],
+            [
+              18368,
+              "AAAAAABAAAABAA"
+            ],
+            [
+              26624,
+              "AAAAAAAAAAABBA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 11,
+          "main": "332059/32768",
+          "excess": "28389/32768",
+          "translated_max": 19,
+          "translated_start": 27551,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBA"
+            ],
+            [
+              3624,
+              "AAABAAAAAABBAA"
+            ],
+            [
+              5436,
+              "AABAAAAAABBAAA"
+            ],
+            [
+              8154,
+              "ABAAAAAABBAAAA"
+            ],
+            [
+              8560,
+              "AAAABAAAABABAA"
+            ],
+            [
+              12231,
+              "BAAAAAABBAAAAA"
+            ],
+            [
+              16327,
+              "BAAAAAABAAAABA"
+            ],
+            [
+              20080,
+              "AAAABABABAAAAA"
+            ],
+            [
+              24176,
+              "AAAABABAAAAABA"
+            ],
+            [
+              25642,
+              "ABBAAABAAAAAAA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAAB"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 6,
+          "main": "3652649/524288",
+          "excess": "-506921/524288",
+          "translated_max": 15,
+          "translated_start": 1608982,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAA"
+            ],
+            [
+              4904,
+              "AAABAABAABBAAA"
+            ],
+            [
+              18176,
+              "AAAAAAAABAABBB"
+            ],
+            [
+              26410,
+              "ABBABAAAAAAABA"
+            ],
+            [
+              27264,
+              "AAAAAAABAABBBA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 7,
+          "main": "3652649/1048576",
+          "excess": "3687383/1048576",
+          "translated_max": 10,
+          "translated_start": 8380742,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBA"
+            ],
+            [
+              20252,
+              "AABBBAAAABAAAB"
+            ],
+            [
+              24816,
+              "AAAABBABAABBAA"
+            ],
+            [
+              26887,
+              "BAAABAAAAABBAB"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 3,
+          "main": "10957947/8388608",
+          "excess": "14207877/8388608",
+          "translated_max": 7,
+          "translated_start": 29914686,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "1565421/4194304",
+          "excess": "-1565421/4194304",
+          "translated_max": 4,
+          "translated_start": 240709535,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "10957947/134217728",
+          "excess": "-10957947/134217728",
+          "translated_max": 3,
+          "translated_start": 1059679913,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "3652649/268435456",
+          "excess": "-3652649/268435456",
+          "translated_max": 2,
+          "translated_start": 4257619753,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "3652649/2147483648",
+          "excess": "-3652649/2147483648",
+          "translated_max": 1,
+          "translated_start": 17175553534,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "332059/2147483648",
+          "excess": "-332059/2147483648",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "332059/34359738368",
+          "excess": "-332059/34359738368",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "25543/68719476736",
+          "excess": "-25543/68719476736",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "3649/549755813888",
+          "excess": "-3649/549755813888",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "K": 300,
+      "Y": 87578,
+      "count": 139,
+      "sum_translated_max": 203,
+      "positive_excess": "826080137/33554432",
+      "unit_failures": [
+        {
+          "b": 3,
+          "count": 44,
+          "main": "3984799/131072",
+          "excess": "1782369/131072",
+          "translated_max": 45,
+          "translated_start": 25641,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBA"
+            ],
+            [
+              3624,
+              "AAABAAAAAABBAA"
+            ],
+            [
+              5436,
+              "AABAAAAAABBAAA"
+            ],
+            [
+              8154,
+              "ABAAAAAABBAAAA"
+            ],
+            [
+              8560,
+              "AAAABAAAABABAA"
+            ],
+            [
+              12231,
+              "BAAAAAABBAAAAA"
+            ],
+            [
+              16327,
+              "BAAAAAABAAAABA"
+            ],
+            [
+              20080,
+              "AAAABABABAAAAA"
+            ],
+            [
+              24176,
+              "AAAABABAAAAABA"
+            ],
+            [
+              25642,
+              "ABBAAABAAAAAAA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAAB"
+            ],
+            [
+              32296,
+              "AAABAAAAAAAABB"
+            ],
+            [
+              36119,
+              "BABABAAAAAAAAA"
+            ],
+            [
+              36264,
+              "AAABABAAAAABAA"
+            ],
+            [
+              36392,
+              "AAABAAAAAABABA"
+            ],
+            [
+              37436,
+              "AABAAABAAAABAA"
+            ],
+            [
+              38463,
+              "BBAAABAAAAAAAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABA"
+            ],
+            [
+              44072,
+              "AAABAAABABAAAA"
+            ],
+            [
+              44095,
+              "BBAAAAAAAAABAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 17,
+          "main": "43832789/4194304",
+          "excess": "27470379/4194304",
+          "translated_max": 22,
+          "translated_start": 2890425,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBA"
+            ],
+            [
+              20252,
+              "AABBBAAAABAAAB"
+            ],
+            [
+              24816,
+              "AAAABBABAABBAA"
+            ],
+            [
+              26887,
+              "BAAABAAAAABBAB"
+            ],
+            [
+              30248,
+              "AAABAAAAABBABB"
+            ],
+            [
+              37224,
+              "AAABBABAABBAAA"
+            ],
+            [
+              38768,
+              "AAAABAABABBABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBAB"
+            ],
+            [
+              58152,
+              "AAABAABABBABAA"
+            ],
+            [
+              66394,
+              "ABAAABABABBAAA"
+            ],
+            [
+              70407,
+              "BAAABBAAAAABAB"
+            ],
+            [
+              70844,
+              "AABAABABAABBAA"
+            ],
+            [
+              80032,
+              "AAAAABBBABBAAA"
+            ],
+            [
+              84796,
+              "AABAAAABABBABA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 8,
+          "main": "131498367/33554432",
+          "excess": "136937089/33554432",
+          "translated_max": 12,
+          "translated_start": 34112059,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ],
+            [
+              30378,
+              "ABBBAAAABAAABB"
+            ],
+            [
+              40087,
+              "BABBAAAABABABA"
+            ],
+            [
+              55836,
+              "AABBABAABBAAAB"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABB"
+            ],
+            [
+              83754,
+              "ABBABAABBAAABA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 5,
+          "main": "43789/8192",
+          "excess": "-2829/8192",
+          "translated_max": 6,
+          "translated_start": 16383,
+          "first_points": [
+            [
+              16384,
+              "AAAAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 1,
+          "count": 19,
+          "main": "306523/16384",
+          "excess": "4773/16384",
+          "translated_max": 22,
+          "translated_start": 26367,
+          "first_points": [
+            [
+              7072,
+              "AAAAABAAAAAAAA"
+            ],
+            [
+              10240,
+              "AAAAAAAAAAABAA"
+            ],
+            [
+              10608,
+              "AAAABAAAAAAAAA"
+            ],
+            [
+              15912,
+              "AAABAAAAAAAAAA"
+            ],
+            [
+              19418,
+              "ABAAAAAAAAAAAA"
+            ],
+            [
+              26368,
+              "AAAAAAAABAAAAA"
+            ],
+            [
+              26560,
+              "AAAAAABAAAAAAA"
+            ],
+            [
+              28672,
+              "AAAAAAAAAAAABA"
+            ],
+            [
+              29127,
+              "BAAAAAAAAAAAAA"
+            ],
+            [
+              39424,
+              "AAAAAAAAABAAAA"
+            ],
+            [
+              39552,
+              "AAAAAAABAAAAAA"
+            ],
+            [
+              40960,
+              "AAAAAAAAAAAAAB"
+            ],
+            [
+              48128,
+              "AAAAAAAAAABAAA"
+            ],
+            [
+              56636,
+              "AABAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 2,
+          "count": 24,
+          "main": "3984799/131072",
+          "excess": "-839071/131072",
+          "translated_max": 41,
+          "translated_start": 170969,
+          "first_points": [
+            [
+              3112,
+              "AAABAAABAAAAAA"
+            ],
+            [
+              18368,
+              "AAAAAABAAAABAA"
+            ],
+            [
+              26624,
+              "AAAAAAAAAAABBA"
+            ],
+            [
+              31088,
+              "AAAABAAAAABAAA"
+            ],
+            [
+              31232,
+              "AAAAAAAAABABAA"
+            ],
+            [
+              33562,
+              "ABAABAAAAAAAAA"
+            ],
+            [
+              39872,
+              "AAAAAABABAAAAA"
+            ],
+            [
+              40634,
+              "ABABAAAAAAAAAA"
+            ],
+            [
+              42944,
+              "AAAAAABAAAAABA"
+            ],
+            [
+              43008,
+              "AAAAAAAAAAABAB"
+            ],
+            [
+              43271,
+              "BAAABAAAAAAAAA"
+            ],
+            [
+              46848,
+              "AAAAAAAABABAAA"
+            ],
+            [
+              50343,
+              "BAABAAAAAAAAAA"
+            ],
+            [
+              55808,
+              "AAAAAAAAABAABA"
+            ],
+            [
+              57280,
+              "AAAAAABAABAAAA"
+            ],
+            [
+              59328,
+              "AAAAAABAAAAAAB"
+            ],
+            [
+              59808,
+              "AAAAABABAAAAAA"
+            ],
+            [
+              63728,
+              "AAAABBAAAAAAAA"
+            ],
+            [
+              67952,
+              "AAAABAAAAAABAA"
+            ],
+            [
+              72154,
+              "ABAAAAABAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 44,
+          "main": "3984799/131072",
+          "excess": "1782369/131072",
+          "translated_max": 45,
+          "translated_start": 25641,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBA"
+            ],
+            [
+              3624,
+              "AAABAAAAAABBAA"
+            ],
+            [
+              5436,
+              "AABAAAAAABBAAA"
+            ],
+            [
+              8154,
+              "ABAAAAAABBAAAA"
+            ],
+            [
+              8560,
+              "AAAABAAAABABAA"
+            ],
+            [
+              12231,
+              "BAAAAAABBAAAAA"
+            ],
+            [
+              16327,
+              "BAAAAAABAAAABA"
+            ],
+            [
+              20080,
+              "AAAABABABAAAAA"
+            ],
+            [
+              24176,
+              "AAAABABAAAAABA"
+            ],
+            [
+              25642,
+              "ABBAAABAAAAAAA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAAB"
+            ],
+            [
+              32296,
+              "AAABAAAAAAAABB"
+            ],
+            [
+              36119,
+              "BABABAAAAAAAAA"
+            ],
+            [
+              36264,
+              "AAABABAAAAABAA"
+            ],
+            [
+              36392,
+              "AAABAAAAAABABA"
+            ],
+            [
+              37436,
+              "AABAAABAAAABAA"
+            ],
+            [
+              38463,
+              "BBAAABAAAAAAAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABA"
+            ],
+            [
+              44072,
+              "AAABAAABABAAAA"
+            ],
+            [
+              44095,
+              "BBAAAAAAAAABAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 21,
+          "main": "43832789/2097152",
+          "excess": "207403/2097152",
+          "translated_max": 35,
+          "translated_start": 1564182,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAA"
+            ],
+            [
+              4904,
+              "AAABAABAABBAAA"
+            ],
+            [
+              18176,
+              "AAAAAAAABAABBB"
+            ],
+            [
+              26410,
+              "ABBABAAAAAAABA"
+            ],
+            [
+              27264,
+              "AAAAAAABAABBBA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAA"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAAB"
+            ],
+            [
+              39175,
+              "BAAABAAABABAAA"
+            ],
+            [
+              39615,
+              "BBABAAAAAAABAA"
+            ],
+            [
+              46938,
+              "ABAAABBAAAAABA"
+            ],
+            [
+              46960,
+              "AAAABAABAABABA"
+            ],
+            [
+              53276,
+              "AABBAAAAABBAAA"
+            ],
+            [
+              59632,
+              "AAAABBAABABAAA"
+            ],
+            [
+              61992,
+              "AAABAAAABAABAB"
+            ],
+            [
+              62215,
+              "BAAABBABAAAAAA"
+            ],
+            [
+              62248,
+              "AAABAABAAAABBA"
+            ],
+            [
+              70440,
+              "AAABAABAABABAA"
+            ],
+            [
+              73946,
+              "ABAAAABAABBAAA"
+            ],
+            [
+              79208,
+              "AAABBAAAAABABA"
+            ],
+            [
+              79914,
+              "ABBAAAAABBAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 17,
+          "main": "43832789/4194304",
+          "excess": "27470379/4194304",
+          "translated_max": 22,
+          "translated_start": 2890425,
+          "first_points": [
+            [
+              1722,
+              "ABABAAABAABAAB"
+            ],
+            [
+              2906,
+              "ABAAABAABAABBA"
+            ],
+            [
+              4359,
+              "BAAABAABAABBAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBA"
+            ],
+            [
+              20252,
+              "AABBBAAAABAAAB"
+            ],
+            [
+              24816,
+              "AAAABBABAABBAA"
+            ],
+            [
+              26887,
+              "BAAABAAAAABBAB"
+            ],
+            [
+              30248,
+              "AAABAAAAABBABB"
+            ],
+            [
+              37224,
+              "AAABBABAABBAAA"
+            ],
+            [
+              38768,
+              "AAAABAABABBABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBAB"
+            ],
+            [
+              58152,
+              "AAABAABABBABAA"
+            ],
+            [
+              66394,
+              "ABAAABABABBAAA"
+            ],
+            [
+              70407,
+              "BAAABBAAAAABAB"
+            ],
+            [
+              70844,
+              "AABAABABAABBAA"
+            ],
+            [
+              80032,
+              "AAAAABBBABBAAA"
+            ],
+            [
+              84796,
+              "AABAAAABABBABA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 8,
+          "main": "131498367/33554432",
+          "excess": "136937089/33554432",
+          "translated_max": 12,
+          "translated_start": 34112059,
+          "first_points": [
+            [
+              1820,
+              "AABBBBAAAAABAB"
+            ],
+            [
+              2583,
+              "BABAAABAABAABB"
+            ],
+            [
+              6842,
+              "ABABAABBAABAAB"
+            ],
+            [
+              30378,
+              "ABBBAAAABAAABB"
+            ],
+            [
+              40087,
+              "BABBAAAABABABA"
+            ],
+            [
+              55836,
+              "AABBABAABBAAAB"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABB"
+            ],
+            [
+              83754,
+              "ABBABAABBAAABA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 1,
+          "main": "18785481/16777216",
+          "excess": "-2008265/16777216",
+          "translated_max": 7,
+          "translated_start": 92888699,
+          "first_points": [
+            [
+              77672,
+              "AAABBBBBBAAAAB"
+            ]
+          ]
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "131498367/536870912",
+          "excess": "-131498367/536870912",
+          "translated_max": 4,
+          "translated_start": 1053193455,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "43832789/1073741824",
+          "excess": "-43832789/1073741824",
+          "translated_max": 3,
+          "translated_start": 3544041982,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "43832789/8589934592",
+          "excess": "-43832789/8589934592",
+          "translated_max": 2,
+          "translated_start": 8533924774,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "3984799/8589934592",
+          "excess": "-3984799/8589934592",
+          "translated_max": 1,
+          "translated_start": 68360712190,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "3984799/137438953472",
+          "excess": "-3984799/137438953472",
+          "translated_max": 1,
+          "translated_start": 271696449686,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "306523/274877906944",
+          "excess": "-306523/274877906944",
+          "translated_max": 1,
+          "translated_start": 984761761790,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "43789/2199023255552",
+          "excess": "-43789/2199023255552",
+          "translated_max": 1,
+          "translated_start": 4398046511102,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 1,
+      "Y": 1477,
+      "count": 1,
+      "sum_translated_max": 33,
+      "positive_excess": "261580699/268435456",
+      "unit_failures": [],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "1477/262144",
+          "excess": "-1477/262144",
+          "translated_max": 1,
+          "translated_start": 262143,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "13293/524288",
+          "excess": "-13293/524288",
+          "translated_max": 1,
+          "translated_start": 1032191,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "225981/4194304",
+          "excess": "-225981/4194304",
+          "translated_max": 2,
+          "translated_start": 2781638,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 0,
+          "main": "75327/1048576",
+          "excess": "-75327/1048576",
+          "translated_max": 3,
+          "translated_start": 4364990,
+          "first_points": []
+        },
+        {
+          "b": 4,
+          "count": 0,
+          "main": "1129905/16777216",
+          "excess": "-1129905/16777216",
+          "translated_max": 3,
+          "translated_start": 47291007,
+          "first_points": []
+        },
+        {
+          "b": 5,
+          "count": 0,
+          "main": "1581867/33554432",
+          "excess": "-1581867/33554432",
+          "translated_max": 3,
+          "translated_start": 242520423,
+          "first_points": []
+        },
+        {
+          "b": 6,
+          "count": 1,
+          "main": "6854757/268435456",
+          "excess": "261580699/268435456",
+          "translated_max": 3,
+          "translated_start": 691309846,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "2937753/268435456",
+          "excess": "-2937753/268435456",
+          "translated_max": 3,
+          "translated_start": 591922873,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "32315283/8589934592",
+          "excess": "-32315283/8589934592",
+          "translated_max": 2,
+          "translated_start": 16879034878,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "17952935/17179869184",
+          "excess": "-17952935/17179869184",
+          "translated_max": 2,
+          "translated_start": 66371131654,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "32315283/137438953472",
+          "excess": "-32315283/137438953472",
+          "translated_max": 2,
+          "translated_start": 273790103209,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "2937753/68719476736",
+          "excess": "-2937753/68719476736",
+          "translated_max": 1,
+          "translated_start": 1099477714715,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "6854757/1099511627776",
+          "excess": "-6854757/1099511627776",
+          "translated_max": 1,
+          "translated_start": 4397025736489,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "1581867/2199023255552",
+          "excess": "-1581867/2199023255552",
+          "translated_max": 1,
+          "translated_start": 17588234896894,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "1129905/17592186044416",
+          "excess": "-1129905/17592186044416",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "75327/17592186044416",
+          "excess": "-75327/17592186044416",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "225981/1125899906842624",
+          "excess": "-225981/1125899906842624",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "13293/2251799813685248",
+          "excess": "-13293/2251799813685248",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "1477/18014398509481984",
+          "excess": "-1477/18014398509481984",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 2,
+      "Y": 2955,
+      "count": 3,
+      "sum_translated_max": 35,
+      "positive_excess": "753011733/268435456",
+      "unit_failures": [
+        {
+          "b": 6,
+          "count": 2,
+          "main": "13714155/268435456",
+          "excess": "523156757/268435456",
+          "translated_max": 4,
+          "translated_start": 665056679,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "2955/262144",
+          "excess": "-2955/262144",
+          "translated_max": 1,
+          "translated_start": 262143,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "26595/524288",
+          "excess": "-26595/524288",
+          "translated_max": 1,
+          "translated_start": 1032191,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "452115/4194304",
+          "excess": "-452115/4194304",
+          "translated_max": 2,
+          "translated_start": 3926527,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 1,
+          "main": "150705/1048576",
+          "excess": "897871/1048576",
+          "translated_max": 3,
+          "translated_start": 16168895,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 0,
+          "main": "2260575/16777216",
+          "excess": "-2260575/16777216",
+          "translated_max": 3,
+          "translated_start": 65905007,
+          "first_points": []
+        },
+        {
+          "b": 5,
+          "count": 0,
+          "main": "3164805/33554432",
+          "excess": "-3164805/33554432",
+          "translated_max": 3,
+          "translated_start": 242520423,
+          "first_points": []
+        },
+        {
+          "b": 6,
+          "count": 2,
+          "main": "13714155/268435456",
+          "excess": "523156757/268435456",
+          "translated_max": 4,
+          "translated_start": 665056679,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "5877495/268435456",
+          "excess": "-5877495/268435456",
+          "translated_max": 3,
+          "translated_start": 3826447129,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "64652445/8589934592",
+          "excess": "-64652445/8589934592",
+          "translated_max": 3,
+          "translated_start": 7105255257,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "35918025/17179869184",
+          "excess": "-35918025/17179869184",
+          "translated_max": 2,
+          "translated_start": 66371131654,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "64652445/137438953472",
+          "excess": "-64652445/137438953472",
+          "translated_max": 2,
+          "translated_start": 274720468990,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "5877495/68719476736",
+          "excess": "-5877495/68719476736",
+          "translated_max": 1,
+          "translated_start": 1099477714715,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "13714155/1099511627776",
+          "excess": "-13714155/1099511627776",
+          "translated_max": 1,
+          "translated_start": 4397025736489,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "3164805/2199023255552",
+          "excess": "-3164805/2199023255552",
+          "translated_max": 1,
+          "translated_start": 17588234896894,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "2260575/17592186044416",
+          "excess": "-2260575/17592186044416",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "150705/17592186044416",
+          "excess": "-150705/17592186044416",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "452115/1125899906842624",
+          "excess": "-452115/1125899906842624",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "26595/2251799813685248",
+          "excess": "-26595/2251799813685248",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "2955/18014398509481984",
+          "excess": "-2955/18014398509481984",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 7,
+      "Y": 10345,
+      "count": 3,
+      "sum_translated_max": 43,
+      "positive_excess": "622230903/268435456",
+      "unit_failures": [
+        {
+          "b": 6,
+          "count": 2,
+          "main": "48011145/268435456",
+          "excess": "488859767/268435456",
+          "translated_max": 5,
+          "translated_start": 665056679,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "10345/262144",
+          "excess": "-10345/262144",
+          "translated_max": 1,
+          "translated_start": 262143,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "93105/524288",
+          "excess": "-93105/524288",
+          "translated_max": 1,
+          "translated_start": 1032191,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 0,
+          "main": "1582785/4194304",
+          "excess": "-1582785/4194304",
+          "translated_max": 3,
+          "translated_start": 3774975,
+          "first_points": []
+        },
+        {
+          "b": 3,
+          "count": 1,
+          "main": "527595/1048576",
+          "excess": "520981/1048576",
+          "translated_max": 4,
+          "translated_start": 16161279,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 0,
+          "main": "7913925/16777216",
+          "excess": "-7913925/16777216",
+          "translated_max": 5,
+          "translated_start": 60531055,
+          "first_points": []
+        },
+        {
+          "b": 5,
+          "count": 0,
+          "main": "11079495/33554432",
+          "excess": "-11079495/33554432",
+          "translated_max": 4,
+          "translated_start": 263284953,
+          "first_points": []
+        },
+        {
+          "b": 6,
+          "count": 2,
+          "main": "48011145/268435456",
+          "excess": "488859767/268435456",
+          "translated_max": 5,
+          "translated_start": 665056679,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "20576205/268435456",
+          "excess": "-20576205/268435456",
+          "translated_max": 4,
+          "translated_start": 4051695015,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "226338255/8589934592",
+          "excess": "-226338255/8589934592",
+          "translated_max": 3,
+          "translated_start": 17161848894,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "125743475/17179869184",
+          "excess": "-125743475/17179869184",
+          "translated_max": 2,
+          "translated_start": 68712943387,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "226338255/137438953472",
+          "excess": "-226338255/137438953472",
+          "translated_max": 2,
+          "translated_start": 274720468990,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "20576205/68719476736",
+          "excess": "-20576205/68719476736",
+          "translated_max": 2,
+          "translated_start": 979725706814,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "48011145/1099511627776",
+          "excess": "-48011145/1099511627776",
+          "translated_max": 1,
+          "translated_start": 4397025736489,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "11079495/2199023255552",
+          "excess": "-11079495/2199023255552",
+          "translated_max": 1,
+          "translated_start": 17588234896894,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "7913925/17592186044416",
+          "excess": "-7913925/17592186044416",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "527595/17592186044416",
+          "excess": "-527595/17592186044416",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "1582785/1125899906842624",
+          "excess": "-1582785/1125899906842624",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "93105/2251799813685248",
+          "excess": "-93105/2251799813685248",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "10345/18014398509481984",
+          "excess": "-10345/18014398509481984",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 28,
+      "Y": 41380,
+      "count": 12,
+      "sum_translated_max": 64,
+      "positive_excess": "340709871/67108864",
+      "unit_failures": [
+        {
+          "b": 4,
+          "count": 3,
+          "main": "7913925/4194304",
+          "excess": "4668987/4194304",
+          "translated_max": 8,
+          "translated_start": 60503206,
+          "first_points": [
+            [
+              18368,
+              "AAAAAABAAAABAABABA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAABABAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABABAAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 4,
+          "main": "48011145/67108864",
+          "excess": "220424311/67108864",
+          "translated_max": 6,
+          "translated_start": 1009474710,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "10345/65536",
+          "excess": "-10345/65536",
+          "translated_max": 1,
+          "translated_start": 262143,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 0,
+          "main": "93105/131072",
+          "excess": "-93105/131072",
+          "translated_max": 3,
+          "translated_start": 655359,
+          "first_points": []
+        },
+        {
+          "b": 2,
+          "count": 1,
+          "main": "1582785/1048576",
+          "excess": "-534209/1048576",
+          "translated_max": 5,
+          "translated_start": 2822783,
+          "first_points": [
+            [
+              39872,
+              "AAAAAABABAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 2,
+          "main": "527595/262144",
+          "excess": "-3307/262144",
+          "translated_max": 7,
+          "translated_start": 14310715,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBAAAAA"
+            ],
+            [
+              32296,
+              "AAABAAAAAAAABBAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 3,
+          "main": "7913925/4194304",
+          "excess": "4668987/4194304",
+          "translated_max": 8,
+          "translated_start": 60503206,
+          "first_points": [
+            [
+              18368,
+              "AAAAAABAAAABAABABA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAABABAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABABAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 2,
+          "main": "11079495/8388608",
+          "excess": "5697721/8388608",
+          "translated_max": 9,
+          "translated_start": 150080345,
+          "first_points": [
+            [
+              16327,
+              "BAAAAAABAAAABAABAB"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAABABAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 4,
+          "main": "48011145/67108864",
+          "excess": "220424311/67108864",
+          "translated_max": 6,
+          "translated_start": 1009474710,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "20576205/67108864",
+          "excess": "-20576205/67108864",
+          "translated_max": 6,
+          "translated_start": 1252675195,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 0,
+          "main": "226338255/2147483648",
+          "excess": "-226338255/2147483648",
+          "translated_max": 4,
+          "translated_start": 15450130105,
+          "first_points": []
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "125743475/4294967296",
+          "excess": "-125743475/4294967296",
+          "translated_max": 3,
+          "translated_start": 64899784006,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "226338255/34359738368",
+          "excess": "-226338255/34359738368",
+          "translated_max": 2,
+          "translated_start": 274720468990,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "20576205/17179869184",
+          "excess": "-20576205/17179869184",
+          "translated_max": 2,
+          "translated_start": 1018933444606,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "48011145/274877906944",
+          "excess": "-48011145/274877906944",
+          "translated_max": 2,
+          "translated_start": 1586541613054,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "11079495/549755813888",
+          "excess": "-11079495/549755813888",
+          "translated_max": 1,
+          "translated_start": 17588234896894,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "7913925/4398046511104",
+          "excess": "-7913925/4398046511104",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "527595/4398046511104",
+          "excess": "-527595/4398046511104",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "1582785/281474976710656",
+          "excess": "-1582785/281474976710656",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "93105/562949953421312",
+          "excess": "-93105/562949953421312",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "10345/4503599627370496",
+          "excess": "-10345/4503599627370496",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 100,
+      "Y": 147789,
+      "count": 40,
+      "sum_translated_max": 106,
+      "positive_excess": "109711870869/8589934592",
+      "unit_failures": [
+        {
+          "b": 2,
+          "count": 9,
+          "main": "22611717/4194304",
+          "excess": "15137019/4194304",
+          "translated_max": 11,
+          "translated_start": 2061671,
+          "first_points": [
+            [
+              39872,
+              "AAAAAABABAAAAAAAAA"
+            ],
+            [
+              48128,
+              "AAAAAAAAAABAAABAAA"
+            ],
+            [
+              59808,
+              "AAAAABABAAAAAAAAAA"
+            ],
+            [
+              67952,
+              "AAAABAAAAAABAAAAAA"
+            ],
+            [
+              89712,
+              "AAAABABAAAAAAAAAAA"
+            ],
+            [
+              113980,
+              "AABAAAAAAAABAAAAAA"
+            ],
+            [
+              124672,
+              "AAAAAAAABAAAABAAAA"
+            ],
+            [
+              135740,
+              "AABAAABAAAAAAAAAAA"
+            ],
+            [
+              144832,
+              "AAAAAABBAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 8,
+          "main": "158282019/33554432",
+          "excess": "110153437/33554432",
+          "translated_max": 14,
+          "translated_start": 150028249,
+          "first_points": [
+            [
+              16327,
+              "BAAAAAABAAAABAABAB"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAABABAA"
+            ],
+            [
+              53276,
+              "AABBAAAAABBAAAAABA"
+            ],
+            [
+              70844,
+              "AABAABABAABBAAAAAA"
+            ],
+            [
+              79914,
+              "ABBAAAAABBAAAAABAA"
+            ],
+            [
+              87356,
+              "AABAAAAAABAABABAAB"
+            ],
+            [
+              106266,
+              "ABAABABAABBAAAAAAA"
+            ],
+            [
+              131626,
+              "ABBAABBAAAAABAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 7,
+          "main": "685888749/268435456",
+          "excess": "1193159443/268435456",
+          "translated_max": 12,
+          "translated_start": 645966910,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBABBAAA"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABBAAAA"
+            ],
+            [
+              106524,
+              "AABBAAAABBABBAAAAA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 0,
+          "main": "147789/262144",
+          "excess": "-147789/262144",
+          "translated_max": 1,
+          "translated_start": 262143,
+          "first_points": []
+        },
+        {
+          "b": 1,
+          "count": 1,
+          "main": "1330101/524288",
+          "excess": "-805813/524288",
+          "translated_max": 6,
+          "translated_start": 655359,
+          "first_points": [
+            [
+              104960,
+              "AAAAAAAAABAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 2,
+          "count": 9,
+          "main": "22611717/4194304",
+          "excess": "15137019/4194304",
+          "translated_max": 11,
+          "translated_start": 2061671,
+          "first_points": [
+            [
+              39872,
+              "AAAAAABABAAAAAAAAA"
+            ],
+            [
+              48128,
+              "AAAAAAAAAABAAABAAA"
+            ],
+            [
+              59808,
+              "AAAAABABAAAAAAAAAA"
+            ],
+            [
+              67952,
+              "AAAABAAAAAABAAAAAA"
+            ],
+            [
+              89712,
+              "AAAABABAAAAAAAAAAA"
+            ],
+            [
+              113980,
+              "AABAAAAAAAABAAAAAA"
+            ],
+            [
+              124672,
+              "AAAAAAAABAAAABAAAA"
+            ],
+            [
+              135740,
+              "AABAAABAAAAAAAAAAA"
+            ],
+            [
+              144832,
+              "AAAAAABBAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 8,
+          "main": "7537239/1048576",
+          "excess": "851369/1048576",
+          "translated_max": 16,
+          "translated_start": 14264687,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBAAAAA"
+            ],
+            [
+              32296,
+              "AAABAAAAAAAABBAAAA"
+            ],
+            [
+              48444,
+              "AABAAAAAAAABBAAAAA"
+            ],
+            [
+              52864,
+              "AAAAAAABBAAAABAAAA"
+            ],
+            [
+              72767,
+              "BBAAAAAABAAAAAAAAA"
+            ],
+            [
+              101338,
+              "ABAAAAAAAAAABBAAAA"
+            ],
+            [
+              105088,
+              "AAAAAAABAAAAAAABAB"
+            ],
+            [
+              134568,
+              "AAABABAAAAAAAAAAAB"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 6,
+          "main": "113058585/16777216",
+          "excess": "-12395289/16777216",
+          "translated_max": 15,
+          "translated_start": 56509702,
+          "first_points": [
+            [
+              18368,
+              "AAAAAABAAAABAABABA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAABABAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABABAAA"
+            ],
+            [
+              44095,
+              "BBAAAAAAAAABAABAAA"
+            ],
+            [
+              46960,
+              "AAAABAABAABABAAAAA"
+            ],
+            [
+              61992,
+              "AAABAAAABAABABAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 8,
+          "main": "158282019/33554432",
+          "excess": "110153437/33554432",
+          "translated_max": 14,
+          "translated_start": 150028249,
+          "first_points": [
+            [
+              16327,
+              "BAAAAAABAAAABAABAB"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAABABAA"
+            ],
+            [
+              53276,
+              "AABBAAAAABBAAAAABA"
+            ],
+            [
+              70844,
+              "AABAABABAABBAAAAAA"
+            ],
+            [
+              79914,
+              "ABBAAAAABBAAAAABAA"
+            ],
+            [
+              87356,
+              "AABAAAAAABAABABAAB"
+            ],
+            [
+              106266,
+              "ABAABABAABBAAAAAAA"
+            ],
+            [
+              131626,
+              "ABBAABBAAAAABAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 7,
+          "main": "685888749/268435456",
+          "excess": "1193159443/268435456",
+          "translated_max": 12,
+          "translated_start": 645966910,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBABBAAA"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABBAAAA"
+            ],
+            [
+              106524,
+              "AABBAAAABBABBAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 0,
+          "main": "293952321/268435456",
+          "excess": "-293952321/268435456",
+          "translated_max": 8,
+          "translated_start": 4017235398,
+          "first_points": []
+        },
+        {
+          "b": 8,
+          "count": 1,
+          "main": "3233475531/8589934592",
+          "excess": "5356459061/8589934592",
+          "translated_max": 6,
+          "translated_start": 12142550811,
+          "first_points": [
+            [
+              147623,
+              "BAABAABBABBAAABBAA"
+            ]
+          ]
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "1796375295/17179869184",
+          "excess": "-1796375295/17179869184",
+          "translated_max": 4,
+          "translated_start": 59310644030,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "3233475531/137438953472",
+          "excess": "-3233475531/137438953472",
+          "translated_max": 3,
+          "translated_start": 263394113321,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "293952321/68719476736",
+          "excess": "-293952321/68719476736",
+          "translated_max": 2,
+          "translated_start": 1081612945179,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "685888749/1099511627776",
+          "excess": "-685888749/1099511627776",
+          "translated_max": 2,
+          "translated_start": 3956383964438,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "158282019/2199023255552",
+          "excess": "-158282019/2199023255552",
+          "translated_max": 1,
+          "translated_start": 17588234896894,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "113058585/17592186044416",
+          "excess": "-113058585/17592186044416",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "7537239/17592186044416",
+          "excess": "-7537239/17592186044416",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "22611717/1125899906842624",
+          "excess": "-22611717/1125899906842624",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "1330101/2251799813685248",
+          "excess": "-1330101/2251799813685248",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "147789/18014398509481984",
+          "excess": "-147789/18014398509481984",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "K": 300,
+      "Y": 443367,
+      "count": 90,
+      "sum_translated_max": 201,
+      "positive_excess": "2733499889/268435456",
+      "unit_failures": [
+        {
+          "b": 5,
+          "count": 22,
+          "main": "474846057/33554432",
+          "excess": "263351447/33554432",
+          "translated_max": 27,
+          "translated_start": 173774063,
+          "first_points": [
+            [
+              16327,
+              "BAAAAAABAAAABAABAB"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAABABAA"
+            ],
+            [
+              53276,
+              "AABBAAAAABBAAAAABA"
+            ],
+            [
+              70844,
+              "AABAABABAABBAAAAAA"
+            ],
+            [
+              79914,
+              "ABBAAAAABBAAAAABAA"
+            ],
+            [
+              87356,
+              "AABAAAAAABAABABAAB"
+            ],
+            [
+              106266,
+              "ABAABABAABBAAAAAAA"
+            ],
+            [
+              131626,
+              "ABBAABBAAAAABAAAAA"
+            ],
+            [
+              171968,
+              "AAAAAABAABBAAAABBA"
+            ],
+            [
+              190919,
+              "BAAAAAAAABAABABBAA"
+            ],
+            [
+              197439,
+              "BBAABBAAAAABAAAAAA"
+            ],
+            [
+              240956,
+              "AABAAAAAAABBAABBAA"
+            ],
+            [
+              251120,
+              "AAAABBBABABAAAAAAA"
+            ],
+            [
+              314175,
+              "BBAABAAAAABAAAAAAB"
+            ],
+            [
+              318298,
+              "ABAAABAAAABABAAABA"
+            ],
+            [
+              331936,
+              "AAAAABBAAABABAAABA"
+            ],
+            [
+              355232,
+              "AAAAABAAAABABABAAB"
+            ],
+            [
+              361434,
+              "ABAAAAAAABBAABBAAA"
+            ],
+            [
+              368384,
+              "AAAAAAAABBBBAAAAAB"
+            ],
+            [
+              373884,
+              "AABABAAAABABAAAAAB"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 10,
+          "main": "2057666247/268435456",
+          "excess": "626688313/268435456",
+          "translated_max": 20,
+          "translated_start": 841542559,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBABBAAA"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABBAAAA"
+            ],
+            [
+              106524,
+              "AABBAAAABBABBAAAAA"
+            ],
+            [
+              159786,
+              "ABBAAAABBABBAAAAAA"
+            ],
+            [
+              207272,
+              "AAABABBAABBAABAAAA"
+            ],
+            [
+              214183,
+              "BAABAAAAAAABBAABBA"
+            ]
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "b": 0,
+          "count": 1,
+          "main": "443367/262144",
+          "excess": "-181223/262144",
+          "translated_max": 2,
+          "translated_start": 262143,
+          "first_points": [
+            [
+              262144,
+              "AAAAAAAAAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 1,
+          "count": 4,
+          "main": "3990303/524288",
+          "excess": "-1893151/524288",
+          "translated_max": 13,
+          "translated_start": 458751,
+          "first_points": [
+            [
+              104960,
+              "AAAAAAAAABAAAAAAAA"
+            ],
+            [
+              157440,
+              "AAAAAAAABAAAAAAAAA"
+            ],
+            [
+              225280,
+              "AAAAAAAAAAAABAAAAA"
+            ],
+            [
+              236160,
+              "AAAAAAABAAAAAAAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 2,
+          "count": 16,
+          "main": "67835151/4194304",
+          "excess": "-726287/4194304",
+          "translated_max": 25,
+          "translated_start": 1121183,
+          "first_points": [
+            [
+              39872,
+              "AAAAAABABAAAAAAAAA"
+            ],
+            [
+              48128,
+              "AAAAAAAAAABAAABAAA"
+            ],
+            [
+              59808,
+              "AAAAABABAAAAAAAAAA"
+            ],
+            [
+              67952,
+              "AAAABAAAAAABAAAAAA"
+            ],
+            [
+              89712,
+              "AAAABABAAAAAAAAAAA"
+            ],
+            [
+              113980,
+              "AABAAAAAAAABAAAAAA"
+            ],
+            [
+              124672,
+              "AAAAAAAABAAAABAAAA"
+            ],
+            [
+              135740,
+              "AABAAABAAAAAAAAAAA"
+            ],
+            [
+              144832,
+              "AAAAAABBAAAAAAAAAA"
+            ],
+            [
+              163840,
+              "AAAAAAAAAAAAAAABAB"
+            ],
+            [
+              187008,
+              "AAAAAAABAAAABAAAAA"
+            ],
+            [
+              217543,
+              "BAAAAAAAAAABAAAAAA"
+            ],
+            [
+              239303,
+              "BAAAAABAAAAAAAAAAA"
+            ],
+            [
+              245760,
+              "AAAAAAAAAAAAAABABA"
+            ],
+            [
+              368640,
+              "AAAAAAAAAAAAABABAA"
+            ],
+            [
+              441896,
+              "AAABAAAAAAAAABAAAA"
+            ]
+          ]
+        },
+        {
+          "b": 3,
+          "count": 16,
+          "main": "22611717/1048576",
+          "excess": "-5834501/1048576",
+          "translated_max": 35,
+          "translated_start": 8045734,
+          "first_points": [
+            [
+              2416,
+              "AAAABAAAAAABBAAAAA"
+            ],
+            [
+              32296,
+              "AAABAAAAAAAABBAAAA"
+            ],
+            [
+              48444,
+              "AABAAAAAAAABBAAAAA"
+            ],
+            [
+              52864,
+              "AAAAAAABBAAAABAAAA"
+            ],
+            [
+              72767,
+              "BBAAAAAABAAAAAAAAA"
+            ],
+            [
+              101338,
+              "ABAAAAAAAAAABBAAAA"
+            ],
+            [
+              105088,
+              "AAAAAAABAAAAAAABAB"
+            ],
+            [
+              134568,
+              "AAABABAAAAAAAAAAAB"
+            ],
+            [
+              173767,
+              "BAAAAABAAAAABAAAAA"
+            ],
+            [
+              195584,
+              "AAAAAAAAAABABAABAA"
+            ],
+            [
+              201852,
+              "AABABAAAAAAAAAAABA"
+            ],
+            [
+              203610,
+              "ABAAABAAAAAAAAAAAB"
+            ],
+            [
+              217248,
+              "AAAAABBAAAAAAAAAAB"
+            ],
+            [
+              234400,
+              "AAAAABAAABAAAAAABA"
+            ],
+            [
+              302778,
+              "ABABAAAAAAAAAAABAA"
+            ],
+            [
+              422440,
+              "AAABAAAABAAAAABAAA"
+            ]
+          ]
+        },
+        {
+          "b": 4,
+          "count": 18,
+          "main": "339175755/16777216",
+          "excess": "-37185867/16777216",
+          "translated_max": 36,
+          "translated_start": 16476095,
+          "first_points": [
+            [
+              18368,
+              "AAAAAABAAAABAABABA"
+            ],
+            [
+              27552,
+              "AAAAABAAAABAABABAA"
+            ],
+            [
+              41328,
+              "AAAABAAAABAABABAAA"
+            ],
+            [
+              44095,
+              "BBAAAAAAAAABAABAAA"
+            ],
+            [
+              46960,
+              "AAAABAABAABABAAAAA"
+            ],
+            [
+              61992,
+              "AAABAAAABAABABAAAA"
+            ],
+            [
+              157632,
+              "AAAAAABAAAAAAABABB"
+            ],
+            [
+              179752,
+              "AAABAAAAAAAAABBBAA"
+            ],
+            [
+              209450,
+              "ABBAABAAAAABAAAAAA"
+            ],
+            [
+              214784,
+              "AAAAAAAABAABABBAAA"
+            ],
+            [
+              223600,
+              "AAAABAAAAAAABBBAAA"
+            ],
+            [
+              249256,
+              "AAABABAAAABABAAAAA"
+            ],
+            [
+              270554,
+              "ABAAAABAABAAAAAAAB"
+            ],
+            [
+              297002,
+              "ABBAAAAAAABAAAAAAB"
+            ],
+            [
+              308992,
+              "AAAAAAAABABAAAABAB"
+            ],
+            [
+              322176,
+              "AAAAAAABAABABBAAAA"
+            ],
+            [
+              353447,
+              "BAABAAAAABAAAAAABA"
+            ],
+            [
+              408250,
+              "ABABAABAAAAAAAABAA"
+            ]
+          ]
+        },
+        {
+          "b": 5,
+          "count": 22,
+          "main": "474846057/33554432",
+          "excess": "263351447/33554432",
+          "translated_max": 27,
+          "translated_start": 173774063,
+          "first_points": [
+            [
+              16327,
+              "BAAAAAABAAAABAABAB"
+            ],
+            [
+              31292,
+              "AABAAABBAAAAABABAA"
+            ],
+            [
+              53276,
+              "AABBAAAAABBAAAAABA"
+            ],
+            [
+              70844,
+              "AABAABABAABBAAAAAA"
+            ],
+            [
+              79914,
+              "ABBAAAAABBAAAAABAA"
+            ],
+            [
+              87356,
+              "AABAAAAAABAABABAAB"
+            ],
+            [
+              106266,
+              "ABAABABAABBAAAAAAA"
+            ],
+            [
+              131626,
+              "ABBAABBAAAAABAAAAA"
+            ],
+            [
+              171968,
+              "AAAAAABAABBAAAABBA"
+            ],
+            [
+              190919,
+              "BAAAAAAAABAABABBAA"
+            ],
+            [
+              197439,
+              "BBAABBAAAAABAAAAAA"
+            ],
+            [
+              240956,
+              "AABAAAAAAABBAABBAA"
+            ],
+            [
+              251120,
+              "AAAABBBABABAAAAAAA"
+            ],
+            [
+              314175,
+              "BBAABAAAAABAAAAAAB"
+            ],
+            [
+              318298,
+              "ABAAABAAAABABAAABA"
+            ],
+            [
+              331936,
+              "AAAAABBAAABABAAABA"
+            ],
+            [
+              355232,
+              "AAAAABAAAABABABAAB"
+            ],
+            [
+              361434,
+              "ABAAAAAAABBAABBAAA"
+            ],
+            [
+              368384,
+              "AAAAAAAABBBBAAAAAB"
+            ],
+            [
+              373884,
+              "AABABAAAABABAAAAAB"
+            ]
+          ]
+        },
+        {
+          "b": 6,
+          "count": 10,
+          "main": "2057666247/268435456",
+          "excess": "626688313/268435456",
+          "translated_max": 20,
+          "translated_start": 841542559,
+          "first_points": [
+            [
+              1148,
+              "AABABAAABAABAABBAA"
+            ],
+            [
+              1722,
+              "ABABAAABAABAABBAAA"
+            ],
+            [
+              16544,
+              "AAAAABBABAABBAAABA"
+            ],
+            [
+              27815,
+              "BAABAAABBAAAAABABA"
+            ],
+            [
+              47344,
+              "AAAABBAAAABBABBAAA"
+            ],
+            [
+              71016,
+              "AAABBAAAABBABBAAAA"
+            ],
+            [
+              106524,
+              "AABBAAAABBABBAAAAA"
+            ],
+            [
+              159786,
+              "ABBAAAABBABBAAAAAA"
+            ],
+            [
+              207272,
+              "AAABABBAABBAABAAAA"
+            ],
+            [
+              214183,
+              "BAABAAAAAAABBAABBA"
+            ]
+          ]
+        },
+        {
+          "b": 7,
+          "count": 2,
+          "main": "881856963/268435456",
+          "excess": "-344986051/268435456",
+          "translated_max": 14,
+          "translated_start": 4080815899,
+          "first_points": [
+            [
+              310908,
+              "AABABBAABBAABAAAAB"
+            ],
+            [
+              327080,
+              "AAABABAABAAABBABBA"
+            ]
+          ]
+        },
+        {
+          "b": 8,
+          "count": 1,
+          "main": "9700426593/8589934592",
+          "excess": "-1110492001/8589934592",
+          "translated_max": 8,
+          "translated_start": 12142452071,
+          "first_points": [
+            [
+              147623,
+              "BAABAABBABBAAABBAA"
+            ]
+          ]
+        },
+        {
+          "b": 9,
+          "count": 0,
+          "main": "5389125885/17179869184",
+          "excess": "-5389125885/17179869184",
+          "translated_max": 5,
+          "translated_start": 52345150270,
+          "first_points": []
+        },
+        {
+          "b": 10,
+          "count": 0,
+          "main": "9700426593/137438953472",
+          "excess": "-9700426593/137438953472",
+          "translated_max": 4,
+          "translated_start": 83194136347,
+          "first_points": []
+        },
+        {
+          "b": 11,
+          "count": 0,
+          "main": "881856963/68719476736",
+          "excess": "-881856963/68719476736",
+          "translated_max": 3,
+          "translated_start": 373471927206,
+          "first_points": []
+        },
+        {
+          "b": 12,
+          "count": 0,
+          "main": "2057666247/1099511627776",
+          "excess": "-2057666247/1099511627776",
+          "translated_max": 2,
+          "translated_start": 3996292579326,
+          "first_points": []
+        },
+        {
+          "b": 13,
+          "count": 0,
+          "main": "474846057/2199023255552",
+          "excess": "-474846057/2199023255552",
+          "translated_max": 2,
+          "translated_start": 2887128073726,
+          "first_points": []
+        },
+        {
+          "b": 14,
+          "count": 0,
+          "main": "339175755/17592186044416",
+          "excess": "-339175755/17592186044416",
+          "translated_max": 1,
+          "translated_start": 70346195599358,
+          "first_points": []
+        },
+        {
+          "b": 15,
+          "count": 0,
+          "main": "22611717/17592186044416",
+          "excess": "-22611717/17592186044416",
+          "translated_max": 1,
+          "translated_start": 281453326544894,
+          "first_points": []
+        },
+        {
+          "b": 16,
+          "count": 0,
+          "main": "67835151/1125899906842624",
+          "excess": "-67835151/1125899906842624",
+          "translated_max": 1,
+          "translated_start": 1110561392641534,
+          "first_points": []
+        },
+        {
+          "b": 17,
+          "count": 0,
+          "main": "3990303/2251799813685248",
+          "excess": "-3990303/2251799813685248",
+          "translated_max": 1,
+          "translated_start": 4301436315336702,
+          "first_points": []
+        },
+        {
+          "b": 18,
+          "count": 0,
+          "main": "443367/18014398509481984",
+          "excess": "-443367/18014398509481984",
+          "translated_max": 1,
+          "translated_start": 18014398509481982,
+          "first_points": []
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ desc: Exact replay of a single nine-anchor integer orbit, its global domination 
 tags: []
 sources: []
 created: 2026-10-28T17:43:02Z
-updated: 2026-10-28T17:43:02Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g1_tower/L3751_deep_return_positive_cost/evidence
@@ -25,3 +25,5 @@ The orbit is recomputed through its first repetition, so global domination
 does not rely on a truncated future. The fourth moments are recomputed by
 ordered integer pair sums. Cached diagnostic output is not evidence.
 The analytic lower bound and its scope are in the owning proof.
+
+`assets/README.md` describes the files in `assets/`.

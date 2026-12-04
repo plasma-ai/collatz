@@ -1,0 +1,52 @@
+{
+  "parametric": [
+    {
+      "q": 4,
+      "k": 29,
+      "n": 15135,
+      "m": 14367,
+      "source_clock": 9,
+      "donor_clock": 1,
+      "first_odd_run": 5,
+      "no_own_descent_through": 13
+    },
+    {
+      "q": 16,
+      "k": 67693,
+      "n": 34659103,
+      "m": 32899071,
+      "source_clock": 9,
+      "donor_clock": 1,
+      "first_odd_run": 5,
+      "no_own_descent_through": 25
+    },
+    {
+      "q": 64,
+      "k": 8122640394596386925,
+      "n": 4158791882033350105887,
+      "m": 3947603231773844045823,
+      "source_clock": 9,
+      "donor_clock": 1,
+      "first_odd_run": 5,
+      "no_own_descent_through": 73
+    },
+    {
+      "q": 128,
+      "k": 57413897299417600831268966686018504813,
+      "n": 29395915417301811625609710943241474464543,
+      "m": 27903154087516954003996717809404993339391,
+      "source_clock": 9,
+      "donor_clock": 1,
+      "first_odd_run": 5,
+      "no_own_descent_through": 137
+    }
+  ],
+  "record": {
+    "n": 381727,
+    "m": 362343,
+    "meeting": 543515,
+    "source_clock": 9,
+    "donor_clock": 1,
+    "own_descent_clock": 173
+  }
+}

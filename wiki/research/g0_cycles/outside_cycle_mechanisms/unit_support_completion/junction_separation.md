@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-10-28T18:34:19Z
 ---
 
 # research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_separation
@@ -89,7 +89,27 @@ unit-3 base at incoming exponent one. Translating a proper integral common point
 by +/-2P also fails integral preservation in the unrestricted two-Pell family;
 the proof states why that control is outside the dyadic unit-3 source domain.
 
+## Uniform matched exponent-one separation
+
+[[theory/g0_cycles/unit_support/L10642_matched_exponent_one_separation/_index|L10642 excludes every proper matched junction at incoming exponent one, uniformly in the integer core]].
+The result concerns W_j(6g+1)=V_J(4g-1), with the positive odd-index and
+ordinary coefficient hypotheses on its card. Three integer Hermite
+divided-difference forms exclude g>=100000; exact Matveev reduction and
+recurrence certificates classify all 16666 smaller admissible g. This
+includes the matched calibration g=11. It does not exclude unequal core
+powers or arbitrary incoming exponents, and does not force a periodic
+source to possess a proper junction. An exponent-one row is necessary in
+a nontrivial positive cycle, but its full index may still equal one.
+
 ## Remaining input and alternative frame
+
+[[theory/g0_cycles/unit_support/L10643_proportional_junction_finite_bound/_index|L10643 bounds the entire primitive nonbase factor-equality family]]
+by log g<2000, a,r+s<10^90 and max(j,J)<10^291. Its separate
+logarithmic forms control the varying incoming exponent and both core
+powers. The resulting finite set has not been exhausted or excluded.
+The [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_constraints/_index|exact operation and source constraints]]
+retain the failed integral correspondences, the ordinary full-index
+controls and the higher-degree approximation repair.
 
 No tested rational correspondence supplies ordinary source closure. A complete
 exclusion would need a uniform admissible integral-point theorem for the displayed
@@ -97,8 +117,14 @@ family, not merely a classification for one numerical curve. That is a possible
 arithmetic-geometric approach: its first algebraic test, retaining both equations
 and the exact square-class map, is supplied above. The fixed curve A=33,B=22,
 C=34,D=21 is a minimal calibration instance; the unequal g=7,s=3,r=1,a=4
-instance also retains its index-prime constraints. No complete integral-point
-classification of either curve is supplied here.
+instance also retains its index-prime constraints.
+[[theory/g0_cycles/unit_support/L10644_two_pell_calibrations/_index|Both numerical calibration pairs are completely classified]]:
+the matched pair has only t=R=S=1 and the unequal pair has no positive
+integral point. This does not extend the fixed unequal classification
+to all unequal core powers. Moreover
+[[theory/g0_cycles/unit_support/L10645_fundamental_pell_windows/_index|arbitrarily long ordinary windows can have every full index equal to one]],
+so finite-window inspection alone cannot supply a proper junction from
+an exact periodic source.
 
 The independent [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/fixed_seed_integrality|fixed-seed sketch]]
 still needs full new-conductor divisibility on a maximal-mean source. The

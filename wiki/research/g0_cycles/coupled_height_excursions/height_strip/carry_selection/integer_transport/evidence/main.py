@@ -1,8 +1,8 @@
-"""Recompute the finite witnesses for L2680-L2693 and integer transport.
+"""Recompute the finite witnesses for L2680-L2705 and integer transport.
 
 Run from the repository root with uv run --no-sync python <this file>.
 Uses exact Python integers and fractions; no external data or cached output.
-The full finite check ordinarily takes seconds; allow a few minutes on a busy
+Allow several minutes for the full finite enumerations, longer on a busy
 host. It verifies the sparse
 seed counterexample by two complete enumerations, its three-term repair, local
 unit counterexamples, ordinary reset witnesses, and complete residue joins on
@@ -16,6 +16,7 @@ It proves no unit-source nonemptiness theorem.
 """
 
 import json
+import sys
 from fractions import Fraction as F
 from math import gcd
 from pathlib import Path
@@ -33,6 +34,17 @@ from util.leastness_checks import check_leastness
 from util.sign_block_checks import check_sign_blocks
 from util.modular_checks import check_modular
 from util.two_loop_checks import check_two_loops
+from util.contracting_tail_checks import check_contracting_tails
+from util.return_envelope_checks import check_return_envelopes
+from util.recomputed_pole_checks import check_recomputed_pole
+from util.short_return_checks import check_short_returns
+from util.continuation_checks import check_continuation
+from util.ordered_reset_checks import check_ordered_resets
+from util.cut_checks import check_cuts
+from util.signed_bridge_checks import check_signed_bridges
+from util.twin_selection_checks import check_twin_selection
+from util.phase_displacement_checks import check_phase_displacement
+from util.supplier_sample_checks import check_supplier_samples
 
 
 CHECKER = Checker(quiet=True)
@@ -239,6 +251,7 @@ def local_checks():
 
 def main():
     evidence_parser(__doc__, quick=False).parse_args()
+    sys.set_int_max_str_digits(100000)
     data = json.loads((Path(__file__).resolve().parent / 'assets/controls.json').read_text())
     sparse_check(data)
     controls_check(data)
@@ -251,6 +264,17 @@ def main():
     check_sign_blocks(data['sources'], need)
     check_modular(need)
     check_two_loops(need)
+    check_contracting_tails(need)
+    check_short_returns(need)
+    check_return_envelopes(need)
+    check_recomputed_pole(need)
+    check_continuation(need)
+    check_twin_selection(need)
+    check_ordered_resets(need)
+    check_cuts(need)
+    check_signed_bridges(need)
+    check_phase_displacement(need)
+    check_supplier_samples(need)
     return CHECKER.finish()
 
 

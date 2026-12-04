@@ -5,12 +5,14 @@ desc: "Exact positive source transport, compatible prefix compression and comple
 tags: []
 sources: []
 created: 2026-10-26T12:31:46Z
-updated: 2026-10-27T20:00:37Z
+updated: 2026-10-28T03:12:43Z
 ---
 
 # Sparse positive source transport
 
 [[research/models_computation/exact_invariants_and_burst_ranks/_index|..]]
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/affine_quotient_selection|affine_quotient_selection]]: Saturated deflation removes source-free zeros with polynomial cost; exact quotient selection retains lift costs and the open actual-source escape problem.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/arithmetic_selection|arithmetic_selection]]: Difference-form equivalence, unbounded equal-slope digits, positive-cone existence, exact arithmetic controls and the missing source-dependent norm rate.
 
@@ -25,6 +27,8 @@ updated: 2026-10-27T20:00:37Z
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/head_grammar|head_grammar]]: Countable smaller-source certificates, summed correction costs, exact coverage failures and a later-endpoint continuation.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/inverse_constructor|inverse_constructor]]: Complete finite-odd-budget construction, fixed-shadow cuts, a wider paid excursion family and the exact low-secondary-carry production gap.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/kernel_lifts|kernel_lifts]]: A stronger conditional consumer, exact failures of index-based prices, and aligned native projections leave uniform coefficient and residual bounds open.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/merger_methods|merger_methods]]: Unequal-time affine certificates, finite-radius and synchronous barriers, a stronger source-rank supplier, and open bitlength rigidity.
 
@@ -46,7 +50,11 @@ updated: 2026-10-27T20:00:37Z
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/symbolic_prefixes|symbolic_prefixes]]: Paid negative-cycle heads, mixed-prime prefix compression and complete finite exclusions; transient shadows and the positive residual estimate remain open.
 
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/three_place_constraints|three_place_constraints]]: Two endpoint heights are dependent; exact finite counts and carry completeness retain the one-source arithmetic gap.
+
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/transport_limits|transport_limits]]: Exact positive energy coefficients, the limit of signed conservation arguments, and arithmetic barriers with their precise repair scope.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/window_propagation|window_propagation]]: Signed propagation, finite-height stopping, primitive carry bounds, rational rank and gluing retain the open binary selector and full positive residual.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/window_selection|window_selection]]: Relative lifts and native arithmetic detect nonzero forms; the quantitative selector and full positive exits remain open.
 

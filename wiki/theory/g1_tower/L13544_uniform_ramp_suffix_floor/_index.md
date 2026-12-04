@@ -37,8 +37,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: ["L4787"]
-created: 2026-12-02T22:45:00Z
-updated: 2026-12-02T22:44:57Z
+created: 2026-12-02T22:44:57Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L13544_uniform_ramp_suffix_floor
@@ -136,11 +136,51 @@ writes it.
   first $s$ runs, for every tape and all large $s$. The reading named
   under Standing shows that it is the same as a quadratic bound that
   is uniform in the tape; that was not derived here. It is open, and
-  this claim does not bear on it.
+  this claim does not bear on it. Two reports on it follow this list.
 - **Not the numerator.** A rational with numerator 1 or $-1$ writes
   the segment; the bound is on $|p+b|+b$ and is paid by the
   denominator.
 - **Not small $s$.** The claim starts at $s=1600$, where $2n=4$.
+
+**Reported on persistence, not derived here.** Write $u_s$ for the
+least positive integer that writes the first $s$ runs of a tape, each
+with its even step. A working text relates the persistence statement
+and the quadratic bound as follows. If every positive integer that
+writes the first $k$ runs of any tape has at least $\kappa k^2$ bits,
+then $u_{Ls}>u_s$ for every tape and all large $s$, for each $L$ with
+$\kappa L^2>2$. And $u_{Ls}>u_s$ for every tape and all large $s$
+gives at least $(2/L^2-o(1))\,k^2$ bits for every such integer. The
+argument of the text is short. The first $s$ runs have
+$N_s=2s^2+4s+\sum_{j<s}w_j$ letters, so $u_s$ has at most $N_s+1$
+bits. Under the bound $\kappa k^2$ it therefore cannot write $Ls$
+runs when $\kappa L^2>2$ and $s$ is large. Conversely $u_{Ls}$ and
+$u_s$ are in one class modulo
+$2^{N_s}$, so $u_{Ls}>u_s$ gives every integer that writes
+$k\ge Ls$ runs at least $N_s$ bits.
+
+*Computed, and not rerun: the program is not in the repository.* Over
+every tape and every $1\le s\le48$, $u_s$ does not write the next run
+with its even step. The table gives the largest number of letters of
+the next run that $u_s$ writes, over all tapes, and the least length
+$4s+6$ of that run with its even step.
+
+| $s$ | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 |
+|---|---|---|---|---|---|---|---|---|---|
+| most letters written | 44 | 38 | 39 | 44 | 41 | 47 | 47 | 48 | 47 |
+| letters needed | 166 | 170 | 174 | 178 | 182 | 186 | 190 | 194 | 198 |
+
+A second reader's own computation over all tapes found no $u_s$ that
+writes the next run at $s=44$ and at $s=49$.
+
+*A working text states, and no second reader has judged the proof:*
+for every $m\ge3$ and every $s\ge3^{19m^2}$ some tape has a $u_s$
+that writes at least $m-2$ further odd letters. So the number of
+further letters is not bounded over the tapes: at each large $s$ it is
+at least $\lfloor\sqrt{\log_3(s)/19}\rfloor-2$ for some tape. The
+construction places odd letters only. It never forces the even step
+that ends a run, and it gives no start that writes a further run.
+
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/reported_determinants_ramps_free_tapes|A page of reports has, in its section on least starts of ramps, a criterion for the persistence statement, as a report that no second reader has read: a least start that persists is the shortest vector of the lattice of every later length]].
 
 ## What was on file and what is new
 
@@ -212,3 +252,9 @@ Read the proof page. Then rerun the evidence from the repository root:
 The stated claim has no open step. Open beside it: the persistence
 statement above, and an exponent above $3/2$ that is uniform over
 every tape when all the runs up to $2s$ are used.
+
+On the persistence statement, the reports under "What it does not
+give" say two things, neither derived here. A least start can write
+any number of further odd letters, so a proof has to use the even
+step that ends a run. And in the computed range, to 48 runs, no least
+start writes a further run.

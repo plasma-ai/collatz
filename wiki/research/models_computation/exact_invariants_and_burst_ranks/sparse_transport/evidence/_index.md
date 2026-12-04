@@ -5,7 +5,7 @@ desc: "Exact checks of core reduction, countable head families, record-charged o
 tags: []
 sources: []
 created: 2026-10-26T12:31:46Z
-updated: 2026-10-27T20:00:37Z
+updated: 2026-10-28T04:35:47Z
 ---
 
 # Exact evidence for positive core transport
@@ -22,7 +22,11 @@ updated: 2026-10-27T20:00:37Z
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/exits/_index|exits/]]: Exact word guards, source-progressive merger certificates, cycle-head enumeration and positive sparse boundary reconstruction.
 
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/growth_cones/_index|growth_cones/]]: Exact exploratory inputs for native admission, binary contact cones and repeated-window certificates.
+
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/inverse/_index|inverse/]]: Runnable whole-class inverse searches, literal merger inputs, excursion payment checks, separate forward oracles and original-source controls.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/kernel_lifts/_index|kernel_lifts/]]: Exact defect indices, endpoint determinants, unchanged integer sources, primitive projection obstructions and aligned dyadic saturation.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/main.py|main.py]]: ...
 
@@ -33,6 +37,10 @@ updated: 2026-10-27T20:00:37Z
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/renewals/_index|renewals/]]: Exact source reconstruction, finite prefix certificates, primitive grouped products, renewal decoding and original-rank guard complements.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/selection/_index|selection/]]: Exact source, difference-form, equal-slope and positive-cone evidence.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/window_propagation/_index|window_propagation/]]: Replayable native source witnesses, primitive carry costs, rank controls and full gluing content.
+
+[[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/window_quotients/_index|window_quotients/]]: Rerunnable integer lattices, source replay, quotient distances, deflation and source-specific zero controls.
 
 [[research/models_computation/exact_invariants_and_burst_ranks/sparse_transport/evidence/windows/_index|windows/]]: Exact relative bases, carries, residues, source replays and arithmetic counterexamples.
 

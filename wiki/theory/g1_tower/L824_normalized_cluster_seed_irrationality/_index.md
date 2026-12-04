@@ -39,7 +39,7 @@ status: proved
 tier: 1
 depends_on: [L823]
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T09:30:47Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g1_tower/L824_normalized_cluster_seed_irrationality
@@ -102,8 +102,8 @@ geometry. It proves no infinite irrationality statement.
 
 ## Current standing
 
-Proved, tier 1. The whole-conclusion review by an independent surveyor
-agent using gpt-6-astra, separately graded by an independent surveyor
+Proved, tier 1. The whole-conclusion review by an independent reviewer
+using gpt-6-astra, separately graded by an independent grader
 using the same model in a distinct fresh context, returned
 **refutation-failed** for the exact criterion and both stated families.
 The [complete verification record](evidence/verify/_index.md) retains the

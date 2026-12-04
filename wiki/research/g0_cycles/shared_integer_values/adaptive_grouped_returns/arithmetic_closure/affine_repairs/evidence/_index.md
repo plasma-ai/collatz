@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/affine_repairs/evidence
 desc: "Exact matched-source repair checks with retained complete inputs and native controls."
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T06:33:25Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/affine_repairs/evidence
@@ -28,3 +28,5 @@ every count pair in the stated box and the native controls. Algebraic claims
 still require their proofs; no finite test establishes a uniform supplier.
 Every failed obligation exits nonzero, including under python -O. Disposable
 JSON and logs are written only to ignored output/.
+
+`util/README.md` describes the files in `util/`.

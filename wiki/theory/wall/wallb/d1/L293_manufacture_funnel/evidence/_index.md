@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:05:18Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L293_manufacture_funnel/evidence
@@ -29,5 +29,6 @@ witness grids) are re-derived in-file from the committed
 conventions, with no cross-claim imports. Full mode pins the
 committed in-vivo author-battery figures exactly; quick mode
 truncates the DEEPTOP stretch and relaxes count guards to floors.
-Run `python3 main.py` (full, ~2 s) or `python3 main.py --quick`
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L293_manufacture_funnel/evidence/main.py` (full, ~2 s) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L293_manufacture_funnel/evidence/main.py --quick`
 (~1 s); exit 0 = green, 20 checks.

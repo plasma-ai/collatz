@@ -8,8 +8,8 @@ statement: "Let T(x)=x/2 for even 2-adic x and T(x)=(3x+1)/2 for odd 2-adic x. F
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-27T17:35:00Z
-updated: 2026-10-27T17:30:08Z
+created: 2026-10-27T17:30:08Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/models_computation/source_elimination/L5502_uniform_palette_exception

@@ -14,7 +14,7 @@ status: proved
 tier: 0
 depends_on: [L6002]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T06:07:30Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/models_computation/pair_trace/L6003_first_dip_agreement_5754
@@ -41,3 +41,10 @@ Author-recorded; no independent tier is asserted. Read [the complete argument](_
 ## Roadmap
 
 The stated result is proved at author standing. [[research/spine_potential/adjacent_pair_trace/arithmetic_correction/literal_survival_transport|The survival-transport sketch]] states the remaining all-horizon obligations.
+
+- [ ] Neither this page nor the proof credits Terras 1976. Section 2 of that
+  paper concludes the same agreement, tau(n)=chi(n), through level 2592 from
+  its threshold table and a machine tabulation.
+  [[../library/terras_1976_stopping_time_problem/_index|The Terras 1976 source card records that conclusion and names this claim as proving it through level 5754 without citing the paper]].
+  An attribution sentence here, saying that this range extends Terras's,
+  would close this.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T21:49:36Z
-updated: 2026-12-02T21:29:29Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock/_proof
@@ -126,8 +126,8 @@ the tail of every positive orbit is canonical.
 Sections 1-3 prove clause (i) for every word length s and every
 start, and section 4 proves clause (ii) for every positive start
 and every index. `evidence/main.py` checks the congruence (6)
-exhaustively for odd starts 3 <= x_0 < 60000 at s = 12 (`--full`:
-3 <= x_0 < 400000, s = 12 and 16), and checks (8) and the
+exhaustively for odd starts 3 <= x_0 < 400000 at s = 12 and 16
+(`--quick`: 3 <= x_0 < 60000, s = 12), and checks (8) and the
 implication from (9) at every index up to 64 for the odd starts
-3 <= x_0 < 10000 (`--full`: 3 <= x_0 < 100000). That computation
+3 <= x_0 < 100000 (`--quick`: 3 <= x_0 < 10000). That computation
 tests the proofs; it does not replace any step of them.

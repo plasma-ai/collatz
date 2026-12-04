@@ -10,10 +10,8 @@ desc: |
   long local runs alone supply only two same-horizon smaller neighbors.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-20T19:53:00Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface

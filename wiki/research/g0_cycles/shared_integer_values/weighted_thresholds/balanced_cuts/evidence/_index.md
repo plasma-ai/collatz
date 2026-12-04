@@ -4,7 +4,7 @@ desc: Exact checks of balanced modules, mechanical pair certificates, bounded co
 tags: []
 sources: []
 created: 2026-10-27T17:30:00Z
-updated: 2026-10-27T17:39:33Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds/balanced_cuts/evidence
@@ -47,3 +47,5 @@ The mathematical scope and tables are on the
 [[research/g0_cycles/shared_integer_values/weighted_thresholds/balanced_cuts/_index|owning
 research page]]. Finite checks do not prove a uniform strict supplier,
 and successful execution does not independently review the proofs.
+
+`util/README.md` describes the files in `util/`.

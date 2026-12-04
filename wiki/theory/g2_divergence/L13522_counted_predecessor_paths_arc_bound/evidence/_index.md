@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-01T09:38:07Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/evidence
@@ -151,7 +151,7 @@ with `collatzDensityDep t = 1 / (t ^ (25/11) * 2 ^ 2 ^ 2 ^ 163)`,
 `collatz` the ordinary map, and `ReachWithin f t n k` meaning that
 `f^[r] n = t` for some `r <= k`.
 
-**`LinkDeduction.lean`** was compiled at 07:13 UTC. It has no `sorry`
+**`LinkDeduction.lean`** has no `sorry`
 and no axiom of its own, and Lean reports no warning. Its last lines
 print:
 

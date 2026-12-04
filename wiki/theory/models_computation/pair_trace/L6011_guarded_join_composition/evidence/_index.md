@@ -4,7 +4,7 @@ desc: "Complete finite source pools certify long first gains and losing branches
 tags: []
 sources: []
 created: 2026-10-26T14:00:00Z
-updated: 2026-10-26T14:13:10Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/models_computation/pair_trace/L6011_guarded_join_composition/evidence
@@ -27,7 +27,7 @@ is integer or rational. Inputs resolve relative to the entry point;
 there are no output files. Any exhausted orbit or search cap fails,
 including under Python optimization.
 
-The [exact inputs](assets/_index.md) hold the complete improving-source
+The [exact inputs](assets/README.md) hold the complete improving-source
 lists for the first edges from 81 and 511, the two displayed affine
 carry profiles, and the losing-branch inverse maxima. These are
 witnesses selected to test long unequal-count joins, not a random

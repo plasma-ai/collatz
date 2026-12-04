@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T18:45:00Z
-updated: 2026-10-27T18:45:00Z
+updated: 2026-10-27T21:14:19Z
 ---
 
 # research/record_depth_duality/gap_returns
@@ -34,6 +34,12 @@ continuous invariant graphs. Each graph becomes a circle step function
 with finitely many jumps. Injectivity propagates every jump except across
 the two letter endpoints, and the circle condition eliminates the last
 possible jump. The graph is constant at a common fixed point.
+
+This is an author-recorded argument. Its finite-fibre cardinality,
+continuous-rank and circle-jump steps remain provisional pending
+independent scrutiny before wider reliance. The finite tests below do
+not certify those infinite-cocycle steps. The finite annular reduction
+described below has its own order proof and does not consume L7959.
 
 This uses the phase-resolved survivor space. State moments alone do not
 replace it. With $\beta=1-\alpha$, the fluxes $3\xrightarrow{A}2$
@@ -202,6 +208,21 @@ $$
 This is an upper bound on a possible input at period $q$, not a bound on
 $q$. Excluding the integer native correction solutions throughout this
 growing interval remains open.
+
+The [[research/record_depth_duality/return_spacing|return-spacing analysis]]
+extends these complete exclusions: L7964 rules out every critical fixed
+return above three with period below 14936, and every integer periodic
+point above three for a primitive word whose square is critical with
+period below 190537. The latter restriction yields the all-period open
+supplier [[theory/models_computation/L7967_critical_square_gap_cycles/_index|L7967]].
+For primitive nonconstant circularly balanced words of period greater
+than one, L7965 reduces the cycle to a finite native annular map and
+two exact induced maps. The $B$ fixed point at 1 remains separate.
+All-annulus acyclicity would suffice for L7967; the annular equivalence
+is not an equivalence with L7967 or with boundedness. See the
+[[research/record_depth_duality/annular_cycles/_index|native annular continuation]]
+for the residue masks, failed relaxations and the remaining arithmetic
+induction.
 
 ## Native reset arithmetic
 

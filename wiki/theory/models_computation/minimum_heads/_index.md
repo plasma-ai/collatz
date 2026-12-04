@@ -4,7 +4,7 @@ desc: "Complete finite head descriptions with native admission and original pric
 tags: []
 sources: []
 created: 2026-10-29T12:23:46Z
-updated: 2026-10-29T17:07:35Z
+updated: 2026-10-29T22:33:34Z
 ---
 
 # theory/models_computation/minimum_heads
@@ -22,6 +22,18 @@ updated: 2026-10-29T17:07:35Z
 [[theory/models_computation/minimum_heads/L12176_cofinite_b_run_entrances/_index|L12176_cofinite_b_run_entrances/]]: An unbounded B-run supplier with paid entries from actual A-runs of length three or four.
 
 [[theory/models_computation/minimum_heads/L12177_admitted_rational_scaling_chains/_index|L12177_admitted_rational_scaling_chains/]]: Exact admission and complete prices for rational scaling chains, with fixed-parse restrictions and grouped classes.
+
+[[theory/models_computation/minimum_heads/L12178_switched_reservoir_entrance/_index|L12178_switched_reservoir_entrance/]]: A switched reservoir gives paid entrances with arbitrary future continuation.
+
+[[theory/models_computation/minimum_heads/L12179_divergent_mean_head_kernel/_index|L12179_divergent_mean_head_kernel/]]: Raw inverse-head kernel means diverge even after a fixed finite past is removed.
+
+[[theory/models_computation/minimum_heads/L12180_k27_continuation_reader/_index|L12180_k27_continuation_reader/]]: A conditional macro reader retains original price through unbounded A runs.
+
+[[theory/models_computation/minimum_heads/L12181_short_f_companion_entrances/_index|L12181_short_f_companion_entrances/]]: Two short complete heads enter the actual F companion with fully paid original prices.
+
+[[theory/models_computation/minimum_heads/L12182_ordinary_inverse_cut_energy/_index|L12182_ordinary_inverse_cut_energy/]]: Positive ordinary inverse endpoints bound the normalized forced-odd cut energy.
+
+[[theory/models_computation/minimum_heads/L12183_bounded_merge_mixed_scale_obstruction/_index|L12183_bounded_merge_mixed_scale_obstruction/]]: Deep recurrent shared-divisor pairs admit no contracting pure-scale chain with bounded whole-block merges.
 
 ***
 

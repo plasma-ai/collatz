@@ -4,7 +4,7 @@ desc: "Exact replay of selected contexts, paid residue lifts, finite record redu
 tags: []
 sources: []
 created: 2026-10-28T04:00:00Z
-updated: 2026-10-28T04:22:15Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/cyclic_lag_minors/selected_contexts/evidence
@@ -45,3 +45,6 @@ depth-one sets were selected by Random(743), successively at (149,94) and
 are retained. The scaled-window and width-two words and both concatenated
 real-charge counterexamples are also retained verbatim as mathematical
 inputs. Replaying discovery randomness is unnecessary for verification.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

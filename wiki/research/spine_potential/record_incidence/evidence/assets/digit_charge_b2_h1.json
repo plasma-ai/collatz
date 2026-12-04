@@ -1,0 +1,81 @@
+{
+  "block_length": 2,
+  "path_length": 1,
+  "certificate": [
+    {
+      "k": 4,
+      "endpoint": 6,
+      "weight": "21/227"
+    },
+    {
+      "k": 6,
+      "endpoint": 9,
+      "weight": "9/227"
+    },
+    {
+      "k": 12,
+      "endpoint": 18,
+      "weight": "21/227"
+    },
+    {
+      "k": 14,
+      "endpoint": 21,
+      "weight": "12/227"
+    },
+    {
+      "k": 18,
+      "endpoint": 27,
+      "weight": "29/227"
+    },
+    {
+      "k": 22,
+      "endpoint": 33,
+      "weight": "4/227"
+    },
+    {
+      "k": 23,
+      "endpoint": 26,
+      "weight": "17/227"
+    },
+    {
+      "k": 26,
+      "endpoint": 39,
+      "weight": "46/227"
+    },
+    {
+      "k": 39,
+      "endpoint": 44,
+      "weight": "38/227"
+    },
+    {
+      "k": 42,
+      "endpoint": 63,
+      "weight": "4/227"
+    },
+    {
+      "k": 44,
+      "endpoint": 66,
+      "weight": "1/227"
+    },
+    {
+      "k": 63,
+      "endpoint": 71,
+      "weight": "13/227"
+    },
+    {
+      "k": 82,
+      "endpoint": 123,
+      "weight": "4/227"
+    },
+    {
+      "k": 87,
+      "endpoint": 98,
+      "weight": "4/227"
+    },
+    {
+      "k": 135,
+      "endpoint": 152,
+      "weight": "4/227"
+    }
+  ]
+}

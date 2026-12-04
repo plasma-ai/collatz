@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T07:12:28Z
-updated: 2026-10-27T07:12:28Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g0_cycles/L2926_isolated_one_block_descent
@@ -55,6 +55,13 @@ For h=0 the boundary map is (7x+2)/9. For h=2 it is
 (1753x+4313)/2916: W_2 becomes (1,1,1,1,4), while W_r for
 r>=3 becomes (1^6,(2,1)^(r-3),5). There is no bound on the
 number or order of source blocks.
+
+[[research/g0_cycles/binary_circuit_tower/exact_checks_and_further_statements|A page on the binary circuit tower reports a bound for the image cycle at h=0]].
+Let x_min and x_max be the least and the greatest source value at a
+boundary between two of the letters P and E. The images of x_min and
+of (3*x_max+1)/4, the value at the block boundary that follows x_max,
+are run starts of the target, and their ratio exceeds
+(7/12)*x_max/x_min. No second reader has read it.
 
 Run `uv run --no-sync python -O wiki/theory/g0_cycles/L2926_isolated_one_block_descent/evidence/main.py`
 from the repository root. The [evidence specification](evidence/_index.md)

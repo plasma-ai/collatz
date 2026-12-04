@@ -9,7 +9,7 @@ statement: "Let T(x)=(3x+1)/2 for positive odd integers x and T(x)=x/2 for posit
 status: "open"
 depends_on: []
 created: 2026-10-28T13:38:00Z
-updated: 2026-10-28T18:13:52Z
+updated: 2026-10-28T22:24:28Z
 ---
 
 # Positive integer exclusion for two shortcut parity blocks
@@ -68,6 +68,14 @@ where the physical shortcut value is x=36v-5. It leaves larger sources and
 the infinite exclusion open. The
 [[research/cofactor_approximation/kernel_selection/_index|growing-word selection
 argument]] records the sufficient quantitative bound and exact obstructions.
+
+[[theory/models_computation/L9262_normal_index_source_certificate/_index|The
+normal-index certificate theorem]] supplies a conditional alternative:
+primitive digit-minor relations at unbounded nonsingular Hankel indices
+have nonzero ordinary source values. A specified height or evaluation
+bound would exclude the source. The
+[[research/cofactor_approximation/kernel_selection/width_repair/normal_indices/_index|required
+uniform supplier]] remains open; the theorem does not change GE_bin's standing.
 
 ## Roadmap
 

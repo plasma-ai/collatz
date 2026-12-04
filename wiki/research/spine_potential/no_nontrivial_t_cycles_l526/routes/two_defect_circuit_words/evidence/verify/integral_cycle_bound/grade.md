@@ -2,7 +2,7 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/verify/integral_cycle_bound/grade
 desc: "Complete frozen g0 grade at its exact qualified scope."
 created: 2026-10-20T17:44:40Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/evidence/verify/integral_cycle_bound/grade
@@ -15,10 +15,10 @@ subject defect, undisclosed load-bearing premise, or material isolation
 failure was found. This grade asserts no tier and authorizes no corpus
 promotion.
 
-**Grader:** independent surveyor, gpt-6-astra, in a fresh grading
+**Grader:** independent grader, gpt-6-astra, in a fresh grading
 context distinct from the subject author, original reviewer and packet
 preparer. The original reviewer is independently attributed in the
-preserved report as an independent surveyor, gpt-6-astra. Shared model
+preserved report as an independent reviewer, gpt-6-astra. Shared model
 identity does not identify the two contexts. Project mathematics is
 credited to Plasma AI.
 

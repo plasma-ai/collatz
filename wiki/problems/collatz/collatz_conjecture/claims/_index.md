@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-12-01T07:40:54Z
+updated: 2026-12-03T10:51:19Z
 ---
 
 # Claims on the Collatz conjecture
@@ -55,11 +55,31 @@ O((log N_0)^(-1/29) + x^(-1/2000)). Unrefereed; partial.
 infinity, natural density one of starts have an ordinary iterate below f(N)
 within C_Coll log N steps, C_Coll < 436. Unrefereed, unbuilt here; partial.
 
+[[problems/collatz/collatz_conjecture/claims/2026_07_28_muller|2026_07_28_muller]]: Müller's Theorem 2.3 (Zenodo preprint, July 2026): the linear program of
+Krasikov and Lagarias is feasible at level 25 with lambda = 1915297/10^6,
+so pi_1(x) >= 1.591e-6 x^0.93756... for every x >= 5, by Krasikov and
+Lagarias's Theorem 2.2 and a deposited certificate. Unrefereed; the
+certificate is not rerun here; partial.
+
+[[problems/collatz/collatz_conjecture/claims/2026_08_01_allikvere|2026_08_01_allikvere]]: Allikvere's Theorem 1.1 (Zenodo deposit, August 2026): the linear program
+of Krasikov and Lagarias is feasible at level 20 with lambda = 377/200,
+so pi_a(x) >= x^0.9145 for every positive target a not divisible by 3 and
+all large x, by Krasikov and Lagarias's Theorems 2.2 and 6.1 and a
+deposited certificate. Unrefereed; the certificate is not rerun here;
+partial.
+
 [[problems/collatz/collatz_conjecture/claims/2026_08_14_shaik|2026_08_14_shaik]]: Shaik's Theorem 1.1 and Corollary 1.2 (Zenodo 4.0.2; Hexagon): for all U,
 R tending to infinity, natural density one of n have T^k(n) = Col^l(n) <
 (log n)^A_FP U(n), A_FP ~ 9.9911, with l = (3/log(4/3)) log n +
 O(sqrt(log n log log n)) and both orbits below n R(n). Not an arbitrary
 threshold. Unrefereed, unbuilt here; partial.
+
+[[problems/collatz/collatz_conjecture/claims/2026_08_29_ni_yang|2026_08_29_ni_yang]]: Ni and Yang's Theorem 1.4 (Zenodo preprint, August 2026): the linear
+program of Krasikov and Lagarias is feasible at level 23 with
+lambda = 2^(9295/10000), so pi_a(x) >= x^0.9294 for every positive target
+a not divisible by 3 and all large x, by Krasikov and Lagarias's Theorem
+2.2 and a certificate checked in integer arithmetic. Unrefereed; the
+certificate is not rerun here; partial.
 
 [[problems/collatz/collatz_conjecture/claims/2026_09_05_mazur|2026_09_05_mazur]]: Mazur's Theorem 1.1 (ProofAtlas, version 2) that with a fixed explicit c > 0
 and cutoff X0 at least cX starts below every X >= X0 reach 1 within

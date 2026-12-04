@@ -16,7 +16,7 @@ sources:
   August 13, 2024, 32 pages.
 license: reserved
 created: 2026-12-01T19:15:27Z
-updated: 2026-12-01T20:03:30Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Inselmann (2024): an approximation of the Collatz map and a lower bound for the average total stopping time
@@ -81,6 +81,37 @@ theorem. It is not a review filed under the corpus's verification rules.
   the reading's rough count, which it did not verify, D is extremely
   small. In the reading's data, at `ε = 1/20` every `n <= 10^6` is
   exceptional.
+
+**The reading's data.** From one reading; not checked a second time. The
+reading's programs are not in the repository and the figures were not
+rerun. Call n exceptional for ε when some integer k with
+`0 <= k <= 3 log_2 n/(2 - log_2 3)` violates one of the two bounds of
+Theorem 3.7.
+
+- Every `n >= 2` with `n^ε < 9/4` is exceptional. At the last three
+  integers k of the range the upper bound is below `(4/3) n^ε`, since
+  `(3/4)^(k/3) n` is 1 at the end of the range and is below 4/3 within
+  three steps of it. Three consecutive values of the ordinary map are not
+  all 1 or 2, so one of them is at least 3. At `ε = 1/20` this makes every
+  n from 2 to `(9/4)^20`, about `1.1 * 10^7`, exceptional, and the
+  constant C of the theorem has to absorb them.
+- The reading drew 2000 integers at random in `[2^b, 2^(b+1))` for each b
+  below and computed, in floating point, the share that is exceptional.
+
+| b    | ε = 0.05 | ε = 0.10 | ε = 0.20 | ε = 0.30 | ε = 0.50 |
+| ---- | -------- | -------- | -------- | -------- | -------- |
+| 20   | 1.0000   | 1.0000   | 0.9945   | 0.8815   | 0.4440   |
+| 40   | 1.0000   | 1.0000   | 0.9290   | 0.5380   | 0.1205   |
+| 80   | 1.0000   | 0.9945   | 0.6315   | 0.2500   | 0.0205   |
+| 160  | 1.0000   | 0.9020   | 0.3050   | 0.0635   | 0.0000   |
+| 320  | 0.9930   | 0.6500   | 0.0990   | 0.0055   | 0.0000   |
+| 640  | 0.9060   | 0.3410   | 0.0105   | 0.0000   | 0.0000   |
+| 1280 | 0.6635   | 0.1060   | 0.0000   | 0.0000   | 0.0000   |
+| 2560 | 0.3625   | 0.0125   | 0.0000   | 0.0000   | 0.0000   |
+
+The share falls with the size of n. At `ε = 0.10` about a third of the
+sampled integers near `2^640` are still exceptional. These are samples
+and prove nothing about the theorem's constants.
 
 A later reader should read the induction of Theorem 2.18 (pages 20 to 22)
 and Lemma 2.13 a second time.

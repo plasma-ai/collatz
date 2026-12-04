@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T18:45:00Z
-updated: 2026-10-27T18:57:20Z
+updated: 2026-10-28T02:15:44Z
 ---
 
 # theory/models_computation/L7959_bounded_ordered_sturmian_cocycles
@@ -29,17 +29,30 @@ updated: 2026-10-27T18:57:20Z
 
 [[theory/models_computation/L7959_bounded_ordered_sturmian_cocycles/_proof|_proof]]: Proof of the bounded ordered Sturmian cocycle theorem and its native gap application.
 
+[[theory/models_computation/L7959_bounded_ordered_sturmian_cocycles/return_rank|return_rank]]: A finitary alternative proof by first-return generation, ordered partial injections and strict loss of original source states.
+
 ***
 
 **Standing.** Author-recorded proof, tier 0. No independent review or
 formal verification is claimed.
+
+Use of the finite-fibre cardinality, continuous-rank and circle-jump
+argument remains provisional at this author standing. Its finite tests
+do not independently certify the infinite-cocycle proof. A separate
+[finite rank-loss argument](return_rank.md) derives the same bounded
+statement from a published return-word theorem. It is also author work;
+its source dependency is explicit and it does not validate the provisional
+steps of the canonical proof. The finite
+[[theory/models_computation/L7965_balanced_gap_annular_reduction/_index|annular cycle reduction]]
+has a separate order argument and does not consume this theorem.
 
 This proves only the bounded case of positive gap survival. It does not
 exclude an unbounded gap trajectory or prove a logarithmic survival bound.
 The native-pair interpretation is supplied separately by
 [[theory/models_computation/L7956_native_gap_duality/_index|L7956]].
 
-**How to verify.** The [proof](_proof.md) uses compactness, order and the
+**How to verify.** Read the [alternative argument](return_rank.md) and
+its stated published dependency separately. The [canonical proof](_proof.md) uses compactness, order and the
 irrational rotation partition. The
 [[research/record_depth_duality/evidence/_index|finite evidence]] tests all
 increasing partial maps on a four-point chain, controls for the hypotheses,

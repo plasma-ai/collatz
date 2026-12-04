@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads
 desc: |
-  Leads of L528: forty-eight on the shelf -- forty open and eight
+  Leads of L528: forty-nine on the shelf -- forty-one open and eight
   closed (five refuted: the E-steady coset-minimum transposition, the
   H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
   supply census, the reset-toll ceiling; two resolved: the even-bank
@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-21T10:08:55Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -439,7 +439,7 @@ complement census with owners. Tier 0.
 
 ***
 
-Forty-eight leads stand on this kill: forty open and eight closed.
+Forty-nine leads stand on this kill: forty-one open and eight closed.
 Five are dead on record (the E-steady coset-minimum transposition, the
 H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
 supply census, and the reset-toll ceiling), two are closed as resolved
@@ -453,5 +453,7 @@ finiteness, USS-J0), the conditional coefficient-uniform S-unit rider
 (ess_rider, alive exactly while its consumer seam can still resolve
 anchored), and the fences, censuses, imports, and baselines recorded
 against re-derivation -- among them the occupancy-vacuity currency, an
-informative-failure record. The ranking of the end-to-end sketches is
+informative-failure record. The sign-run exclusion for pair-balanced
+germs (sign_run_exclusion) is also among the open rows. The ranking of
+the end-to-end sketches is
 on the collection's routes page.

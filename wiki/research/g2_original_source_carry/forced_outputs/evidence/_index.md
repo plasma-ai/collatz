@@ -5,7 +5,7 @@ desc: "Seven deterministic replay groups with retained ordinary witnesses, compl
 tags: []
 sources: []
 created: 2026-10-29T16:00:00Z
-updated: 2026-10-29T16:13:17Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for original forced outputs
@@ -35,3 +35,6 @@ uv run --no-sync python -O wiki/research/g2_original_source_carry/forced_outputs
 The complete proofs of L11557-L11561 identify each finite-to-infinite bridge.
 The full-D cutoff is justified by243<256. Native signed cycles starting1,5,17
 and quinary cycles starting1,13,17 close exactly and remain admitted.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:47:30Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/spine_potential/L24_windowed_descent_schema/evidence
@@ -26,4 +26,4 @@ record L24's tier 1 cites.
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+From the repository root, run `uv run --no-sync python wiki/theory/spine_potential/L24_windowed_descent_schema/evidence/main.py` (or `--quick`); exit 0 = green.

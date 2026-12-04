@@ -7,8 +7,8 @@ desc: |
   asserted on its conditions), the record L13484's tier 1 cites.
 tags: []
 sources: []
-created: 2026-11-29T08:20:00Z
-updated: 2026-11-29T08:18:16Z
+created: 2026-11-29T08:18:16Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/evidence/verify

@@ -1,6 +1,6 @@
 ---
 name: theory/g0_cycles/L2670_positive_filter_coverage
-desc: "Complete positive-filter coverage fails on actual paired integer sources, while one failure has a signed full-determinant repair."
+desc: "Complete positive-filter coverage fails on actual paired integer sources, while signed full-determinant repairs remain possible."
 tags: []
 sources: []
 id: L2670
@@ -17,14 +17,14 @@ status: refuted
 tier: 0
 depends_on: ["L2668"]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T10:29:46Z
+updated: 2026-10-28T11:33:09Z
 ---
 
 # theory/g0_cycles/L2670_positive_filter_coverage
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L2670_positive_filter_coverage/_refutation|_refutation]]: Complete positive-filter coverage fails on actual paired integer sources, while one failure has a signed full-determinant repair.
+[[theory/g0_cycles/L2670_positive_filter_coverage/_refutation|_refutation]]: Complete positive-filter coverage fails on actual paired integer sources, while signed full-determinant repairs remain possible.
 
 ***
 
@@ -33,6 +33,9 @@ verification or Lean warrant is claimed. The argument is in
 [_refutation.md](_refutation.md).
 
 The counterexamples use actual positive integer sources at changed forcing. The ordinary b=1 restriction is open. The signed repair lies outside the refuted nonnegative class.
+
+[[theory/g0_cycles/L2672_signed_prefix_filter_repair/_index|L2672 repairs the period-30 source outside every virtual zero union]];
+this does not alter the nonnegative-class counterexample.
 
 **Dependency roles.** [[theory/g0_cycles/L2668_virtual_filter_descent/_index|L2668's zero-set union law makes the positive-cone exclusion exhaustive]].
 

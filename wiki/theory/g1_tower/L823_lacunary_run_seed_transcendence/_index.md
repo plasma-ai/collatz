@@ -28,7 +28,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g1_tower/L823_lacunary_run_seed_transcendence
@@ -94,8 +94,8 @@ finite examples cannot verify the quantified hypothesis.
 
 Proved, tier 1, under the exact outside-statement correction condition
 in the [independent grade](evidence/verify/grade.md), examined on 2026-10-20.
-The independent reviewer and contract grader were distinct gpt-6-astra
-surveyors in fresh contexts, separate from authorship. Their complete
+The independent reviewer and contract grader were distinct, each using
+gpt-6-astra in a fresh context, separate from authorship. Their complete
 [verification package](evidence/verify/_index.md) retains the original
 subject, full adverse and favorable findings, source examination,
 keepers and record-based independence qualifications.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T02:29:51Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact signed-price-body evidence
@@ -44,3 +44,6 @@ The evidence supports
 Their infinite or limiting statements are established by the linked
 author proofs, not by extending a scan. This entry point awards no
 independent verification tier and does not test L528 itself.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

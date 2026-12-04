@@ -23,7 +23,7 @@ tier: 0
 lean: Collatz.L10432.claim
 depends_on: [L10429, L10430, L10427]
 created: 2026-10-28T15:30:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # theory/models_computation/pair_trace/L10432_source_cut_energy_identity
@@ -53,3 +53,8 @@ review is asserted. [[research/spine_potential/fixed_source_phase_discrepancy/ha
 ## Roadmap
 
 The stated proposition is closed at author standing. [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/_index|The consuming argument]] identifies the remaining arithmetic estimate and its tested repair.
+
+- [ ] The statement sums the rows R_n(m) into R_n^[M] and does not define
+  them. L10430 defines those rows in its proof, not in its statement. A
+  definition of R_n(m) in a statement field, here or on L10430, would close
+  this.

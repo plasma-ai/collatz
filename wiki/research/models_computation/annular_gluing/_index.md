@@ -5,7 +5,7 @@ desc: "A whole-C proof sketch with a proved conditional non-return payment and a
 tags: []
 sources: []
 created: 2026-10-26T06:28:43Z
-updated: 2026-10-28T08:54:25Z
+updated: 2026-10-28T14:27:56Z
 ---
 
 # Annular gluing with exact integer ports
@@ -16,7 +16,7 @@ updated: 2026-10-28T08:54:25Z
 
 [[research/models_computation/annular_gluing/annular_geometry|annular_geometry]]: Naive gluing, fixed-label payment, and first-return order fail at explicit integer witnesses.
 
-[[research/models_computation/annular_gluing/coupled_payment/_index|coupled_payment/]]: One-original reserves, structured finite-excursion payments, weighted burst carries, and open source-clock and overlap suppliers.
+[[research/models_computation/annular_gluing/coupled_payment/_index|coupled_payment/]]: One-original reserves, a stopped falling-tail extension, binary clock obligations and exact real-window reductions with uniform escape still open.
 
 [[research/models_computation/annular_gluing/evidence/_index|evidence/]]: Deterministic integer screens for exact charts, finite envelopes, center transport, and the retained obstruction families.
 

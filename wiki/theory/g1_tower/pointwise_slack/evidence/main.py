@@ -18,6 +18,8 @@ from util.packets import (packet_diagnostics, polynomial_controls,
                           scale_diagnostics, subset_diagnostics)
 from util.relations import fixed_relation_controls, relation_tests
 from util import cycle_scopes, dual_index, dual_witnesses, tail_controls, tail_stopping
+from util import floor_cycles, place_separation, selective_trees, source_calibration, tree_prices
+from util import small_source, clock_thresholds, join_prices, history_checks
 
 
 def main():
@@ -26,7 +28,8 @@ def main():
     here = Path(__file__).resolve().parent
     results = {}
     if args.quick:
-        print("QUICK: packet/subset searches omitted; fewer random trees and flags.", flush=True)
+        print("QUICK: legacy pair-packet/source-chain searches omitted; "
+              "new tree checks retained, fewer random trees and flags.", flush=True)
     try:
         fixtures = {name: load_path(checker, here / "assets" / f"{name}.json")
                     for name in ("slow_256", "clock_120", "clock_160",
@@ -57,6 +60,19 @@ def main():
         results["signed_duals"] = dual_index.run(checker, fixtures)
         results["short_dual_rows"] = dual_witnesses.run(checker, here, fixtures)
         print("Complete signed frames, denominator/index prices and retained short rows checked.", flush=True)
+        results["place_separation"] = place_separation.run(checker, here, fixtures)
+        results["retained_tree_prices"] = tree_prices.replay_saved(checker, here, fixtures)
+        results["complete_tree_rules"] = tree_prices.run(checker, here, fixtures)
+        results["selective_tree_rule"] = selective_trees.run(checker, here, fixtures)
+        results["source_calibration"] = source_calibration.run(checker, fixtures)
+        results["floor_cycle_controls"] = floor_cycles.run(checker, here)
+        results["small_source_controls"] = small_source.run(checker, here, fixtures)
+        results["clock_thresholds"] = clock_thresholds.run(checker, here)
+        results["join_prices"] = join_prices.run(checker, here)
+        results["joint_history"] = history_checks.run(checker, here)
+        print("Exact threshold witnesses, repetitions and complete joining prices checked.", flush=True)
+        print("Shifted stopping, finite suppliers and local depletion/potential refutations checked.", flush=True)
+        print("Source fibres, CRT controls, prime prices, harmonic spans and retained trees checked.", flush=True)
         if not args.quick:
             results["subsets"] = []
             for n in (4, 8, 12):

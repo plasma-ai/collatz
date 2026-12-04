@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T09:40:00Z
-updated: 2026-10-27T09:40:00Z
+updated: 2026-10-27T22:06:32Z
 ---
 
 # A source-rooted consumer for unrestricted shallow pd returns
@@ -207,3 +207,7 @@ the same integer a=p in the zero fibre; one fixed initial anchor in the
 window extension; and a fixed finite set of positive sources in (RH2).
 Neither word multiplicities, independent Haar residues, rational seeds,
 nor a family whose source grows with its window can replace these objects.
+
+## Unbounded pd-segment deposits
+
+[[theory/g2_divergence/L4972_unbounded_shallow_pd_centers/_index|L4972 constructs ordinary growing pd-to-pd segments with endpoint depths at most three and unbounded affine centers]]. Equal full depth counts can also have unbounded inverse-deposit variation. A strip depending only on the endpoint-depth bound therefore cannot extend the P5 common-interval construction. The sources vary in the counterfamily, so this does not refute a source-dependent bound or the fixed-source rooted consumer.

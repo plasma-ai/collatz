@@ -1,0 +1,1 @@
+"""Local exact selection checks."""

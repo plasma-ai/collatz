@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T10:59:00Z
-updated: 2026-12-02T17:25:58Z
+updated: 2026-12-04T02:19:09Z
 ---
 
 # research/g1_tower/shifted_pairs_meeting
@@ -52,7 +52,9 @@ reading of "What the test says about the route" rests on that
 sample. In "Where the pairs of T first share a value" the exact
 counts are computed by the same program, and the rows at larger sizes
 are measurements of an outside work, read once and not recomputed
-here. Nothing on this page has a tier.
+here. The two reports under "A proof by shifts" are arguments of
+outside works and are not derived here; each says what stands behind
+it. Nothing on this page has a tier.
 
 ## The target
 
@@ -132,6 +134,156 @@ size of d has a first step: *for `d = 2^floor(h/8)`, all but
 `o(2^h)` of the pairs `(n, n + d)` below `2^h` share a term within
 `21h + 5` steps.* Later steps would take larger powers of 2 and then
 the shifts near `2^h`. No step is proved.
+
+**Below the first step: shifts below every power of `2^h`.** *Report,
+not derived here.* The argument is from an outside work. A second
+reader read it once and did not derive it again. Another reran samples
+that agree with it and did not prove its second step again. It rests on
+the proof of
+[[theory/models_computation/source_elimination/L12442_almost_sure_affine_coalescence/_index|L12442 (tier 0), the almost sure merger at equal clocks of a Haar 2-adic start and its image under a fixed affine relation]],
+which is author-recorded and has no review. Formal mergers are defined
+under "Where the pairs of T first share a value".
+
+*Statement.* Let `D_h >= 1` be integers with `log2 D_h = o(h)`. Then
+the largest, over `0 <= d <= D_h`, of the share of the `0 <= n < 2^h`
+for which the pair `(n, n + d)` has no formal merger at a clock
+`t <= h` tends to 0. A formal merger at a clock `t <= h` is a common
+term within `21h + 5` steps, so `U_h(d)` tends to 0 uniformly in
+`d <= D_h`.
+
+*Setting.* Let X be a Haar 2-adic integer and `Y = X + d`, with the
+tracks `X_s = T^s(X)` and `Y_s = T^s(Y)`. Each of X and Y is Haar, so
+its letters are independent fair bits, and the first s letters of both
+tracks are fixed by X modulo `2^s`. Write
+`X_s = (3^a/2^s) X + B_X(s)` and `Y_s = (3^a'/2^s) Y + B_Y(s)`, with
+`a = a_s(X)`, `a' = a_s(Y)` and real offsets `B >= 0`. An
+*equal-count time* is a time s with `a = a'`. There `Y_s - X_s` is an
+ordinary integer: it is a 2-adic integer and a rational whose
+denominator is a power of 2. Its absolute value is the *carry*. A
+carry 0 at an equal-count time is a formal merger.
+
+*What is taken from the proof of L12442.* Each item holds given the
+history up to an equal-count time, because that history is one residue
+of X and the rest of X is Haar.
+
+- **Return.** The time `tau` to the next equal-count time has
+  `P(tau > u) <= C_0 u^(-2/5)`, uniformly in the carry. This is its
+  display (1).
+- **Drift.** The next carry `c'` has mean of `c'^(1/10)` at most
+  `r c^(1/10) + C_3`, with `r < 1`. This is its display (2).
+- **Absorption.** From each carry, the carry 0 is reached almost
+  surely.
+- **Walk.** While the two odd counts differ, their difference changes
+  only at a letter where the tracks disagree, by `+1` or `-1` with
+  equal chances given the past. From a difference `e > 0` the mean
+  number of steps to the next such letter is at most `C + v_2(e)`.
+- **Offsets.** The means of `B_X(s)^(1/2)` and `B_Y(s)^(1/2)` are
+  bounded uniformly in s.
+
+*Step 1: `d <= 2^(h^(1/3))`.* Time 0 is an equal-count time with carry
+d. Let `c_1, c_2, ...` be the carries at the next equal-count times,
+with 0 absorbing. Fix K with `r^K 2^(1/10) <= 1` and put
+`k = ceil(K h^(1/3))`. By the drift, the mean of `c_k^(1/10)` is at
+most `r^k d^(1/10) + C_3/(1 - r)`, which is at most `1 + C_3/(1 - r)`.
+By the return tail, each `min(tau, h)` has mean `O(h^(3/5))`. If the
+first k returns take more than `h/2` steps, their truncated times sum
+to at least `h/2`; by Markov's inequality this has probability
+`O(k h^(3/5)/h) = O(h^(-1/15))`. Again by Markov's inequality,
+`c_k > B` has probability `O(B^(-1/10))`. For the finitely many carries
+`c <= B`, the chance of no absorption within `floor(h/2)` more steps
+tends to 0 as h grows. Let h and then B tend to infinity. The chance of
+no formal merger by the clock h tends to 0, uniformly in
+`d <= 2^(h^(1/3))`.
+
+*Step 2: `d <= D_h`.* Put
+`t_0 = ceil(max(sqrt(h), 10 log2(D_h + 1)))` and
+`J = ceil(sqrt(h t_0))`. Both are `o(h)`, and `J/t_0` tends to
+infinity.
+
+1. At the time `t_0` the difference e of the two odd counts has mean
+   absolute value at most `sqrt(t_0)`, since each count is binomial
+   with `t_0` fair trials.
+2. From `t_0` on, by the walk, the difference at the letters of
+   disagreement is a simple symmetric walk until it reaches 0. By
+   reflection, the chance that it has not reached 0 after J jumps from
+   e is `O(|e|/sqrt(J))`. Averaged over e this is `O(sqrt(t_0/J))`,
+   which tends to 0.
+3. The jumps fit the clock. Before J jumps the difference is at most
+   `t_0 + J <= 2h`. For a free simple walk `S_i` from 0, the chance
+   that `2^m` divides `e + S_i` is at most `2^(1-m) + O(1/sqrt(i + 1))`,
+   because the binomial law is unimodal on its lattice with largest
+   atom `O(1/sqrt(i + 1))`. Summing `C + v_2` over `m <= log2(2h)` and
+   `i < J` bounds the mean time to reach 0, or to make J jumps, by
+   `O(J + sqrt(J) log h)`, which is `o(h)`. Stopping the walk at 0 only
+   lowers this bound. So outside a probability `o(1)` there is an
+   equal-count time s with `t_0 <= s <= h/2`.
+4. Outside a probability `o(1)`, `a_s(X) <= 9s/16` for every
+   `t_0 <= s <= h`, by a binomial tail and `t_0 >= sqrt(h)`. Outside a
+   probability `O(1/h)`, both offsets are below `h^4` at every time up
+   to h, by the bound on their square roots, Markov's inequality and a
+   union over the times.
+5. At the first equal-count time `s >= t_0` the multiplier
+   `3^a/2^s` is at most `2^(-s/10)`, since `log2 3 < 8/5`, and
+   `2^(-s/10) d <= 1` because `s >= 10 log2(D_h + 1)`. So the carry is
+   at most `1 + h^4`.
+6. That event is fixed by X modulo `2^s`, and the rest of X is Haar.
+   Step 1 with the clock `floor(h/2)`, whose range `2^((h/2)^(1/3))`
+   exceeds `1 + h^4` for large h, gives a formal merger within
+   `floor(h/2)` more steps outside a probability `o(1)`.
+
+*Step 3: from Haar starts to integers.* Whether X and `X + d` merge
+formally by the clock h depends on X modulo `2^h` only: the first h
+letters of both tracks do, and at an equal-count time the two values
+agree exactly when the two affine maps, which have the same
+coefficient, have the same constant term. So the share among
+`0 <= n < 2^h` is the Haar probability. ∎
+
+*What it does not give.* The first step of the route is at
+`d = 2^floor(h/8)`, where `log2 d` is not `o(h)`. There the same work
+notes that an equal-count time s in `[3h/4, h]` with
+`a_s <= 33 s/64` has `d 3^(a_s)/2^s <= 2^(-h/160)`, which is its reason
+for the exponent `1/8`, and that two losses remain: the return may
+miss that interval, and the two offsets may differ by an integer that
+is not small. It proves nothing at that shift. The exact counts
+below show the gap at small sizes: at 16 bits and the shift 4, a
+formal merger by the clock h occurs for 11076 of 65531 pairs.
+
+*It carries no sign.* The statement is about residues modulo `2^h`. The
+mirror map is `x -> -T(-x)`, so the pair `(x, x + d)` merges formally
+under the mirror map at a clock t exactly when the pair
+`(y, y + d)`, `y = -x - d`, does under T. Over a full set of residues
+modulo `2^h` the two maps therefore have the same number of formal
+mergers by the clock h, for every d. A second reader computed the share
+of the pairs with a formal merger by the clock h for both maps at 12,
+16 and 20 bits, and found the same value to four digits at every shift
+tried. So the statement holds for the mirror map as well, where pairs
+that end in different cycles never meet. It is not a step of a proof
+that must use the sign.
+
+*Samples, not rerun.* A second reader's samples of the share of
+pairs with a formal merger by the clock h, for T: at `d = 1`, `0.43`,
+`0.48`, `0.55`, `0.59`, `0.64`, `0.71` and `0.81` at
+`h = 32, 64, ..., 2048`; at `d = h^2`, `0.02`, `0.08`, `0.17`, `0.24`
+and `0.38` at `h = 32, 64, ..., 512`. The shares rise slowly, as the
+statement allows.
+
+**The exponent `1/8` is immaterial.** *Report, not derived here; a
+second reader judged that the write-up stands.* Call `M_gamma` the
+statement that the largest of the `U_h(d)` over `0 <= d <= 2^(gamma h)`
+tends to 0. An outside work argues that `M_gamma` for one fixed
+`0 < gamma < 1` implies `M_theta` for every fixed `0 < theta < 1`: it
+shows that `M_gamma` gives `M_theta` at
+`theta = gamma + gamma (1 - gamma)/200`, by comparing the first
+passages of the two tracks below two nested thresholds, and it
+iterates. So a proof of the first step in its uniform form, over all
+the shifts up to `2^(gamma h)`, at any fixed positive exponent would
+give it at `1/8`. The implication gives no exponent by
+itself, and it does not start from the report above: the increment
+vanishes at `gamma = 0`, and shifts `2^(o(h))` supply no fixed
+exponent. It stops short of the shifts near `2^h`. Its proof uses
+[[theory/models_computation/tao_power_rate/L1159_stationary_collision_growth/_index|the stationary Syracuse density of L1159 (tier 0)]]
+and the timed fixed-target theorem of an outside preprint on which
+[[theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525 (tier 0) is conditional]].
 
 ## The test on the mirror map
 
@@ -315,7 +467,9 @@ they are a share of all pairs that is bounded below.
   percent at 524288 bits.
 - Whether the mirror map has a fourth cycle or an orbit that tends to
   infinity. Every start examined enters one of the three cycles.
-- Whether the target holds, at any shift that grows with h.
+- Whether the target holds at any shift `2^(c h)` with `c > 0` fixed.
+  For the shifts `2^(o(h))` the report under "A proof by shifts"
+  argues that it does; that report is not derived here.
 
 ## Checks
 

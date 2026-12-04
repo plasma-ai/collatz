@@ -7,7 +7,7 @@ statement: "For every odd H>=3 there exists an integer function w_H on the odd i
 status: "open"
 depends_on: ["L8122"]
 created: 2026-10-27T16:48:27Z
-updated: 2026-10-27T16:48:27Z
+updated: 2026-10-27T21:59:39Z
 ---
 
 # Uniform integer-height correction for dyadic cycle exclusion
@@ -35,3 +35,5 @@ Read _discussion.md. The [executable evidence](evidence/_index.md) gives the exa
 ## Roadmap
 
 The uniform construction is missing. Finite graph elimination is a first test, not its replacement. The [[research/models_computation/unit_return_trace/_index|research argument]] gives the consumer, controls and remaining gap.
+
+[[theory/models_computation/unit_return_trace/L8129_arithmetic_density_boundary/_index|The arithmetic boundary law constructs a correction candidate without graph elimination]]. [[theory/models_computation/unit_return_trace/L8133_integer_word_exponential_moment/_index|Its remaining exponential-moment input is open]]; [[theory/models_computation/unit_return_trace/L8130_subcritical_green_criterion/_index|the conditional criterion shows how it would discharge this uniform equation through cycle exclusion]].

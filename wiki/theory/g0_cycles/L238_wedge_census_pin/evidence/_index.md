@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T07:19:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L238_wedge_census_pin/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py`; exit 0 = green. The wrapper re-runs both
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L238_wedge_census_pin/evidence/main.py`; exit 0 = green. The wrapper re-runs both
 frozen census implementations from `util/` on copies inside
 `output/` (each leg writes its JSON next to itself): implementation
 #1 must exit 0 with its regenerated `route4_census.json`

@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/adaptive_contacts/residual_price/blocked_phases/evidence
 desc: "Portable exact replay of complete block kernels, changed head phases, modular parity prices and source-law controls."
 created: 2026-10-29T20:50:00Z
-updated: 2026-10-29T21:03:13Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/adaptive_contacts/residual_price/blocked_phases/evidence
@@ -56,3 +56,6 @@ starts. The fixed-$C$ model is expressly nonliteral.
 Seven groups report success. A failed obligation gives a nonzero exit,
 including under optimization. Repository lint does not execute or certify
 these mathematical checks.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

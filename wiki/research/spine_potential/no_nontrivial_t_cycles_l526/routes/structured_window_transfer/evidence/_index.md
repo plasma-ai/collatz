@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T22:18:09Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Structured-window evidence
@@ -23,3 +23,5 @@ The [coverage record](coverage.md) states all inputs and checked clauses.
 The checker recomputes the diagnostic table and each retained control.
 Its five aggregate groups contain exact integer and rational obligations;
 they neither verify every integral cycle nor replace the analytic proofs.
+
+`assets/README.md` describes the files in `assets/`.

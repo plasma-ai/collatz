@@ -5,14 +5,12 @@ desc: "Formal bounded-depth words defeat uniform small-arc waiting and linear-ea
 tags: []
 sources: []
 created: 2026-10-28T03:48:09Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # Occurrence-clock obstructions at their exact scope
 
 ***
-
-## Phase waiting and early repetition
 
 ## Iid block control
 

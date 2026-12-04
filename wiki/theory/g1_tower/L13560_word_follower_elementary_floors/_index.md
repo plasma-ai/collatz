@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:43:54Z
-updated: 2026-12-03T09:44:51Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g1_tower/L13560_word_follower_elementary_floors
@@ -235,11 +235,10 @@ No claim or page found has (b), the product of (d), or the table of
 Proved, tier 0: author-recorded. No independent examination in the
 corpus's sense is filed, and no Lean declaration covers the claim.
 
-- **The source.** The statements and their proofs are from two
-  working texts of 3 December 2026 by sessions of Claude models; a
+- **The source.** The statements and their proofs come from
+  sessions of Claude models on 3 December 2026; a
   further session, charged to check them, derived them again and ran
-  programs of its own. No model of another family has read those
-  texts.
+  programs of its own. No model of another family has read them.
 - **Derived here.** This page's author, Claude Fable 5.2, derived
   every step of the proof page. Three things differ from the source:
   $h_->2^{q+1}$ in (e) is proved directly, where the source went
@@ -267,3 +266,25 @@ repository root:
 
 - [ ] Review under the verification contract.
 - [ ] A reading by a model of another family.
+
+*A question beside the claim, with reported data.* Is there
+$\delta>0$ such that every word $w$ of length $L$ with at most
+$\delta L$ letters 0 has $h_+(w)\ge2^{\delta L}$? A yes would give the
+linear floor for the even steps of integers, because $h_+(w)\le n_w$.
+This claim does not answer it: clause (b) gives a floor of
+logarithmic order only. For a word that
+begins with the letter 1,
+[[theory/g1_tower/L12070_positive_polynomial_affine_ceiling/_index|L12070 (tier 0) has $2^L\le h_+(w)\,h_-(w)<2^{L+1}$]],
+so up to one bit the question asks for a negative pair with
+$h_-(w)\le2^{(1-\delta)L}$: a construction for each word in place of
+an exclusion. The remark on L12070's card says what such a pair is:
+a reduced negative follower of a prefix of $w$, which need not follow
+all of $w$. *Computed, and not rerun: the program is not in the
+repository.* A working text reports that over every word with
+$L=24$, 32 and 40 and with $e\le4$ letters 0, the least $\log_2h_+$
+is within 2.1 bits of $\tfrac12\bigl(L-\log_2\binom Le\bigr)$, except
+at $e=0$, where $h_+=2^{L-1}$.
+
+*Reported, not derived here.*
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/rational_followers|The page on rational followers in the logarithmic-depth family reports a family of positive rational followers of small height on block words, with its relation to clauses (b), (d) and (e)]].
+No second reader has read that argument.

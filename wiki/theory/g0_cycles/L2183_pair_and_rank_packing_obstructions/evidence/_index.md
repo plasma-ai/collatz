@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T23:28:35Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # theory/g0_cycles/L2183_pair_and_rank_packing_obstructions/evidence
@@ -38,3 +38,5 @@ and as a four-value failure. The six controls use their literal maps.
 
 The all-width digit theorem L2182 has a separate noncomputational proof;
 this entry point does not verify it or a uniform adaptive selector.
+
+`assets/README.md` describes the files in `assets/`.

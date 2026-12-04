@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L982]
 created: 2026-11-30T16:57:06Z
-updated: 2026-11-30T22:54:33Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g2_divergence/L13506_paid_move_game_even_step_floor
@@ -247,3 +247,13 @@ at tier 0 until an independent review of this text is filed. What stays
 open is the growth of `M_k`: a proof of (iii), a bound
 `ln M_k <= C (k + 1)^D`, or a sequence of walks along which
 `ln M_k / (k + 1)` is unbounded.
+
+*Reported, not derived here: a ceiling for the exponent of (i).* A
+working text states that if (i) holds with an exponent gamma, then
+`(1 - a) ln E[3^(b gamma)] + a gamma ln 8 <= a ln 8`, where b is one
+letter of clause (d) and `a = 0.22407965...` is the positive root of
+`(3/4) E[(3^b/8)^a] = 1`; so `gamma <= 0.15232994...`. No second
+reader has checked that argument. A reader of another text reports,
+by an argument of the same kind, the ceiling `0.15247...`. The value
+about 0.1507 at `M_6`, in the paragraph on the finite values, is close
+to both.

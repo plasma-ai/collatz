@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T12:31:46Z
-updated: 2026-12-02T09:47:43Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # L5152: mixed-prime delay for smaller-integer mergers
@@ -68,6 +68,20 @@ within s odd steps in all, whatever the number of even steps. This
 extends "no universal finite radius" to the common factor of two
 members of the basin. It does not show that such a factor fails to
 reach 1.
+
+*Reported from the working text behind this section, not derived
+here; no second reader has checked it.* For the map with `3x - 1` in
+the place of `3x + 1` the closure under common factors fails at the
+same depths: 171 and 459 reach 1 in one and two odd steps, and their
+greatest common divisor 9 falls into the cycle through 5. Two other
+tests of the basin are closed in that text. B contains every positive
+integer of some class 1 modulo `4^h` exactly when every positive
+integer reaches 1, because `T^2(1 + 4t) = 1 + 3t` gives, for any
+start, a member of that class whose orbit joins the orbit of the
+start. And a series with positive
+terms can have opposite signs at the real and the 2-adic place:
+`(1/3) sum over j >= 0 of C(2j, j) (2/9)^j` is 1 in the reals and -1
+in the 2-adic numbers.
 
 ## Roadmap
 

@@ -8,7 +8,7 @@ statement: "GE_bin: no ordinary positive integer has an infinite shortcut parity
 status: open
 depends_on: []
 created: 2026-10-28T17:30:31Z
-updated: 2026-10-28T17:30:31Z
+updated: 2026-10-28T20:21:08Z
 ---
 
 # theory/models_computation/source_elimination/L10054_binary_ceiling_survivors
@@ -44,3 +44,9 @@ ceiling residues at all heights. The
 retains this as a separate obligation. A finite-cylinder minimum
 criterion and the failure of periodic-only exclusion are recorded in
 the equivalence page.
+
+[[theory/models_computation/source_elimination/L10055_signed_binary_survivors/_index|The signed-coordinate theorem]]
+retains both state orientations and proves a repetition constraint. The
+[[research/models_computation/native_quotient/_integer_survivors|exact lift recurrence and its scalar counterexample]]
+show why finite native lifts and multiplicative minimum-height estimates
+do not currently give the required all-height exclusion.

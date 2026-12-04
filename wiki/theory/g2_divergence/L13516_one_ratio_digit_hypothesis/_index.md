@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L13506, L982]
 created: 2026-11-30T22:50:00Z
-updated: 2026-12-02T23:38:02Z
+updated: 2026-12-04T02:20:51Z
 ---
 
 # theory/g2_divergence/L13516_one_ratio_digit_hypothesis
@@ -259,3 +259,36 @@ of the proof page is filed. What stays open:
 - (T), in any of its forms;
 - whether (T) implies (F);
 - whether the bound for the canonical division implies (T).
+
+*Reported, not checked here: where (T) stands in print.* By clause
+(d), (T) is a power of the frequency for `nu_p`, p not `1/2`, at every
+real frequency. A reading of the literature looked for that statement
+and found no theorem that gives it; a search cannot prove absence. It
+reports four things as in print.
+
+- **A power of the logarithm at every frequency**, for the biased law:
+  the count of far phases in the proof of Proposition 2.5 of Dai
+  (Advances in Mathematics, 2012), used in the inequality of Theorem
+  1.5 of Varjú and Yu (Analysis and PDE, 2022).
+- **A power of the frequency outside a small set.** Mosquera and
+  Shmerkin (2018), Proposition 2.3: the frequencies of absolute value
+  at most T at which the transform is at least `T^(-eps)` lie in
+  `O(T^delta)` intervals of length one, with `delta` tending to 0
+  with `eps`. The reading notes that the exceptional intervals may
+  contain integers.
+- **A power of the frequency at the ratio 2/3 for other digit laws**:
+  integer digits with equal mass in the three classes modulo 3 (Dai,
+  Feng and Wang, 2007, Theorem 1.2 and Corollary 1.3; Streck,
+  arXiv:2303.07785, Theorems 1.2 and 1.3). The reading argues that
+  such a bound does not pass to the law with two digits, whose mask
+  has no zero on the unit circle.
+- **The question, posed.** Bufetov and Solomyak (arXiv:2111.01109,
+  section 5.1) ask for which ratios and which p the transform has
+  power decay. Problem 2.7 of Sahlsten's survey (arXiv:2311.00585)
+  asks, for the fair law, which ratios give decay faster than every
+  power of the logarithm.
+
+The library holds no card for any of these papers, so no statement of
+this paragraph was checked against a source here, and no second reader
+has checked the reading.
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_proof|Section 8 of the proof page of L13511 names several of the same sources for decay faster than every power of the logarithm, which is proved there]].

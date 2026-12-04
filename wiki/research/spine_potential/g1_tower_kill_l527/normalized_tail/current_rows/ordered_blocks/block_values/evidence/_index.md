@@ -4,7 +4,7 @@ desc: "Deterministic exact checks of projected values, complete content, mixed-w
 tags: []
 sources: []
 created: 2026-10-27T20:31:04Z
-updated: 2026-10-27T20:40:06Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/current_rows/ordered_blocks/block_values/evidence
@@ -68,3 +68,5 @@ They are not premises and are not read to certify a run. The written
 proofs justify the all-order algebra and finite reductions. These tests
 neither establish an arbitrary-H1 upper estimate nor confer independent
 verification. No Lean or external theorem is used.
+
+`util/README.md` describes the files in `util/`.

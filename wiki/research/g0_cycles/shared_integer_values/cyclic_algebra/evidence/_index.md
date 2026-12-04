@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/cyclic_algebra/evidence
 desc: Reproducible full-algebra identities, exact counterexamples, finite norm censuses, grouped literal rows, and complete signed-return graphs.
 created: 2026-10-28T08:32:06Z
-updated: 2026-10-28T08:32:06Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/cyclic_algebra/evidence
@@ -79,3 +79,5 @@ This is author evidence. It does not establish uniform L8674 or L8675,
 universal grouped-forcing availability, or the whole cycle target. The
 [[research/g0_cycles/shared_integer_values/cyclic_algebra/_index|owning sketch]]
 keeps those gaps separate.
+
+`util/README.md` describes the files in `util/`.

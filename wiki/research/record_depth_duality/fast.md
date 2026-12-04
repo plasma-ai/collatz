@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T13:35:37Z
-updated: 2026-10-27T18:57:20Z
+updated: 2026-10-28T06:07:33Z
 ---
 
 # research/record_depth_duality/fast
@@ -22,14 +22,15 @@ arithmetic input; a generic backward language estimate does not supply it.
 
 ## Where three is used
 
-Distinctness of the values on a divergent positive integer orbit gives
-the same harmonic correction bound as on a sub-record path. Consequently
+Distinctness and
+[[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000's finite reciprocal bound]]
+give a finite total additive correction on every divergent orbit. Consequently
 
 $$
-\log_2(x_m/x_0)=K_m\log_2 3-m+O(\log(m+1)).
+\log_2(x_m/x_0)=K_m\log_2 3-m+O(1).
 $$
 
-The stated record rate forces asymptotic lower odd density at least
+At the record times, the stated rate forces asymptotic lower odd density at least
 $p_C=(1+1/C)/\log_2 3$. If $p_C>1$ this rate is already impossible;
 otherwise $p_C>1/2$. Binary parity words in the corresponding upper
 tail occupy an exponentially small fraction of their full period $2^m$.
@@ -171,3 +172,87 @@ This control preserves the difference between an open positive-integer
 input and sign-independent symbolic calculations. For multiplier five
 the critical density is below one half, so the upper tail contains the
 central binomial mass; $1-H(p)$ itself never becomes negative.
+
+## Real shadows and the variable clock
+
+For the binary driver of an orbit put $P_n=3^{K_n}/2^n$ and
+$\theta_n=x_n/P_n=x_0+\frac13\sum_{j<n}b_j/P_j$. This positive
+series converges on every divergent positive integer orbit, by the
+[[research/record_depth_duality/fast_shadow|finite-sum and tail argument]].
+Its single limit $\theta$ gives the exact identities
+
+$$
+\epsilon_n=P_n(\theta-\theta_n)
+=\frac{P_n}{3}\sum_{j\ge n}\frac{b_j}{P_j},\qquad
+x_n+\epsilon_n=\theta P_n.
+$$
+
+At odd steps $\epsilon'=(3\epsilon-1)/2$ and at even steps
+$\epsilon'=\epsilon/2$. An infinite-odd tail has $\epsilon_n\ge1$.
+Uniform future expansion $P_{n+\ell}/P_n\ge c\lambda^\ell$ with
+$\lambda>1$ would bound all errors by $1/[3c(1-\lambda^{-1})]$.
+The record-rate condition does not supply this hypothesis. Positive
+pointwise lower growth does give bounded errors on a positive lower
+density of indices, by the
+[[research/record_depth_duality/shadow_repairs|global-cone selection argument]],
+but no original-integer FAST exclusion follows.
+
+[[theory/models_computation/L7966_global_growth_bounded_shadow/_index|The symbolic counterexample]]
+has $P_n\ge2^{n/10}$ at every prefix but unbounded errors even at
+odd-run starts. Its finite native prefixes exist for all three controls;
+it is not asserted to be an infinite ordinary-integer itinerary.
+
+Subtracting the exact lower bound gives $\eta=\epsilon-1\ge0$ and
+$y=x+1$, with the coupled maps
+
+$$
+\text{odd}: (y,\eta)\mapsto(3y/2,3\eta/2),\qquad
+\text{even}: (y,\eta)\mapsto((y+1)/2,(\eta-1)/2).
+$$
+
+The even branch requires $\eta\ge1$. This shift preserves positivity
+but supplies no bounded window. With $E_n=n-K_n$, the fixed-base form is
+
+$$
+\theta(3/2)^n=3^{E_n}x_n+3^{E_n}\epsilon_n.
+$$
+
+Its fractional part is therefore that of $3^{E_n}\epsilon_n$; the
+variable clock multiplies the error. No every-time narrow fractional-part
+window follows. No fixed-base fractional-part theorem is imported as a
+premise. A repair needs a fixed-source arithmetic constraint on this
+coupled pair or a proved future-expansion condition along the actual orbit.
+
+[[theory/models_computation/L7970_finite_shadow_good_times/_index|Finite suffix-minimum selection]]
+does give bounded terminal shadows at linearly many indices below a
+growing record. Its source parameter varies with the terminal record.
+The [[research/record_depth_duality/finite_shadows|finite-shadow analysis]]
+states this remaining arithmetic gap and proves that symbolic pure
+record rate alone cannot be strengthened to every-time pure rate.
+
+## Exact coefficient threshold and the original-source gap
+
+For a divergent positive ax+1 shortcut orbit and k_N odd steps, exact
+logarithmic iteration gives
+
+    log2(x_N/x_0)=k_N log2(a)-N
+        +sum_(j<N, x_j odd) log2(1+1/(a*x_j)).
+
+A divergent integer orbit tends to infinity, so the correction sum is
+o(N) by Cesaro averaging. Record growth rate at least r>0 therefore
+forces record-time odd density at least(1+r)/log2(a)-o(1). For a=3
+this is above1/2, using3<4. For a=5 the threshold can be below1/2
+when r<log2(5)/2-1. This is a coefficient distinction, not a contradiction
+for one original integer. Binomial rarity still does not select x_0.
+
+For a=3 the stronger L6000 bound gives theta_N increasing to one finite
+Theta and a quantitative relative tail. Thus the divergent-reciprocal-sum
+alternative F_inf is empty, independently of FAST; it is not an open
+high-occupation supplier. For a general multiplier, the Cesaro estimate
+alone still gives no finite limit. The precise remaining three-map input
+is exclusion of expanding record cylinders compatible with one fixed
+positive integer and its single shadow. The
+[[research/record_depth_duality/shadow_repairs|expanding-power divisibility and ordered-defect identities]]
+price exact repetitions but leave signed defects and general-word
+coverage open. The restricted return-map and confined-rank arguments
+supply no such FAST exclusion.

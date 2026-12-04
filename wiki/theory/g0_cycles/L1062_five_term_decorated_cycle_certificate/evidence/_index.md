@@ -3,8 +3,8 @@ name: theory/g0_cycles/L1062_five_term_decorated_cycle_certificate/evidence
 desc: "Exact reconstruction of the five-term residual on decorated words, its necessary size hypothesis, and the sign and multiplier controls."
 tags: []
 sources: []
-created: 2026-10-24T17:50:00Z
-updated: 2026-10-24T17:36:09Z
+created: 2026-10-24T17:36:09Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L1062_five_term_decorated_cycle_certificate/evidence

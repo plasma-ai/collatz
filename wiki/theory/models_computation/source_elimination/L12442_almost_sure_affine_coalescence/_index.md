@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L12433]
 created: 2026-10-29T22:55:00Z
-updated: 2026-10-29T23:25:54Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Almost-sure affine coalescence of two Collatz tracks
@@ -47,6 +47,12 @@ dependency are used and which mathematical restrictions remain.
 The [complete argument](_proof.md) has no open obligation inside its stated
 scope. Its role, tested failures and remaining ordinary selection gap are
 developed in [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/source_conditioned_completion|the source-conditioned completion argument]].
+
+Two reports use displays (1) and (2) of the proof with a clock.
+[[research/g1_tower/shifted_pairs_meeting/_index|The page on shifted pairs reports formal mergers within the clock h for every shift up to `2^(o(h))`]],
+and
+[[research/g1_tower/starts_above_floor_l13528/_index|the page on starts above a floor reports runs of consecutive starts that reach one root, through the return-time tail of display (1)]].
+Neither is derived there.
 
 ## How to verify
 

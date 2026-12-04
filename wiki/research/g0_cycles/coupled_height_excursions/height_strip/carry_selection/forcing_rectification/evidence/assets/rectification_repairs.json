@@ -1,0 +1,487 @@
+{
+  "cycle_census": [
+    {
+      "t": 3,
+      "a": 5,
+      "forcing": 59,
+      "exact_minimum_bound": 337,
+      "half_cycles": 0,
+      "full_primitive_cycles": 6,
+      "in_scope_cycles": 5,
+      "positive_crossings": 5
+    },
+    {
+      "t": 9,
+      "a": 17,
+      "forcing": 2741,
+      "exact_minimum_bound": 3896,
+      "half_cycles": 0,
+      "full_primitive_cycles": 8,
+      "in_scope_cycles": 8,
+      "positive_crossings": 8
+    },
+    {
+      "t": 9,
+      "a": 15,
+      "forcing": 2617,
+      "exact_minimum_bound": 14971,
+      "half_cycles": 56,
+      "full_primitive_cycles": 12,
+      "in_scope_cycles": 12,
+      "positive_crossings": 12
+    },
+    {
+      "t": 7,
+      "a": 12,
+      "forcing": 5063,
+      "exact_minimum_bound": 17995,
+      "half_cycles": 2,
+      "full_primitive_cycles": 30,
+      "in_scope_cycles": 30,
+      "positive_crossings": 40
+    },
+    {
+      "t": 37,
+      "a": 59,
+      "forcing": 125,
+      "exact_minimum_bound": 6220,
+      "half_cycles": 0,
+      "full_primitive_cycles": 1,
+      "in_scope_cycles": 1,
+      "positive_crossings": 1
+    },
+    {
+      "t": 25,
+      "a": 40,
+      "forcing": 251,
+      "exact_minimum_bound": 7985,
+      "half_cycles": 0,
+      "full_primitive_cycles": 1,
+      "in_scope_cycles": 1,
+      "positive_crossings": 1
+    }
+  ],
+  "crossing_cells": [
+    {
+      "t": 3,
+      "a": 5,
+      "integral_U_pairs": 0,
+      "positive_crossing_pairs": 0,
+      "full_D_count": 0
+    },
+    {
+      "t": 5,
+      "a": 8,
+      "integral_U_pairs": 0,
+      "positive_crossing_pairs": 0,
+      "full_D_count": 0
+    },
+    {
+      "t": 5,
+      "a": 9,
+      "integral_U_pairs": 4,
+      "positive_crossing_pairs": 2,
+      "full_D_count": 0
+    },
+    {
+      "t": 7,
+      "a": 12,
+      "integral_U_pairs": 21,
+      "positive_crossing_pairs": 8,
+      "full_D_count": 0
+    },
+    {
+      "t": 7,
+      "a": 13,
+      "integral_U_pairs": 65,
+      "positive_crossing_pairs": 22,
+      "full_D_count": 0
+    },
+    {
+      "t": 9,
+      "a": 15,
+      "integral_U_pairs": 154,
+      "positive_crossing_pairs": 46,
+      "full_D_count": 0
+    },
+    {
+      "t": 9,
+      "a": 16,
+      "integral_U_pairs": 424,
+      "positive_crossing_pairs": 122,
+      "full_D_count": 0
+    },
+    {
+      "t": 9,
+      "a": 17,
+      "integral_U_pairs": 1276,
+      "positive_crossing_pairs": 290,
+      "full_D_count": 0
+    },
+    {
+      "t": 11,
+      "a": 18,
+      "integral_U_pairs": 880,
+      "positive_crossing_pairs": 236,
+      "full_D_count": 0
+    }
+  ],
+  "translations": [
+    {
+      "forcing": 59,
+      "unit_range": [
+        -8,
+        58
+      ],
+      "source_range": [
+        -8,
+        0
+      ],
+      "unit_scaled_range": null
+    },
+    {
+      "forcing": 2741,
+      "unit_range": [
+        -1724,
+        -8224
+      ],
+      "source_range": [
+        -1724,
+        -10964
+      ],
+      "unit_scaled_range": null
+    },
+    {
+      "forcing": 125,
+      "unit_range": [
+        -124,
+        -7876
+      ],
+      "source_range": [
+        -124,
+        -8000
+      ],
+      "unit_scaled_range": [
+        0,
+        -64
+      ]
+    },
+    {
+      "forcing": 251,
+      "unit_range": [
+        -752,
+        -754
+      ],
+      "source_range": [
+        -752,
+        -1004
+      ],
+      "unit_scaled_range": [
+        -2,
+        -4
+      ]
+    },
+    {
+      "forcing": 5063,
+      "unit_range": [
+        -82,
+        -5064
+      ],
+      "source_range": [
+        -82,
+        -10126
+      ],
+      "unit_scaled_range": null
+    },
+    {
+      "forcing": 2617,
+      "unit_range": [
+        -2616,
+        -2618
+      ],
+      "source_range": [
+        -2616,
+        -5234
+      ],
+      "unit_scaled_range": [
+        0,
+        -2
+      ]
+    }
+  ],
+  "target_counts": [
+    {
+      "forcing": 59,
+      "words": 6,
+      "unit_ordinary": 0,
+      "source_ordinary": 0,
+      "in_box": 0,
+      "least_score": null,
+      "R0": null,
+      "k": null,
+      "charge": null
+    },
+    {
+      "forcing": 2741,
+      "words": 12870,
+      "unit_ordinary": 0,
+      "source_ordinary": 0,
+      "in_box": 0,
+      "least_score": null,
+      "R0": null,
+      "k": null,
+      "charge": null
+    },
+    {
+      "forcing": 5063,
+      "words": 462,
+      "unit_ordinary": 0,
+      "source_ordinary": 14,
+      "in_box": 7,
+      "least_score": [
+        22,
+        63
+      ],
+      "R0": 13298,
+      "k": 719,
+      "charge": 1372571
+    },
+    {
+      "forcing": 2617,
+      "words": 3003,
+      "unit_ordinary": 0,
+      "source_ordinary": 504,
+      "in_box": 337,
+      "least_score": [
+        16,
+        75
+      ],
+      "R0": 37397,
+      "k": -7083,
+      "charge": -92681055
+    }
+  ],
+  "unit_denominators": {
+    "59": {
+      "5": 6
+    },
+    "2741": {
+      "29": 9,
+      "167": 18,
+      "667": 90,
+      "3841": 405,
+      "4843": 576,
+      "111389": 11772
+    }
+  },
+  "marginal_witnesses": [
+    {
+      "name": "weak",
+      "alpha": [
+        2,
+        1,
+        2
+      ],
+      "rows": [
+        [
+          6,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "block": 1,
+      "closed_filters": false
+    },
+    {
+      "name": "strong",
+      "alpha": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "rows": [
+        [
+          97,
+          152
+        ],
+        [
+          65,
+          124
+        ],
+        [
+          49,
+          94
+        ],
+        [
+          7,
+          101
+        ],
+        [
+          11,
+          152
+        ]
+      ],
+      "block": 1,
+      "closed_filters": true
+    },
+    {
+      "name": "three_bit",
+      "alpha": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "rows": [
+        [
+          65,
+          164
+        ],
+        [
+          49,
+          124
+        ],
+        [
+          37,
+          94
+        ],
+        [
+          28,
+          71
+        ],
+        [
+          44,
+          107
+        ]
+      ],
+      "block": 3,
+      "closed_filters": true
+    }
+  ],
+  "marginal_census": {
+    "alpha": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "S_bounds": [
+      452,
+      341,
+      258,
+      195,
+      298
+    ],
+    "vertices": [
+      3463,
+      1922,
+      1046,
+      1275,
+      3120
+    ],
+    "rows": [
+      {
+        "block": 1,
+        "closed_t_step_pair_walks": 14,
+        "edges": [
+          3860,
+          2170,
+          1923,
+          2399,
+          3683
+        ]
+      },
+      {
+        "block": 2,
+        "closed_t_step_pair_walks": 1,
+        "edges": [
+          1296,
+          653,
+          788,
+          914,
+          1275
+        ]
+      },
+      {
+        "block": 3,
+        "closed_t_step_pair_walks": 1,
+        "edges": [
+          964,
+          496,
+          569,
+          680,
+          914
+        ]
+      },
+      {
+        "block": 4,
+        "closed_t_step_pair_walks": 0,
+        "edges": [
+          861,
+          458,
+          505,
+          595,
+          830
+        ]
+      }
+    ]
+  },
+  "least_edit_2617": {
+    "q": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      2,
+      0
+    ],
+    "word": [
+      3,
+      1,
+      1,
+      2,
+      4,
+      1,
+      1,
+      1,
+      1
+    ],
+    "R": [
+      37397,
+      14351,
+      22835,
+      35561,
+      27325,
+      42296,
+      36956,
+      60668,
+      24059
+    ],
+    "E": [
+      -768,
+      -288,
+      -432,
+      -648,
+      -486,
+      -729,
+      4033,
+      9975,
+      4722,
+      7083
+    ]
+  }
+}

@@ -4,7 +4,7 @@ desc: "Rerun finite record clocks, native excursion witnesses and complete binar
 tags: []
 sources: []
 created: 2026-10-28T14:40:00Z
-updated: 2026-10-28T14:54:46Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/record_depth_duality/escaping_images/record_clocks/evidence
@@ -59,3 +59,6 @@ The suite supports the finite interfaces and examples of L9565--L9567.
 Their universal statements rest on their written proofs. It does not prove
 the open L9568 exclusion, a uniform joint source floor, wide-path coverage,
 matching FAST, or Collatz boundedness. No independent review is asserted.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -3,8 +3,8 @@ name: theory/g0_cycles/L13046_three_run_paired_exclusion/_proof
 desc: "Block divisibility gives exponential growth, incompatible with the retained polynomial height bound."
 tags: []
 sources: []
-created: 2026-10-29T23:55:00Z
-updated: 2026-10-29T23:54:08Z
+created: 2026-10-29T23:54:08Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L13046_three_run_paired_exclusion/_proof

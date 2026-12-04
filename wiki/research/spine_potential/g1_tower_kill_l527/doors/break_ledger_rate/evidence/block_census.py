@@ -17,7 +17,7 @@ first complement hop.  For every block this driver:
   valuation collision case omitted by the proposed shorthand;
 * stratifies exit types and gaps by stretch length and entry coset.
 
-It also reruns the scout pilot on its original odd-seed/400-hop domain and
+It also reruns an earlier survey pilot on its original odd-seed/400-hop domain and
 tests the two percentages quoted in the 3.5 pose.  All verdicts use integers.
 Decimal ratios in JSON/TSV are descriptions of exact fractions only.
 
@@ -520,7 +520,7 @@ def direct_hop(d: int, m: int) -> tuple[int, int, int]:
 
 
 def pilot(seed_max: int = 100_000, hops_max: int = 400) -> dict[str, Any]:
-    """Reproduce the scout's original strict-regime pilot exactly."""
+    """Reproduce the original strict-regime pilot of an earlier survey pass exactly."""
     by_length: dict[int, Counter[int]] = defaultdict(Counter)
     type_a: Counter[int] = Counter()
     all_exits: Counter[int] = Counter()

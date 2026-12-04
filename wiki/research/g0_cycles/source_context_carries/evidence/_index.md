@@ -4,7 +4,7 @@ desc: "Portable exact replay for context carries, finite stopping induction and 
 tags: []
 sources: []
 created: 2026-10-29T20:48:16Z
-updated: 2026-10-29T20:48:16Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/source_context_carries/evidence
@@ -68,3 +68,6 @@ not run these mathematical computations. Passing evidence records the exact
 finite domains, not an independent review of their reductions or the infinite
 arguments. The published Rhin bound remains an external premise of L12549;
 no computation here verifies it. Useful ordinary selection and L526 remain open.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-25T05:06:06Z
+updated: 2026-12-04T03:28:21Z
 ---
 
 # Terras (1976): A stopping time problem on the positive integers
@@ -133,6 +133,12 @@ multiplier, with Theorem 1.2's coding extended over Z]]; and
 [[../wiki/theory/models_computation/L498_m3_survival_upper_bound/_index|L498's
 endpoint relaxation is the bound (12), carried to an exact rational exponential
 rate]].
+[[../wiki/theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000's finite-prefix census]],
+[[../wiki/theory/models_computation/pair_trace/L10429_ordered_pair_energy/_index|L10429's ordinary sources]]
+and
+[[../wiki/theory/models_computation/pair_trace/L7778_realizer_harmonic_transport/_index|L7778's realizer lifts]]
+re-derive the bijection of Theorem 1.2 with Corollary 1.3 and cite it for
+attribution only.
 [[../wiki/theory/models_computation/pair_trace/L6003_first_dip_agreement_5754/_index|L6003
 proves the same agreement through level 5754 at author standing]] without
 citing this paper. Prospective:

@@ -5,12 +5,14 @@ desc: "An open global gcd bound, exact cell and pair reductions, a four-block ex
 tags: []
 sources: []
 created: 2026-10-27T10:24:13Z
-updated: 2026-10-29T16:10:22Z
+updated: 2026-12-04T02:00:45Z
 ---
 
 # Global shifted gcd and cyclic closure
 
 [[research/g0_cycles/shared_integer_values/moment_closure/_index|..]]
+
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/adaptive_residue_closure|adaptive_residue_closure]]: The low-phase bound is complete; fixed floors and minimum-only adaptive selection fail, while arbitrary-word phase or commutator selection remains open.
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/block_merging_and_shadow_returns|block_merging_and_shadow_returns]]: A fixed-denominator merger identity, its primitive counterexample, and an exact paired-return construction with a missing small-cell shadow.
 
@@ -24,6 +26,8 @@ updated: 2026-10-29T16:10:22Z
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/context_closure/_index|context_closure/]]: Exact limits of spacing, period bounds, rational controls and zero-offset tails.
 
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/cyclic_sum_factors|cyclic_sum_factors]]: Exact compressed cyclic sums, a primitive obstruction to uniform power saving, and the remaining full-divisor and switching gaps.
+
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/evidence/_index|evidence/]]: Exact closed counterexamples, complete residue-cover certificates, digit-potential duals, control cycles and the qualified class checks.
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/graph_tests|graph_tests]]: Finite first-descent tests, fixed-period core bounds, and exact failures of local ranks and core propagation.
@@ -36,11 +40,13 @@ updated: 2026-10-29T16:10:22Z
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/_index|same_radius_switching/]]: An open ordinary-cycle exclusion with complete neighboring sources, primitive-ray reconstruction and exact reference-cost controls.
 
-[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/shadow_boundary_rank|shadow_boundary_rank]]: Exact shadow horizons, nonzero rational returns, two sibling absorptions and 98 unresolved ordinary cylinders.
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/schedule_repairs/_index|schedule_repairs/]]: Exact denominator bounds from defects, lattices and boundary valuations, with explicit failed coverage suppliers.
+
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/shadow_boundary_rank|shadow_boundary_rank]]: Exact shadow horizons, nonzero rational returns, two sibling absorptions and complete exclusions of three residual cylinders.
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/window_obstructions|window_obstructions]]: Exact whole-window divisibility, refuted size repairs, a surviving gcd identity and the open ordinary lattice bound.
 
-[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/zero_exit_returns|zero_exit_returns]]: An ordinary finite-component reduction isolates two unhandled return boundaries; their first tested returns descend, while complete excursion control remains open.
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/zero_exit_returns|zero_exit_returns]]: Exact closing arithmetic excludes two binary word classes; whole-word norms and finite-prime controls isolate the remaining divisor gap.
 
 ***
 
@@ -60,7 +66,19 @@ whole-cycle arithmetic methods and retains the two-sided length bound.
 component argument]] excludes finite internal itineraries, with external
 excursions and global coverage explicitly open.
 
+The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/cyclic_sum_factors|compressed cyclic-sum argument]]
+retains the exact gcd threshold, a primitive counterfamily to every
+uniform power saving, single-defect factor removal, and the full-radius
+periodic restriction. Its exceptional-family and arbitrary-switching
+obligations remain open.
+
 ## Current argument
+
+The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/adaptive_residue_closure|phase-floor and adaptive-residue sketch]]
+restricts any failure to high words. It proves all-phase reconstruction,
+refutes minimum-only selection with a complete high rational control,
+and retains an exact full-block commutator. Its unbounded selection
+problem remains the full closing-divisor gap.
 
 1. [[theory/g0_cycles/shifted_gcd/L2731_cyclic_denominator/_index|The exact cyclic normalization]] gives rho=G/(2q)=M/d,
    with M=2^H-1, H=gcd(e_i-1), d=D/gcd(D,T_0), and
@@ -130,9 +148,20 @@ still require complete ordinary closing arguments.
 
 [[theory/g0_cycles/shifted_gcd/L10115_zero_exit_return_reduction/_index|Complete zero-exit covers reduce a twelve-state component to two boundary states]]
 and force the first odd S(4,0) branch into one of them. The
-[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/zero_exit_returns|remaining complete-return rank]]
-passes its retained first tests but lacks a complete boundary excursion
-argument; levels 6 and 8 remain separate source obligations.
+[[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/zero_exit_returns|complete boundary-return argument]]
+has an exact increasing original-source return, refuting universal rank
+descent. Centered positive-level descent and finite weighted covers
+survive; the full cyclic divisor and levels 6 and 8 remain open.
+
+For the binary common-coast subfamily, the
+[[theory/g0_cycles/shifted_gcd/L10122_common_coast_binary_exclusions/_index|qualified whole-word exclusions]]
+settle mechanical and two-run words at arbitrary length. The
+[[theory/g0_cycles/shifted_gcd/L10121_common_coast_word_resultant/_index|resultant and complete boundary identities]]
+retain a necessary divisor condition for other words. The
+[[theory/g0_cycles/shifted_gcd/L10123_common_coast_finite_places/_index|finite-prime closing controls]]
+exclude fixed local integrality tests as a replacement for that
+divisor. A cycle-dependent prime power at the actual closing root,
+or a uniform whole-word norm-intersection bound, remains unproved.
 
 [[theory/g0_cycles/shifted_gcd/L2765_mixed_closing_length/_index|The mixed-closing odd-integer recurrence]]
 has a
@@ -143,7 +172,7 @@ which combines with
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/context_closure/_index|The complete-closing continuation]]
 records an exact barrier for the uniform-floor spacing relaxation and
 the narrowed ordinary zero-offset problem. Full divisibility remains open.
-[[theory/g0_cycles/shifted_gcd/L2766_coalescing_sibling_closure/_index|The coalescing-cover interface]] transfers the retained 59-state conclusions through all sibling lifts. Its [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/shadow_boundary_rank|finite boundary test]] leaves 98 exact cylinders at three fifth-level roots. Canonical level can grow on an ordinary prefix; a rank on complete returns remains unproved.
+[[theory/g0_cycles/shifted_gcd/L2766_coalescing_sibling_closure/_index|The coalescing-cover interface]] transfers the retained 59-state conclusions through all sibling lifts. Its [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/shadow_boundary_rank|finite boundary test]] retains a sibling-only remainder of 98 cylinders at three fifth-level roots; [[theory/g0_cycles/shifted_gcd/L10132_three_residual_cylinder_exclusions/_index|ten exact rejecting leaves]] completely exclude three of them, leaving 95 parent cylinders not wholly excluded. Canonical level can grow on an ordinary prefix; a rank on complete returns remains unproved.
 
 [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/guarded_returns|The guarded cyclic-return construction]] supplies a low-level cross-section, a bounded expanding-component consumer, and exact local exponent bounds from rejected signed shadows. Ordinary first returns refute closure of the next crossing in the three original roots; two new targets are excluded by complete covers, and two others remain open. The local graph has 1059 complete successor lists and 270 unexpanded targets. The missing implication is a rank or incompatible closing equation on entire returns to an original signature, allowing intermediate new classes. This acts on GAP 3 and does not settle GAP U or the crossing-free branch.
 

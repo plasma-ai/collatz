@@ -2,8 +2,10 @@
 name: theory/g0_cycles/L8665_literal_binary_transport/_proof
 desc: Local binary addition gives the unique digits, and cyclic weighted cancellation gives the charge identity.
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-04T02:12:50Z
 ---
+
+# theory/g0_cycles/L8665_literal_binary_transport/_proof
 
 ***
 

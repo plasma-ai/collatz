@@ -19,8 +19,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-27T23:45:00Z
-updated: 2026-10-27T23:44:31Z
+created: 2026-10-27T23:44:31Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Affine rigidity of an incomplete binary 2-adic digit set

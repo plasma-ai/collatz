@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T13:45:00Z
-updated: 2026-10-28T14:05:01Z
+updated: 2026-10-29T14:11:15Z
 ---
 
 # L9696: exact word-level congruences at every type
@@ -40,3 +40,9 @@ The identities are proved. The
 [[research/models_computation/native_offset_descent/closed_decoders/arithmetic_limits|failed uniform norm bound]]
 does not exclude the exact ordinary subdomain; a genuinely stronger
 integrality estimate is still missing.
+
+[[theory/models_computation/L9723_three_jump_exclusion/_index|The three-jump exclusion]]
+uses the reversed primitive phase orientation to obtain an interval
+normal form and a conductor-versus-norm comparison. It excludes ordinary
+integrality at coprime types with exactly three jumps; it does not extend
+the general two-generator identity to a universal ordinary exclusion.

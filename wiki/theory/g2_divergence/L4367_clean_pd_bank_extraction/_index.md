@@ -28,7 +28,7 @@ tier: 0
 lean: Collatz.L4367.claim
 depends_on: ["L4361"]
 created: 2026-10-26T22:00:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-04T04:30:16Z
 ---
 
 # Clean banks and long descents at original pd times
@@ -69,3 +69,9 @@ The proposition is proved at author standing. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/_index|whole-target sketch retains the selected primitive-height gap]].
 
 Lifting the stale mark needs an independent re-verification of the whole card, with L4358's clauses taken from [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250, which states them with their divergence hypotheses]], once L4361 is re-verified.
+
+- [ ] The proof takes its canonical quotient data from L4358, which is
+  refuted as stated, and Standing says this claim rests on it, but
+  `depends_on` lists L4361 alone.
+  Declaring the edge would close this: to L4358, or to L13250 once the proof
+  cites L13250 instead.

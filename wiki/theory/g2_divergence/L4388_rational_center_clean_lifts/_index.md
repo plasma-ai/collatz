@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: ['L4387']
 created: 2026-10-27T11:13:00Z
-updated: 2026-10-27T11:15:48Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # Uniform clean margins at rational periodic centers
@@ -47,3 +47,10 @@ The infinite conclusions use the written deductions, not the samples.
 ## Roadmap
 
 The stated result is complete at author standing. The same-bank cofinal odd-next and selected-height inputs remain open.
+
+- [ ] `depends_on` lists L4387, and Dependency roles says L4387 supplies the
+  finite-horizon identity used for the margin. The proof derives the margin
+  (R2) from its own identity (R1). It names L4387 once, to compare the
+  boundary case b=1 with L4387's horizon comparison. The edge then records
+  context. Citing the step that uses L4387's identity, or dropping the edge,
+  would close this.

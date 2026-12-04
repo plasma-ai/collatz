@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T15:06:49Z
-updated: 2026-12-02T09:47:43Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # research/g1_tower/starts_above_floor_l13528
@@ -28,7 +28,7 @@ the page are asymptotic.
 
 ***
 
-These notes concern six claims.
+These notes concern seven claims.
 [[theory/spine_potential/L13528_starts_above_floor_counts/_index|L13528 (tier 0) counts, with no hypothesis, the odd starts whose odd terms stay above a floor]].
 [[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0) ties the slope `16/7` of L13523 to the starts with a long core above half their bit length]].
 [[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530 is the open statement that there is no such start]].
@@ -49,7 +49,9 @@ the sense of the corpus, and they are not filed reviews. Below, *derived
 again* means that the argument was worked out again for this page by a
 model of another family and that the page gives its outline; *read
 once* means that each step was followed, no defect was found, and the
-argument was not written out again. Nothing on this page has a tier.
+argument was not written out again. A paragraph that opens with
+*Report, not derived here* comes from other outside work and says
+itself what stands behind it. Nothing on this page has a tier.
 
 ## The count
 
@@ -149,7 +151,12 @@ its clause (c) gives `0.9739` with a constant that is not effective,
 and its clause (b) gives `0.97518` with an effective one. The second
 row is the remark on the card of L13532: its calculation bounds each
 chunk of the second window apart from the others, and no bound of
-that form gives less. The third row is clause (b) of
+that form gives less. A report gives a ceiling of the same kind when
+the separate fourth moments are replaced by separate Fourier norms of
+disjoint pieces of one window, at any even orders: such a calculation
+cannot certify less than `1/(2 - E) = 0.95234...`, with the same E.
+[[research/g1_tower/power_saving_count_l13523/_index|The research page on the count of L13523 has that report, which is not derived there and has had no second reader]].
+The third row is clause (b) of
 L13529. The card of L13530 explains the fourth and the fifth: a count
 that charges one word of free parities is limited
 by the words on which an orbit does not descend, which are a
@@ -281,6 +288,79 @@ facts bound it.
   each set holds a positive share of `[X/32, X)` for every large X. A
   count that fills an interval with the starts of one root, and uses
   of the root only what 5 and 85 share, is therefore false for both.
+
+**Every short interval holds many starts of each root.** *Report, not
+derived here.* The argument is from an outside work. A second reader
+proved it again in outline. No review is filed. It does not use
+L13522.
+
+Let p and q be coprime positive integers with
+`2^(p q - 1) < 3^(q^2) < 2^(p q + 1)`, that is,
+`|log2 3 - p/q| < 1/q^2`; the convergents of `log2 3` give such pairs
+with q as large as one wants. Put `h = 16 q` and `X = 2^h`. Let t be a
+positive odd integer prime to 3. Then for every such q that is large
+in terms of t, every set of `ceil(8X/q)` consecutive integers in
+`[X/32, X)` holds at least `2^q` integers whose orbits reach t.
+
+*Argument.* For an odd x write `S(x)` for the next odd term of its
+orbit.
+
+- *A tree.* From an odd u prime to 3 take the *children*
+  `v = (2^e u - 1)/3` with `3 <= e <= 8` that are integers prime to 3.
+  There are exactly two: `2^e u` runs through the six units modulo 9,
+  and the classes 4 and 7 are the ones that work. A child is odd, has
+  `S(v) = u`, and lies between `2u` and `2^7 u`. It determines its
+  parent and its exponent. So q generations from t give `2^q` distinct
+  *leaves*, each at least `2^q t` and at most `2^(7q) t`.
+- *A path above each leaf.* From a leaf u take `q - 1` more
+  generations, each time the child with the smaller exponent:
+  `y_0 = u, y_1, ..., y_(q-1)`. For large q every `y_j` is below
+  `2^(14q) t`, which is below `X/32`. Modulo 1,
+  `log2 y_j = log2 u - j log2 3 + delta_j` with `|delta_j| <= C/u`:
+  the step from `y_i` adds `log2(1 - 1/(2^e y_i))`, and
+  `y_i >= 2^i u`. Since `|j log2 3 - j p/q| < 1/q` for `j < q`, these
+  q numbers are within `1/q + C/u` of the points `log2 u - j p/q`,
+  which are equally spaced by `1/q` on the circle because p and q are
+  coprime. So, once `2C/u < 1/q`, every arc of length `4/q` holds one
+  of them.
+- *Placing.* Let a be the least member of the given set. Some `y_j`
+  has the fractional part of `log2 y_j - log2 a` in `[0, 4/q)`, so
+  `m = 2^k y_j` lies in `[a, a 2^(4/q)]` for an integer k, and
+  `k >= 0` because `y_j < X/32 <= a`. For large q,
+  `a 2^(4/q) <= a + 4X/q`, so m is in the set.
+- *Distinct starts.* The odd terms of the orbit of m run through
+  `y_j, ..., y_0 = u` and then down the q generations to t. They
+  decrease strictly, because a child is at least twice its parent. So
+  the orbit of m first meets t at the end of this path, and its odd
+  term q steps of S before that is the leaf u. Different leaves give
+  different m.
+
+*What follows from it.* Suppose that, for arbitrarily large such q,
+one such set holds at most `2^q - 1` integers whose orbits miss 1.
+Then for each odd t prime to 3 some integer reaches both t and 1, so
+the orbit of t reaches 1. Every orbit holds an odd term prime to 3. So
+every positive orbit would reach 1.
+
+*What it does not give.* No count with fewer than `2^q` exceptions on
+such a set is at hand, and the work that states the lemma has no
+method for one. The tree gives `2^q = X^(1/16)` starts. A second
+reader notes that more generations give at most about `X^(1/7)`,
+because a generation can cost seven bits; so the lemma serves only a
+count with fewer exceptions than that, and it does not replace L13522
+where the input is a count `o(X)`. By "Two roots look alike" it holds
+for the roots 5 and 85 alike.
+
+**Runs of consecutive starts.** *Report, not derived here.* The same
+work argues that for every odd t prime to 3 and every large h the
+interval `[2^(h-5), 2^h)` holds `floor(sqrt(h)/ln(h + 2))` consecutive
+integers that all reach t within `136 h` steps of T: neighbours merge
+formally by the clock `floor(h/2)`, outside a share `O(1/sqrt(ln h))`
+of the blocks, by the return-time tail in the proof of
+[[theory/models_computation/source_elimination/L12442_almost_sure_affine_coalescence/_index|L12442 (tier 0)]],
+and L13522 gives a start of a surviving block that reaches t. It
+rests on that proof, which is author-recorded and has no review. It
+holds for every root, so it does not single out the root 1 and
+carries no sign.
 
 ## Closed: arrivals as a source of the estimate
 
@@ -437,11 +517,262 @@ shorter one would stop at v. The argument uses L13522 and the verified
 range of
 [[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]].
 
+**The entrance, in two reports.** The replacement above lowers the
+head and keeps the last term. The two reports below are about the
+entrance from a smaller head.
+The first says that the least term of an orbit and a positive score
+do not force an entrance from a smaller head within a bounded number
+of extra odd steps. The second says that a smaller value which joins
+the orbit need not be reached from a smaller head within the clock.
+Both use these words. For an odd x, `S(x)` is the next odd term of its
+orbit, and an *arc* is one step of S, with the exponent
+`v_2(3x + 1)`. A list of exponents `e_0, ..., e_(l-1)` has the
+*multiplier* `P = 3^l/2^(e_0 + ... + e_(l-1))` and the *deposit* D,
+the sum over `i < l` of `2^(e_0 + ... + e_(i-1))/3^(i+1)`. Following
+the list from x leads to `P (x + D)`, and a list U followed by a list
+V has the deposit `D(U) + D(V)/P(U)`.
+
+**No entrance from below within a bounded excess.** *Report, not
+derived here.* No second reader has read this argument. Let
+`d_1, ..., d_r >= 3` and `q >= 1` be integers. There are arbitrarily
+large odd `v = 1 (mod 3^q)` whose letters begin with the blocks
+`1^(d_1) 0, ..., 1^(d_r) 0` and then an odd letter. Let
+`y_0 = v, y_1, ..., y_J` be the odd terms of that stretch, with
+`J = d_1 + ... + d_r`. For each such v:
+
+- the terms of the stretch are distinct, and v is the least of them
+  and is taken once;
+- the first J odd terms form a core at v with `r - 1` gaps, and
+  `4J - 9(r - 1) >= J + 9`;
+- for every `0 <= j <= J` and every positive odd u with
+  `S^p(u) = y_j` for some `p <= j + q`, `u >= v`, and the multiplier
+  of the p arcs from u is at most that of the j arcs from v.
+
+*Argument.*
+
+1. *Deposits.* A block `1^d 0` before an odd letter has the exponents
+   `1, ..., 1, 2`, d of them, the multiplier `3^d/2^(d+1)` and the
+   deposit `1 - t` with `t = (2/3)^d <= 8/27`. Put `H = 19/11`; then
+   `1 - t + 2 t H <= H`. A stretch of fewer than d exponents 1 has a
+   deposit below 1. By induction along the blocks, every stretch of
+   the list of v that begins at the start of a block has `D < H < 2`,
+   wherever it ends.
+2. *The two paths, arc by arc.* Fix j and a positive odd u with
+   `S^p(u) = y_j`. Go back from `y_j` one arc at a time on both paths.
+   After some arcs let x be the term on the path of v and y the term
+   on the path of u, and write `y = 2^s x + w`, where s is the sum of
+   the exponents gone back on the path of u minus the sum on the path
+   of v. At the start `s = w = 0`. Going back an exponent a on the
+   path of v and b on the path of u gives `s' = s + b - a` and
+   `w' = (2^(s') + 2^b w - 1)/3`, so that
+   `w'/2^(s') = (1 + 2^a w/2^s - 2^(-s'))/3`. While `s' >= 0`, `w'`
+   is an integer and is not negative, and `w/2^s <= D(U)` for the
+   stretch U of the list of v gone back so far, because putting an
+   exponent a before U gives the deposit `(1 + 2^a D(U))/3`. And s is
+   never negative. A first negative value needs `s = 0`, `a = 2` and
+   `b = 1`. Then U begins at the start of a block, so `w < H < 2`; w
+   is even, as a difference of two odd numbers; so `w = 0` and the two
+   paths are at one odd value. The exponent 1 needs that value to be
+   2 modulo 3, and the exponent 2 needs it to be 1 modulo 3.
+3. *Fewer arcs, `p < j`.* Then `u = 2^s y_(j-p) + w`, which is at
+   least `y_(j-p)` and so more than v. The multiplier from u is that
+   of the last p arcs from v divided by `2^s`. It is below the
+   multiplier of all j arcs, because every stretch that begins at the
+   start of a block and is not empty has a multiplier above 1.
+4. *More arcs, `p = j + k` with `0 <= k <= q`.* After j arcs back the
+   path of u is at `y = 2^s v + w` with `0 <= w < 2^s H`, and its last
+   j arcs have the multiplier from v divided by `2^s`. Let
+   `G = 3^k/2^E` be the multiplier of its first k arcs. Put
+   `z = 2^s + w`. It is a positive odd integer, and `z = 1` when
+   `s = 0`. Since `v = 1 (mod 3^q)`, `3^k` divides
+   `y - z = 2^s (v - 1)`. So the k arcs back from y can be taken back
+   from z with the same exponents: after i of them the two values
+   differ by an even integer, `2^(E_i) (y - z)/3^i`, with `E_i` the
+   sum of the first i exponents. This gives a positive odd `u*` with
+   `S^k(u*) = z` along those exponents. If `G > 2^s`, then
+   `u* <= z/G < 1 + w/2^s < 3`, so `u* = 1`. But every arc from 1 has
+   the exponent 2, so `G = (3/4)^k <= 1`. Hence `G <= 2^s`. The
+   multiplier from u is then at most that from v, and u, which is
+   `u* + (2^s/G)(v - 1)`, is at least v.
+5. *Such v exist.* Clause (A) of L118 fixes v modulo `2^(S+1)`, where
+   S is the sum of the `d_i + 1`, and the Chinese remainder theorem
+   adds `v = 1 (mod 3^q)`. Take `v > 1`. Among `p >= 2` consecutive
+   arcs of the stretch at most `ceil(p/3)` have the exponent 2, so
+   their multiplier is at least `3^p/2^(p + ceil(p/3))`, which is
+   above 1. One arc of exponent 1 raises the value, and one of
+   exponent 2 fixes only 1. So the odd terms are distinct and the
+   later ones exceed v, and each even term is twice the odd term
+   after it. For the score, a suffix with `g >= 1` gaps holds the
+   whole last run, the runs between and a term of its first run, so
+   at least `3g + 1` terms. ∎
+
+*Scope.* The number q can exceed any multiple of J. With all depths 3
+or 4 and `q = r`, one can take
+`r log2 3 < b(v) <= (5 + log2 3) r + 4` and `3r <= J <= 4r`, so that
+q and J are both proportional to the bit length. Then J is below
+`2.6 b(v)`, far from the `16 b(v)` of L13530. So the construction is
+no counterexample to L13530, and it refutes no bound that charges the
+first bits of the head. It closes one argument: that the least term
+and the score force, within a bounded excess of arcs, an entrance
+from a smaller head or one with a larger multiplier.
+[[theory/g2_divergence/L4730_ge_inverse_entry_factorization/_index|L4730 (tier 0) has the comparison of step 2 for two particular blocks]];
+here the depths are arbitrary and the comparison ends at any odd
+term.
+
+*Reported further, with arguments that are not restated here.* The
+same source states that the excess needed is unbounded even when the
+power of 3 in `v - 1` is fixed: there is one `c >= 1` such that, for
+every `Q >= c + 1` and every list of depths, some heads v with
+`v - 1` divisible by `3^c` and not by `3^(c+1)` have no entrance with
+at most Q arcs more that starts below v or has a larger multiplier,
+at any of the odd terms, while a longer path from a smaller head has
+a larger multiplier already at v. It also gives a case, computed and
+not rerun here: for `v = 6279246149825365290343`, of 73 bits, with
+`v - 1` divisible by 9 and not by 27, and the depths 3, 5, 4, 6, the
+least excess of an entrance that starts below v or has a larger
+multiplier is exactly 24 arcs at each of the 19 odd terms; the
+entrance of 24 arcs at v starts at `6111351030618154598399`.
+
+**A smaller value that joins the orbit, and the heads that reach
+it.** *Report, not derived here.* No second reader has read this
+argument. Let `n = 2^d m - 1` with m odd, so that the first d terms of
+its orbit are odd, and suppose that exactly one even step follows
+them, so that the next odd term is `z = (3^d m - 1)/2`. Let `s >= 2`
+be even with `d >= s + 1`, and suppose that `u = (z + 1)/2^s - 1` is a
+positive odd integer. Then every positive odd x with `S^p(x) = u` for
+some `0 <= p <= d` has
+
+    x + 1 > (14/15) m 2^(3 (d - s - 1)/2).
+
+Here `n + 1 = 2^d m`. So when `(14/15) 2^(3 (d - s - 1)/2) >= 2^d`, no
+head up to n reaches u within d arcs, and a head `x <= n` that reaches
+u in p arcs has
+
+    p > d + (d/2 - 3 (s + 1)/2 - log2(15/14)) / log2(3/2).
+
+*Argument.* An odd step of T multiplies `x + 1` by `3/2`. So
+`T^d(n) = 3^d m - 1`, and `u + v_0 = 3^d m/2^(s+1)` with
+`v_0 = 1 - 2^(-(s+1))`. Since s is even, `u = 1 (mod 3)`. Take a path
+back from u: `x_0 = u`, `x_(i+1) = (2^(a_i) x_i - 1)/3` and
+`x_p = x`, with `p <= d`. Beside it run the rationals
+`v_(i+1) = (2^(a_i) v_i + 1)/3` from `v_0`. Adding the two
+recurrences, with `K_i = a_0 + ... + a_(i-1)`,
+
+    x_i + v_i = 2^(K_i - s - 1) 3^(d - i) m.
+
+- Each `v_i` has a power of 2 as its denominator, because `i <= d`.
+- The exponent `a_0` is even, because `2^(a_0) u = 1 (mod 3)`. So
+  `v_1 >= 3/2`, as `v_0 >= 7/8`, and `v_i > 1` from there on.
+- For `i >= s + 1`, `K_i >= i + 1 >= s + 2`, so the identity makes
+  `v_i` an odd integer. For `s + 1 <= i < p` it is prime to 3, since
+  otherwise `v_(i+1)` would have a 3 in its denominator. So
+  `v_i >= 5` for these i.
+- By the recurrence, `v_p = v_0 2^(K_p) 3^(-p) R`, with R the product
+  of `1 + 1/(2^(a_i) v_i)` over `i < p`. The first factor is at most
+  `9/7`, and each of the next s is at most `3/2`. After them, a value
+  5 has an even exponent and a factor at most `21/20`; a value 7 has
+  a factor at most `15/14`; any other value is at least 11 and has a
+  factor at most `23/22`; and two consecutive values in `{5, 7}` are
+  different. So two consecutive factors after the first `s + 1` have
+  a product at most `9/8`, and R is at most
+  `(15/14) 2^((s+1)/2) (3/sqrt(8))^p`, with room for one factor
+  `15/14` left alone.
+- Put `U = (u + v_0)/R`. Then
+  `U >= (14/15) m 3^(d-p) 2^(3p/2 - 3 (s+1)/2)`, which is at least
+  `(14/15) m 2^(3 (d - s - 1)/2)`, because `3 > 2^(3/2)` and
+  `p <= d`. The identity at `i = p` and the formula for `v_p` give
+  `x + 1 = (v_p/v_0)(U - v_0) + 1`. If the bound for U is at least 1,
+  this exceeds U, because `v_p >= v_0` and `v_0 < 1`. If not,
+  `x + 1 >= 2` exceeds the bound.
+- For the clock, let `x <= n` reach u in p arcs; then `p > d`. The
+  odd term `x' = S^(p-d)(x)` reaches u in d arcs, and
+  `x' + 1 <= (3/2)^(p-d) (x + 1) <= (3/2)^(p-d) 2^d m`, since an arc
+  multiplies `x + 1` by at most `3/2`. Compare this with the bound
+  for `x' + 1`. ∎
+
+*A family where u joins the orbit.* Take `s = 2`, so `u = (z - 3)/4`,
+and `d >= 20`. The source gives such n for which z and u have the same
+fourth odd term, `w = S^4(z) = S^4(u)`: m is the odd integer below
+8192 with `3^d m = 2351 (mod 8192)`. Then `u = 293 (mod 1024)`, and the
+exponents are `4, 1, 1, 3` from u and `1, 1, 8, 1` from z, as for 293
+and 1175, which both reach 47. So u is a term two bits shorter than z
+that joins the orbit of n after four arcs. A head up to n that reaches
+u needs more than `(1 + 1/(2 log2(3/2))) d - O(1)` arcs, about
+`1.854... d`, where n needs d to reach z. The smaller value brings no
+smaller head within the clock.
+
+*Reported further, with arguments that are not restated here.* For
+this family the source states the least positive odd x that reaches u
+within d arcs, for `d >= 31`: it is `2^(1 + 3r) 3^(d - 2r - 1) m - 5`
+with `r = floor((d - 1)/2)`, at `p = 2r + 1` only. It states that for
+`d >= 64` no positive odd head below n reaches w within `d + 4` arcs
+on a path whose suffixes all have a positive score at the slope
+`9/4`, although the head `(n + 1)/4 - 1` reaches w in exactly `d + 4`
+arcs with a suffix that fails. And it states that for every `H >= 1`
+and `d >= max(64, H + 12)` the integer m can be chosen so that none of
+the next H odd terms after w has such a path from a head below n, at
+any clock.
+
 **Related barriers in the corpus.**
 [[theory/g2_divergence/L11813_least_ancestor_clean_rises/_index|L11813 gives one sparse family of starts that no smaller start joins before a given term]],
 and
 [[theory/models_computation/source_elimination/L5283_equal_clock_capture_and_obstruction/_index|L5283 treats smaller starts at the same clock]].
 Neither counts last terms, and neither concerns cores.
+
+## A weaker statement that still gives L527
+
+*Report, not derived here.* The reduction is from an outside note. A
+second reader judged it right and checked its first step, the three
+facts about the term y below. No review is filed.
+
+**The statement `W(L)`,** for a real `L > 0`: for infinitely many h,
+no odd y with `2^(h-1) <= y < 3 * 2^(h-2)` has a core of length at
+least `L h` all of whose terms are at least y.
+
+**`W(L)` for one L gives L527.** Suppose that a divergent orbit has
+the property H1 of
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]]. Let m be the
+least integer whose orbit shares a term with it, and take h, among
+those of `W(L)`, with `X = 2^(h-1) > m`. The orbit of m tends to
+infinity. Let y be its least term after its last term below X.
+
+- y is odd: half of an even term comes later and is smaller.
+- `X <= y < (3X + 1)/2`: the term after the last term below X is at
+  most `(3 (X - 1) + 1)/2`. So `2^(h-1) <= y < 3 * 2^(h-2)`.
+- Every later term exceeds y, and the orbit of y has no repeat.
+
+The orbit of y is divergent and has H1. By section 5 of the proof of
+[[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523 (tier 0)]],
+`O_t(y) - (9/4) N_t(y)` tends to infinity along the times t at which
+an odd run of the orbit of y ends. At such a time, with j odd terms
+before it, this is `j - (9/4)(1 + G_(j-1))`. So the score
+`j - (9/4) G_(j-1)` is unbounded. Take r so large that its largest
+value over `j <= r` is at least `L h`, and let `j*` be the least j at
+which it is largest; then `j* >= L h`. By Lemma 1 of the proof of
+[[theory/spine_potential/L13529_core_above_floor_slope/_index|L13529 (tier 0)]],
+every suffix of the first `j*` odd terms of y has a positive score at
+the slope `9/4`. So these terms form a core at y of length at least
+`L h`, and all of them are at least y. This contradicts `W(L)`. ∎
+
+**Beside L13530.** The source calls `W(L)` weaker than L13530 in
+three ways: the floor is the head itself, not `2^(floor(b(y)/2))`; any
+L serves, not only 16; and infinitely many h are enough. It gives
+L527 and not the slope `16/7`. As the two are stated, however, L13530
+does not imply `W(L)`: a core excluded by L13530 also has
+`16 G_(j-1) <= 7 j`, and `W(L)` excludes cores without that
+condition. The source does not treat this. The same argument at the
+slope `16/7` in the place of `9/4` repairs it: section 5 of the proof
+of L13523 covers every slope up to `7/3`, a list whose suffixes have
+positive scores at `16/7` has them at `9/4`, and display (3) of that
+Lemma 1 gives `16 G_(j*-1) < 7 j*`. So the statement `W'(L)`, which is
+`W(L)` with "a core with `16 G_(j-1) <= 7 j`" in the place of "a
+core", also gives L527, and L13530 implies `W'(16)`. This repair was
+written for this page and has not been read by a second reader.
+
+**Where it stands.** Nothing is proved toward `W(L)` or `W'(L)`, and
+the source names no first step. It needs what L13530 needs: the
+letters of a head past its bit length, for a head that stays above
+itself. Whether the conjecture implies `W(L)` is not settled here.
 
 ## What stays open
 

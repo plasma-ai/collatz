@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-28T05:21:12Z
+updated: 2026-10-28T20:35:48Z
 ---
 
 # theory/g0_cycles/unit_support
@@ -19,6 +19,24 @@ updated: 2026-10-28T05:21:12Z
 [[theory/g0_cycles/unit_support/L10155_seeded_mirror_obstructions/_index|L10155_seeded_mirror_obstructions/]]: Finite integer-minimum classifications certify extremal means in four ordinary control maps and all-length failures of their transported seeded suppliers.
 
 [[theory/g0_cycles/unit_support/L10156_linked_padding_defects/_index|L10156_linked_padding_defects/]]: Linked seed-cut defects sum to the exact new-conductor test; cancelling the whole old conductor does not suffice on an ordinary offset control.
+
+[[theory/g0_cycles/unit_support/L10642_matched_exponent_one_separation/_index|L10642_matched_exponent_one_separation/]]: Matched positive unit-3 Pell junctions at incoming exponent one have only their base index pair, uniformly in the integer core.
+
+[[theory/g0_cycles/unit_support/L10643_proportional_junction_finite_bound/_index|L10643_proportional_junction_finite_bound/]]: All primitive nonbase proportional Pell factor equalities have an explicit uniform finite parameter ceiling.
+
+[[theory/g0_cycles/unit_support/L10644_two_pell_calibrations/_index|L10644_two_pell_calibrations/]]: Complete positive integral classification of the matched and unequal Pell calibration pairs by exact logarithm certificates.
+
+[[theory/g0_cycles/unit_support/L10645_fundamental_pell_windows/_index|L10645_fundamental_pell_windows/]]: Every finite length admits arbitrarily large positive ordinary exponent-one paths with all full Pell indices equal to one.
+
+[[theory/g0_cycles/unit_support/L10646_repeated_fundamental_itineraries/_index|L10646_repeated_fundamental_itineraries/]]: Every finite repeated exponent word has arbitrarily large ordinary representatives whose full Pell indices are all one.
+
+[[theory/g0_cycles/unit_support/L10647_reduced_return_norm_ideals/_index|L10647_reduced_return_norm_ideals/]]: Reduced positive return fractions give automatic square ideals, while their normalized norm elements are integral exactly at denominator one.
+
+[[theory/g0_cycles/unit_support/L10648_quadratic_unit_monomial_isolation/_index|L10648_quadratic_unit_monomial_isolation/]]: A monomial of positive norm-one units from distinct real quadratic fields cannot mix them into a quadratic unit.
+
+[[theory/g0_cycles/unit_support/L10649_signed_integral_pell_tube/_index|L10649_signed_integral_pell_tube/]]: With the integer divisibility guards, sharp signed approximation inequalities are equivalent to the two original Pell defects being one.
+
+[[theory/g0_cycles/unit_support/L10650_positive_conductor_gap/_index|L10650_positive_conductor_gap/]]: A uniform gap between powers of two and three rules out paid nonidentity adjacent swaps of positive ordinary unit-3 periodic words.
 
 [[theory/g0_cycles/unit_support/L7850_integral_completion/_index|L7850_integral_completion/]]: An exact divisibility test completes two positive integer neighbors without new primes and yields a cubic mixed-unit identity.
 

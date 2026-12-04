@@ -4,7 +4,7 @@ desc: "Exact word identities, complete native censuses, powered-chart classifica
 tags: []
 sources: []
 created: 2026-10-29T10:30:40Z
-updated: 2026-10-29T10:30:40Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/higher_support_literal_descent/closed_return_repairs/evidence
@@ -80,3 +80,5 @@ discovery procedures. This is author evidence at tier0, not independent
 review. The finite-to-infinite reductions are proved on the corresponding
 claim pages. The code does not select a target for an arbitrary ordinary
 source, prove general grammar coverage, settle L10621 or prove L526.
+
+`util/README.md` describes the files in `util/`.

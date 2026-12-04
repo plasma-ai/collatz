@@ -7,7 +7,7 @@ desc: |
   premises, the distinct grade that passed it, and the earlier focused
   statement-fidelity record of the campaign's extraction pages.
 created: 2026-09-17T08:37:16Z
-updated: 2026-10-05T05:52:35Z
+updated: 2026-12-04T02:14:56Z
 ---
 
 # Verification of the Duverney (1995) reconstructions
@@ -56,5 +56,11 @@ history) and of their exact Problem 250 specialization with the three page
 images. Its verdict is refutation-failed for that frozen extraction, disclosed
 proof outline and exact specialization; it awards no tier and does not extend
 the reconstruction review above.
+
+Where the record was made. The reconstruction review names one page that is
+not in this repository: `wiki/problems/irrationality/E0250/_index.md` is the
+page of Erdős Problem 250 in the `erdos` repository, the record of the Erdős
+problems, which holds this card and these records as well. This repository
+holds no file at that path.
 
 Extracts reproducing the paper's text are not held, since no license on record permits redistribution.

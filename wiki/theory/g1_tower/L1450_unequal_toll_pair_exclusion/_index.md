@@ -28,8 +28,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-24T17:12:54Z
-updated: 2026-10-24T17:11:30Z
+created: 2026-10-24T17:11:30Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g1_tower/L1450_unequal_toll_pair_exclusion
@@ -84,3 +84,5 @@ from the written proof.
 No mathematical gap remains in the stated schedule theorem. Independent
 whole-statement scrutiny remains separate from its author standing. General
 orbit-selected windows need the supplier described in the linked research.
+[[research/g0_cycles/sdw_ceiling_anatomy_l116/doors/tower_kill/rational_towers_and_integer_join/_index|A report beside the tower-kill door for cycles extends display (1) of the proof to any two circuits of one orbit, to powers, to blocks of circuits and to the maps 3x + q]];
+it is not derived there, and no second reader has read it.

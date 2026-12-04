@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T21:48:00Z
-updated: 2026-11-30T22:04:39Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g1_tower/L13513_fixed_depth_hop_bounds
@@ -185,6 +185,13 @@ of width below one, which are the factors of the mechanical words
   cheap enough. In L13507's notation the follower is y, `q = s` and
   `C = c`.
 - [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 gives a bound of about a^2 bits for every word of at least about 2 a^2 blocks, and shows that boxes of digits chosen without the word hold at most a^2 bits]].
+- [[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|A report, repaired and judged by a second reader, bounds from below the positive integer that enters a plateau whose word contains a long factor made of two words of one length, with every other letter free]].
+  It stands beside clause (b), where the whole word is made of two
+  words of two letters. It does not reach de Bruijn words, apart from
+  one explicit family of cycles.
+- [[research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|Report 9 of a page of reports has, for a realizer of the logarithmic-depth family, the asymptotic threshold `((alpha - 1)/2) d` where clause (c) has `d/100`]].
+  A second reader judged its two main results correct as written, and
+  neither statement contains the other.
 
 **What must not be concluded.**
 

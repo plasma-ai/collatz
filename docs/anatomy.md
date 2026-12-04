@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-11-29T03:22:09Z
+updated: 2026-12-04T04:14:31Z
 ---
 
 # anatomy
@@ -109,9 +109,13 @@ prose, with its conventions named), `status` (`open`, `proved`, or `refuted`),
 `tier` (0, 1, or 2; absent while open), `lean` (the claim's own Lean
 declaration, when its triple is landed; see Generated views), and `depends_on`
 (claim IDs). Coordinate new IDs with a maintainer before allocating them;
-concurrent work may use disjoint allocated blocks. An allocated ID never changes
-or gets reused, even when its card is no longer in the tree. Neither allocation
-nor verification requires a particular contributor role or messaging system.
+concurrent work may use disjoint allocated blocks. The next free ID is one more
+than the highest ID in `wiki/lemmas.md`, never a lower number that no card
+holds. A block reserved for concurrent work is recorded where the maintainers
+coordinate, so ask a maintainer which blocks are reserved before allocating. An
+allocated ID never changes or gets reused, even when its card is no longer in
+the tree. Neither allocation nor verification requires a particular contributor
+role or messaging system.
 
 The optional `standing` key takes exactly one sanctioned value, `stale`: a
 refuted or no-longer-warranted premise has invalidated the claim's verification.
@@ -141,19 +145,22 @@ under [[compiler_trust]].
 declares an edge to another claim exactly when its statement or proof uses that
 claim's result, or when its statement is written in terms of that claim's
 statement or definitions: a conditional claim names the other's statement as a
-hypothesis or a conclusion, and the standing prose says which. A Lean proof uses
-every result its proof closure reaches, one reached only through another claim's
-Lean proof included. It declares none for prose context, none for a Lean import
-alone, and none in the reverse direction, where the cited claim carries out this
-claim's construction. The frontmatter graph is therefore an index, not a
-complete census. When a claim is refuted, the search for the claims it affects
-(its blast radius) runs over prose citations: the statement and proof sites that
-cite it. Declared edges are an entry point into that search, never its boundary.
-Lineage or context recorded in `depends_on` is a defect for the same reason: it
-marks claims as exposed when the cited sites do not warrant it. Record lineage
-with labeled links or a bare ID in prose instead. Before treating any declared
-edge as exposed, a blast-radius assessment audits the cited statement and proof
-sites.
+hypothesis, and the standing prose says so. A claim whose statement concludes
+another claim ("then L527 holds") declares no edge to it: the implication does
+not use the claim it concludes, and an edge would make a proved implication
+depend on an open claim. Its Roadmap names that claim instead, as the claim it
+works towards. A Lean proof uses every result its proof closure reaches, one
+reached only through another claim's Lean proof included. It declares none for
+prose context, none for a Lean import alone, and none in the reverse direction,
+where the cited claim carries out this claim's construction. The frontmatter
+graph is therefore an index, not a complete census. When a claim is refuted, the
+search for the claims it affects (its blast radius) runs over prose citations:
+the statement and proof sites that cite it. Declared edges are an entry point
+into that search, never its boundary. Lineage or context recorded in
+`depends_on` is a defect for the same reason: it marks claims as exposed when
+the cited sites do not warrant it. Record lineage with labeled links or a bare
+ID in prose instead. Before treating any declared edge as exposed, a
+blast-radius assessment audits the cited statement and proof sites.
 
 Every claim's body carries a `## Roadmap` section describing its current
 mathematical obligations and linking relevant research. Checkbox items may mark
@@ -296,6 +303,11 @@ Every file in `evidence/` has a defined home:
 - `verify/` holds independent assessments and runnable verification legs,
   governed by [[verification|the independent verification contract]]. It holds
   no review budgets, message transcripts, or process logs.
+
+Either `util/` or `assets/` may also hold one `README.md` that says what its
+files are. Neither holds a wiki page: the wiki tool does not read these folders,
+so no `_index.md` is written for them; a filed record under `verify/` that has
+one keeps it.
 
 A claim's independent verification legs are alternative derivations or
 constructions made by a fresh-context verifier. Computational legs follow the
@@ -690,17 +702,35 @@ shared text above; a sentence that differs from the shared text says that it
 governs here.
 
 The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
-`models_computation`, and `spine_potential`. Before 2026-09-05 the same areas
-lived directly under the mathematics wiki as `<area>/`, theory and research
-together; a record dated before then names such paths under the root's name of
-its day, `math`, which resolve under `theory/<area>/` or `research/<area>/`, and
-this sentence stands as the record of that move for every page that names such a
-path.
+`models_computation`, and `spine_potential`, each a folder under `theory/` and
+under `research/`.
 
 A claim folder may hold one derivation package (a supporting folder, such as
 `derivation/`, with its own `_index.md`, pages and `evidence/`), which is
 theory, not research, carries no `status:` word, and takes its standing from the
 claim cards that cite it.
+
+**A card for a proof that its author did not find.** A statement taken from
+working notes, or from a text by another author, goes first on a research page
+as a report ([[research]] "Collatz-specific"). It becomes a claim card when a
+second reader's report on the argument is in and the card's author has derived
+the proof for the card. The card's standing then says where the statement and
+the argument came from; who read the source text, by role and model, and whether
+that reader is independent of the writer and of the card's author; what the
+card's author derived; what was read once and not derived; and how each
+dependency is used. A section of its own says what the claim does not give. Such
+a card stays at tier 0 until a review under [[verification]] is filed: a reading
+that the standing names is not that review.
+
+**A published theorem that a claim rests on.** `depends_on` takes claim IDs
+only, so the card names a theorem in print in other places. The `statement:`
+field names it as a hypothesis, or says which clause is conditional on it. The
+standing's **Dependency roles.** paragraph carries a labeled link to the
+theorem's result page in the library, and says what the theorem supplies, in
+which clause it is used, with which parameters, and at which read status the
+library holds it ([[weaving]] "The dependency-row duty"). Recent cards also list
+the work under `sources`, as a bibliographic entry that ends with the theorem's
+label; other cards leave `sources` empty and name the work in the text only.
 
 ### Problem pages
 
@@ -788,3 +818,50 @@ review the old-to-new mapping when consolidating a confirmed duplicate.
 A page-range extract, excerpt, or local typesetting the repository produced
 carries no provenance line of its own; the card of the downloaded volume or
 source file supplies it.
+
+#### Taking in a source
+
+"Library cards" above and `library/_index.md` "Holding policy" and "Extraction
+policy" state what a card and its result pages hold. The steps below give the
+order. The commands run from the repository root.
+
+1. **Open the source first.** A page says what a source states only after the
+   source itself was opened and the statement read against it ([[evidence]]
+   "Source fidelity"). A search result, an abstract or another page's account of
+   the source does not replace that reading. The card's read status records how
+   far the reading went.
+2. **Decide what the source gets.** Every source gets a library card, in a
+   folder `library/<slug>/` whose slug has the form `author_year_slug`. A result
+   that the corpus uses gets a result page in that folder. A result that someone
+   outside the project claims about a problem the corpus tracks also gets a
+   claim page in the problem's `claims/` folder ("Problems and claims" above),
+   which links the result pages it rests on under **Depends on.**
+3. **Check that the library does not hold it.**
+   `git ls-files library | grep -i <author>` lists a folder that is already
+   there, and `grep -rl '"id": "<arXiv id>"' library/*/.arxiv/` finds a held
+   arXiv paper by its record.
+4. **Fetch the file, where the holding policy allows one.** Make the folder with
+   `mkdir -p library/<slug>` and fetch the exact file under the slug's name,
+   `curl -fsSL -o library/<slug>/<slug>.pdf '<url>'`. Run
+   `file library/<slug>/<slug>.pdf` to confirm that a PDF arrived: a login page
+   or an error page saved under that name is not the paper. A file from a code
+   repository is fetched at a full commit, never at a branch name, and the card
+   names that commit as the external version convention 9 allows. A PDF is a Git
+   LFS file by the pattern in `.gitattributes`; any other held file over 1 MB
+   needs its own path line there.
+5. **Give the PDF its transcription or a reason.** The transcription is
+   `<slug>.md` beside the PDF, written by the tool that converts sources or by
+   hand; "Library cards" above names the three reasons a card may record
+   instead. A transcription whose name the patterns in
+   `library/.wiki/settings.json` do not cover needs an exclude line there before
+   the next step, so that it stays out of the library wiki.
+6. **Write the card and the result pages.** The card's `license` key and its
+   provenance text follow `library/_index.md` "Holding policy"; the result pages
+   and the read status follow "Extraction policy" there. Link the card from the
+   pages that use it ([[weaving]] "Library hooks").
+7. **Regenerate and check.** Run `uv run --no-sync wiki update --path library`,
+   then `uv run --no-sync wiki lint --path library`, then
+   `uv run --no-sync collatz license-audit`, which prints one line for each
+   defect of a card's `license` key or of a missing transcription. A change that
+   also touches the mathematics wiki runs `wiki update` and `wiki lint` there
+   too.

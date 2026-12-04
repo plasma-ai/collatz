@@ -5,7 +5,7 @@ desc: "Exact executable checks of integral exchanges, finite solvency, prefix fa
 tags: []
 sources: []
 created: 2026-10-28T02:33:48Z
-updated: 2026-10-28T08:54:25Z
+updated: 2026-12-04T03:10:46Z
 ---
 
 # Coupled payment evidence
@@ -171,3 +171,91 @@ prove that imported theorem. The broad WC and GSC3 scans remain finite
 evidence for open claims, even though the smaller native WC cutoff is a
 load-bearing finite step in the five-run theorem. No check supplies the
 missing arbitrary-body clock or overlapping-exchange budget.
+
+## Mixed-word clocks and stopped banks
+
+The mixed-word groups use Python integers and fractions, the shared Checker,
+and no external data or numerical libraries. Their helpers are
+util/source_clock_checks.py, util/mixed_lattice.py, util/mixed_reconstruction.py,
+util/mixed_bank.py, util/mixed_families.py and util/mixed_checks.py. Failed
+inequalities or exhausted iteration caps raise exceptions propagated as a
+nonzero exit, including under Python optimization. They write no cached verdicts.
+
+| Group | Exact retained inputs and checked scope | Selected by |
+| --- | --- | --- |
+| source_clock_repairs | Exhaustion failure at 63, optimized periodic-comparison failure at 3739, precision failures at 91 and 27; exact quotient witnesses 27,63,3739,4591,4064103; g^k at k=1,2,3,8,16,32,64; conditional finite-clock mass and signed-debit banks on the 30 original fixtures through 1 | Research mixed selection |
+| mixed_families | Minimum odd comparison denominator checked against direct enumeration on 2044 pairs: every even residue modulo 2^e, 2<=e<=10, windows [0,1] and [-1,5]; exact weight-19 bounded-window failure and signed repair; 19 last-switch family cases through k=128; ten Thue--Morse words through 512 motifs; all 37448 even residue classes at weights 1..5; four native cycle controls | L9302, L9303, L9304 |
+| mixed_certificates | All 196416 nonempty f/g words of weight <=24; predetermined height H=2*4^h; current even-coefficient certificate and maximum of prior odd-denominator certificates; independent native replay at weights <=12 | L9302, L9303 |
+| mixed_finite_clock | Exhaustive least-source tree pruned only at p+5>=2^84; 2307290 inspected nodes, 1153646 pruned; no unpruned depth cutoff; maximum completed weight 35 and its full native witness | L9305 |
+| mixed_banks | The 30 original fixtures plus 71 and 89947 through their actual first incompatible edge; g^k at k=1,2,4,8,16,32,64; positive rational 5267/585 following f^4 | L9304 |
+
+The 19 last-switch samples are f^k g for
+k=0,1,2,3,4,8,16,32,64,128 and g^k f for the same list without 0.
+The aperiodic words assign f or g to the parity of the binary digit sum of
+the indices 0 through length-1, for lengths 1,2,4,...,512. Every word has
+one actual least positive original. One final lattice vector is transported
+through all preceding Q updates. Nine lengths, all except 256, also check the
+same initial bank through the actual first incompatible edge. No bank is
+restarted after that endpoint. Full parameterized proofs are in the
+[[research/models_computation/annular_gluing/coupled_payment/mixed_motifs|mixed-motif argument]];
+sampling does not replace those proofs.
+
+The exact weight-19 word is gfffffgfffggfg at
+p=47088540050221127. Its bounded-window upper certificate, signed repair
+(315372,31609), positive rational shadow, and the zero-dividend trap on
+gf at p=71 are reconstructed from these inputs. The finite-tree maximum
+witness is ggfgfgfgfggffffgfggffffg at
+p=12886656725813105623599943. No discovery log is required.
+
+Claim entry points run precisely the selections in the table. The complete
+research driver includes them all. These five new groups together normally
+take a few minutes and less than 1 GiB, single threaded. With --quick,
+mixed_certificates reduces to all 4179 words of weight <=16. The theorem's
+mixed_finite_clock group retains its full weight-84 domain even in quick mode.
+The finite tree is the computational part of L9305's proof; other construction
+tests do not establish uniform MC2, GSC3, arbitrary post-exit payment or C.
+
+## Falling continuation, binary blocks and real windows
+
+The following groups support the
+[[research/models_computation/annular_gluing/coupled_payment/continuation_clock|stopped continuation and binary clock analysis]]
+and [[research/models_computation/annular_gluing/coupled_payment/real_windows|real-window analysis]].
+They use exact integers and rational arithmetic, need no external source
+files or scratch outputs, and retain the full stated scope even in quick
+mode. Allow several minutes and 2 GiB, single threaded, for the window
+groups together. Claim wrappers select exactly these groups:
+
+| Claims | Groups | Exact finite scope |
+| --- | --- | --- |
+| L9306, L9311 | falling_continuation | 30 fixed originals; all 4095 odd 3<=p<8192; both p=9 renewal failures; four repeated native controls |
+| L9307, L9568, L9312 | binary_macros | All 256 length-eight block words; both repeated-block families at lengths 2,4,8,16,32,64; retained 18-block original; affine drift failure |
+| L9309 | window_reduction, window_boundary, window_crosscheck | S1/S2/S3; six anchored finite bands; 4179 mixed words; all 72^3 local digit triples; correlated triangle levels; ten direct pullback comparisons |
+| L9310 | window_period | Complete source periods for S2 and S3 through time 16, with exact minima and positive-real digit witnesses |
+
+The local implementations are `falling_continuation.py`, `binary_macros.py`,
+`window_checks.py`, `boundary_checks.py`, `period_checks.py` and
+`period_crosscheck.py` under `util/`; `extension_checks.py` checks the
+declared coverage and passes failures to the shared Checker. All guards
+remain active with Python optimization. The complete research driver
+includes these groups; each claim's `evidence/main.py` runs its row.
+
+The fixed sources and families are specified directly in the code. The
+binary fixture is the actual positive original
+14038596381612258492094717403681371 with chronological block word
+000011111101001110, using 0 for M0=1101110 and 1 for M1=1110110.
+It agrees with the opposite epsilon convention stated in the
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/rational_base_paths/_index|restricted rational-base account]].
+Every native transition and the integer U-map dictionary are replayed.
+
+The correlated triangle computation is complete through temporal lengths
+11 for S2 and 13 for S3, then censored. Its last levels contain 507339
+and 208885 words. They are necessary local configurations, not infinite
+positive-real realizations. The period computation is uncensored through
+time 16 and yields 81775 and 6766 intervals. A separate source-coordinate
+implementation checks counts, minima, endpoints and midpoints through
+time 4. None of these finite counts proves ZQ3 or GE_bin.
+
+No cached JSON output is an input. The needed rational endpoints, witness
+originals and source residues are regenerated and checked. The universal
+falling-tail and binary-block bounds rest on their written proofs; the
+finite tests check the construction and its stated counterexamples.

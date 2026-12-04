@@ -1,0 +1,138 @@
+[
+  {
+    "t": 2,
+    "mass": 1.0,
+    "max_primitive": 0.6509766742120024,
+    "argmax": 1,
+    "low_frequency": 0.6509766742120024,
+    "next_digit_probability": 0.65625
+  },
+  {
+    "t": 3,
+    "mass": 1.0,
+    "max_primitive": 0.6065341648499057,
+    "argmax": 15,
+    "low_frequency": 0.6065341648499057,
+    "next_digit_probability": 0.7265625
+  },
+  {
+    "t": 4,
+    "mass": 1.0,
+    "max_primitive": 0.5680533302645727,
+    "argmax": 3,
+    "low_frequency": 0.5033305210645415,
+    "next_digit_probability": 0.615234375
+  },
+  {
+    "t": 5,
+    "mass": 1.0,
+    "max_primitive": 0.4869468296284454,
+    "argmax": 9,
+    "low_frequency": 0.30971612827502876,
+    "next_digit_probability": 0.65478515625
+  },
+  {
+    "t": 6,
+    "mass": 1.0,
+    "max_primitive": 0.4370742856288571,
+    "argmax": 119,
+    "low_frequency": 0.31633526622736796,
+    "next_digit_probability": 0.5972900390625
+  },
+  {
+    "t": 7,
+    "mass": 1.0,
+    "max_primitive": 0.38317522126302506,
+    "argmax": 27,
+    "low_frequency": 0.24955940012568462,
+    "next_digit_probability": 0.599761962890625
+  },
+  {
+    "t": 8,
+    "mass": 1.0,
+    "max_primitive": 0.3666280185071615,
+    "argmax": 27,
+    "low_frequency": 0.09503987580020455,
+    "next_digit_probability": 0.5321731567382812
+  },
+  {
+    "t": 9,
+    "mass": 1.0,
+    "max_primitive": 0.34175311859286656,
+    "argmax": 81,
+    "low_frequency": 0.09438955806787287,
+    "next_digit_probability": 0.5252895355224609
+  },
+  {
+    "t": 10,
+    "mass": 1.0,
+    "max_primitive": 0.3171978267800111,
+    "argmax": 81,
+    "low_frequency": 0.10059262182526196,
+    "next_digit_probability": 0.5282750129699707
+  },
+  {
+    "t": 11,
+    "mass": 1.0,
+    "max_primitive": 0.2972804675389726,
+    "argmax": 243,
+    "low_frequency": 0.06024421957750834,
+    "next_digit_probability": 0.5305570363998413
+  },
+  {
+    "t": 12,
+    "mass": 1.0,
+    "max_primitive": 0.2869502419835402,
+    "argmax": 243,
+    "low_frequency": 0.05050610985250433,
+    "next_digit_probability": 0.5057545602321625
+  },
+  {
+    "t": 13,
+    "mass": 1.0,
+    "max_primitive": 0.27113419929134897,
+    "argmax": 729,
+    "low_frequency": 0.06233678759673937,
+    "next_digit_probability": 0.5252750739455223
+  },
+  {
+    "t": 14,
+    "mass": 1.0,
+    "max_primitive": 0.2443686774298103,
+    "argmax": 30581,
+    "low_frequency": 0.042813679300487135,
+    "next_digit_probability": 0.5182385947555304
+  },
+  {
+    "t": 15,
+    "mass": 1.0,
+    "max_primitive": 0.2271686362059281,
+    "argmax": 63349,
+    "low_frequency": 0.016602990806271572,
+    "next_digit_probability": 0.5111418510787189
+  },
+  {
+    "t": 16,
+    "mass": 1.0,
+    "max_primitive": 0.2130506297505463,
+    "argmax": 6561,
+    "low_frequency": 0.017837614080860553,
+    "next_digit_probability": 0.5034573784796521
+  },
+  {
+    "t": 17,
+    "mass": 1.0,
+    "max_primitive": 0.18924566153251324,
+    "argmax": 19683,
+    "low_frequency": 0.003076001765011744,
+    "next_digit_probability": 0.5020276633731555
+  },
+  {
+    "t": 18,
+    "mass": 1.0,
+    "max_primitive": 0.18116657776072054,
+    "argmax": 19683,
+    "low_frequency": 0.010653482857965243,
+    "next_digit_probability": 0.503573602058168
+  }
+]

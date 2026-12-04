@@ -4,7 +4,7 @@ desc: "Fixed-source Green and band-renewal arguments with exact finite boundarie
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-29T11:06:02Z
+updated: 2026-10-29T15:13:35Z
 ---
 
 # research/spine_potential/late_source_green
@@ -14,6 +14,8 @@ updated: 2026-10-29T11:06:02Z
 [[research/spine_potential/late_source_green/background|background]]: Self-contained pointwise and large-source boundary arguments for the fixed-source fractional Green construction.
 
 [[research/spine_potential/late_source_green/band_renewal/_index|band_renewal/]]: A complete actual-future band comparison would imply nondivergence; finite boundaries are paid while the signed uniform supplier remains open.
+
+[[research/spine_potential/late_source_green/class_coarsening/_index|class_coarsening/]]: Exact source-class renewal and finite priced comparisons isolate an open uniform Green supplier.
 
 [[research/spine_potential/late_source_green/diagonal_charge/_index|diagonal_charge/]]: A linear original-source diagonal Green sum suffices for no divergence; exact signed charges expose its unpaid uniform band estimate.
 
@@ -45,6 +47,8 @@ updated: 2026-10-29T11:06:02Z
 
 [[research/spine_potential/late_source_green/stopped_green/_index|stopped_green/]]: Exact deletion pays three source classes; fully priced stopped comparisons leave one all-band residual Green estimate open.
 
+[[research/spine_potential/late_source_green/terminal_prefixes/_index|terminal_prefixes/]]: Compulsory comparator prefixes repair finite signed-support packets; uniform terminal pricing remains open.
+
 [[research/spine_potential/late_source_green/transported_seed/_index|transported_seed/]]: Transporting each original source pays two complete reset windows; exact section returns isolate the unpaid full-future arithmetic.
 
 [[research/spine_potential/late_source_green/window_mergers/_index|window_mergers/]]: Complete size-window and merger renewals retain original prices; diagonal and norm-defect source-band futures remain unpaid.
@@ -54,6 +58,14 @@ updated: 2026-10-29T11:06:02Z
 The target is [[theory/spine_potential/L529_no_divergent_orbit/_index|L529, absence of divergent positive shortcut Collatz orbits]].
 It remains open. All new results here are author-recorded; no independent
 verification or keystone classification is claimed.
+
+The [[research/spine_potential/late_source_green/class_coarsening/_index|source-class coarsening construction]]
+retains exact residual image guards and shifted endpoints. A complete
+conditional induction reduces nondivergence to finite priced signed-support
+certificates for every interval. Three all-horizon interval instances and
+two finite certificates pass; the uniform construction remains open.
+Free terminal amplitudes and a specified flat boundary price fail at exact
+witnesses, while actual shared futures retain their full earlier-time prices.
 
 The [[research/spine_potential/late_source_green/stopped_green/_index|stopped Green construction]]
 uses guarded binary deletion to pay three exact source classes and
@@ -228,3 +240,10 @@ that missing information.
 The [[research/spine_potential/late_source_green/excursion_bounds|excursion implications and their limits]]
 record the quantitative strength of the proposed norms. The two packet
 arrows have different exponents and do not establish a frame-wide barrier.
+
+The [[research/spine_potential/late_source_green/terminal_prefixes/_index|compulsory-prefix terminal construction]]
+retains an exact finite repair that pays mandatory comparator prefixes before
+signed support. Its upper-mass and capped-residue tests identify failures of
+specified price relaxations, while uniform affordable terminal pricing remains
+open. The repaired finite packet pays its only positive nonbase state through
+three even steps to the known finite base; it does not settle arbitrary states.

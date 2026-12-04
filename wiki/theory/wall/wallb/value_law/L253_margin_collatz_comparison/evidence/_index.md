@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:15:58Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence
@@ -29,7 +29,7 @@ confirmed.
 
 ***
 
-Run `python3 main.py` (add `--quick` for the reduced corner
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/main.py` (add `--quick` for the reduced corner
 range and letter-shift sweep). Exit 0 = green; exact integer
 arithmetic only. Quick ~0.1 s, full ~0.2 s.
 

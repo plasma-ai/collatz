@@ -5,7 +5,7 @@ desc: "Re-runnable finite controls, complete finite domains and literal calibrat
 tags: []
 sources: []
 created: 2026-10-28T17:30:00Z
-updated: 2026-10-28T17:42:41Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact paid-bank and paired-code evidence
@@ -43,3 +43,6 @@ or price-floor rigidity. Infinite conclusions use the separate
 cycle-tail, formal clock and lattice arguments on the owning pages.
 The formal inputs explicitly fail ordinary parity, and periodic
 shadow inputs are negative rationals.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -44,8 +44,11 @@ primitives instead of restating them:
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
 
-Everything computes with exact integer and `fractions.Fraction` arithmetic -- no
-floats anywhere.
+The package's own primitives and checks compute with exact integer and
+`fractions.Fraction` arithmetic and no floats; its one float is the evidence
+runner's polling interval. Evidence programs are not all exact: some use floats,
+in printed diagnostics and also in comparisons that decide a check
+(`docs/evidence.md` "Local executable evidence").
 
 ## Installation
 
@@ -67,8 +70,8 @@ dependencies for reproducibility, while the root `.venv/` and other runtime
 caches remain private.
 
 All tooling and repository tests live in the root `tests/`. Run
-`uv run --no-sync pytest` to collect that suite and doctests from `tools/`.
-Discovery does not traverse mathematical evidence.
+`uv run --no-sync python -m pytest` to collect that suite and doctests from
+`tools/`. Discovery does not traverse mathematical evidence.
 
 The suite drives the generated pre-push hook through real pushes, so it needs
 `git-lfs` on `PATH`, as a clone does.
@@ -81,10 +84,12 @@ uv run --no-sync ruff format --check tools tests
 uv run --no-sync pyright
 ```
 
-The `docs` (Sphinx) and `security` (`safety`) dependency groups are template
-blocks carried from the org package template. The repository has no Sphinx
-configuration and runs no `safety` audit, so no install step names them;
-`uv sync` installs only the default `evidence` group unless asked.
+The `docs` (Sphinx) and `security` (`safety`) dependency groups, `pytest-cov` in
+the `test` group and the two `[tool.coverage]` tables of `pyproject.toml` are
+template blocks carried from the org package template. The repository has no
+Sphinx configuration, runs no `safety` audit and measures no coverage (no
+command passes `--cov`), so no install step names the two groups; `uv sync`
+installs only the default `evidence` group unless asked.
 
 ## Evidence API
 

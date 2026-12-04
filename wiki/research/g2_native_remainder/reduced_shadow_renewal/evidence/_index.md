@@ -5,7 +5,7 @@ desc: Deterministic rational and integer reconstructions of the actual coupling,
 tags: []
 sources: []
 created: 2026-10-28T23:20:00Z
-updated: 2026-10-28T23:36:24Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact evidence for reduced shadows and priced renewals
@@ -73,3 +73,6 @@ extraction and original entry price open. The unchanged
 owns the complete 17/291/1612-edge graphs, full smaller banks, signed-three,
 native-five, rational and formal-word controls. No existing claim's
 standing is changed by these checks.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

@@ -3,8 +3,8 @@ name: research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_pa
 desc: "Reconstructed exact words, controls, phase moments, support differences and finite coarse assembly tests."
 tags: []
 sources: []
-created: 2026-10-28T21:00:00Z
-updated: 2026-10-28T20:50:48Z
+created: 2026-10-28T20:50:48Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/joint_mixtures/evidence
@@ -35,3 +35,5 @@ at most one source period on four stated rational sources, followed by directed
 cycle detection. Search for the native joint witness stops at its first
 qualified witness; it is not a larger census. The written proofs carry the
 all-period conclusions. No script proves universal ordinary source coverage.
+
+`util/README.md` describes the files in `util/`.

@@ -5,7 +5,7 @@ desc: "Exact local controls, five completed ordinary histories and a determinist
 tags: []
 sources: []
 created: 2026-10-27T21:15:00Z
-updated: 2026-10-28T03:46:07Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Normalized-price evidence scope
@@ -68,3 +68,5 @@ while retaining its structured, seeded and literal large sources, and
 changes the second range to odd 100001 through 101999. It is not evidence
 for the full two-million coverage. Full coverage is a finite statement
 only; it supplies no infinite original-source price theorem.
+
+`assets/README.md` describes the files in `assets/`.

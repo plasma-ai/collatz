@@ -4,8 +4,8 @@ title: Exact complete-source construction tests
 desc: Full-return moments, primitive minors, root-of-unity scaling, signed reset identities, adaptive factors and complete Schur witnesses.
 tags: []
 sources: []
-created: 2026-10-27T15:52:06Z
-updated: 2026-10-27T15:50:47Z
+created: 2026-10-27T15:50:47Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Exact complete-source construction tests

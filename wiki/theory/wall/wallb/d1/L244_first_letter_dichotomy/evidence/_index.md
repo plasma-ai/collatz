@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:42:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/wall/wallb/d1/L244_first_letter_dichotomy/evidence
@@ -20,7 +20,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (full) or `python main.py --quick`;
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L244_first_letter_dichotomy/evidence/main.py` (full) or
+`uv run --no-sync python wiki/theory/wall/wallb/d1/L244_first_letter_dichotomy/evidence/main.py --quick`;
 exit 0 with 4 checks is green. Quick < 1 s, full ~2 s. The
 kernel anchor (the two Lean declarations) is recorded on the
 claim page; this leg is an independent finite recheck.

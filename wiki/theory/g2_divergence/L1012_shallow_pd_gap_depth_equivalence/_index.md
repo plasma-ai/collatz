@@ -25,7 +25,7 @@ tier: 0
 lean: Collatz.L1012.claim
 depends_on: []
 created: 2026-10-24T21:23:56Z
-updated: 2026-11-10T01:57:08Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # Bounded shallow-pd gaps and bounded depth
@@ -63,6 +63,8 @@ The equivalence and excursion bound are complete at author standing.
 The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/_index|whole-L528 sketch]]
 uses them to separate globally bounded depth from genuinely unbounded
 excursions, without discarding either branch.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/switched_sharp_returns|A research page reports words on which the gap bound of the last sentence of the statement is attained at every return, on integers that reach 1]];
+that report has had no second reader.
 
 **How to verify.** Read the [proof](_proof.md) and run the
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/evidence/_index|shared exact evidence with its declared finite ranges]].

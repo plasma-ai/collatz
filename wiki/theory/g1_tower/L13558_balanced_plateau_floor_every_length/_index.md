@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:10:55Z
-updated: 2026-12-03T09:46:20Z
+updated: 2026-12-04T03:27:45Z
 ---
 
 # theory/g1_tower/L13558_balanced_plateau_floor_every_length
@@ -149,11 +149,16 @@ of the orbit. Here it is the word of the gap lengths. The parity word
 of a plateau with a gap of length 2 is not balanced: it has the
 factors 00 and 11.
 
+**Clause (a) on one plateau of the logarithmic-depth family.**
+[[research/spine_potential/g1_tower_kill_l527/log_depth_case/amplification_and_count|The section "A repeated context inside a plateau" of the page on amplification and a count has reports that apply this principle to one plateau of a realizer of the logarithmic-depth family]];
+no second reader has read them.
+
 ## Reported, not derived
 
-The working text that proves the claim also treats words that code a
-rotation of the circle by at most four arcs. These statements were
-read in the text and in its second reader's wording, and they are not
+Two statements are also reported for words that code a
+rotation of the circle by at most four arcs. They were
+read in the wording of their prover and of the reader named under
+Standing, and they are not
 derived here. For a word $w$ of length $M$ let $\Pi_k(w)$ be the
 largest value of $L-k(x+y)$ over integers $x\ge0$, $y\ge1$ and
 $L\le M$ with $x+y\le L$ and $w_r=w_{r+y}$ for $x\le r<L-y$.
@@ -182,6 +187,7 @@ number of factors of length $n$ can be $4n$.
   say that no orbit contains one.
 - **No statement for other words of low complexity** beyond the
   report above.
+  [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0) has a floor of $3N/5$ bits for a tape of the blocks $1^{d+e}0^{1+g}$ at every depth $d\ge4$ and every length $N\ge N_0(h)$, when the kind of block changes at most $h$ times in each window $[s,4s)$; the threshold $N_0(h)$ is not effective]].
 - **Not a linear floor for the even steps.** It is a floor for the
   height of a follower of given letters.
 
@@ -203,8 +209,8 @@ strings: `balanced tape`, `balanced plateau`, `balanced word`,
 `rational follower`, `height of a follower`, `Bugeaud and Kim` and
 `Dubickas`. `X Y^infinity` is on one ledger row, L13507; the ledger
 rows read were L346, L13507 and L13546. No claim or page found has
-the plateau beyond $M=2^{d/2}$ or for rational followers. The second
-reader of the working text names, for the count of factors behind
+the plateau beyond $M=2^{d/2}$ or for rational followers. The
+reader named under Standing names, for the count of factors behind
 (b), Lemma 2.2 of Bugeaud and Kim (Transactions of the American
 Mathematical Society 371, 2019); that paper is not in the library and
 was not opened here, and the proof page proves what it uses.
@@ -214,8 +220,8 @@ was not opened here, and the proof page proves what it uses.
 Proved, tier 0: author-recorded. No independent examination in the
 corpus's sense is filed, and no Lean declaration covers the claim.
 
-- **Who found and proved it.** Clause (a) is from working texts of
-  3 December 2026 by sessions of Claude models. Clauses (b) and (c),
+- **Who found and proved it.** Clause (a) comes from sessions of
+  Claude models on 3 December 2026. Clauses (b) and (c),
   with the rotation statements, are from one session of the outside
   model `gpt-6.2-astra` the same day.
 - **One adversarial reading of that session's text**, by another
@@ -254,3 +260,28 @@ repository root:
   the text.
 - [ ] Runs of two lengths, as in the reported statement, by the
   argument of clause (c).
+
+*Reported, not derived here: a proposed floor for Thue–Morse gaps.*
+The Thue–Morse word is not balanced, so clause (c) does not cover the
+blocks $1^d0^{1+t_i}$ with $t_i$ the Thue–Morse sequence. Put
+$s_i=t_0+\dots+t_{i-1}$ and $G(X)=\sum_{i\ge0}t_iX^i$. A working text
+proves the decomposition
+
+$$
+\sum_{i\ge0}2^{s_i}z^i=\frac{1+z}{1-2z^2}+z\,G(2z^2),
+$$
+
+which follows from $t_{2i}+t_{2i+1}=1$. It then proposes a floor at
+every length from the bound
+$\mu(\xi_d)\le(4d+6)/((4-2\log_23)\,d+6)$ for the 2-adic
+irrationality exponent of $\xi_d=G(2^{2d+3}/3^{2d})$. That bound is
+not proved: it rests on
+[[../library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the Remark after Theorem 3.1 of Bugeaud and Yao (2017), on rational arguments]],
+which, as the text reads the paper, is printed there without proof,
+and the text does not carry out the Remark's modification at the
+argument needed, where the denominator $3^{2d}$ exceeds $2^{2d+3}$.
+So the proposed floor is not proved either. No second reader has
+judged the proposal. Computed, and not rerun: the text reports that
+the heights of the convergents of the Thue–Morse series grow
+linearly, with ratio at most $0.43$ to the degree for degrees up to
+320.

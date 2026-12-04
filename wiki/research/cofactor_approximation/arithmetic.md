@@ -5,7 +5,7 @@ desc: "Reserved-digit rejection, a signed approximation criterion and two failed
 tags: []
 sources: []
 created: 2026-10-28T03:46:30Z
-updated: 2026-10-28T14:01:31Z
+updated: 2026-10-28T20:08:42Z
 ---
 
 # Arithmetic constructions and their exact limits
@@ -69,6 +69,41 @@ Thus a family of signed approximants whose intervals
 \([K,2^K/H-1)\) cover all sufficiently large positive integers would prove
 the desired bound. This is a proved conditional criterion, not an existence
 assertion for the required family.
+
+## Linear-form parametrizations
+
+Put \(\theta=8L=\log_2 9\), where the subscript denotes the 2-adic
+logarithm, and \(n=h+3\). Since \(v_2(3^x-1)=v_2(x)+2\) for
+even 2-adic \(x\),
+
+\[
+v_2(h-\eta)=v_2(3^{n}\theta+8)-5 .
+\]
+
+So \(h\) is exceptional exactly when the low \(n+2\) bits of \(3^n\theta\)
+are those of \(-8\). A lower bound of the form
+\(|3^n\theta+8|_2\ge c\,(3^n)^{-C}\), with fixed \(c>0\), is insufficient
+by exponent when \(C>\log 2/\log 3\). At equality it suffices if
+\(c>1/4\); an exponent smaller than this threshold would suffice eventually.
+No such bound is held for the prescribed \(\theta\). There is no generic
+lower restriction \(C\ge1\) for this sparse coefficient sequence. For
+example, the different center \(\theta_0=-8/27\) gives
+\(v_2(3^{h+3}\theta_0+8)=5+v_2(h)\) for positive even \(h\), so a
+polynomial lower bound in \(h\) holds. This example does not estimate the
+actual logarithm. The homogeneous form
+\(n\log 3-\log\beta\), with \(\beta=-8/\theta\) and coefficient height
+\(n\), would suffice with any polynomial bound \(n^{-C}\). However,
+an algebraic-argument theorem for p-adic linear forms would need
+\(\beta\) algebraic; no such input is established here for the quotient
+\(-8/\theta\). Failure of this attempted interface is not a barrier to
+every restricted-coefficient estimate or to direct payment of exceptions.
+The target is
+therefore a statement about the 2-adic digits of the orbit \(3^n\theta\),
+analogous to Mahler's problem on the fractional parts of \(\xi(3/2)^n\).
+It holds for Haar-almost every \(\theta\) by Borel–Cantelli. No estimate is
+held for this \(\theta\). In the defining equation, the odd branch is
+\(3^{\eta+3}=27\exp(\eta\log_2 3)\); using
+\(\exp((\eta+3)\log_2 3)\) would lose its sign.
 
 ## Direct and symmetry-reduced first constructions
 

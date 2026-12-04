@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: [L13511]
 created: 2026-12-01T02:35:58Z
-updated: 2026-12-01T02:37:04Z
+updated: 2026-12-04T02:20:16Z
 ---
 
 # theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound
@@ -169,3 +169,11 @@ input. Rerun the evidence from the repository root:
 
     uv run --no-sync python \
       wiki/theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/evidence/main.py
+
+## Roadmap
+
+The proof is complete at tier 0. What the claim leaves is the growth
+of its constant with k. Two reports, not derived here, bear on it.
+[[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|The research page on blocks at the pole -5 reports that cutting a stretch after every q-th defect and applying this claim to each piece gives `V <= C_theta theta^k (1 + log2(x_0 + 5))` for every `theta > 1`, with a constant that is not effective]],
+which is still exponential in k. And
+[[research/models_computation/guarded_mod8_termination/integer_subcase|the research page on the integer subcase reports the growth statement `x_N + 5 <= C (x_0 + 5)^c` for every stretch, which no claim proves, and a start of 1139 bits at which its sharp form, with `c = log_8 9` and `C = 1`, fails by 0.156... bit]].

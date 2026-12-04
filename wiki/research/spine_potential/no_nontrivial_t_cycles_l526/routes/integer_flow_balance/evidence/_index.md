@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:10:34Z
-updated: 2026-10-20T17:33:41Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Evidence for integer flow balance
@@ -51,3 +51,5 @@ checks that an actually closed flow has zero state boundary and zero
 cost \(e-2\). These controls do not establish an infinite exclusion.
 The finite witnesses refute the statements specified on the owning
 page; no large-cutoff or whole-cycle conclusion is checked.
+
+`assets/README.md` describes the files in `assets/`.

@@ -237,7 +237,7 @@ def main():
                          "post_tape": [(2369, 3, 7), (2373, 3, 7)], "k": 2})])
         results.append(out); all_ok &= ok
 
-        # scout's V=5 member (q=17799) — filed on deficit_correlation_closure
+        # the V=5 member (q=17799) of an earlier survey pass — filed on deficit_correlation_closure
         q = 17799
         out, ok = report_case(
             "mersenne_v5_q17799", (1 << (2 * q)) - 1,
@@ -245,7 +245,7 @@ def main():
                          "post_tape": [(35601, 4, 10), (35606, 4, 10)], "k": 2})])
         results.append(out); all_ok &= ok
 
-    else:  # m7: the scout's V=7 member, unverified by any non-author run
+    else:  # m7: the V=7 member of an earlier survey pass, unverified by any non-author run
         q = 180343
         out, ok = report_case(
             "mersenne_v7_q180343", (1 << (2 * q)) - 1,

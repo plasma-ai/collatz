@@ -91,8 +91,8 @@ anatomy's Claims, Evidence, Tiers and Collatz-specific sections;
 verification; the campaign verification adapter; campaign AGENTS;
 evidence; approach vetting; and the research guide's Reading section.
 Root AGENTS was supplied by the harness. Relevant own rendered charter,
-configuration and step records were checked. Only the memory and radio
-operating skills were used. Operating examples and links were not followed
+configuration and step records were checked. Only its own operating
+instructions were used. Operating examples and links were not followed
 into additional mathematical sources.
 
 The narrow dependency helper was read as administrative code before use.

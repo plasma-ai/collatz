@@ -223,16 +223,24 @@ evidence" states the numbering and citation guarantee.
     records may be edited in place to remove any other commit id or hash,
     replacing a removed commit with its UTC date where a sentence needs one, and
     to remove the names of people, agents, sessions and tool harnesses, keeping
-    their paths, scope, dates and verdict. Private run state that never reaches
-    the default branch may name commits.
+    their paths, scope, dates and verdict. A filed record may also be edited in
+    place where a sentence says where a file is kept and the repository does not
+    hold that file: the sentence then says that the file is not held, no check,
+    scope, date or verdict changes, and the record's index page lists the edit.
+    Private run state that never reaches the default branch may name commits.
 10. **No change logs.** Prose carries no change logs. Correct a page in place:
     never record what it used to say, when it changed or who changed it, since
     git holds that history. A date enters prose only as a fact in its own right:
     when a review examined or accepted something, when a Lean clean check or
-    carry-forward check ran, a snapshot of an outside source, or an outside
-    event such as a publication. A filed review whose subject has since changed
-    may say so on the owning page, without a date. `docs/anatomy.md` states the
-    rule.
+    carry-forward check ran, when a literature search whose findings the page
+    reports was made, a snapshot of an outside source that can change and that
+    the page relies on, the reading of a license page, or an outside event in
+    the history of a problem or a source, such as a publication. A filed review
+    whose subject has since changed may say so on the owning page, without a
+    date. The dated notes on moved paths in `docs/verification.md` are the one
+    exception: the reference linter reads the markers around their mapping
+    table, so they are an instruction to a tool, not a history.
+    `docs/anatomy.md` states the rule.
 
 ## Collatz-specific
 

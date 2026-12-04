@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "label": "base K15601",
+      "cap": 16,
+      "M": 2,
+      "count": 447060,
+      "exact_zero": 0,
+      "full_fibres": {
+        "near": 894145,
+        "zero": 1,
+        "strict": 894144
+      },
+      "family_cost": {
+        "original_mass_bound": 622363550,
+        "literal_even_mass_bound": 517187370,
+        "literal_height_bound": 517187370,
+        "literal_support_bound": 34,
+        "scope": "canonical lifts of every counted odd affine function; fixed binary divisor two"
+      }
+    },
+    {
+      "label": "germ 179711",
+      "cap": 16,
+      "M": 2,
+      "count": 2396063566140513072230251154667442560,
+      "exact_zero": 0,
+      "full_fibres": {
+        "near": 4792127132281026144460502309334885101,
+        "zero": 1,
+        "strict": 4792127132281026144460502309334885100
+      },
+      "family_cost": {
+        "original_mass_bound": 28722754951699289664399511782376401180585217671903748846,
+        "literal_even_mass_bound": 40734066967804539924236486919119800949428097188435437068,
+        "literal_height_bound": 40734066967804539924236486919119800949428097188435437068,
+        "literal_support_bound": 34,
+        "scope": "canonical lifts of every counted odd affine function; fixed binary divisor two"
+      }
+    },
+    {
+      "label": "germ 239387",
+      "cap": 16,
+      "M": 2,
+      "count": 248009428385872534678422328,
+      "exact_zero": 0,
+      "full_fibres": {
+        "near": 496018856771745069356844649,
+        "zero": 1,
+        "strict": 496018856771745069356844648
+      },
+      "family_cost": {
+        "original_mass_bound": 212334769344133690796535561945009054124,
+        "literal_even_mass_bound": 198363256951130176414962121317822808810,
+        "literal_height_bound": 198363256951130176414962121317822808810,
+        "literal_support_bound": 34,
+        "scope": "canonical lifts of every counted odd affine function; fixed binary divisor two"
+      }
+    }
+  ],
+  "native_cases": 45,
+  "native_zero_total": 28701018388472003,
+  "small_count_crosschecks": 213
+}

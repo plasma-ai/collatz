@@ -5,7 +5,7 @@ desc: "Exact native kernels and lifts, Padé source prices, binary Toeplitz heig
 tags: []
 sources: []
 created: "2026-10-28T00:00:00Z"
-updated: 2026-10-28T08:30:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Exact finite native-kernel evidence
@@ -114,3 +114,6 @@ useful image row retains its integer lift. The fixed 2^60 embedding
 used only for exploratory calibration row selection is not claimed
 to return a complete basis. The remaining cofinal useful-height
 estimate is explicitly open on the owning argument.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.

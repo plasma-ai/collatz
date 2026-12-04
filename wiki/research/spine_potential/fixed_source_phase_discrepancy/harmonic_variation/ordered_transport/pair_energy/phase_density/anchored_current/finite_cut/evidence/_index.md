@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/evidence
-desc: "Exact fixed-cut, shadow, block-interface and mandatory-even bank checks, with original-source controls."
+desc: "Exact fixed-cut, bank, original-source, terminal-entry and switched-pole checks, with controls."
 tags: []
 sources: []
 created: 2026-10-28T21:47:53Z
-updated: 2026-10-28T21:47:53Z
+updated: 2026-10-29T02:04:07Z
 ---
 
 # research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/evidence
@@ -34,6 +34,27 @@ The finite-cut cases include 3,840 source/time identities and the induced
 bank checks 8,000 endpoint/window cases. Long-prefix bank tests add 4,804
 states of the same fixed sources 27 and 31. The longer identities are not
 complete large companion enumerations.
+
+The arithmetic-boundary suite additionally reconstructs the complete odd
+original-source populations and their shifted canonical populations for
+27/31 at22/55, at every intervening time and depth caps4,16. It checks all
+sixteen I16 interfaces through2000, the complete terminal2/41 entry, and
+1,146 paid transitions at fixed cuts44,50 with caps0,1,4,8,16,24.
+The L10711 local-feature counterexamples use R=1,2,3,4 and caps0,1,4,12,
+including every state of the first unpaid block. Pole-clock tests reconstruct
+twelve complete native word histories across all three prescribed pairs,
+the resets at depths19,37,73,91, and the explicit seven-pole counterexample.
+These checks support the finite identities and witnesses; none samples an
+actual divergent source or certifies a hypothetical least-center tie.
+
+The prefix-filter suite retains expanding prefixes of the same27/31 through
+time2000, nine complete48-block histories from the three native pairs,
+all primitive source forms and selected shifted endpoint filters. It keeps
+both source-form coefficients, whole content, zero values, kernel widths
+through degree16, translated all-odd reserves, and four cyclic controls.
+Its output is diagnostic exact data. Bounded variation of the prefix pole
+does not bound its weighted terminal height, and the tests assert no useful
+general signed relation.
 
 Comparisons use integer polynomial coefficients, rational fourth-root brackets
 or exact fourth powers of bank weights. Decimal phase summaries are diagnostic.

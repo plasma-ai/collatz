@@ -12,7 +12,7 @@ tier: 0
 lean: Collatz.L9981.claim
 depends_on: [L9979, L9978, L4471]
 created: 2026-10-29T05:10:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-04T02:10:50Z
 ---
 
 # A literal coefficient-profile body has a paid conditional price
@@ -43,3 +43,8 @@ checks its finite instances and controls, not the infinite argument.
 The stated proposition is closed at its recorded scope.
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/no33_arithmetic/real_gap_selection/coefficient_profiles/_index|The source-exclusion sketch]] keeps the stronger uniform
 integral-height and original-image obligations explicit.
+
+- [ ] The proof page asserts the error valuation at least V+3n(n-1)/2 from
+  "the same quadratic minimization" and does not show the calculation.
+  L12738's proof writes that calculation out for evaluated rows. Writing it
+  out here, for these polynomial profile rows, would close this.

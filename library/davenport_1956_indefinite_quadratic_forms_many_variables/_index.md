@@ -1,13 +1,14 @@
 ---
 name: davenport_1956_indefinite_quadratic_forms_many_variables
+title: "Davenport (1956): Indefinite quadratic forms in many variables"
 desc: Published statement-only source for the Meyer isotropy premise used by the rational Gram-image construction.
 tags: []
 sources: []
 created: 2026-10-27T08:16:14Z
-updated: 2026-10-27T08:16:14Z
+updated: 2026-12-04T02:17:36Z
 ---
 
-# davenport_1956_indefinite_quadratic_forms_many_variables
+# Davenport (1956): Indefinite quadratic forms in many variables
 
 [[_index|..]]
 

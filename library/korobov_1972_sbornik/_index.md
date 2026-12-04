@@ -16,7 +16,7 @@ license:
   korobov_1972_sbornik_english.pdf: reserved
   korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
-updated: 2026-11-25T20:17:54Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Korobov (1972): distribution of digits in periodic fractions
@@ -211,6 +211,27 @@ and its sharpening by
 sits on [[number_theory_exponential_sums|the exponential-sums
 shelf]] beside
 [[bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|Bourgain–Konyagin–Shparlinski (2012)]].
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+The misprints of English page 661 are recorded with the setting above.
+
+- Russian page 663, twice: the print has `θ^{2πi(a q^y q^x/m + cx/τ)}` and
+  `θ^{2πi(y q^x/m + cx/τ)}`. The intended base of both exponentials is e.
+- English page 667: the print has `θ^{2πi(a q^x/m + cx/τ)}` in the sum
+  over x. English page 668: the print has `θ^{2πi(y q^x/m + cx/τ)}` in the
+  sum over x. The intended base is e in both.
+- Russian page 664, twice, in (24): the print has `θ^{−2πi yz/m}` and
+  `θ^{2πi a z q^x/m}`. The intended base is e.
+- Russian page 665 and English page 670: the print has `√m (Γ + ln m)^2`.
+  The intended reading is `√m (1 + ln m)^2`.
+- Russian page 666, in the product W: the print has `P/√q_ν`. The intended
+  reading is `P^ν/√q_ν`.
+- Russian page 667 and English page 672: the print has `n ≥ α/ − 1` with an
+  empty denominator. The intended reading is `n ≥ α/s − 1`.
+- English page 675: the print has `1:5 < r_ν`. The intended reading is
+  `1.5 < r_ν`.
 
 **Read status: claims checked.** Identity (4) with its window choice
 (14), the definitions (1)–(3) and (5), displays (7)–(9), properties 1° and

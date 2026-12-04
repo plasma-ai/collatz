@@ -25,7 +25,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T09:30:47Z
+updated: 2026-12-04T02:58:42Z
 ---
 
 # theory/g1_tower/L822_cascade_tower_seed_irrationality
@@ -91,8 +91,8 @@ Proved, tier 1. The [whole-conclusion independent review](evidence/verify/report
 examined the literal cascade word and complete irrationality argument on
 2026-10-20, with verdict **refutation-failed**; a separate
 [independent grade](evidence/verify/grade.md) passed that exact scope.
-The reviewer and grader were distinct gpt-6-astra surveyors in fresh
-contexts, separate from authorship. Project mathematics is credited to
+The reviewer and grader were distinct, each using gpt-6-astra in a fresh
+context, separate from authorship. Project mathematics is credited to
 Plasma AI.
 
 The grade examined the entire nine-image exposure and all five isolated

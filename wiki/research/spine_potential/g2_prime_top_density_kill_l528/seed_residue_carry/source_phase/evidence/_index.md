@@ -4,8 +4,8 @@ title: Source-phase evidence
 desc: Exact integer and rational author checks for potential rewrites, guarded shadows, finite carry graphs and source-height tail closures.
 tags: []
 sources: []
-created: 2026-10-28T07:20:21Z
-updated: 2026-10-28T07:18:17Z
+created: 2026-10-28T07:18:17Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Source-phase evidence

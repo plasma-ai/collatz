@@ -7,7 +7,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-09-05T00:00:00Z
-updated: 2026-10-31T20:25:08Z
+updated: 2026-12-04T02:09:50Z
 ---
 
 # Lagarias (1985): The 3x+1 Problem and Its Generalizations
@@ -239,6 +239,16 @@ same page-18 assertion is the integer case of the statement the L172 lead
 finds proved as Corollary 2.1b of the 1990 paper, there for T on the
 odd-denominator rationals; the survey states the integer case earlier,
 without proof.
+
+**Misprints in the print.** Read once against the PDF and not checked again.
+Each item gives the page, what the print has and the intended reading.
+
+- Page 17: the print has `|Q_∞(α_1) − Q_∞(α_2)| ≤ 2^{−n}`. The intended
+  reading has the 2-adic absolute value,
+  `|Q_∞(α_1) − Q_∞(α_2)|_2 ≤ 2^{−n}`.
+- Page 17: the print has `Q_∞(α)` on the left of a congruence modulo `2^n`
+  whose right side is the inverse of the barred map `Q_n` at α. The
+  intended left side is `Q_∞^{−1}(α)`.
 
 **Unread.** Theorems A, C, F–K and M and the Section 3 theorems are
 unread for consumption (no consumer uses them); the proofs of every

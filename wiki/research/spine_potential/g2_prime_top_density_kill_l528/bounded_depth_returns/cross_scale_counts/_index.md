@@ -6,10 +6,8 @@ desc: |
   their uniform arithmetic suppliers and unrestricted-H2 connection remain open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T09:40:00Z
-updated: 2026-10-27T15:02:25Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Cross-scale counts with full affine carries

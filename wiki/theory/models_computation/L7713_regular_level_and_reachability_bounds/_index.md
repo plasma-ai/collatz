@@ -9,8 +9,8 @@ statement: "Let L_r be the canonical binary words of positive integers reaching 
 status: proved
 tier: 0
 depends_on: []
-created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:43:54Z
+created: 2026-10-27T17:43:54Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # Automata bounds for odd-step levels and exact reachability

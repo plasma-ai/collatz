@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T04:24:25Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-04T02:15:00Z
 ---
 
 # theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review
@@ -121,7 +121,12 @@ grader's assignment and the two contract texts they were given, in the
 claim's folder `evidence/assets/refutation_review/`. The two premise
 texts are kept there under `subject/premises/` with `.txt` added to
 their names; their text is unchanged. The print is Hexagon preprint
-2610.00249, version 2, by Kenny Lau, under the licence CC BY 4.0.
+2610.00249, version 2, by Kenny Lau, under the licence CC BY 4.0. The
+two hand-off messages that opened the reviewer's and the grader's
+sessions, which the grade names `handoff_reviewer.md.txt` and
+`handoff_grader.md.txt`, are not kept. By the grade, the reviewer's
+held only operating rules; the record does not say what the grader's
+held.
 
 **What the record establishes.** The implication from the imported
 statements to the statement, with clause (a) of L13549 taken as

@@ -5,7 +5,7 @@ desc: "Reconstructs literal guards, rational completions, complete-tail countere
 tags: []
 sources: []
 created: 2026-10-27T23:10:00Z
-updated: 2026-10-27T23:25:00Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # Original-ancestor evidence
@@ -39,3 +39,5 @@ All obligations remain active under `python -O`; the driver returns nonzero
 on any failure through the shared Checker. There are no input caches or
 machine-local dependencies. The quantified conclusions require the linked
 proofs; finite counts do not constitute an infinite covering argument.
+
+`util/README.md` describes the files in `util/`.

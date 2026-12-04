@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T21:27:07Z
+updated: 2026-12-04T04:00:22Z
 ---
 
 # theory/g2_divergence/L980_divergent_occupation_exponent
@@ -161,4 +161,7 @@ formalization is asserted.
       starts below `V` that do not descend over more than `log_2 V` steps, the
       open link on [[research/g2_divergence/occupation_exponent_l980/_index|the
       research page]], where flatness of Syracuse values mod `2^j`, with `j` a
-      fixed fraction of `log_2 V`, is proved to suffice for the first increment
+      fixed fraction of `log_2 V`, is proved to suffice for the first increment.
+      A report on that page obtains the first increment from the open claim
+      L1162; the page does not derive the report, which a second reader
+      judged and repaired

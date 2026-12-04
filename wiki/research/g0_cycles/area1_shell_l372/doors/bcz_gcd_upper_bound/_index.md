@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-04T02:53:16Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound
@@ -135,3 +135,11 @@ delta > 0 independent of the number of runs, and a controlled exceptional
 class. The elementary group bound would then give a sublinear logarithmic
 gcd bound. A result confined to three-letter subwords does not provide
 this interface, since their carries need not share the whole word's gcd.
+
+**A reported form with constants.** In this door's letters, with
+g = gcd(A, K), the floor DEN asks that log2 d_w >= c A / g - C log2(2A)
+for every primitive word of a cell with 0 < A - K log2 3 < 1/4. As
+reported, and not derived, DEN would give L526 when C/c <= 2500, and a
+quadratic form at d_w = 1 would give it for every constant up to
+183.56;
+[[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on the denominator floor has both thresholds with their argument, and the one norm lemma reported for the floor]].

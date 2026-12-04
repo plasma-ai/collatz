@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-04T02:12:50Z
 ---
 
 # theory/g0_cycles/L188_ostrowski_anchor_dichotomy/evidence
@@ -23,5 +23,5 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py` (--quick trims the ladder depth, cap tables,
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L188_ostrowski_anchor_dichotomy/evidence/main.py` (--quick trims the ladder depth, cap tables,
 and scans). Exact arithmetic only; exit 0 means every check passed.

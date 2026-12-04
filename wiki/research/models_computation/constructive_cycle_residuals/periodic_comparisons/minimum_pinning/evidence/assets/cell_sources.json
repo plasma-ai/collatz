@@ -1,0 +1,7894 @@
+{
+  "cells": [
+    {
+      "K": 5,
+      "A": 8,
+      "D": 13,
+      "compositions_visited": 35,
+      "orbits_seen": 7,
+      "sources_above_one": 7,
+      "hard": 7,
+      "raw_hard": 7,
+      "rows": [
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "rho": 211,
+          "minimum": "211/13",
+          "pairs": 14,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "rho": 227,
+          "minimum": "227/13",
+          "pairs": 12,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            3,
+            2
+          ],
+          "rho": 259,
+          "minimum": "259/13",
+          "pairs": 11,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            3
+          ],
+          "rho": 251,
+          "minimum": "251/13",
+          "pairs": 11,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "rho": 283,
+          "minimum": "283/13",
+          "pairs": 11,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            3
+          ],
+          "rho": 287,
+          "minimum": "287/13",
+          "pairs": 10,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "rho": 319,
+          "minimum": "319/13",
+          "pairs": 10,
+          "raw_counts": {
+            "zero": 2
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        }
+      ]
+    },
+    {
+      "K": 12,
+      "A": 19,
+      "D": -7153,
+      "domain": "no positive 3x+1 sources"
+    },
+    {
+      "K": 17,
+      "A": 27,
+      "D": 5077565,
+      "compositions_visited": 249,
+      "orbits_seen": 200,
+      "sources_above_one": 200,
+      "hard": 76,
+      "raw_hard": 133,
+      "rows": [
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            11
+          ],
+          "rho": 129009091,
+          "minimum": "129009091/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": -3555832,
+            "c": 3,
+            "q": -444479,
+            "residual": "-444479/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": -444479,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            10
+          ],
+          "rho": 129074627,
+          "minimum": "129074627/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": -2703864,
+            "c": 3,
+            "q": -337983,
+            "residual": "-337983/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": -337983,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            9
+          ],
+          "rho": 129205699,
+          "minimum": "129205699/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": -999928,
+            "c": 3,
+            "q": -124991,
+            "residual": "-124991/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": -124991,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            8
+          ],
+          "rho": 129467843,
+          "minimum": "129467843/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 2,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 2407944,
+            "c": 3,
+            "q": 300993,
+            "residual": "300993/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 300993,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            7
+          ],
+          "rho": 129992131,
+          "minimum": "129992131/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 9223688,
+            "c": 3,
+            "q": 1152961,
+            "residual": "1152961/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1152961,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            6
+          ],
+          "rho": 131040707,
+          "minimum": "131040707/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2856897,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            5
+          ],
+          "rho": 133137859,
+          "minimum": "133137859/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -657498,
+            "c": 1,
+            "q": -328749,
+            "residual": "-328749/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -328749,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            4
+          ],
+          "rho": 137332163,
+          "minimum": "137332163/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9,
+            3
+          ],
+          "rho": 145720771,
+          "minimum": "145720771/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 438278,
+            "c": 1,
+            "q": 219139,
+            "residual": "219139/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 219139,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10,
+            2
+          ],
+          "rho": 162497987,
+          "minimum": "162497987/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1,
+            "strict": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 35,
+            "k": 22,
+            "bits": "11111011111101111000000011101100110",
+            "N": -8232672,
+            "c": 5,
+            "q": -257271,
+            "residual": "-257271/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 5,
+            "q": -257271,
+            "bits": "11111011111101111000000011101100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            10
+          ],
+          "rho": 129172931,
+          "minimum": "129172931/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": -1425912,
+            "c": 3,
+            "q": -178239,
+            "residual": "-178239/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": -178239,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            9
+          ],
+          "rho": 129304003,
+          "minimum": "129304003/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 278024,
+            "c": 3,
+            "q": 34753,
+            "residual": "34753/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 34753,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            8
+          ],
+          "rho": 129566147,
+          "minimum": "129566147/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 3685896,
+            "c": 3,
+            "q": 460737,
+            "residual": "460737/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 460737,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            7
+          ],
+          "rho": 130090435,
+          "minimum": "26018087/1015513",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1312705,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            6
+          ],
+          "rho": 131139011,
+          "minimum": "131139011/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3016641,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            5
+          ],
+          "rho": 133236163,
+          "minimum": "133236163/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 620454,
+            "c": 1,
+            "q": 310227,
+            "residual": "310227/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 310227,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            4
+          ],
+          "rho": 137430467,
+          "minimum": "137430467/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            8,
+            3
+          ],
+          "rho": 145819075,
+          "minimum": "29163815/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 1716230,
+            "c": 1,
+            "q": 858115,
+            "residual": "171623/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 858115,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            9,
+            2
+          ],
+          "rho": 162596291,
+          "minimum": "162596291/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            9
+          ],
+          "rho": 129500611,
+          "minimum": "129500611/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 2833928,
+            "c": 3,
+            "q": 354241,
+            "residual": "354241/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 354241,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            8
+          ],
+          "rho": 129762755,
+          "minimum": "25952551/1015513",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 6241800,
+            "c": 3,
+            "q": 780225,
+            "residual": "156045/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 780225,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            7
+          ],
+          "rho": 130287043,
+          "minimum": "130287043/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1632193,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            6
+          ],
+          "rho": 131335619,
+          "minimum": "131335619/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3336129,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            5
+          ],
+          "rho": 133432771,
+          "minimum": "133432771/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 3176358,
+            "c": 1,
+            "q": 1588179,
+            "residual": "1588179/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 1588179,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            4
+          ],
+          "rho": 137627075,
+          "minimum": "27525415/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            7,
+            3
+          ],
+          "rho": 146015683,
+          "minimum": "146015683/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 4272134,
+            "c": 1,
+            "q": 2136067,
+            "residual": "2136067/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 2136067,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            8,
+            2
+          ],
+          "rho": 162792899,
+          "minimum": "162792899/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            8
+          ],
+          "rho": 130155971,
+          "minimum": "130155971/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1419201,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            7
+          ],
+          "rho": 130680259,
+          "minimum": "130680259/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2271169,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            6
+          ],
+          "rho": 131728835,
+          "minimum": "26345767/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3975105,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            5
+          ],
+          "rho": 133825987,
+          "minimum": "133825987/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 8288166,
+            "c": 1,
+            "q": 4144083,
+            "residual": "4144083/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 4144083,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            4
+          ],
+          "rho": 138020291,
+          "minimum": "138020291/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            6,
+            3
+          ],
+          "rho": 146408899,
+          "minimum": "146408899/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 9383942,
+            "c": 1,
+            "q": 4691971,
+            "residual": "4691971/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 4691971,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            7,
+            2
+          ],
+          "rho": 163186115,
+          "minimum": "32637223/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            7
+          ],
+          "rho": 131466691,
+          "minimum": "131466691/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3549121,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            6
+          ],
+          "rho": 132515267,
+          "minimum": "132515267/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -8751194,
+            "c": 1,
+            "q": -4375597,
+            "residual": "-4375597/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -4375597,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            5
+          ],
+          "rho": 134612419,
+          "minimum": "134612419/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            4
+          ],
+          "rho": 138806723,
+          "minimum": "138806723/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            5,
+            3
+          ],
+          "rho": 147195331,
+          "minimum": "147195331/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 9,
+            "q": -132453,
+            "bits": "11111111100110011001100011110101100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            6,
+            2
+          ],
+          "rho": 163972547,
+          "minimum": "163972547/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10110110",
+            "N": -6011754,
+            "c": 1,
+            "q": -3005877,
+            "residual": "-3005877/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -3005877,
+            "bits": "10110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            6
+          ],
+          "rho": 134088131,
+          "minimum": "134088131/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            5
+          ],
+          "rho": 136185283,
+          "minimum": "136185283/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 4,
+            "q": 3400301,
+            "bits": "1111000110111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            4
+          ],
+          "rho": 140379587,
+          "minimum": "140379587/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 24,
+            "k": 15,
+            "c": 3,
+            "q": 4085861,
+            "bits": "111000110111011111110000"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            4,
+            3
+          ],
+          "rho": 148768195,
+          "minimum": "29753639/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 26,
+            "q": 3946105,
+            "bits": "11111111111111100000100010100110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            5,
+            2
+          ],
+          "rho": 165545411,
+          "minimum": "165545411/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 24,
+            "k": 15,
+            "c": 4,
+            "q": -935091,
+            "bits": "111101010010111001101110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            1,
+            5
+          ],
+          "rho": 139331011,
+          "minimum": "139331011/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 24,
+            "k": 15,
+            "c": 9,
+            "q": 2186677,
+            "bits": "111111111000000101011110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            2,
+            4
+          ],
+          "rho": 143525315,
+          "minimum": "28705063/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11010110",
+            "N": 2362740,
+            "c": 2,
+            "q": 590685,
+            "residual": "118137/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 590685,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            3,
+            3
+          ],
+          "rho": 151913923,
+          "minimum": "151913923/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            7,
+            4,
+            2
+          ],
+          "rho": 168691139,
+          "minimum": "168691139/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            1,
+            4
+          ],
+          "rho": 149816771,
+          "minimum": "149816771/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            2,
+            3
+          ],
+          "rho": 158205379,
+          "minimum": "158205379/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 4,
+            "q": 4813703,
+            "bits": "1111010001101110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            3,
+            2
+          ],
+          "rho": 174982595,
+          "minimum": "34996519/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 4,
+            "q": -3749935,
+            "bits": "11110011111100111100010110101011100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9,
+            1,
+            3
+          ],
+          "rho": 170788291,
+          "minimum": "170788291/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11001110",
+            "N": -8803252,
+            "c": 2,
+            "q": -2200813,
+            "residual": "-2200813/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -2200813,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9,
+            2,
+            2
+          ],
+          "rho": 187565507,
+          "minimum": "187565507/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10
+          ],
+          "rho": 186273647,
+          "minimum": "186273647/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1,
+            "strict": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 35,
+            "k": 22,
+            "bits": "11111100110101111011110000001111100",
+            "N": 6392948,
+            "c": 2,
+            "q": 1598237,
+            "residual": "1598237/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 2,
+            "q": 1598237,
+            "bits": "11111100110101111011110000001111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            10
+          ],
+          "rho": 129320387,
+          "minimum": "129320387/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 491016,
+            "c": 3,
+            "q": 61377,
+            "residual": "61377/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 61377,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            9
+          ],
+          "rho": 129451459,
+          "minimum": "129451459/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 2194952,
+            "c": 3,
+            "q": 274369,
+            "residual": "274369/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 274369,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            8
+          ],
+          "rho": 129713603,
+          "minimum": "129713603/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 5602824,
+            "c": 3,
+            "q": 700353,
+            "residual": "700353/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 700353,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            4,
+            7
+          ],
+          "rho": 130237891,
+          "minimum": "130237891/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1552321,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            5,
+            6
+          ],
+          "rho": 131286467,
+          "minimum": "131286467/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1110011010111100",
+            "N": 411544,
+            "c": 3,
+            "q": 51443,
+            "residual": "51443/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3256257,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            6,
+            5
+          ],
+          "rho": 133383619,
+          "minimum": "133383619/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 2537382,
+            "c": 1,
+            "q": 1268691,
+            "residual": "1268691/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 1268691,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            7,
+            4
+          ],
+          "rho": 137577923,
+          "minimum": "137577923/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            8,
+            3
+          ],
+          "rho": 145966531,
+          "minimum": "145966531/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 2,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 3633158,
+            "c": 1,
+            "q": 1816579,
+            "residual": "1816579/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 1816579,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            9,
+            2
+          ],
+          "rho": 162743747,
+          "minimum": "162743747/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 3,
+            "q": 2841621,
+            "bits": "11101001111101110111101110010011000"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            9
+          ],
+          "rho": 129648067,
+          "minimum": "129648067/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 4750856,
+            "c": 3,
+            "q": 593857,
+            "residual": "593857/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 593857,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            8
+          ],
+          "rho": 129910211,
+          "minimum": "129910211/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 8158728,
+            "c": 3,
+            "q": 1019841,
+            "residual": "1019841/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1019841,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            7
+          ],
+          "rho": 130434499,
+          "minimum": "130434499/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": {
+            "n": 24,
+            "k": 15,
+            "bits": "100110111111111010011000",
+            "N": 7696226,
+            "c": 1,
+            "q": 3848113,
+            "residual": "3848113/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1871809,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            6
+          ],
+          "rho": 131483075,
+          "minimum": "26296615/1015513",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3575745,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            5,
+            5
+          ],
+          "rho": 133580227,
+          "minimum": "133580227/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 5093286,
+            "c": 1,
+            "q": 2546643,
+            "residual": "2546643/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 2546643,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            6,
+            4
+          ],
+          "rho": 137774531,
+          "minimum": "137774531/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            7,
+            3
+          ],
+          "rho": 146163139,
+          "minimum": "146163139/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 6189062,
+            "c": 1,
+            "q": 3094531,
+            "residual": "3094531/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 3094531,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            8,
+            2
+          ],
+          "rho": 162940355,
+          "minimum": "32588071/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            8
+          ],
+          "rho": 130303427,
+          "minimum": "130303427/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1658817,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            2,
+            7
+          ],
+          "rho": 130827715,
+          "minimum": "26165543/1015513",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2510785,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            3,
+            6
+          ],
+          "rho": 131876291,
+          "minimum": "131876291/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 4214721,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "rho": 133973443,
+          "minimum": "133973443/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            5,
+            4
+          ],
+          "rho": 138167747,
+          "minimum": "138167747/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1,
+            "strict": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 35,
+            "k": 19,
+            "bits": "10100101001010001000110111110111110",
+            "N": -636978,
+            "c": 1,
+            "q": -318489,
+            "residual": "-318489/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 35,
+            "k": 19,
+            "c": 1,
+            "q": -318489,
+            "bits": "10100101001010001000110111110111110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            6,
+            3
+          ],
+          "rho": 146556355,
+          "minimum": "29311271/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            7,
+            2
+          ],
+          "rho": 163333571,
+          "minimum": "163333571/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            1,
+            7
+          ],
+          "rho": 131614147,
+          "minimum": "131614147/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3788737,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            2,
+            6
+          ],
+          "rho": 132662723,
+          "minimum": "132662723/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -6834266,
+            "c": 1,
+            "q": -3417133,
+            "residual": "-3417133/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -3417133,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            3,
+            5
+          ],
+          "rho": 134759875,
+          "minimum": "26951975/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 23,
+            "q": -3182365,
+            "bits": "11111111111111010001001100000110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            4,
+            4
+          ],
+          "rho": 138954179,
+          "minimum": "138954179/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            5,
+            3
+          ],
+          "rho": 147342787,
+          "minimum": "147342787/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            6,
+            2
+          ],
+          "rho": 164120003,
+          "minimum": "164120003/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10110110",
+            "N": -4094826,
+            "c": 1,
+            "q": -2047413,
+            "residual": "-2047413/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -2047413,
+            "bits": "10110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            1,
+            6
+          ],
+          "rho": 134235587,
+          "minimum": "134235587/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 13,
+            "q": 2792319,
+            "bits": "11111111111110100011000100011100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            2,
+            5
+          ],
+          "rho": 136332739,
+          "minimum": "136332739/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "rho": 140527043,
+          "minimum": "140527043/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1101101101001110",
+            "N": 8450796,
+            "c": 2,
+            "q": 2112699,
+            "residual": "2112699/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 2,
+            "q": 2112699,
+            "bits": "1101101101001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "rho": 148915651,
+          "minimum": "148915651/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            5,
+            2
+          ],
+          "rho": 165692867,
+          "minimum": "165692867/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            1,
+            5
+          ],
+          "rho": 139478467,
+          "minimum": "139478467/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            2,
+            4
+          ],
+          "rho": 143672771,
+          "minimum": "143672771/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11010110",
+            "N": 4279668,
+            "c": 2,
+            "q": 1069917,
+            "residual": "1069917/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 1069917,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            3,
+            3
+          ],
+          "rho": 152061379,
+          "minimum": "152061379/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 11,
+            "q": 3380237,
+            "bits": "11111111111010000111010001011011010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            6,
+            4,
+            2
+          ],
+          "rho": 168838595,
+          "minimum": "33767719/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            1,
+            4
+          ],
+          "rho": 149964227,
+          "minimum": "149964227/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 14,
+            "q": -1815033,
+            "bits": "11111111111111100110000000010110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            2,
+            3
+          ],
+          "rho": 158352835,
+          "minimum": "31670567/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            7,
+            3,
+            2
+          ],
+          "rho": 175130051,
+          "minimum": "175130051/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            8,
+            1,
+            3
+          ],
+          "rho": 170935747,
+          "minimum": "170935747/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11001110",
+            "N": -6886324,
+            "c": 2,
+            "q": -1721581,
+            "residual": "-1721581/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -1721581,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            8,
+            2,
+            2
+          ],
+          "rho": 187712963,
+          "minimum": "187712963/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1,
+            "strict": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 33,
+            "k": 20,
+            "bits": "101000110110101010011011111111010",
+            "N": 8286858,
+            "c": 1,
+            "q": 4143429,
+            "residual": "4143429/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 33,
+            "k": 20,
+            "c": 1,
+            "q": 4143429,
+            "bits": "101000110110101010011011111111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            9
+          ],
+          "rho": 186404719,
+          "minimum": "186404719/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            9
+          ],
+          "rho": 129942979,
+          "minimum": "129942979/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11100110",
+            "N": 8584712,
+            "c": 3,
+            "q": 1073089,
+            "residual": "1073089/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1073089,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            2,
+            8
+          ],
+          "rho": 130205123,
+          "minimum": "130205123/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 1499073,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            7
+          ],
+          "rho": 130729411,
+          "minimum": "130729411/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2351041,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            4,
+            6
+          ],
+          "rho": 131777987,
+          "minimum": "131777987/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 4054977,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            5,
+            5
+          ],
+          "rho": 133875139,
+          "minimum": "133875139/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 2,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 8927142,
+            "c": 1,
+            "q": 4463571,
+            "residual": "4463571/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 4463571,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            6,
+            4
+          ],
+          "rho": 138069443,
+          "minimum": "138069443/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            7,
+            3
+          ],
+          "rho": 146458051,
+          "minimum": "146458051/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 10022918,
+            "c": 1,
+            "q": 5011459,
+            "residual": "5011459/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 5011459,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            8,
+            2
+          ],
+          "rho": 163235267,
+          "minimum": "163235267/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            1,
+            8
+          ],
+          "rho": 130598339,
+          "minimum": "130598339/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2138049,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2,
+            7
+          ],
+          "rho": 131122627,
+          "minimum": "131122627/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 2990017,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            3,
+            6
+          ],
+          "rho": 132171203,
+          "minimum": "132171203/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 4693953,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "rho": 134268355,
+          "minimum": "26853671/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "rho": 138462659,
+          "minimum": "138462659/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            6,
+            3
+          ],
+          "rho": 146851267,
+          "minimum": "146851267/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            7,
+            2
+          ],
+          "rho": 163628483,
+          "minimum": "163628483/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 12,
+            "q": 4366547,
+            "bits": "11111111111101000000101011101101100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1,
+            7
+          ],
+          "rho": 131909059,
+          "minimum": "131909059/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 4,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 4267969,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            2,
+            6
+          ],
+          "rho": 132957635,
+          "minimum": "26591527/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -3000410,
+            "c": 1,
+            "q": -1500205,
+            "residual": "-300041/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -1500205,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            3,
+            5
+          ],
+          "rho": 135054787,
+          "minimum": "135054787/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            4,
+            4
+          ],
+          "rho": 139249091,
+          "minimum": "139249091/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 24,
+            "k": 15,
+            "c": 8,
+            "q": 4181919,
+            "bits": "111111110000001101110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            5,
+            3
+          ],
+          "rho": 147637699,
+          "minimum": "147637699/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            6,
+            2
+          ],
+          "rho": 164414915,
+          "minimum": "32882983/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10110110",
+            "N": -260970,
+            "c": 1,
+            "q": -130485,
+            "residual": "-26097/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -130485,
+            "bits": "10110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            1,
+            6
+          ],
+          "rho": 134530499,
+          "minimum": "134530499/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            2,
+            5
+          ],
+          "rho": 136627651,
+          "minimum": "136627651/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 24,
+            "k": 15,
+            "c": 8,
+            "q": -1944001,
+            "bits": "111111110000010101101110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            3,
+            4
+          ],
+          "rho": 140821955,
+          "minimum": "28164391/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 22,
+            "q": 2065875,
+            "bits": "11111111111111001000101010001001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            4,
+            3
+          ],
+          "rho": 149210563,
+          "minimum": "149210563/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            4,
+            5,
+            2
+          ],
+          "rho": 165987779,
+          "minimum": "165987779/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            1,
+            5
+          ],
+          "rho": 139773379,
+          "minimum": "139773379/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 3,
+            "q": -3510723,
+            "bits": "11101011111011001111101100011001100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "rho": 143967683,
+          "minimum": "143967683/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11010110",
+            "N": 8113524,
+            "c": 2,
+            "q": 2028381,
+            "residual": "2028381/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 2028381,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            3,
+            3
+          ],
+          "rho": 152356291,
+          "minimum": "152356291/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            4,
+            2
+          ],
+          "rho": 169133507,
+          "minimum": "169133507/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            1,
+            4
+          ],
+          "rho": 150259139,
+          "minimum": "150259139/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            2,
+            3
+          ],
+          "rho": 158647747,
+          "minimum": "158647747/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            6,
+            3,
+            2
+          ],
+          "rho": 175424963,
+          "minimum": "175424963/5077565",
+          "pairs": 157,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            7,
+            1,
+            3
+          ],
+          "rho": 171230659,
+          "minimum": "171230659/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11001110",
+            "N": -3052468,
+            "c": 2,
+            "q": -763117,
+            "residual": "-763117/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -763117,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            7,
+            2,
+            2
+          ],
+          "rho": 188007875,
+          "minimum": "37601575/1015513",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            8
+          ],
+          "rho": 186666863,
+          "minimum": "186666863/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            1,
+            8
+          ],
+          "rho": 131188163,
+          "minimum": "131188163/5077565",
+          "pairs": 161,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3096513,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            2,
+            7
+          ],
+          "rho": 131712451,
+          "minimum": "131712451/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 3,
+            "q": 3948481,
+            "bits": "11100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            3,
+            6
+          ],
+          "rho": 132761027,
+          "minimum": "132761027/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -5556314,
+            "c": 1,
+            "q": -2778157,
+            "residual": "-2778157/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -2778157,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            4,
+            5
+          ],
+          "rho": 134858179,
+          "minimum": "134858179/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            5,
+            4
+          ],
+          "rho": 139052483,
+          "minimum": "139052483/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1110010111011010",
+            "N": 9112536,
+            "c": 3,
+            "q": 1139067,
+            "residual": "1139067/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 3,
+            "q": 1139067,
+            "bits": "1110010111011010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            6,
+            3
+          ],
+          "rho": 147441091,
+          "minimum": "147441091/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            7,
+            2
+          ],
+          "rho": 164218307,
+          "minimum": "164218307/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10110110",
+            "N": -2816874,
+            "c": 1,
+            "q": -1408437,
+            "residual": "-1408437/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -1408437,
+            "bits": "10110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            1,
+            7
+          ],
+          "rho": 132498883,
+          "minimum": "132498883/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": -8964186,
+            "c": 1,
+            "q": -4482093,
+            "residual": "-4482093/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -4482093,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            2,
+            6
+          ],
+          "rho": 133547459,
+          "minimum": "133547459/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 4667302,
+            "c": 1,
+            "q": 2333651,
+            "residual": "2333651/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 2333651,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "rho": 135644611,
+          "minimum": "135644611/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            4,
+            4
+          ],
+          "rho": 139838915,
+          "minimum": "27967783/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            5,
+            3
+          ],
+          "rho": 148227523,
+          "minimum": "148227523/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 13,
+            "q": -2000619,
+            "bits": "11111111111110001110000000111011100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            6,
+            2
+          ],
+          "rho": 165004739,
+          "minimum": "165004739/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10110110",
+            "N": 7406742,
+            "c": 1,
+            "q": 3703371,
+            "residual": "3703371/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 3703371,
+            "bits": "10110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            6
+          ],
+          "rho": 135120323,
+          "minimum": "135120323/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            2,
+            5
+          ],
+          "rho": 137217475,
+          "minimum": "27443495/1015513",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 4,
+            "q": -4625815,
+            "bits": "1111001011001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            3,
+            4
+          ],
+          "rho": 141411779,
+          "minimum": "141411779/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            4,
+            3
+          ],
+          "rho": 149800387,
+          "minimum": "149800387/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "rho": 166577603,
+          "minimum": "166577603/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            1,
+            5
+          ],
+          "rho": 140363203,
+          "minimum": "140363203/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 13,
+            "q": -1328209,
+            "bits": "11111111111110111001000001001001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            2,
+            4
+          ],
+          "rho": 144557507,
+          "minimum": "144557507/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 3945309,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            3,
+            3
+          ],
+          "rho": 152946115,
+          "minimum": "30589223/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            4,
+            4,
+            2
+          ],
+          "rho": 169723331,
+          "minimum": "169723331/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            1,
+            4
+          ],
+          "rho": 150848963,
+          "minimum": "150848963/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "rho": 159237571,
+          "minimum": "159237571/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            5,
+            3,
+            2
+          ],
+          "rho": 176014787,
+          "minimum": "176014787/5077565",
+          "pairs": 157,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            6,
+            1,
+            3
+          ],
+          "rho": 171820483,
+          "minimum": "171820483/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 2,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11001110",
+            "N": 4615244,
+            "c": 2,
+            "q": 1153811,
+            "residual": "1153811/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 1153811,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            6,
+            2,
+            2
+          ],
+          "rho": 188597699,
+          "minimum": "188597699/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 25,
+            "q": 2302333,
+            "bits": "11111111111111000100000100101111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            7
+          ],
+          "rho": 187191151,
+          "minimum": "187191151/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            1,
+            7
+          ],
+          "rho": 133678531,
+          "minimum": "133678531/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 2,
+            "zero": 1
+          },
+          "normalized_count": 5,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111100",
+            "N": 6371238,
+            "c": 1,
+            "q": 3185619,
+            "residual": "3185619/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 3185619,
+            "bits": "10111100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            2,
+            6
+          ],
+          "rho": 134727107,
+          "minimum": "134727107/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            3,
+            5
+          ],
+          "rho": 136824259,
+          "minimum": "136824259/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            4,
+            4
+          ],
+          "rho": 141018563,
+          "minimum": "141018563/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            5,
+            3
+          ],
+          "rho": 149407171,
+          "minimum": "149407171/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 4,
+            "q": 2140877,
+            "bits": "1111000111001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            1,
+            6,
+            2
+          ],
+          "rho": 166184387,
+          "minimum": "166184387/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            1,
+            6
+          ],
+          "rho": 136299971,
+          "minimum": "136299971/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1100111110100110",
+            "N": 6285732,
+            "c": 2,
+            "q": 1571433,
+            "residual": "1571433/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 2,
+            "q": 1571433,
+            "bits": "1100111110100110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            2,
+            5
+          ],
+          "rho": 138397123,
+          "minimum": "138397123/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1011110011010110",
+            "N": -7518574,
+            "c": 1,
+            "q": -3759287,
+            "residual": "-3759287/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 16,
+            "k": 10,
+            "c": 1,
+            "q": -3759287,
+            "bits": "1011110011010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            3,
+            4
+          ],
+          "rho": 142591427,
+          "minimum": "142591427/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11010110",
+            "N": -9777804,
+            "c": 2,
+            "q": -2444451,
+            "residual": "-2444451/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -2444451,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            4,
+            3
+          ],
+          "rho": 150980035,
+          "minimum": "30196007/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 8,
+            "q": 4612675,
+            "bits": "11111111011011011110000000111101010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            5,
+            2
+          ],
+          "rho": 167757251,
+          "minimum": "167757251/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            1,
+            5
+          ],
+          "rho": 141542851,
+          "minimum": "141542851/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            2,
+            4
+          ],
+          "rho": 145737155,
+          "minimum": "29147431/1015513",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": 651270,
+            "c": 1,
+            "q": 325635,
+            "residual": "65127/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": 325635,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            3,
+            3
+          ],
+          "rho": 154125763,
+          "minimum": "154125763/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "rho": 170902979,
+          "minimum": "170902979/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11001110",
+            "N": -7312308,
+            "c": 2,
+            "q": -1828077,
+            "residual": "-1828077/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -1828077,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            1,
+            4
+          ],
+          "rho": 152028611,
+          "minimum": "152028611/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 32,
+            "k": 20,
+            "c": 5,
+            "q": -1014195,
+            "bits": "11111010110011001001111100011110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            2,
+            3
+          ],
+          "rho": 160417219,
+          "minimum": "160417219/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 11,
+            "q": 3061277,
+            "bits": "11111111111010000101011101010001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            4,
+            3,
+            2
+          ],
+          "rho": 177194435,
+          "minimum": "35438887/1015513",
+          "pairs": 157,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 10,
+            "q": 3109365,
+            "bits": "11111111110001110000111100101001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            5,
+            1,
+            3
+          ],
+          "rho": 173000131,
+          "minimum": "173000131/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 4987667,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            5,
+            2,
+            2
+          ],
+          "rho": 189777347,
+          "minimum": "189777347/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            6
+          ],
+          "rho": 188239727,
+          "minimum": "188239727/5077565",
+          "pairs": 156,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            1,
+            6
+          ],
+          "rho": 138659267,
+          "minimum": "138659267/5077565",
+          "pairs": 160,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 7,
+            "q": -2902859,
+            "bits": "11111110100011111101011010001011100"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            2,
+            5
+          ],
+          "rho": 140756419,
+          "minimum": "140756419/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 25,
+            "q": 2562623,
+            "bits": "11111111111111000001101001000110110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            3,
+            4
+          ],
+          "rho": 144950723,
+          "minimum": "144950723/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10111010",
+            "N": -9572346,
+            "c": 1,
+            "q": -4786173,
+            "residual": "-4786173/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -4786173,
+            "bits": "10111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            4,
+            3
+          ],
+          "rho": 153339331,
+          "minimum": "153339331/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            1,
+            5,
+            2
+          ],
+          "rho": 170116547,
+          "minimum": "170116547/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 16,
+            "k": 10,
+            "bits": "1001111101011010",
+            "N": -6859146,
+            "c": 1,
+            "q": -3429573,
+            "residual": "-3429573/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": -4383981,
+            "bits": "11001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            1,
+            5
+          ],
+          "rho": 143902147,
+          "minimum": "143902147/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 3,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "11010110",
+            "N": 7261556,
+            "c": 2,
+            "q": 1815389,
+            "residual": "1815389/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 2,
+            "q": 1815389,
+            "bits": "11010110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            2,
+            4
+          ],
+          "rho": 148096451,
+          "minimum": "148096451/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            3,
+            3
+          ],
+          "rho": 156485059,
+          "minimum": "156485059/5077565",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            2,
+            4,
+            2
+          ],
+          "rho": 173262275,
+          "minimum": "34652455/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1,
+            "strict": 1
+          },
+          "normalized_count": 1,
+          "raw_first": {
+            "n": 35,
+            "k": 22,
+            "bits": "11110111110110100110011001011011010",
+            "N": 7585200,
+            "c": 4,
+            "q": 474075,
+            "residual": "94815/1015513",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 4,
+            "q": 474075,
+            "bits": "11110111110110100110011001011011010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            1,
+            4
+          ],
+          "rho": 154387907,
+          "minimum": "154387907/5077565",
+          "pairs": 159,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 15,
+            "q": 425991,
+            "bits": "11111111111111011000100000011001110"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            2,
+            3
+          ],
+          "rho": 162776515,
+          "minimum": "32555303/1015513",
+          "pairs": 158,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            3,
+            3,
+            2
+          ],
+          "rho": 179553731,
+          "minimum": "179553731/5077565",
+          "pairs": 157,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            4,
+            1,
+            3
+          ],
+          "rho": 175359427,
+          "minimum": "175359427/5077565",
+          "pairs": 157,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 1,
+          "raw_first": null,
+          "normalized_first": {
+            "n": 35,
+            "k": 22,
+            "c": 23,
+            "q": 2611421,
+            "bits": "11111111111111000001000011010111010"
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            4,
+            2,
+            2
+          ],
+          "rho": 192136643,
+          "minimum": "192136643/5077565",
+          "pairs": 141,
+          "raw_counts": {
+            "strict": 1,
+            "zero": 1
+          },
+          "normalized_count": 2,
+          "raw_first": {
+            "n": 8,
+            "k": 5,
+            "bits": "10101110",
+            "N": -5463186,
+            "c": 1,
+            "q": -2731593,
+            "residual": "-2731593/5077565",
+            "category": "strict"
+          },
+          "normalized_first": {
+            "n": 8,
+            "k": 5,
+            "c": 1,
+            "q": -2731593,
+            "bits": "10101110"
+          }
+        },
+        {
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "rho": 190336879,
+          "minimum": "190336879/5077565",
+          "pairs": 145,
+          "raw_counts": {
+            "zero": 1
+          },
+          "normalized_count": 0,
+          "raw_first": null,
+          "normalized_first": null
+        }
+      ]
+    }
+  ],
+  "moduli": [
+    {
+      "K": 5,
+      "A": 8,
+      "D": 13,
+      "p": 13,
+      "total": 35,
+      "zeros": 0,
+      "primitive_zero": 0,
+      "residues": {
+        "1": 2,
+        "2": 3,
+        "3": 6,
+        "4": 3,
+        "5": 2,
+        "6": 3,
+        "7": 3,
+        "8": 2,
+        "9": 4,
+        "10": 3,
+        "11": 2,
+        "12": 2
+      },
+      "zero_examples": []
+    },
+    {
+      "K": 8,
+      "A": 13,
+      "D": 1631,
+      "p": 7,
+      "total": 792,
+      "zeros": 120,
+      "primitive_zero": 120,
+      "residues": {
+        "0": 120,
+        "1": 112,
+        "2": 112,
+        "3": 112,
+        "4": 112,
+        "5": 112,
+        "6": 112
+      },
+      "zero_examples": [
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          6433,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2
+          ],
+          8225,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          6881,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            1
+          ],
+          6433,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            3
+          ],
+          7777,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            2,
+            2
+          ],
+          9569,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            2,
+            1
+          ],
+          8225,
+          1631
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            4
+          ],
+          7553,
+          1631
+        ]
+      ]
+    },
+    {
+      "K": 12,
+      "A": 20,
+      "D": 517135,
+      "p": 5,
+      "total": 75582,
+      "zeros": 16020,
+      "primitive_zero": 15984,
+      "residues": {
+        "0": 16020,
+        "1": 15099,
+        "2": 14265,
+        "3": 15099,
+        "4": 15099
+      },
+      "zero_examples": [
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9
+          ],
+          527345,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            5,
+            5
+          ],
+          558065,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            9,
+            1
+          ],
+          527345,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            8
+          ],
+          532465,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            5,
+            4
+          ],
+          593905,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            7
+          ],
+          542705,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            5,
+            3
+          ],
+          665585,
+          517135
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            4,
+            1,
+            6
+          ],
+          563185,
+          517135
+        ]
+      ]
+    }
+  ]
+}

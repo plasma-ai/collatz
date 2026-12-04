@@ -5,7 +5,7 @@ desc: "The integer interface, exact finite counterexamples, primitive anchor gau
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T00:00:00Z
+updated: 2026-12-04T03:37:29Z
 ---
 
 # All-anchor spacing: definitions, counterwords and gauge identity
@@ -188,6 +188,14 @@ does not reproduce the primitive normalized transform. Scalar cases
 with jh congruent to zero also require merging the two coefficients
 before a matrix-entry normalization. No such extension is needed for
 the refutation.
+
+The powers j>=K are therefore a further family, and no test of it is
+held. By M^K=2^(-g), the power K+j has the coefficients of
+1-2^(-g)M^j, which are not those of 1-M^j. The first test of that
+family is the powers K+1 through 2K-1 on the (65,41) word. If the
+word fails one of them, neither witness refutes the supplier that
+allows every positive power. This test was recorded when the route
+was planned. It is not derived or carried out here.
 
 ## Primitive anchor gauges
 

@@ -4,7 +4,7 @@ desc: "Exact finite evidence and analytic-bridge inputs for the source-price and
 tags: []
 sources: []
 created: 2026-10-28T06:20:00Z
-updated: 2026-10-28T06:52:04Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/spine_potential/fixed_source_phase_discrepancy/six_weight/source_payment/evidence
@@ -63,3 +63,5 @@ All failure guards remain active under `python -O`.
 Disposable detailed results go only to ignored `output/`.
 Passing checks confer no independent tier and do not prove S6 beyond
 the claimed sector or settle L529.
+
+`util/README.md` describes the files in `util/`.

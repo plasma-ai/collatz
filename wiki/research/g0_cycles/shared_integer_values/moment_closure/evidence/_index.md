@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T22:12:40Z
+updated: 2026-12-04T04:00:12Z
 ---
 
 # research/g0_cycles/shared_integer_values/moment_closure/evidence
@@ -64,3 +64,6 @@ finite seed statement, with no uniform cutoff on a candidate cycle.
 reduces coverage. The default `all` also checks the small cells. Failures
 give nonzero exit, including under optimization. There is no independent
 verification record or tier promotion attached to these author checks.
+
+`assets/README.md` and `util/README.md` describe the files in those
+folders.
