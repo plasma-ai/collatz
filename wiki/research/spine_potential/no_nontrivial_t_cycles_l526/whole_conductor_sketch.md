@@ -15,7 +15,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T11:37:31Z
-updated: 2026-11-25T14:15:46Z
+updated: 2026-12-05T09:35:23Z
 ---
 
 # The unrestricted whole-conductor gap
@@ -652,6 +652,20 @@ parameters and any primitivity requirement are specified separately.
     hypothesis; actual endpoint gaps can be smaller still. This is an
     additional consumer inside the same repeated-factor class, not a
     uniform supply of useful repeats or a new excluded class.
+    For one family the count of factors is explicit: the words of 1s
+    and 2s of length 120 whose windows all have excess
+    \(c-\ell\log_23\) at most \(21/20\) in absolute value number
+    \(F(120)=5280\), and with qualified L328 this gives, for a
+    primitive word whose windows of every length below \(K\) have
+    excess at most \(21/20\) in absolute value, that the word is not
+    integral once \(K\ge2\cdot5280^{14}\), by the condition
+    \(S<2\,3^n(K/F-1)\) with \(F\ge p\), whose cutoff is at most the
+    one above;
+    [[theory/g0_cycles/L2170_narrow_integer_cycle_bound/_index|L2170 (tier 0) bounds the length of an integral word of that strip below 2^36]],
+    so this adds no exclusion; a second reader confirmed the count
+    and the threshold on 2026-12-05, in
+    [[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/evidence/verify/focused_report/_index|a report kept with L13570]],
+    and the argument is not filed.
     For the actual gap \((s,c)\) from \(i\) to \(j\), put
     \(F=2^c-3^s\). If \(t=v_p(T)<v_p(\Delta)\), then
     \(v_p(\rho)=t-v_p(F)\); the omitted original power is

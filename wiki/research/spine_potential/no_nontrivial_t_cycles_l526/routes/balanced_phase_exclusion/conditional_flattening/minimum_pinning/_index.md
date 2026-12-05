@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T05:27:47Z
-updated: 2026-10-21T06:49:36Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/conditional_flattening/minimum_pinning
@@ -95,6 +95,10 @@ every rational cycle minimum satisfies `x<=R`, and an integer
 minimum satisfies `m<=M`. The unrounded inequality uses no
 integrality. Rounding is legitimate for an integer candidate; it
 does not turn (4) into a proof that a rational minimum is integral.
+[[theory/g0_cycles/L13573_closing_count_pinning_law/_index|L13573 (tier 0) has the bound for an integer minimum on cells of both signs, and what it gives for the number of closing words of a cell]]:
+with `D=abs(2^A-3^K)`, `M=floor(1/abs(2^(A/K)-3))` and `H` that
+number, `H<=A*M`, `3*D*M<=K*max(2^A,3^K)`, and `H<=2*A*K/3` on every
+cell with `D>=2^(A-1)` other than `(1,1)`.
 
 ## Exact survivors of separation and the floor bound
 

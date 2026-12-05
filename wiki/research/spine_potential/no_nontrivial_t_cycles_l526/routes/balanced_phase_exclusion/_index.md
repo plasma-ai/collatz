@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:53:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion
@@ -570,6 +570,12 @@ with an explicit polynomial `P`, or a bound `2^(eta*A)P` with
 that (PH) asks for. A useful contribution must derive an estimate or
 recurrence for (3); merely re-expressing the zero-residue count is not
 progress on (PH).
+
+(PH) is equivalent to its target, and not only sufficient for it.
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) proves that each form of (PH) on the strip cells from some length on is equivalent to L526]]:
+the bound by a polynomial that is nonnegative there, and the bound
+`C(A+K)^d 2^(eta*A)` for every `C>=0` and `0<=eta<=1-h_2(4/7)`. So
+no form of (PH) in that range is a weaker statement than L526.
 
 Translation-uniform control cannot substitute for this estimate. If
 `NP<Delta`, an occupied residue has probability at least `1/N>P/Delta`.

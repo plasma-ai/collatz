@@ -1,0 +1,742 @@
+VERDICT: REPAIRED STANDS REPAIRED BROKEN STANDS REPAIRED
+
+Independent referee, GPT-6. Focused review, 2026-12-05 UTC. No tier. Line numbers refer to `inputs/sources/phase_bound/judge_proofs.txt`, and S numbers to `statement.txt` in the same folder. The fourth verdict concerns the universal six-clause J8. Its counterexample and its replacement are in finding 4.
+
+**Conventions (13–16, 37–38, 62–68, S69–73).** \(A\ge1\) and \(0\le K\le A\) are integers. \(W(A,K)\) contains all binary words of length \(A\) and weight \(K\), including repetitions, with \(b_0\) applied first. Put
+\[
+ S(w)=\sum_{i:b_i=1}2^i3^{\sum_{j>i}b_j},\quad
+ \Delta(w)=2^A-3^K,\quad D=|\Delta|,\quad N=\binom AK,\quad
+ c(M)=\#\{w\in W(A,K):M\mid S(w)\},\quad H=c(D).
+\]
+The source also writes \(D(w)\) for the **signed** \(\Delta(w)\). All divisors used as moduli are positive integers. With \(e(t)=\exp(2\pi i t)\), put \(\widehat\mu(h/D)=N^{-1}\sum_w e(hS(w)/D)\), \(R=\sum_{h=1}^{D-1}\widehat\mu(h/D)\). Write \(\kappa=\log_3 2\) and \(h(p)=-p\log_2 p-(1-p)\log_2(1-p)\), with endpoint values zero. The strip is \(4/7<K/A<\kappa\). Positive depth means \(\Delta\ge2^{A-1}\). J8(f) uses \(D\ge2^{A-1}\), whereas J22 uses \(3^K\ge2^{A+1}\). For odd \(c\), \(T_c(x)=x/2\) on even integers and \((3x+c)/2\) on odd integers. \(T=T_1,\ T'=T_{-1}\).
+
+### 1. J3 — the phase and consumer equivalences (73–105)
+
+**Statement for filing.** Fix real \(C\ge0,\ d\ge0\), an integer \(A_s\ge1\), and \(0\le\eta\le\gamma=1-h(4/7)\). The following assertions are equivalent.
+
+* For every integer \(x\ge1\), if \(T^p(x)=x\) for some integer \(p\ge1\), then \(x\in\{1,2\}\) (L526).
+* \(H(A,K)=0\) for every strip cell.
+* \(1+R\le C(A+K)^d2^{\eta A}\) for every strip cell with \(A\ge A_s\).
+* The same inequality holds for every **even**, positive-deep strip cell with \(A\ge A_s\).
+* There exist an integer \(A_1\ge1\) and a fixed polynomial \(P(A,K)\), nonnegative on the indicated tail, such that \(1+R\le P(A,K)\) at every strip cell with \(A\ge A_1\).
+
+More precisely, for **each fixed** \(A_1\) and function \(P\) nonnegative on that tail, the last bound is equivalent to L526 if, for every integer strip base \((a,k)\),
+\[
+ \lim_{r\to\infty}\frac{\log_2\max(1,P(ra,rk))}{ra}=0 .
+\]
+Only the eventual values on each fixed repetition ray enter this condition. The maximum permits zeros. Existence of one such majorant is also equivalent, since \(P=1\) suffices under L526. One cutoff governs the asserted inequality over the strip.
+
+**Common foundations (18–68).** Lines 18–25 give \(F_w(x)=(3^Kx+S(w))/2^A\) by appending a bit, which leaves \(S\) fixed or sends it to \(3S+2^A\). Splitting at \(u|v\) gives \(S(uv)=3^{|v|_1}S(u)+2^{|u|}S(v)\) and the identical linear rule for \(\Delta\). Lines 27–32 are correct. Moving the first bit to the end gives \(2S(\operatorname{rot}w)=3^{b_0}S(w)+b_0\Delta\). Iteration through a prefix \(u\) of length \(i\) gives \(2^iS(\operatorname{rot}^i w)=3^{|u|_1}S(w)+S(u)\Delta\). For \(K\ge1\), \(D\) is prime to 6, so the gcd is rotation invariant.
+
+Lines 34–46 are correct. For a closing word the integers \(x_t=S(\operatorname{rot}^t w)/\Delta,\ 0\le t<A\), obey the prescribed branches, and integrality at \(t+1\) forces \(x_t\bmod2=b_t\). They are positive for \(\Delta>0\). For \(\Delta<0\), \(-x_t\) follows \(T'\). Conversely the fixed-point equation of the composed map gives \(S=\Delta x\) or \(S=-\Delta y\), respectively. Lines 47–49 give the right bijection. Line 47 labels injectivity as a program fact, but line 23 proves it by recursion. Recover \(b=S\bmod2\), then replace \((A,K,S)\) by \((A-1,K-b,(S-b3^{K-b})/2)\). At closure, determinism of the parity itinerary alone also proves uniqueness. Each cycle met contributes its least period \(p\mid A\), including for nonprimitive words. Of the six results only J8(b), at 188, explicitly invokes injectivity.
+
+Lines 51–56 are correct with \(r\ge1\) integral. For \(Q=2^a,B=3^k\), the repetition multiplier is \(\Phi_r=\sum_{i=0}^{r-1}Q^iB^{r-1-i}=(Q^r-B^r)/(Q-B)>0\) for both signs. It multiplies both \(S\) and \(\Delta\). The prime-to-3 assertion at 52 needs \(k\ge1\) in its general formulation, e.g. \(w=0,r=2\) gives \(\Phi_2=3\). No use on a zero prototype needs that assertion. For \(t=\Delta_0/2^{A_0}\in(0,1)\), \((1-t)^{-r}\ge1+rt\), so \(r\ge1/t\) suffices for positive depth. In lines 58–60 the ratios of successive binomial masses at parameter \(p=K/A\) cross 1 at the mode \(K\). Thus \(2^{Ah(p)}/(A+1)\le N\le2^{Ah(p)}\). Also \(h'(p)=\log_2((1-p)/p)<0\) for \(p>1/2\). Lines 62–68 are correct by summing a finite geometric series. In particular \(1+R=DH/N\), the subgroup \(h=jD/q,\ 0\le j<q\), gives \(qc(q)/N\), and applying orthogonality to differences gives \(\sum_h|\widehat\mu(h/D)|^2=(D/N^2)\sum_{t\bmod D}\#\{w:S(w)\equiv t\bmod D\}^2\). These identities include \(D=1\).
+
+**J1, J2 and the implications.** Lines 73–79 are correct. Multiplication around a positive cycle gives \(2^{A_0}/3^{K_0}=\prod_{\rm odd}(1+1/(3x))\). There is at least one odd point. On a nontrivial cycle each is at least 3, so the product is in \((1,(10/9)^{K_0}]\). Since \(10000<128\cdot81\), this gives the strict strip. An even positive minimum would halve. The certificates at 81–85 are correct. In fact \(7^{700}<2^{1493}3^{300}\) and \(7^{476}<2^{1013}3^{204}\) give \(h(4/7)<693/700\) and \(h(4/7)<469/476=67/68\), respectively. Both comparisons were made as integers. Thus \(\gamma>1/68>1/100\), and on a positive-deep strip cell \(D/N>2^{\gamma A-1}\).
+
+Lines 96–99 are correct. Closure gives a positive cycle, and the trivial cycle has density \(1/2\) at every traversal. Vanishing therefore gives all the proposed bounds. Lines 99–103 are correct. A putative nontrivial cycle of density \(\rho\) gives \(H\ge1\) on **every** repetition. Use arbitrarily large even \(r\ge2^{A_0}/\Delta_0\) with \(rA_0\) past the relevant cutoff. Since \(A+K\le2A\), the polynomial factor is at most \(C2^dA^d\). The repeated cell gives \(1+R\ge2^{(1-h(\rho))rA_0-1}\). Since \(1-h(\rho)>\gamma\), this beats the fixed majorant, including at \(\eta=\gamma\). Line 88 prescribes a positive \(C\) and the strict upper endpoint. Its range is sufficient and has no demonstrated optimality. Indeed J1 gives \(\rho\ge1/\log_2(10/3)>4/7\). Negative \(\eta\) also work by the same argument.
+
+**Lines 104–105 are wrong about zero.** With \(C=0\) the bound says exactly that the tested counts vanish and the repetition contradiction still applies. With \(C<0\) the inequality fails on the nonempty tail, and a negative value of a prescribed \(P\) anywhere on its required domain also makes the inequality fail there. For an eventual bound finite initial exceptions are harmless. S81 requests an explicit eventual supplier, and S86 specifies (8) with \(\eta<1/100\). J3 proves equivalence for each prescribed choice, including a larger range of exponents. Taking existence gives the corresponding existence versions of (PH) and (8). No supplier or positive-cycle exclusion has been proved.
+
+**Corpus comparison.** Under `wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/` (called the routes directory below), `balanced_phase_exclusion/repetition_consumer.md` (7)–(11) and `argument_map.md` in the same folder agree for (8). Their explicit threshold uses \(\epsilon=1/100-\eta>0\) and handles every starting length by an even repetition. The balanced route index calls (PH) a retained sufficient estimate. J3 extends the equivalence to the whole strip, the ray condition, and the wider exponent range. L526's statement field is the first assertion above and remains open. Neither a width estimate nor a convergence computation enters J3.
+
+### 2. J4 — the crossing slice (107–119, S62–67, S91)
+
+**Statement for filing.** At every even strip cell \(A=2m\), set \(a=m-1,\ j=\lfloor K/2\rfloor-1\). The slice consists of \(0u1v\) with \((|u|,|u|_1)=(m-2,j)\) and \((|v|,|v|_1)=(m,\lceil K/2\rceil)\). Its size is \(N_a=\binom{m-2}j\binom m{\lceil K/2\rceil}>0\). If \(J\) counts its closing words and \(Q=DJ/N_a\), then \(J\le H\le AJ\), and \(H>0\) implies \(Q\ge D/N\). For each fixed \(C,d,A_s,\eta\) as in finding 1, L526 is equivalent to
+\[
+ \forall (A,K)\text{ in the strip with }A\text{ even},\ A\ge A_s,\ \Delta\ge2^{A-1}:
+ \qquad Q\le C(A+K)^d2^{\eta A}.
+\]
+Equation (33) uses \(C>0,\ 0\le\eta<1/100\). Its eventual existence version follows as well.
+
+**Lines 111–119 are correct.** The cyclic window contains offsets \(0,\ldots,a-1\). Its increment is \(b_{i+a}-b_i\) and its mean is \(K/2-K/A\). For \(K=2b\) the mean is in \((b-1,b-1/2)\), and for \(K=2b+1\) it is in \((b-1/2,b)\). Both floors are \(b-1\). An integer walk with this noninteger mean and jumps of size at most one must cross from \(j\) to \(j+1\). At that step the departing bit is 0 and the entering bit is 1. The intervening \(a-1\) letters have weight \(j\). After the 1 there are \(A-a-1=m\) letters of weight \(K-j-1=\lceil K/2\rceil\). The first possible even strip length is 8. Every rotation orbit meets the slice, even when its size is a proper divisor of \(A\). This proves the counting inequality. If \(H>0\), the integer \(J\ge1\) and \(N_a\le N\). In the forward direction use \(DH/N\le A(N_a/N)Q\), giving (8) with exponent \(d+1\). In the converse direction L526 gives \(J=0\).
+
+**Checks and corpus comparison.** I tested the rotation on every one of 166,860 words of even strip length through 20. An independent two-half residue count gives \(H=J=0\) on all 24 even strip cells through 40. Exhausting possible cycle minima gives the exact same two counts on all 13,387,581 even strip cells through 30,000. The largest \(K/A\) there is \(18567/29428\). At \(B=10000001\), \((3B+1)^{18567}<2^{29428}B^{18567}\) excludes minima \(\ge B\) throughout this grid, and direct descent covers every smaller start. As a nonzero control, at \((60,36)\) the modulus \(\Delta/5\) gives \(H_{\Delta/5}=10,\ J_{\Delta/5}=3\). The signed slice functional in `balanced_phase_exclusion/crossing_slice.md` (28)–(33) uses \(S(0u1v)/2=3^{K-j}S(u)+2^{m-1}S(v)+2^{m-2}3^{K-j-1}\). Its offset, normalization, and \(d+1\) agree. That page proves the sufficient direction and leaves (33) open. The converse in J4 requires no convergence run.
+
+### 3. J13 — the cofactor fence (266–286, 293–310, 317–318)
+
+**Statement for filing.** For integers \(a\ge1,\ 0\le k\le a,\ \Delta_0=2^a-3^k>0,\ r\ge1\), put \(A=ra,\ K=rk,\ \Delta_r=2^A-3^K,\ q_r=\Delta_r/\Delta_0\). Every \(v\in W(a,k)\) satisfies \(q_r\mid S(v^r)\). Thus \(c(q_r)\ge\binom ak\) and
+\[
+ q_rc(q_r)/N=\sum_{j=0}^{q_r-1}\widehat\mu(j\Delta_0/\Delta_r).
+\]
+Let \(e\ge1\) be odd, \(3\nmid e,\ e\mid\Delta_0\). If \(H_0\) distinct base words come from positive \(T_e\)-cycles through points coprime to \(e\), then \(M_r=\Delta_r/e\) satisfies \(c(M_r)\ge H_0\). Whenever \(\Delta_r\ge2^{A-1}\),
+\[
+ M_rc(M_r)/N\ \ge\ (H_0/(2e))\,2^{(1-h(k/a))A}.
+\]
+For a nonempty set of base words \(e\mid\Delta_0\) follows. If the set can be empty, line 297 needs the divisor hypothesis. At \((5,3),e=7,r=1\), the empty set otherwise gives the undefined count \(c(5/7)\).
+
+**Fence.** For every real \(C>0,d\ge0,\eta<1-h(3/5)\) and every starting length, at **all sufficiently large even \(r\)** the even deep strip cell \((5r,3r)\), with the particular divisor \(M=(2^{5r}-3^{3r})/5\), satisfies \(Mc(M)/N>C(8r)^d2^{5r\eta}\). Thus an estimate required simultaneously for every divisor \(M\ge\Delta/5\) fails. On this ray the only candidate cofactors \(\Delta/M\le5\) are 1 and 5, and \(c(\Delta)=0\) throughout. The witness singles out cofactor 5. The exponent \(1/100\) in 308 is sufficient for the contradiction. The strict range above follows from 298, and the same ray allows a polynomial prefactor at equality by the lower binomial bound and the exact count below.
+
+**Line checks.** At 266–272 and 279–284 the composition has constant \(eS\). With \(g=\gcd(S,\Delta)\), the point \(y=S/g\) is fixed for \(e=\Delta/g\). After the first bit \(b\), its value belongs both to \(\mathbb Z[1/2]\) and, by solving the remaining word \(v\) backwards, to \(\mathbb Z[1/3]\), where its expression is \((2^{A-1}y-eS(v))/3^{|v|_1}\). It is integral, and odd \(e\) forces \(y\bmod2=b\). The rotated composition fixes the next point. Positivity here uses \(K\ge1\). Conversely \(\Delta y=eS\) and \(\gcd(y,e)=1\) give the asserted divisibility and gcd. For any \(M\mid\Delta\), the same branch argument with \(y=S/M,\ e=\Delta/M\) counts all such cycles, including points sharing a factor with the cofactor. The verification of 299–300 uses three facts. The first \(a\) letters distinguish the repeated words, \(S(w^r)=q_rS(w)=M_ry\) for the second assertion, and depth and the entropy upper bound give exactly \(H_0/(2e)\).
+
+**The ten words by hand.** At the base \(\Delta_0=32-27=5\). The two \(T_5\) circuits, in forward order, are
+\[
+ 19,31,49,76,38,19\qquad\text{and}\qquad23,37,58,29,46,23 .
+\]
+Each even arrow halves and each odd arrow is \((3y+5)/2\). The words starting at the five successive points are respectively `11100,11001,10011,00111,01110` and `11010,10101,01011,10110,01101`. These are all ten choices. Their carries are the displayed starting values by \(5y=5S\), and all are prime to 5. Depth starts at \(r=5\) since \(2\cdot27^4>32^4,\ 2\cdot27^5<32^5\). Even depths start at \(r=6\).
+
+**Independent exact counts (301–307).** In fact \(c(\Delta_r/5)=10\) for **every** \(r\ge1\). The product bound \(2^{5/3}m\le3m+5\) puts every possible cycle minimum at most 28, by cubing at 28 and 29. Starting at each odd candidate and stopping at the first smaller or repeated point gives exactly the triples (minimum, period, odd steps) \((1,3,1),(5,2,1),(19,5,3),(23,5,3)\). Only the last two fit the density. For \(T_1\) the cap is 5, and only \((1,2,1)\) occurs. This counts, in particular, \(r=11,12,101,1001\) without extrapolating the ten reported cells. I reproduced the five other counts \(54,80,31,38,43\) in line order, and the normalized values at \(r=6,8,10\) round as printed. The two repetition lower bounds are \(54(2^{486}-3^{306})/(5\binom{486}{306})\in(2160276514,2160276515)\) and \(31(2^{62}-3^{36})/(17\binom{62}{36})\in(38.78469,38.78470)\). Both warning comparisons at 306 are correct. The comparisons \(1-h(3/5)>1/35\) and \(1-h(5/8)>1/22\) hold by integer powers.
+
+For \(\Delta_0<0\) the geometric quotient stays positive. Replace the two conductors in the moduli by their absolute values, use positive \(T_{-e}\)-cycles and \(D_r\ge2^{A-1}\) for the same lower bound. At \((3r,2r)\) and \((11r,7r)\) the possible \(T'\)-minima are bounded by 5 and 35 respectively. Their full counts are 3 and 11 for every \(r\). On the latter ray the repetition divisor \(D_r/139\) has counts 330, 330, 418 at \(r=1,11,40\), illustrating that part (i) gives a lower bound. Already \(M=D_r\) on the two twin rays retains actual closing words. In `balanced_phase_exclusion/conditional_flattening/minimum_pinning/_index.md`, “Reduced-denominator attempt” gives the compatible primitive \(T_e\) recurrence (12) and a minimum question. It gives no phase estimate or contradiction to this fence.
+
+### 4. J8 — one false clause in the pinning law (174–200)
+
+**Counterexample.** At \((A,K)=(1,1)\), \(w=1,\ \Delta=-1,\ D=N=H=M=1\). Its positive \(T'\)-orbit is the fixed point 1. Line 182 requires \(1\le2/3\). The file even identifies this cell at 197–198. Line 196 uses \(2^A\le2D\), but (d) involves \(\max(2^A,3^K)\). At \((12,8)\), for example, \(2D=4930<6561=3^K\) despite the required depth.
+
+**Statement for filing.** For all integers \(1\le K\le A\), define \(M=\lfloor1/|2^{A/K}-3|\rfloor\). This is the maximum in 174–176 with the empty-set value zero. The following hold.
+
+* (a) Each closing word is a traversal of a positive integer cycle of \(T\) for \(\Delta>0\), of \(T'\) for \(\Delta<0\), with odd minimum \(m\le M\).
+* (b) \(H\le AM\). For \(\Delta>0,\ A\ne2K\), if every positive integer through the integer cutoff \(X_0\ge0\) reaches 1 under \(T\), then \(H\le A\max(0,M-X_0)\). Use \(\lfloor X_0\rfloor\) for a real cutoff.
+* (c) \(3DM\le K\max(2^A,3^K)\).
+* (d) \(1+R=DH/N\le AK\max(2^A,3^K)/(3N)\), and \(H\ge1\) implies \(1+R\ge D/N\).
+* (e) If \(\Delta>0,\ 2K\ge A\), then \(1+R\le (A+1)AK\,2^{(1-h(K/A))A}/3 < (A+K)^3 2^{0.0501 A}/3\).
+* (f), corrected. If \(D\ge2^{A-1}\) and \((A,K)\ne(1,1)\), then \(1+R\in\{0\}\cup[D/N,(2/3)AKD/N]\). The exceptional value is \(1+R=1\).
+
+**Proof audit.** Lines 174–176 are correct. The two inequalities defining \(M\) reduce to \(m|2^{A/K}-3|\le1\), whose coefficient is positive by prime factorization. The set is empty exactly for \(A>2K\). Lines 183–187 are correct. The positive product is at most \((1+1/(3m))^K\). For \(T'\) it is \(\prod_{\rm odd}(1-1/(3y_t))=2^A/3^K\), at least \((1-1/(3m))^K\). Each factor is positive. Lines 188–190 count at most \(A\) points per minimum. Under \(H(X_0)\) a cycle meeting the cutoff is trivial and has density \(1/2\). This proves only the conditional refinement with that hypothesis.
+
+Lines 191–193 are correct, taking \(m=M\) when \(M>0\). For \(z=2^{A/K}/3>1\), \(\Delta/2^A=1-z^{-K}\le K(1-1/z)\le K(z-1)\). For \(z<1\), \(D/3^K=1-z^K\le K(1-z)\). In either case \(3M|z-1|\le1\). Equality in (c) is possible only at \((1,1)\) because the positive-sign comparison is strict for \(M>0\), and \(1-z^K<K(1-z)\) for \(0<z<1,\ K>1\). Line 194 follows. For 194–195, \(1/2\le K/A<\kappa<63093/100000\) and \(h(63093/100000)>9499/10000\). Exact certificates are \(2^{100000}<3^{63093}\) and \(100000^{100000}>2^{94990}63093^{63093}36907^{36907}\). Apply the lower bound on \(N\) and \((A+1)AK\le(A+K)^3\) with the strict entropy comparison.
+
+**Replacement for 196.** For \(\Delta>0\), (c) gives \(3M\le2K\) at the specified depth. For \(\Delta<0\), \(3^K=2^A+D\le3D\) gives \(M\le K\). There are at most \(\lceil M/2\rceil\) odd minima. For \(K\ge2\), this gives \(H\le A\lceil K/2\rceil\le2AK/3\). For negative sign and \(K=1\) the sole cell is the counterexample. When \(K=A\), \(M=1,H=1\), whereas \(A=2K\) gives \(M=1,H=2\). These families explain why the trivial orbit qualifications matter.
+
+**Checks and corpus comparison.** The program tested all clauses against a census of possible minima for all \(1\le K\le A\le512\) and the additional cells printed or specified in the code, including both twin rays at \(r=513,1001\). Within this set the two sign-specific maximum search bounds were 330749 and 5077796. The sole failure of the printed inequalities was (f) at \((1,1)\). Through 300 the maximizers in 197–200 are correct, including \(M(84,53)=8460\) and \(M(233,147)=6724\). Beyond that grid \(M(1054,665)=5077796\). At the closer approximants \((24727,15601)\) and \((50508,31867)\) I tested the defining cut and (c) exactly, obtaining \(285817586\) and \(1462137654\). The ratios at the two interior maximizers are \(3(3^{53}-2^{84})8460/(53\,3^{53})\) and \(3(2^{233}-3^{147})6724/(147\,2^{233})\), respectively. The corpus L3(ii) and L6(v) give the positive product bound. L6(vi) gives its verification-floor consequence, and L3(i),(v) give the signed product and sign. L2 gives the necessary cycle equation. L6(iii)–(iv) also give realizability and the integrality criterion. L3 and L6 are recorded at tier 0, and L2 at tier 1. These statements agree. The negative minimum bound and the counting clauses are additional to those card statements.
+
+### 5. J31 — Christoffel exclusion without the size clause (498–500, 574–627)
+
+**Statement for filing.** Let \(u,v\) be the lower words of primitive integer vectors \((a,k),(b,l)\), with lengths \(a,b\ge1,\ 0\le k\le a,\ 0\le l\le b\). The bit at offset \(i\) of \(u\) is \(\lfloor(i+1)k/a\rfloor-\lfloor ik/a\rfloor\), \(0\le i<a\), and likewise for \(v\). Assume \(|al-bk|=1\) and \(\Delta(u)\Delta(v)>0\). For **all** integers \(m,n\ge1\), put \(w=u^mv^n\) and \(G=\gcd(S(w),|\Delta(w)|)\). Then
+\[
+ G\mid\gcd\left(\frac{\Delta(u^m)}{\Delta(u)},\frac{\Delta(v^n)}{\Delta(v)}\right),
+ \qquad 3G\le|\Delta(w)|.
+\]
+For \(c=\pm1\), \(\rho_c=cS\) gives the same gcd, hence L411's half-conductor inequality. More generally, for any finite concatenation over these prototypes using both, \(2G\le|\Delta(w)|\) with \(G\) defined for that concatenation. No rotation closes for either sign. Both endpoint prototypes 0 and 1 are allowed. In L411's slope notation \(p=k,\ q=a-k\) for the first word, giving the same absolute determinant.
+
+**J29, lines 574–594, correct.** Orient the pair by \(al-bk=1\), so \(l\ge1\), and write \(N'=a+b\). The mediant vector is primitive since a common divisor divides the determinant. For \(uv\), the mediant prefix count before flooring differs from the corresponding linear piece by \(t/(N'a)\) for \(0\le t\le a\), and by \((b-s)/(N'b)\) for \(t=a+s,\ 0\le s\le b\). These are at most \(1/N'\), below the respective grid spacings. For \(vu\) the differences are \(-t/(N'b)\) for \(0\le t\le b\), and \((s-a)/(N'a)\) for \(t=b+s,\ 0\le s\le a\). Coprimality keeps the interior floors fixed. The counts agree at \(t=0,N'\). Only at \(t=b\) does \(vu\) have one extra 1. Thus \(uv\) is the lower mediant and \(01\) at offsets \(b-1,b\) changes to \(10\). The moved 1 has exactly \(k\) later ones. The carry difference
+\[
+ X=\Delta(u)S(v)-S(u)\Delta(v)=S(uv)-S(vu)=3^k2^{b-1}
+\]
+follows from concatenation. With determinant \(-1\) it is \(-3^l2^{a-1}\). The arguments include \(a=1\) or \(b=1\).
+
+**E0, J30 and J31, lines 498–500, 596–606, 616–620, correct.** Each block weight is \(2^{\text{length before}}3^{\text{ones after}}\). Their sums \(C_u,C_v\) over the two types are positive. They give \(S=C_uS_u+C_vS_v,\ \Delta=C_u\Delta_u+C_v\Delta_v\), and division by \(\Delta\) gives the claimed convex combination for same signs. Elimination gives \(\Delta_u S-S_u\Delta=XC_v,\ \Delta_v S-S_v\Delta=-XC_u\). For arbitrary two blocks with \(X\ne0\) the full word has a 1, so \(G\) is prime to 6. Removing powers of 2 and 3 from \(|X|\) leaves \(X'\), and \(G\mid X'\gcd(C_u,C_v)\). Same sign gives \(|\Delta|=|\Delta_u|C_u+|\Delta_v|C_v\), strictly exceeding \(G\) if \(X'\le\max(|\Delta_u|,|\Delta_v|)\). For this Farey pair \(X'=1\), giving \(2G\le|\Delta|\). For two runs the weights are \(3^{nl}\Phi_m(u)\) and \(2^{ma}\Phi_n(v)\). Cancelling their smooth factors gives the displayed divisibility. Each \(|\Delta(\text{powered block})|\ge G\), so \(|\Delta(w)|=3^{nl}|\Delta(u^m)|+2^{ma}|\Delta(v^n)|\ge(1+2)G\). Rotation preserves \(G\). The card's split form has the opposite sign for \(c=+1\). Divisibility is identical since \(G\) divides both rotation carries and hence their difference.
+
+**Exactly which pairs were missing.** Product size 1 and same sign require two \(+1\) or two \(-1\) conductors. \(2^a=3^k+1\) gives only \((1,0),(2,1)\), by reducing modulo 8. For \(3^k=2^a+1\), \(a=1\) gives \(k=1\). For \(a\ge2\), \(k=2j\) by reduction modulo 4. The powers of two \(3^j-1,3^j+1\) differ by two and must be 2 and 4. This gives \((3,2)\). Thus the unordered pairs are exactly \(\{0,01\}\) and \(\{011,1\}\). Their positive-orientation \(X\)'s are 2 and 9 respectively. Every step above applies to them. I checked both orders on these pairs for every \(1\le m,n\le64\). The larger test used 3,175 oriented adjacent pairs through length 72, 3,165 same-sign pairs, and 648,984 two-run words counted with their test parameters.
+
+**Lines 623–627 and the corpus.** The primitive word at 17 is `11110111000`. Under an arbitrary monoid parse it certainly parses over \(\{0,1\}\), a Farey pair. Under a **two-run** parse no rotation fits, including any repetition of this cycle. Indeed, adjacent densities strictly straddling \(1/2\) satisfy \(b(a-2k)+a(2l-b)=2\) and hence \(a=b=1\). On the low side lower blocks cannot produce 11, on the high side they cannot produce 00, including at joins. Over \(\{0,1\}\) two runs have only one cyclic run of ones. The word at 17 has both double bits and two runs of ones per period. The primitive two-run parses of `10` and `110` use only opposite-sign pairs, as the independent enumeration confirms. `f_coverage.py sound` tests single-split exclusion criteria. It does not enumerate Farey parses. No theorem rests on that run or the missing `twin_fence_F.py`. The “open” status at 626 is stale. The current L411 statement retains the size clause and is recorded at tier 1. In the routes directory, `positive_block_cones/_index.md` (3)–(5), (9), (10) gives the same elimination, signed commutator and constants 2 and 3. Its general (5) even gives \(G/|\Delta|\le X'/(|\Delta_u|+|\Delta_v|)\). Its two-run proof already omits the size clause at author standing.
+
+**Literature comparison, answer no for each of J29, J30, J31 for each source.** I read **transcriptions**; no file of Halbeisen–Hungerbühler (1997) is held. Halbeisen–Hungerbühler (1997), section 5, Lemma 9 states “Let \(s\in S_l,\ s\ne(0,\ldots,0),\ \bar s1\in\sigma(s)\) and \(2^{l(s)}-3^{n(s)}>0\).” With \(\rho_l\) the right shift, its (14) and (15) are
+\[
+ \gcd(\varphi(\bar s1),\varphi(\rho_l(\bar s1)))=\gcd(\varphi(\bar s1),2^{l(s)}-3^{n(s)}),\qquad
+ \gcd_{t\in\sigma(s)}\varphi(t)=\gcd(\varphi(s),2^{l(s)}-3^{n(s)}).
+\]
+Here \(\sigma(s)\) is the rotation class and \(\varphi\) the carry. For a positive-conductor mixed word there is a 1 to rotate to the end, so the lemma applies. Its sign hypothesis fails on the negative side. It identifies a gcd within an orbit and supplies no adjacent-pair commutator, two-column divisibility, or size bound.
+
+Knight's held HAL v1, Definition 4.1 and Theorem 5.4, says “No high cycle consists of integers.” It concerns the positive rational \(T\)-cycle with greatest minimum at fixed length \(k\) and odd count \(x\), with ones at \(\lfloor ki/x\rfloor,\ 0\le i<x\), up to rotation and reduction to an aperiodic traversal. The trivial \((k,x)=(2,1)\) gives \(10\), starting at 1, so the literal sentence needs its nontrivial qualification. The comparison of a high word and its reverse uses a related exchange of bits. A general two-run word need not be a high word, the negative conductor is outside that domain, and the theorem gives neither of the gcd formulas. Neither publication is used as a premise.
+
+### 6. J22 — a precise false mirror estimate (378–386, 395–403, 422–425, 446–480)
+
+**Statement for filing.** On a negative cell use \(D=3^K-2^A\), \(\theta_q(w)=(S(w)q^{-1}\bmod D)/D\) in \(\mathbb R/\mathbb Z\), and \(G'^J_q=N^{-1}\sum_w J_q(\theta_q(w))\). With \(n=\lfloor q/4\rfloor\), \(F_n(t)=\sin^2(\pi(n+1)t)/((n+1)\sin^2(\pi t))\) by continuity at integers, \(J_q=F_n^4/(n+1)^3\). This gives \(J_3=1\), filling the \(m=1\) gap at 396. Using \(-S\) gives the same average by evenness.
+
+For each \((y,a,b)=(1,1,1),(5,3,2),(17,11,7)\), put
+\[
+ B_0=\kappa^b(1-\kappa)^{a-b},\quad E_y=1+\log_3(B_0)/b .
+\]
+For **every** \(\delta>0,\ \epsilon<E_y,\ C\ge1,\ d\ge0\) and integer \(A_*\ge1\), there exist integers \(A\ge A_*,\,1\le K\le A,\,1\le m\le\sqrt K\) such that
+\[
+ 3^K\ge2^{A+1},\qquad \kappa<K/A<\kappa+\delta,\qquad
+ G'^J_{3^m}(A,K)>C A^d3^{\epsilon m}.
+\]
+In particular take \(\delta=\kappa-\kappa_1\), where \(\kappa_1=\ln2/(\ln3+1/600000)\). This gives a literal reflected density window, and the assertion covers every fixed right neighborhood. The universal upper estimate on it is false for all \(\epsilon<0.58\), and each of the three constructions refutes it for all \(\epsilon<\alpha_*=1-h(\kappa_1)/(\kappa_1\log_2 3)\).
+
+**Algebra and pinning.** At 378–386 take integers \(i=r_1\ge0,j=r_2\ge1\), the word \(v\) of any positive \(T'\)-periodic point \(y\), also the \(T\)-word starting at \(x_0=-y\), and \(u\in W(L,k)\). With \(a=|v|,\ b=|v|_1\), put \(w=v^iuv^j,\ A=L+(i+j)a,\ K=k+(i+j)b,\ q=3^{jb}\). In the three carry terms the \(x_0 2^A\) and \(x_0 3^K\) terms cancel modulo \(D\). Dividing by the unit \(q\) gives \(\theta_q\equiv2^{ia}(S(u)-x_0\Delta_u)/D\bmod1\), including \(i=0\). At 457–459, if \(3^k\ge2^{L+1}\), set \(\xi'=S(u)/(3^k-2^L)\) and \(\rho=3^b/2^a>1\). The numerator difference is \((3^k-2^L)(\xi'-y)\), and \(D\ge3^{(i+j)b}(3^k-2^L)\). Thus
+\[
+ \operatorname{dist}(q\theta_q,q\mathbb Z)\le\rho^{-i}|\xi'-y|.
+\]
+This is a **centered distance**. For \(y=5,v=110,u=11,i=j=1\), the nonnegative representative is \(2817/473>32/9\), the stated right side. The centered representative is \(-1440/473\).
+
+Lines 460–463 are correct with this convention. The positive rational \(T'\)-branch orbit of \(u\) has odd-step product \(2^L/3^k\le1/2\). If all odd-step values exceeded \(2k/3\), the product would exceed \((1-1/(2k))^k\ge1/2\). Thus at least \(\binom Lk/L\) distinct middle words have \(\xi'\le2k/3\), and fixed decorations preserve their distinctness. Choose \(i\) with \(\rho^i\ge4(2k/3+y)\). For each selected word \(\|\theta_q\|\le1/(4q)\). Lines 396–399 and 422–425 use the Fejér identity \(F_n=(n+1)^{-1}|\sum_{t=0}^n e(t\theta)|^2\), with coefficients \(1-|h|/(n+1)\) for \(|h|\le n\). Hence \(J_q\ge0\) with nonnegative coefficients supported on \([-4n,4n]\). Averaging its Fourier expansion gives exactly \(\sum_{|h|\le4n}\widehat J_q(h)\widehat\mu(hq^{-1}/D)\). Jordan's inequality \(\sin z\ge2z/\pi\) holds on \(0\le z\le\pi/2\) by concavity. Here \(z=\pi(n+1)\|\theta_q\|\le\pi/2\). Using \(\sin z\le z\) in the denominator gives \(F_n\ge4(n+1)/\pi^2\), \(J_q\ge256(n+1)/\pi^8\ge64q/\pi^8\), also at zero. These elementary proofs supply the kernel facts directly.
+
+**Explicit count repairing 450–452 and 464–471.** Take any integer \(t\ge1\), set \(j=t,\ k=(bt)^2,\ L=\lfloor k\log_2 3\rfloor-1,\ B=4(1+y),\ i=\lceil\ln(Bk)/\ln\rho\rceil\). Write \(x=a(i+t),\ A=L+x,\ K=k+b(i+t)\). Use every \(t\) large enough to satisfy
+\[
+ t\ge2(1+\ln(Bb^2)/\ln\rho),\quad t\ge(4/\ln\rho)^2,\quad
+ t\ge4a/b^2,\quad k(\log_2 3-a/b)\ge2 .
+\]
+All four lower thresholds are finite for these three cycles. Since \(\ln t\le\sqrt t\), \(i\le t\). We have \(L\ge k,\ 3^k\ge2^{L+1},\ \kappa<k/L\le b/a,\ x/A\le1/2,\ x^2/A\le4(a/b)^2\). The whole cell is deep, its density tends to \(\kappa\) from above, and \((bt)^2\le K<(b(t+1))^2\). Thus \(j=\lfloor\sqrt K/b\rfloor\) without an implicit choice of \(K\).
+
+In the exact falling-factorial ratio \(\binom Lk/\binom AK\) the numerator uses \(b(i+t)\) descending factors from \(K\) and \((a-b)(i+t)\) from \(A-K\). The denominator uses \(x\) from \(A\). Bounding these by \(k,L-k,A\), respectively, gives a lower bound \((L/A)^x[(k/L)^b(1-k/L)^{a-b}]^{i+t}\). An empty product is 1. Since \(\ln(1-z)\ge-2z\) for \(0\le z\le1/2\), the first factor is at least \(\exp(-8(a/b)^2)\). The bracket is at least \(B_0\) because \(p^b(1-p)^{a-b}\) increases up to \(p=b/a\). This justifies the limiting exponent in 452. Put \(\beta=-\ln B_0/\ln\rho\). Then \(B_0^i\ge B_0(Bk)^{-\beta}\), \(qB_0^t=q^{E_y}\), and \(L\le2k\). Consequently
+\[
+ G'^J_q\ \ge\ \frac{32}{\pi^8}\exp(-8(a/b)^2)\,B_0 B^{-\beta}\,
+             \frac{q^{E_y}}{K^{1+\beta}} .
+\]
+Here \(m=bt\), \(A,K\) grow quadratically in \(t\), and \(q^{E_y-\epsilon}\) beats every fixed power of \(t\). A mere upper bound \(i=O(\log K)\) does not specify the required pinning length, nor does \(m\le\sqrt K\) alone ensure this final domination.
+
+**Exact checks and comparison.** For \(u=(z-1)/(z+1)\) I summed \(2\sum_{j=0}^{39}u^{2j+1}/(2j+1)\) for \(\ln z\). The geometric tail has absolute value at most \(2|u|^{81}/(81(1-u^2))\). Outward rational rounding gives
+\[
+\begin{split}
+ .0500422912&<\alpha_*<.0500422913,\\
+ .5807795407&<E_1<.5807795408,\\
+ .1271307450&<E_5<.1271307451,\\
+ .0623237742&<E_{17}<.0623237743 .
+\end{split}
+\]
+The program tested the centered inequality for all three decorations, including middle words on both twin rays and whole cells on each cycle's own ray. It verified the falling-factorial bound at \(t=400\) and all three density windows at \(t=10^6\). For instance the 17 decoration then has \((i,A,K,m)=(546,77663173541341,49000007003822,7000000)\). The source's 4,800 mirror tests at 472–473 used only \(y=1\).
+
+In `balanced_phase_exclusion/actual_phase/coarse_bulk.md`, (27) asks for \(G^J_{3^m}\le CA^d3^{\epsilon m}\) on \(2^A\ge2\cdot3^K,\ K/A\ge\kappa_1,\ 1\le m\le\sqrt K\). Its implication to L526 uses \(H(200000)\). Equations (33)–(35) agree with the fixed-point construction and give the smaller exponent \(\log_3(9/5)<E_1\). The trivial positive decoration at 477–478 has \(0.6985721988<3\kappa(1-\kappa)<0.6985721989\). Lines 474–480 overreach if “only positive T-cycles can create shadows” includes modular wraps. The same corpus page (36)–(37) exhibits \(v=110,\ t=500024,\ l=84968,\ w=v^{t-1}0^lv\), with \((A,K,m)=(1585040,1000048,2)\) on the positive BULK domain. Here \(D=2^A-9^t,\ X=5\,2^{3(t-1)}(2^l-1),\ S=9X-5D\), and \(36|X-D|<D\). Thus \(\|\theta_9\|<1/36\) from a negative decoration. I checked these inequalities as integers or rational intervals. One word at fixed level gives no violation of positive BULK. J22 refutes the specified negative-domain bounds. The positive estimate (27) and the converse to its consumer remain unresolved.
+
+**Use of computed inputs (47, 83–85, 138–166, 178–195, 240–253, 395–405, 453).** Among the six proofs, only J8(b)'s optional refinement uses \(H(X_0)\). Specializing that conditional result to \(10^7\) needs an actual verification. J3, J4, J13, J31 and J22 are independent of that run. In the surrounding file J6 uses it at 142–146 and 157 to put a hypothetical cycle in the narrower sector. Its sector arithmetic and converse do not need it. J7 uses it only for the sector variant at 164–166. J11 combines both finite orbit runs and a pin scan to give a census. J20 uses \(H(200000)\) at 395, 405–406 to put a hypothetical **positive** cycle above \(\kappa_1\) in density. J22 borrows only the kernel estimate from J20. J3 uses the two integer entropy comparisons, J8(e) its two integer certificates, and J22 its numerical exponent comparisons when giving decimal cutoffs. The ten small cofactor carries are verified by the two circuits above. All other cited word counts, maxima, and sampled identities corroborate proofs. None is a universal premise.
+
+**Materials and limits.** I used `inputs/task.md`, the cited passages of the two input texts, `RUNS.txt`, and the relevant supplied checks or descriptions in `certs.py`, `certs.out`, `conv_check.py`, `conv_T_1e7.out`, `fence_check.out`, `misc_exact.out`, `pin_census.out`, `tp_check.out`, `f_coverage.py`, `f_sound.out`, `shadow_check.py` and `shadow_check.out`. In the 2026-12-05 corpus I used `docs/verification.md`, the routes pages named above, the statement fields of `wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/` and `wiki/theory/g0_cycles/` cards L2, L3, L6 and L411, and the floor definition in L6's `_proof.md`. The literature reads were a transcription of Halbeisen–Hungerbühler (1997), of which no file is held, and the source card and `knight_2026_high_cycles.md` in `library/knight_2026_high_cycles/`.
+
+I checked the statement and proof ranges assigned to all six results. The computation below uses integer arithmetic, fractions, and rational logarithm enclosures. It includes fixed-cell injectivity through length 10 and on \((31,3),(65,2),(88,87)\), and exact root sums and Parseval by cyclotomic polynomial reduction at the tested conductors through 64. For the two largest pin tests it computes \(M\) and checks (c) only. The large mirror-cell bound comes from counting certified terms. I did not sum the entire kernel there. I did not rerun the supplied programs. In particular the original trial totals at 386, 393, 472–473, 593–594, 607–608 and 621–625 were not independently replayed. I did not audit the remaining J-results as theorems, the full J11 census or the non-kernel steps of J20, inspect the literature PDFs, or establish priority beyond the two assigned transcriptions. No unconditional positive phase estimate, unconditional L526, or claim tier follows from this review.
+
+**Independent program.** Save the following as `audit.py` and run `python3 -IBS audit.py` from the working folder. It requires only the Python standard library.
+
+<details>
+<summary>audit.py</summary>
+
+```python
+from collections import Counter
+from fractions import Fraction as F
+from itertools import combinations, product
+from math import comb, gcd, isqrt, prod
+from random import Random
+
+
+def S(w):
+    s = 0
+    for i, b in enumerate(w):
+        if b == "1":
+            s = 3*s + (1 << i)
+    return s
+
+
+def delta(w):
+    return (1 << len(w)) - 3**w.count("1")
+
+
+def rot(w, i):
+    return w[i:] + w[:i]
+
+
+def words(a, k):
+    for ones in combinations(range(a), k):
+        bits = ["0"]*a
+        for i in ones:
+            bits[i] = "1"
+        yield "".join(bits)
+
+
+def step(x, c):
+    return (3*x + c)//2 if x % 2 else x//2
+
+
+def divide(p,z):
+    p = list(p)
+    h = [0]*max(0,len(p)-len(z)+1)
+    while len(p)>=len(z):
+        i = len(p)-len(z)
+        h[i] = p[-1]
+        for j,v in enumerate(z):
+            p[i+j] -= h[i]*v
+        p.pop()
+    return h,p
+
+
+def basic():
+    assert 10**4 < 2**7 * 3**4
+    assert 7**700 < 2**1493 * 3**300 and 7**476 < 2**1013 * 3**204
+    assert 2**100000 < 3**63093
+    assert 100000**100000 > 2**94990 * 63093**63093 * 36907**36907
+    assert (2**5 * 3**3 * 2**2)**7 > 2 * 5**35
+    assert (2**8 * 5**5 * 3**3)**11 > 2**4 * 8**88
+    cyclo = {}
+    for q in range(1,65):
+        f = [-1]+[0]*(q-1)+[1]
+        for j in range(1,q):
+            if q%j==0:
+                f,r = divide(f,cyclo[j])
+                assert not any(r)
+        cyclo[q] = f
+    for a, k in [(a,k) for a in range(1,11) for k in range(1,a+1)] + [(31,3),(65,2),(88,87)]:
+        d, n = (1 << a)-3**k, comb(a,k)
+        v = k**k * (a-k)**(a-k)
+        assert n*v <= a**a <= (a+1)*n*v
+        carries = set()
+        for w in words(a,k):
+            s = S(w)
+            assert s not in carries
+            carries.add(s)
+            assert s == sum((1 << i)*3**w[i+1:].count("1") for i in range(a) if w[i]=="1")
+            for i in {0,1,a//2,a}:
+                u, v = w[:i], w[i:]
+                assert s == 3**v.count("1")*S(u) + (1 << i)*S(v)
+                assert d == (1 << i)*delta(v) + 3**v.count("1")*delta(u)
+                assert (1 << i)*S(rot(w,i)) == 3**u.count("1")*s + d*S(u)
+            r = 19
+            phi = delta(w*r)//d
+            assert phi == sum(2**(i*a)*3**((r-1-i)*k) for i in range(r))
+            assert gcd(phi,6)==1 and S(w*r)==phi*s
+            if d > 0:
+                r = ((1 << a)+d-1)//d
+                assert 2*3**(r*k) <= 1 << (r*a)
+            if s % d == 0:
+                x = s//d
+                for b in w:
+                    assert x%2 == int(b)
+                    x = step(x,1)
+                assert x == s//d
+            if a<=8:
+                sr = [S(rot(w,i)) for i in range(a)]
+                assert prod(F(3*z+d,3*z) for z,b in zip(sr,w) if b=="1")==F(1<<a,3**k)
+            if d>0 and w[-1]=="1":
+                assert gcd(s,S(w[-1]+w[:-1]))==gcd(s,d)==gcd(*(S(rot(w,i)) for i in range(a)))
+        if abs(d) <= 64:
+            def rootsum(q,masses,value):
+                coeff = [0]*q
+                for s,count in masses.items():
+                    for h in range(q):
+                        coeff[h*s%q] += count
+                coeff[0] -= value
+                assert not any(divide(coeff,cyclo[q])[1])
+            for q in range(1,abs(d)+1):
+                if d%q==0:
+                    rootsum(q,Counter(carries),q*sum(s%q==0 for s in carries))
+            q = abs(d)
+            rootsum(q,Counter(s-t for s in carries for t in carries),q*sum(v*v for v in Counter(s%q for s in carries).values()))
+
+
+def crossing():
+    direct = 0
+    for a in range(2,21,2):
+        for k in range(4*a//7+1,a):
+            d = (1 << a)-3**k
+            if d <= 0:
+                continue
+            h = jclose = total = 0
+            m, j = a//2, k//2-1
+            for w in words(a,k):
+                def inslice(t):
+                    return t[0]=="0" and t[m-1]=="1" and t[:m-1].count("1")==j
+                assert any(inslice(rot(w,i)) for i in range(a))
+                closed = S(w)%d == 0
+                h += closed
+                total += inslice(w)
+                jclose += closed and inslice(w)
+                if inslice(w):
+                    u, v = w[1:m-1], w[m:]
+                    assert S(w)//2 == 3**(k-j)*S(u) + (1 << (m-1))*S(v) + (1 << (m-2))*3**(k-j-1)
+            assert total == comb(m-2,j)*comb(m,k-j-1) and h <= a*jclose
+            direct += comb(a,k)
+    # Exact census by exhausting possible minima for the entire grid.
+    limit, top = 10000001, 30000
+    for n in range(3,limit+1,2):
+        x = step(n,1)
+        while x >= n:
+            x = step(x,1)
+    k = cells = 0
+    p = 1
+    best = F(0)
+    for a in range(2,top+1,2):
+        while (3*p).bit_length() <= a:
+            k += 1
+            p *= 3
+        if k > 4*a//7:
+            cells += k-4*a//7
+            best = max(best,F(k,a))
+    k,a = best.numerator,best.denominator
+    assert (3*limit+1)**k < (limit**k << a)
+    print("slice",direct,cells,best)
+
+
+def half_counts():
+    cells = 0
+    for m in range(2,21):
+        halves = [[(S(w),w[0]=="0" and w[-1]=="1") for w in words(m,j)] for j in range(m+1)]
+        for k in range(8*m//7+1,2*m):
+            d = (1 << (2*m))-3**k
+            if d<=0:
+                continue
+            cells += 1
+            for M in ([d,d//5] if (m,k)==(20,24) else [d]):
+                h = jclose = 0
+                for j in range(max(0,k-m),min(k,m)+1):
+                    counts = Counter(s%M for s,_ in halves[k-j])
+                    factor = -3**(k-j)*pow(1 << m,-1,M)
+                    for s,marked in halves[j]:
+                        hits = counts[factor*s%M]
+                        h += hits
+                        if marked and j==k//2:
+                            jclose += hits
+                assert h<=2*m*jclose
+                if M==d:
+                    assert h==jclose==0
+                else:
+                    assert h==10
+                    print("two-half cofactor",h,jclose)
+    print("two-half strip cells",cells)
+
+
+def pin(a,k,c):
+    g = gcd(a,k)
+    a,k = a//g,k//g
+    def allowed(m):
+        rhs = 3*m+c
+        lhs = m**k << a
+        return lhs <= rhs**k if c>0 else rhs<=0 or rhs**k<=lhs
+    lo,hi = 0,1
+    while allowed(hi):
+        lo,hi = hi,2*hi
+    while hi-lo > 1:
+        mid = (lo+hi)//2
+        if allowed(mid):
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
+def census(bound,c):
+    # An odd minimum must return before going below itself. Hitting a
+    # repeated point other than the start also decides its candidacy.
+    found = []
+    for m in range(1,bound+1,2):
+        path = {}
+        x = m
+        while x >= m and x not in path:
+            path[x] = len(path)
+            x = step(x,c)
+        if x == m:
+            found.append(tuple(path))
+    return found
+
+
+def matches(orbit,a,k):
+    p = len(orbit)
+    return a%p==0 and sum(x%2 for x in orbit)*a==p*k
+
+
+def fences():
+    for a,k,c,want in [(5,3,5,10),(5,3,1,0),(3,2,-1,3),(11,7,-1,11),(11,7,-139,330)]:
+        bound = pin(a,k,c)
+        if c == -139:
+            # Count this base divisor at finite repeats by a bounded traversal.
+            for r,expected in [(1,330),(11,330),(40,418),(101,330)]:
+                assert finite_count(r*a,r*k,c)==expected>=want
+            continue
+        cycles = census(bound,c)
+        print("minima",a,k,c,bound,[(p[0],len(p),sum(x%2 for x in p)) for p in cycles])
+        for r in (1,2,5,11,12,101,1001):
+            A,K = a*r,k*r
+            good = [p for p in cycles if matches(p,A,K)]
+            h = sum(map(len,good))
+            assert h==want
+            D = abs((1<<A)-3**K)
+            for p in good:
+                w = "".join(str(x%2) for x in p)
+                assert S(w*(A//len(p)))*abs(c)==D*p[0]
+            if A%2==0 and 2*K>A and K<A:
+                j = 0
+                for p in good:
+                    w = "".join(str(x%2) for x in p)
+                    for i in range(len(p)):
+                        z = rot(w,i)*(A//len(p))
+                        j += z[0]=="0" and z[A//2-1]=="1" and z[:A//2-1].count("1")==K//2-1
+                assert h<=A*j
+                if c==5 and r==12: print("cofactor slice",h,j)
+            if D>=1<<(A-1):
+                assert 2*D*h*a**A >= (want*comb(A,K) << A)*(k**k*(a-k)**(a-k))**r
+    assert 2*27**4 > 32**4 and 2*27**5 < 32**5
+    for a,k,e,count in [(27,17,5,54),(24,15,13,80),(31,18,17,31),(38,22,49,38),(43,26,23,43)]:
+        assert finite_count(a,k,e)==count
+    for a,k,e,h in [(486,306,5,54),(62,36,17,31),(30,18,5,10),(40,24,5,10),(50,30,5,10)]:
+        z = F(((1<<a)-3**k)*h,e*comb(a,k))
+        print("cofactor ratio floor in millionths",a,k,z*10**6//1)
+
+
+def finite_count(a,k,c):
+    count = 0
+    for m in range(1,pin(a,k,c)+1,2):
+        x,odds = m,0
+        for p in range(1,a+1):
+            odds += x%2
+            x = step(x,c)
+            if x<m:
+                break
+            if x==m:
+                if a%p==0 and a*odds==p*k:
+                    count += p
+                break
+    return count
+
+
+def pins():
+    cells = [(a,k) for a in range(1,513) for k in range(1,a+1)]
+    cells += [(1054,665),(1539,971),(3170,2000)]
+    cells += [(a*r,k*r) for a,k in [(1,1),(2,1),(3,2),(11,7),(5,3)] for r in (513,1001)]
+    rows = []
+    high = {1:0,-1:0}
+    for a,k in cells:
+        d = (1 << a)-3**k
+        c = 1 if d>0 else -1
+        m = pin(a,k,c)
+        rows.append((a,k,d,c,m))
+        high[c] = max(high[c],m)
+    orbits = {c:census(high[c],c) for c in high}
+    assert [p[0] for p in orbits[1]]==[1] and [p[0] for p in orbits[-1]]==[1,5,17]
+    failures = []
+    best = {}
+    for a,k,d,c,m in rows:
+        D,n = abs(d),comb(a,k)
+        good = [p for p in orbits[c] if matches(p,a,k)]
+        h = sum(map(len,good))
+        assert all(p[0]<=m for p in good)
+        assert h<=a*m and 3*D*m<=k*max(1<<a,3**k)
+        if c>0 and a!=2*k:
+            assert h<=a*max(0,m-10000001)
+        assert 3*D*h<=a*k*max(1<<a,3**k) and (not h or D*h>=D)
+        if c>0 and 2*k>=a:
+            if h:
+                assert 3*D*h*a**a <= ((a+1)*a*k*n << a)*k**k*(a-k)**(a-k)
+            assert (a+1)*a*k <= (a+k)**3
+        if 2*D>=1<<a and 3*h>2*a*k:
+            failures.append((a,k))
+        if a<=300:
+            score = F(3*D*m,k*max(1<<a,3**k))
+            for tag in [c]+(["interior"] if k<a else []):
+                best[tag] = max(best.get(tag,(F(-1),0,0)),(score,a,k))
+    assert failures==[(1,1)]
+    print("pin",len(rows),high,failures,[(t,v[1:]) for t,v in best.items()])
+    for a,k in [(24727,15601),(50508,31867)]:
+        d=(1<<a)-3**k
+        m=pin(a,k,1 if d>0 else -1)
+        assert 3*abs(d)*m <= k*max(1<<a,3**k)
+        print("large pin",a,k,m)
+
+
+def christ(n,k):
+    return "".join(str((i+1)*k//n-i*k//n) for i in range(n))
+
+
+def farey(top):
+    for a in range(1,top+1):
+        for b in range(1,top+1):
+            if gcd(a,b)==1:
+                l = pow(a,-1,b) if b>1 else 1
+                yield christ(a,(a*l-1)//b),christ(b,l)
+
+
+def column_test(parts):
+    u,v = sorted(set(parts))
+    w = "".join(parts)
+    cu = cv = 0
+    pre = 0
+    post = w.count("1")
+    for z in parts:
+        post -= z.count("1")
+        weight = 3**post << pre
+        cu += weight*(u==z)
+        cv += weight*(v==z)
+        pre += len(z)
+    d,s = delta(w),S(w)
+    assert (d,s)==(delta(u)*cu+delta(v)*cv,S(u)*cu+S(v)*cv)
+    X = delta(u)*S(v)-delta(v)*S(u)
+    assert delta(u)*s-S(u)*d==cv*X and delta(v)*s-S(v)*d==-cu*X
+    if X and delta(u)*delta(v)>0:
+        core = abs(X)
+        for p in (2,3):
+            while core%p==0:
+                core //= p
+        g = gcd(s,d)
+        assert core*gcd(cu,cv)%g==0
+        assert g*(abs(delta(u))+abs(delta(v)))<=core*abs(d)
+
+
+def blocks():
+    pairs = same = cases = 0
+    removed = set()
+    for u,v in farey(72):
+        a,b,k,l = len(u),len(v),u.count("1"),v.count("1")
+        assert a*l-b*k==1 and u+v==christ(a+b,k+l)
+        assert [i for i in range(a+b) if (u+v)[i]!=(v+u)[i]]==[b-1,b]
+        assert (u+v)[b-1:b+1]=="01"
+        assert S(u+v)-S(v+u)==delta(u)*S(v)-delta(v)*S(u)==3**k << (b-1)
+        pairs += 1
+        if delta(u)*delta(v)<=0:
+            continue
+        same += 1
+        edge = delta(u)*delta(v)==1
+        if edge:
+            removed.add((u,v))
+        column_test([u,v,v,u,v,u,u])
+        for f,g in [(u,v),(v,u)]:
+            cap = 65 if edge else 11
+            fp = [(delta(f*m),S(f*m)) for m in range(1,cap)]
+            gp = [(delta(g*n),S(g*n)) for n in range(1,cap)]
+            for m,(dm,sm) in enumerate(fp,1):
+                for n,(dn,sn) in enumerate(gp,1):
+                    s = 3**(n*g.count("1"))*sm + (sn << (m*len(f)))
+                    d = 3**(n*g.count("1"))*dm + (dn << (m*len(f)))
+                    G = gcd(s,d)
+                    assert gcd(dm//delta(f),dn//delta(g))%G==0 and 3*G<=abs(d)
+                    if m==n==cap-1:
+                        assert (s,d)==(S(f*m+g*n),delta(f*m+g*n))
+                    cases += 1
+    assert removed=={("0","01"),("011","1")}
+    for a in range(1,5):
+        for b in range(1,5):
+            for u in product("01",repeat=a):
+                for v in product("01",repeat=b):
+                    if u!=v:
+                        column_test(["".join(x) for x in (u,v,u,u,v)])
+    for w in ("10","110","11110111000"):
+        shifts = {rot(w,i) for i in range(len(w))}
+        parses = set()
+        for u,v in farey(len(w)):
+            for m in range(1,len(w)//len(u)+1):
+                for n in range(1,(len(w)-m*len(u))//len(v)+1):
+                    if u*m+v*n in shifts:
+                        parses.add((u,v))
+        print("two runs",w,sorted(parses))
+    print("blocks",pairs,same,cases,sorted(removed))
+
+
+def pt(x):
+    return (F(x),F(x))
+
+
+def op(x,y,f):
+    z = [f(a,b) for a in x for b in y]
+    return min(z),max(z)
+
+
+def plus(x,y): return op(x,y,lambda a,b:a+b)
+def minus(x,y): return op(x,y,lambda a,b:a-b)
+def times(x,y): return op(x,y,lambda a,b:a*b)
+def over(x,y): return op(x,y,lambda a,b:a/b)
+
+
+def logpoint(z):
+    u = (z-1)/(z+1)
+    s = sum(2*u**(2*j+1)/(2*j+1) for j in range(40))
+    err = 2*abs(u)**81/(81*(1-u*u))
+    scale = 10**23
+    return F((s-err)*scale//1,scale),-F(((-s-err)*scale)//1,scale)
+
+
+def ln(x):
+    return logpoint(x[0])[0],logpoint(x[1])[1]
+
+
+def rates():
+    one = pt(1)
+    l2,l3 = ln(pt(2)),ln(pt(3))
+    kap = over(l2,l3)
+    weight = times(pt(3),times(kap,minus(one,kap)))
+    assert F(6985721988,10**10)<weight[0]<=weight[1]<F(6985721989,10**10)
+    p = over(l2,plus(l3,pt(F(1,600000))))
+    def entropy(z):
+        v = minus(one,z)
+        return over(minus(pt(0),plus(times(z,ln(z)),times(v,ln(v)))),l2)
+    alpha = minus(one,over(entropy(p),times(p,over(l3,l2))))
+    rates = [alpha]
+    for a,k in [(1,1),(3,2),(11,7)]:
+        b = plus(times(pt(k),ln(kap)),times(pt(a-k),ln(minus(one,kap))))
+        rates.append(plus(one,over(b,times(pt(k),l3))))
+    for x in [kap,p]+rates+[minus(one,entropy(pt(F(k,a)))) for a,k in [(7,4),(5,3),(8,5)]]:
+        print("interval in units 1e-10",x[0]*10**10//1,-((-x[1]*10**10)//1))
+    assert min(x[0] for x in rates[1:])>alpha[1] and rates[1][0]>F(58,100)
+    return kap,p
+
+
+def period(y):
+    x,w = y,""
+    while not w or x!=y:
+        w += str(x%2)
+        x = step(x,-1)
+    return w
+
+
+def kernels():
+    for q in (3,9,27,81,243,729):
+        n,t = q//4,F(1,2*q)
+        c,s = (1-t*t)/(1+t*t),2*t/(1+t*t)
+        x,y = F(1),F(0)
+        fourier = F(1)
+        for j in range(1,n+2):
+            x,y = c*x-s*y,s*x+c*y
+            fourier += 2*F(n+1-j,n+1)*x
+        fejer = (1-x)/((n+1)*(1-c))
+        assert fejer==fourier and fejer**4/(n+1)**3 >= F(64*q,3**8)
+
+
+def mirror():
+    kap,p = rates()
+    kernels()
+    rng = Random(613)
+    for y in (1,5,17):
+        v = period(y)
+        a,b = len(v),v.count("1")
+        rho = F(3**b,1<<a)
+        def prefix(k):
+            i = 0
+            while rho**i < 4*(1+y)*k:
+                i += 1
+            return i
+        def check(u,i,j):
+            w,q = v*i+u+v*j,3**(b*j)
+            d,s = -delta(w),S(u)
+            z = S(w)*pow(q,-1,d)%d
+            assert (z-((s+y*delta(u)) << (i*a)))%d==0
+            dist = F(q*min(z,d-z),d)
+            assert dist<=abs(F(s,-delta(u))-y)/rho**i
+            return dist
+        cells = [(L,next(k for k in range(L+1) if 3**k >= 2 << L)) for L in (35,62,97,133)]
+        cells += [(3*r,2*r) for r in (31,52)]+[(11*r,7*r) for r in (13,23)]
+        for L,k in cells:
+            for trial in range(5):
+                s = set(rng.sample(range(L),k))
+                u = "".join(str(int(i in s)) for i in range(L))
+                check(u,trial,9)
+                u = min((rot(u,i) for i in range(L)),key=S)
+                assert 3*S(u)<=2*k*(-delta(u))
+                assert check(u,prefix(k),max(1,isqrt(k)//b))<=F(1,4)
+        for r in (20,61):
+            assert check(v*r,7,3)==0
+        bucket = list(words(8,6))
+        pinned = [u for u in bucket if 3*S(u)<=12*(-delta(u))]
+        assert 8*len(pinned)>=len(bucket)
+        assert all(check(u,prefix(6),2)<=F(1,4) for u in pinned)
+        for t in (400,1000000):
+            k = (b*t)**2
+            lo,hi = (k/z for z in kap[::-1])
+            assert lo//1==hi//1
+            L = lo//1-1
+            i = prefix(k)
+            x,T = (i+t)*a,(i+t)*b
+            A,K = L+x,k+T
+            assert i<=t and isqrt(K)//b==t and L>=k and k*a<=L*b
+            assert 2*x<=A and x*x*b*b<=4*a*a*A
+            if t==400:
+                assert L==(3**k).bit_length()-2
+                def fall(n,r): return prod(range(n-r+1,n+1))
+                assert fall(K,T)*fall(A-K,x-T)*A**x>=fall(A,x)*k**T*(L-k)**(x-T)
+            else:
+                assert kap[1]<F(K,A)<2*kap[0]-p[1]
+                print("inside reflected window",y,i,A,K,b*t)
+    # Exact negative-decoration wrap in the positive domain, corpus (36).
+    t,l = 500024,84968
+    A,K = 3*t+l,2*t
+    d=(1<<A)-9**t
+    X=(5*((1<<l)-1)) << (3*(t-1))
+    assert 9*5*(9**(t-1)-(1 << (3*(t-1))))+(5 << (3*(t-1)+l))==9*X-5*d
+    assert 2*d>=1<<A and F(K,A)>=p[1] and 36*abs(X-d)<d and (9*X)%d!=0
+
+
+if __name__=="__main__":
+    basic()
+    crossing()
+    half_counts()
+    fences()
+    pins()
+    blocks()
+    mirror()
+```
+
+</details>

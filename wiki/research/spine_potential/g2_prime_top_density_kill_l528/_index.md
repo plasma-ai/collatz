@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-05T09:07:46Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
@@ -38,7 +38,7 @@ unexplored approaches and one walled door.
 first-arrival side branches, conditional completeness of fair search,
 and complete-forest counterexamples to greedy endpoint policies.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-nine on the shelf -- forty-one open and eight
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: fifty-one on the shelf -- forty-three open and eight
 closed (five refuted: the E-steady coset-minimum transposition, the
 H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
 supply census, the reset-toll ceiling; two resolved: the even-bank

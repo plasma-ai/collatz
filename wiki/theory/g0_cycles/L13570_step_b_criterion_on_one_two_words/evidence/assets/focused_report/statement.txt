@@ -1,0 +1,177 @@
+PROBLEM STATEMENT FOR THE SIXTH ATTACK: G0 WHOLE-CONDUCTOR MAP STEPS B AND C, TOWARD L526
+
+0. LABELS, PATHS, STANDING
+Labels: [R: claim, tier, page] = proved in the program at that tier. [S: page] = author-recorded G0 sketch or lead page. These are tier-0 Plasma AI work and have not been independently reviewed. [C: script, range, output] = exact finite computation. [P] = proved in this statement, with the complete proof written here; this is reader author work, not reviewed. [O] = open.
+Path abbreviations:
+- G0 = the root of the repository
+- R = G0/wiki/research/spine_potential/no_nontrivial_t_cycles_l526
+- MAP = R/whole_conductor_proof_map.md
+- SK = R/whole_conductor_sketch.md
+- CONE = R/routes/positive_block_cones/_index.md
+- XB = R/routes/positive_block_cones/extraction_boundary.md
+- DUAL = R/routes/additive_rotation_support/dual_rounding.md
+- MEM = a folder of working notes, not held
+- READER = a folder of working notes, not held. It holds my scripts, outputs and runs.txt, which records every run command.
+- Claim cards are under wiki/theory/.
+Tiers [R: wiki/standing.md]:
+- L2 (cycle equation) and L328 (Rhin effective measure, with Rhin's source proof/computation not reverified) are tier 1.
+- L368, L372, L717 and L725 are tier 0.
+- L411, L526, L576 and L587 are open.
+
+1. TARGET
+L526 [R: L526, open, theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md]. Take the shortcut map T(n) = n/2 for n even and T(n) = (3n+1)/2 for n odd. The claim is that every positive T-periodic point is 1 or 2.
+
+2. MAP CONVENTION AND EXACT OBJECTS
+(a) Odd form. The odd states satisfy x_{i+1} = (3x_i+1)/2^{e_i}, with e_i = v_2(3x_i+1) >= 1.
+- The exponent word is w = (e_0..e_{K-1}). K is the number of odd steps and A = sum e_i is the T-period.
+- E_i = sum_{h<i} e_h, so E_0 = 0.
+- Delta = 2^A - 3^K. This is the sketch's sign convention, not 3^K - 2^A.
+- rho(w) = sum_{i<K} 3^{K-1-i} 2^{E_i}.
+- r_i is rho of the rotation starting at letter i. Cycle equation: x_0*Delta = rho [R: L2, tier 1].
+- Edge identity: 2^{e_i} r_{i+1} - 3 r_i = Delta, cyclically. The rational states are n_i = r_i/Delta.
+- g = gcd(Delta, rho) = gcd_i r_i. It is rotation-invariant [S: SK "Subset support"].
+- q = Delta/g is the reduced denominator of every state. Integrality <=> q = 1 <=> Delta | rho.
+- alpha = log_2 3. The cell excess is eps = A - K*alpha > 0, and Delta = 3^K(2^eps - 1).
+- sf_6(n) = |n| with every factor 2 and 3 removed (the prime-to-6 part). A "{2,3}-unit" or "smooth" number is ±2^a3^b.
+(b) Binary form [S: CONE "Binary convention"]. T_0(x) = x/2 and T_1(x) = (3x+1)/2, and a word acts left to right. For a binary word w:
+- N = |w| and k = #1s. D(w) = 2^N - 3^k. S(w) = sum over i with w_i = 1 of 2^i * 3^{#(ones after i)}.
+- T_w(x) = (3^k x + S)/2^N, with fixed point x_w = S/D.
+- Concatenation (1): S(uv) = 3^{k(v)}S(u) + 2^{N(u)}S(v) and D(uv) = 3^{k(v)}D(u) + 2^{N(u)}D(v).
+- Blocks (2): for w = B_1...B_r, (D,S)(w) = sum_j c_j (D,S)(B_j), with c_j = 2^{sum_{h<j}N(B_h)} * 3^{sum_{h>j}k(B_h)} > 0.
+- The exponent word expands to 1 0^{e_0-1} 1 0^{e_1-1} ... and then (N,k,D,S) = (A,K,Delta,rho).
+- G = gcd(|D|,S) is invariant under binary rotation (2S_{i+1} = 3^{w_i}S_i + w_i D). G = g for an expanded word.
+(c) Lattice [S: DUAL; R/routes/binary_carry_extinction/_index.md].
+- (Lx)_i = 2^{e_i} x_{i+1} - 3 x_i, with indices mod K. Then L r = Delta*1 and L n = 1.
+- [P] det L = (-1)^{K+1} Delta. Proof: L = P - 3I, where P is the weighted cyclic shift with P^K = 2^A I, so det = prod over the eigenvalues mu of P of (mu - 3) = (-1)^K (3^K - 2^A).
+- [P] L^{-1} is entrywise positive: (L^{-1})_{ij} = 3^{K-1-d} 2^{e_i+...+e_{i+d-1}} / Delta, with d = (j-i) mod K. Proof: z = L^{-1}y solves z_{i+1} = (3z_i + y_i)/2^{e_i}. Closing the cycle gives z_0*Delta = R_w(y) := sum_i y_i 3^{K-1-i}2^{E_i}; rotate. [C: objects2.py, verified exactly on 5 words, objects2_out.txt]
+- The integer-firing matrix M_w is a cyclic row permutation of L. It has det Delta, M_w^{-1} > 0, and cokernel cyclic of order Delta, so the Smith form is diag(1,..,1,Delta) [S: R/routes/order_carrier_omission_path/integral_lattice/_index.md].
+- The dual lattice is Lambda = L^{-T} Z^K.
+
+3. DOMAIN [S: SK "Exact domain and held exclusions"]
+Omega = the primitive positive words other than (2), with Delta > 0 and Delta | rho, taken modulo rotation.
+- These are exactly the hypothetical nontrivial minimal odd cycles [S: R/routes/one_defect_uck_rung/uniform_closure].
+- Actual cycles have K < A < 2K, g = Delta and q = 1, and the n_i are distinct positive odd integers.
+- [P] eps = sum_i log_2(1 + 1/(3n_i)) < K/(3m ln 2), where m is the minimum state.
+- No lower bound on m is consumed (no 2^71 floor), so small eps for survivors is [O].
+E = the held exclusions; overlap is allowed.
+- E1. L368 [R, tier 0]: no Syracuse cycle lies inside one dyadic block [2^j, 2^{j+1}) with j >= 1.
+- E2. L372 [R, tier 0, consumes L328]: no integer cycle word lies in the area-1 shell of the balanced necklace at a convergent level j >= 3.
+- E3. Integral entrance bound [S: R/routes/two_defect_circuit_words/integral_cycle_bound]: K < 11(64/25)^r (10 + 14 log_2 K) at r exceptional circuits. With Hercher's qualified all-cycle floor this excludes r <= 17.
+- E4. Literal standard-block parse cap [S: R/routes/s_unit_ascent_path/parse_collapse/identity_and_cap]: any supplied parse meeting its boundary corridor, with M' > 0 and Delta*3^{|u|} > 2M'*3^K, is excluded. This is conditional and is not a parser.
+- E5. Hercher Theorem 23, if consumed (library card, claims-checked, proof unverified): at most 91 local minima.
+- Survivors have r_min >= 18 on the qualified premises, where r_min = m - (max multiplicity of a circuit).
+F = the rotation-closed union of 12 sufficient classes [S: SK "Exact integrality and structured word exclusions", each with its owning page under R/routes/mixed_exponent_prime_frontier/word_sensitive_selection/ unless stated]. Overlap is allowed. No converse classification is asserted.
+- F1 periodic residual: d = uv equal-cell blocks, C_b = U_{b mod u} + V_{b mod v} + r_b, H = (X^d-Y^d)(X-Y)/((X^u-Y^u)(X^v-Y^v)), T = sum r_b X^b Y^{d-1-b}. Requires gcd(H,T) < H. Gives g | (Delta/H)gcd(H,T) < Delta.
+- F2 separated binary channels: numerators C_* + sum alpha_nu eps_{nu,b}, pairwise coprime periods m_nu >= 2, d = prod m_nu. Gives g <= |X-Y| H prod gcd(S_{m_nu},T_nu) < Delta.
+- F3 terminal mismatch: periodic bulk w_0 plus an appended W. Requires 0 < |N_W| < Delta, where N_W = RB - (2^b - 3^l)C and g | N_W.
+- F4 coefficient width: nonconstant equal-cell numerators of range W_C < max(2^a,3^k), or 2^a > 3^k and W_C < 2^a + 3^k.
+- F5 overlapping binary channel: C_j = alpha*eps_{j mod m} + V_{j mod n}. Requires B_m not dividing alpha*T. Gives g <= Delta*gcd(B_m,alpha T)/B_m.
+- F6 unequal prototype powers: literal U^mV^n with N = FE - JC and G = gcd(S_m,R_n). Requires 0 < |N|G < Delta.
+- F7 two long runs: primitive U^mV^n with m,n >= 6 gives g < K 2^{37A/39}. L328 closes A >= 4096; A < 4096 needs the Hercher floor.
+- F8 legal-state capacity: least block period r > M (capacity). Gives g <= Delta*M/r.
+- F9 closed finite legal graphs: the 41 positive blocks in cells (3,5) and (5,8), or 4 specified blocks; both legal graphs are acyclic.
+- F10 actual repeated factors: equal proper cyclic factors give T = (rho_i - rho_j)/2^{b+1}, with g | T. Requires |T| < Delta, or one of the stated length/expansion conditions.
+- F11 actual balanced (mechanical) block order: C = (2^a - 3^k)rho(V) - (2^b - 3^l)rho(U). Requires 0 < |C|/2 < Delta.
+- F12 positive integral block cone: map step C's class; see section 7.
+The residual Omega \ (E u F) is not asserted to be inhabited. L576 and L587 are open and are not subtracted.
+
+4. WHOLE TARGET [S: MAP lines 16-27]
+For every word in Omega \ (E u F), derive one of:
+- g < Delta;
+- an omitted original prime power, i.e. a prime p with v_p(rho) < v_p(Delta);
+- membership in a sufficient class.
+A certificate at a different modulus, a rational control, or an unproved parsing does not establish the target.
+
+5. COMMON HELD CONSUMERS [S: MAP "Common held consumers"; SK "Arithmetic acceptance"]
+- K1. An integer N with g | N and 0 < |N| < Delta gives g < Delta, with no period floor.
+- K2. Canonical half-return. Let M = 2^{A+1}, take the odd r = (2^A - rho)3^{-K} mod M with 0 < r < M, let n_K be the final odd endpoint, and set B_ret = (r - n_K)/2. Then M*B_ret = Delta*r - rho, B_ret = -M^{-1}rho mod Delta, and gcd(Delta,B_ret) = g. Qualified L328 plus a 54038-cell finite remainder give |B_ret| < Delta. But B_ret = 0 <=> Delta | rho, so nonvanishing is the target itself.
+- K3. If N = mu*rho mod Delta and v_p(N) < v_p(Delta), then v_p(rho) = v_p(N) - v_p(mu).
+- K4. A relation 2^u3^v = ±1 mod g with 0 < |Av + Ku| <= 3AK/4 gives log_2 g < 7A/8 + 1. Against L328's log_2 Delta > A - 10 - 14 log_2 K, this closes A >= 2048. The range K < 2048 needs the qualified Hercher floor or a replacement.
+- K5. An integer polynomial F in the marked integral coordinates, of degree <= d and absolute coefficient sum B_F, with g^M | F != 0, forces M <= 7d/16 + log B_F/log g. This uses coordinates < g^{7/16} for K >= 32768 (L328). Construction and nonvanishing are open.
+- K6. Actual membership in F1-F12.
+
+6. MAP STEP B: A POSITIVE VECTOR IN THE FULL DUAL LATTICE [S: MAP B; DUAL]
+Held implication: a nonnegative lambda in Lambda with 0 < sum_i lambda_i < 1 contradicts q = 1. Proof: for lambda = L^{-T}m with m in Z^K, sum(lambda) = (L^{-1}1).m = n.m (DUAL (3)). On q = 1, n is in Z^K, so the sum is an integer.
+Held structure [S: DUAL (2),(4)]:
+- Lambda/Z^K is cyclic of order Delta, generated by v/Delta, where v_i = 2^{E_i}3^{-i} mod Delta (v_0 = 1) and 2^{e_{i-1}}v_{i-1} = 3v_i mod Delta, including the closing row.
+- sum v_i = 3^{-(K-1)} r_0 mod Delta. The sum functional has image of order q and kernel of order g.
+- h_i(t) = (t*v_i mod Delta)/Delta lies in (0,1) for 0 < t < Delta. Set J(t) = sum_i h_i(t).
+- J(t) is an integer <=> q | t, and J(t) + J(Delta - t) = K.
+[P1] Lambda = Z^K + Z(v/Delta). Every nonnegative lambda in class t != 0 satisfies lambda >= h(t) coordinatewise, and the zero class consists of integer vectors. Hence B(w) <=> min_{0<t<Delta} J(t) < 1 <=> there is t in [1, Delta-1] with sum_i (t*v_i mod Delta) < Delta.
+[P2] B is consumer K1 plus a sign condition.
+- For lambda = L^{-T}m, set N := r.m = Delta*sum(lambda). Then g | N, and 0 < sum < 1 <=> 0 < N < Delta.
+- Without the condition lambda >= 0, such an m exists iff g < Delta (Bezout), i.e. iff q > 1.
+- So positivity is the entire content of B beyond the target. It is strictly stronger: the six-letter control has q = 59 but min J = 66/59.
+[P3] Dual of the dual: Lambda* = L Z^K = {y in Z^K : y.v = 0 mod Delta} = {y : Delta | R_w(y)}.
+- Basis of Lambda*: Delta*e_0 and e_i - v_i*e_0 for i >= 1. Basis of Lambda: v/Delta, e_1, ..., e_{K-1}.
+- y = Lz means that z in Z^K is an integer cycle of the forced maps z_{i+1} = (3z_i + y_i)/2^{e_i}. Integrality of z_0 = R_w(y)/Delta propagates because Delta is odd.
+- On q = 1, y = 1 lies in Lambda*, with z = n (the cycle itself).
+[P4] An exact sufficient certificate that B fails.
+- If y is in Lambda* and in {0,1}^K \ {0}, then B fails. Equivalently: there is a nonempty I with Delta | sum_{i in I} 3^{K-1-i}2^{E_i}.
+- Proof: a candidate lambda >= 0 is not in Z^K, so all lambda_i > 0. Then y.lambda is an integer with 0 < y.lambda <= sum(lambda) < 1, which is impossible.
+- More generally, every y in Lambda* with entries in {-1,0,1} forces y.lambda = 0. If the span of such y meets the nonnegative orthant nontrivially (Gordan's alternative), B fails.
+- Whether these certificates are complete is [O]. The data say that 0/1 certificates alone are not complete.
+[P5] Reversal. (L^T lambda)_j = 2^{e_{j-1}}lambda_{j-1} - 3lambda_j = m_j. So lambda in Lambda <=> lambda, reindexed by i -> -i, is the state vector of a real cycle of the reversed word under integer forcings, with m_j in (-3, 2^{e_{j-1}}) when lambda is in (0,1)^K. Also sum(lambda) = sum n_j m_j.
+Exact failures recorded by G0: see FORBIDDEN items FB1-FB5 and FA1.
+
+7. MAP STEP C: POSITIVE INTEGRAL BLOCK CONES [S: MAP C; CONE; XB]
+Setting: an actual literal partition of the binary word, at some binary cut, into blocks B_j. The columns are (D_j,S_j), with weights c_j as in (2).
+Two-column bound (CONE (3)-(5)). Take prototypes u, v with X = D_u S_v - S_u D_v != 0 and aggregate weights C_u, C_v > 0. Then:
+- D = D_u C_u + D_v C_v and S = S_u C_u + S_v C_v.
+- D_u S - S_u D = X*C_v and D_v S - S_v D = -X*C_u.
+- G | H*gcd(C_u,C_v), where H = sf_6(|X|).
+- If D_u D_v > 0: g/|D| <= sf_6(|X|)/(|D_u| + |D_v|).
+- At q = 1 with H = 1 this gives 1 = |D_u|C_u/|D| + |D_v|C_v/|D| >= 2, a contradiction (6).
+Refinement (CONE (7)-(8)). The unique candidate coefficients are a_j = (D_j S_v - S_j D_v)/X and b_j = (D_u S_j - S_u D_j)/X. They must be nonnegative integers, with sum c_j a_j > 0 and sum c_j b_j > 0. This need not be a literal parsing; for example 00011 = 3(0) + 20(01).
+Class 12 (F12). At some binary cut, binary prototypes u, v with D_u, D_v > 0 refine every block integrally and nonnegatively, with both totals positive and sf_6(|X|) < D_u + D_v.
+Christoffel cases (CONE (9),(10)). Use c(N,k)_i = floor((i+1)k/N) - floor(ik/N).
+- If N_u k_v - k_u N_v = 1, then uv = c(N_u+N_v, k_u+k_v) and X = 3^{k_u}2^{N_v-1}.
+- Arbitrary switching over a same-sign adjacent pair gives 2g <= |D|.
+- Two runs u^m v^n give g | gcd(Q_u,Q_v) and |D| >= 3g. This implies L411's posed inequality at author standing only; L411 stays open.
+- Same sign forces every participating block to contract (D_j > 0).
+Kernel term. With three or more block types, D_u S - S_u D = sum_j c_j(D_u S_j - S_u D_j). The terms from the other types (the kernel term) do not vanish.
+Pivot residual (XB (1)).
+- For a pivot word P, set X_j = D_P S_j - S_P D_j. Let H be a positive {2,3}-UNIT dividing every X_j. Note this differs from class 12's H = sf_6(|X|).
+- Then N = sum_j c_j X_j/H = (D_P S - S_P D)/H is an integer and G | N. 0 < |N| < |D| suffices.
+- XB (2) gives explicit sufficient checks.
+[P6] N(D_u,S_u) + N(D_v,S_v) = cone(u,v) ∩ (Z(D_u,S_u) + Z(D_v,S_v)), and the sublattice has index |X|.
+- So a block refines iff its fixed point x_B lies in [x_u, x_v] (all D > 0) and the two congruences mod X hold.
+- Example: the attained column (1,1) of 10 is the middle Hilbert-basis element of cone((1,0),(1,2)) = cone(0, 01), and it lies outside N(1,0) + N(1,2).
+[P7] Record cells.
+- Call (K,A) a record cell if no (k,N) with 0 <= k <= K and 1 <= N <= A-1 satisfies 3^k < 2^N and 2^N*3^{K-k} < 2^A, i.e. 0 < N - k*alpha < eps.
+- At a record cell every class-12 certificate uses the one-block partition: (Delta, S_c) = a(D_u,S_u) + b(D_v,S_v) with a, b >= 1 at some binary rotation c. Hence D_u + D_v <= Delta.
+- Proof: contracting blocks have positive excesses that sum to eps. With two or more blocks, each block would be a proper cell with excess in (0, eps).
+- [C: objects2.py] The record cells with K <= 120 are (1,2), (3,5), (5,8), (17,27), (29,46), (41,65) and (94,149).
+[P8] Pivot identity. With the whole column (Delta, rho_c) and x_c = rho_c/Delta:
+- N*H = Delta(D_P x_c - S_P) = Delta * 2^{N_P}(x_c - T_P(x_c)). So 0 < |N| < Delta <=> 0 < |x_c - T_P(x_c)| < H/2^{N_P}.
+- On q = 1, H divides (D_P x_c - S_P), so N is 0 or |N| >= Delta.
+- X_j = D_P D_j (x_{B_j} - x_P).
+[P9] The 2-adic itinerary does not distinguish integral words.
+- For every positive word with Delta > 0 (any q), the r_i and Delta are odd. So the states are 2-adic units with 3n_i + 1 = 2^{e_i}n_{i+1} exactly.
+- A supplier must therefore use denominator-one (archimedean) information, not the 2-adic itinerary.
+Exact failures recorded by G0: see FC1-FC7, FD1.
+
+8. CONTEXT ONLY: A, D, E. G0 is attacking these itself; do not spend the attempt on them.
+- A: g(M-1) <= W and 2^K <= MB, so B < 2^K Delta/(W + Delta) suffices. Rounding fails.
+- D: mixed-sign Cramer descent, canonical returns and binary coarsening. Their failures are recorded.
+- E: original-modulus relations, traces and polynomial consumers.
+MAP's combined conclusion: no failed operation is reused unless the new argument names the extra hypothesis that defeats its control and charges every rank, run, height and conductor component.
+
+9. READER CALIBRATION [C: READER; runs.txt lists the commands; numpy int64 with exact recheck]
+These census words are primitive positive rational words (q > 1). Results bound relaxed hypotheses only and exclude no integral case.
+B holds (min J < 1), as holders/words:
+- Tightest cell per K: (3,5) 0/2; (4,7) 4/5; (5,8) 0/7; (6,10) 7/20; (7,12) 56/66; (8,13) 6/99; (9,15) 202/333; (10,16) 12/497; (11,18) 491/1768; (13,21) 1140/9690.
+- Sampled (sample_B.py): (12,20) 307/400; (14,23) 156/300; (15,24) 20/300; (17,27) 0/300.
+- Loose cells: (9,16) 707/715 even though Delta = 45853 is far below 9!; (10,19) 4861/4862.
+- Conclusion: B tracks eps, not Delta vs K!.
+- 0/1 certificates never coexist with B, as [P4] requires. Many failures of B have no 0/1 certificate: K=10 525; (11,18) 1225; (13,21) 8366; (17,27) 294/300.
+- 13086 of the 13188 words where B holds already have a certificate at a smooth integer t = 2^a3^b < Delta (smooth_t.py).
+- census_B.py, sample_B.py and crosscheck_B.py were checked against pure Python on 43 rows.
+Class 12, searching prototypes of length <= 6 with sf_6(|X|) < D_u + D_v (1456 pairs; census_C.py):
+- No word at (3,5) or (5,8) has a certificate. This is exhaustive by [P7], with D_u + D_v <= Delta; small_D.py shows that 1 <= 2^N - 3^k <= 12 forces N <= 5 for N <= 400, and L328 covers larger N.
+- Every word at (4,7), (5,9), (6,10) and (6,11) has a one-block certificate.
+
+10. PAGES READ (all read-only)
+- MAP; SK, sections "Exact domain" through "Arithmetic acceptance"; CONE; XB; CONE's evidence/_index.md; DUAL; R/routes/additive_rotation_support/evidence/util/dual_heights.py; R/routes/loop_charge_duality/_index.md (an open reformulation, not B/C); R/routes/mixed_exponent_prime_frontier/word_sensitive_selection/mixed_return_capacity.md.
+- MEM/block_cone_dual_dispositions.md, MEM/additive_support_dispositions.md, MEM/pair_polynomial_dispositions.md, MEM/joint_fiber_dispositions.md (the two-piece cut), and MEM/frontier.md (sections "Whole map, new attempt and exact post-mortems"; there is no section titled "...actual attempted hard link").
+- Cards: L526, L2, L328, L368, L372, L411, L717, L725, and standing.md.

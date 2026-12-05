@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T21:43:11Z
-updated: 2026-10-20T21:43:11Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/repetition_consumer
@@ -120,7 +120,14 @@ nontrivial entropy strip. The exact identity then gives
 `1+R=Delta H/binom(A,K)=0`, which satisfies (8). Thus, with the
 author-recorded bridges above, the existence of an eventual estimate
 of form (8) is equivalent to L526. It is not an easier intermediate
-milestone. A local estimate on the actual paired conditional labels
+milestone.
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) has the equivalence on the whole strip and for a wider range]]:
+for the same bound asked on every strip cell from a starting length
+on, and not only on the even deep ones, with `C>=0` and
+`0<=eta<=1-h_2(4/7)`, a range that contains `eta<1/100`. Its proof
+is another one: on a deep strip cell one closing word already gives
+`1+R>=Delta/binom(A,K)>2^((1-h_2(4/7))A-1)`.
+A local estimate on the actual paired conditional labels
 remains a distinct proposed supplier, whose hypotheses and total error
 must imply (8) without discarding repeated words.
 

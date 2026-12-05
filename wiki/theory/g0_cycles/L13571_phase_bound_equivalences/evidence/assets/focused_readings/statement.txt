@@ -1,0 +1,174 @@
+THE SIGNED CLOSING PHASE FOR COLLATZ CYCLES (target L526): A SELF-CONTAINED PROBLEM STATEMENT
+
+How claims are labelled. [R] means proved in the program at author standing; the page and tier are given. [P] means proved here, and the complete argument is written out. [C] means an exact finite computation by the problem writer; the range and script are given, and the scripts are in a folder of the working notes (not held). [O] means open. [L] means a literature claim recorded in the corpus as "claims checked, proofs not verified". An [L] item is a premise, not a proved fact.
+
+0. TARGET
+[R, open] L526 (wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md, status open) states: "Every positive T-periodic point is trivial: for every n >= 1, if T^p(n) = n for some p >= 1, then n = 1 or n = 2 -- the only T-cycle in Z_{>=1} is {1, 2}." Here T(x) = x/2 for even x and T(x) = (3x+1)/2 for odd x.
+
+1. EXACT OBJECTS
+Parity word. A parity word is w = b_0 b_1 ... b_{A-1} in {0,1}^A with K ones. The branches are F_0(x) = x/2 and F_1(x) = (3x+1)/2, applied in letter order with b_0 first. Then
+  F_w(x) = (3^K x + S(w)) / 2^A,
+  S(w) = sum over i with b_i = 1 of 2^i * 3^(number of ones after position i)   (the carry),
+  Delta = Delta(A,K) = 2^A - 3^K.
+For K >= 1, Delta is odd and prime to 3.
+
+Carry rules. [R] (route _index):
+- S(bv) = b * 3^{wt(v)} + 2 S(v).
+- For a concatenation, S(uv) = 3^{wt(v)} S(u) + 2^{|u|} S(v).
+- At fixed (A,K), S is injective.
+- 3^K - 2^K <= S(w) <= S_max = 2^{A-K}(3^K - 2^K). Swapping an adjacent 10 to 01 increases S, so the minimum is at 1^K 0^{A-K} and the maximum at 0^{A-K} 1^K.
+- N = binom(A,K). mu_{A,K} is the uniform law on the N carries.
+- Fourier transform: mu^(theta) = sum_s mu(s) e(theta s), where e(t) = exp(2 pi i t).
+
+Closing words. [R] (route _index, "arithmetic contribution", tier 0). Define
+  H(A,K) = #{w : |w| = A, |w|_1 = K, Delta divides S(w)}.
+Suppose Delta > 0. Then every counted word gives the positive integer x = S(w)/Delta. This x is an actual T-cycle point whose parity word is w: integrality of the full iterate forces integrality of every prefix modulo the matching power of 2, so every branch guard holds. Conversely, every positive cycle gives such words. A cycle of least period A gives A distinct rotations of its word.
+
+The signed phase sum.
+  R_{A,K} = sum_{h=1}^{Delta-1} mu^_{A,K}(h/Delta).
+This sum is real. Orthogonality gives the exact identity
+  (3)  H/N = (1 + R)/Delta,   that is,   H = N(1+R)/Delta.
+[R]. Equivalently, R = (Delta c_0 - N)/N, where c_t = #{w : S(w) = t mod Delta}.
+
+Exactness, which every attacker must absorb. [P] H is a nonnegative integer, so 1+R takes values in {0} together with [Delta/N, infinity).
+- When H = 0, R = -1 exactly.
+- On every strip cell (Section 3), Delta/N > 2^{A/100}/(1024 K^14), by (5) and (6) below.
+- On deep cells (Delta >= 2^{A-1}), Delta/N > 2^{A/100 - 1}.
+Consequence: a bound 1+R <= P on a cell where P < Delta/N is equivalent to H(A,K) = 0. There is no approximate version of the target. A proof of (PH) must certify that the zero residue is exactly empty. In probability terms it must show P(S = 0 mod Delta) < 1/N, which is below the atom size.
+
+2. THE BALANCED CONDITIONAL CONVOLUTION
+[R] (route _index (BC); attack_1_6.md). Take A = a + b, normally a = floor(A/2), and let j be the weight of the first block. Then
+  mu_{A,K} = sum_{j = max(0,K-b)}^{min(a,K)} p_j * ( D_{3^{K-j}} mu_{a,j}  *  D_{2^a} mu_{b,K-j} ),
+  p_j = binom(a,j) binom(b,K-j) / binom(A,K).
+Here D_c dilates a law by c, and * is convolution.
+- Vandermonde's identity normalizes the weights p_j.
+- Conditional on j, the two blocks are independent. This holds only BEFORE any conditioning on closure, on a minimum value or on survival.
+- Singleton factors at extreme j stay in the mixture.
+
+In Fourier form:
+  mu^_{A,K}(theta) = sum_j p_j mu^_{a,j}(3^{K-j} theta) mu^_{b,K-j}(2^a theta),
+so
+  R = sum_{h=1}^{Delta-1} sum_j p_j mu^_{a,j}(3^{K-j}h/Delta) mu^_{b,K-j}(2^a h/Delta).
+The zero-residue consumer is
+  (2)  H = sum_j sum_{u,v} 1[Delta divides 3^{K-j}S(u) + 2^a S(v)].
+[C] (BC) holds as a multiset identity on all 15 strip cells with A <= 24 (strip_stats.py).
+
+Two exact reformulations already in the program:
+(i) Centered pair law. [R] (centered_pairs.md, tier 0)
+- Set y = 2x - 3 and T(w) = 2S - 3 Delta. The pair carries are 00 -> -9, 10 -> -1, 01 -> +1, 11 -> +25. These offsets come from the +1.
+- Condition on the ordered pair-weight profile kappa. Then T = E_kappa + sum_{i in I} sigma_i d_i, with the sigma_i independent fair signs.
+- With gamma = 2^{-1} mod D, Phi_kappa(h) = e_D(h gamma E_kappa) prod_{i in I} cos(2 pi h gamma d_i / D).
+- There is an exact three-term recurrence (16) for F_{L,k}(h) = sum_w e_D(h T(w)).
+(ii) Central crossing slice. [R, author draft, uncommitted, in another worktree: crossing_slice.md (25)-(37)]
+- Take A = 2m and cut at a = m-1. Every strip word has a rotation of the form 0u1v with |u| = m-2, wt(u) = j = floor(K/2) - 1, |v| = m, wt(v) = ceil(K/2).
+- H <= A J, where J counts the closing words of that form.
+- The divided carry is alpha S(u) + beta S(v) + c, with alpha = 3^{K-j}, beta = 2^{m-1}, c = 2^{m-2} 3^{K-j-1}.
+- Q = D J / N_a = sum_h e_D(hc) F(h alpha/D) F(h beta/D).
+- The offset c may not be deleted. Repeated words stay as an explicit graph v = 0u1, whose closure is not excluded.
+
+3. THE OPEN LINK AND WHAT IT BUYS
+Strip. [R] (route _index (5); repetition_consumer.md)
+- A nontrivial positive cycle has every odd point at least 3. Hence 1 < 2^A/3^K = prod over odd points (1 + 1/(3x_i)) <= (10/9)^K.
+- This gives log2(3) < A/K < 7/4, because (10/3)^4 < 2^7. Equivalently 4/7 < K/A < log_3(2).
+- Entropy: N <= 2^{A h2(K/A)} <= 2^{A h2(4/7)} < 2^{99A/100}, certified by 7^700 < 2^1493 * 3^300.
+
+L328. [R, tier 1, status proved] Card: wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md. It sits in g1_tower, not spine_potential. Exact statement: "The named effective irrationality measure for L3 = log2(3): for ALL integers p and ALL integers q >= 1, |log2(3) - p/q| > 1 / (360 * q^(143/10)), i.e. EIM(mu, kappa, q0) = (14.3, 360, 1) -- TWO-SIDED, STRICT, EFFECTIVE (every constant explicit), no exceptional q." Source qualification, kept as on the card: it is derived from Rhin 1987's Proposition (p. 160), whose library card reads "claims checked, proof not verified".
+
+Width. [R, tier 0 derivation from the tier-1 input: route _index (6) and routes/one_defect_uck_rung/uniform_closure.md "Width lemma"; re-proved here as P]
+- Let d = A - K log2(3) > 0. L328 with p = A, q = K gives d > 1/(360 K^13.3).
+- Then 2^A/Delta = 1 + 1/(2^d - 1) < 1 + 1/(d ln 2) < 1 + 720 K^13.3 <= 721 K^14 < 1024 K^14.
+
+(PH), the open link. [O] Find an explicit polynomial P(A,K), or C(A+K)^d 2^{eta A} with eta < 1/100, such that 1 + R_{A,K} <= P(A,K) on all sufficiently large strip cells.
+
+What a proved P buys:
+(a) Width consumer. [R] Combining (3), (5) and (6) gives H < 1024 K^14 P 2^{-A/100}. A full solution still needs an explicit threshold and an exclusion of every remaining cell. Hercher's run parameter m is not interchangeable with A or K.
+(b) Repetition consumer. [R] (repetition_consumer.md, tier 0; this is the preferred consumer)
+- Required estimate (8): on every even A >= A_start with 4/7 < K/A < log_3 2 and Delta >= 2^{A-1}, 1 + R <= C(A+K)^d 2^{eta A}, with eta < 1/100.
+- Threshold: set eps = 1/100 - eta, choose b with 2^{d+1} C <= 2^b, and set A_* = max{A_start, 16, ceil((2d/eps)^2), ceil(4b/eps)}. For A >= A_*, H < 2^{-eps A/4} < 1.
+- Repetition: S(w^r) = S(w)(Q^r - B^r)/(Q - B), with Q = 2^A and B = 3^K. So w^r closes exactly when w closes. The multiplier r = 2 max{1, ceil(Q_0/(2 Delta_0)), ceil(A_*/(2A_0))} carries any cycle cell to a deep even cell.
+- This leaves no finite remainder and does not use L328.
+- The estimate must cover ALL words, repetitions included. A primitive-only estimate cannot be substituted.
+(c) Crossing-slice form. [R, draft] (33): Q <= C(A+K)^d 2^{eta A} composes with (b) with exponent d+1.
+
+Added consumer facts, conditional on H(X0). [P] Write H(X0) for "every positive integer <= X0 reaches 1 under T". [L] Barina 2025 reports this for every start below 2^71 (library/barina_2025_improved_verification_limit, claims checked, computation not rerun).
+- Product formula. For ANY word at a cell with Delta > 0, the real periodic orbit x_t = S(rot^t w)/Delta > 0 satisfies prod over odd steps (1 + 1/(3 x_t)) = 2^A/3^K. Proof: each odd step multiplies x by (3/2)(1 + 1/(3x)), each even step by 1/2, and the orbit closes.
+- A closing word at a strip cell gives a nontrivial cycle, since K/A is not 1/2. So all its points are integers > X0, and 2^A/3^K < (1 + 1/(3X0))^K < e^{K/(3X0)}.
+- On a deep cell 2^A/3^K >= 2, which forces K > 3 ln 2 * X0 (about 4.9 * 10^21 for X0 = 2^71). So (8) is needed only for K > 3 ln 2 * X0.
+- Also [R] L46 (wiki/theory/g0_cycles/L46_records_are_rungs/_index.md; proved, tier 0, conditional on H(V) for V in {2^68, 2^71}): no nontrivial positive T-cycle has K < 72,057,431,991.
+
+Literature ladder. [L] (wiki/problems/collatz/no_nontrivial_cycles/claims/)
+- Hercher 2023, J. Integer Seq. 26, Theorem 23: no nontrivial cycle with m <= 91 local minima. The commissioning text says "Hercher 2025". The corpus holds the 2023 publication; no 2025 Hercher cycle card was found.
+- Simons and de Weger: m <= 68 in the 2005 refereed edition as reported, m <= 75 in the 2010 revision.
+- Eliahou 1993, Theorem 1.1: a nontrivial cycle with minimum above 2^40 has at least 17,087,915 elements.
+
+4. WHERE THE +1 ENTERS (THE TWIN FENCE)
+Same carry for both maps. [P] The 3x-1 map T' (branches x/2 and (3x-1)/2) has F'_w(x) = (3^K x - S(w))/2^A, with the same S. Its fixed point is x = -S/Delta, and T'(-x) = -T(x). The closing condition, |Delta| divides S(w), is the same set of words for both maps at every cell. So:
+- positive T-cycles correspond to closing words at cells with Delta > 0;
+- negative T-cycles and positive T'-cycles correspond to closing words at cells with Delta < 0.
+
+Where the +1 enters. It enters only through:
+(i) the sign of Delta: 2^A > 3^K, equivalently K/A < log_3 2. Equivalently, the odd-step correction is 1 + 1/(3x) > 1. For T' the identity is prod(1 - 1/(3x_t)) = 2^A/3^K < 1.
+(ii) the element floor. Odd points are >= 3 for T, which gives the strip edge 4/7. For T' they are >= 5, which gives the twin strip log2 3 + log2(14/15) < A/K < log2 3.
+
+[C] Census (exact_cells.py, all 266 cells with 6 <= A <= 24 and 1 <= K <= A-1). H > 0 occurs exactly at:
+- (2r, r): T cycle {1, 2}, 2 words;
+- (3r, 2r): T' cycle 5, 7, 10, and the T cycle -5, -7, -10, 3 words;
+- (11r, 7r): T' 17-cycle and the T -17-cycle, 11 words.
+No strip cell has a closing word.
+
+Quantitative twin fence. [P] On the cells (3r, 2r):
+- H >= 3 for every r, by repetition and the 3 distinct rotations of 110.
+- For r >= 4 the cell is deep: |Delta| = 9^r - 8^r >= 2^{A-1}, since (9/8)^4 >= 3/2.
+- N = binom(3r, 2r) <= 2^{h2(2/3) A} = 2^{0.9183 A}.
+- Hence |Delta| H/N >= 1.5 * 2^{0.0817 A}.
+Any argument that proves (8) with eta < 0.0817 is therefore false if it stays valid with |Delta| in place of Delta on even cells with |Delta| >= 2^{A-1} and N <= 2^{0.99A}, that is, without using Delta > 0 or K/A < log_3 2. On (11r, 7r) the exponent tends to 7 log2(3)/11 - h2(7/11) = 0.0630. These twin cells are deep for r >= 7, and for 7 <= r <= 10 even |Delta| < 2^A holds. So "|Delta| < 2^A" cannot replace the sign.
+Control. On the trivial cells (2r, r), 1+R = 2(4^r - 3^r)/binom(2r, r), which grows like 2 sqrt(pi r). That is polynomial and outside the strip.
+
+5. REFUTED SUPPLIERS (do not retry)
+1. Top-peel independence. [R] (route _index; attack_1_6.md) Peeling the top bit gives a mixture of two different child laws, not an independent convolution. At (3,1) the support is {1, 2, 4}. Two finite positive supports with at least 2 points each, whose convolution has 3 support points, must form a 3-term arithmetic progression, and {1, 2, 4} is not one.
+2. Local phase supplier: per-resonance sign from the center. [R] (phase_arc_tests.md (17)-(20)) Take A = 24n, K = 14n, kappa = (0^{3n}, 1^{4n}, 2^{5n}) and h = 3^{-10n} mod D, a character of full order. Then Re Phi_kappa(h) > 1 - 405 * 2^{-20n} > 999/1000. At n = 1: D = 11994247, h = 9610185. Cancellation must happen across frequencies.
+3. Local phase supplier: single-interval scalar certificate M(h) = ||hE||_D - sum_i ||h d_i||_D > 0. [R] (phase_arc_tests.md (21)-(24)) The profile p^r with p = (2,1,1,1), A = 8r, K = 5r, really avoids zero. Yet M(h) <= 0 at every h, because E_0 - d_3 = 611 = 47 * 13 uses zero orientations that no word can take. Relaxing the binary orientations loses the decisive information.
+4. Translation-uniform phase control. [R] If NP < Delta, some occupied residue has mass >= 1/N > P/Delta. Translation preserves every L^q profile but moves the zero residue: {1,2,4} mod 5 versus its translate by -1. [P] Quantitatively, on deep cells every occupied residue t has Delta c_t/N >= 2^{(1 - h2(K/A))A - 1}. Since 1 - h2(K/A) >= 1 - h2(4/7) = 0.01478 > 1/100 in the strip, a translation-uniform bound with eta < 1/100 is false on all large deep cells.
+5. Depth-only loss counts. [R] Balanced recursion has depth log A, but E(A) <= E(a) + E(b) + c allows linear total loss. At atom scale, injectivity fixes ||mu||_q = N^{1/q - 1}, so re-proving norms gains nothing.
+6. Count-only pair-center sign rule. [R] (centered_pairs.md) At (24,14) the profiles (2^7, 0^5) and (0^5, 2^7) give E = -26449571 and E = 9725983339. Discarding a profile set of mass q costs Delta q in 1+R. Even a single profile costs >= Delta/N.
+7. Negative dependence of the two conductor channels q+B and q-B. [R] (another session's frontier.md; first_difference_phase.md draft) This is false. Witness at (A,K) = (30,18): there are 6012006 pairs; E_plus has 61, E_minus(3271) has 1503090, and their intersection has 18. The covariance numerator is 16527618 > 0.
+
+6. BARRIERS
+B1, atom scale. [R] (the survey digest, barrier 1) (PH) and its replacements need anti-concentration near A * 2^{-0.95A} per residue. Halasz, Tao-Vu, Nguyen-Vu, Shmerkin, Wu, Yu and GMR stop at polynomial scale or lose N^eps. [P] By the exactness note in Section 1, the actual requirement is P(S = 0 mod Delta) = 0 at the relevant cells.
+B2, twin fence and +d fence. [R] (digest, barrier 2; Belaga-Mignotte 1998) Residue-uniform bounds also bound 3x+d cycles, and every certificate must fail on the 3x-1 twin. [P] For 3x+d with gcd(d, Delta) = 1, the closing set at (A,K) is the same as for 3x+1. If d divides Delta, every word closes and H = N. See Section 4 for the quantitative twin fence.
+Related, [R] digest barrier 10: Eberhard-Varju and Breuillard-Varju exclude primes that carry short relations, and large primes of Delta carry one.
+
+7. SMALL EXACT DATA [C]
+Strip cells, 6 <= A <= 24 (exact_cells.py, strip_stats.py). In this range, the cells with log2 3 < A/K < 7/4 are exactly: (8,5), (10,6), (12,7), (13,8), (15,9), (16,10), (17,10), (18,11), (19,11), (20,12), (21,13), (22,13), (23,14), (24,14), (24,15).
+- N: 56, 210, 792, 1287, 5005, 8008, 19448, 31824, 75582, 125970, 203490, 497420, 817190, 1961256, 1307504.
+- Delta: 13, 295, 1909, 1631, 13085, 6487, 72023, 84997, 347141, 517135, 502829, 2599981, 3605639, 11994247, 2428309.
+- On every one of these cells: H = 0, H with positive x = 0, twin closing count = 0, 1 + R = 0, R = -1.
+The split census extends this to every strip cell with A <= 40: H = 0 and 1+R = 0 on all 45 cells (split_census.py). Under a uniform-residue model, sum N/Delta = 10.47 for A <= 24 and 16.26 for A <= 40. The zero count is explained by size, not chance: any closing x would be <= floor(S_max/Delta) <= 110072, and every n <= 200000 reaches 1 (small_convergence.py).
+
+Fiber and Fourier data. (M is the largest residue fiber.)
+- Delta M/N grows from 1.6 at (8,5) to 24.5 at (24,14).
+- M <= 10 on strip cells with A <= 28, except M = 19 at (27,17), where N/Delta = 1.66.
+- max over h != 0 of |mu^(h/Delta)| stays between 0.11 and 0.28, with no decay. For every strip cell with A >= 10, the top frequency is h = +-3^{-3} or +-3^{-5} mod Delta.
+- L1 = sum over h != 0 of |mu^| reaches 4951 at (24,14).
+- At small prime powers q dividing Delta, the local zero counts satisfy q c_q / N in [0.99, 1.07].
+
+Twin cells.
+- |Delta| H/N: (6,4) 3.4; (9,6) 7.75; (11,7) 139/30; (12,8) 14.94; (15,10) 26.25; (18,12) 43.52; (21,14) 69.29; (22,14) 20.25; (24,16) 107.15.
+- At every twin cycle cell, the zero residue carries the largest fiber; at (11,7), c_0 = 11 = A.
+- The twin cell (19,12), with Delta = -7153, has a nonzero residue (1962) holding 19 = A words from 19 distinct rotation classes. So the sign-blind claim "every fiber < A" fails.
+
+Full tables are in the exact_data field.
+
+8. REPOSITORY PAGES
+- Root ATTACK notes: attack_1_6.md, a working note of the root session (not held) (section "Cycles: repair the operation, retain the closing phase", and its post-mortem).
+- Route folder: wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/ — _index.md, repetition_consumer.md, centered_pairs.md, phase_arc_tests.md, evidence/main.py.
+- Drafts in another worktree: wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/crossing_slice.md and first_difference_phase.md.
+- Frontier note of another session: frontier.md, a working note (not held).
+- Survey digest: digest.md, a file of the working notes (not held).
+- L526: wiki/theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md.
+- L328: wiki/theory/g1_tower/L328_rhin87_effective_measure/_index.md.
+- Width lemma: .../routes/one_defect_uck_rung/uniform_closure.md.
+- L46: wiki/theory/g0_cycles/L46_records_are_rungs/_index.md.
+- Literature ladder: wiki/problems/collatz/no_nontrivial_cycles/ (claims/2022_01_02_hercher.md, claims/2005_01_01_simons_de_weger.md).
+- Library cards: library/barina_2025_improved_verification_limit, library/eliahou_1993_lower_bounds_cycle_lengths, library/shmerkin_2019_furstenberg_intersection_lq_norms.
+- Problem writer's scripts and outputs: a folder of the working notes (not held) (RUNS.txt lists every command).

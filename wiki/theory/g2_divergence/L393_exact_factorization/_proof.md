@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T20:25:21Z
+updated: 2026-12-05T09:38:20Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/_proof
@@ -135,10 +135,12 @@ kill(FD) cell (its inhabitants are never tame, so a sweeper-style
 success would close kill(DIV) floor-free and leave the converse
 open until G2' itself closes). This clause is a composition over
 the band decomposition of the corridor weld and window-count rows
-(the chain-pin weld, filed at tier 0 as
-[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], and the filed
+(the chain-pin weld
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], which is
+open: the tree holds its statement and no proof; and the filed
 window census [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]);
-the decomposition is NOT re-derived here, and if the weld falls, (d)
+the decomposition is NOT re-derived here, so (d) is conditional on
+L535: it holds once a proof of L535 is filed, and if the weld falls, (d)
 falls. (a)-(c) consume only filed claims and stand regardless. No
 filed row asserts the band closure itself:
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]],

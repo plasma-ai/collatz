@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-12-05T02:46:56Z
+updated: 2026-12-05T09:07:46Z
 ---
 
 # research/leads
@@ -433,6 +433,11 @@ The shelf folder is
   lift-bit/endpoint/parity dictionary; the grammar windows pinning every run,
   exit, gap and anchor-hop lift block to an explicit coset; the all-zero hop
   identified as THEOREM U ...
+- [[research/spine_potential/g1_tower_kill_l527/leads/linear_contact_pole_conjecture/_index|linear_contact_pole_conjecture]]:
+  Lead from unfiled notes on the linear-contact pole conjecture for staircases
+  of binary ratios, an input to the log-depth family of L527. By the closing
+  text of working notes of October 2026 it stays open; the notes refute ranges
+  of its constants by explicit rows.
 - [[research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling]]:
   Mahler/Flatto-Lagarias-Pollington reformulation quarry: the L34 ghost's size
   recursion is Mahler's decoupled Z-number integer-part map F_{3/2}, so
@@ -728,6 +733,11 @@ its shelf folder is
   2E_N+1 pins its rate below (1/2) log2(2N+1): divergence-with-CT lives in that
   corridor, log Q growth localizes at dips, and band values read Q as
   quasi-monotone integers -- the center gate's object from a third lane.
+- [[research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope/_index|face_freeze_residual_scope]]:
+  Lead from unfiled notes on the face freeze of L528. By the closing text of
+  working notes of October 2026: on FLOOR (L683, tier 0) the DIV face is empty
+  under every fixed-base reading of its checkpoints and L528 is equivalent to
+  PF-H2-minus; with no filed row, L527 holds exactly when every orbit has H2.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]:
   The imported FLOOR forces a finite even bank, convergent ledger series and
   L325's odd-clock word laws on divergent positive orbits, discharging L325(e):
@@ -797,6 +807,12 @@ its shelf folder is
   Open lead: the pd-predecessor closure. Three elementary laws make the
   immediate pd predecessor of every depth-<=V pd time a consecutive depth-<=V+1
   pd time at distance <= floor((3V+2)/2) ...
+- [[research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words/_index|pf_h2_minus_two_block_words]]:
+  Lead from unfiled notes on PF-H2-minus, worked on the two-block statement
+  L1206. By the closing text of working notes of October 2026, nothing in them
+  proves PF-H2-minus, L528 or L1206; they exclude classes of aperiodic block
+  choices for L1206, among them every choice with one letter on a quadratic
+  progression.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge]]:
   Lead: the same-type anchor return map is an exact affine recursion x' = Ax + B
   with B > 0 the +1 carry, so the critical random-difference-equation dichotomy

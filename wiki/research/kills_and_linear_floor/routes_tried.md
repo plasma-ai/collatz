@@ -5,7 +5,7 @@ desc: |
   One paragraph for each route on the linear floor and on L526, L527
   and L528 that the corpus records: the idea, the claims that hold
   what is proved, the research page that holds the rest, and the
-  reason the route stopped, in the words of that page. Thirty-six
+  reason the route stopped, in the words of that page. Thirty-seven
   routes in four groups, and the reasons that recur. Closed means
   that a statement on file shows that a class of arguments fails;
   stopped means that the route ran out. The page reports and derives
@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -778,6 +778,30 @@ second reader confirmed that argument by a proof of its own.
 [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The same page reports two relaxed kinds of path beside it, with a step `x -> 3x` added or with steps rounded upward: both exist where the conclusion is false, for the maps with `3x - 1` and `5x + 1`, so neither is a step toward L526; a second reader judged that both statements stand, and an inference to every map with `3x + q` is recorded there as refuted]].
 **Closed** as a reduction.
 
+### 37. A bound for the signed phase of the closing words
+
+**Idea.** Count the words of length A with K odd steps whose carry
+is divisible by `Delta = 2^A - 3^K`. The count is
+`H = N (1 + R)/Delta`, with `N = binom(A, K)` and R a signed sum of
+Fourier coefficients, and a bound `1 + R <= C (A + K)^d 2^(eta A)`
+on the cells that can hold a nontrivial cycle would leave no such
+word, by repeating the word of a cycle.
+**On file.**
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/_index|The route by the balanced phase holds the reduction and the attempts at the bound]].
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0): the phase bound, the estimate (8) that the repetition argument asks for and the slice form are each equivalent to L526, for every `C >= 0` and every exponent `eta` from 0 to `1 - h(4/7)`]].
+So the route by the phase bound has no slack: each of the three is
+L526 itself.
+[[theory/g0_cycles/L13572_cofactor_fence/_index|L13572 (tier 0), the cofactor fence: an estimate of that size, asked for every divisor of at least a fifth of the conductor, is false, by the two cycles of the map with `3y + 5` through 19 and 23]];
+so an argument must use the cofactor 1.
+[[theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index|L13574 (tier 0), the sign fence: the estimate of the route's coarse form, mirrored to cells of negative conductor, is false, by the cycles of the map with `3y - 1` through 1, 5 and 17]];
+so an argument must use the sign.
+**Closed** as a reduction: the three estimates are the target in
+other words. The two fences close two classes of arguments for
+them, those that hold as well at a divisor of at least a fifth of
+the conductor and those that hold as well on cells of negative
+conductor. The estimate on cells of positive conductor that L13574
+mirrors is open.
+
 ## Reasons that recur
 
 Each of these stopped several routes. The pages cited above state
@@ -787,8 +811,8 @@ them; the barriers of the page of barriers recur in the same way.
   bounds how many words or starts pass a test, and it does not
   exclude the one start that a positive integer with the word would
   be.
-- **The statement is the target.** Routes 3, 5, 11, 29, 36, and the
-  reported forms on the page of targets.
+- **The statement is the target.** Routes 3, 5, 11, 29, 36, 37, and
+  the reported forms on the page of targets.
 - **Bounds stop at a power of the depth.** Routes 19, 20, 21: every
   bound that holds for every word reaches a length that is a power of
   d, against a plateau of `2^(d-6)` blocks.

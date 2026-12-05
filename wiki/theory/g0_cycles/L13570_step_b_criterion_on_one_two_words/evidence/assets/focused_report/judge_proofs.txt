@@ -1,0 +1,516 @@
+JUDGE PROOFS -- G0 WHOLE-CONDUCTOR MAP STEPS B AND C AFTER THE FIVE ATTACKS
+===========================================================================
+Folder: a folder of working notes, not held   (runs.txt: every command, range, output file)
+Labels: PROVED = complete proof written in this file (judge's own derivation).  CHECKED = exact finite
+computation by the judge's own code (script, range and output named).  OPEN = not established.
+Standing: tier-0 judge work, not independently reviewed.  L328 is used only where marked, at tier 1 with
+its qualification (Rhin's computation not reverified).  No Hercher floor, no 2^71 floor, no raised L4.
+Nothing in this file excludes a cycle or moves L526, L411, L576 or L587.
+
+-----------------------------------------------------------------------------------------------
+0. CONVENTIONS
+-----------------------------------------------------------------------------------------------
+e = (e_0..e_{K-1}) positive integers, indices mod K.  A = sum e_i.  E_i = e_0+...+e_{i-1}, extended to all
+integers by E_{i+K} = E_i + A; E(a,b) = E_b - E_a for a <= b (letter sum of the cyclic window W(a,b) =
+(e_a..e_{b-1})).  Delta = 2^A - 3^K.  In Part B, Delta > 0 unless stated; then Delta is odd and prime to 3.
+alpha = log2 3, eps = A - K alpha, u := 2^eps - 1 = Delta/3^K (the attacks' eta or delta).
+exc(a,b) = E(a,b) - (b-a) alpha,  F(a,b) := 2^{exc(a,b)} = 2^{E(a,b)}/3^{b-a}.
+delta_- := max(0, max -exc(a,b)), delta_+ := max(0, max exc(a,b)), maxima over windows with 0 < b-a <= K.
+r_i := sum_{d<K} 3^{K-1-d} 2^{E(i,i+d)} (rho of the rotation starting at i), n_i := r_i/Delta (states).
+For a finite word f = (f_0..f_{l-1}): E_i(f) = f_0+...+f_{i-1}, R(f) = sum_{i<l} 3^{l-1-i} 2^{E_i(f)}.
+(Lx)_i = 2^{e_i} x_{i+1} - 3 x_i.  Lambda := L^{-T} Z^K.  A WITNESS is lambda in Lambda with lambda >= 0
+and 0 < sum(lambda) < 1;  B(w) :<=> a witness exists.  For a witness, m := L^T lambda (forcing vector):
+m_j = 2^{e_{j-1}} lambda_{j-1} - 3 lambda_j.  A RISE is j with m_j < 0, a DROP is j with m_j > 0.
+Binary form, D, S, x_w = S/D, T_0, T_1, concatenation (1), blocks (2): as in the problem statement.
+sf6(x) = prime-to-6 part of |x|.  For a rational r != 0: ht_S(r) := |r| |r|_2 |r|_3 (S = {inf,2,3});
+ht_S is multiplicative, invariant under r -> +-2^a 3^b r, and equals sf6 on integers.
+
+===============================================================================================
+PART B.  MAP STEP B
+===============================================================================================
+
+B0. THE LATTICE, WITNESSES AND CLASSES                                                   PROVED
+B0.1 (inverse).  (L^{-1})_{i,j} = 3^{K-1-d} 2^{E(i,i+d)}/Delta with d = (j-i) mod K.  So Delta L^{-1} is
+a positive integer matrix, L^{-1} > 0, and L n = 1 with n_i = r_i/Delta.
+Proof.  Lz = y means z_{i+1} = (3 z_i + y_i)/2^{e_i}.  By induction on t,
+z_{i+t} = 3^t z_i/2^{E(i,i+t)} + sum_{d<t} 3^{t-1-d} y_{i+d}/2^{E(i+d,i+t)}.  At t = K, z_{i+K} = z_i, and
+multiplying by 2^A gives z_i (2^A - 3^K) = sum_{d<K} 3^{K-1-d} 2^{A-E(i+d,i+K)} y_{i+d}, and
+A - E(i+d,i+K) = E(i,i+d).  For y = 1 this is z_i = r_i/Delta.  QED
+B0.2.  Z^K is contained in Lambda (L^T Z^K is in Z^K), Delta Lambda is in Z^K (B0.1), [Lambda:Z^K] = |det L|
+= Delta.  For lambda in Lambda with m = L^T lambda:  sum(lambda) = 1^T L^{-T} m = (L^{-1} 1).m = n.m = r.m/Delta.
+B0.3 (coordinates of a witness).  Every witness has every lambda_i in (0,1).
+Proof.  Put U = Delta lambda in Z^K.  From m_j = 2^{e_{j-1}} lambda_{j-1} - 3 lambda_j with m_j in Z,
+3 U_j = 2^{e_{j-1}} U_{j-1} (mod Delta); gcd(Delta,6) = 1, so U_j = 0 (mod Delta) iff U_{j-1} = 0 (mod Delta).
+So either every lambda_i is an integer or none is.  If all were, lambda would be a nonnegative integer vector
+with sum < 1, so lambda = 0 and sum = 0: impossible.  So no lambda_i is an integer; lambda_i >= 0 gives
+lambda_i > 0, and lambda_i <= sum(lambda) < 1.  QED
+B0.4 (classes; this is [P1]).  The map lambda -> t := Delta lambda_0 mod Delta is an isomorphism
+Lambda/Z^K -> Z/Delta, the class t has the unique representative h(t) in [0,1)^K with
+Delta h_i(t) = t v_i mod Delta, v_i = 2^{E_i} 3^{-i} mod Delta, and the witnesses are exactly the vectors
+h(t), t != 0, with J(t) := sum_i h_i(t) < 1.
+Proof.  The congruence in B0.3 holds for every element of Lambda (m integral), so U_i = U_0 2^{E_i} 3^{-i}
+(mod Delta): the class of lambda mod Z^K is determined by t, and the map is injective; both groups have
+order Delta.  If lambda >= 0 is in class t then lambda - h(t) is an integer vector with entries > -1, so it
+is >= 0; if it is nonzero then sum(lambda) >= 1.  QED
+
+B1. FORCING ALPHABET (farkas Thm 1; controls L1.2-1.3; diophantine L5.1; minkowski L2.4)     PROVED
+Let lambda be a witness and m = L^T lambda (an integer vector).
+(a) Rise j: 3 lambda_j = 2^{e_{j-1}} lambda_{j-1} + |m_j| > |m_j|.  Hence m_j >= -2 and
+    sum_{m_j<0} |m_j| < 3 sum(lambda) < 3: the negative mass is at most 2 (so the negative part is
+    e_k, 2 e_k or e_k + e_l).
+(b) Drop j: 2^{e_{j-1}} lambda_{j-1} = m_j + 3 lambda_j > m_j, so lambda_{j-1} > m_j 2^{-e_{j-1}} and
+    m_j <= 2^{e_{j-1}} - 1; the indices j-1 are distinct, so sum_{m_j>0} m_j 2^{-e_{j-1}} < 1.
+(c) Converse and bijection: for m in Z^K, L^{-T} m is a witness iff L^{-T} m >= 0 and 0 < r.m < Delta
+    (B0.2); L^T is invertible.  So witnesses <-> classes t with J(t) < 1 <-> the m of the finite list
+    M(w) = {m: (a),(b)} with L^{-T} m > 0 and 0 < r.m < Delta.  M(w) does not depend on Delta.
+(d) If m >= 0 and m != 0 then L^{-T} m >= 0 (L^{-1} > 0) and n.m >= min_i n_i.  So a witness with m >= 0
+    exists iff min n < 1 (take m = e_j at the minimum: sum = n_j); if min n >= 1, every witness has a rise.
+(e) On q = 1 every r_i = 0 mod Delta, so r.m is a multiple of Delta and no witness exists.
+Proof.  (a),(b) from the forcing relation and B0.3; the rest is B0.2-B0.4.  QED
+
+B2. STATE IDENTITIES (diophantine Lemma S; farkas Lemma 0'; controls L1.4)                  PROVED
+(a) n_{i+1} = (3 n_i + 1)/2^{e_i} (Ln = 1).  So n_b = T_{a->b}(n_a) with T_{a->b}(x) =
+    (3^{b-a} x + R(W(a,b)))/2^{E(a,b)}, and 0 <= T_{a->b}(0) <= (3/2)^{b-a} - 1 (letters >= 1 give
+    E(a,b) - E(a,a+i) >= b-a-i, so R/2^E <= sum_{s=1}^{b-a} 3^{s-1}/2^s).
+(b) eps = sum_i log2(1 + 1/(3 n_i)): multiply 2^{e_i} n_{i+1} = 3 n_i (1 + 1/(3 n_i)) around the cycle
+    (all n_i > 0).  If K >= 2 each term is < eps, so n_i > 1/(3u).
+(c) exc(a,b) = log2(n_a/n_b) + sum_{i in [a,b)} log2(1 + 1/(3 n_i)) (product over the window).  Hence
+    delta_- <= log2(n_max/n_min), delta_+ <= log2(n_max/n_min) + eps, and e_max - alpha <= delta_+.
+(d) n_k = (1/(3u)) sum_{d<K} 2^{exc(k,k+d)}  (r_k = 3^{K-1} sum_d 2^{exc(k,k+d)}, Delta = 3^K u).
+    Hence K 2^{-delta_-}/(3u) <= n_k <= K 2^{delta_+}/(3u) and n_max - n_min <= K (2^{delta_+} - 2^{-delta_-})/(3u).
+(e) r_k >= sum_d 3^{K-1-d} 2^d = 3^K - 2^K (E(k,k+d) >= d), so n_k >= (1 - (2/3)^K)/u.
+(f) With L328 (tier 1): eps > 1/(360 K^{13.3}), u >= eps ln 2, so 1/(3u) < 173.13 K^{13.3}.
+Proof.  Each line is the stated one-line computation.  QED
+
+B3. EXPLICIT-INVERSE IDENTITIES (controls L1.1, T2.1, L2.2-2.4, T2.5, C2.6, C2.7; minkowski L2.2, L2.3, L2.5)
+Rotate so that a chosen index is 0.  w_a := 3^a 2^{-E_a}, rho := 2^A/3^K = 1 + u, phi_i := E_i - i alpha.
+B3.1 (PROVED).  For 1 <= a <= K-1: (L^{-1})_{a,i} = w_a (L^{-1})_{0,i} if i >= a, and = rho w_a (L^{-1})_{0,i}
+if i < a; and (L^{-1})_{0,i} = 3^{K-1-i} 2^{E_i}/Delta = 2^{phi_i}/(3u).
+Proof.  B0.1: for i >= a, d = i-a and E(a,i) = E_i - E_a; for i < a, d = i-a+K and E(a,i+K) = A - E_a + E_i.  QED
+B3.2 (PROVED; minkowski L2.2).  For m in Z^K put x_j = m_j w_j, T = sum_j x_j, Q_i = sum_{j>i} x_j.  Then
+lambda := L^{-T} m has lambda_i = (L^{-1})_{0,i} (T + u Q_i) = 2^{phi_i} (T/u + Q_i)/3, and
+sum(lambda) = T n_0 + Qp with Qp := (1/3) sum_i 2^{phi_i} Q_i.
+Proof.  lambda_i = sum_j m_j (L^{-1})_{j,i} = (L^{-1})_{0,i} [sum_{j<=i} x_j + rho sum_{j>i} x_j] by B3.1,
+= (L^{-1})_{0,i}(T + (rho-1) Q_i).  Sum: (T/(3u)) sum_i 2^{phi_i} = T r_0/Delta = T n_0.  QED
+B3.3 (PROVED; minkowski L2.3, controls L2.3).  Since Q_{K-1} = 0: lambda >= 0 forces T >= 0.  If m_0 < 0 and
+m_j >= 0 for j > 0 (one rise, at 0), every Q_i >= 0, so lambda >= 0 iff T >= 0 (here T = U :=
+sum_{a>=1} m_a w_a - |m_0|), and then m is a witness iff additionally n.m < 1 and T > 0.
+B3.4 (PROVED; controls T2.1).  Let m = p - sum_j c_j e_{nu_j} (p >= 0 off the rises nu_1 < nu_2 < nu_1+K,
+c_j in {1,2}); nu(a) := the rise preceding a on the cover; U_j := sum_{a in (nu_j,nu_{j+1})} p_a 3^{a-nu_j}
+2^{-E(nu_j,a)} - c_j; Q^{(nu)}_a := sum_{i=nu}^{a-1} 3^{a-i} 2^{-(E_a-E_i)}.  Then
+n.m = sum_j U_j n_{nu_j} + (1/3) sum_a p_a Q^{(nu(a))}_a.
+Proof.  n_a = 3^{a-nu} 2^{-E(nu,a)} n_nu + Q^{(nu)}_a/3 (B2(a) unrolled); substitute into n.m.  QED
+B3.5 (PROVED; controls L2.2, 3-adic nonvanishing).  With M_j the last positive index of arc j,
+N_j := 2^{E(nu_j,M_j)} U_j is an integer = -c_j 2^{E(nu_j,M_j)} (mod 3), so U_j != 0 and
+|U_j| >= 2^{-E(nu_j,M_j)}.  The same holds for T = sum_a m_a w_a with origin at a rise.
+Proof.  Each positive term is p_a 3^{a-nu_j} 2^{E(a,M_j)} with a > nu_j, an integer divisible by 3; the
+remaining term is -c_j 2^{...}, prime to 3 (c_j in {1,2}); a second rise at l >= 1 carries 3^l.  QED
+B3.6 (PROVED; controls L2.4).  For every witness, sum_a p_a Q^{(nu(a))}_a <= 3 sum(lambda) < 3.
+Proof.  Origin at a rise: lambda_i = (L^{-1})_{0,i}(T + u S_i), S_i = sum_{a>i} m_a w_a, T >= 0 (B3.3).  On
+the arc from the last rise to K-1 every term of S_i is a drop term, so lambda_i >= u (L^{-1})_{0,i} S_i =
+3^{-1-i} 2^{E_i} S_i; summing over the arc gives sum lambda >= (1/3) sum_{a in arc} p_a Q^{(nu_last)}_a.  With
+the origin at each rise the arcs are disjoint and cover all positive indices.  QED
+B3.7 (PROVED; controls T2.5, exact single-rise criterion).  Rotate the rise to 0.  A witness with negative
+part c e_0 (c in {1,2}) exists iff some integer p >= 0 on 1..K-1 has U = sum_a p_a w_a - c > 0 and
+U n_0 + (1/3) sum_a p_a Q^{(0)}_a < 1.  Then n_0 < (1 - sum p_a Q_a/3)/U <= 2^{E_M}/N with
+N = 2^{E_M} U a positive integer prime to 3.
+Proof.  (=>) B1, B3.3 (U >= 0), B3.5 (U != 0), B3.4 with B0.2.  (<=) m = p - c e_0 is integral,
+L^{-T} m >= 0 by B3.3 and its sum lies in (0,1).  QED
+B3.8 (PROVED, repaired controls C2.6).  The class of that witness is t = 3^{K-1} N 2^{-E_M} (mod Delta)
+(and 3^{K-1} = Delta (L^{-1})_{0,0} is the class of L^{-T} e_0).  Hence if N is {2,3}-smooth, t lies in the
+subgroup <2,3> of (Z/Delta)^*.  The converse, and the integer reading "t is a {2,3}-smooth integer below
+Delta", are FALSE (CHECKED, section R6).
+Proof.  Delta lambda_0 = sum_j m_j (Delta L^{-1})_{j,0} = m_0 3^{K-1} + sum_{j>=1} m_j 3^{j-1} 2^{A-E_j}
+= 3^{K-1}(m_0 + sum_j m_j w_j) = 3^{K-1} U (mod Delta), using 2^A = 3^K (mod Delta).  QED
+B3.9 (PROVED; controls C2.7).  A witness with two rises k, l satisfies min(n_k, n_l) < 2^{E_k} + 2^{E_l},
+E_k := E(k, k+M_k), M_k = last nonzero index of m in the window from k.
+Proof.  Origin k (k < l < k+K), h := phi.  On [l, k+K) every S_i >= 0, so lambda_i >= (L^{-1})_{0,i} T and
+T >= 2^{-E_k} (B3.5, T >= 0): (I) sum_{i in [l,k+K)} 2^{h_i-h_k} < 3u 2^{E_k}.  Origin l: (II)
+sum_{i in [k+K,l+K)} 2^{h_i-h_l} < 3u 2^{E_l}.  Since 3u n_k = sum_{[k,k+K)} 2^{h_i-h_k} and h_{i+K} = h_i + eps:
+n_k < 2^{E_k} + 2^{h_l-h_k-eps+E_l} and n_l < 2^{E_l} + 2^{h_k-h_l+E_k}; if h_l - h_k <= eps use the first,
+otherwise h_k - h_l < 0 and use the second.  QED
+B3.10 (PROVED; minkowski L2.5).  A witness with two rises a < a' (both m = -1) has a rise s such that in the
+rotation from s every Q_i >= 0.
+Proof.  Rotation from a, weights g'_j = 3^{j-a}/2^{E(a,j)}; D_1, D_2 = sums of drop terms in (a,a'),
+(a',a+K).  Q_i >= 0 for i in [a',a+K); Q_i >= D_2 - g'_{a'} for i in [a,a').  If D_2 >= g'_{a'} take s = a.
+Otherwise T = -1 + D_1 - g'_{a'} + D_2 > 0 gives D_1 > 1; in the rotation from a' all weights are multiplied
+by c = 2^{phi_{a'}-phi_a} and the wrapped ones (from [a,a')) also by 2^{-eps}, so for i in [a',a+K),
+Q_i >= c 2^{-eps}(D_1 - 1) > 0, and Q_i >= 0 on [a+K,a'+K).  QED
+
+B4. 3-ADIC GAP AND FACTORISATION FORM (farkas Thm 2, Cor 2.1)                            PROVED
+Let lambda be a witness, p_1 < ... < p_s its forcing positions (s >= 1), f_k = W(p_k,p_{k+1}), l_k = |f_k|.
+(i) Delta lambda_{p_k+i} = u_k 3^{l_k-1-i} 2^{E(p_k,p_k+i)} (0 <= i < l_k) with u_k a positive integer;
+(ii) sum_{i<l_k} lambda_{p_k+i} = u_k R(f_k)/Delta;  (iii) u_k 2^{E(f_k)} - u_{k+1} 3^{l_{k+1}} = Delta m_{p_{k+1}};
+(iv) sum_k u_k R(f_k) = r.m < Delta.  Conversely a cyclic factorisation with positive u_k satisfying
+u_k 2^{E(f_k)} = u_{k+1} 3^{|f_{k+1}|} (mod Delta) and sum u_k R(f_k) < Delta defines a witness by (i).
+Corollary (valley inequality): sum_{i<l_k} 2^{exc(p_k,p_k+i)} < 3^{K-l_k+1} u / u_k <= 3^{K-l_k+1} u.
+Proof.  Inside f_k, m = 0, so 3 lambda_j = 2^{e_{j-1}} lambda_{j-1} and lambda_{p_k+i} = 2^{E(p_k,p_k+i)}
+lambda_{p_k}/3^i.  Delta lambda is integral (B0.2), so 3^i | 2^{E} Delta lambda_{p_k} for i <= l_k - 1, i.e.
+3^{l_k-1} | Delta lambda_{p_k}; u_k := Delta lambda_{p_k}/3^{l_k-1} >= 1.  (ii) sums (i); (iii) is the forcing
+relation at p_{k+1}; (iv) sums (ii).  Converse: (i) gives m = 0 inside factors and integral m at the
+boundaries by the congruence.  Corollary: u_k R(f_k) < Delta = 3^K u and R(f_k) = 3^{l_k-1} sum_i
+2^{exc(p_k,p_k+i)}.  QED
+
+B5. BLOCK IDENTITY (farkas Thm 3)                                                         PROVED
+If all forcing positions of a witness lie in [a,b] (d = b - a <= K-1), then
+sum(lambda) = n_a Y/2^{E(a,b)} + c_a, Y := sum_{j=a}^b m_j 3^{j-a} 2^{E(j,b)} a POSITIVE integer,
+c_a := sum_j m_j T_{a->j}(0) >= -2((3/2)^d - 1); hence n_a < 2^{E(a,b)}(1 - c_a) <= 2^{E(a,b)}(2 (3/2)^d - 1).
+Proof.  n_j = 3^{j-a} n_a/2^{E(a,j)} + T_{a->j}(0) (B2(a)), so n.m = n_a 2^{-E(a,b)} Y + c_a.  Positivity:
+G_j := 3^{j-a+1} 2^{E(j,a+K)} lambda_j satisfies G_{j-1} = G_j + m_j 3^{j-a} 2^{E(j,a+K)} (multiply
+2^{e_{j-1}} lambda_{j-1} = 3 lambda_j + m_j by 3^{j-a} 2^{E(j,a+K)}); telescoping over j = a..a+K-1,
+sum_j m_j 3^{j-a} 2^{E(j,a+K)} = G_{a-1} - G_{a+K-1} = (2^A - 3^K) 2^{e_{a-1}} lambda_{a-1} > 0, and the left
+side equals 2^{E(b,a+K)} Y.  c_a: only rises make it negative, total mass <= 2 (B1), T(0) <= (3/2)^d - 1.  QED
+
+B6. BOUNDED OSCILLATION KILLS B (farkas Thm 4, Cor 4.5)                                   PROVED
+Let c3 := min(2^{-delta_-}/3, 2^{-e_max-delta_+}), Dmax := the largest integer < 1/c3,
+M := 3^{Dmax+1} 2^{delta_- + 2 delta_+}.  If B(w) holds then K < 1/c3 + 2M + 2^{delta_-} u 3^{Dmax+M+1};
+with at most one valley, K < 1/c3 + 2^{delta_-} u 3^{Dmax+1}.
+Definitions.  Stretch S_k = [p_k, p_{k+1}-1] (carries f_k).  N-start: m_{p_k} < 0.  P-end: m_{p_{k+1}} > 0.
+Valley: m_{p_k} > 0 and m_{p_{k+1}} < 0.  Every stretch is of one of the three kinds.
+(4.1) A valley ends at a rise, distinct valleys at distinct rises: at most 2 valleys (B1(a)).
+(4.2) Non-valley positions have lambda_i > c3: in an N-start stretch lambda_{p_k} > 1/3 (B1(a)) and
+lambda_{p_k+i} = lambda_{p_k} F(p_k,p_k+i) >= lambda_{p_k} 2^{-delta_-}; in a P-end stretch ending before the
+drop q, lambda_{q-1} > 2^{-e_max} (B1(b)) and lambda_i = lambda_{q-1}/F(i,q-1) >= lambda_{q-1} 2^{-delta_+}.
+So the number D_nv of non-valley positions satisfies D_nv c3 < 1, D_nv <= Dmax.
+(4.3) Let V be a valley starting at the drop p, V' the previous valley (V' = V if only one), n the rise that
+ends V'.  Positions n..p-1 are non-valley, so d := p - n <= Dmax.  Iterating
+3 lambda_j = 2^{e_{j-1}} lambda_{j-1} - m_j for j = n..p:
+   3^{d+1} lambda_p = Z + 2^{E(n-1,p)} lambda_{n-1},  Z := -sum_{j=n}^p m_j 3^{j-n} 2^{E(j,p)} in Z,
+and Z = -m_n 2^{E(n,p)} != 0 (mod 3) (m_n in {-1,-2}).
+(4.4) If Z >= 1: lambda_p > 3^{-(d+1)} and every value of V is >= lambda_p 2^{-delta_-}, so
+|V| < 3^{d+1} 2^{delta_-} <= M.  If Z <= -1: 2^{E(n-1,p)} lambda_{n-1} > 1 and 2^{E(n-1,p)} =
+3^{d+1} F(n-1,p) <= 3^{d+1} 2^{delta_+}; every value of V' (which ends at n-1) is >= lambda_{n-1} 2^{-delta_+},
+so |V'| < 3^{d+1} 2^{2 delta_+} <= M.
+Conclusion.  0 valleys: K = D_nv < 1/c3.  1 valley: K - |V| = D_nv <= Dmax and the valley inequality (B4)
+with every 2^{exc} >= 2^{-delta_-} gives |V| < 2^{delta_-} u 3^{Dmax+1}.  2 valleys: (4.4) bounds one of them,
+say V2, by M; then K - |V1| < Dmax + M and the valley inequality gives |V1| < 2^{delta_-} u 3^{Dmax+M+1}.  QED
+Corollary B6.1 (farkas Cor 4.5).  For all R >= 1 and eps_0 > 0 there is an explicit K_0(R,eps_0) such that
+every positive word with Delta > 0, n_max/n_min <= R, eps <= eps_0 and K >= K_0 FAILS B, whatever its q.
+Proof.  B2(c): delta_- <= log2 R, delta_+ <= log2 R + eps_0, e_max <= alpha + delta_+, u <= 2^{eps_0} - 1;
+the right side of B6 is then bounded in terms of (R, eps_0) only.  QED
+
+B7. THE {1,2}-SECTOR: EXACT CRITERION AND THEOREM A (judge's proof; supersedes minkowski L4.1-4.4, its
+    window enumeration and K<=23 census, farkas Thm 4b and Cor 6.1)                      PROVED
+B7.1 Lemma (states >= 1).  If every e_i is in {1,2} and Delta > 0, every state is >= 1.
+Proof.  If all n_i < 1, each factor 1 + 1/(3 n_i) > 4/3 and B2(b) gives 2^A > 3^K (4/3)^K = 4^K, i.e.
+A > 2K, impossible with letters <= 2.  So some n_i >= 1, and n >= 1, e <= 2 give (3n+1)/2^e >= 1: all
+states are >= 1.  QED
+B7.2 Theorem (exact criterion).  Let e be in {1,2}^K, primitive or not, with Delta > 0 and K >= 3.  Then
+the witnesses of B are exactly lambda = L^{-T}(e_{r+2} - e_r) for the indices r with (e_r, e_{r+1}) = (1,2)
+and n_r < 3.  In particular B(w) holds iff some r has (e_r,e_{r+1}) = (1,2) cyclically and n_r < 3, and
+the number of classes t with J(t) < 1 equals the number of such r.  (For K <= 2 with Delta > 0, B fails.)
+Proof.  Let lambda be a witness, m = L^T lambda, sigma_1 := sum_{e_i=1} lambda_i, sigma_2 := sum_{e_i=2}
+lambda_i.
+Step 1 (sum identity).  sum_j m_j = sum_j (2^{e_{j-1}} lambda_{j-1} - 3 lambda_j) = sum_i (2^{e_i} - 3) lambda_i
+= sigma_2 - sigma_1.  Both sigmas are >= 0 with sigma_1 + sigma_2 < 1, so the integer sum_j m_j lies in
+(-1,1): sum_j m_j = 0 and sigma_1 = sigma_2 =: sigma < 1/2.
+Step 2 (drops).  At a drop j, lambda_{j-1} > m_j 2^{-e_{j-1}} (B1(b)).  If e_{j-1} = 1 this gives
+lambda_{j-1} > 1/2 > sigma_1, impossible.  So e_{j-1} = 2, lambda_{j-1} in (m_j/4, sigma) with sigma < 1/2,
+hence m_j = 1 and lambda_{j-1} > 1/4.  Two drops would give two distinct letter-2 positions with lambda > 1/4,
+so sigma_2 > 1/2: impossible.  So the positive mass is <= 1; by Step 1 the negative mass equals it; m != 0
+(lambda != 0).  Hence m = e_d - e_r: one drop d (e_{d-1} = 2, lambda_{d-1} > 1/4) and one rise r != d
+(lambda_r > 1/3, B1(a)).
+Step 3 (e_r = 2).  If r != d-1, the letter-2 positions r, d-1 carry > 1/3 + 1/4 > 1/2 >= sigma_2:
+impossible.  If r = d-1, sum(lambda) = n.m = n_{r+1} - n_r = (3n_r + 1)/4 - n_r = (1 - n_r)/4 <= 0 by
+B7.1: impossible.
+Step 4 (e_r = 1).  Then d - 1 != r (e_{d-1} = 2), so d is not in {r, r+1}.  Position r+1 is not a forcing
+position, so lambda_{r+1} = (2/3) lambda_r > 2/9.  (a) If d = r+2: e_{r+1} = e_{d-1} = 2.  (b) Otherwise d is
+not in {r, r+1, r+2} (so K >= 4).  If e_{r+1} = 1, sigma_1 >= lambda_r + lambda_{r+1} > 1/3 + 2/9 > 1/2:
+impossible.  If e_{r+1} = 2, then r+1 != d-1 and sigma_2 >= lambda_{r+1} + lambda_{d-1}, so
+lambda_{d-1} < 1/2 - 2/9 = 5/18; position r+2 is not a forcing position, so lambda_{r+2} = (4/3) lambda_{r+1}
+= (8/9) lambda_r > 8/27.  If r+2 = d-1 then lambda_{d-1} > 8/27 > 5/18: impossible.  Otherwise r+2 is a
+fourth position: e_{r+2} = 1 gives sigma_1 > 1/3 + 8/27 > 1/2, e_{r+2} = 2 gives sigma_2 > 2/9 + 8/27 > 1/2:
+impossible.  So only (a) survives: m = e_{r+2} - e_r with (e_r, e_{r+1}) = (1,2).
+Step 5 (value).  n_{r+1} = (3 n_r + 1)/2 and n_{r+2} = (3 n_{r+1} + 1)/4 = (9 n_r + 5)/8, so
+sum(lambda) = n_{r+2} - n_r = (n_r + 5)/8, which is in (0,1) iff n_r < 3.
+Step 6 (sufficiency).  For such r, rotate so r = 0 (E_2 = 3).  By B0.1, (L^{-1})_{2,i} = (9/8)(L^{-1})_{0,i} for
+i >= 2 and = (9/8)(2^A/3^K)(L^{-1})_{0,i} for i in {0,1}; both ratios exceed 1, so L^{-T}(e_2 - e_0) > 0.
+With Step 5 it is a witness when n_0 < 3.  Distinct r give distinct m, hence distinct classes (B1(c)).
+K <= 2: a witness needs r != d and, by Steps 3-4, either d = r+2 != r (K >= 3) or r = d-1 with
+n_r < 1 (excluded by B7.1); so none exists.  QED
+B7.3 Theorem A (minkowski).  A {1,2}-word with Delta > 0 whose states are all >= 3 fails B.  [Immediate.]
+B7.4 Corollary A'.  If e is in {1,2}^K, K >= 3, and 3 Delta <= 3^K - 2^K (equivalently
+2^eps <= (4 - (2/3)^K)/3; for K >= 3 it holds whenever eps <= 0.3040), then every state is >= 3 (B2(e)) and B fails.
+Every record cell (K,A) with K >= 3 has eps <= eps(3,5) = 5 - 3 alpha < 0.2452 (records decrease), and
+2^{0.2452} < 1.186 < 1.2346 <= (4 - (2/3)^K)/3: so EVERY {1,2}-word at EVERY record cell with K >= 3 fails B.
+B7.6 Corollary (supersedes farkas Thm 4b and Cor 6.1).  If a {1,2}-word with Delta > 0 satisfies B, then
+K < 9 u 2^{delta_-}.  Proof.  B7.2 gives a state n_r < 3, and B2(d) gives n_r >= K 2^{-delta_-}/(3u).  QED
+(For u < 1/3 this is below each of Thm 4b's bounds, since 1/c3 >= 3 2^{delta_-}; Cor 6.1 is superseded by B7.4,
+which needs no oscillation hypothesis.)
+B7.5 Consequence for map step B (PROVED, logic).  Let H be any class of positive words with Delta > 0 such
+that B holds on every word of H.  Then H contains no {1,2}-word whose (1,2)-positions have states >= 3; in
+particular no {1,2}-word with all states >= 3, rational or integral.  A hypothetical nontrivial cycle with all
+letters in {1,2} has all states odd integers >= 3, so it is in no such H: an argument "w in H => B(w)" can
+never exclude a {1,2}-cycle, and any B-route to L526 needs a separate proof that the residual contains no
+{1,2}-word.  Whether E u F already excludes every {1,2}-word of Omega is OPEN (it is the target on that
+sector).  Likewise, by B6.1, an H on which B holds contains, for each (R,eps_0), no word with
+n_max/n_min <= R, eps <= eps_0 and K >= K_0(R,eps_0).
+CHECKED (j03_onetwo.py; ranges 1..14 and 15..20; outputs j03_onetwo_1_14.txt, j03_onetwo_15_20.txt): every
+{1,2}-necklace, primitive or not, with K <= 20 and every A with 2^A > 3^K, A <= 2K (26367 necklaces): the
+exact decider and the criterion agree on all, every witness is exactly e_{r+2} - e_r at a (1,2)-position with
+n_r < 3, no state is < 1, and 301 small words were also brute-forced (0 disagreements).  Largest minimal
+state among the 6318 holders: 2.99858 (K = 18).
+
+B8. CHRISTOFFEL WORDS (farkas Thm 6 re-proved; refute_farkas F11/F10 claim re-proved)        PROVED
+B8.1 Lemma.  Let K >= 2, 1 <= n <= K-1, gcd(n,K) = 1, c_h = floor((h+1)n/K) - floor(hn/K) and
+c'_h = ceil((h+1)n/K) - ceil(hn/K) (h = 0..K-1).  Then c = 0p1 and c' = 1p0 with the same middle p, and
+c' is a rotation of c.
+Proof.  For 1 <= h <= K-1, hn/K is not an integer, so ceil(hn/K) = floor(hn/K) + 1; this gives c'_h = c_h for
+1 <= h <= K-2, c_0 = 0, c'_0 = 1, c_{K-1} = n - (n-1) = 1, c'_{K-1} = n - n = 0.  The rotation by s is the
+mechanical word with intercept rho = sn mod K: c_{h+s} = floor(((h+1)n + rho)/K) - floor((hn + rho)/K).  Choose
+s with sn = -1 (mod K); then floor((x + K - 1)/K) = ceil(x/K) for integers x gives c'.  QED
+B8.2 Theorem.  Every primitive {1,2}-word whose letter sequence is a Christoffel word (e_h = 1 + c_h with
+n = A - K, gcd(K,A) = 1, K < A < 2K) has g = 1, hence q = Delta (a rational control when Delta > 1).  It meets F11 as recorded in the
+statement (blocks U = (1), V = (2) in mechanical order, C = (2-3) rho(V) - (4-3) rho(U) = -2, 0 < |C|/2 = 1 < Delta).
+Proof.  By B8.1 the letter words 1P2 and 2P1 (P = 1 + p) are rotations of one cyclic word, hence so are P21
+and P12.  rho(P12) - rho(P21): the first K-1 terms agree (equal prefixes), the last terms are 2^{E(P)+1} and
+2^{E(P)+2}; so the difference is -2^{E(P)+1}.  g divides every r_i (r_{i+1} = (3 r_i + Delta)/2^{e_i} and g is
+odd), so g | 2^{E(P)+1} and g = 1.  This is F11's identity rho(RUV) - rho(RVU) = 2^B C with R = P.  QED
+B8.3 Theorem (farkas Theorem 6).  At every record cell with K >= 3 the lower Christoffel word fails B.
+Proof.  gcd(K,A) = 1 at record cells (a common factor d > 1 gives the cell (K/d,A/d) with excess eps/d in
+(0,eps)); the word is a {1,2}-word at a record cell; B7.4.  QED
+CHECKED (j08_records.py 4000 150, j08_records_out.txt): the record cells with K <= 4000 are (1,2), (3,5),
+(5,8), (17,27), (29,46), (41,65), (94,149), (147,233), (200,317), (253,401), (306,485), (971,1539),
+(1636,2593), (2301,3647), (2966,4701), (3631,5755); the [P7] definition was checked directly for K <= 60; at
+every record cell with K >= 3: gcd(K,A) = 1, the upper word is a rotation of the lower, 1P2/2P1, the swap
+identity, g = 1, the B7.4 inequality, and (K <= 147) the exact decider confirms B fails.
+Reading.  These words are rational controls inside the held class F11 (and F10), so they cannot fire the
+farkas deciding test ("a family described only by properties a residual cycle could have").  B7.5 is the
+correct form of the limitation.
+
+B9. TWO-ENTRY CERTIFICATES (diophantine Thm 5.2 repaired, Cor 5.3, Prop 5.4)              PROVED
+Let i != j, U the stretch from i to j (k letters, N = N_U, rho_U = R(U)), a, b >= 1, m = b e_j - a e_i,
+P := b 3^k - a 2^N, Q := b 2^{A-N} - a 3^{K-k}.
+(i) Delta lambda_t = 3^{K-1-(t-j)-k} 2^{E(j,t)} P on the arc t in [j, i+K), and 3^{k-1-(t-i)} 2^{E(i,t)} Q on
+the arc t in [i, j).  (ii) a Delta = 3^k Q - 2^{A-N} P.  (iii) lambda >= 0 and lambda != 0 iff P >= 0 and then
+Q > 0; lambda is integral iff Delta | P; a witness needs P > 0 and then sum(lambda) = b n_j - a n_i =
+(P n_j + a rho_U)/3^k.  (iv) Criterion: a two-entry witness exists iff some i != j and a in {1,2} satisfy
+((-a 2^N) mod 3^k) n_j + a rho_U < 3^k.
+Proof.  (i) B0.1 with d(i,t) = d(j,t) + k, E(i,t) = N + E(j,t) on the first arc and d(j,t) = d(i,t) + K - k,
+E(j,t) = A - N + E(i,t) on the second.  (ii) expand.  (iii) P >= 0 gives 3^k Q = a Delta + 2^{A-N} P > 0.  At
+t = i-1 the first-arc coordinate is 2^{E(j,i-1)} P/Delta, so integrality forces Delta | P, and Delta | P gives
+Delta | 3^k Q, Delta | Q.  P = 0 makes the first arc vanish, contrary to B0.3.  n_i = (2^N n_j - rho_U)/3^k
+gives the sum.  (iv) a <= 2 by B1(a); the admissible P are P_0 + 3^k s (s >= 0), P_0 = (-a 2^N) mod 3^k in
+[1, 3^k - 1]; the condition is monotone in P.  QED
+The attack's (iii) "lambda >= 0 with lambda not integral <=> P > 0" is FALSE in "<=": (1,1,3) with
+m = 4 e_1 - e_0 has P = 10 > 0 and lambda = (11,6,4) integral (CHECKED j01_controls.py, j13_small.py); the
+criterion (iv) is unaffected because sum < 1 excludes integral lambda.
+Cor (single letter, k = 1, E = e_i): b n_{i+1} - n_i = (n_{i+1} + 1)/3 with b = (2^E + 1)/3 for E odd, so a
+witness exists if n_{i+1} < 2 (E odd) or n_{i+1} < 1 (E even).  N = b r_j - a r_i is a K1 integer
+(g | N, 0 < N < Delta).  The class t = Delta lambda_0 is a {2,3}-smooth multiple of P or Q (by (i)).
+Prop 5.4(a) n_j < 3^k/P <= 3^k.  5.4(b) (L328 tier 1): if b = 2^s 3^t then n_j < 720 (k+t)^{13.3}/b.
+Proof of (b).  P n_j < 3^k.  Write a 2^N = 2^{N'}.  If s >= N', P >= b(3^k - 1) >= (2/3) b 3^k.  Otherwise
+P = 2^s (3^{Q'} - 2^R), Q' = k + t, R = N' - s >= 1, delta := Q' alpha - R > 0 and L328 gives
+delta > 1/(360 Q'^{13.3}); 1 - 2^{-delta} >= min(delta/2, 1/2), so P >= b 3^k/(720 Q'^{13.3}).  QED
+Scope (CHECKED, j05_1727.py): at the record cell (17,27) no B-holder has any two-entry witness (all 373
+witnesses have support 3 or 4), so B9 is not the mechanism of B at record cells.
+
+B10. GEOMETRY-OF-NUMBERS LEMMAS (minkowski L2.1, L3.1-3.3)                                PROVED
+B10.1 (renaming).  B fails iff the cone sigma = cone(rows of L) has no nonzero integer m with n.m < 1
+(lambda = L^{-T} m >= 0 iff m in sigma; sum = n.m); n.g_i = 1 on every row, and n has exact denominator q.
+This is a restatement (FB5-type) and supplies nothing.
+B10.2 (covering radius).  If mu S + Lambda = R^K with mu <= 1 (S the standard simplex) then B holds; and
+mu >= (K!/Delta)^{1/K} > 1 when A <= 2K-1 and K >= 9.
+Proof.  For x = (theta,-2theta,...,-2theta), 0 < 2theta < 1/Delta, S + Lambda = R^K applied to -x gives
+lambda in Lambda with lambda - x in S; Delta lambda integral forces lambda >= 0, lambda_0 >= theta > 0, and
+sum(lambda) <= 1 + theta - 2(K-1)theta < 1.  Density: mu^K/K! >= 1/Delta, Delta < 2^{2K-1} < 4^K <= K!.  QED
+B10.3 (flatness is vacuous when A <= 2K).  det(L Z^K) = Delta < 4^K, so Minkowski's theorem on the cube
+[-Delta^{1/K}, Delta^{1/K}]^K gives y in Lambda*\0 with |y_i| <= 3: simplex width <= 6.  The hypothesis
+A <= 2K is needed: (2,4) (A = 3K) has minimal width 7 at y = (-4,3) (CHECKED j11_misc.py, all |y_i| <= 8).
+Width 2 occurs with and without B: (1,1,1,1,1,5) fails B, (1,1,2,3) holds B, both minimal width 2 (CHECKED).
+B10.4 (transference certificate incomplete in the abstract).  Lambda = Z^3 + Z(1,9,11)/14 has minimal age 1,
+its three age-1 points (2,4,8),(4,8,2),(8,2,4)/14 have determinant -392/14^3 != 0, and (1,1,1).(1,9,11) = 21
+is not 0 mod 14 (CHECKED j11_misc.py).  Completeness on Collatz lattices: OPEN.
+
+B11. THE JUDGE'S EXACT B-DECIDER (jlib.bdecide)                                   PROVED + CHECKED
+With m_1..m_s fixed, Delta 3^i lambda_i = 2^{E_i} t - Delta B_i (t = Delta lambda_0, B_0 = 0,
+B_{i+1} = 2^{e_i} B_i + 3^i m_{i+1}).  The search keeps the integer interval of t on which
+0 < lambda_i < 1 (i <= s) and lambda_0 + ... + lambda_s < 1, branches over the integers m_{s+1} for which the
+next interval is nonempty (pruned by B1(a),(b), which every witness satisfies), and closes with
+lambda_K = lambda_0, i.e. t = 2^{e_{K-1}} B_{K-1} + 3^{K-1} m_0.  Every witness gives one path and every
+closed path is a witness (B0.2-B0.4, B1), so the decider is exact and counts classes with J(t) < 1.
+CHECKED against brute force over all t (numpy int64, exact recheck of the argmin): all 3506 primitive
+necklaces K = 2..9, K < A < 2K (j02_validate_2_9.txt; 3228 holders), all 2291 with K <= 7, A <= 2K+2
+(j02_validate_2_7_ext.txt; 2003 of them new), all 23071 at (10,16..19), (11,18..20) (j02_validate_10_11.txt; that run was then
+stopped by the 10-minute limit inside (11,21)); 0 disagreements in holder status, minimum and class count.
+
+===============================================================================================
+PART C.  MAP STEP C
+===============================================================================================
+Binary words w, D = 2^N - 3^k (odd and nonzero for N >= 1), S, col(w) = (D,S), x_w = S/D,
+T_w = T_{w_{N-1}} o ... o T_{w_0}, T_w(x) = (3^k x + S)/2^N.  For an exponent word, the binary rotation c has
+col(w_c) = P_c = (Delta, S_c), x_c = S_c/Delta.  X(u,v) := det(col u, col v) = D_u S_v - S_u D_v.
+
+C0. COMPOSITION AND ROTATION                                                              PROVED
+(1) D(uv) = 3^{k(v)} D(u) + 2^{N(u)} D(v) and S(uv) = 3^{k(v)} S(u) + 2^{N(u)} S(v): expand.  Iterating gives
+(2): col(B_1...B_r) = sum_j c_j col(B_j), c_j = 2^{sum_{h<j} N(B_h)} 3^{sum_{h>j} k(B_h)}.
+Rotation: for w' = w_1..w_{N-1} w_0, 2 S(w') = 3^{w_0} S(w) + w_0 D (direct for w_0 = 0 and w_0 = 1).  Hence if
+g | D and g | S then g | S of every rotation (g odd): gcd(D, S_c) = g at every binary cut.
+
+C1. ONE-BLOCK REDUCTION (hilbert Lemma 0; controls Thm 3.1; diophantine Prop 4.1)         PROVED
+(a) Class 12 holds iff at some cut c there are binary u, v with D_u, D_v > 0, X != 0, sf6(X) < D_u + D_v and
+integers a, b >= 1 with P_c = a col(u) + b col(v); then D_u + D_v <= aD_u + bD_v = Delta.
+(b) For a pivot P and any literal partition with a {2,3}-unit H dividing every X_j = D_P S(B_j) - S_P D(B_j):
+H | X := D_P S_c - S_P Delta and |N| = |X|/H >= sf6(X); the one-block partition attains sf6(X); and
+g | sf6(X).  So an XB(1) certificate exists at (c,P) for some partition iff 0 < sf6(X) < Delta.
+Proof.  (a) If col(B_j) = a_j col(u) + b_j col(v) then (2) gives P_c = (sum c_j a_j) col(u) +
+(sum c_j b_j) col(v); the one-block partition is a literal partition.  (b) X = sum_j c_j X_j (bilinearity and
+(2)); a {2,3}-unit dividing X divides 2^{v2 X} 3^{v3 X}; g | Delta, g | S_c (C0), gcd(g,6) = 1.  QED
+Example: 0000101 = 0|0|001|01, P = 0: termwise H = 2 gives N = 56; one block gives N = sf6(112) = 7 = g.
+
+C2. ITINERARY AND 2-ADIC ISOMETRY (hilbert Lemmas 1-2; diophantine Lemma 4.3)               PROVED
+On Z_(2) let T(x) = x/2 (x even), (3x+1)/2 (x odd).
+(a) The T-itinerary of x_Q (binary Q, N >= 1) is Q^inf.  Proof.  Let Q_t be the rotation starting at q_t,
+y_t = x_{Q_t} (odd denominator).  T_{Q_t} = T_{Q'} o T_{q_t} and T_{Q_{t+1}} = T_{q_t} o T_{Q'} (Q' = q_{t+1}..q_{t-1}),
+so T_{q_t}(y_t) is fixed by T_{Q_{t+1}}, whose slope 3^k/2^N != 1: T_{q_t}(y_t) = y_{t+1}.  If q_t = 0,
+y_t = 2 y_{t+1} is even; if q_t = 1, y_t = (2 y_{t+1} - 1)/3 is odd.  So T(y_t) = y_{t+1} and parity(y_t) = q_t.
+(b) For x, y in Z_(2): v2(x - y) = lcp(I(x), I(y)) (infinite iff x = y).  Proof.  Induction on the lcp: if it is
+0 the parities differ; otherwise the common parity p gives T x - T y = 3^p (x-y)/2; if the itineraries agree,
+v2(x - y) >= L for every L.
+(c) X(u,v) = D_u D_v (x_v - x_u), so X = 0 iff u^inf = v^inf, and otherwise v2(X) = lcp(u^inf, v^inf)
+<= N_u + N_v - gcd(N_u,N_v) - 1 (Fine-Wilf: a common prefix of length >= N_u + N_v - gcd has period
+gcd(N_u,N_v), which forces u, v to be powers of one word).
+(d) For a pivot P: v2(D_P S_c - S_P Delta) = lcp(w_c^inf, P^inf), and the residual vanishes iff P^inf = w_c^inf.
+CHECKED (j10_clemmas.py 8 5 ...): (c) on all 260100 ordered pairs of binary words of length <= 8.
+
+C3. 3-ADIC PART (hilbert Lemma 3; diophantine Lemma 4.4)                                   PROVED
+(a) If k_u >= 1: x_u = sum_{j>=1} 3^{j-1} 2^{-d_j(u)} in Z_3, d_1 < d_2 < ... the right-distances of the ones
+of ...uuu.  Proof.  T_u contracts in Q_3 (|3^k/2^N|_3 = 3^{-k}); x_u = sum_r (3^k/2^N)^r S_u/2^N and
+S_u/2^N = sum_{m=1}^k 3^{m-1} 2^{-delta_m} (delta_m = right-distance of the m-th one from the right).
+(b) If k_u, k_v >= 1 and u^inf != v^inf, J := first index with d_J(u) != d_J(v) exists, and v3(X) >= J-1 with
+equality iff d_J(u) - d_J(v) is odd.  Proof.  x_u - x_v = 3^{J-1}[(2^{-d_J(u)} - 2^{-d_J(v)}) + 3 R], R in Z_3;
+2 = -1 (mod 3); D_u, D_v are prime to 3 (k >= 1).
+(c) For a pivot with k_P >= 1: v3(D_P S_c - S_P Delta) >= j, the number of ones in the longest common suffix
+of the left-infinite words ...w_c w_c and ...PP.  Proof.  By C2(a), x_c = T_b(y) and x_P = T_b(y') where b in
+{0,1} is the common preceding letter and y, y' are the fixed points of the rotations one letter earlier (all in
+Z_(3), since k >= 1 makes every D prime to 3); T_b(y) - T_b(y') = 3^b (y - y')/2; iterate over the common suffix.
+CHECKED (j10_clemmas.py): (b) on 251386 pairs; (c) on 20577 pivot instances, with (d) of C2.
+
+C4. LOCAL DECOMPOSITION AND WINDOW FORM (hilbert Prop 4; controls Thm 3.2, Cor 3.3, 3.4)      PROVED
+Let D_u, D_v > 0, X != 0.  P_c is in N_{>0} col(u) + N_{>0} col(v) iff (inf) x_c lies strictly between x_u and
+x_v; (2) w_c^inf begins with the common prefix of u^inf and v^inf; (3) v3(det(P_c,v)), v3(det(u,P_c)) >= v3(X);
+(5+) sf6(X) divides sf6(det(u,P_c)) and sf6(det(P_c,v)).
+Proof.  The coordinates are a = det(P,v)/X = Delta D_v (x_v - x_c)/X, b = det(u,P)/X = D_u Delta (x_c - x_u)/X
+with X = D_u D_v (x_v - x_u): positivity is (inf); integrality splits prime by prime; the 2-part is (2) by C2(b),(c)
+and the ultrametric inequality; v3(Delta) = 0.  QED
+Window form: a, b >= 1 integers iff x_u < x_c < x_v (after naming) and X | det(u,P), X | det(P,v).
+Cor: (0,10) and (10,01) have X = 1 and certify exactly x_c in (0,1), resp. (1,2).  If every binary state of the
+word exceeds every fixed point x_v with 0 < D_v < Delta, class 12 fails (C1(a): D_u, D_v < Delta).
+CHECKED (j10_clemmas.py): the equivalence on 706116 (column, pair) instances (2490 memberships), cells
+(4,7), (5,9), (6,10), prototypes of length <= 5.
+
+C5. S-ADIC PIVOT FORM AND THE SUFFICIENT CLASS (hilbert Props 5-6; diophantine Prop 4.2, Thm 4.5)  PROVED
+(a) For an integer vector z with D_z != 0 not parallel to P_c: sf6(det(z,P_c)) = Delta sf6(D_z) ht_S(x_c - x_z)
+(det(z,P_c) = D_z Delta (x_c - x_z); ht_S multiplicative; ht_S(Delta) = Delta).  At q = 1 the factor
+sf6(D_P) ht_S(n - x_P) = sf6(D_P n - S_P) is >= 1 whenever nonzero.
+(b) If P_c = a col(u) + b col(v), a, b >= 1, H = sf6(X): sf6(det(u,P_c)) = H sf6(b), sf6(det(P_c,v)) = H sf6(a),
+g | H gcd(sf6 a, sf6 b), and H < D_u + D_v implies sf6(D_u) ht_S(x_c - x_u) < 1 + D_u/D_v (and symmetrically).
+Proof.  det(u,P) = bX, det(P,v) = aX; H sf6(b) <= H b < (D_u + D_v) b and b D_v < Delta.  QED
+These size conditions do NOT exclude integral columns: u = 0, v = 01, column (1,1) (x = 1): H = 1 < 2 and both
+size conditions hold with value 1 < 2, yet (1,1) is not in N col(u) + N col(v) (CHECKED j13_small.py).  At q = 1
+the exclusion comes from divisibility (C6), not from size.
+(c) Theorem (S-adic pivot class).  If k_P >= 1, x_P != x_c and |D_P| |x_c - x_P| < 2^l 3^j (l = lcp(w_c^inf,P^inf),
+j as in C3(c)), then 0 < sf6(D_P S_c - S_P Delta) < Delta, hence g < Delta (K1).
+Proof.  |X| = Delta |D_P| |x_c - x_P| with X != 0 (C2(d)), 2^l 3^j | X (C2(d), C3(c)), so
+sf6(X) <= |X|/(2^l 3^j) < Delta.  QED
+Special cases: P = 1 (D_P = -1, x_P = -1): x_c + 1 < 2^l 3^j (l = leading ones, j = trailing ones of w_c) -- the
+Steiner/circuit pivot; P = the length-L prefix of w_c: T_P(x_c) = x_{c+L} (C2(a)) and X = 2^L (S_c - S_{c+L}), the
+pair-difference (F10-type) pivot.  Overlap with E3, F3, F10 not checked; no new exclusion is claimed.
+CHECKED (j10_clemmas.py): every one of 2369 hits of the hypothesis among 20577 pivot instances gives
+0 < sf6(X) < D; (j11_misc.py) the circuit (1^103, 62) (K = 104, A = 165 < 2K) satisfies it with P = 1, l = 0,
+j = 104, sf6(X)/Delta = 4.6e-31, and also the uniform version (L328 constants, rational upper bounds for
+120/ln 2 and K^{0.3}; margin 0.58 bits) -- refuting the attack's sentence that no word of length A < 2K can
+match the uniform bound.
+
+C6. INTEGRAL COLUMNS ARE HOLES (hilbert Thm 7)                                              PROVED
+Let u, v be integer vectors with D_u, D_v >= 1, X = det(u,v) != 0, and n an integer strictly between x_u and x_v.
+The order o of (1,n) in Z^2/(Zu + Zv) satisfies D_u + D_v <= o and o | X; if gcd(M,6) = 1 and
+M(1,n) is in N_{>0}u + N_{>0}v then D_u + D_v <= o <= gcd(M, sf6 X); and (1,n) is a Hilbert-basis element of
+cone(u,v) cap Z^2.
+Proof.  o(1,n) = a u + b v with integers a, b, positive because (1,n) is in the open cone and coordinates are
+unique; o = a D_u + b D_v >= D_u + D_v.  The group has order |X|.  M(1,n) in Zu + Zv gives o | M.  Every
+nonzero cone point has D >= 1, so (1,n) is irreducible.  QED
+At q = 1, P_c = Delta(1,n_c) and class 12 would need D_u + D_v <= gcd(Delta,H) <= H < D_u + D_v.  This is the
+statement's CONE (4)-(6) at g = Delta; as a "deciding test" it fires for every valid consumer and is vacuous.
+
+C7. INTEGER CARATHEODORY AND THE BLOCK-LATTICE CERTIFICATE (hilbert Lemma U, Thm 8)            PROVED
+Lemma U.  Lambda in Z^2 a rank-2 lattice of index I, C = cone(r1,r2) pointed with r1, r2 in Lambda
+independent, P in C cap Lambda: there are h, h' in C cap Lambda with |det(h,h')| = I and integers
+alpha, beta >= 0 with P = alpha h + beta h'.
+Proof.  Start with (r1,r2).  If |det(h,h')| > I pick y in Lambda \ (Zh + Zh'), y = s h + t h', and
+z = {s} h + {t} h' (in Lambda, nonzero).  Replace h (if {t} = 0) or h' (if {s} = 0) by z, or else the pair by
+(h,z) or (z,h') whichever cone contains P; |det| is multiplied by {s} or {t} < 1 and stays a positive multiple
+of I, so the descent stops at |det| = I, where Zh + Zh' = Lambda and P has integer, nonnegative
+coordinates.  QED
+Theorem 8.  Let w_c = B_1..B_r be a literal partition with all D(B_j) > 0 and AT LEAST TWO DISTINCT block fixed
+points; Lambda_B = sum Z col(B_j), I_B = [Z^2:Lambda_B] (= gcd of the 2x2 block minors, Smith form),
+(h,h',alpha,beta) from Lemma U for P_c in C_B = cone of the block columns.  Then
+(i) g | sf6(I_B) gcd(alpha,beta);  (ii) alpha, beta >= 1 gives g/Delta <= sf6(I_B)/(D_h + D_h'), beta = 0 gives
+g/Delta <= sf6(I_B)/D_h;  (iii) sf6(det(h,P_c)) = sf6(I_B) sf6(beta), and if alpha, beta >= 1 and
+sf6(I_B) <= D_h' then 0 < sf6(det(h,P_c)) < Delta (K1);  (iv) if I_B is a {2,3}-unit (in particular if some block
+minor is smooth), the bound in (ii) is < 1 iff x_c is not an integer;  (v) at q = 1, either alpha, beta >= 1 and
+D_h + D_h' <= gcd(Delta, sf6 I_B), or one coefficient is 0 and, if gcd(Delta,I_B) = 1, the other generator
+is (1, n_c).
+Proof.  det(h,h') = +-I_B; det(h,P) = beta det(h,h'), det(P,h') = alpha det(h,h'); g divides both, gcd(g,6) = 1:
+(i), (iii) identity.  Nonzero points of C_B have D >= 1; Delta = alpha D_h + beta D_h' >= gcd(alpha,beta)
+(D_h + D_h'): (ii).  (iii): sf6(I_B) beta < sf6(I_B) Delta/D_h' <= Delta.  (iv): with sf6(I_B) = 1 and
+alpha, beta >= 1 the bound is <= 1/2, so q >= 2; with beta = 0 the bound is 1/D_h, and D_h = 1 means h = (1,s),
+P_c = Delta(1,s), x_c = s in Z; conversely x_c not in Z means q >= 2 (x_c in Z iff Delta | S_c iff q = 1), which
+excludes D_h = 1.  (v): g = Delta divides sf6(I_B) gcd(alpha,beta) and Delta >= gcd(alpha,beta)(D_h + D_h');
+with beta = 0, alpha D_h = Delta divides sf6(I_B) alpha, so D_h | gcd(Delta, sf6 I_B).  QED
+So under FC1's hypothesis (a smooth block minor) the repaired certificate IS nonintegrality (FC6); for
+non-smooth I_B it is a partial, descent-path-dependent certificate (refute_hilbert: 803 vs 807 of 3104 fire).
+
+C8. THE COMPOSITION LAW IS TWO-DIMENSIONAL (hilbert Prop 9)                                PROVED
+If f(uv) = 3^{k(v)} f(u) + 2^{N(u)} f(v) for all binary u, v, then f = f(0) D + (f(0) + f(1)) S.
+Proof.  Splitting into letters, f(w) = sum_i 2^i 3^{#ones after i} f(w_i): linear in (f(0), f(1)); D takes
+(1,-1) and S takes (0,1) on the letters; both sides obey the law and agree on letters.  QED
+(It concerns scalar functionals obeying (2); it does not rule out other uses of higher-dimensional geometry.)
+
+C9. VACUITY (diophantine Lemma V) AND ITS LIMIT                                            PROVED
+At q = 1: r.m is in Delta Z; D_P S_c - S_P Delta = Delta (D_P n_c - S_P) is 0 or has sf6 >= Delta; sf6(r_i - r_j)
+>= Delta for i != j.  So for the B form and the C pivot form every lower bound |N| >= f with f <= Delta is a
+consequence of q = 1.  The general principle the attack drew ("lower bounds can never contradict q = 1") is
+FALSE where nonvanishing is the issue: K2's B_ret is 0 at q = 1 and |B_ret| < Delta is held, so |B_ret| >= 1
+would contradict q = 1.  For the B and C pivot forms nonvanishing is automatic (lambda >= 0, lambda != 0; and
+X != 0 iff P^inf != w_c^inf by C2(d)), so there the needed input is an upper bound (existence), not a lower bound.
+
+C10. PIGEONHOLE AND THE REPEATED-WINDOW CERTIFICATE (diophantine pigeonhole; judge's lemma)     PROVED
+(a) A cyclic binary word of length A has two distinct positions with equal factors of length
+ceil(log2 A) - 1 (A positions, fewer than A factors).
+(b) (judge) Let w be primitive with Delta > 0 and suppose two positions i != j have equal exponent windows
+W(i,i+n) = W(j,j+n) (n >= 0).  Then 0 < sf6(r_{i+n} - r_{j+n}) <= Delta |n_{i+n} - n_{j+n}|/(2 3^n).
+Hence |n_{i+n} - n_{j+n}| < 2 3^n implies g < Delta (K1 with N = sf6(r_{i+n} - r_{j+n})).
+Proof.  The window maps agree: n_{i+n} - n_{j+n} = 3^n (n_i - n_j)/2^{E(i,i+n)}.  States are odd 2-adic units
+(r and Delta odd) and 3-adic integers, so |n_{i+n} - n_{j+n}|_2 <= 1/2 and |n_{i+n} - n_{j+n}|_3 <= 3^{-n}.  The
+states of a primitive word are distinct (their binary rotations have distinct itineraries, C2(a),(b)), so the
+difference is nonzero, and sf6(r_{i+n} - r_{j+n}) = Delta ht_S(n_{i+n} - n_{j+n}).  QED
+(c) (judge) Consequently, if the K windows of length n take at most F distinct values and
+n_max - n_min < 2 3^n (K/F - 1), then g < Delta: some window value occurs at m >= K/F positions, and two of the
+m corresponding states n_{i+n} are within (n_max - n_min)/(m-1).  With B2(d),
+n_max - n_min <= K (2^{delta_+} - 2^{-delta_-})/(3u).  The case n = 0 (F = 1) is the attack's spread lemma in the
+sharper form "spread < 2(K-1)".
+
+C11. FIRST EXECUTION OF THE NEXT CONSTRUCTION: A NEARLY-BALANCED SECTOR THEOREM (judge)   PROVED on L328
+Theorem.  Let w be a primitive positive word with Delta > 0 whose cyclic windows of every length 1..K-1 have
+|exc| <= 21/20.  If K >= K_0 := 2 * 5280^14 (about 2.6e52), then g < Delta.  [Uses L328 at tier 1.]
+Proof.  (1) A one-letter window has |e - alpha| <= 21/20, so every letter is 1 or 2.  (2) B2(d): the spread
+n_max - n_min <= K (2^{21/20} - 2^{-21/20})/(3u), and L328 with u >= eps ln 2 gives 1/(3u) < 120 K^{13.3}/ln 2.
+(3) Let F(n) be the number of {1,2}-words of length n whose excess walk has range <= 21/20 (all their windows
+have |exc| <= 21/20).  Every length-n window of w (n <= K-1) is such a word, so the K windows of length n take
+at most F(n) values.  F is submultiplicative (prefix and suffix of an admissible word are admissible), and
+F(120) = 5280 (CHECKED exactly, j14_complexity_exact.py), so F(120 m) <= 5280^m.  (4) Given K >= K_0 take
+m = floor(log_5280(K/2)) >= 14 and n = 120 m (< K).  Then F(n) <= K/2, and C10(c) gives g < Delta provided
+3^n / F(n) > Cst K^{13.3}, Cst := (2^{21/20} - 2^{-21/20}) 120/ln 2 < 275.  Since K < 2 * 5280^{m+1}, it suffices
+that 3^{120 m} > 275 * 5280^m * (2 * 5280^{m+1})^{13.3}; this holds at m = 14 and the left side gains the
+factor 3^120/5280 per step while the right side gains 5280^13.3 (3^1200 > 5280^143).  CHECKED exactly with
+certified rational bounds (j18_sector_K0.py).  QED
+Reading.  The balanced core (range < 1) is already F11 (B8.2); this theorem is the first rigorous step past it.
+Exact counts F(120) for range <= 999/1000, 21/20, 11/10, 2: 121, 5280, 575488, 53498955147715753767711805
+(growth bounds 1.0408, 1.0740, 1.1169, 1.6383; the L328 threshold is 3^{1/14.3} = 1.0799), so with L328 alone
+the method stops near range 1.08; the {1,2} range-2 sector needs a cell-wise eps >= K^{-beta} with beta < 1.34.
+Calibration (CHECKED, j15/j16/j17, used as evidence only, not as a supplier): the repeated-window certificate
+C10(b) fires on all 1144 {1,2}-necklaces at (17,27), on 2000/2000 sampled {1,2}-words at (29,46), on 301693 of
+the 312455 words at (17,27) (96.6%), 2899/3000 sampled at (29,46), 1729/2000 sampled at (41,65); every
+silent word at (17,27) has a letter >= 3 (and walk range >= 2.15, float guidance); of the 373 B-holders at (17,27), 368 are
+already certified by C10(b) -- B adds 5 words there.

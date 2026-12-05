@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T00:00:00Z
+updated: 2026-12-05T09:35:23Z
 ---
 
 # Integral dual heights and the failed rounding extraction
@@ -164,6 +164,7 @@ with \(\lambda_i\ge0\) and \(0<\sum_i\lambda_i<1\).
 Equation (3) would then directly contradict exact integrality.
 This is a concrete open simplex-avoidance problem, but the definition
 alone does not make it easier than the original task.
+[[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570 (tier 0) decides it on words of 1s and 2s: such vectors are one for each position with the letters (1, 2) and state below 3, and the nonzero classes t with J(t) < 1 are as many as those positions]].
 
 It is strictly stronger than merely detecting a nonintegral word. For
 the same primitive positive six-letter control, the generator residues

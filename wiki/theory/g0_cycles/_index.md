@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-04T03:10:46Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # theory/g0_cycles
@@ -843,6 +843,49 @@ r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, with Theta a
 product of one factor between 1 and log2 3 for each block. Both
 rest on the irrationality measure of L328. The trivial cycle,
 written (10)^p (10)^q, shows that the proviso is needed.
+
+[[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570_step_b_criterion_on_one_two_words/]]: For exponent words of 1s and 2s with positive conductor: every state
+is at least 1, and at length 3 or more the nonnegative vectors of the
+dual lattice of height strictly between 0 and 1, the witnesses of
+step B, are exactly one for each position with the letters (1, 2) and
+state below 3. So step B fails when every state is at least 3, as on
+every integral word of 1s and 2s other than (2, ..., 2): step B can
+cover those words only if there are none. It excludes no cycle and
+does not move L526.
+
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571_phase_bound_equivalences/]]: The route to L526 by a bound for the signed phase sum has no slack.
+On the cells of the strip that holds every nontrivial cycle, the
+bound 1 + R <= C (A + K)^d 2^(eta A), for each C >= 0 and each eta
+up to 1 - h(4/7), the same bound on even deep cells only, a bound by
+a fixed polynomial, and the bound for one slice of each cell are
+each equivalent to L526. An equivalence: it proves nothing about
+L526, which is open, and gives no bound.
+
+[[theory/g0_cycles/L13572_cofactor_fence/_index|L13572_cofactor_fence/]]: The cofactor fence. The count c(M) of the words of a cell whose
+carry is divisible by a divisor M of the conductor counts integer
+cycle points of the map with 3y + Delta/M. On the cells (5r, 3r),
+c(Delta/5) = 10 for every r, from the two cycles of the map with
+3y + 5 through 19 and 23, while no word closes. So a bound of the
+size of the phase bound, asked at every divisor of at least a
+fifth of the conductor, is false: an argument must use the
+cofactor 1.
+
+[[theory/g0_cycles/L13573_closing_count_pinning_law/_index|L13573_closing_count_pinning_law/]]: The pinning law for the closing count H of a cell (A, K), for both
+signs of 2^A - 3^K: every closing word is the word of an integer
+cycle whose least element is at most M = floor(1/|2^(A/K) - 3|);
+H <= A M; 3 D M <= K max(2^A, 3^K); and on cells with D >= 2^(A-1),
+other than (1, 1), H <= 2AK/3. With the bounds for 1 + R that
+follow. It excludes no closing word, and one sentence of clause (b)
+is conditional on a verified range.
+
+[[theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index|L13574_negative_conductor_bulk_mirror/]]: The sign fence. On cells of negative conductor, 3^K >= 2^(A+1),
+with K/A in any window just above log_3 2, the kernel average
+G'_(3^m) exceeds C A^d 3^(eps m) at some level m <= sqrt(K): for
+eps below 0.5807... by the fixed point 1 of the map with 3y - 1,
+and below 0.1271... and 0.0623... by its cycles through 5 and 17.
+So the mirror of the bulk estimate is false, and an argument for
+that estimate must use the sign. The estimate on cells of positive
+conductor stays open.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-22T05:35:57Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # Positive integral cones of affine block columns
@@ -225,7 +225,11 @@ two-run statement]] under its exact Christoffel and same-sign hypotheses.
 An independent whole-statement review and grade of 2026-10-21 examined
 this argument with L411's complete statement and accepted it: L411 is
 proved at reviewed tier 1. The acceptance makes no literature comparison
-and reaches no unrestricted cycle conclusion.
+and reaches no unrestricted cycle conclusion. On 2026-12-05 a second
+reader confirmed that the two-run proof above needs no size clause, and
+that the clause \(|D(u)D(v)|\ge2\) of L411's statement removes exactly
+the pairs \(\{0,01\}\) and \(\{011,1\}\), which the proof covers
+([[theory/g0_cycles/L13571_phase_bound_equivalences/evidence/verify/focused_readings/_index|finding 5 of the first report of a record filed with L13571, lines 103 to 122]]).
 
 The [evidence](evidence/_index.md) checks the composition and refinement
 identities, the floor-word commutator, the gcd inequalities and the

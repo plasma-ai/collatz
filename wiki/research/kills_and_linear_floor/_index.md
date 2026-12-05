@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-04T06:09:42Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/kills_and_linear_floor
@@ -48,7 +48,7 @@ the pages linked.
 [[research/kills_and_linear_floor/routes_tried|routes_tried]]: One paragraph for each route on the linear floor and on L526, L527
 and L528 that the corpus records: the idea, the claims that hold
 what is proved, the research page that holds the rest, and the
-reason the route stopped, in the words of that page. Thirty-six
+reason the route stopped, in the words of that page. Thirty-seven
 routes in four groups, and the reasons that recur. Closed means
 that a statement on file shows that a class of arguments fails;
 stopped means that the route ran out. The page reports and derives
@@ -114,6 +114,14 @@ questions that the readings left unsettled, are kept in working notes
 outside the corpus. They were checked by no one and are not part of
 it.
 
+**Leads from notes of October.** Three leads record what working notes
+of October 2026 prove, by their closing text:
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope/_index|on the two faces of L528 and the readings of their checkpoints]],
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words/_index|on PF-H2-minus, the residual of L528, through the two-block words of L1206]],
+and
+[[research/spine_potential/g1_tower_kill_l527/leads/linear_contact_pole_conjecture/_index|on a pole conjecture for staircases of binary ratios, an input to the log-depth family of L527]].
+No second reader has read any of them.
+
 **Notation.** `T(x) = x/2` for even x and `(3x + 1)/2` for odd x;
 `E_t(n)` is the number of even terms among the first t terms of the
 orbit of n, `b(n)` the bit length, `alpha = log2 3` and
@@ -174,7 +182,7 @@ at every point of some cycles of positive rationals.
 
 ## 3. The routes tried
 
-Thirty-six routes, by idea. On the floor: approximants on one grid,
+Thirty-seven routes, by idea. On the floor: approximants on one grid,
 which reach the squared logarithm; a second grid for the even counts,
 whose clause is open below one height and false above it; rows on one
 word, counts of starts, a finite game, machines of fixed size,
@@ -184,7 +192,9 @@ depth, by its entry inequality and by rows; a clearance inequality on
 pd anchors; a slope between odd steps and runs; residence under the
 tower hypothesis. On L528: bands, sharp returns, blocks at the pole
 `-5`, the two-block classes. On L526: the number of circuits, spread,
-margins, words on two circuits, denominators of saturated words.
+margins, words on two circuits, denominators of saturated words, and
+a bound for the signed phase of the closing words, which
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) shows to be L526 itself]].
 [[research/kills_and_linear_floor/routes_tried|The page of routes gives one paragraph to each, with the reasons that recur]].
 
 ## 4. What is open and is not the linear floor

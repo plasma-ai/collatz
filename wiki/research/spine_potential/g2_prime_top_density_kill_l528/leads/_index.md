@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads
 desc: |
-  Leads of L528: forty-nine on the shelf -- forty-one open and eight
+  Leads of L528: fifty-one on the shelf -- forty-three open and eight
   closed (five refuted: the E-steady coset-minimum transposition, the
   H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
   supply census, the reset-toll ceiling; two resolved: the even-bank
@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-05T09:21:48Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -151,6 +151,13 @@ divergence-with-CT lives in that corridor, log Q growth localizes at
 dips, and band values read Q as quasi-monotone integers -- the center
 gate's object from a third lane. The band-landing surrogate is false
 (recorded); the dip-localized form is what the evidence sustains.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope/_index|face_freeze_residual_scope/]]: Lead from unfiled notes on the face freeze of L528. By the closing text of
+working notes of October 2026: on FLOOR (L683, tier 0) the DIV face is
+empty under every fixed-base reading of its checkpoints and L528 is
+equivalent to PF-H2-minus; with no filed row, L527 holds exactly when
+every orbit has H2. No second reader has read any of it; the arguments are
+kept in working notes outside the corpus.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law/]]: The imported FLOOR forces a finite even bank, convergent
 ledger series and L325's odd-clock word laws on divergent positive
@@ -313,6 +320,13 @@ many depth-0 pd times has infinite prime support at its coasts
 (2X - 3Y = 1). Constrains the horn's object, does not kill it; the
 residual gap is the bounded-run recurrence. Tier 0.
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words/_index|pf_h2_minus_two_block_words/]]: Lead from unfiled notes on PF-H2-minus, worked on the two-block statement
+L1206. By the closing text of working notes of October 2026, nothing in
+them proves PF-H2-minus, L528 or L1206; they exclude classes of aperiodic
+block choices for L1206, among them every choice with one letter on a
+quadratic progression. No second reader has read any of it; the arguments
+are kept in working notes outside the corpus.
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
 x' = Ax + B with B > 0 the +1 carry, so the critical
 random-difference-equation dichotomy imports as a light-payment
@@ -439,7 +453,7 @@ complement census with owners. Tier 0.
 
 ***
 
-Forty-nine leads stand on this kill: forty-one open and eight closed.
+Fifty-one leads stand on this kill: forty-three open and eight closed.
 Five are dead on record (the E-steady coset-minimum transposition, the
 H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
 supply census, and the reset-toll ceiling), two are closed as resolved
@@ -454,6 +468,9 @@ finiteness, USS-J0), the conditional coefficient-uniform S-unit rider
 anchored), and the fences, censuses, imports, and baselines recorded
 against re-derivation -- among them the occupancy-vacuity currency, an
 informative-failure record. The sign-run exclusion for pair-balanced
-germs (sign_run_exclusion) is also among the open rows. The ranking of
+germs (sign_run_exclusion) is also among the open rows, and so are two
+records of what unfiled working notes prove by their closing text, which
+no second reader has read (face_freeze_residual_scope and
+pf_h2_minus_two_block_words). The ranking of
 the end-to-end sketches is
 on the collection's routes page.

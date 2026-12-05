@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-05T11:53:05Z
 ---
 
 # standing
@@ -6754,3 +6754,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13567 | [least violation suffix and matched orbits](theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index.md) | g2_divergence | proved | 0 |  |
 | L13568 | [bounded bend block tape floor](theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index.md) | g1_tower | proved | 0 |  |
 | L13569 | [eightfold band pd and midpoint counts](theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index.md) | g2_divergence | proved | 0 |  |
+| L13570 | [step b criterion on one two words](theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index.md) | g0_cycles | proved | 0 |  |
+| L13571 | [phase bound equivalences](theory/g0_cycles/L13571_phase_bound_equivalences/_index.md) | g0_cycles | proved | 0 |  |
+| L13572 | [cofactor fence](theory/g0_cycles/L13572_cofactor_fence/_index.md) | g0_cycles | proved | 0 |  |
+| L13573 | [closing count pinning law](theory/g0_cycles/L13573_closing_count_pinning_law/_index.md) | g0_cycles | proved | 0 |  |
+| L13574 | [negative conductor bulk mirror](theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index.md) | g0_cycles | proved | 0 |  |

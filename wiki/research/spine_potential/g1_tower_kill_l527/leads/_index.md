@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-05T09:21:48Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -263,6 +263,12 @@ H1-blind forcing fragment (conductor before depth); and the H1
 tail demand the eventually-zero tape must meet at late pd anchors.
 Bounds nothing, proves no divergence statement; the demand is
 satisfiable.
+
+[[research/spine_potential/g1_tower_kill_l527/leads/linear_contact_pole_conjecture/_index|linear_contact_pole_conjecture/]]: Lead from unfiled notes on the linear-contact pole conjecture for staircases
+of binary ratios, an input to the log-depth family of L527. By the closing
+text of working notes of October 2026 it stays open; the notes refute
+ranges of its constants by explicit rows. No second reader has read any of
+it; the arguments are kept in working notes outside the corpus.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index|mahler_sparse_decoupling/]]: Mahler/Flatto-Lagarias-Pollington reformulation quarry: the L34
 ghost's size recursion is Mahler's decoupled Z-number integer-part

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-04T07:11:29Z
+updated: 2026-12-05T09:35:23Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -62,6 +62,7 @@ in the repository. Neither is a review, and no report has a tier.
 | a floor for gaps at ten times the bit length | more than the height | eleven periods of `1^41 0^24` | reported, same page |
 | the same | more than the real size, the class modulo `2^N` and `Y >= 2^(v_2(Y))` | a rational with five gaps | reported, same page |
 | a count over starts | that the interval is the first one | the mirror interval and the start `-1` | proved, L13538 (c), L13536 (e), tier 0 |
+| step B on every word of 1s and 2s that the exclusions for L526 leave | that those exclusions leave no such word | an integral word of 1s and 2s other than `(2, ..., 2)`, which has no nonnegative dual vector of height strictly between 0 and 1 | proved, L13570 (d), (e), tier 0 |
 
 ## One word at one cut has one invariant
 
@@ -509,6 +510,22 @@ judged each statement, two of them after a repair. The page says that
 it has no statement about every score read from the digits.
 These say what a certificate cannot be. They do not say that the floor
 needs one.
+
+## For L526: a nonnegative dual vector on words of 1s and 2s
+
+This barrier is for a route to L526, not for the floor.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_proof_map|Section B of the map of candidate proofs for L526 has step B: for a cycle word, a nonnegative vector of the dual lattice of height strictly between 0 and 1, which shows that the word is not integral]].
+[[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570 (tier 0): on a word of 1s and 2s with positive conductor such vectors are one for each position with the letters (1, 2) and state below 3, and an integral word of 1s and 2s other than `(2, ..., 2)` has every state at least 3]].
+So a proof that step B holds on every word of 1s and 2s that the
+exclusions on file leave would have to prove that they leave none:
+step B covers that residual only if it is empty. This closes one use
+of the lattice and not the lattice. The second reader of the claim's
+argument notes that the lattice as a whole detects integrality: every
+vector of it has an integer height exactly when every state is an
+integer. *Standing:* proved, tier 0; the argument is from the closing
+text of working notes, a second reader read it line by line and
+repaired its count of classes, and a further reader found that the
+repair stands.
 
 ## The list of controls
 

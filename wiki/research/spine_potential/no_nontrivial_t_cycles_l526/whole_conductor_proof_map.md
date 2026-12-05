@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-11-25T14:15:46Z
+updated: 2026-12-05T09:35:23Z
 ---
 
 # Candidate proofs of unrestricted cycle exclusion
@@ -160,6 +160,9 @@ the lattice covolume is \(1/\Delta\); in the relevant range
 volume comparison would yield a signed difference rather than the
 required positive point. Repeated trivial words show compatibility
 of exact integer heights with an exponentially large determinant.
+
+**On words of 1s and 2s.**
+[[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570 (tier 0) is the exact criterion for such a vector on words of 1s and 2s: one for each position with the letters (1, 2) and state below 3, and so none on an integral word of 1s and 2s other than (2, ..., 2)]].
 
 **Post-mortem and retry condition.** These attempts provide neither
 the size nor positivity needed. They do not prove that every special

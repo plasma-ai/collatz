@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T05:29:39Z
-updated: 2026-10-21T05:29:39Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/actual_phase/coarse_bulk
@@ -298,6 +298,12 @@ Since `(9/5)^2>3`, this exponent exceeds `1/2`, whereas
 The prefactor in (35) is only polynomial in `L`. Thus a
 sign-blind version of (27) is false even in the level range.
 This comparison does not put a negative cell in the positive domain.
+[[theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index|L13574 (tier 0) proves a stronger form of this, with explicit cells and constants]]:
+on cells with `3^K>=2*2^A` and `K/A` in any window above `log_3(2)`,
+the mirrored average exceeds `C A^d 3^(epsilon m)` at some level
+`m<=sqrt(K)` for every `epsilon` below `0.5807...`, by the fixed point,
+and for every `epsilon<alpha_*` also by the cycles through 5 and 17
+of the map with `3x-1`. The estimate (27) itself stays open.
 
 Nor does positive conductor justify discarding all negative-cycle
 shadows. A fully positive-domain example is

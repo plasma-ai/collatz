@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T23:31:08Z
-updated: 2026-10-20T23:31:08Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/crossing_slice
@@ -166,6 +166,10 @@ The
 repetition consumer]] then applies with that exponent and the same
 `C,eta`: it supplies its numerical threshold and repetition multiplier,
 with no separate finite remainder. Equation (33) is open.
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) proves the converse]]:
+L526 makes `J_(m-1)=0` on the strip, so that (33), for each `C>=0`,
+`d>=0`, starting length and `0<=eta<=1-h_2(4/7)`, is equivalent to
+L526. It is open exactly as L526 is.
 
 This is a reduction of the supplier's input to one specified translated
 convolution. It does not establish (33) by renaming the original sum.

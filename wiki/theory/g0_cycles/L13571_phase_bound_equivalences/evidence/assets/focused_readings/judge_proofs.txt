@@ -1,0 +1,688 @@
+JUDGE PROOFS -- THIRD ATTACK WORKFLOW ON THE SIGNED CLOSING PHASE (PH) FOR COLLATZ CYCLES (TARGET L526)
+Folder: the folder of the working notes that holds this text   (scripts, outputs and RUNS.txt beside this file)
+
+Labels. PROVED = complete proof written in this file (the judge's own derivation; where an attack's argument is
+followed, every step was re-derived and is written out). CHECKED = exact finite computation by the judge's own code
+(script and range named; commands in RUNS.txt). OPEN = not established. [R] = program fact as recorded in the problem
+statement (used only where named). [L] = literature premise.
+Every PROVED item below is a statement about integers and words; no step uses a literature premise unless marked.
+
+========================================================================================================================
+PART 0. NOTATION AND BASIC FACTS (all PROVED here)
+========================================================================================================================
+Word w = b_0 ... b_{A-1}, |w| = A, wt(w) = k_w = number of ones; cell (A,K). Branches F_0(x) = x/2, F_1(x) = (3x+1)/2,
+applied with b_0 first; F_w = F_{b_{A-1}} o ... o F_{b_0}. S(w) = sum_{b_i = 1} 2^i 3^{(ones after i)}.
+D(w) = Delta(w) = 2^|w| - 3^wt(w); for a cell, Delta = 2^A - 3^K and D = |Delta|. N = binom(A,K).
+H(A,K) = #{w in W(A,K) : D | S(w)} ("closing words"). lam_w = 3^{wt w}/2^{|w|}.
+
+P0.1 (composition). F_w(x) = (3^K x + S(w))/2^A.
+ Proof. Induction on |w|: F_{w b}(x) = F_b(F_w(x)); for b = 0 it is (3^K x + S(w))/2^{A+1} and S(w0) = S(w)
+ (a trailing 0 adds nothing and no one gains a later one); for b = 1 it is (3^{K+1} x + 3 S(w) + 2^A)/2^{A+1}, and
+ S(w1) = 3 S(w) + 2^A (every earlier one gains one later one; the new one contributes 2^A 3^0). QED
+
+P0.2 (carry rules). S(b v) = b 3^{wt v} + 2 S(v); S(uv) = 3^{wt v} S(u) + 2^{|u|} S(v); D(uv) = 2^{|u|} D(v) + 3^{wt v} D(u).
+ Proof. In uv the ones of u keep their positions and gain wt(v) later ones; the ones of v move by |u|. The D identity:
+ 2^{|u|}(2^{|v|} - 3^{k_v}) + 3^{k_v}(2^{|u|} - 3^{k_u}) = 2^{|u|+|v|} - 3^{k_u+k_v}. The first rule is the case u = b. QED
+
+P0.3 (rotation identity). For rot w = b_1 ... b_{A-1} b_0: 2 S(rot w) = 3^{b_0} S(w) + b_0 Delta.
+ Proof. S(w) = b_0 3^{K - b_0} + 2 S'(v) where v = b_1..b_{A-1} and S' is the carry of v (P0.2). S(rot w) = S(v b_0) =
+ 3^{b_0} S(v) + 2^{A-1} b_0. Then 2 S(rot w) = 3^{b_0}(S(w) - b_0 3^{K - b_0}) + 2^A b_0 = 3^{b_0} S(w) + b_0(2^A - 3^K). QED
+ Consequences. (a) Delta is odd and prime to 3 when K >= 1 and A >= 1, so D | S(w) implies D | S(rot w): closing is a
+ rotation invariant, and gcd(S(rot w), D) = gcd(S(w), D) for every word. (b) S(w) = b_0 (mod 2) (from P0.2).
+ (c) Iterating: 2^i S(rot^i w) = 3^{k_i} S(w) + S(p_i) Delta, p_i the prefix of length i, k_i = wt(p_i).
+
+P0.4 (closing words are cycle words, both signs). Let K >= 1, Delta != 0.
+ (a) If D | S(w) then x_t := S(rot^t w)/Delta (t = 0..A-1) are integers with x_t = b_t (mod 2) and
+     x_{t+1} = F_{b_t}(x_t) (indices mod A). If Delta > 0 they are positive and form a positive periodic orbit of
+     T (x/2, (3x+1)/2) whose parity word over A steps is w. If Delta < 0, y_t := -x_t = S(rot^t w)/D are positive and
+     form a periodic orbit of T' (y/2, (3y-1)/2) with parity word w.
+ (b) Conversely a positive integer T-periodic point (resp. T'-periodic point) whose A-step parity word w has K ones,
+     with T^A x = x, gives D | S(w) with x = S(w)/Delta (resp. y = S(w)/D).
+ Proof. (a) By P0.3(a) every S(rot^t w) is divisible by D, so x_t is an integer; dividing P0.3 by 2 Delta gives
+ x_{t+1} = (3^{b_t} x_t + b_t)/2, i.e. x_{t+1} = F_{b_t}(x_t); x_{t+1} is an integer, so 3^{b_t} x_t + b_t is even and
+ x_t = b_t (mod 2): the branch used is the one T takes at x_t. S > 0 gives the sign. For Delta < 0 put y = -x:
+ F_b(-y) = -F'_b(y) with F'_0(y) = y/2, F'_1(y) = (3y-1)/2, and y_t = b_t (mod 2) likewise.
+ (b) F_w(x) = x by P0.1 gives 2^A x = 3^K x + S(w), i.e. S(w) = x Delta; for T' the composition is
+ (3^K y - S(w))/2^A, giving S(w) = -y Delta = y D. QED
+ Injectivity used later: at a fixed cell, w -> S(w) is injective [R; also CHECKED on every cell A <= 24, brute_census.py].
+ Hence closing words of a cell are in bijection with the points x (resp. y) of the integer cycles met, a cycle C of
+ least period p (p | A) contributing exactly p words (its p distinct points), and H = sum of the least periods.
+
+P0.5 (repetition). S(w^r) = S(w) Phi_r with Phi_r = sum_{i<r} 2^{iA} 3^{(r-1-i)K} = (2^{rA} - 3^{rK})/Delta (Delta != 0);
+ Phi_r is odd and prime to 3. Hence D(w^r) | S(w^r) iff D(w) | S(w).
+ Proof. Iterate P0.2: S(w^r) = 3^{(r-1)K} S(w) + 2^A S(w^{r-1}). Phi_r = 3^{(r-1)K} (mod 2), = 2^{(r-1)A} (mod 3). QED
+
+P0.6 (Bernoulli depth). If t = Delta0/2^{A0} in (0,1) and r >= 1/t then Delta_r := 2^{rA0} - 3^{rK0} >= 2^{rA0 - 1}.
+ Proof. (1-t)^{-r} = (1 + t/(1-t))^r >= 1 + rt/(1-t) >= 1 + rt >= 2, so (3^{K0}/2^{A0})^r = (1-t)^r <= 1/2. QED
+
+P0.7 (entropy). For 0 < K < A, p = K/A: 2^{A h2(p)}/(A+1) <= N <= 2^{A h2(p)}; h2 decreases on [1/2,1].
+ Proof. The terms b_j = binom(A,j) p^j (1-p)^{A-j} sum to 1 and b_K = N 2^{-A h2(p)}; b_{j+1}/b_j = (A-j)p/((j+1)(1-p))
+ is decreasing in j, > 1 at j = K-1 and < 1 at j = K, so b_K is the largest of A+1 terms. QED
+
+P0.8 (orthogonality). For D >= 1 and integers S_w: sum_{h mod D} e(h S_w/D) = D 1[D | S_w]. So with
+ mu^(h/D) = N^{-1} sum_w e(h S(w)/D): sum_{h mod D} mu^(h/D) = D H/N, i.e. 1 + R = D H/N (R = sum over h != 0), and for
+ every divisor q of D: q c(q)/N = sum over h in (D/q)Z mod D of mu^(h/D), where c(q) = #{w : q | S(w)}. Parseval:
+ sum_{h mod D} |mu^(h/D)|^2 = (D/N^2) sum_t c_t^2, c_t = #{w : S(w) = t mod D}. (Standard; the second identity is
+ P0.8 applied modulo q, with h'/q = h'(D/q)/D.)
+
+P0.9 (exactness note). 1 + R = D H/N with H a nonnegative integer, so 1 + R lies in {0} U [D/N, oo). [Immediate.]
+
+========================================================================================================================
+PART 1. THE LINK IS THE TARGET (arithmetic Thm 1; consumer Thms D, S, F; refute Thms 1-2, Cor 3, S3; fourier Thm 1)
+========================================================================================================================
+J1 (strip lemma) PROVED. A nontrivial positive T-cycle with least period A0 and K0 odd points satisfies
+ 1 < 2^{A0}/3^{K0} <= (10/9)^{K0}, hence log2 3 < A0/K0 < 7/4, i.e. 4/7 < K0/A0 < log_3 2; Delta0 > 0.
+ Proof. Multiply x_{t+1}/x_t around the cycle: odd steps contribute (3/2)(1 + 1/(3x_t)), even steps 1/2, product 1:
+ prod_{odd}(1 + 1/(3x_t)) = 2^{A0}/3^{K0} (*). Every factor is > 1, so 2^{A0} > 3^{K0}. The odd points are odd integers
+ different from 1 (1 lies only on {1,2}), so >= 3 and each factor is <= 10/9. Hence 2^{A0} <= (10/9)^{K0} 3^{K0}
+ = (10/3)^{K0}, i.e. 2^{A0/K0} <= 10/3 < 2^{7/4}, because (10/3)^4 = 10000/81 < 128 = 2^7. QED
+ Remark. The minimum of a positive cycle is odd (an even minimum m maps to m/2 < m on the cycle).
+
+J2 (atom size on strip cells) PROVED. On a strip cell, N <= 2^{A h2(K/A)} < 2^{A h2(4/7)} <= 2^{0.99 A}, and
+ 1 - h2(4/7) > 1/68 (so also > 1/100). On a deep strip cell (Delta >= 2^{A-1}): D/N > 2^{A(1 - h2(4/7)) - 1}.
+ Proof. P0.7 and h2 decreasing on [1/2,1] with K/A > 4/7. Certificates (CHECKED exactly, certs.py): 7^700 < 2^1493 3^300
+ is (4/7)^{400}(3/7)^{300} > 2^{-693}, i.e. h2(4/7) < 693/700 = 0.99; 7^476 < 2^1013 3^204 is h2(4/7) < 469/476 = 67/68.
+ Display: 1 - h2(4/7) = 0.0147718640. QED
+
+J3 ((PH) has no slack; equivalence with L526) PROVED.
+ Fix C > 0, d >= 0, A_s >= 1 and 0 <= eta < 1 - h2(4/7) (this covers every eta < 1/68 and every eta < 1/100).
+ The following are equivalent:
+  (a) L526: the only positive T-cycle is {1,2};
+  (b) H(A,K) = 0 on every strip cell;
+  (c) 1 + R <= C (A+K)^d 2^{eta A} on every strip cell with A >= A_s;
+  (d) the consumer estimate (8): the same on every strip cell with A even, A >= A_s and Delta >= 2^{A-1};
+  (e) 1 + R <= P(A,K) on all strip cells with A >= A_1, for one fixed polynomial P >= 0 (resp. any function P with
+      log2 P(A,K)/A -> 0 along every ray).
+ Proof. (a)=>(b): a closing word at a strip cell has Delta > 0 (K/A < log_3 2), so by P0.4 it gives a positive
+ T-cycle through x = S/Delta with parity word w; the words of {1,2} are rotations of (10)^{A/2}, ratio 1/2, not a
+ strip ratio; so the cycle is nontrivial, contradicting (a). (b)=>(c),(d),(e): 1 + R = D H/N = 0 <= right sides.
+ (c)=>(d): special case. (d)=>(a) and (e)=>(a): let w0 be the least-period word of a nontrivial cycle at (A0,K0); by J1
+ Delta0 > 0 and rho := K0/A0 is a strip ratio, so theta := 1 - h2(rho) > 1 - h2(4/7) > eta (and > 0). Choose r even with
+ r >= 2^{A0}/Delta0 and r A0 >= max(A_s, A_1). By P0.6 the cell (rA0, rK0) is deep; it is even and has the ratio rho;
+ by P0.5 w0^r closes there, H >= 1, and by P0.7 1 + R >= D/N >= 2^{A-1} 2^{-A h2(rho)} = 2^{theta A - 1}. Against
+ C(A+K)^d 2^{eta A} <= C 2^d A^d 2^{eta A} (or P(A,K) = 2^{o(A)}) this fails for all large r. QED
+ Note on quantifiers (confirms referee F2 of the arithmetic proposal and F3(c) of the refute proposal): with C <= 0, or with a
+ polynomial that is negative on large strip cells, (c)/(e) are false outright, so the equivalence needs P >= 0, C > 0.
+
+J4 (crossing-slice form (33)) PROVED. Let A = 2m be even, the cell a strip cell, a = m - 1, j = floor(K/2) - 1, and J the
+ number of closing words of the form 0 u 1 v with |u| = m - 2, wt u = j, |v| = m, wt v = ceil(K/2); N_a the number of
+ words of that form. Then H <= A J; so if H >= 1, Q := D J/N_a >= D/N. Hence (33) under the hypotheses of J3 is also
+ equivalent to L526.
+ Proof. Let h_i = sum_{t<a} b_{i+t} (cyclic window, indices mod A). h_{i+1} - h_i = b_{i+a} - b_i in {-1,0,1}. The mean
+ of h is aK/A = K/2 - K/A, which lies in the open interval (K/2 - 1, K/2 - 1/2) because 1/2 < K/A < 1; that interval
+ contains no integer, so h is not constant, and floor(mean) = j: if K is even the interval is (K/2-1, K/2-1/2), if K is
+ odd it is ((K-1)/2 - 1/2, (K-1)/2); in both cases floor = floor(K/2) - 1. Hence min h <= j < j + 1 <= max h. Walking
+ cyclically from a minimum to a maximum with steps in {-1,0,1}, some step goes from exactly j to exactly j + 1: there
+ is i with h_i = j, h_{i+1} = j + 1, i.e. b_i = 0 and b_{i+a} = 1. Then rot^i w = 0 u 1 v with u the next a - 1 = m - 2
+ letters (weight h_i - b_i = j), then the 1 at offset a, then v of length A - a - 1 = m and weight K - j - 1 = ceil(K/2).
+ Closing is rotation invariant (P0.3), so every class of closing rotations (at most A words) contains a closing slice
+ word: H <= A J. The slice words are a subset of W(A,K), so N_a <= N. The equivalence then follows as in J3. QED
+
+J5 (ray dichotomy; consumer Theorem D) PROVED. Let (A0,K0) be coprime, 2^{A0} != 3^{K0}, rho = K0/A0,
+ e(rho) = max(1, rho log2 3) - h2(rho). On the ray cells (rA0, rK0):
+  (i) 1 + R <= (A+1) A K 2^{e(rho) A}/3 for every r (uses J8(d) below);
+  (ii) if some positive integer cycle (of T if 2^{A0} > 3^{K0}, of T' otherwise) has odd ratio rho, with least period
+       r1 A0, then for every multiple r of r1 with lam^r <= 1/2, lam = min(2^{A0},3^{K0})/max(2^{A0},3^{K0}):
+       1 + R >= 2^{e(rho) A - 1};
+  (iii) so for a bound P(A) on the ray: limsup log2 P/A < e(rho) makes "1+R <= P on all large ray cells" equivalent to
+       "no cycle of ratio rho"; liminf log2 P/A > e(rho) makes it a theorem.
+ Proof. (i) J8(d): 1 + R <= A K max(2^A,3^K)/(3N), max(2^A,3^K) = 2^{A max(1, rho log2 3)}, N >= 2^{A h2(rho)}/(A+1).
+ (ii) A cycle of least period p with k odd points per period has k/p = rho, so (p,k) = (r1 A0, r1 K0) by coprimality;
+ for r1 | r its points give closing words at (rA0, rK0) (P0.4(b)), H >= 1, D = max(2^A,3^K)(1 - lam^r) >= max/2,
+ N <= 2^{A h2(rho)}. (iii) If no cycle has ratio rho then every ray cell has H = 0 (P0.4(a)). QED
+ Consequence. On the strip, e = 1 - h2(rho) lies in (0.0147718, 0.0500445) (CHECKED displays, certs.py). Every
+ (PH)-type exponent bound on a strip ray is either already proved (exponent above e) or equivalent to excluding the
+ ray (exponent below e). There is no weaker (PH)-type statement that still kills. Twin rays: e(2/3) = 0.138346,
+ e(7/11) = 0.062952 (displays); these are the limits of log2(|Delta| H/N)/A on (3r,2r), (11r,7r) (Part 6).
+
+J6 (sector consumer; consumer Theorem S, Lemmas S1, S2) PROVED, with X0 >= 200000 and H(X0) ("every n <= X0 reaches 1
+ under T"; CHECKED for X0 = 10^7, conv_T_1e7.out).
+ Sector Sigma(X0) = {(A,K): 3^K < 2^A and 2^A (X0+1)^K < (3X0+4)^K}; it is invariant under (A,K) -> (rA,rK) (raise
+ both strict inequalities to the r-th power).
+ S1. Under H(X0) the least-period cell of a nontrivial positive cycle lies in Sigma(X0).
+  Proof. Every point exceeds X0 (a point <= X0 reaches 1, which would lie on the cycle). Odd points are >= X0+1, so (*)
+  of J1 gives 2^{A0}/3^{K0} <= (1 + 1/(3(X0+1)))^{K0}, i.e. 2^{A0}(X0+1)^{K0} <= (3X0+4)^{K0}. Equality forces every
+  odd point to equal X0+1; a cycle with a single odd value m satisfies m = (3m+1)/2^j for some j >= 1, so m(2^j - 3) = 1,
+  m = 1, the trivial cycle; so the inequality is strict. 3^{K0} < 2^{A0} by J1. QED
+ S2. If X0 >= 200000, every sector cell has 0.6309 < K/A < 0.63093 and N < 2^{0.95 A}.
+  Proof. Upper: 3^K < 2^A and certificate K3 (2^100000 < 3^63093, so log_3 2 < 0.63093). Lower: if 6309 A >= 10000 K then
+  2^{10000 K} <= 2^{6309 A} < (3 + 1/(X0+1))^{6309 K}, so 2^10000 < (3 + 1/(X0+1))^6309 <= (600004/200001)^6309,
+  contradicting K5. Then h2(K/A) < h2(0.6309) < 0.95 by K6 and h2 decreasing; P0.7. (K3, K5, K6 CHECKED exactly, certs.py.)
+ Theorem. Assume H(X0), X0 >= 200000, and (8'): 1 + R <= C (A+K)^d 2^{eta A} with C > 0, d >= 0 integer, eta < 1/20,
+ on every even A >= A_start and K with (A,K) in Sigma(X0) and Delta >= 2^{A-1}. Then L526 holds.
+  Proof. eps = 1/20 - eta; b integer with 2^{d+1} C <= 2^b; A_* = max{A_start, 16, ceil((2d/eps)^2), ceil(4b/eps)}.
+  On such a cell with A >= A_*: H = N(1+R)/Delta < 2^{0.95A} C (2A)^d 2^{eta A} 2^{1-A} = 2^{d+1} C A^d 2^{-eps A}
+  <= 2^{b + d log2 A - eps A}. For A >= 16, log2 A <= sqrt A (equality at 16, and sqrt A - log2 A is increasing for
+  sqrt A >= 2/ln 2); sqrt A >= 2d/eps gives d log2 A <= eps A/2; A >= 4b/eps gives b <= eps A/4. So H < 2^{-eps A/4} < 1.
+  A nontrivial cycle w at (A0,K0) lies in Sigma(X0) (S1); r = 2 max{1, ceil(2^{A0}/(2 Delta0)), ceil(A_*/(2A0))} gives
+  an even deep (P0.6) sector cell (rA0, rK0) with A >= A_* where w^r closes (P0.5): contradiction. QED
+  Converse: L526 gives 1 + R = 0 on Sigma(X0) (no sector cell has K/A = 1/2: (2,1) would need 4(X0+1) < 3X0+4).
+  So (8') with any eta < 1/20 is equivalent to L526 given H(X0) (confirms referee item 1 on the consumer proposal:
+  the "clean statement (Z)" is the target restated).
+
+J7 (fiber cap / RQ) PROVED. If for every strip cell every residue fiber c_t has fewer than A words (RQ), L526 holds;
+ the same with Sigma(X0) under H(X0). Proof: a nontrivial cycle of least period p gives p distinct closing words at its
+ own cell (p, K_p) (distinct points have distinct carries, P0.4), so c_0 >= p = A there; that cell is a strip cell (J1)
+ and, under H(X0), a sector cell (S1). RQ fails on twin cells (3,2), (11,7) (c_0 = A) and (19,12) (a 19-word fiber at
+ residue 1962) -- CHECKED, brute_census_24.out. RQ is OPEN.
+ The consumer's variant "a cap of 114,208,327,604 on Sigma(2^71) suffices" rests on L46 [R] and H(2^71) [L]; it was not
+ re-derived here (it follows from J7 once L46's lower bound on the least period is granted).
+
+========================================================================================================================
+PART 2. PRODUCT-FORMULA BOUNDS (consumer Thm P; arithmetic Thm 2 and Cor 2.1; fourier Thm 2) -- both signs
+========================================================================================================================
+J8 (pinning law) PROVED. Let 1 <= K <= A, Delta != 0. Put M = max{m >= 1 : 2^A m^K <= (3m+1)^K} if Delta > 0 and
+ M = max{m >= 1 : (3m-1)^K <= 2^A m^K} if Delta < 0 (0 if empty). Each defining set is an initial segment of the
+ positive integers (the conditions read 2^{A/K} <= 3 + 1/m, resp. 3 - 1/m <= 2^{A/K}), and M depends only on A/K.
+ (a) Every closing word lies on a positive integer cycle (T if Delta > 0, T' if Delta < 0) with minimum m <= M.
+ (b) H <= A M. If Delta > 0, A != 2K and H(X0) holds, then H <= A max(0, M - X0).
+ (c) 3 D M <= K max(2^A, 3^K).
+ (d) 1 + R = D H/N <= A K max(2^A,3^K)/(3N), and 1 + R >= D/N when H >= 1.
+ (e) If Delta > 0 and 2K >= A: 1 + R <= (A+1) A K 2^{(1 - h2(K/A))A}/3 < (A+K)^3 2^{0.0501 A}/3.
+ (f) If D >= 2^{A-1}: 1 + R lies in {0} U [D/N, (2/3) A K D/N], i.e. H <= (2/3) A K.
+ Proof. (a) Delta > 0: by P0.4 the orbit x_t is a positive integer cycle; multiplying x_{t+1}/x_t over the A steps,
+ prod_{b_t = 1}(1 + 1/(3x_t)) = 2^A/3^K. The minimum m is odd (Remark after J1); each of the K factors is
+ <= 1 + 1/(3m), so 2^A/3^K <= ((3m+1)/(3m))^K, i.e. 2^A m^K <= (3m+1)^K, so m <= M. Delta < 0: the T' orbit y_t gives
+ prod (1 - 1/(3y_t)) = 2^A/3^K (odd step y -> (3/2) y (1 - 1/(3y))); all factors are positive (ratios of positive
+ numbers); the minimum m is odd and each factor is >= 1 - 1/(3m), so (3m-1)^K <= 2^A m^K.
+ (b) Closing words <-> points of the cycles met (P0.4 and injectivity). Each cycle has at most A points and distinct
+ cycles have distinct minima in [1, M]. Under H(X0) a T-cycle with minimum <= X0 contains 1, hence is {1,2}, whose
+ words have K/A = 1/2.
+ (c) Delta > 0: y := 2^{A/K}/3 > 1; m <= M gives 3y <= 3 + 1/m, so M <= 1/(3(y-1)); Delta = 2^A(1 - y^{-K})
+ <= 2^A K (1 - 1/y) <= 2^A K (y - 1) by 1 - u^K <= K(1-u) (0 <= u <= 1). Multiply. Delta < 0: z := 2^{A/K}/3 in (0,1);
+ 3 - 1/m <= 3z gives M <= 1/(3(1-z)); D = 3^K(1 - z^K) <= 3^K K (1 - z). Multiply.
+ (d) from (b), (c), P0.9. (e) Delta > 0 forces K/A < log_3 2 < 0.63093 (K3); for 1/2 <= K/A < 0.63093,
+ h2(K/A) > h2(0.63093) > 0.9499 (K4); P0.7 gives 2^A/N <= (A+1) 2^{(1-h2)A}; (A+1) A K <= (A+K)^3.
+ (f) 2^A <= 2D. QED
+ CHECKED (pin_census.py, misc_exact.py): (c) holds exactly on all 45150 cells 1 <= K <= A <= 300; it is attained with
+ equality at (1,1) (the 3x-1 fixed point 1); the largest ratio on Delta > 0 cells is 0.996271 at (233,147); on cells
+ with K <= A-1 it is 0.998896 at the Delta < 0 cell (84,53). [The consumer's "largest value over the 45150 cells is
+ 0.99627" holds only for Delta > 0 cells: a mislabel, not load-bearing.]
+
+J9 (count over distinct odd points; arithmetic Thm 2) PROVED. Let Delta != 0, s = sign(Delta), L = ln(2^A/3^K), X the set
+ of odd points of all cycles met by closing words (T-cycles if s = +1, T'-cycles if s = -1).
+ (i) H = sum of least periods p_C, |X| = H K/A.
+ (ii) sum_{x in X} |ln(1 + s/(3x))| = H |L|/A exactly.
+ (iii) If no cycle met is trivial ({1,2} for s = +1, i.e. K/A != 1/2; the T' fixed point 1 for s = -1, i.e. K != A),
+      then s = +1: H|L|/A <= (1/6) ln(1 + 2HK/A);  s = -1: H|L|/A <= (1/6) ln(1 + 3HK/(4A)).
+ (iv) On every deep cell (D >= 2^{A-1}) satisfying (iii)'s hypothesis, with A >= 2: H < A ln A.
+ (v) A nontrivial positive T-cycle at its own cell (A0,K0) has 0 < A0 - K0 log2 3 <= log2(1 + 2K0)/6.
+ Proof. (i) P0.4: a cycle C of least period p_C contributes p_C words; its words are v^{A/p_C} with v of weight
+ p_C K/A, so C has p_C K/A odd points; cycles are disjoint. (ii) Around C the product of (3/2)(1 + s/(3x)) over odd
+ steps and 1/2 over even steps is 1 over one period, so prod_{x in C odd}(1 + s/(3x)) = 2^{p_C}/3^{p_C K/A}
+ = (2^A/3^K)^{p_C/A}; for s = +1 both sides exceed 1, for s = -1 both are below 1; take |ln| and sum over C.
+ (iii) X consists of M = HK/A distinct odd positive integers x_1 < ... < x_M. s = +1: all are >= 3 (1 lies only on
+ {1,2}), so x_j >= 2j+1, and ln(1+u) <= u gives sum <= sum_{j=1}^M 1/(3(2j+1)) <= (1/3) int_0^M dt/(2t+1)
+ = (1/6) ln(1+2M) (since 1/(2j+1) <= int_{j-1}^{j} dt/(2t+1)). s = -1: odd T'-periodic points other than 1 are >= 5
+ (3 -> 4 -> 2 -> 1 is not periodic), x_j >= 2j+3, -ln(1-u) <= u/(1-u) gives |ln(1 - 1/(3x))| <= 1/(3x-1) <= 1/(6j+8),
+ sum <= int_0^M dt/(6t+8) = (1/6) ln(1 + 3M/4).
+ (iv) s = +1, deep: L >= ln 2 and K < A, so H <= c A ln(1 + 2H), c = 1/(6 ln 2) = 0.2404. g(t) = t - cA ln(1+2t) has
+ g'(t) = 1 - 2cA/(1+2t) > 0 for t > cA. At t0 = A ln A (> cA as ln 2 > c): g(t0) > 0 iff A^{6 ln 2} > 1 + 2A ln A, true
+ for A >= 2 since A^{6 ln 2} >= A^4 >= 4A^2 > 2A^2 >= 1 + 2A(A-1) >= 1 + 2A ln A. g(H) <= 0 and g > 0 on [t0, oo), so
+ H < A ln A. s = -1, deep: 3^K >= (3/2) 2^A, |L| >= ln 1.5, H <= c' A ln(1 + 0.75 H), c' = 1/(6 ln 1.5) = 0.4110;
+ g(t) = t - c'A ln(1 + 0.75t) is increasing for t > c'A - 4/3, and g(A ln A) > 0 iff A^{6 ln 1.5} > 1 + 0.75 A ln A,
+ true for A >= 2 since 6 ln 1.5 > 2 and A^2 > 1 + 0.75 A(A-1). (v) (ii)-(iii) for the single cycle: H = A0, K0 odd
+ points, (A0 - K0 log2 3) ln 2 = L0 <= (1/6) ln(1 + 2K0); L0 > 0 by J1. QED
+ Corollary (arithmetic Cor 2.1) PROVED. On every deep strip cell: 1 + R in {0} U [D/N, (D/N) A ln A), and
+ 1 + R < (A+1) A ln A 2^{(1 - h2(K/A))A} <= (A+K)^3 2^{0.0501 A} (P0.7, 2^A >= D, 1 - h2(K/A) < 1 - h2(log_3 2) =
+ 0.0500445 by K3/K4, (A+1) A ln A <= (A+1)^3 <= (A+K)^3). This is NOT (8): (8) needs eta < 1/100, and by J5 every
+ exponent below 1 - h2(K/A) on a ray is equivalent to excluding the ray.
+ Limits of J9 (confirms referee F4/F5 on the arithmetic proposal): only (i)-(ii) carry over to 3x+e (CHECKED: at (24,14),
+ #{w : 23 | S(w)} = 84792 > A ln A = 76.3, fence_check.out); the "1+R < (A+1)A lnA 2^{(1-h2)A}" form uses Delta > 0
+ (2^A in the numerator) and is false on twin rays (J8 twin check below).
+
+J10 (fourier Thm 2) PROVED. Delta > 0, K/A != 1/2, lambda = ln(2^A/3^K): H <= A #{odd m in [3, K/(3 lambda))}
+ <= A K/(6 lambda) and 1 + R <= A K 2^A/(6N). Proof: each cycle met has an odd minimum m >= 3 with
+ e^lambda = prod(1 + 1/(3x_t)) <= (1 + 1/(3m))^K < e^{K/(3m)}, so m < K/(3 lambda); distinct cycles have distinct
+ minima; at most (K/(3 lambda) - 1)/2 odd integers lie in [3, K/(3 lambda)); each cycle has <= A points;
+ Delta = 3^K(e^lambda - 1) <= 3^K lambda e^lambda = lambda 2^A. QED (Weaker than J9 on deep cells; same exponent.)
+
+J11 (census from the pinning law) PROVED + CHECKED. Inputs: J8(a),(b); conv_T_1e7.out (CHECKED: every n <= 10^7
+ reaches {1,2} under T); conv_Tp_1e7.out (CHECKED: every n <= 10^7 enters {1}, {5,7,10} or the 11-cycle through 17
+ under T'); pin_census.out (CHECKED: exact sector scan).
+ (a) For every A <= 17348 and every K with 3^K < 2^A: M(A,K) <= 10^7, so H(A,K) = 2 if A = 2K and 0 otherwise.
+     In particular H = 0 and 1 + R = 0 on every strip cell with A <= 17348.
+ (b) For every A <= 20000 and every K with 3^K > 2^A: M(A,K) <= 10^7, so H(A,K) = sum of p over the known T' cycles
+     (p,k) in {(1,1),(3,2),(11,7)} with p | A and K = (A/p)k: H > 0 exactly on (r,r) (H=1), (3r,2r) (H=3), (11r,7r)
+     (H=11).
+ Proof. M(A,K) depends only on 2^{A/K} and is non-increasing in A/K for Delta > 0 (non-decreasing in K at fixed A),
+ non-increasing in K for Delta < 0; so at fixed A it suffices to test K+ = max{K : 3^K < 2^A} and K- = K+ + 1. The
+ exact scan (pin_census.py (3)) finds the first A with M(A,K+) >= 10^7 + 1 to be A = 17349 (K = 10946), and no A <= 20000
+ with M'(A,K-) >= 10^7 + 1; at X0 = 2*10^5 the first cells are (1539,971) and (1054,665). Below these, every cycle met
+ has minimum <= 10^7 (J8(a)) and is therefore a known cycle (the convergence runs). A known cycle (p,k,min) is met at
+ (A,K) iff p | A and K = (A/p)k (P0.4(b)); its minimum is then <= M (asserted in pin_census.py). QED
+ Direct, lemma-free cross-checks (CHECKED): brute force over all words, all cells 2 <= A <= 24 (brute_census_24.out);
+ meet-in-the-middle exact counts on all 78 strip cells and 58 twin-strip cells with 5 <= A <= 52 (mitm_*.out, with
+ a self-test against brute force on every cell A <= 16): H = 0 on every strip cell, H > 0 on twin cells exactly at
+ (3r,2r) (H = 3) and (11r,7r) (H = 11); all agree with (a), (b).
+ Twin check of J8(e) (CHECKED, misc_exact.py): the +1-side bound 1 + R <= AK 2^A/(3N), applied with |Delta| on twin
+ rays, is false on (3r,2r) for every r in [69, 400] and on (11r,7r) for every r in [170, 500] (it holds below). So
+ J8(e) uses Delta > 0 essentially, as it must.
+
+========================================================================================================================
+PART 3. COFACTOR DECOMPOSITION AND SIBLING FENCES (arithmetic Prop 3, Thm 4; refute Thm 4, Cor 5, Thm 6, S7, Rem 8;
+consumer N1-N7)
+========================================================================================================================
+For odd e >= 1 prime to 3, T_e(y) = y/2 (y even), (3y + e)/2 (y odd); T_1 = T. Along a word w the composed map is
+y -> (3^K y + e S(w))/2^A (P0.1 with the odd branch constant e: the carry is multiplied by e).
+
+J12 (cofactor decomposition) PROVED. Let Delta > 0, g(w) = gcd(S(w), Delta), e(w) = Delta/g(w).
+ (a) y = S(w)/g(w) is a positive integer, prime to e(w), and a T_{e(w)}-periodic point whose A-step parity word is w.
+     Conversely a positive integer T_e-cycle point y with gcd(y, e) = 1 and A-step parity word w (K ones) has
+     Delta y = e S(w), e | Delta, S(w) = (Delta/e) y and e(w) = e.
+ (b) For M | Delta: M | S(w) iff e(w) | Delta/M iff y = S(w)/M is an integer T_{Delta/M}-cycle point with word w
+     (coprimality not required). So c(M) = #{w : M | S(w)} counts the words of all positive integer T_{Delta/M}
+     cycles at the cell; H = c(Delta) = the T_1 count.
+ (c) Each class {w : e(w) = e} is a union of rotation classes.
+ (d) 1 + R = sum_{q | Delta} rho_q with rho_q = N^{-1} sum_w c_q(S(w)) (Ramanujan sums), and M c(M)/N =
+     sum_{q | M} rho_q.
+ Proof. (a) Fixed point: (3^K y + e S)/2^A with y = S/g and e = Delta/g: 3^K S/g + Delta S/g = 2^A S/g. Branch guards: write
+ w = b v and z = (3^b y + b e)/2 in Z[1/2]; F^{(e)}_v(z) = y (the remaining composition) gives
+ z = (2^{A-1} y - e S(v))/3^{wt v} in Z[1/3]; so z is an integer, 3^b y + b e is even and (e odd) y = b (mod 2): the
+ branch b is the T_e branch at y. z is the fixed point of the composition along rot w, and induction finishes.
+ gcd(y, e) = gcd(S/g, Delta/g) = 1; y > 0 as S > 0. Converse: the composition fixes y, so 2^A y = 3^K y + e S, i.e.
+ Delta y = e S; gcd(y,e) = 1 forces e | Delta; S = (Delta/e) y and gcd(S, Delta) = (Delta/e) gcd(y, e).
+ (b) M | S iff M | gcd(S, Delta) = Delta/e(w). For y = S/M and e' = Delta/M the fixed-point equation holds and the
+ branch-guard argument of (a) did not use coprimality. (c) P0.3(a). (d) group h mod Delta by the exact order
+ q = Delta/gcd(h, Delta) and use c_q(S) = sum over h' mod q, gcd(h',q) = 1, of e(h'S/q); the second identity is the
+ same grouping for the frequencies of order dividing M (P0.8). QED
+ CHECKED (fence_check.out): at (27,17) (Delta = 5077565 = 5 * 1015513) the words with (Delta/5) | S number 54 and split
+ 9/19/16/10 over the residues k*Delta/5, k = 1..4 (none at 0): the 19-word fiber at 2*Delta/5 is a 3x+5 structure
+ (by (b), these are the 3x+5 cycle words of the cell). Reader's "19 words at (27,17)" is explained exactly.
+
+J13 (repetition fence; arithmetic Thm 4 = refute Thm 4) PROVED. Let Delta0 = 2^{A0} - 3^{K0} > 0, q_r = Delta_r/Delta0
+ (= Phi_r of P0.5) at (rA0, rK0).
+ (i) q_r | S(v^r) for every v in W(A0,K0); so c(q_r) >= N0 = binom(A0,K0), and q_r c(q_r)/N = sum over h in
+     Delta0 Z mod Delta_r of mu^ (P0.8).
+ (ii) If W0 is a set of H0 words of positive T_e-cycles prime to e at (A0,K0), then with M_r = Delta_r/e:
+     c(M_r) >= H0, and on deep cells M_r c(M_r)/N >= (H0/(2e)) 2^{(1 - h2(K0/A0)) A}.
+ Proof. (i) P0.5: S(v^r) = S(v) q_r; v -> v^r is injective. (ii) J12(a): S(w) = (Delta0/e) y for w in W0, so
+ S(w^r) = (Delta0/e) y q_r = M_r y. Deep: M_r >= 2^{A-1}/e; N <= 2^{A h2} (P0.7). QED
+ CHECKED (fence_check.out, exact MITM): c(Delta/5) = 10 on every (5r,3r), r = 1..10 (the two 3x+5 cycles through 19
+ and 23), with Z = (Delta/5)c/N = 15.8699 (30,18), 26.0002 (40,24), 39.0420 (50,30), and H = 0 on all ten cells;
+ (5r,3r) is deep for r >= 5. c(Delta/5) = 54 at (27,17), c(Delta/13) = 80 at (24,15), c(Delta/17) = 31 at (31,18)
+ (deep), c(Delta/49) = 38 at (38,22) (deep), c(Delta/23) = 43 at (43,26) (deep). misc_exact.out: the exact repetition
+ lower bounds are 2.16028e9 at (486,306) (e = 5, H0 = 54) and 38.7847 at (62,36) (e = 17, H0 = 31); the attack's
+ ">= 2.2e9" and ">= 38.8" are rounded the wrong way (referee F7 confirmed; not load-bearing).
+ Exponents (displays, certs.out): 1 - h2(3/5) = 0.02905 > 1/35, 1 - h2(5/8) = 0.04557 > 1/22.
+ Reading. Any argument that would bound M c(M)/N by C(A+K)^d 2^{eta A} with eta < 1/100 for every divisor M >= Delta/5
+ of Delta (equivalently, for the sibling map 3x+5) is false on even deep (5r,3r) cells: the +1 enters as the cofactor
+ 1, not only as the sign of Delta. (Twin side: same statement with |Delta|; it excludes nothing.)
+
+J14 (frequency classes; refute Thm 6 and S7) PROVED. On every cell (5r,3r):
+ (4/5)(1 + R) - sum_{h mod Delta, 5 does not divide h} mu^(h/Delta) >= 2 Delta/N; and if H = 0 there, the sum of rho_q
+ (J12(d)) over the divisors q of Delta with v_5(q) = v_5(Delta) equals -Z_{Delta/5} <= -2 Delta/N, where
+ Z_{Delta/5} := (Delta/5) c(Delta/5)/N.
+ Proof. 1 + R = Z_{Delta/5} + sum_{5 not | h} mu^ (P0.8 with q = Delta/5: the frequencies divisible by 5).
+ c(Delta/5) >= H + 10: the 10 words v^r of the (5,3) 3x+5 cycles have S(v^r) = S(v) Delta/5 with S(v) in
+ {19,31,49,76,38,23,37,58,29,46} (S(v) = y for e = 5 = Delta0, J12(a)), none divisible by 5, so they lie in the zero
+ class mod Delta/5 but not mod Delta. So Z_{Delta/5} >= (1/5)(1+R) + 2 Delta/N. Second part: J12(d) with
+ 1 + R = 0 and Z_{Delta/5} = sum_{q | Delta/5} rho_q. QED
+ The attack's remark "a bound |P_D| <= poly is false on repetition cells" (P_D = the primitive-frequency part rho_Delta)
+ is UNPROVED (referee F2 on the refute proposal confirmed by inspection: P_D = (phi(D)/N) sum_{m|D} mu(m) E_m/phi(m) involves
+ cycle counts of 3x+m maps of both signs of mu(m); no lower bound on |P_D| follows). OPEN.
+
+J15 (square channel; refute Rem 8) PROVED. On (2m,2k): Delta = (2^m - 3^k)(2^m + 3^k) and S(vv) = (2^m + 3^k) S(v)
+ (P0.5 with r = 2), so (2^m + 3^k) c(2^m+3^k)/N >= (2^m + 3^k) binom(m,k)/binom(2m,2k). QED
+
+J16 (consumer N1-N7, as corrected) PROVED where stated.
+ N1. If lambda_c >= 0 and sum_c lambda_c (1 + R_c) <= B then 1 + R_c <= B/lambda_c (terms are >= 0). The converse
+     (per-cell thresholds B/lambda_c imply the average) is FALSE: lambda = (1,1), B = 1, values (1,1). So "an averaged
+     input is exactly a family of per-cell inputs" is wrong; only the first direction holds (referee item 4(c)).
+ N2. A residue-permutation-invariant property Phi with "Phi(c) => c_0 < a" for all integer vectors with sum N gives
+     "Phi(c) => max_t c_t < a" (apply it to c composed with the transposition (0 t)).
+ N3. For integers c >= 0 and q >= 2: c^q - c >= (2^q - 2) binom(c,2) (for c >= 1 divide by c: f(c) = c^{q-1} - 1 -
+     (2^{q-1} - 1)(c - 1) is convex with f(1) = f(2) = 0, so f >= 0 at every integer; c = 0 trivial). Hence a bound on
+     the q-th moment certifies c_0 < a only if P2 = sum binom(c_t,2) < (a^q - a)/(2^q - 2) (when D - 1 >= N - a).
+ N4. 2^i S(rot^i w) = 3^{k_i} S(w) (mod Delta) (P0.3(c)); for i = 1, 3^{b_0} - 2 = +-1, so
+     #{w : S(rot w) = S(w) mod Delta} = H exactly. For i >= 2 the count is >= H and can be larger. CHECKED
+     (brute_census_24.out, explicit words): n_2 = 3 > H = 0 at (5,3), (10,6), (15,9), (20,12) (5 divides 3^2 - 4 = 5 and
+     5 | Delta there); n_1 = H on all eleven cells listed. The consumer's summary sentence "rotation-pair counts equal H
+     exactly" is FALSE for i = 2 (referee item 3 confirmed); N4 as written in its body (i = 1) is correct.
+ N5. Delta | d S(w) iff (Delta/gcd(d,Delta)) | S(w); H_d >= H, = H when gcd(d,Delta) = 1, = N when Delta | d.
+ N6. (LTE) For a prime p >= 5 not dividing 6 and a fixed ray (Q, B) = (2^{A0}, 3^{K0}): if p | Q^r - B^r then
+     e := ord_p(Q B^{-1}) divides r and v_p(Q^r - B^r) = v_p(Q^e - B^e) + v_p(r/e) (lifting the exponent for the odd
+     prime p, applied to x = Q^e, y = B^e with p | x - y, p not dividing xy). So for a fixed finite prime set P the
+     P-part of Delta_r is <= C_P r^{|P|}. Nothing is claimed across rays or for growing P (the attack's summary phrase
+     "smooth part of Delta is polynomial in A" overstates N6; referee item 4(b) confirmed).
+ N7. (window inputs) "the only surviving consumer is a non-symmetric zero-window count" is a description, not a
+     theorem (no classification is proved). OPEN as stated.
+
+========================================================================================================================
+PART 4. FOURIER STATEMENTS (refute Thm 7; fourier Thm 3, Lemma 4, Thm 5; fourier referee S3, S5, S6)
+========================================================================================================================
+J17 (termwise majorant) PROVED. On every cell, sum_{h != 0} |mu^(h/D)| >= sum_{h != 0} |mu^(h/D)|^2 >= D/N - 1 =: X.
+ Proof. P0.8 Parseval with integers c_t >= 0: sum_t c_t^2 >= sum_t c_t = N; |mu^| <= 1. QED
+ So the triangle inequality R <= sum_{h != 0}|mu^| never certifies R < X, i.e. never certifies H = 0 (fourier Thm 3(a)).
+ Fourier Thm 3(b) PROVED: with M a set of nonzero frequencies, m* = max of |mu^| off M, L_M = sum_M |mu^|,
+ s = sum_M |mu^|^2 <= L_M: if Re sum_M mu^ + sum_{off M} |mu^| < X then X(1 - m*) < s + m* L_M <= L_M(1 + m*)
+ [off M, sum |mu^| >= (X - s)/m* by sum |mu^|^2 <= m* sum |mu^|; and Re sum_M >= -L_M]; if m* = 0 then L_M >= s >= X.
+ Fourier Thm 3(c) PROVED: sum over h outside S and != 0 of |mu^| >= X - |S|; on deep strip cells X >= 2^{(1-h2(4/7))A-1} - 1,
+ so a hypothesis "sum_{h not in S}|mu^| > P" holds on every large deep strip cell whenever |S| + P < X; an inverse
+ theorem triggered by it can never have its alternative contradicted there.
+
+J18 (major-arc dictionary; fourier Lemma 4) PROVED. Let q >= 1 with gcd(q, D) = 1, u in Z, h = u q^{-1} mod D,
+ xi = S/D, <xi>_q = S D^{-1} mod q. Then h S/D = u (xi - <xi>_q)/q (mod 1).
+ Proof. q h = u + j D for an integer j with j = -u D^{-1} (mod q); h S/D = u xi/q + j S/q and j S = -u <xi>_q (mod q). QED
+ (a) 2-adic: xi_t := S(rot^t w)/Delta lie in Z_2 and xi_{t+1} = (3^{b_t} xi_t + b_t)/2 (P0.3), forcing xi_t = b_t (mod 2);
+     so the T-parity sequence of xi in Z_2 is w and <xi>_{2^i} is the unique residue mod 2^i with first i T-parities
+     b_0..b_{i-1} (bijectivity of the i-step parity map on Z/2^i is classical; for Delta < 0 use T' and T(-x) = -T'(x)).
+ (b) 3-adic: for m <= K, S = sum_j 2^{p_j} 3^j (p_j the position of the one with exactly j ones after it) and
+     D = sigma Delta = sigma 2^A (mod 3^m), sigma = sign(Delta); so <xi>_{3^m} = sigma sum_{j<m} 3^j 2^{p_j - A} (mod 3^m):
+     it depends only on the last m ones and their distances from the end.
+ (c) (exchange) For w = uv: xi(uv) = F_v(xi(vu)), F_u(xi(uv)) = xi(vu), where xi(z) = S(z)/D(z) is the fixed point of
+     F_z (D(uv) = D(vu) != 0). Proof: F_{uv} = F_v o F_u fixes xi(uv), so F_u o F_v fixes eta := F_u(xi(uv))
+     (F_u(F_v(F_u(xi))) = F_u(xi)); F_u o F_v = F_{vu} is affine with slope lam_{vu} != 1, so its unique fixed point is
+     xi(vu) = eta; and F_v(eta) = F_v(F_u(xi(uv))) = xi(uv).
+
+J19 (shadow identity; fourier referee S3) PROVED. Let x0 be an integer T-periodic point of any sign with parity word w0
+ over one period, w0 in W(A0,K0) (so S(w0) = x0 Delta0, P0.4(b) with Delta0 of either sign). Let u in W(L,k),
+ r1 >= 0, r2 >= 1, w = w0^{r1} u w0^{r2} in W(A,K), D = |2^A - 3^K| != 0, q = 3^{r2 K0}, Delta_u = 2^L - 3^k. Then
+   (S(w) q^{-1} mod D)/D = 2^{r1 A0} (S(u) - x0 Delta_u)/D   (mod 1).
+ Proof. S(w0^r) = x0(2^{rA0} - 3^{rK0}) (P0.5). By P0.2,
+ S(w) = 3^{k + r2K0} x0 (2^{r1A0} - 3^{r1K0}) + 2^{r1A0} 3^{r2K0} S(u) + 2^{r1A0 + L} x0 (2^{r2A0} - 3^{r2K0}).
+ Modulo D, 2^A = 3^K; the first and third terms sum to x0(3^{k+r2K0} 2^{r1A0} - 2^{r1A0+L} 3^{r2K0}) =
+ -x0 2^{r1A0} 3^{r2K0} Delta_u (the 3^K and 2^A terms cancel). So S(w) = 2^{r1A0} 3^{r2K0}(S(u) - x0 Delta_u) (mod D);
+ multiply by q^{-1} = 3^{-r2K0}. QED   CHECKED: 3000 random exact cases, 0 failures (shadow_check.out).
+ Real form (SH), any word w0 with Delta0 != 0 and x0 = S(w0)/Delta0 real, w = u w0^r with Delta(w), Delta_u != 0:
+   xi(w) - x0 = rho^r (1 - lam_u)(xi(u) - x0)/(1 - lam_w),  rho = 3^{K0}/2^{A0}.
+ Proof. By J18(c), xi(w) = F_{w0^r}(eta) with eta = xi(w0^r u) the fixed point of F_u o F_{w0^r};
+ F_{w0^r}(z) = x0 + rho^r (z - x0); eta = F_u(x0 + rho^r(eta - x0)) = F_u(x0) + lam_u rho^r (eta - x0), and
+ F_u(x0) - x0 = (1 - lam_u)(xi(u) - x0) (F_u(z) = lam_u z + S(u)/2^L and S(u)/2^L = (1 - lam_u) xi(u)); so
+ eta - x0 = (1 - lam_u)(xi(u) - x0)/(1 - lam_u rho^r), and xi(w) - x0 = rho^r(eta - x0), with lam_u rho^r = lam_w. QED
+ CHECKED: 2000 random exact cases with arbitrary w0, 0 failures (shadow_check.out).
+
+J20 (Theorem 5 of the fourier proposal: (BULK_eps) implies L526) PROVED, given H(200000) (CHECKED, conv_T_1e7.out covers it).
+ Kernel: for q >= 4, n = floor(q/4), F_n(theta) = sin^2(pi(n+1)theta)/((n+1) sin^2(pi theta)) >= 0 (Fejer, Fourier
+ coefficients 1 - |u|/(n+1) for |u| <= n), J_q = F_n^4/(n+1)^3 >= 0 with nonnegative Fourier coefficients supported in
+ |u| <= 4n. G^J_q(A,K) = N^{-1} sum_w J_q(theta_q(w)), theta_q(w) = (S(w) q^{-1} mod D)/D; by J18 this equals
+ sum_{|u| <= 4n} J^_q(u) mu^(u q^{-1}/D): a positive combination of Fourier coefficients on the q-adic major arcs.
+ (BULK_eps): there are C >= 1, d >= 0 with G^J_{3^m}(A,K) <= C A^d 3^{eps m} for every cell with 2^A >= 2*3^K,
+ K/A >= kappa_1 := 1/(log2 3 + 1/(3*200000*ln 2)), and every integer 1 <= m <= sqrt K.
+ Statement: if (BULK_eps) holds for some eps < alpha* := 1 - h2(kappa_1)/(kappa_1 log2 3), then L526 holds.
+ Displays (certs.out): kappa_1 = 0.630928796411 = log_3 2 - 9.5716e-7, alpha* = 0.0500422912.
+ Proof. Suppose a nontrivial positive cycle; let x0 be a point, w0 in W(A0,K0) its word over one least period, Delta0 > 0
+ (J1), d0 = A0 - K0 log2 3 > 0, rho = 2^{-d0} < 1. Every point exceeds 200000 (H(200000)), so by (*) of J1,
+ 2^{d0} <= (1 + 1/(3*200001))^{K0} and d0 <= K0/(3*200000*ln 2); hence kappa0 := K0/A0 = 1/(log2 3 + d0/K0) >= kappa_1,
+ and kappa0 < log_3 2. alpha0(kappa) := 1 - h2(kappa)/(kappa log2 3) is increasing on (1/2, 1): (h2/kappa)' =
+ (kappa h2' - h2)/kappa^2 < 0 there since h2' < 0 < h2. So alpha0(kappa0) >= alpha*.
+ Fix r >= 1, R = r^2 A0, the cell (A,K) = (R A0, R K0) and the prefix cell (L,k) = ((R - r)A0, (R - r)K0). Require
+ (i) r d0 >= log2(8B), B := x0 + R K0/(3 ln 2), and (ii) r A0 >= 2. Then r d0 >= 3 and R - r >= r, so both cells are
+ deep: 2^A/3^K = 2^{R d0} >= 2, 2^L/3^k = 2^{(R-r) d0} >= 2. Shadow words: w = u w0^r, u in W(L,k) (distinct u give
+ distinct w).
+ Step 1 (3-adic). For m <= r K0, the last m ones of w lie in the suffix w0^r, at the same distances from the end as in
+ w0^R; by J18(b) with sigma = +1, <xi(w)>_{3^m} = <xi(w0^R)>_{3^m}, and xi(w0^R) = x0 (P0.5: S(w0^R) = x0 Delta).
+ Step 2 (real). By (SH), with 0 < lam_u < 1 (Delta_u > 0) and lam_w = lam_u rho^r = 3^K/2^A <= 1/2 (deep):
+ |xi(w) - x0| = rho^r (1 - lam_u)|xi(u) - x0|/(1 - lam_w) <= 2 rho^r |xi(u) - x0|.
+ Step 3 (cycle lemma). For u in W(L,k) the product formula of its real orbit, prod_{odd steps}(1 + 1/(3 xi_t)) =
+ 2^L/3^k >= 2 (same derivation as J1 for the real orbit xi_t = S(rot^t u)/Delta_u > 0), forces some odd step with
+ xi_t <= k/(3 ln 2) (else the product is < (1 + ln 2/k)^k < 2); that rotation of u has xi <= k/(3 ln 2). Rotation classes
+ have <= L words, so >= binom(L,k)/L words u have xi(u) <= k/(3 ln 2), hence |xi(u) - x0| <= max(xi(u), x0) <= B, and
+ |xi(w) - x0| <= 2 rho^r B <= 1/4 by (i).
+ Step 4 (kernel). For q = 3^m, m = r K0 (>= 2 for large r): theta_q(w) = (xi(w) - <xi(w)>_q)/q = (xi(w) - x0)/q (mod 1)
+ (J18 with Step 1, x0 an integer), so |theta_q(w)| <= 1/(4q) <= 1/(2(n+1)). There sin(pi(n+1)|theta|) >= 2(n+1)|theta|
+ (Jordan) and sin(pi |theta|) <= pi |theta|, so F_n >= 4(n+1)/pi^2 and J_q >= 256(n+1)/pi^8 >= 64 q/pi^8. As J_q >= 0,
+ G^J_q(A,K) >= (64 q/pi^8) binom(L,k)/(L N).
+ Step 5 (count). binom(L,k)/binom(A,K) = prod_{i<rK0}(K - i) prod_{i<r(A0-K0)}(A - K - i)/prod_{i<rA0}(A - i)
+ >= (kappa0(1 - r/R))^{rK0} ((1-kappa0)(1 - r/R))^{r(A0-K0)} = (1 - 1/(rA0))^{rA0} 2^{-r A0 h2(kappa0)}
+ >= (1/4) 2^{-r A0 h2(kappa0)} (rA0 >= 2). With L <= A and q = 3^{rK0} = 2^{r K0 log2 3}:
+ G^J_q(A,K) >= 16 q^{alpha0(kappa0)}/(pi^8 A), and m = r K0 <= sqrt(r^2 A0 K0) = sqrt K.
+ Step 6. (BULK_eps) gives 16 q^{alpha0}/(pi^8 A) <= C A^d q^{eps}, i.e. 3^{rK0(alpha0 - eps)} <= (pi^8 C/16)(r^2 A0^2)^{d+1};
+ the left side is exponential in r, the right polynomial, and (i), (ii) hold for all large r (B is polynomial in r).
+ Contradiction. QED
+ Status. (BULK_eps) is OPEN; it implies L526, so it is at least as strong as L526; no converse is known.
+
+J21 (strip displacement of negative cycles; fourier referee S5) PROVED. Let x0 < 0 be a point of a negative T-cycle
+ (x0 in {-1,-5,-17} for the known ones), w0 in W(A0,K0) its word, so Delta0 < 0 and rho0 = 3^{K0}/2^{A0} > 1. Let
+ w = w0^{r1} u w0^{r2} lie on a cell with Delta > 0, q = 3^{r2 K0}. Then Delta_u > 0 and the representative
+   Y := q 2^{r1 A0}(S(u) - x0 Delta_u)/Delta   of q theta_q(w) (mod q) satisfies   Y >= |x0| rho0^{r2}.
+ Proof. Delta = 2^{A0(r1+r2)} 2^L - 3^{K0(r1+r2)} 3^k > 0 gives 2^L/3^k > rho0^{r1+r2} > 1, so Delta_u > 0. J19 gives
+ q theta = Y (mod q). S(u) - x0 Delta_u = S(u) + |x0| Delta_u >= |x0| Delta_u. And q 2^{r1A0} Delta_u >= rho0^{r2} Delta
+ is equivalent to 2^{(r1+r2)A0}(2^L - 3^k) >= 2^{(r1+r2)A0} 2^L - 3^{(r1+r2)K0} 3^k, i.e. to 3^{(r1+r2)K0} >= 2^{(r1+r2)A0},
+ which holds as rho0 > 1. QED  (The displacement can be undone only by wrap-around modulo q.)
+ Reading: on Delta > 0 cells a negative cycle cannot pin the real point at its 3-adic residue through prefix or suffix
+ decorations; its shadow sits at distance >= |x0| rho0^{r2} from 0 before reduction mod q.
+
+J22 (the mirror of BULK is false; fourier referee S6) PROVED. Let y be a point of a positive T'-cycle (y = 1, 5 or 17),
+ x0 = -y (a T-point), w0 in W(A0,K0) its word, Delta0 < 0, rho0 = 3^{K0}/2^{A0} > 1. Let u in W(L,k) with
+ 3^k >= 2 * 2^L, and w = w0^{r1} u w0^{r2}, q = 3^{r2 K0}. Then the cell (A,K) of w has 3^K > 2^A, and
+   |q theta_q(w) mod q| <= rho0^{-r1} |xi'(u) - y|,   xi'(u) := S(u)/(3^k - 2^L) > 0.
+ Moreover every rotation class of W(L,k) contains a word with xi'(u) <= 2k/3. Consequently, at cells built this way with
+ u ranging over a deep twin cell of slope tending to log_3 2 from above, r2 K0 <= sqrt K, r1 = O(log K):
+   G'^J_q >= c q^{e'} / poly(K),  e' = 1 + (K0 log_3 kappa + (A0 - K0) log_3(1 - kappa))/K0 at kappa = log_3 2,
+ with e' = 0.58078 (y = 1), 0.12713 (y = 5), 0.06232 (y = 17), all > alpha* (displays, certs.out). So the statement
+ obtained from (BULK_eps) by replacing 2^A >= 2*3^K with 3^K >= 2*2^A (Delta < 0, deep) and the window by the mirrored
+ window is FALSE for every eps < 0.58 (the decoration by the 3x-1 fixed point 1 alone suffices; each of the three
+ decorations separately violates it for every eps < alpha*).
+ Proof. J19 with x0 = -y: S(u) - x0 Delta_u = S(u) + (2^L - 3^k) y = (3^k - 2^L)(xi'(u) - y). D = 3^K - 2^A =
+ 3^{K0(r1+r2)} 3^k - 2^{A0(r1+r2)} 2^L >= 3^{K0(r1+r2)}(3^k - 2^L) because 2^{A0} < 3^{K0}. Hence
+ |q * 2^{r1A0}(3^k - 2^L)(xi'(u) - y)/D| <= 3^{r2K0} 2^{r1A0} |xi'(u) - y|/3^{K0(r1+r2)} = rho0^{-r1}|xi'(u) - y|.
+ Twin cycle lemma: the real orbit xi'_t of u under the T'-branches satisfies prod_{odd}(1 - 1/(3 xi'_t)) = 2^L/3^k <= 1/2
+ (all factors positive, ratios of positive numbers); if every odd-step xi'_t exceeded 2k/3 the product would exceed
+ (1 - 1/(2k))^k >= 1 - k/(2k) = 1/2. So some rotation has xi'(u) <= 2k/3, and choosing r1 with rho0^{-r1}(2k/3 + y) <= 1/4
+ (r1 = O(log k)) pins at least binom(L,k)/L words, each with J_q >= 64q/pi^8 (as in J20 Step 4; |q theta| <= 1/4).
+ Count: with x = (r1+r2)A0 decoration letters, binom(L,k)/binom(A,K) = prod_{i<(r1+r2)K0}(K-i) prod_{i<(r1+r2)(A0-K0)}(A-K-i)
+ / prod_{i<x}(A-i) >= (k/A)^{(r1+r2)K0} ((L-k)/A)^{(r1+r2)(A0-K0)} = (L/A)^x (kap_u^{K0}(1-kap_u)^{A0-K0})^{r1+r2},
+ kap_u = k/L. Take r2 = floor(sqrt K/K0) (so m = r2 K0 <= sqrt K) and r1 = O(log K): x^2/A = O((A0/K0)^2 kap_u) = O(1),
+ so (L/A)^x = (1 - x/A)^x >= e^{-2x^2/A} is bounded below; the r1 factor is K^{-O(1)}; and the r2 factor times
+ q = 3^{r2 K0} is q^{e'(kap_u)} with e'(kap) = 1 + (K0 log_3 kap + (A0-K0) log_3(1-kap))/K0. Choosing the deep twin bulk cells
+ (L,k) with kap_u -> log_3 2 from above (3^k >= 2*2^L only needs kap_u >= (L+1)/(L log2 3)), the whole cell is deep with
+ 3^K > 2^A (the decorations multiply 3^K/2^A by rho0^{r1+r2} > 1) and its slope tends to log_3 2 (the decorations are an
+ O(1/sqrt K) fraction of the word). Hence G'^J_q >= c q^{e'(kap_u)}/poly(K) with e'(kap_u) -> e'. QED
+ CHECKED: the pinning inequality on 4800 exact cases and the twin cycle lemma on every sampled deep twin word
+ (shadow_check.out).
+ Where the sign enters (J20 vs J22; a reading of J19-J22, not a further theorem): pinning the real point by a cycle decoration needs the decoration's real map to
+ contract in the direction of evaluation: a suffix needs rho0 < 1 (Delta0 > 0, a positive T-cycle), a prefix needs
+ rho0 > 1 (Delta0 < 0, a negative T-cycle = positive T'-cycle). On Delta > 0 cells the 3-adic residue is suffix-set, so
+ only positive T-cycles can create shadows; the only known one, {1,2}, has slope 1/2 and per-period weight
+ 3 kappa(1 - kappa) = 0.6986 < 1 at kappa = log_3 2 (no growth). On Delta < 0 cells the real point is set by a short
+ prefix, and the 3x-1 cycles 1, 5, 17 are available as decorations: the mirror fails. So any proof of (BULK) must use
+ Delta > 0 together with the absence of 3-adically heavy positive cycles -- i.e. it must contain L526-strength input.
+
+J23 (BULK evidence does not test BULK; fourier referee F3) CHECKED (bulk_small.py, brute force over all words, A <= 24,
+ levels 2 <= m <= 14): residual normalized kernel density (G - H(n+1)/N)/U_q, maximum over 2 <= m <= floor(sqrt K):
+ twin cycle cells (9,6), (12,8), (15,10), (18,12), (21,14), (24,16): 0.863, 1.040, 1.285, 1.184, 1.114, 1.264;
+ strip cells (12,7) ... (24,15) (13 cells): 0.913 - 1.141. Over all m <= 14 the twin cycle cells reach 1.598, 3.410,
+ 6.166, 10.254, 16.221, 24.830 (at m = 4, 6, 8, 10, 12, 14, all > sqrt K) and the strip cells at most 1.617 ((13,8),
+ m = 4). The attack's twin growth is real but lies outside BULK's level range; inside it the data do not separate
+ twin cycle cells from strip cells. BULK's domain (K >= 415,889) is far beyond any enumeration.
+
+========================================================================================================================
+PART 5. EXACT PER-WORD EXCLUSIONS (the cramer proposal Thms D, E0, E1, E, A, B, C, C2', F0, F, F1, F2) AND THE OS TEST
+========================================================================================================================
+J24 (Cramer Thm D) PROVED. If P < D/N then 1 + R <= P iff H = 0 (P0.9). If U is a nonempty set of words, any bound
+ B with #{w in U : S(w) = c mod D} <= B for every c has B >= 1 (some residue is occupied). [Restates P0.9 and refuted
+ supplier 4; it does not show that exact exclusion cannot cover every word.]
+
+J25 (mediant, ladder, band; Cramer E0, E1, E) PROVED.
+ E0. For w = v_1...v_s and c_j = 3^{wt(v_{j+1}..v_s)} 2^{|v_1..v_{j-1}|}: S(w) = sum c_j S(v_j), D(w) = sum c_j D(v_j).
+  Proof: iterate P0.2 (S and D rules). If all D(v_j) have the sign of D(w), xi(w) = S(w)/D(w) is the convex combination
+  of the xi(v_j) with weights c_j D(v_j)/D(w).
+ E1. Let Delta > 0, Z(u) = k(u) log2 3 - u along the periodic extension (k(u) = ones among the first u letters), so
+  Z(u + A) = Z(u) - d, d = A - K log2 3. Z(u) = Z(u') with u != u' would force (k(u) - k(u')) log2 3 = u - u' with
+  k(u) != k(u') impossible (log2 3 irrational) or k(u) = k(u'), u = u'; so the argmin s of Z on [0,A) is unique.
+  For u in [s, A): Z(u) >= Z(s) > Z(s) - d = Z(s+A); for u in [A, s+A): Z(u) = Z(u - A) - d > Z(s) - d. So every u in
+  [s, s+A) has Z(u) > Z(s+A), and the descending ladder tau_0 = s, tau_{i+1} = min{u > tau_i : Z(u) < Z(tau_i)} is
+  strictly increasing, bounded by s+A, and reaches s+A. In a block [tau_{j-1}, tau_j) Z stays >= Z(tau_{j-1}) and the
+  first descent is a 0-letter (ones raise Z by log2 3 - 1 > 0, zeros lower it by 1), so d_j = Z(tau_{j-1}) - Z(tau_j)
+  lies in (0,1], d_j = |v_j| - k_{v_j} log2 3, |v_j| = floor(k log2 3) + 1, D(v_j) = 3^k(2^{d_j} - 1) > 0, sum d_j = d.
+  S(v)/3^{k_v} = (1/2) sum_{ones i} 2^{-Z_v(i+1)} (as i - k(i+1) log2 3 = -Z_v(i+1) - 1); inside a block every one sits
+  before the final 0 with Z_v(i+1) = Z_v(i) + log2(3/2) >= log2(3/2), so each term <= 2/3, S(v_j) <= k 3^{k-1} and
+  xi(v_j) <= k/(3(2^{d_j} - 1)). By E0 (all D(v_j) > 0), min_t xi_t <= xi(rot^s w) <= max_j xi(v_j).
+ E. (band) Let Delta > 0, 1/3 < K/A < 2/3, L >= 10 an integer, X0 >= 1, and 2(2^d - 1) 8^L X0 < K. Then at least
+  N 2^{-L - (A/L) log2(4L+4)} words have min_t xi_t(w) > X0.
+  Proof. With line(u) = -ud/A and Dev = max - min of Z - line (A-periodic), the rotation-t walk satisfies
+  Z_t(j) = [(Z-line)(t+j) - (Z-line)(t)] - jd/A <= Dev, so S(rot^t w)/3^K >= (K/2) 2^{-Dev} and
+  xi_t >= K 2^{-Dev}/(2(2^d - 1)). Put kappa(u) = ceil(uK/A) and k_n = kappa((n+1)L) - kappa(nL) ones in the n-th block
+  of length L (any arrangement), the remainder in the last partial block. At block boundaries (Z - line)(nL) =
+  (kappa(nL) - nLK/A) log2 3 in [0, log2 3) (using A - d = K log2 3); inside a block the deviation of the count from the
+  line is <= (2/3)(u - u0), so Z - line moves by < 1.06 L; Dev < 2.12 L + 1.59 <= 3L, giving xi_t > X0. k_n differs
+  from LK/A by < 1, k_n/L in [0.2, 0.8] where |h2'| <= 2, binom(L,k_n) >= 2^{L h2(K/A) - 2}/(L+1), N <= 2^{A h2(K/A)}. QED
+ Note (referee item 4 on the cramer proposal, confirmed): the repetition consumer's cells have depth r d0, bounded only if
+ d0 is small; E is correct but carries no load toward (PH).
+
+J26 (algebraic transfer; Cramer Thm A) PROVED. Let gcd(A,K) = 1, D = |Delta| > 1, theta = 2^{1/K}, R = Z[theta] =
+ Z[x]/(x^K - 2) (free of rank K), alpha = theta^A - 3, a'K + b'A = 1, omega = 2^{a'} 3^{b'} mod D.
+ (A1) omega^K = 2^{a'K}(3^K)^{b'} = 2^{a'K}(2^A)^{b'} = 2 and omega^A = (2^A)^{a'} 3^{b'A} = 3^{a'K + b'A} = 3 (mod D); so
+  phi: R -> Z/D, theta -> omega, is a well-defined surjective ring map with phi(alpha) = 0. The conjugates of theta are
+  zeta theta (zeta^K = 1) and zeta -> zeta^A permutes mu_K, so N(alpha) = prod_zeta(zeta 2^{A/K} - 3) =
+  (-1)^K(3^K - 2^A); [R : alpha R] = |N(alpha)| = D = |Z/D|, hence ker phi = alpha R. phi extends to R[1/2] = R[1/theta]
+  (omega a unit) with kernel alpha R[1/2] (clear a power of theta).
+ (A2) With e_j = K i_j - A j for the j-th one (position i_j), 3^K phi(theta^{e_j}) = 2^{i_j} 3^{K-j}; so
+  S(w) = 3^K phi(Sigma_w), Sigma_w = sum_j theta^{e_j}, and w closes iff alpha | Sigma_w in R[1/2].
+ (A3) e_j = -jA (mod K) runs over all residues once. Split E(w) into maximal runs [a_k, b_k]; (theta - 1) sum_{run}
+  theta^e = theta^{b_k+1} - theta^{a_k}. The element of E congruent to b_k + 1 is a run start a_{s(k)} (its predecessor's
+  class contains only b_k, and b_k + 1 is not in E), b_k + 1 = a_{s(k)} + K n_k with n_k != 0, and s is a bijection (the
+  symmetric argument from run starts). So T_w := (theta - 1) Sigma_w = sum_k (2^{n_k} - 1) theta^{a_{s(k)}}, and
+  K sum n_k = sum (b_k + 1 - a_k) = K gives sum n_k = 1. theta - 1 is a unit ((theta-1)(1 + ... + theta^{K-1}) = 1).
+ (A4) rot: b_0 = 0 shifts every e_j by -K; b_0 = 1 sends e_j -> e_j + A - K (the first one becomes the last:
+  e'_K = -K = e_1 + A - K). Runs and U_w are rotation invariant. QED
+
+J27 (balanced words; Cramer Thm B) PROVED. A cyclically balanced word with K >= 1, g = gcd(A,K), (a,k) = (A/g,K/g) is a
+ rotation of c(a,k)^g (c the lower Christoffel word) and closes iff (a,k) in {(1,1),(2,1),(3,2)} (cycles {-1}, {1,2},
+ {-5,-7,-10} of 3x+1 and their 3x-1 mirrors).
+ Proof. P(t) = k(t) - tK/A is A-periodic; balance gives |(P(s+l) - P(s)) - (P(t+l) - P(t))| <= 1; with P(t1) = max,
+ P(t2) = min and l = t1 - t2, (max - min) - (P(t1+l) - max) <= 1, so max - min <= 1. Windows of length a have average
+ weight aK/A = k (an integer) and take at most two adjacent values, so all have weight k and P has period a; if
+ max - min = 1 then (t1 - t2)k/a is an integer, a | t1 - t2 and P(t1) = P(t2), impossible; so P takes values in
+ [mu, mu+1) and k(t) = ceil(tK/A + mu): the letters depend on t mod a, w = u^g with u(t) = ceil(((t+1)k + gam)/a) -
+ ceil((tk + gam)/a), gam = ceil(a mu) (ceil((N + x)/a) = ceil((N + ceil x)/a) for integer N); rotating by s replaces gam
+ by gam + sk, which runs over all residues; floor(y/a) = ceil((y - a + 1)/a) shows c(a,k) is the case gam = -(a-1).
+ Closing: rotation invariant (P0.3), and u^g closes at (A,K) iff u closes at (a,k) (P0.5). For c = c(a,k): the j-th one is
+ at ceil(ja/k) - 1, so e_j = k ceil(ja/k) - ja - k in [-k, -1], all distinct: E = {-k..-1}, T_c = 1 - theta^{-k} = 1/2,
+ a unit of R[1/2]; alpha is not a unit (|N(alpha)| = D(a,k) odd > 1), so c closes only if D(a,k) = 1 (J26). Finally
+ |2^a - 3^k| = 1, k >= 1: 3^k + 1 = 2^a forces k odd (mod 8: 4) and a = 2, k = 1; 3^k - 1 = 2^a forces (a,k) = (1,1)
+ (k odd, mod 8: 2) or k = 2l with (3^l - 1)(3^l + 1) = 2^a, so l = 1, (a,k) = (3,2). QED
+
+J28 (norm criterion; Cramer Thm C, Cor C2') PROVED. Same hypotheses as J26. Write each term of T_w as o theta^g with
+ o odd (c theta^a = o theta^{a + K v2(c)}); the exponents are distinct mod K; gamma* = least exponent;
+ U_w = theta^{-gamma*} T_w reduced by theta^K = 2. (C1) U_w in R has odd constant term; mod 2, R/2R = F_2[x]/(x^K) and
+ multiplication by U_w is unipotent, so N(U_w) is odd. (C2) With T = theta^{c'} T_w in R, phi(T) = (unit) S(w); the
+ ideal I = T R + alpha R contains ker phi, so [R : I] = [Z/D : phi(T) Z/D] = gcd(S,D); T R in I gives
+ gcd(S,D) | |N(T)| = 2^{c'+gamma*} |N(U_w)| (N(theta) = +-2, N(theta - 1) = +-1); gcd(S,D) is odd, so it divides N(U_w).
+ (C3) N(U) = prod_j U(zeta^j theta); AM-GM on |U(zeta^j theta)|^2 and orthogonality over j for exponents < K give
+ |N(U)| <= (sum_t u_t^2 4^{t/K})^{K/2}.
+ C2'. N(3 - theta^rho) = prod_j (3 - zeta^{j rho} theta^rho) = (3^{K/g} - 2^{rho/g})^g (g = gcd(rho,K)) in (0, 3^K);
+ for 1 - theta^a + theta^b (0 < a < b < K), (C3) gives |N| < 9^{K/2} = 3^K; N = 1 for U = 1. On cells with |Delta| >= 3^K
+ (exactly the deep Delta > 0 cells: Delta >= 2^{A-1} iff 2^{A-1} >= 3^K) such words do not close. The single-arc two-level
+ shapes: e_j = r_j - K + K f(r_j) with r_j = -jA mod K and f the displacement from the Christoffel positions, so
+ Sigma = sum_r 2^{f(r)-1} theta^r and (theta - 1) Sigma = sum_r (2^{q(r-1)} - 2^{q(r)}) theta^r (q = f - 1,
+ q(-1) := q(K-1) + 1); the five arc patterns give T = 2^{v-1} times 1, theta^rho, 3 - theta^rho, 1 - theta^{rho1} +
+ theta^{rho2}, theta^{rho1}(1 - theta^{rho2-rho1} + theta^{K-rho1}). QED
+ Twin: |Delta| < 3^K on every Delta < 0 cell, so C2' is vacuous there.
+
+J29 (Christoffel Wronskian; Cramer Lemma F0) PROVED. Let U = (n1,k1), V = (n2,k2) be primitive vectors (length, ones)
+ with det(U,V) = n1 k2 - k1 n2 = 1, and u, v their lower Christoffel words: letter i of the word of (n,k) is
+ floor((i+1)k/n) - floor(ik/n), so the number of ones among its first t letters is floor(tk/n) (this is L411's
+ definition with p = k ones, p + q = n). Put W = U + V = (n,k). Then (i) uv is the lower Christoffel word of W;
+ (ii) vu differs from uv exactly at positions n2 - 1, n2, where uv reads 01 and vu reads 10;
+ (iii) X(u,v) := S(v)D(u) - S(u)D(v) = S(uv) - S(vu) = 3^{k1} 2^{n2 - 1}. For det = -1, X(u,v) = -3^{k2} 2^{n1 - 1}.
+ Proof. det = 1 forces k2 >= 1 (k2 = 0 means V = (1,0) and det = -k1 <= 0). (i) For 0 <= t <= n1:
+ tk/n - tk1/n1 = t(n1 k - k1 n)/(n n1) = t/(n n1) (as n1 k - k1 n = n1 k2 - k1 n2 = 1); writing tk1/n1 = j + rr/n1 with
+ 0 <= rr <= n1 - 1, the added t/(n n1) <= 1/n < 1/n1 does not reach the next integer, so floor(tk/n) = floor(tk1/n1). For
+ t = n1 + s, 0 <= s <= n2: (n1+s)k/n - k1 - s k2/n2 = (n2 - s)/(n n2) in [0, 1/n], and likewise floor((n1+s)k/n) =
+ k1 + floor(s k2/n2). So the ones-count of W equals that of uv at every t. (ii) The count of vu is floor(tk2/n2) for
+ t <= n2 and k2 + floor((t - n2)k1/n1) after. For t <= n2: tk/n = tk2/n2 - t/(n n2); for 0 < t < n2, tk2/n2 is not an
+ integer (gcd(n2,k2) = 1) and its fractional part is >= 1/n2 > t/(n n2), so the floors agree; at t = n2, floor(n2 k/n) =
+ floor(k2 - 1/n) = k2 - 1 while vu has k2. For t = n2 + s, 0 <= s <= n1: tk/n - k2 - s k1/n1 = (s - n1)/(n n1) in
+ [-1/n, 0]; for 0 < s < n1 the floors agree, at s = n1 both equal k. So the counts agree except at t = n2, where vu
+ exceeds uv by 1: uv has letters 0,1 and vu has 1,0 at positions n2 - 1, n2. (iii) S(uv) - S(vu) = 3^{k_v}S(u) +
+ 2^{|u|}S(v) - 3^{k_u}S(v) - 2^{|v|}S(u) = S(v)D(u) - S(u)D(v) (P0.2). By (ii) the words differ only in the one moved from
+ position n2 (in uv) to n2 - 1 (in vu); the number of ones after it is k - k2 = k1 in both, so the difference is
+ 3^{k1}(2^{n2} - 2^{n2-1}). det = -1: X(u,v) = -X(v,u) with det(V,U) = 1. QED
+ CHECKED (tp_check.py 40 8 20 3): (i) and (iii) on all 979 pairs with det = +1 and n1, n2 <= 40 (trivial words 0, 1
+ included).
+
+J30 (two-letter monoid exclusion; Cramer Thm F) PROVED. Let u, v be words with D(u) D(v) > 0 and
+ X := S(v)D(u) - S(u)D(v) != 0; X' = the part of X prime to 6. Let w = x_1 ... x_r with each x_i in {u, v}, both
+ used, and C_u (C_v) the sum of the E0 weights c_i over the positions with x_i = u (v). Then with G = gcd(S(w), |D(w)|):
+ (F-i) S(w) = S(u) C_u + S(v) C_v and D(w) = D(u) C_u + D(v) C_v; (F-ii) D(u) S(w) - S(u) D(w) = C_v X and
+ D(v) S(w) - S(v) D(w) = -C_u X; (F-iii) G | X' gcd(C_u, C_v); (F-iv) if |X'| <= max(|D(u)|, |D(v)|) then G < |D(w)|,
+ so no rotation of w closes (for 3x+1 or 3x-1); if X' = 1 then G <= |D(w)|/2.
+ Proof. (F-i) E0. (F-ii) substitute. (F-iii) G divides S(w) and D(w), so G | C_v X and G | C_u X; G is odd and prime to 3
+ (it divides D(w) = 2^{|w|} - 3^{wt w}, and wt(w) >= 1 because S(u) = S(v) = 0 would give X = 0), so
+ G | C_v X' and G | C_u X'. (F-iv) Same sign: |D(w)| = |D(u)| C_u + |D(v)| C_v with C_u, C_v >= 1; if
+ |X'| <= |D(v)| then G <= |X'| C_v <= |D(v)| C_v < |D(w)| (symmetrically); gcd(S(rot w), D) = G (P0.3). If X' = 1,
+ G <= min(C_u, C_v) and |D(w)| >= C_u + C_v >= 2G. QED
+ CHECKED (tp_check.py): on 19420 random {u,v}-words using both letters over the 971 same-sign Farey pairs (lengths <= 40),
+ (F-i) holds, G | gcd(C_u, C_v), none closes.
+
+J31 (corpus L411 "TP" is proved; Cramer Cor F1) PROVED. For every Farey-adjacent pair of lower Christoffel words u, v
+ (|n1 k2 - k1 n2| = 1, trivial words 0 and 1 allowed) with D(u), D(v) of the same sign, and all m, n >= 1:
+ G := gcd(S(u^m v^n), |D(u^m v^n)|) divides gcd(D(u^m)/D(u), D(v^n)/D(v)) and 3G <= |D(u^m v^n)|. In particular
+ gcd(rho_c(u^m v^n), D(u^m v^n)) <= |D|/2 for both signs c (rho_c = c S), which is L411's inequality, and the clause
+ |D(u) D(v)| >= 2 is not needed. More generally no word of {u,v}* using both letters is an integer cycle word of 3x+1 or
+ 3x-1 (J30 with X' = 1).
+ Proof. J29: X(u,v) = +-2^a 3^b, so X' = 1. For w = u^m v^n the E0 weights give C_u = 3^{n k_v} sum_{i<m}
+ 3^{(m-1-i)k_u} 2^{i|u|} = 3^{n k_v} D(u^m)/D(u) and C_v = 2^{m|u|} D(v^n)/D(v) (P0.5). By J30(F-iii) G | gcd(C_u, C_v)
+ and G is prime to 6, so G | D(u^m)/D(u) and G | D(v^n)/D(v); hence G <= |D(u^m)| and G <= |D(v^n)|. By P0.2,
+ D(w) = 2^{m|u|} D(v^n) + 3^{n k_v} D(u^m) with both terms of one sign (D(x^r) = D(x) Phi_r, Phi_r > 0), so
+ |D(w)| >= 2|D(v^n)| + |D(u^m)| >= 3G. gcd(rho_c, D) = gcd(S, |D|) = G. QED
+ CHECKED (tp_check.py): 124288 words u^m v^n and v^n u^m (m, n <= 8) over the 971 same-sign Farey pairs with lengths
+ <= 40: G | gcd(D(u^m)/D(u), D(v^n)/D(v)) and 3G <= |D| in every case.
+ Twin fence: J31 is sign-symmetric in c and requires D(u) D(v) > 0; the known cycle words escape it as the corpus card
+ records (the words of {1,2}, {5,7,10} only factor over opposite-sign pairs; the 17-cycle word over no Christoffel pair;
+ CHECKED for parses over Farey pairs by the referee's twin_fence_F.py and here by f_coverage.py sound).
+ Standing note: this settles L411 as stated on its card (status open there); it should go through the corpus review
+ process before consumption, and the owed literature pass (Halbeisen-Hungerbuhler 1997 Lemma 9) remains owed.
+
+J32 (field form; Cramer Prop F2) PROVED, with its remark corrected. For w = u^m v^n with u, v Farey-adjacent lower
+ Christoffel words, eps = det(U,V), gcd(m,n) = 1 (equivalently gcd(A,K) = 1): T_w = theta^c P_{m,n}(theta)/2 with
+ c in {0, -mn} and P_{m,n}(z) = (z-1)(z^{mn}-1)/((z^m-1)(z^n-1)) in Z[z].
+ Proof. For P = aU + bV, L(P) := Kx - Ay = eps(na - mb) (expand with A = m n1 + n n2, K = m k1 + n k2). The one-point
+ set Q(w) = {(i_j, j)} is the disjoint union of the sets sU + Q(u) (s < m) and mU + sV + Q(v) (s < n), and
+ Sigma_w = sum_{P in Q(w)} theta^{L(P)}. With a_ = theta^{L(U)} = theta^{eps n}, b_ = theta^{L(V)} = theta^{-eps m}
+ (a_^m b_^n = 1): Sigma_w (a_ - 1)(b_ - 1) = (a_^m - 1)[Sigma_{Q(u)}(b_ - 1) - Sigma_{Q(v)}(a_ - 1)]
+ = (a_^m - 1)[Sigma_{Q(vu)} - Sigma_{Q(uv)}] (Q(vu) = Q(v) U (V + Q(u)), Q(uv) = Q(u) U (U + Q(v))). By J29(ii) the bracket
+ is theta^{L(V) - K} - theta^{L(V)} = -theta^{-m}/2 (eps = 1), resp. theta^{L(U)} - theta^{L(U)-K} = theta^{-n}/2
+ (eps = -1). Multiplying by (theta - 1) and dividing by (a_ - 1)(b_ - 1) (nonzero in Q(theta)) gives the formula. QED
+ Corrected remark (CHECKED, certs.py K7): the norm Phi(m,n,K) = (2^{mn/g}-1)^g/((2^{m/g'}-1)^{g'}(2^{n/g''}-1)^{g''}) is NOT
+ "tiny compared with D": at the deep coprime strip cell (89,51), w = (01011)^13 (01)^12, Phi > 2^131 > |Delta| ~ 2^88.9;
+ the norm criterion (J28) fails there while J31 still excludes w (G = 1).
+
+J33 (orbit-separation test OS; the elementary single-split form) PROVED. Let w be a word at a cell with D = |Delta|,
+ S_t = S(rot^t w). If two rotations satisfy 0 < free6(S_i - S_j) < D (free6 = part prime to 6), then w does not close.
+ Proof. If w closes then D | S_t for all t (P0.3), so D | S_i - S_j, and gcd(D, 6) = 1 gives D | free6(S_i - S_j);
+ a nonzero multiple of D is >= D. QED
+ Equivalent real form: S_i - S_j = Delta (xi_i - xi_j) with xi_t = S_t/Delta the real periodic orbit; the test fires iff
+ two distinct orbit points satisfy |xi_i - xi_j| < 2^{v2(S_i - S_j)} 3^{v3(S_i - S_j)}. For two rotations w1 = uv,
+ w2 = vu: S(w1) - S(w2) = X(u,v) (P0.2), so J30 with one copy of each letter is the special case "same-sign letters and
+ free6(X) <= max(|D(u)|,|D(v)|)" of OS.
+ Repetition invariance PROVED: for v in W(A0,K0) and w = v^r, the rotation carries of w are those of v times Phi_r
+ (P0.5), Phi_r is prime to 6 and |Delta_r| = |Delta_0| Phi_r; so OS fires on v^r iff it fires on v.
+ CHECKED (os_family.out): status equality on all v at (5,3) r <= 6, (8,5) r <= 4, (6,4) r <= 4.
+ Coverage CHECKED:
+  - OS excludes EVERY necklace of every one of the 16 strip cells with A <= 24: (8,5), (10,6), (12,7), (13,8), (15,9),
+    (16,10), (17,10), (18,11), (19,11), (20,12), (21,13) (f_ex_*.out) and (5,3), (22,13), (23,14), (24,14), (24,15)
+    (os_ex.out; 81752 necklaces at (24,14)): on these cells it proves H = 0 word by word, with no counting.
+  - OS excludes 200/200 random words at (27,17), (35,22), (40,25), (53,33), (30,18), (40,24), (60,37), (100,62), but only
+    198/200 at the very shallow strip cell (65,41) (d = 0.017): two non-closing survivors with orbit minima 149.6, 160.2
+    (os_sample.out). By repetition invariance their powers survive at the deep cells (65r,41r) (deep for every r >= 88 by
+    P0.6, since 2^65/Delta(65,41) < 88).
+  - Twin cells: the residue is exactly the cycle necklace at (6,4), (9,6), (11,7), (12,8), (15,10), empty at (14,9),
+    (17,11), (20,13), and 398 non-closing necklaces (orbit minima about 111-165) at the shallow twin cell (19,12).
+  - Theorem F proper with one copy of each letter (J30's hypotheses) covers 1090/1144 necklaces at (17,10), 3960/3978
+    at (19,11), 59/66 at (12,7), 5334/6310 at (20,12), 829/1768 at (18,11) (f_ex_*.out) -- the referee's "any letter
+    length" figures are reproduced by single splits alone.
+
+========================================================================================================================
+PART 6. DECISIVE COMPUTATIONS RERUN (judge's own code; all through a wrapper script of the notes; see RUNS.txt)
+========================================================================================================================
+ C1 conv_check.py: every n <= 10^7 reaches {1,2} under T (longest descent 246 steps, largest value 30171305459816);
+    every n <= 10^7 enters {1}, {5,7,10} or the 11-cycle through 17 under T' (longest descent 273).
+ C2 brute_census.py 24: all words of all cells 2 <= A <= 24, 1 <= K <= A-1: injectivity of S; H > 0 exactly on (2r,r)
+    (H=2), (3r,2r) (H=3), (11r,7r) (H=11), and (2,1), (3,2); every strip cell H = 0; max fibers (19 at twin (19,12),
+    residue 1962; 10 at strip (24,15)); n_2 = 3 > H = 0 at (5,3), (10,6), (15,9), (20,12).
+ C3 mitm_census.py: exact H on all 78 strip and 58 twin-strip cells with 5 <= A <= 52 (self-test = brute force on all
+    cells A <= 16): strip H = 0 everywhere (49 of them deep; smallest deep atom D/N = 3.70); twin H = 3 on (3r,2r),
+    r = 2..17, H = 11 on (11r,7r), r = 1..4, H = 0 on the others.
+ C4 pin_census.py: J8(c) on all 45150 cells A <= 300; exact H on all cells A <= 400 (4743 strip cells, all H = 0);
+    sector scan: first Sigma(2*10^5) cell (1539,971), first Sigma(10^7) cell (17349,10946); first Sigma'(2*10^5) cell
+    (1054,665), no Sigma'(10^7) cell with A <= 20000.
+ C5 f_coverage.py, os_test.py: J33 coverage data; soundness on 19 cycle words.
+ C6 tp_check.py: J29, J30, J31 checks.
+ C7 fence_check.py: J12, J13 sibling counts.
+ C8 certs.py: K1-K7 exact; displays.
+ C9 shadow_check.py: J19 (S3), (SH), J22 pinning.
+ C10 bulk_small.py: J23.
+ C11 misc_exact.py: twin-ray failure onsets r = 69, 170; Theorem 4 exact values; J8(c) ratios.

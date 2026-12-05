@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T23:28:30Z
-updated: 2026-10-21T23:28:30Z
+updated: 2026-12-05T10:34:48Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/balanced_phase_exclusion/argument_map
@@ -47,6 +47,13 @@ Fourier sum and the `+1` offsets kept intact.
 | One common `u>0` and finite root constants with `T_u^m1(n)<=C(n) exp(-d(n)m)`, where `d(n)>u ln(1+1/(3n))` off the verified finite set | The [complete cylinder consumer](positive_phase_interfaces.md#the-complete-cylinder-law-and-a-root-dependent-consumer) contradicts the repeated inverse word at a least cycle value. Arbitrary finite `C(n)` introduce no extra finite range. | The positive-root rates. The common condition `d>u/600000` is stronger and sufficient; a converse implication is not established for either rate hypothesis. |
 | One complete strict finite priced stopping certificate at each required root | L940 retains every branch and its boundary price; a preserved cyclic lower vector gives the contradiction. The finite exceptional set covers its complement. | Universal certificate existence, including the elapsed-time price. One complete certificate is not that universal construction. |
 | Exact-price finite stopping, or a smaller member of every hypothetical nontrivial cycle basin | The [exact-price](positive_inverse_gain/exact_stopping_price.md) and [basin-minimum](basin_minimum_repair.md) arguments each give a full conditional consumer. | Each universal supplier is equivalent to L526. Proofs conditional on nonperiodicity, or identities for a proposed replacement word, cannot establish the missing hypothesis. |
+
+For the first row,
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) has the equivalence on the whole strip and for a wider range]]:
+the bound `1+R<=C(A+K)^d 2^(eta A)` on every strip cell from a
+starting length on, or on the even deep ones only, is equivalent to
+L526 for every `C>=0` and every `0<=eta<=1-h_2(4/7)`, and so are a
+bound by a fixed polynomial and the bound for the crossing slice.
 
 The [simple-path occupation theorem](positive_inverse_gain/simple_path_occupation.md)
 adds another exact qualitative equivalence: summable inverse chains at
