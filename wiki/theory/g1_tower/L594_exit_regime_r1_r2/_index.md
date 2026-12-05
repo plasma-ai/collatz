@@ -51,10 +51,10 @@ statement: |
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L379, L577, L579]
 created: 2026-07-30T02:55:00Z
-updated: 2026-10-07T21:36:28Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -115,9 +115,18 @@ clause asserts exactly what this run regenerates and nothing beyond it.
 
 ## Current standing
 
-Proved, tier 1 on a graded independent review of the current statement;
-the card cites the grade and asserts no tier of its own. The record of
-standing is
+Proved, tier 0. The graded independent review of the current statement
+passed and asserted tier 1, and that acceptance is out of force on the
+grade's own condition: it requires L379, L577 and L579 to read tier at least
+1 with no stale mark ("If any does not, this acceptance is not in force until
+it does, and the card says so"), and L577 reads tier 0, because the
+independent grade of L577's review, of 2026-12-05, is void. L379 and L579
+read tier 1. Nothing in this claim's statement, proof, evidence or record has
+changed, and no finding has been made against it: the acceptance comes back
+into force when L577 reads tier at least 1 again, and until then this card
+states what its other retained records warrant, which is no tier (the two
+earlier records below reviewed the statement before its wording correction).
+The card cites the grade and asserts no tier of its own. The record is
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle3/_index|refutation_review_cycle3/]],
 a fresh blind refutation-charge whole-claim review of the corrected
 statement. Its frozen subject is the `statement:` field of
@@ -152,7 +161,9 @@ showed the names, only, of `refutation_review_cycle1/` and
 `refutation_review_cycle2/`, which the assignment's "fresh blind cycle"
 already implied. The grade's acceptance holds while L379, L577 and L579
 read tier at least 1 with no stale mark; at filing, on 2026-10-07, all
-three read proved, tier 1, with no stale mark, so it is in force.
+three read proved, tier 1, with no stale mark, so it was in force. L577
+reads tier 0 on the grade of 2026-12-05 filed under its own card, so the
+acceptance is out of force.
 
 The two earlier records under `evidence/verify/` review the statement as it
 stood at 2026-09-17T18:18:48Z, before the wording correction, and warrant no
@@ -215,7 +226,7 @@ from THEOREM U, so the edge is attribution only, not a consumed premise
 cycle's reviewer and grader found the same); L428 stays cited by name. The
 statement's gloss "L379, tier 1" records the ledger as it stood when the
 statement was filed, and the ledger reads so now. Row citations read live
-tiers: L379 tier 1 (fenced to hop identities), L577 tier 1, L579 tier 1,
+tiers: L379 tier 1 (fenced to hop identities), L577 tier 0, L579 tier 1,
 L29 tier 1 (inside L579(iv) only), L428 open (attribution).
 
 History, kept for the record and not the warrant for the current text.
@@ -288,8 +299,11 @@ the statement.
   2026-10-07T20:58:51Z, filed as `evidence/verify/refutation_review_cycle3/`:
   verdict refutation-failed; grade PASS asserting tier 1, R-1 outright and
   R-2 as the explicit conditional on L579(iv); L379, L577 and L579 read
-  tier 1 with no stale mark at filing, so the row stands at tier 1 citing
-  that grade.
+  tier 1 with no stale mark at filing, so the acceptance was in force at
+  filing.
+- [ ] Tier 1 back in force: the cycle-3 acceptance is out of force while L577
+  reads tier 0. It needs L577 at tier 1 again (L577's Roadmap), or a grader's
+  waiver of the condition.
 
 **Next:**
 

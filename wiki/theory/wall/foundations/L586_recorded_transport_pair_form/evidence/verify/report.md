@@ -1,11 +1,11 @@
 ---
 name: theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report
 title: Fresh-context capacity verification report
-desc: Fresh-context two-claim refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
+desc: Fresh-context two-subject refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
 tags: []
 sources: []
 created: 2026-07-30T00:34:59Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Fresh-context capacity verification report
@@ -18,7 +18,7 @@ updated: 2026-10-19T19:53:44Z
 tier move. The commissioning chain and the root countersigning grader own every
 grading or tier act.
 
-- Verify vehicle: `verify_capacity_l586`.
+- Reviewer: an independent fresh-context non-author.
 - Frozen author branch: the author branch at freeze.
 - Frozen subject: the paths named below as they stood on 2026-07-29T23:51:34Z.
 - Subject B claim card:

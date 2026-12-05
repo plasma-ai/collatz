@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T22:34:17Z
-updated: 2026-10-07T21:10:40Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/shallow_run_supercritical_annex
@@ -116,7 +116,7 @@ exit-determining battery):
 
 - **H1-shaped**: min pd depth 4 → 454, diverging. The pd/H1 reading rides
   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor-clearance
-  reduction (tier 1) — the record-comparison form of pd that the join's shell
+  reduction (tier 0) — the record-comparison form of pd that the join's shell
   split evaluates.
 - **Deficit-sub-critical, with room**: every all-one window is a block run,
   so by the weld its `δ̂` is `⌊ρ_j⌋ − d_j` — at fillers `⌊ρ_j⌋ − 2 → +∞`
@@ -199,7 +199,7 @@ inputs, at their exact recorded rungs:
   independent repair cycle; only the repaired two-channel form is consumed
   here, and R2's wedge-wide statement is not proved on its own page (its
   pd-inventory obligation (i) stays open) and is not consumed at all.
-- **Ledger-row inputs**: L260 (tier 0; T3's defect floor) and L577 (tier 1;
+- **Ledger-row inputs**: L260 (tier 0; T3's defect floor) and L577 (tier 0;
   the family's pd/H1 reading). Every other object composed is tier 0.
 - The "only L528-side instrument aimed at L527-shaped ground" reading is the
   join page's own record (carry_nonstabilization_principle supplies no L527

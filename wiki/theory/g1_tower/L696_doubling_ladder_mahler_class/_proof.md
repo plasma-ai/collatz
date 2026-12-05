@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T23:25:09Z
-updated: 2026-10-07T19:34:01Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L696_doubling_ladder_mahler_class/_proof
@@ -22,7 +22,7 @@ core `W_D=W_{D,1}`, retaining its independently valid `[4/4]` auxiliary
 route, and then widens the schedule algebra and membership to `W_{D,g}`.
 The general irrationality step is exactly
 [[theory/g1_tower/L697_degree_one_mahler_pinch/_index|L697]].  The imported corpus
-rows are [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 1
+rows are [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 0
 for the anchor/H1 dictionary and
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 for the seed and
 DIV* vocabulary.

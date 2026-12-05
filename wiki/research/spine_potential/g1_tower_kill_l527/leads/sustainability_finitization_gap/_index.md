@@ -15,7 +15,7 @@ sources: []
 research_state: deferred
 review_status: unreviewed
 created: 2026-07-30T05:50:00Z
-updated: 2026-10-07T20:34:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap
@@ -513,7 +513,7 @@ mutations, every one firing.
 ## Consumed rows and fences
 
 Tier 0, author-recorded. Depends on
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1):
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0):
 clause (E) for `H1 ⟺ Q → ∞` along pd anchors, clause (F) for pd-anchor
 recurrence, clause (B) for the clearance — and, as L577 cites it, the
 kernel-held attained-max fact of L527's statement module. L529 and L527 are

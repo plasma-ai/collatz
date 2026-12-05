@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T21:23:19Z
-updated: 2026-10-21T21:23:19Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/clearance_word_rank
@@ -48,7 +48,7 @@ Write `d(x)=v_2(x+1)` and
 
 The maximum is attained, and a time is pd exactly when `q(x)=3d(x)`;
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 supplies
-these clearance and checkpoint interfaces at tier 1]]. Splitting the
+these clearance and checkpoint interfaces at tier 0]]. Splitting the
 maximum at its first term gives the exact identity
 
 \[

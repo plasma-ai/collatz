@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T12:20:00Z
-updated: 2026-10-21T10:08:55Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form
@@ -51,7 +51,7 @@ composition]] gives the exact domain restrictions and remaining obligations.
 **Contingency, which is
 not a bridge but must be read as one by any consumer:** clauses (A)–(E) of the
 anchor-clearance route are filed as
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (proved, tier 1),
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (proved, tier 0),
 and everything here that mentions the clearance rides them at that row's
 standing. This entry bounds nothing, kills nothing, and leaves L528 exactly as
 open as it found it. Tier 0 by construction; lead language throughout.

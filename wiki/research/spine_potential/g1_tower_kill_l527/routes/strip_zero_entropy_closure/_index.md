@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-10-07T20:40:06Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure
@@ -32,7 +32,7 @@ probe and its candidate H1 proof.
 ***
 
 **Status: open. Tier 0 — a candidate corollary, not a claim of record.
-Consumed at live tiers: L601 (tier 0), L577 (tier 1); the exclusion law
+Consumed at live tiers: L601 (tier 0), L577 (tier 0); the exclusion law
 is a candidate proof on the demand-law flank of
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]
 (its audit is this
@@ -292,7 +292,7 @@ to the same harness as the negative control — it must NOT fire.
 ## Kill tests / sign story
 
 Sign is consumed at target selection: DIV* ∧ H1 membership through
-L577's positional test (tier 1), with eventually-periodic words failing
+L577's positional test (tier 0), with eventually-periodic words failing
 H1 outright. The statement kills words; it transports under ν⁻ = −ν
 harmlessly (no divergence force is claimed for either sign).
 Ghost-immune: it quantifies integer realization only. Do-not-weaken:

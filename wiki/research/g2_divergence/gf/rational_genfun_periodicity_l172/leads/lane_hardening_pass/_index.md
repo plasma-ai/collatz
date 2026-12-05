@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-31T20:40:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lane_hardening_pass
@@ -61,8 +61,9 @@ them states.
    rigidity holds it at tier 0 as T1's rigidity consequence, stated
    for positive-integer T-orbits at q = 3 -- the (3, 1, 1)-positive
    instance, not the claim's uniform (a, k, sigma) family]] -- so the
-   door's narrowing of the novelty line is citation-safe on that
-   instance whatever the literature verdict.
+   back half can be cited from the corpus on that instance whatever
+   the literature verdict; that is an internal reference and settles
+   no priority.
 
 3. *The holonomic leg.*
    [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|The

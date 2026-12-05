@@ -49,7 +49,7 @@ tier: 0
 depends_on:
   - L30
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form
@@ -113,8 +113,9 @@ coboundary.  The full-interface leg checks sign purity forward and on both
 backward branches, the residue-to-parity bijection through a stated depth,
 itinerary periodicity from cycle entry, the equivalence of same-component,
 orbit-merge, and shift-tail-equivalence on all bounded pairs, the mark law
-per component, and a five-mutation battery.  These computations corroborate
-the symbolic proof; they do not extrapolate their finite bounds.
+per component, and a five-mutation battery.  A seed whose orbit has not
+repeated at the step cap stops either leg.  The computations give finite
+corroboration.
 
 The independent verifier's integer-orbit leg for the five cyclic component
 claims is preserved under `evidence/verify/`, and the grading record is held
@@ -122,9 +123,9 @@ on `verification_record.md`.  The whole full-interface statement was
 charged to its own fresh-context reviewer, whose report
 `evidence/verify/report.md` returns refutation-failed on clauses (i)-(v)
 and on the whole statement; the card's statement is byte-identical to the
-whole statement that full-statement review of 2026-07-30 examined.  No
-retained record grades that report under the tier law, so the claim is
-author-recorded at tier 0.  The only grading act on it is the
+whole statement that full-statement review of 2026-07-30 examined.  The
+independent grade of 2026-12-05 is void. The claim remains author-recorded
+at tier 0. The earlier grading act on it was the
 commissioning manager's adoption of its verdicts on
 `verification_record.md`, and the commissioning chain authored the claim,
 so that act is void as a grade.  A non-author higher in the commissioning
@@ -135,8 +136,9 @@ given only its assignment, it took the report-contract check from the
 author's grading act, and it warrants no tier.  The reviewer's read set
 also went beyond its subject: it read the whole card, with its then tier,
 standing and roadmap, and the prior-pass `verification_record.md` and
-`evidence/verify/`, which hold the component verdicts, and no grader has
-ruled on that exposure.  The countersign record and the full-card fidelity
+`evidence/verify/`, which hold the component verdicts, and the independent
+grade records the full-card read and rules the prior-route exposure
+material.  The countersign record and the full-card fidelity
 walk executed at the row edit are held on `verification_record.md`.  The
 component report of 2026-07-29 under `evidence/verify/` examined the draft
 clauses, not this statement. The D1-D3
@@ -146,6 +148,93 @@ every reducing subspace is a sum of orbit-class spans; the statement and
 proof do not use that direction (the proof rests on its own Lemma 4 and
 takes the D1-to-D3 enrichment only as the itinerary data it transports), so
 the standing is unchanged.
+
+**The grade of 2026-12-05.** A separately started fresh-context grader
+(GPT-6), distinct from the author and the reviewer and given only its grading
+assignment, graded the full-statement review of 2026-07-30 **void**. The grade
+is filed as
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/grade|evidence/verify/grade.md]],
+with its program `evidence/verify/check_l586.py`. On its own derivations it
+accepts the verdict refutation-failed for the five clauses as stated: "The
+signed classification survives. The review fails as a warrant for tier 1."
+Its grounds:
+
+- **Contract.** The review gives a disposition for the eight canonical modes
+  and the eight named patterns of the checklist in force at its freeze. It
+  has "no item-by-item disposition of the additions and no explicit audit of
+  whether each gate re-executes its generators", and the grader's own checks
+  "do not supply missing parts of the reviewer's report".
+- **Two rulings of the review are false.** The review says that both orbit
+  loops of the evidence raise at their step cap; the full-interface resolver
+  returned normally and its caller dropped the unresolved seed. The review
+  clears the consequence sentences as a whole; the grade finds that the
+  proof's "every mark flips" is false at zero, where the positive-ray mark is
+  false on both twins, that the calibration necessity claim fails at c = 3,
+  that the spine comparison groups two divergence cases, and that the periodic
+  mark formula of Corollary B needs the zero exception. "Even crediting
+  equivalent substantive verdicts elsewhere, the false cap and consequence
+  rulings independently defeat a pass."
+- **Exposure, ruled material.** The reviewer read the whole card of the
+  freeze, with its tier, standing and roadmap, and the earlier review's record
+  and code. The grade cannot attribute a mathematical conclusion or a weakening
+  of the charge to the tier, the roadmap or the general orders alone. It rules
+  the disclosure of the earlier reviewer's route "material to the reported
+  choice and justification of attacks", "an additional ground for void".
+- **Assignment.** The reviewer's assignment gave a revision in place of a UTC
+  freeze time, directed the reviewer to extract the subject itself, included
+  the whole card and the earlier verification subtree, and made orders, ranked
+  routes and a research strategy binding reading: "real defects under today's
+  item 3" and against the exclusions.
+
+The record warrants the mathematical findings and the bounded reruns, not tier
+1: "A repaired assignment, a fresh blind whole-statement refutation review and
+a valid independent grade are required." The grade did not grade the other six
+surfaces of the review's batch, the earlier draft-clause report or any other
+claim's review; it did not replay the earlier grading acts, verify the
+external reducing-subspace result or search for further consumers; and its
+finite runs establish no unbounded cycle census, no decision procedure for
+realization and nothing about divergent integer orbits.
+
+**Where the text differs from the reviewed text.** The statement field is the
+reviewed one. At the review freeze the full-interface probe compared parity
+suffixes only after a merge and its component mutation forced a failure. The
+cyclic probe shifted the endpoint by one. The current probes compare canonical
+cycle words in both directions, inject a coarsened key, and check a reciprocal
+slope at a second point. The evidence index describes these later tests. The
+driver and its numerical inputs are unchanged. The proof also clarifies the
+larger-shift calibration and updates the standing of the L11 analogy. The
+corrections the grade gave are made as it gave them, none in the statement
+field:
+
+- `_proof.md`, the mark law: distinct rotated words, not different phases,
+  give distinct cycle points;
+- `_proof.md`, the calibration fence: the positive-ray mark is constant on
+  components whenever the positive ray and its complement are
+  forward-invariant, so sign purity is sufficient for it and not necessary;
+- `_proof.md`, clause (ii): the bit is true exactly when the members are
+  positive;
+- `_proof.md`, clause (iv): the mark flips on each nonzero component and stays
+  false on the zero component;
+- `_proof.md`, Corollary A: the periodic and aperiodic split separates L526
+  from L529 on positive classes, and L315 further divides the divergence
+  question by checkpoint depth;
+- `_proof.md`, Corollary B's fence: the mark is false on the all-even class,
+  and the closed form is for k >= 1;
+- `_proof.md`, the external-data fence: an integer computed from an external
+  class factors through the interface exactly when its value is constant on
+  each fiber of the map to interface data;
+- `evidence/util/full_interface_probe.py`: the mark-law lines of its docstring
+  and of its output name the zero class; a mutation for which no witness is
+  found is no longer counted as rejected;
+- `evidence/util/cyclic_probe.py`: the sharpness check reads the two
+  implemented orientations.
+
+One change goes beyond the grade's wording. The full-interface probe now fails
+at the step cap, as the cyclic probe does, so the sentence above on all bounded
+pairs holds without the qualifier the grade gave for the program it examined
+("whose two orbits resolve"). No count that the evidence prints has changed.
+The two sentences of the review that the grade corrects stay as filed;
+`evidence/verify/_index.md` gives them as errata.
 
 **Dependency standing.** The whole-statement report's dependency check
 (`evidence/verify/report.md`, part (e)) read the rows of L16, L30, L146 and
@@ -167,12 +256,10 @@ on the refutation review filed under its `evidence/verify/`.
 - [x] Replace the absent scratch-only checks with committed runnable primary
   evidence.
 - [x] Charge the whole full-interface statement to an independent verifier.
-- [ ] Tier 1 needs one of two records: a grade of the full-statement report
-  `evidence/verify/report.md` by a separately spawned fresh-context grader,
-  distinct from the author and the reviewer and given only the grading
-  assignment, that checks the whole report contract and rules on the
-  reviewer's read of the card's standing and the prior-pass verdicts; or a
-  new blind whole-statement review under the current extraction cut.
+- [ ] Tier 1 needs a repaired assignment, a fresh blind whole-statement
+  refutation review under the current extraction cut, and a valid independent
+  grade of it. The existing full-statement review is graded void and warrants
+  no tier.
 - [ ] The stronger non-tautology/walling inference is not this claim's
   obligation: the commissioning door records that its bar's clause (1)(iii)
   is not adjudicable as an extensional condition, and the remaining call

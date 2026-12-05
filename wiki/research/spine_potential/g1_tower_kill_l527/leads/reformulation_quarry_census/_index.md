@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T08:22:00Z
-updated: 2026-11-25T05:30:46Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census
@@ -36,7 +36,7 @@ reopens only under its stated condition.**
   "deterministic digit avoidance on one branch" costs in print;
   transports nothing (no adaptivity, no hop identity). Adaptivity cuts
   both ways: the tower kill loses sampling-rigidity slack but gains the
-  hop identity (L379 and L577(D) at tier 1), which the Erdős problem lacks.
+  hop identity (L379 at tier 1 and L577(D) at tier 0), which the Erdős problem lacks.
 - **Conjugacy inventory (Bernstein / Bernstein–Lagarias / Monks–Yazinski
   / Rozier)**: pinned to primaries at
   [[research/spine_potential/g1_tower_kill_l527/leads/phi_conjugacy_dictionary/_index|phi_conjugacy_dictionary]].

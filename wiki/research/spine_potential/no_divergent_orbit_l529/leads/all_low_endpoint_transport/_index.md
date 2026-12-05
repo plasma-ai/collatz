@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T23:21:17Z
-updated: 2026-10-08T01:55:21Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport
@@ -38,7 +38,7 @@ warrant beyond author-recorded standing. No claim id is minted.
 (tier 0) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0) are cited at their filed tiers;
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 and
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1,
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 0,
 read live.
 
 ## Setting

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-12-04T03:30:00Z
+updated: 2026-12-05T02:34:31Z
 ---
 
 # verification
@@ -438,7 +438,8 @@ This complete contract applies to a report used to warrant tier 1. Focused
 reviews retain their stated scope and carry no tier. Tier 2 requires a Lean
 proof that passes the tier law's axiom audit and an independent whole-statement
 fidelity audit; a compiler-assumed proof records `assumes: compiler` under
-[[compiler_trust]].
+[[compiler_trust]]. [[anatomy]] "Tiers" states the named exception for an
+external Lean proof.
 
 A report opens with a **subject** block containing the reviewer's role and
 independence facts, the frozen subject as its repository-relative paths and the

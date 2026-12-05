@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T08:30:00Z
-updated: 2026-10-07T20:55:06Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail
@@ -52,7 +52,7 @@ state `α_r = [C_r·2^{−r}] mod 3^{O_r}` must satisfy
 `v_2(α_r + 1) = D_r ≥ ⌈Q_r/5⌉` — the exact all-zero window coset
 ([[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]
 (B)/(E), tier 0; H1 enters only in the TENDING form via L577(E),
-tier 1). Completion-pair form: depth is 2-adic distance to the
+tier 0). Completion-pair form: depth is 2-adic distance to the
 repelling T-fixed point −1, so the demand is eventually-always
 accumulation at −1 in Z₂ along pd times with radii `2^{−D_r} → 0`,
 while the orbit diverges archimedeanly — the (ν_∞, ν) pinch verbatim.
@@ -117,7 +117,7 @@ Verified per-hop on 12,871 anchor hops across 9 seeds, exact integer
 arithmetic, mutation controls firing
 ([evidence/util/cc_check.py](evidence/util/cc_check.py),
 [evidence/util/cc_control.py](evidence/util/cc_control.py)); LAW A is
-THEOREM U (tier 1 via L379 and L577(D)), the rest are tier-0 candidate laws
+THEOREM U (tier 1 via L379; L577(D), tier 0, restates it on anchors), the rest are tier-0 candidate laws
 beside it:
 
 - **LAW B (forced 3-adic residue).** `2^g·x_{r'} ≡ −1 (mod 3^d)` — the

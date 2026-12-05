@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T11:38:38Z
-updated: 2026-12-04T02:05:27Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g1_tower/power_saving_count_l13523
@@ -781,7 +781,7 @@ from one anchor to the next is
     2^(K_i) m_(i+1) = p_i m_i + A_i,
 
 which is
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|clause (D) of L577 (tier 1)]].
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|clause (D) of L577 (tier 0)]].
 The *row* of anchor i is `R_i = (p_i m_i, A_i)`. Two hops in a row give
 `2^(K_i + K_(i+1)) m_(i+2) = p_i p_(i+1) m_i + p_(i+1) A_i + 2^(K_i) A_(i+1)`,
 and the *two-hop row* of anchor i is the list of these three terms:

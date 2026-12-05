@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T04:00:00Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement
@@ -46,10 +46,11 @@ the second kind; the transplant decomposes componentwise:
   instruments (best-approximation uniqueness, Florek–Slater's exact
   three-letter renewal law, effectivized at `L3` by L328); the missing
   half was the 2-adic coset factor. Attribution caution: the three gap
-  theorem is carded unread at [[../library/slater_1967_pcps/_index|Slater (1967)]],
-  recorded only as the Alessandri–Berthé survey states it; that
-  survey cites Florek's 1951 Colloq. Math. note as another proof, and the
-  joint attribution "Florek–Slater" is unverified against either print.
+  theorem is read in print at [[../library/slater_1967_pcps/_index|Slater (1967)]],
+  which proves it for the interval [0, phi); that print credits
+  Florek's 1951 Colloq. Math. note with the elementary argument and with
+  the interval at any position, and Florek's note itself is unread, so the
+  joint attribution "Florek–Slater" rests on Slater's report alone.
 - **QRI-2 (the cluster pigeonhole — the frequency law proper).** While
   the demand ramp crosses rung `k` (L577(C)'s carry branch grows `Q` at
   2 per elapsed step between resets), maintaining the eventually-always

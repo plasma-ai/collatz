@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T02:28:49Z
-updated: 2026-10-21T02:28:49Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Merged returns and the remaining arithmetic link
@@ -35,7 +35,7 @@ are author-recorded. No claim of a new literature theorem is made.
 ## The proof map
 
 The common held input is
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 1):
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 0):
 pd-anchor recurrence, the record inequality, and the clearance equivalence]].
 In particular, H1 means that **every** sufficiently late pd anchor has
 clearance above each prescribed floor. Its interior-run test `5a>=Q`

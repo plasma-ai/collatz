@@ -15,7 +15,7 @@ sources:
   - "P. Corvaja, U. Zannier, On the rational approximations to the powers of an algebraic number, Acta Math. 193 (2004), 175-191; Main Theorem"
 status: open
 created: 2026-07-31T02:30:00Z
-updated: 2026-10-07T20:30:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors
@@ -33,7 +33,7 @@ increments `≤ D_i/2`), word `w[(D_i)] = ∏_i 1^{D_i} 0 (100)^{m_i}` with
 `m_i` greedy-maximal keeping the band invariant
 `2^{r_i} ≤ 3^{O_i} < (8/3)·2^{r_i}` at every block head `(r_i, O_i)`;
 anchor vocabulary per
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1), hop
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0), hop
 identity per [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]
 THEOREM U (tier 1).
 

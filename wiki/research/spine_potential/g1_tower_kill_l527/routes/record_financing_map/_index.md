@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:30:00Z
-updated: 2026-10-07T20:37:44Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/record_financing_map
@@ -25,7 +25,7 @@ updated: 2026-10-07T20:37:44Z
 Minted as L593 (entry 3, the first-attainer financing law) — see
 wiki/theory/g1_tower/L593_first_attainer_financing_law/.
 
-**Status: open.** Entry 2's warrant is L577, the tier-1 row that holds
+**Status: open.** Entry 2's warrant is L577, the tier-0 row that holds
 the equivalence, and the entry-3 verdict's pass record follows L593's
 card (same-chain passes, an outside pass, tier 0).
 
@@ -43,7 +43,7 @@ is a gap.
    conjunct only.
 
 2. **HELD — the anchor-clearance equivalence** (
-   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 1,
+   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 0,
    minted from the
    [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction]]
    route): H1 is equivalent to the

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T22:40:35Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # The q-ladder reach boundary, candidate proofs
@@ -312,7 +312,7 @@ each pd residue. If `sigma*(s) > 0` on all of them, `Q -> infinity` along pd
 anchors; if `sigma*(s) <= 0` for one, `Q` is eventually bounded (or
 floored at 0) along that subsequence. Apply
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) (read live,
-tier 1): H1 in its tending form holds **iff** `Q -> infinity` along pd
+tier 0): H1 in its tending form holds **iff** `Q -> infinity` along pd
 anchors. ∎
 
 *Rung: candidate proof, tier 0.* R.3 is the exact restatement of the VW

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-12-05T03:46:38Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence
@@ -22,13 +22,13 @@ updated: 2026-09-19T01:07:53Z
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/pd_anchor_recurrence.py|pd_anchor_recurrence.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: L577's verification lane: refutation_review/ holds the
-retained record of the independent pass on the repaired statement
-(report with verdict refutation-failed, the reviewer's disjoint leg,
-the parent node's non-author grader's countersign as the grade, the
-void author-node grade); main.py with its README is the keeper harness
-of the earlier pre-repair pass, whose verdict on the then-statement was
-refuted-as-stated, and not this row's record.
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: L577's verification lane: refutation_review/ holds the retained
+record of the independent pass on the repaired statement (report with
+verdict refutation-failed, the reviewer's disjoint leg, the independent
+grade of 2026-12-05, which is void, the countersign, the void
+author-node grade and the read-set ruling); main.py with its README is
+the keeper harness of the earlier pre-repair pass, whose verdict on the
+then-statement was refuted-as-stated, and not this row's record.
 
 ***
 

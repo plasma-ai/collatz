@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-12-04T01:49:07Z
-updated: 2026-12-04T01:49:07Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # The clearance inequality on chains of pd anchors
@@ -65,7 +65,7 @@ So the corpus has no proof of the inequality. The two reports below
 found no chain that violates it.
 
 The clearance is the corpus's own.
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 1) defines the clearance at an exit and restates H1 as clearances that tend to infinity along pd anchors]],
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 0) defines the clearance at an exit and restates H1 as clearances that tend to infinity along pd anchors]],
 and
 [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453 (tier 0) has `Q_i > 0` for successive late pd anchors of an orbit with H1]].
 

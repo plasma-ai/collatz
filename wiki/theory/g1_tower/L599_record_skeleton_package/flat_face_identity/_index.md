@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:45:00Z
-updated: 2026-10-19T20:42:08Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package/flat_face_identity
@@ -32,8 +32,9 @@ priced face, with the surviving complement named.**
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
-sit on rows that read tier 1 in the ledger, each on its
-own filed record.
+sit on rows of different standing: L579 reads tier 1 in the ledger on its
+own filed record, and L577 reads tier 0, the independent grade of its
+review being void.
 
 ## The identity (tier 0, elementary; two standing rows composed)
 

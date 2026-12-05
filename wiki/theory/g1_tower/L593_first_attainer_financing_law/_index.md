@@ -58,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L305, L527, L379]
 created: 2026-07-30T02:50:00Z
-updated: 2026-10-07T20:45:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L593_first_attainer_financing_law
@@ -132,9 +132,10 @@ first-attainer cross-check skipped the `Q = 0` face; witness seed 259, anchor
 time 0: true first attainer at time 7 with score −5 against the immediate
 anchor's −7), and the harness checks the raw first attainer on every role
 including that face, with its own firing mutation control. Tier stays 0: the row
-consumes L577 at its live tier 1 (the batch dependency-ordered verify pass ran
-and booked it; this row's own tier assertion is a separate act). Row citations
-read live tiers: L577 tier 1, L578 tier 0, L305 tier 0 (author-recorded),
+consumes L577 at its live tier 0 (the batch dependency-ordered verify pass ran,
+and the independent grade of L577's review is void; this row's own tier
+assertion is a separate act). Row citations
+read live tiers: L577 tier 0, L578 tier 0, L305 tier 0 (author-recorded),
 L379 tier 1 (THEOREM U, for the
 hop congruence), L527 open (only its
 kernel-held `d3_isGreatest` consumed, for attainment). No report or grade of
@@ -154,8 +155,9 @@ recursion and seed-27 witness.
   evidence's `Q = 0` coverage blind spot repaired with its own firing
   control).
 - [ ] Tier assertion: its gate — the batch dependency-ordered verify
-  pass over the consumed spine rows (L577) — has cleared (L577 holds
-  tier 1, read live); the assertion still needs a retained, graded
+  pass over the consumed spine rows (L577) — has not cleared (L577 reads
+  tier 0: the independent grade of its review is void); the assertion also
+  needs a retained, graded
   record of an independent fresh-context review under this card.
 
 **Next:**

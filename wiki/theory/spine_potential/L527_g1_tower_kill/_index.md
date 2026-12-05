@@ -22,7 +22,7 @@ status: open
 lean: Collatz.L527.statement
 depends_on: [L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/spine_potential/L527_g1_tower_kill
@@ -149,7 +149,8 @@ mathematics lives in the tower-descent corpus it names]].
   lower bound and the implication correct as written; the upper bound
   is not proved.
 
-L577 has independent verification at tier 1; L579 reads tier 1 on the record
+L577 reads tier 0 (author-recorded: the independent grade of its review is
+void); L579 reads tier 1 on the record
 filed under its `evidence/verify/refutation_review/`; L578 reads tier 0
 (author-recorded: no report or grade of the pass it went through is retained
 under its `evidence/verify/`). L428 is open; the divergent-side composition is

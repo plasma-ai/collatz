@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T22:46:36Z
-updated: 2026-10-07T20:30:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure
@@ -32,7 +32,7 @@ the content-gated pd-decision-horizon agreement harness.
 
 **Status: open. Tier 0 throughout — every statement here is a lead; rungs
 per item (candidate proof / computational evidence / heuristic). Consumed
-at their live tiers: L577 (tier 1), L578, L600 and L601 (tier 0), the
+at their live tiers: L577, L578, L600 and L601 (tier 0), the
 candidate proofs on
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 and

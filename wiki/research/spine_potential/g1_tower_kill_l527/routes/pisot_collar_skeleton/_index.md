@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-10-07T20:55:06Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pisot_collar_skeleton
@@ -62,7 +62,7 @@ computed.
 collar ray (R > sqrt(L3)): some positive integer realizes the word iff
 the explicit minimal-residue stream is eventually
 (L3-R)/(R-1)-fraction small. Direction: EQUIVALENT per ray -- both
-directions elementary from L577(D) (tier 1, read live) with L601
+directions elementary from L577(D) (tier 0, read live) with L601
 (tier 0) and the size bookkeeping. Bridge obligation: a one-page
 exact-arithmetic
 writeup plus independent verification -- cheap; the value is opening
@@ -148,7 +148,7 @@ addressed elsewhere.
 4. GAP -- the polynomial slice's value theorem.
    The degree-m cell d_i = i^2 + 1, g = 1 has every anchor eventually
    pd with rising clearances (exact positional check via L577(B)/(E),
-   tier 1 read live), so the Pascal-tower extension is L527-side
+   tier 0 read live), so the Pascal-tower extension is L527-side
    ground; the missing mathematics is a unipotent-tower value theorem
    (spectral radius 1, outside published Mahler admissibility) --
    strictly between the quasi-affine reach and the word-indexed hole.

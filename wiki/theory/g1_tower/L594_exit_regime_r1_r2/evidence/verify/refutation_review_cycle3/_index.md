@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T21:12:43Z
-updated: 2026-10-07T21:39:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle3
@@ -97,8 +97,11 @@ frozen on 2026-10-07.
 filing, the grade's condition 5). L379 proved, tier 1; L577 proved, tier 1;
 L579 proved, tier 1; none carries a stale mark (the table's stale rows are
 L302, L303 and L585). L29 proved, tier 1 (consumed inside L579(iv) only);
-L428 open, no tier (attribution, not load-bearing). The acceptance is in
-force.
+L428 open, no tier (attribution, not load-bearing). The acceptance was in
+force at filing. The same condition takes it out of force while one of the
+three rows reads below tier 1: L577 reads tier 0 on the independent grade of
+its own review, of 2026-12-05, which is void, so the acceptance is out of
+force, and the card states it. No finding of this record is affected.
 
 **What the record covers and does not.** The frozen bytes above. A later
 change to the `statement:` field ends this acceptance's coverage of the new

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T02:30:00Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall
@@ -33,7 +33,7 @@ certifications: L614's saturation word lands in the residual cell
 
 **Status: open lead. Tier 0 — candidate proof, own chain, not a claim of
 record.** Consumed at live tiers:
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, fenced —
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, fenced —
 its initial-segment and TENDING-form fences carried verbatim),
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0, inside
 the cylinder bijection),

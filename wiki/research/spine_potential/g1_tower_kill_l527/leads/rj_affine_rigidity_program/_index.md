@@ -16,7 +16,7 @@ sources:
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T00:00:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program
@@ -206,8 +206,8 @@ Haar" coincide at finite level. ∎
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/_index|full_entropy_corridor]]
 remains the stronger *object* — it also lies in `DIV* ∩ H1` with polynomial
 positional height and controlled appearance, none of which \(w^*\) claims.
-\(w^*\) is the cheaper *proof*: the identical corollary from L577 (tier 1)
-and L260(T1) (tier 0) alone, L260 the only author-recorded input. Promoting the
+\(w^*\) is the cheaper *proof*: the identical corollary from L577 (tier 0)
+and L260(T1) (tier 0) alone, both author-recorded inputs. Promoting the
 O-NEW wall through \(w_{FS}\) costs an audit of the whole corridor
 construction; through \(w^*\) it costs checking the four displays above.
 

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T17:21:44Z
-updated: 2026-10-08T01:55:49Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge
@@ -106,7 +106,7 @@ obstruction on the one completion the word selects — this distinction is
 load-bearing for everything below.
 
 **Which windows recur.** The algebra is window-local and needs no H1 hypothesis.
-L577 (tier 1, consumed for its schedule statement only) supplies a cofinal
+L577 (tier 0, consumed for its schedule statement only) supplies a cofinal
 anchor sequence `(t_i,D_i)` with both parameters tending to infinity; it controls
 locations and lengths and says nothing about whether the packets vanish.
 

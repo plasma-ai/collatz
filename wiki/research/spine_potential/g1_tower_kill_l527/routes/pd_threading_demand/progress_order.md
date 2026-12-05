@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T18:22:22Z
-updated: 2026-10-21T18:22:22Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Two-window progress orders on the exact integer state
@@ -59,7 +59,7 @@ supplies the exact integer hop]]
 
 and Lemma P of the sketch composes (H) across a pd window with all of its
 non-pd anchors.
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 1)
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 0)
 supplies the clearance recursion, its closed anchor form and the
 pd-anchor recurrence]]. Its clause (C) gives
 

@@ -21,7 +21,7 @@ tags: []
 sources: []
 status: open
 created: 2026-10-20T22:13:18Z
-updated: 2026-10-21T19:28:30Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand
@@ -298,7 +298,7 @@ The unclipped equality is used only when `Q_j > 0`.
 
 ## Held links and provisional premises
 
-- L577 (tier 1): pd as an anchor-only record, the closed anchor form of `Q`,
+- L577 (tier 0): pd as an anchor-only record, the closed anchor form of `Q`,
   clause (E)'s TENDING equivalence and interior-run criterion, and clause
   (F)'s recurrence of pd anchors. These are inputs at their stated scope.
 - [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379 (tier 1) supplies

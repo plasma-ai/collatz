@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:23:50Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach
@@ -201,7 +201,7 @@ nothing about the tower word `w*` (the
 evidence directory's final section records the companion block-start defect
 computation consumed by the door page's collapse-frontier prose); no
 universal sub-critical statement is proved; and no novelty or priority is
-asserted. Consumed rows: L577 (tier 1), L601 (tier 0), L698 (tier 0), L699
+asserted. Consumed rows: L577 (tier 0), L601 (tier 0), L698 (tier 0), L699
 (tier 0); L699's own row directs the independent audit to prioritize its
 general-`L` Padé existence/nonvanishing step, and Y2 inherits that risk in
 full.

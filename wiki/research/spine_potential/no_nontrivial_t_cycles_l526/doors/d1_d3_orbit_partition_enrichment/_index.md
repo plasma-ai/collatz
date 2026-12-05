@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-10-31T20:25:41Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment
@@ -129,8 +129,8 @@ therefore remains open; the owning program's decision on the
 clause-(iii) finding is TAKEN and recorded in the bar block's
 amendment (anti-circularity moved into clause (3), where it is
 derivational and checkable), and L586 stands at tier 0: its whole-statement
-review of 2026-07-30 returned refutation-failed, but no valid grade of that
-review is retained; the index-theoretic reading remains
+review of 2026-07-30 returned refutation-failed, and the independent grade
+of that review, of 2026-12-05, is void; the index-theoretic reading remains
 conditional on L586 and is recorded on the
 [[research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|a-adic
 duality lead]]; genuinely external non-factoring constructions remain the

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/lemma_package
@@ -404,9 +404,9 @@ window), inter-pair gaps EXACTLY {q_{m+1}, q_{m+1} + q_m} (rho = 0
 shows a -1 boundary artifact from the sampling window, disclosed).
 (Classical context:
 [[../library/slater_1967_pcps/three_gap_theorem|Slater's three-gap return-time theorem]]
-— carded unread, in the Alessandri-Berthé survey's form, which states
-it for interval length beta in ]0, 1/2[ and reaches "any interval" by a
-density remark — gives <= 3
+— read in print, which states it for the interval [0, phi) at every
+length phi in (0, 1) and reports "any interval" as Florek's statement,
+the Alessandri-Berthé survey reaching it by a density remark — gives <= 3
 values for any interval; the special length eta_m degenerates it to 2
 — the proof above is self-contained best-approximation arithmetic.)
 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T00:00:00Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # TENDING controls for balance, large gaps and height supply
@@ -127,7 +127,7 @@ Q_j=3d_(j+1)-2g_j >=(19/8)d_j-4 -> infinity.
 At remaining one-depth h, pd is exactly 5h>=Q_j; no zero
 position is pd. This is the complete suffix comparison, with the
 same definition as [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
-at tier 1. It proves literal TENDING, including the pd points
+at tier 0. It proves literal TENDING, including the pd points
 inside runs.
 
 In odd-step coordinates,

@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L527, L577, L578, L579, L379]
 created: 2026-07-30T05:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package
@@ -165,7 +165,9 @@ ONLY fence; (2) the load-bearing imports — L577(A),(B),(D),(E),
 L578(a)–(d), L579(vi) — then stood below independent verification,
 so parts (b), (c) and (d) inherited provisional standing (the
 propagation rule, disclosed loud; promotion is not this card's to
-make); L577 reads tier 1 in the live ledger, and L579 reads tier 1
+make); L577 reads tier 0 in the live ledger, the independent grade of its
+review being void, so part (b) inherits provisional standing from it; L579
+reads tier 1
 on the record filed under its
 `evidence/verify/refutation_review/`, while L578 reads
 tier 0 (author-recorded, for want of a retained record of its own),
@@ -204,11 +206,11 @@ chain with zero gaps; nothing here promotes.
   package (a)–(h) survived whole.
 - [ ] Fresh-context re-verification of the repaired statement.
 - [ ] The L577/L578/L579 foundations at independent verification: all
-  three went through the batch pass; L577 reads tier 1 in the live
-  ledger, so part (b) does not inherit provisional standing from it,
-  and L579 reads tier 1 on the record filed under its
-  `evidence/verify/refutation_review/`, so part (d) does not
-  inherit provisional standing from it either, while L578 reads tier 0
+  three went through the batch pass; L577 reads tier 0 in the live
+  ledger (the independent grade of its review is void), so part (b)
+  inherits provisional standing from it; L579 reads tier 1 on the record
+  filed under its `evidence/verify/refutation_review/`, so part (d) does
+  not inherit provisional standing from it, while L578 reads tier 0
   (no report or grade of that pass is retained under its
   `evidence/verify/`), so part (c)
   inherits provisional standing from it until its record is retained.

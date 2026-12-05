@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:32:37Z
-updated: 2026-10-07T20:31:55Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window
@@ -236,7 +236,7 @@ is P6 on
    non-positional input; the corridor's theta rays are the named
    fiber family.
 2. **[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-   (proved, tier 1)** — the anchor form ties the corridor's schedule
+   (proved, tier 0)** — the anchor form ties the corridor's schedule
    words to the H1 demand in TENDING form.
 3. **The ramp lead's R1(a)/(b) reductions (cite-only; frozen)** — the
    θ*-half of the corridor rides R1(b) on the printed VW theorems as

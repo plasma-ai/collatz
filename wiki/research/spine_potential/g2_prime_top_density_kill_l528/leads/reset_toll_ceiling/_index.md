@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: reviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-07T20:34:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling
@@ -47,7 +47,7 @@ What would upgrade it: any one of the three live injections in **The
 ceiling** below; the instrument itself is closed.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on L577 (tier 1) and L578 (tier 0). Nothing on this page claims a
+and composes on L577 and L578 (both tier 0). Nothing on this page claims a
 verification tier. The reduction in **The ceiling** is what the page exists
 for; the toll clauses are recorded because the reduction is a statement *about*
 them.

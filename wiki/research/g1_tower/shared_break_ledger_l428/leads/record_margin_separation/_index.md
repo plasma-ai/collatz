@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-07T20:58:39Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation
@@ -121,7 +121,7 @@ runnable check, are filed as
 [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|L527's
 anchor_clearance_reduction route]], whose full statement, proof and evidence
 live at [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier
-1); this lead does not restate them. So the
+0); this lead does not restate them. So the
 program this claim names survives intact — its equivalence statement needs
 replacing, not abandoning, and the named missing object (the divergent-side
 demand rate law) is untouched either way.

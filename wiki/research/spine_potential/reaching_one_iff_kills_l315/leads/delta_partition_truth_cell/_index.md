@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:31:30Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/delta_partition_truth_cell
@@ -249,7 +249,7 @@ author-recorded, and nothing here promotes it.
   strengthened here:** L683 (tier 0) and L325 (tier 1) through the anchor
   card's Lemma F; L647's MASTER (L10 reads tier 1, L115 tier 0) through its
   Lemma B1 and the realizer split; L260(T1) (tier 0) where that
-  card cites it; L577 (tier 1, schedule statement only) on the bridge's
+  card cites it; L577 (tier 0, schedule statement only) on the bridge's
   window schedule.
 - **Open and conjectured inputs, named:** \(K_A\) itself is undecided;
   \(\beta(N)\to\infty\) on \(w^*\) is open; nothing here decides the

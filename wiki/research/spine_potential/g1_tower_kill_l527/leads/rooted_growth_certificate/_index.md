@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:59:34Z
-updated: 2026-10-07T20:47:13Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate
@@ -56,7 +56,7 @@ if its orbit clock is \(r\) and its depth is \(d\), its even exit is at
 Q_r=D_3(T^e n).
 \]
 These are the definitions and anchor forms of
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, read
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, read
 live).
 
 For an integer threshold \(V\ge1\), list the pd anchors in time order.  Its
@@ -1286,7 +1286,7 @@ must each fail.
    \(|\mathcal A_{V,h}|\) is supplied.
 4. The guarded three-lift system is a proof obligation, not a result.  No
    novelty is claimed for the classical difference-inequality machinery.
-5. L577 is consumed at tier 1.  The affine cylinder identity also appears on
+5. L577 is consumed at tier 0.  The affine cylinder identity also appears on
    L600 at tier 0, but equation (4) is re-derived here by its one-line
    induction rather than imported as a load-bearing premise.
 6. The freeze theorem and width identity are statements about the guarded

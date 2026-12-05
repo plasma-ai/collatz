@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T11:04:09Z
-updated: 2026-10-07T22:12:44Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address
@@ -161,7 +161,7 @@ proposed route; no affordability or existence statement follows.
 
 ## Standing disclosures
 
-Tier 0 throughout; no promotion of own work. Consumes L577 (tier 1),
+Tier 0 throughout; no promotion of own work. Consumes L577 (tier 0),
 L578, L600, L601 (tier 0), L96 (tier 0), L379 (tier 1, fenced to the hop
 identity), L30 (tier 1) and L34 (tier 1), cited at their filed standing.
 Does **not**

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T19:00:00Z
-updated: 2026-10-07T22:36:36Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem
@@ -280,8 +280,9 @@ carries the closure this yields.
 - Consumes: L577 (A)/(B)/(F) + next-pd identity, L578 (a)/(b), L600
   dictionary + THEOREM 1, kernel `d3_isGreatest`. All cited, none
   re-proved beyond the fresh elementary ceiling derivation noted at (W1).
-  L577 is proved, tier 1; L578 and L600 are both proved, tier 0
-  (author-recorded), so the dependency debt covers both rows: L600 through
+  L577, L578 and L600 are all proved, tier 0 (author-recorded; L577's
+  review is graded void), so the dependency debt covers the three rows:
+  L577 through (A)/(B)/(F) and the next-pd identity, L600 through
   the setting and COROLLARY C, L578(b) through COROLLARY C's no-hijack
   ceiling and the localization.
 - Door:

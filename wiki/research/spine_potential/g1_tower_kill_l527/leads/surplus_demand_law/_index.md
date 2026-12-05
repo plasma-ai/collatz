@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-10-07T22:36:10Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law
@@ -37,7 +37,7 @@ held at *awaiting adversarial audit* — a rung on this ladder, not a corpus
 tier). The surplus demand law consumes the block-height criterion below at
 its own tier-0 candidate rung and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) at ledger
-tier 1; the barrier flag is a failed approach with its obstruction, and
+tier 0; the barrier flag is a failed approach with its obstruction, and
 its walling-brick candidate is prose judgment, not a theorem. This entry
 is a lead and carries no claim id.** Runnable check:
 [evidence/main.py](evidence/main.py). The surplus-demand comparison, the
@@ -198,7 +198,7 @@ demanded bounded gaps AND `d_j → ∞`.
 *Proof.* Consequence (iii) of the mantissa lemma gives
 `2^{e_J} ≤ 3(M+1)H_∞·3^{A_J}`; take `log₂` and use `e_J = r_J + d_J`. At
 a pd anchor, [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E)
-(tier 1) gives `5d_J ≥ Q_{r_J}`, and its iff gives `Q_{r_J} → ∞` from H1. ∎
+(tier 0) gives `5d_J ≥ Q_{r_J}`, and its iff gives `Q_{r_J} → ∞` from H1. ∎
 
 **This strictly strengthens
 [[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|lift_bit_law_of_record]]

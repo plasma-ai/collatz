@@ -8,7 +8,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:40:00Z
-updated: 2026-10-20T21:28:47Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum
@@ -243,7 +243,7 @@ No claim that the generic AF transposition is complete survives.
 The primitive-matrix stratum is countable. Nothing here closes the generic-word complement
 of [[theory/g1_tower/L601_tape_infinitude_form/_index|L601's
 tape-infinitude formulation]] or proves the full L527 horn.
-L577(E) is tier 1 but is stated for positive realized orbits; L765 proves
+L577(E) is tier 0 and is stated for positive realized orbits; L765 proves
 the required word-level clearance calculation directly. The
 [[theory/g1_tower/L602_quasi_affine_reach_package/derivation/_index|quasi-affine
 reach boundary]] and L687 are contextual comparisons, not proof premises.

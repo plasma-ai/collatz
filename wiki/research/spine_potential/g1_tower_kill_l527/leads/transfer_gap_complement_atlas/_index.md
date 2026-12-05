@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:46:36Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas
@@ -31,7 +31,7 @@ pd-guard violation mutation.
 ***
 
 **Status: open. Tier 0 throughout; consumed at live tiers: L577
-(tier 1), L578, L596, L600, L601, L612–L614 (tier 0), L610 (tier 1, its
+(tier 0), L578, L596, L600, L601, L612–L614 (tier 0), L610 (tier 1, its
 L591-dependent displays only as an implication from L591 (A.4), (C.2) and
 (C.3), with L591 at tier 0), L611 (tier 1), L379 (tier 1, fenced to the hop
 identity). The machine face is
@@ -195,7 +195,7 @@ the dial crosses III-d as follows.
 - **The theta = 0 edge (polynomial slice).** The Pascal-tower axis sits
   at the void's blindest quality (the void floor), where the only lane
   is exact q-algebra; the degree-m cell d_i = i^2 + 1, g = 1 has every
-  anchor eventually pd with rising clearances (L577(B)/(E), tier 1,
+  anchor eventually pd with rising clearances (L577(B)/(E), tier 0,
   read live), so the axis is tower-horn-side ground and its named
   missing theorem is the unipotent-tower value statement.
 - **The one-wall identification.** The outer wedge wall is ONE

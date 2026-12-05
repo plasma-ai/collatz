@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-10-07T21:39:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify
@@ -56,4 +56,6 @@ at 2026-10-07T20:58:51Z: its PASS grade is the tier-1 acceptance for the
 current statement, R-1 outright and R-2 as the explicit conditional on
 L579(iv), in force only while L379, L577 and L579 stand at tier at least 1
 with no stale mark; each filing page records the rows as the live ledger
-read them at filing.
+read them at filing. L577 reads tier 0 on the independent grade of its review,
+of 2026-12-05, which is void, so that acceptance is out of force and the card
+reads tier 0 until L577 reads tier at least 1 again.

@@ -83,7 +83,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -156,10 +156,12 @@ author-recorded: its non-author fidelity audit is ungraded, with no
 non-author clean gate and no grader or decider asserting a tier, and the
 six-rung review and grade its card describes are not retained. L115 also
 reads tier 0: its statement was corrected, and its fourth review's
-governing grade asserts no tier. The same condition
+governing grade asserts no tier. L577 reads tier 0 as well: the
+independent grade of its review is void. The same condition
 therefore takes the acceptance out of force, and this row stands at tier 0,
-asserting nothing of its own, until L683 and L115 both read tier at least 1
-with no stale mark. L325's statement was repaired after that landing, and
+asserting nothing of its own, until L683, L115 and L577 all read tier at
+least 1 with no stale mark. The statement's gloss "L577(C)(D), tier 1 read
+live" records the ledger as it stood when the statement was filed. L325's statement was repaired after that landing, and
 it reads tier 1 on the graded review of its repaired statement filed under
 its card as `evidence/verify/refutation_review_3/`. That acceptance covers
 the L325 clauses the forced package reads, but not their composition with
@@ -269,9 +271,10 @@ exact plus integrality at every hop.
   2026-09-18, and the row stood at tier 1 citing the grade, in the order
   L10, L115, L325, L379, L577, L683, then L647. L683 reads tier 0 for
   want of a graded record of its own, and L115 reads tier 0, its corrected
-  statement holding no tier, so the acceptance is out of force and the row
-  is author-recorded until L683 and L115 both read tier at least 1 with no
-  stale mark. The open mathematical gap remains repulsion/unboundedness of
+  statement holding no tier, and L577 reads tier 0, its review graded
+  void, so the acceptance is out of force and the row
+  is author-recorded until L683, L115 and L577 all read tier at least 1
+  with no stale mark. The open mathematical gap remains repulsion/unboundedness of
   Phi on every corner word, not verification of this equivalence.
 
 ## Research

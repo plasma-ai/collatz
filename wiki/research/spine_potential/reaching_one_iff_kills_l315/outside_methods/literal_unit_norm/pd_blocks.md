@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T09:15:18Z
-updated: 2026-10-21T09:15:18Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/outside_methods/literal_unit_norm/pd_blocks
@@ -63,7 +63,7 @@ an initial segment of length \(p\), possibly zero. The score
 decreases by five at each step, and all later times outside the
 run contribute the same fixed future maximum to that comparison.
 This agrees with
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577's tier-1 run and clearance description]];
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577's run and clearance description, at tier 0]];
 the present argument needs only the elementary score calculation.
 
 Under H1, no sufficiently late even position is pd. Moreover the

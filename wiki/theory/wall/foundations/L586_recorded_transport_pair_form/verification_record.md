@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-31T20:25:41Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
@@ -62,7 +62,8 @@ A charged fresh-context reviewer audited the frozen L586 bytes as they
 stood on 2026-07-29T23:51:34Z. Its report is adopted at
 `evidence/verify/report.md`, with its independent harness at
 `evidence/verify/harness/`.
-The isolation record names all four required facts: no merge and no project
+The returned report's independence section records all four required facts:
+no merge and no project
 modification in the verifier worktree; invariant merge-base (the commit of
 2026-07-29T21:02:43Z); resolving frozen pin; and
 fresh `git archive` extraction of that pin.  The verifier consumed no
@@ -79,8 +80,9 @@ Candidate verdicts adopted from those bytes:
 | clause (v), fixed-sign constancy | refutation-failed |
 | whole L586 statement | refutation-failed |
 
-The symbolic proof survived.  The report did find two evidence-contract
-defects: the finite component leg checked an equal suffix only after a merge
+The symbolic proof survived.  The report found two defects in the
+full-interface evidence: the finite component leg checked an equal suffix
+only after a merge
 and therefore overstated its negative tail-equivalence coverage, and its
 fifth mutation was a hard-coded false assertion.  The cyclic leg's
 endpoint-plus-one mutation was algebraically automatic.  These do not
@@ -107,7 +109,8 @@ the report's pinned arguments (every leg sentinel printed); independence
 re-checked from the committed isolation record (no author communications,
 invariant merge-base, frozen `git archive` reads, resolving
 pins); the author's grading act read against the report (verdict table
-matches; the two evidence-contract defects carry filing-time repairs); the
+matches; the two full-interface findings and the cyclic mutation finding
+carry filing-time repairs); the
 repaired primary `evidence/main.py` run fresh to its all-legs sentinel; and
 a fidelity spot-check of clause (ii) against the audited surface.  The
 countersign asserted that it cured the author-equals-commissioning-manager
@@ -128,3 +131,14 @@ separately spawned fresh-context grader given only its assignment; it took
 the report-contract check from the author's grading act instead of checking
 the whole contract itself; and it records no ruling on the reviewer's read
 of the whole card and of the prior-pass verdicts.
+
+## Independent grade
+
+A separately started fresh-context grader, distinct from the author and the
+reviewer and given only its grading assignment, graded the full-statement
+review on 2026-12-05. The grade is `evidence/verify/grade.md`: **void**. It
+accepts refutation-failed for the five clauses as stated, rules the
+reviewer's read of the earlier review's route a material exposure, and finds
+that the record warrants no tier. `evidence/verify/_index.md` states what it
+examined, its findings and what tier 1 needs. The acts recounted in the two
+sections above supply no independent grade.

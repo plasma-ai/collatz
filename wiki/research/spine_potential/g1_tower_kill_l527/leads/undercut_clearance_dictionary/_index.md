@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T12:56:59Z
-updated: 2026-10-08T01:54:19Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary
@@ -267,8 +267,8 @@ the fence and the eventually-always quantifier verbatim.
 - L683 (tier 0): full actual-orbit reciprocal-sum convergence on
   divergent orbits. Used only in (C) and in the telescope (v)'s
   `Σκ < ∞`.
-- L577 (tier 1): clauses (A), (B), (C), (E), (F). The row survived an
-  independent verification pass, and each used clause is additionally
+- L577 (tier 0): clauses (A), (B), (C), (E), (F). The row's independent
+  review is graded void, and each used clause is additionally
   re-derived from the run law inside the proof, so the dependence is
   nominal.
 - L578 (tier 0), L579 (tier 1): their cards' earlier

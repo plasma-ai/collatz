@@ -15,7 +15,7 @@ research_state: blocked
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -71,7 +71,7 @@ linear forms from Zudilin's finite algebra, exact 2-adic valuation
 against Archimedean height at window `beta = 3/5`, integer certificate
 `3^89 < 2^144`) kills rationality of the one value; tail transport
 extends to eventual shifts; and the family provably inhabits
-DIV\*-and-H1 (positional criteria of L577, tier 1 read live). A
+DIV\*-and-H1 (positional criteria of L577, tier 0 read live). A
 refutation-first author-chain audit found no fatal gap
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|the audit]]);
 it is not a fresh-context non-author review.
@@ -148,7 +148,7 @@ deficit-weighted operator's high-deficit sector consumes.
    COROLLARY 2 names — L600's route (ii), instruments consuming the
    integrality of `ν(w)`.
 3. HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-   (proved, tier 1 read live; scope: the anchor-only record criterion
+   (proved, tier 0 read live; scope: the anchor-only record criterion
    and clearance form). The derivation's §4 computes the anchor score
    `B_i = -2ai^2 + (8a-2b-2g)i + 3b` and clearance
    `Q_i -> infinity`, placing every ramp word inside DIV\*-and-H1 —
@@ -487,7 +487,7 @@ coefficients and `β/(β2^{−h}) = 2^h`: the same SATZ instance applies. ∎
 > `h/c < log₂3 − 1 = 0.5849625…`, then `v(d₀,g₀,c,h)` satisfies DIV\*(v)
 > and H1(v) (word-level positional criteria:
 > [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (B)/(C)/(E),
-> tier 1, read live; L601's DIV\* display). Hence the open corridor
+> tier 0, read live; L601's DIV\* display). Hence the open corridor
 > `θ* < h/c < log₂3 − 1` — infinitely many `(c,h)`, each with all
 > `(d₀,g₀)` — lies in the residual cell and is seed-irrational
 > throughout.

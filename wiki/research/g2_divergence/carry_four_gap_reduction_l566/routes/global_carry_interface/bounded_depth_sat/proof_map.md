@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T02:13:55Z
-updated: 2026-10-21T02:13:55Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/bounded_depth_sat/proof_map
@@ -112,6 +112,6 @@ An exclusion of **both** growth cases, for **every** finite depth
 ceiling, would prove SAT. This would combine with a separate DEEP
 exclusion to remove CARRY. Full L528 would still need CT removal
 through L683 at tier 0 with its export obligations and L325(e) at
-tier 1, or another CT argument. L577(E), tier 1, remains an anchor
+tier 1, or another CT argument. L577(E), tier 0, remains an anchor
 interface only. None of those other branches is proved by this map,
 and no temporal bridge from another route is consumed.

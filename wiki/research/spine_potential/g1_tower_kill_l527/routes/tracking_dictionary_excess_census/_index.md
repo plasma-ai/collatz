@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:25:00Z
-updated: 2026-10-24T17:30:20Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census
@@ -199,7 +199,7 @@ records the wall its counting reading dies on. Coordinates are cited
 from [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s ledger row
 (cylinder ledger `2^N x_N = 3^{O_N} n + C_N`, seed
 `ν(w) = lim(−C_N 3^{−O_N})`); [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-(tier 1, read live) carries the H1 schedule in TENDING form; L379's
+(tier 0, read live) carries the H1 schedule in TENDING form; L379's
 THEOREM U (tier 1, fenced to the hop identity) is quoted from L601's
 card. For a finite word `u`: `o(u) = Σu_j`, odd carry
 `K(u) = Σ_{j<|u|} u_j 2^j 3^{o(u_{>j})}` (so
@@ -346,7 +346,7 @@ law passes
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]'s
 PRE-KILL box by escape (i) — the archimedean-vs-2-adic rent floor
 against the growth law, the same escape N1(1) uses — and consumes
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 1
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] at tier 0
 only. The lift dichotomy (`H < 2^g` iff `r < 2^g` and `k = 0`; `k ≥ 1`
 forces `H > 2^A`), the adjacent-gap lemma (double inactivity of
 adjacent gap windows forces `3^d ≡ −1 (mod 2^{d'})`, impossible mod 8

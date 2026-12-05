@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-10-07T20:30:39Z
+updated: 2026-12-05T03:59:31Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy
@@ -105,7 +105,7 @@ The even step `n ↦ n/2` has no printed edit characterization on
 - **Suffix-local** (bounded or log-bounded lookback): the full
   T-dynamics becomes a bounded-lookahead tape process; the H1 grammar
   (unbounded written 1-blocks at pd anchors, `Q → ∞` by L577(E), tier
-  1) transports into a world with genuine rigidity theorems
+  0) transports into a world with genuine rigidity theorems
   (non-context-freeness, minimal/maximal-word machinery, subtree
   structure) — promote and re-pose the demand there. A positive answer
   would be surprising (base-2/base-3/2 transversality is the 2↔3

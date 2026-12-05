@@ -14,7 +14,7 @@ sources:
   - "O. Rozier, The 3x+1 problem: a lower bound hypothesis, Funct. Approx. Comment. Math. 56 (2017), 7-23 = arXiv:1510.01610; Hypothesis 2.2/2.3, Theorem 2.6, Lemma 6.1, display (36)"
 status: open
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-07T20:41:48Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_ceiling_reformulation
@@ -28,7 +28,7 @@ lemma or a posed target; machine checks are named at their exact scopes.
 Conventions per [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (read
 live; its card's repair state governs): `R_N(w)` the minimal cylinder
 lift, deficit `Δ_N(w) = N − bitlength(R_N(w))`; guard vocabulary per
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1).
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0).
 
 ## The target
 

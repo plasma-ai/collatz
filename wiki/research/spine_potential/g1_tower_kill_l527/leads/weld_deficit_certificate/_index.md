@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T07:10:39Z
-updated: 2026-10-07T20:50:03Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/weld_deficit_certificate
@@ -486,7 +486,7 @@ not on the non-complete all-anchors-pd subgrammar.
 
 ## Dependencies
 
-- [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, read
+- [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, read
   live) supplies the anchor vocabulary and the (A)/(B) anchor-record and
   clearance forms consumed throughout — the ledger-carded premise of the
   certificate, demand and frontier sections.

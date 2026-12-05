@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L577, L604]
 created: 2026-07-31T23:20:00Z
-updated: 2026-10-07T20:08:27Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L605_toll_selected_subcritical_family
@@ -238,7 +238,7 @@ mutation controls (`drop_sign_site`, `inverse_direction`,
 for the structural steps, never the theorem.
 
 **Consumed rows.**
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1,
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0,
 read live) — the anchor stream, positional pd, closed clearance form,
 and the exact H1-iff in its TENDING form.
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604]] (tier 0,

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T01:24:19Z
-updated: 2026-10-20T01:24:19Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/moving_threshold_recurrence
@@ -59,10 +59,10 @@ the first anchor:
     for every V, eventually every pd anchor r has Q_r > V.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] gives this
-TENDING formulation at tier 1. An exit is every complement of
+TENDING formulation at tier 0. An exit is every complement of
 `g=1, m'<=m`, including zero-prelude exits.
 [[theory/g1_tower/L594_exit_regime_r1_r2/_index|L594]] supplies the held
-narrowing, at tier 1 with its stated dependence on L579(iv); it gives no
+narrowing, at tier 0 with its stated dependence on L579(iv); it gives no
 exit density. The intended composition was:
 
 1. Use the order sieve and the endpoint-only unit relation to bound access to

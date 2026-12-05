@@ -89,7 +89,7 @@ status: proved
 tier: 0
 depends_on: [L577, L521, L134, L29]
 created: 2026-07-29T14:45:00Z
-updated: 2026-10-07T21:09:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L578_clearance_financing_cap
@@ -170,16 +170,17 @@ the author's own working context, which the verification law does not count
 as a grade, and a later booking-fidelity countersign of the L578/L579/L580
 bookings (tracked `REPORT.md` as it stood on 2026-07-31) returned
 countersign-defect on this card and made no tier move. Independently of the
-record, the four declared premises L577, L521, L134 and L29 read tier 1 in
-the live ledger: the load-bearing premise L521 reads tier 1 on the
+record, three of the four declared premises, L521, L134 and L29, read tier 1 in
+the live ledger, and the fourth, L577, reads tier 0, the independent grade of
+its review being void: the load-bearing premise L521 reads tier 1 on the
 refutation review filed under its card at
 `evidence/verify/refutation_review_2/` (at the pin it read tier 1), and
 L134 and L29 read tier 1, their review
 records filed under their cards at
 `evidence/verify/refutation_review/` and
-`evidence/verify/refutation_review/`; what keeps this row
-author-recorded is the absence of a retained record of its own, not a
-premise's standing. The card directory was
+`evidence/verify/refutation_review/`; this row is
+author-recorded for want of a retained record of its own, and a tier for
+it would also need L577 at tier 1. The card directory was
 byte-identical to that pin at booking; the statement field now differs from
 the pinned text by one spelling change only (the American spelling of
 "realizing"). Since the pin, the proof's (b) charging-ratio step has

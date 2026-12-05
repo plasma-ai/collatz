@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-31T20:40:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b
@@ -91,9 +91,10 @@ The card's read does not cover it, so it is not cited as checked,
 and no prior statement of the back half at a != 3 is recorded. So
 the pre-declared novelty fence in
 [_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)'s
-attribution section holds exactly as recorded -- the content
-claimed as new narrows to the front half (Fatou plus the mod-2
-companion pigeonhole) plus the assembly. The in-corpus anchor is
+attribution section holds exactly as recorded -- the content L172
+contributes narrows to the front half (Fatou plus the mod-2
+companion pigeonhole) plus the assembly, with its first appearance
+and priority for the assembly not established. The in-corpus anchor is
 untouched either way:
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260's schedule
 rigidity holds the back half's rigidity object at tier 0 on the 3n+1
@@ -103,7 +104,8 @@ diagonal, independent of any citation check]].
 Bell-Lagarias
 2015 (arXiv v1) cite Lagarias 1990 (their ref. 14) and still state the
 section-7 forward-orbit rationality problem as open -- consistent
-with the prior art stopping short of the front half. And the door's
+with that paper stopping short of the front half, which leaves
+priority unsettled. And the door's
 second task, the post-2015 novelty sweep for a section-7 resolution,
 stands re-run and negative: no theorem-grade published resolution of
 forward-orbit generating-function rationality, only preprint or

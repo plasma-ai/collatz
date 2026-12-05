@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-19T20:42:08Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation
@@ -105,7 +105,7 @@ at every anchor of the 407 schedules.
      the exact carry recursion `u <- 3^d 2^{-d-g} u + (1 - 2^{-g})`);
    - **H1** iff `sigma*(s) > 0` at every eventually-pd residue — via
      [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E)'s tending
-     iff, read live at tier 1.
+     iff, read live at tier 0.
    Both membership conditions are decidable finite integer computations in the
    **slopes alone**, never the intercepts.
 3. **The threshold is a divergence-rate ceiling.** With `rho = A/M` the
@@ -194,7 +194,7 @@ two surviving currencies plus one discharged one:
    whole quasi-affine class both cell conditions are closed integer
    criteria in the slope data alone: `DIV* ⟺ 3^A > 2^{A+C}` and
    `H1 ⟺ σ*(s) > 0` at every eventually-pd residue (Theorem R.1/R.2 via
-   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 1,
+   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 0,
    read live). Consequently the denominator-dominant chart row is EMPTY
    (DIV* provably fails there), and the membership obligation survives
    only OUTSIDE the collapsed class — where it re-merges into currency 1.

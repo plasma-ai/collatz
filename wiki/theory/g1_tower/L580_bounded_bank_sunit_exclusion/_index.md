@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
-updated: 2026-10-08T01:49:54Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion
@@ -150,7 +150,8 @@ finiteness is not a finite check).
 Proved, tier 0 — author-recorded, conditional on the cited Evertse import,
 exactly as stated. Author-recorded (tier 0): the warrant on this page is the
 proof in `_proof.md` and the exact-integer evidence under `evidence/`; the
-premises L379 (THEOREM U), L29(i) and L577(D) read tier 1 in the live ledger.
+premises L379 (THEOREM U) and L29(i) read tier 1 in the live ledger, and
+L577(D) reads tier 0.
 What `evidence/verify/` retains is the
 keeper harness of the first pre-repair pass (subject pinned on
 2026-07-29T17:54:13Z, the minting root its citation-carriage leg audits;

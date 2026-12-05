@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T20:56:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex
@@ -83,7 +83,7 @@ not apply here. Library check precedes any web fetch
   one-step system is the bridge's span, and a failure shape is itself a
   complement-shape datum.
 - **B3 (decides the consumer).** H1 AND DIV\* nonemptiness of the
-  Sturmian-modulated cell: an L577(E) (tier 1, read live)
+  Sturmian-modulated cell: an L577(E) (tier 0, read live)
   pd/clearance inventory over a grid of (alpha, b, gap parameters),
   floors via integer power comparison, plus an eventual argument for a
   winning cell. STATE: a candidate discharge is held — the witness

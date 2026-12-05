@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L381, L577, L578, L579]
 created: 2026-07-30T02:32:00Z
-updated: 2026-10-07T22:39:12Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L595_pd_pair_three_log_exclusion
@@ -121,7 +121,7 @@ u = 1 face),
 f-bracket (tier 1, fenced),
 [[theory/g1_tower/L381_u2_collar/_index|L381]] LEMMA LOCK's pair ledger (tier 0,
 author-recorded),
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](B)(E) (tier 1,
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](B)(E) (tier 0,
 repaired), [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a)–(d)
 (read live), and
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi) (read live).
@@ -150,9 +150,10 @@ carries the surviving qualitative corollary only, with the inversion
 recorded as owed work below. No record of that pass is retained under
 `evidence/`, so it warrants no tier. Tier stays 0 on this row's own
 gate — the `u ≠ 1` face rides the L591 import at rung Conditional and no
-booking is asserted here; of the consumed L577/L578/L579 rows L577 and
-L579 read tier 1 in the ledger (L579 on the retained review of its
-card), while L578 reads tier 0 for want of a retained record of its own.
+booking is asserted here; of the consumed L577/L578/L579 rows L579
+reads tier 1 in the ledger (on the retained review of its
+card), while L577 reads tier 0, the independent grade of its review being
+void, and L578 reads tier 0 for want of a retained record of its own.
 The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking

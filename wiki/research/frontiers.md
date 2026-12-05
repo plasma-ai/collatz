@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-04T04:16:31Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/frontiers
@@ -1828,7 +1828,8 @@ or reduction of one real embedding.
 ## G1: no tower-horn divergence
 
 L527 uses the *tending* H1 horn, not mere unboundedness. L577, the
-anchor-clearance equivalence, is tier 1; of L578–L580 (its financing cap,
+anchor-clearance equivalence, is tier 0, the independent grade of its
+review being void; of L578–L580 (its financing cap,
 bounded-recycling exclusion, and bounded-bank S-unit exclusions), L579 is
 tier 1 on its filed review while L578 and L580 are tier 0. The
 anchor-clearance reduction supplies

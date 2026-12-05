@@ -68,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L328, L379, L29, L577]
 created: 2026-07-30T02:32:00Z
-updated: 2026-10-07T20:29:29Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L598_nonincreasing_bank_trio
@@ -159,7 +159,7 @@ measure at `(A_n, d_n)`),
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
 fenced), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier read live — divergence dichotomy), and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s run law
-(anchors are infinite) with (D) (tier 1, repaired). No gap hypothesis
+(anchors are infinite) with (D) (tier 0, repaired). No gap hypothesis
 anywhere; no L580 consumption (the positioning above is comparative
 only). `evidence/main.py` composes the two controls — the tail
 exclusion's control and the quantitative form's control — in exact
@@ -185,8 +185,8 @@ candidate-proof as the statement labels it.
 Tier stays 0 throughout on this row's own gates (NBT-Q's candidate-proof
 rung; no fresh pass on the repaired card since the coverage repairs of
 the cycle pinned on 2026-07-30 landed); the consumed L577 row is read
-live at tier 1 (the batch dependency-ordered verify pass ran and booked
-it). The statement's gloss "L379, tier 1" matches the live ledger: L379
+live at tier 0 (the batch dependency-ordered verify pass ran, and the
+independent grade of L577's review is void). The statement's gloss "L379, tier 1" matches the live ledger: L379
 stands at tier 1 on the record filed under its
 `evidence/verify/refutation_review/`. Nothing here promotes.
 

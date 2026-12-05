@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-10-20T00:00:00Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Variable depths and bounded-depth bursts in TENDING words
@@ -26,7 +26,7 @@ score at position r_j is `3d_j-2r_j`; a point inside
 its one-run has score decreasing by five each step.
 The positional clearance and pd conventions are
 those of [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
-at tier 1. The use here is the exact score definition
+at tier 0. The use here is the exact score definition
 and clearance calculation on words, not its
 positive-orbit recurrence theorem. DIV* has the
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]

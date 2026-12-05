@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:05:00Z
-updated: 2026-10-24T17:30:20Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation
@@ -84,7 +84,7 @@ The links and their standing are explicit:
 | Ceiling, carry, deficit, H1 and DIV* bounds | Held below for this shape and every `d₀ ≥ 24`, including the first block. |
 | L604's toll residue and seed lift | Provisional source, tier 0 with its recorded evidence debts; the exact consumed identities and the order step are derived below. |
 | Toll-corrected deficit criterion | Tier-0 candidate on its source route; proved below for finite prefixes at the indices actually consumed. |
-| L577's anchor and H1 interface | Held source at tier 1; its vocabulary is used, and the positional word argument is given directly. |
+| L577's anchor and H1 interface | Provisional source, tier 0; its vocabulary is used, and the positional word argument is given directly. |
 | L605's family argument | Tier-0 provisional pattern with evidence debts; none of its shape-specific conclusions is imported. |
 | L601's TIF* interpretation | Provisional source, tier 0; supplies the interpretation as a slice of the open L527 target. |
 

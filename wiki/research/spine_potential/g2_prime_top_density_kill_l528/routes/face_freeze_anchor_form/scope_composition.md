@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T10:08:55Z
-updated: 2026-10-21T10:08:55Z
+updated: 2026-12-05T03:59:31Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/scope_composition
@@ -131,7 +131,7 @@ If `p_V(t)` is the last such time at or before `t`, then
 age at least `ceil(3(d_t-V)/2)`. This is a separation bound, not an
 event density or a bound on mantissas or signed lifts.
 
-The tier-1 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(E)]]
+The tier-0 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(E)]]
 expresses H2 as cofinally many pd blocks with future clearance `Q<=5V`.
 Its recursion
 

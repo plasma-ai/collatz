@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T12:10:00Z
-updated: 2026-10-26T13:09:25Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/nonperiodic_lattices
@@ -46,7 +46,7 @@ suppliers have no established converse from L527.
 
 ## The whole argument, held links and every remaining failure point
 
-1. Suppose a positive integer orbit satisfies H1. L577 (tier 1) gives
+1. Suppose a positive integer orbit satisfies H1. L577 (tier 0) gives
    recurrent pd anchors and clearances tending to infinity. L601 supplies
    the integer-slice implication H1=>divergence: repetition makes the orbit
    eventually periodic, which cannot have tending pd depths; a sequence of

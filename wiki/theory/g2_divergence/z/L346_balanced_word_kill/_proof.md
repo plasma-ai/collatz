@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T06:31:19Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # theory/g2_divergence/z/L346_balanced_word_kill/_proof
@@ -419,10 +419,11 @@ additions:
   return structure already inside the package's GS). The balanced-word
   classification is read under the terminology, sidedness and
   normalization conventions recorded on the Morse-Hedlund card (see the
-  claim card). The Slater structure is carded unread at
+  claim card). The Slater structure is read in print at
   [[../library/slater_1967_pcps/three_gap_theorem|Slater's three-gap theorem]]
-  (the Alessandri-Berthé survey's form, not Slater's
-  print); listing it here among the classical imports sits beside the
+  (claims checked on Slater's print, which states it for the
+  interval [0, phi); no proof verified); listing it here among the
+  classical imports sits beside the
   lemma package's record that Lemma GS is self-contained -- a
   consumer-side inconsistency recorded, not resolved. Machine-verified at
   every claimed numeric (CH0-CH3, all PASS).

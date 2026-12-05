@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-09-18T00:36:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Author-node grade of the L577 review (void)
@@ -27,8 +27,9 @@ updated: 2026-09-18T00:36:14Z
 node's grade of the reviewer's report -- "L577 PASSED/refutation-failed" --
 recorded here as **void**: the node that wrote it authored L577 and commissioned
 the reviewer, so it is neither a distinct grader nor a non-author, and it grades
-nothing. The operative grade is the parent node's non-author grader's
-countersign (`countersign.md`). The page is kept because it fixes what the
+nothing. The parent node's non-author grader countersigned the booking
+(`countersign.md`); the grade of the record is `grade.md`, of 2026-12-05,
+which is void. The page is kept because it fixes what the
 reviewer was given: the five rows of the commissioned batch in dependency order,
 the freeze pin, the tripwire on L577(C)/(D), and the freeze procedure. The
 reviewer's node is named by role and the model harness by role; the source path

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:00:00Z
-updated: 2026-10-07T22:29:00Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height
@@ -48,8 +48,8 @@ door-side composition (bar clause 3).  The law is carried as L592
 (proved, tier 0, author-recorded; import-conditional on the `u ≠ 1`
 face).
 
-The standing rows are read at their live tiers: L577, L328, L29, L379,
-L579, and L134 are tier 1; L578 and L580 are tier 0; L381 and L591 are
+The standing rows are read at their live tiers: L328, L29, L379,
+L579, and L134 are tier 1; L577, L578 and L580 are tier 0; L381 and L591 are
 tier 0 and L521 is tier 1 (on the
 acceptance record under its card's
 `evidence/verify/refutation_review_2/`). Everything new on this page

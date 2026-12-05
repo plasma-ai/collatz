@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-04T07:11:29Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -504,7 +504,7 @@ the inequality on plateaus of one depth up to about `(d/log2 d)^2`
 hops, with a rational control, which a second reader judged correct
 as written; and the inequality for all starts outside a set of
 exponent `95/96`, with no second reader.
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 1)]]
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 0)]]
 and
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578 (tier 0) are the claims on the clearance]].
 [[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|A page reports a form (CL) with one constant C on chains of successive pd anchors, with an argument that it would give L527, which its second reader read and did not review, and two things that it forces: `log2 M(k) >= c k^2 - (600 + C)(k + 1)/1.01`, with `c = 1.114434622687...`, for the least integers `M(k)` of one ramp, and `C >= 1.930456557003...`; a second reader judged that these two stand, and whether (CL) holds is open]].

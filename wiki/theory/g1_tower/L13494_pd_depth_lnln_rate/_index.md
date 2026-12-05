@@ -30,7 +30,7 @@ tier: 1
 depends_on:
   - L13493
 created: 2026-11-29T09:40:00Z
-updated: 2026-11-29T22:05:19Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L13494_pd_depth_lnln_rate
@@ -168,7 +168,7 @@ the proof here uses none of these claims as a premise.
 [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453 states the exit rule 3 d_(i+1) - 2 G_i > 0 for successive late pd anchors on an H1 orbit]],
 at tier 0, and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 proves that pd anchors recur beyond every index]],
-at tier 1. Depth over height already has liminf 0 along pd times, with
+at tier 0. Depth over height already has liminf 0 along pd times, with
 no rate:
 [[theory/g1_tower/L3863_future_minimum_state_scale/_index|L3863 proves, on an H1 orbit, that log2 of the bank over the depth tends to infinity along pd anchors whose depth is a future minimum]],
 at tier 0, so depth over height tends to 0 along them; and a divergent

@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T04:30:00Z
-updated: 2026-10-08T01:57:39Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record
@@ -128,7 +128,7 @@ infinitely many nonzero lift bits.
 If the lift bits are eventually zero and H1 holds, then at every
 sufficiently late pd anchor `3^{O_r} ≥ 2^{D_r} ≥ 2^{⌈Q_r/5⌉}` with
 `Q_r → ∞` along pd anchors
-([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 1, is
+([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), tier 0, is
 the only import). The exact all-zero arithmetic condition is
 `[C_r 2^{−r}]_{3^{O_r}} ≡ −1 (mod 2^{D_r})`.
 
@@ -177,9 +177,10 @@ three legs beside it, each writing into `evidence/output/`:
 
 ## Provenance
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)/(E) and
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]/THEOREM U are
-consumed at ledger tier 1. The transport/digit identities on
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)/(E) is
+consumed at ledger tier 0 and
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]/THEOREM U at
+ledger tier 1. The transport/digit identities on
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
 (tier 0, outside this authoring subtree) and on
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0) INFORM only

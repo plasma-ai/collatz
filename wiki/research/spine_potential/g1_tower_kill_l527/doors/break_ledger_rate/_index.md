@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-24T17:30:20Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate
@@ -201,7 +201,7 @@ ceiling]] for the per-hop class.
 
 Every statement in this section is tier 0 (candidate proof, own chain)
 except where a live tier is cited; consumed at live tiers:
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1),
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0),
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 0) and
 [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own

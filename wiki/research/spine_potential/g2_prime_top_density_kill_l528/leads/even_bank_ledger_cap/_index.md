@@ -14,7 +14,7 @@ research_state: closed
 review_status: reviewed
 last_reviewed: 2026-10-02
 created: 2026-07-29T21:08:55Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap
@@ -68,7 +68,7 @@ seed layer filed on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]].
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on L577, L579, L379 and L325 (all tier 1), cited never
+and composes on L579, L379 and L325 (all tier 1) and L577 (tier 0), cited never
 re-proved. Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.

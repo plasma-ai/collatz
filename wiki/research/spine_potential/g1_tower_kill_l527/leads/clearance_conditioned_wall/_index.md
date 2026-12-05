@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-30T19:00:00Z
-updated: 2026-10-07T20:30:51Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall
@@ -42,11 +42,10 @@ remains tier 0.
 
 **Status: open; tier 0 throughout — author-recorded. Rung:
 candidate proof.** Nothing on this page asserts a tier the tree cannot
-warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-(tier 1) and
+warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]],
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] and
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0) are
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (all tier 0) are
 consumed at their ledger standing, read live; every statement depending on
 the tier-0 rows carries that conditionality. The non-author
 [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/verification_record|verification record]]

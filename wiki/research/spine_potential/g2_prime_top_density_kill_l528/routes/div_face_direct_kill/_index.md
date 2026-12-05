@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:50:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill
@@ -54,9 +54,9 @@ that datum or it is wall-blind.
    logic; the route's evidence re-runs green (fresh runs of record on this
    front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
    reading) ride the anchor-clearance reduction, minted as
-   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, the
+   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, the
    G1 front's ladder), clauses (A)-(E) -- a cross-front dependency whose
-   independent verification on the G1 side is complete; the CT leg
+   independent review on the G1 side is graded void; the CT leg
    ((1)-(3)) is self-contained at route level. The composed warrant of this map
    remains its contiguous held prefix at the LOWEST tier on the chain --
    entry 1 is tier 2, this entry is tier 0. **Post-FLOOR reading.** The split

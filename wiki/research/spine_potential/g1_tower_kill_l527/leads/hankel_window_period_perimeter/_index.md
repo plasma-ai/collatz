@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T20:37:30Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter
@@ -48,7 +48,7 @@ a tier-0 carrier, cited never promoted. Inputs read live:
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0 —
 the seed, the telescope, the kernel `WordH1`),
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (proved,
-tier 1), and
+tier 0), and
 [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]
 (proved, tier 0, kernel-backed
 `Collatz.L601.l527_iff_tifStarMinimal`).**

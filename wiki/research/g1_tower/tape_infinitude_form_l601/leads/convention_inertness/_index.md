@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T00:00:00Z
-updated: 2026-10-07T20:58:38Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/convention_inertness
@@ -144,7 +144,7 @@ characterization of the boundary the whole convention question is about.
 
 ## THEOREM (pd is an anchor-only record, in word coordinates)
 
-L577 (tier 1, prose) rules on the orbit side that pd is an ANCHOR-ONLY record.
+L577 (tier 0, prose) rules on the orbit side that pd is an ANCHOR-ONLY record.
 The tape-coordinate mechanism is the one-step **run law**
 
     w k = true  ⟹  runDepth(w, k) = runDepth(w, k+1) + 1
@@ -165,7 +165,7 @@ be stated.
 **Fence.** This is a word-coordinate companion to L577, *not* a kernel lift of
 it. L577's kernel lift remains an open formalization target; nothing here
 reproduces its block tiling, its initial-segment fence, or its hop autonomy,
-and L577's tier-1 row is neither consumed as a premise nor re-proved. The run
+and L577's row (tier 0) is neither consumed as a premise nor re-proved. The run
 law and backward propagation are offered as reusable machinery for that lift.
 
 ## Sign-site

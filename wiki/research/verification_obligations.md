@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/verification_obligations
@@ -360,9 +360,9 @@ owning page.
 - L585 and L586: their verification homes retain the independent report on
   the two subjects frozen on 2026-07-29T15:55:20Z with the verifiers' disjoint
   legs. L585's tier 1 rests on its second refutation review; L586's
-  verification record holds its full-statement report and the non-author
-  countersign, which is not a grade under the tier law, so
-  L586 stands at tier 0.
+  verification record holds its full-statement report, the non-author
+  countersign, which is not a grade under the tier law, and the independent
+  grade of 2026-12-05, which is void, so L586 stands at tier 0.
 - Digit-forcing alignment bridge: its
   [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|verification README]]
   records the six legs, verdicts, dependency audit, rerun commands, and named

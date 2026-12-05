@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-08-05T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography
@@ -231,7 +231,7 @@ Consumed objects at their recorded rungs:
   tier 0, every kill conditional on the unaudited Väänänen–Wallisser
   1989 import (hypotheses page-image-checked there, proof not
   reproduced); R1(c)'s cell membership is candidate, consuming L577's
-  positional criteria (tier 1, read live).
+  positional criteria (tier 0, read live).
 - L614(b),(c): tier 0, below-dependency standing pending
   [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
   verify cycle — the residual-cell flag carried on both ray rows above.

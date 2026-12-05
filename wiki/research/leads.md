@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # research/leads
@@ -2305,7 +2305,7 @@ its shelf folder is
   EVERY intercept gamma -- is the shape of Slater's return-time theorem: return
   times of {n theta + gamma} to any interval take at most three values, one the
   sum of the other two, set by the CF data of theta and the interval length,
-  uniform in the interval's position, hence in gamma.
+  uniform in the interval's position (Florek), hence in gamma.
 - [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain]]:
   Open lead: four links in strict cost order close the width-L3 zero-entropy
   stratum at both wall doors pricing it.

@@ -18,7 +18,7 @@ status: open
 lean: Collatz.L528.statement
 depends_on: [L527, L529]
 created: 2026-07-23T20:35:00Z
-updated: 2026-12-04T04:16:31Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/spine_potential/L528_g2_prime_top_density_kill
@@ -183,7 +183,8 @@ on L328. No threshold is computed.
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|unexplored_leads_shallow_hover]].
 
 L581 remains author-recorded at tier 0; the anchor-clearance reduction L577
-has independent verification at tier 1.
+is author-recorded at tier 0 too, the independent grade of its review being
+void.
 
 **Next:**
 

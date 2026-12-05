@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-11-25T22:22:30Z
+updated: 2026-12-05T02:46:08Z
 ---
 
 # dynamics_symbolic
@@ -38,7 +38,7 @@ Sources in this subject are cataloged individually:
 - [[allouche_shallit_2003_automatic_sequences/_index|allouche_shallit_2003_automatic_sequences]]
 - [[ostrowski_1922_hamburg/_index|Ostrowski (1922): the original source of the Ostrowski numeration system L187 consumes; the representation (display (1), page 78) and the digit bound (page 80) read on the print, uniqueness and the carry rule read in Allouche–Shallit's Theorem 3.9.1]] (claims checked for those two statements; publisher's PDF read).
 - [[alessandri_berthe_1998_three_distance_theorems/_index|alessandri_berthe_1998_three_distance_theorems]]
-- [[slater_1967_pcps/_index|Slater (1967): gaps and steps for nθ mod 1; the three-gap return-time theorem recorded as the carded Alessandri–Berthé survey states it, with that carrier's hypotheses]] (unread; no copy held).
+- [[slater_1967_pcps/_index|Slater (1967): gaps and steps for nθ mod 1; the three-gap return-time theorem for the interval [0, φ) (displays (17), (18) and (35)–(37), pages 1118–1121) read on the print, with the three-step theorem and the gap–step duality for rational θ; an interval at any position is reported there as Florek's statement, not proved]] (claims checked for the three-gap theorem; proofs not verified; publisher's PDF read).
 - [[grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation]]
 - [[kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder]]
 - [[dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós (1980): one-sided boundedness of the discrepancy function Δ_N([a, b); α) of {nα}, the second half of the Kesten/Dupain–Sós machinery L527's walled Kesten-timetable door names; Theorems A and B (page 364) treat Δ_N([0, β); α)]] (claims checked: Theorems A, B and Corollaries I–III; journal scan held, no text layer).

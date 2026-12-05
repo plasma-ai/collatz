@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -64,9 +64,10 @@ uniform over EVERY intercept gamma -- is the shape of Slater's
 return-time theorem: return times of {n theta + gamma} to any
 interval take at most three values, one the sum of the other
 two, set by the CF data of theta and the interval length,
-uniform in the interval's position, hence in gamma. L441's
-defects are seam-window returns at the cuts; L346's Lemma GS
-proves a two-value special case; Slater 1967 is held nowhere.
+uniform in the interval's position (Florek), hence in gamma.
+L441's defects are seam-window returns at the cuts; L346's
+Lemma GS proves a two-value special case; Slater 1967 is read
+in print.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain/]]: Open lead: four links in strict cost order close the width-L3
 zero-entropy stratum at both wall doors pricing it. Link 1, zero
@@ -122,7 +123,10 @@ take at most three values, set by the CF data and the interval
 length, uniform in the interval's position and hence in gamma --
 with this claim's defects as seam-window returns at the cuts and
 L346's Lemma GS a proved two-value special case; the classical
-theorem is tier-0 literature context, held nowhere in-tree. The
+theorem is tier-0 literature context, held nowhere in-tree, and
+Slater's print, read on its library card, proves it for the
+interval [0, phi) and reports the interval at any position as
+Florek's statement. The
 Ostrowski floor-transport lead pins
 the two-door identity -- the (R-b) clause and the offset-supply
 half of L363's M3-a branch are verbatim one absolute-F0 statement

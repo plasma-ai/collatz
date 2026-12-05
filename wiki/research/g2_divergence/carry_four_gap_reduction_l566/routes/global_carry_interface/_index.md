@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:53:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface
@@ -173,7 +173,7 @@ estimate, rather than zero Banach density alone, is what supports that
 premise.
 
 The anchor formulation of `H2` follows
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(E), tier 1]]:
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577(E), tier 0]]:
 cofinally many pd anchors have clearance at most `5V`. It does not
 say every odd point has depth at most `V`.
 

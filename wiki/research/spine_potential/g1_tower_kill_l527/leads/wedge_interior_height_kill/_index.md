@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-05T22:32:36Z
-updated: 2026-10-07T20:55:06Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill
@@ -41,7 +41,7 @@ candidate proof, own chain), and the corridor obstruction record
 candidate disproof; that lead is dead as a blind-spot claim — what is
 consumed is its displayed sign analysis and its deposit-sum display, both
 candidate proofs).
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) (tier 1)
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E) (tier 0)
 enters only on the class-membership side, not the kill. Covers
 geometric-type schedules with attained limits only — irregular interior
 schedules, where `d_i/A_i` has no positive lower limit, remain outside,

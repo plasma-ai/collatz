@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T19:29:52Z
-updated: 2026-10-07T22:10:36Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
@@ -74,7 +74,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
    tier 1; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
-   with L10(a') tier 1, L115(i) tier 0 and L577 tier 1 cross-front).** On a
+   with L10(a') tier 1, L115(i) tier 0 and L577 tier 0 cross-front).** On a
    residual orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
    `Σ_j 2^{−ρ_j} < ∞`, convergent carry mass, and the exact identity
    `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link gives: anchor

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T06:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program
@@ -32,7 +32,7 @@ gadget check, zero exceptions; stdlib only, exit 0 = green.
 is a claim of record.** Consumed at live tiers:
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0 — the
 cylinder dictionary and TIF*), [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-(tier 1 — the grammar's vocabulary),
+(tier 0 — the grammar's vocabulary),
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (proved, tier 0),
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114]] and
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69]] (proved, tier 0),

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:25:06Z
-updated: 2026-10-07T21:31:06Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Candidate AP-ramp irrationality proof
@@ -357,7 +357,7 @@ eventual-tail extension in the theorem.
 
 ## 4. These words inhabit the DIV\(*\)-and-H1 quarry
 
-This paragraph uses the positional vocabulary of L577 (tier 1), rather than
+This paragraph uses the positional vocabulary of L577 (tier 0), rather than
 asserting a new claim about integer orbits. Up to the end of block \(i-1\),
 the anchor start and depth are
 

@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T20:30:00Z
-updated: 2026-10-07T21:17:57Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/fixed_target_escape
@@ -84,7 +84,7 @@ The pinning and step law are probe-exact (12,785 dictionary + 3,699
 step-law checks, mutation controls fired; pullback of pd times to pd
 block anchors 3,622/3,622; the L577(E) criterion 3,929/3,929 on
 exactly-computed pd sets — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
-proved, tier 1). The crude fixed-level instantiation of the escape
+proved, tier 0). The crude fixed-level instantiation of the escape
 program is FALSIFIED: the exhaustive local `V = 3` pinned-chain graph
 (states `(d mod 8, s mod 8, ε)`, consecutive-live transitions, exact
 positional-pd inequalities on a 256-anchor window) carries a pinned

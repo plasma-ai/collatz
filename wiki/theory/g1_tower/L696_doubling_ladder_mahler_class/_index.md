@@ -67,7 +67,7 @@ status: proved
 tier: 0
 depends_on: [L577, L601, L697]
 created: 2026-07-31T23:25:09Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L696_doubling_ladder_mahler_class
@@ -101,7 +101,7 @@ copies are minimal; it is relevance context rather than a dependency of this
 theorem.
 
 The theorem consumes [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-at tier 1 for the H1 anchor dictionary,
+at tier 0 for the H1 anchor dictionary,
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 for the seed and
 DIV* vocabulary, and [[theory/g1_tower/L697_degree_one_mahler_pinch/_index|L697]]
 at tier 0 for the irrationality pinch. Provisional standing propagates.

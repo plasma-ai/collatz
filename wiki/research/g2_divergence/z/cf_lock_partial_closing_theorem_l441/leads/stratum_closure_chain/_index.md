@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:34:36Z
+updated: 2026-12-05T02:46:56Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain
@@ -83,10 +83,13 @@ every real beta, and every level k, at most one integer O in [0, q_{k+1}) has
 fine defects at one per CF level uniformly in the intercept. Slater's
 return-time theorem (Noel B. Slater, "Gaps and steps for the sequence
 n theta mod 1", Proc. Cambridge Philos. Soc. 63 (1967) 1115-1123 — tier-0
-literature context, carded unread at
-[[../library/slater_1967_pcps/_index|the Slater card]], whose every-interval,
-position-uniform form is the survey's density remark on a theorem stated
-for beta in ]0, 1/2[, unverified against Slater's print) carries the
+literature context, read in print at
+[[../library/slater_1967_pcps/_index|the Slater card]]: the print proves the
+three return times for the interval [0, phi) and reports the interval at
+any position as Florek's statement, so the every-interval,
+position-uniform form is Florek's by that report and the survey's by its
+density remark, not a result of Slater's print) carries, in that
+position-uniform form, the
 every-gamma uniformity the door demands, with the
 [[../library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri-Berthe survey carded on the
 symbolic-dynamics shelf — Pascal Alessandri and Valerie Berthe, "Three

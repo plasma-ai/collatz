@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T02:05:00Z
-updated: 2026-10-07T21:17:57Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/backward_toll_window
@@ -40,7 +40,7 @@ Map placement: designed-word/enemy-word territory (TIF* currency via
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]], tier 0 proved);
 the clearance-rate map's rate-law gap (g1) demands realized orbits and
 does not move on this entry alone. The keying resolution below further
-consumes L577(D) (tier 1), L579(vi) (tier 1), L29(i) (tier 1) and
+consumes L577(D) (tier 0), L579(vi) (tier 1), L29(i) (tier 1) and
 L683 (tier 0), and reads L305(b) (tier 0) and L591 (tier 0) for its
 floors and caps.**
 
@@ -135,7 +135,7 @@ current-gap carry `e_i` at L604's own site.
   scale is equivalent to the conclusion); the look-back here is fixed
   or anchor-keyed, never unbounded.
 - **Anchor-keyed form.** The window may be taken from the previous pd
-  anchor (L577, tier 1): along the H1 horn the previous pd depth
+  anchor (L577, tier 0): along the H1 horn the previous pd depth
   TENDS to infinity, keying the modulus to the horn's own quantity;
   filler padding before an anchor is capped by pd-legality
   (`≤ 1.5·L` letters) and maximal filler drives the word
@@ -218,7 +218,7 @@ by inheritance from L604 and the deficit criterion's bracket):
 
 Lead language, tier 0. Notation: `Φ(i) = Σ_{j<i} d_j` (the depth-mass
 clock), `G(i) = Σ_{j<i} g_j`, `α = log₂3`; anchors, depths `d`, mantissas
-(banks) `m`, gaps `g` in L577's coordinates (tier 1), the hop identity (U)
+(banks) `m`, gaps `g` in L577's coordinates (tier 0), the hop identity (U)
 `m_{i+1}·2^{d_{i+1}+g_i} = 3^{d_i}m_i + (2^{g_i}−1)` as carried on
 L577(D).
 

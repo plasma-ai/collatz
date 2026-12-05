@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T15:30:05Z
-updated: 2026-10-08T01:59:36Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument
@@ -42,7 +42,7 @@ survives, and with the general route's reopening witnessed in §5. No claim id
 is minted here. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (FLOOR) is
 cited at **tier 0**; [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at
 **tier 0** and [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-at **tier 1**, read live. Clause (VI) is conditional on L601's tier-0
+at **tier 0**, read live. Clause (VI) is conditional on L601's tier-0
 positionality/equivalence statement; no unconditional theorem is inferred.
 
 **Postrepair verification status (candidate; frozen on 2026-07-30T18:29:08Z,
@@ -662,7 +662,7 @@ are proved, the non-existence of every possible race is not.
   real-convergence law but are closed there by the negative-seed sign; controls,
   not the discriminated class.
 - `tape_infinitude_form` (L601) is condition-setting at tier 0; L577 is
-  read live at tier 1. No second equivalence is asserted and no clause is
+  read live at tier 0. No second equivalence is asserted and no clause is
   restated as new.
 
 ## Kill tests this record must survive

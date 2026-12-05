@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T22:30:52Z
-updated: 2026-10-07T22:35:35Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/collision_firing_boundary
@@ -42,7 +42,7 @@ filing — not that lead's transfer identity, a different
 instrument; the flank's firing condition and exclusion law are
 refutation-failed on that lead's independent re-review of 2026-10-02,
 which assigns no tier).** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-(tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
+(tier 0) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0) are cited at their live rows and not re-proved.
 
 > **Carrier.** The fence's THEOREM 1/(F) is THE carrier for this family's

@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -209,8 +209,9 @@ statements.
 `ν(w)` and its series, the telescope's input (Theorem C) and DIV*'s
 statement of record (R.1 consumes `P_N(1+S_N)` with `S_N ≥ 0`);
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] — the anchor
-setting and score throughout, and (E)'s tending iff (tier 1, read
-live) consumed by R.2.
+setting and score throughout, and (E)'s tending iff (tier 0, read
+live) consumed by R.2. The statement's gloss "read live at tier 1" records
+the ledger as it stood when the statement was filed.
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] is read as
 context only, no edge declared: this instrument family is legal
 against the L600 wall precisely because it reads the entire infinite

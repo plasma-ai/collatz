@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T09:20:00Z
-updated: 2026-10-07T20:47:13Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting
@@ -332,7 +332,7 @@ circularity wall.
 
 ## Consumed rows and fences
 
-Tier 0, author-recorded. Consumes L577 (tier 1: clauses A/B/C/E/F), L578
+Tier 0, author-recorded. Consumes L577 (tier 0: clauses A/B/C/E/F), L578
 (tier 0: the `Q ≤ 5d` cap and financing scope notes), L599 (tier 0: the
 record skeleton and the Mersenne carry sign-site), L600 (tier 0: LEMMA A
 bank direction; COROLLARY input classes; THEOREM 2 for the finite-window

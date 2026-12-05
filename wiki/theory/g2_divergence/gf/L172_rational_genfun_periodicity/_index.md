@@ -47,7 +47,7 @@ tier: 0
 lean: Collatz.L172.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity
@@ -134,8 +134,12 @@ a_{m+1} - a_m) is recorded as a remark in _proof.md. The prior-art positioning
 of the back half of the argument (parity-word periodicity => orbit periodicity,
 close to known 2-adic arguments around Lagarias's periodicity conjecture) is
 tracked by the open door
-[[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]];
-the novelty framing of the Bell-Lagarias resolution is unaffected either way.
+[[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]].
+The prior-art check affects only the attribution of C3, which follows
+throughout the Bell-Lagarias family by combining Fatou's denominator
+normalization and a finite-state argument modulo 2 with Corollary 2.1b and the
+page-37 dichotomy of Lagarias (1990) applied to the T_1-orbit of n/k, leaving
+priority for the resolution open.
 Whatever that door's literature verdict, the corpus already holds the back
 half's rigidity object on the 3n+1 diagonal, author-recorded at tier 0 with
 its kernel declaration `Collatz.L260.claim` retained:
@@ -183,8 +187,51 @@ odd k == +-1 (mod 6)) is folded above as the display-scope note. The review's
 harness is preserved verbatim under
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
-no tier: no verification record of an independent review of this claim is
+no tier: no verification record of an independent review of the whole claim is
 retained in this repository.
+
+**Focused review of the attribution.** On 2026-12-05 an independent
+fresh-context reader (GPT-6), author of none of these pages, examined whether
+the attribution of C3 survives either outcome of the prior-art check. Its
+report is filed as
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/c3_attribution_review|c3_attribution_review]].
+It took the cited theorem statements as premises, checked their hypotheses
+against the orbits in C3, and derived C3 from them for the whole Bell-Lagarias
+family. Its verdict is that the Standing sentence it examined, which called the
+novelty framing of the Bell-Lagarias resolution unaffected by the prior-art
+check, is false: what the check leaves untouched is correctness, and what it
+moves is the attribution. It found shown the application of the finite-state
+deduction to this series and its combination with the published parity result;
+it found neither the first appearance of that application nor priority for the
+assembled resolution established. The review carries no tier and changes no
+statement, status or tier. It did not repeat the literature scan recorded in
+_proof.md or the refreshed sweep that the Corollary 2.1b lead reports, so
+priority for the
+front-half application and for the assembled resolution is unchecked beyond the
+works the report names; it did not collate the held Bell-Lagarias preprint with
+the journal text, audit the proofs of the cited theorems, or review the rest of
+this claim, its Lean proof, its evidence or its dependents.
+
+**Where the text differs from the reviewed text.** The review read this card,
+_proof.md, the prior_art_positioning door, the leads lagarias_1990_cor21b and
+lane_hardening_pass and the leads index as they stood on 2026-12-05. The
+statement field, the proof of Lemma A and C1-C3, the evidence and the Lean
+proof are unchanged. The sentences that assigned credit are corrected to what
+the review found shown:
+
+- this card, Standing: the sentence on the prior-art check is the one the
+  review gave, in this page's typography;
+- _proof.md, "Attribution and prior art": the claim is called a statement about
+  the Berg-Meinardus object, no longer a new one; the positioning paragraph
+  says what the page contributes, that its first appearance and priority for
+  the assembled resolution are not established, and that the Bell-Lagarias
+  citation and open question show what those authors put in print;
+- the prior_art_positioning door: its two sentences on the narrowed novelty
+  and on the consistency check say the same;
+- the lagarias_1990_cor21b lead: its sentence on the novelty fence and its
+  sentence on the consistency check say the same;
+- the lane_hardening_pass lead: its in-corpus anchor is called an internal
+  reference on one instance that settles no priority.
 
 **Kernel surface.** The Lean triple `Collatz.L172.statement` /
 `Collatz.L172.claim` (module

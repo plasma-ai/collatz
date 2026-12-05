@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T01:00:00Z
-updated: 2026-10-07T20:53:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sparse_twist_minimal_fold
@@ -93,7 +93,7 @@ in the multiplier.
   sparse-insertion ramp family: tail valuations exact, race exponents
   convergent, verdicts split at mu = 48.93, mutation control fires);
   (ii) DIV*-and-H1 membership of the twisted family -- L577(B)/(C)/(E)
-  positional computation (tier 1, read live), finite exact check per
+  positional computation (tier 0, read live), finite exact check per
   family plus an eventual argument; (iii) the held tape form
   L601/L687 (tier 0). With (i)-(iii) filed, 1a's kill is one
   measure-import plus the pairing lemma; 1b remains open mathematics.
@@ -119,7 +119,7 @@ residual named.
    minimal H1-conditioned variant). L527 is equivalent to TIF*/TIF*min:
    integrality of nu(w) is the single non-positional input, so a
    per-word non-integrality kill is exactly consumable.
-2. HELD -- L577 (tier 1, read live; scope: anchor-only record, closed
+2. HELD -- L577 (tier 0, read live; scope: anchor-only record, closed
    clearance forms, positional pd). Supplies the DIV*-and-H1 membership
    criteria placing the twisted ramp families inside the quarry; the
    (B)/(C)/(E) forms are finite exact computations per family.

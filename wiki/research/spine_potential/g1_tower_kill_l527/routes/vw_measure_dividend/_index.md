@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T08:35:00Z
-updated: 2026-10-07T20:30:09Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend
@@ -88,7 +88,7 @@ sub-par deficit ceiling `δ₂(w,K) ≤ (1 − 1/μ)K + O_c(1)` — with
 currency for the deficit-weighted operator's high-deficit sector —
 a TAIL/rate statement on named words, quantified per-fiber; the
 corridor's DIV\*∧H1 membership is the TENDING-form H1 reading via
-L577(E) (tier 1). It is not a cell-wide law and overlaps no horn.
+L577(E) (tier 0). It is not a cell-wide law and overlaps no horn.
 
 ## The posed sub-problem (the route's rung)
 

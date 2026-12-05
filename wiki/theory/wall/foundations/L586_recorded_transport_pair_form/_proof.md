@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-31T20:25:41Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/_proof
@@ -101,7 +101,7 @@ remain part of “realized.”  Once realization is assumed, uniqueness is
 exact.  For \(k\ge1\), taking signs in (1) gives the cycle-base mark law
 \(\operatorname{sgn}(n_w)=c\,\operatorname{sgn}(2^E-3^k)\).  The law is
 phase-independent: \(\rho_w\) depends on the chosen phase of \(w\), so
-different phases give different \(n_{w'}\) — but \(E\) and \(k\) are
+distinct rotated words give distinct \(n_{w'}\) — but \(E\) and \(k\) are
 rotation-invariant and \(\rho_{w'}>0\) for every phase, so
 \(\operatorname{sgn}(n_{w'})=c\,\operatorname{sgn}(2^E-3^k)\) is the same at
 every phase.  In particular no integral \(T_c\)-cycle contains both a
@@ -163,7 +163,8 @@ lemma holds for \(c=\pm1\), the only signs of the charter-form family
 \(M_{3,c}\) of L146/L147; extended to every larger odd \(|c|\) it fails,
 always first at the seed \(n=\mp1\): at \(|c|=3\) the crossing lands on
 \(0\), and from \(|c|=5\) it lands strictly across.  The
-one-bit-per-component reading of the mark exists only under this lemma.
+positive-ray mark is constant on components whenever the positive ray and
+its complement are forward-invariant.
 
 ### Lemma 2 (components are forward-merge classes)
 
@@ -262,7 +263,7 @@ recoverable from \((E,k,\rho_w)\) by the valuation-peeling leg.
 ### Clause (ii): marks
 
 Every component is sign-pure (Lemma 1), so the positive-ray mark is a single
-bit per component, equal to the sign of every one of its members, and by
+bit per component, true exactly when its members are positive, and by
 Lemma 4 a function of the class.  On an eventually periodic class with
 primitive period \(w\) of length \(E\) and \(k\ge1\) odd letters, the bit is
 \(c\,\operatorname{sgn}(2^E-3^k)\) by the cycle-base mark law and sign
@@ -313,7 +314,8 @@ Negation obeys \(NT_cN=T_{-c}\) on both branches and preserves parity, so
 \(\beta_{-c}(-n)=\beta_c(n)\) and \(\mathcal I_{+1}=\mathcal I_{-1}\):
 negation canonically identifies the twins' unmarked component structures on
 the whole line, with identical class data — the integer-side instance of the
-negation-transfer dictionary carried by L16.  But every mark flips, and the
+negation-transfer dictionary carried by L16.  The positive-ray mark flips on
+each nonzero component and stays false on the zero component. The
 projection \(I(\text{interface})=c\) reads the recorded range-shift
 orientation, taking opposite values on the twins.  Hence the global bit is a
 factoring invariant not determined by the unmarked structure, and the second
@@ -339,8 +341,9 @@ class, and a positive divergent orbit is a positively-marked aperiodic
 class.  (For the second: a positive orbit with a finite value recurring
 infinitely often repeats a value, hence is eventually periodic; so a
 non-eventually-periodic positive orbit has \(T^k(n)\to\infty\), and
-conversely a divergent orbit repeats no value.)  L315's spine decomposition
-is exactly the periodic/aperiodic split of the marked realized-class set.
+conversely a divergent orbit repeats no value.)  On positive classes this
+split separates L526 from L529. L315 further divides the divergence question
+by checkpoint depth.
 
 ### Corollary A′ — and its honest label
 
@@ -373,7 +376,8 @@ the reconstructed component (clause iii), and the orientation bit constant
 data that L30's conjugacy already supplies, and nothing beyond it.
 
 **Fence, stated before anyone leans on this.** “Function of” is
-information-theoretic, not effective.  On an eventually periodic class the
+information-theoretic, not effective.  On the all-even class the mark is
+false. On an eventually periodic class with \(k\ge1\) the
 mark has the closed form \(c\,\operatorname{sgn}(2^E-3^k)\); on an aperiodic
 class it is determined by the class but by no formula this page supplies.
 The commissioning door's bar demands an invariant computed exactly in
@@ -404,9 +408,9 @@ license any walling sentence.
   invariants of the entire disjoint union and allows arbitrary functions of
   the whole realized-class inventory; it does not silently reduce them to
   one-component functions.
-- **External data:** an integer computed outside the interface and then
-  attached to it does not factor through the interface unless its
-  class-construction map does; such data are not ruled out by this theorem.
+- **External data:** an integer computed from an external class factors
+  through the interface exactly when its value is constant on each fiber of
+  the map to interface data; such data are not ruled out by this theorem.
 - **Divergence:** no step assumes orbits are eventually periodic.  Lemma 2
   is the only component-structure input and never mentions cycles; the
   one-cycle-per-component consequence and clause (i)'s reconstruction
@@ -443,4 +447,5 @@ license any walling sentence.
   not cover this whole statement; the whole statement's own charged pass
   and its non-author countersign, which warrants no tier, are recorded
   there too, and the card's Dependency standing paragraph reads the premise
-  tier glossed above against that record.
+  tier glossed above against that record.  The independent grade of that
+  pass, `evidence/verify/grade.md`, is void, so the claim stays at tier 0.

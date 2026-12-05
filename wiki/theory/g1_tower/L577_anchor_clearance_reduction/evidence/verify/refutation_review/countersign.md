@@ -4,15 +4,15 @@ title: Root countersign of the L577 booking
 desc: |
   The countersign of the L577 booking (proved, tier 0 to tier 1) by the
   parent node's non-author grader, an excerpt copied from git history:
-  verdict ASSERTED after identifying the commissioned batch from the
-  reports, checking the isolation record, re-running the reviewer's keeper
-  leg with equal results.json, confirming the statement untouched against
-  the pin, and naming the non-author cure. The operative grade of the
-  record. Names replaced by roles.
+  verdict ASSERTED after identifying the commissioned batch, checking
+  the isolation record, re-running the reviewer's keeper leg, confirming
+  the statement untouched against the pin, and naming the non-author
+  cure. No grade under the tier law: the grade of 2026-12-05 beside it
+  finds that it is no whole-contract grade. Names replaced by roles.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-09-18T00:36:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # Root countersign of the L577 booking
@@ -28,8 +28,9 @@ are not copied). What the file is: the countersign of the L577 booking by the
 parent node's non-author grader -- that grader did not author L577, did not
 commission the reviewer, and did not write the report; it is the parent of the
 author's node. The model is the one the record stamps. The countersign judged
-the reviewer's report as of 2026-07-30 and asserted the tier the
-card now carries; it is the operative grade of this record, and the
+the reviewer's report as of 2026-07-30 and asserted tier 1. The grade of
+2026-12-05 (`grade.md`) finds that it is no whole-contract grade, and the
+card stands at tier 0 on that grade. The
 author's node's own grade (`author_node_grade.md`) is void. Names of nodes are
 replaced by roles: "the author's node" for the node that authored L577 and
 commissioned the review, "the reviewer's node" for the node whose report is

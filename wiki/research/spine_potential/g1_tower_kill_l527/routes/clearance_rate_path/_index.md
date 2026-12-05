@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:15:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path
@@ -46,7 +46,7 @@ this kill as its first gap in chain order is accurate.
    no tier rides the open shells.
 
 2. **HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
-   anchor-clearance reduction (tier 1, read live).** H1 holds iff the clearance
+   anchor-clearance reduction (tier 0, read live).** H1 holds iff the clearance
    `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
    stream; the clearance obeys the one-block carry/reset recursion; the
    stream is THEOREM U's
@@ -386,8 +386,8 @@ law. Checked entry by entry: no other movement.
 
 ## Composed-warrant honesty
 
-L577 holds at tier 1 (whole repaired statement, refutation-failed at
-an isolated blind pass); L579 holds at tier 1 (whole statement,
+L577 reads tier 0 (whole repaired statement, refutation-failed at
+an isolated blind pass whose independent grade is void); L579 holds at tier 1 (whole statement,
 refutation-failed at a blind re-review whose report, grade and attack
 scripts are retained under its `evidence/verify/refutation_review/`);
 L578 and L580 read tier 0 (no report or grade of the blind passes their

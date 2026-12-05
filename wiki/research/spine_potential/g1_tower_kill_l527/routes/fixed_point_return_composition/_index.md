@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T14:05:00Z
-updated: 2026-10-24T17:30:20Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/fixed_point_return_composition
@@ -51,7 +51,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
 
 4. **The collision coordinate (elementary; this entry's contribution).**
    For a realized H1 orbit, pd depths → ∞
-   ([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], tier 1
+   ([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], tier 0
    read live: H1 ⟺ Q_r → ∞ along pd anchors), and depth D at time t reads
    |x_t + 1|_2 ≤ 2^{-D}: the orbit accumulates 2-adically at −1. With
    links 2–3: **L527 ⟸ no positive integer forward T-orbit has −1 as a

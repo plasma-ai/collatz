@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:17:36Z
-updated: 2026-10-07T20:54:52Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer
@@ -104,7 +104,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (L379 and L325 tier 1, read live) and L577(C)(D) (tier 1 read live): on
+   (L379 and L325 tier 1, read live) and L577(C)(D) (tier 0 read live): on
    every divergent orbit the forced package holds — finite bank
    `P_inf < infinity`, NT, convergent ledger — and the exact anchor
    factorization `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to
@@ -605,7 +605,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    remains the species any surviving lever must prove.
 6. HELD —
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
-   with the L577 contingency named (tier 1 read live), frame
+   with the L577 contingency named (tier 0 read live), frame
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (proved,
    tier 2 read live): corner empty + the post-FLOOR DIV side gives
    kill(FaceCARRY) and kill(FaceDIV), hence L528. The composed warrant

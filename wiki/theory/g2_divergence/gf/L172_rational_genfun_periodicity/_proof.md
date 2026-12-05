@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:30:00Z
-updated: 2026-10-07T22:41:14Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof
@@ -277,7 +277,7 @@ Fatou).
   generating functions, the bivariate F(z, w), and the functional
   equations; see also Berg-Meinardus, Rostock. Math. Kolloq. 48
   (1995), 11-18. Bell-Lagarias write h_{k,n} for every T_k with
-  k = +-1 (mod 6). This claim adds no new object; it is a new
+  k = +-1 (mod 6). This claim adds no new object; it is a
   statement ABOUT their object. The radius >= 2/3 assertion for
   divergent T-norm series quoted in the Bell-Lagarias passage is
   Berg-Meinardus's.
@@ -303,11 +303,15 @@ Fatou).
   reference [10], was not verified. The (a, k, sigma)-uniform form of Steps 4-6
   is not stated there. The open door
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]]
-  keeps the post-2015 resolution sweep. The content claimed as new is
+  keeps the post-2015 resolution sweep. The content this page contributes is
   therefore the FRONT half -- rationality of F_n => the parity word is
-  eventually periodic (Steps 1-3) --
-  plus the assembly; this is consistent with Bell-Lagarias citing Lagarias 1990
-  and still calling the sec.-7 problem open in 2015. The lemma and its
+  eventually periodic (Steps 1-3), the finite-state deduction applied to this
+  series --
+  plus the assembly with the published parity result; the first appearance of
+  that application and priority for the assembled resolution are not
+  established. Bell-Lagarias citing Lagarias 1990 and still calling the sec.-7
+  problem open in 2015 shows what those authors put in print and leaves that
+  priority unsettled. The lemma and its
   Bell-Lagarias consequence are unaffected by where the novelty line falls.
 - **Novelty scan (dated evidence of novelty, never of
   correctness).** A five-probe literature scan (arXiv identity and

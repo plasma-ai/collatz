@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-04T02:01:40Z
+updated: 2026-12-05T02:46:08Z
 ---
 
 # library
@@ -4793,13 +4793,12 @@ rrw_extremal_shapes lead takes its scale from Theorem 3.1. PDF read;
 claims checked, proofs not verified.
 
 [[slater_1967_pcps/_index|slater_1967_pcps/]]: Slater (1967), Gaps and steps for the sequence n theta mod 1, Proc.
-Cambridge Philos. Soc. 63, 1115-1123: no copy held, nothing read
-against the print. The return-time (three gap) theorem the corpus's
-cf_lock leads name - returns of {n theta + gamma} to an interval take
-at most three values, one the sum of the other two, fixed by the
-continued fraction of theta and the interval length - is recorded here
-as the Alessandri-Berthe survey states it, with that carrier's
-hypotheses.
+Cambridge Philos. Soc. 63, 1115-1123, read in print. It proves the
+three gap (return-time) theorem the corpus's cf_lock leads name, for
+the interval [0, phi): gaps a, b and a + b, with densities and
+continued-fraction formulas. It also proves the three step theorem
+for {1 theta}, ..., {N theta} and a gap-step duality for rational
+theta. The interval at any position is only reported, as Florek's.
 
 [[smet_2009_irrationality_proof_q_extension_zeta_2/_index|smet_2009_irrationality_proof_q_extension_zeta_2/]]: For q = 1/p with p an integer at least 2, zeta_q(2) is irrational with
 irrationality measure at most 10 pi^2/(5 pi^2 - 24), about 3.8936, by

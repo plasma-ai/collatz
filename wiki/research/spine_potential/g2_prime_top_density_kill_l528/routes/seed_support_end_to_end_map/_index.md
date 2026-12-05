@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T05:19:25Z
-updated: 2026-10-07T20:56:07Z
+updated: 2026-12-05T03:44:34Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map
@@ -114,7 +114,7 @@ no importable engine below the kill's strength).
    and [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
    FORCED PACKAGE riding L683 tier 0, L325(c)(e) tier 1,
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L577(C)(D)
-   tier 1; depth reading definitional,
+   tier 0; depth reading definitional,
    [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] RL1 tier 0).** Every
    tape-face counterexample word is a corner block word in the L528 shape at
    some V, realized by its own seed. Argument: finite support puts

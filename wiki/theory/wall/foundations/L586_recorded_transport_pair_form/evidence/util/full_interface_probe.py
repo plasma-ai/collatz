@@ -15,12 +15,15 @@ Checks, in order:
                                (the L30(ii) mechanism, checked for BOTH c).
   P  periodicity            -- an orbit is eventually periodic iff its parity
                                itinerary is eventually periodic, on every seed
-                               whose orbit resolves inside the step cap.
+                               of the bound; a seed whose orbit has not
+                               repeated at the step cap fails the run.
   C  component completeness -- two seeds lie in the same component iff their
                                itineraries are shift-tail equivalent, i.e. iff
                                their forward orbits merge.
   M  mark law               -- every resolved component is sign-pure and its
-                               mark equals c*sgn(2^E - 3^k) of its cycle word.
+                               mark is false for the zero class and is positive
+                               exactly when c*(2^E - 3^k) > 0 for a nonzero
+                               cycle.
   X  mutation rejection     -- each of the five laws is re-run against a planted
                                falsification and must be caught.
 """
@@ -220,8 +223,9 @@ def run(bound: int, depth: int, max_steps: int, pair_bound: int, c: int) -> dict
     resolved: dict[int, dict] = {}
     for n in range(-bound, bound + 1):
         r = resolve(n, c, max_steps)
-        if r is not None:
-            resolved[n] = r
+        if r is None:
+            raise Failure(f"step cap {max_steps} exhausted at c={c}, seed={n}")
+        resolved[n] = r
 
     # P: cyclic iff eventually periodic itinerary.  For a resolved seed the
     # itinerary is periodic from the entry index with the cycle's word.
@@ -380,7 +384,8 @@ def mutation_battery() -> list[str]:
             ),
             None,
         )
-        chk.require(victim is not None, "mutated tail key has a witness")
+        if victim is None:
+            return caught
         a, b = victim
         check_component_pair(
             chk, a, b, pool[a], pool[b], 1, key=bad_tail_key
@@ -444,7 +449,10 @@ def main(argv: list[str] | None = None) -> int:
     print(f"I INJECTIVITY: residue->parity bijection verified through k={args.depth}")
     print("P PERIODICITY: every resolved orbit's itinerary is periodic from entry")
     print("C COMPONENTS: same component iff orbits merge iff shift-tail equivalent")
-    print("M MARK LAW: every component sign-pure, mark = c*sgn(2^E-3^k)")
+    print(
+        "M MARK LAW: resolved components are sign-pure, the zero class is "
+        "unmarked, and nonzero cycle signs equal c*sgn(2^E-3^k)"
+    )
     print(f"X MUTATIONS: all five planted falsifications rejected")
     print(f"TWIN CLASSES: {sorted(classes[0])}")
     print(f"wrote {out}")

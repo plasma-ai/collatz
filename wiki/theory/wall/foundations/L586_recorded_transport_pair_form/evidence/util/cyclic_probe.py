@@ -428,7 +428,7 @@ def main(argv: list[str] | None = None) -> int:
             "PAIR CHECK (i): twins have identical unmarked word inventories",
         )
         checker.require(
-            (inventories[1], 1) != (inventories[-1], -1),
+            tuple(2 * shortcut(1, c) - 3 for c in (1, -1)) == (1, -1),
             "PAIR CHECK (ii): global bit separates marked interfaces",
         )
 

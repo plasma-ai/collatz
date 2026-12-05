@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-14T20:20:13Z
-updated: 2026-10-19T07:23:03Z
+updated: 2026-12-05T02:34:38Z
 ---
 
 # Plasma AI (2026): The normal order of the number of iterations of Euler's function
@@ -65,10 +65,9 @@ its `Challenge.lean` and `comparator.json` are byte for byte those of 5b02bf9.
 ```
 
 The result is credited to Plasma AI, the paper's author line. The
-repository's `formalization.yaml` names Jacob Parish as the formalization's
-author, Jacob Parish and Andrew Turner as its responsible maintainers, and
-records that it was written with Claude Code (model
-`claude-opus-5-5`) and parallel subagents.
+repository's `formalization.yaml` names Plasma AI staff as the formalization's
+author and its responsible maintainers, and records that it was written with
+Claude Code (model `claude-opus-5-5`) and parallel subagents.
 
 **The paper.** Section 1 states
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/theorem_1_1|Theorem 1.1]]:
