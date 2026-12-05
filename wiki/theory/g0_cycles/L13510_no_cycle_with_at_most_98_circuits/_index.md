@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T19:34:02Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-05T07:13:33Z
 ---
 
 # theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits
@@ -113,8 +113,10 @@ argument. It uses no other claim of the corpus.
   paper reports. The library's card records that the journal's version
   of record of that paper differs from the arXiv text in the
   intermediate rows of Table 1; that version is not held, and its
-  first row was not read. If a statement fails as printed, the clauses
-  that use it say nothing, and clauses (a) and (b) stand.
+  first row and its Theorem 23, read on the page images of its pages
+  16 and 15, are the same as the arXiv text's. If a statement fails as
+  printed, the clauses that use it say nothing, and clauses (a) and (b)
+  stand.
 
 ## What it says
 

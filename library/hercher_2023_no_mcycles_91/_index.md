@@ -8,7 +8,7 @@ tags: []
 sources: []
 license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
-updated: 2026-12-04T02:17:36Z
+updated: 2026-12-05T08:16:04Z
 ---
 
 # Hercher (2023): There are no Collatz m-cycles with m <= 91
@@ -41,9 +41,27 @@ none; the journal's [copyright
 statement](https://cs.uwaterloo.ca/journals/JIS/), read on 2026-10-22, says that
 authors retain the copyright of their papers and grant the journal "a perpetual,
 royalty-free license to publish this paper in any collection of Journal papers
-in any form", which names no open license. Only the arXiv edition, under its
-open license, is held; the corrigendum is not, since no license on record
-permits its redistribution, and the card cites it at the address above.
+in any form", which names no open license.
+
+The journal's version of record, Article 23.3.5, is served from the same
+article page at `https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.pdf`:
+22 pages, the first headed "Journal of Integer Sequences, Vol. 26 (2023),
+Article 23.3.5" beside the journal's emblem, the last printing "Received
+January 23 2022; revised version received January 24 2022, December 21 2022;
+December 28 2022; March 12 2023. Published in Journal of Integer Sequences,
+March 15 2023." The copy read was `hercher_2023_no_mcycles_91_journal.pdf`
+(250,655 bytes), fetched on 2026-12-05. It prints no copyright or license
+notice, and the article page, read on 2026-12-05, names none; the journal's
+copyright statement, read again on 2026-12-05, has the wording quoted above,
+every other right reserved.
+
+Only the arXiv edition, under its open license, is held; the version of record
+and the corrigendum are not, since no license on record permits their
+redistribution, and the card cites them at the addresses above.
+
+No transcription of the version of record is made: its terms are reserved,
+and this card records, statement by statement, where it differs from the
+arXiv text.
 
 ## Digest and reading status
 
@@ -87,8 +105,8 @@ family exclusion]], for its actual-hit branch at m <= 91 only; the m >= 92
 branch there uses none of this source.
 [[../wiki/theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509 takes the first row of Corollary 24's Table 1 as printed in v3 as a stated hypothesis]],
 K >= 7.76 * 10^19 for m <= 98, against a ceiling on K at m = 92 that it
-derives from finite checks; the version of record's row was not read
-for it.
+derives from finite checks; the version of record prints the same row
+(page 16).
 [[../wiki/theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 takes the same row for every m from 92 to 98, and Theorem 23 for m <= 91, as stated hypotheses]].
 
 The journal's corrigendum finds an error in the derivation of the individual
@@ -127,11 +145,54 @@ which re-runs the round from the formula, shows]].
 
 Read status: claims checked — Theorem 21 read at proof level against both the arXiv v3 and the JIS version of record (its printed proof found broken at the window-minima step and repaired as Theorem 21' on L183, whose evidence re-runs the seven printed calibration rounds exactly, and its printed statement proved there in part C along the journal corrigendum), its inventory [H] Lemma 8, Lemma 20, Remark 7, Theorem 14, Theorem 16 and Lemma 22 each read at proof level there (Lemma 22 re-implemented in L183's evidence), and Definition 4, Corollary 19, Theorem 23, Corollary 24 Table 1, Corollary 29 and Remark 31 read against both texts on L4's proof page with the load-bearing constants cross-checked by two independent extractions; the computational corollaries (19, 24, 29) are consumed as printed statements with their computer proofs unverified (C++ programs for Corollaries 19 and 29, a Sagemath worksheet resting on Theorem 21, Corollary 19 and the cited m-independent bound for Corollary 24; the Corollary 29 program is recorded defective as a certifier), so the card stops short of proof verified. The introduction of v3 prints, in the paragraph after Definition 5, that Simons and de Weger proved m >= 68 for every nontrivial cycle. That m >= 68 is itself off by one under the paper's convention for the 2010 update, where m >= 76 means that m <= 75 is excluded: the published Simons-de Weger edition excludes m <= 68, as [[../wiki/problems/collatz/no_nontrivial_cycles/claims/2005_01_01_simons_de_weger|its claim page]] records. The journal's corrigendum was read clause by clause on its two page images on 2026-10-22; its argument is re-derived at proof level, author-recorded, as L183's part C.
 
-The JIS version of record is not held. As L4's proof page records, it differs
-from v3 in load-bearing constants: its Definition 4 gives X_0 = 695 * 2^60
-against v3's 704 * 2^60, and its Corollary 19 and the intermediate rows of
-Table 1 differ; Theorem 23's printed iteration rounds, the all-m row of Table 1
-and Corollary 29 agree. Every page locator and constant on this card is v3's.
+The JIS version of record is not held. It was compared with v3 on 2026-12-05
+over all 22 pages of both: by their text layers, word by word, and by matching
+the printed lines of the two as images, with every place where either method
+found a difference read on the page images of both. The title, the abstract,
+the section headings, the numbers of the items, the bibliography and the
+lines on the subject classification and keywords are the same, and so is the
+wording of every numbered item but those named here. The two differ in these
+places and in no other:
+
+- Page 1: the version of record has the journal's heading where v3 has the
+  arXiv stamp, and gives the author's department as "Abteilung für Mathematik
+  und ihre Didaktik" where v3 has "Institut für Mathematik".
+- Definition 4 (page 2): X_0 = 695 * 2^60 in the version of record,
+  704 * 2^60 in v3, as L4's proof page records.
+- Corollary 19 (page 12): the version of record assumes X_0 >= 695 * 2^60
+  and bounds (K + L)/K above by delta + (1/(K * 3 log 2)) * (7/5) * m /
+  (695 * 2^60); v3 assumes X_0 >= 704 * 2^60 and has delta +
+  (1/(K * 3 log 2)) * m / (704 * 2^60), without the factor 7/5. In its proof
+  the target for the average T(n_i) is (7/5)/(695 * 2^60) against
+  1/(704 * 2^60), and the program considers partial sums of up to 36
+  consecutive summands against 60.
+- Proof of Theorem 23 (page 15): "X_0 = 695 * 2^60, about 8 * 10^20" against
+  "704 * 2^60, about 8.1 * 10^20". The statement of Theorem 23 and the seven
+  printed rounds are the same.
+- Corollary 24, Table 1 (page 16). The version of record has the rows
+  (m, K) = (98, 7.76 * 10^19), (117, 2.74 * 10^19), (276, 4.68 * 10^18),
+  (3079, 3.97 * 10^17), (12055, 1.30 * 10^17), then (948987, 4.30 * 10^15),
+  (1.14 * 10^6, 3.81 * 10^15), then (1.33 * 10^9, 1.64 * 10^12),
+  (1.54 * 10^9, 8.90 * 10^11), (9.46 * 10^9, 1.37 * 10^11), and for all m
+  7.20 * 10^10. In v3 the rows after the second are (369, 4.64 * 10^18),
+  (4366, 3.97 * 10^17), (17096, 1.30 * 10^17), then (802380, 5.26 * 10^15),
+  (1.07 * 10^6, 4.78 * 10^15), then (1.89 * 10^9, 1.64 * 10^12),
+  (2.18 * 10^9, 8.90 * 10^11), (1.34 * 10^10, 1.37 * 10^11). The first two
+  rows and the all-m row are the same. The proof says that the first three
+  lines follow from Theorem 21 in the version of record, the first two in v3.
+- Page 22: the version of record ends with the sequences concerned (A006577
+  and A025586), the dates of receipt and publication and a link to the
+  journal's home page.
+
+Corollary 29, Theorem 21 with its proof, and the two misprints recorded above
+are the same in both. The breaks after pages 1 to 5 fall a few lines earlier
+in the version of record, whose heading takes room on page 1; from the break
+after page 6 on they fall at the same lines. Three numbered items so begin on
+another page: Definition 1 (page 1
+of v3, page 2 of the version of record), Definition 5 (page 2, page 3) and
+Lemma 8 (page 4, page 5). Every other numbered item, Table 1 and every section
+heading begins on the same page in both. Every page locator and constant on
+this card is v3's.
 
 ## Outside formalizations
 

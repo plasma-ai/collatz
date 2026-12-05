@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
-updated: 2026-12-04T04:14:31Z
+updated: 2026-12-05T08:18:54Z
 ---
 
 # anatomy
@@ -519,8 +519,12 @@ each untranscribed PDF's file name to its reason for a card holding several.
 Where the holding policy admits only open licenses, a work not under an open
 license has no transcription, since the library holds no file of it; where a
 repository holds works under the terms their cards record, a transcription
-shares its PDF's term. The license audit checks each held PDF for its
-transcription or a reason ([[tools]] "License audit contract").
+shares its PDF's term, and a work whose terms are reserved is not transcribed in
+full: it is held as its PDF under the reason `terms`, and each theorem that is
+used is restated on a result page of its own and checked against the print. A
+transcription the converter has made of such a work stays as it is. The license
+audit checks each held PDF for its transcription or a reason ([[tools]] "License
+audit contract").
 
 Each source digest in `library/` carries a **read status** identifying which
 statements the corpus consumes and at what depth: **unread** means the consumed

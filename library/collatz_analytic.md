@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-12-05T07:11:38Z
 ---
 
 # collatz_analytic
@@ -36,6 +36,7 @@ Sources in this subject are cataloged individually:
 - [[bell_lagarias_2014_genfun_natural_boundaries/_index|bell_lagarias_2014_genfun_natural_boundaries]]
 - [[neklyudov_2021_functional_analysis_collatz/_index|neklyudov_2021_functional_analysis_collatz]]
 - [[berg_meinardus_1994_functional_equations/_index|Berg–Meinardus (1994): forward-orbit generating functions of the shortened map (display (14)) and the linear functional equations equivalent to the Collatz conjecture (Theorems 2–5, Conjectures 1–3); the source L172's generating-function series, L699's operator classification and the L315 and L269 leads name]] (claims checked; no proof read).
+- [[berg_meinardus_1995_collatz_functional_equations/_index|Berg–Meinardus (1995): a report on the 1994 paper with new material: every entire solution of the functional equation (18) is constant (Theorem 3), an operator T for its odd-branch term (page 15), and formulas for the iterate series f_m; the paper the L269 Neklyudov audit lead and the L315 lead name as the follow-up]] (read whole, claims checked; the two equivalences with the conjecture are stated there without proof).
 - [[krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities]]
 - [[bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic]]
 - [[bernstein_lagarias_1996_conjugacy_map/_index|bernstein_lagarias_1996_conjugacy_map]]

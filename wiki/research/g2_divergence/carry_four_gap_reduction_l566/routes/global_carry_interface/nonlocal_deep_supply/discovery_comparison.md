@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T22:35:19Z
-updated: 2026-10-21T22:35:19Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/discovery_comparison
@@ -315,8 +315,9 @@ or source hypothesis has been changed to make a consumer apply.
 
 The rational classification is elementary and source-free. The
 conditional L926 comparison retains that claim's qualitative spatial
-count and small-sum dependencies; the original Heppner and Schlickewei
-proofs remain unread here. No L887 source extension is made, and the
+count and small-sum dependencies; Heppner's theorem is read in print,
+its proof not independently verified, and the original Schlickewei
+proof remains unread here. No L887 source extension is made, and the
 original Subspace and Laurent proof boundaries remain as recorded there.
 The [[research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/evidence/discovery_comparison/_index|exact
 finite controls]] test the new formulas on all 40 required old events

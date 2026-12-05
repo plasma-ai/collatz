@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-05T02:46:08Z
+updated: 2026-12-05T07:21:04Z
 ---
 
 # library
@@ -572,6 +572,14 @@ PDF read; the map t, Lemma 5, the series (13), (14) and (20), Theorems
 2–5 and Conjectures 1–3 claims checked on the page images; no proof
 read.
 
+[[berg_meinardus_1995_collatz_functional_equations/_index|berg_meinardus_1995_collatz_functional_equations/]]: Berg–Meinardus (1995), Rostock. Math. Kolloq. 48, 11-18: a report
+on their 1994 paper with new material. Read whole, claims checked:
+the functional equation (18) with Conjecture 3, the new Theorem 3
+(every entire solution of (18) is constant), the operator T of
+page 15 and the formulas for the iterate series f_m. The two
+equivalences are stated without proof. No Hardy space, no index
+and no statement about cycles.
+
 [[bergelson_2017_density_coprime_tuples_form_where_are/_index|bergelson_2017_density_coprime_tuples_form_where_are/]]: For Hardy-field functions f_1, ..., f_k above log t log_4 t, each between
 consecutive powers of t and pairwise separated, the n with gcd(n, floor
 f_1(n), ..., floor f_k(n)) = 1 have density 1/zeta(k+1), via discrepancy
@@ -847,6 +855,14 @@ product unions over prime partitions in L527's odd-frame relaxation lead.
 the Erdos-Borwein constant, sum 1/(2^n - 1), by a Chinese-remainder control
 of divisor counts (arXiv preprint). Context only for the corpus's
 binary-digit questions.
+
+[[canales_chacon_vielhaber_2004_isometries_shift_commutators/_index|canales_chacon_vielhaber_2004_isometries_shift_commutators/]]: Canales Chacón–Vielhaber (2004), ECCC Report TR04-057, 24 pages,
+read at the series' address: isometries of the 2-adic integers as
+invertible transducers, tree complexity T(f,h) and the shift
+commutator C(f). Pages 1-2 and 15-17 claims checked: the Collatz
+parity map c of Definition 30 has T(c,h) >= h+1 while its
+commutator, a or 3a+2, is computed by five states (Theorem 34).
+The rest is listed by heading.
 
 [[candela_helfgott_2014_dimension_additive_sets/_index|candela_helfgott_2014_dimension_additive_sets/]]: Compares the dissociativity dimensions (largest, and least maximal, subset
 with distinct subset sums) and the 1-span dimensions (fewest elements whose
@@ -1268,7 +1284,15 @@ and logarithmic density both equal to the inclusion-exclusion limit A.
 Density-comparison context for the logarithmic-density and natural-density
 almost-all theorems of the positive-density convergence frontier.
 
-[[davenport_1956_indefinite_quadratic_forms_many_variables/_index|davenport_1956_indefinite_quadratic_forms_many_variables/]]: Published statement-only source for the Meyer isotropy premise used by the rational Gram-image construction.
+[[davenport_1956_indefinite_quadratic_forms_many_variables/_index|davenport_1956_indefinite_quadratic_forms_many_variables/]]: Davenport (1956), Indefinite quadratic forms in many variables,
+Mathematika 3, 81-101, read in print. It proves that a real indefinite
+quadratic form with at least 37 positive and 37 negative squares takes
+values arbitrarily near 0 at integer points other than the origin. Its
+opening paragraph reports, as proved by Meyer in 1883, that an
+indefinite form with rational coefficients in 5 or more variables
+represents 0: the premise of the rational Gram-image construction. The
+paper applies Meyer's theorem by name once (p. 90) and gives neither a
+proof of it nor a reference for it.
 
 [[davenport_1963_theorem_uniform_distribution/_index|davenport_1963_theorem_uniform_distribution/]]: For almost all alpha > 0 the multiples of alpha hit a union of intervals of
 positive density as often as its measure predicts when O(N^(2 - delta)) of
@@ -2742,6 +2766,14 @@ that the cycle routes name.
 bounds the first escaping minimum for one proper full-rank
 sublattice; its determinant and first-minimum factors remain
 essential in the sum-modulus application.
+
+[[heppner_1978_bemerkung_hasse_syracuse_algorithmus/_index|heppner_1978_bemerkung_hasse_syracuse_algorithmus/]]: Heppner (1978), Eine Bemerkung zum Hasse-Syracuse-Algorithmus, Arch.
+Math. 31, 317-320, in German, read in print. Satz 1: for Hasse's map
+with gcd(m, d) = 1 and m < d^(d/(d-1)), all n <= x but
+O(x^(1-delta_2)) have T^N(n) < n x^(-delta_1) at N = [log x / log d];
+Satz 2 is the mirror statement for m > d^(d/(d-1)). Satz 1 is the
+source of Garcia-Tal's Proposition 1. The constants are fixed by the
+proof, with no value printed.
 
 [[hercher_2023_no_mcycles_91/_index|hercher_2023_no_mcycles_91/]]: Hercher (2023): there are no Collatz m-cycles with m <= 91 -- the frontier
 of the Diophantine exclusion ladder at its 2023 publication.
@@ -4666,7 +4698,15 @@ multiplicative subgroups mod p (BGK, L84, L85).
 
 [[serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
 
-[[seysen_1993_simultaneous_lattice_reduction/_index|seysen_1993_simultaneous_lattice_reduction/]]: Published simultaneous reduction bounds a lattice basis and its reciprocal basis; statement checked, proof not independently audited.
+[[seysen_1993_simultaneous_lattice_reduction/_index|seysen_1993_simultaneous_lattice_reduction/]]: Seysen (1993), Simultaneous reduction of a lattice basis and its
+reciprocal basis, Combinatorica 13 (3), 363-376, read in print.
+Theorem 7 (p. 368): every lattice of full rank in R^n has a basis
+whose vectors b_i and reciprocal vectors b_i* satisfy
+|b_i| |b_i*| <= exp(c_2 (ln n)^2) for every i, in the Euclidean norm,
+with c_2 independent of n and given no value. Claims checked; the
+proof was read for structure and is not verified. The paper also
+defines S-reduction and gives an algorithm for S_2-reduction with no
+proved bound.
 
 [[shaik_2026_polylogarithmic_descent_natural_density/_index|shaik_2026_polylogarithmic_descent_natural_density/]]: Zenodo preprint, version 4.0.2, deposited on Hexagon, stating that for all
 U, R tending to infinity, natural density one of n have T^k(n) = Col^l(n)

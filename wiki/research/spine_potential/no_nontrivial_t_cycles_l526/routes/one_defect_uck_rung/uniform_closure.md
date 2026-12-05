@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T11:36:01Z
-updated: 2026-10-07T21:30:14Z
+updated: 2026-12-05T07:13:33Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/uniform_closure
@@ -48,8 +48,9 @@ author-recorded arguments. Its external inputs are:
 - [[../library/hercher_2023_no_mcycles_91/_index|Hercher's exclusion of
   nontrivial positive cycles with at most 91 local minima]], Theorem 23
   (pages 15-16 of the held arXiv v3; published in *Journal of Integer
-  Sequences* 26 (2023), Article 23.3.5, whose pagination is not checked);
-  Definition 5 (page 2) specifies the count of local minima. The theorem
+  Sequences* 26 (2023), Article 23.3.5, where it is on the same pages);
+  Definition 5 (page 2 of v3, page 3 of the journal's text) specifies the
+  count of local minima. The theorem
   statement and map/count conventions are checked against the arXiv v3
   text. The
   published theorem is consumed as published; this argument does not

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:53:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface
@@ -947,7 +947,8 @@ large `M`. Bounded `B` on a cofinal sequence instead forces primitive
 height beyond every fixed power of `M`. L882 supplies cofinal deep-run
 pairs with `M` tending to infinity, but supplies neither favorable bound
 on their cores and height. L926 inherits the exact source qualifications
-on its proof: original Heppner and Schlickewei proofs remain unread,
+on its proof: Heppner's theorem is read in print, its proof not
+independently verified, the original Schlickewei proof remains unread,
 the constants are qualitative, and no independent warrant is added.
 The stronger count is not inferred from L683's summability statement.
 
@@ -1080,7 +1081,8 @@ would contradict this inequality directly, including absent mechanical
 inventory. The start times, coefficients, carry relation and surplus
 must belong to that SAME actual family. This is a conditional alternative
 consumer, not a physical-window bound or an inventory theorem. L926's
-qualitative Garcia--Tal dependence and unread original Heppner proof
+qualitative Garcia--Tal dependence and the standing of Heppner's theorem
+behind it, read in print with its proof not independently verified,
 remain qualifications of the value-tail use; the finite integer law is
 elementary and independent of them.
 

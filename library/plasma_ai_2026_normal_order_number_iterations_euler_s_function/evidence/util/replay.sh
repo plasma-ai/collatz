@@ -27,7 +27,7 @@ assets=$here/../assets
 repo=$(git -C "$here" rev-parse --show-toplevel)
 replay=$repo/library/conjectures_io_2026_lean_solutions_erdos_problems/evidence/verify/Replay.lean
 # the commit the archive was made from
-commit=4ea44bf911f8668aec10ec25c4b309e8ed476666
+commit=8ff35f2226e581306b082f30f383afe92e04b4a2
 targets=(Erdos408.normal_order_rate Erdos408.erdos_408.parts.i Erdos408.erdos_408.parts.ii)
 [ $# -ge 1 ] && [ $# -le 2 ] || {
     echo "usage: replay.sh WORKDIR [fetch|check]" >&2

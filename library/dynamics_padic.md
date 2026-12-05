@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-07T22:30:35Z
+updated: 2026-12-05T07:11:38Z
 ---
 
 # dynamics_padic
@@ -32,6 +32,7 @@ Sources in this subject are cataloged individually:
 - [[anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic]]
 - [[anashin_2011_van_der_put_automata/_index|anashin_2011_van_der_put_automata]]
 - [[matthews_leigh_1987_generalized_syracuse_fqx/_index|Matthews–Leigh (1987): the Matthews–Watts mappings carried over to F_q[x] and its d-adic completion, with two mappings on F_2[x] whose trajectories are provably divergent and whose residues mod x follow a regular pattern with no frequency limit (Examples 1 and 2), the second also with periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period 2^n by its (2.22), a consequence the note does not state); the falsifier L30's matthews_cousin_falsifiers lead pins]] (claims checked; proofs unverified; publisher's PDF read).
+- [[canales_chacon_vielhaber_2004_isometries_shift_commutators/_index|Canales Chacón–Vielhaber (2004): isometries of the 2-adic integers as invertible transducers, their tree complexity T(f,h) and their shift commutator; the Collatz parity map c has T(c,h) ≥ h + 1 while its commutator, a for even a and 3a + 2 for odd a, is computed by five states (Definition 30, Theorem 34); the print killer L527's unexplored-leads door names]] (claims checked on pages 1–2 and 15–17; the rest listed by heading).
 
 ## Digit restrictions and finite carry models
 

@@ -6,10 +6,11 @@ desc: |
   law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
   language (c), the finite theorem that no odd u survives four
   successive triplings in that language (d), and the seam identity
-  s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e); the
-  recorded two-gauge Cesaro split (b) and the identification of
-  full positional saturation with the Fibonacci-counted no-00
-  language stay open here. Map: T / Syracuse odd points.
+  s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e). Of the
+  recorded two-gauge split (b), the Cesaro bound is proved as
+  L785(b); its coboundary assertion and the identification of full
+  positional saturation with the Fibonacci-counted no-00 language
+  stay open. Map: T / Syracuse odd points.
 tags: []
 sources: []
 id: L541
@@ -66,7 +67,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-05T07:56:18Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa
@@ -186,7 +187,11 @@ the complete nine-state product automaton, and (e), proved in `_proof.md`; the
 two-gauge split (b) and the rest of (c) -- the identification of full
 positional saturation with the no-00 language, its Fibonacci count at every
 length and its occupancy exponent -- stand in a part marked OPEN (not proved in
-this tree).
+this tree). Of (b), the Cesàro bound is proved as clause (b) of
+[[theory/g2_divergence/L785_bounded_depth_survivor_bounds/_index|L785]],
+with the constant \(B-\log_2(4/3)\), which is below \(B-0.415\); the assertion
+that count-level near-saturation is a digit-sum coboundary and alone separates
+nothing is proved by no claim.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It checks the ledger for every odd

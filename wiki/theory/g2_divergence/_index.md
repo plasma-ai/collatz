@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-04T03:54:25Z
+updated: 2026-12-05T07:56:18Z
 ---
 
 # theory/g2_divergence
@@ -1904,10 +1904,11 @@ proves the exact Kummer carry ledger and discounted conservation
 law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
 language (c), the finite theorem that no odd u survives four
 successive triplings in that language (d), and the seam identity
-s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e); the
-recorded two-gauge Cesaro split (b) and the identification of
-full positional saturation with the Fibonacci-counted no-00
-language stay open here. Map: T / Syracuse odd points.
+s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e). Of the
+recorded two-gauge split (b), the Cesaro bound is proved as
+L785(b); its coboundary assertion and the identification of full
+positional saturation with the Fibonacci-counted no-00 language
+stay open. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]: L542 (the bounded-depth occupancy split): proves the exact
 (B+1)-bonacci mass identity (M) sum_j F_B(j+1)2^{-j}=2^{B+3}-6

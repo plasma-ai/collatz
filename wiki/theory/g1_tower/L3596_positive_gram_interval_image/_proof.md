@@ -4,7 +4,7 @@ desc: Five rational Gram coordinates realize the full nonnegative output interva
 tags: []
 sources: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-10-27T08:16:24Z
+updated: 2026-12-05T07:07:01Z
 ---
 
 # theory/g1_tower/L3596_positive_gram_interval_image/_proof
@@ -32,8 +32,11 @@ the determinant lemma gives
 
 The [[../library/davenport_1956_indefinite_quadratic_forms_many_variables/meyer_theorem|published Meyer isotropy premise]]
 supplies a nonzero rational zero for every indefinite rational form in at
-least five variables. Its statement is claims-checked from Davenport's
-opening paragraph; its proof is external and not reconstructed here.
+least five variables. Its statement is claims-checked against the print of
+Davenport's opening paragraph (p. 81), which reports it as proved by Meyer
+and gives no proof; the print's conclusion is a zero in integers not all 0,
+which for a form is the same as a nonzero rational zero. Its proof is
+external and not reconstructed here.
 The application uses precisely the rationality, nondegeneracy, dimension
 and signature just verified.
 

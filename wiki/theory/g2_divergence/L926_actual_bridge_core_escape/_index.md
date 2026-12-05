@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L882]
 created: 2026-10-21T09:02:00Z
-updated: 2026-10-21T09:32:55Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # theory/g2_divergence/L926_actual_bridge_core_escape
@@ -81,8 +81,11 @@ separate export qualification are not strengthened.
 
 Proved, tier 0: author-recorded by Plasma AI. The argument inherits its
 stated published source inputs. No independent review or formalization
-is claimed. The original Heppner and Schlickewei proofs remain unread;
-the exact reading and specialization limits are in the proof.
+is claimed.
+[[../library/heppner_1978_bemerkung_hasse_syracuse_algorithmus/satz_1|Heppner's Satz 1, the theorem behind Garcia--Tal's Proposition 1]],
+is read in print at claims-checked status, its proof not independently
+verified. The original Schlickewei proof remains unread. The exact reading
+and specialization limits are in the proof.
 
 ## How to verify
 

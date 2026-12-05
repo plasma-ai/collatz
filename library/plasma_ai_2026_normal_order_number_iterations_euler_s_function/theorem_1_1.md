@@ -9,7 +9,7 @@ desc: |
   natural density one; its Lean formalization is rebuilt and kernel-replayed
   here.
 created: 2026-10-14T20:20:13Z
-updated: 2026-10-19T07:23:03Z
+updated: 2026-12-05T06:57:10Z
 ---
 
 ***
@@ -41,7 +41,7 @@ density changes.
 **Source.** Plasma AI, *The normal order of the number of iterations of
 Euler's function*, preprint (2026), `paper/totient_iterates.tex`, label
 `thm:main`, Section 1, in
-[plasma-ai/erdos-408 at 4ea44bf](https://github.com/plasma-ai/erdos-408/tree/4ea44bf911f8668aec10ec25c4b309e8ed476666).
+[plasma-ai/erdos-408 at 8ff35f2](https://github.com/plasma-ai/erdos-408/tree/8ff35f2226e581306b082f30f383afe92e04b4a2).
 The formalization states the two bounds as `Erdos408.normal_order_rate` in
 `Challenge.lean`, with the exceptional count taken over $1\le n\le x$ and
 $\log n/\log\log n<|f(n)-\alpha\log n|$, and proves it in `Solution.lean`.
@@ -49,7 +49,8 @@ $\log n/\log\log n<|f(n)-\alpha\log n|$, and proves it in `Solution.lean`.
 **Read depth.** Claims checked: the statement was read clause by clause in the
 TeX source and compared with `Challenge.lean`. The paper's proof was not read.
 The formalization's proof of `normal_order_rate` was rebuilt, checked with
-Comparator and replayed in the kernel
+Comparator and replayed in the kernel at commit 4ea44bf, whose Lean sources
+and build files commit 8ff35f2 keeps byte for byte
 ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/replay_receipt|the replay receipt]]), and the
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/statement_fidelity/_index|statement-fidelity audit]]
 found the statement faithful to this theorem, graded on 2026-10-14.

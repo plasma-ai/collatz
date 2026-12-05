@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-10-05T06:03:24Z
+updated: 2026-12-05T07:02:13Z
 ---
 
 # collatz_stochastic_models
@@ -39,6 +39,7 @@ Sources in this subject are cataloged individually:
 - [[kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models]]
 - [[terras_1976_stopping_time_problem/_index|terras_1976_stopping_time_problem]]
 - [[korec_1994_density_estimate/_index|korec_1994_density_estimate]]
+- [[heppner_1978_bemerkung_hasse_syracuse_algorithmus/_index|Heppner (1978): for Hasse's maps with m < d^(d/(d−1)), all n ≤ x outside a set of O(x^(1−δ₂)) drop below n·x^(−δ₁) in [log x / log d] steps (Satz 1, page 318), the theorem Garcia–Tal import as their Proposition 1; the constants are fixed by the proof and no value is printed]] (claims checked; proof not verified; publisher's PDF read).
 - [[rozier_2017_lower_bound_hypothesis/_index|Rozier (2017): the Lower Bound Hypothesis n ≥ j^{-C} 2^{(1−H(q/j))j} for integers with q odd terms among their first j iterates, its proved fragments Lemma 2.4, Theorem 2.6 and Lemma 6.1, and Lemma 3.1 (LBH implies Collatz)]] (claims checked; proofs not verified).
 
 ## Foundations

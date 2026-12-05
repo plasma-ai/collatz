@@ -32,7 +32,7 @@ tier: 1
 depends_on:
   - L328
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-05T07:13:33Z
 ---
 
 # theory/g0_cycles/L13499_few_circuit_cycle_finiteness
@@ -282,9 +282,13 @@ is the sum of the exponents. A maximal odd run of at least two terms
 gives exactly one such block, so `t <= m`, and this is a statement of
 Brox's shape, with a constant that is not made explicit. The abstract
 of Kaneda's preprint arXiv:1010.6206 (version 2) bounds positive cycles
-by their length. Not read: Mimuro's paper, Steiner's 1977 paper, the
-bibliography for 1963-1999, and the 2005 journal version of Simons and
-de Weger.
+by their length. The 2005 journal edition of Simons and de Weger, read
+on 2026-12-05 (its text layer in full, and Section 1.4 and Theorem 3 on
+the page images of its pages 54 and 55), has the same ceilings as
+version 1.44, `K < 15.109 m (log2 3)^m` in every range `m >= 73`, and
+the same sentence on Brox; it has no bound of the kind searched for.
+Not read: Mimuro's paper, Steiner's 1977 paper and the bibliography for
+1963-1999.
 
 **How to verify.** Read [_proof.md](_proof.md). Then rerun the
 evidence from the repository root:

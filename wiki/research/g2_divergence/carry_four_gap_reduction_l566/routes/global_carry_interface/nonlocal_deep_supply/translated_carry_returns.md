@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T15:26:45Z
-updated: 2026-10-21T15:26:45Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/translated_carry_returns
@@ -114,7 +114,8 @@ family as (1)--(3); common cofinality means min_j u_j tends to infinity.
 This conditional consumer permits nonmechanical
 words and would also cover absent mechanical inventory. It is not
 L887 with a changed source, shift or physical address. L926's
-qualitative Garcia--Tal dependence and unread original Heppner proof
+qualitative Garcia--Tal dependence and the standing of Heppner's theorem
+behind it, read in print with its proof not independently verified,
 remain attached to this use; the finite-word arguments below are
 elementary and do not require that source.
 

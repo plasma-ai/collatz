@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-09-09T14:08:18Z
-updated: 2026-12-04T02:09:50Z
+updated: 2026-12-05T07:11:38Z
 ---
 
 # Berg–Meinardus (1994): functional equations for Collatz
@@ -25,8 +25,9 @@ updated: 2026-12-04T02:09:50Z
 Lothar Berg and Günter Meinardus, *Functional equations connected with the
 Collatz problem*, Results in Mathematics **25** (1994), 1–12. DOI:
 [10.1007/BF03323136](https://doi.org/10.1007/BF03323136). Follow-up: Berg
-and Meinardus, *The 3n+1 Collatz problem and functional equations*,
-Rostocker Mathematisches Kolloquium **48** (1995), 11–18, not held. The
+and Meinardus, *The 3n+1 Collatz Problem and Functional Equations*,
+Rostocker Mathematisches Kolloquium **48** (1995), 11–18, on
+[[berg_meinardus_1995_collatz_functional_equations/_index|its own card]]. The
 first page prints the running head "Results in Mathematics Vol. 25
 (1994)", the journal's article code, "(c) 1994 Birkhäuser Verlag,
 Basel", the title, the authors, the abstract, "Math.
@@ -197,8 +198,12 @@ operator", and the L66 atom_count_reference lead names the audit the
 space, no composition or transfer operator, no Fredholm index and no bound on
 the number of cycles; its only operator is the cube-root mean H_3, and its
 only statements about cycles are the fixed points, the three cycles and the
-generalized conjecture of page 2 and Lemma 3. The 1995 Rostock paper is not
-held, so the second half of "1994/95" is unchecked here. The
+generalized conjecture of page 2 and Lemma 3. The
+[[berg_meinardus_1995_collatz_functional_equations/_index|1995 Rostock paper]],
+read whole, has no Hardy space, no index, no bound and no statement about
+cycles at all, and its one named operator, the T of its page 15, is the
+odd-branch term of the functional equation: the second half of "1994/95"
+fails with the first. The
 [[../wiki/research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion
 door]], and
 [[../wiki/theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269]]'s card
@@ -213,10 +218,12 @@ through forward generating functions and one through a linear functional
 equation, says the follow-up develops the same frame, and adds that
 Meinardus's Dirichlet-series version has a one-dimensional nullspace generated
 by ζ. The two equivalents are Theorems 3 and 5 as the print states them; the
-follow-up is not held; and the Dirichlet-series clause concerns the Meinardus
-preprint [10], also not held: the 1994 print has no Dirichlet series and no
+follow-up, on its own card, restates both without proof; and the
+Dirichlet-series clause concerns the Meinardus preprint [10], which is not
+held: the 1994 print has no Dirichlet series and no
 zeta function, and its own conjectured solution set (39) of (29) is spanned by
-two constants, h_0 and h_1, so the clause cannot be read off this print. Its
+two constants, h_0 and h_1, so the clause cannot be read off this print, nor
+off the follow-up, which has neither. Its
 DOI link matches this card.
 [[../wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/_index|anchor_coordinate_sufficiency]]
 calls the paper's results functional-equation equivalents and global analytic

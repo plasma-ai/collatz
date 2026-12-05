@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-10-27T08:16:24Z
+updated: 2026-12-05T07:07:01Z
 ---
 
 # theory/g1_tower/L3596_positive_gram_interval_image
@@ -42,4 +42,4 @@ The stated proposition is complete at author standing. The
 [[research/spine_potential/g1_tower_kill_l527/positive_source/_index|positive-source supplier argument]] still needs an
 arithmetic cofinal height estimate on one ordinary integer H1 source.
 
-**External premise.** The [[../library/davenport_1956_indefinite_quadratic_forms_many_variables/meyer_theorem|Meyer statement]] is claims-checked; its proof is external. No effective representing-vector bound is consumed.
+**External premise.** The [[../library/davenport_1956_indefinite_quadratic_forms_many_variables/meyer_theorem|Meyer statement]] is claims-checked against the print of Davenport (1956), p. 81, which reports the theorem as Meyer's and does not prove it; its proof is external. No effective representing-vector bound is consumed.

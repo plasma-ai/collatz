@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: Apache-2.0
 created: 2026-10-14T20:20:13Z
-updated: 2026-12-05T02:34:38Z
+updated: 2026-12-05T06:57:10Z
 ---
 
 # Plasma AI (2026): The normal order of the number of iterations of Euler's function
@@ -36,23 +36,26 @@ here.
 Plasma AI, *The normal order of the number of iterations of Euler's function*,
 preprint, October 14, 2026, with its Lean formalization, in the repository
 [plasma-ai/erdos-408](https://github.com/plasma-ai/erdos-408) at
-[4ea44bf](https://github.com/plasma-ai/erdos-408/tree/4ea44bf911f8668aec10ec25c4b309e8ed476666)
-(2026-10-19 UTC). The paper is
+[8ff35f2](https://github.com/plasma-ai/erdos-408/tree/8ff35f2226e581306b082f30f383afe92e04b4a2)
+(2026-12-05 UTC). The paper is
 [`paper/totient_iterates.pdf`](https://github.com/plasma-ai/erdos-408/blob/5b02bf9ab59fd813af8f19c604ba70254fced08d/paper/totient_iterates.pdf),
 posted at commit 5b02bf9 (2026-10-14) and unchanged since, with its TeX source
 beside it; the held PDF is retained as
 [plasma_ai_2026_normal_order_number_iterations_euler_s_function.pdf](plasma_ai_2026_normal_order_number_iterations_euler_s_function.pdf).
 The repository is released under the Apache License 2.0, read in its root
-`LICENSE` at commit 4ea44bf on 2026-10-19, whose copyright line is left as the
+`LICENSE` at commit 8ff35f2 on 2026-12-05, whose copyright line is left as the
 license's template placeholder; the paper carries no license or copyright
 statement of its own and is held under the repository's license. The
 formalization is held as
 [evidence/assets/erdos_408_formalization.tar.gz](evidence/assets/erdos_408_formalization.tar.gz),
-the repository's tree at commit 4ea44bf without its `paper/` folder, made by
-`git archive 4ea44bf -- . ':(exclude)paper' | gzip -n`. Commit 4ea44bf moves
-the development to Lean and Mathlib `v4.35.0-rc3` and to Lean's module system,
-adds a Palomar preflight workflow and names a second responsible maintainer;
-its `Challenge.lean` and `comparator.json` are byte for byte those of 5b02bf9.
+the repository's tree at commit 8ff35f2 without its `paper/` folder, made by
+`git archive 8ff35f2 -- . ':(exclude)paper' | gzip -n`. Commit 4ea44bf
+(2026-10-19 UTC) moves the development to Lean and Mathlib `v4.35.0-rc3` and
+to Lean's module system and adds a Palomar preflight workflow. The two commits
+after it change two files and no other: `README.md` gains a sentence on the
+formalization's registration in Palomar, and `formalization.yaml` names Plasma
+AI in its author and responsible-maintainer fields. The `Challenge.lean` and
+`comparator.json` of 8ff35f2 are byte for byte those of 5b02bf9.
 
 ```bibtex
 @misc{PlasmaAI:Erdos408,
@@ -65,8 +68,8 @@ its `Challenge.lean` and `comparator.json` are byte for byte those of 5b02bf9.
 ```
 
 The result is credited to Plasma AI, the paper's author line. The
-repository's `formalization.yaml` names Plasma AI staff as the formalization's
-author and its responsible maintainers, and records that it was written with
+repository's `formalization.yaml` names Plasma AI as the formalization's
+author and its responsible maintainer, and records that it was written with
 Claude Code (model `claude-opus-5-5`) and parallel subagents.
 
 **The paper.** Section 1 states
@@ -119,13 +122,17 @@ self-assessed, a `sorry` count of zero and the three standard axioms, and
 records that its Comparator check, run with the toolchain's `lake comparator`,
 accepted the three theorems with the Lean, NanoDa and con-ron kernels, and in
 its paranoid mode also with lean4lean and con-leche, on macOS without
-Comparator's sandbox. This corpus rebuilt the formalization in its own
-sandbox, checked it with Comparator and replayed its three theorems in the
-kernel
+Comparator's sandbox. This corpus rebuilt the formalization, as the tree at
+commit 4ea44bf, in its own sandbox on 2026-10-19, checked it with Comparator
+and replayed its three theorems in the kernel
 ([[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/replay_receipt|the replay receipt]]), and its
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/statement_fidelity/_index|statement-fidelity audit]]
-passed, graded, on 2026-10-14. The paper's own proof is not independently
-reviewed.
+passed, graded, on 2026-10-14. The held archive is the tree at 8ff35f2, and
+the replay was not run on it. It differs from the tree the replay examined in
+the two files named above, `README.md` and `formalization.yaml`, neither a
+Lean source nor a build file. All 3,938 Lean sources, `lakefile.toml`,
+`lean-toolchain`, `lake-manifest.json` and `comparator.json` are byte for byte
+those of that tree. The paper's own proof is not independently reviewed.
 
 Read status: claims checked for Theorem 1.1, read clause by clause in the TeX
 source (`paper/totient_iterates.tex`, Section 1), and the statements of

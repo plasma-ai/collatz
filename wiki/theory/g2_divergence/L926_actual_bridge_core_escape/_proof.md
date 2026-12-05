@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T09:02:00Z
-updated: 2026-10-21T09:02:00Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # theory/g2_divergence/L926_actual_bridge_core_escape/_proof
@@ -166,7 +166,17 @@ with those details, not the incorrect uniform-in-every-window sentence
 preceding Lemma 3. Positive Banach density is not used to assert a
 lower count in every window.
 
-The original Heppner proof supporting Proposition 1 remains unread.
+Proposition 1 is
+[[../library/heppner_1978_bemerkung_hasse_syracuse_algorithmus/satz_1|Heppner's Satz 1]],
+*Archiv der Mathematik* 31 (1978), 317--320, printed page 318, read in
+print at claims-checked status. For m=3, d=2 and Heppner's residue
+system {1} his map is the shortcut T, and 3<2^2. Satz 1 bounds the same
+exceptional set by O(x^(1-delta)) with delta>0, so the delta_2 of
+Proposition 1 is one minus Heppner's second constant. Heppner states
+his two constants as positive; each may be lowered, which gives the
+range (0,1) of Proposition 1. His proof, printed pages 318--320, was
+read once and is not independently verified; it prints no value of
+either constant.
 The separate classical census replacement recorded with L683 was not
 re-examined here and is not asserted as a newly checked dependency.
 This argument uses the published qualitative specialization, and claims

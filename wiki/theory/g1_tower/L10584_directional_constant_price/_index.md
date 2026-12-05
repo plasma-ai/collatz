@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: []
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T23:27:46Z
+updated: 2026-12-05T07:06:05Z
 ---
 
 # theory/g1_tower/L10584_directional_constant_price
@@ -26,7 +26,7 @@ updated: 2026-10-29T23:27:46Z
 
 ## How to verify
 
-Read the proof and its named premises. The argument is mathematical; its small counterexamples can be checked directly. The published basis theorem is cited at its statement.
+Read the proof and its named premises. The argument is mathematical; its small counterexamples can be checked directly. The published basis theorem is [[../library/seysen_1993_simultaneous_lattice_reduction/theorem_7|Seysen's Theorem 7]], cited at its statement, which was read in print (claims checked); its proof is not verified here.
 
 ## Roadmap
 

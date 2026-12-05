@@ -4,7 +4,7 @@ desc: "Directional dual span measures the price of any nonzero integral constant
 tags: []
 sources: []
 created: '2026-10-29T00:00:00Z'
-updated: '2026-10-29T00:00:00Z'
+updated: 2026-12-05T07:06:05Z
 ---
 
 # theory/g1_tower/L10584_directional_constant_price/_proof
@@ -39,7 +39,9 @@ ell=sum phi(b_i)b_i*. At least one supported b_i* has norm at least
 nu_phi; its primal norm is at most S(B)/nu_phi and its constant is
 nonzero. This proves both inequalities for any lattice basis.
 
-[[../library/seysen_1993_simultaneous_lattice_reduction/_index|Seysen's published simultaneous-basis theorem]]
+[[../library/seysen_1993_simultaneous_lattice_reduction/theorem_7|Seysen's published simultaneous-basis theorem]]
+(Theorem 7, p. 368 of the print; read in print, claims checked, its
+proof not verified here)
 supplies a basis with S(B)<=exp(O(log^2(2r))), with an absolute
 constant. Therefore
 

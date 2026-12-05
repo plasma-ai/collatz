@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-08-05T20:24:33Z
-updated: 2026-12-04T02:17:36Z
+updated: 2026-12-05T07:02:13Z
 ---
 
 # Garcia–Tal (1999): A note on the generalized 3n+1 problem
@@ -54,9 +54,12 @@ transversal) and exact dyadic summation into FLOOR — the statement of
 [[../wiki/theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0): every
 divergent positive shortcut orbit has convergent reciprocal sum. The paper's
 imported census input (Proposition 1, p. 248, Heppner's exceptional drop
-census, DOI 10.1007/BF01226454) is not load-bearing as an unread constant: the
-import record's evidence holds an independent classical-case re-derivation
-with explicit `(δ1, δ2) = (1/20, 199/200)`.
+census) is
+[[heppner_1978_bemerkung_hasse_syracuse_algorithmus/satz_1|Heppner's Satz 1, read in print at claims-checked status]]:
+the same count for the same map, with the proposition's `δ2` equal to one
+minus Heppner's. Neither print gives a value of the constants, and they are
+not load-bearing here: the import record's evidence holds an independent
+classical-case re-derivation with explicit `(δ1, δ2) = (1/20, 199/200)`.
 
 Read status: proof verified — the consumed statement is GT(6), the
 window-uniform bound Theorem 1's proof supplies, at `(M, d) = (3, 2)` only,

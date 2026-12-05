@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T09:10:00Z
-updated: 2026-10-21T09:10:00Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/core_recurrence
@@ -65,8 +65,10 @@ L683's summability statement. For some fixed gamma>0 and K>0,
 
 The constants are independent of the divergent orbit. The full orbit's
 collision freedom, which cannot be replaced by a finite prescribed word,
-is the source input. The proof and unread Heppner/Schlickewei boundaries
-are retained on L926. No numerical gamma or effective onset is claimed.
+is the source input. The proof and its source boundaries are retained on
+L926: Heppner's theorem read in print, its proof not independently
+verified, and Schlickewei's proof unread. No numerical gamma or
+effective onset is claimed.
 
 Primitive normalization has a precise meaning. If r=gcd(R(m),R(m')),
 the two coprime integers R(m)/r and R(m')/r have product B. Combining

@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T18:57:34Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-05T07:13:33Z
 ---
 
 # theory/g0_cycles/L13509_no_cycle_with_92_circuits
@@ -100,7 +100,8 @@ argument. It uses no other claim of the corpus.
   their proofs. (P2) rests on a computation that its paper reports.
   The library's card records that the journal's version of record of
   that paper differs from the arXiv text in the intermediate rows of
-  Table 1; that version is not held, and its first row was not read.
+  Table 1; that version is not held, and its first row, read on the
+  page image of its page 16, is the same as the arXiv text's.
   If either statement fails as printed, clause (c) says nothing, and
   clauses (a) and (b) stand.
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T14:17:20Z
-updated: 2026-10-21T14:17:20Z
+updated: 2026-12-05T07:02:38Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes/global_carry_interface/nonlocal_deep_supply/drift_records
@@ -63,8 +63,9 @@ Multiplication of the actual shortcut ratios therefore gives
 
 Thus log_2(x_t)-S_t is bounded on this same fixed integer orbit.
 This consumes L926 only through its proved value-tail inequality,
-retaining its qualitative Garcia--Tal input and unread original
-Heppner proof boundary. It extends no source theorem.
+retaining its qualitative Garcia--Tal input and the boundary at
+Heppner's theorem, read in print with its proof not independently
+verified. It extends no source theorem.
 
 If g=liminf log_2(x_t)/t=0, the gaps B_i=q_(i+1)-q_i are unbounded
 on every suffix. Otherwise, for some fixed B, every late increment in

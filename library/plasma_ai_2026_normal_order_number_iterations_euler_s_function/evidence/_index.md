@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-14T20:24:15Z
-updated: 2026-10-19T07:23:03Z
+updated: 2026-12-05T06:57:10Z
 ---
 
 # plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence
@@ -24,10 +24,12 @@ audit of its three challenge statements with the audit's distinct grade.
 The formalization is held as
 [assets/erdos_408_formalization.tar.gz](assets/erdos_408_formalization.tar.gz):
 the tree of [plasma-ai/erdos-408](https://github.com/plasma-ai/erdos-408) at
-commit 4ea44bf without its `paper/` folder, made by
-`git archive 4ea44bf -- . ':(exclude)paper' | gzip -n`. The statement-fidelity
+commit 8ff35f2 without its `paper/` folder, made by
+`git archive 8ff35f2 -- . ':(exclude)paper' | gzip -n`. The statement-fidelity
 audit of its challenge statements is filed under
 [[plasma_ai_2026_normal_order_number_iterations_euler_s_function/evidence/verify/_index|verify/]].
 [util/replay.sh](util/replay.sh) rebuilds it at its pinned toolchain under
 [util/build.sb](util/build.sb), checks it with Comparator and replays its three
-theorems in the kernel; the receipt of the run is under `verify/`.
+theorems in the kernel. The receipt under `verify/` records its run of
+2026-10-19 on the tree at commit 4ea44bf, and the index there states how the
+held tree differs from that one.

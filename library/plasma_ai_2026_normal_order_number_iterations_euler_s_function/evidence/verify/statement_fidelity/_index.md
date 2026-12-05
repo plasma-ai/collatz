@@ -6,7 +6,7 @@ desc: |
   statements in the Euler-iteration formalization's challenge file, with its
   distinct grade: all three faithful, coverage partial, no tier awarded.
 created: 2026-10-14T20:39:30Z
-updated: 2026-10-19T07:23:03Z
+updated: 2026-12-05T06:57:10Z
 ---
 
 # Statement fidelity of the Euler-iteration challenge statements
@@ -50,7 +50,7 @@ is held, byte for byte, under
 - `challenge.lean`: `Challenge.lean` of plasma-ai/erdos-408 at commit
   bd581ee, the parent of 5b02bf9. The two differ in one reflowed line of its
   module doc comment and nowhere in its definitions or statements, and the
-  held commit 4ea44bf has the `Challenge.lean` of 5b02bf9 byte for byte, so
+  held commit 8ff35f2 has the `Challenge.lean` of 5b02bf9 byte for byte, so
   the audit applies to the held copy unchanged.
 - `paper_theorem_1_1.tex`: lines 37–62 of the preprint's TeX source, the
   definition of $f$ and Theorem 1.1.

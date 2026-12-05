@@ -12,7 +12,7 @@ sources:
 research_state: ready
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-24T09:29:11Z
+updated: 2026-12-05T07:12:17Z
 ---
 
 # research/g2_divergence/zeta/realized_zeta_atomicity_l269/leads/neklyudov_index_twin_audit
@@ -40,7 +40,17 @@ cube-root mean H_3 of its page 6, and its results are the
 generating-function and functional-equation reformulations; Neklyudov
 credits it with the adjoint F = T^* of Neklyudov's Definition 4.1 (page 6),
 whose fixed-point equation is its (29), not with the bound. The 1995
-paper is not held, so that half of the attribution is unchecked.
+half fails the same way:
+[[../library/berg_meinardus_1995_collatz_functional_equations/_index|the Rostock paper]],
+read whole and claims checked, reports the 1994 results and has no
+Hardy space, no Fredholm index and no statement about cycles;
+[[../library/berg_meinardus_1995_collatz_functional_equations/operator_t|its one named operator, the T of its page 15]],
+is the odd-branch term of F and not a transfer operator, and
+[[../library/berg_meinardus_1995_collatz_functional_equations/theorem_3|its new Theorem 3]]
+says only that every entire solution of the fixed-point equation,
+[[../library/berg_meinardus_1995_collatz_functional_equations/conjecture_3|its (18)]],
+is constant. Neklyudov's reference list has the 1994 paper and not
+the 1995 one.
 Cycle-count finiteness is open. The finite-index interpretation fails
 by the construction below; the scope and meaning of the published
 claim still deserve a corpus-grade audit. The twin supplies an
