@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-19T00:03:36Z
-updated: 2026-10-19T07:38:05Z
+updated: 2026-11-17T01:10:34Z
 ---
 
 # Morita (1996): Universality of a reversible two-counter machine
@@ -156,6 +156,11 @@ ct_cycle_finiteness_fence lead]], whose first failure point is Theorem 3's
 reliance on this conversion, is therefore not discharged by holding the paper:
 the mortality-preservation step still needs a check against the constructions
 or a proof of its own.
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+does not rest on this conversion: its fragment landing proves Kari–Ollinger's
+Theorems 3 and 6 in the kernel from Mathlib's halting problem, by
+constructions of its own, over a promise class that holds every complete
+reversible machine and is the class its reductions consume]].
 
 **Read status: claims checked.** Definitions 2.1–2.3 (pages 304–306), Lemma
 3.1 (page 306), Theorems 3.1 (page 308), 3.2 (page 311), 4.1 (page 313) and

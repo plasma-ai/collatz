@@ -662,6 +662,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L974 | [binary unit ternary kernel](theory/g0_cycles/L974_binary_unit_ternary_kernel/_index.md) | g0_cycles | proved | 0 | `Collatz.L974.claim` |
 | L975 | [periodic basin restriction rigidity](theory/g0_cycles/L975_periodic_basin_restriction_rigidity/_index.md) | g0_cycles | proved | 0 | `Collatz.L975.claim` |
 | L976 | [floor no cofinal tameness](theory/spine_potential/L976_floor_no_cofinal_tameness/_index.md) | spine_potential | proved | 0 | `Collatz.L976.claim` |
+| L977 | [ct cycle finiteness undecidable](theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index.md) | models_computation | proved | 0 |  |
 | L980 | [divergent occupation exponent](theory/g2_divergence/L980_divergent_occupation_exponent/_index.md) | g2_divergence | proved | 0 |  |
 | L982 | [growth exponent odd density](theory/g2_divergence/L982_growth_exponent_odd_density/_index.md) | g2_divergence | proved | 0 |  |
 | L983 | [superlogarithmic even step floor](theory/g2_divergence/L983_superlogarithmic_even_step_floor/_index.md) | g2_divergence | proved | 0 |  |
@@ -6669,7 +6670,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13280 | [quadratic source full spark](theory/models_computation/L13280_quadratic_source_full_spark/_index.md) | models_computation | proved | 0 | `Collatz.L13280.claim` |
 | L13350 | [distinct prefix carry bound](theory/spine_potential/L13350_distinct_prefix_carry_bound/_index.md) | spine_potential | proved | 0 | `Collatz.L13350.claim` |
 | L13430 | [orbit pair relation cycles](theory/models_computation/L13430_orbit_pair_relation_cycles/_index.md) | models_computation | proved | 0 |  |
-| L13480 | [eight transposition finite orbit completeness](theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index.md) | models_computation | proved | 0 |  |
+| L13480 | [eight transposition finite orbit completeness](theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index.md) | models_computation | proved | 0 | `Collatz.L13480.claim` |
 | L13481 | [two transposition finite orbit decision](theory/models_computation/L13481_two_transposition_finite_orbit_decision/_index.md) | models_computation | proved | 0 |  |
 | L13482 | [four thirds triple equivalence](theory/models_computation/L13482_four_thirds_triple_equivalence/_index.md) | models_computation | proved | 0 |  |
 | L13483 | [equal run cycle occupancy floor](theory/g0_cycles/L13483_equal_run_cycle_occupancy_floor/_index.md) | g0_cycles | proved | 1 |  |

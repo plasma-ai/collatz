@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-05T07:21:04Z
+updated: 2026-12-06T04:26:27Z
 ---
 
 # library
@@ -4304,6 +4304,14 @@ p+2^a+2^b number at least x^(1-epsilon) for every epsilon, by a sieve over
 a modulus built from primes dividing 2^p - 1 and Fermat numbers. Context
 for the order-of-2 periodicity behind the cycle area's divisor lattice.
 
+[[paperlib_2026_formalized_papers_lean_library/_index|paperlib_2026_formalized_papers_lean_library/]]: The Lean 4 library of a public collection of research papers formalized
+in Lean, read at its commit 642cfe6 in a scan of 2026-12-06 for
+statements that the map of the linear floor and the three open kills
+could use. Statements were read as text and their standing by a walk
+over names; nothing was built. The scan found exact Lean forms of tools
+that L611 and L591 import, and no tool that the map lacks. The corpus
+consumes none of it.
+
 [[pascadi_2025_exponents_distribution_primes_smooth_numbers/_index|pascadi_2025_exponents_distribution_primes_smooth_numbers/]]: Proves unconditionally that primes with triply-well-factorable weights and
 y-smooth numbers, for y between a power of log x and a small power of x,
 are equidistributed in progressions to moduli up to x^(5/8-epsilon);
@@ -5100,6 +5108,13 @@ Context for the every-scale question on L534's entropy-decrement lead; not
 consumed.
 
 [[tao_vu_2006_additive_combinatorics/_index|tao_vu_2006_additive_combinatorics/]]: Tao and Vu: additive energy, Fourier methods, and inverse structure.
+
+[[tau_ceti_contributors_2026_tauceti_lean_library/_index|tau_ceti_contributors_2026_tauceti_lean_library/]]: The second Lean 4 library of a public collection of formalized papers,
+read at its commit of 19 November 2026 together with the collection's
+library PaperLib, in a scan of 2026-12-06. It has no megatheorem. Two
+Roth lemmas of it are cited on the map of the floor and the kills, as
+statements that do not give the first step for two marked gaps. The
+corpus consumes nothing of it, and nothing was built.
 
 [[tengely_2020_diophantine_equation_erdos_graham/_index|tengely_2020_diophantine_equation_erdos_graham/]]: Bounds the largest term and enumerates solutions of the Erdős-Graham
 equation expressing n/2^n as a sum of terms a_i/2^{a_i}, by 2-adic

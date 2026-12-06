@@ -41,7 +41,7 @@ tier: 0
 depends_on:
   - L13496
 created: 2026-12-03T05:50:30Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-06T05:04:04Z
 ---
 
 # theory/g0_cycles/L13552_low_head_return_count
@@ -166,7 +166,15 @@ with its whole depth.
 - [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] records
   the theorem of Bugeaud and Laurent and specializes it at the prime
   2, to $v_2(3^dm-1)$. The specialization at the prime 3 to
-  $v_3(2^gy+1)$ is made on the proof page here.
+  $v_3(2^gy+1)$ is made on the proof page here. To check, and not a
+  result: a reading of a Lean form of that theorem in an outside
+  library, which
+  [[theory/g1_tower/L591_linear_forms_import_row/_index|the page of L591 records under its Lean forms]],
+  reports that with the signs of the two bases chosen so that both are
+  principal units already at exponent 1, where the proof page takes the
+  bases $2$ and $-1/y$ and exponent 2, the theorem gives half the
+  coefficient, 27.15 against the 54.30 of $c$. It was not checked
+  against the print, and no number of this claim changes.
 
 **The search behind "new".** Run on 3 December 2026 over the ledger,
 the research pages, the theory pages and the library, by fixed

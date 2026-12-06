@@ -22,7 +22,8 @@ on the nonnegative integers in its support? Open.
 [[problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|kourovka_21_74_ct_decidability/]]:
 Kohl's problem 21.74 (Kourovka Notebook, 2026): is it decidable whether an
 element of CT(Z) permutes a nontrivial residue-class partition, has only finite
-cycles, or has none? Open; a candidate lead proposes a route to (b).
+cycles, or has none? Open; Plasma AI's card L977 claims (b) and (c) undecidable,
+and (a) has no route.
 
 ***
 

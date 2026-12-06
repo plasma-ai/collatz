@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-05T10:34:48Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # research/kills_and_linear_floor
@@ -35,6 +35,14 @@ least 1; a rational control at 1 - log_3 2; the number of terms in
 the theorems on sums of S-units. None would give the linear floor
 or a kill. Then rules for an argument, each drawn from a filed
 page.
+
+[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|number_of_terms_in_formalized_statements]]: A table of 29 rows, reported and not derived: the statements on the
+unit equation and on the Subspace theorem in an outside Lean library,
+with the theorems in print beside them, each with what it bounds, how
+its constant depends on the number of terms, its hypothesis on subsums
+and its standing. Every row bounds a number of solutions or of
+subspaces, or gives finiteness only; none bounds a height or the
+length of a window. Nothing was built.
 
 [[research/kills_and_linear_floor/open_statements|open_statements]]: Open statements near the three kills that are not the linear floor,
 each with what is on file on each side: a growth exponent for one
@@ -91,7 +99,9 @@ which holds most of the reports that the pages here cite.
 [[research/kills_and_linear_floor/routes_tried|routes tried]],
 [[research/kills_and_linear_floor/open_statements|open statements]],
 [[research/kills_and_linear_floor/next_steps|proposed next steps]].
-The sections below give the content of each in a few lines.
+The sections below give the content of each in a few lines. A sixth
+page is a table that the last of the next steps points to:
+[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|what the formalized theorems on unit equations and subspaces bound, with their constants in the number of terms]].
 
 **Standing.** Every statement in the folder has one of four
 standings.
@@ -233,3 +243,7 @@ kill. An argument should first show that its hard step is not the
 target, name the line at which it fails on each control, and say what
 it gives at `c_0`.
 [[research/kills_and_linear_floor/next_steps|The last page has the proposals and the rules]].
+A scan of two outside Lean libraries, made on 2026-12-06, answers the
+last step in the negative as far as formalized statements go, and
+answers no to the question of the first step on Roth lemmas and zero
+estimates; both answers are on that page, and neither moves a target.

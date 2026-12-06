@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:42:00Z
-updated: 2026-12-04T04:03:30Z
+updated: 2026-12-06T05:04:04Z
 ---
 
 # Two surveys of outside mathematics, given a count of exceptional starts
@@ -76,6 +76,15 @@ revision that its card names. No card covers the repository as a
 whole, so the commit is named here. A manuscript with a card is cited
 below by the card. A manuscript without one is cited by its entry
 number on the release's contents page at that commit and by its title.
+
+A later reading, on 2026-12-06, took the repository at its commit
+`231fff3d84` (5 December 2026): the six manuscripts of its push of
+4 December 2026, new since the survey above, and the twelve pushed from
+late October to 24 November 2026 once more, by their introductions and
+the statements of their main results, against
+[[research/kills_and_linear_floor/next_steps|the next steps of the map of the linear floor and the kills]];
+none states a result or carries a method that bears on them; no proof
+and no Lean file of those manuscripts was read.
 
 At that commit the contents page lists 373 families of results. The
 survey counted 33 further folders that the page does not list,

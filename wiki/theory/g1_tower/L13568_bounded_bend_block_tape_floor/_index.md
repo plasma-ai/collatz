@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-04T01:50:24Z
-updated: 2026-12-04T01:50:24Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # theory/g1_tower/L13568_bounded_bend_block_tape_floor
@@ -174,6 +174,14 @@ None of these cards has a floor under a bound on the number of
 changes of block alone, at every depth and length, or the bound of
 (a) for the powers of arbitrary expanding words on an orbit that is
 not a cycle.
+
+A scan of an outside Lean library, made on 2026-12-06, found there no
+bound of the length of a word by the bit length of a positive integer
+that follows it, and no statement of 2-adic irrationality, for tapes
+whose number of bends in $[s,4s)$ grows with $s$: four files on words
+and 119 files that they import were read, 393 files of the second
+library were not, and the reading was not checked against the Lean text
+([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read]]).
 
 ## Standing
 

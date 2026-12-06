@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-11-05T19:33:37Z
 ---
 
 # Theorem 6: a periodic configuration is undecidable for complete reversible three-counter machines
@@ -71,12 +71,17 @@ incremented counter 3 has no predecessor when its counter 3 is zero, so M'
 is a complete injective transformation of its configuration space and not a
 bijection.
 
-Role in the corpus: the source that
+Role in the corpus: the source theorem of
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(ii), which compiles every complete reversible three-counter machine, through
+the odd payload 2x + 1 and two interleaved copies, into a word in class
+transpositions with {2,3,5,7}-smooth moduli that has a finite cycle exactly
+when the machine has a periodic configuration, so that Kourovka 21.74 (c),
+"no finite cycle", is undecidable]]; the two copies absorb the
+predecessor-less configurations noted above, so no bijective completion is
+needed, and L977 consumes the theorem at this page's grade, claims checked.
+It is the source that
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the
-ct_cycle_finiteness_fence lead's gap G2 lacked for Kourovka 21.74 (c), "no
-finite cycle": Σ^0_1-hardness of "admits a periodic configuration" for
-complete reversible counter machines]], with three counters as that gap
-planned, and with the bijectivity the lead's encoding needs still to be
-supplied by a cycle-free completion of the predecessor-less configurations;
-the proof's direction-switch simulation with a counter counting the switches
-is the shape of the construction that gap describes.
+ct_cycle_finiteness_fence lead's gap G2 lacked]], whose route asked for that
+completion; the proof's direction-switch simulation with a counter counting
+the switches is the shape of the construction that gap describes.

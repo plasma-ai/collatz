@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-04T07:11:29Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -96,6 +96,34 @@ entrance follows those words, and the question is not decided for a
 word that such a start follows. The page on windows with two long
 gaps reports that the two gaps fix nothing about the value at their
 end beyond its size, its parity and its class modulo 3.
+**Roth lemmas and zero estimates in formalized form: no.** A scan of
+two outside Lean libraries, made on 2026-12-06, asked whether the first
+step with two gap variables is a case of a Roth lemma or of a zero
+estimate stated there
+([[../library/paperlib_2026_formalized_papers_lean_library/_index|the card of the first library says what was read and how standing was read]];
+[[../library/tau_ceti_contributors_2026_tauceti_lean_library/_index|the card of the second]]).
+It is not. Three Roth lemmas bound an index, an order of vanishing, and
+the zero estimate on the torus asks that the polynomial vanish at every
+point of a whole box and then counts exponent tuples. The first step
+wants a lower bound for one value at one prescribed point, and a bound
+for an index allows that value to be zero. The four statements are
+`TauCeti.formIndex_le_of_logHeight_le`, in
+`PaperLib/NumberTheory/DiophantineApproximation/EssFormRoth.lean` (line
+725), and
+`Complex.exists_linearIndependent_int_char_card_le_of_mvPolynomial_eval_exp_eq_zero`,
+in `PaperLib/NumberTheory/Transcendental/ToricZeroEstimate.lean` (line
+890), both of the library `PaperLib` at its commit `642cfe6`; and
+`TauCeti.weightedIndex_le_of_logHeight_le`, in
+`TauCeti/NumberTheory/DiophantineApproximation/Roth/IndexEstimate.lean`
+(line 390), and `MvPolynomial.formIndex_le_of_degree_ratio`, in
+`TauCeti/NumberTheory/DiophantineApproximation/Subspace/GeneralizedRothLemma.lean`
+(line 82), both of the library `TauCeti` at its commit
+`d91980bdc255e6e50506be147ad9bcb88eb9fcc0`. Each is a Lean statement,
+with nothing assumed found under it by a walk over the names in its
+proof terms' text (244, 141, 177 and 261 declarations walked; no
+instance, simp set or tactic search is seen; nothing was built). This
+does not settle whether the first step has a form with two gap
+variables. It says that these statements do not supply one.
 **What an outcome would give.** The posed statement is less than the
 gap floor: its bound is `c L/log2 L`, and the page on gap counts says
 that what its reports leave is long gaps in more than half of the
@@ -260,6 +288,25 @@ no height.
 growing number of terms. It would be a route to the gap floor, and
 not to a kill, only if a window with few gaps supplied more
 exceptional solutions than the theorems allow.
+**Answered in the negative on formalized statements.** A scan of an
+outside Lean library, made on 2026-12-06, read Lean statements in place
+of the print: the count that L611 imports, the statements of its proof,
+and the Subspace theorems beside it
+([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read and how standing was read, by a walk over names with nothing built]]).
+On those statements the answer is no. The library's quantitative
+Subspace theorem,
+`NumberField.evertseSchlickewei_quantitative_subspace` in
+`PaperLib/NumberTheory/DiophantineApproximation/QuantitativeSubspace.lean`
+(line 1157, at the commit `642cfe6`), gives no number of subspaces as a
+function of the number of terms: its number of hyperplanes and its
+height threshold are only said to exist. The proof of the count runs
+through three ranges of height, and each bounds a number of proper
+subspaces. One window supplies one vector. No statement that was read
+bounds a height or the length of a window.
+[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|The table of this step has 29 rows: each statement with what it bounds, its constant in the number of terms, its hypothesis on subsums and its standing, and the line for eleven periods of `1^d 0^g`]].
+The print was not read for the table, so the reading proposed above is
+not done. What the scan adds is that the formalized forms hold no bound
+of the wanted kind.
 
 ## Rules for an argument
 

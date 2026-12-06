@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-12-05T08:50:00Z
-updated: 2026-12-05T08:50:00Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words
@@ -126,6 +126,13 @@ closing text cites, with their outputs.
   pages were not read.
 - **No statement of the closing text was found to contradict a page of the
   corpus.**
+- **Formalized statements on Padé approximants and Hankel determinants.** A
+  scan of an outside Lean library, made on 2026-12-06, found nothing there
+  that bears on PF-H2-minus: by one reading of its files on the two
+  subjects, which was not checked against the Lean text, its Hankel
+  criterion measures an order in `1/z` of a formal Laurent series and not a
+  2-adic valuation, and gives no approximant to a series `U(c)`
+  ([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read]]).
 
 **What would make it usable.** Theorem Q with Lemma P is short and
 self-contained: derived on a card, it would be the first exclusion on file of

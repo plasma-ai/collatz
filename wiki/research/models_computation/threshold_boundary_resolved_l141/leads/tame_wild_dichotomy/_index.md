@@ -146,9 +146,9 @@ bijection permutes a finite partition of Z into residue classes on
 which a power of it acts affinely, hence as a translation or a
 reflection, and a nonzero translation has an infinite cycle. On Kohl's
 computed row, tameness therefore does not decide
-cycle-finiteness; that question is 21.74(b), and the fence proposed for
-it lives on
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence lead]],
-not here. The wildness remark is a corpus-side deduction from Kohl's
+cycle-finiteness; that question is 21.74(b), which
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(tier 0) proves undecidable for words in class transpositions with
+{2,3}-smooth moduli]], not this page. The wildness remark is a corpus-side deduction from Kohl's
 characterization of tameness, which the [[../library/kohl_2007_wildness_residue_class_wise_affine/_index|Kohl (2007) card]]
 does not pin; it is tier-0 context like the rest of this page.

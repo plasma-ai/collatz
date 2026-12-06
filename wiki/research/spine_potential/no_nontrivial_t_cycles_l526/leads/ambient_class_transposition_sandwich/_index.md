@@ -18,7 +18,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:32:41Z
+updated: 2026-11-05T19:33:26Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich
@@ -206,18 +206,18 @@ twin fence prices every invariant of the abstract group type as
 end-blind. Separately, Kohl's Kourovka problem 21.74 -- whether it is
 decidable, for a given g in CT(Z), that (a) g permutes a nontrivial
 partition of Z into residue classes, (b) g has only finite cycles, or (c)
-g has no finite cycles -- is recorded on its own lead,
-[[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the CT(Z) cycle-finiteness fence]],
-opened on its own merits. The release's manuscript on Hilbert's tenth
+g has no finite cycles -- has parts (b) and (c) answered no by
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+(tier 0), which encodes reversible counter machines into products of
+class transpositions]], on its own merits and not through this page.
+The release's manuscript on Hilbert's tenth
 problem over Q, not held here, claims that rational solvability has the
 Turing degree of the halting problem through a Turing reduction from
 integer solvability and states that its argument does not establish
 many-one completeness (its Section 7, read in the release on
 2026-10-06), so it supplies no undecidable source problem for 21.74
-beyond the halting problem itself; an undecidability route for 21.74
-would still need an
-encoding of machines into products of class transpositions, which
-nothing here provides.
+beyond the halting problem itself; L977 takes its source problems from
+Kari-Ollinger's reversible counter machines instead.
 
 **Not a reformulation.** A structural placement note: it names the
 ambient group of Kohl's G_T and ties the two poles to each other;

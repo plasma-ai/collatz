@@ -60,7 +60,7 @@ tier: 0
 depends_on:
   - L9
 created: 2026-07-23T21:12:00Z
-updated: 2026-10-07T22:40:16Z
+updated: 2026-12-06T04:34:47Z
 ---
 
 # theory/g2_divergence/b1/L83_asymptotic_size_floor
@@ -192,6 +192,18 @@ of those conflicts is claimed here.
   T-count bridge. The source is claims checked only and its Lean
   development is not built here, so (b) keeps the refereed import;
   (c)'s effective form is untouched.
+- **A formalized count, recorded and not consumed**: a scan of an outside
+  Lean library, made on 2026-12-06, found, by one reading that was not
+  checked against the Lean text, that its definitions of the map agree
+  with T and C on the positive integers, and found on them no tool for
+  the map of the linear floor and the kills; the nearest statement read
+  is a count pi_a(x) >= c_a x^(81/100) for every x >= |a| and every a not
+  divisible by 3, with no value for c_a, an exponent between the 41/64
+  of L191 and the 0.84 cited above, of which only the exponent, the
+  hypothesis and the range were checked against the Lean statement, and
+  whose standing was not walked
+  ([[../library/paperlib_2026_formalized_papers_lean_library/_index|the
+  library's card says what was read]]).
 
 **Map hygiene.** B is C-defined; the imported counts are T-counts.
 The bridge works at orbit-VALUE level: every T-iterate of n is also a

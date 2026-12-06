@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # Rational and p-adic controls for proofs of the linear floor
@@ -644,6 +644,17 @@ L328, a list with two runs is complete once it reaches `n = 494`,
 which no search here does. The source also
 reports 35 with three runs and `n <= 34` and 122 with four runs and
 `n <= 25`; no second reader has checked those two counts.
+
+**Formalized works on rational cycles.** A scan of an outside
+collection of formalized papers, made on 2026-12-06, found in its works
+on rational and 2-adic cycles no family of the kind that the question
+above asks for: by one reading, which was not checked against the Lean
+text, what they state for rational cycles is that each periodic code is
+the code of exactly one rational, which
+[[theory/g0_cycles/L6_cycle_algebra_package/_index|parts (ii) and (iii) of L6 (tier 0) have]],
+and the one cycle with every quotient at least 1 that they give is the
+cycle through `23/5` of the table above
+([[../library/paperlib_2026_formalized_papers_lean_library/_index|the card of the collection's library says what was read]]).
 
 **Standing.** *Report.* From a working text. A second reader
 confirmed parts 1 to 3 by a proof or a program of its own; its

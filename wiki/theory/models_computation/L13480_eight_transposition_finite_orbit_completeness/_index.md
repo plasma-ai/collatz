@@ -19,6 +19,7 @@ statement: |
   sizes need not have a common bound.
 status: proved
 tier: 0
+lean: Collatz.L13480.claim
 depends_on: []
 created: 2026-11-10T23:06:18Z
 updated: 2026-11-26T21:53:56Z
@@ -53,7 +54,8 @@ The proof imports two published results, recorded on their source cards.
   x < p <= x(1 + 1/(25 log(x)^2)). Only its consequence that every fixed
   relative interval contains a prime at sufficiently large scale is used.
 
-No independent proof of either premise, and no tier from their source cards, is
+The Lean landing below proves the parts of both premises the proof uses; no
+other proof of either premise, and no tier from their source cards, is
 asserted.
 
 ## Proof
@@ -93,9 +95,26 @@ of 2026-11-05 read a frozen extraction of the research page and returned
 refutation-failed, conditional on the two external premises. It is a scoped,
 ungraded review, so it raises no tier.
 
+The declaration named in the `lean:` field, `Collatz.L13480.claim`, exists in
+the Lean corpus and passes the axiom audit (propext, Classical.choice,
+Quot.sound; no sorry, no native_decide), with Mathlib's `Computable` as the
+notion of algorithm. Its statement, `Collatz.L13480.statement`, states
+Pi^0_2-completeness of finite orbits for every k >= 8 together with the
+promise that the reductions land on exactly k distinct canonical class
+transpositions, and Pi^0_2-completeness of totality, from which the proof
+reduces. The vocabulary and the proof modules are in
+`lean/Collatz/ModelsComputation/CtFiniteOrbitsEight/`
+(`namespace Collatz.CtFiniteOrbits`). They also prove the parts of both
+external premises the proof uses: `tot_to_fractran` reduces totality to
+uniform FRACTRAN halting, and `primeIntervals` gives a prime in every
+relative interval (x, (1 + e)x] at large x. No `Fidelity.lean` pins and no
+independent whole-statement fidelity audit of that declaration are retained,
+so the tier stays as recorded.
+
 ## Roadmap
 
 - [x] Pi^0_2-completeness for every fixed k >= 8, from the two external premises
+- [x] Kernel: the whole statement and the parts of both premises it uses
 - [ ] Independent fresh-context adversarial verification with a grade (tier 1)
 - [ ] Three to seven generators: open;
       [[research/models_computation/ct_finite_orbits/_index|the bounded-generator

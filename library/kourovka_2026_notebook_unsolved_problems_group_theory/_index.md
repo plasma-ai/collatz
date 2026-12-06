@@ -13,7 +13,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-11-25T08:37:39Z
+updated: 2026-12-04T00:30:29Z
 ---
 
 # Kourovka Notebook (2026): unsolved problems in group theory, 21st issue
@@ -68,10 +68,10 @@ The notebook is a problem collection, not a paper: an entry is a question
 posed by a named contributor, sometimes with a short comment, and a solved
 problem carries a star and a footnote naming the solution. This card reads
 ten entries, all contributed by S. Kohl, from three issues, and, in v50's TeX
-source only, Bardakov and Iskra's 21.8; the ct_cycle_finiteness_fence lead
-consumes 21.74 with the definitions of 17.57 and 17.59 and names 18.47 and
-18.48 (the latter through Iskra's arXiv:2610.01793, which its prior-art check
-lists as v50's answer to 18.48), and no page consumes the rest.
+source only, Bardakov and Iskra's 21.8; L977 and the ct_cycle_finiteness_fence
+lead consume 21.74 with the definitions of 17.57 and 17.59, the lead names
+18.47 and 18.48 (the latter through Iskra's arXiv:2610.01793, which its
+prior-art check lists as v50's answer to 18.48), and no page consumes the rest.
 
 **17th issue (2010), page 118.** 17.57 defines, for integers 0 ≤ r < m, the
 residue class r(m) = {r + km : k ∈ Z}, and for disjoint classes r1(m1) and
@@ -158,25 +158,27 @@ No file of this source is held: no license on record permits its redistribution,
 and the card cites the edition it names above.
 
 **Bears on.**
+[[../wiki/theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+answers 21.74 (b) and (c) in the negative with the definitions of 17.57, for
+elements given as words in class transpositions]].
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
-ct_cycle_finiteness_fence lead takes 21.74 (b) and (c) as its target and reads
-the definitions of 17.57 and 17.59; it is a candidate: its source theorem,
-Kari–Ollinger's Theorem 3, is pinned on its card, and its prior-art
-check read the notebook's arXiv versions 48 to 50 for a comment on 21.74 and
-found the entry unchanged]]. The same lead names 18.47 as the
-three-generator cousin of the two-involution question its route would decide,
-and 18.48 in its prior-art check, which lists Iskra's arXiv:2610.01793 as
-v50's answer to 18.48, beside Bardakov and Iskra's preprints and Pan's
-(arXiv:2604.12553), which v50 cites as the answer to 21.8.
+ct_cycle_finiteness_fence lead, closed by L977, took 21.74 (b) and (c) as its
+target and read the definitions of 17.57 and 17.59; its prior-art check read
+the notebook's arXiv versions 48 to 50 for a comment on 21.74 and found the
+entry unchanged]]. The same lead names 18.47 as the three-generator cousin of
+the two-involution question its route would have decided, and 18.48 in its
+prior-art check, which lists Iskra's arXiv:2610.01793 as v50's answer to 18.48,
+beside Bardakov and Iskra's preprints and Pan's (arXiv:2604.12553), which v50
+cites as the answer to 21.8.
 [[../wiki/problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|The
 18.47 problem page]] and
 [[../wiki/problems/class_transposition_groups/kourovka_21_74_ct_decidability/_index|the
 21.74 problem page]] take from this card that their problems are open in v50
 and that 18.48 and 21.75 beside them are marked solved.
 [[../wiki/research/models_computation/immortal_tag_configurations_l19/leads/hardness_frontier_register/_index|The
-hardness_frontier_register]] carries a prospective
-bijective-fence row, its row (iv), that records 21.74 through that lead and
-consumes nothing from this card; it has no row for 21.73 or 18.47. A
+hardness_frontier_register]] carries the bijective-fence row, its row (iv),
+that records L977 and consumes nothing from this card; it has no row for
+21.73 or 18.47. A
 prospective hook, consumed by no page yet:
 [[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's
 ambient_class_transposition_sandwich lead]] places G_T in CT_{2,3}(Z) through

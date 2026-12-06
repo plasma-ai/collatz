@@ -11,7 +11,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-12-05T08:50:00Z
-updated: 2026-12-05T08:50:00Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/linear_contact_pole_conjecture
@@ -134,6 +134,15 @@ the closing text cites, with their outputs.
   [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/whole_plateau_poles/proof_sketch|the proof sketch of (WP) has two of them, as its displays (1) and (3)]].
 - **No statement of the closing text was found to contradict a page of the
   corpus.**
+- **Formalized statements on Padé approximants and Hankel determinants.** A
+  scan of an outside Lean library, made on 2026-12-06, found nothing there
+  that bears on (LP_rho): by one reading of its files on the two subjects,
+  which was not checked against the Lean text, its theorem of Edrei's kind
+  is over the complex numbers with a fixed degree of the denominator, so
+  that the ratio of contact to degree tends to 1, inside the range
+  `kappa < 5/2` that statement 2 refutes, and its Hankel criterion measures
+  an order in `1/z` of a formal Laurent series and not a 2-adic valuation
+  ([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read]]).
 
 **What would make it usable.** Theorem A1 is an exact identity: derived first,
 it would stand beside L858 as a control that any pole statement must respect.

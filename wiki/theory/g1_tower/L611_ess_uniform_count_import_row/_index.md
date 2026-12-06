@@ -48,7 +48,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -189,6 +189,75 @@ coefficient.  Here the deliverable is only a count in a fixed
 multiplicative group, with the endpoint mantissas in coefficients; no
 cycle emptiness or minimum bound is inferred, so that wall is not
 reopened.
+
+## A Lean statement of the count in an outside library
+
+The Lean library `PaperLib`, read at its commit `642cfe6`, has a Lean
+statement of the count of Theorem 1.1 with the same constant.
+[[../library/paperlib_2026_formalized_papers_lean_library/_index|The library's card says what a scan of 2026-12-06 read there, and how it read standing: by a walk over names, with nothing built]].
+Nothing of it is consumed here. The row imports the theorem as published,
+and its standing below is as it was. Both declarations are in
+`PaperLib/NumberTheory/DiophantineApproximation/EssUnitProof.lean`.
+
+- **The public statement,**
+  `TauCeti.evertseSchlickeweiSchmidt_unitEquation_bound_aux` (line 295).
+  Let \(F\) be a field of characteristic zero, \(n\) and \(r\) natural
+  numbers, \(G\) a subgroup of \((F^\times)^n\) such that some set of at
+  most \(r\) tuples generates a subgroup that contains a positive power of
+  every element of \(G\), and \(a_1,\ldots,a_n\in F\) any coefficients.
+  Then the set of nondegenerate solutions \(x\in G\) of
+  \(a_1x_1+\cdots+a_nx_n=1\) is finite and has at most
+  \(\exp((6n)^{3n}(r+1))\) elements.
+- **The private theorem under it,**
+  `TauCeti.card_nondegenerate_finset_charZero_le` (line 279): the same
+  bound for the cardinality of every finite set of nondegenerate
+  solutions, each with a positive power in the subgroup that the \(r\)
+  tuples generate. The proof term of the public statement calls it.
+- **Against the statement of this row.** The constant is the same. The
+  hypotheses differ in form only: any field of characteristic zero, where
+  the row states the algebraically closed normalization of the Annals
+  paper; any \(n\), where the row has \(n\ge1\); coefficients that are not
+  assumed nonzero; the rank given as at most \(r\) generators up to
+  powers; and finiteness as part of the conclusion. The definition
+  `IsNondegenerateSolution` that both statements name was not unfolded.
+- **Standing.** Each of the two is a Lean statement, with nothing assumed
+  found under it by a walk over the names in its proof terms' text (1,284
+  declarations walked for the public statement and 1,283 for the private
+  theorem; no instance, simp set or tactic search is seen; nothing was
+  built). No rebuild and no kernel replay was made, so neither is accepted
+  here as an outside formal proof under `docs/anatomy.md` "Tiers", and
+  the statement at the end of "Current standing" stands: the published
+  theorem has not been independently proved in this corpus.
+
+**The three ranges of height in its proof.** By the scan's reading, the
+Lean proof covers the normalized solutions by proper subspaces in three
+ranges of height, counts the subspaces of each range, and then counts
+the solutions inside one subspace by induction on \(n\). The number of
+terms enters every range.
+
+1. *Small heights,* \(h_s\le R_0=2n^3\): at most
+   \(D^2Q\,(1+2R_0/\delta)^{r+1}\) proper subspaces, with \(D=(n+1)!\)
+   and \(Q=D!\).
+2. *Medium heights,* up to \(2nR_1\) with
+   \(R_1=1024\,n^64^n+2n^3+\sum_{p<n}L_p\): at most \((1+8n^2)^{r+1}\)
+   proper subspaces for each dyadic shell of heights.
+3. *Large heights:* at most \((1+32n^2)^{r+1}\,C(n,r+1)\) proper
+   subspaces, at the exponent \(-7/(8n)\) of the twisted height.
+
+Each subspace then holds at most
+\(2^{n-1}\exp\bigl(2\,(6(n-1))^{3(n-1)}(r+1)\bigr)\) solutions. Each of
+the three counts is at most \(\exp\bigl(\tfrac34(6n)^{3n}(r+1)\bigr)\),
+and the factor for a subspace takes the remaining quarter of the
+exponent. No constant takes a set of primes: for tuples of powers of 2
+and 3 only the rank moves, and at one gap the logarithm of the bound is
+\(4\cdot18^9\), as \(B_1\) above. Every range bounds a number of
+subspaces, and none bounds a height or locates a solution, as the
+statement of this row says of the theorem. This account was set against
+the Lean statement of the count and against the four numerical
+inequalities of `EssBounds.lean` in the same folder, which bear out
+these shapes and the split of the exponent; the cover statements and the
+definitions behind \(D\), \(Q\), \(\delta\) and \(R_1\) were read once.
+[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|A table gives each statement of the proof with its file, its line, its constant and its standing]].
 
 ## How to verify
 

@@ -417,11 +417,14 @@ folder is a view). One disclosed exception: fragment landings — proved cards
 whose kernel scope is narrower than their statements land their disclosed
 fragments outside any claim namespace, with no triple, no manifest claim
 surface, and an empty `lean:` cell on the card, whose standing prose names the
-fragment (the `lean:` rule in `docs/anatomy.md`). The tree holds three: L224 in
-the Wall area (plain `namespace Collatz`; see `docs/lean_wall_layout.md`), and
-the L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393
-card describes the shape, and each module but `SharpHeadroom.lean` opens with a
-header stating its covered scope). The triple:
+fragment (the `lean:` rule in `docs/anatomy.md`). The tree holds four: L224 in
+the Wall area (plain `namespace Collatz`; see `docs/lean_wall_layout.md`), the
+L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393 card
+describes the shape, and each module but `SharpHeadroom.lean` opens with a
+header stating its covered scope), and L977's reductions and source theorems in
+ModelsComputation (`namespace Collatz.CtCycleFiniteness`, in the L977 claim
+folder; each module opens with a header stating its part, and `Main.lean` states
+what is left prose-side). The triple:
 
 - `def Collatz.L<id>.statement : Prop` — always present; the one semantic
   anchor. Multi-part statements are conjunctions of *named* part defs, never
@@ -444,7 +447,7 @@ Lean statement and the card's prose (kernel-checked private theorems, named
 which the statement-fidelity audit reads; the audit's own product is the record
 under the card's `evidence/verify/`, and the file's presence warrants neither an
 audit nor a tier (statement-only shells and fragment landings may never carry
-one) — extra leaves free). Two disclosed exceptions to that layout:
+one) — extra leaves free). Three disclosed exceptions to that layout:
 `Wall/L261_CfLadderFloors/` is the one claim folder whose name is not the
 CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's
 standing prose and `docs/lean_wall_layout.md` name the folder.
@@ -452,15 +455,21 @@ standing prose and `docs/lean_wall_layout.md` name the folder.
 content for the open claim L527 — no `claim`, as its header says — and is
 imported by L315's `Proof.lean`, L577's `Proof.lean`, L601's `Minimal.lean`,
 L607's `Restatement.lean` and L686's `Proof.lean`; as everywhere, the presence
-of `claim`, not a file name, warrants `proved`. Shared vocabulary lives in plain
-`namespace Collatz` with mathlib naming conventions: `Collatz/Core/` corpus-wide
-(frozen; extending it is a corpus-level decision), area `Common.lean` when a
-third claim in the area needs it, and area-level interface modules in plain
-`namespace Collatz` that connect landed fragments to the filed vocabulary
-without adding a claim surface — in `G2Divergence/`, `OddPointExtraction`,
-`OddPointFullOrbit`, `OrbitDivergence` and `L581OrbitInstance` serve the L393
-and L581 fragments, the L325 package and the L683 triple, and each module's
-header states what it bridges and what it does not prove.
+of `claim`, not a file name, warrants `proved`.
+`ModelsComputation/CtFiniteOrbitsEight/` is the one proof package outside its
+claim's folder: its modules, in `namespace Collatz.CtFiniteOrbits` with no claim
+surface, hold the vocabulary and proof of L13480. The claim's `Statement.lean`
+imports the package's `Statement.lean`, which holds definitions only and is read
+with it in a statement audit, and the claim's `Proof.lean` imports the package's
+`Main.lean`. Shared vocabulary lives in plain `namespace Collatz` with mathlib
+naming conventions: `Collatz/Core/` corpus-wide (frozen; extending it is a
+corpus-level decision), area `Common.lean` when a third claim in the area needs
+it, and area-level interface modules in plain `namespace Collatz` that connect
+landed fragments to the filed vocabulary without adding a claim surface — in
+`G2Divergence/`, `OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence`
+and `L581OrbitInstance` serve the L393 and L581 fragments, the L325 package and
+the L683 triple, and each module's header states what it bridges and what it
+does not prove.
 
 A `Fidelity.lean` may include conditional checks whose hypotheses name a
 correspondence the pins do not prove. Such a theorem establishes only its stated

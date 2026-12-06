@@ -136,7 +136,7 @@ their shells; nothing here kills a word or asserts a tier.
   from the OpenAI Math release of 2026-10-06, unrefereed manuscripts
   carded in the library at claims-checked grade with no proof verified,
   except (iii), read in the release's source only, and (iv), the
-  corpus's own prospective lead, not a release result; none of (i)-(iii)
+  corpus's own result, not a release result; none of (i)-(iii)
   is a residue-class map, and none fills a print absence above.
   (i) Universality-frontier row: smooth forced incompressible
   Navier-Stokes flow on a fixed flat three-torus at fixed positive
@@ -165,17 +165,20 @@ their shells; nothing here kills a word or asserts a tier.
   [[../library/openai_2026_hilberts_tenth_problem_rational_numbers/_index|the
   Hilbert-tenth card]], read in the release's source, nothing verified); it
   adds no undecidable source problem beyond the halting problem, the
-  integer problem or Conway/Kurtz-Simon. (iv) Prospective bijective fence:
-  [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|the class-transposition cycle-finiteness fence]]
-  records Kourovka 21.74 (Kohl: is it decidable whether a given element
-  of CT(Z) has only finite cycles, or no finite cycle?) and proposes an
-  undecidability route through Kari-Ollinger's reversible counter
-  machines, inside the group that contains Kohl's Collatz group; a fence
-  on permutations rather than on the non-injective Conway family, a
-  candidate lead (its source theorem, Kari-Ollinger's Theorem 3, is
-  pinned on its card, and its prior-art check found nothing that
-  settles the problem) with nothing verified, recorded here so that the
-  "no published decidable fragment" line above is read beside it.
+  integer problem or Conway/Kurtz-Simon. (iv) Bijective fence:
+  [[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977
+  (tier 0, author-recorded) answers Kourovka 21.74 (b) and (c) in the
+  negative]] (Kohl: is it decidable whether a given element of CT(Z) has
+  only finite cycles, or no finite cycle?), the first on words with
+  {2,3}-smooth moduli, in the group that contains Kohl's Collatz group,
+  and the second on words with {2,3,5,7}-smooth moduli, by compiling
+  Kari-Ollinger's complete reversible counter machines into class
+  transpositions; a fence on permutations rather than on the
+  non-injective Conway family, read beside the "no published decidable
+  fragment" line above.
+  [[research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence/_index|The
+  closed class-transposition cycle-finiteness fence lead holds its
+  prior-art check and the pinning of the source theorems]].
 
 - **Settled programmed instances (the Riemann hypothesis).** The
   Riemann hypothesis is a theorem of a Lean development released on

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-05T10:34:48Z
+updated: 2026-12-06T04:25:41Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -346,6 +346,13 @@ In the other direction,
 its first lemma, with a bounded wait, is equivalent to the
 nonexistence of Z-numbers itself. No second reader has read those
 arguments.
+A scan of an outside Lean library, made on 2026-12-06, found nothing
+there that answers the reason this route stopped: by one reading of its
+files on numeration in base `3/2`, which was not checked against the
+Lean text, the nearest statement is a recurrence for the digits with the
+limit `3/2` of the ratio of consecutive values, which bounds no
+fractional part of `xi (3/2)^n`
+([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read]]).
 
 ### 14. Words with arithmetic structure: ramps
 

@@ -355,7 +355,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-06T05:04:04Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -418,6 +418,125 @@ quotation, Yu, Acta Arith. 53 (1989), Theorem 1
 with the tract's statement and table, except that the tract's condition
 on W is the simplified sufficient condition the print gives for Yu's
 (0.4), with log B_0 kept in both of its cases.
+
+## Lean forms in an outside library
+
+The Lean library `PaperLib`, read at its commit `642cfe6`, states forms
+of the three imports of this row.
+[[../library/paperlib_2026_formalized_papers_lean_library/_index|The library's card says what a scan of 2026-12-06 read there, and how it read standing: by a walk over names, with nothing built]].
+Nothing below is consumed, no constant of the statement changes, and the
+standing below is as it was. Every file named is in
+`PaperLib/NumberTheory/DiophantineApproximation/`. A megatheorem is a
+statement that the library declares with no proof term; it is assumed as
+printed in the library.
+
+**Beside (C.1) and (C.2): Theorem 3 of Bugeaud and Laurent for
+rationals.** Five statements, each a Lean statement with nothing assumed
+found under it by a walk over the names in its proof terms' text (no
+instance, simp set or tactic search is seen; nothing was built); the
+number of declarations walked is given with each.
+
+- `NumberTheory.DiophantineApproximation.PadicLogGlue.padicValRat_pow_sub_pow_le_explicit`
+  (`PadicLogGlue.lean`, line 1123; 408 walked). For a prime `p`, an
+  integer `g >= 1`, multiplicatively independent rational `p`-adic units
+  `alpha_1, alpha_2` with `v_p(alpha_i^g - 1) >= 1` when `p` is odd and
+  `v_2(alpha_i^g - 1) >= 2` when `p = 2`, exponents `b_1, b_2 >= 1`, and
+  reals `A_i > 1` with `log A_i >= max{h(alpha_i), log p}`, it bounds
+  `v_p(alpha_1^{b_1} - alpha_2^{b_2})` by the right side of (C.1) at
+  `D = 1`, written out.
+- `NumberTheory.DiophantineApproximation.PadicLogGlue.padicValRat_pow_sub_pow_le_normLogRatio`
+  (line 1099 of the same file; 406 walked): the same hypotheses, with the
+  maximum of the bound held in a definition, `normLogRatio`, whose body
+  was not read.
+- `Rat.bugeaudLaurent_padicLogarithms` (`BugeaudLaurent.lean`, line 528;
+  414 walked): the same statement with the order condition and the right
+  side held in definitions; its proof term is one call of the first.
+- `Rat.bugeaudLaurent_twoAdic_g_one` (line 584 of the same file; 434
+  walked): the case `p = 2` at `g = 1` for every pair of multiplicatively
+  independent rational 2-adic units, with no congruence hypothesis. This
+  is the form that (C.2) and (I.3) take.
+- `NumberTheory.DiophantineApproximation.PadicLogGlue.padicValRat_le_even_coprime_wlog`
+  (`PadicLogGlue.lean`, line 631; 254 walked), a private theorem: the
+  dyadic core, for bases congruent to 1 modulo 4 and coprime exponents of
+  which the first is odd. No constant is taken from it here. To check,
+  and not a result: one reading of this statement reports for
+  `v_2(3^d m - 1)` the coefficient 114.22, half the 228.45 of (C.2), and
+  another finds the coefficient of (C.2) itself; the two readings were
+  not reconciled, and no number of this row changes.
+
+These are the bound that this row imports as published, number for
+number, and not a better one. One hypothesis is to be checked against
+the print. At `p = 2` the first three statements ask
+`v_2(alpha_i^g - 1) >= 2`, and the bases `(3, 1/m)` of (C.2) do not meet
+it at `g = 1`, since `v_2(3 - 1) = 1`; at `g = 2` they give twice the
+coefficient of (C.2). By the scan's reading, the coefficient of (C.2)
+comes back at `g = 1` with the bases `-3` and `e/m`, where `e = 1` or
+`e = -1` is chosen with `e m = 1 mod 4`: when `(-1)^d = e` this bounds
+`v_2(3^d m - 1)`, and in the other parity `3^d m = 3 mod 4`, so that
+the valuation is 1. The fourth statement is that bound at `g = 1` with
+no such condition. Whether the printed Theorem 3 carries the condition
+at `p = 2` was not read in the print for this note, and (C.1) and (C.2)
+above are unchanged.
+
+**Beside (I.4): a weaker core of Yu's bound, with no Kummer condition.**
+`NumberField.YuPadic.yu_padicLogarithms_bound_core` (`YuPadicProof.lean`,
+line 55) bounds `ord_v(alpha_1^{b_1} ... alpha_n^{b_n} - 1)`, for
+nonzero `alpha_j` in a number field of degree `D`, integers `b_j` not
+all zero and a product different from 1, by
+`C log max(max |b_j|, 3)` times the product of the
+`max{h(alpha_j), f log p/D, 1/D}`, at a prime `v` over `p` of
+ramification index `e` and residue degree `f`, with
+`C = 16 (20 (n + 1) D)^{2n + 4} e p^f log(2 (n + 1) D)`
+(`NumberField.YuPadic.yuTargetConst`, `YuPadicBounds.lean`, line 27). It
+is first power in the logarithm of the exponents, with none of the
+Kummer-degree and coefficient-order hypotheses of (I.4), and its
+constant is far larger than what is on file: at `D = e = f = 1` and
+`n = 2` it is `16 * 60^8 * p * ln 6`, about `9.63 * 10^15` at `p = 2`
+and `1.44 * 10^16` at `p = 3`. Beside it the library has the megatheorem
+`PaperLib.NumberField.yu_padicLogarithms_sharp_bound` (`YuPadicSharp.lean`,
+line 414), assumed as printed in the library, whose constant
+`n * yuSharpConst` is, by the scan's reading of its definition, about
+`1.53 * 10^11` at `p = 2` and `9.1 * 10^10` at `p = 3`, and
+[[../library/yu_2007_padic_logarithmic_forms_iii/_index|the library's card of Yu (2007) has the first consequence of that paper's main theorem, a first-power bound with no Kummer condition, at the prefactor of about `1.5315 * 10^11` for `(n, d, p) = (2, 1, 2)`]].
+So the core gives nothing smaller. It is a Lean statement, with nothing
+assumed found under it by a walk over the names in its proof terms' text
+(1,194 declarations walked, the definition of its constant among them;
+no instance, simp set or tactic search is seen; nothing was built).
+
+**Beside (A.1) and (A.4): smaller constants in the library's Matveev
+megatheorems, a thing to check and not a change.** The library states
+Matveev's bound in three forms, and by the scan's reading each has a
+smaller constant than `C_A log 3 log 2`, about `2.62 * 10^12`, of (A.4).
+
+- `PaperLib.NumberField.matveev_linearForm_log` (`Matveev.lean`, line
+  875), an additive form with real `A_i`. The walk over names (21
+  declarations) reaches below it the megatheorem
+  `PaperLib.NumberField.matveev_reducedDegree_linearForm_log` (line 819
+  of the same file), assumed as printed in the library. At the three
+  numbers 3, 2 and `b/a` its constant is read as
+  `(3e/2) 30^6 3^{7/2} log 2 log 3`, about `1.06 * 10^11`.
+- `PaperLib.Real.matveev_linearForm_log` (`MatveevLaurent.lean`, line
+  588), the product form of (A.1) with real `A_i`. The walk (46
+  declarations) reaches the same megatheorem through the statement
+  before. Its constant is read as `K_3 log 3 log 2`, about
+  `1.09 * 10^11`, which is the constant of (A.4) divided by 24.
+- `PaperLib.Complex.matveev_three_logs` (`MatveevThreeLogs.lean`, line
+  242), a megatheorem, assumed as printed in the library: Matveev's
+  Theorem 2.1 at three logarithms, with a constant of about
+  `1.29 * 10^10` and the first power of the logarithm of the exponents.
+  It asks that the three logarithms be linearly independent over the
+  rationals, which leaves out `b/a` a power of 3, a case that (A.4)
+  covers.
+
+None of these is a value for this row. The three constants are the
+scan's readings: the first two of definitions of the library whose
+bodies were not set against the Lean text, the third of Matveev's
+printed formula. The megatheorems are assumed in the library, not
+proved there. A constant of this row changes only after its statement
+is checked against the print of
+[[../library/matveev_2000_linear_forms/_index|Matveev (2000), which the library cards]];
+until then (A.1) to (A.4) stand as stated, on the carrier's integer
+`A_j`.
 
 ## Current standing
 

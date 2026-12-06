@@ -301,7 +301,7 @@ theorem eventually_not_wordIsPd_iff {w : Word} :
 
 /-! ### 6. pd is an anchor-only record, in word coordinates
 
-`L577` (tier 1, prose) states on the orbit side that pd is an ANCHOR-ONLY
+`L577` (tier 0, prose) states on the orbit side that pd is an ANCHOR-ONLY
 record: no non-anchor time carries information about pd, `D3`, H1 or H2.
 The mechanism, in tape coordinates, is the one-step run law
 `runDepth w k = runDepth w (k+1) + 1` at a one-letter, which makes the

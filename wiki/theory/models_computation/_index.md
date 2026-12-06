@@ -1827,6 +1827,14 @@ explicitly resolved saturated invariant. The arbitrary-state additive obstructio
 
 [[theory/models_computation/L9732_coupled_exponent_transfers/_index|L9732_coupled_exponent_transfers/]]: A rational minimum transfer loses integrality; coupled transfers recover it under an exact condition and supply strict ordinary descent on a residue language.
 
+[[theory/models_computation/L977_ct_cycle_finiteness_undecidable/_index|L977_ct_cycle_finiteness_undecidable/]]: L977 (cycle finiteness in CT(Z) undecidable): for words in class
+transpositions, no algorithm decides whether the permutation of Z has
+only finite cycles ({2,3}-smooth moduli) or has no finite cycle
+({2,3,5,7}-smooth moduli), answering Kourovka 21.74 (b) and (c) in the
+negative by compiling complete reversible counter machines
+(Kari-Ollinger 2008, Theorems 3 and 6) into class transpositions.
+Proved; tier 0.
+
 [[theory/models_computation/L9883_local_feature_circulation/_index|L9883_local_feature_circulation/]]: Literal returns and a positive 579-edge circulation exclude local-feature reserves and their fixed additive-count extensions.
 
 [[theory/models_computation/L9884_joint_halving_reserve/_index|L9884_joint_halving_reserve/]]: An explicit rational contrast-square reserve pays 1096 finite inequalities and every parameter in one compatible halving family, while failing other native edges.
