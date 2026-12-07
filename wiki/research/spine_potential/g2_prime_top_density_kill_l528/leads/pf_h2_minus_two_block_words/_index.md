@@ -1,18 +1,19 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words
 desc: |
-  Lead from unfiled notes on PF-H2-minus, worked on the two-block statement
-  L1206. By the closing text of working notes of October 2026, nothing in
-  them proves PF-H2-minus, L528 or L1206; they exclude classes of aperiodic
-  block choices for L1206, among them every choice with one letter on a
-  quadratic progression. No second reader has read any of it; the arguments
-  are kept in working notes outside the corpus.
+  Lead on PF-H2-minus and two-block statements L1206, L9960, and L9400.
+  Tier-0 cards L13592-L13594 and L13623-L13625 establish quadratic,
+  single/double-run, stammering and linear factor-complexity, multi-gap
+  S-adic Subspace (any liminf I_(k+1)/I_k > 1), and zero-import 2-adic
+  order-1 k-Mahler (Cantor missing-digit, even-base parity, Paperfolding,
+  Period-Doubling, Fredholm, balanced-pair L1206) exclusions. General
+  positive-entropy codes for L1206, PF-H2-minus, and L528 remain open.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-12-05T08:50:00Z
-updated: 2026-12-06T04:25:41Z
+updated: 2026-12-07T10:43:42Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words
@@ -21,13 +22,54 @@ updated: 2026-12-06T04:25:41Z
 
 ***
 
-**Lead. Nothing on this page is a claim or a report of the corpus.** It records
-what working notes of October 2026 on
+**Lead, with the aperiodic exclusion machinery now proved and unified on
+tier-0 cards.** The Tschakaloff-Pade irrationality lemma, the quadratic
+progression exclusion (Theorem Q), and the double-run exclusion
+(Theorem DR-0) of the working notes on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|PF-H2-minus, the post-FLOOR residual of L528]],
-prove, by their closing text. The notes end with a closing text, which
-re-derives the results of the notes' proposals and settles the disputes over
-them; "by the closing text" below means as that text states a result. The
-corpus has derived none of it and holds none of the arguments.
+are now established, sharpened, and unified across `L1206`, `L9960`, and
+`L9400` on three self-contained tier-0 claim cards:
+
+- [[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592 (tier 0)]]
+  proves sharp golden-ratio rectangular `(p k, s k)` Tschakaloff-Pade
+  irrationality and an explicit linear-in-precision rational height floor
+  for `T_q(u)` throughout `phi * alpha > b log_2 3`
+  (`alpha/b > 0.979560696...`, covering every `alpha >= b` at
+  `(p, s) = (2, 1)`), strictly extending Lemma P's diagonal condition
+  `3 alpha / 2 > b log_2 3` (`alpha/b > 1.056641667...`).
+- [[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593 (tier 0)]]
+  proves the unified fixed-point 2-adic series and quadratic two-block
+  irrationality and height-floor exclusion simultaneously across all
+  three two-block pairs (`L1206`, `L9960`, `L9400`), establishing
+  Theorem Q and its `L9960` / `L9400` counterparts together.
+- [[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594 (tier 0)]]
+  proves positive-entropy single-run irrationality and effective height
+  floors (explicitly breaking past zero-entropy sparse codes) together
+  with generalized Theorem DR-0 across `L1206`, `L9960`, and `L9400`.
+- [[theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index|L13623 (tier 0, zero imports)]]
+  proves stammering and linear factor-complexity irrationality and
+  effective height floors (`< 28.12183` on `L1206`, `< 17.65484` on
+  `L9960`, `< 7.56910` on `L9400`: covering Sturmian, Arnoux-Rauzy,
+  `k`-IET, Thue-Morse, Rudin-Shapiro, Paperfolding, Period-Doubling, and
+  Baum-Sweet words), plus a universal upper-density complexity floor for
+  arbitrary divergent `T`-orbits diverging to `+infinity` at critical
+  density `1/log_2 3`.
+- [[theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index|L13624 (tier 0)]]
+  applies the finite-place rational Subspace Theorem at
+  `S = {infinity, 2, 3}` via `L13593` to exclude every multi-gap
+  schedule with `liminf I_(k + 1)/I_k > 1` (arbitrarily close to `1`)
+  across `L1206`, `L9960`, and `L9400` in both directions.
+- [[theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index|L13625 (tier 0, zero imports)]]
+  proves a completely self-contained `2`-adic order-1 `k`-Mahler
+  irrationality theorem (with no parity condition on `P(0), Q(0)`),
+  excluding all base-`k` missing-digit/Cantor fractal languages, all
+  even-base digit-sum parities, Paperfolding, Period-Doubling, and
+  Fredholm on `L9960` and `L9400`, plus balanced-pair words (including
+  Thue-Morse) on `L1206`.
+
+General positive-entropy codes for `L1206`, `PF-H2-minus`, and `L528`
+remain open. The summary below preserves the mapping against the
+original working notes.
 
 ## What the notes prove, by their closing text
 
@@ -134,7 +176,12 @@ closing text cites, with their outputs.
   2-adic valuation, and gives no approximant to a series `U(c)`
   ([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read]]).
 
-**What would make it usable.** Theorem Q with Lemma P is short and
-self-contained: derived on a card, it would be the first exclusion on file of
-aperiodic block choices for L1206, by a mechanism that L774 has at other
-parameters. It would give nothing for PF-H2-minus or L528.
+**Status of usability.** `L13592`–`L13594` and `L13623`–`L13625` place
+unconditional aperiodic two-block exclusions (quadratic progressions,
+positive-entropy single-run and double-run families, stammering and
+linear factor-complexity words, multi-gap `S`-adic Subspace schedules
+down to any `liminf I_(k + 1)/I_k > 1`, and zero-import `2`-adic
+order-1 `k`-Mahler languages including Cantor missing-digit fractals and
+balanced-pair `L1206`) on tier-0 cards across `L1206`, `L9960`, and
+`L9400`. General aperiodic codes for `L1206`, `PF-H2-minus`, and `L528`
+remain open.

@@ -2,18 +2,19 @@
 name: research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality
 title: The clearance inequality on chains of pd anchors
 desc: |
-  One inequality on chains of successive pd anchors of an orbit,
-  k log2(1 + q) <= 1.01 h + C (k + 1) with q the least clearance, which
-  would give L527. Two reports, not derived here: the inequality on
-  plateaus of one depth up to about (d / log d)^2 hops, with a
-  doubling schedule excluded and a rational control; and the
-  inequality for all starts outside a set of exponent 95/96, with one
-  estimate on a single orbit. The inequality is open.
+  The clearance inequality k log2(1 + q) <= 1.01 h + C (k + 1) on chains
+  of successive pd anchors, which would give L527. Core plateau,
+  doubling, thin-set, density, drift, and audit results are now proved
+  and sharpened with zero imports on tier-0 cards L13619 (d^2 engine and
+  theta-Holder scaling), L13620 (Omega(d^3) bits and cubic clearance/
+  doubling on almost all words), and L13622 (thin-set 9764/10000 < 42/43,
+  density error 9769/10000 < 43/44, 12 U^(H_2(p_0)), and full audit).
+  The full inequality remains open.
 tags: []
 sources: []
 status: open
 created: 2026-12-04T01:49:07Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-07T10:43:42Z
 ---
 
 # The clearance inequality on chains of pd anchors
@@ -23,9 +24,15 @@ updated: 2026-12-05T03:44:34Z
 ***
 
 **This page states one inequality on the anchors of a single orbit that
-would give L527, and files two reports on it: the cases each report
-covers, with its argument, and where each argument stops. The
-inequality is open.**
+would give L527. The plateau, doubling, thin-set, density, single-orbit
+drift, and finite-audit results of both reports are now proved,
+generalized, and sharpened with zero corpus imports on tier-0 claim
+cards
+[[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619]],
+[[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620]],
+and
+[[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622]].
+The full clearance inequality on every orbit remains open.**
 
 ## The inequality
 
@@ -129,11 +136,21 @@ about the least start of each word.
 
 ## First report: plateaus of one depth, a doubling schedule, general chains
 
-*Report, not derived here.* A second reader judged this write-up
-correct as written. That reader rederived each step given below, read
-the one published theorem that is used against its transcription, and
-recomputed the exact example. The reading is not a review under the
-corpus's rules, and nothing in this section has a tier.
+*Proved, generalized, and extended past `d^2` on tier-0 cards.*
+[[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619 (tier 0, zero imports)]]
+formalizes the universal `d^2` plateau bound, the clearance range up to
+`(2.02 alpha)^2 (d / log_2 d)^2`, the doubling-schedule threshold
+`3 alpha^2 / 4`, and the exact `d = 12` witness, and generalizes the
+mechanism to a Hoeffding-sharpened discrepancy-adaptive engine giving
+`Omega(d^((1 + theta)/theta))`-bit entry heights under `theta`-Holder
+local discrepancy.
+[[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620 (tier 0, zero imports)]]
+shatters the `O(d^2)` barrier to `Omega(d^3)` bits
+(`(alpha^3 / 486 - o(1)) d^3`) for all but an `exp(-Omega(d))` fraction
+of plateau words, extending the clearance inequality to
+`A_3 (d / log_2 d)^3` (`A_3 < (1.01 alpha / 2)^3`) and excluding
+doubling schedules below `(7 alpha / 48)^3 d_n^3` almost surely. The
+general-chain Evertse step below remains a report.
 
 ### One depth, free gaps
 
@@ -414,9 +431,20 @@ ordinary integer that is not zero.
 
 ## Second report: almost every start, and one estimate on a single orbit
 
-*Report, not derived here.* No second reader has read this argument.
-Its exact computations come from programs that are not in the
-repository, and they were not rerun.
+*Proved, audited, and sharpened on tier-0 card.*
+[[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622 (tier 0, zero imports)]]
+independently proves and more than doubles the power savings of this
+section using an explicit 81-entry integer Lyapunov vector mod 81
+(`eta_81 = 0.08122334... > 812/10000`) and exact exit-weighted piece
+sums: thin-set exponent `9764/10000 < 42/43` (sharpening `95/96`),
+uniform chain-density error `9769/10000 < 43/44` (sharpening `96/97`),
+finite-segment occupation `A(U) <= 12 U^(H_2(p_0)) <= 12 U^(19/20)`
+(sharpening `39/40`) with explicit single-orbit drift bound, and exact
+recomputation of `p_64`, `[601, 33, 1]` on `x <= 131072`, the
+`(p = 3, r = 2, a = 535)` least-start witness (full simulation to `1`),
+and literal signed sums `10^9 B_(2,7) = 20287158.93... > 0` and
+`10^9 B_(3,7) = -6917603.25... < 0` at `Y = 2^17`. The summary below
+preserves the original mod-9 (`95/96`, `96/97`, `39/40`) exposition.
 
 ### The inequality outside a thin set of starts
 

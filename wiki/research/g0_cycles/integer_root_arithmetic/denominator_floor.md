@@ -2,17 +2,18 @@
 name: research/g0_cycles/integer_root_arithmetic/denominator_floor
 title: Denominator floors on window words with a block norm lemma and a seam exclusion
 desc: |
-  Reports, not derived here. The floor DEN asks that every primitive word
-  in the narrow window have log2 q(w) >= c n / gcd(n, K) - C log2(2n). It
-  would give L526 when C/c <= 2500: the least ratio a cycle allows is
-  7445.3633... The form without the gcd is refuted by L13520. Also here:
-  a quadratic form at q = 1, a norm lemma for words made of blocks of one
-  cell, and an exclusion of balanced words with few seams moved. No floor
-  is proved.
+  Reports and proved bounds on denominator floors for window words. The floor
+  DEN asks that every primitive word in the narrow window have
+  log2 q(w) >= c n / gcd(n, K) - C log2(2n); it would give L526 when
+  C/c <= 2500 (least cycle ratio above 7445.36), while the form without gcd
+  is refuted by L13520. General DEN remains open; L13575, L13576, and L13577
+  prove the master g-free repeat-discrepancy floor, low-complexity and
+  Hamming-2r floors, all-levels (j >= 3) letter-valid closure for r = 1, 2, 3
+  unit seams, and the signed dual-lattice and L_M kernel barriers.
 tags: []
 sources: []
 created: 2026-12-04T02:05:47Z
-updated: 2026-12-04T02:05:47Z
+updated: 2026-12-07T08:40:00Z
 ---
 
 # Denominator floors on window words with a block norm lemma and a seam exclusion
@@ -21,10 +22,10 @@ updated: 2026-12-04T02:05:47Z
 
 ***
 
-**This page reports a lower bound for the denominator of window words
-that would give L526, the two thresholds computed for it, and two
-lemmas written beside it. It derives none of them, and no such lower
-bound is proved.**
+**This page records the denominator floor DEN on window words that would
+give L526, the thresholds computed for it, Lemma B+, and the proved
+repeat-discrepancy floors, letter-valid seam exclusions, and dual-lattice
+barriers beside it. General DEN remains open.**
 
 The target is
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526: every positive periodic point of the shortcut map is 1 or 2]].
@@ -208,12 +209,33 @@ From some point on these words are in the window, and
 `log_2 q(w) >= c n - C log_2(2n)` with `c > 0` holds on all primitive
 words in the window.
 
-**What is left.** The corpus has no proof of DEN for any `c > 0` and no
-word on which DEN fails. Its case `g = 1`, for coprime n and K, is the
-case that the Roadmap of L13520 calls untouched.
+**What is left.** The corpus has no proof of DEN for any `c > 0` on all
+primitive window words and no word on which DEN fails. Its case `g = 1`,
+for coprime n and K, is the case that the Roadmap of L13520 calls untouched.
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/block_norms_and_family_census|A reported census of the cycles of the maps `3x + q` bounds the constant of DEN]]:
 a cycle with `q = 343` in the coprime cell `(149, 94)` shows that
-DEN(c, 0) needs `c <= log_2(343) / 149`, which is below 0.0566.
+DEN(c, 0) needs `c <= log_2(343) / 149`, which is below 0.0566 (just above
+the coprime window counting threshold `eta* = 1 - H(1/theta) > 0.05004`,
+where `log_2(Delta / binom(n, K)) = eta* n - O(log n)`).
+
+Two proved claim cards mark the exact reach of repeat-discrepancy and
+lattice methods on DEN:
+
+- [[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575 (tier 0)]]
+  proves the exact `g`-free height ceiling `H(w) <= 2^(D_+(w) - 1) t/|t - 1|`
+  and master forward-backward floor `q(w) > 2^(l_sep(w)) / H(w)` for all
+  `g = gcd(n, K)` and either sign of `Delta`, yielding a linear denominator
+  floor for all low-complexity words (`p_w(l) <= C l + B`, `D_+(w) <= delta n`)
+  and all arbitrary-magnitude Hamming-`2r` perturbations of balanced words
+  (`D_+(w) < (r + 1) n / K`).
+- [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]]
+  shows that relaxing step B (`L13570`) to the signed cross-polytope
+  `||lambda||_1 <= 1` fails at `K = 10` on `w = (1, 1, 2, 1, 2, 2, 1, 2, 2, 2)`
+  (`Delta = q(w) = 6487`, `min_{t != 0} ||h_sig(t)||_1 = 6867/6487 > 1`),
+  and proves exact covolume and `lambda_K(L_M)` bounds on the congruence
+  lattice `L_M = {c in Z^K : 2^M | c . X}` showing that generic
+  `lambda_K(L_M)` bounds collapse tautologically onto the cycle-relation
+  hyperplane `H_X` without an external word-structure input.
 
 ## The quadratic form at `q = 1`
 
@@ -612,28 +634,33 @@ seams at the level j is a word `w'` as above, at the cell
   the levels where its condition `Cond_3` fails. The statement above
   uses none of this. Its inputs are the repeat, the height and L328.
 
-**What would follow, and what was not matched.** Suppose that the
-statement above stands and that the four points are the whole
-dictionary. Then at `r = 3` no letter-valid word of the door has its
-numerator divisible by `D_j` at any level `j >= 8`, and at `r = 2`
-none of the letter-valid words of L576 does at any level `j >= 7`.
-This page does not claim either. The statement is a reconstruction
-that no one has read. The definitions were compared on the four
-points above and no further. The door's two ways of counting the seam
-at the cut, its tables at the levels 3 to 6, its scans at the level 7
-and its frame rules were not compared with the statement, and no word
-of the door was put through the proof. Nothing here changes the state
-of the door or of L576. In any case the statement gives nothing for
-the formal words, nothing below the levels named, and no depth for
-the door's own collapse.
+**Proved strengthening and all-levels letter-valid closure.**
+[[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575 (3b) (tier 0)]]
+sharpens the unit-seam threshold from `14.3 log_2 n + 16` to
+`r + 1 <= n / (14.3 log_2 K + 13.028)` and upgrades `q(w') > 1` to the
+linear denominator floor
+`log_2 q(w') > ceil(n / (r + 1)) - 2 - log_2(4 t / |t - 1|)`.
+[[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (tier 0)]]
+proves the exact 1-step Christoffel rotation identity `R(s_j) = c_lo(p_j, q_j)`
+(even `j >= 2`) and `R(s_j) = c_hi(p_j, q_j)` (odd `j >= 3`) for every
+convergent level, and combines `L13575 (3b)` with exact `t/|t - 1|`
+evaluation at `j = 5, 6, 7`, monotone `L328` closure for all `j >= 8`,
+and exact integer verification of all 515 letter-valid configurations at
+`j = 3` (`6, 15, 18`) and `j = 4` (`14, 92, 370`) to exclude every
+letter-valid word with `r in {1, 2, 3}` distinct signed unit seam moves
+at every convergent level `j >= 3` using `L328` alone. Formal
+non-letter-valid words (having a nonpositive letter) remain outside
+`L13576`, so the open formal statements of L372 and L576, the door's own
+collapse depth, and
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587, on one seam moved by any amount]],
-is outside it as well, beyond one unit.
+remain separate (though `L13575 (3a)` covers arbitrary-magnitude
+Hamming-`2r` moves for sufficiently large `n`).
 
-**Standing of the seam statement.** *Report, not derived here.* The
-statement is from an earlier write-up, with constants found by hand
-and with the false height claim in its proof. The proof above is a
-second reader's reconstruction, made with a program of its own. No
-one has read the reconstruction. Each step was followed as written
-here; the first values of n, the two height examples and the
-comparison at the convergent cells were recomputed. That is not a
-review. Nothing here has a tier.
+**Standing.** The earlier reconstruction above is an unreviewed report;
+the sharpened unit-seam floor, the Christoffel dictionary, and the
+all-levels `j >= 3` letter-valid closure for `r in {1, 2, 3}` stand as
+proved tier-0 claims on
+[[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575]]
+and
+[[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576]]
+(both independently audited on 2026-12-07).

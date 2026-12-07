@@ -1,18 +1,20 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope
 desc: |
-  Lead from unfiled notes on the face freeze of L528. By the closing text of
-  working notes of October 2026: on FLOOR (L683, tier 0) the DIV face is
-  empty under every fixed-base reading of its checkpoints and L528 is
-  equivalent to PF-H2-minus; with no filed row, L527 holds exactly when
-  every orbit has H2. No second reader has read any of it; the arguments are
-  kept in working notes outside the corpus.
+  Lead on the face freeze of L528. Core statements are proved on tier-0
+  cards L13595-L13597 (row-free EP properties, face collapse under L683,
+  sharp wait, reciprocal mass, and B = 1 vs B = 2 phase transition) and
+  L13626 (L13583 + L13595 quantitative tame count O(2^(0.9273 W)),
+  excess floor (10000/9273) log_2 N, L528 <=> PF-H2-minus(9273/10000)
+  without L683, and zero-import adaptive-word obstruction w^(beta) for
+  every beta in (0, 1)). Unconditional kill(E_10) without L683 or L13583
+  stays open.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-12-05T08:50:00Z
-updated: 2026-12-05T09:38:20Z
+updated: 2026-12-07T10:43:42Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope
@@ -21,15 +23,47 @@ updated: 2026-12-05T09:38:20Z
 
 ***
 
-**Lead. Nothing on this page is a claim or a report of the corpus.** It records
-what working notes of October 2026 prove, by their closing text, on the two
-faces of
+**Lead, with core statements now proved on tier-0 cards.** The four main
+statements, the tame-depth trapping theorem, and the depth-2 countermodel
+of the working notes on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|the face-freeze route]]
-of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]. The
-notes end with a closing text, which re-derives the results of the notes'
-proposals and settles the disputes over them; "by the closing text" below
-means as that text states a result. The corpus has derived none of it and
-holds none of the arguments.
+of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
+are now established with self-contained proofs and exact computational
+evidence on three tier-0 claim cards:
+
+- [[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595 (tier 0)]]
+  proves Statements 1 and 2 in full (including a self-contained proof of
+  `Div and (F) => NT` without importing `L325`, row-free `EP` properties
+  and `L527` / `L528` equivalences, and face collapse under
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] alone:
+  `NT <=> Div`, `CT <=> EP`, `FaceDIV = empty`, `not(Div and ACT_C)` for
+  every reading `C`, and `L528 <=> kill(FaceCARRY) <=> PF-H2-minus <=> (kill(Div and Bdd) and kill(Div and H2 and not Bdd))`).
+- [[theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass/_index|L13596 (tier 0)]]
+  proves Statement 3 (`u - k <= floor((3B - 1)/2)` with attainment for
+  every `B >= 1`, sharpening `L873(a)` by 1 on all even `B >= 2`) and
+  strictly sharpens Statement 4 and `L785(a)` by a factor of 2
+  (`sum_(m in S_B) 1/m <= 2^(B+1) - 1`, `sum 1/x_p^odd <= 2^(B+1) - 2`,
+  and zero-import `FaceDIV = E_10`), with zero corpus dependencies.
+- [[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597 (tier 0)]]
+  proves the exact tame-depth phase transition with zero corpus
+  dependencies: depth `<= 1` on late tame times traps the tail, forces
+  `ACT_(C^(i))` (`i = 1, 2, 3`), and drives positive `T`-orbits to 1
+  without `L683` (Theorem 5.7), while at depth `<= 2` an explicit
+  infinite parity word `w^*` has `CT` (`T_(0,0)` infinite) and `H2_1`
+  (clearance `4 <= 5`) yet `not ACT_C` (Theorems 7.2–7.4).
+- [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626 (tier 0)]]
+  couples
+  [[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583 (`beta_0 = 9273/10000`)]]
+  with `L13595` to upgrade `L976`'s finiteness of `T_(r,W)(n)` to the
+  quantitative power-saving bound `#T_(r,W)(n) = O_(n,r)(2^(0.9273 W))`,
+  proves the excess floor `max_(k <= N) E(k) >= (10000/9273) log_2 N - O_n(1)`
+  and `L528 <=> PF-H2-minus(9273/10000)` without `L683`, and proves with
+  zero imports that for every `beta in (0, 1)` an explicit greedy
+  adaptive word `w^(beta)` satisfies `NT`, `H2_1`, and
+  `sum 2^(-beta H(t)) < infinity` simultaneously.
+
+The remaining open question of this lead is `kill(E_10)` without `L683`.
+The summary below preserves the mapping against the original working notes.
 
 ## What the notes prove, by their closing text
 
@@ -125,7 +159,10 @@ with their outputs.
 - **No statement of the closing text was found to contradict a page of the
   corpus.**
 
-**What would make it usable.** Statement 1, with statement 2 and the lemma
-`Div and (F) => NT` behind it, is the composition that has no claim card.
-Derived on a card, at the standing of L683 and L325, it would make PF-H2-minus
-the whole of L528 whatever the reading of the faces; it moves no kill.
+**Status of usability.** `L13595`–`L13597` and `L13626` supply tier-0
+claim cards for Statements 1–4, Theorem 5.7, Theorems 7.2–7.4, the
+quantitative `O(2^(0.9273 W))` tame-set count and `L528 <=>
+PF-H2-minus(9273/10000)` coupling via `L13583`, and the exact
+`beta in (0, 1)` adaptive-word obstruction showing that ledger-only
+occupation improvements cannot close `PF-H2-minus`. `L528` itself and
+`kill(E_10)` without `L683` or `L13583` remain open.

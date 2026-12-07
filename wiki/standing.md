@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-05T11:53:05Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # standing
@@ -6760,3 +6760,64 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13572 | [cofactor fence](theory/g0_cycles/L13572_cofactor_fence/_index.md) | g0_cycles | proved | 0 |  |
 | L13573 | [closing count pinning law](theory/g0_cycles/L13573_closing_count_pinning_law/_index.md) | g0_cycles | proved | 0 |  |
 | L13574 | [negative conductor bulk mirror](theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index.md) | g0_cycles | proved | 0 |  |
+| L13575 | [repeat discrepancy denominator floor](theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index.md) | g0_cycles | proved | 0 |  |
+| L13576 | [christoffel letter valid unit seam closure](theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index.md) | g0_cycles | proved | 0 |  |
+| L13577 | [signed dual lattice l1 barrier](theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index.md) | g0_cycles | proved | 0 |  |
+| L13578 | [v2 rational cycle sdw sharpness](theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index.md) | g0_cycles | proved | 0 |  |
+| L13579 | [v2 rational cycle classification m4](theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index.md) | g0_cycles | proved | 0 |  |
+| L13580 | [v2 subexponential gap floor](theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13581 | [v2 cycle full period gap floor](theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13582 | [rational long gap floors and rf c0 witness](theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index.md) | g2_divergence | proved | 0 |  |
+| L13583 | [unconditional occupation exponent 9273](theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index.md) | g2_divergence | proved | 0 |  |
+| L13584 | [tilt free geom and l2 energy bridges](theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index.md) | g2_divergence | proved | 0 |  |
+| L13585 | [two copy collision and exceptional set bridges](theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index.md) | g2_divergence | proved | 0 |  |
+| L13586 | [arbitrary width band residence](theory/g2_divergence/L13586_arbitrary_width_band_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13587 | [multiblock subspace separation](theory/g2_divergence/L13587_multiblock_subspace_separation/_index.md) | g2_divergence | proved | 0 |  |
+| L13588 | [multiblock l2 h1 start count](theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index.md) | g2_divergence | proved | 0 |  |
+| L13589 | [shallow record threshold and l13495 s8 bounds](theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index.md) | g1_tower | proved | 0 |  |
+| L13590 | [width8 separate moment lp wall](theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index.md) | g2_divergence | proved | 0 |  |
+| L13591 | [width8 shifted agreement pass count](theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index.md) | g2_divergence | proved | 0 |  |
+| L13592 | [golden ratio rectangular tschakaloff pade](theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index.md) | g2_divergence | proved | 0 |  |
+| L13593 | [unified quadratic two block exclusions](theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index.md) | g2_divergence | proved | 0 |  |
+| L13594 | [two block single run and double run exclusions](theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index.md) | g2_divergence | proved | 0 |  |
+| L13595 | [face freeze collapse and l528 equivalences](theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index.md) | spine_potential | proved | 0 |  |
+| L13596 | [sharp bounded depth wait and reciprocal mass](theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass/_index.md) | g2_divergence | proved | 0 |  |
+| L13597 | [tame depth phase transition](theory/g2_divergence/L13597_tame_depth_phase_transition/_index.md) | g2_divergence | proved | 0 |  |
+| L13598 | [wtm mahler and q2 difference obstruction](theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index.md) | g2_divergence | proved | 0 |  |
+| L13599 | [elementary multi gap even step floor](theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13600 | [complete bivariate mg1 and hybrid bisection](theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index.md) | g2_divergence | proved | 0 |  |
+| L13601 | [multi gap octave cascade and trivariate obstructions](theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index.md) | g2_divergence | proved | 0 |  |
+| L13602 | [sharp repeated column and block cone clause](theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index.md) | g2_divergence | proved | 0 |  |
+| L13603 | [local carry restart piecewise periodic cone clause](theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index.md) | g2_divergence | proved | 0 |  |
+| L13604 | [carry ratio independence and telescoped cone identity](theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index.md) | g2_divergence | proved | 0 |  |
+| L13605 | [rank1 mahler two block exclusions and hankel f2](theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/_index.md) | g2_divergence | proved | 0 |  |
+| L13606 | [aperiodic automatic two block cone clause](theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index.md) | g2_divergence | proved | 0 |  |
+| L13607 | [separated fourier holder occupation wall](theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index.md) | spine_potential | proved | 0 |  |
+| L13608 | [global l13533 base2 moment ceiling](theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index.md) | spine_potential | proved | 0 |  |
+| L13609 | [base3 dual submultiplicative moments](theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index.md) | spine_potential | proved | 0 |  |
+| L13610 | [g group joint projection floor](theory/spine_potential/L13610_g_group_joint_projection_floor/_index.md) | spine_potential | proved | 0 |  |
+| L13611 | [explicit h1 joint projection exponent](theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index.md) | g2_divergence | proved | 0 |  |
+| L13612 | [height horizon sublinear h1 residence](theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13613 | [orbit macroscopic run subhalf residence](theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13614 | [overlap repeated block cone clause](theory/g2_divergence/L13614_overlap_repeated_block_cone_clause/_index.md) | g2_divergence | proved | 0 |  |
+| L13615 | [sturmian kbonacci baum sweet cone clause](theory/g2_divergence/L13615_sturmian_kbonacci_baum_sweet_cone_clause/_index.md) | g2_divergence | proved | 0 |  |
+| L13616 | [squared log multioctave grid pade obstructions](theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index.md) | g2_divergence | proved | 0 |  |
+| L13617 | [parametric fixed lag return](theory/g2_divergence/L13617_parametric_fixed_lag_return/_index.md) | g2_divergence | proved | 0 |  |
+| L13618 | [sturmian four track factorization and counts](theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index.md) | g2_divergence | proved | 0 |  |
+| L13619 | [discrepancy two sided divisibility engine](theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index.md) | g1_tower | proved | 0 |  |
+| L13620 | [cubic plateau entry and doubling](theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index.md) | g1_tower | proved | 0 |  |
+| L13621 | [log depth partial tube exclusion](theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13622 | [lyapunov clearance density and drift](theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index.md) | g1_tower | proved | 0 |  |
+| L13623 | [stammering and linear complexity two block](theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index.md) | g2_divergence | proved | 0 |  |
+| L13624 | [multigap subspace two block exclusions](theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index.md) | g2_divergence | proved | 0 |  |
+| L13625 | [padic order one mahler two block](theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index.md) | g2_divergence | proved | 0 |  |
+| L13626 | [quantitative tame count and adaptive obstruction](theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index.md) | spine_potential | proved | 0 |  |
+| L13627 | [two profile conservation crossing ceiling](theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index.md) | g0_cycles | proved | 0 |  |
+| L13628 | [unconditional cycle margin and union upgrade](theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index.md) | g0_cycles | proved | 0 |  |
+| L13629 | [circular factor complexity cycle ceilings](theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index.md) | g0_cycles | proved | 0 |  |
+| L13630 | [base2 spectral transfer operator](theory/spine_potential/L13630_base2_spectral_transfer_operator/_index.md) | spine_potential | proved | 0 |  |
+| L13631 | [base3 spectral transfer operator](theory/spine_potential/L13631_base3_spectral_transfer_operator/_index.md) | spine_potential | proved | 0 |  |
+| L13632 | [dual spectral occupation exponent 9219](theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index.md) | g2_divergence | proved | 0 |  |
+| L13633 | [spectral h1 band residence](theory/g2_divergence/L13633_spectral_h1_band_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13634 | [base2 tilted h1 floor](theory/spine_potential/L13634_base2_tilted_h1_floor/_index.md) | spine_potential | proved | 0 |  |
+| L13635 | [spectral fixed lag return 9219](theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index.md) | g2_divergence | proved | 0 |  |

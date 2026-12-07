@@ -2,16 +2,17 @@
 name: research/g2_divergence/band_residence/fixed_lag
 title: Width eight at a fixed lag and two limits of local tests
 desc: |
-  Three reports from one text. A witness on a divergent orbit has
-  Y^(1/2 - o(1)) values at one height that return near themselves after
-  one common number of odd steps. Four integer paths stay within 215 of
-  one another in one band along every clean list. At the half clock,
-  more aligned rows exist than a witness supplies. No second reader; the
-  finite part of the second report is computed and was not rerun.
+  Width eight at a fixed lag and two limits of local tests. Report (a)
+  is proved in parametric form on L13617 and sharpened unconditionally
+  via L13632 (beta = 9219/10000) on tier-0 card L13635 to omega =
+  10000/19219 > 13/25, tau = 14219/19219 < 37/50, and lag floor
+  50000/2556127 = 0.0195608434... . The finite facts, primitive
+  (B_12, B_17) factorization, exhaustive uniqueness, and 120-site vs
+  121-site counts of reports (b)-(c) are certified on L13618.
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-04T02:40:55Z
+updated: 2026-12-07T12:19:40Z
 ---
 
 # Width eight at a fixed lag and two limits of local tests
@@ -20,10 +21,17 @@ updated: 2026-12-04T02:40:55Z
 
 ***
 
-**This page holds three reports from one text. A witness has many
-values at one lag, and two constructions show what tests on a few
-paths, or on short windows, cannot exclude. No bound at one lag is
-proved.**
+**This page holds three reports from one text. Report (a) is proved in
+parametric form on
+[[theory/g2_divergence/L13617_parametric_fixed_lag_return/_index|L13617 (tier 0)]]
+and sharpened unconditionally via `L13632` (`beta = 9219/10000`) on
+[[theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index|L13635 (tier 0)]]
+(`omega = 10000/19219 > 13/25`, `tau = 14219/19219 < 37/50`), and the
+finite constructions, primitive `(B_12, B_17)` factorization, exhaustive
+uniqueness, and 120-site versus 121-site record counts of reports (b)
+and (c) are certified on
+[[theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index|L13618 (tier 0)]].
+No bound at one lag is proved.**
 [[research/g2_divergence/band_residence/_index|The index of this folder has the notation, what the corpus proves, and what a report is here]].
 
 ## Width eight at a fixed lag, and two limits of local tests
@@ -119,11 +127,20 @@ and one common halving sum s, such that
 
 The scales Y are unbounded as X grows.
 
-*Report, not derived here.* No second reader has read this argument;
-its author checked it. It uses
-[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980 (tier 0), which bounds the number of values at most V of a divergent orbit by a multiple of V^beta]],
-and counting. The range of the lag, further down, also uses clause (a)
-of L13504 and a published bound.
+*Tier-0 proof and dual-spectral sharpening on file.*
+[[theory/g2_divergence/L13617_parametric_fixed_lag_return/_index|L13617 (tier 0)]]
+gives a self-contained parametric proof of this argument for any
+divergent-orbit occupation exponent `beta in (0, 1)` (instantiated with
+`L13583` at `omega = 10000/19273`, `tau = 14273/19273`), and
+[[theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index|L13635 (tier 0)]]
+upgrades every exponent unconditionally via
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632 (`beta = 9219/10000`)]]
+to `omega = 10000/19219 = 0.5203184348... > 13/25`,
+`tau = 14219/19219 = 0.7398407825... < 37/50`, Rhin lag floor
+`omega/(2 kappa) = 50000/2556127 = 0.0195608434...` via
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], and
+upper lag bound `d_8 omega = 0.3228129755...` via `L13504` (a). The
+text below preserves the `L980` (`beta = H_2(p)`) version.
 
 **Argument.** Fix X of the witness, with its band system, its N and its
 stretch `z_(i_0), ..., z_(i_0+N-1)`.
@@ -280,9 +297,16 @@ For each h, some clean list of length h has such paths with
 `8L <= K_2 (h + 1)^2 3^h`, for an absolute constant `K_2`. The four
 starts depend on the list. Nothing places the four paths on one orbit.
 
-*Report, not derived here.* The finite part below is computed; the
-program is not in the repository and the figures were not rerun. No
-second reader has read the argument that follows it.
+*Finite part certified on tier-0 card.*
+[[theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index|L13618 (tier 0)]]
+independently recomputes all five finite facts below using certified
+133-bit `flint.arb` Sturmian cut separation and exact integer
+arithmetic, factors `rb_53 = B_12^3 B_17` and
+`rb_94 = B_12^2 B_17 B_12^3 B_17` with minimal starts
+`x_12 = 2,167,070` and `x_17 = 626,262,302`, and proves exhaustively
+over all `11,124 x 565,353` self-loop words that
+`(x_0 = 6 mod 8, {0, 78, 94, 126})` is the unique simultaneous
+self-returning offset cluster of size `>= 4` on `(B_12, B_17)`.
 
 **The finite part, as reported.** For an integer `v >= 1` write
 `t(v) = 2^(v2(v))`. For a list of advances, a **track** is a sequence
@@ -457,15 +481,18 @@ from the depth-one reduction at width eight, which the section on
 depth-one pd visits reports.
 
 Two counts on records of length 120 at width eight are used, as in
-[[research/g2_divergence/band_residence/count_of_l13504_at_width_eight|the section on the limit of the four-piece collision count, on the page for the count of L13504, which defines bridges and reports both counts]].
-They come
-from an earlier computation, and a second reader reproduced both; no
-program in the repository computes them, and they were not rerun.
-Every such record has fewer than `2^136` words. Every such record has
-more than `2^133` **bridges**, where a bridge is a choice of labels
-`b_0, ..., b_120` with `b_0 = b_120 = 1` and `b_(i+1) < b_i + a_i` for
-`0 <= i < 120`; the least number of bridges of a record is
-12527248470280220602622019860835545288547. Put
+[[research/g2_divergence/band_residence/count_of_l13504_at_width_eight|the section on the limit of the four-piece collision count, on the page for the count of L13504, which defines bridges and reports both counts]],
+and are independently certified on
+[[theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index|L13618 (tier 0)]].
+Every clean record on 120 sites (119 advances, or 120 advances with a
+fixed initial label `b_0`) has at most `2^(135.491149...) < 2^136`
+words (whereas 120 advances with free `b_0`, i.e. 121 sites, have
+between `2^(136.224950...)` and `2^(136.788045...)` words). Every
+clean record of 120 advances has more than `2^133` **bridges**, where a
+bridge is a choice of labels `b_0, ..., b_120` with `b_0 = b_120 = 1`
+and `b_(i+1) < b_i + a_i` for `0 <= i < 120`; the exact least number of
+bridges of a record is 12527248470280220602622019860835545288547
+(`2^(133.202193...)`). Put
 
     delta_w = 136/(120 alpha) = 0.7150537...,
     delta_b = 133/(120 alpha) = 0.6992804...,

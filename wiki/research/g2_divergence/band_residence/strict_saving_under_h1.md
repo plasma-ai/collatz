@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-04T02:40:55Z
+updated: 2026-12-07T12:19:40Z
 ---
 
 # A strict saving for the exponent of L13495 under H1
@@ -567,15 +567,74 @@ windows, is not limited by this.
 
 ### What the strict saving does not give
 
-- **No number for the saving.** `eta(a)` is not computed. The count
-  (S) has the explicit exponent `0.5699438440...` at `a = 2/5` and
-  `tau = 1/3`, but only for the families of profiles that it names.
-  The saving for all rows comes from the contradiction of Step 8.
-- **Not the quadratic statement.** Under H1 the depth fraction that is
-  known is `2/5`, and there the result is `s* - eta(2/5)`, with an
-  unknown `eta(2/5)`. By (d) the same count cannot reach `1/2`.
-- **Clause (c) has two hypotheses that H1 does not supply.** They are
-  the hypothesis on heights and the depth fraction `89/200`.
+- **No number from clause (a)'s compactness argument; explicit bounds come
+  from joint projection and spectral transfer operators.** Clause (a) above
+  does not compute `eta(a)`: the count (S) gives `0.5699438440...` at
+  `a = 2/5` and `tau = 1/3` only for the profile families it names, while
+  the saving for all rows comes from the contradiction of Step 8.
+  [[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611 (tier 0)]]
+  supplies explicit unconditional `H1` residence exponents (`5728/10000` at
+  `b = 1` and `5719/10000` at `b = 16`), and
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]]
+  feeds
+  [[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630]]'s
+  finite-rank Base-2 spectral transfer operator into `L13611` to reach
+  `5711/10000 = 0.5711` unconditionally with zero extra hypotheses (raising
+  the window-maximum growth exponent to
+  `10000/5711 = 1.7510068289... > 7/4 = 1.75`).
+- **Not the quadratic statement.** Under H1 alone the depth fraction that is
+  known is `2/5`, where clause (a) gives `s* - eta(2/5)` and `L13633` gives
+  `5711/10000`. By clause (d) the four-piece separate-moment count cannot
+  pass below `0.56913423...` at `a = 2/5`.
+- **Under the height hypothesis, spectral joint projection saturates the
+  Base-2 tilted floor on arbitrary sublinear runs and slashes the
+  sub-`1/2` depth threshold to `0.4328`.**
+  [[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612 (tier 0)]]
+  extends clause (c)'s height hypothesis to every fixed linear horizon
+  `floor(L B)` (`5603/10000` at `a = 2/5`, `4996/10000 < 1/2` at
+  `a = 109/250`, `4835/10000` at `a = 89/200` using `b = 16`), and
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]]
+  sharpens every bound via `L13630`'s 420-pair Base-2 spectral menu:
+  `557/1000 = 0.557` at `a = 2/5` (more than `0.0121` below clause (d)'s
+  `0.56913423...`), `4999/10000 < 1/2` at `a = 541/1250 = 0.4328`
+  (`1249/2500 = 0.4996 < 1/2` at `a = 433/1000`), and `4773/10000` at
+  `a = 89/200`. Simultaneously,
+  [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]]
+  proves the exact universal infinite-`b` Base-2 tilted obstruction
+  `Floor_2^(tilt)(2/5) in (0.55673219, 0.55673220)` and unique
+  sub-`1/2` root `a_tilt* in (0.43250004, 0.43250005)`, showing `L13633`
+  captures `98.66%` of the Base-2 ceiling at `a = 2/5` and lies within
+  `0.0003` of the exact Base-2 sub-`1/2` boundary.
+- **Macroscopic fixed-run families and height-flat macroscopic-run orbits
+  break both clause (d) and `1/2`.**
+  [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0)]]
+  and
+  [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
+  replace separate-moment Hölder with joint `(K + 1)`-variable Subspace
+  separation on two balanced halves and weighted Fejér `L^2` Parseval
+  (conditional on the published Corvaja–Zannier 2005 Subspace Theorem in
+  dimension at most `K + 1`). On the sawtooth cell family of clause (d)
+  at any fixed macroscopic cell count `M >= 2` (`ell = floor(L/M)`,
+  `L = floor(10B/7)`), `L13588 (b)` bounds the starts in `[1, 2^B)` by
+  `2^((5/7) s* B + o(B))` (with `(5/7) s*` in `(0.4120361985, 0.4120361986)`),
+  below both `0.56913423...` and `1/2`.
+  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]]
+  extends `L13588` from fixed profile families to arbitrary height-flat orbit
+  rows whose length-`floor(2B/(1 + beta))` parity words carry at most `K`
+  disjoint runs of ones of total share at least `beta` (using Subspace
+  dimension at most `K + 2`): it establishes
+  `limsup (log2 N)/B <= g(beta)/(1 + beta)` without H1 (strictly below `1/2`
+  for `beta > beta_0`, with `beta_0` in `(0.32999539, 0.32999540)`), and
+  `<= s*/(1 + beta)` under H1 / depth `2/5` (strictly below `1/2` for
+  `beta > 2 s* - 1`, above `0.1537013560`, reaching `(5/7) s*` at `beta = 2/5`).
+  Combined with `L13633` (and `L13634`'s infinite-`b` Base-2 boundary), the
+  sole remaining height-flat obstruction to `R_n(X) = o(X^(1/2))` under H1 is
+  isolated to purely sublinear-run rows (`ell = o(B)`, growing block count
+  `K -> infinity`) whose depth density stays in `[2/5, 541/1250)`.
+- **Clause (c), `L13612`, `L13613`, and `L13633` clause (c) require the
+  height hypothesis that H1 does not supply** (and `L13633`'s sub-`1/2` bound
+  requires depth fraction `541/1250 = 0.4328`, compared to `109/250` in
+  `L13612` and `89/200` in clause (c)).
 - **Integers are used twice.** Step 3 uses that a positive integer is
   below 2 to the power of its own bit length. Step 7 uses that the
   starts below `2^B` lie in one arc at 0. For a rational start `A/b`

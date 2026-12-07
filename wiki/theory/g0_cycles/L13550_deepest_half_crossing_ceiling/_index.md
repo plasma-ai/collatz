@@ -41,7 +41,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-12-03T03:05:06Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-07T10:55:05Z
 ---
 
 # theory/g0_cycles/L13550_deepest_half_crossing_ceiling
@@ -283,8 +283,16 @@ it.
 ## Roadmap
 
 - [ ] Review of claims (a) to (c) under the verification contract.
-- [ ] The constants tuned: the factor 16, the share of the runs kept,
-  the grid and `eps`, with the three places counted separately.
+- [x] The constants tuned:
+  [[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627 (tier 0)]]
+  replaces the three-place variation grid at factor 16 by shifted
+  anchoring at factor `7/4`, an `h_(s-1)`-canceling height bound, and an
+  exact 3-adic two-profile conservation law, lowering `A` to
+  `(9.65524, 9.65525)`, `C` to `(5.40322, 5.40323)`, `T(delta)` to
+  `(4000/delta)(1 + ln(1/delta))`, the cycle ceiling threshold in (c2)
+  from `ln m >= 159` to `ln m >= 45` (via an exact `s = 2`, `q = 1`
+  bound at factor `9/4`), and raising the universal orbit even-step
+  floor to `1/C > 0.18507`.
 - [ ] A count `e^(o(r))` of the fast crossings, which is the question
   of the research page named above and is not touched here.
 

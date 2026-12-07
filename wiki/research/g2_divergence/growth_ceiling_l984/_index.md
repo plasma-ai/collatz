@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-07T08:23:06Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -180,9 +180,10 @@ orbit that a proof might use, and too few even steps or gaps: a
 start in Z[1/p] with the real size and the valuation inequality of
 an integer; cycles of long period and small height at every
 density above 1 - log_3 2; negative rationals of fixed height;
-cycles on which the estimates of Simons and de Weger hold; a
-rational with five gaps. A proof must exclude each. Nothing here
-bounds an orbit.
+cycles on which the estimates of Simons and de Weger hold (now sharp
+to constant 1 by L13578 and classified for m <= 4 by L13579); a
+rational with five gaps; and proved (GF+) / (RF_(c_0)) bounds and
+witnesses (L13580–L13582). A proof must exclude each control.
 
 [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|reported_obstructions]]: Twenty-one reports on proofs of floors for the even steps. Thirteen
 close ways to the uniform linear floor, by ranks, prices, scores

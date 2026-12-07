@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T06:29:39Z
-updated: 2026-12-04T06:29:39Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # Three tests that a cut of the two block pairs passes when it is not disjoint
@@ -39,8 +39,9 @@ the notation of the page on GE_bin. A second reader, who did not
 write the notes, judged that each implication stands; the last
 section says what that reader checked. The arguments were derived
 again for this page. That is one reading and not a review. Nothing
-here has a tier, and no record is filed. The programs named are not
-in the repository.
+here has a tier, and no record is filed. The earlier programs of the
+second reader are not in the repository; the extended C census programs
+of the final section live in `evidence/util/`.
 
 ## Setting
 
@@ -442,3 +443,112 @@ reader found; and the path 9, 11, 13 gives 81 points, every gap
 being 4. For 2098074715 and `T = 1` the 59,049 points are
 different. No large instance was built, and the counts `F_j` and
 `E(V_j)` were not computed.
+
+## First-moment scaling and extended C meet-in-the-middle census
+
+Exact standalone C programs in
+[`evidence/util/ge_bin_census.c`](evidence/util/ge_bin_census.c),
+[`evidence/util/ge_bin_mitm.c`](evidence/util/ge_bin_mitm.c), and
+[`evidence/util/ge_bin_fj_mitm.c`](evidence/util/ge_bin_fj_mitm.c)
+extend the finite disjoint-cut, Test 2, and Test 1 censuses substantially
+beyond the ranges above, matching all earlier counts bit-for-bit.
+
+### First-moment pseudorandom scaling
+
+Under the model where the residues `R(E) mod Q^n` of binary words are
+equidistributed in `[0, M)`:
+
+- **Test 1 (`F_j`).** There are `2^n` words with `n = floor(15 j / 8)`,
+  and the target union over denominators `d in [D_min, D_max]` has total
+  measure `Theta(j D_max^2 H / M) = Theta(j Q^(-7j/8) p^(j/4))`, giving
+  `(1/j) log_2 E[F_j] -> 15/8 - (7/8) q + (1/4) log_2 p`:
+  - For `L9960` (`q = 3`, `p = 9`): `+0.0424812503...`, leaving an
+    exponential power saving of `2^(-0.0825187496... j)` below the
+    threshold `W_j = Theta(j^2 2^(0.125 j))`.
+  - For `GE_bin` (`q = 7`, `p = 243`): `-2.2687968740...`, so
+    `E[F_j] -> 0` exponentially.
+- **Test 2 (`|V_j|` and `E(V_j)`).** There are `2^(2j - 1) 2^m`
+  word-cube pairs `(E, c)`, each landing in `[1, H]` with probability
+  `H / M = Theta(p^T Q^(1 - j))`, giving
+  `(1/j) log_2 E[|V_j|] -> (2 - q) + m/j + (T/j) log_2 p`:
+  - For `L9960`: `-1 + 1/24 + (1/2) log_2 3 = -0.1658520829...`
+    (`E[|V_j|] -> 0` exponentially).
+  - For `GE_bin`: `-5 + 1/4 + (5/2) log_2 3 = -0.7875937481...`
+    (`E[|V_j|] -> 0` exponentially, decaying by a factor
+    `2^(3.1503...) = 8.878...` across each `+4` step between periodic
+    `T`-jump peaks).
+
+Both expectations predict `V_j` itself to be empty at large `j` (apart
+from decaying transient spikes when `T` jumps at multiples of `4` for
+`GE_bin` or `24` for `L9960`), matching the exact counts below. Proving
+these upper bounds unconditionally remains open (it is equivalent to
+bounding the intersection of the sparse 2-adic Cantor set
+`{R(E) mod Q^n}` with short intervals `[1, H]`).
+
+### Extended DFS disjoint-cut census (`ge_bin_census.c`)
+
+Exhaustive zero-RAM DFS over all `2^j` guarded starts in `[1, Q^j)`
+verifies zero collisions at every cut tested:
+
+- **`L9960` (`{110, 101}`):** every cut `16 <= j <= 30` is disjoint
+  (0 collisions; combined with `j <= 20` above, all `1 <= j <= 30` are
+  disjoint; at `j = 30`, `2^30 = 1,073,741,824` leaves give maximum
+  extra blocks `14` against the collision threshold `30`).
+- **`GE_bin` / `L9400` (`{1110110, 1101110}`):** every cut
+  `14 <= j <= 28` is disjoint in exact 256-bit arithmetic (0 collisions;
+  combined with `j <= 16` above, all `1 <= j <= 28` are disjoint; at
+  `j = 28`, `2^28 = 268,435,456` leaves give maximum extra blocks `4`
+  against the collision threshold `28`).
+
+### Extended Test 2 (`|V_j|` and `E(V_j)`) MITM census (`ge_bin_mitm.c`)
+
+Exact 256-bit radix-bucketed meet-in-the-middle computation reproduces
+all six earlier values and covers `GE_bin` through `j = 20` and `L9960`
+through `j = 26` (up to `2^51` words):
+
+| Pair | `j` | `m` | `T` | `n` | `N = n + T` | `|V_j|` | `E(V_j)` | Threshold `6^m - 2 * 4^m + 2^m` |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `GE_bin` | 6 | 2 | 2 | 9 | 11 | 4 | 0 | 8 |
+| `GE_bin` | 8 | 3 | 4 | 11 | 15 | 167 | 432 | 96 |
+| `GE_bin` | 9 | 3 | 4 | 13 | 17 | 5 | 0 | 96 |
+| `GE_bin` | 10 | 3 | 4 | 15 | 19 | 0 | 0 | 96 |
+| `GE_bin` | 11 | 3 | 4 | 17 | 21 | 0 | 0 | 96 |
+| `GE_bin` | 12 | 4 | 6 | 17 | 23 | 14 | 0 | 800 |
+| `GE_bin` | 13 | 4 | 6 | 19 | 25 | 1 | 0 | 800 |
+| `GE_bin` | 14 | 4 | 6 | 21 | 27 | 0 | 0 | 800 |
+| `GE_bin` | 15 | 4 | 6 | 23 | 29 | 0 | 0 | 800 |
+| `GE_bin` | 16 | 5 | 8 | 23 | 31 | 1 | 0 | 5,760 |
+| `GE_bin` | 17 | 5 | 8 | 25 | 33 | 0 | 0 | 5,760 |
+| `GE_bin` | 18 | 5 | 8 | 27 | 35 | 0 | 0 | 5,760 |
+| `GE_bin` | 19 | 5 | 8 | 29 | 37 | 0 | 0 | 5,760 |
+| `GE_bin` | 20 | 6 | 10 | 29 | 39 | 0 | 0 | 38,528 |
+| `L9960` | 24 | 2 | 6 | 41 | 47 | 1 | 0 | 8 |
+| `L9960` | 25 | 2 | 6 | 43 | 49 | 0 | 0 | 8 |
+| `L9960` | 26 | 2 | 6 | 45 | 51 | 3 | 0 | 8 |
+
+At the `GE_bin` `T`-jump peaks, `|V_8| = 167 -> |V_12| = 14 -> |V_16| = 1 -> |V_20| = 0`,
+and `E(V_j) = 0` at every `9 <= j <= 20`.
+
+### Extended Test 1 (`F_j`) MITM census (`ge_bin_fj_mitm.c`)
+
+Exact 320-bit radix-bucketed meet-in-the-middle computation with exact
+Euclidean continued-fraction verification gives `F_j = 0 < W_j` across:
+
+- **`L9960` (`16 <= j <= 23`, `d = 72`, `W_j = 2`):** `F_j = 0` for all
+  `j in {16, ..., 23}`.
+- **`L9960` (`j = 24`, `n = 45`, `L = 3`, `d in [576, 648]`, `W_24 = 8`):**
+  `F_24 = 0 < 8`.
+- **`GE_bin` (`16 <= j <= 23`, `d = 3456`, `W_j = 2`):** `F_j = 0` for
+  all `j in {16, ..., 23}`.
+
+### Unconditional aperiodic exclusions bypassing finite cuts
+
+For specific structured aperiodic families on `L9960` and `L9400`,
+[[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593 (tier 0)]]
+and
+[[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594 (tier 0)]]
+establish unconditional irrationality and explicit linear-in-precision
+height floors (for quadratic progressions, positive-entropy single-run
+families, and generalized double-run families) without requiring an
+infinite sequence of disjoint cuts. The full open exclusions `L9960` and
+`L9400` over arbitrary aperiodic codes remain open.

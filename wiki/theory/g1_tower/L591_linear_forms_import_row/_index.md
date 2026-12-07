@@ -185,15 +185,16 @@ statement: |
 
   Corollary 1 replaces `g` by `p^f - 1`.
 
-  For positive odd `m` not a power of `3`, take
+  For positive odd `m` that is not `3^r` for any integer `r >= 0` (so
+  `m = 1` is excluded), take
   `(p, alpha_1, alpha_2, b_1, b_2) = (2, 3, 1/m, d, 1)`.
   Then `f = D = g = 1`, and (C.1) gives the directly consumable display
 
       v_2(3^d m - 1) <= (48/(log 2)^4) log 3 log H_m *
         (max{log(d/log H_m + 1/log 3) + log log 2 + 0.4, 10})^2,    (C.2)
 
-  where `H_m = max(m, 2)`.  If `m = 3^r`, multiplicative independence
-  fails and the exact replacement is LTE:
+  where `H_m = max(m, 2)`.  If `m = 3^r` with `r >= 0`, multiplicative
+  independence fails and the exact replacement is LTE:
 
       v_2(3^{d+r} - 1) = 1,             d + r odd,
                          2 + v_2(d+r),  d + r even.                 (C.3)
@@ -355,7 +356,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-12-06T05:04:04Z
+updated: 2026-12-06T08:40:26Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -462,21 +463,33 @@ number of declarations walked is given with each.
   and not a result: one reading of this statement reports for
   `v_2(3^d m - 1)` the coefficient 114.22, half the 228.45 of (C.2), and
   another finds the coefficient of (C.2) itself; the two readings were
-  not reconciled, and no number of this row changes.
+  not reconciled, and no number of this row changes. The printed theorem
+  states no halved coefficient: its factor at the prime 2 is `p/(p-1)`
+  for every pair of principal units.
 
 These are the bound that this row imports as published, number for
-number, and not a better one. One hypothesis is to be checked against
-the print. At `p = 2` the first three statements ask
-`v_2(alpha_i^g - 1) >= 2`, and the bases `(3, 1/m)` of (C.2) do not meet
-it at `g = 1`, since `v_2(3 - 1) = 1`; at `g = 2` they give twice the
-coefficient of (C.2). By the scan's reading, the coefficient of (C.2)
-comes back at `g = 1` with the bases `-3` and `e/m`, where `e = 1` or
-`e = -1` is chosen with `e m = 1 mod 4`: when `(-1)^d = e` this bounds
-`v_2(3^d m - 1)`, and in the other parity `3^d m = 3 mod 4`, so that
-the valuation is 1. The fourth statement is that bound at `g = 1` with
-no such condition. Whether the printed Theorem 3 carries the condition
-at `p = 2` was not read in the print for this note, and (C.1) and (C.2)
-above are unchanged.
+number, and not a better one. At `p = 2` the first three statements ask
+`v_2(alpha_i^g - 1) >= 2`, which the bases `(3, 1/m)` of (C.2) do not
+meet at `g = 1`, since `v_2(3 - 1) = 1`; at `g = 2` they would give
+twice the coefficient of (C.2). That condition is more than the print
+asks. The print was read for this on 6 December 2026, in the copy that
+[[../library/bugeaud_laurent_1996_padic_distance_powers/_index|the card of the source]]
+names, all of its 29 pages as page images. It has one definition of `g`
+for every prime, the least positive integer for which both `alpha_i^g`
+are principal units, that is `v(alpha_i^g - 1) > 0`, and no clause
+special to the prime 2. The prime 2 is covered by the integer `t` with
+`p^{t-1} <= e/(p-1) < p^t`: the proof works with the powers
+`alpha_i^{p^t}`, and the cost is the factor `p/(p-1)` that the constant
+of (C.1) already holds. Every odd rational is a principal unit of
+`Q_2`, so `g = 1` for the bases of (C.2), and (C.2) stands as written.
+The fourth statement is the print's bound for rational 2-adic units at
+`g = 1`, with no such condition. Its proof text takes the bases `-3` and
+`e/m`, where `e = 1` or `e = -1` is chosen with `e m = 1 mod 4`: when
+`(-1)^d = e` this bounds `v_2(3^d m - 1)` with the coefficient of (C.2),
+and in the other parity `3^d m = 3 mod 4`, so that the valuation is 1.
+The proof of the printed theorem was followed at `p = 2`,
+`e = f = D = g = 1` and not verified beyond that; the journal's edition
+was not read.
 
 **Beside (I.4): a weaker core of Yu's bound, with no Kummer condition.**
 `NumberField.YuPadic.yu_padicLogarithms_bound_core` (`YuPadicProof.lean`,

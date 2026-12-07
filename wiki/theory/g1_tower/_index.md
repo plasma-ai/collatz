@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-04T02:30:59Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # theory/g1_tower
@@ -860,6 +860,42 @@ window [s, 4s), a positive integer that follows N >= N_0(h) letters
 has at least 3N/5 bits, for every d. Not effective: the constants
 come from a finiteness theorem of Evertse. A bounded number of
 changes only.
+
+[[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589_shallow_record_threshold_and_l13495_s8_bounds/]]: Verified and sharpened shallow-record reduction for quadratic H1 residence
+(raising the weight-1 depth-<4 drop threshold by 20.8% from 0.03052533...
+to 0.03687388... via (b, v) = (9055/10000, 2874/10000)), plus exact
+integer disjoint-CRT counterexamples forcing B_0 > 1433 in L13495 section
+8 and a universal 2^(0.4875 B) asymptotic expectation bound.
+
+[[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619_discrepancy_two_sided_divisibility_engine/]]: Hoeffding-sharpened discrepancy-adaptive two-sided divisibility engine
+for depth-d Collatz plateau hops, extracting both 3^(d r) and
+2^(a r + phi_r) from shifted past/future integer forms. Yields the
+universal d^2 entry-height bound, clearance inequality up to
+(2.02 alpha)^2 (d/log_2 d)^2 hops, doubling-schedule threshold
+3 alpha^2 / 4, verified d = 12 witness, and theta-Holder Omega(d^((1+theta)/theta)) scaling.
+
+[[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620_cubic_plateau_entry_and_doubling/]]: Shatters the O(d^2)-bit plateau entry-height barrier to Omega(d^3)
+bits for all but exp(-Omega(d)) of all 2^k depth-d plateau words:
+log_2(X_0 + 2) + Lambda > ((a + alpha d)/4) k^(2/3) - O(k^(1/6)),
+cubic entry height H >= (alpha^3/486 - o(1)) d^3, cubic clearance
+range A_3 (d / log_2 d)^3 with A_3 < (1.01 alpha/2)^3, and a.s. cubic
+doubling-schedule exclusion below (7 alpha/48)^3 d_n^3.
+
+[[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621_log_depth_partial_tube_exclusion/]]: Unconditional zero-import partial-tube exclusion for Theorem A of the
+logarithmic-depth family (M_d = 2^(d - 6)) via the exact Kronecker/Weyl
+chain-entry limit C_chain = 2.507486475969... and Hoeffding-sharpened
+two-sided divisibility. Excludes full plateaus with linear spread
+Delta/d <= 1016/10000 (improving O(1) by a factor of d), partial tubes
+with delta >= 7504/10000 (tolerating 24.96% arbitrary wild corruption),
+and balanced-density tubes down to delta > 0.65372214... (34.62% corruption).
+
+[[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622_lyapunov_clearance_density_and_drift/]]: Certified 81-entry integer Lyapunov vector proving W_t(z) <=
+3000 (3001/1000)^t (eta_81 = 0.08122334... > 812/10000), slashing
+clearance-inequality thin-set exponent to 9764/10000 < 42/43 and
+uniform chain-density error to 9769/10000 < 43/44 (> 2.24x power
+saving), plus self-contained finite-segment occupation A(U) <= 12
+U^(H_2(p_0)) <= 12 U^(19/20), single-orbit drift 0 < J <= K_0(1+q)2^(-q/3),
+and complete audit of p_64, [601, 33, 1], (p=3, r=2, a=535), and B_(2,7), B_(3,7).
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

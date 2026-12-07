@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # theory/spine_potential
@@ -334,6 +334,69 @@ exponent 0.9654 of L13533 by 0.00094, with the same estimate at the
 horizon 171/100, moments of blocks of 8, 14 and 16 letters, and a
 finer clock. The constant is not effective. The exponent that L13529
 needs is 21/64.
+
+[[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595_face_freeze_collapse_and_l528_equivalences/]]: Row-free properties of eventually periodic positive T-orbits (CT, H2,
+Bdd, and ACT_C across all three canonical checkpoint readings),
+equivalences for L527 and L528, and face collapse under L683 (FLOOR):
+NT <=> Div, CT <=> EP, FaceDIV = empty, no divergent orbit has ACT_C
+for any reading C, and L528 <=> kill(FaceCARRY) <=> PF-H2-minus <=>
+(kill(Div and Bdd) and kill(Div and H2 and not Bdd)).
+
+[[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607_separated_fourier_holder_occupation_wall/]]: Universal multi-group separated Fourier-Holder barrier on Collatz
+occupation exponents: for every G >= 2 and p_1, ..., p_G >= 2 with
+sum 1/p_i = 1, the separated bound is capped at beta_FH = h/(2 - h) =
+0.9046812318... (gain eta_FH = 2 eta^*/(1 + eta^*) = 0.0953187681...
+< 1/10) attained at L^* = 2/(2 - h); plus Hausdorff-Young and
+L^p-L^4 anti-flatness floors for 1 <= p < 2.
+
+[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608_global_l13533_base2_moment_ceiling/]]: Global unconditional ceiling on the L13533 Base-2 block-moment
+occupation scheme across all block lengths b >= 1, order sets K,
+tilt menus Z, horizons L > 1, and thresholds p_0 <= theta:
+closed-form flat ceiling beta >= 922019/1000000 (eta < 0.0779803)
+and exact tilt-kink ceiling beta >= 9229/10000 (eta <= 771/10000 =
+0.0771).
+
+[[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609_base3_dual_submultiplicative_moments/]]: Exact Base-3 dual submultiplicative moments on Z/3^b Z: general-weight
+submultiplicativity, pair-moment bound dual to L13533 Corollary 3.1,
+exact 3-adic phase transition y_k^* (k >= 2) with zero-float b = 12
+certified separation past infinite-b Base-2 at p = 18/25, y = 8/25,
+exact 3-adic fourth-moment shell decomposition and 3-lift transfer
+identity, and drop-in integration into L13533 Clause (c).
+
+[[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610_g_group_joint_projection_floor/]]: Universal G = 2m joint-projection lower floor on H1 sublinear-run
+sawtooth families directly on exact integer 2m-copy difference norms.
+Recovers the four-piece limit Floor_4(2/5) = (4 s* - 3/5)/3 =
+0.569134237281..., proves strict optimality of G = 2 with
+Floor_2(2/5) = 0.555421300378... > 1/2, and determines the exact
+infinite-block sub-1/2 depth threshold a_inf* in (0.4309109161,
+0.4309109162).
+
+[[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626_quantitative_tame_count_and_adaptive_obstruction/]]: Couples L13583 (beta_0 = 9273/10000) with L13595 to upgrade L976's
+tame-set finiteness to the quantitative power-saving count
+#T_(r,W)(n) = O_(n,r)(2^(0.9273 W)), proves the excess floor
+max_(k <= N) E(k) >= (10000/9273) log_2 N - O_n(1) = 1.0783996... log_2 N
+and L528 <=> PF-H2-minus(9273/10000), and establishes a zero-import
+greedy adaptive word w^(beta) for every beta in (0, 1) satisfying NT,
+H2_1, and sum 2^(-beta H(t)) < infinity.
+
+[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630_base2_spectral_transfer_operator/]]: Exact 2-term Base-2 shift-autocorrelation recurrence, finite-rank
+Collatz-Wielandt spectral transfer operator on Z/(2^(d-1))Z x Z/2^d Z
+contracting block-L^k norms for all b >= d + 1, asymptotic rate bound
+limsup_b F_(k,b)(z) <= (1/2) log_2 lambda, and zero-float exact integer
+certification criterion for rational tilts z = u/v > 0.
+
+[[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631_base3_spectral_transfer_operator/]]: Exact Base-3 shift-autocorrelation recurrence on Z/3^a Z with folded
+geometric weights, finite-rank Collatz-Wielandt spectral transfer
+operator on Z/(2*3^d)Z x Z/3^d Z contracting block-L^k norms for all
+a >= d + 2, asymptotic rate bound for F_(k,a)^(3)(y), and zero-FFT
+factored exact integer certification for k in {2, 3, 4}.
+
+[[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634_base2_tilted_h1_floor/]]: Exact universal Base-2 exponentially tilted b -> infinity H1 obstruction:
+closed-form Legendre transform Phi(q_0; w) of F^(lb)(z; w), strict lower
+bound Floor_2^(tilt)(a_0) > Floor_2(a_0) across all finite b >= 1 and
+horizons L > 1, and certified 256-bit arb enclosures at 2/5
+(0.55673219..20), 173/400 (0.50000007..08 > 1/2), unique sub-1/2 root
+a_tilt* in (0.43250004, 0.43250005), and 89/200 (0.47666934..35).
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T07:00:28Z
-updated: 2026-12-03T03:13:03Z
+updated: 2026-12-07T10:55:05Z
 ---
 
 # research/g0_cycles/fast_crossing_count_l13500
@@ -46,6 +46,11 @@ in the exponent of `F(r)` changes only the constant of L13501.
 its count is below `r^22 e^(A r + 81)` with `A < 17.66`, and its
 ceiling for cycles has a constant below 49 in the place of 1070 at
 large m.
+[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627 (tier 0)]]
+lowers the constant further via shifted anchoring at factor `7/4` and a
+3-adic two-profile conservation law (`A < 9.66`, `C < 5.41`, and
+`ln K < m ln(log_2 3)` for all `ln m >= 45`), while remaining single
+exponential in `r` and of the same order `m / ln m`.
 
 So the target of the route was `F(r) <= e^(o(r))`. It would be the
 first change of order in that ceiling. Nothing else on file depends on

@@ -2,13 +2,15 @@
 name: research/spine_potential/g1_tower_kill_l527/log_depth_case
 desc: |
   The logarithmic-depth family of L527: the target, the hop bound that
-  would give it, what is proved, and the routes tried with the reason
-  each stopped. Proved obstructions are separated from reports that the
-  corpus has not verified. The family is open.
+  would give it, what is proved (including L13619-L13621:
+  discrepancy-adaptive two-sided divisibility, Omega(d^3) almost-all-word
+  entry heights, and unconditional partial-tube exclusions for Theorem A
+  tolerating linear spread 1016/10000 d or up to 24.96% wild corruption),
+  and the routes tried with why each stopped. The full family is open.
 tags: []
 sources: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-12-04T06:56:45Z
+updated: 2026-12-07T10:43:42Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/log_depth_case
@@ -173,6 +175,24 @@ needs and should be distrusted first.
   and for those of locally bounded spread at all large depths.
 - [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0)]]:
   about `a^2` bits for every word of at least about `2 a^2` letters.
+- [[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619 (tier 0, zero imports)]]
+  and
+  [[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620 (tier 0, zero imports)]]:
+  a Hoeffding-sharpened discrepancy-adaptive two-sided divisibility
+  engine giving `Omega(d^((1 + theta)/theta))` bits under `theta`-Holder
+  local discrepancy, and breaking the `O(d^2)` plateau ceiling to
+  `Omega(d^3)` bits (`(alpha^3 / 486 - o(1)) d^3`) for all but an
+  `exp(-Omega(d))` fraction of all `2^k` plateau words.
+- [[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621 (tier 0, zero imports)]]:
+  unconditional partial-tube exclusion for Theorem A via
+  `C_chain = 2.507486475969...` along depths with `{alpha d_m} -> 1^-`,
+  excluding every word with full-plateau linear spread
+  `Delta_d <= (1016/10000) d` (arbitrary slope, lifting `L13487` by a
+  factor of `d`), every partial-tube word with `Delta_d = o(d)` and
+  `delta >= 7504/10000` (tolerating up to `24.96%` arbitrary wild
+  corruption), and balanced-density tubes down to
+  `Delta_d / d < 0.14564822...` or `delta > 0.65372214...` (`34.62%`
+  corruption).
 
 Every one of these prices a word only up to a length that is a power of
 d, or only when the word has a regularity. The plateau has `2^(d-6)`

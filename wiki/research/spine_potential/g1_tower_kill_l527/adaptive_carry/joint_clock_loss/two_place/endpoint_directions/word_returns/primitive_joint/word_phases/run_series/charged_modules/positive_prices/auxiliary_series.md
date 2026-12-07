@@ -4,7 +4,7 @@ desc: "A Thue-Morse perturbed run series has an exact two-variable recursion; it
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/positive_prices/auxiliary_series
@@ -48,7 +48,17 @@ two-transformation system. It is not a finite closed functional equation
 over Q(z) with Q fixed: evaluating its right side changes Q to Q^4,
 and successive steps visit Q^(4^h), not a finite set of parameters.
 No transcendence or irrationality theorem for this system is imported
-or proved. Thus it exposes an auxiliary object beyond a fixed periodic
+or proved. Moreover,
+[[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598 (tier 0)]]
+shows that while `S(Q, z) = Theta(Q, z) - 2 F(Q, z)` decouples (6) into
+`S(Q, z) = S(Q^4, z^2) - Q z S(Q^4, Q^4 z^2)` (giving
+`Psi = (Theta(Q, 4 q^(2d)) - 1)/2 + ((q + 1)/2) q^d Theta(Q, 4 q^(2d+2)) - ((q - 1)/2) q^d S(Q, 4 q^(2d+2))`),
+the `2^h` depth-`h` iterates under `{T_1, T_2}` are linearly
+independent over `Q(Q, z)` for every `h >= 1`, so the `{T_1, T_2}`-orbits
+of both `S` and `F` are infinite-dimensional over `Q(Q, z)` (no
+finite-rank Mahler closure), and neither `S` nor `F` satisfies any
+nontrivial linear `Q^2`-difference equation over `Q(Q, z)`. Thus it
+exposes an auxiliary object beyond a fixed periodic
 phase list, but does not supply the originally desired one-variable
 consumer. Even a theorem for this one word class would not settle
 general irregular TO words or the complete H1 domain. It is a scoped

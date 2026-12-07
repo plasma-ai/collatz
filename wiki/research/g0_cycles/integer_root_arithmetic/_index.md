@@ -4,7 +4,7 @@ desc: "Integer-root cycle identities, repeated-factor calibration, and an exact 
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-07T08:23:06Z
 ---
 
 # research/g0_cycles/integer_root_arithmetic
@@ -13,13 +13,14 @@ updated: 2026-12-04T06:52:07Z
 
 [[research/g0_cycles/integer_root_arithmetic/calibration|calibration]]: The exact repeated-factor upper bound, its Rhin qualification, and complete one- and two-block calibration with integer tail comparisons.
 
-[[research/g0_cycles/integer_root_arithmetic/denominator_floor|denominator_floor]]: Reports, not derived here. The floor DEN asks that every primitive word
-in the narrow window have log2 q(w) >= c n / gcd(n, K) - C log2(2n). It
-would give L526 when C/c <= 2500: the least ratio a cycle allows is
-7445.3633... The form without the gcd is refuted by L13520. Also here:
-a quadratic form at q = 1, a norm lemma for words made of blocks of one
-cell, and an exclusion of balanced words with few seams moved. No floor
-is proved.
+[[research/g0_cycles/integer_root_arithmetic/denominator_floor|denominator_floor]]: Reports and proved bounds on denominator floors for window words. The floor
+DEN asks that every primitive word in the narrow window have
+log2 q(w) >= c n / gcd(n, K) - C log2(2n); it would give L526 when
+C/c <= 2500 (least cycle ratio above 7445.36), while the form without gcd
+is refuted by L13520. General DEN remains open; L13575, L13576, and L13577
+prove the master g-free repeat-discrepancy floor, low-complexity and
+Hamming-2r floors, all-levels (j >= 3) letter-valid closure for r = 1, 2, 3
+unit seams, and the signed dual-lattice and L_M kernel barriers.
 
 [[research/g0_cycles/integer_root_arithmetic/evidence/_index|evidence/]]: Exact finite checks of carries, source-qualified tail arithmetic, small-block calibration, rational spacing controls, and every necklace in the (27,17) cell.
 

@@ -307,7 +307,7 @@ status: proved
 tier: 1
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-06T10:50:27Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -437,7 +437,19 @@ acceptance does not certify it. A consumer of those displays carries the L591
 antecedent until L591 itself stands at tier 1 or higher. The antecedent is
 L591's clauses as its statement field reads at 2026-11-11T00:20:14Z, preserved
 in the snapshot; if that field changes in (A.4), (C.2) or (C.3), this card
-discloses it. The acceptance also covers the statement's numeric, consequence
+discloses it. The field differs from the snapshot in two sentences, the one
+before (C.2) and the one before (C.3), and in wording only. Before (C.2) the
+snapshot says "For positive odd `m` not a power of `3`" and the field says "For
+positive odd `m` that is not `3^r` for any integer `r >= 0` (so `m = 1` is
+excluded)". Before (C.3) the snapshot says "If `m = 3^r`" and the field says "If
+`m = 3^r` with `r >= 0`". No display and no number of L591 differs, and (A.4)
+reads as in the snapshot. The use this statement makes of the two clauses is the
+same under both texts: `m = 1 = 3^0` lies on the dependent face, where (1.1) and
+the proof of (5.2) take (C.3), at `r = 0`, and the accepted review and its grade
+read it there. No display applies (C.2) at `m = 1`. The §5 cap, which the
+statement credits to (C.2) with no domain stated, holds at `m = 1` by (C.3), as
+the second wording point below says. The antecedent of the acceptance stays the
+snapshot's text. The acceptance also covers the statement's numeric, consequence
 and positioning sentences as the report's sentence audit and the grade's section
 7 rule on them. It does not decide the sentences that rest on material outside
 the read set: "the post-tape obstruction class", "the door's no-go 1", "the

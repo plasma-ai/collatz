@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-05T07:56:18Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # theory/g2_divergence
@@ -726,6 +726,262 @@ O(log X) odd steps almost wholly in such bands. (b) A stretch of about
 sqrt(X) distinct values almost wholly in the bands has a share above
 0.0585 of pd values of depth one. (c) Two counts of the integers at
 the middle of a path. Parts rest on L328 and on exact finite counts.
+
+[[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580_v2_subexponential_gap_floor/]]: Unconditional elementary (V2) gap floor: every positive rational y_0 = P_0/q
+satisfying (V2) on N >= 10(1 + log2 P_0) steps has y_0 >= 2, m >= 1, and
+m > (1/log2 alpha) log2(N / log2(P_0/q)) - 3, proving (GF+) for all
+sub-exponential real values log2(P_0/q) <= N^(1 - eps).
+
+[[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581_v2_cycle_full_period_gap_floor/]]: Full-period logarithmic gap floor (GF+) for all (V2) positive rational
+cycles under L328: K < 100 m S_m, n < 273 m alpha^m, and for every
+N >= max(n, 4) and every starting phase,
+rho_N > (log2 N - 2 log2(log2 N) - 11.1) / log2 alpha.
+
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582_rational_long_gap_floors_and_rf_c0_witness/]]: Rational extensions of L13557 (a) and L13564 (a) via the second branch of
+L13555 (a) for positive rationals with odd denominator, plus the certified
+(RF_(c_0)) witness y_0 = 32768/5921 exceeding ratio 1 at t = 98, E_98 = 20.
+
+[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583_unconditional_occupation_exponent_9273/]]: Every finite pairwise-distinct positive shortcut orbit segment has at
+most C V^(9273/10000) terms at most V, unconditionally, via L13533
+clauses (b)-(c) at horizon 87/50 and block 80 = lcm(8, 16, 20). Gives
+divergent occupation exponent 727/10000, window-maximum exponent above
+14/13, reciprocal convergence for s > 9273/10000, positive-cycle visit
+bounds, and L12950 excursion slope above 1/13. Constants are not
+effective.
+
+[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584_tilt_free_geom_and_l2_energy_bridges/]]: Effective conditional bridges past L980's occupation exponent eta*: a
+self-contained Fejer majorant for Psi(L, M), a small-frequency L^2
+energy bridge, a tilt-free Geom(log_2 3) L^2-energy bridge accepting
+any exponential decay rate delta > 0 and any finite frequency exponent
+nu >= 0, exact Geom(log_2 3) filter dissipation and paired-cosine
+majorant, and compatibility with L1167's necessary ceiling.
+
+[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585_two_copy_collision_and_exceptional_set_bridges/]]: Two effective conditional bridges extending L13584 past L980's
+occupation exponent eta*: (a)-(b) a phase-free two-copy Geom(log_2 3)
+collision excess E_K(U) with exact double-Parseval identity and
+diagonal U (theta/(2 - theta))^K whose exponential decay implies L13584
+condition (L2_(a,beta)) and A(V) <= D_eps V^(1 - (1 + eps) eta*) with
+explicit constants; and (c) an exceptional-set Fourier bridge
+tolerating up to C_E 2^(gamma l) undecayed odd frequencies.
+
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586_arbitrary_width_band_residence/]]: Arbitrary fixed-width generalization of L13569 (a) to every real band width
+W > 1 with m = ceil(log_(3/2) W): 2N <= 5(m+1) D_in + 2 D_out + 3 log2(X+1) +
+5 K_m + 5m - 6, forcing logarithmic residence under H1 in any fixed-width
+band system. Unconditional and effective.
+
+[[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587_multiblock_subspace_separation/]]: Multi-block (K + 1)-variable Subspace Separation Lemma for {2, 3}-scaled
+sums d = sum_(m=1)^k c_m d_m (1 <= k <= K) with zero minimum separation
+between blocks, conditional on Corvaja-Zannier (2005) at S = {inf, 2, 3}.
+Non-effective.
+
+[[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588_multiblock_l2_h1_start_count/]]: Multi-block L^2 Fejer-Parseval start count <= 8 |F_B| sqrt(W_max) for
+K-block parity-word profile families using L13587 and Terras injectivity.
+Shatters the 0.56913... separate-moment wall and beats 2^(B/2) down to
+2^((5/7) s* B + o(B)) on macroscopic sawtooth cells. Non-effective.
+
+[[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590_width8_separate_moment_lp_wall/]]: Independent exact verification of all five finite width-8 certificates
+(121 length-120 cells, E_6 mod 729, E_3 at length 24, inequalities, and
+all 10 small-case pass rows), plus the unconditional universal
+separate-moment L^p wall B >= 2^(-133(2m+1)) Y^(delta_8/(2 - delta_8))
+above Y^(0.53761050) > Y^(1/2) for all m >= 2, p_j >= 2, and c >= 1.
+
+[[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591_width8_shifted_agreement_pass_count/]]: Three-variable Subspace Theorem bound on width-8 triples in prescribed
+{2, 3}-power classes (non-effective) and shifted-agreement pass count
+across all shifts |t| <= floor(0.54 n) simultaneously (gamma_shift(0) <
+0.47670249, gamma_shift(9/1000) < 0.49944577 < 1/2), excluding shifted
+agreement on all but o(N) depth-one pd visits of a width-8 witness.
+
+[[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592_golden_ratio_rectangular_tschakaloff_pade/]]: Sharp golden-ratio rectangular Tschakaloff-Pade irrationality and
+linear-in-precision rational height floor for T_q(u) = sum q^(l(l-1)/2)
+u^l in Z_2 whenever phi * alpha > b log_2 3 (alpha/b > 0.979560696...,
+covering all alpha >= b at (p, s) = (2, 1)). Completely self-contained
+with zero corpus dependencies.
+
+[[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593_unified_quadratic_two_block_exclusions/]]: Unified fixed-point 2-adic series identity and quadratic aperiodic
+exclusion with explicit linear-in-length height floors for general
+expanding two-block Collatz pairs satisfying phi * L_a > O_a log_2 3,
+via L13592. Supplies the first proved aperiodic exclusions for L1206
+and covers L9960 and L9400 simultaneously in both minority directions.
+
+[[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594_two_block_single_run_and_double_run_exclusions/]]: Zero-import single-run, exponential-gap, positive-entropy, and
+double-run (generalized Theorem DR-0) exclusions for expanding
+two-block Collatz pairs with distinct fixed points, simultaneously
+covering L1206, L9960, and L9400 (lower topological entropy above
+0.965, 0.946, and 0.883 for single-run exclusions, and zero-excess
+double-run boundary via ord_(2^E)(3) = 2^(E-2)).
+
+[[theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass/_index|L13596_sharp_bounded_depth_wait_and_reciprocal_mass/]]: Sharp bounded-depth present-dominated wait u - k <= floor((3B - 1)/2)
+with exact attainment for every B >= 1 (sharpening L873(a) by 1 for all
+even B >= 2), factor-of-2 sharpened bounded-depth reciprocal mass
+sum_(m in S_B) 1/m <= 2^(B+1) - 1 and sum 1/x_p^odd <= 2^(B+1) - 2
+(sharpening L785(a)), and zero-import confinement FaceDIV = E_10.
+
+[[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597_tame_depth_phase_transition/]]: Exact tame-depth phase transition for shortcut Collatz parity words:
+depth <= 1 on late tame times traps the tail at depth <= 1, forces
+ACT_(C^(i)) (i = 1, 2, 3) at V = 1, and drives positive T-orbits to 1
+without FLOOR; at depth <= 2 an explicit infinite parity word w* has
+CT (infinite T_(0,0)) and H2_1 (clearance 4 <= 5) yet only finitely
+many pd times in T_(0,W) for every W, falsifying ACT_C.
+
+[[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598_wtm_mahler_and_q2_difference_obstruction/]]: Structural obstruction for the Thue-Morse perturbed ramp auxiliary
+series F(Q, z) = sum e_n Q^(n^2) z^n and S(Q, z) = Theta(Q, z) - 2
+F(Q, z): exact decoupling S = S o T_1 - Q z (S o T_2), non-commuting
+{T_1, T_2}-orbit of infinite dimension over Q(Q, z) for both S and F,
+and nonexistence of any nontrivial linear Q^2-difference equation over
+Q(Q, z) for S or F. Completely self-contained with zero dependencies.
+
+[[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599_elementary_multi_gap_even_step_floor/]]: Elementary multi-gap even-step floor (MG_k(C_k)) for every integer
+k >= 0 from L13564(a) alone, without Matveev linear forms: at
+k-dependent entrance C_k = ceil(((1 + 5 delta_+)^(k+1) - 1)/delta_+)
+(C_0 = 5, C_1 = 25, C_2 = 102, C_3 = 404, C_4 = 1591) and
+N >= max(10 C_k 2^1000, C_k(1 + b(n))), either rho_N(n) >
+log_2(N/(10 C_k))/100 or even steps outside any k marked gaps exceed
+2.25 * 10^(-8) (N / C_k) 2^(-20 rho_N(n)).
+
+[[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600_complete_bivariate_mg1_and_hybrid_bisection/]]: Complete self-contained proof of fixed-entrance-10 bivariate (MG_1)
+and (MG_1^term) at threshold N >= 2^(2^80) (via root-by-root L591(A.1)
+with constant 2^51, exact rational Step 6 surpluses >= 47/500, and
+L13555(a) fallback), plus hybrid bisection (MG_k(C_k^hyb)) reducing
+entrances to C_2^hyb = 45, C_3^hyb = 79, and asymptotic base
+sqrt(1 + 10 delta) = 2.617178...
+
+[[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601_multi_gap_octave_cascade_and_trivariate_obstructions/]]: Explicit window-to-squared-log gap and cycle-circuit cascade, multi-gap
+bad-octave dichotomy for 0 <= k <= 900 (k + 1 long gaps in more than
+half of lambda_k-octaves), exact trivariate (MG_2) double-resonance
+characterization and Sylvester resultant uniqueness via L591(A.1),
+explicit 15-dimensional Kronecker-defect kernel with A_(0,0,0) = 0, and
+the periodic rational barrier C_k > k.
+
+[[theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index|L13602_sharp_repeated_column_and_block_cone_clause/]]: Inline distinct-carries lemma and sharp repeated-column and
+repeated-block cone-clause floors from L328 alone: repeated columns
+reach z > P/6 (all r >= 1), > 0.195 P (r = 1, 2, r >= 4), > 0.239 P
+(v >= 1), and z -> 1/(1 + alpha) P (A = 0); repeated blocks slash
+r >= 17 to r >= 5 (z > 0.1270 P, and > 0.2310 P -> 1/(1 + alpha) P
+when A = s = 0) in unconditional additive-B' form.
+
+[[theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index|L13603_local_carry_restart_piecewise_periodic_cone_clause/]]: Local Carry-Restart for arbitrary cone-clause candidates and
+unconditional piecewise-periodic s-block height floors B_1^(r_1) ...
+B_s^(r_s) (r_m >= 5) valid at any density including critical density
+c_0 = 1 - 1/log_2 3, with linear 1/s decay at critical boundaries
+and geometric recurrence in general.
+
+[[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604_carry_ratio_independence_and_telescoped_cone_identity/]]: Quantitative carry-ratio lower bound via L591(A.4) and monotone
+zero-sum multiplicative independence via L328 alone for every
+cone-clause candidate (no periodicity assumed), plus the sparse
+2 rho-term same-stride telescoped orbit identity and exact periodic
+rational barrier proving Z in Z integrality is mandatory.
+
+[[theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/_index|L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/]]: Elementary zero-import rank-1 b-Mahler Collatz exclusion and linear
+height floors across all densities and all odd-denominator rationals
+of either sign (including all non-periodic complementing morphisms,
+balanced morphisms on arbitrary non-commuting pairs, explicit
+zero-O(.) floors for Thue-Morse, Period-Doubling, and Regular
+Paperfolding, and a 10-line F_2 proof of Hankel nonvanishing).
+
+[[theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index|L13606_aperiodic_automatic_two_block_cone_clause/]]: Zero-import aperiodic automatic two-block cone-clause height floors
+(not even L328) in unconditional additive-B' form for arbitrary
+modulus P' >= 1 and standard modulus P' = d M, covering general
+non-rational rank-1 b-Mahler sequences and explicit certified floors
+for Thue-Morse (r >= 15/25), Period-Doubling (r >= 29/49), and
+Regular Paperfolding (r >= 81/160).
+
+[[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611_explicit_h1_joint_projection_exponent/]]: Generalized L13533-H1 joint-projection engine (fixed-1 block indicator
+moment lifting and two-parameter local estimate) yielding the first explicit
+unconditional H1 residence exponents below L13495's s*: 5728/10000 at b = 1
+and 5719/10000 at b = 16, raising the window-maximum growth exponent to
+10000/5719. Non-effective.
+
+[[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612_height_horizon_sublinear_h1_residence/]]: Shift-invariance horizon extension of the height hypothesis and b = 16
+joint-projection residence exponents on arbitrary sublinear-run rows:
+5603/10000 at a = 2/5 (below the four-piece lower limit 0.56913423...),
+4996/10000 < 1/2 at a = 109/250, and 4835/10000 at a = 89/200. Non-effective.
+
+[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613_orbit_macroscopic_run_subhalf_residence/]]: Orbit-level sub-1/2 residence theorem on arbitrary height-flat rows with
+macroscopic runs of ones: <= g(beta)/(1 + beta) without H1 for beta > beta_0
+in (0.32999539, 0.32999540), and <= s*/(1 + beta) under H1 / depth 2/5 for
+beta > 2 s* - 1 in (0.1537013559, 0.1537013560), reaching (5/7) s* at
+beta = 2/5. Conditional on L13588 (Subspace Theorem in dimension <= K + 2).
+Non-effective.
+
+[[theory/g2_divergence/L13614_overlap_repeated_block_cone_clause/_index|L13614_overlap_repeated_block_cone_clause/]]: Sharp r >= 4 and overlap r = 3 (V^2 v_0) repeated-block cone-clause height
+floors at general modulus P' via L328 carry distinctness (no Case-2
+fallback), term-level local carry-restart immune to shared boundary columns,
+and piecewise-periodic s-block upgrade down to r_min = 3 and r_min = 4.
+Effective.
+
+[[theory/g2_divergence/L13615_sturmian_kbonacci_baum_sweet_cone_clause/_index|L13615_sturmian_kbonacci_baum_sweet_cone_clause/]]: Universal single-overlap stammering criterion and cone-clause height floors
+over arbitrary multi-block bases of arbitrary strides for: all characteristic
+Sturmian words (all irrational slopes, all densities, plus finite shifts),
+all Sturmian words of arbitrary slope and intercept at critical/supercritical
+base blocks, all k-bonacci morphic words (k >= 3, all densities), and the
+Baum-Sweet sequence at critical/supercritical base blocks. Effective.
+
+[[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616_squared_log_multioctave_grid_pade_obstructions/]]: Three sharp obstructions to pushing the squared-logarithmic even-step floor
+(L13534 / L13557) past Theta((log2 t)^2): automatic vanishing of bad octaves
+plus an explicit singleton-gap model, the exact simultaneous-Dirichlet-grid
+volume barrier |S_m(N, w)| = g(1 + 2 floor(w N / g)), and gridless d = 1
+Pade (3X - 2) kernel flooding plus multi-octave double resonance and local
+rational twins. Effective.
+
+[[theory/g2_divergence/L13617_parametric_fixed_lag_return/_index|L13617_parametric_fixed_lag_return/]]: Parametric fixed-lag return theorem for any witness of eightfold
+square-root band residence on a divergent odd-Collatz orbit with
+occupation exponent beta in (0, 1), upgraded via L13583 (beta =
+9273/10000) to omega = 10000/19273 = 0.5188605821..., tau =
+14273/19273 = 0.7405697089..., Rhin lag floor omega/(2 kappa) =
+0.0195060369... via L328, and L13504 lag ceiling d_8 omega =
+0.3219085029... .
+
+[[theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index|L13618_sturmian_four_track_factorization_and_counts/]]: Independent certified verification of the four-track span-215
+construction and clean-record counts of fixed_lag (b)-(c), primitive
+(B_12, B_17) factorization with minimal starts (2167070, 626262302),
+exhaustive 11,124 x 565,353 proof of uniqueness of (x = 6 mod 8,
+{0, 78, 94, 126}) among simultaneous self-returning clusters of size
+>= 4, and exact sites-vs-steps resolution for 120-site (< 2^136) vs
+121-site (> 2^136) word counts.
+
+[[theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index|L13623_stammering_and_linear_complexity_two_block/]]: Zero-import stammering and linear factor-complexity irrationality and
+explicit height floors for prefix-free expanding two-block Collatz
+pairs (thresholds < 28.12183 for L1206, < 17.65484 for L9960, < 7.56910
+for L9400: excluding Sturmian, Arnoux-Rauzy, IET, Thue-Morse,
+Rudin-Shapiro, Paperfolding, Period-Doubling, and Baum-Sweet words),
+plus a universal upper-density complexity floor for arbitrary divergent
+orbits diverging to +infinity at critical density 1/log_2 3.
+
+[[theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index|L13624_multigap_subspace_two_block_exclusions/]]: Multi-gap S = {infinity, 2, 3} Subspace Theorem irrationality for
+expanding two-block Collatz pairs via L13593 clause (a) and the
+published finite-place rational Subspace Theorem. Excludes every
+schedule with liminf I_(k+1)/I_k > 1 (arbitrarily close to 1) across
+L1206, L9960, and L9400 in both minority directions, breaking past
+elementary single-gap exponential thresholds.
+
+[[theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index|L13625_padic_order_one_mahler_two_block/]]: Zero-import self-contained 2-adic order-1 k-Mahler irrationality
+theorem with no parity condition on P(0) or Q(0) (proving transcendence
+over Q(z) via Parseval on the unit disk and nonvanishing via exact
+2-adic leading valuation). Excludes all base-k missing-digit/Cantor
+fractal languages (Hausdorff dimension arbitrarily close to 1), all
+even-base digit-sum parities, Paperfolding, Period-Doubling, and
+Fredholm on L9960 and L9400, plus balanced-pair words (including
+Thue-Morse) on L1206.
+
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632_dual_spectral_occupation_exponent_9219/]]: Every finite pairwise-distinct positive shortcut orbit segment has at
+most C V^(9219/10000) terms <= V, unconditionally, via L13533 + L13609
+fed by L13630 Base-2 and L13631 Base-3 spectral transfer operators.
+Gives divergent occupation gain eta = 781/10000 = 0.0781 (surpassing
+L13608's infinite-b Base-2 ceiling 0.0771), window-maximum exponent
+> 13/12, reciprocal convergence at s = 12/13, and L12950 slope > 1/12.
+
+[[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633_spectral_h1_band_residence/]]: Spectral H1 band-residence bounds via L13630 Base-2 transfer operators
+in L13611/L13612 (420 pairs, d in {7, 8, 9, 10}): unconditional H1
+residence <= 5711/10000 (raising window-maximum growth above 7/4);
+under the height hypothesis on arbitrary sublinear runs, 557/1000 at
+a_0 = 2/5, 4999/10000 < 1/2 at a_0 = 541/1250 = 0.4328 (1249/2500 at
+433/1000), and 4773/10000 at 89/200. Non-effective.
+
+[[theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index|L13635_spectral_fixed_lag_return_9219/]]: Unconditional dual-spectral fixed-lag return upgrade via L13632
+(beta = 9219/10000) in L13617: breaks omega = 10000/19219 > 13/25 and
+tau = 14219/19219 < 37/50 simultaneously for every eightfold band
+witness on a divergent odd-Collatz orbit, with L328 lag floor
+50000/2556127 and L13504 lag ceiling d_8 omega = 0.3228129755... .
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

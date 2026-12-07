@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:52:43Z
-updated: 2026-12-04T03:52:43Z
+updated: 2026-12-07T09:42:30Z
 ---
 
 # The cone clause for candidates with repeated columns
@@ -23,9 +23,25 @@ updated: 2026-12-04T03:52:43Z
 
 **This page reports a floor for the integer Z of a candidate of the
 cone clause when the columns of the candidate repeat: such a
-candidate has `log2 Z > d M/8`. So the clause holds at every height
-up to `1/8` for candidates of that kind. The report does not prove
-the clause for any other candidate, and it bounds no orbit.**
+candidate has `log2 Z > d M/8`. Filed tier-0 cards strictly sharpen and
+extend every statement below:**
+[[theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index|L13602 (tier 0)]]
+proves distinct carries, raises repeated columns to `z > P/6` (all
+`r >= 1`), `> 0.195 P` (`r = 1, 2` and `r >= 4`), `> 0.239 P`
+(`v >= 1`), and `z -> 1/(1 + alpha) P` (`A = 0`), and slashes repeated
+blocks from `r >= 17` down to `r >= 5` in unconditional additive-`B'` form;
+[[theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index|L13603 (tier 0)]]
+adds Local Carry-Restart and piecewise-periodic `s`-block floors at all
+densities including critical density `c_0`;
+[[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604 (tier 0)]]
+strengthens distinct carries to quantitative carry-ratio floors and
+monotone zero-sum multiplicative independence alongside the sparse
+`2 rho`-term telescoped identity and periodic rational barrier; and
+[[theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index|L13606 (tier 0)]]
+proves zero-import aperiodic automatic two-block floors for
+non-rational rank-1 `b`-Mahler sequences (including Thue–Morse,
+Period-Doubling, and Regular Paperfolding). None of these resolves the
+general cone clause.
 
 **Setting.**
 [[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the cone clause defines a candidate, states the clause, and derives that the clause at a height h would give the gap floor at every entrance above `1/h`]].
@@ -318,10 +334,13 @@ are equal.
 
 ## What this report does not give
 
-- **Not the cone clause.** A candidate whose columns change from one
-  to the next is outside statements 1 and 3. For it statement 2
-  says that the carries are distinct, and by the report that alone
-  gives no floor for Z.
+- **Not the cone clause.** Candidates whose columns follow repeated
+  columns, `r >= 5` repeated blocks (`L13602`), piecewise-periodic
+  `s`-block runs (`L13603`), or non-rational rank-1 `b`-Mahler
+  two-block patterns (`L13606`) have filed tier-0 height floors, and
+  `L13604` upgrades distinct carries on arbitrary candidates to
+  quantitative carry-ratio and monotone independence bounds; the
+  general cone clause remains open.
 - **No bound on any orbit, and nothing for the gap floor.** The
   clause is sufficient for the gap floor and is asked of every
   candidate.

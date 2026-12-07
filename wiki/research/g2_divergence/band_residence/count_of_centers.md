@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-04T02:40:55Z
+updated: 2026-12-07T09:24:43Z
 ---
 
 # Where the count of centers stops at width eight
@@ -276,20 +276,25 @@ restriction to witnesses with at least `N/20` values that are
 present-dominated of depth one and whose passes satisfy the
 disagreement test, agree on no split and have no rare label.
 
-*Report, not derived here.* No second reader has read this argument.
-Only its author's text stands behind statements 1 to 5, behind the
-step from statement 6 to the target, and behind the consequence for a
-witness. The author states that both published statements were taken
-from the library's transcriptions. Five figures come from finite
-computations: the largest number of words and the least number of
-bridges on a block of 120 edges, the 85 residues and the gap 36 in
-the argument for statement 4, the bound `2^75` in the argument for
-statement 3, and the table of small cases below. Computed; the
-programs are not in the repository and the figures were not rerun.
-The bound `2^136` for the words and the least number of bridges also
-appear in an earlier computation and in the check of its second
-reader. The step from the target to a witness rests on the section on
-depth-one pd visits, at the standing that section states.
+*Standing and formal counterparts.* All five finite computations cited
+on this page (the length-120 word maximum and bridge minimum, the 85
+residues and gap 36 of `E_6 mod 729`, the `E_3 < 2^75` bound at length
+24, the numerical inequalities, and all 10 small-case table rows) are
+certified in exact arithmetic by
+[[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (a) (tier 0)]]
+(noting that in Cert 1a the bound `< 2^136` applies to 120-site `L13504`
+words, while unconstrained 121-site strings exceed `2^136` at cell 98).
+Statement 1 (in quantitative form) and an extension of Statement 2 from
+split shifts (`0` and `+/- n/2`) to every shift `|t| <= floor(0.54 n)`
+simultaneously at mismatch rate `rho = 9/1000` (with exponent below
+`0.49944577 < 1/2`, and below `0.47670249` at `rho = 0` on
+`|t| <= floor(n/2)`) are proved in
+[[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
+(conditional on the 3-variable Corvaja–Zannier 2005 Subspace Theorem).
+Statements 3 to 5 and the step from statement 6 to the target remain
+reports on this page without a tier-granting review record. The step
+from the target to a witness rests on `L13569` (tier 0) and on the
+section on depth-one pd visits.
 
 ### The arguments
 
@@ -694,9 +699,9 @@ The table compares relaxed passes with passes that satisfy the depth
 tests and the disagreement test, on clean pairs of lists. The past
 list has phase 0. The future list has the phase whose `2^phi` is
 shown, so that `A_i^+ = floor(log2(2^phi 3^i))`. A blank means that
-the source did not compute the entry. Computed; the program is not in
-the repository and the figures were not rerun. The source uses the
-table as an illustration and draws no bound from it.
+the source did not compute the entry. All 10 rows are certified by
+exact enumeration in `L13590 (a5)`. The source uses the table as an
+illustration and draws no bound from it.
 
 | n | `2^phi` | K | differences of relaxed passes | differences of passes | midpoints of passes |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -730,8 +735,22 @@ Three things are known about any such bound.
   statements 2 and 3 and the two tests supply. What is missing is a
   count of the pairs that are occupied by a triple of integers of
   bounded size with both full charts. Statement 6 is that count.
-- **It would not be effective by this route.** Statements 1 to 3 use
-  the published Subspace theorem, and their thresholds cannot be
-  computed.
+- **Statement 6 diagnostics (unit-`B` scaling and four-congruence
+  necessity).** Exact enumeration for `n <= 20` (including an exhaustive
+  169-cell phase-pair sweep at `n = 12`) and CRT Monte Carlo for
+  `20 <= n <= 32` show that raw `B = (4/3) n 2^E P` exhibits a
+  finite-`n` saturation prefactor `O(n^2)` that masks the asymptotic
+  slope below `n ~ 45`; stripping that factor to unit-`B` (`B_U = P`,
+  `B_V = D_+`) yields independent hit ratios near `1.00` and empirical
+  exponents around `0.41` to `0.44` (below `1/2`), with no falsifying
+  phase pair. Because the four residue sets have codimensions near
+  `0.132` (for `C_s^-, C_s^+`) and `0.146` (for `R^-, R^+`), dropping
+  any single congruence leaves total codimension below `0.424 < 1/2`,
+  so any proof of statement 6 must couple all four congruences
+  simultaneously without passing through separate-moment Hölder
+  (`L13590 (b)`).
+- **It would not be effective by this route.** Statements 1 to 3 and
+  `L13591` use the published Subspace theorem, and their thresholds
+  cannot be computed.
 
 [[research/g2_divergence/band_residence/count_of_l13504_at_width_eight|The sections on the limit of the four-piece collision count and on the shorter clock, on the page for the count of L13504, report two further limits at width eight]].

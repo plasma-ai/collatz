@@ -5,7 +5,7 @@ desc: "Exact paid banks, full-depth audits, original-paid capture refutations an
 tags: []
 sources: []
 created: 2026-10-28T03:30:00Z
-updated: 2026-10-28T20:56:13Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # Exact finite transport evidence
@@ -287,3 +287,23 @@ under Python optimization. The universal lower bound and full output
 envelope are the deductions in the written L9409 proof, not a count of
 passing finite tests. No source in that family is certified divergent
 or H2 by the evidence.
+
+## Standalone C census utilities for `ge_bin_cut_tests.md`
+
+Three standalone C programs in `util/` reproduce the extended exact
+disjoint-cut and meet-in-the-middle censuses recorded on
+[the cut-tests page](../ge_bin_cut_tests.md):
+
+- [`util/ge_bin_census.c`](util/ge_bin_census.c): exact zero-RAM DFS
+  disjoint-cut verification for `L9960` (`16 <= j <= 30`) and `GE_bin`
+  (`14 <= j <= 28`, 256-bit arithmetic).
+- [`util/ge_bin_mitm.c`](util/ge_bin_mitm.c): exact 256-bit
+  radix-bucketed meet-in-the-middle census for Test 2 (`|V_j|`, `E(V_j)`)
+  on `GE_bin` (`j = 6, 8..20`) and `L9960` (`j = 24..26`).
+- [`util/ge_bin_fj_mitm.c`](util/ge_bin_fj_mitm.c): exact 320-bit
+  radix-bucketed meet-in-the-middle census with Euclidean
+  continued-fraction verification for Test 1 (`F_j`) on `L9960`
+  (`j = 16..24`) and `GE_bin` (`j = 16..23`).
+
+They are standalone C sources (`cc -O3 -Wall -Wextra`) and are not
+invoked by `main.py`.

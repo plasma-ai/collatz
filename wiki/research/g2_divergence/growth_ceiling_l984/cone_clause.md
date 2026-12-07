@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:17:09Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-07T09:42:30Z
 ---
 
 # The cone clause, a statement on lattice points that would give the gap floor
@@ -299,7 +299,14 @@ free against those that are forced, and reads off a height below
 which the count leaves no candidate. It gives that count as a guess
 and not as a proof, and it is not filed.
 
-[[research/g2_divergence/growth_ceiling_l984/cone_clause_repeated_columns|Another page reports that a candidate whose columns repeat one sum has `log2 Z > d M/8` for `w <= 1/10`, and that the sums of this lemma, divided by their power of 2 and cleared of 3, are pairwise distinct on every candidate]].
+[[research/g2_divergence/growth_ceiling_l984/cone_clause_repeated_columns|Another page reports repeated-column and repeated-block floors and distinct carries]],
+and four filed tier-0 cards establish structured cone-clause floors and
+carry obstructions:
+[[theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index|L13602 (repeated columns up to `1/(1 + alpha)` at `A = 0` and `r >= 5` repeated blocks)]],
+[[theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index|L13603 (Local Carry-Restart and piecewise-periodic `s`-block floors at critical density `c_0`)]],
+[[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604 (quantitative carry-ratio floor, monotone independence, telescoped identity, and rational barrier)]],
+and
+[[theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index|L13606 (zero-import aperiodic automatic two-block floors for rank-1 `b`-Mahler sequences)]].
 
 ## Three reports on ways of proving the clause
 
@@ -557,17 +564,13 @@ with d up to 100. Their figures are not filed here.
 - **No bound on any orbit, and nothing for or against the linear
   floor.** The clause would give a floor for the number of gaps, by
   a logarithm.
-- **No proof of the clause at any height.** At the heights above
-  `1/(1 + log2 3)` it is false. At the heights up to that number the
-  corpus has no proof and no refutation of it. That was searched
-  with `grep -rn` on `wiki/` for the fixed strings `cone clause`,
-  `S(q^d, 2^(d'))`, `2^(d M) Z_(2)`, `second grid`, `two grids` and
-  `complementary degrees`. Apart from this page, its row in the
-  folder's index and the page on gap counts, the first is on no
-  page. The others lead to the last section of the page of reported
-  obstructions, to the folder's main page, and to pages on other
-  objects. The library was not searched, and no search of the
-  literature was run.
+- **No proof of the general clause at any height.** At heights above
+  `1/(1 + log2 3)` the clause is false. At heights up to that number
+  filed tier-0 cards establish positive height floors for structured
+  families (`L13602` repeated columns and `r >= 5` blocks, `L13603`
+  piecewise-periodic `s`-block runs, `L13606` rank-1 `b`-Mahler
+  aperiodic two-block runs) and general carry obstructions (`L13604`),
+  while the general clause remains open.
 - **No way to the clause.** The three reports close three ways and
   leave the others open: pairs whose determinant is not constant,
   pairs chosen with the integer Z, and any use of the order of the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-04T02:40:55Z
+updated: 2026-12-07T09:24:43Z
 ---
 
 # The count of L13504 at width eight
@@ -57,11 +57,11 @@ which lies between `2^133` and `2^134`. It is first reached at the
 cell of index 47, when the cells are numbered from 0 in increasing
 order of the phase. Put `h = 133/120`.
 
-*Computed.* The write-up's author computed this value, and a second
-reader computed it again with a program of its own and found the same
-value. Neither program is in the repository, the evidence program of
-L13504 does not compute bridge counts, and the figure was not rerun in
-the repository.
+*Certified in `L13590`.* The bridge count minimum
+`12527248470280220602622019860835545288547 > 2^133` at cell 47 (and the
+`L13504` word maximum `61220948552381401735666091593080771546435 < 2^136`
+at cell 48) is certified in exact arithmetic by
+[[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]].
 
 **The estimate.** Sections 7 to 9 of the proof page bound the
 endpoints near Y of the paths with one record as follows. Put
@@ -115,6 +115,22 @@ second moments it holds with `h/alpha = 0.69928...`. With three pieces
 and third moments bounded by interpolation between second and fourth
 moments, it holds with `(3h/alpha - 1)/2 = 0.54892...`. Each of these
 values is above `1/2`.
+
+**Universal separate-moment `L^p` wall and arbitrary fixed width under H1.**
+[[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (b) (tier 0)]]
+generalizes this obstruction unconditionally to every piece count
+`m >= 2`, every Hölder tuple `p_1, ..., p_m >= 2` with
+`sum 1/p_j = 1`, and every clock `c = k/n >= 1`: every separate-moment
+bound obeys
+`B >= 2^(-133(2m + 1)) Y^(delta_8 / (2 - delta_8))`, where
+`delta_8 = 133 / (120 alpha)` and `delta_8 / (2 - delta_8)` lies in
+`(0.53761050, 0.53761051) > 1/2` (equivalent to the exact integer
+inequality `2^133 > 3^80`), with equality in the exponent uniquely at
+`c* = 2 / (2 - delta_8)`. Under H1,
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]]
+extends `L13569 (a)` from width 8 to every fixed real width `W > 1`
+with `m = ceil(log_(3/2) W)`, giving logarithmic band residence for
+every fixed width.
 
 *Report, not derived here.* A second reader judged this write-up
 correct as written, and reproduced the certificate. That reader's

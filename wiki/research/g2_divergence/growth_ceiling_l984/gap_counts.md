@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:04:02Z
-updated: 2026-12-04T06:55:07Z
+updated: 2026-12-07T09:42:30Z
 ---
 
 # Lower bounds on the number of gaps of an orbit and of a cycle
@@ -57,8 +57,12 @@ cycles the orbit is that of `x_min`, and n is the number of elements.
 `N >= max(N_0, C (1 + b(n)))` the first N terms of the orbit of n
 have more than `c log2 N` gaps. The corpus has no proof of it at any
 entrance. The nearest claims are clause (b) of L13564, for one long
-gap that ends at least a quarter of the way into the window, and
-[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|clause (a) of L13557 (tier 0), for a window with at most `N^(4/5)/10^7` even terms]].
+gap that ends at least a quarter of the way into the window,
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|clause (a) of L13557 (tier 0), for a window with at most `N^(4/5)/10^7` even terms]],
+[[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599 (tier 0), giving an elementary multi-gap (`MG_k`) even-step floor for arbitrary `k >= 1` marked gaps]],
+[[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600 (tier 0), proving the bivariate one-marked-gap (`MG_1`) floor in any position at `N >= 2^2000` (with both a `L591` route and a `L328`-only hybrid bisection route)]],
+and
+[[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601 (tier 0), proving the multi-gap octave cascade from `MG_k` and three trivariate obstructions blocking naive `MG_2`]].
 [[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the cone clause states a clause about lattice points that would give the gap floor]].
 The linear floor (LF) is another statement: there are `c > 0` and B
 with `E_t(n) >= c t - B (1 + b(n))` for every `n >= 1` and `t >= 0`.
@@ -774,8 +778,15 @@ behind it.
 - **Not the linear floor, and no bound on any orbit below `2^1000`
   steps.** The bounds of the first three sections count gaps, by a
   logarithm or its square.
-- **Not the gap floor.** One marked gap gives `L/(100 log2 L)`. Two
-  marked gaps in one window are not treated.
+- **Not the gap floor.** One marked gap gives `L/(100 log2 L)` in the
+  unfiled report above and `0.002917 L / log2 L` at `N >= 2^2000` on
+  [[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600 (tier 0)]].
+  An elementary multi-gap floor for `k >= 1` marked gaps appears on
+  [[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599 (tier 0)]],
+  while
+  [[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601 (tier 0)]]
+  records both the multi-gap octave cascade and the trivariate
+  obstructions to naive two-marked-gap (`MG_2`) extensions.
   [[research/g2_divergence/growth_ceiling_l984/two_long_gaps|Another page reports what a floor asked only of the windows with two long gaps would give]].
 - **No bound for the circuits of every cycle beyond the order
   `log K`.** The bound `(log2 K)^2/3700` asks that at most

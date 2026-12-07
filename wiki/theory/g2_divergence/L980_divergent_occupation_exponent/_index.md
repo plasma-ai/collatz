@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-07T09:02:03Z
 ---
 
 # theory/g2_divergence/L980_divergent_occupation_exponent
@@ -157,11 +157,16 @@ formalization is asserted.
 - [x] One-step recursion, occupation exponent `eta*`, window maxima and
       reciprocal sums, all with explicit constants and no threshold
 - [ ] Independent fresh-context adversarial verification (tier 1)
-- [ ] An exponent above `eta*`: this route needs a power saving in the count of
-      starts below `V` that do not descend over more than `log_2 V` steps, the
-      open link on [[research/g2_divergence/occupation_exponent_l980/_index|the
-      research page]], where flatness of Syracuse values mod `2^j`, with `j` a
-      fixed fraction of `log_2 V`, is proved to suffice for the first increment.
-      A report on that page obtains the first increment from the open claim
-      L1162; the page does not derive the report, which a second reader
-      judged and repaired
+- [x] Unconditional non-effective exponent above `eta*`:
+      [[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583
+      (tier 0) proves `eta = 727/10000` (`beta = 9273/10000`, window-maximum
+      exponent `10000/9273 > 14/13`) via `L13533`]] with a non-effective
+      constant, improving `L13531` clause (d) (`beta = 0.94932`)
+- [ ] Effective exponent above `eta*` with explicit constants valid at every
+      `V >= 1`: [[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584
+      (tier 0)]] and
+      [[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585
+      (tier 0)]] reduce this to tilt-free `Geom(log_2 3)` `L^2`-energy decay,
+      phase-free two-copy collision decay, or exceptional-set Fourier decay on
+      [[research/g2_divergence/occupation_exponent_l980/_index|the research
+      page]]

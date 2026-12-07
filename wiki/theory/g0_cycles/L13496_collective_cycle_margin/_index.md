@@ -40,7 +40,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-11-29T09:08:06Z
-updated: 2026-11-29T22:49:48Z
+updated: 2026-12-07T10:55:05Z
 ---
 
 # theory/g0_cycles/L13496_collective_cycle_margin
@@ -347,3 +347,20 @@ published, unaudited computation below `2^68`, with a spare of about 1.3
 percent of `ln 2`; claim (c) has no force below `K_*`; and nothing here
 excludes a flat cycle whose odd-step count is an upper convergent
 denominator.
+
+Related tier-0 sharpenings building on this claim:
+
+- [[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628 (tier 0)]]
+  removes `(H68)` from `n = ceil(K theta)` via a self-contained
+  `1 <= x < 2^24` verification and an 8-multiplier `3q`-grid
+  absorbing-barrier certificate (`sum eta_C < 0.99254 < 1`,
+  `K >= 12276` unconditionally), tightens `(H68)`/`(H71)` margins to
+  `< 4/25 < 1/6` and `< 1/7`, and lifts
+  [[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583]]'s
+  `beta = 9273/10000` to the union `P` (more than doubling the
+  flat-cycle exponent from `1/380` to `528529/92730000 > 1/176`).
+- [[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629 (tier 0)]]
+  combines circular factor-complexity floors with `L328` and `L13628`'s
+  unconditional `K >= 12276` to exclude Sturmian/Christoffel-complexity
+  cycles, `p_w^circ(m) <= (8/5) m + 1` cycles, and bounded-discrepancy
+  linear-complexity cycles without any external computation hypothesis.

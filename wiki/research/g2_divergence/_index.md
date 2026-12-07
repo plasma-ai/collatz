@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T03:54:25Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # research/g2_divergence
@@ -234,14 +234,13 @@ with graved census leg, (DECAY) via carry flatness, within-budget walk
 bound) or reformulate the strip face (plus-side cone occupancy); all
 author-recorded, tier 0.
 
-[[research/g2_divergence/occupation_exponent_l980/_index|occupation_exponent_l980/]]: The attack on the occupation exponent of a divergent orbit, the largest
-eta with #{t : x_t <= V} = O(V^(1-eta)): L980 holds
-eta* = 1 - H(log_3 2) for every V, and single-length parity-class counts
-stop there. The open link is a power saving for starts that fail to
-descend over kappa log_2 V steps, worth kappa eta*. Its first step,
-worth (1 + epsilon) eta*, reduces to exponential Fourier decay of one
-self-similar measure at small numerators. Author-recorded sketch with
-finite counts; no tier.
+[[research/g2_divergence/occupation_exponent_l980/_index|occupation_exponent_l980/]]: The occupation exponent of a divergent orbit, the largest eta with
+#{t : x_t <= V} = O(V^(1-eta)): L980 holds the effective bound
+eta* = 1 - H(log_3 2) for every V, and L13632 unconditionally reaches
+eta = 781/10000 (non-effective, via L13533 + L13609 + L13630/L13631,
+surpassing L13608's global Base-2 ceiling 0.0771 and L13583's 727/10000).
+L13584 and L13585 file effective Fourier/collision bridges; an
+unconditional effective exponent past eta* and eta >= 1/2 stay open.
 
 [[research/g2_divergence/positive_density_constant/_index|positive_density_constant/]]: Attack on the explicit constant of positive-density convergence to 1
 in logarithmic time. Lau's record D_A = 2^(2^(2^163)) spends two of

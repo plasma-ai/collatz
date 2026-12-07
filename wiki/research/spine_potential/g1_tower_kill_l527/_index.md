@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -74,9 +74,11 @@ A reported form on successive pd anchors forces a size for the least
 integers of one ramp and a constant of at least 1.93.
 
 [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|log_depth_case/]]: The logarithmic-depth family of L527: the target, the hop bound that
-would give it, what is proved, and the routes tried with the reason
-each stopped. Proved obstructions are separated from reports that the
-corpus has not verified. The family is open.
+would give it, what is proved (including L13619-L13621:
+discrepancy-adaptive two-sided divisibility, Omega(d^3) almost-all-word
+entry heights, and unconditional partial-tube exclusions for Theorem A
+tolerating linear spread 1016/10000 d or up to 24.96% wild corruption),
+and the routes tried with why each stopped. The full family is open.
 
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/_index|mixed_block_multipliers/]]: Original-graph mixed corrections and exact causal innovations retain the literal source and complete costs; the all-level H1 upper estimate remains open.
 

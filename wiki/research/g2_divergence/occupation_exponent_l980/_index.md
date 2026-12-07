@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/occupation_exponent_l980
 desc: |
-  The attack on the occupation exponent of a divergent orbit, the largest
-  eta with #{t : x_t <= V} = O(V^(1-eta)): L980 holds
-  eta* = 1 - H(log_3 2) for every V, and single-length parity-class counts
-  stop there. The open link is a power saving for starts that fail to
-  descend over kappa log_2 V steps, worth kappa eta*. Its first step,
-  worth (1 + epsilon) eta*, reduces to exponential Fourier decay of one
-  self-similar measure at small numerators. Author-recorded sketch with
-  finite counts; no tier.
+  The occupation exponent of a divergent orbit, the largest eta with
+  #{t : x_t <= V} = O(V^(1-eta)): L980 holds the effective bound
+  eta* = 1 - H(log_3 2) for every V, and L13632 unconditionally reaches
+  eta = 781/10000 (non-effective, via L13533 + L13609 + L13630/L13631,
+  surpassing L13608's global Base-2 ceiling 0.0771 and L13583's 727/10000).
+  L13584 and L13585 file effective Fourier/collision bridges; an
+  unconditional effective exponent past eta* and eta >= 1/2 stay open.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-04T03:15:28Z
+updated: 2026-12-07T12:19:40Z
 ---
 
 # research/g2_divergence/occupation_exponent_l980
@@ -46,8 +45,36 @@ divergent orbit exists, and it needs the divergence hypothesis: the cycle
 `1 <-> 2` visits `[1, 2]` at every step.
 
 The targets are `eta >= 1/2`, a running maximum at least quadratic in time,
-and `A(V) = V^(o(1))`. The best held value is `eta* = 1 - H(log_3 2)` from
-L980, for every `V` with the explicit constant `9.0222...`.
+and `A(V) = V^(o(1))`. Unconditionally (with a non-effective constant from
+`L13533` and the Subspace theorem),
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632
+(tier 0) proves `eta = 781/10000 = 0.0781` (`beta = 9219/10000`, window and
+running-maximum exponent `10000/9219 > 13/12`, reciprocal convergence at
+`s = 12/13`, `L12950` excursion slope `> 1/12`)]] by combining
+[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630
+(Base-2 spectral transfer operator)]] and
+[[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631
+(Base-3 spectral transfer operator)]] inside
+[[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609
+(Base-3 dual integration)]], surpassing both
+[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583
+(`eta = 727/10000`)]] and the global infinite-`b` Base-2 ceiling
+`eta <= 0.0771` of
+[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]]
+(within the separated Fourier–Hölder barrier `eta < 0.095318...` of
+[[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607]]),
+and improving
+[[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531
+clause (d) (tier 0, `beta = 0.94932`, non-effective)]] as well as the
+conditional `L1162` ceiling `0.0709208...` below. For explicit constants valid
+at every `V >= 1`, the best held value remains `eta* = 1 - H(log_3 2)` from
+L980 (`C* = 9.0222...`);
+[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584
+(tier 0)]] and
+[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585
+(tier 0)]] establish self-contained effective bridges from `L^2`-energy,
+tilt-free `Geom(log_2 3)` decay, phase-free two-copy collisions, or
+exceptional-set Fourier decay.
 [[theory/spine_potential/L609_lifetime_occupancy_density/_index|L609's
 bootstrap gives the weaker exponents log(200/199)/log(3/2) to 1/58, only
 beyond class thresholds near (3/2)^4078]], and the
@@ -948,8 +975,27 @@ Step 3a replaces (E) by `(E_theta)`, which (E) implies and which is exactly
 the quantity the count consumes. Step 3b reduces `(E_theta)` to
 `(D_(a,c))`, exponential Fourier decay of one self-similar measure at small
 numerators, and identifies those coefficients with Syracuse characters under
-the critical gap law. The implications are proved; none of the premises is.
-No exponent beyond `eta*` is held.
+the critical gap law. Through an independent multi-order dual-spectral joint-projection
+route (`L13533` + `L13609` + `L13630`/`L13631`),
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632
+(tier 0) establishes `eta = 781/10000 = 0.0781` (`beta = 9219/10000`)
+unconditionally with a non-effective constant]], improving
+[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583
+(`eta = 727/10000`)]], breaking `L13608`'s global infinite-`b` Base-2 ceiling
+`0.0771`, and surpassing the conditional `L1162` ceiling `0.0709208...` of
+Step 3b(vii) (while separated Fourier–Hölder architectures remain capped
+below `0.095318...` by `L13607`). On the effective
+Fourier route,
+[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584
+(tier 0)]] replaces the Selberg majorant with a self-contained Fejer majorant,
+extends the bridge to small-frequency `L^2`-energy and tilt-free
+`Geom(log_2 3)` `L^2`-energy at any positive rate and any finite frequency
+exponent (compatible with `L1167`), and proves exact `Geom(log_2 3)` filter
+dissipation and a paired-cosine positive majorant;
+[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585
+(tier 0)]] adds the phase-free two-copy `Geom(log_2 3)` collision bridge and
+the exceptional-set Fourier bridge. No unconditional *effective* exponent
+beyond `eta*` is held, and `eta >= 1/2` remains open.
 
 **Attempt on `(K_2)`: partial windows.** Fix the first `N - j` parity bits.
 The starts of that class below `2^N` form an arithmetic progression of
@@ -1067,29 +1113,52 @@ the 3-adic estimate]].
 
 ## Standing of the sketch
 
-Held, author-recorded: Steps 0 and 1 (the arguments of L980(a)-(b)), the case
-`kappa = 1`, which with them gives `eta*`, the implication of Step 3, the
-bound of Step 3a, and the duality, Fourier bound and conditional of
-Step 3b(i)-(iii). Open: `(K_kappa)` for every `kappa > 1`, any power saving
-beyond `eta*`, condition (E) for `j` linear in `N`, `(E_theta)` for `j`
-linear in `N`, and `(D_(a,c))` for any `a` and `c` with `c' > 0`.
-Conditional: (E) or `(E_theta)` with `j = floor(epsilon N)` gives every exponent
-below `(1 + epsilon) eta*`; `(D_(a,c))` gives every exponent below
-`min(eta*/(1 - c'), 1.5 eta*)`; `(K_kappa)` gives every exponent below
-`kappa eta*`. Observed only: `(E_theta)` with `K = 1` at the computed sizes, and
-the slow family of Step 3b(iv). Not attempted here: the window-uniform version
-for windows `[a, a + k)`, where Garcia–Tal's translation step blocks the
-iteration.
+Held, author-recorded (tier 0): Steps 0 and 1 (the arguments of L980(a)-(b)),
+the case `kappa = 1`, which with them gives `eta*`, the implication of Step 3,
+the bound of Step 3a, the duality, Fourier bound and conditional of
+Step 3b(i)-(iii), the unconditional non-effective exponent `eta = 781/10000`
+(`beta = 9219/10000`) in
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632]]
+(via
+[[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609]],
+[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630]],
+and
+[[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631]],
+surpassing
+[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583]]'s
+`727/10000` and
+[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]]'s
+Base-2 ceiling `0.0771`), the separated Fourier–Hölder barrier `0.095318...` in
+[[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607]],
+the self-contained Fejer
+majorant, `L^2`-energy, and tilt-free `Geom(log_2 3)` bridges with `L1167`
+compatibility in
+[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584]],
+and the phase-free two-copy collision and exceptional-set Fourier bridges in
+[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585]].
+Open: an *effective* exponent strictly above `eta*` (valid with explicit
+constants at every `V >= 1`), any unconditional exponent near `eta >= 1/2` or
+beyond the `L13607` separated Fourier–Hölder barrier (`eta < 0.095318...`),
+`(K_kappa)` for every `kappa > 1`, condition (E) for `j` linear in `N`,
+`(E_theta)` for `j` linear in `N`, `(D_(a,c))` for any `a, c > 0`, and the
+effective inputs of `L13584` and `L13585`.
+Conditional: (E) or `(E_theta)` with `j = floor(epsilon N)` gives every
+effective exponent below `(1 + epsilon) eta*`; `(D_(a,c))` or `(L2_(a,beta))`
+gives explicit effective exponents via `L13584`; tilt-free `Geom(log_2 3)`
+`L^2`-energy decay (`L13584`), two-copy collision decay (`L13585`), or
+exceptional-set decay (`L13585`) each gives an effective exponent strictly
+above `eta*`; `(K_kappa)` gives every exponent below `kappa eta*`. Observed
+only: `(E_theta)` with `K = 1` at the computed sizes, and the slow family of
+Step 3b(iv). Not attempted here: the window-uniform version for windows
+`[a, a + k)`, where Garcia–Tal's translation step blocks the iteration.
 
 Reported, not derived here. Step 3b(vii), that the open claim L1162 implies
-`(D_(a,c))` for `a <= 0.3` and every exponent below
+`(D_(a,c))` for `a <= 0.3` and every effective exponent below
 `eta*/(1 - a*) = 0.0709208395...`, was judged and repaired by a second reader,
-who also proved the interval estimate it needs. The majorant form of
-Step 3b(v), with its consequence that `(D_(a,c))` for any `a > 0` gives every
-exponent below `(1 + min(c/(1 - c), a/(1 - a), 1/2)) eta*`, was judged correct
-by that reader after one repair, without an audit of the theorem on the
-Selberg majorant. The lattice bound of Step 3b(vi) and the decay without a
-rate at a fixed numerator prime to `3` were read by that reader and not
-verified. The figures of "Reported counts at larger sizes" were not rerun.
-None of this changes what is open: L1162 is open, and no exponent beyond
-`eta*` is held.
+who also proved the interval estimate it needs (`L13583` surpasses this
+ceiling unconditionally with a non-effective constant, and `L13584` replaces
+the Selberg majorant of Step 3b(v) with a self-contained Fejer majorant). The
+lattice bound of Step 3b(vi) and the decay without a rate at a fixed numerator
+prime to `3` were read by that reader and not verified. The figures of
+"Reported counts at larger sizes" were not rerun. L1162 remains open, and no
+unconditional effective exponent beyond `eta*` is held.

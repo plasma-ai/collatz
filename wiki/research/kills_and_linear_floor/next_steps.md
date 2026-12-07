@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-06T04:25:41Z
+updated: 2026-12-07T12:19:40Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -143,24 +143,29 @@ more than `c log2 N` gaps among the first N terms when N is at least
 ten times the bit length of the numerator. The integers are the case
 of denominator 1.
 **On file.** The page of rational controls: the height alone allows
-eleven gaps; the height with the inequality, at one size, 66 gaps
-among 1639 terms, which that page says is no control for the gap
-floor.
-**Method.** A computation and a reading. Compute the least number of
-gaps among the first `10 (1 + b)` terms over three classes: the
-integers of b bits, the rationals with a numerator of b bits, and
-those of them with the inequality. Then, for each floor on file,
-[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534 (b), (c)]],
-[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (a)]],
-[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564]],
+eleven gaps; the height with `(V2)`, at one size, 66 gaps among 1639
+terms. Three proved tier-0 claims resolve large regimes of `(GF+)`:
+[[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]]
+proves `(GF+)` unconditionally whenever `log2(P_0/q) <= N^(1 - eps)`
+(forcing `P_0/q >= 2` and `m > (1/log2 alpha) log2(N / log2(P_0/q)) - 3`);
+[[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]]
+proves full-period `(GF+)` (`N >= max(n, 4)`) for all `(V2)` positive
+rational cycles under `L328`; and
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (1)–(2)]]
+extends both `L13557 (a)` and `L13564 (a)` to positive rationals via the
+second branch of
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (a)]].
+Together they reduce any hypothetical counterexample to `(GF+)` at
+`N >= max(2^1000, 10 (1 + log2 P_0))` to the linear real-value regime
+`log2(P_0/q) > N^(1 - o(1))`, non-periodic or sub-period (`N < n`), with
+either `log2 q > 0.0033 N` or a long interior gap
+(`E_N - G_end > 2.25 * 10^(-7) N 2^(-20 rho)`).
+**Method.** Extend the remaining floor comparison to
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501]]
 and
 [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550]],
-write its form for rationals by height, name the line that fails on
-eleven periods of `1^d 0^g`, on the rational with five gaps and on a
-cycle with every quotient at least 1, and say where, if anywhere, the
-inequality is used.
-[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|Clause (d) of L13555 (tier 0) already has the squared logarithm for rationals]].
+and attack the remaining linear real-value `(GF+)` regime (which
+includes the integer gap floor `(GF)` at `q = 1`).
 **Obstacle.** None named: it is a test of controls and not a method.
 **What an outcome would give.** A table, and one line for each floor,
 would fix the inputs that a proof of a gap floor must use. A family
@@ -170,11 +175,20 @@ new control.
 ### 3. One orbit at the constant
 
 **Target.** Entry 1 of the page of open statements on a class of
-orbits: a ceiling `C(n) (T + 1)^A` with `A < 20/19` for the running
-maximum; or a lower exponent above `20/19` for the divergent orbits
-of a class, set against an upper exponent.
+orbits: a ceiling `C(n) (T + 1)^A` with `A < 10000/9219` for the
+running maximum; or a lower exponent further above `10000/9219 > 13/12`
+for the divergent orbits of a class, set against an upper exponent.
 **Inputs.**
 [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980]],
+[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583]],
+[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632]],
+[[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607]],
+[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]],
+[[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609]],
+[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630]],
+[[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631]],
+[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584]],
+[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585]],
 [[theory/g1_tower/L3907_proper_completion_clock_spectrum/_index|L3907]],
 [[theory/g1_tower/L3924_uniform_completion_comparison/_index|L3924]],
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
@@ -182,50 +196,53 @@ and
 [[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553]],
 all tier 0, and
 [[research/g2_divergence/occupation_exponent_l980/_index|the research page on the occupation exponent, which says where the method of L980 stops and what would pass it]].
-By a report there, which a second reader judged and repaired, the
-open claim L1162 would give every occupation exponent below
-`0.0709208395...` on a divergent orbit; L1162 is open, and no
-exponent beyond that of L980 is held.
+`L13632` unconditionally raises the divergent occupation gain to
+`eta = 781/10000` (`beta = 9219/10000`, running-maximum exponent
+`10000/9219 > 13/12`, non-effective constant via `L13533` + `L13609` +
+`L13630`/`L13631`), improving `L13583` (`eta = 727/10000`) and surpassing
+`L13608`'s global infinite-`b` Base-2 ceiling `0.0771` as well as the
+conditional `L1162` ceiling `0.0709208395...`. For effective constants at
+every `V >= 1`, `L980` (`eta* = 0.0500444...`) remains the best held
+bound, with `L13584` and `L13585` providing tilt-free `Geom(log_2 3)`,
+`L^2`-energy, phase-free two-copy collision, and exceptional-set bridges.
 **Method.** Look for one lemma of either shape: every divergent
 orbit of a class has a running maximum above a power of T with
-exponent above `20/19`; or every orbit with a property weaker than
+exponent past `10000/9219`; or every orbit with a property weaker than
 boundedness has one below such a power. Nothing uniform in the start
 is needed, and tools that are not effective are allowed.
-**Obstacle.** No mechanism is on file.
+**Obstacle.** No crossing upper exponent is on file, and separated
+Fourier–Hölder two-group routes cap below `eta = 0.095318...` (`L13607`;
+dual Base-2 + Base-3 moments cap near `0.0826`).
 **What an outcome would give.** Both divergence kills on the class,
 but only if an upper and a lower exponent cross; one lemma alone
 gives less.
 
 ### 4. Rational cycles with every quotient at least 1, for every number of runs
 
-**Target.** The question that the page of rational controls leaves:
-whether, for every m, there are cycles of positive rationals with m
-runs, every quotient at least 1, and a number K of odd elements that
-is at least a fixed multiple of `S_m log2(x_min + 1)`.
-**On file.** Four such cycles, with 2, 3, 4 and 6 runs, and reported
-lists: with one run only `{1, 2}`, up to 8192 odd terms by a search
-and at every length by an argument of a second reader that uses L328
-(tier 1); with two runs and period at most 120, five cycles; and
-counts at three and four runs that no second reader has checked. By a
-fourth part of that section, which another second reader judged to
-stand as a conditional statement, the bound of L328 leaves finitely
-many such cycles for each m, with `K <= 96, 310, 693, 1356` for
-`m = 1, 2, 3, 4`; a list with two runs is complete once it reaches
-the period 494, which no search there does. The bound is not uniform
-in m, and it excludes no cycle.
-**Method.** A construction with proof; or complete exact lists at
-larger periods on which the ratio stays above a constant. With it,
-one check: on the cycle of 65 letters, compute the integer constants
-that
-[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|the last report on a second grid finds large on other rational cycles]].
-That report names `Y >= 2^(v_2(Y))` as the line where an integer
-parts from its cycles, and this cycle has the inequality at every
-point.
-**What an outcome would give.** A positive answer would be a barrier
-for cycles: the bound `K <= S_m log2(x_min + 1)` would be sharp up to
-a constant on rational cycles, so an argument whose only arithmetic
-input is that every quotient is at least 1 could not improve it by
-more. Inputs:
+**Target.** Decide whether, for every m, primitive positive rational
+cycles exist with m runs, every quotient at least 1, and `K` at least a
+fixed multiple of `S_m log2(x_min + 1)`, and complete the finite small-m
+classification under `L328`.
+**Settled on file (tier 0).** Both halves are proved:
+
+- [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
+  proves unconditionally that primitive (V2) positive rational cycles
+  exist for every `m >= 1` with `K/(S_m log2(x_min + 1)) > 0.28`, and
+  under `L328` achieve `K/(S_m log2(x_min + 1)) >= 1 - 100/m -> 1` for
+  every `m >= 650`. This establishes the cycle barrier at the exact
+  Simons–de Weger constant `1`: no argument whose sole arithmetic input
+  is (V2) can tighten `K <= S_m log2(x_min + 1)` by any constant factor
+  below `1`.
+- [[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
+  completes and certifies in exact integer arithmetic the finite
+  classification across all periods `n >= 1` under `L328` for
+  `m = 1, 2, 3, 4`: exactly `1, 5, 35, 1833` primitive (V2) cycles,
+  with maximum realized `(K, n)` equal to `(1, 2)`, `(5, 8)`, `(17, 27)`,
+  and `(41, 65)` (`122` at `m = 4, n <= 25`).
+**Remaining check.** On the 65-letter cycle, computing the integer
+constants that
+[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|the last report on a second grid finds large on other rational cycles]]
+remains unchecked. Inputs:
 [[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]],
 [[theory/g0_cycles/L1056_small_raw_cycle_norm/_index|L1056]]
 and
@@ -240,14 +257,19 @@ floor for rationals at `c_0`.
 at most the logarithm of the ratio of the largest numerator to the
 one at the start, so a control on cycles needs numerators that are
 not bounded by a fixed power of the least one; the two families for
-which that page proves the floor at `c_0` have them bounded; and a
-scan of the numerators below `2^10` finds the ratio below 1.
-**Method.** A computation: every reduced `P/s` with a larger bound
-on P, followed to its cycle; cycles with large common factors; and
-the family of Proposition 6 on
+which that page proves the floor at `c_0` have them bounded.
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (3) (tier 0)]]
+certifies the exact rational witness `y_0 = 32768/5921`
+(`x_0 = 26847/5921`, `1 + log2 P_0 = 16`, violating (V2) at `t = 0`),
+which reaches `E_98 = 20` and `(98 c_0 - 20)/16 > 1.0105 > 1`
+(equivalently `3^62 > 2^98`). For Proposition 6(e) of
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|the page of barriers for certificates]],
-whose words have even density above `c_0` and are followed by a
-positive rational of small height.
+the free repetition parameter `m >= 2` refutes `(RF_c)` for every
+`c > c_0` and every `B >= 0`, but gives no control at `c_0` because
+every cell has even density strictly above `c_0`.
+**Method.** Test whether any rational family with large spread drives
+`(c_0 t - E_t)/(1 + log2 P_0)` past a constant bound, or seek a proof
+of `(RF_(c_0))` for some `B > 1.0105`.
 **What an outcome would give.** A control would be a barrier at the
 strength of the divergence kills: a proof of the floor at `c_0` would
 then have to use a property that those rationals lack. Finding none

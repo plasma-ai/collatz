@@ -38,7 +38,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction
@@ -526,4 +526,8 @@ it; that check is work not done.
 Towards
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]: clauses (a)
 and (d) conclude it, from an admissible slope at most `7/3` and from
-the power saving. The claim does not use L527.
+the power saving. The claim does not use L527. See also
+[[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|the Terras-horizon phase-transition diagnosis]]
+for the exact pole `L = kappa A / 2` (above which any power saving
+forces a finite admissible slope and `L984`) and the exact `L527`
+boundary `L = kappa A / (14 - 6 A)`.

@@ -7,13 +7,14 @@ desc: |
   start in Z[1/p] with the real size and the valuation inequality of
   an integer; cycles of long period and small height at every
   density above 1 - log_3 2; negative rationals of fixed height;
-  cycles on which the estimates of Simons and de Weger hold; a
-  rational with five gaps. A proof must exclude each. Nothing here
-  bounds an orbit.
+  cycles on which the estimates of Simons and de Weger hold (now sharp
+  to constant 1 by L13578 and classified for m <= 4 by L13579); a
+  rational with five gaps; and proved (GF+) / (RF_(c_0)) bounds and
+  witnesses (L13580–L13582). A proof must exclude each control.
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-06T04:25:41Z
+updated: 2026-12-07T08:40:00Z
 ---
 
 # Rational and p-adic controls for proofs of the linear floor
@@ -409,12 +410,21 @@ one run and on the superposition cycles, where every phase is below
 R. For every cycle of positive rationals it is not proved,
 and the corpus has no proof of (RF_c) for any `c > 0`.
 
-**Data.** Over every `y = P/s > 1` in lowest terms with s odd and
-`P < 2^10`, followed for 400 steps, the largest value of
-`(c_0 t - E_t)/(1 + log2 P)` is below 0.93; it is attained at
-`P/s = 384/275` and `t = 89`. Computed by a second reader and
-recomputed for this page. It is data for (RF_c) at `c = c_0` on
-small starts and no more.
+**Data and certified witness above 1.** Over every `y = P/s > 1` in
+lowest terms with s odd and `P < 2^10`, followed for 400 steps, the
+largest value of `(c_0 t - E_t)/(1 + log2 P)` is below 0.93 (at
+`P/s = 384/275`, `t = 89`). At `P = 32768 = 2^15`,
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (3) (tier 0)]]
+certifies in exact integer arithmetic that `y_0 = 32768/5921`
+(`x_0 = 26847/5921`, `1 + log2 P = 16`, violating (V2) at `t = 0`)
+attains `E_98 = 20` and `(98 c_0 - 20)/16 > 1.0105 > 1` (equivalently
+`3^62 > 2^98`). Whether `(c_0 t - E_t)/(1 + log2 P)` is bounded over all
+positive rationals with odd denominator remains open. For `c > c_0`,
+Proposition 6(e) of
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|the page of barriers for certificates]]
+(where the repetition parameter `m >= 2` is free) refutes `(RF_c)` for
+every `c > c_0` and every `B >= 0`, while supplying no control at `c_0`
+because its cell even density strictly exceeds `c_0`.
 
 **Standing.** *Report.* The inequality for cycles is from a second
 reader's text, and it was checked line by line when this page was
@@ -628,22 +638,28 @@ Their least heads are
 with the denominators `2^5 - 3^3`, `2^27 - 3^17`, `2^65 - 3^41` and
 `2^149 - 3^94`, a number of 143 bits. The even steps have the
 densities `2/5`, `10/27`, `24/65` and `55/149`. The ratio of the last
-two columns is `0.46...`, `0.66...`, `0.68...` and `0.52...` The
-corpus does not decide whether cycles of this kind exist for every
-m with that ratio bounded below.
+two columns is `0.46...`, `0.66...`, `0.68...` and `0.52...`
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
+resolves the sharpness question for all `m`: primitive (V2) positive
+rational cycles exist unconditionally for every `m >= 1` with
+`K/(S_m log2(x_min + 1)) > 0.28`, and under `L328` they satisfy
+`K/(S_m log2(x_min + 1)) >= 1 - 100/m -> 1` for every `m >= 650`. Thus
+Simons and de Weger's constant `1` is asymptotically exact on (V2)
+rational cycles, and no argument whose sole arithmetic input is (V2)
+can improve `K <= S_m log2(x_min + 1)` by any constant factor below `1`.
 
-**Lists (reported, not recomputed).** The source searched for the
-cycles of positive rationals with every `a_i >= 1`. With one run of
-at most 4000 odd terms there is only the cycle `{1, 2}`; the next
-section has an argument for every number of odd terms. With two
-runs and `n <= 72` there are five, all with `(K, n) = (3, 5)` or
-`(5, 8)`. A second reader confirmed these two lists by a program of
-its own, and the reader of part 4 found the same with one run of at
-most 8192 odd terms and with two runs and `n <= 120`. By part 4 with
-L328, a list with two runs is complete once it reaches `n = 494`,
-which no search here does. The source also
-reports 35 with three runs and `n <= 34` and 122 with four runs and
-`n <= 25`; no second reader has checked those two counts.
+**Complete classification for `m = 1, 2, 3, 4` under L328.**
+[[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
+completes and certifies in exact integer arithmetic the finite list of
+all primitive (V2) positive rational cycles across all periods `n >= 1`
+for `m <= 4` under L328: the joint filter `0 < Lambda < m` and
+`K <= S_m log2(1 + m/Lambda)` leaves exactly `2, 11, 33, 84` surviving
+`(K, n)` pairs (max surviving `K = 1, 10, 29, 46`), and exact
+enumeration yields exactly `1, 5, 35, 1833` primitive (V2) cycles for
+`m = 1, 2, 3, 4` respectively, with maximum realized `(K, n)` equal to
+`(1, 2)`, `(5, 8)`, `(17, 27)`, and `(41, 65)` (including `122`
+primitive cycles at `m = 4, n <= 25`, and `0, 1, 1, 6` non-primitive
+cycles).
 
 **Formalized works on rational cycles.** A scan of an outside
 collection of formalized papers, made on 2026-12-06, found in its works
@@ -744,6 +760,24 @@ start and nothing else gives at most eleven, and at most ten by the
 cycles with `d = g = 4j` of the subsection below. The cycle of part 3
 fails (V2) at its head, where the quotient is below `10^(-10)`; the
 rational of part 2 has a denominator above `2^N`.
+
+Three proved tier-0 claim cards narrow the combined "(V2) plus small
+numerator" gap floor `(GF+)` (`N >= 10 (1 + log2 P_0)`):
+
+- [[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]]
+  proves unconditionally that `(V2)` forces `y_0 = P_0/q >= 2` and
+  `m > (1/log2 alpha) log2(N / log2(P_0/q)) - 3`, establishing `(GF+)`
+  whenever `log2(P_0/q) <= N^(1 - eps)`.
+- [[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]]
+  proves under `L328` that every (V2) positive rational cycle satisfies
+  `K < 100 m S_m`, `n < 273 m alpha^m`, and the full-period gap floor
+  `rho_N > (1/log2 alpha) (log2 N - 2 log2 log2 N - 11.1)` for all
+  `N >= max(n, 4)` from every starting phase.
+- [[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (1)–(2)]]
+  extends `L13557 (a)` and `L13564 (a)` to positive rationals via the
+  second branch of `L13555 (a)` (`N >= 2^1000`, `N >= 5.05 (1 + log2 P_0)`,
+  `log2 q <= 0.0033 N` under (V2) or for `L13557 (a)`, and `log2 q <= 0.0016 N`
+  for general rationals in `L13564 (a)`).
 
 **Instances and data, recomputed for this page.**
 

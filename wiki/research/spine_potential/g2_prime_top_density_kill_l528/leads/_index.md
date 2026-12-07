@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-12-05T09:21:48Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -152,12 +152,14 @@ dips, and band values read Q as quasi-monotone integers -- the center
 gate's object from a third lane. The band-landing surrogate is false
 (recorded); the dip-localized form is what the evidence sustains.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope/_index|face_freeze_residual_scope/]]: Lead from unfiled notes on the face freeze of L528. By the closing text of
-working notes of October 2026: on FLOOR (L683, tier 0) the DIV face is
-empty under every fixed-base reading of its checkpoints and L528 is
-equivalent to PF-H2-minus; with no filed row, L527 holds exactly when
-every orbit has H2. No second reader has read any of it; the arguments are
-kept in working notes outside the corpus.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/face_freeze_residual_scope/_index|face_freeze_residual_scope/]]: Lead on the face freeze of L528. Core statements are proved on tier-0
+cards L13595-L13597 (row-free EP properties, face collapse under L683,
+sharp wait, reciprocal mass, and B = 1 vs B = 2 phase transition) and
+L13626 (L13583 + L13595 quantitative tame count O(2^(0.9273 W)),
+excess floor (10000/9273) log_2 N, L528 <=> PF-H2-minus(9273/10000)
+without L683, and zero-import adaptive-word obstruction w^(beta) for
+every beta in (0, 1)). Unconditional kill(E_10) without L683 or L13583
+stays open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law/]]: The imported FLOOR forces a finite even bank, convergent
 ledger series and L325's odd-clock word laws on divergent positive
@@ -320,12 +322,13 @@ many depth-0 pd times has infinite prime support at its coasts
 (2X - 3Y = 1). Constrains the horn's object, does not kill it; the
 residual gap is the bounded-run recurrence. Tier 0.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words/_index|pf_h2_minus_two_block_words/]]: Lead from unfiled notes on PF-H2-minus, worked on the two-block statement
-L1206. By the closing text of working notes of October 2026, nothing in
-them proves PF-H2-minus, L528 or L1206; they exclude classes of aperiodic
-block choices for L1206, among them every choice with one letter on a
-quadratic progression. No second reader has read any of it; the arguments
-are kept in working notes outside the corpus.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/pf_h2_minus_two_block_words/_index|pf_h2_minus_two_block_words/]]: Lead on PF-H2-minus and two-block statements L1206, L9960, and L9400.
+Tier-0 cards L13592-L13594 and L13623-L13625 establish quadratic,
+single/double-run, stammering and linear factor-complexity, multi-gap
+S-adic Subspace (any liminf I_(k+1)/I_k > 1), and zero-import 2-adic
+order-1 k-Mahler (Cantor missing-digit, even-base parity, Paperfolding,
+Period-Doubling, Fredholm, balanced-pair L1206) exclusions. General
+positive-entropy codes for L1206, PF-H2-minus, and L528 remain open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/phi_aff_critical_affine_charge/_index|phi_aff_critical_affine_charge/]]: Lead: the same-type anchor return map is an exact affine recursion
 x' = Ax + B with B > 0 the +1 carry, so the critical

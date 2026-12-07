@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-04T02:40:55Z
+updated: 2026-12-07T09:24:43Z
 ---
 
 # Shallow records, formal words and the finite lemma of L13495
@@ -87,12 +87,19 @@ is the hypothesis H1_mu of the card's remark at `mu = 1`: under it only
 finitely many strict records of weight 1 have depth at most 3, so the
 upper Banach mean of `Z^1_4` is 0.
 
-*Report, not derived here.* No second reader has read this argument;
-only its author's text stands behind it. The source says that the two
-strict comparisons, at 0.030 and at 0.0006, also follow from the
-rational bounds `lambda_4 < 12711/10000` and
-`lambda_10 < 100466/100000`. The decimals of this section evaluate the
-displayed expressions.
+*Formalized and sharpened in `L13589 (a)`.*
+[[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (a) (tier 0)]]
+gives a self-contained proof of this shallow-record reduction for
+general `(r, mu, b, v)`, certifies all constants above (`lambda_4`,
+`U_4`, `lambda_10`, `U_10`, and the exact reduction of `(R)` at `r = 10`
+to `(lambda - 1)^2 = (4/9)(3 lambda)^(-9)`), and sharpens the `r = 4`,
+`mu = 1` threshold by `20.8%` using the rational witness
+`(b, v) = (9055/10000, 2874/10000)`: `1 - 2 U_4` lies in
+`(0.03687388, 0.03687389)`, so an upper Banach mean of `Z^1_4` at most
+`368/10000` already forces quadratic residence under H1. Numerical
+optimization of `(b, v)` in `(PR)` gives negative maxima for `r = 2`
+and `r = 3`, confirming `r = 4` as the least depth cutoff yielding a
+positive weight-1 threshold in this scheme.
 
 ### Shallow records: the argument
 
@@ -575,6 +582,21 @@ second range count the classes modulo `3^j` only. There are at most
 `2X/3^(7k/8)` integers, because `3^k < X`. This gives the exponent
 `1 + (5/8)(H2(7/8) - (7/8) alpha) = 0.4729514...`.
 
-**What it does not give.** The family bounds eta from above; it does
-not decide the lemma. The corpus has no proof of the finite lemma and
-none of its failure.
+**What it does not give, and exact bounds in `L13589 (b)-(c)`.** The
+family bounds eta from above; it does not decide the lemma. Two
+complementary bounds are proved in
+[[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (b)-(c) (tier 0)]]:
+
+- **Finite threshold lower bound (`B_0 > 1433`).** At every worst-case
+  block boundary `B in {409, 614, 819, 1023, 1228, 1433}` (`k/128` in
+  `{1, ..., 6}`), exact integer disjoint-CRT families strictly exceed
+  `2^(B/2)` passing integers, forcing any valid threshold `B_0` in
+  `L13495` section 8 to satisfy `B_0 > 1433` unconditionally.
+- **Universal asymptotic expectation bound.** Over all pairs `(u, v)`
+  with `J(u, v) >= (41/50) k`, the sum of expected densities
+  `X / (2^k 3^(|u|_1))` is at most `2^(B - (41/50) k)`, which equals
+  `2^((39/80) B)` (`39/80` is `0.4875 < 1/2`) at `B = 8k/5` and stays
+  strictly below `2^(B/2)` for every integer `B >= 8192`.
+
+The corpus still has no proof of the finite lemma and none of its
+failure.

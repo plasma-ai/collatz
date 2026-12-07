@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T01:38:50Z
-updated: 2026-12-04T03:54:25Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # Residence in bands and below a ceiling
@@ -34,12 +34,13 @@ exclude a witness. A second reader judged these correct as written,
 except a figure at width four. Also two precedents in print for the
 method.
 
-[[research/g2_divergence/band_residence/fixed_lag|fixed_lag]]: Three reports from one text. A witness on a divergent orbit has
-Y^(1/2 - o(1)) values at one height that return near themselves after
-one common number of odd steps. Four integer paths stay within 215 of
-one another in one band along every clean list. At the half clock,
-more aligned rows exist than a witness supplies. No second reader; the
-finite part of the second report is computed and was not rerun.
+[[research/g2_divergence/band_residence/fixed_lag|fixed_lag]]: Width eight at a fixed lag and two limits of local tests. Report (a)
+is proved in parametric form on L13617 and sharpened unconditionally
+via L13632 (beta = 9219/10000) on tier-0 card L13635 to omega =
+10000/19219 > 13/25, tau = 14219/19219 < 37/50, and lag floor
+50000/2556127 = 0.0195608434... . The finite facts, primitive
+(B_12, B_17) factorization, exhaustive uniqueness, and 120-site vs
+121-site counts of reports (b)-(c) are certified on L13618.
 
 [[research/g2_divergence/band_residence/h1_and_depth_one_visits|h1_and_depth_one_visits]]: Pointers to the claim L13569 for three statements on bands of width
 eight: logarithmic residence under H1, two counts of the integers in
@@ -85,6 +86,11 @@ witness must contain, and one bounds a run below a ceiling.
 - [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same theorem) does the same for bands of width five, and for bands of width eight only above the exponent 0.6204]].
 - [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0, in part conditional on a published bound) proves that an orbit with H1 stays only O(log X) odd steps almost wholly in bands of width eight, and that without H1 a witness holds at least N/20 pd values of depth one that disagree at every offset]].
 - [[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0) bounds a run of consecutive values at most X of a divergent orbit with H1 by X^(s* + o(1)), with s* = 0.5768...]].
+- [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0) generalizes L13569 (a) to every fixed real band width W > 1 with m = ceil(log_(3/2) W), proving logarithmic band residence under H1 at every fixed width]].
+- [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0, conditional on a published Subspace theorem)]] and [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]] establish multi-block `(K + 1)`-variable Subspace separation and weighted Fejér `L^2` Parseval start counts, shattering the `0.56913...` separate-moment wall and beating `2^(B/2)` down to `2^((5/7) s* B + o(B))` on every macroscopic sawtooth cell length.
+- [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (tier 0) proves and sharpens the shallow-record reduction for quadratic H1 residence to Z^1_4 <= 368/10000, proves B_0 > 1433 for L13495 section 8 by exact integer CRT counterexamples, and proves the universal 2^(B - (41/50) k) expectation bound]].
+- [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0) certifies all five finite width-8 computations in exact arithmetic and proves the universal separate-moment L^p wall above Y^(0.53761050) for all m >= 2, p_j >= 2, and clocks c >= 1]].
+- [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0, conditional on the 3-variable Subspace theorem) proves the modular-triple bound and excludes shifted-agreement passes across all shifts |t| <= floor(0.54 n) at mismatch rate 9/1000 on all but o(N) depth-one pd visits of a witness]].
 
 The reports concern what these claims leave: width eight without H1 at the
 square root, and the gap between `s*` and `1/2`. Both questions bear

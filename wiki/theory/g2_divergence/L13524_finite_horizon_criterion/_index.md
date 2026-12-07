@@ -44,7 +44,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13523, L13528]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-02T10:22:44Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion
@@ -465,4 +465,8 @@ at which a typical orbit reaches bounded size, so what is left of the
 count is the conjecture itself for small values, seen from typical
 starts; the count measures nothing short of it. By the floor above, no
 bound better than `X^(1 - (kappa log 2)/2)` is possible. The converse
-of clause (a) is open, as L13526.
+of clause (a) is open, as L13526. See
+[[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|the Terras-horizon phase-transition diagnosis]]
+for the exact `3x - 1` control showing that `d = 3 / ln(4/3)` is an
+exact phase transition separating unconditional Terras statistics from
+the conjecture itself.

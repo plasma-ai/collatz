@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T11:38:38Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-07T09:33:28Z
 ---
 
 # research/g1_tower/power_saving_count_l13523
@@ -24,6 +24,12 @@ confirmed delay records, and a checker that replays the definition on
 small starts, reruns the program below 2^30, recomputes the page's
 figures and the model, and derives the bound that the cited records
 give on the odd terms.
+
+[[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|terras_horizon_phase_transition]]: Diagnosis of the two horizon thresholds: why d = 3/ln(4/3) = 10.428178...
+versus 10.46 in L13524 and the pole L = kappa A / 2 and corner (2, kappa)
+in L13523 are exact phase transitions separating unconditional Terras
+descent statistics from the full Collatz conjecture and uniform linear
+even-step floor, verified by exact 3x - 1 cycle-hitting distributions.
 
 ***
 

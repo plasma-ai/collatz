@@ -11,7 +11,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-24T11:22:40Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality
@@ -49,3 +49,16 @@ nondegenerate windows are open.
 and
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/pole_five_blocks/_index|the page on blocks at the pole -5 reports two conditional routes to a bound polynomial in the number of blocks, for runs of length at least 3]].
 Both are reports and exclude no orbit.
+
+For aperiodic block choices,
+[[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592]],
+[[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593]],
+and
+[[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594]]
+(all tier 0) now establish the first unconditional aperiodic exclusions
+on file for `L1206`: every code whose occurrences of one letter agree
+cofinitely with a quadratic progression has irrational 2-adic fixed
+point with an explicit linear-in-precision rational height floor
+(`L13593`), and explicit positive-entropy families of single-run and
+generalized double-run codes are excluded (`L13594`). General aperiodic
+positive-entropy codes remain open.

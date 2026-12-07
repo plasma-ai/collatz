@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-05T10:34:48Z
+updated: 2026-12-07T12:46:38Z
 ---
 
 # theory/g0_cycles
@@ -887,12 +887,65 @@ So the mirror of the bulk estimate is false, and an argument for
 that estimate must use the sign. The estimate on cells of positive
 conductor stays open.
 
+[[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575_repeat_discrepancy_denominator_floor/]]: Master repeat-discrepancy denominator floor for primitive binary words of any
+gcd(n, K) and either sign of 2^n - 3^K, with universal low-complexity linear
+floors and Hamming-2r and signed unit-seam exclusions on balanced words.
+
+[[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576_christoffel_letter_valid_unit_seam_closure/]]: Exact 1-step Christoffel rotation dictionary for convergent standard words
+and all-levels (j >= 3) exclusion of letter-valid r in {1, 2, 3} distinct
+signed unit seam moves using L328 alone.
+
+[[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577_signed_dual_lattice_l1_barrier/]]: Signed cross-polytope barrier for the dual lattice Lambda = L^(-T) Z^K at
+K = 10 (no non-integer vector with l1 norm at most 1) and exact hyperplane
+kernel identity showing why generic lambda_K bounds on L_M are tautological.
+
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578_v2_rational_cycle_sdw_sharpness/]]: Sharpness and asymptotic exactness of Simons-de Weger's ceiling K <= S_m
+log2(x_min + 1) on primitive (V2) positive rational cycles: unconditional
+ratio > 0.28 for all m >= 1, and ratio >= 1 - 100/m -> 1 for m >= 650
+under L328.
+
+[[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579_v2_rational_cycle_classification_m4/]]: Complete certified classification of all primitive (V2) positive rational
+cycles across all periods n >= 1 for m = 1, 2, 3, 4 under L328: exactly
+1, 5, 35, and 1833 primitive cycles, with max realized (K, n) = (1, 2),
+(5, 8), (17, 27), and (41, 65).
+
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;
 run starts of runs of length >= k all lie in the single class
 -1 mod 2^k, giving exact separation bookkeeping (sharp on the -17
 cousin cycle) and a second, separation-route derivation of the
 m-log window ceiling shape. Proved; map: T.
+
+[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627_two_profile_conservation_crossing_ceiling/]]: Two-profile 3-adic conservation fast-crossing ceiling at factor B = 7/4
+giving A in (9.65524, 9.65525), C = A ln(7/4) in (5.40322, 5.40323)
+(over 9x lower than L13550), explicit threshold
+T(delta) = (4000/delta)(1 + ln(1/delta)), exact s = 2 bound at B_2 = 9/4
+forcing ln K < m ln(log_2 3) for all ln m >= 45 (over 10^49x lower in m
+than L13550), cycle circuit floor m > (ln K)(ln ln K)/(C + delta), and
+universal orbit even-step floor liminf E_t / (ln t ln ln t) >= 1/C > 0.18507.
+Self-contained proof from L328 and Evertse-Ferretti (2013) Theorem 3.1.
+
+[[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628_unconditional_cycle_margin_and_union_upgrade/]]: Removes the external 2^68 verification hypothesis from L13496's
+n = ceil(K log_2 3) conclusion via a self-contained mod-2^16 descent
+sieve on 1 <= x < 2^24 and an 8-multiplier 3q-grid absorbing-barrier
+certificate (sum 1/x < 2.75190 < 4 ln 2, sum eta_C < 0.99254 < 1,
+K >= 12276 unconditionally); sharpens collective cycle margins under
+(H68) to < 4/25 < 1/6 and under (H71) to < 1/7; and lifts L13583's
+occupation exponent beta = 9273/10000 to the union P of all nontrivial
+cycles, more than doubling the flat-cycle decay exponent to
+528529/92730000 > 1/176.
+
+[[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629_circular_factor_complexity_cycle_ceilings/]]: Universal circular factor-complexity floor for nontrivial positive
+shortcut T-cycles (p_w^circ(m) = n for m >= ceil(log_2 x_max) and an
+explicit prefix-discrepancy bound whenever p_w^circ(m) < n), together
+with effective finite K ceilings for linear circular complexity and
+bounded prefix discrepancy (kappa >= 1, delta >= 0, delta*kappa < 1).
+Combined with L13628's unconditional floor K >= 12276, unconditionally
+excludes Sturmian/Christoffel-complexity cycles (K <= 180),
+p_w^circ(m) <= (8/5) m + 1 cycles (K <= 2745), and bounded-discrepancy
+cycles at (Delta=10, kappa=10, C_0=10) (K <= 1043) and
+(Delta=100, kappa=50, C_0=10) (K <= 9482) without any external
+computation hypothesis.
 
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136_q7_ladder_anatomy/]]: L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m
 ladder -- epsilon floor, flip threshold exponential in m,

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T00:05:43Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-07T09:15:13Z
 ---
 
 # The surviving class of words that no method on file excludes
@@ -160,6 +160,14 @@ for the run lengths as they are written in the corpus: `1 + j + t_j`,
 here. The pages found record finite tests, formal statements about the
 series and open estimates.
 [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/positive_prices/auxiliary_series|The page on the run series of this word gives an exact recursion in two variables for it, and states that no irrationality theorem for that system is imported or proved]].
+[[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598 (tier 0)]]
+establishes an algebraic obstruction for that bivariate system: passing
+to `S(Q, z) = Theta(Q, z) - 2 F(Q, z)` decouples the recursion into
+`S(Q, z) = S(Q^4, z^2) - Q z S(Q^4, Q^4 z^2)`, yet the non-commuting
+`{T_1, T_2}`-orbits of both `S` and `F` are infinite-dimensional over
+`Q(Q, z)` (ruling out any finite-rank Mahler system over `Q(Q, z)`),
+and neither `S` nor `F` satisfies any nontrivial linear `Q^2`-difference
+equation over `Q(Q, z)`.
 The phase identity that L13539 and L13541 use belongs to periodic
 bits, and the margin it gives is positive only up to period three. It
 is not available here.
