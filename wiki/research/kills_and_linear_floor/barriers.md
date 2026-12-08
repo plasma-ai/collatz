@@ -2,18 +2,21 @@
 name: research/kills_and_linear_floor/barriers
 title: What a proof of the linear floor or of a floor for gaps must use
 desc: |
-  The properties of a start that a proof of the linear floor, or of a
-  floor for the gaps of a window, has to use, each with the object
-  that an argument without it would also cover: the start -1 and
-  negative rationals of fixed height, starts in Z[1/p], rational
-  cycles at every density above 1 - log_3 2, walks with other
-  corrections, the mirror interval. Proved claims are cited; the rest
-  is reported on the pages linked, with their standing. The page
-  derives nothing.
+  The properties of a start that a proof of the linear floor, a gap
+  floor, or a kill has to use, and the proved structural ceilings on
+  separated moment, Fourier, multi-octave, dual-lattice, difference,
+  tame-depth, and Terras-horizon architectures: negative and Z[1/p]
+  controls, rational cycles at every density above 1 - log_3 2 and
+  (V2) sharpness (L13578), separated norm ceilings (L13590, L13607,
+  L13608, L13610, L13634), grid and Pade obstructions (L13616), signed
+  dual-lattice, w_tm, and adaptive-word barriers, and the sum-product and
+  provisional 41-statement Alpoge global multi-pillar obstructions (L13689,
+  L13706). Proved claims are cited; the rest is reported on the pages
+  linked. The page derives nothing.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-05T09:35:23Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -63,6 +66,16 @@ in the repository. Neither is a review, and no report has a tier.
 | the same | more than the real size, the class modulo `2^N` and `Y >= 2^(v_2(Y))` | a rational with five gaps | reported, same page |
 | a count over starts | that the interval is the first one | the mirror interval and the start `-1` | proved, L13538 (c), L13536 (e), tier 0 |
 | step B on every word of 1s and 2s that the exclusions for L526 leave | that those exclusions leave no such word | an integral word of 1s and 2s other than `(2, ..., 2)`, which has no nonnegative dual vector of height strictly between 0 and 1 | proved, L13570 (d), (e), tier 0 |
+| a tighter Simons–de Weger ceiling on cycles | more than `(V2)` (`Y >= 2^(v_2(Y))`) | primitive `(V2)` positive rational cycles attaining `K/(S_m log_2(x_min + 1)) >= 1 - 100/m -> 1` (`m >= 650`) | proved, L13578, L13579, tier 0 |
+| `DEN(c, C)` via signed dual-lattice `l_1 <= 1` or generic `lambda_K(L_M)` | inhomogeneous word structure beyond homogeneous lattice covolume | `K = 10` witness (`Delta = 6487`, `min ||h_sig||_1 = 6867/6487 > 1`) and hyperplane kernel `H_X` | proved, L13577, tier 0 |
+| occupation exponent `eta > 0.095318...` (or Base-2 `> 0.0771`) | coupled multi-group cancellation (or Base-3 beyond `0.0771`) | universal separated Fourier–Hölder barrier `beta >= h/(2 - h)` and infinite-`b` Base-2 ceiling `9229/10000` | proved, L13607, L13608, tier 0 |
+| `H1` or width-8 residence exponent `< 1/2` at `a_0 = 2/5` | coupled past–future or multi-block cancellation | width-8 separate-moment `L^p` barrier `0.537610...`, `G = 2m` floor `0.555421...`, tilted Base-2 floor `0.556732...` (`a_tilt* = 0.432500...`) | proved, L13590, L13610, L13634, tier 0 |
+| an even-step or gap floor past `Theta((log_2 t)^2)` | non-simultaneous or `d >= 2` ultrametric methods | all-good-octaves vanishing, simultaneous Dirichlet grid volume, gridless `d = 1` Padé `(3X - 2)` kernel flooding and `q_0 = 2` twins | proved, L13616, tier 0 |
+| `w_tm` exclusion, `B >= 2` tame trapping, or `L528` from occupation bounds | global carry structure beyond finite-rank Mahler, `B = 1` trapping, or occupation decay | infinite-rank `{T_1, T_2}`-orbit of `w_tm`, `B = 2` word `w*`, and adaptive word `w^(beta)` for every `beta in (0, 1)` | proved, L13598, L13597, L13626, tier 0 |
+| `L13495` section 8 small-`B_0` shortcut, or crossing `L13523`/`L13524` horizons | `B_0 > 1433`, and more than Terras typical-descent drift | disjoint-CRT counterexamples (`B_0 > 1433`) and `3x - 1` `> 67%` cycle hitting at `d = 3/ln(4/3)` / pole `L = kappa A / 2` | proved (L13589, tier 0); reported (terras_horizon_phase_transition) |
+| exponent gain past `L13533(a)` `(0.2)` or sharpening `L13690`'s `7.679237...` `H1` ceiling | non-separated cancellation beyond `(0.2)` or a mechanism outside `L13493`/`(P4)` | exact modular annihilators (`3^(e_1) e_1`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`) and `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` | proved, L13706, tier 0 (unconditional) |
+| `L13565(c)` `(LF)`, `L13607`, or width-8 / `H1` residence via `L13654` sum-product | modular bilinear cancellation in `Z/3^K Z` or `Z/K Z` | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on width-8 `[L, 8L)`, Sturmian/sawtooth multiplicative saturation, and `tower 9` cap | proved, L13689, tier 0 |
+| `L526`–`L529`, `(LF_c)`, `L1152`, or `DEN(c, C)` from provisional Alpöge statements `L13636`–`L13676` | dimension-free signed carry-integrality or non-commuting `{2, 3}`-adic rigidity | growing dimension `(16r)^(3r)` (`L13653` loses to `L13627` and misses `L1152` `O(R)`), prime-conductor/twist blindness, `3x - 1` mod-`p` affine identity, `THIN-ARTIN`/orthogonality, tower chasm `>= 2^(2^54)` | proved, L13706, L13702, L13698, L13687, tier 0 |
 
 ## One word at one cut has one invariant
 
@@ -247,7 +260,20 @@ sparse words, computed and in part recomputed there: the least height
 is about the square root of `2^N/C`, with C the number of the words
 counted. The page calls it data that proves nothing.
 [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|Clause (d) of L13555 (tier 0) is what is proved for every positive rational `p/s` with odd s: the squared-logarithm floor, with `log2(p + s)` in the place of the bit length]].
-So the best floor on file holds on this class too.
+So the best floor on file holds on this class too. At `c_0` itself,
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (3) (tier 0)]]
+certifies the positive rational witness `y_0 = 32768/5921`
+(`1 + log_2 P_0 = 16`, violating `(V2)` at `t = 0`), which reaches
+`E_98 = 20` and `(98 c_0 - 20)/16 > 1.0105 > 1`, so any floor
+`(RF_(c_0))` requires `B > 1.0105`; meanwhile
+[[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]],
+[[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]],
+and
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (1)–(2) (tier 0)]]
+prove `(GF+)` for subexponential real values
+`log_2(P_0/q) <= N^(1 - eps)` and all full-period `(V2)` rational
+cycles under `L328`, and extend `L13557 (a)` and `L13564 (a)` to
+positive rationals.
 
 ## The corrections of the walk
 
@@ -369,7 +395,17 @@ with such a bound these cycles are finitely many for each m. With the
 bound of L328 (tier 1) it leaves `K <= 96, 310, 693, 1356` for
 `m = 1, 2, 3, 4`. It excludes no cycle and is not uniform in m.
 Another second reader judged that it stands, as a conditional
-statement.
+statement. Two proved claims now establish this barrier sharply:
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
+proves unconditionally that primitive `(V2)` positive rational cycles
+exist for every `m >= 1` with `K/(S_m log_2(x_min + 1)) > 0.28`, and
+under `L328` attain `K/(S_m log_2(x_min + 1)) >= 1 - 100/m -> 1` for
+all `m >= 650`, proving that Simons–de Weger's constant `1` is
+asymptotically exact under `(V2)` alone;
+[[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
+certifies the complete finite classification across all periods
+`n >= 1` under `L328` for `m = 1, 2, 3, 4` (`1, 5, 35, 1833`
+primitive cycles, maximum `(K, n) = (41, 65)`).
 [[theory/g0_cycles/L1056_small_raw_cycle_norm/_index|L1056, which is refuted, is a statement about rational periodic orbits with every such quotient at least 1]].
 
 **What a law for consecutive circuits is worth (reported).**
@@ -526,6 +562,161 @@ integer. *Standing:* proved, tier 0; the argument is from the closing
 text of working notes, a second reader read it line by line and
 repaired its count of classes, and a further reader found that the
 repair stands.
+
+[[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]]
+extends this obstruction to signed linear combinations: relaxing step
+B to the signed cross-polytope `||lambda||_1 <= 1` fails at `K = 10`
+on `w = (1, 1, 2, 1, 2, 2, 1, 2, 2, 2)` (`Delta = q(w) = 6487`,
+`min_(t != 0) ||h_sig(t)||_1 = 6867/6487 > 1`), and an exact covolume
+and kernel identity on `L_M = {c in Z^K : 2^M | c . X}` shows that
+generic `lambda_K(L_M)` bounds collapse tautologically onto the
+cycle-relation hyperplane `H_X` without an external inhomogeneous or
+word-structure input.
+
+## Separated moment, Fourier, and Terras-horizon ceilings
+
+Five proved claims and one phase-transition analysis establish exact
+ceilings on separated single-group norm and typical-descent methods:
+
+- **Universal separated Fourier–Hölder occupation barrier.**
+  [[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607 (tier 0)]]:
+  every `G >= 2` separated Fourier–Hölder projection (`p_i >= 2`,
+  `sum 1/p_i = 1`, `L > 1`) is capped at
+  `beta_FH = h/(2 - h) = 0.904681...`
+  (`eta_FH = 2 eta*/(1 + eta*) = 0.095318... < 1/10`), alongside
+  Hausdorff–Young and `L^p`–`L^4` anti-flatness floors for
+  `1 <= p < 2`.
+- **Global infinite-`b` Base-2 ceiling of `L13533`.**
+  [[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608 (tier 0)]]:
+  every Base-2-only parameter tuple in `L13533` (`b >= 1`, any orders,
+  tilts, horizon `L > 1`, and `p_0 <= theta`) obeys
+  `beta >= 9229/10000` (`eta <= 771/10000`). Incorporating Base-3
+  spectral transfer operators in
+  [[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632 (tier 0)]]
+  surpasses this ceiling (`eta = 781/10000`), while separated Base-2
+  plus Base-3 moments cap near `0.0826`.
+- **Width-8 separate-moment `L^p` barrier.**
+  [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]:
+  every separated `m`-group `L^(p_j)` (`m >= 2`, `p_j >= 2`) bound on
+  width-8 band residence is bounded below by
+  `2^(-133(2m + 1)) Y^(delta_8/(2 - delta_8))`, with
+  `delta_8/(2 - delta_8) > 0.537610... > 1/2`.
+- **Universal `G = 2m` joint-projection and tilted Base-2 `H1` floors.**
+  [[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610 (tier 0)]]
+  recovers the four-piece limit `Floor_4(2/5) = 0.569134...`, proves
+  `G = 2` optimal at `Floor_2(2/5) = 0.555421... > 1/2`, and fixes the
+  infinite-block sub-`1/2` depth root `a_inf* = 0.430910...`.
+  [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]]
+  proves the sharper exponentially tilted `b -> infinity` Base-2
+  obstruction `Floor_2^(tilt)(2/5) = 0.556732...`,
+  `Floor_2^(tilt)(173/400) > 1/2`, and `a_tilt* = 0.432500...`, which
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]]
+  already approaches to `557/1000` and `0.4328`.
+- **Disjoint-CRT lower bound in `L13495` section 8.**
+  [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (tier 0)]]
+  gives exact integer disjoint-CRT counterexamples forcing
+  `B_0 > 1433`, blocking small-`B_0` shortcuts in `L13495` section 8.
+- **Terras-horizon phase transitions (reported).**
+  [[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|The page on Terras-horizon phase transitions]]
+  diagnoses `d = 3/ln(4/3) = 10.428178...` versus `10.46` in
+  `L13524` (verified by exact `3x - 1` cycle-hitting distributions
+  exceeding `67%`) and the pole `L = kappa A / 2` and corner
+  `(2, kappa)` in `L13523` as exact phase transitions separating
+  typical Terras descent statistics from the full conjecture and
+  uniform linear floor; no sharpening of drift or predecessor-clock
+  constants crosses either boundary.
+
+## Multi-octave Padé, difference-equation, and adaptive-word obstructions
+
+Four proved claims close further concrete mechanisms on global floors,
+ramps, and `L528`:
+
+- **Three `Theta((log_2 t)^2)` multi-octave, grid, and Padé obstructions.**
+  [[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616 (tier 0)]]
+  proves: (1) automatic vanishing of all-good-octaves bounds above
+  `(10^7 B)^(5/4)` together with an explicit singleton-gap model;
+  (2) the exact simultaneous-Dirichlet-grid volume barrier
+  `|S_m(N, w)| = g (1 + 2 floor(w N / g))`; and (3) gridless degree-1
+  Padé `(3X - 2)` kernel flooding
+  `(3X - 2) K_(D-1)(M_0) subseteq K_0(D)` plus `q_0 = 2` double
+  resonance and local rational twins.
+- **`w_tm` infinite-rank Mahler and `Q^2`-difference obstruction.**
+  [[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598 (tier 0)]]
+  proves exact decoupling `S = S o T_1 - Q z (S o T_2)`, infinite
+  dimension of the `{T_1, T_2}`-orbit over `Q(Q, z)`, and
+  nonexistence of any nontrivial linear `Q^2`-difference equation for
+  the Thue–Morse perturbed ramp auxiliary series `S` and `F`.
+- **Tame-depth `B = 2` phase transition.**
+  [[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597 (tier 0)]]
+  proves that depth `<= 1` on late tame times traps orbits to `1`
+  without `L683`, while at depth `<= 2` an explicit infinite parity
+  word `w*` satisfies `CT` and `H2_1` yet has only finitely many pd
+  times in `T_(0, W)` for every `W`, falsifying `ACT_C`.
+- **Greedy adaptive-word obstruction.**
+  [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626 (tier 0)]]
+  constructs, for every `beta in (0, 1)`, an explicit word `w^(beta)`
+  satisfying `NT`, `H2_1`, and `sum 2^(-beta H(t)) < infinity`,
+  showing that occupation-exponent or tame-word-count bounds alone
+  cannot close `PF-H2-minus` or `L528`.
+
+## Provisional 41-statement Alpöge archive obstructions
+
+Four proved tier-0 claims delimit what the provisional statements-only
+Alpöge archive
+([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]],
+proofs unreleased) can and cannot move across the global kills. The
+structural obstructions and control witnesses below hold
+unconditionally (for any theorem matching those interfaces), while the
+positive coverage audit refers to the provisional conditional suite
+`L13677`–`L13705`:
+
+- **Characteristic-0 sum-product barriers on `L13565(c)`, `L13607`, and
+  width-8 / `H1` bands.**
+  [[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index|L13689 (tier 0)]]
+  proves unconditionally that on every width-8 odd band `[L, 8L)`,
+  every nonempty odd subset `W` and finite `C subset {2^a 3^b}` satisfy
+  `|W * C| >= (1/2) |W| |C|` (rendering `L13654` `ThreeSets` vacuous),
+  that `L13533` piece sets and Sturmian/sawtooth carries are
+  multiplicatively saturated, and that `L13654` operates in
+  characteristic 0 (`tower 9` cap) with zero traction on modular
+  collisions in `Z/3^K Z` or `Z/K Z`.
+- **Unconditional sharpness of `L13533(a)` `(0.2)` and `L13690`'s
+  `7.679237...` `H1` ceiling, plus the `L1152` linear-dimension chasm.**
+  [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]
+  proves unconditionally (via Dirichlet pigeonhole and exact modular
+  annihilators) that both boundary inequalities of `L13533(a)` `(0.2)`
+  are strictly optimal, locking `L13632`'s `9219/10000`, `L13524(d)`'s
+  `12.793541...`, and `L13633` at zero exponent gain across all 41
+  statements, and constructs an explicit `H1`-compatible stretch family
+  `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` saturating `L13690`'s
+  `7.679237...`. On the Tao power-rate lane,
+  [[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702 (tier 0)]]
+  shows that beating Tao's `O_A(n^(-A))` requires `n_0(R) = e^(o(R))`
+  and closing `L1152` requires linear `n_0(R) = O(R)`, whereas `L13653`
+  is double-exponential `2^((48 R)^(3 R + 70))`, while the `3x - 1`
+  sign-twin shares the identical mod-`p` affine group
+  `F_p rtimes <2, 3>` for every `p >= 5`.
+- **Prime-conductor, quadratic-twist, and thin-sequence Artin barriers.**
+  [[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698 (tier 0)]]
+  proves a four-part `DEN(c, C)` obstruction showing that Szpiro,
+  Serre uniformity, torsion, canonical/Faltings heights, and class-group
+  `l`-torsion invariants are blind to `q(w) = 1` versus `q(w) > 1` at
+  prime conductors (`-139`, `5`, `13`) and under quadratic twists,
+  while
+  [[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index|L13687 (tier 0)]]
+  proves that Kummer-field ERH + Artin + Dedekind (`L13655`, `L13639`,
+  `L13645`) cannot cross the `L73(vi)` unimodular parity fence,
+  exponentially sparse `THIN-ARTIN` sequences `2^n - 3^K`, or the
+  universal short-window orthogonality wall `U(y) >= 1`.
+- **Global multi-pillar synthesis across all 41 statements.**
+  [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]
+  consolidates the 41-of-41 non-vacuous coverage matrix across
+  `L13677`–`L13705` with the five-wall arbitrary-circuit `L526`
+  obstruction (including `L13653` losing to unconditional `L13627` by
+  `Theta(ln ln m)` and every explicit archive constant sitting at
+  `>= 2^(2^54)`) and the six-wall almost-all / `L528` / `L529` / `(LF)`
+  synthesis, showing that all four global kills remain open even under
+  all 41 provisional statements simultaneously.
 
 ## The list of controls
 

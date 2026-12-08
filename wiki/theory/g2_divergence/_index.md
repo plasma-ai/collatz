@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # theory/g2_divergence
@@ -982,6 +982,44 @@ a_0 = 2/5, 4999/10000 < 1/2 at a_0 = 541/1250 = 0.4328 (1249/2500 at
 tau = 14219/19219 < 37/50 simultaneously for every eightfold band
 witness on a divergent odd-Collatz orbit, with L328 lag floor
 50000/2556127 and L13504 lag ceiling d_8 omega = 0.3228129755... .
+
+[[theory/g2_divergence/L13679_effective_h1_multiblock_band_residence/_index|L13679_effective_h1_multiblock_band_residence/]]: Effective H1, multi-block, and width-8 band residence suite from L13653
+via L13677(a) and L13678(a1): 100% effective L13587 (explicit B_0),
+effective L13588 ((5/7) s* = 0.412036... < 1/2 with explicit B_sub) and
+orbit-modulus-effective L13613, 100% effective L13591 (width-8 shifted
+agreement gamma_shift(9/1000) = 0.499445... < 1/2), and effective L13611,
+L13612, and L13633 (5711/10000 unconditional > 7/4, 4999/10000 < 1/2 at
+a_0 = 541/1250).
+
+[[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_index|L13684_effective_multigap_two_block_floors_and_skolem/]]: Conditional on provisional Alpoge statements L13653, L13666, and
+L13667, establishes a single-index effective finite-prefix multi-gap
+rational height floor and explicit 2-adic irrationality exponent
+across all six ordered two-block pairs of L1206, L9960, and L9400,
+together with polynomial-in-height Skolem ceilings for 1-parameter
+Collatz templates, squarefree minimal-polynomial L269(d) trace
+decidability, and exact structural boundaries.
+
+[[theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/_index|L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/]]: Conditional on provisional Alpoge statements L13653 and L13674 (via
+L13677 and L328), proves an effective Bugeaud-Corvaja-Zannier
+moving-GCD bound at exponent -1/3, effective conductor order growth
+at exponent 1 - o(1) for M | (3^Delta - 2^S), and an effective
+Silverman blowup moving-GCD via L13674 showing L13653 beats L13674 by
+one full exponential tower level while the GF(2)[t] Frobenius fence
+and unbounded-rank wall remain unbroken.
+
+[[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index|L13687_kummer_erh_artin_dedekind_suite_and_boundaries/]]: Conditional on provisional Alpoge statements L13655, L13639, and
+L13645, deduces full Artin-Kummer GRH across all three Collatz Kummer
+families, discharges all seven recorded corpus Kummer-ERH gaps
+(Hooley A_2, exact index-2 density (3/4)A, Erdos-Murty, Kurlberg,
+Kurlberg-Pomerance, |C|=1 inclusion-exclusion Chebotarev, and exact
+Hasse partition with O_k(x^(1/2)(log x)^2) summed error), and proves
+four sharp obstructions including the universal U(y) >= 1 character
+orthogonality barrier.
+
+[[theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/_index|L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/]]: Effective algebraic single-index height floors, transcendence, and 2-adic
+transcendence measures for L1206/L9960/L9400 across all degrees d >= 1 from
+L13653 over number fields, sharp L13650 vs L13653 algebraic Mahler Z_{p/q}
+and close-repetition ceilings, and 4-way quantitative L13598 (w_tm) obstruction.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

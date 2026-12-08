@@ -3,38 +3,44 @@ name: research/kills_and_linear_floor
 desc: |
   A map of the open kills L526, L527, L528 and of the linear floor for
   the even steps, which reports and derives nothing: the targets and
-  the implications between them, with the constant 1 - log_3 2; what
-  a proof must use; the routes tried and where each stopped; open
-  statements that are not the floor; proposed next steps. Proved
-  statements cite their claims, and the rest is reported on the
-  research pages linked. No target has moved.
+  the implications between them at 1 - log_3 2; what a proof must use
+  and the proved structural ceilings on separated norm, multi-octave,
+  dual-lattice, difference-equation, and Terras-horizon methods; the
+  routes tried and where each stopped or closed; open statements near
+  the kills; the pillar priority ranking with five proposed
+  post-barrier routes; and the provisional 41-statement Alpoge archive
+  sweep (L13677-L13706, conditional on unreleased proofs of
+  L13636-L13676) with its global multi-pillar obstructions (L13689,
+  L13706). Proved statements cite their claims.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-06T04:25:41Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # research/kills_and_linear_floor
 
 [[research/_index|..]]
 
-[[research/kills_and_linear_floor/barriers|barriers]]: The properties of a start that a proof of the linear floor, or of a
-floor for the gaps of a window, has to use, each with the object
-that an argument without it would also cover: the start -1 and
-negative rationals of fixed height, starts in Z[1/p], rational
-cycles at every density above 1 - log_3 2, walks with other
-corrections, the mirror interval. Proved claims are cited; the rest
-is reported on the pages linked, with their standing. The page
-derives nothing.
+[[research/kills_and_linear_floor/barriers|barriers]]: The properties of a start that a proof of the linear floor, a gap
+floor, or a kill has to use, and the proved structural ceilings on
+separated moment, Fourier, multi-octave, dual-lattice, difference,
+tame-depth, and Terras-horizon architectures: negative and Z[1/p]
+controls, rational cycles at every density above 1 - log_3 2 and
+(V2) sharpness (L13578), separated norm ceilings (L13590, L13607,
+L13608, L13610, L13634), grid and Pade obstructions (L13616), signed
+dual-lattice, w_tm, and adaptive-word barriers, and the sum-product and
+provisional 41-statement Alpoge global multi-pillar obstructions (L13689,
+L13706). Proved claims are cited; the rest is reported on the pages
+linked. The page derives nothing.
 
-[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Six next steps in order, each with its
-target, its inputs on file, a method, and what either outcome would
-give: two long gaps; what a floor for gaps may use; a growth
-exponent for one orbit; rational cycles with every quotient at
-least 1; a rational control at 1 - log_3 2; the number of terms in
-the theorems on sums of S-units. None would give the linear floor
-or a kill. Then rules for an argument, each drawn from a filed
-page.
+[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Pillar priority ranking for the open kills
+(L527 first, L526 second, L528 and the uniform linear floor third),
+five prioritized post-barrier routes with targets, filed inputs,
+mechanisms, verifiable milestones, and fast falsification checks, a
+table of fifteen proved structural ceilings not to re-tune, fifteen
+rules for an argument drawn from filed pages, and a summary of the
+provisional 41-statement Alpoge conditional audit (L13677-L13706).
 
 [[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|number_of_terms_in_formalized_statements]]: A table of 29 rows, reported and not derived: the statements on the
 unit equation and on the Subspace theorem in an outside Lean library,
@@ -46,21 +52,25 @@ length of a window. Nothing was built.
 
 [[research/kills_and_linear_floor/open_statements|open_statements]]: Open statements near the three kills that are not the linear floor,
 each with what is on file on each side: a growth exponent for one
-orbit; the floor for positive rationals at and below 1 - log_3 2;
-floors for the gaps of a window and the circuits of a cycle; what
-else is on file on cycles; the entry inequality of the log-depth
-family; shorter entries; a summable boundary for the starts that
-never reach 1. Proved parts cite claims; the rest is reported on
-the pages linked.
+orbit (upgraded unconditionally to 10000/9219 > 13/12 by L13632);
+the rational floor at and below 1 - log_3 2 (L13580-L13582); gap
+and cone-clause floors (with (MG_1), (MG_k(C_k)), and overlap and
+Sturmian cone floors proved in L13599-L13616); cycles (with (V2)
+rational cycles settled in L13578-L13579 and L13627-L13629); the
+log-depth entry inequality (L13619-L13621); width-8, two-block, and
+ramp entries; provisional conditional Alpoge advances (L13677-L13706,
+conditional on unreleased proofs of L13636-L13676, plus unconditional
+omega(C) >= 3 in L13703); and a summable boundary. Proved parts cite
+claims.
 
-[[research/kills_and_linear_floor/routes_tried|routes_tried]]: One paragraph for each route on the linear floor and on L526, L527
-and L528 that the corpus records: the idea, the claims that hold
-what is proved, the research page that holds the rest, and the
-reason the route stopped, in the words of that page. Thirty-seven
-routes in four groups, and the reasons that recur. Closed means
-that a statement on file shows that a class of arguments fails;
-stopped means that the route ran out. The page reports and derives
-nothing.
+[[research/kills_and_linear_floor/routes_tried|routes_tried]]: One paragraph for each route on the linear floor and on L526, L527,
+and L528 that the corpus records: the idea, the proved claims
+(including multi-gap floors, overlap and Sturmian cone clauses,
+dual-spectral occupation and H1 bounds, cubic two-sided plateau
+divisibility, two-profile cycle conservation, and proved ceiling
+obstructions), the research page that holds the rest, and where
+each route stopped or closed. Thirty-seven routes in four groups,
+and the reasons that recur. The page reports and derives nothing.
 
 [[research/kills_and_linear_floor/targets|targets]]: The open kills L526, L527, L528 and the uniform linear floor for the
 even steps, with the implications between them on file. A floor
@@ -175,75 +185,138 @@ exceptional starts is granted.
 
 ## 2. What a proof must use
 
-The objects are on the pages of the growth-ceiling folder; the page
-here says which property each one lacks. A proof of the floor at any
-`c > 0` has to use that the start is not `-1`, and, if it reads the
-start by its height, the sign. Beyond a logarithm it has to use, for
-each prime p from 5 on, a property of the integers that fails in
+The objects are on the pages of the growth-ceiling folder and in the
+cited barrier claims; the page here says which property each one
+lacks and where separated architectures cap. A proof of the floor at
+any `c > 0` has to use that the start is not `-1`, and, if it reads
+the start by its height, the sign. Beyond a logarithm it has to use,
+for each prime p from 5 on, a property of the integers that fails in
 `Z[1/p]`. It has to use the exact exponent of almost every correction
 `3^j`. Above `c = 1/3` it has to use that one is added at every
 halving. Above `c_0` it has to use that the start is an integer, and
 above `24/65` it has to fail for the map with `3x + 29`. A test on one
-word at one cut, of any degree, is the floor again. For a floor on
-gaps, sizes give four gaps in a window ten times the bit length, the
-height alone allows eleven, and the inequality `Y >= 2^(v_2(Y))` holds
-at every point of some cycles of positive rationals.
+word at one cut, of any degree, is the floor again. For floors on gaps
+and circuits, sizes give four gaps at entrance ten, the height alone
+allows eleven, and
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
+proves that `(V2)` positive rational cycles attain Simons–de Weger's
+ceiling up to `1 - 100/m -> 1`. Fifteen proved structural ceilings and
+obstructions further close separated Fourier–Hölder and Base-2 moment
+bounds (`L13607`, `L13608`), separated width-8 and `H1` moment bounds
+(`L13590`, `L13610`, `L13634`), simultaneous Dirichlet grids and
+gridless degree-1 Padé past `Theta((log_2 t)^2)` (`L13616`),
+finite-rank Mahler and `Q^2`-difference equations on `w_tm`
+(`L13598`), signed dual-lattice `l_1` relaxations (`L13577`),
+unconditioned `B >= 2` tame trapping (`L13597`), occupation-only
+arguments for `L528` (`L13626`), small-`B_0` shortcuts in `L13495`
+section 8 (`L13589`), sharper typical-descent constants across the
+Terras phase transitions of `L13523` and `L13524`, characteristic-0
+sum-product bounds on `L13565(c)` and width-8/`H1` bands (`L13689`),
+`L13533(a)` `(0.2)` and `L13690` `7.679237...` sharpness plus the
+`L1152` linear-dimension chasm (`L13706`, `L13702`), and global closure
+of `L526`–`L529`, `(LF_c)`, or `DEN(c, C)` from the provisional
+41-statement Alpöge archive `L13636`–`L13676` (`L13706`, `L13698`,
+`L13687`).
 [[research/kills_and_linear_floor/barriers|The page of barriers has each with its source and its standing]].
 
 ## 3. The routes tried
 
-Thirty-seven routes, by idea. On the floor: approximants on one grid,
-which reach the squared logarithm; a second grid for the even counts,
-whose clause is open below one height and false above it; rows on one
-word, counts of starts, a finite game, machines of fixed size,
-weights on the starts, marks on digits, least violations and
-histories that meet. On L527: the log-depth family at a change of
-depth, by its entry inequality and by rows; a clearance inequality on
-pd anchors; a slope between odd steps and runs; residence under the
-tower hypothesis. On L528: bands, sharp returns, blocks at the pole
-`-5`, the two-block classes. On L526: the number of circuits, spread,
-margins, words on two circuits, denominators of saturated words, and
-a bound for the signed phase of the closing words, which
+Thirty-seven routes, by idea. On the floor: approximants on one grid
+and multi-gap bisection (`L13534`, `L13599`–`L13601`), closed for
+simultaneous grids and degree-1 Padé by `L13616`; a second grid and
+the cone clause, proved down to `r = 3` overlaps and across automatic,
+Sturmian, `k`-bonacci, and Baum–Sweet words (`L13602`–`L13606`,
+`L13614`–`L13615`) and open for unrestricted candidates; rows on one
+word, counts of starts (with the Terras phase transitions diagnosed
+for `L13523` and `L13524`), a finite game, machines of fixed size,
+weights on the starts, marks on digits, least violations, histories
+that meet, and ramps (`w_tm` closed for finite-rank Mahler and
+`Q^2`-difference equations by `L13598`). On L527: the log-depth family
+(shattered from `O(d^2)` to `Omega(d^3)` on almost all words and
+proved on partial tubes tolerating `24.96%`–`34.62%` corruption by
+`L13619`–`L13621`); the clearance inequality (`L13622` slashing
+thin-set and density error by `> 2.24x`); a slope between odd steps
+and runs; and `H1` residence (`L13633` reaching `5711/10000`
+unconditionally and `< 1/2` at `a_0 = 0.4328`, coupled multi-block
+`L13588` reaching `0.412036...`, and separated schemes capped by
+`L13610` and `L13634`). On L528: bands (`L13586`, `L13590`–`L13591`,
+`L13617`–`L13618`, `L13635`), sharp returns, blocks at the pole `-5`,
+face collapse (`L13595`–`L13597`, `L13626`), and the two-block classes
+(cleared for quadratic, single/double-run, rank-1 Mahler, stammering,
+linear-complexity, multi-gap, and Cantor-fractal words by
+`L13592`–`L13594`, `L13605`, and `L13623`–`L13625`). On L526: the
+number of circuits (`L13627` lowering `L13550`'s constant `9.06x` to
+`5.4032...`, `L13578`–`L13579` settling `(V2)` rational cycles),
+spread, unconditional collective margins (`L13628` giving
+`n = ceil(K log_2 3)` and `K >= 12276` without `(H68)`), circular
+factor complexity (`L13629`), words on two circuits, denominators of
+window words (`L13575`–`L13577`), and a bound for the signed phase of
+closing words, which
 [[theory/g0_cycles/L13571_phase_bound_equivalences/_index|L13571 (tier 0) shows to be L526 itself]].
 [[research/kills_and_linear_floor/routes_tried|The page of routes gives one paragraph to each, with the reasons that recur]].
 
 ## 4. What is open and is not the linear floor
 
-- A growth exponent for one orbit: by a report, a ceiling
-  `C(n) (T + 1)^A` with `A < 20/19` for the running maximum of every
-  orbit is L529.
-- The floor for positive rationals at and below `c_0`.
-- A floor `c log2 N` for the gaps of a window; the same floor asked
-  only of the windows with two long gaps; a floor for the windows
-  with few even terms outside two or more marked gaps; and the cone
-  clause at the heights up to `1/(1 + alpha)`, where it is neither
-  proved nor refuted for every candidate.
-- On cycles: more circuits than the order of
-  `(ln K)(ln ln K)`, and rational cycles with every quotient at
-  least 1 for every number of runs.
-- The entry inequality of a plateau of the log-depth family, with a
-  surplus of the order of `M/d^2` over the plateau's multiplier.
-- A stay of about `sqrt(X)` values in bands of width eight, on an
-  orbit whose pd depths do not tend to infinity;
-  [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0) treats the orbits whose pd depths do]].
-- A summable boundary for the set of the starts that never reach 1:
-  with one outside premise it is equivalent to the conjecture, and
-  neither it nor a stronger condition that would give it is proved.
+- A growth exponent for one orbit: an upper ceiling
+  `C(n) (T + 1)^A` with `A < 10000/9219` (`> 13/12`, matching
+  [[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632 (tier 0)]]'s
+  unconditional dual-spectral occupation exponent `eta = 781/10000`,
+  or `A < 20/19` effectively from `L980`) is equivalent to L529.
+- The floor `(RF_c)` for positive rationals at and below `c_0`
+  (with `B > 1.0105` required at `c_0` by `L13582 (3)` and
+  subexponential / full-period `(GF+)` proved in `L13580`–`L13581`).
+- The general gap floor `c log2 N`, `(G2)`, fixed-entrance `(MG_r)`
+  for `r >= 2` (`(MG_1)` and `k`-dependent `(MG_k(C_k))` are proved
+  in `L13599`–`L13600`), and the unrestricted cone clause at heights
+  up to `1/(1 + alpha)` (overlap `r >= 3`, automatic, Sturmian,
+  `k`-bonacci, and Baum–Sweet words are proved in `L13602`–`L13606`
+  and `L13614`–`L13615`).
+- On cycles: circuits beyond `(ln K)(ln ln K)/(5.4032... + delta)`
+  (`L13627`), and coprime `DEN(c, C)` on general primitive window
+  words (`(V2)` rational cycles for `m <= 4` and asymptotic sharpness
+  are settled by `L13578`–`L13579`, and unconditional
+  `n = ceil(K log_2 3)` and `K >= 12276` by `L13628`).
+- The entry inequality of a plateau of the log-depth family on wildly
+  oscillating non-tube words (`L13619`–`L13621` already prove
+  `Omega(d^3)` bits on all but `exp(-Omega(d))` words and exclude
+  partial tubes up to `24.96%`–`34.62%` corruption).
+- A coupled sub-`1/2` bound on width-8 band residence without `H1`
+  (`count_of_centers` Statement 6) or on sublinear-run `H1` stretches
+  at `a_0 = 2/5` (closing the `0.0325` gap from `L13634`'s
+  `a_tilt* = 0.432500...` and `L13633`'s `0.4328`).
+- A summable boundary for the starts that never reach 1: with one
+  outside premise it is equivalent to the conjecture, and neither it
+  nor a stronger condition that would give it is proved.
+- Conditional on the provisional statements-only Alpöge archive
+  ([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]],
+  proofs unreleased), thirty tier-0 cards (`L13677`–`L13706`) engage
+  all 41 statements non-vacuously (`L13706`), yielding conditional
+  effective constants for `L13632`/`L13633`/`L13499`/`L1151`/`L13524(d)`
+  (`L13678`–`L13680`, `L13696`, `L13702`), sub-exponential `H1` growth
+  `< 7.68` (`L13690`), an all-orbit gap floor `> 7/20` of
+  `(log_2 t)(log_2 log_2 t)/log_2 log_2 log_2 t` (`L13701`), effective
+  bounded-gap `(RF_(c_0))` and a non-`(V2)` all-rational gap floor
+  (`L13697`), effective arbitrary-circuit cycle radical floors and
+  small-radical `3x + d` finiteness (`L13703`–`L13704`), and rank-2
+  hit-lattice densities (`L13705`), alongside unconditional
+  `omega(C) >= 3` and `omega(C) = 3` finiteness (`L13703`). Every open
+  target (`L526`–`L529`, `(LF_c)`, `L1152`, `DEN(c, C)`, Theorem A)
+  remains open (`L13706`).
 
 [[research/kills_and_linear_floor/open_statements|The page of open statements has each with what is on file on each side]].
 
 ## 5. Where one could begin
 
-Six next steps are proposed, in this order: two long gaps; what a
-floor for gaps may use; a growth exponent for one orbit at `c_0`;
-rational cycles with every quotient at least 1; a rational control at
-`c_0`; and a reading of the theorems on sums of S-units for their
-dependence on the number of terms. None would give the floor or a
-kill. An argument should first show that its hard step is not the
-target, name the line at which it fails on each control, and say what
-it gives at `c_0`.
-[[research/kills_and_linear_floor/next_steps|The last page has the proposals and the rules]].
-A scan of two outside Lean libraries, made on 2026-12-06, answers the
-last step in the negative as far as formalized statements go, and
-answers no to the question of the first step on Roth lemmas and zero
-estimates; both answers are on that page, and neither moves a target.
+[[research/kills_and_linear_floor/next_steps|The last page]] ranks the
+open kills (`L527` first via two active prongs, `L526` second via
+coprime `DEN(c, C)` and `L13627`–`L13629`, and `L528` and global
+`(LF_c)` third behind Mahler-`3/2`, Furstenberg, `L13616`, and
+`L13626`), proposes five concrete post-barrier routes with verifiable
+milestones and fast falsification checks, tabulates all fifteen proved
+structural ceilings not to re-tune, and records fifteen rules for an
+argument. Negative scans of two outside formalized Lean libraries on
+Roth lemmas, toric zero estimates, and S-unit counts, together with the
+complete 41-statement provisional Alpöge archive audit
+(`L13636`–`L13676` into `L13677`–`L13706`, leaving the pillar priority
+order unchanged), are summarized there and in
+[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|the 29-row table of formalized statements]].

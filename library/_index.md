@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-06T04:26:27Z
+updated: 2026-12-08T04:18:14Z
 ---
 
 # library
@@ -230,6 +230,12 @@ doubling contains a whole member of one of few families of large sets,
 and derives from it the bound O~(p^(-3/2)) on the independence number of
 sparse random Cayley graphs. Context for the small-doubling steps of the
 carry-spectrum gap lead and the pin-class Freiman lead.
+
+[[alpoge_2026_diophantine_statements/_index|alpoge_2026_diophantine_statements/]]: A statements-only Lean 4 archive (41 files, 7,424 lines, each ending in
+sorry) presenting explicit effective formulations of major conjectures in
+Diophantine approximation, Diophantine geometry, analytic number theory,
+additive combinatorics, and linear recurrences. Provisional conditional
+premises only: proofs are unreleased and nothing has been rebuilt here.
 
 [[alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/_index|alpoge_2026_lean_proof_riemann_hypothesis_dirichlet_l_functions/]]: A Lean 4 development released on 20 November 2026 with a short untitled
 announcement and no paper, proving the Riemann hypothesis and the

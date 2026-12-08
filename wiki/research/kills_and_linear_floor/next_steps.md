@@ -2,18 +2,17 @@
 name: research/kills_and_linear_floor/next_steps
 title: Proposed next steps and rules for an argument on the floor and the kills
 desc: |
-  Proposals, not results. Six next steps in order, each with its
-  target, its inputs on file, a method, and what either outcome would
-  give: two long gaps; what a floor for gaps may use; a growth
-  exponent for one orbit; rational cycles with every quotient at
-  least 1; a rational control at 1 - log_3 2; the number of terms in
-  the theorems on sums of S-units. None would give the linear floor
-  or a kill. Then rules for an argument, each drawn from a filed
-  page.
+  Proposals, not results. Pillar priority ranking for the open kills
+  (L527 first, L526 second, L528 and the uniform linear floor third),
+  five prioritized post-barrier routes with targets, filed inputs,
+  mechanisms, verifiable milestones, and fast falsification checks, a
+  table of fifteen proved structural ceilings not to re-tune, fifteen
+  rules for an argument drawn from filed pages, and a summary of the
+  provisional 41-statement Alpoge conditional audit (L13677-L13706).
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-07T12:19:40Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -23,316 +22,604 @@ updated: 2026-12-07T12:19:40Z
 ***
 
 **Everything on this page is a proposal. Nothing here is a result,
-and none of the steps below would give the linear floor or a kill if
-it succeeded.** The order weighs how far a success would move a
-target against how likely it is; it is not a measure of confidence in
-any statement. The targets are on
+and none of the routes below gives the linear floor or a kill on its
+own.** The ordering weighs how narrow the unblocked mathematical gap
+is against how far a success moves a kill target; it is not a measure
+of confidence in any open statement. The targets are on
 [[research/kills_and_linear_floor/targets|the page of targets]], the
-controls on
+barriers and controls on
 [[research/kills_and_linear_floor/barriers|the page of barriers]],
 the routes already tried on
 [[research/kills_and_linear_floor/routes_tried|the page of routes]],
-and the statements aimed at on
+and the open statements near the kills on
 [[research/kills_and_linear_floor/open_statements|the page of open statements]].
-Every fact used below is on one of those pages, or on the claim card
-or the research page cited beside it, with its standing; a report
-among them must be derived or reviewed before a step is built on it.
+Every fact cited below stands on one of those pages, on the claim card
+cited beside it with its standing and tier, or on a linked research
+page; any statement marked reported must be derived or reviewed before
+an argument is built on it.
 
-## What the filed pages say is missing
+## Pillar priority ranking and diagnosis
 
-- **For the linear floor and for a floor on gaps.** A tool whose
-  constants do not grow with the number of terms it reads.
-  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|The page of the log-depth family says of its own target that no tool on file uses the three things a proof there needs, the multiplier 1, the denominator 1 and one constant at every block, with a number of terms that grows]].
-  The statement for a fixed number of runs,
-  [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499 (i) (tier 1)]],
-  has a constant that is not effective, and the argument of L13534
-  reads at most a logarithm of positions on one grid.
-- **For L527 and L528.** By a report on the page of equivalent forms
-  they are, together, a floor at the constant `c_0` for one orbit at a
-  time, with a defect that may grow like a logarithm and nothing
-  uniform in the start. The growth of one orbit is bounded from below
-  by
+With exact ceilings now proved across separated Base-2 and Base-3
+moment architectures, width-8 separate-moment counts, simultaneous
+Dirichlet grids, gridless degree-1 Padé approximations, and Terras
+typical-descent horizons, further effort should follow a strict
+priority order aimed only at mechanisms that leave those saturated
+regimes.
+
+1. **`L527` (tower horn — priority 1, narrowest unblocked gap).**
+   [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]
+   presents the shortest remaining distance to an open kill, backed by
+   two independent active prongs.
+   - *Prong A (`H1` band residence past `1/2` at `a_0 = 2/5`).*
+     Separated single-group norm schemes are saturated
+     ([[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]
+     at `0.537610...`,
+     [[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610 (tier 0)]]
+     at `0.555421...`,
+     [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]]
+     at `0.556732...` with unique tilted sub-`1/2` depth root
+     `a_tilt* = 0.432500...`, and
+     [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]]
+     already achieving `557/1000` at `a_0 = 2/5` and `4999/10000 < 1/2`
+     at `a_0 = 541/1250 = 0.4328`). That leaves a `0.0325` depth gap
+     to `a_0 = 2/5`, while genuinely coupled constructions already
+     break `1/2`
+     ([[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0)]]
+     and
+     [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
+     reaching `(5/7) s* = 0.412036...`,
+     [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]],
+     [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
+     at `0.499445...`, and Statement 6 of
+     [[research/g2_divergence/band_residence/count_of_centers|the page on counting centers]]).
+   - *Prong B (zero-import `log_depth_case` Theorem A).*
+     [[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619]],
+     [[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620]],
+     [[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621]],
+     and
+     [[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622]]
+     (all tier 0, zero external Diophantine imports) break the
+     `O(d^2)` plateau barrier to `Omega(d^3)` bits on all but
+     `exp(-Omega(d))` of words, prove unconditional partial-tube
+     exclusion for Theorem A tolerating `24.96%`–`34.62%` wild
+     corruption (`C_chain = 2.507486...`), and sharpen the
+     clearance-inequality thin-set and density error exponents by more
+     than `2.24x` (`9764/10000` and `9769/10000`). Wildly oscillating
+     non-tube plateau words form the single concrete residual.
+
+2. **`L526` (no nontrivial cycles — priority 2, one sharp high-leverage kill condition).**
+   [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]
+   has one direct kill condition: a coprime denominator floor
+   `DEN(c, C)` on primitive window words (`0 < n - K log_2 3 < 1/4`,
+   `gcd(n, K) = 1`), or its quadratic `q = 1` consequence
+   `n/g <= C (log_2(2n))^2` with `C < 183.558...` under `(H68)`
+   ([[research/g0_cycles/integer_root_arithmetic/denominator_floor|reported on the page on denominator floors]]).
+   Unconditional cycle bounds have simultaneously tightened sharply in
+   [[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627]],
+   [[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628]],
+   and
+   [[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629]]
+   (all tier 0: `9.06x` lower `L13550` constant `C = 5.4032...` with
+   `ln m >= 45`; unconditional `n = ceil(K log_2 3)` and `K >= 12276`
+   without `(H68)`; unconditional Sturmian, linear-complexity, and
+   bounded-discrepancy cycle exclusions). Closing `DEN(c, C)` requires
+   escaping both `L13570`'s nonnegative dual-vector barrier and
+   [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]]'s
+   signed cross-polytope and hyperplane-covolume barrier via
+   inhomogeneous divided-power or twisted-Gram integrality detectors
+   that separate `3x + 1` from `3x + d` and fail on `Z[1/p]`
+   (`p >= 5`).
+
+3. **`L528` (bounded-depth horn) and global `(LF_c)` (priority 3, deepest structural barriers).**
+   Under
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683 (tier 0)]],
+   [[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595 (tier 0)]]
+   collapses `L528` cleanly to `PF-H2-minus`, while
+   [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626 (tier 0)]]
+   constructs adaptive words `w^(beta)` for every `beta in (0, 1)`,
+   showing that occupation exponents alone cannot close `L528`. On the
+   residual two-block frontier
+   ([[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960]],
+   [[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400]],
+   [[theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality/_index|L1206]]),
+   automatic, Sturmian, stammering, linear-complexity, multi-gap, and
+   Cantor-fractal languages are all excluded, leaving arbitrary
+   bounded-run words in `{110, 101}^infinity` directly behind the
+   Mahler-`3/2` and Furstenberg barrier. Meanwhile pushing global
+   `(LF_c)` past `Theta((log_2 t)^2)` meets the three sharp
+   obstructions of
+   [[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616 (tier 0)]]:
+   all-good-octaves vanishing, simultaneous Dirichlet grid volume, and
+   gridless degree-1 Padé `(3X - 2)` kernel flooding with `q_0 = 2`
+   double resonance and rational twins. Both fronts require genuinely
+   non-simultaneous ultrametric methods.
+
+A concrete measure of the remaining distance on global gaps comes from
+the page of rational controls: at ten times the bit length, sizes
+force four gaps, whereas positive integers of `10`, `15`, and `20`
+bits have at least `26`, `34`, and `42` gaps.
+
+## Five prioritized routes
+
+### Route 1 (`L527`, Prong A): Coupled past-future, bilinear, and frame bounds past `1/2` on `H1` at `a_0 = 2/5`
+
+- **Target.** Prove a residence or pass-count exponent strictly below
+  `1/2` either on width-8 bands (Statement 6 of
+  [[research/g2_divergence/band_residence/count_of_centers|the page on counting centers]])
+  or on height-conditioned `H1` stretches with arbitrary sublinear
+  runs at depth threshold `a_0 = 2/5` (closing the `0.0325` gap from
+  `L13634`'s exact Base-2 tilted root `a_tilt* = 0.432500...`).
+- **Inputs on file.**
+  Separated ceilings:
+  [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]
+  (`> 0.537610...` for all separate-moment `L^(p_j)` width-8 counts),
+  [[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610 (tier 0)]]
+  (`Floor_2(2/5) = 0.555421...`, infinite-block root
+  `a_inf* = 0.430910...`), and
+  [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]]
+  (`Floor_2^(tilt)(2/5) = 0.556732...`, `a_tilt* = 0.432500...`).
+  Spectral `H1` bounds near saturation:
+  [[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611 (tier 0)]],
+  [[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612 (tier 0)]],
+  and
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]]
+  (unconditional `H1` `<= 5711/10000`, raising window-maximum growth
+  above `7/4`; sublinear-run `<= 557/1000` at `a_0 = 2/5`;
+  `<= 4999/10000 < 1/2` at `a_0 = 541/1250 = 0.4328`).
+  Already-proved coupled sub-`1/2` results:
+  [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0)]]
+  and
+  [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
+  (multi-block `L^2` start count reaching `(5/7) s* = 0.412036...`),
+  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]]
+  (orbit-level sub-`1/2` residence on height-flat macroscopic runs),
+  and
+  [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
+  (shifted-agreement pass count `< 0.499445... < 1/2` across
+  `|t| <= floor(0.54 n)`).
+  Width-8 and `H1` framework:
+  [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1)]],
+  [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0)]],
+  [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]],
+  and Statement 6 of
+  [[research/g2_divergence/band_residence/count_of_centers|the page on counting centers]].
+- **Mechanism.** Every separated single-group Hölder decoupling
+  `sum |f_1 hat| |f_2 hat| <= ||f_1 hat||_(p_1) ||f_2 hat||_(p_2)`
+  forgets the coupling between left and right halves through the
+  shared midpoint `w` and the unused middle `~n/20` strip of Statement
+  6 (`(R^-, w, R^+)`), where empirical terminal-pair exponents sit in
+  `0.41`–`0.44`. Replace separated `L^(p_j)` piece bounds with coupled
+  overlapping Gram / approximate tight frame slope bounds or joint
+  two-step correlation transfer operators that preserve the
+  cross-congruence coupling `D_- w = P U + C^-`, `D_+ V = P w + C^+`,
+  and `K | P x + m C^-` across sublinear-run (`l = o(B)`) mixing
+  regimes where `L13588` and `L13613`'s macroscopic-run mechanism no
+  longer applies directly.
+- **Verifiable milestones.**
+  1. Beat `L13610`'s `0.555421...` floor at `a_0 = 2/5` (or `L13590`'s
+     `0.537610...` floor on width-8 passes) using a genuinely coupled
+     bilinear or overlapping-frame bound.
+  2. Push height-conditioned `H1` residence on arbitrary sublinear
+     runs strictly below `1/2` at a depth threshold `a_0 < 0.4325`
+     (piercing `L13634`'s tilted Base-2 barrier).
+  3. Prove Statement 6 with exponent `1/2 - delta` on width-8 bands or
+     push the sublinear-run sub-`1/2` depth threshold all the way to
+     `a_0 = 2/5`.
+- **Fast falsification checks.** Evaluate any candidate coupled bound
+  first on `L13610` and `L13634`'s tilted sublinear-run sawtooth
+  families and on `count_of_centers` Statements 4–5 (relaxed passes
+  dropping `K | P x + m C^-`, which have `P^(0.699280...)`
+  differences, and unconstrained terminal-residue pairs, which have
+  `P^(0.683507...)` pairs). Any inequality that holds without the
+  second divisibility condition `K | P x + m C^-` or without coupling
+  `C^-` and `C^+` through `w` cannot fall below `0.537610...`.
+
+### Route 2 (`L527`, Prong B): Zero-import discrepancy-adaptive two-sided divisibility on `log_depth_case`
+
+- **Target.** Close Theorem A of
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/_index|the log-depth family]]
+  unconditionally without external Diophantine imports, extending
+  `L13621`'s partial-tube exclusion from `24.96%`–`34.62%` wild
+  corruption to arbitrary wildly oscillating non-tube plateau words.
+- **Inputs on file.**
+  Zero-import two-sided divisibility and Lyapunov suite:
+  [[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619 (tier 0)]]
+  (Hoeffding-sharpened two-sided extraction of `3^(d r)` and
+  `2^(a r + phi_r)`),
+  [[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620 (tier 0)]]
+  (`Omega(d^3)` entry height on all but `exp(-Omega(d))` of plateau
+  words and almost-sure cubic doubling-schedule exclusion),
+  [[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621 (tier 0)]]
+  (unconditional Theorem A exclusion for linear spread
+  `Delta/d <= 1016/10000`, partial tubes of share `>= 7504/10000`
+  tolerating `24.96%` arbitrary corruption via `C_chain = 2.507486...`,
+  and balanced-density tubes down to `0.653722...`, tolerating
+  `34.62%` corruption), and
+  [[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622 (tier 0)]]
+  (certified 81-entry integer Lyapunov vector giving `eta_81 > 812/10000`,
+  thin-set exponent `9764/10000 < 42/43`, uniform density error
+  `9769/10000 < 43/44`, and finite-segment occupation `12 U^(19/20)`).
+  Earlier plateau and `H1` inputs:
+  [[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/_index|L13487 (tier 1)]],
+  [[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513 (tier 0)]],
+  [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0)]],
+  [[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0)]],
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633 (tier 0)]],
+  and
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/entry_price|the page on the plateau entry inequality]].
+- **Mechanism.** On a single plateau of length `M_d = 2^(d - 6)`,
+  `L13621` already excludes every survivor whose block bits stay inside
+  a linear-width tube for at least `75.04%` (or `65.38%` at balanced
+  density) of blocks, with zero Subspace Theorem or linear-forms
+  imports. The only remaining survivors exhibit macroscopic
+  non-tube oscillation across at least a quarter of every late plateau.
+  Couple `L13619`–`L13621`'s two-sided divisibility across multiple
+  scales inside one plateau with orbit-level `H1` / `L13495` density
+  control and `L13622`'s sharpened Lyapunov drift and thin-set bounds:
+  show either that multi-scale discrepancy fluctuations force
+  `Omega(d^3)`-or-larger entry surplus on wildly oscillating words, or
+  that a genuine integer orbit entering depth `d` at height
+  `< Lambda + 32 M_d/(d(d + 1))` cannot sustain `>= 25%` wild
+  corruption at infinitely many consecutive depths.
+- **Verifiable milestones.**
+  1. Sharpen `L13621`'s chain-entry threshold or multi-scale tube
+     decomposition to push the tolerated wild-corruption fraction past
+     `1/2` (covering any word with a half-majority linear tube).
+  2. Upgrade `L13620`'s almost-sure `Omega(d^3)` entry height to a
+     deterministic structural criterion excluding wildly oscillating
+     multi-scale non-tube words (including binary de Bruijn patterns).
+  3. Prove that every hypothetical positive integer following a
+     `log_depth_case` word induces a `>= 7504/10000` partial tube (or
+     balanced `> 0.653722...` tube) at infinitely many depths, closing
+     Theorem A unconditionally.
+- **Fast falsification checks.** Screen every candidate entry or
+  orbit-coupling lemma against
+  [[research/spine_potential/g1_tower_kill_l527/log_depth_case/boundary_sequence_control|the boundary-sequence control]]
+  (positive integers with true blocks on both sides of every depth
+  change and entry height below `Lambda + 32 M/(d(d + 1))`, not joined
+  by a plateau) and against binary de Bruijn plateau words (which
+  defeat local factor-count certificates). Any argument that inspects
+  only bounded windows around each change of depth fails on the
+  boundary-sequence control.
+
+### Route 3 (`L526`): Coprime `DEN(c, C)` via inhomogeneous divided-power / twisted-Gram integrality detectors and two-profile conservation
+
+- **Target.** (a) Prove coprime `DEN(c, C)` on primitive window words
+  (`0 < n - K log_2 3 < 1/4`, `gcd(n, K) = 1`), or its quadratic
+  `q = 1` consequence `n/g <= C (log_2(2n))^2` with `C < 183.558...`
+  (which yields `L526` under `(H68)`, reported on
+  [[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on denominator floors]]);
+  (b) sharpen `L13627`'s two-profile conservation constant `C` below
+  `3` and raise `L13628`'s unconditional minimum odd-step count
+  `K >= 12276` past `10^5` to widen `L13629`'s unconditional cycle
+  exclusions.
+- **Inputs on file.**
+  Denominator-floor and dual-lattice bounds:
+  [[theory/g0_cycles/L13519_cycle_repeat_separation/_index|L13519 (tier 0)]],
+  [[theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520 (tier 0)]],
+  [[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570 (tier 0)]],
+  [[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575 (tier 0)]]
+  (master `g`-free repeat-discrepancy floor `q(w) > 2^(l_sep(w)) / H(w)`
+  and linear floor for low-complexity and Hamming-`2r` balanced words),
+  [[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (tier 0)]]
+  (all-levels Christoffel unit-seam closure for `r in {1, 2, 3}`), and
+  [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]]
+  (signed cross-polytope failure at `K = 10` on `Delta = 6487` and
+  exact hyperplane kernel identity showing why generic `lambda_K(L_M)`
+  bounds collapse tautologically onto `H_X`).
+  Unconditional cycle ceilings and sharp rational controls:
+  [[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627 (tier 0)]]
+  (`C = 5.4032...`, `9.06x` lower than
+  [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0)]],
+  `ln K < m ln(log_2 3)` for `ln m >= 45`, `liminf E_t/(ln t ln ln t) > 0.18507`),
+  [[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628 (tier 0)]]
+  (unconditional `sum eta_C < 0.99254 < 1`, `n = ceil(K log_2 3)`,
+  `K >= 12276` without `(H68)`, `(H68)` sharpened to `< 4/25`, `(H71)`
+  to `< 1/7`, union-of-cycles occupation lift),
+  [[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629 (tier 0)]]
+  (unconditional Sturmian, `p_w^circ(m) <= (8/5) m + 1`, and
+  bounded-discrepancy cycle exclusions),
+  [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]],
+  [[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]],
+  [[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496 (tier 1)]],
+  and
+  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 (tier 1)]].
+- **Mechanism.** `L13570` and `L13577` prove that neither nonnegative
+  dual vectors nor plain signed cross-polytope or homogeneous
+  Vandermonde congruence-lattice bounds can detect `q = 1` integrality
+  on arbitrary coprime words: homogeneous linear combinations collapse
+  onto the cycle hyperplane `H_X` and cannot distinguish `3x + 1` from
+  `3x + d` or fail on `Z[1/p]` (`p >= 5`). Build an inhomogeneous
+  functional, Padé, or divided-power twisted Gram determinant combined
+  with the product formula and Hadamard's inequality that couples the
+  inhomogeneous `+1` carry vector directly into the determinant,
+  genuinely separating `3x + 1` from `3x + d` (`d >= 5`) and breaking
+  at primes `p >= 5`. Alongside that main target, extend `L13627`'s
+  two-profile `3`-adic conservation law to `s >= 3` or asymmetric
+  `2`-adic/`3`-adic profile weights, and enlarge `L13628`'s
+  self-contained mod-`2^k` descent sieve and absorbing-barrier
+  certificate so the unconditional `K` floor widens `L13629`'s
+  exclusions automatically.
+- **Verifiable milestones.**
+  1. Construct an inhomogeneous divided-power or twisted-Gram
+     functional that certifies `q(w) >= 2` on `L13577`'s `K = 10`
+     witness (`w = (1, 1, 2, 1, 2, 2, 1, 2, 2, 2)`, `Delta = 6487`)
+     while explicitly separating `3x + 1` from `3x + 5` (`187/5`) and
+     `3x + 29` (`3811/29`).
+  2. Prove a super-constant denominator floor `q(w) -> infinity` (or
+     `log_2 q(w) >= c n^gamma`) on a broad non-low-complexity family
+     of coprime window words beyond `L13575` and `L13629`.
+  3. Lower `L13627`'s conservation constant `C` below `3` (bringing
+     the `ln m` threshold toward directly verifiable circuit counts)
+     and push `L13628`'s unconditional floor past `K >= 10^5`.
+- **Fast falsification checks.** Run every proposed `DEN(c, C)`
+  detector first on `L13578`–`L13579`'s `(V2)` rational cycles
+  (especially the `m = 4`, `n = 65` cycle `3811/29` and `m = 3`,
+  `n = 27` cycle `187/5`), `L13520`'s composite-`g` saturated words,
+  [[theory/g0_cycles/L13572_cofactor_fence/_index|L13572 (tier 0)]]'s
+  `3y + 5` cycles (`19`, `23`),
+  [[theory/g0_cycles/L13574_negative_conductor_bulk_mirror/_index|L13574 (tier 0)]]'s
+  `3y - 1` cycles (`1, 5, 17`), and starts in `Z[1/5]`. Any bound that
+  remains valid on those controls cannot separate integer `3x + 1`
+  cycles.
+
+### Route 4 (Effective occupation exponent): Analytic `3`-adic spectral contraction and effective two-copy collision flattening
+
+- **Target.** (a) Prove the first **effective** unconditional
+  occupation exponent strictly above `L980`'s `eta* = 0.050044...`
+  (removing the non-effective Subspace Theorem dependence of `L13583`
+  and `L13632`); (b) prove an analytic `3`-adic contraction bound for
+  `L13631`'s spectral transfer operator bridging `L13632`'s
+  `eta = 781/10000` (`beta = 9219/10000`) toward the separated dual
+  Base-2 + Base-3 ceiling near `0.0826` (and sharpening `L13635`'s
+  fixed-lag return constants). *Explicit boundary:* by `L13626`,
+  occupation exponents alone do not close `L528`.
+- **Inputs on file.**
+  Effective baseline and bridges:
   [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980 (tier 0)]]
-  on a divergent orbit and from above, for every orbit, only
-  exponentially.
-- **For L526.** No route is proposed here.
+  (`eta* = 0.050044...`, effective),
+  [[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584 (tier 0)]]
+  (tilt-free `Geom(log_2 3)` `L^2`-energy bridge compatible with
+  [[theory/models_computation/tao_power_rate/L1167_joint_fourier_rate_ceiling/_index|L1167 (tier 0)]]),
+  and
+  [[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585 (tier 0)]]
+  (phase-free two-copy `Geom(log_2 3)` collision excess `E_K(U)` and
+  exceptional-set Fourier bridge).
+  Non-effective dual-spectral bounds and separated ceilings:
+  [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]],
+  [[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583 (tier 0)]]
+  (`beta = 9273/10000`),
+  [[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607 (tier 0)]]
+  (`eta_FH = 0.095318... < 1/10`),
+  [[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608 (tier 0)]]
+  (infinite-`b` Base-2 ceiling `eta <= 771/10000`),
+  [[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609 (tier 0)]],
+  [[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630 (tier 0)]],
+  [[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631 (tier 0)]],
+  [[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632 (tier 0)]]
+  (`beta = 9219/10000`, `eta = 781/10000`, window-maximum exponent
+  `10000/9219 > 13/12`, reciprocal convergence at `s = 12/13`,
+  [[theory/spine_potential/paid_excursion/L12950_entropy_visit_bound/_index|L12950 (tier 0)]]
+  slope `> 1/12`),
+  [[theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index|L13635 (tier 0)]]
+  (`omega = 10000/19219 > 13/25`, `tau = 14219/19219 < 37/50`), and
+  [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626 (tier 0)]].
+- **Mechanism.** `L13585` removes all oscillatory phases from the
+  effective `L980` problem by showing that exponential decay
+  `E_K(U) <= C U 2^(-delta_0 l)` (for any `delta_0 > 0`) of the
+  phase-free two-copy `Geom(log_2 3)` collision excess `E_K(U)` (whose
+  diagonal term `U (theta/(2 - theta))^K` is already exponentially
+  small) immediately implies `A(V) <= D_eps V^(1 - (1 + eps) eta*)`
+  with completely explicit constants. Prove an analytic `3`-adic
+  contraction or Bourgain–Gamburd-style `L^2`-flattening step on the
+  affine walk `X_a -> 2^(-g)(3 X_(a-1) + 1) mod 3^a`, targeting either
+  `E_K(U)` directly (effective payoff) or `L13631`'s transfer operator
+  `T_(d,y,k)^(3)` (where finite-rank computations exhibit geometric
+  decay of `3^(k-1) Lambda_d - 1` with `d`, whereas brute-force
+  `d = 7` Base-3 transfer certification still caps below `0.0800` and
+  `d = 8` faces state-space blowup).
+- **Verifiable milestones.**
+  1. Prove `E_K(U) <= C U 2^(-delta_0 l)` for any explicit `delta_0 > 0`
+     (or establish the `L13585` exceptional-set Fourier bound),
+     yielding the first effective unconditional occupation exponent
+     strictly above `eta* = 0.050044...`.
+  2. Prove an analytic upper bound on `3^(k-1) Lambda_d - 1` in
+     `L13631` as `d -> infinity`, pushing unconditional `eta` above
+     `8/100` (and upgrading `L13635`'s `omega` and `tau`).
+- **Fast falsification checks.** Verify every candidate `L^2` or
+  Fourier flattening claim against `L1167`'s necessary joint-Fourier
+  ceiling and `L13607`'s universal separated Fourier–Hölder barrier
+  `eta_FH = 0.095318... < 1/10`; do not attempt to push finite-rank
+  Base-2-only `L13533` past `L13608`'s `0.0771`, finite `d = 7`
+  Base-3 past `0.0800`, or separated Base-2 + Base-3 past `0.0826`;
+  and do not look to occupation exponents alone for `L528` (`L13626`).
 
-A measure of the distance, from the page of rational controls: at
-ten times the bit length sizes give four gaps, and the integers of
-10, 15 and 20 bits have at least 26, 34 and 42.
+### Route 5 (`L528` and global `(LF_c)`): Non-simultaneous ultrametric Padé past `Theta((log_2 t)^2)` and the surviving two-block frontier
 
-## The steps, in order
+- **Target.** (a) Break past `L13534` / `L13557` / `L13627`'s
+  `Theta((log_2 t)^2)` even-step and gap barrier (toward
+  `Theta((log_2 t)^3)`, fixed-entrance `(MG_2)`, or `(G2)` of Entry 3
+  on the page of open statements); (b) advance the surviving
+  bounded-run two-block frontier
+  ([[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960]],
+  [[theory/g2_divergence/L9400_binary_macro_ordinary_exclusion/_index|L9400]],
+  [[theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality/_index|L1206]])
+  beyond automatic, Sturmian, stammering, linear-complexity,
+  multi-gap, and Cantor-fractal words.
+- **Inputs on file.**
+  Multi-gap and cone-clause suite:
+  [[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599 (tier 0)]]
+  (`(MG_k(C_k))`),
+  [[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600 (tier 0)]]
+  (fixed-entrance-10 `(MG_1)` and hybrid bisection `C_2^hyb = 45`),
+  [[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601 (tier 0)]]
+  (multi-gap octave cascade, trivariate double-resonance resultant
+  criterion, 15-dimensional Kronecker-defect kernel, and periodic
+  rational barrier `C_k > k`),
+  [[theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index|L13602]],
+  [[theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index|L13603]],
+  [[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604]],
+  [[theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index|L13606]],
+  [[theory/g2_divergence/L13614_overlap_repeated_block_cone_clause/_index|L13614]],
+  [[theory/g2_divergence/L13615_sturmian_kbonacci_baum_sweet_cone_clause/_index|L13615]]
+  (all tier 0: cone-clause floors down to `r = 3` overlaps, term-level
+  carry-restart, and all characteristic and general Sturmian,
+  `k`-bonacci, Baum–Sweet, and rank-1 automatic words), and
+  [[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616 (tier 0)]]
+  (the three `Theta((log_2 t)^2)` obstructions).
+  Two-block irrationality and `L528` face-collapse suite:
+  [[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592]],
+  [[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593]],
+  [[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594]],
+  [[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595]],
+  [[theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass/_index|L13596]],
+  [[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597]],
+  [[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598]],
+  [[theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/_index|L13605]],
+  [[theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index|L13623]],
+  [[theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index|L13624]],
+  [[theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index|L13625]],
+  and
+  [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626]]
+  (all tier 0).
+- **Mechanism.** `L13616` closes simultaneous Dirichlet grids,
+  all-good-octaves counting, and gridless degree-1 Padé (`(3X - 2)`
+  kernel flooding plus `q_0 = 2` double resonance). Combine
+  `L13614`–`L13615`'s term-level carry-restart and universal overlap
+  structure with non-simultaneous `p`-adic Smith-invariant progression
+  bounds, ultrametric resultant-ideal bounds, and minor-product
+  Hasse-derivative bounds that control higher-degree (`d >= 2`)
+  multi-gap contact minors without characteristic-`p` factorial blowup
+  or simultaneous grid alignment. On the two-block frontier, because
+  `L13623` proves `p_w(m)/m -> infinity` at critical density and
+  `L13625` already excludes missing-digit Cantor fractals of Hausdorff
+  dimension arbitrarily close to `1`, further progress on `L9960`
+  (`{110, 101}^infinity`) requires genuinely non-Mahler,
+  non-stammering exclusion tools capable of confronting the
+  Mahler-`3/2` / Furstenberg barrier on arbitrary bounded-run words.
+- **Verifiable milestones.**
+  1. Control a degree-`d >= 2` non-simultaneous multi-gap contact
+     minor that escapes `L13616`'s `(3X - 2)` kernel flooding, proving
+     fixed-entrance `(MG_2)` or a super-quadratic `(log_2 t)^3` floor
+     on a sparse non-grid family.
+  2. Extend `L13615`'s cone-clause height floors from Sturmian and
+     `k`-bonacci words to general sublinear-complexity or
+     non-stammering positive-entropy word families.
+  3. Exclude a positive-entropy two-block subshift inside
+     `{110, 101}^infinity` without any missing-digit, Mahler,
+     stammering, or single-run gap hypothesis.
+- **Fast falsification checks.** Check every proposed multi-gap or
+  degree-`d >= 2` Padé argument immediately against `L13616`'s
+  singleton-gap model and `q_0 = 2` double-resonance rational twins,
+  `L13601`'s 15-dimensional Kronecker-defect kernel (`A_(0,0,0) = 0`)
+  and periodic rational barrier `C_k > k`, `L13598`'s non-commuting
+  infinite-rank `w_tm` obstruction, `L13604`'s periodic rational
+  cone-clause barrier (showing `Z in Z` integrality is mandatory), and
+  `Z[1/p]` starts (`p >= 5`).
 
-### 1. Two long gaps
+### Settled exploratory targets and formalized-library scans
 
-**Target.** The floor (G2) of the page of open statements, or first
-the case (MG_2) of the statement with marked gaps on that page, for
-the positive integers: a window of `N >= 10 (1 + b(n))` terms with at
-most `N^(4/5)/10^7` even terms outside two marked gaps has more than
-`c L/log2 L` gaps, `L = log2(2N)`, from some N on. A very large
-threshold is allowed. No proof of it is on file.
-**Inputs.**
-[[research/g2_divergence/growth_ceiling_l984/two_long_gaps|The page on windows with two long gaps, which says what (G2) would give and what the two gaps leave free]];
-[[research/g2_divergence/growth_ceiling_l984/junction_tests_and_meeting_histories|the page on tests at the junction of the two gaps]];
-[[research/g2_divergence/growth_ceiling_l984/gap_counts|the reported argument for one marked gap, in six steps, on the page on lower bounds for the number of gaps]];
-[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|the proof of L13534]],
-[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (a)]],
-[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564 (b)]]
-and
-[[theory/g1_tower/L591_linear_forms_import_row/_index|the lower bounds for linear forms of L591 (tier 0)]].
-**Method.** Carry the argument for one marked gap to two: a
-polynomial in the grid variable and one variable for each marked gap,
-excluded on the gaps that end late by clause (b) of L13564 and on the
-others by a lower bound for a linear form in logarithms.
-**Obstacles that the pages name.** For one marked gap the loss comes
-from the first step, a lower bound for a polynomial in two variables
-at one point, whose bound has the factor L, and the grid pays for it.
-The page on gap counts has nothing for two marked gaps. Whether its
-first step has a form with two gap variables is the thing to settle
-first. The page on tests at the junction reports that, on one family
-of words, every polynomial test of low degree vanishes at one
-rational, so that two tests have a common zero; no start below the
-entrance follows those words, and the question is not decided for a
-word that such a start follows. The page on windows with two long
-gaps reports that the two gaps fix nothing about the value at their
-end beyond its size, its parity and its class modulo 3.
-**Roth lemmas and zero estimates in formalized form: no.** A scan of
-two outside Lean libraries, made on 2026-12-06, asked whether the first
-step with two gap variables is a case of a Roth lemma or of a zero
-estimate stated there
-([[../library/paperlib_2026_formalized_papers_lean_library/_index|the card of the first library says what was read and how standing was read]];
-[[../library/tau_ceti_contributors_2026_tauceti_lean_library/_index|the card of the second]]).
-It is not. Three Roth lemmas bound an index, an order of vanishing, and
-the zero estimate on the torus asks that the polynomial vanish at every
-point of a whole box and then counts exponent tuples. The first step
-wants a lower bound for one value at one prescribed point, and a bound
-for an index allows that value to be zero. The four statements are
-`TauCeti.formIndex_le_of_logHeight_le`, in
-`PaperLib/NumberTheory/DiophantineApproximation/EssFormRoth.lean` (line
-725), and
-`Complex.exists_linearIndependent_int_char_card_le_of_mvPolynomial_eval_exp_eq_zero`,
-in `PaperLib/NumberTheory/Transcendental/ToricZeroEstimate.lean` (line
-890), both of the library `PaperLib` at its commit `642cfe6`; and
-`TauCeti.weightedIndex_le_of_logHeight_le`, in
-`TauCeti/NumberTheory/DiophantineApproximation/Roth/IndexEstimate.lean`
-(line 390), and `MvPolynomial.formIndex_le_of_degree_ratio`, in
-`TauCeti/NumberTheory/DiophantineApproximation/Subspace/GeneralizedRothLemma.lean`
-(line 82), both of the library `TauCeti` at its commit
-`d91980bdc255e6e50506be147ad9bcb88eb9fcc0`. Each is a Lean statement,
-with nothing assumed found under it by a walk over the names in its
-proof terms' text (244, 141, 177 and 261 declarations walked; no
-instance, simp set or tactic search is seen; nothing was built). This
-does not settle whether the first step has a form with two gap
-variables. It says that these statements do not supply one.
-**What an outcome would give.** The posed statement is less than the
-gap floor: its bound is `c L/log2 L`, and the page on gap counts says
-that what its reports leave is long gaps in more than half of the
-windows of an orbit. (G2) itself would give the gap floor on every
-window with a slack of `50 L^(4/5)` over ten times the bit length, by
-a report that a second reader judged to stand; the posed statement is
-another one, since it bounds the even terms outside the two marked
-gaps and asks for fewer gaps. A failure of the first step with two
-variables would close this use of one grid with marked gaps. It is
-first because it has a method on file for one gap.
+Several narrower exploratory targets previously listed as open
+proposals are settled on file (all tier 0):
 
-### 2. What a floor for gaps may use
+- **Rational cycles with every quotient at least `1` (`(V2)`).**
+  [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
+  proves unconditionally that primitive `(V2)` positive rational
+  cycles exist for every `m >= 1` with
+  `K/(S_m log_2(x_min + 1)) > 0.28`, and under `L328` achieve
+  `>= 1 - 100/m -> 1` for every `m >= 650` (proving Simons–de Weger
+  constant `1` is exact under `(V2)` alone);
+  [[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
+  certifies the complete finite classification for `m = 1, 2, 3, 4`
+  under `L328` (`1, 5, 35, 1833` primitive cycles, max `(K, n) = (41, 65)`).
+- **Subexponential and full-period `(GF+)` and `(RF_(c_0))` witness.**
+  [[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]],
+  [[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]],
+  and
+  [[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582]]
+  prove `(GF+)` for all subexponential real values
+  `log_2(P_0/q) <= N^(1 - eps)` and all full-period `(V2)` rational
+  cycles under `L328`, extend `L13557 (a)` and `L13564 (a)` to
+  positive rationals, and certify the `(RF_(c_0))` witness
+  `y_0 = 32768/5921` reaching `(98 c_0 - 20)/16 > 1.0105 > 1` (while
+  whether `(RF_(c_0))` holds for some `B > 1.0105` remains open).
+- **Bivariate `(MG_1)` and `k`-dependent `(MG_k(C_k))`.**
+  [[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599]]
+  and
+  [[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600]]
+  prove fixed-entrance-10 `(MG_1)` at `N >= 2^(2^80)` and
+  `k`-dependent `(MG_k(C_k))` with hybrid bisection entrances
+  `C_2^hyb = 45`, `C_3^hyb = 79`.
+- **Formalized Lean libraries on Roth lemmas, zero estimates, and S-unit counts.**
+  Scans of two outside Lean libraries
+  ([[../library/paperlib_2026_formalized_papers_lean_library/_index|card of the first library]],
+  [[../library/tau_ceti_contributors_2026_tauceti_lean_library/_index|card of the second]])
+  answered two structural questions in the negative for formalized
+  statements: (1) formalized Roth lemmas and toric zero estimates
+  bound an index or require vanishing on a whole box, and do not
+  supply a single-point lower bound for two gap variables; and (2)
+  formalized quantitative Subspace and unit-equation statements give
+  no explicit constant in the number of terms and bound no coordinate
+  height or window length
+  ([[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|the 29-row table of formalized statements]]).
+  The corresponding print literature check of Evertse (1984),
+  Evertse–Schlickewei–Schmidt (2002), and Evertse–Ferretti (2013) for
+  growing term counts remains uncompleted, though `L13627` already
+  extracts the sharp two-profile `C = 5.4032...` bound from
+  Evertse–Ferretti (2013) Theorem 3.1.
+- **Provisional 41-statement Alpöge Lean archive (`L13636`–`L13676`)
+  and conditional Collatz sweep (`L13677`–`L13706`).**
+  A complete audit of the provisional statements-only archive
+  ([[../library/alpoge_2026_diophantine_statements/_index|library/alpoge_2026_diophantine_statements]],
+  41 files, all `sorry`, proofs unreleased) maps all 41 statements
+  non-vacuously into thirty conditional tier-0 claims
+  (`L13677`–`L13706`, recorded in
+  [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]:
+  13 Tier-1, 19 Tier-2, 9 Tier-3, 0 Tier-4). Conditionally on those
+  unreleased premises, the sweep supplies effective constants for
+  `L13632`/`L13633`/`L13499`/`L1151`/`L13524(d)` (`L13678`–`L13680`,
+  `L13696`, `L13702`), sub-exponential `H1` tower growth `< 7.68`
+  (`L13690`), a positive-summand + adaptive all-orbit gap floor
+  `> 7/20` (`L13701`), effective bounded-gap `(RF_(c_0))` and a
+  non-`(V2)` all-rational gap floor (`L13697`), effective
+  arbitrary-circuit cycle radical floors and small-radical `3x + d`
+  finiteness (`L13703`–`L13704`), and exact rank-2 Kummer hit-lattice
+  and mod-`p` affine densities (`L13702`, `L13705`), alongside
+  unconditional `omega(C) >= 3` and `omega(C) = 3` finiteness
+  (`L13703 (a)`). Crucially, `L13706` proves that zero of the 41
+  statements (individually or jointly) close `L526`, `L527`, `L528`,
+  `L529`, `(LF_c)`, `L1152`, or `DEN(c, C)`, leaving the pillar
+  priority order (`L527` first, `L526` second, `L528`/`(LF_c)` third)
+  and Routes 1–5 intact.
 
-**Target.** Decide whether the positive rationals of small numerator
-with `Y >= 2^(v_2(Y))` at every point of a window have a gap floor:
-more than `c log2 N` gaps among the first N terms when N is at least
-ten times the bit length of the numerator. The integers are the case
-of denominator 1.
-**On file.** The page of rational controls: the height alone allows
-eleven gaps; the height with `(V2)`, at one size, 66 gaps among 1639
-terms. Three proved tier-0 claims resolve large regimes of `(GF+)`:
-[[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]]
-proves `(GF+)` unconditionally whenever `log2(P_0/q) <= N^(1 - eps)`
-(forcing `P_0/q >= 2` and `m > (1/log2 alpha) log2(N / log2(P_0/q)) - 3`);
-[[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]]
-proves full-period `(GF+)` (`N >= max(n, 4)`) for all `(V2)` positive
-rational cycles under `L328`; and
-[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (1)–(2)]]
-extends both `L13557 (a)` and `L13564 (a)` to positive rationals via the
-second branch of
-[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555 (a)]].
-Together they reduce any hypothetical counterexample to `(GF+)` at
-`N >= max(2^1000, 10 (1 + log2 P_0))` to the linear real-value regime
-`log2(P_0/q) > N^(1 - o(1))`, non-periodic or sub-period (`N < n`), with
-either `log2 q > 0.0033 N` or a long interior gap
-(`E_N - G_end > 2.25 * 10^(-7) N 2^(-20 rho)`).
-**Method.** Extend the remaining floor comparison to
-[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501]]
-and
-[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550]],
-and attack the remaining linear real-value `(GF+)` regime (which
-includes the integer gap floor `(GF)` at `q = 1`).
-**Obstacle.** None named: it is a test of controls and not a method.
-**What an outcome would give.** A table, and one line for each floor,
-would fix the inputs that a proof of a gap floor must use. A family
-in the class with fewer than any multiple of `log2 N` gaps would be a
-new control.
+## Saturated and closed directions (do not re-tune)
 
-### 3. One orbit at the constant
+Fifteen proved structural ceilings and obstructions now mark exact
+limits where further parameter tuning cannot pass the barrier without
+a change of architecture:
 
-**Target.** Entry 1 of the page of open statements on a class of
-orbits: a ceiling `C(n) (T + 1)^A` with `A < 10000/9219` for the
-running maximum; or a lower exponent further above `10000/9219 > 13/12`
-for the divergent orbits of a class, set against an upper exponent.
-**Inputs.**
-[[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980]],
-[[theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index|L13583]],
-[[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632]],
-[[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607]],
-[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]],
-[[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609]],
-[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630]],
-[[theory/spine_potential/L13631_base3_spectral_transfer_operator/_index|L13631]],
-[[theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index|L13584]],
-[[theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index|L13585]],
-[[theory/g1_tower/L3907_proper_completion_clock_spectrum/_index|L3907]],
-[[theory/g1_tower/L3924_uniform_completion_comparison/_index|L3924]],
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-and
-[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553]],
-all tier 0, and
-[[research/g2_divergence/occupation_exponent_l980/_index|the research page on the occupation exponent, which says where the method of L980 stops and what would pass it]].
-`L13632` unconditionally raises the divergent occupation gain to
-`eta = 781/10000` (`beta = 9219/10000`, running-maximum exponent
-`10000/9219 > 13/12`, non-effective constant via `L13533` + `L13609` +
-`L13630`/`L13631`), improving `L13583` (`eta = 727/10000`) and surpassing
-`L13608`'s global infinite-`b` Base-2 ceiling `0.0771` as well as the
-conditional `L1162` ceiling `0.0709208395...`. For effective constants at
-every `V >= 1`, `L980` (`eta* = 0.0500444...`) remains the best held
-bound, with `L13584` and `L13585` providing tilt-free `Geom(log_2 3)`,
-`L^2`-energy, phase-free two-copy collision, and exceptional-set bridges.
-**Method.** Look for one lemma of either shape: every divergent
-orbit of a class has a running maximum above a power of T with
-exponent past `10000/9219`; or every orbit with a property weaker than
-boundedness has one below such a power. Nothing uniform in the start
-is needed, and tools that are not effective are allowed.
-**Obstacle.** No crossing upper exponent is on file, and separated
-Fourier–Hölder two-group routes cap below `eta = 0.095318...` (`L13607`;
-dual Base-2 + Base-3 moments cap near `0.0826`).
-**What an outcome would give.** Both divergence kills on the class,
-but only if an upper and a lower exponent cross; one lemma alone
-gives less.
-
-### 4. Rational cycles with every quotient at least 1, for every number of runs
-
-**Target.** Decide whether, for every m, primitive positive rational
-cycles exist with m runs, every quotient at least 1, and `K` at least a
-fixed multiple of `S_m log2(x_min + 1)`, and complete the finite small-m
-classification under `L328`.
-**Settled on file (tier 0).** Both halves are proved:
-
-- [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
-  proves unconditionally that primitive (V2) positive rational cycles
-  exist for every `m >= 1` with `K/(S_m log2(x_min + 1)) > 0.28`, and
-  under `L328` achieve `K/(S_m log2(x_min + 1)) >= 1 - 100/m -> 1` for
-  every `m >= 650`. This establishes the cycle barrier at the exact
-  Simons–de Weger constant `1`: no argument whose sole arithmetic input
-  is (V2) can tighten `K <= S_m log2(x_min + 1)` by any constant factor
-  below `1`.
-- [[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
-  completes and certifies in exact integer arithmetic the finite
-  classification across all periods `n >= 1` under `L328` for
-  `m = 1, 2, 3, 4`: exactly `1, 5, 35, 1833` primitive (V2) cycles,
-  with maximum realized `(K, n)` equal to `(1, 2)`, `(5, 8)`, `(17, 27)`,
-  and `(41, 65)` (`122` at `m = 4, n <= 25`).
-**Remaining check.** On the 65-letter cycle, computing the integer
-constants that
-[[research/g2_divergence/growth_ceiling_l984/reported_obstructions|the last report on a second grid finds large on other rational cycles]]
-remains unchecked. Inputs:
-[[theory/g0_cycles/L116_sdw_ceiling_anatomy/_index|L116]],
-[[theory/g0_cycles/L1056_small_raw_cycle_norm/_index|L1056]]
-and
-[[theory/g0_cycles/L2622_anchored_capacity_separation/_index|L2622]].
-
-### 5. A rational control at the constant
-
-**Target.** A family of positive rationals with odd denominator on
-which `(c_0 t - E_t)/(1 + log2 H)` is unbounded: a failure of the
-floor for rationals at `c_0`.
-**On file.** The page of rational controls: on a cycle the defect is
-at most the logarithm of the ratio of the largest numerator to the
-one at the start, so a control on cycles needs numerators that are
-not bounded by a fixed power of the least one; the two families for
-which that page proves the floor at `c_0` have them bounded.
-[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (3) (tier 0)]]
-certifies the exact rational witness `y_0 = 32768/5921`
-(`x_0 = 26847/5921`, `1 + log2 P_0 = 16`, violating (V2) at `t = 0`),
-which reaches `E_98 = 20` and `(98 c_0 - 20)/16 > 1.0105 > 1`
-(equivalently `3^62 > 2^98`). For Proposition 6(e) of
-[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers|the page of barriers for certificates]],
-the free repetition parameter `m >= 2` refutes `(RF_c)` for every
-`c > c_0` and every `B >= 0`, but gives no control at `c_0` because
-every cell has even density strictly above `c_0`.
-**Method.** Test whether any rational family with large spread drives
-`(c_0 t - E_t)/(1 + log2 P_0)` past a constant bound, or seek a proof
-of `(RF_(c_0))` for some `B > 1.0105`.
-**What an outcome would give.** A control would be a barrier at the
-strength of the divergence kills: a proof of the floor at `c_0` would
-then have to use a property that those rationals lack. Finding none
-in a range is a record and not a route, since the floor for rationals
-contains the linear floor.
-
-### 6. The number of terms, in print
-
-**Target.** Read what the theorems in print give for the gap floor:
-how their constants depend on the number of terms.
-[[research/g2_divergence/growth_ceiling_l984/floor_by_constant|A page reports the form of the gap floor that such a reading aims at]]:
-a gap floor at some entrance is equivalent to a bound
-`N <= A' (1 + b(n)) + C K^(rho_N(n))` for every n and N, with
-`rho_N(n)` the number of gaps of the first N terms and a fixed
-coefficient `A'`; a coefficient below 10 gives the gap floor at the
-entrance 10. A second reader judged that the equivalence stands. That
-page notes that what is on file has a coefficient that grows with the
-number of gaps.
-**Method.** Read in print
-[[../library/evertse_1984_sums_of_s_units/_index|the paper of Evertse (1984) on sums of S-units]],
-the count of Evertse, Schlickewei and Schmidt (2002), which
-[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611 (tier 1)]]
-imports, and Theorem 3.1 of Evertse and Ferretti (2013), which
-[[theory/g0_cycles/L13500_fast_height_crossing_count/_index|L13500 (tier 0)]]
-uses. Record what each bounds, the number of exceptional solutions
-or their size; how its constant depends on the number of terms; and
-how many exceptional solutions one long window with few gaps
-supplies. Periodic words give vanishing subsums, which those
-theorems exclude by hypothesis; the line must be named for eleven
-periods of `1^d 0^g`.
-**On file.** The count that L611 imports is
-`exp((6n)^(3n) (r + 1))`, and its statement records that it bounds
-no height.
-[[research/g2_divergence/growth_ceiling_l984/outside_counts|A page reports what that count gives for a window: for two fixed ends and a fixed number of gaps it bounds the number of words, for one start it says nothing, and it bounds no length; a second reader judged the statement and repaired it]].
-[[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the cone clause reports one use of Evertse's inequality with grouped ends of gaps, which on its words needs a number of groups proportional to the number of gaps]].
-[[research/g2_divergence/growth_ceiling_l984/two_long_gaps|The page on windows with two long gaps reports a use with a fixed number of groups: a bound after k runs are removed, with a threshold that is the same for every start and is not uniform as k grows]].
-**What an outcome would give.** A statement of what print gives at a
-growing number of terms. It would be a route to the gap floor, and
-not to a kill, only if a window with few gaps supplied more
-exceptional solutions than the theorems allow.
-**Answered in the negative on formalized statements.** A scan of an
-outside Lean library, made on 2026-12-06, read Lean statements in place
-of the print: the count that L611 imports, the statements of its proof,
-and the Subspace theorems beside it
-([[../library/paperlib_2026_formalized_papers_lean_library/_index|the library's card says what was read and how standing was read, by a walk over names with nothing built]]).
-On those statements the answer is no. The library's quantitative
-Subspace theorem,
-`NumberField.evertseSchlickewei_quantitative_subspace` in
-`PaperLib/NumberTheory/DiophantineApproximation/QuantitativeSubspace.lean`
-(line 1157, at the commit `642cfe6`), gives no number of subspaces as a
-function of the number of terms: its number of hyperplanes and its
-height threshold are only said to exist. The proof of the count runs
-through three ranges of height, and each bounds a number of proper
-subspaces. One window supplies one vector. No statement that was read
-bounds a height or the length of a window.
-[[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|The table of this step has 29 rows: each statement with what it bounds, its constant in the number of terms, its hypothesis on subsums and its standing, and the line for eleven periods of `1^d 0^g`]].
-The print was not read for the table, so the reading proposed above is
-not done. What the scan adds is that the formalized forms hold no bound
-of the wanted kind.
+| Ceiling or obstruction | Exact bound or witness | Claim or page | What it rules out |
+| --- | --- | --- | --- |
+| Universal separated Fourier–Hölder occupation barrier | `beta >= h/(2 - h) = 0.904681...`, `eta <= 0.095318... < 1/10`; plus `1 <= p < 2` Hausdorff–Young and `L^p`–`L^4` anti-flatness | [[theory/spine_potential/L13607_separated_fourier_holder_occupation_wall/_index|L13607 (tier 0)]] | Reaching `eta >= 1/10` (or `> 0.095318...`) by any separated `G >= 2` Fourier–Hölder projection (`p_i >= 2`, `L > 1`). |
+| Global infinite-`b` Base-2 ceiling of `L13533` | `beta >= 9229/10000`, `eta <= 771/10000` (flat ceiling `beta >= 922019/1000000`) | [[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608 (tier 0)]] | Any Base-2-only `L13533` tuple (`b >= 1`, any orders, tilts, horizon `L > 1`, `p_0 <= theta`). Surpassed via Base-3 in `L13632`; separated Base-2 + Base-3 moments cap near `0.0826`. |
+| Exact Base-2 tilted `H1` `b -> infinity` floor | `Floor_2^(tilt)(2/5) = 0.556732...`, `Floor_2^(tilt)(173/400) > 1/2`, unique root `a_tilt* = 0.432500...` | [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]] | Pushing `L13533`-`H1` below `0.556732...` at `a_0 = 2/5` or below `a_0 = 0.432500...` (`L13633` already achieves `557/1000` and `0.4328`). |
+| Width-8 separate-moment `L^p` barrier | Exponent `>= delta_8/(2 - delta_8) > 0.537610... > 1/2` (`2^133 > 3^80`) | [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]] | Reaching sub-`1/2` width-8 band counts via any separated `m`-group `L^(p_j)` (`p_j >= 2`) Hölder or Cauchy–Schwarz scheme. |
+| Universal `G = 2m` joint-projection `H1` floor | `Floor_4(2/5) = 0.569134...`, optimal `G = 2` gives `Floor_2(2/5) = 0.555421... > 1/2`, `a_inf* = 0.430910...` | [[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610 (tier 0)]] | Pushing `2m`-copy joint-projection norms on sublinear-run `H1` sawtooths below `0.555421...` at `a_0 = 2/5` or below `a_0 = 0.430910...`. |
+| Three `Theta((log_2 t)^2)` multi-octave, grid, and Padé obstructions | All-good-octaves vanishing + singleton-gap model; simultaneous Dirichlet grid volume; gridless `d = 1` Padé `(3X - 2)` kernel flooding + `q_0 = 2` double resonance and rational twins | [[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616 (tier 0)]] | Passing `Theta((log_2 t)^2)` by octave-by-octave all-good-octaves counting, simultaneous Dirichlet grids, or gridless `d = 1` Padé. |
+| `w_tm` infinite-rank Mahler and `Q^2`-difference obstruction | `S = S o T_1 - Q z (S o T_2)`, infinite-dimensional `{T_1, T_2}`-orbit over `Q(Q, z)`, no nontrivial linear `Q^2`-difference equation | [[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598 (tier 0)]] | Excluding the Thue–Morse perturbed ramp auxiliary series `w_tm` by finite-rank Mahler or linear `Q^2`-difference equations. |
+| Signed dual-lattice `l_1` and hyperplane-covolume barrier | Cross-polytope failure at `K = 10` (`Delta = 6487`, `min ||h_sig||_1 = 6867/6487 > 1`) and tautological `lambda_K(L_M)` collapse onto `H_X` | [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]] | Proving `DEN(c, C)` by plain signed dual-lattice `l_1 <= 1` relaxations or generic congruence-lattice `lambda_K` bounds. |
+| Tame-depth `B = 2` phase transition | `B = 1` traps to `1` without `L683`; explicit `B = 2` word `w*` satisfies `CT` and `H2_1` yet falsifies `ACT_C` | [[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597 (tier 0)]] | Extending `B = 1` tame-depth trapping directly to `B >= 2` without extra global constraints. |
+| Greedy adaptive-word obstruction | Explicit word `w^(beta)` for every `beta in (0, 1)` with `NT`, `H2_1`, and `sum 2^(-beta H(t)) < infinity` | [[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626 (tier 0)]] | Proving `PF-H2-minus` or `L528` from occupation exponents or sub-exponential tame-word counts alone. |
+| `L13495` section 8 disjoint-CRT counterexamples | Exact integer counterexamples forcing `B_0 > 1433` | [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (tier 0)]] | Small-`B_0` shortcuts in `L13495` section 8. |
+| Terras-horizon phase-transition barrier | Exact typical descent slope `d = 3/ln(4/3) = 10.428178...` (`L13524`, confirmed by `3x - 1` `> 67%` cycle hitting) and exact pole `L = kappa A / 2` and corner `(2, kappa)` (`L13523`) | [[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|terras_horizon_phase_transition]] (reported) | Crossing `10.428...` vs `10.46` (`L13524`) or `L = kappa A / 2` (`L13523`) via sharper Terras drift, predecessor-clock constants, or occupation exponents; crossing either is equivalent to full Collatz or `(LF)`. |
+| `L13654` characteristic-0 sum-product barrier on `L13565(c)` and width-8 / `H1` bands | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on every width-8 band `[L, 8L)`, Sturmian/sawtooth multiplicative saturation, `tower 9` cap | [[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index|L13689 (tier 0)]] | Advancing `L13565(c)` (`(LF)`), `L13607`, `0.0781`, or width-8 / `H1` residence (`L13590`–`L13634`) via characteristic-0 sum-product inequalities. |
+| `L13533(a)` `(0.2)` / `L13690` `7.679237...` optimality and `L1152` linear-dimension chasm | Exact modular annihilators (`3^(e_1) e_1`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`), `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0`, `L13653` `2^((48 R)^(3 R + 70))` vs `L1152` `O(R)` | [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]], [[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702 (tier 0)]] | Raising `L13632` past `781/10000`, pushing `L13690` below `7.679237...` inside `(P4)`, or closing `L1152` / Tao `O_A(n^(-A))` from `L13636`–`L13676`. |
+| Provisional 41-statement Alpöge global multi-pillar barrier | Growing dim `(16r)^(3r)` (`L13653` loses to `L13627` by `Theta(ln ln m)`), prime-conductor/twist blindness (`-139`, `5`, `13`), `3x - 1` mod-`p` affine identity, `THIN-ARTIN`/orthogonality (`U(y) >= 1`), tower chasm `>= 2^(2^54)` | [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]], [[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698 (tier 0)]], [[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index|L13687 (tier 0)]] | Closing global `L526`, `L527`, `L528`, `L529`, `(LF_c)`, or `DEN(c, C)` from any subset or combination of provisional statements `L13636`–`L13676`. |
 
 ## Rules for an argument
 
-Each rule is drawn from a filed page.
+Each rule is drawn from a filed page or proved claim.
 
 1. **An argument should first show that its hard step is not the
    target.** Test it against the two reports on the page of
@@ -347,13 +634,17 @@ Each rule is drawn from a filed page.
 3. **An argument for a floor should say what it gives at the constant
    `c_0`.** No implication to a kill is on file below `c_0`.
 4. **An argument for a floor on gaps or circuits should use more than
-   `Y >= 2^(v_2(Y))`.** Some cycles of positive rationals have the
-   inequality at every point.
+   `Y >= 2^(v_2(Y))`.** By
+   [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]],
+   primitive `(V2)` positive rational cycles attain Simons–de Weger's
+   ceiling `K <= S_m log_2(x_min + 1)` up to `1 - 100/m -> 1`.
 5. **An argument on the cone clause should be about the data of an
    orbit.** The page on the clause says that a general candidate has
    free coefficients, that a candidate at a height says nothing
    against the gap floor, and that solutions at small sizes do not
-   test the clause.
+   test the clause;
+   [[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604 (tier 0)]]
+   further proves that `Z in Z` integrality is mandatory.
 6. **Progress should be measured at an object that can exist.** What
    is proved about a least violation is about an object that exists
    only if the floor fails at that rate.
@@ -366,13 +657,57 @@ Each rule is drawn from a filed page.
    [[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|The separation of L13567 (d), a weighted difference of two orbits above `2^(N/4)`, is stated for `N >= 1024 (1 + b(n) + E_N(n))`]],
    and the rejoining inequality of route 12 needs a condition, without
    which it fails.
-   [[research/g2_divergence/growth_ceiling_l984/gap_counts|A report shows that the hypothesis of that clause is needed: the starts 1 and 2 meet its first part at every N, and their weighted difference is `-1` or `-3`; a second reader judged that it stands]].
+   [[research/g2_divergence/growth_ceiling_l984/gap_counts|A report shows that the hypothesis of that clause is needed: the starts 1 and 2 meet its first part at every N, and their weighted difference is `-1` or `-3`; a second reader confirmed that it stands]].
 10. **A report is not a result.** A statement marked reported on
     these pages is to be derived or reviewed before an argument is
     built on it.
+11. **Do not re-tune a separated single-group norm bound past its
+    proved ceiling.** Any occupation or `H1` residence estimate that
+    separates pieces by Hölder's inequality faces `L13607`
+    (`0.095318...`), `L13608` (`0.0771`), `L13590` (`0.537610...`),
+    `L13610` (`0.555421...`), and `L13634` (`0.556732...`,
+    `a_tilt* = 0.432500...`); piercing `1/2` requires genuinely
+    coupled past–future or multi-block cancellation.
+12. **Do not apply simultaneous Dirichlet grids or gridless degree-1
+    Padé against `Theta((log_2 t)^2)`.** By `L13616`, all-good-octaves
+    counting, simultaneous grids, and `d = 1` Padé (`(3X - 2)` kernel
+    flooding) all stall at the squared logarithm.
+13. **An integrality detector for `DEN(c, C)` must be inhomogeneous
+    and break on `3x + d` and `Z[1/p]`.** By `L13570` and `L13577`,
+    neither nonnegative dual vectors nor homogeneous signed
+    cross-polytope or `lambda_K(L_M)` bounds separate integer `3x + 1`
+    cycles from rational controls.
+14. **Occupation exponents and tame counts do not close `L528` or
+    cross a Terras horizon.** By `L13626`, `w^(beta)` survives every
+    occupation exponent `beta in (0, 1)`; by
+    `terras_horizon_phase_transition`, crossing `d = 3/ln(4/3)` in
+    `L13524` or `L = kappa A / 2` in `L13523` cannot come from sharper
+    typical-descent or predecessor-clock constants.
+15. **Do not expect fixed-dimension Diophantine height bounds,
+    radical/Frey/Szpiro invariants, characteristic-0 sum-product, or
+    prime-averaged ERH to close `L526`–`L529`.** By `L13706`, `L13698`,
+    `L13689`, `L13687`, and `L13702`, all 41 provisional Alpöge
+    statements `L13636`–`L13676` leave `L526`–`L529`, `(LF_c)`, `L1152`,
+    and `DEN(c, C)` open behind growing-dimension explosion,
+    prime-conductor/sign-twin blindness, thin-sequence orthogonality,
+    and the tower chasm; closing any kill requires dimension-free signed
+    carry-integrality or non-commuting `{2, 3}`-adic rigidity.
 
 Closed on file, and not to be tried again in the same form: tests on
 one word at one cut; bounds of the shape `K^q lambda^t`; the
 statements that are a kill in other words; the larger sieve on the
-count of starts; and the rationality criterion for the scaled
-series.
+count of starts; the rationality criterion for the scaled series;
+separated single-group moment or Fourier–Hölder bounds past their
+proved ceilings (`L13590`, `L13607`, `L13608`, `L13610`, `L13634`);
+simultaneous Dirichlet grids and gridless degree-1 Padé past
+`Theta((log_2 t)^2)` (`L13616`); finite-rank Mahler or linear
+`Q^2`-difference equations on `w_tm` (`L13598`); nonnegative or plain
+homogeneous signed dual-lattice `l_1` detectors for `DEN(c, C)`
+(`L13570`, `L13577`); unconditioned `B >= 2` tame-depth trapping
+(`L13597`); occupation-exponent-only arguments for `L528` (`L13626`);
+sharper typical-descent or predecessor-clock constants across the
+Terras phase transitions of `L13523` and `L13524`; characteristic-0
+sum-product against `L13565(c)` or width-8 / `H1` bands (`L13689`); and
+fixed-dimension Diophantine, radical/Frey/Szpiro, or prime-averaged ERH
+routes against global `L526`–`L529`, `L1152`, or `DEN(c, C)` (`L13706`,
+`L13702`, `L13698`, `L13687`).

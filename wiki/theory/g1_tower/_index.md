@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # theory/g1_tower
@@ -896,6 +896,36 @@ uniform chain-density error to 9769/10000 < 43/44 (> 2.24x power
 saving), plus self-contained finite-segment occupation A(U) <= 12
 U^(H_2(p_0)) <= 12 U^(19/20), single-orbit drift 0 < J <= K_0(1+q)2^(-q/3),
 and complete audit of p_64, [601, 33, 1], (p=3, r=2, a=535), and B_(2,7), B_(3,7).
+
+[[theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index|L13682_radical_mantissa_hop_floor_and_height_cutoff/]]: Explicit radical-mantissa hop floors and HEIGHT-CUTOFF discharge from
+L13653 and L13649 via L13677(c): L580(a) upgraded to 2^(2^567)*(1 + ln rad(6 m m'))
+(with sharper fixed-gap constant 3^(2^420) + 1 via L13649), effective
+L580(b) W-hop endpoint-only radical floor discharging ESS-EFFECTIVE
+Bridge 1 (HEIGHT-CUTOFF) on L580/L612, and explicit d_0 <= 2^567
+(n_* = 81, d >= 435) discharging change_of_depth Displays (4)-(5).
+
+[[theory/g1_tower/L13683_h1_single_window_collapse_and_zero_exp_growth/_index|L13683_h1_single_window_collapse_and_zero_exp_growth/]]: Single-window hop collapse from L13653 upgrading L13493 and L13494 from
+liminf to uniform all-late-anchor limsup <= 20.398796..., proving zero
+exponential anchor-height growth lim (log h_{c_r})/r = 0 and
+limsup h_{c_{r+k}}/h_{c_r} <= 13.517493... on every divergent positive
+H1 orbit, all-windows depth-ratio rate, and exact conditional scaling
+barrier for full L527.
+
+[[theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich/_index|L13690_subexp_h1_tower_growth_and_residence_sandwich/]]: Quantitative sub-exponential H1 tower growth, dual super-logarithmic pd-anchor
+density, sharp all-windows depth rate, and two-sided L13633 running-orbit
+residence sandwich from L13653 via coarse-skip anchor merging and a convex
+stopping-time potential, with zero depth-rate assumption on H1.
+
+[[theory/g1_tower/L13691_effective_t23_spacing_lemma/_index|L13691_effective_t23_spacing_lemma/]]: Complete effective T = {2, 3} spacing lemma for log-depth Collatz towers
+from L13653, closing L13682's deferred Remark 1.4 with closed-form recursive
+threshold d_sp(c) and zero rad(m) dependence via place-3 substitution and
+v_3-floor-preserving inner {2, 3}-unit descent.
+
+[[theory/g1_tower/L13692_wild_prime_zp_l580_funnel_and_constant_bank/_index|L13692_wild_prime_zp_l580_funnel_and_constant_bank/]]: Wild-prime multiplicative Zilber-Pink on the L580 funnel and exact free-gap
+constant-bank exclusion from L13675, L13676, L13653, and L13649: uniform
+count <= ack(26, 10) and effective height H_ZP(g_0, g_1) on every divergent
+positive orbit (no H1 needed), exact 130-partition m_0 = m_1 = m_2 exclusion,
+W-hop fixed-word count <= ack(26, W + 7), and 2D optimal V_free boundary.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

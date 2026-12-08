@@ -2,18 +2,18 @@
 name: research/kills_and_linear_floor/routes_tried
 title: Routes tried on the linear floor and on the three kills, and where each stopped
 desc: |
-  One paragraph for each route on the linear floor and on L526, L527
-  and L528 that the corpus records: the idea, the claims that hold
-  what is proved, the research page that holds the rest, and the
-  reason the route stopped, in the words of that page. Thirty-seven
-  routes in four groups, and the reasons that recur. Closed means
-  that a statement on file shows that a class of arguments fails;
-  stopped means that the route ran out. The page reports and derives
-  nothing.
+  One paragraph for each route on the linear floor and on L526, L527,
+  and L528 that the corpus records: the idea, the proved claims
+  (including multi-gap floors, overlap and Sturmian cone clauses,
+  dual-spectral occupation and H1 bounds, cubic two-sided plateau
+  divisibility, two-profile cycle conservation, and proved ceiling
+  obstructions), the research page that holds the rest, and where
+  each route stopped or closed. Thirty-seven routes in four groups,
+  and the reasons that recur. The page reports and derives nothing.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-06T04:25:41Z
+updated: 2026-12-07T17:56:16Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -63,13 +63,32 @@ and
 its clause (c) bounds from below the even elements of a cycle outside
 its longest gap.
 [[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564 (tier 0) leaves the last gap out of the count, and treats one long gap that ends at least a quarter of the way in]].
-**Stopped.**
-[[research/g2_divergence/growth_ceiling_l984/counting_methods|The page on counting and digit methods]]
-records that the argument reaches the squared logarithm and no
-further: its hypotheses fail on a sparse set of positions that no
-grid fits. By L13555 it uses neither the sign of the correction nor
-that the start is an integer, which the page of barriers shows a
-floor above the constants `1/3` and `c_0` must use.
+[[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]],
+[[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]],
+and
+[[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582 (tier 0)]]
+extend `(GF+)` to subexponential real values and full-period `(V2)`
+rational cycles and lift `L13557 (a)` and `L13564 (a)` to positive
+rationals.
+[[theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor/_index|L13599]],
+[[theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection/_index|L13600]],
+and
+[[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601 (tier 0)]]
+prove elementary `k`-dependent `(MG_k(C_k))`, fixed-entrance-10
+bivariate `(MG_1)` (`N >= 2^(2^80)`), hybrid bisection
+(`C_2^hyb = 45`, `C_3^hyb = 79`), the multi-gap octave cascade, and
+the exact trivariate `(MG_2)` double-resonance resultant criterion
+and `15`-dimensional Kronecker-defect kernel.
+**Closed for simultaneous grids, all-good-octaves counting, and
+gridless degree-1 Padé; stopped beyond.**
+[[theory/g2_divergence/L13616_squared_log_multioctave_grid_pade_obstructions/_index|L13616 (tier 0)]]
+proves three sharp obstructions to passing `Theta((log_2 t)^2)` by
+all-good-octaves counting, simultaneous Dirichlet grids, or gridless
+`d = 1` Padé (`(3X - 2)` kernel flooding plus `q_0 = 2` double
+resonance and local rational twins). By `L13555`, the one-grid floor
+uses neither the sign of the correction nor that the start is an
+integer, which the page of barriers shows a floor above `1/3` and
+`c_0` must use.
 
 ### 2. A second grid for the even counts, and the cone clause
 
@@ -106,13 +125,28 @@ rational Z below 3 meets every condition but that Z is an integer. A
 second reader judged that the statements stand after one repair.
 [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|The page of reported obstructions has four reports on a second grid, and states two exclusions of this kind; the second is the cone clause at a height just above `1/10`]].
 [[research/g2_divergence/growth_ceiling_l984/cone_clause|The page on the clause reports that a statement on rows, posed as a step toward the clause at one pair `(w, h)`, is the clause in other words: every candidate has a row of every allowed order, so the statement is no step toward it; a second reader judged the equivalence and repaired two steps]].
-**Stopped.** At the heights up to `1/(1 + alpha)` the corpus has no
-proof and no refutation of the clause; the report on repeated columns
-proves it for no other candidate. The page on the clause records a
-remark, from a reader's summary that no second reader has read: the
-clause is sufficient for the gap floor and is not known to be
-necessary. It also says that solutions of the congruence at small
-sizes do not test the clause. A window with two or more long gaps is
+Six proved tier-0 claims establish the cone clause across broad
+structured and aperiodic families:
+[[theory/g2_divergence/L13602_sharp_repeated_column_and_block_cone_clause/_index|L13602]],
+[[theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause/_index|L13603]],
+[[theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity/_index|L13604]],
+[[theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause/_index|L13606]],
+[[theory/g2_divergence/L13614_overlap_repeated_block_cone_clause/_index|L13614]],
+and
+[[theory/g2_divergence/L13615_sturmian_kbonacci_baum_sweet_cone_clause/_index|L13615]]
+(slashing repeated blocks to `r >= 4` and overlap `r = 3` via
+term-level local carry-restart, proving piecewise-periodic floors at
+every density including `c_0`, proving carry-ratio independence and
+that `Z in Z` integrality is mandatory, and establishing linear height
+floors across rank-1 automatic, all characteristic and general
+Sturmian, `k`-bonacci, and Baum–Sweet words).
+**Stopped.** For unrestricted non-stammering candidates at heights up
+to `1/(1 + alpha)` the corpus still has no proof and no refutation of
+the clause. The page on the clause records a remark, from a reader's
+summary that no second reader has read: the clause is sufficient for
+the gap floor and is not known to be necessary. It also says that
+solutions of the congruence at small sizes do not test the clause.
+Fixed-entrance `(MG_2)` and windows with two or more long gaps remain
 open.
 [[research/g2_divergence/growth_ceiling_l984/junction_tests_and_meeting_histories|Two ways to it are reported closed, each on one family of words and in the form that a second reader judged: polynomial tests that are small on every start below the entrance that follows a prefix of the word; and, on words with k long gaps and many short ones, small rows at a cut inside a long gap, which are 0 at one integer below the entrance, for that family and those cuts only]];
 entry 3 of the page of open statements has the rest.
@@ -170,13 +204,19 @@ hold the route.
 [[research/g2_divergence/growth_ceiling_l984/counting_methods|The page on counting methods reports a count at the clock `7h`: at most `(2^136 (s + 1)^2)^s` starts below `2^h` have s even steps among their first `7h`, whatever h is; a second reader judged that it stands, and it gives no bound `C^s` with a fixed base]].
 [[research/g2_divergence/growth_ceiling_l984/sparse_tilt_cut_forms_and_smaller_starts|A page of three reports on tools has, in a statement that a second reader judged to stand, the law of the endpoint of a random word when even steps have the probability `1/64`: no residue modulo `3^n` has a large mass, and the law is far from uniform within the classes modulo `3^(n/2)`]].
 No bound for an atom excludes a word.
-**Closed** for bounds that treat every interval alike: by clause (c)
+**Closed** for bounds that treat every interval alike and for sharper
+Terras typical-descent or predecessor-clock constants: by clause (c)
 of L13538 no bound that holds on every set of `2^h` consecutive
-positive integers has a loss as small as the criterion needs, and the
-page on the mixed mass has the two limits of such arguments, from the
-start `-1` and from starts that merge. **Stopped** for a bound that
-uses that the interval is the first one: none is proved at the
-horizon 2 or beyond.
+positive integers has a loss as small as the criterion needs, the
+page on the mixed mass has the two limits of such arguments from the
+start `-1` and from starts that merge, and
+[[research/g1_tower/power_saving_count_l13523/terras_horizon_phase_transition|the page on Terras-horizon phase transitions]]
+diagnoses `d = 3/ln(4/3) = 10.428178...` in `L13524` (confirmed by
+exact `3x - 1` cycle hitting above `67%`) and the pole
+`L = kappa A / 2` and corner `(2, kappa)` in `L13523` as exact phase
+transitions separating typical descent from full Collatz and `(LF)`.
+**Stopped** for a bound that uses that the interval is the first one:
+none is proved at the horizon 2 or beyond.
 
 ### 5. Counts with a geometric saving
 
@@ -370,10 +410,14 @@ and a floor `2^(s^(3/2)/40)` for the integers that follow a segment of
 any ramp `4j + 5 + w_j`
 ([[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index|L13544]]),
 all tier 0.
-**Stopped.**
-[[research/g2_divergence/growth_ceiling_l984/surviving_class|The page on the surviving class records that the ramp perturbed by the Thue–Morse sequence is open, and that no claim or page decides it]].
-The page on the growth ceiling adds that the pairs recomputed for it
-lose their margin at every order tested.
+**Closed for finite-rank Mahler and linear `Q^2`-difference
+equations; stopped beyond.**
+[[theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction/_index|L13598 (tier 0)]]
+proves that the Thue–Morse perturbed ramp auxiliary series `S` and
+`F` obey `S = S o T_1 - Q z (S o T_2)`, generate an
+infinite-dimensional `{T_1, T_2}`-orbit over `Q(Q, z)`, and satisfy
+no nontrivial linear `Q^2`-difference equation.
+[[research/g2_divergence/growth_ceiling_l984/surviving_class|The page on the surviving class records that the ramp perturbed by the Thue–Morse sequence remains open]].
 
 ### 15. Words with repetition: balanced tapes and few bends
 
@@ -381,9 +425,22 @@ lose their margin at every order tested.
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346 (tier 0): no divergent orbit has a balanced parity word]].
 [[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558 (tier 0): a linear floor, at every length, for the rationals that follow a plateau word with a balanced tape]].
 [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568 (tier 0): on a tape of blocks `1^(d+e) 0^(1+g)` with a bounded number of changes of block in every window `[s, 4s)`, a positive integer that follows N letters has at least `3N/5` bits, from a length that is not effective]].
-**Stopped.** Each of these needs a balanced word or a bounded number
-of changes. L13568 says so in its own description: a bounded number
-of changes only.
+Four proved tier-0 claims broaden two-block exclusions far beyond
+balanced words and bounded bends:
+[[theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/_index|L13605]]
+(zero-import rank-1 `b`-Mahler exclusions across all densities and
+odd-denominator rationals, covering Thue–Morse, Period-Doubling, and
+Regular Paperfolding),
+[[theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index|L13623]]
+(zero-import stammering and linear factor-complexity exclusions,
+forcing `p_w(m)/m -> infinity` at critical density),
+[[theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index|L13624]]
+(multi-gap Subspace exclusions down to `liminf I_(k+1)/I_k > 1`), and
+[[theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index|L13625]]
+(zero-import order-1 `k`-Mahler exclusions covering missing-digit
+Cantor fractals of Hausdorff dimension arbitrarily close to `1`).
+**Stopped.** Arbitrary non-stammering, non-Mahler positive-entropy
+two-block words remain open.
 
 ### 16. Conditional inputs: abc and conjectures on linear forms
 
@@ -459,6 +516,21 @@ multiplier.
 [[research/kills_and_linear_floor/open_statements|The page of open statements has the statement]].
 **On file.**
 [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514 (tier 0), clause (a): a lower bound of about `a^2` bits for every word that is long enough]].
+Three zero-import tier-0 claims break the `O(d^2)` barrier and extend
+exclusion well past bounded spread:
+[[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619]]
+(Hoeffding-sharpened discrepancy-adaptive two-sided divisibility
+extracting `3^(d r)` and `2^(a r + phi_r)`),
+[[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620]]
+(shattering `O(d^2)` to `Omega(d^3)` bits on all but `exp(-Omega(d))`
+of plateau words and proving almost-sure cubic doubling-schedule
+exclusion), and
+[[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621]]
+(unconditional Theorem A exclusion via `C_chain = 2.507486...` for
+linear spread `Delta/d <= 1016/10000`, partial tubes of share
+`>= 7504/10000` tolerating `24.96%` wild corruption, and
+balanced-density tubes down to `0.653722...`, tolerating `34.62%`
+corruption).
 [[research/spine_potential/g1_tower_kill_l527/log_depth_case/entry_price|The page on the entry inequality has reports]]:
 Theorem A from a surplus of order `M/d^2`; at most one cheap cut on a
 circular word; where that cut sits; and data.
@@ -466,11 +538,10 @@ circular word; where that cut sits; and data.
 words with a long factor made of few pieces, and all but
 exponentially few words.
 [[research/spine_potential/g1_tower_kill_l527/log_depth_case/boundary_sequence_control|A page reports a control: a sequence of positive integers, one at each change of depth, that starts on a true orbit and has true blocks on both sides of every later change, while no plateau takes one integer to the next, with an entry height below `Lambda + 32 M/(d (d + 1))` at every large depth. It is not an orbit; a second reader judged that the statement stands]].
-**Stopped.** In the first page's words: nothing shows that a fixed
-positive starting integer forces a larger first term, or a failure of
-the test that the page states, at the one cheap cut. The second page
-reports that its tests stop on words cut from a binary de Bruijn
-cycle, where every count fails or the bound is below the multiplier.
+**Stopped.** Wildly oscillating non-tube plateau words (with more
+than `24.96%`–`34.62%` corruption outside any linear tube) and binary
+de Bruijn words remain open for deterministic entry-height exclusion
+at length `M = 2^(d - 6)`.
 
 ### 20. Rows and the hop bound at a fixed depth
 
@@ -514,10 +585,23 @@ exponent `95/96`, with no second reader.
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577 (tier 0)]]
 and
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578 (tier 0) are the claims on the clearance]].
-[[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|A page reports a form (CL) with one constant C on chains of successive pd anchors, with an argument that it would give L527, which its second reader read and did not review, and two things that it forces: `log2 M(k) >= c k^2 - (600 + C)(k + 1)/1.01`, with `c = 1.114434622687...`, for the least integers `M(k)` of one ramp, and `C >= 1.930456557003...`; a second reader judged that these two stand, and whether (CL) holds is open]].
-**Stopped.** The inequality is open. The first report reaches a
-number of hops that is a power of the depth, and the second is a
-statement on almost every start, not on one orbit.
+Zero-import tier-0 claims sharpen both branches:
+[[theory/g1_tower/L13619_discrepancy_two_sided_divisibility_engine/_index|L13619]]
+and
+[[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620]]
+extend the plateau clearance range from `(d/log_2 d)^2` to the cubic
+range `A_3 (d/log_2 d)^3` (`A_3 < (1.01 alpha/2)^3`) on all but
+`exp(-Omega(d))` words; and
+[[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622]]
+certifies an 81-entry integer Lyapunov vector (`eta_81 > 812/10000`)
+slashing the thin-set exponent from `95/96` to `9764/10000 < 42/43`
+and the uniform chain-density error from `96/97` to
+`9769/10000 < 43/44` (`> 2.24x` power saving), alongside
+`A(U) <= 12 U^(19/20)` and single-orbit drift bounds.
+[[research/spine_potential/g1_tower_kill_l527/linear_loss_strength/_index|A page reports a form (CL) with one constant C on chains of successive pd anchors, with an argument that it would give L527, which its second reader read and did not review, and two things that it forces: `log2 M(k) >= c k^2 - (600 + C)(k + 1)/1.01`, with `c = 1.11443462...`, for the least integers `M(k)` of one ramp, and `C >= 1.93045655...`; a second reader judged that these two stand, and whether (CL) holds is open]].
+**Stopped.** The uniform single-orbit inequality `(CL)` remains open;
+the deterministic plateau range stays polynomial in `d`, and the
+Lyapunov density bound still leaves a thin exceptional set.
 
 ### 22. A slope between odd steps and runs
 
@@ -544,17 +628,44 @@ which it fails.
 stay below X for about `sqrt(X)` consecutive steps.
 **On file.**
 [[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0): at most `X^(s* + eps)` steps, with `s* = 0.5768...`]].
-[[research/g2_divergence/band_residence/_index|The folder on residence in bands has the reports]]:
-the exponent can be lowered strictly, by an amount that is not
-effective, and a second reader judged that this stands; a route by
-densities of predecessors is reported closed; and reports on shallow
-records and on the finite lemma of L13495. No second reader has read
-the last two. Route 25 has what is proved under the same hypothesis
-for bands of width eight.
+Nine proved tier-0 claims sharpen `H1` residence and map the exact
+boundary of separated versus coupled architectures:
+[[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611]],
+[[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612]],
+and
+[[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633]]
+(fed by
+[[theory/spine_potential/L13630_base2_spectral_transfer_operator/_index|L13630]])
+prove unconditional `H1` residence `<= 5711/10000` (raising the
+window-maximum growth exponent above `7/4`), sublinear-run
+height-conditioned residence `<= 557/1000` at `a_0 = 2/5`, and
+`<= 4999/10000 < 1/2` at `a_0 = 541/1250 = 0.4328`;
+[[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587]],
+[[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]],
+and
+[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]]
+break `1/2` down to `(5/7) s* = 0.412036...` on macroscopic-run
+height-flat rows via coupled multi-block `L^2` cancellation;
+[[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589]]
+raises the shallow-record drop threshold by `20.8%` and proves
+disjoint-CRT counterexamples forcing `B_0 > 1433` in `L13495`
+section 8; and
+[[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610]]
+and
+[[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634]]
+prove exact separated ceilings (`Floor_4(2/5) = 0.569134...`,
+`Floor_2(2/5) = 0.555421...`, and Base-2 tilted
+`Floor_2^(tilt)(2/5) = 0.556732...` with unique sub-`1/2` depth root
+`a_tilt* = 0.432500...`).
+[[research/g2_divergence/band_residence/_index|The folder on residence in bands holds the remaining reports]].
+Route 25 has what is proved under the same hypothesis for bands of
+width eight.
 [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/failed_edges_on_cyclic_lists|A page reports on controls: cyclic lists of N residues below `2^B`, with `log2 N/B` tending to `s*`, that pass every congruence test of a confined stretch and are not segments of an orbit. On them the number of edges at which the next term is not the image of the term before it exceeds every multiple of `N/B`; a second reader judged that the three statements stand]].
-**Stopped.** That folder: the count behind the strict saving bounds
-four collision probabilities separately and gives no exponent below
-`(4 s* - 3/5)/3 = 0.5691...`.
+**Closed for separated single-group norms at `a_0 = 2/5`; stopped for
+coupled sublinear-run bounds.** `L13610` and `L13634` close all
+separated single-group norms above `0.555421...` at `a_0 = 2/5` and
+above `a_tilt* = 0.432500...`; closing the last `0.0325` gap requires
+coupled past–future or bilinear bounds on sublinear runs (`l = o(B)`).
 
 ### 24. Windows of hops counted by a quantitative Subspace theorem
 
@@ -585,14 +696,35 @@ X.
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1): width 5 at the square root, and width 8 only above the exponent `0.6204...`]].
 The thresholds are not effective.
 [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0) treats width 8: by clause (a), on an orbit whose pd depths tend to infinity a stretch of odd values almost wholly in the bands has length `O(log X)`; by clauses (b1) and (b2), on any orbit a stretch of about `sqrt(X)` distinct values almost wholly in the bands holds a fixed share of pd values of depth one]].
-Part of it is conditional on a published bound, through L328
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]]
+generalizes `L13569 (a)` effectively to arbitrary fixed width `W > 1`
+under `H1`.
+[[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]
+certifies all five finite width-8 computations and proves the
+unconditional separate-moment `L^p` barrier `> 0.537610... > 1/2` for
+all `m >= 2` and `p_j >= 2`;
+[[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
+proves a sub-`1/2` shifted-agreement pass count (`< 0.499445...`)
+across all shifts `|t| <= floor(0.54 n)` simultaneously; and
+[[theory/g2_divergence/L13617_parametric_fixed_lag_return/_index|L13617]],
+[[theory/g2_divergence/L13618_sturmian_four_track_factorization_and_counts/_index|L13618]],
+and
+[[theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index|L13635 (all tier 0)]]
+upgrade fixed-lag returns via `L13632` (`beta = 9219/10000`) to
+`omega = 10000/19219 > 13/25` and `tau = 14219/19219 < 37/50`
+(with `L328` lag floor `50000/2556127`) and verify the unique
+four-track `(B_12, B_17)` construction.
+Part of `L13569` is conditional on a published bound, through L328
 (tier 1); entry 6 of the page of open statements has the clauses.
 [[research/g2_divergence/band_residence/_index|The folder on residence in bands keeps the rest as reports]]:
 without the hypothesis on the depths, the four-piece estimate of
 L13504 gives no exponent below `0.5990...`, which a second reader
 judged correct as written.
-**Stopped.** That folder says where each later count stops, and that
-no reduction of L527 or of L528 to residence in bands is on file.
+**Closed for separated `L^p` moments (`L13590`); stopped on coupled
+width-8 passes.** Breaking `1/2` on `count_of_centers` Statement 6
+without `H1` requires coupling past and future across the middle
+strip `w`, and no reduction of L527 or L528 to residence in bands is
+on file.
 
 ### 26. Sharp returns with a free bit in each block
 
@@ -638,6 +770,32 @@ bound for any degree.
 **On file.** L13508 of route 7,
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page of the second class, with its reports]],
 and the rational followers of both classes on the page of route 27.
+Ten proved tier-0 claims exclude every structured aperiodic two-block
+subfamily and clarify the `L528` residual:
+[[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592]],
+[[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593]],
+[[theory/g2_divergence/L13594_two_block_single_run_and_double_run_exclusions/_index|L13594]],
+[[theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2/_index|L13605]],
+[[theory/g2_divergence/L13623_stammering_and_linear_complexity_two_block/_index|L13623]],
+[[theory/g2_divergence/L13624_multigap_subspace_two_block_exclusions/_index|L13624]],
+and
+[[theory/g2_divergence/L13625_padic_order_one_mahler_two_block/_index|L13625]]
+simultaneously exclude quadratic, single-run, double-run, rank-1
+`b`-Mahler, stammering, linear-complexity, multi-gap
+(`liminf I_(k+1)/I_k > 1`), and missing-digit Cantor-fractal words
+across
+[[theory/models_computation/guarded_mod8/L1206_two_block_positive_integrality/_index|L1206]],
+`L9960`, and `L9400`. Beside them,
+[[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595]]
+collapses `L528 <=> kill(FaceCARRY) <=> PF-H2-minus` under `L683`;
+[[theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass/_index|L13596]]
+and
+[[theory/g2_divergence/L13597_tame_depth_phase_transition/_index|L13597]]
+prove the sharp bounded-depth wait `floor((3B - 1)/2)` and the
+`B = 1` vs `B = 2` tame-depth phase transition; and
+[[theory/spine_potential/L13626_quantitative_tame_count_and_adaptive_obstruction/_index|L13626]]
+gives `#T_(r, W)(n) = O(2^(0.9273 W))` together with the adaptive
+word `w^(beta)` showing occupation bounds alone do not close `L528`.
 That research page poses an open statement for each pair: infinitely
 many j are disjoint cuts, at which the end of no word of j blocks
 meets the start of one modulo `Q^j`, so that no positive integer
@@ -645,7 +803,9 @@ below `Q^j` starts 2j blocks. It would exclude the infinite positive
 paths of the pair, and it reports one count that is large at every
 large cut that is not disjoint.
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin_cut_tests|A page beside it reports three more such counts, so that a small value of one of them at infinitely many cuts would give the open statement; a second reader judged that each of the four implications stands, and no upper bound for a count is known]].
-**Stopped.** Both statements are open.
+**Stopped.** Arbitrary non-Mahler, non-stammering bounded-run words
+in `{110, 101}^infinity` remain open behind the Mahler-`3/2` and
+Furstenberg barrier.
 
 ### 29. A late meeting with a history of larger multiplier
 
@@ -677,17 +837,30 @@ circuits.
 [[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501]]
 and
 [[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550 (tier 0): `ln K < 1070 m/ln(2 + m)`, and `m > (ln K)(ln ln K)/(C + delta)` with `C < 48.96`, for large K]].
+[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627 (tier 0)]]
+slashes `L13550`'s constant by `9.06x` via two-profile `3`-adic
+conservation to `C in (5.40322, 5.40323)`, dropping the threshold for
+`ln K < m ln(log_2 3)` from `ln m >= 159` to `ln m >= 45` and proving
+`liminf E_t/(ln t ln ln t) >= 1/C > 0.18507`.
+[[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629 (tier 0)]]
+pairs circular factor-complexity ceilings with `L13628`'s
+unconditional `K >= 12276` floor to exclude Sturmian/Christoffel
+(`K <= 180`), `p_w^circ(m) <= (8/5) m + 1` (`K <= 2745`), and
+bounded-discrepancy cycles without external verification.
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578]]
+and
+[[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]]
+prove that `(V2)` positive rational cycles attain Simons–de Weger's
+ceiling up to `1 - 100/m -> 1` (`m >= 650`) and complete the finite
+classification for `m <= 4` under `L328` (`1, 5, 35, 1833` primitive
+cycles).
 [[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557 (c) (tier 0): the even elements outside the longest gap number at least `(log2 K)^2/402 - 2500`]].
 [[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509]]
 and
 [[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) treat 92 to 98 circuits, conditionally on two published statements]].
-**Stopped.** The page of barriers has three reports that bear on
-this: what a law for a fixed number of consecutive circuits would
-give on a cycle; that cycles of positive rationals with every
-quotient at least 1 satisfy the same estimates; and that, given the
-bound of L328 (tier 1), such cycles are finitely many for each number
-of runs. No such law is proved, and the constant of L13499 is not
-effective.
+**Closed for `(V2)`-only tightenings of Simons–de Weger (`L13578`);
+stopped on general circuits.** No law for consecutive circuits is
+proved, and `L13499`'s constant is not effective.
 
 ### 31. Confined cycles and spread
 
@@ -713,7 +886,16 @@ and on clause (b); entry 4 of the page of open statements has them.
 [[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496 (tier 1): the points of all nontrivial cycles below V number at most `10 V^(19/20)`, and under the verification below `2^68` the margins `n - K log2 3` of all nontrivial cycles sum to less than `1/4`]];
 [[theory/g0_cycles/L13497_odd_step_count_sparsity/_index|L13497 (tier 0): under the same verification, the odd-step counts of nontrivial cycles are sparse in every interval]];
 [[theory/g0_cycles/L13498_nonconvergent_rational_flat_cycles/_index|L13498 (tier 0): explicit flat rational cycles at counts that are not convergents]].
-**Stopped.** No cycle is excluded by these.
+[[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628 (tier 0)]]
+removes the `2^68` verification hypothesis from `n = ceil(K log_2 3)`
+via a self-contained mod-`2^16` descent sieve on `1 <= x < 2^24` and
+an 8-multiplier absorbing-barrier certificate (`sum eta_C < 0.99254 < 1`,
+`K >= 12276` unconditionally), sharpens collective margins under
+`(H68)` to `< 4/25 < 1/6` and `(H71)` to `< 1/7`, and lifts `L13583`
+(further upgraded by `L13632`) to the union of all nontrivial cycles
+(flat-cycle exponent `> 1/176`, and `> 1/152` under `L13632`).
+**Stopped.** No general cycle is excluded by collective margins alone
+(only the low-complexity and bounded-discrepancy classes of `L13629`).
 
 ### 33. Cycle words on two circuits, and the integer join
 
@@ -761,8 +943,24 @@ common divisor, on saturated words, is the one that L13520 refutes.
 A second reader rebuilt its implications and marked them true after
 one repair; no one has read that reconstruction.
 [[research/g0_cycles/integer_root_arithmetic/run_boundary_test|A page reports a fifth test for a cycle word, on the two states at the ends of a run of ones, and arbitrarily long saturated primitive words in the window, with coprime counts and `q > 1`, that pass it; a second reader judged that the statement stands, and no cycle is excluded]].
-**Stopped.** No lower bound for q is proved: the page says that DEN
-has no proof for any `c > 0` and no word on which it fails.
+Three proved tier-0 claims sharpen both positive reach and obstructions
+on `DEN`:
+[[theory/g0_cycles/L13575_repeat_discrepancy_denominator_floor/_index|L13575]]
+proves the `g`-free master repeat-discrepancy floor
+`q(w) > 2^(l_sep(w)) / H(w)` with linear denominator floors for
+low-complexity and Hamming-`2r` balanced words;
+[[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576]]
+closes all-levels (`j >= 3`) letter-valid `r in {1, 2, 3}` signed
+unit-seam perturbations of convergent Christoffel words under `L328`;
+and
+[[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577]]
+proves that plain signed dual-lattice `l_1 <= 1` relaxations fail at
+`K = 10` (`Delta = 6487`) and generic `lambda_K(L_M)` bounds collapse
+tautologically onto `H_X`.
+**Closed for nonnegative (`L13570`) and homogeneous signed `l_1` /
+`lambda_K` lattice detectors (`L13577`); stopped on general coprime
+`DEN`.** Coprime `DEN(c, C)` remains open for general primitive
+window words and requires an inhomogeneous detector.
 
 ### 35. Criteria in terms of densities
 
@@ -820,12 +1018,18 @@ them; the barriers of the page of barriers recur in the same way.
   be.
 - **The statement is the target.** Routes 3, 5, 11, 29, 36, 37, and
   the reported forms on the page of targets.
-- **Bounds stop at a power of the depth.** Routes 19, 20, 21: every
-  bound that holds for every word reaches a length that is a power of
-  d, against a plateau of `2^(d-6)` blocks.
-- **Separate moments stop above one half.** Routes 23, 25: counts
-  that bound each piece by a moment of its own give no exponent at
-  the square root.
+- **Bounds stop at a power of the depth.** Routes 19, 20, 21: `L13620`
+  shatters `O(d^2)` to `Omega(d^3)` bits on all but `exp(-Omega(d))`
+  of plateau words, yet polynomial bounds in `d` still sit far below
+  a plateau of `2^(d-6)` blocks.
+- **Separate moments stop above one half (and below `1/10` on occupation).**
+  Routes 23, 25 (and occupation bounds): `L13590`, `L13607`, `L13608`,
+  `L13610`, and `L13634` prove exact universal ceilings for every
+  separated single-group moment or Fourier–Hölder architecture.
+- **Simultaneous grids and degree-1 Padé stall at `Theta((log_2 t)^2)`.**
+  Route 1: `L13616` proves that all-good-octaves counting,
+  simultaneous Dirichlet grids, and gridless `d = 1` Padé all break
+  down at the squared logarithm.
 - **A number of terms that grows.** Routes 2, 24, 27, 30: the tools
   on file have constants that depend on the number of terms, or that
   are not effective.

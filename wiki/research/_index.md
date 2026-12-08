@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T03:26:19Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # research
@@ -61,11 +61,15 @@ kill.
 
 [[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: A map of the open kills L526, L527, L528 and of the linear floor for
 the even steps, which reports and derives nothing: the targets and
-the implications between them, with the constant 1 - log_3 2; what
-a proof must use; the routes tried and where each stopped; open
-statements that are not the floor; proposed next steps. Proved
-statements cite their claims, and the rest is reported on the
-research pages linked. No target has moved.
+the implications between them at 1 - log_3 2; what a proof must use
+and the proved structural ceilings on separated norm, multi-octave,
+dual-lattice, difference-equation, and Terras-horizon methods; the
+routes tried and where each stopped or closed; open statements near
+the kills; the pillar priority ranking with five proposed
+post-barrier routes; and the provisional 41-statement Alpoge archive
+sweep (L13677-L13706, conditional on unreleased proofs of
+L13636-L13676) with its global multi-pillar obstructions (L13689,
+L13706). Proved statements cite their claims.
 
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the

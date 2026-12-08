@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # theory/spine_potential
@@ -397,6 +397,101 @@ bound Floor_2^(tilt)(a_0) > Floor_2(a_0) across all finite b >= 1 and
 horizons L > 1, and certified 256-bit arb enclosures at 2/5
 (0.55673219..20), 173/400 (0.50000007..08 > 1/2), unique sub-1/2 root
 a_tilt* in (0.43250004, 0.43250005), and 89/200 (0.47666934..35).
+
+[[theory/spine_potential/L13677_effective_subspace_evertse_engine/_index|L13677_effective_subspace_evertse_engine/]]: Master effective Diophantine engine from L13653 (EffectiveSubspace) with
+L13637 comparison: universal primitive-scaling hyperplane drop-in lemma,
+general Effective Evertse (1984) Theorem 2 and Corollary 1 over Q,
+strictly-linear-in-log-rad weighted Effective Evertse Theorem 1 and
+{2, 3}-unit specialization U(M), and 1-call effective L4770 and L4771
+strictly beating L13637 for every precision index.
+
+[[theory/spine_potential/L13678_effective_l13533_l13632_occupation_cascade/_index|L13678_effective_l13533_l13632_occupation_cascade/]]: Flagship effective Route 4(a) occupation cascade from L13653 via L13677(a):
+100% effective L13533(a),(c)-(e), L13583 (beta = 9273/10000), flagship
+L13632(a)-(f) (beta = 9219/10000, eta = 781/10000, beating L980 by
++0.028055...), L13503 and L13504(a) with L13635(a)-(b) parameterized by
+explicit residence-onset X_res, and upgraded effective 9219/10000
+L13626(a)-(b) and L13628(2a)-(2c) with flat-cycle decay > 1/152.
+
+[[theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/_index|L13685_effective_evertse_floors_and_superlog_gap_count/]]: Conditional on provisional Alpoge statements L13653, L13637, and
+L13674 (via L13677), makes L13511, L13512, and L13521 effective with
+quantitative super-logarithmic rates, proves the first all-window gap
+floor at entrance C = 2 and first super-logarithmic all-orbit gap
+count breaking the Theta(log_2 t) barrier, and establishes sharp
+scaling obstructions against L13534, trivariate (MG_2), and (G2).
+
+[[theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_index|L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/]]: Conditional on provisional Alpoge statements L13675, L13676, and
+L13671, constructs an explicit MixedShimura.Datum realizing G_m^d(C),
+proves uniform word-length-independent bounds <= ack(26, d + 6) on
+algebraic seeds along post-gap Collatz curves C'_d admitting any two
+multiplicative relations modulo <mu_infty, 2, 3> with arbitrary wild
+primes p >= 5 (plus a 4-step L13676 height/degree bridge), and proves
+the L13671 k = 2 Kummer lift over arbitrary Q(t) alongside the sharp
+k >= 3 affine-line wall.
+
+[[theory/spine_potential/L13695_perfect_power_collatz_transitions_and_four_term/_index|L13695_perfect_power_collatz_transitions_and_four_term/]]: Sharp classification of perfect N-th power odd-run-to-valley and 2-run
+mantissa Collatz transitions across all N >= 2 via L13656, L13649, L13637,
+and L13665: N = 2 infinite Pell family, elementary L13649 for N = 3 and
+N >= 4, and uniform-in-(d_0, G_0, d_1, u, v, N) L13656 ceilings for N >= 7,
+N != 8.
+
+[[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_index|L13696_effective_l13524_polylog_floor_and_l12950_constants/]]: Conditional on provisional Alpoge statement L13653, slashes the L13524(d)
+polylogarithmic floor exponent c_A by more than 35.9% to
+(A + 2) / eta_nu = 12.793541...(A + 2) with zero +1 additive bit loss and
+a 100% effective constant, derives a > 2.80x sharper Stieltjes reciprocal
+tail and explicit N^(13/12) threshold for L13632, gives orbit-independent
+explicit constants for L12950 (both unconditional and conditional),
+parameterizes L13495 by its H1-modulus c_r, and completes a 13-card
+effective-upgrade sweep audit.
+
+[[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/]]: Conditional on provisional Alpoge statement L13653, absorbs (P_0, q) into
+a single linear form L_sum at fixed n = 1 to prove effective bounded-gap
+and bounded-even-step (RF_(c_0)) for every positive rational x_0 = a_0 / q
+with arbitrary odd denominator q (no (V2) hypothesis, no denominator cap),
+the first non-(V2) all-rational growing gap floor
+(1/7) * log_2 log_2 R / log_2 log_2 log_2 R, an optimal linear-in-log_2 P_0
+non-(V2) rational cycle period ceiling, and a critical-density dichotomy
+upgrading L13582(1).
+
+[[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/]]: Conditional on provisional Alpoge statements L13668, L13669, L13637,
+L13653, L13644, L13663, L13670, L13660, and L13659, constructs globally
+minimal everywhere-semistable Collatz Frey-Hellegouarch curves W_min and
+universally non-CM 3-square Collatz elliptic curves, establishes the sharp
+L13653 >> L13637 > L13669 > L13668 dominance hierarchy and Dedekind
+base-change cancellation, proves uniform Serre surjectivity, CM-torsion,
+canonical and Faltings height, and class-group l-torsion bounds (beaten
+on Frey rank by elementary 2-descent), and proves a 4-part wild-prime
+obstruction on DEN(c, C).
+
+[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index|L13699_uniform_mordell_collatz_curves_and_syracuse_triples/]]: Conditional on provisional Alpoge statements L13673, L13672, L13649,
+L13648, L13661, L13665, L13646, and L13656, proves word-length- and
+shift-independent uniform Mordell point counts on smooth genus-5 4-square
+Collatz curves (with exact plateau-parity word-sum), genus-2 5-square-product
+curves, and superelliptic (r, s)-power Collatz transitions alongside
+linear-in-n effective height bounds, and proves simultaneous N-independent
+exponent-and-height ceilings on 2-step Syracuse N-th power triples for all
+N >= 7, N != 8 (including exact degree-D number-field scaling and
+ramification exclusions).
+
+[[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/_index|L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/]]: Conditional on provisional Alpoge statements L13651, L13650, L13658,
+L13657, L13641-L13643, L13652, L13664, L13640, and L13662 (compared
+against L13653, L13637, L13649, L13656, and L13669), proves effective
+L4770/L4771 via quadratic L13650 and prime-degree-p L13651 (yielding
+log_2 log_2 N_Roth(7) = 74.000..., the sharpest conditional constant in
+the archive on |2^n - 3^K|), proves shift-uniform odd-power uniqueness
+via L13658/L13657 across all d in Q, constructs general-type Collatz
+surfaces S_(a, b; N) filling N in {5, 6, 8} via L13641-L13643, and
+establishes Shafarevich/BMY moduli bounds (with exact 4 r^(2|S|) even-r
+Kummer cosets) and L13662 zero-density slices.
+
+[[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index|L13701_positive_summand_and_adaptive_all_orbit_gap_floor/]]: Conditional on provisional Alpoge statement L13653 (via L13677), halves the
+Evertse dimension of L13685 from 2 rho + 1 to rho + 1 via strictly positive
+gap summands (zero vanishing subsums, zero small-gap cut), doubling the
+all-window gap floor to (1/3 - o(1)) (log_2 log_2 N) / (log_2 log_2 log_2 N)
+(3/10 at C = 3 and N_0 = 2^(2^(10^4)), sub-2 non-contracting entrance
+alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
+partition proving the all-orbit (zero H1) gap floor
+1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
+2.7x H1-only L13690).
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings
@@ -811,6 +906,11 @@ unobstructed. Stage 2 (mixed words) open; map: Syr.
 start and every fixed W it has only finitely many W-tame times. The
 composition of L683 (FLOOR, tier 0) with L325(e) (DIV-CLOSE, tier 1),
 bounded by L683's standing. Map: T.
+
+[[theory/spine_potential/alpoge_2026_diophantine_statements/_index|alpoge_2026_diophantine_statements/]]: Provisional statements-only premise cards importing the 41 Lean 4
+statements from Levent Alpöge's statements_only.tar.gz archive
+(L13636 to L13676). Proofs are unreleased (every source file ends in
+sorry); every downstream claim citing these IDs holds conditionally.
 
 [[theory/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient prices, positive primitive rank, exact carry calculus, and scoped certificate barriers.
 

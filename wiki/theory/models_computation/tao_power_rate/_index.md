@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-04T02:19:09Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # Power rates in the density frame
@@ -90,6 +90,17 @@ effective. Proved from one published theorem on sums of S-units.
 (1 + eta) log2(x_0 + 5) + C(k, eta) steps. It follows from clause (a)
 of L13511 by one change of variable. The constant is not effective
 and nothing is said on its growth with k.
+
+[[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702_effective_tao_crossing_budget_stopping_and_modp_affine/]]: Conditional on provisional Alpoge statements L13653, L13637, L13655,
+L13639, and L13645, makes L1151 and L1153 §1 100% effective with
+C_0(r) = floor(4^r (r + 1)^2 / ln 2) + 1 (C_0(2) = 208) and parameterized
+top-height constant B_0 (worked example B_0 = 20), proves quantitative
+fixed-R excess O_(R,B)(n (ln ln n)^(7/6) / (ln n)^(1/6)) and growing-R(n)
+uniform exponential decay via L1153 §2 (O), records the sharp L1152/Tao
+dimension chasm, establishes the linear-slope alpha / ln 2 = 2.286617...
+bounded-gap stopping-time ceiling and witness gap floors, and proves
+zero-entanglement mod-p Collatz affine expansion density 0.6975013584...
+alongside the 3x - 1 twin wall.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

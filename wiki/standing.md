@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # standing
@@ -6821,3 +6821,74 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13633 | [spectral h1 band residence](theory/g2_divergence/L13633_spectral_h1_band_residence/_index.md) | g2_divergence | proved | 0 |  |
 | L13634 | [base2 tilted h1 floor](theory/spine_potential/L13634_base2_tilted_h1_floor/_index.md) | spine_potential | proved | 0 |  |
 | L13635 | [spectral fixed lag return 9219](theory/g2_divergence/L13635_spectral_fixed_lag_return_9219/_index.md) | g2_divergence | proved | 0 |  |
+| L13636 | [abc inequality fields](theory/spine_potential/alpoge_2026_diophantine_statements/L13636_abc_inequality_fields/_index.md) | spine_potential | proved | 0 |  |
+| L13637 | [abc inequality rationals](theory/spine_potential/alpoge_2026_diophantine_statements/L13637_abc_inequality_rationals/_index.md) | spine_potential | proved | 0 |  |
+| L13638 | [abc inequality relative](theory/spine_potential/alpoge_2026_diophantine_statements/L13638_abc_inequality_relative/_index.md) | spine_potential | proved | 0 |  |
+| L13639 | [artin holomorphy](theory/spine_potential/alpoge_2026_diophantine_statements/L13639_artin_holomorphy/_index.md) | spine_potential | proved | 0 |  |
+| L13640 | [bogomolov miyaoka yau](theory/spine_potential/alpoge_2026_diophantine_statements/L13640_bogomolov_miyaoka_yau/_index.md) | spine_potential | proved | 0 |  |
+| L13641 | [bombieri lang conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13641_bombieri_lang_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13642 | [bombieri lang heights](theory/spine_potential/alpoge_2026_diophantine_statements/L13642_bombieri_lang_heights/_index.md) | spine_potential | proved | 0 |  |
+| L13643 | [bombieri lang hypersurface](theory/spine_potential/alpoge_2026_diophantine_statements/L13643_bombieri_lang_hypersurface/_index.md) | spine_potential | proved | 0 |  |
+| L13644 | [class groups and fields](theory/spine_potential/alpoge_2026_diophantine_statements/L13644_class_groups_and_fields/_index.md) | spine_potential | proved | 0 |  |
+| L13645 | [dedekind conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13645_dedekind_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13646 | [effective faltings](theory/spine_potential/alpoge_2026_diophantine_statements/L13646_effective_faltings/_index.md) | spine_potential | proved | 0 |  |
+| L13647 | [effective faltings cosets](theory/spine_potential/alpoge_2026_diophantine_statements/L13647_effective_faltings_cosets/_index.md) | spine_potential | proved | 0 |  |
+| L13648 | [effective mordell](theory/spine_potential/alpoge_2026_diophantine_statements/L13648_effective_mordell/_index.md) | spine_potential | proved | 0 |  |
+| L13649 | [effective mordell sharp](theory/spine_potential/alpoge_2026_diophantine_statements/L13649_effective_mordell_sharp/_index.md) | spine_potential | proved | 0 |  |
+| L13650 | [effective ridout](theory/spine_potential/alpoge_2026_diophantine_statements/L13650_effective_ridout/_index.md) | spine_potential | proved | 0 |  |
+| L13651 | [effective roth](theory/spine_potential/alpoge_2026_diophantine_statements/L13651_effective_roth/_index.md) | spine_potential | proved | 0 |  |
+| L13652 | [effective shafarevich](theory/spine_potential/alpoge_2026_diophantine_statements/L13652_effective_shafarevich/_index.md) | spine_potential | proved | 0 |  |
+| L13653 | [effective subspace](theory/spine_potential/alpoge_2026_diophantine_statements/L13653_effective_subspace/_index.md) | spine_potential | proved | 0 |  |
+| L13654 | [erdos szemeredi](theory/spine_potential/alpoge_2026_diophantine_statements/L13654_erdos_szemeredi/_index.md) | spine_potential | proved | 0 |  |
+| L13655 | [extended riemann hypothesis](theory/spine_potential/alpoge_2026_diophantine_statements/L13655_extended_riemann_hypothesis/_index.md) | spine_potential | proved | 0 |  |
+| L13656 | [four term equation](theory/spine_potential/alpoge_2026_diophantine_statements/L13656_four_term_equation/_index.md) | spine_potential | proved | 0 |  |
+| L13657 | [fueter polya conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13657_fueter_polya_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13658 | [fueter polya explicit](theory/spine_potential/alpoge_2026_diophantine_statements/L13658_fueter_polya_explicit/_index.md) | spine_potential | proved | 0 |  |
+| L13659 | [height conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13659_height_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13660 | [lang silverman conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13660_lang_silverman_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13661 | [mordell plane curves](theory/spine_potential/alpoge_2026_diophantine_statements/L13661_mordell_plane_curves/_index.md) | spine_potential | proved | 0 |  |
+| L13662 | [polynomial values](theory/spine_potential/alpoge_2026_diophantine_statements/L13662_polynomial_values/_index.md) | spine_potential | proved | 0 |  |
+| L13663 | [serre uniformity question](theory/spine_potential/alpoge_2026_diophantine_statements/L13663_serre_uniformity_question/_index.md) | spine_potential | proved | 0 |  |
+| L13664 | [shafarevich varieties](theory/spine_potential/alpoge_2026_diophantine_statements/L13664_shafarevich_varieties/_index.md) | spine_potential | proved | 0 |  |
+| L13665 | [sharp mordell conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13665_sharp_mordell_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13666 | [skolem positivity](theory/spine_potential/alpoge_2026_diophantine_statements/L13666_skolem_positivity/_index.md) | spine_potential | proved | 0 |  |
+| L13667 | [skolem problem](theory/spine_potential/alpoge_2026_diophantine_statements/L13667_skolem_problem/_index.md) | spine_potential | proved | 0 |  |
+| L13668 | [szpiro conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13668_szpiro_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13669 | [szpiro conjecture sharp](theory/spine_potential/alpoge_2026_diophantine_statements/L13669_szpiro_conjecture_sharp/_index.md) | spine_potential | proved | 0 |  |
+| L13670 | [torsion conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13670_torsion_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13671 | [uniform bombieri lang](theory/spine_potential/alpoge_2026_diophantine_statements/L13671_uniform_bombieri_lang/_index.md) | spine_potential | proved | 0 |  |
+| L13672 | [uniform mordell count](theory/spine_potential/alpoge_2026_diophantine_statements/L13672_uniform_mordell_count/_index.md) | spine_potential | proved | 0 |  |
+| L13673 | [uniform mordell count sharp](theory/spine_potential/alpoge_2026_diophantine_statements/L13673_uniform_mordell_count_sharp/_index.md) | spine_potential | proved | 0 |  |
+| L13674 | [vojta conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13674_vojta_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13675 | [zilber pink conjecture](theory/spine_potential/alpoge_2026_diophantine_statements/L13675_zilber_pink_conjecture/_index.md) | spine_potential | proved | 0 |  |
+| L13676 | [zilber pink heights](theory/spine_potential/alpoge_2026_diophantine_statements/L13676_zilber_pink_heights/_index.md) | spine_potential | proved | 0 |  |
+| L13677 | [effective subspace evertse engine](theory/spine_potential/L13677_effective_subspace_evertse_engine/_index.md) | spine_potential | proved | 0 |  |
+| L13678 | [effective l13533 l13632 occupation cascade](theory/spine_potential/L13678_effective_l13533_l13632_occupation_cascade/_index.md) | spine_potential | proved | 0 |  |
+| L13679 | [effective h1 multiblock band residence](theory/g2_divergence/L13679_effective_h1_multiblock_band_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13680 | [effective few circuit cycles and crossover](theory/g0_cycles/L13680_effective_few_circuit_cycles_and_crossover/_index.md) | g0_cycles | proved | 0 |  |
+| L13681 | [abc three ascent discharges and den audit](theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_index.md) | g0_cycles | proved | 0 |  |
+| L13682 | [radical mantissa hop floor and height cutoff](theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index.md) | g1_tower | proved | 0 |  |
+| L13683 | [h1 single window collapse and zero exp growth](theory/g1_tower/L13683_h1_single_window_collapse_and_zero_exp_growth/_index.md) | g1_tower | proved | 0 |  |
+| L13684 | [effective multigap two block floors and skolem](theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_index.md) | g2_divergence | proved | 0 |  |
+| L13685 | [effective evertse floors and superlog gap count](theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/_index.md) | spine_potential | proved | 0 |  |
+| L13686 | [effective bcz gcd conductor order and vojta blowup](theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/_index.md) | g2_divergence | proved | 0 |  |
+| L13687 | [kummer erh artin dedekind suite and boundaries](theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index.md) | g2_divergence | proved | 0 |  |
+| L13688 | [multiplicative zilber pink and uniform bl collatz](theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_index.md) | spine_potential | proved | 0 |  |
+| L13689 | [erdos szemeredi orbit sumset and barriers](theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index.md) | wall | proved | 0 |  |
+| L13690 | [subexp h1 tower growth and residence sandwich](theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich/_index.md) | g1_tower | proved | 0 |  |
+| L13691 | [effective t23 spacing lemma](theory/g1_tower/L13691_effective_t23_spacing_lemma/_index.md) | g1_tower | proved | 0 |  |
+| L13692 | [wild prime zp l580 funnel and constant bank](theory/g1_tower/L13692_wild_prime_zp_l580_funnel_and_constant_bank/_index.md) | g1_tower | proved | 0 |  |
+| L13693 | [effective 3xd rational cycles and v2 denominator rate](theory/g0_cycles/L13693_effective_3xd_rational_cycles_and_v2_denominator_rate/_index.md) | g0_cycles | proved | 0 |  |
+| L13694 | [algebraic two block transcendence mahler z and wtm](theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/_index.md) | g2_divergence | proved | 0 |  |
+| L13695 | [perfect power collatz transitions and four term](theory/spine_potential/L13695_perfect_power_collatz_transitions_and_four_term/_index.md) | spine_potential | proved | 0 |  |
+| L13696 | [effective l13524 polylog floor and l12950 constants](theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_index.md) | spine_potential | proved | 0 |  |
+| L13697 | [effective bounded gap rfc0 and all rational gap floor](theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index.md) | spine_potential | proved | 0 |  |
+| L13698 | [collatz frey curves szpiro serre torsion classgroups](theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index.md) | spine_potential | proved | 0 |  |
+| L13699 | [uniform mordell collatz curves and syracuse triples](theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index.md) | spine_potential | proved | 0 |  |
+| L13700 | [prime roth fueter polya bombieri lang shafarevich collatz](theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/_index.md) | spine_potential | proved | 0 |  |
+| L13701 | [positive summand and adaptive all orbit gap floor](theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index.md) | spine_potential | proved | 0 |  |
+| L13702 | [effective tao crossing budget stopping and modp affine](theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index.md) | models_computation | proved | 0 |  |
+| L13703 | [cycle prime support and arbitrary circuit radical floors](theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_index.md) | g0_cycles | proved | 0 |  |
+| L13704 | [effective finiteness small radical 3xd cycles](theory/g0_cycles/L13704_effective_finiteness_small_radical_3xd_cycles/_index.md) | g0_cycles | proved | 0 |  |
+| L13705 | [cycle denominator powerful split and hit lattice densities](theory/g0_cycles/L13705_cycle_denominator_powerful_split_and_hit_lattice_densities/_index.md) | g0_cycles | proved | 0 |  |
+| L13706 | [alpoge 41 statement coverage and global pillar obstructions](theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index.md) | wall | proved | 0 |  |

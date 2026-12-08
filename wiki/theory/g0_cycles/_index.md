@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T06:51:05Z
 ---
 
 # theory/g0_cycles
@@ -947,6 +947,25 @@ cycles at (Delta=10, kappa=10, C_0=10) (K <= 1043) and
 (Delta=100, kappa=50, C_0=10) (K <= 9482) without any external
 computation hypothesis.
 
+[[theory/g0_cycles/L13680_effective_few_circuit_cycles_and_crossover/_index|L13680_effective_few_circuit_cycles_and_crossover/]]: 100% effective L13499(i)-(ii) few-circuit cycle bounds from L13653 via
+L13677(b) and L328, >10^114 r = 2 constant dominance of L13637 over
+L13653 (log_10 log_2 C = 48.766... vs 163.378...), and exact optimal
+growing-m crossover (6 ln Q + o(1)) m ln ln m / ln m losing by
+Theta(ln ln m) to unconditional L13627, with comparisons against L13674,
+L13647, L13638, and L13649.
+
+[[theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_index|L13681_abc_three_ascent_discharges_and_den_audit/]]: Exact effective discharges of L10347 (a >= 88 + 40*2^(2^150) for L10343
+tail) and sharpened minimal-n = 5 discharge of L10321 (explicit 7-variable
+bounding box b + c <= 80*2^(2^150) + 120 for L10318) from L13637 (provably
+sharpest across L13636, L13637, L13638, and L13669), plus ABC-RAD
+discharge and four concrete obstructions blocking DEN(c, C) against (H68).
+
+[[theory/g0_cycles/L13693_effective_3xd_rational_cycles_and_v2_denominator_rate/_index|L13693_effective_3xd_rational_cycles_and_v2_denominator_rate/]]: Radical-aware effective 3x + d and bounded-denominator rational few-circuit
+cycle ceilings from L13653 (linear in 1 + ln rad(S_0), no (V2) needed), exact
+(V2) double-exponential denominator rate ln log_2 3 = 0.4605607... on L13578,
+and conditional audit of L13505, L13496, and L13628 under L13637, L13653,
+and L13655.
+
 [[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136_q7_ladder_anatomy/]]: L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m
 ladder -- epsilon floor, flip threshold exponential in m,
 unconditional per-round cap, monotone weakening of every per-m
@@ -956,6 +975,22 @@ m >= 92, exceptions empty; the two escapes it names are floor
 growth and inputs that see the parity word), the m = 92 stall
 postdiction, and the certified exponential floor-growth law.
 Proved; map: T.
+
+[[theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_index|L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/]]: Unconditional prime-support classification of nontrivial positive T-cycles
+(omega(C) >= 3 and effective prime/radical ceilings forcing omega(C) = 3
+finiteness), plus conditional arbitrary-circuit cycle radical, smoothness,
+geometric-mean radical, and peak-drop bounds from L13653 and L13637.
+
+[[theory/g0_cycles/L13704_effective_finiteness_small_radical_3xd_cycles/_index|L13704_effective_finiteness_small_radical_3xd_cycles/]]: Effective finiteness of primitive m-circuit 3x + d cycles across all odd
+shifts d with rad(d) <= d^theta (theta in [0, 1), unbounded primes, covering
+all prime powers p^e with e >= 2 and all powerful shifts), with an
+L13637+L328-only m = 1 theorem and exact sharpness at theta = 1 via d = 2^n - 3.
+
+[[theory/g0_cycles/L13705_cycle_denominator_powerful_split_and_hit_lattice_densities/_index|L13705_cycle_denominator_powerful_split_and_hit_lattice_densities/]]: Conditional squarefree-powerful split of cycle denominators D = 2^n - 3^K
+(zero powerful D for n >= n_pow and linear P^+(2^n - 3^K) floor from L13637,
+L13653, and L328) and exact rank-2 Collatz hit-lattice prime densities
+(0.69750135..., 0.576586..., 0.282951...) with coupled {2, 3}-adic
+entanglement and mod-24 parity laws from L13655, L13639, L13645, and L13687.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}
