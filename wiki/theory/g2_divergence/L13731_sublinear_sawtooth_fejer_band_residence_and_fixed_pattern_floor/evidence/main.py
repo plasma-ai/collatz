@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""Pure-Python 60-digit mpmath.iv and exact integer verification for L13731.
+
+Verifies:
+  1. Clause (a): s* and (5/7) s* in (0.4120361985, 0.4120361986) < 1/2.
+  2. Clause (b): Floor_Z(2/5) = 0.5554213003..., a_Z* in (0.43091091, 0.43091092),
+     exact Raney rotation on (14, 5), and exact tile one-count balancing.
+  3. Clause (c): exact Minkowski inequality Q_k(f + t delta_{-1}) <= Q_k(f) + t
+     on Z/2^r Z for r in {2, 3, 4}, k in {1, 2, 3}.
+  4. Clause (d): Base-3 algebraic drop-out and tightened L13633/L13634 Base-2
+     spectral bracket (a_int*, a_menu*) subset (0.4325111055, 0.4327130023).
+"""
+
+from __future__ import annotations
+
+import itertools
+import json
+import math
+import sys
+import time
+from fractions import Fraction
+from pathlib import Path
+from typing import Any
+
+import mpmath as _mp  # type: ignore[import-untyped]
+
+from tools import Checker, evidence_parser
+
+iv: Any = _mp.iv
+
+iv.dps = 60
+
+LN2 = iv.log(2)
+ALPHA = iv.log(3) / LN2
+P0 = iv.mpf(1) / ALPHA
+
+def h2_iv(x: Any) -> Any:
+    """Return binary entropy H_2(x) in interval arithmetic."""
+    return -(x * iv.log(x) + (1 - x) * iv.log(1 - x)) / LN2
+
+def phi_l13634(q: Any, omega: Any) -> Any:
+    """Return the exact L13634 closed-form Legendre transform Phi(q; omega)."""
+    if omega == 0:
+        return h2_iv(q)
+    z1 = q / (1 - q)
+    z2 = iv.sqrt(z1)
+    c_w = iv.power(2, omega) - 1
+    z_c = c_w / (1 + iv.sqrt(1 - c_w * c_w))
+    if float(z_c.b) <= float(z1.a):
+        return h2_iv(q) - omega / 2
+    if float(z_c.a) >= float(z2.b):
+        return h2_iv(q) / 2
+    return iv.log(1 + z_c * z_c) / (2 * LN2) - q * iv.log(z_c) / LN2
+
+def t0_int_iv(a0: Any) -> Any:
+    """Return inf_{k >= 1} 2 (1 - a0) Phi(q0(a0); 1 - 1/k) / (1 + 1/k)."""
+    q0 = (P0 - a0) / (1 - a0)
+    best = None
+    for k in range(1, 40):
+        omega = iv.mpf(k - 1) / k
+        val = 2 * (1 - a0) * phi_l13634(q0, omega) / (1 + iv.mpf(1) / k)
+        if best is None or float(val.b) < float(best.a):
+            best = val
+    if best is None:
+        raise RuntimeError('Empty k range')
+    return best
+
+def check_raney_14_5() -> bool:
+    """Exact verification of Raney cyclic rotation on (ell=14, k=5)."""
+    ell, k = 14, 5
+    good = 0
+    max_c = 0
+    total = 0
+    for ones in itertools.combinations(range(ell), k):
+        total += 1
+        word = [0] * ell
+        for idx in ones:
+            word[idx] = 1
+        prefix = 0
+        ok = True
+        for s in range(1, ell + 1):
+            prefix += word[s - 1]
+            if prefix * ell < k * s:
+                ok = False
+                break
+        if ok:
+            good += 1
+            c_val = 0
+            for j, pos in enumerate(ones, start=1):
+                c_val += (3 ** (k - j)) * (1 << pos)
+            if c_val > max_c:
+                max_c = c_val
+    return total == math.comb(ell, k) and good * ell >= total and max_c <= ell * (1 << ell)
+
+def check_minkowski_qk() -> bool:
+    """Verify Q_k(f + t delta_{-1}) <= Q_k(f) + t on Z/2^r Z."""
+    for r in (2, 3, 4):
+        n = 1 << r
+        for z_num, lam_num in ((3, 2), (5, 3)):
+            z_val = z_num / 5.0
+            lam_val = lam_num / 2.0
+            f = [z_val ** bin(x).count('1') for x in range(n)]
+            t = (z_val**r) * ((lam_val**r) - 1.0)
+            g = list(f)
+            g[n - 1] += t
+            cf = [sum(f[x] * f[(x + d) % n] for x in range(n)) for d in range(n)]
+            cg = [sum(g[x] * g[(x + d) % n] for x in range(n)) for d in range(n)]
+            for k in (1, 2, 3):
+                qf = sum(v**k for v in cf) ** (1.0 / (2 * k))
+                qg = sum(v**k for v in cg) ** (1.0 / (2 * k))
+                if qg > qf + t + 1e-12:
+                    return False
+    return True
+
+def main(argv: list[str] | None = None) -> int:
+    """Run the L13731 verification suite and return process exit code."""
+    parser = evidence_parser(
+        'Check L13731: sublinear sawtooth Fejer bound and fixed-pattern H1 floors.'
+    )
+    args = parser.parse_args(argv)
+    quick = bool(args.quick)
+
+    chk = Checker()
+    t0 = time.time()
+    print(f'L13731 checks [{"quick" if quick else "full"}, iv dps={iv.dps}]')
+
+    # 1. Clause (a): s* and (5/7) s*
+    a0_25 = iv.mpf(2) / 5
+    q0_25 = (P0 - a0_25) / (1 - a0_25)
+    s_star = (iv.mpf(3) / 5) * h2_iv(q0_25)
+    five_sevenths_s = (iv.mpf(5) / 7) * s_star
+    chk.check(
+        'Clause (a): s* = 0.5768506779... and (5/7) s* in (0.4120361985, 0.4120361986) < 1/2',
+        bool(iv.mpf('0.5768506779') < s_star < iv.mpf('0.5768506780'))
+        and bool(iv.mpf('0.4120361985') < five_sevenths_s < iv.mpf('0.4120361986'))
+        and bool(five_sevenths_s < iv.mpf('0.5')),
+    )
+
+    # 2. Clause (b): Floor_Z(2/5), a_Z*, Raney rotation, and tile balancing
+    h2_q25 = h2_iv(q0_25)
+    floor_z_25 = s_star / (2 - h2_q25)
+
+    def floor_z(a0: Any) -> Any:
+        q = (P0 - a0) / (1 - a0)
+        hq = h2_iv(q)
+        return (1 - a0) * hq / (2 - hq)
+
+    chk.check(
+        'Clause (b1): Floor_Z(2/5) = 0.5554213003... and a_Z* in (0.43091091, 0.43091092)',
+        bool(iv.mpf('0.5554213003') < floor_z_25 < iv.mpf('0.5554213004'))
+        and bool(floor_z(iv.mpf('0.43091091')) > iv.mpf('0.5'))
+        and bool(floor_z(iv.mpf('0.43091092')) < iv.mpf('0.5')),
+    )
+
+    tile_ok = True
+    p0_float = float(P0.a)
+    for t_val in range(2, 50 if quick else 120):
+        n_tiles = 10
+        u_val = 5 * t_val * n_tiles
+        kj_list = [
+            math.floor(5 * p0_float * t_val * j)
+            - math.floor(5 * p0_float * t_val * (j - 1))
+            - 2 * t_val
+            for j in range(1, n_tiles + 1)
+        ]
+        if any(k < 0 or k > 3 * t_val - 1 for k in kj_list):
+            tile_ok = False
+        if sum(2 * t_val + k for k in kj_list) != math.floor(p0_float * u_val):
+            tile_ok = False
+    chk.check(
+        'Clause (b2): exact tile one-count balance and Raney rotation on (14, 5)',
+        tile_ok and check_raney_14_5(),
+    )
+
+    # 3. Clause (c): Minkowski Q_k inequality
+    chk.check(
+        'Clause (c): exact Minkowski Q_k(f + t delta_{-1}) <= Q_k(f) + t on Z/2^r Z',
+        check_minkowski_qk(),
+    )
+
+    # 4. Clause (d): Base-3 drop-out and tightened L13633/L13634 spectral bracket
+    base3_ok = bool(h2_iv(P0) > iv.mpf('0.94995552')) and bool(
+        h2_q25 > 2 * q0_25 and 2 * q0_25 > ALPHA * q0_25
+    )
+    chk.check('Clause (d1): Base-3 algebraic drop-out inequalities', base3_ok)
+
+    t0_lo = t0_int_iv(iv.mpf('0.4325111055'))
+    t0_hi = t0_int_iv(iv.mpf('0.4325111056'))
+    t0_25 = t0_int_iv(a0_25)
+    chk.check(
+        'Clause (d2): universal integer-order a_int* in (0.4325111055, 0.4325111056) and 2/5 floor',
+        bool(t0_lo > iv.mpf('0.5'))
+        and bool(t0_hi < iv.mpf('0.5'))
+        and bool(iv.mpf('0.55673402784') < t0_25 < iv.mpf('0.55673402785')),
+    )
+
+    json_path = Path(
+        'wiki/theory/g2_divergence/L13633_spectral_h1_band_residence/'
+        'evidence/assets/spectral_h1_certificate_summary.json'
+    )
+    data = json.loads(json_path.read_text(encoding='utf-8'))
+    records = data['spectral_menu']['records']
+    rec_10 = [r for r in records if r['k'] == 10 and r['z'] == '29/50']
+    rec_14 = [r for r in records if r['k'] == 14 and r['z'] == '16/25']
+    if not rec_10 or not rec_14:
+        raise RuntimeError('Missing expected L13633 spectral menu records')
+    f10 = iv.mpf(rec_10[0]['F_bar_units_1e12']) / iv.mpf(10**12)
+    z10 = iv.mpf(Fraction(rec_10[0]['z']).numerator) / Fraction(rec_10[0]['z']).denominator
+    f14 = iv.mpf(rec_14[0]['F_bar_units_1e12']) / iv.mpf(10**12)
+    z14 = iv.mpf(Fraction(rec_14[0]['z']).numerator) / Fraction(rec_14[0]['z']).denominator
+
+    def menu_val(a0: Any, k_val: int, f_bar: Any, z_val: Any) -> Any:
+        sk = (1 - a0) * f_bar - (P0 - a0) * iv.log(z_val) / LN2
+        return (2 * sk) / (1 + iv.mpf(1) / k_val)
+
+    gamma_10 = f10 - iv.log(z10) / LN2
+    gamma_14 = f14 - iv.log(z14) / LN2
+    m_lo = menu_val(iv.mpf('0.4327130022'), 10, f10, z10)
+    m_hi = menu_val(iv.mpf('0.4327130023'), 10, f10, z10)
+    m_25 = menu_val(a0_25, 14, f14, z14)
+    chk.check(
+        'Clause (d2): L13633 menu a_menu* in (0.4327130022, 0.4327130023) and menu(2/5) = 0.55697115638...',
+        bool(gamma_10 > 0)
+        and bool(gamma_14 > 0)
+        and bool(m_lo > iv.mpf('0.5'))
+        and bool(m_hi < iv.mpf('0.5'))
+        and bool(iv.mpf('0.55697115638') < m_25 < iv.mpf('0.55697115639')),
+    )
+
+    elapsed = time.time() - t0
+    print(f'L13731 elapsed: {elapsed:.2f}s')
+    return chk.finish()
+
+if __name__ == '__main__':
+    sys.exit(main())

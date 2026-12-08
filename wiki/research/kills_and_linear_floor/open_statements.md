@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # Open statements near the kills that are not the linear floor
@@ -94,8 +94,33 @@ effectively `A < 20/19`) and `C(n)` with
   `L1152` open). Unconditionally,
   [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]
   proves `L13533(a)` `(0.2)` strictly optimal with zero exponent gain
-  beyond `781/10000` across all 41 provisional Alpöge statements; an
-  effective *unconditional* exponent above `L980` remains open.
+  beyond `781/10000` across all 41 provisional Alpöge statements.
+- *Unconditional cross-pillar advances (`L13707`–`L13711`, zero Alpöge
+  premises):*
+  [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707 (tier 0)]]
+  proves uniform four-density equivalence
+  (`d_lower ~ d_upper ~ e_log ~ D ~ S_c`), an effective
+  zero-Subspace-Theorem elementary power-law natural-density bound
+  `D(B) <<_d B^(-0.056032)` (strictly above `L980`'s `0.050044...`),
+  and all-shell permanent-root escape `C < 9/2`;
+  [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708 (tier 0)]]
+  upgrades `L13632` via multilevel arch selection to occupation
+  `O_d(V^(0.917494))`, log-free natural density
+  `E_d(X, B) <<_d X B^(-0.082506)`, unified fixed floors
+  `d_tau <= 1 - 0.082506 tau`, guarded half-floor `0.958748`, and
+  protected `E_(2,3) <= 0.978975`;
+  [[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709 (tier 0)]]
+  and
+  [[theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index|L13710 (tier 0)]]
+  prove barrier-predecessor duality (`E(X, B) <= K X B^(-gamma)` for
+  `gamma > 1` or `liminf B e_log(B) = 0 => L529`), tilted-shell
+  thresholds, and uniform post-horizon parity-bias cancellation
+  (`pi_L^((j)) < 0.521668064` for all `j` and `L >= 2^25`); and
+  [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711 (tier 0)]]
+  resolves corner `(2, kappa)` unconditionally with zero power saving.
+  (See `L13707` and `L13708` for full attribution to Tao 2019 Remark
+  1.16 and the four unrefereed 2026 natural-density preprints catalogued
+  in `claims/`.)
 - *Reported.*
   [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms reads the running-maximum clause through one identity]]:
   an upper exponent `A` below the proved divergent lower exponent
@@ -174,6 +199,36 @@ with odd denominator and every t.
   non-`(V2)` rational cycle period bound for all positive rationals
   with odd denominator. Unrestricted `(RF_c)` at `c <= c_0` remains
   open.
+- *Unconditional global-floor, covering, Shmerkin, and substitution
+  advances (`L13717`–`L13724`, zero Alpöge premises):*
+  [[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index|L13717 (tier 0)]]
+  proves the opposite-sign-cone lattice equivalence for `(RF_c)` (random
+  peak `2/alpha = 1.261859...`), the Følner-box Minkowski-optimal
+  rational prefix floor `log_2(P q) > (1 - eps) N` for any fixed even
+  count `e >= 0` (via Schlickewei 1977), the golden-ratio third-run
+  prohibition `> 1.045967... m`, and a growing-`(m, D)` linear tube
+  floor;
+  [[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index|L13718 (tier 0)]]
+  proves zero-import unrestricted single-window slope `> 0.21921 N`,
+  degree-16 `> 0.30005 N` outside `< 2^(-0.0003 h)` projective classes,
+  and zero-exception `> 0.3025 N` for `v_3(q) >= floor(3 N / 25)`;
+  [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719 (tier 0)]]
+  raises uniform covering to `c > 0.048242247144` (`L13506`
+  `A < 3.155816`, `B > 0.00417987`, `B_pin > 0.00557312`, exact
+  `A^2 B <= (ln 2)^3/3`, exact `b = 1/2` renewal, quadratic-band wall
+  `c < 4933/100000`, `sigma_*(phi) in (281723/62212, 225/49]`, exact
+  `M_11 = 3,118,956,667,413,107,126,283`);
+  [[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720]]
+  and
+  [[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index|L13721 (tier 0)]]
+  pin `theta_*(mu_(2/3)) = 0.6285604205...` and
+  `theta_*(1/4) in (1.668270..., 1.683993...)`, resolve the `4/3`
+  transition of `L13565`, prove cubic-log `(log b)^3` individual square
+  floors, and prove unrestricted `B_N >> (ln N ln ln N)^(1/eta)` runs;
+  and
+  [[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724 (tier 0)]]
+  proves universal two-state substitution slopes `>= 1/(2 log_2 3)` and
+  knife-edge `theta = 1/2` stretched-exponential irrationality.
 - *Reported.*
   [[research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls|The page of rational controls, under "At the constant c_0 and below"]]:
   on a cycle of positive rationals with points `P_j/s`, every window
@@ -451,6 +506,36 @@ give (LF).
   `r <= 6,145,850`, and `R_C < 2.16 * 10^8` (giving unconditional
   finiteness for `omega(C) = 3`; the elementary barrier sits at
   `omega(C) = 4`).
+- **Unconditional ternary-energy, correlated-spread, full-window, and
+  Route 33 cycle breakthroughs (`L13712`–`L13716`, zero Alpöge
+  premises).**
+  [[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712 (tier 0)]]
+  proves unrestricted binary cycle counting
+  `N_bin(H) <<_eps H^(1.89524771751495 + eps)` (`< H^(1.90)`), sub-`1/2` raw
+  CRT `S(k, k) << 3^(0.498447 k)`, all-alphabet odd-spread subcubic
+  counts through `R = 78.9` and subquadratic through `R = 8.87`, and
+  direct forward ternary caps `3/4/5/infinity` without `L13533`;
+  [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713 (tier 0)]]
+  lifts large-period all-alphabet spread to `S > 2.8464` (Wu–Wang) and
+  `S > 2.8419` (`L13505(b)`), individual-denominator moments to
+  `d_2 >= 3503/2159`, `d_3 >= 237804/118745`, and zero-import explicit
+  `d_2^fin >= 311/194`, and all-period `K >= 2` spread to `S > 2.68179`;
+  [[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714 (tier 0)]]
+  proves zero-import full-window all-alphabet `S > 3.83525` through
+  `2^16777216` (`9,797,952`-digit CF, `C = 21`), ceiling-breaking
+  `S > 3.836307` on `[2^16777215, 2^16777216]`, `z > 2^72`, zero-gap
+  binary sixfold `X > 6 z` through `2^16777216`, and eightfold through
+  `2^83`;
+  [[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index|L13715 (tier 0)]]
+  proves zero-import pointwise multi-cut equal-weight block denominator
+  floors, moving-modulus almost-all `log_2 q(w) >= log_2 Delta - eps n`,
+  and explicit global exception counts for fixed-`r` motif runs; and
+  [[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716 (tier 0)]]
+  drives arbitrary-spread `{110, 10}` cycles below `H^(9/10)`
+  (`H^(0.899165686044 + eps)`), proves superlogarithmic comparable-flank
+  Route 33 (`r = o(log n log log n / log log log n)`), and certifies
+  exact 332-bit Route 33 valleys and `> 247` trillion disjoint adjacent
+  swaps.
 - **Provisional conditional Alpöge cycle frontier (proofs unreleased).**
   Conditionally on provisional imports `L13637`, `L13653`, `L13655`,
   `L13639`, and `L13645`:
@@ -580,6 +665,40 @@ sum of surpluses was judged correct as written.
   slashing clearance thin-set and uniform density error to
   `9764/10000` and `9769/10000`. Wildly oscillating non-tube plateau
   words form the open residual.
+- *Unconditional `L527`, `log_depth_case`, ODE/hypertranscendence, and
+  de Bruijn advances (`L13725`–`L13730`, zero Alpöge premises):*
+  [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725 (tier 0)]]
+  upgrades `L580(b)` to unbounded wild-prime `W`-hop return finiteness
+  (`c_0 < 2 - alpha`) and proves uniform-in-`k` two-sided `H1` rigidity
+  `<= 49.8235426128...`;
+  [[theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index|L13726 (tier 0)]]
+  proves differential transcendence of `F(X)` on zero-lower-density
+  orbits, formal algebraic independence of dilates `F(X^(K_j))` and
+  exclusion of every explicit rational first-order ODE on all
+  nonperiodic positive-integer orbits, integer-tail `O(r^(d + 2))` /
+  Mahler `U_d` ceilings, and a 250-run literal certificate
+  `H > 2^3737852`;
+  [[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index|L13727 (tier 0)]]
+  slashes `H1`-only occupation below `0.60` to `O_orbit(X^(147/250))`,
+  cuts unrestricted critical `10/7` crossing to `< 186/125` (`< 0.794`
+  two-run, `< 1` 15-colored), and excludes all unbounded `k`-regular
+  valuation tapes at slope `10/7`;
+  [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728 (tier 0)]]
+  breaches the `50%` wild-corruption barrier (`42.02%` high phase,
+  `46.95%` stabilizing, all arbitrary-cut two-piece tubes +
+  random-halves no-go), establishes Blaschke–Hankel rigidity and moving
+  piece exclusions (`53/52`, `25/23`, `74/73`), and proves the exact
+  sharp `1/120` 10-cut threshold;
+  [[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_index|L13729 (tier 0)]]
+  constructs optimal `M/2 - O(M log m / m^(1/4))` low-discrepancy de
+  Bruijn families, an all-order `m >= 1` local rule with `H_0 > 3 M`,
+  unbounded Ford `g_m` bounds, birthday-scale TV laws, and live Ford 29
+  and Canonical Split 26 certificates; and
+  [[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730 (tier 0)]]
+  certifies depth-15 unrestricted `H_0 > 1350` (all `2^512` words, both
+  signs), 43-bit uniqueness (`< 2^(-204)`), `> 2^195` order-9 cycles,
+  complexity-free poly-time additivity encoders, and general-depth
+  `d >= 8` cyclotomic/periodic feedback exclusion.
 - *Conditional on provisional `L13653`, `L13675`, `L13676`, and `L13649`
   (proofs unreleased):*
   [[theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index|L13682]],
@@ -665,9 +784,18 @@ implication from Theorem A to L527 is known.
   [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587]],
   [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]],
   and
-  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (all tier 0)]]
-  pierce `1/2` down to `(5/7) s* = 0.412036...` on macroscopic-run
-  height-flat rows. On width-8 passes without `H1`,
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (all tier 0)]]
+  pierce `1/2` down to `(5/7) s* = 0.412036...` on genuinely sublinear
+  `K(B) -> infinity` sawtooth rows (replacing
+  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]],
+  which holds only vacuously under `L13612`'s `forall eps > 0`
+  height-flatness, while tightening `L13633`/`L13634` to
+  `(0.432511..., 0.432713...)` and locking all separated fixed-pattern
+  architectures at `0.555421...`), while
+  [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736 (tier 0)]]
+  pins the realizable hybrid `L13587` threshold within `7.07 * 10^(-10)`
+  (`0.113025579` versus `0.113025578293813`) and proves physical-bin
+  merger rigidity for `q/B > 2`. On width-8 passes without `H1`,
   [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
   excludes shifted agreement (`< 0.499445... < 1/2` across
   `|t| <= floor(0.54 n)`), and
@@ -718,7 +846,18 @@ implication from Theorem A to L527 is known.
   stammering, linear-complexity, multi-gap (`liminf I_(k+1)/I_k > 1`),
   and missing-digit Cantor-fractal words simultaneously across all
   three open targets, leaving arbitrary non-stammering bounded-run
-  words behind the Mahler-`3/2` / Furstenberg barrier. Conditionally on
+  words behind the Mahler-`3/2` / Furstenberg barrier. Unconditionally
+  (zero Alpöge premises),
+  [[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722]]
+  and
+  [[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_index|L13723 (tier 0)]]
+  push `L9960` counting to zero-import `N(X) << X^(31984/100000)` and
+  tapered `N(X) << X^(277809/10^6)` (against architecture floor
+  `2775/10000`), prove power-law centered exceedance above `B_D`
+  (`n^(-C_*)`, `C_* < 1/11`), eliminate all `O(L log L)` morphic tapes,
+  exclude full linear complexity `p_w(n) = O(n)` and `J = 100` morphic
+  slopes, and tighten the uncountability bracket to
+  `[36/145, 496309/10^6]`. Conditionally on
   provisional `L13653`, `L13650`, `L13651`, `L13666`, and `L13667`
   (proofs unreleased),
   [[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_index|L13684]]
@@ -785,6 +924,26 @@ reach 1, and b its indicator. A start n is a boundary when `b(n)` and
   [[../library/mazur_2026_positive_lower_density_predecessors/corollary_1_2|Corollary 1.2 of Mazur's note on predecessors, which the library holds as a card]].
   The page says that the note is unrefereed and that the corollary is
   not a premise of the corpus.
+- *Unconditional `pair_kernel`, Krasikov–Lagarias, `moving_scale_hubs`,
+  and `M(17/16)` advances (`L13732`–`L13735`, zero Alpöge premises):*
+  [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734 (tier 0)]]
+  extends pointwise `pair_kernel` cancellation to linear lags
+  `lambda < (1/2) log_2 3`, proves effective zero-Subspace-Theorem
+  shift-RMS word-state TV cancellation across all `lambda < K_* - 1`
+  with logarithmic defect sum `O_K(p log(2 k))`, pins exact postcritical
+  survival `k^(-1/2 - C^2/(2 C_*^2))` (nonsummable through `C_*`), and
+  establishes log-free `O((1 + ell)^(-1/4))` fair branch gradients and
+  arbitrary-schedule fertile-head criteria for `L315`;
+  [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732 (tier 0)]]
+  proves superpolynomial KL deficit `1 - gamma_k << k^(-1) exp(-b (ln k)^2)`,
+  zero-import KL ladder through level 22 (`gamma_21 in (0.92032, 0.92033)`,
+  `gamma_22 > 0.92465`), and five uniform fast-clock floors;
+  [[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733 (tier 0)]]
+  proves `L5975 <=> L529` and localizes `D_post = Omega(R^(7/4))`; and
+  [[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735 (tier 0)]]
+  proves all-interval `M(17/16, 3.6419, < 1/256)` and zero-import
+  `M(17/16, 2.9185, < 1/256)` alongside anchored `8/5` and critical-shell
+  cutoffs.
 
 **Standing.** Neither SB nor LC is proved.
 [[research/spine_potential/adjacent_pair_trace/pair_kernel|The page's own attempt at LC fails at two inferences, and the page states both with exact counterexamples]].

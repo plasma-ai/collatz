@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # Power rates in the density frame
@@ -101,6 +101,23 @@ dimension chasm, establishes the linear-slope alpha / ln 2 = 2.286617...
 bounded-gap stopping-time ceiling and witness gap floors, and proves
 zero-entanglement mod-p Collatz affine expansion density 0.6975013584...
 alongside the 3x - 1 twin wall.
+
+[[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/]]: Superpolynomial Krasikov-Lagarias deficit 1 - gamma_k << k^(-1) exp(-b (ln k)^2)
+(b < 1/(4 ln K_*)) vs zero-import collective lower bound
+k^(-7/2) e^(-I(sigma) k)/ln k (e^(-I(sigma)) = 0.946504576832...) and
+exact stationary overlap identity, live zero-float KL ladder k = 15..22
+(0.92032 < gamma_21 < 0.92033, gamma_22 > 0.92465), all 5 uniform fast
+clocks (0.79701..0.89468 zero-import; 0.90851..0.95878 via entropy route)
+plus clock-2 < 4/5 impossibility and finite-level pressure obstruction
+f <= gamma_L.
+
+[[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734_linear_lag_pair_cancellation_and_postcritical_survival/]]: Effective zero-Subspace-Theorem full-range shift-RMS word-state TV
+cancellation across all lambda < K_* - 1 with logarithmic defect sum
+O_K(p log(2k)) vs raw entropy asymp_K sqrt(k), pointwise linear-lag
+cancellation for lambda < (1/2) log_2 3, exact sharp postcritical
+survival k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...),
+log-free O((1 + ell)^(-1/4)) fair gradient and TV = 1 local wall, and
+arbitrary-schedule fertile-head moment criteria for L315.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

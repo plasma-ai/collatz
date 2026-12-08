@@ -5,7 +5,7 @@ desc: "Fixed-dimensional Subspace Theorem budgets, exact complete-burst products
 tags: []
 sources: []
 created: 2026-10-27T16:43:58Z
-updated: 2026-10-30T11:58:25Z
+updated: 2026-12-08T15:15:16Z
 ---
 
 # Burst compression and arithmetic source costs
@@ -171,6 +171,28 @@ updated: 2026-10-30T11:58:25Z
 [[theory/models_computation/burst_compression/L12766_weighted_polynomial_native_certificate/_index|L12766_weighted_polynomial_native_certificate/]]: Weighted polynomial native-unit certificate price.
 
 [[theory/models_computation/burst_compression/L12767_uniform_weighted_native_certificate/_index|L12767_uniform_weighted_native_certificate/]]: Uniform weighted native-unit polynomial supplier.
+
+[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/]]: Unconditional integer counting records, architecture barriers, and
+power-law centered exceedance for the three-step binary macro
+language {110, 101}^infty (L9960): zero-import sub-0.32 record
+N(X) << X^(31984/100000), six-digit folded-superdigit tapered record
+N(X) << X^(277809/10^6) (via Schlickewei 1977) vs zero-import
+architecture floor >= 2775/10000, exact physical additive energy
+E_k(l) = (2^k + 2)^l and projection floor > 11/40, zero-import
+power-law centered exceedance ||theta (9/8)^n|| > B_D + eps n^(-C_*)
+(C_* = 0.090063868375... < 1/11, eps = 0.000007913314...), and
+uncountability bracket [36/145, 496309/10^6] with dim_H > 5/6.
+
+[[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_index|L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/]]: Unconditional exclusions of linear-complexity, morphic, and Toeplitz
+tapes as positive odd-denominator rational followers: full linear
+complexity p_w(n) = O(n) and exponentially growing prolongable
+morphisms (zero-import positive height slope and Schlickewei slope
+1/2), elimination of all O(L log L) morphic tapes via Devyatov (2018)
+Thm 1.1, growing-hole Toeplitz density floor >= log_9 8 = 0.946394...,
+zero-import exclusion of 0^1 1^2 0^3 1^4..., block-Toeplitz
+Cauchy-Binet exclusion through J = 100 equal slopes and J = 50
+single-exceptional slopes, and 19 pairwise distinct slopes d(1..18, 39) via
+cyclotomic Phi_b(9, 8) divisors plus Theta(L^(1 + 1/j)) families.
 
 [[theory/models_computation/burst_compression/L4460_distinguished_subsum_budget/_index|L4460_distinguished_subsum_budget/]]: A coordinate-basis exchange argument excludes all small-product exceptional subspaces unless a zero subsum contains the source.
 

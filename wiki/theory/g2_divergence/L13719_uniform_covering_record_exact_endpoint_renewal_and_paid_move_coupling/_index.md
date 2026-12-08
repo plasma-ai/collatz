@@ -1,0 +1,212 @@
+---
+name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
+desc: |
+  All-time zero-import uniform covering record c > 0.048242247144
+  (19.297x L13534), L13506 paid-move game bound A < 3.155816165081,
+  cubic-log transform decay B > 0.004179872198 and pinned-bridge decay
+  B_pin > 0.005573123291 retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k
+  coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
+  exact b = 1/2 endpoint local renewal with linear horizon,
+  quadratic-band dual obstruction c < 4933/100000, exceptional-moment bracket
+  sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact
+  22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
+tags: []
+sources: []
+id: L13719
+statement: |
+  For the paid-move game of L13506 (maxima M_k, A = limsup_k (ln ln M_k)/sqrt(k))
+  and random transform phi(xi) = E prod_(i >= 0) g(z_i) (g(z) = (3 + cos(2 pi z))/4,
+  z_(i+1) = 8 z_i / 3^(b_i), b_i in {2, 3, 4} with weights 1/4, 1/2, 1/4,
+  B = liminf_(|xi| -> infinity) (-ln phi(xi))/(log_2 ln |xi|)^3):
+  (a) UNIFORM COVERING RECORD, L13506 BOUND, AND QUADRATIC-BAND WALL:
+  wholly zero-import, uniformly over all v >= 2 (K = floor(log_(3/2) v),
+  A(v) = {j < K : 2 round(v (2/3)^(K - j - 1)) != 3 round(v (2/3)^(K - j))},
+  and identically for positive integers and odd-denominator rationals),
+    C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2,
+    c > 48242247144 / 10^12 = 0.048242247144,
+  yielding A < 3155816165081 / 10^12 = 3.155816165081 and
+  B > 4179872198 / 10^12 = 0.004179872198. Conversely, every positive
+  profile in the saturated full-quadratic-band family obeys
+  c < 4933/100000 < 1/20, and positive-definite box capacities factor
+  as T(E x D) = T(E) T(D).
+  (b) EXACT ENDPOINT LOCAL RENEWAL (b = 1/2, LINEAR HORIZON) AND
+  GAME-TRANSFORM COUPLING: wholly zero-import,
+  (i) for Phi_n(x) = E prod_(j=0)^(n-1) g(z_j), uniformly over 3 nmid a,
+  1 <= d <= 4, n >= 1, and intervals I subset Z_(>= 0),
+    sum_(j in I) Phi_n(8^j a / 3^d) << 1 + |I| / n
+  with an absolute implied constant (linear horizon ceil(sqrt(1 + s)));
+  (ii) for all k >= 1, -ln phi(M_k) <= (1/2) sum_(i=1)^k ln ln M_i -
+  (1/4) k ln k + O(k), recovering A^2 B <= (ln 2)^3 / 3;
+  (iii) on pinned central bridges P (|S_l - 3 l| <= L^3 on completed
+  free runs), B_pin >= c_0 ln 2 / 6 > 0.005573123291 while retaining
+  A^2 B_pin <= (ln 2)^3 / 3 (so B_pin > (ln 2)^3 / 27 = 0.012334246369...
+  implies A < 3), and the sharp gap-log infimum over c-covered sets is
+  (c ln 2 / 3) (log_2 H)^3 + O_c((log H)^2 log log H).
+  (c) EXCEPTIONAL-MOMENT BRACKET WIDTH < 0.064: let sigma_*(phi) =
+  inf { sigma > 0 : sup_(b in Z) sum_(|m - b| <= X) phi(m)^sigma <<_eps X^eps }.
+  Then
+    281723 / 62212 = 4.528435028611... < sigma_*(phi) <= 225 / 49 = 4.591836734693...,
+  of exact width 193273 / 3048388 = 0.063401706082... < 0.064. (The
+  lower floor is wholly zero-import; the upper bound invokes published
+  Shmerkin (2019, Ann. Math. 189, Prop. 6.8, pp. 372-374), journal-only
+  and unextracted in the local Shmerkin library card.)
+  (d) EXACT 22-DIGIT ELEVEN-MOVE MAXIMUM M_11: wholly zero-import, the
+  exact 11-move maximum of the L13506 paid-move game starting from 1 is
+    M_11 = 3,118,956,667,413,107,126,283,
+  attained by b = 4 and the 11-move sequence (-25, 0), (41, 0), (-12, 2),
+  (20, 3), (41, 1), (3, 3), (30, 1), (-13, 4), (15, 1), (-23, 1), (-24, 4).
+  The target A < 3 and super-cubic decay of -ln phi(xi) remain open.
+  [map: shortcut T]
+status: proved
+tier: 0
+depends_on: [L13506, L13534, L13555]
+created: 2026-12-08T15:10:00Z
+updated: 2026-12-08T15:15:16Z
+---
+
+# theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
+
+[[theory/g2_divergence/_index|..]]
+
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof|_proof]]: Complete proof of L13719: jointly retuned Padé + degree-79
+positive-Fourier covering c > 0.048242247144 and quadratic-band dual wall
+c < 4933/100000, exact b = 1/2 endpoint local renewal with linear
+horizon, finite-k coupling (-1/4 k ln k) and pinned-bridge B_pin,
+exceptional-moment bracket (281723/62212, 225/49] of width < 0.064,
+and exhaustive exact M_11 = 3,118,956,667,413,107,126,283.
+
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/_index|evidence/]]: Exact rational and 140-dps mpmath interval verification for L13719:
+covering record conversions (c, A, B, B_pin), exact b = 1/2 endpoint
+renewal arithmetic, Shmerkin bracket (281723/62212, 225/49] width
+< 0.064 and period-49 integer gate, and exact 11-move M_11 and
+2-move cutoff witnesses.
+
+***
+
+**Delivers the all-time zero-import uniform covering record
+`c > 0.048242247144` (`19.297x` `L13534`), slashing `L13506` to
+`A < 3.155816165081` and lifting transform decay to `B > 0.004179872198`
+and pinned-bridge decay to `B_pin > 0.005573123291`, proves exact
+`b = 1/2` endpoint local renewal with linear horizon and the finite-`k` coupling
+`-ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k)`,
+collapses the exceptional-moment bracket `sigma_*(phi)` below width
+`0.064` to `(281723/62212, 225/49]`, and certifies the exact 22-digit
+11-move maximum `M_11 = 3,118,956,667,413,107,126,283`.**
+
+## Statement
+
+- **(a) Uniform covering record, `L13506` bound, and quadratic-band
+  wall.** Wholly zero-import, uniform covering across positive integers,
+  odd-denominator rationals, and real signed digits holds with
+  `c > 0.048242247144`, giving `L13506` bound `A < 3.155816165081` and
+  cubic-log transform decay `B > 0.004179872198`. Conversely, every
+  profile in the saturated full-quadratic-band family obeys
+  `c < 4933/100000 < 1/20`, and positive-definite box capacities
+  factor as `T(E x D) = T(E) T(D)`.
+- **(b) Exact endpoint local renewal (`b = 1/2`, linear horizon) and
+  game–transform coupling.** Wholly zero-import:
+  `sum_(j in I) Phi_n(8^j a / 3^d) << 1 + |I| / n` with an absolute
+  implied constant (linear horizon `ceil(sqrt(1 + s))`);
+  `-ln phi(M_k) <= (1/2) sum_(i=1)^k ln ln M_i - (1/4) k ln k + O(k)`
+  for all `k >= 1`; on pinned central bridges `P`,
+  `B_pin >= c_0 ln 2 / 6 > 0.005573123291` while preserving
+  `A^2 B_pin <= (ln 2)^3 / 3`; and the sharp gap-log infimum over
+  `c`-covered sets is `(c ln 2 / 3) (log_2 H)^3 + O_c((log H)^2 log log H)`.
+- **(c) Exceptional-moment bracket `(281723/62212, 225/49]` (width
+  `< 0.064`).** `281723/62212 = 4.528435028611... < sigma_*(phi) <= 225/49 = 4.591836734693...`,
+  width `193273/3048388 = 0.063401706082... < 0.064`.
+- **(d) Exact 22-digit `M_11`.** Wholly zero-import, the exact 11-move
+  maximum of the `L13506` paid-move game starting from `1` is
+  `M_11 = 3,118,956,667,413,107,126,283`.
+
+The complete proof is on [the proof page](_proof.md).
+
+## What it says
+
+Clause (a) jointly retunes the column-shortened derivative-contact
+quadratic Padé profile with degree-79 positive-Fourier grid kernels to
+reach `c > 0.048242247144` (`19.297x` `L13534`'s `1/400`), while
+proving via Jensen variational duality that the saturated
+full-quadratic-band architecture is strictly capped below `4933/100000`
+and cannot cross `1/20 = 0.05`.
+
+Clause (b) upgrades local renewal to the exact sharp endpoint `b = 1/2`
+with linear horizon and zero `M^eps` loss, sharpens the finite-`k` game–transform
+coupling by `-(1/4) k ln k`, and introduces pinned
+central bridges `P` that eliminate drift blur (`1/8 -> 1/6`, giving
+`B_pin > 0.005573123291`) while keeping `A^2 B_pin <= (ln 2)^3 / 3`.
+
+Clause (c) collapses the exceptional-moment bracket for `phi` to width
+`< 0.064` by combining a zero-import 284,842-state nonzero-carry Perron
+lower bound and Frostman first-moment bound (`beta = 28/125`) with a
+4-place ternary backward decoder and period-49 mixing (`225/49`).
+
+Clause (d) certifies the exact 22-digit 11-move `L13506` maximum `M_11`
+via exact two-move backward pruning (`326,629,611,646`).
+
+## What it does not give
+
+- **`L13506` `A < 3` or `c > 1/20`.** Breaking `A < 3` requires either
+  beating the leading coupling constant `(ln 2)^3 / 3` or pushing
+  `B_pin > (ln 2)^3 / 27 = 0.012334246369...`; pushing `c > 1/20`
+  requires leaving the saturated full-quadratic-band family.
+
+## What was on file and what is new
+
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]]
+and
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]]
+established the `1/400 = 0.0025` squared-log floor, and
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
+formulated the paid-move game. This card lifts uniform covering
+`19.297x` to `c > 0.048242247144`, proves `A < 3.155816165081`,
+establishes exact `b = 1/2` renewal and `B_pin > 0.005573123291`,
+collapses `sigma_*(phi)` to `(281723/62212, 225/49]`, and certifies
+exact `M_11`.
+
+## Standing
+
+Proved, tier 0: author-recorded by Plasma AI. No independent review is
+filed under the verification contract, and no Lean declaration covers
+the claim.
+
+**Area frame.**
+[[theory/g2_divergence/_index|The g2_divergence chapter frames uniform covering, paid-move game bounds, and random-transform decay]].
+
+**Dependency roles.**
+
+- [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]],
+  [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]],
+  and
+  [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]]
+  supply the paid-move game, uniform covering, and rational/signed-digit
+  settings.
+- **Explicit journal-only disclosure (Clause (c) upper endpoint):**
+  The upper exceptional-moment bound `sigma_*(phi) <= 225/49` invokes
+  published **Shmerkin (2019, *Ann. of Math.* 189, Proposition 6.8,
+  pp. 372–374)**; while
+  [[../library/shmerkin_2019_furstenberg_intersection_lq_norms/_index|the local Shmerkin (2019) library card]]
+  covers Theorems 1.2, 1.11, 2.1, 5.1, and 7.2, Section 6 (Proposition
+  6.8) is unread and unextracted in that card and is cited directly
+  from the peer-reviewed journal publication.
+- Clauses (a), (b), (c) lower endpoint, and (d) are wholly zero-import
+  elementary.
+
+## How to verify
+
+Read [the proof page](_proof.md), then run the verification driver from
+the repository root:
+
+```sh
+uv run --no-sync python wiki/theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/main.py
+```
+
+Both default and `--quick` runs complete in under two seconds.
+
+## Roadmap
+
+- [ ] Independent fresh-context adversarial verification (tier 1)
+- [ ] Extract Section 6 (Proposition 6.8) into the local Shmerkin
+      (2019) library card
+- [ ] Break `A < 3` by coupling terminal cofactors along the same
+      itinerary

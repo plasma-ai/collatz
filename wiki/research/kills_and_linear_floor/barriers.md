@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -717,6 +717,89 @@ positive coverage audit refers to the provisional conditional suite
   `>= 2^(2^54)`) and the six-wall almost-all / `L528` / `L529` / `(LF)`
   synthesis, showing that all four global kills remain open even under
   all 41 provisional statements simultaneously.
+
+## Unconditional structural ceilings and barriers (`L13707`–`L13736`)
+
+Ten additional proved unconditional barriers (zero Alpöge premises)
+pin exact architectural limits across all five pillars:
+
+- **Exact corner `(2, kappa)` resolution and mirror `-1` `(LF)` wall.**
+  [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711 (tier 0)]]
+  proves unconditionally that `lim H^(-1) log_2 E_(A, L)^((d))(H) = 1`
+  for `A <= 2`, `0 < L <= kappa`, and `d in {1, -1, 5}` (zero power
+  saving at the corner `(2, kappa)`), and proves that any strict
+  first-interval beat of `L g(z) - 1` on `3x - 1` implies `(LF)`.
+- **Exact-integer fixed-pattern `H1` floor and variable-placement
+  closure.**
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
+  proves that even unreduced integer difference multiplicities lock the
+  entire separated fixed-pattern architecture at
+  `Floor_Z(2/5) = 0.5554213003...` (`a_Z* in (0.43091091, 0.43091092)`),
+  closes unconditioned hard-slice and aligned-cell tilted transfer
+  operators at the same floor, and proves that `L13613`'s fixed-`K` macroscopic-run
+  orbit hypothesis is vacuous under `L13612`'s
+  `forall eps > 0` height-flatness (replacing it with non-vacuous
+  sublinear `K(B) -> infinity` sawtooth cells).
+- **Saturated quadratic-band covering ceiling (`< 1/20`) and
+  exponential minorant obstruction.**
+  [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719 (tier 0)]]
+  proves via Jensen variational duality that every profile in the
+  saturated full-quadratic-band covering family obeys
+  `c < 4933/100000 < 1/20`, while
+  [[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720 (tier 0)]]
+  proves via a 384-bit exact supersolution an exponential obstruction
+  to all positive-Fourier block minorants for `p = 1/4` at every
+  `s >= 331/200`.
+- **Disjoint tapered-terminal `L9960` architecture floor.**
+  [[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722 (tier 0)]]
+  proves zero-import that no disjoint tapered-terminal
+  folded-majorant/Hölder scheme (any finite `L`, arbitrary weights and
+  chunks) can cross `2775/10000` (with `0.277809` achieved directly
+  above it).
+- **Single-congruence `{1, 2}`-valuation floor and correlated-pair
+  cycle-kernel floor.**
+  [[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716 (tier 0)]]
+  proves the sharp single-congruence `p_i >= 2` Hölder obstruction
+  `>= d/(2 - d) = 0.446889479201...` on `{1, 2}`-valuations (surviving
+  first-piece height cutoffs), while
+  [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713 (tier 0)]]
+  proves the arbitrary-kernel obstruction `c_(h, r) > 0.806516 > 25/31`
+  and the `S = 2.70` scalar-mark barrier.
+- **Affine-line `W`-hop obstruction and random-halves `L13619` no-go.**
+  [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725 (tier 0)]]
+  proves that unconstrained fixed-`W` chains contain an affine line
+  `A^1_t` (obstructing unconstrained Shimura/Mordell/Bombieri–Lang
+  morphisms), and
+  [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728 (tier 0)]]
+  proves both the random-halves no-go for lag-by-lag `L13619` and the
+  exact sharp `1/120` oscillation threshold for 10 equal moving cuts.
+- **Exact clock-2 `< 4/5` impossibility and universal Haar lower
+  bound.**
+  [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732 (tier 0)]]
+  proves `theta_max(2) = 0.798762652857... < 4/5` (ruling out uniform
+  `R^(4/5)` at clock `2`), `||Delta rho_m||_(2, Haar) > 1/32`, and
+  KL lower base `e^(-I(log_2 3)) = 0.946504576832...`.
+- **Exact `L5975 <=> L529` equivalence.**
+  [[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733 (tier 0)]]
+  proves `A(R) = R^(3/4) u(R) + o(R^(7/4))`, showing that closing
+  `L5975` (`A(R) = o(R^(7/4))`) is unconditionally equivalent to full
+  `L529` (no divergent orbits).
+- **Postcritical `pair_kernel` nonsummability through `C_*` and
+  synchronous survival divergence.**
+  [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734 (tier 0)]]
+  proves `U^high_(k, H)(k^D)/2^k ~ k^(-1/2 - C^2/(2 C_*^2))`
+  (nonsummable through `K_* k + C_* sqrt(k (ln k + 2 ln ln k))`,
+  `C_* = 8.383067881709...`) and zero-import divergence
+  `sum 2^(-k) V_k = infinity` of synchronous-only survival.
+- **`M(17/16)` horizon ceiling and exact realizable `L13587` freezing
+  wall.**
+  [[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735 (tier 0)]]
+  proves actual-interval exclusion at `17/16` for every
+  `K > 4.532794355834...`, while
+  [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736 (tier 0)]]
+  pins the realizable whole-interval freezing threshold of `L13587`
+  within `7.07 * 10^(-10)` (`0.113025578293813` lower obstruction
+  versus `0.113025579` box certificate, obstructing `d <= 0.112`).
 
 ## The list of controls
 

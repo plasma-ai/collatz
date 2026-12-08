@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-07T17:56:16Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -643,9 +643,15 @@ height-conditioned residence `<= 557/1000` at `a_0 = 2/5`, and
 [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587]],
 [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]],
 and
-[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]]
-break `1/2` down to `(5/7) s* = 0.412036...` on macroscopic-run
-height-flat rows via coupled multi-block `L^2` cancellation;
+[[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
+break `1/2` down to `(5/7) s* = 0.412036...` on genuinely sublinear
+`K(B) -> infinity` sawtooth rows via coupled multi-block `L^2`
+cancellation (replacing
+[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]],
+whose fixed-`K` macroscopic-run orbit hypothesis is vacuous under
+`L13612`'s `forall eps > 0` height-flatness, while tightening the
+separated sub-`1/2` bracket to `(0.432511..., 0.432713...)` and proving
+the exact-integer fixed-pattern floor `0.555421...`);
 [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589]]
 raises the shallow-record drop threshold by `20.8%` and proves
 disjoint-CRT counterexamples forcing `B_0 > 1433` in `L13495`

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # standing
@@ -6892,3 +6892,33 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13704 | [effective finiteness small radical 3xd cycles](theory/g0_cycles/L13704_effective_finiteness_small_radical_3xd_cycles/_index.md) | g0_cycles | proved | 0 |  |
 | L13705 | [cycle denominator powerful split and hit lattice densities](theory/g0_cycles/L13705_cycle_denominator_powerful_split_and_hit_lattice_densities/_index.md) | g0_cycles | proved | 0 |  |
 | L13706 | [alpoge 41 statement coverage and global pillar obstructions](theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index.md) | wall | proved | 0 |  |
+| L13707 | [tilted head four density equivalence and elementary power law](theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index.md) | g2_divergence | proved | 0 |  |
+| L13708 | [multilevel arch occupation density and guarded counts](theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index.md) | spine_potential | proved | 0 |  |
+| L13709 | [master barrier predecessor duality and tilted shell thresholds](theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index.md) | g2_divergence | proved | 0 |  |
+| L13710 | [uniform post horizon tilted parity bias cancellation](theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index.md) | g2_divergence | proved | 0 |  |
+| L13711 | [corner two kappa resolution and first interval lf wall](theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index.md) | spine_potential | proved | 0 |  |
+| L13712 | [coupled ternary binary cycle counts and all alphabet spread bounds](theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index.md) | g0_cycles | proved | 0 |  |
+| L13713 | [correlated pair all alphabet cycle spread and denominator moments](theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index.md) | g0_cycles | proved | 0 |  |
+| L13714 | [full window all alphabet spread and binary sixfold eightfold exclusions](theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index.md) | g0_cycles | proved | 0 |  |
+| L13715 | [pointwise multicut and moving modulus cycle denominator floors](theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index.md) | g0_cycles | proved | 0 |  |
+| L13716 | [sixcopy ab cycles superlog route33 and valley sieves](theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index.md) | g0_cycles | proved | 0 |  |
+| L13717 | [opposite sign cone rf equivalence and optimal rational prefix floor](theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13718 | [dual use rational slope and degree sixteen projective floors](theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index.md) | g2_divergence | proved | 0 |  |
+| L13719 | [uniform covering record exact endpoint renewal and paid move coupling](theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index.md) | g2_divergence | proved | 0 |  |
+| L13720 | [shmerkin critical fourier exponents and biased bernoulli brackets](theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index.md) | g2_divergence | proved | 0 |  |
+| L13721 | [shmerkin four thirds transition fourier equivalence and cubic log squares](theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index.md) | g2_divergence | proved | 0 |  |
+| L13722 | [folded tapered three step counts and centered power exceedance](theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index.md) | models_computation | proved | 0 |  |
+| L13723 | [morphic toeplitz and linear complexity macro exclusions](theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_index.md) | models_computation | proved | 0 |  |
+| L13724 | [explicit substitution height slopes and stretched exponential floors](theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index.md) | g2_divergence | proved | 0 |  |
+| L13725 | [wild prime whop returns and two sided h1 rigidity](theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index.md) | g1_tower | proved | 0 |  |
+| L13726 | [all orbit differential transcendence dilate independence and ode exclusion](theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13727 | [two sided h1 occupation critical slope crossing and kregular exclusion](theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13728 | [prefix truncated log depth exclusions and moving slope blaschke rigidity](theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index.md) | g1_tower | proved | 0 |  |
+| L13729 | [full entropy debruijn exclusions ford gm and birthday tv law](theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_index.md) | g1_tower | proved | 0 |  |
+| L13730 | [depth fifteen uniqueness additivity encoders and cyclotomic feedback exclusion](theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L13731 | [sublinear sawtooth fejer band residence and fixed pattern floor](theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L13732 | [superpolynomial kl deficit exact ladder and fast clocks](theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index.md) | models_computation | proved | 0 |  |
+| L13733 | [complete climber equivalence and post handoff localization](theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index.md) | models_computation | proved | 0 |  |
+| L13734 | [linear lag pair cancellation and postcritical survival](theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index.md) | models_computation | proved | 0 |  |
+| L13735 | [nonmaximal fiber renewal and anchored mixed mass cutoffs](theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index.md) | spine_potential | proved | 0 |  |
+| L13736 | [realizable multiblock threshold stratified t1 and edit merger rigidity](theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index.md) | g2_divergence | proved | 0 |  |

@@ -8,14 +8,16 @@ desc: |
   dual-lattice, difference-equation, and Terras-horizon methods; the
   routes tried and where each stopped or closed; open statements near
   the kills; the pillar priority ranking with five proposed
-  post-barrier routes; and the provisional 41-statement Alpoge archive
+  post-barrier routes; the provisional 41-statement Alpoge archive
   sweep (L13677-L13706, conditional on unreleased proofs of
   L13636-L13676) with its global multi-pillar obstructions (L13689,
-  L13706). Proved statements cite their claims.
+  L13706); and the thirty-card unconditional cross-pillar suite
+  (L13707-L13736, zero Alpoge premises). Proved statements cite their
+  claims.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # research/kills_and_linear_floor
@@ -39,8 +41,9 @@ linked. The page derives nothing.
 five prioritized post-barrier routes with targets, filed inputs,
 mechanisms, verifiable milestones, and fast falsification checks, a
 table of fifteen proved structural ceilings not to re-tune, fifteen
-rules for an argument drawn from filed pages, and a summary of the
-provisional 41-statement Alpoge conditional audit (L13677-L13706).
+rules for an argument drawn from filed pages, a summary of the
+provisional 41-statement Alpoge conditional audit (L13677-L13706), and
+the thirty-card unconditional cross-pillar suite (L13707-L13736).
 
 [[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|number_of_terms_in_formalized_statements]]: A table of 29 rows, reported and not derived: the statements on the
 unit equation and on the Subspace theorem in an outside Lean library,
@@ -302,6 +305,93 @@ closing words, which
   `omega(C) >= 3` and `omega(C) = 3` finiteness (`L13703`). Every open
   target (`L526`–`L529`, `(LF_c)`, `L1152`, `DEN(c, C)`, Theorem A)
   remains open (`L13706`).
+- **Unconditional cross-pillar advances (`L13707`–`L13736`, zero Alpöge
+  premises, strictly separated from `L13636`–`L13706`).** Thirty tier-0
+  unconditional claims advance all five fronts without provisional
+  imports:
+  - *Density, occupation, guarded counts, and barriers:*
+    [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707]],
+    [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708]],
+    [[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709]],
+    [[theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index|L13710]],
+    and
+    [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711]]
+    establish uniform four-density equivalence, effective elementary
+    natural density `B^(-0.056032)` and all-shell escape `< 9/2`,
+    multilevel-arch occupation `O_d(V^(0.917494))`, log-free natural
+    density `B^(-0.082506)`, guarded count `0.958748`, protected
+    `E_(2,3) <= 0.978975`, barrier-predecessor duality to `L529`,
+    zero-import post-horizon parity-bias cancellation, and exact
+    resolution of corner `(2, kappa)`.
+  - *Cycles (`L526`):*
+    [[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712]],
+    [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713]],
+    [[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714]],
+    [[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index|L13715]],
+    and
+    [[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716]]
+    cut unrestricted binary cycles below `H^(1.895248)`, prove raw CRT
+    `< 3^(k/2)`, all-alphabet subcubic spread through `R = 78.9` and
+    subquadratic through `R = 8.87`, large-period spread `S > 2.8464`,
+    all-period `S > 2.68179`, full-window `S > 3.83525` and
+    ceiling-breaking `S > 3.836307` through `2^16777216`, zero-gap
+    binary sixfold through `2^16777216`, pointwise multi-cut and
+    moving-modulus denominator floors, six-copy `{110, 10}` cycles below
+    `H^(0.899166)`, superlogarithmic Route 33, and 332-bit valley CRT.
+  - *Global floors, covering, `L13506`, Shmerkin, `L9960`, and
+    substitutions:*
+    [[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index|L13717]],
+    [[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index|L13718]],
+    [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719]],
+    [[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720]],
+    [[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index|L13721]],
+    [[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722]],
+    [[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_index|L13723]],
+    and
+    [[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724]]
+    prove Følner-box Minkowski-optimal rational prefix floors, zero-import
+    slopes `> 0.21921 N` and degree-16 `> 0.30005 N`, covering record
+    `c > 0.048242247144`, `L13506` `A < 3.155816` and exact `M_11`,
+    exact `b = 1/2` renewal, `theta_*(mu_(2/3)) = 0.628560...`, biased
+    Bernoulli `theta_*(1/4)` in `(1.668270..., 1.683993...)`, cubic-log
+    squares, unrestricted `(ln N ln ln N)^(1/eta)` runs, zero-import
+    `L9960` `0.31984` and tapered `0.277809`, linear-complexity and
+    `J = 100` morphic exclusions, and universal two-state substitution
+    slopes `>= 1/(2 log_2 3)`.
+  - *Tower horn (`L527`), `log_depth_case`, ODE/hypertranscendence, and
+    de Bruijn:*
+    [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725]],
+    [[theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index|L13726]],
+    [[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index|L13727]],
+    [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728]],
+    [[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_index|L13729]],
+    [[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730]],
+    and
+    [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
+    prove wild-prime `W`-hop return finiteness, differential
+    transcendence, all-orbit dilate independence and explicit first-order
+    ODE exclusion, two-sided `H1` occupation `O_orbit(X^(147/250))`,
+    `k`-regular exclusion at slope `10/7`, `42.02%` prefix-truncated
+    `log_depth_case` exclusion (breaching the `50%` barrier), Blaschke–Hankel
+    rigidity, sharp `1/120` 10-cut threshold, `M/2`-entropy de Bruijn
+    families and Ford order-29 certificates, depth-15 unrestricted `1350`
+    and 43-bit uniqueness, and the non-vacuous sublinear-`K(B)` replacement
+    for `L13613`.
+  - *Krasikov–Lagarias, fast clocks, `pair_kernel`, `M(17/16)`, and
+    `L13587`:*
+    [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732]],
+    [[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733]],
+    [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734]],
+    [[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735]],
+    and
+    [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736]]
+    prove superpolynomial KL deficit `1 - gamma_k << k^(-1) exp(-b (ln k)^2)`,
+    zero-import KL ladder through level 22 (`gamma_21 in (0.92032, 0.92033)`,
+    `gamma_22 > 0.92465`), five uniform fast-clock floors, exact
+    `L5975 <=> L529` equivalence, full-range shift-RMS cancellation
+    through `K_* - 1` and sharp postcritical survival, all-interval
+    `M(17/16, 3.6419, < 1/256)`, and the exact realizable `L13587`
+    threshold `0.113025579` versus `0.113025578293813`.
 
 [[research/kills_and_linear_floor/open_statements|The page of open statements has each with what is on file on each side]].
 

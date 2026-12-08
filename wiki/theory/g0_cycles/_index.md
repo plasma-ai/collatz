@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # theory/g0_cycles
@@ -991,6 +991,61 @@ L13637+L328-only m = 1 theorem and exact sharpness at theta = 1 via d = 2^n - 3.
 L13653, and L328) and exact rank-2 Collatz hit-lattice prime densities
 (0.69750135..., 0.576586..., 0.282951...) with coupled {2, 3}-adic
 entanglement and mod-24 parity laws from L13655, L13639, L13645, and L13687.
+
+[[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/]]: Unconditional cycle and periodic-point counts via paired two-path transfer
+operators (zero L13533/L13632): all-alphabet subcubic odd-spread counting
+through R = 78.9 (N_(78.9)(H) <<_eps H^(2.9999324434851 + eps)) and
+subquadratic through R = 8.87 (N_(8.87)(H) <<_eps H^(1.9997971225371 + eps));
+binary spread-256 dual-wall crossing at 0.446498; unrestricted binary cycle
+count N_bin(H) <<_eps H^(1.89524771751495 + eps) (< H^(1.90)) and distinct
+periods D_bin(H) <<_eps H^(37904954350299/67113444350299 + eps); sub-1/2 raw
+canonical CRT S(k, k) << 3^(0.498447 k) and 3^(k/36)-spread crossing
+3^(0.479162 k) < 3^(12 k / 25); direct forward ternary caps 3/4/5/infty;
+four zero-import structural obstructions; plus segregated L13505(b) companions.
+
+[[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/]]: Unconditional all-alphabet cycle spread and exponential-sum moment bounds
+(arbitrary valuation alphabets, arbitrary runs, arbitrary gcd(n, K)):
+correlated integer-projection large-period spread S > 1779/625 = 2.8464
+(published CLPY 2026 + Corvaja-Zannier 2005 + Wu-Wang 2014) and S > 2.8419
+(with L13505(b)); zero-import arbitrary-kernel obstruction c_(h, r) >
+806516/10^6 > 25/31 for all even h >= 12 and real r >= 1; zero-import
+explicit fourth-moment radius d_2^fin >= 311/194 (H >= 2^23); asymptotic
+individual-denominator moments d_2 >= 3503/2159 and d_3 >= 237804/118745
+(Robert-Sargos 2003, Bourgain 2017, Huxley 1996 / Vandehey 2014); and
+all-period K >= 2 all-alphabet spread S > 2.68179 (zero decoupling, via
+9,797,952-digit CF cylinder through 2^16777216 and L13505(b)).
+
+[[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/]]: 100% zero-import unconditional finite-window cycle exclusions and exact strip
+entropies: exact all-alphabet strip ceiling S_crit^all = 3.836306920030330...
+and 28-digit binary crossing 6.3873322829228203795060653220...; certified
+9,797,952-digit CF cylinder of log_2 3 through 2^16777216 with sharpened
+uniform constant C = 21 (z < 2^21 u^2) and terminal super-exponential spread
+S > 2^248764; full doubled-window all-alphabet S > 3.83525 (57,079 cases,
+zero survivors) and ceiling-breaking final dyadic interval S > 3.836307;
+all-alphabet z > 2^72 at S_* = 268435456/63701235; zero-gap binary sixfold
+X > 6 z through 2^16777216 (and S > 6.38727 on top range) and binary
+eightfold X > 8 z through 2^83.
+
+[[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index|L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/]]: Unconditional cycle-denominator floors: zero-import pointwise multi-cut
+equal-weight block denominator floor q(w) g_* W > Q^(max(L, floor(log_b(h-1))))
+across arbitrary unbounded block periods (killing all mixed 01 <-> 10 tapes
+and A V B substitutions with 3^(s-1) <= 2^l), zero-import moving-modulus
+almost-all floor log_2 q(w) >= log_2 Delta - eps n via Pr(rho(w) = b mod d)
+<= (ell + 1)(16/21)^ell, and explicit global exception count over all lengths
+for arbitrary fixed-r finite-dictionary motif runs via Evertse-Schlickewei
+(2002), Evertse-Schlickewei-Schmidt (2002), and L328.
+
+[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/]]: Unconditional {110, 10} and Route 33 cycle bounds: zero-import single-congruence
+Holder obstruction d/(2-d) = 0.446889479201..., six-piece ternary floor 3d/4,
+and spread <= 4 valuation occupation q V^(213/500); six-copy {110, 10}
+transfer certificate F_q^(AB)(V) << q V^(5461/25000) driving arbitrary-spread
+cycles N^(AB)(H) <<_eps H^(224791421511/250000000000 + eps) (< H^(9/10)) via
+Schlickewei (1977) + Wu-Wang (2014) (and H^(5461/6000) via segregated L13505(b));
+superlogarithmic comparable-flank Route 33 log_2 q = n^(1-o(1)) via
+Evertse-Ferretti (2013) Thm 3.1 + L328 and balanced O(n^eps)-run log_2 q = Omega(n);
+exact 332-bit unrestricted & 347-bit restricted Route 33 valleys (99-digit K,
+15,989 switches) and coprimality-free 138-bit {110, 10} minimum (29-digit K,
+> 2,518 Hamming mismatches, > 247 trillion disjoint adjacent swaps).
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

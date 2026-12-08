@@ -7,12 +7,13 @@ desc: |
   five prioritized post-barrier routes with targets, filed inputs,
   mechanisms, verifiable milestones, and fast falsification checks, a
   table of fifteen proved structural ceilings not to re-tune, fifteen
-  rules for an argument drawn from filed pages, and a summary of the
-  provisional 41-statement Alpoge conditional audit (L13677-L13706).
+  rules for an argument drawn from filed pages, a summary of the
+  provisional 41-statement Alpoge conditional audit (L13677-L13706), and
+  the thirty-card unconditional cross-pillar suite (L13707-L13736).
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -69,7 +70,11 @@ regimes.
      and
      [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
      reaching `(5/7) s* = 0.412036...`,
+     [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
+     (non-vacuous sublinear-`K(B)` replacement for
      [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]],
+     whose fixed-`K` macroscopic-run hypothesis is vacuous under
+     `L13612`'s `forall eps > 0` flatness),
      [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
      at `0.499445...`, and Statement 6 of
      [[research/g2_divergence/band_residence/count_of_centers|the page on counting centers]]).
@@ -172,8 +177,11 @@ bits have at least `26`, `34`, and `42` gaps.
   and
   [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
   (multi-block `L^2` start count reaching `(5/7) s* = 0.412036...`),
-  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]]
-  (orbit-level sub-`1/2` residence on height-flat macroscopic runs),
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
+  (non-vacuous sublinear-`K(B)` sawtooth Fejér replacement for
+  [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]],
+  which holds only vacuously under `L13612`'s `forall eps > 0` flatness;
+  plus the exact-integer fixed-pattern floor `0.555421...`),
   and
   [[theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_index|L13591 (tier 0)]]
   (shifted-agreement pass count `< 0.499445... < 1/2` across
@@ -193,9 +201,10 @@ bits have at least `26`, `34`, and `42` gaps.
   overlapping Gram / approximate tight frame slope bounds or joint
   two-step correlation transfer operators that preserve the
   cross-congruence coupling `D_- w = P U + C^-`, `D_+ V = P w + C^+`,
-  and `K | P x + m C^-` across sublinear-run (`l = o(B)`) mixing
-  regimes where `L13588` and `L13613`'s macroscopic-run mechanism no
-  longer applies directly.
+  and `K | P x + m C^-` across general non-sawtooth sublinear-run
+  (`l = o(B)`) mixing regimes where `L13588` and `L13731`'s sawtooth
+  Fejér mechanism (and vacuous fixed-`K` `L13613`) no longer apply
+  directly.
 - **Verifiable milestones.**
   1. Beat `L13610`'s `0.555421...` floor at `a_0 = 2/5` (or `L13590`'s
      `0.537610...` floor on width-8 passes) using a genuinely coupled
@@ -263,12 +272,25 @@ bits have at least `26`, `34`, and `42` gaps.
   `< Lambda + 32 M_d/(d(d + 1))` cannot sustain `>= 25%` wild
   corruption at infinitely many consecutive depths.
 - **Verifiable milestones.**
-  1. Sharpen `L13621`'s chain-entry threshold or multi-scale tube
+  1. *(Breached unconditionally by
+     [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728 (tier 0)]].)*
+     Sharpen `L13621`'s chain-entry threshold or multi-scale tube
      decomposition to push the tolerated wild-corruption fraction past
-     `1/2` (covering any word with a half-majority linear tube).
+     `1/2` (`L13728` kills `1/4`-slope prefixes down to `49.41%` all
+     phases / `42.02%` high phase, tolerating `57.97%` arbitrary wild
+     suffix, worst-case stabilizing slope `46.95%`, and all arbitrary-cut
+     two-piece `o(d)`-tube words, while proving the random-halves no-go
+     for lag-by-lag `L13619`).
   2. Upgrade `L13620`'s almost-sure `Omega(d^3)` entry height to a
      deterministic structural criterion excluding wildly oscillating
-     multi-scale non-tube words (including binary de Bruijn patterns).
+     multi-scale non-tube words (including binary de Bruijn patterns;
+     [[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_index|L13729]]
+     and
+     [[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730 (tier 0)]]
+     already achieve `M/2 - O(M log m / m^(1/4))` low-discrepancy de
+     Bruijn families, Ford order-29 / Split order-26 certificates,
+     unrestricted depth-15 `H_0 > 1350`, and 43-bit uniqueness
+     `< 2^(-204)`).
   3. Prove that every hypothetical positive integer following a
      `log_depth_case` word induces a `>= 7504/10000` partial tube (or
      balanced `> 0.653722...` tube) at infinitely many depths, closing
@@ -592,10 +614,32 @@ proposals are settled on file (all tier 0):
   `L529`, `(LF_c)`, `L1152`, or `DEN(c, C)`, leaving the pillar
   priority order (`L527` first, `L526` second, `L528`/`(LF_c)` third)
   and Routes 1–5 intact.
+- **Unconditional cross-pillar breakthrough suite (`L13707`–`L13736`,
+  zero Alpöge premises).** Thirty unconditional tier-0 cards advance
+  every pillar cleanly outside `L13636`–`L13706`: density and occupation
+  (`L13707`–`L13711`, reaching elementary effective `B^(-0.056032)` and
+  multilevel-arch `0.917494` / `B^(-0.082506)` / guarded `0.958748` /
+  `E_(2,3) <= 0.978975`, plus resolving corner `(2, kappa)`), cycles
+  (`L13712`–`L13716`, binary `< H^(1.895248)`, all-alphabet subcubic
+  `R = 78.9` / subquadratic `R = 8.87`, spreads `2.8464` / `2.68179` /
+  `3.83525` / `3.836307`, zero-gap sixfold to `2^16777216`, Route 33
+  332-bit CRT & `{110, 10}` `< H^(0.899166)`), global floors / covering
+  / Shmerkin / `L9960` / substitutions (`L13717`–`L13724`, Følner-box
+  optimal rational floor, zero-import slopes `> 0.21921 N` & deg-16
+  `> 0.30005 N`, covering `c > 0.048242247144`, `L13506` `< 3.155816` &
+  exact `M_11`, `theta_*(mu_(2/3)) = 0.628560...`, `theta_*(1/4)` in
+  `(1.668270..., 1.683993...)`, cubic-log squares, `L9960` `0.31984` /
+  `0.277809`, universal 2-state slope `>= 1/(2 log_2 3)`), `L527` /
+  `log_depth_case` / ODE / de Bruijn (`L13725`–`L13731`, breaching Route
+  2 Milestone 1 at `42.02%`, all-orbit ODE exclusion & hypertranscendence,
+  `H1` occupation `0.588`, Ford 29 & depth-15 `1350` / 43-bit, and
+  non-vacuous `L13731` replacing `L13613`), and KL / fast clocks /
+  `L5975 <=> L529` / `pair_kernel` / `M(17/16)` / `L13587`
+  (`L13732`–`L13736`).
 
 ## Saturated and closed directions (do not re-tune)
 
-Fifteen proved structural ceilings and obstructions now mark exact
+Twenty-one proved structural ceilings and obstructions now mark exact
 limits where further parameter tuning cannot pass the barrier without
 a change of architecture:
 
@@ -616,6 +660,12 @@ a change of architecture:
 | `L13654` characteristic-0 sum-product barrier on `L13565(c)` and width-8 / `H1` bands | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on every width-8 band `[L, 8L)`, Sturmian/sawtooth multiplicative saturation, `tower 9` cap | [[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index|L13689 (tier 0)]] | Advancing `L13565(c)` (`(LF)`), `L13607`, `0.0781`, or width-8 / `H1` residence (`L13590`–`L13634`) via characteristic-0 sum-product inequalities. |
 | `L13533(a)` `(0.2)` / `L13690` `7.679237...` optimality and `L1152` linear-dimension chasm | Exact modular annihilators (`3^(e_1) e_1`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`), `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0`, `L13653` `2^((48 R)^(3 R + 70))` vs `L1152` `O(R)` | [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]], [[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702 (tier 0)]] | Raising `L13632` past `781/10000`, pushing `L13690` below `7.679237...` inside `(P4)`, or closing `L1152` / Tao `O_A(n^(-A))` from `L13636`–`L13676`. |
 | Provisional 41-statement Alpöge global multi-pillar barrier | Growing dim `(16r)^(3r)` (`L13653` loses to `L13627` by `Theta(ln ln m)`), prime-conductor/twist blindness (`-139`, `5`, `13`), `3x - 1` mod-`p` affine identity, `THIN-ARTIN`/orthogonality (`U(y) >= 1`), tower chasm `>= 2^(2^54)` | [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]], [[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698 (tier 0)]], [[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index|L13687 (tier 0)]] | Closing global `L526`, `L527`, `L528`, `L529`, `(LF_c)`, or `DEN(c, C)` from any subset or combination of provisional statements `L13636`–`L13676`. |
+| Exact corner `(2, kappa)` and mirror `-1` `(LF)` barrier | `lim H^(-1) log_2 E_(A, L)^((d))(H) = 1` (`A <= 2`, `0 < L <= kappa`); any strict beat on `3x - 1` implies `(LF)` | [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711 (tier 0)]] | Obtaining any power saving at corner `(2, kappa)` or bypassing `(LF)` via first-interval `3x - 1` mixed mass. |
+| Exact-integer fixed-pattern `H1` floor and `L13613` vacuousness | `Floor_Z(2/5) = 0.5554213003...`, `a_Z* in (0.43091091, 0.43091092)`; fixed-`K` macroscopic runs contradict `L13612` flatness | [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]] | Crossing `1/2` at `a_0 = 2/5` via fixed-pattern / unconditioned hard-slice / aligned-cell schemes, or building on fixed-`K` `L13613` under `L13612`. |
+| Saturated quadratic-band covering ceiling & `L9960` taper floor | Covering `c < 4933/100000 < 1/20`; `L9960` disjoint tapered folded-majorant/Hölder `> 2775/10000` | [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719 (tier 0)]], [[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_index|L13722 (tier 0)]] | Reaching `c >= 1/20` inside saturated quadratic bands or crossing `0.2775` in disjoint tapered folded-majorant `L9960` counts. |
+| Single-congruence `{1, 2}`-valuation and pair-kernel cycle ceilings | `d/(2 - d) = 0.44688947...` (`p_i >= 2` Hölder); arbitrary pair-kernel `c_(h, r) > 0.806516` and `S = 2.70` scalar-mark wall | [[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716 (tier 0)]], [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713 (tier 0)]] | Pushing single-congruence `{1, 2}`-valuation occupation below `0.446889...` or clearing `S = 2.70` via the bare scalar-mark recurrence. |
+| Clock-2 `< 4/5`, `L5975 <=> L529`, and postcritical `pair_kernel` walls | `theta_max(2) = 0.798762... < 4/5`; `A(R) = R^(3/4) u(R) + o(R^(7/4))`; `U^high/2^k ~ k^(-1/2 - C^2/(2 C_*^2))` nonsummable through `C_*` | [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732 (tier 0)]], [[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733 (tier 0)]], [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734 (tier 0)]] | Uniform `R^(4/5)` at clock `2`, closing `L5975` short of full `L529`, or certifying summable `pair_kernel` survival below `K_* k + C_* sqrt(k ln k)`. |
+| `M(17/16)` horizon ceiling and realizable `L13587` freezing wall | Actual-interval exclusion at `17/16` for `K > 4.532794...`; realizable `L13587` lower wall `d = 0.113025578293813` | [[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735 (tier 0)]], [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736 (tier 0)]] | Extending `M(17/16)` past `K = 4.532794...` or pushing whole-interval freezing `L13587` to `d <= 0.112`. |
 
 ## Rules for an argument
 

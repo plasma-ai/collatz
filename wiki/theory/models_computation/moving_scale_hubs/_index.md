@@ -3,12 +3,19 @@ name: theory/models_computation/moving_scale_hubs
 title: "Moving-scale predecessor hubs"
 desc: "Exact reductions, counterexamples and open estimates for first-exit predecessor cohorts."
 created: 2026-10-26T17:05:24Z
-updated: 2026-10-28T01:43:19Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # Moving-scale predecessor hubs
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733_complete_climber_equivalence_and_post_handoff_localization/]]: Exact unconditional equivalence between the complete maximal bound L5975
+and full L529 (A(R) = R^(3/4) u(R) + o(R^(7/4))), pre-handoff O(R^(5/4))
+vs post-handoff Omega(R^(7/4)) localization above R^(1.436116...) after
+9.947375... log_2 R shortcuts via exact critical cell moment
+t_* = 0.90291408909774520724..., and zero-import all-scale tilted-root
+constant (B + 1) S_(1/16)^U(B; infinity) > 2 + 1/(3 * 2^161).
 
 [[theory/models_computation/moving_scale_hubs/L5284_predecessor_size_flux/_index|L5284_predecessor_size_flux/]]: A size-ordered reciprocal identity distinguishes nonperiodic roots, cyclic roots, natural density and depth-ordered sums.
 

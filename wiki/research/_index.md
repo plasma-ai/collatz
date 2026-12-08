@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # research
@@ -66,10 +66,12 @@ and the proved structural ceilings on separated norm, multi-octave,
 dual-lattice, difference-equation, and Terras-horizon methods; the
 routes tried and where each stopped or closed; open statements near
 the kills; the pillar priority ranking with five proposed
-post-barrier routes; and the provisional 41-statement Alpoge archive
+post-barrier routes; the provisional 41-statement Alpoge archive
 sweep (L13677-L13706, conditional on unreleased proofs of
 L13636-L13676) with its global multi-pillar obstructions (L13689,
-L13706). Proved statements cite their claims.
+L13706); and the thirty-card unconditional cross-pillar suite
+(L13707-L13736, zero Alpoge premises). Proved statements cite their
+claims.
 
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # theory/spine_potential
@@ -492,6 +492,33 @@ alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
 partition proving the all-orbit (zero H1) gap floor
 1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
 2.7x H1-only L13690).
+
+[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708_multilevel_arch_occupation_density_and_guarded_counts/]]: Joint two-group fine-piece spectral allocation and depth-14 Base-2
+order-12 row shattering distinct-segment occupation below 0.9175 to
+O_d(V^0.917494), lifting log-free all-X natural density past 0.0825
+to E_d(X, B) <<_d X B^(-0.082506) (> 23,531x Nashida's recorded c'),
+establishing unified fixed-floor d_tau <= 1 - 0.082506 tau and
+unrestricted guarded count N(H) <= C H^3 2^(0.958748 H), shattering
+protected E_(2, 3) <= 0.978975, lowering ordered first-exit < 0.955
+to 0.072 h, and establishing two-window negative-variation thresholds
+(K = 42, 224) and freely-placed return bounds (b_0 + 697/2304 m).
+
+[[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/]]: Unconditional negative resolution of corner (2, kappa) for L13523/L13527
+(lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa, plus right
+lower slope 1 - 3.4271503524...(L - kappa) via exact 11-arc ternary DP and
+Wu-Wang 2014 Thm 1), self-contained L1174 natural-density descent implying
+natural density 0 of the eventually periodic part of E_(A,L)^(d) and EXC,
+exact zero-import uniform small-tilt pressure derivative L - (1/2) min(L, 2 kappa)
+and unconditional mirror -1 (LF) wall, plus the EXC positive lower-density
+frequency criterion at s_c = 0.0101781585... .
+
+[[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/]]: Exact-interval mixed-mass cutoff M(17/16, 3.6419, 0.003903321 < 1/256),
+zero-import record-fiber renewal M(17/16, 2.9185, 0.003904732 < 1/256) with
+horizon ceiling 4.532794355834977968..., uniform mod-3^13 single-endpoint
+fiber bound poly(q) 2^(0.615 e), non-maximal p = 2, 3, 4 fiber moments at
+a/b = 1/4, prescribed inside-shell visit cutoffs, anchored z = 8/5 (K = 3),
+critical shell z_* (K = 2), and anchored z = 17/16 (K = 6) cutoffs and
+obstructions.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

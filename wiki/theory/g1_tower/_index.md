@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # theory/g1_tower
@@ -926,6 +926,59 @@ constant-bank exclusion from L13675, L13676, L13653, and L13649: uniform
 count <= ack(26, 10) and effective height H_ZP(g_0, g_1) on every divergent
 positive orbit (no H1 needed), exact 130-partition m_0 = m_1 = m_2 exclusion,
 W-hop fixed-word count <= ack(26, W + 7), and 2D optimal V_free boundary.
+
+[[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/]]: Affine-line obstruction to unconstrained fixed-W Collatz anchor morphisms,
+unconditional wild-prime W-hop equal-bank and moving small-ratio return
+finiteness (c_0 < 2 - log_2 3 = 0.4150374992..., upgrading L580(b) to
+arbitrary unbounded wild primes via T = {2, 3} only), and uniform-in-k
+two-sided H1 rigidity (<= 49.8235426128...) with vanishing unsigned
+log-height variation and upper Banach density zero of macroscopic hops.
+
+[[theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index|L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/]]: Differential transcendence (hypertranscendence) of the Collatz generating
+series F(X) on all zero-lower-even-density orbits, formal algebraic
+independence of dilates F(X^(K_j)) on every nonperiodic orbit (D-finite
+<=> Mahler <=> rational <=> periodic), all-orbit exclusion of every
+explicit rational first-order ODE and autonomous first-order ADE, exact
+integer-tail O(r^(d+2)) / Mahler U_d / affine-dilate redistribution
+ceilings, single-scale linear-complexity shell exclusion, signed literal
+threshold < 3.15582780 with N/ln N shortest-vector growth, and live
+250-run literal C = 1 height certificate H > 2^3737852.
+
+[[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index|L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/]]: Two-sided H1-only occupation shattered below 0.60 to
+O_orbit(X^(147/250)) = O_orbit(X^0.588) via 3-variable additive
+separation and the qualitative Subspace Theorem (within 0.0083 of the
+pd-maximality wall D_* = 0.579702...), elementary strip-collision
+occupation O_orbit(X^(1693/2500)), critical 10/7 crossing bounds
+(< 186/125 = 1.488 unrestricted, < 0.794 two-run, < 1 for 15-colored,
+< 0.336 monotone) via Evertse-Ferretti (2013) Thm 3.1, zero-import
+multi-plateau 2-adic Hankel Pade and changing-intercept pure-ramp
+exclusions (2^1920 > 3^1190), and qualitative-Subspace exclusion of
+all unbounded k-regular valuation tapes at slope 10/7.
+
+[[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/]]: Zero-import prefix-truncated log_depth_case exclusions breaching the 50%
+wild-corruption wall (42.02% high phase, 46.95% stabilizing, all
+arbitrary-cut 2-piece tubes, plus random-halves no-go), Blaschke-Hankel
+stationary rigidity (power-of-two endpoints, Piece-1 Mahler < 5/2,
+unique positive Piece-2 mate +8/27, Piece-3 |Q(0)| = 32), moving-slope
+exclusions (53/52, 25/23, 74/73, 321/320, widened 9-cut chains), and
+exact sharp 1/120 oscillation threshold for 10 equal moving cuts.
+
+[[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_index|L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/]]: Optimal leading entropy M/2 - O(M log m / m^(1/4)) low-discrepancy de
+Bruijn families and explicit poly(m)-time local successor rule with
+H_0 > 3 M at every cut for every m >= 1; unbounded g_m improvement on
+canonical and all-cut Ford de Bruijn sequences plus almost-all-cut light
+split (d m sqrt(M)) and heavy 2^(2 m / 7); exact killed-Laplacian
+birthday-scale TV law O((n^2 + n ell)/U); and live Ford 29 / Split 26
+all-cut H_0 > 3 M certificates.
+
+[[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/]]: Zero-import depth-15 plateau exclusions (unrestricted H_0 > 1350 across
+all 2^512 words for both signs, 43-bit signed-head uniqueness giving
+< 2^(-204) cheap order-9 de Bruijn fraction, > 2^195 certified order-9
+cycles and > 2^497 36-bit slice at full H_0 > 1536, > 2.1B structured
+presentations), sharp all-q >= 3 uniform onset, complexity-free
+arithmetic-additivity poly-time encoders (E - O(q^(3/2) sqrt(M)) and
+E - O(M log q)), cyclotomic wrap obstruction, and general-depth d >= 8
+arbitrary-word feedback-polynomial exclusion.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

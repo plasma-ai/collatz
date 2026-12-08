@@ -61,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13677, L13678, L13495, L13569, L13587, L13588, L13590, L13591, L13611, L13612, L13613, L13630, L13633]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # theory/g2_divergence/L13679_effective_h1_multiblock_band_residence
@@ -85,6 +85,7 @@ While `L13678` effectivizes the Route 4(a) occupation and fixed-lag return casca
 
 - **Unconditional finite-interval effectivity:** `L13587`, `L13591(a)-(c)`, `L13611(b)`, and `L13633(a)` become 100% explicit with zero external hypotheses beyond provisional `L13653`.
 - **User/orbit-modulus effectivity:** In `L13588`, `L13613`, `L13611(c)-(d)`, `L13612(b)`, and `L13633(b)-(c)`, all Diophantine ineffectivity is eliminated; the only remaining onset inputs are the user-supplied moduli (`B_sub`, `i_dep`, `i_ht`, `i_run`) for the qualitative `r_B = o(B)`, `H1`-depth, or height-flatness hypotheses of the input sequence.
+- **Vacuousness scope note on Clause (b3):** Clause (b1)–(b2)'s effective `L13588` sawtooth bounds remain completely non-vacuous, whereas Clause (b3)'s fixed-$K$ orbit specialization inherits `L13613`'s vacuousness under `L13612`'s $\forall\varepsilon > 0$ height-flatness hypothesis. At the orbit/sublinear-run level it is superseded by the non-vacuous growing-$K(B) \to \infty$ sawtooth Fejér theorem [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]] (which attains the same $(5/7) s^* = 0.4120361985... < 1/2$ exponent unconditionally, though with an ineffective diagonalized growth rate $K(B) \to \infty$).
 
 ## Dependency roles
 

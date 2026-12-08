@@ -54,7 +54,7 @@ depends_on:
   - L13588
   - L13495
 created: 2026-12-07T10:30:00Z
-updated: 2026-12-07T10:30:00Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence
@@ -181,6 +181,28 @@ depth density in $[2/5, 109/250)$.
 
 ## What it does not give
 
+- **Vacuousness under `L13612` height-flatness (scope qualification).**
+  The implication stated above holds *vacuously*: no sequence of
+  positive-exponent rows $(B_i, N_i)$ can simultaneously satisfy
+  [[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612]]'s
+  uniform height hypothesis ($\forall \varepsilon > 0$,
+  $\mathbb{P}_u(\max_{0 \le k \le L_{0,i}} |\log_2 x_{u+k} - \log_2 x_u| > \varepsilon B_i) \to 0$)
+  and the fixed-$K$ macroscopic-run hypothesis (a fixed share $c_0 > 0$ of
+  starts $u$ containing at most $K$ odd runs of total length
+  $\ge \beta L_i$). Indeed, horizon extension propagates height-flatness
+  to $[0, L_i]$ with probability $1 - o(1)$, while by pigeonhole any
+  macroscopic-run start has a single odd run $[k_0, k_0 + \ell)$ of length
+  $\ell \ge \beta L_i / K$; along that run
+  $x_{u+k_0+\ell} + 1 = (3/2)^\ell (x_{u+k_0} + 1)$ forces
+  $\max_{0 \le k \le L_i} |\log_2 x_{u+k} - \log_2 x_u| \ge \frac{\beta \log_2(3/2)}{K(1+\beta)} B_i - O(1)$,
+  contradicting height-flatness at
+  $\varepsilon = \frac{\beta \log_2(3/2)}{2 K (1+\beta)} > 0$. The
+  underlying profile-level theorem
+  [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]]
+  remains non-vacuous, and the non-vacuous sublinear-run replacement
+  ($K(B) \to \infty$, achieving the same exponent
+  $\frac{5}{7} s^* = 0.4120361985... < 1/2$) is established in
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]].
 - **Fixed run count $K$.** Both `L13588 (a)` and this theorem require $K$ to
   stay fixed as $B_i \to \infty$. Purely sublinear runs ($\ell = o(B)$) need
   $K \asymp B / \ell \to \infty$, which outgrows any fixed-dimension Subspace
@@ -200,8 +222,8 @@ depth density in $[2/5, 109/250)$.
 - **New here:** full orbit-level theorem covering arbitrary height-flat rows
   with at most $K$ macroscopic runs of ones, via inline horizon extension,
   diagonalized block-scale selection $r_i \to \infty$, grid-aligned profile
-  packaging, and strict-decrease $W_{\max}$ entropy bounds for both non-`H1`
-  ($\beta > \beta_0$) and `H1` ($\beta > 2 s^* - 1$) regimes.
+  packaging, and strict-decrease $W_{\max}$ entropy bounds for both non-`H1` ($\beta > \beta_0$)
+  and `H1` ($\beta > 2 s^* - 1$) regimes.
 
 ## Standing
 
@@ -232,5 +254,8 @@ Read [_proof.md](_proof.md), then run the evidence from the repository root:
 ## Roadmap
 
 - [ ] File an independent verification record under `docs/verification.md`.
-- [ ] Investigate whether the height hypothesis can be deduced from `H1` or
-  relaxed to an average-slope condition inside the two-half $L^2$ argument.
+- [ ] Replace the vacuous fixed-$K$ height-flat hypothesis either by the
+  non-vacuous sublinear growing-$K(B) \to \infty$ sawtooth framework of
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
+  or by an endpoint / sub-interval average-slope condition permitting
+  sawtooth excursions of amplitude $\Theta(B_i / K)$.

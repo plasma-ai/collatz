@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-07T12:19:40Z
+updated: 2026-12-08T15:11:51Z
 ---
 
 # A strict saving for the exponent of L13495 under H1
@@ -619,21 +619,30 @@ windows, is not limited by this.
   `2^((5/7) s* B + o(B))` (with `(5/7) s*` in `(0.4120361985, 0.4120361986)`),
   below both `0.56913423...` and `1/2`.
   [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613 (tier 0)]]
-  extends `L13588` from fixed profile families to arbitrary height-flat orbit
-  rows whose length-`floor(2B/(1 + beta))` parity words carry at most `K`
-  disjoint runs of ones of total share at least `beta` (using Subspace
-  dimension at most `K + 2`): it establishes
-  `limsup (log2 N)/B <= g(beta)/(1 + beta)` without H1 (strictly below `1/2`
-  for `beta > beta_0`, with `beta_0` in `(0.32999539, 0.32999540)`), and
-  `<= s*/(1 + beta)` under H1 / depth `2/5` (strictly below `1/2` for
-  `beta > 2 s* - 1`, above `0.1537013560`, reaching `(5/7) s*` at `beta = 2/5`).
-  Combined with `L13633` (and `L13634`'s infinite-`b` Base-2 boundary), the
-  sole remaining height-flat obstruction to `R_n(X) = o(X^(1/2))` under H1 is
-  isolated to purely sublinear-run rows (`ell = o(B)`, growing block count
-  `K -> infinity`) whose depth density stays in `[2/5, 541/1250)`.
-- **Clause (c), `L13612`, `L13613`, and `L13633` clause (c) require the
-  height hypothesis that H1 does not supply** (and `L13633`'s sub-`1/2` bound
-  requires depth fraction `541/1250 = 0.4328`, compared to `109/250` in
+  was formulated to extend `L13588` from fixed profile families to
+  arbitrary height-flat orbit rows carrying at most `K` disjoint runs of
+  ones of total share at least `beta`; however, as recorded on `L13613`
+  and proved in
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]],
+  any fixed-`K` macroscopic odd run of length at least `beta L_i / K`
+  forces a height jump contradicting `L13612`'s `forall eps > 0`
+  height-flatness, so `L13613` holds only vacuously under its stated
+  flatness hypothesis.
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
+  supplies the non-vacuous sublinear-run (`K(B) -> infinity`,
+  `ell = o(B)`) sawtooth Fejér replacement preserving `(5/7) s*` in
+  `(0.4120361985, 0.4120361986)` strictly below `1/2`, while also
+  tightening the separated `L13633`/`L13634` sub-`1/2` bracket to
+  `(0.4325111055, 0.4327130023)` and proving the universal exact-integer
+  fixed-pattern floor `0.5554213003...` at `a_0 = 2/5`. Combined with
+  `L13633`, `L13634`, and `L13731`, the remaining height-flat obstruction
+  to `R_n(X) = o(X^(1/2))` under `H1` is isolated to general non-sawtooth
+  sublinear-run rows (`ell = o(B)`, `K -> infinity`) whose depth density
+  stays in `[2/5, 0.4325111056)`.
+- **Clause (c), `L13612`, `L13613` (vacuously), `L13633` clause (c), and
+  `L13731` require the height hypothesis that H1 does not supply** (and
+  `L13633`'s sub-`1/2` bound requires depth fraction `541/1250 = 0.4328`,
+  tightened to `0.4327130023` by `L13731`, compared to `109/250` in
   `L13612` and `89/200` in clause (c)).
 - **Integers are used twice.** Step 3 uses that a positive integer is
   below 2 to the power of its own bit length. Step 7 uses that the
