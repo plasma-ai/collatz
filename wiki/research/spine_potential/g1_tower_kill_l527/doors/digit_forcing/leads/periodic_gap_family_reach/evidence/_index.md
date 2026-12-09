@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:23:50Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence
@@ -33,3 +33,7 @@ directory as its argument; exit 0 = green and the printed report ends
     python independent_check.py output/independent_check.txt
 
 No run output is committed; re-run to verify.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

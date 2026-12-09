@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads
@@ -46,15 +46,13 @@ link 4 (L369's census through L531's survivor law) scales past
 enumeration; link 5 (the Belaga-Mignotte 3x+d gate) falsifies
 candidates blind to d = 1 integrality. Tier-0 lead.
 
-[[research/g0_cycles/w92_window_l229/leads/m92_windowed_event/_index|m92_windowed_event/]]: Open lead: G0's (M92)/(M92+) residue target and G2''s windowed
-coset-minimum center gate are instances of ONE statement shape --
-L239's form (d) makes the corner a pure windowed
-small-representative test on the word family V_92, L568's
-re-scoped coset dictionary reads the same zero-run geometry at
-S-unit conductors (its windowed reduction now conditional), the
-corner Delta = 2^{p'} - 3^{q'} is the level-43 convergent
-conductor, and the twin duty is L568's twin-dictionary sign split.
-One repulsion mechanism advances both. Tier-0 lead material.
+[[research/g0_cycles/w92_window_l229/leads/m92_windowed_event/_index|m92_windowed_event/]]: Open lead: G0's (M92)/(M92+) residue and G2''s windowed coset-minimum
+center gate share one shape -- L239(d) makes the corner a windowed
+small-representative test on V_92, L568's re-scoped coset dictionary
+reads the same zero-run geometry at S-unit conductors (windowed
+reduction now conditional), corner Delta = 2^{p'} - 3^{q'} is level-43
+convergent conductor, and twin duty is L568's sign split. One repulsion
+mechanism advances both. Tier-0 lead.
 
 [[research/g0_cycles/w92_window_l229/leads/zero_bin_census_layers/_index|zero_bin_census_layers/]]: Open lead: the automaton and census layers the zero_bin_automaton
 door lacked exist. L59's group-ring DP is the door's per-prime

@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L3580, L3600]
 created: 2026-10-26T20:41:31Z
-updated: 2026-10-26T21:05:05Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3601_price_area_pd_counterfamily
@@ -54,3 +54,7 @@ The counterfamily blocks a proposed local completion of the
 [[research/spine_potential/g1_tower_kill_l527/gap_energy/_index|whole-target
 energy argument]]. Its varying positive seeds are not one H1 orbit. A
 bound on accumulated losses along one fixed H1 orbit remains open.
+
+## Roadmap
+
+The stated price-area positive-drift counterfamily is closed at author standing (tier 0; no independent review or Lean formalization). Bounding accumulated losses along one fixed H1 orbit in [[research/spine_potential/g1_tower_kill_l527/gap_energy/_index|the gap-energy argument]] remains open.

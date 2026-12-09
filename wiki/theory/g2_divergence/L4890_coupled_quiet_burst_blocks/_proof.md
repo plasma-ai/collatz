@@ -5,7 +5,7 @@ desc: "Elementary carry, envelope and counting proofs with finite ordinary scope
 tags: []
 sources: []
 created: 2026-10-28T10:30:16Z
-updated: 2026-10-28T11:52:23Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Full-future block criterion and preparation count
@@ -121,7 +121,7 @@ The diagonal represents 00 and 11; the off-diagonals represent the two
 mismatches. Every prescribed pair of words of length N fixes exactly one
 residue of the initial c modulo 2^N. This follows backwards from (1), whose
 odd numerator multiplier is a unit, or forwards by lifting one parity bit
-at a time. There is no independence assumption.
+at a time. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) There is no independence assumption.
 
 After preparation, an ell-letter Y-one burst staying in band can have at
 most 2K X-zeros. Thus the number of its possible forced X words is

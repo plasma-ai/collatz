@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/bx
@@ -60,15 +60,13 @@ method ceiling rho^6 <= 1 + rho + rho^2 with the certificate within
 0.001 of it; KL-Count corollary at the converted constant c' > 1/6
 for S_W, T, T_minus. Proved; map: abstract class-A, shortcut form.
 
-[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96_backward_package_bx/]]: L96 (backward package BX): the Krasikov-Lagarias backward kit as
-an axiom package on class-A systems -- unique even preimage,
-3-adic label transport losing one level per odd backward step,
-the odd-preimage law with per-point branch counts, eps-gauge,
-and the difference-inequality system with C1-windows.
-Genuine T and T_minus comply at every level; j = 1 members with
-3|b refute every labeling, so BX is strictly beyond Ax1-Ax3; the
-ghost-ray member S* fails BX1. Proved; map: class-A shortcut
-systems.
+[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96_backward_package_bx/]]: L96 (backward package BX): Krasikov-Lagarias backward kit as an axiom
+package on class-A systems — unique even preimage, 3-adic label transport
+losing one level per odd backward step, odd-preimage branch counts,
+eps-gauge, and difference-inequality system with C1-windows. Genuine T and
+T_minus comply at every level; j = 1 members with 3|b refute every labeling
+(strictly beyond Ax1-Ax3); ghost-ray S* fails BX1. Proved; map: class-A
+shortcut systems.
 
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97_backward_tree_floor/]]: L97 (backward tree floor): the backward-counting engine -- in any
 class-A member with the level-2 package BX(eps, 2), the backward

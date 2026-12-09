@@ -1,18 +1,17 @@
 ---
 name: theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_proof
 desc: |
-  Complete proof of L13722: zero-import sub-0.32 counting record via
-  shared-ratio peeling, beta-integral Pade forms, Newman Tauberian
-  theta(x) ~ x, and 38-box cover; L = 6 folded-superdigit tapered
-  record via Schlickewei (1977); sharp taper limit and >= 2775/10000
-  architecture barrier; exact physical additive energy E_k(l) =
-  (2^k + 2)^l and projection floor > 11/40; zero-import Hankel
-  determinant power-law centered exceedance > B_D + eps n^(-C_*); and
-  six-step grouped uncountability bracket [36/145, 496309/10^6].
+  Proof of L13722: zero-import sub-0.32 count via shared-ratio peeling,
+  beta-integral Pade forms, Newman Tauberian theta(x) ~ x, and 38-box cover; L
+  = 6 folded-superdigit tapered count via Schlickewei (1977); sharp taper
+  limit and >= 2775/10000 barrier; exact physical additive energy E_k(l) =
+  (2^k + 2)^l and > 11/40 projection floor; zero-import Hankel centered
+  exceedance > B_D + eps n^(-C_*); and 6-step grouped uncountability bracket
+  [36/145, 496309/10^6].
 tags: []
 sources: []
 created: 2026-12-08T14:46:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_proof

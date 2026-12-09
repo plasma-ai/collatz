@@ -50,11 +50,17 @@ def main() -> int:
         and bool(1 + (flint.arb(5) / flint.arb(2)).log() + 11 * ln2 < 11)
     )
     for h_val in range(1, 200):
-        a3_val = math.ceil(1.0 + math.log(h_val))
-        if (
-            a3_val <= 0.5 * math.log(5.0) + math.log(h_val)
-            or a3_val <= math.log(h_val + 1)
-            or a3_val > 2.0 * (1.0 + math.log2(h_val))
+        ln_h = flint.arb(h_val).log()
+        expr = 1 + ln_h
+        a3_fmpz = expr.ceil().unique_fmpz()
+        if a3_fmpz is None:
+            step1_ok = False
+            continue
+        a3_val = int(a3_fmpz)
+        if not (
+            bool(flint.arb(a3_val) > flint.arb(5).log() / 2 + ln_h)
+            and bool(flint.arb(a3_val) > flint.arb(h_val + 1).log())
+            and bool(flint.arb(a3_val) <= 2 * (1 + ln_h / ln2))
         ):
             step1_ok = False
     c_mat_3 = (
@@ -160,13 +166,13 @@ def main() -> int:
                 continue
             for frac in (Fraction(0), Fraction(1, 2), Fraction(1)):
                 s_val = s_lo + frac * (s_hi - s_lo)
-                l_star = math.ceil(float(s_val) * m_disc)
-                g_over_d = float(g_val) * m_disc
+                l_star = math.ceil(s_val * m_disc)
+                g_over_d = g_val * m_disc
                 a_val = Fraction(12, 7) * g_val
                 n_unk = 0
                 i_los: list[int] = []
                 for j in range(j_deg + 1):
-                    ilo = math.ceil(float(j * a_val) * m_disc)
+                    ilo = math.ceil(j * a_val * m_disc)
                     i_los.append(ilo)
                     n_unk += 2 * max(0, d_disc - ilo + 1)
                 n_eq = min(m_disc - 1, d_disc + l_star) + 1

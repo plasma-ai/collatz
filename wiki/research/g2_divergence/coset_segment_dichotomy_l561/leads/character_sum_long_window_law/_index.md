@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law
 desc: |
-  Open lead (literature): Korobov's (1972) bounds for exponential
-  functions at prime-power moduli q = p^alpha, restated by
-  Shparlinski (2014) -- here q = 3^n with 2 a primitive root --
-  force equidistribution of windowed segments of L561's
-  inverse-cube orbit once the window length passes an explicit
-  power of the order, so above the crossover a floor on a window
-  of M consecutive exponents is at most about q^{3/2+o(1)}/M; a
-  floor that grows more slowly than that is not excluded by this
-  cap.  Tier-0 context.
+  Open lead (literature): Korobov's (1972) exponential-function bounds at
+  prime-power moduli q = p^alpha, restated by Shparlinski (2014) -- here q
+  = 3^n with 2 primitive root -- force equidistribution of L561's
+  inverse-cube orbit once window length exceeds an explicit power of the
+  order, capping a floor on M consecutive exponents at ~q^{3/2+o(1)}/M
+  above the crossover; slower-growing floors are not excluded. Tier-0
+  context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law

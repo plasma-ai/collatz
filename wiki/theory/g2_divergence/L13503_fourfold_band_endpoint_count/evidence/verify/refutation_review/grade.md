@@ -2,20 +2,17 @@
 name: theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/grade
 title: "Grade of the refutation review of claim L13503"
 desc: |
-  Grade of the refutation-charge review of L13503, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the weakest steps, reruns of the frozen
-  evidence and of the reviewer's four programs, checks by a third route
-  of its own, rulings on five findings, and seven corrections word for
-  word, none of them in the statement field and none required. It names
-  three defects of the assignment and rules each immaterial. Grade pass;
-  accepted verdict refutation-failed; tier 1 asserted as of 2026-11-30,
-  as a theorem conditional on the published theorem, on the five
-  conditions it lists.
+  Grade of the refutation-charge review of L13503 by a separate fresh-context
+  grader: assignment/contract checks (three immaterial defects), weakest-step
+  re-derivation, reruns of frozen evidence and reviewer's four programs,
+  third-route checks, rulings on five findings, and seven optional verbatim
+  corrections outside statement. Grade pass; verdict refutation-failed; tier 1
+  asserted as of 2026-11-30 conditional on the published theorem, on five
+  conditions.
 tags: []
 sources: []
 created: 2026-11-30T01:32:53Z
-updated: 2026-11-30T01:32:53Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade of the refutation review of claim L13503

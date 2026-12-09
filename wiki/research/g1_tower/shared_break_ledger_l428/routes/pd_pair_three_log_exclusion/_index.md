@@ -1,20 +1,18 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion
 desc: |
-  Realized as claim L595 (proved, tier 0, conditional on the L591
-  import row on its u ≠ 1 face): the bounded-bank consecutive-pd-pair
-  exclusion — the archimedean three-log bound collides with the
-  exponentially small telescope error on every low-low pd pair past an
-  explicit depth δ*(M), giving under H1, qualitatively,
-  max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no explicit rate).
-  Sibling of dlog_linear_forms_trichotomy (same import gate,
-  archimedean leg, no gap hypothesis). Statement and evidence live on
-  L595.
+  Realized as L595 (proved, tier 0, conditional on L591 import row on u ≠
+  1 face): bounded-bank consecutive-pd-pair exclusion -- archimedean
+  three-log bound collides with exponentially small telescope error on
+  low-low pd pairs past explicit depth δ*(M), giving under H1
+  qualitatively max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no
+  explicit rate). Sibling of dlog_linear_forms_trichotomy (same import,
+  archimedean leg, no gap hypothesis). Details on L595.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T17:45:00Z
-updated: 2026-10-07T20:39:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion

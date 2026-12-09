@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L3715]
 created: 2026-10-28T07:45:00Z
-updated: 2026-10-28T08:09:37Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3741_odd_window_collisions
@@ -49,7 +49,9 @@ it supplies no independent tier or assertion about an infinite H1 orbit.
 **Dependency roles.**
 [[theory/g1_tower/L3715_lag_correlation_mass_bounds/_index|L3715 supplies the logarithmic-mass lower bound used only in the necessary-condition corollary]].
 
-**Roadmap.** The
+## Roadmap
+
+The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/coset_transport|full mixed source construction]]
 must still bound cumulative original mass. Odd-run involvement alone
 cannot supply the required fourth-moment excess; higher signed mixed

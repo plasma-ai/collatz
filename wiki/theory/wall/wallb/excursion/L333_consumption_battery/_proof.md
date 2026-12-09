@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:55:00Z
-updated: 2026-10-07T19:29:02Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/excursion/L333_consumption_battery/_proof
@@ -157,7 +157,7 @@ current residue, and T_c maps residues mod 2^(j+1) to residues mod
 battery counts the distinct words of all 2^k residues at every
 k <= 12 and finds 2^k at both signs -- a bijection, with identical
 conclusion objects (k, count, bijectivity), plus a
-word(x) = word(x + 2^k) spot sweep. The cylinder structure carries
+word(x) = word(x + 2^k) spot sweep. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The cylinder structure carries
 no sign input: BLIND. N2: D(k) = min_n |2^n - 3^k| is a function of
 (2, 3)-lattice data alone -- its input signature has no c slot. The
 battery still runs it through the invariance harness (k <= 16,

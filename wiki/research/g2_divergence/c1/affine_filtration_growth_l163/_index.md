@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/c1/affine_filtration_growth_l163
 desc: |
-  Three open continuations of L163: the g -> g+1 filtration induction
-  for every g (the (a)-identity supplies the cuts; the witness step at
-  general g is missing); the self-similar presentation cuts(g+1) =
-  S(cuts(g)) under one fixed affine substitution, with a kill-first
-  stability test; and constancy of the measured D2-collision census
-  (five sigma_1 states, six events), the sharpest kill-or-confirm
-  numerical target. The all-even-K uniformity of the (c) witness family
-  is closed: L163(c) proves it for every even K >= 4.
+  Three open continuations of L163: g -> g+1 filtration induction for all
+  g ((a)-identity gives cuts; general-g witness step missing);
+  self-similar presentation cuts(g+1) = S(cuts(g)) under one fixed affine
+  substitution, with kill-first stability test; and constancy of measured
+  D2-collision census (five sigma_1 states, six events), sharpest
+  kill-or-confirm numerical target. All-even-K uniformity of (c) is closed
+  (L163(c) proves all even K >= 4).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T23:25:17Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c1/affine_filtration_growth_l163

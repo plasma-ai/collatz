@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:15:30Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/strips/twin_strip_finiteness_l321/doors
@@ -25,16 +25,14 @@ bounds the wrong side, sign-blind floors transport to the capped
 twin, and integers populate +1 strips at the counting rate — the
 floor must read sign data at unbounded germ scales. Open.
 
-[[research/wall/strips/twin_strip_finiteness_l321/doors/pinch_pipeline/_index|pinch_pipeline/]]: The pipeline "near-critical pinch + integrality force
-periodic-core structure, which schedule rigidity then kills" is
-vacuous at its first arrow: every periodic or
-eventually-periodic-core word drifts off-critical at rate
-o L3 - m != 0 per period (3^o != 2^m by parity) and exits every
-strip of width o(N) — the pinch class contains no periodic cores
-to rigidify. The repaired rigidity target is the width-L3
-mechanical/Sturmian stratum; its named want, an effective
-irrationality measure for L3, is met by L328, and its all-scale
-values form is carried at tier 0 by L583. Walled.
+[[research/wall/strips/twin_strip_finiteness_l321/doors/pinch_pipeline/_index|pinch_pipeline/]]: Pipeline "near-critical pinch + integrality -> periodic core -> schedule
+rigidity kill" is vacuous at its first arrow: every
+eventually-periodic-core word drifts off-critical at rate o L3 - m != 0
+per period (3^o != 2^m by parity) and exits every o(N) strip, leaving no
+periodic cores. Repaired rigidity target is the width-L3
+mechanical/Sturmian stratum; its effective L3 irrationality measure is
+met by L328, and all-scale values form is carried at tier 0 by L583.
+Walled.
 
 ***
 

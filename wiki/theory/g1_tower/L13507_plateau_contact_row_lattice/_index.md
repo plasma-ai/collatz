@@ -1,17 +1,13 @@
 ---
 name: theory/g1_tower/L13507_plateau_contact_row_lattice
 desc: |
-  For a window of N near-critical blocks of one depth, the integer rows of
-  degree at most m and contact N form a lattice on which every integer
-  follower forces a divisibility. If a Hankel matrix has full column rank
-  the forced value cannot vanish on the whole lattice, so a positive
-  integer follower y has (m+1)(y+2) lambda D^(m+1) >= A^N, lambda the
-  last successive minimum; one row whose value at A/D is not tiny gives
-  the same bound with its own norm and no rank condition. A rational
-  series gives a further bound by the sign. Two limits: a periodic
-  family whose last minimum has about N^2/64 bits, and a word at every
-  depth from 17 on which neither full rank nor periodic windows give
-  the bound.
+  For N near-critical blocks of one depth, integer rows of degree <= m and
+  contact N form a lattice where every integer follower forces a divisibility.
+  Full-rank Hankel matrices force (m+1)(y+2) lambda D^(m+1) >= A^N for
+  positive followers y (lambda the last successive minimum); a row non-tiny at
+  A/D gives the bound without rank; rational series add a sign bound. Limits:
+  a periodic family with ~N^2/64-bit last minimum, and a depth >= 17 word
+  defeating both routes.
 tags: []
 sources: []
 id: L13507
@@ -71,7 +67,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T17:19:08Z
-updated: 2026-12-04T05:27:58Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13507_plateau_contact_row_lattice

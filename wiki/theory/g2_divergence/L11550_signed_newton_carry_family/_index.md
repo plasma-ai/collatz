@@ -1,12 +1,13 @@
 ---
 name: theory/g2_divergence/L11550_signed_newton_carry_family
 title: Signed Newton carries and an exponential ordinary-origin family
-desc: For a positive integer path 8h_(n+1)=9h_n+s_n, s_n in {0,1}, the Newton carries C_N=(h_0+sum_(m<N)8^m
-  Delta^m s_0)/8^N are integral on each valid prefix and satisfy C_N+sum_(j<L)8^j Delta^(N+j)s_0=8^L
-  C_(N+L). For N=2^r, r>=3, the positive original h_0=8(8^N-1)/17 follows (01)^(N/2), has
-  C_N=(2^N+16)/34, and then follows at least floor((r+6)/3) zero digits. Its native shifted
-  original 2h_0-4 is already less than 8^N. Thus no polynomial-in-N carry bound holds uniformly
-  after the ordinary-origin digit cutoff.
+desc: |
+  For positive integer paths 8h_(n+1) = 9h_n + s_n (s_n in {0, 1}), Newton
+  carries C_N = (h_0 + sum_(m<N) 8^m Delta^m s_0)/8^N are integral on valid
+  prefixes and satisfy C_N + sum_(j<L) 8^j Delta^(N+j) s_0 = 8^L C_(N+L). For
+  N = 2^r (r >= 3), h_0 = 8(8^N - 1)/17 follows (01)^(N/2) with C_N = (2^N +
+  16)/34, then >= floor((r+6)/3) zero digits, while 2h_0 - 4 < 8^N. Hence no
+  polynomial-in-N carry bound holds uniformly past the ordinary-origin cutoff.
 tags: []
 sources: []
 id: L11550
@@ -20,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T09:58:33Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Signed Newton carries and an exponential ordinary-origin family

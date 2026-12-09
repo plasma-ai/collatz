@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: ["L1200", "L1202", "L1204", "L1205"]
 created: 2026-10-24T15:00:00Z
-updated: 2026-10-24T19:58:59Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/guarded_mod8/L1207_natural_live_rule_removal_obstruction
@@ -67,3 +67,7 @@ constant stays positive. The consumed growth and canonical-simulation
 interfaces remain substantive premises.
 The [[research/models_computation/guarded_mod8_termination/_index|whole-target sketch]]
 states what is still missing from a termination argument.
+
+## Roadmap
+
+The stated obstruction to natural scalar rule removal is closed at author standing (tier 0; no independent review or Lean formalization). Developing non-scalar termination processors or settling Conjecture 4.13 in [[research/models_computation/guarded_mod8_termination/_index|the guarded-mod8 termination sketch]] remains open.

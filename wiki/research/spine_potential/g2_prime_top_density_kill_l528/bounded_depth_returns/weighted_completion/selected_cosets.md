@@ -5,7 +5,7 @@ desc: "Fixed-refinement actual-pd interpolation and full source tuning reach the
 tags: []
 sources: []
 created: 2026-10-27T08:35:00Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Selected source cosets on original pd banks
@@ -97,7 +97,7 @@ The exact integral transport is the one in
    its required height hypothesis is not.
 
 An unrestricted all-H2 supplier of step 5 is equivalent to L528 by
-this consumer and vacuity. That is not a referee-confirmed strictly
+this consumer and vacuity. That is not an independently confirmed strictly
 weaker claim, nor a structural impossibility theorem for the method.
 The alternative charged small-sum route and original-word repetition
 route retain their separate open occurrence and rate inputs. The

@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/polynomial_trajectory_impossibility_l90/doors/refute_the_impossibility
 desc: |
-  Walled door: the adversarial program against L90 — an existence
-  attack (any per-residue-polynomial measure witness refutes
-  outright), independent step-by-step re-derivation with symbolic
-  chain verification, exact-rational trajectory-window systems
-  (reported UNSAT with independently re-verified Farkas duals; no
-  record retained), the D' mirror-chain falsifier, and an
-  independent segment-fact census.
-  Walled by the filed proof and the evidence legs; the sharpest
-  probes are recorded here so a future attacker starts warm.
+  Walled door: adversarial program against L90 -- existence attack (any
+  per-residue-polynomial measure witness refutes outright), independent
+  step-by-step re-derivation with symbolic chain checks, exact-rational
+  trajectory-window systems (reported UNSAT with re-verified Farkas duals;
+  no record retained), D' mirror-chain falsifier, and independent
+  segment-fact census. Walled by filed proof and evidence legs; sharpest
+  probes retained for future re-attack.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T18:25:00Z
-updated: 2026-10-07T22:34:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90/doors/refute_the_impossibility

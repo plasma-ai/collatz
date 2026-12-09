@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T18:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence
@@ -36,7 +36,7 @@ evidence carry the adjudicated repairs; no tier move.
 
 ***
 
-`python3 main.py` — baseline plus six firing mutation controls
+`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/evidence/main.py` — baseline plus six firing mutation controls
 (`n1_zero_carry_sign`, `n2_nested_center`, `n2_forced_length_factor`,
 `n3_valuation_off_by_one`, `n4_least_rep_zero`,
 `coverage_boundary_double`), each at its named law.

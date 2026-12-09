@@ -110,7 +110,7 @@ def main():
     print("constructed Mersenne k=2 witnesses, verified from the integers")
     print("=" * 78)
     k1 = analyse(2366, 1, label="COROLLARY C's V=1 instance (q=1183):  ")
-    k5 = analyse(35598, 5, label="scout's V=5 witness:  ")
+    k5 = analyse(35598, 5, label="earlier survey V=5 witness:  ")
     print("RESULT: k(V=1) =", k1, " k(V=5) =", k5)
     return 0 if (k1 >= 2 and k5 >= 2) else 1
 

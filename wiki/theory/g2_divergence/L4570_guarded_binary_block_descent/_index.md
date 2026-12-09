@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: ['L4396']
 created: 2026-10-27T20:58:30Z
-updated: 2026-10-27T20:58:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Guarded binary block descents with arbitrarily strong contraction
@@ -63,3 +63,7 @@ Its companion checks reconstruct the rules and positive source pairs,
 check the whole primitive pullbacks, and test the guards on retained
 original histories. The existence of arbitrarily strong rules is the
 infinite argument in the proof, not an inference from those finite tests.
+
+## Roadmap
+
+The stated guarded block recoding, guard invariance, and conditional minimum descent are closed at author standing (tier 0; no independent review or Lean formalization). Proving ordinary-integer guard coverage across binary sources in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/binary_companions|the binary-companions analysis]] remains open.

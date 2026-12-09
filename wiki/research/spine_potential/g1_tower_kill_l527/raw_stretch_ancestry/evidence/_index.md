@@ -3,14 +3,20 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence
 title: Exact evidence for complete ancestry and source-charge tests
 desc: Optimization-safe finite checks of raw words, primitive debts, paid companion cuts, source bounds and precisely scoped failed repairs.
 created: 2026-10-28T15:31:21Z
-updated: 2026-12-02T21:51:29Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Exact evidence for complete ancestry and source-charge tests
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/barriers/_index|barriers/]]: Exact checks for the page on barriers for certificates, namely the valuations of its two theorems on grid determinants at small sizes, the runs of its proposition on the Thue–Morse bits, its family of words with a positive rational follower on six sets of parameters, its word on which a guard against every integer root loses, the ceiling for higher degrees on every class modulo 64, the word whose pairs of even letters give no useful prime, the identities behind its two statements on heights estimated block by block, and the changes of sign of the rows of a small staircase.
+[[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/barriers/_index|barriers/]]: Exact checks for certificate_barriers: valuations of both
+grid-determinant theorems at small sizes, Thue-Morse proposition runs,
+positive-rational-follower family on six parameter sets, word where
+integer-root guards lose, higher-degree ceiling on every class mod 64,
+word whose even-letter pairs yield no useful prime, identities behind
+both block-by-block height statements, and sign changes of rows on a
+small staircase.
 
 [[research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/cubic/_index|cubic/]]: Exact cubic-anchor squares, complete linear projection indices, first-jet corrections and the finite repair obtained by spending the initial depth on contact.
 

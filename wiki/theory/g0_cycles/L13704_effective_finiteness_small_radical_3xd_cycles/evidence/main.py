@@ -14,8 +14,28 @@ from __future__ import annotations
 
 import math
 import sys
+from fractions import Fraction
+
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
 
 
 def td_step(x_val: int, d_val: int) -> int:
@@ -34,9 +54,9 @@ def main(argv: list[str] | None = None) -> int:
     chk = Checker()
     print(f'L13704 checks [{"quick" if quick else "full"}]')
 
-    b_val = math.log2(1.5)
-    alpha_val = math.log2(3.0)
-    q_val = 1.0 + 2.0 * b_val
+    b_val = log2_arb(arb(3) / 2)
+    alpha_val = log2_arb(arb(3))
+    q_val = 1 + 2 * b_val
 
     # 1. Clause (c) sharpness family d = 2^n - 3 & primitive T_d-cycle divisibility
     n_upper = 15 if quick else 25
@@ -97,48 +117,68 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 2. Clause (a): m = 1 L328-only n-bound & n_1(theta) clearance
-    k_crit = 14.3 / (0.25 * math.log(2.0))
-    mx_analytic = 14.3 * math.log2(k_crit) - 0.25 * k_crit
+    k_crit = (arb(143) / 10) / ((arb(1) / 4) * LN2)
+    mx_analytic = (arb(143) / 10) * log2_arb(k_crit) - k_crit / 4
     peak_samples_ok = all(
-        14.3 * math.log2(k_v) - 0.25 * k_v <= 70.42
+        bool((arb(143) / 10) * log2_arb(arb(k_v)) - arb(k_v) / 4 <= arb(7042) / 100)
         for k_v in (1, 2, 10, 82, 83, 100, 1000, 10**6)
     )
-    c_m1_slope = (1.0 + alpha_val) * (4.0 / 3.0)
-    c_m1_const = (1.0 + alpha_val) * (77.87 * 4.0 / 3.0)
+    c_m1_slope = (1 + alpha_val) * (arb(4) / 3)
+    c_m1_const = (1 + alpha_val) * ((arb(7787) / 100) * (arb(4) / 3))
     n1_ok = True
-    for theta in (0.0, 0.25, 0.5, 0.75, 0.9, 0.99):
-        n_abc = math.ceil(7.0 / (1.0 - theta))
-        eps = 1.0 / (n_abc + 1)
-        if (eps / (1.0 + eps)) * 3.45 >= (1.0 - theta) / 2.0:
+    for theta in (
+        Fraction(0),
+        Fraction(1, 4),
+        Fraction(1, 2),
+        Fraction(3, 4),
+        Fraction(9, 10),
+        Fraction(99, 100),
+    ):
+        n_abc = math.ceil(7 / (1 - theta))
+        eps = Fraction(1, n_abc + 1)
+        if (eps / (1 + eps)) * Fraction(345, 100) >= (1 - theta) / 2:
             n1_ok = False
     chk.check(
         'Clause (a): 70.4134... < 70.42, slope < 3.45, const < 269, n_1(theta) clearance, n_1(1/2) = 14',
-        70.4134 < mx_analytic < 70.4135
+        bool(arb(704134) / 10**4 < mx_analytic)
+        and bool(mx_analytic < arb(704135) / 10**4)
         and peak_samples_ok
-        and 3.446 < c_m1_slope < 3.45
-        and 268.3 < c_m1_const < 269.0
+        and bool(arb(3446) / 1000 < c_m1_slope)
+        and bool(c_m1_slope < arb(345) / 100)
+        and bool(arb(2683) / 10 < c_m1_const)
+        and bool(c_m1_const < 269)
         and n1_ok
-        and math.ceil(7.0 / 0.5) == 14
+        and math.ceil(Fraction(7, 1) / Fraction(1, 2)) == 14
         and 12 * 14 + 90 == 258,
     )
 
     # 3. Clause (b): general fixed-m slope & eps_{2m, 2} identities
-    c_k_d = 2.0 * (q_val**1.5) / b_val
-    gen_ok = 14.3 + b_val < 15.0 and 10.92 < c_k_d < 10.94
+    c_k_d = 2 * (q_val ** (arb(3) / 2)) / b_val
+    gen_ok = (
+        bool(arb(143) / 10 + b_val < 15)
+        and bool(arb(1092) / 100 < c_k_d)
+        and bool(c_k_d < arb(1094) / 100)
+    )
+    tol_arb = arb(1) / 10**50
     for m_val in (1, 2, 5, 10, 50):
-        alpha_m = (1.0 + 15.0 * m_val) * c_k_d + m_val
+        alpha_m = (1 + 15 * m_val) * c_k_d + m_val
         inv_eps = 2 * m_val + 2 + 2 * (2 * m_val + 1) * b_val
-        eps_r2 = 1.0 / inv_eps
-        lhs_ratio = (1.0 + 2 * m_val * eps_r2) / (
-            1.0 - (1.0 + (2 * m_val + 1) * b_val) * eps_r2
+        eps_r2 = 1 / inv_eps
+        lhs_ratio = (1 + 2 * m_val * eps_r2) / (
+            1 - (1 + (2 * m_val + 1) * b_val) * eps_r2
         )
-        if not (alpha_m < 166.0 * m_val + 11.0 and abs(lhs_ratio - 2.0) < 1e-12):
+        if not (
+            bool(alpha_m < 166 * m_val + 11)
+            and lhs_ratio.overlaps(arb(2))
+            and bool(abs(lhs_ratio - 2) < tol_arb)
+        ):
             gen_ok = False
-        for theta in (0.0, 0.5, 0.9):
-            s_lin = alpha_m + theta * 100.0
-            n_abc = math.ceil(2.0 * s_lin / (1.0 - theta))
-            eps_abc = 1.0 / (n_abc + 1)
-            if (eps_abc / (1.0 + eps_abc)) * s_lin >= (1.0 - theta) / 2.0:
+        for theta_fr in (Fraction(0), Fraction(1, 2), Fraction(9, 10)):
+            theta = arb(theta_fr.numerator) / theta_fr.denominator
+            s_lin = alpha_m + theta * 100
+            n_abc = ceil_arb(2 * s_lin / (1 - theta))
+            eps_abc = arb(1) / (n_abc + 1)
+            if not bool((eps_abc / (1 + eps_abc)) * s_lin < (1 - theta) / 2):
                 gen_ok = False
     chk.check(
         'Clause (b): general fixed-m slope bounds, eps_{2m, 2} identity, and n_m(theta) clearance',

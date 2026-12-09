@@ -4,7 +4,7 @@ desc: "Charged mean transport, raw dual rigidity, and complete finite failures o
 tags: []
 sources: []
 created: 2026-10-29T20:48:16Z
-updated: 2026-10-29T20:48:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/source_context_carries/mean_graphs
@@ -170,4 +170,4 @@ L12549 and L12550 still give the conditional all-source nonzero-carry input
 and its completed finite bridge. GAP19-U, and the other registered
 whole-target suppliers, remain open. No assertion has changed their
 strength: the complete least-source selector is still target-equivalent,
-and no referee-confirmed K result or proof of L526 is claimed.
+and no independently confirmed K result or proof of L526 is claimed.

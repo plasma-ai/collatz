@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T10:40:00Z
-updated: 2026-10-27T10:50:26Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3354_critical_density_h1_sources
@@ -57,3 +57,7 @@ No source congruence at Y=2^89 is asserted. The real envelope is
 strictly weaker than the full original-bank constraints. The family
 therefore refutes the exponential-decay shortcut from those real
 hypotheses, not the actual-orbit supplier or L527.
+
+## Roadmap
+
+The stated positive-entropy formal H1 family is closed at author standing (tier 0; no independent review or Lean formalization). Constructing an actual-orbit arithmetic supplier beyond real depth envelopes in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/rectangular_contact|the rectangular-contact route]] remains open.

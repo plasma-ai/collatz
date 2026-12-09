@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:40:10Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/pin_sieve_probe
@@ -31,3 +31,6 @@ eventual periodicity — the nonautonomy obstruction to any finite-orbit
 uniformity shortcut. Receipts: `result.json` under the `--out`
 directory. Deterministic; floats
 never decide a verdict.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

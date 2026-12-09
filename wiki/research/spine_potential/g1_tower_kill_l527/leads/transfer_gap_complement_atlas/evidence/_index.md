@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/transfer_gap_complement_atlas/evidence
@@ -28,3 +28,6 @@ Tschakaloff collapse with its wrong-argument mutation, W_E's DIV*/H1
 membership data with per-mechanism failure coordinates and exact
 subword complexity, and W_S's 420-block construction with the pd-guard
 violation mutation.
+
+`probe_complement.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

@@ -5,7 +5,7 @@ desc: Mandatory denominator cancellation and a positive three-divisible counterf
 tags: []
 sources: []
 created: 2026-10-28T04:50:46Z
-updated: 2026-10-28T04:50:46Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of carry valuation saturation
@@ -80,7 +80,7 @@ For a word of length L with o odd letters and least residue r<2^L,
 T^L(r)<3^o. Induct on the word. The two lifts of a length-L residue have
 endpoints z and z+3^o. The endpoint of the chosen next parity is below
 3^o after an even step, and at most (3(2*3^o-1)+1)/2<3^(o+1)
-after an odd step. The length-zero case is r=0. A lift by k*2^L adds
+after an odd step. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The length-zero case is r=0. A lift by k*2^L adds
 k*3^o; k<=3 gives the bound 4*9^S used above.
 
 The valuation identity itself is local and survives analogous affine maps;

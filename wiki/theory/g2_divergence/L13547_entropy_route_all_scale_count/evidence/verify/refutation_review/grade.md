@@ -2,25 +2,17 @@
 name: theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/grade
 title: "Grade: refutation review of L13547 (entropy route, all-scale predecessor count)"
 desc: |
-  Grade of the refutation-charge review of L13547, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the proof section by section, a reading of
-  the three page images of Lau's print, reruns of the frozen evidence and
-  of the reviewer's eight programs from copies shown identical to the
-  report's, an exact model of the passage from L13549's clause (a) to
-  routing words, the scalar constants recomputed at 60 decimal digits,
-  rulings on seven findings with three remarks on the report, and six
-  corrections to pages word for word with one added certificate line,
-  none of them in the statement field and none required. It names five
-  defects of the assignment, each immaterial, and one disclosure of its
-  own, with no exposure. Grade pass; accepted verdict refutation-failed;
-  tier 1 asserted as of 2026-12-03 for the implication from the imported
-  statements to the statement, on the seven conditions it lists, the
-  first that L13549 stands at tier 1.
+  Grade of the refutation-charge review of L13547 by a separate fresh-context
+  grader: assignment/contract checks (five immaterial defects, one no-exposure
+  disclosure), section-by-section proof re-derivation, three Lau print pages,
+  reruns of frozen evidence and reviewer's eight programs, L13549(a) routing
+  model, 60-digit scalar checks, rulings on seven findings, and six optional
+  fixes + one certificate line. Grade pass; verdict refutation-failed; tier 1
+  asserted as of 2026-12-03.
 tags: []
 sources: []
 created: 2026-12-03T04:24:25Z
-updated: 2026-12-03T04:24:25Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: refutation review of L13547 (entropy route, all-scale predecessor count)

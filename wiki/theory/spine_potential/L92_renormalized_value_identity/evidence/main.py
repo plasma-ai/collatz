@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Evidence for L92 (renormalized value identity and level-W linear
-growth).
+"""Evidence for L92 (renormalized value identity and level-W linear growth).
 
 What this checks
 ----------------
@@ -44,8 +43,11 @@ all checks pass.
 Runtime: ~0.1 s (--quick), ~0.15 s (default = full).
 """
 
+from __future__ import annotations
+
 import sys
 from fractions import Fraction
+from typing import Any
 
 # ---------------------------------------------------------------- maps
 
@@ -54,7 +56,7 @@ COUSIN_3N_MINUS_1 = (3, -1)
 COUSIN_5N_PLUS_1 = (5, 1)
 
 
-def v2(n):
+def v2(n: Any) -> Any:
     """2-adic valuation of a nonzero integer."""
     v = 0
     while n % 2 == 0:
@@ -63,17 +65,16 @@ def v2(n):
     return v
 
 
-def syr_block(n, ab=COLLATZ):
+def syr_block(n: Any, ab: Any = COLLATZ) -> Any:
     """One Syracuse block on odd n: ((a n + b) / 2^v, v)."""
     a, b = ab
     m = a * n + b
     v = v2(m)
-    return m // (2 ** v), v
+    return m // (2**v), v
 
 
-def orbit_blocks(n, p, ab=COLLATZ):
-    """(odds, vs) of p blocks from odd n: p+1 odd values, p
-    valuations."""
+def orbit_blocks(n: Any, p: Any, ab: Any = COLLATZ) -> Any:
+    """(odds, vs) of p blocks from odd n: p+1 odd values, p valuations."""
     odds, vs = [n], []
     for _ in range(p):
         n, v = syr_block(n, ab)
@@ -82,33 +83,36 @@ def orbit_blocks(n, p, ab=COLLATZ):
     return odds, vs
 
 
-def orbit_to_one(n, ab=COLLATZ, cap=500):
+def orbit_to_one(n: Any, ab: Any = COLLATZ, cap: Any = 500) -> Any:
     """(odds, vs) until the orbit first hits 1 (asserts it does)."""
     odds, vs = [n], []
     while n != 1:
         n, v = syr_block(n, ab)
         odds.append(n)
         vs.append(v)
-        assert len(vs) <= cap, "orbit cap exceeded"
+        if not (len(vs) <= cap):
+            raise AssertionError('orbit cap exceeded')
     return odds, vs
 
 
-def prefix_ratios(vs, ab=COLLATZ):
+def prefix_ratios(vs: Any, ab: Any = COLLATZ) -> Any:
     """R_j = a^j / 2^{e_j} for j = 0..p (R_0 = 1), exact."""
     a, _b = ab
     out, e = [Fraction(1)], 0
     for j, v in enumerate(vs):
         e += v
-        out.append(Fraction(a ** (j + 1), 2 ** e))
+        out.append(Fraction(a ** (j + 1), 2**e))
     return out
 
 
 # ---------------------------------------------------- leg 1: identities
 
-def check_identities(odds, vs, ab, mutate_coeff=False):
-    """True iff (i) and (i') hold exactly at every prefix. With
-    mutate_coeff, the additive update uses b/(a+2) -- a false
-    coefficient the checker must reject."""
+
+def check_identities(odds: Any, vs: Any, ab: Any, mutate_coeff: Any = False) -> Any:
+    """True iff (i) and (i') hold exactly at every prefix.
+
+    With mutate_coeff, the additive update uses b/(a+2) -- a false coefficient the checker must reject.
+    """
     a, b = ab
     coeff = Fraction(b, a + 2) if mutate_coeff else Fraction(b, a)
     ratios = prefix_ratios(vs, ab)
@@ -123,27 +127,29 @@ def check_identities(odds, vs, ab, mutate_coeff=False):
     for j in range(len(vs)):
         prod *= 1 + Fraction(b, a * odds[j])
         e += vs[j]
-        if (Fraction(2 ** e) * odds[j + 1]
-                != Fraction(a ** (j + 1)) * odds[0] * prod):
+        if Fraction(2**e) * odds[j + 1] != Fraction(a ** (j + 1)) * odds[0] * prod:
             return False
     return True
 
 
-def leg_identities():
+def leg_identities() -> None:
+    """Compute leg identities."""
     for n0 in (27, 703, 26623):
         odds, vs = orbit_to_one(n0)
-        assert check_identities(odds, vs, COLLATZ), n0
+        if not (check_identities(odds, vs, COLLATZ)):
+            raise AssertionError(n0)
     for ab, seed in ((COUSIN_3N_MINUS_1, 5), (COUSIN_5N_PLUS_1, 13)):
         odds, vs = orbit_blocks(seed, 30, ab)
-        assert check_identities(odds, vs, ab), (ab, seed)
+        if not (check_identities(odds, vs, ab)):
+            raise AssertionError((ab, seed))
 
 
 # ------------------------------------------- leg 2: level-W growth
 
-def marginal_prefix_lengths_int(vs, W):
-    """All p >= 1 such that R_j in [6^-W, 6^W] for every j <= p
-    (integer W, exact comparisons)."""
-    lo, hi = Fraction(1, 6 ** W), Fraction(6 ** W)
+
+def marginal_prefix_lengths_int(vs: Any, W: Any) -> Any:
+    """All p >= 1 such that R_j in [6^-W, 6^W] for every j <= p (integer W, exact comparisons)."""
+    lo, hi = Fraction(1, 6**W), Fraction(6**W)
     out = []
     for p in range(1, len(vs) + 1):
         if all(lo <= r <= hi for r in prefix_ratios(vs[:p])[1:]):
@@ -151,10 +157,8 @@ def marginal_prefix_lengths_int(vs, W):
     return out
 
 
-def marginal_prefix_lengths_sqrt6(vs):
-    """All p >= 1 such that R_j in [6^{-1/2}, 6^{1/2}] for every
-    j <= p: R_j^2 in [1/6, 6], exact rational comparisons (the
-    real-parameter band probe, no floats)."""
+def marginal_prefix_lengths_sqrt6(vs: Any) -> Any:
+    """All p >= 1 such that R_j in [6^{-1/2}, 6^{1/2}] for every j <= p: R_j^2 in [1/6, 6], exact rational comparisons (the real-parameter band probe, no floats)."""
     out = []
     for p in range(1, len(vs) + 1):
         rs = prefix_ratios(vs[:p])[1:]
@@ -163,30 +167,30 @@ def marginal_prefix_lengths_sqrt6(vs):
     return out
 
 
-def check_pinch_int(odds, vs, p, W, mutate_upper=False):
-    """(ii) + (iii) at the level-W marginal prefix of length p,
-    integer W. With mutate_upper, the y_p upper bound uses the LOWER
-    constant 6^-W -- a false bound the sweep must catch somewhere."""
+def check_pinch_int(
+    odds: Any, vs: Any, p: Any, W: Any, mutate_upper: Any = False
+) -> Any:
+    """(ii) + (iii) at the level-W marginal prefix of length p, integer W.
+
+    With mutate_upper, the y_p upper bound uses the LOWER constant 6^-W -- a false bound the sweep must catch somewhere.
+    """
     x0 = odds[0]
     ratios = prefix_ratios(vs[:p])
     y_p = odds[p] / ratios[p]
-    lo = x0 + Fraction(p, 3 * 6 ** W)
-    hi = (x0 + Fraction(p, 3 * 6 ** W)) if mutate_upper else \
-         (x0 + Fraction(p * 6 ** W, 3))
+    lo = x0 + Fraction(p, 3 * 6**W)
+    hi = (x0 + Fraction(p, 3 * 6**W)) if mutate_upper else (x0 + Fraction(p * 6**W, 3))
     if not lo <= y_p <= hi:
         return False
-    xlo = Fraction(1, 6 ** W) * lo
-    xhi = Fraction(6 ** W) * hi
+    xlo = Fraction(1, 6**W) * lo
+    xhi = Fraction(6**W) * hi
     if not xlo <= odds[p] <= xhi:
         return False
-    ramp = sum(1 / (Fraction(1, 6 ** W) * (x0 + Fraction(j, 3 * 6 ** W)))
-               for j in range(p))
+    ramp = sum(1 / (Fraction(1, 6**W) * (x0 + Fraction(j, 3 * 6**W))) for j in range(p))
     return sum(Fraction(1, x) for x in odds[:p]) <= ramp
 
 
-def check_pinch_sqrt6(odds, vs, p):
-    """(ii) for the band 6^{1/2}: 3(y_p - x_0) and p 6^{+-1/2}
-    compared by squaring (both sides positive), exact."""
+def check_pinch_sqrt6(odds: Any, vs: Any, p: Any) -> Any:
+    """(ii) for the band 6^{1/2}: 3(y_p - x_0) and p 6^{+-1/2} compared by squaring (both sides positive), exact."""
     x0 = odds[0]
     ratios = prefix_ratios(vs[:p])
     d = 3 * (odds[p] / ratios[p] - x0)  # = sum R_j^{-1} > 0
@@ -200,20 +204,25 @@ SWEEP_STARTS = (27, 703, 871, 26623)
 SWEEP_COUNT_PIN = 273  # marginal prefixes found; pinned, deterministic
 
 
-def leg_level_w_sweep(quick):
+def leg_level_w_sweep(quick: bool) -> Any:
+    """Compute leg level w sweep."""
     count = 0
     for n0 in SWEEP_STARTS:
         odds, vs = orbit_to_one(n0)
         for W in (1, 2, 3):
             for p in marginal_prefix_lengths_int(vs, W):
-                assert check_pinch_int(odds, vs, p, W), (n0, W, p)
+                if not (check_pinch_int(odds, vs, p, W)):
+                    raise AssertionError((n0, W, p))
                 count += 1
         for p in marginal_prefix_lengths_sqrt6(vs):
-            assert check_pinch_sqrt6(odds, vs, p), (n0, "sqrt6", p)
+            if not (check_pinch_sqrt6(odds, vs, p)):
+                raise AssertionError((n0, 'sqrt6', p))
             count += 1
-    assert count > 0, "sweep vacuous"
+    if not (count > 0):
+        raise AssertionError('sweep vacuous')
     if not quick:
-        assert count == SWEEP_COUNT_PIN, count
+        if not (count == SWEEP_COUNT_PIN):
+            raise AssertionError(count)
     return count
 
 
@@ -222,41 +231,43 @@ def leg_level_w_sweep(quick):
 MARGINAL_WORD = ((2, 1), (2, 1), (2, 3), (1, 2), (1, 1))  # (v, t) blocks
 
 
-def word_affine(blocks, ab=COLLATZ):
+def word_affine(blocks: Any, ab: Any = COLLATZ) -> Any:
     """(a^p, rho, 2^sigma): the word maps x -> (a^p x + rho)/2^sigma."""
     a, b = ab
     mult, rho, den = 1, 0, 1
     for v, _t in blocks:
-        mult, rho, den = a * mult, a * rho + b * den, den * 2 ** v
+        mult, rho, den = a * mult, a * rho + b * den, den * 2**v
     return mult, rho, den
 
 
-def shadow_member(blocks, periods, ab=COLLATZ):
-    """A positive odd integer congruent to the word's 2-adic periodic
-    point x_W = rho/(2^sigma - a^p) modulo 2^D, D deep enough to force
-    `periods` full periods of the valuation word."""
+def shadow_member(blocks: Any, periods: Any, ab: Any = COLLATZ) -> Any:
+    """A positive odd integer congruent to the word's 2-adic periodic point x_W = rho/(2^sigma - a^p) modulo 2^D, D deep enough to force `periods` full periods of the valuation word."""
     mult, rho, den = word_affine(blocks, ab)
     x = Fraction(rho, den - mult)
     tmax = max(t for _v, t in blocks)
     D = sum(v for v, _t in blocks) * periods + tmax + 1
-    mod = 2 ** D
+    mod = 2**D
     rep = (x.numerator * pow(x.denominator, -1, mod)) % mod
     if rep % 2 == 0:
         rep += mod
     return rep
 
 
-def leg_shadow_marginal(quick):
+def leg_shadow_marginal(quick: bool) -> None:
+    """Compute leg shadow marginal."""
     periods = 6 if quick else 12
     mult, _rho, den = word_affine(MARGINAL_WORD)
-    assert Fraction(mult, den) == Fraction(243, 256)
+    if not (Fraction(mult, den) == Fraction(243, 256)):
+        raise AssertionError('check failed: Fraction(mult, den) == Fraction(243, 256)')
     n0 = shadow_member(MARGINAL_WORD, periods)
     p = 5 * periods
     odds, vs = orbit_blocks(n0, p)
     lengths = marginal_prefix_lengths_int(vs, 1)
-    assert lengths and lengths[-1] == p, "not level-1 marginal to depth p"
+    if not (lengths and lengths[-1] == p):
+        raise AssertionError('not level-1 marginal to depth p')
     for q in lengths:
-        assert check_pinch_int(odds, vs, q, 1), q
+        if not (check_pinch_int(odds, vs, q, 1)):
+            raise AssertionError(q)
 
 
 # ----------------------------------------------- leg 3: box substrate
@@ -265,18 +276,16 @@ BOX_W1 = (5, 4)
 BOX_W2 = (9, 6)
 
 
-def box_edges(box):
-    """Box transitions (t_from, v, t_to): spine t -> t-1 at v = 1 for
-    t >= 2; branch 1 -> t' at v in {2..V}."""
+def box_edges(box: Any) -> Any:
+    """Box transitions (t_from, v, t_to): spine t -> t-1 at v = 1 for t >= 2; branch 1 -> t' at v in {2..V}."""
     T, V = box
     edges = [(t, 1, t - 1) for t in range(2, T + 1)]
     edges += [(1, v, t) for v in range(2, V + 1) for t in range(1, T + 1)]
     return edges
 
 
-def is_admissible(t0, blocks):
-    """Transition constraints around a full cycle: t >= 2 forces the
-    block (1, t-1); t = 1 forces v >= 2; the word returns to t0."""
+def is_admissible(t0: Any, blocks: Any) -> Any:
+    """Transition constraints around a full cycle: t >= 2 forces the block (1, t-1); t = 1 forces v >= 2; the word returns to t0."""
     if not blocks or blocks[-1][1] != t0:
         return False
     prev_t = t0
@@ -291,12 +300,13 @@ def is_admissible(t0, blocks):
     return True
 
 
-def box_connector(t_from, t_to):
+def box_connector(t_from: Any, t_to: Any) -> Any:
     """Spine down to 1, then one branch block (2, t_to)."""
     return [(1, t) for t in range(t_from - 1, 0, -1)] + [(2, t_to)]
 
 
-def box_strongly_connected(box):
+def box_strongly_connected(box: Any) -> Any:
+    """Compute box strongly connected."""
     edges = set(box_edges(box))
     T, _V = box
     for s in range(1, T + 1):
@@ -314,55 +324,73 @@ def box_strongly_connected(box):
     return True
 
 
-def box_cycles(box, max_len):
-    """All box cycles from t = 1 up to max_len blocks, with exact
-    per-period ratio a^p / 2^sigma, sorted by distance to 1."""
+def box_cycles(box: Any, max_len: Any) -> Any:
+    """All box cycles from t = 1 up to max_len blocks, with exact per-period ratio a^p / 2^sigma, sorted by distance to 1."""
     edges = box_edges(box)
     out = []
 
-    def extend(blocks, t_cur):
+    def extend(blocks: Any, t_cur: Any) -> None:
         if blocks and t_cur == 1:
             mult, _rho, den = word_affine(list(blocks))
             out.append((tuple(blocks), Fraction(mult, den)))
         if len(blocks) >= max_len:
             return
-        for (s, v, t_next) in edges:
+        for s, v, t_next in edges:
             if s == t_cur:
-                extend(blocks + [(v, t_next)], t_next)
+                extend([*blocks, (v, t_next)], t_next)
 
     extend([], 1)
     return sorted(out, key=lambda br: (abs(br[1] - 1), len(br[0])))
 
 
-def leg_box_substrate():
-    assert len(box_edges(BOX_W1)) == 19
-    assert len(box_edges(BOX_W2)) == 53
+def leg_box_substrate() -> None:
+    """Compute leg box substrate."""
+    if not (len(box_edges(BOX_W1)) == 19):
+        raise AssertionError('check failed: len(box_edges(BOX_W1)) == 19')
+    if not (len(box_edges(BOX_W2)) == 53):
+        raise AssertionError('check failed: len(box_edges(BOX_W2)) == 53')
     for t in range(2, 6):
-        assert (t, 1, t - 1) in box_edges(BOX_W1)
-    assert box_strongly_connected(BOX_W1)
-    assert box_strongly_connected(BOX_W2)
+        if (t, 1, t - 1) not in box_edges(BOX_W1):
+            raise AssertionError('check failed: (t, 1, t - 1) in box_edges(BOX_W1)')
+    if not (box_strongly_connected(BOX_W1)):
+        raise AssertionError('check failed: box_strongly_connected(BOX_W1)')
+    if not (box_strongly_connected(BOX_W2)):
+        raise AssertionError('check failed: box_strongly_connected(BOX_W2)')
     cycles = box_cycles(BOX_W1, max_len=5)
-    assert cycles[0][1] == Fraction(243, 256)
+    if not (cycles[0][1] == Fraction(243, 256)):
+        raise AssertionError('check failed: cycles[0][1] == Fraction(243, 256)')
     dist = sorted({abs(r - 1) for _b, r in cycles})
-    assert dist[0] == Fraction(13, 256)   # unique nearest ratio ...
-    assert dist[1] == Fraction(1, 8)      # ... next-nearest 1/8
-    assert sum(1 for _b, r in cycles if r == Fraction(243, 256)) == 15
+    if not (dist[0] == Fraction(13, 256)):  # unique nearest ratio ...
+        raise AssertionError('check failed: dist[0] == Fraction(13, 256)')
+    if not (dist[1] == Fraction(1, 8)):  # ... next-nearest 1/8
+        raise AssertionError('check failed: dist[1] == Fraction(1, 8)')
+    if not (sum(1 for _b, r in cycles if r == Fraction(243, 256)) == 15):
+        raise AssertionError(
+            'check failed: sum(1 for _b, r in cycles if r == Fraction(243, 256)) == 15'
+        )
     for _blocks, ratio in cycles:
-        assert ratio != 1
+        if not (ratio != 1):
+            raise AssertionError('check failed: ratio != 1')
 
 
 # ---------------------------------------------- leg 4: cycle drift
 
 KNOWN_CYCLES = (
-    (COLLATZ, 1), (COLLATZ, -1), (COLLATZ, -5), (COLLATZ, -17),
-    (COUSIN_3N_MINUS_1, 1), (COUSIN_3N_MINUS_1, 5),
+    (COLLATZ, 1),
+    (COLLATZ, -1),
+    (COLLATZ, -5),
+    (COLLATZ, -17),
+    (COUSIN_3N_MINUS_1, 1),
+    (COUSIN_3N_MINUS_1, 5),
     (COUSIN_3N_MINUS_1, 17),
-    (COUSIN_5N_PLUS_1, 1), (COUSIN_5N_PLUS_1, 13),
+    (COUSIN_5N_PLUS_1, 1),
+    (COUSIN_5N_PLUS_1, 13),
     (COUSIN_5N_PLUS_1, 17),
 )
 
 
-def leg_cycle_drift():
+def leg_cycle_drift() -> None:
+    """Compute leg cycle drift."""
     for ab, n0 in KNOWN_CYCLES:
         a, _b = ab
         n, sigma, P = n0, 0, 0
@@ -372,22 +400,31 @@ def leg_cycle_drift():
             P += 1
             if n == n0:
                 break
-            assert P <= 100, (ab, n0, "not a cycle?")
-        assert a ** P != 2 ** sigma, (ab, n0)
+            if not (P <= 100):
+                raise AssertionError((ab, n0, 'not a cycle?'))
+        if not (a**P != 2**sigma):
+            raise AssertionError((ab, n0))
         # parity: a odd => a^P odd; sigma >= P >= 1 => 2^sigma even
-        assert a % 2 == 1 and sigma >= 1
+        if not (a % 2 == 1 and sigma >= 1):
+            raise AssertionError('check failed: a % 2 == 1 and sigma >= 1')
     # edge cases of (i)/(ii): p = 0 (y_0 = x_0) and p = 1
     odds, vs = orbit_blocks(27, 1)
-    assert Fraction(odds[0]) / prefix_ratios([])[0] == 27
-    assert check_identities(odds, vs, COLLATZ)
+    if not (Fraction(odds[0]) / prefix_ratios([])[0] == 27):
+        raise AssertionError(
+            'check failed: Fraction(odds[0]) / prefix_ratios([])[0] == 27'
+        )
+    if not (check_identities(odds, vs, COLLATZ)):
+        raise AssertionError('check failed: check_identities(odds, vs, COLLATZ)')
 
 
 # ------------------------------------------ leg 5: mutation checks
 
-def leg_mutations():
+
+def leg_mutations() -> None:
+    """Compute leg mutations."""
     odds, vs = orbit_to_one(27)
-    assert not check_identities(odds, vs, COLLATZ, mutate_coeff=True), \
-        "mutated additive coefficient not detected"
+    if check_identities(odds, vs, COLLATZ, mutate_coeff=True):
+        raise AssertionError('mutated additive coefficient not detected')
     # the mutated (ii) upper bound must fail at some marginal prefix
     caught = False
     for n0 in SWEEP_STARTS:
@@ -396,33 +433,39 @@ def leg_mutations():
             for p in marginal_prefix_lengths_int(vs, W):
                 if not check_pinch_int(odds, vs, p, W, mutate_upper=True):
                     caught = True
-    assert caught, "mutated (ii) upper bound not detected"
+    if not (caught):
+        raise AssertionError('mutated (ii) upper bound not detected')
 
 
 # --------------------------------------------------------------- main
 
-def main():
-    quick = "--quick" in sys.argv[1:]
+
+def main() -> Any:
+    """Run the evidence verification suite."""
+    quick = '--quick' in sys.argv[1:]
     leg_identities()
-    print("leg 1 identities: PASS ((3,1) to 1 from 27/703/26623; "
-          "cousins (3,-1)/(5,1))")
+    print('leg 1 identities: PASS ((3,1) to 1 from 27/703/26623; cousins (3,-1)/(5,1))')
     count = leg_level_w_sweep(quick)
-    print("leg 2 level-W sweep: PASS (%d marginal prefixes, W in "
-          "{1,2,3} + band 6^(1/2))" % count)
+    print(
+        f'leg 2 level-W sweep: PASS ({count:d} marginal prefixes, W in {{1,2,3}} + band 6^(1/2))'
+    )
     leg_shadow_marginal(quick)
-    print("leg 2b shadow member: PASS (243/256 word, level-1 marginal, "
-          "(ii)+(iii) at every marginal prefix)")
+    print(
+        'leg 2b shadow member: PASS (243/256 word, level-1 marginal, '
+        '(ii)+(iii) at every marginal prefix)'
+    )
     leg_box_substrate()
-    print("leg 3 box substrate: PASS (edges 19/53, strongly connected, "
-          "nearest cycle ratio 243/256, none = 1)")
+    print(
+        'leg 3 box substrate: PASS (edges 19/53, strongly connected, '
+        'nearest cycle ratio 243/256, none = 1)'
+    )
     leg_cycle_drift()
-    print("leg 4 cycle drift: PASS (10 known cycles, parity argument)")
+    print('leg 4 cycle drift: PASS (10 known cycles, parity argument)')
     leg_mutations()
-    print("leg 5 mutations: PASS (false coefficient and false bound "
-          "both detected)")
-    print("L92 evidence: ALL CHECKS PASS")
+    print('leg 5 mutations: PASS (false coefficient and false bound both detected)')
+    print('L92 evidence: ALL CHECKS PASS')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

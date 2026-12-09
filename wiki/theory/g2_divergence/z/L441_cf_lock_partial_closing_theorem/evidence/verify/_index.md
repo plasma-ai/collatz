@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify
 desc: |
-  Second-route check for L441 from the fresh-context adversarial
-  round: both zero windows re-verified by an independent word engine
-  to the full (1054,665) window; c_max at both kill rungs by affine
-  composition (bits 90/1063), the demand at all 9 pairs, the
-  L(23683)/L(23684) boundary re-derived; the quadratic-bound grid
-  with the d(26000) = 12983 pin and the anti-aligned control; and a
-  direct orbit hunt: all 8192 odd starts below 2^14, the kill window
-  starting at none of the first 200 positions of any parity word.
-  Exit 0 = all attacks survived.
+  Second-route adversarial check for L441: independent word-engine
+  verification of both zero windows to (1054,665); c_max at both kill rungs
+  via affine composition (bits 90/1063), demand at all 9 pairs, and
+  L(23683)/L(23684) boundary; quadratic-bound grid with d(26000) = 12983 and
+  anti-aligned control; and orbit hunt over all 8192 odd starts < 2^14
+  confirming the kill window starts at none of the first 200 positions. Exit 0
+  = all survived.
 tags: []
 sources: []
 created: 2026-07-24T05:35:00Z
-updated: 2026-10-07T22:43:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify

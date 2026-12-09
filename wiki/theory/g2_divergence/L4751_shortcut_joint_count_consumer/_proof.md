@@ -5,7 +5,7 @@ desc: Exact inverse uniqueness, Fibonacci growth, a three-state measure law and 
 tags: []
 sources: []
 created: 2026-10-27T09:01:43Z
-updated: 2026-10-27T09:01:43Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the canonical cover and conditional consumer
@@ -56,7 +56,7 @@ to the least residue. In particular the E update may wrap to zero.
 ## Future measure and the exponent
 
 Each prescribed next parity word of length T is one dyadic residue class
-modulo 2^T. On a single parity branch the next coordinate is Haar uniform.
+modulo 2^T. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) On a single parity branch the next coordinate is Haar uniform.
 The legal transitions from states zero, one and two therefore give exactly
 
 ```text

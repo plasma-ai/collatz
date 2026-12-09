@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:56:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/spine_potential/L112_germ_channel_lockin/evidence
@@ -21,4 +21,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact integer and rational checks of L112: self-verified germ cycle data, height spectrum, lock-in and dichotomy checks on engineered exact-depth entries, boundary witnesses, episode ledger with mid-orbit window counterexample, 5n+1 genericity, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/spine_potential/L112_germ_channel_lockin/evidence/main.py` (or `--quick`); exit 0 = green.

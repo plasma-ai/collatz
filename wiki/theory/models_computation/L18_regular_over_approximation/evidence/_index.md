@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:41:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L18_regular_over_approximation/evidence
@@ -21,4 +21,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact checks of L18: three-way membership triangulation on an exhaustive corpus (length <= 12 full, <= 8 quick), encoding containment, table-vs-stepper equality and closure on bounded R-words, predicted descent counts, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L18_regular_over_approximation/evidence/main.py` (or `--quick`); exit 0 = green.

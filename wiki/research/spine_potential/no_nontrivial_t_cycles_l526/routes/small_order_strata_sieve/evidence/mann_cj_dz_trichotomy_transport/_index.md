@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/mann_cj_dz_trichotomy_transport
@@ -28,4 +28,7 @@ relation space equals its polygon span; rank certified over Q.
 One probe run against a formulation fixed before probing, its verdict
 recorded beside it: the transported trichotomy skeleton holds
 exception-free on the exhausted supports. The committed log is
-provenance only — re-run the probe; exit 0 is green.
+provenance only — re-run `probe.py` (enrolled as `# evidence: entry`)
+from the repository root with
+`uv run --no-sync python wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/mann_cj_dz_trichotomy_transport/probe.py`;
+exit 0 is green.

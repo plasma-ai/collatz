@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: [L1453, L3468]
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:12:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3469_pd_reciprocal_mass
@@ -40,3 +40,7 @@ backward cylinders on all words of length at most ten for three maps.
 
 The remaining nonsummable branch must place its mass outside pd runs.
 [[theory/g1_tower/L3470_two_sided_cylinder_consumer/_index|L3470 gives a conditional two-sided consumer for that gap and a finite counterexample to uniform endpoint charging]].
+
+## Roadmap
+
+The stated reciprocal summability on present-dominated runs under arbitrary H1 is closed at author standing (tier 0; no independent review or Lean formalization). Bounding reciprocal mass outside pd runs via [[theory/g1_tower/L3470_two_sided_cylinder_consumer/_index|L3470]] and settling the convergent real-source branch remain open.

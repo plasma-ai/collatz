@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T13:10:00Z
-updated: 2026-12-04T04:12:38Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L12658_conditional_walsh_payment/_proof
@@ -69,7 +69,7 @@ Since lambda(1+delta)=(3/2)^s,
 The native power guard bounds A by2h+2, and H<tL<2h+2. For fixed t
 there are at most(2h+3)^2 possible(A,H) labels. Both first families
 are essential. The
-[[theory/models_computation/moving_height_blocks/L12603_native_exchange_transport/_index|native word bijection]]
+[[theory/models_computation/moving_height_blocks/L12603_native_exchange_transport/_index|native word bijection]] (the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only)
 gives
 
     sum_(labels with t)n_l

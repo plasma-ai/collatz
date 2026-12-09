@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L3433]
 created: 2026-10-26T16:50:00Z
-updated: 2026-12-04T00:21:21Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3434_dense_transport_obstruction
@@ -70,3 +70,7 @@ integer-bank exclusion. It makes no claim against the actual constant-bank
 cycles of 3x+1, 3x-1 or 5x+1. Every approximation refers to the same
 infinite f_b=-243 rho_b; no finite realizer replaces the original bank.
 The fixture Delta(s)=9(s-7)/4096 is unchanged.
+
+## Roadmap
+
+The stated resonance laws and finitely transported affine Padé margin bound are closed at author standing (tier 0; no independent review or Lean formalization). Developing adapted-determinant or nonlinear approximations for dense-support and arbitrary H1 tapes in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/_index|the short-coset route]] remains open.

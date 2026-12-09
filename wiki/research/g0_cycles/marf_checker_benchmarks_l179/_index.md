@@ -1,19 +1,17 @@
 ---
 name: research/g0_cycles/marf_checker_benchmarks_l179
 desc: |
-  What L179's benchmark verdicts leave open for the exact-arithmetic
-  certificate checker. Positive: the binary GCD pass needed tuple-mode
-  state and order guards carried by an ad-hoc polynomial route; the
-  open question is a guard-complete tuple-mode prover for the
-  shift-and-add family under the same exactness contract. Negative:
-  certifying basin descent for the 3n-1 twin or for T is walled by
-  L167 transported to the twin -- the class cannot express basin
-  descent, its refusals independent of whether descent holds above
-  the audited range [1, 136].
+  Open items from L179's exact-arithmetic checker benchmarks. Positive:
+  binary GCD needed tuple-mode state/order guards via an ad-hoc polynomial
+  route; open is a guard-complete tuple-mode prover for shift-and-add
+  under the same exactness contract. Negative: certifying basin descent
+  for 3n-1 or T is walled by L167 transported to the twin -- the class
+  cannot express basin descent, independent of whether descent holds above
+  audited [1, 136].
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:28:55Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179

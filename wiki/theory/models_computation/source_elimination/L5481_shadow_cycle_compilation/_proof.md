@@ -4,7 +4,7 @@ desc: "A dyadic cut isolates the remaining odd allowance; two negative cycles th
 tags: []
 sources: []
 created: 2026-10-26T20:30:00Z
-updated: 2026-10-26T22:31:20Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L5481_shadow_cycle_compilation/_proof
@@ -70,7 +70,7 @@ Its positivity also follows from the actual inverse induction, including
 any small parameter values allowed by the original forward guard.
 
 A binary guard is explicit for any given v. If r_v modulo 2^L is the
-unique starting residue having parity word v, then
+unique starting residue having parity word v (by the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only), then
 
     9^l C=(2r_v+7)/3 mod2^(L+1),
 

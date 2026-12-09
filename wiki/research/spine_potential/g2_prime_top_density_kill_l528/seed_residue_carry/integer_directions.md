@@ -5,7 +5,7 @@ desc: An integer-root criterion admits mixed signs, and an exact unanchored inve
 tags: []
 sources: []
 created: 2026-10-27T22:20:00Z
-updated: 2026-10-28T00:17:30Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Integer-sensitive directions and paid two-circuit lifts
@@ -14,8 +14,8 @@ updated: 2026-10-28T00:17:30Z
 
 The target is [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]].
 All results here are author-recorded. The argument still has an open
-whole-target implication; it supplies neither a proof of L528 nor a
-referee-confirmed weaker keystone.
+whole-target implication; it supplies neither a proof of L528 nor an
+independently confirmed weaker keystone.
 
 ## Sketch and the exact open link
 

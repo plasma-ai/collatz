@@ -5,7 +5,7 @@ desc: Potential coincidence is necessary for a persistent bounded carry, while a
 tags: []
 sources: []
 created: 2026-10-28T13:51:21Z
-updated: 2026-10-29T03:16:31Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # The ordinary-source supplier and the two-place identity
@@ -48,7 +48,7 @@ Here
 [[theory/g2_divergence/L4727_signed_carry_transport/_index|L4727]]
 requires an actual pair of ordinary histories. Finite compatible residues
 and long companion survival do not provide that pair. Occurrence and S6
-are separate obligations; neither has a referee-confirmed strictly weaker
+are separate obligations; neither has an independently confirmed strictly weaker
 standing than the target.
 
 The

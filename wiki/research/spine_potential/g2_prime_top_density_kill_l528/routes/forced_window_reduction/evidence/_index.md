@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/evidence
@@ -23,5 +23,5 @@ updated: 2026-09-05T00:54:50Z
 main.py replays the obstruction legs that keep the route dead — the
 dictionary and natural-scale vacuity, the anchor-coincidence and
 bracket closure, and the realizability probe. Committed outputs
-carry zero evidentiary weight; re-run `python3 main.py` and require
+carry zero evidentiary weight; re-run `uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/evidence/main.py` and require
 exit 0.

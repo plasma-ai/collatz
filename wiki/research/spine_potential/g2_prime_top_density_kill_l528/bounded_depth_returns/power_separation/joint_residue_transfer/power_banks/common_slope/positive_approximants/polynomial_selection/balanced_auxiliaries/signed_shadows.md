@@ -5,7 +5,7 @@ desc: "The signed coordinate has residue 98 modulo 115; class-free paths are equ
 tags: []
 sources: []
 created: 2026-10-28T17:07:03Z
-updated: 2026-10-28T17:07:03Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Signed binary coordinates and nearest-integer shadows
@@ -74,7 +74,7 @@ additionally requires Y>1 and Y=98 modulo 115. A class-free exclusion
 would suffice for GE_bin; the converse is not proved. L528 implies the
 literal GE_bin statement, not automatically the class-free statement.
 Nor do open coverage links prove that GE_bin is strictly weaker than L528.
-Strict weakness remains unproved and not referee-confirmed.
+Strict weakness remains unproved and not independently confirmed.
 
 Every real lambda and sign word gives
 real solutions Y_k=lambda r^k-R_k, but the error bound is <=1, not <1;

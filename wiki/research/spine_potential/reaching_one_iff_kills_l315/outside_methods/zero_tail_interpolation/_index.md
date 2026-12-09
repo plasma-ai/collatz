@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation
 desc: |
-  Primitive all-one completions and exact interpolation content for the
-  natural H1 exclusion. Pair minors saturate on single zero steps;
-  a scale/completion determinant reads changes in odd-run length.
-  Zero-series companions and matrices aligned with increasing pd depths
-  give nonzero integer values. Their whole-H1 real bounds remain open;
-  joint-tail content, trace determinants and triangular inverse norms
-  have precise limitations. A changed-carrier control preserves both
-  rational values and identifies the missing literal units.
+  Primitive all-one completions and exact interpolation content for
+  natural H1 exclusion. Pair minors saturate on single zero steps; a
+  scale/completion determinant reads odd-run length changes. Zero-series
+  companions and matrices aligned with growing pd depths give nonzero
+  integers. Whole-H1 real bounds remain open; joint-tail content, trace
+  determinants, and triangular inverse norms have sharp limits.
+  Changed-carrier control keeps both rational values and flags missing
+  units.
 tags: []
 sources: []
 created: 2026-10-20T22:41:28Z
-updated: 2026-10-21T06:41:32Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation
@@ -52,15 +52,13 @@ quotient minors and a ternary congruence. Explicit pd controls
 saturate the resulting size bound; the common-orbit H1 estimate
 remains open.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/evidence/_index|evidence/]]: Exact checks of primitive completion minors, mixed determinants,
-natural prefix controls, retained integer auxiliary polynomials,
-independent companion pairs, odd-saturated evaluation lattices,
-depth panels with complete pd certificates and sharp controls,
-iterated quotients, common-orbit absolute bounds, and ternary
-matching with full content, integer defect spaces, a two-place
-positive integral control, signed tail combinations, three-coordinate
-trace minors and the two norms of the literal triangular inverse.
-Finite certificates do not establish a whole-H1 exclusion.
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/evidence/_index|evidence/]]: Exact checks of primitive completion minors, mixed determinants, natural
+prefix controls, retained integer auxiliary polynomials, independent
+companion pairs, odd-saturated evaluation lattices, depth panels with
+full pd certificates and sharp controls, iterated quotients,
+common-orbit absolute bounds, ternary matching, integer defect spaces,
+two-place positive integral control, signed tails, 3-coord trace minors,
+and literal triangular inverse norms. No whole-H1 exclusion.
 
 [[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/height_geometry|height_geometry]]: Second minima and the exact-error coset of the fully saturated
 congruence lattice detect rationality. A positive natural target

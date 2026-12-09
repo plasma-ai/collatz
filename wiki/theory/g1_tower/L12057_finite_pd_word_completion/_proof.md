@@ -4,7 +4,7 @@ desc: "Every finite complete word satisfying the local checkpoint inequalities h
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L12057_finite_pd_word_completion/_proof
@@ -63,7 +63,7 @@ Starting at x_i=2^d_i m_i-1, exactly d_i consecutive odd steps lead to
 has affine numerator 3^o_i z+c_i with
 c_i=A_i-2^G_i+3^o_i. Every length-G_i parity word has one input residue
 modulo 2^G_i: induction removes its first letter, dividing by two and
-inverting the odd coefficient three when needed. The displayed gap
+inverting the odd coefficient three when needed. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The displayed gap
 identity gives exactly that residue for z=3^d_i m_i-1. Hence its letters
 are w_i, not merely a word with the same total counts. Its output is
 2^d_(i+1)m_(i+1)-1. Since m_(i+1) is odd, the prescribed terminal depth

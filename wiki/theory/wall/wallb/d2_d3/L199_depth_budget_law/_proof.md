@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T22:03:53Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law/_proof
@@ -49,7 +49,7 @@ branch contributes a full copy of {0,1}^(k-1) x Z/2^d; the union is
 coincide. The machine instances at (k, d) in
 {(6, 4), (10, 6), (12, 4)} enumerate all 2^(k+d) classes and count
 distinct (word, endpoint) pairs — counting makes distinctness
-equivalent to bijectivity.
+equivalent to bijectivity. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 ## Consequence (the budget)
 

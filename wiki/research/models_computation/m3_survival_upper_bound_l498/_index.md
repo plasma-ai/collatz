@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/m3_survival_upper_bound_l498
 desc: |
-  Approaches around L498's certified upper rate r3 < 1932/1000 for the
-  m = 3 never-dipped survivor counts by the endpoint relaxation.
-  Deeper convergents of log_3 2 give strictly better upper rates, down
-  to the entropy floor 2^{H(log_3 2)} that Lagarias 1985 Theorem D
-  reaches and no further; only a bound below that floor must
-  re-consume prefix constraints. The second question, whether
-  lim N3(k)^(1/k) exists for this two-matrix cocycle over an aperiodic
-  Sturmian word, is answered at author standing by L47's
-  sharp_survival door: the limit exists and equals the entropy floor.
+  Approaches around L498's certified upper rate r3 < 1932/1000 for m = 3
+  never-dipped survivor counts via endpoint relaxation. Deeper convergents
+  of log_3 2 sharpen the upper rate down to the entropy floor 2^{H(log_3
+  2)} reached by Lagarias 1985 Thm D (beating it requires prefix
+  constraints). Whether lim N3(k)^(1/k) exists for this aperiodic Sturmian
+  two-matrix cocycle is answered at author standing on L47 sharp_survival:
+  the limit exists and equals the entropy floor.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-31T22:22:29Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/m3_survival_upper_bound_l498

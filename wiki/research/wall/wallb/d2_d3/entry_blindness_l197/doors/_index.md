@@ -4,12 +4,12 @@ desc: |
   Doors of L197: the a = 1 mechanization gap (open — the K = 1
   compound pattern closes it in prose, no committed certificate) and
   the adaptive/lookahead repair (walled — L167's adaptive-window
-  wall, Proposition 2, prose-level and for bounded windows only; any
+  wall, Proposition 2, proved in Lean at tier 0, bounded windows only; any
   registration confronts it first).
 tags: []
 sources: []
 created: 2026-07-24T03:01:40Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # research/wall/wallb/d2_d3/entry_blindness_l197/doors
@@ -34,5 +34,5 @@ must confront that statement first.
 The entry-blindness kill is mechanized at the nine cells
 (a, c) in {2, 3, 6} x {1/2, 1, 2} exactly; its two approach-shaped
 faces are the a = 1 mechanization (open, prose pattern only) and the
-adaptive/lookahead repair (walled by L167's Proposition 2, a
-prose-level argument for adaptive windows bounded by a K_max).
+adaptive/lookahead repair (walled by L167's Proposition 2, proved in
+`Collatz.L167.claim` at tier 0 for adaptive windows bounded by a K_max).

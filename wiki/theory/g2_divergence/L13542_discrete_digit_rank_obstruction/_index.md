@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13542_discrete_digit_rank_obstruction
 desc: |
-  No function that reads the binary digits of y with one fixed real
-  matrix for each digit, and takes its values in a discrete group, is
-  at once nonnegative, at most a multiple of log y, lower by at least
-  1 after every odd step of the shortcut map in y = n + 1, and higher
-  by at most a constant after every even step. Such a function would
-  prove the linear floor for even steps. Every size, both reading
-  orders and all real entries are covered; values with unbounded
-  denominators are not. An author-recorded argument; the card says
-  what was derived again, what was read, and what the claim does not
-  give.
+  No function reading binary digits of y with one fixed real matrix per digit
+  and valued in a discrete group is simultaneously nonnegative, O(log y),
+  decreasing by >= 1 at every odd shortcut step in y = n + 1, and rising by <=
+  C at every even step (which would prove the linear even-step floor). Covers
+  all matrix sizes, reading orders, and real entries; unbounded denominators
+  are excluded. Author-recorded argument detailing what was re-derived, read,
+  and not proved.
 tags: []
 sources:
   - Jean Berstel and Christophe Reutenauer, Noncommutative Rational
@@ -44,7 +41,7 @@ status: proved
 tier: 0
 depends_on: ["L1201"]
 created: 2026-12-02T20:55:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13542_discrete_digit_rank_obstruction

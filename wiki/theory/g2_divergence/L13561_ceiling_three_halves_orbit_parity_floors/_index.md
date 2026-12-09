@@ -1,15 +1,12 @@
 ---
 name: theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors
 desc: |
-  Floors for both parities along every orbit of x -> ceil(3x/2). The
-  orbit is a walk of the kind of L13543 that pays exactly at its odd
-  terms, and the orbit plus one is a walk that pays exactly at its
-  even terms. So L13543 (c) gives at least about (log2 J)^2/400 odd
-  terms and as many even terms among the first J terms, for every
-  start; and the hypothesis (T) of L13516, which is not proved, would
-  give both parities a share of at least 1/H. On the orbit of 1 the
-  share of odd terms is 0.492, 0.5059 and 0.49998 at 10^3, 10^4 and
-  10^5 terms. The first clause is of use only beyond 2^1002 terms.
+  Parity floors for every orbit of x -> ceil(3x/2). The orbit (resp. orbit +
+  1) is an L13543 walk paying exactly at odd (resp. even) terms, so L13543(c)
+  gives >= about (log2 J)^2/400 odd and even terms in the first J terms
+  (useful only beyond 2^1002 terms), while unproved hypothesis (T) of L13516
+  would give share >= 1/H for both. On the orbit of 1, odd shares are 0.492,
+  0.5059, and 0.49998 at 10^3, 10^4, and 10^5 terms.
 tags: []
 sources: []
 id: L13561
@@ -37,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L13543]
 created: 2026-12-03T09:59:31Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors

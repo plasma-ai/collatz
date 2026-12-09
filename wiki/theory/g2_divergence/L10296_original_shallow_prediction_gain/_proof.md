@@ -5,7 +5,7 @@ desc: "The open arithmetic gain needed by full signed prediction, with its exact
 tags: []
 sources: []
 created: 2026-10-28T19:50:00Z
-updated: 2026-10-28T22:58:25Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original shallow-return prediction gain supplier: argument
@@ -68,7 +68,7 @@ leaves every finite set. A bounded orbit is eventually periodic. For
 preperiod K and period p the comparison 1-s^p gives a uniform full energy
 at most 2+2K+4p, hence a uniform W bound. Therefore the unrestricted supplier
 is equivalent to L528 at the stated consumer standing. It is not a strictly
-weaker keystone and has no referee-confirmed weaker status.
+weaker keystone and has no independently confirmed weaker status.
 
 [[theory/g2_divergence/L10293_finite_signed_refund_charges/_index|L10293
 constructs finite energies A_j with 0<=log A_j-W_(N_j)<=2^(-j-2)]].

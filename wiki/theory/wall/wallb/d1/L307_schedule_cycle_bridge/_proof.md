@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:10:00Z
-updated: 2026-10-07T20:10:15Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/d1/L307_schedule_cycle_bridge/_proof
@@ -34,7 +34,7 @@ then any x agreeing with it for l letters satisfies x == x* mod 2^l
 when the denominator is a unit, and in general
 2^l <= |den| * x + c-scale (L260's T3 at every length l for a
 supercritical word, by T1's word-residue bijection; L261's Theorem
-B(ii) states the full-period case l = pR).
+B(ii) states the full-period case l = pR). (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 ## BR0: the cylinder floor on the tight ladder
 

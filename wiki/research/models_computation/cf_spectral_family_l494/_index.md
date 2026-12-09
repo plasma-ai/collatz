@@ -2,17 +2,16 @@
 name: research/models_computation/cf_spectral_family_l494
 desc: |
   Approaches around L494's periodic spectral family: Perron roots and
-  rational envelopes of truncated survival matrix products along the
-  continued-fraction convergents of log_m 2. The central gap, held at a
-  dormant door, is the missing comparison mechanism between this
-  periodic data and the aperiodic m = 3 survival growth rate, a
-  Lyapunov-type quantity; routes are slope continuity, Sturmian
-  renormalization, and common window refinement. A second dormant door
-  asks for certified factorization of the characteristic polynomials.
+  rational envelopes of truncated survival matrix products along CF
+  convergents of log_m 2. Central gap (dormant door): missing comparison
+  mechanism linking this periodic data to the aperiodic m = 3 survival
+  growth rate (a Lyapunov-type quantity); routes are slope continuity,
+  Sturmian renormalization, and common window refinement. Second dormant
+  door seeks certified characteristic-polynomial factorizations.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:24:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/cf_spectral_family_l494

@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: [L5493, L5496, L5497, L5498]
 created: 2026-10-27T13:42:00Z
-updated: 2026-10-27T15:07:13Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5499_protected_shadow_excursions
@@ -56,3 +56,7 @@ under H(R), at source clock 58. The local successor questions here
 remain mathematical questions, but their closure is not required
 to cover those original labels. General fixed-original exhaustion
 is still open.
+
+## Roadmap
+
+The stated mixed-return merger and protected even-run excursion theorem are closed at author standing (tier 0; no independent review or Lean formalization). Resolving odd selected-companion exits, shorter shadows outside L5498, general eligible suppliers, and fixed-original exhaustion remains open.

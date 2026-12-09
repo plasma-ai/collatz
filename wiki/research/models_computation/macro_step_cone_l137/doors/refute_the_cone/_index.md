@@ -1,21 +1,18 @@
 ---
 name: research/models_computation/macro_step_cone_l137/doors/refute_the_cone
 desc: |
-  Walled attack brief against L137: table re-derivation, sub-cone
-  split probe, independent dual verification, independent
-  re-decision, and normalization presses. The fresh-context review
-  described on the claim card ran the program with zero breaches;
-  no record of it is retained, so the claim stays author-recorded
-  (tier 0). Its encoder/simplex and j%16 duals are preserved
-  verbatim under evidence/verify/ as the frozen verify leg, re-run
-  whenever this claim's verification is reassessed. The wall
-  reopens on a failing dual, a SAT cell, or a demonstrated missing
-  D-side table row.
+  Walled attack brief against L137: table re-derivation, sub-cone split
+  probe, independent dual verification, independent re-decision, and
+  normalization presses. The fresh-context review noted on the claim card
+  ran the program with zero breaches (no record retained, so claim stays
+  author-recorded tier 0); its encoder/simplex and j%16 duals sit verbatim
+  in evidence/verify/ as the frozen verify leg. Reopens on a failing dual,
+  SAT cell, or missing D-side row.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:59:00Z
-updated: 2026-10-07T21:10:42Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/macro_step_cone_l137/doors/refute_the_cone

@@ -2,19 +2,17 @@
 name: margenstern_matiyasevich_1999_binomial_representation_3x1
 title: "Margenstern–Matiyasevich (1999): a binomial representation of the 3x+1 problem"
 desc: |
-  Margenstern and Matiyasevich, Acta Arith. 91 (1999) 367–378, read in the
-  authors' copy: reachability Syr(2a, b) under the 3x+1 map as the oddness
-  of a product of seven binomial coefficients in five existential variables
-  (Theorem 1), and the conjecture as a for-all-exists binomial-parity
-  sentence (Corollaries 1–3). The copy prints
-  3((4w+4)t+a) + 2(4w+4)r + (4w+4)s where (18) gives
-  (4w+4)(s+3t+2r) + a, which makes Theorem 1 false as printed; the Acta print was not read. Claims checked; proofs not
-  verified.
+  Margenstern–Matiyasevich, Acta Arith. 91 (1999) 367–378 (authors' copy):
+  3x+1 reachability Syr(2a, b) as oddness of a product of 7 binomial
+  coefficients in 5 existential variables (Theorem 1), and the conjecture as a
+  for-all-exists binomial-parity sentence (Corollaries 1–3). The copy prints
+  3((4w+4)t+a)+2(4w+4)r+(4w+4)s where (18) gives (4w+4)(s+3t+2r)+a, falsifying
+  Theorem 1 as printed; Acta print unread. Claims checked; proofs unverified.
 tags: []
 sources: []
 license: unstated
 created: 2026-11-25T05:23:46Z
-updated: 2026-11-25T08:44:34Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Margenstern–Matiyasevich (1999): a binomial representation of the 3x+1 problem

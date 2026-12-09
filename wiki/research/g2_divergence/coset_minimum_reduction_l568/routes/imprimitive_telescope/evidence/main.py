@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Exact witness censuses and fiber-product identity checks at the two
-imprimitive cells (130,82) = 2*(65,41) and (110,66) = 22*(5,3).
+"""Exact witness censuses and fiber-product checks at imprimitive cells.
+
+Checks the two imprimitive cells (130,82) = 2*(65,41) and (110,66) = 22*(5,3).
 
 Self-contained, stdlib-only, exact integer arithmetic throughout.  The
 membership machinery is the corpus's certified quotient convention: local
@@ -14,7 +15,8 @@ enumerate every odd y with 1 <= y <= H = floor((D-1)/2^v) and test +y
 (Z/D)^*; group members into chains by the least power 3^s lying in <2>;
 nonanchor roots are the chain roots different from 1.
 
-Checks pinned here (each an assert; exit 0 is the recorded verdict):
+Checks pinned here (each raises AssertionError on failure; exit 0 is the
+recorded verdict):
 
 1. (130,82): D = (2^65 - 3^41)(2^65 + 3^41) exactly; the census domain has
    exactly 47,532 odd values; the plus census is exactly the 3^2-anchor
@@ -46,10 +48,16 @@ from collections import Counter, defaultdict
 
 # --- embedded certified tables ------------------------------------------
 
-D1_FACTORS = {19: 1, 29: 1, 17021: 1, 44835377399: 1}          # 2^65 - 3^41
-C_FACTORS = {5: 1, 1091: 1, 13449401379393197: 1}              # 2^65 + 3^41
-F110 = {5: 1, 23: 1, 59: 1, 10370141: 1, 25549723: 1,
-        704878942127449: 1}                                     # 2^110 - 3^66
+D1_FACTORS = {19: 1, 29: 1, 17021: 1, 44835377399: 1}  # 2^65 - 3^41
+C_FACTORS = {5: 1, 1091: 1, 13449401379393197: 1}  # 2^65 + 3^41
+F110 = {
+    5: 1,
+    23: 1,
+    59: 1,
+    10370141: 1,
+    25549723: 1,
+    704878942127449: 1,
+}  # 2^110 - 3^66
 
 PM1 = {
     5: {2: 2},
@@ -70,6 +78,7 @@ PM1 = {
 
 
 def product(factors: dict[int, int] | Counter[int]) -> int:
+    """Return the integer product of prime-exponent pairs in ``factors``."""
     result = 1
     for prime, exponent in factors.items():
         result *= prime**exponent
@@ -77,33 +86,46 @@ def product(factors: dict[int, int] | Counter[int]) -> int:
 
 
 def exact_order_from_multiple(base: int, modulus: int, factors: Counter[int]) -> int:
+    """Return the exact multiplicative order of ``base`` mod ``modulus``."""
     order = product(factors)
-    assert pow(base, order, modulus) == 1
+    if pow(base, order, modulus) != 1:
+        raise AssertionError(
+            f'base^{order} != 1 mod {modulus} for multiple factorization'
+        )
     for prime in sorted(factors):
         for _ in range(factors[prime]):
             if pow(base, order // prime, modulus) == 1:
                 order //= prime
             else:
                 break
-    for prime in Counter(dict.fromkeys([p for p in factors if order % p == 0], 1)):
-        if order % prime == 0:
-            assert pow(base, order // prime, modulus) != 1
+    for prime in sorted(p for p in factors if order % p == 0):
+        if pow(base, order // prime, modulus) == 1:
+            raise AssertionError(
+                f'order {order} is not minimal modulo {modulus} (divisible by {prime})'
+            )
     return order
 
 
 def components(factors: dict[int, int]) -> list[dict[str, int]]:
+    """Build prime-power components with certified local orders of 2."""
     parts = []
     for prime, exponent in factors.items():
         modulus = prime**exponent
-        assert product(PM1[prime]) == prime - 1
+        if product(PM1[prime]) != prime - 1:
+            raise AssertionError(f'PM1 factorization mismatch for prime {prime}')
         ff = Counter(PM1[prime])
         ff[prime] += exponent - 1
-        parts.append({"modulus": modulus,
-                      "order": exact_order_from_multiple(2, modulus, ff)})
+        parts.append(
+            {
+                'modulus': modulus,
+                'order': exact_order_from_multiple(2, modulus, ff),
+            }
+        )
     return parts
 
 
 def tiny_log(base: int, target: int, order: int, modulus: int) -> int | None:
+    """Compute a small discrete log in ``[0, order)``, or ``None`` if absent."""
     value = 1
     for exponent in range(order):
         if value == target:
@@ -113,33 +135,35 @@ def tiny_log(base: int, target: int, order: int, modulus: int) -> int | None:
 
 
 def local_member(value: int, parts: list[dict[str, int]]) -> bool:
+    """Return whether ``value`` lies in ``<2>`` at every prime-power component."""
     return all(
-        math.gcd(value, part["modulus"]) == 1
-        and pow(value, part["order"], part["modulus"]) == 1
+        math.gcd(value, part['modulus']) == 1
+        and pow(value, part['order'], part['modulus']) == 1
         for part in parts
     )
 
 
 def diagonal_member(value: int, parts: list[dict[str, int]]) -> bool:
+    """Return whether ``value`` lies in the diagonal subgroup ``<2>``."""
     if not local_member(value, parts):
         return False
     reduced_logs: dict[tuple[int, int], int | None] = {}
     for left_index, left in enumerate(parts):
         for right_index in range(left_index + 1, len(parts)):
             right = parts[right_index]
-            common = math.gcd(left["order"], right["order"])
+            common = math.gcd(left['order'], right['order'])
             if common == 1:
                 continue
             logs = []
             for index, part in ((left_index, left), (right_index, right)):
                 key = (index, common)
                 if key not in reduced_logs:
-                    quotient = part["order"] // common
+                    quotient = part['order'] // common
                     reduced_logs[key] = tiny_log(
-                        pow(2, quotient, part["modulus"]),
-                        pow(value, quotient, part["modulus"]),
+                        pow(2, quotient, part['modulus']),
+                        pow(value, quotient, part['modulus']),
                         common,
-                        part["modulus"],
+                        part['modulus'],
                     )
                 logs.append(reduced_logs[key])
             if logs[0] is None or logs[0] != logs[1]:
@@ -148,6 +172,7 @@ def diagonal_member(value: int, parts: list[dict[str, int]]) -> bool:
 
 
 def chains(values: list[int], anchor: int) -> list[dict[str, object]]:
+    """Group ``values`` into multiplicative chains generated by ``anchor``."""
     value_set = set(values)
     grouped: defaultdict[int, list[int]] = defaultdict(list)
     for value in values:
@@ -155,17 +180,22 @@ def chains(values: list[int], anchor: int) -> list[dict[str, object]]:
         while root % anchor == 0 and root // anchor in value_set:
             root //= anchor
         grouped[root].append(value)
-    return [{"root": root, "members": sorted(members)}
-            for root, members in sorted(grouped.items())]
+    return [
+        {'root': root, 'members': sorted(members)}
+        for root, members in sorted(grouped.items())
+    ]
 
 
 def nonanchor_roots(chain_rows: list[dict[str, object]]) -> list[int]:
-    return [int(row["root"]) for row in chain_rows if row["root"] != 1]
+    """Extract chain roots different from 1."""
+    return [int(row['root']) for row in chain_rows if row['root'] != 1]
 
 
 def census_frame(D: int, parts: list[dict[str, int]]) -> tuple[int, int, int]:
-    order = math.lcm(*(part["order"] for part in parts))
-    assert pow(2, order, D) == 1
+    """Return ``(order, v, H)`` for the deep-regime census frame of ``D``."""
+    order = math.lcm(*(part['order'] for part in parts))
+    if pow(2, order, D) != 1:
+        raise AssertionError(f'2^{order} != 1 mod {D}')
     v = (order - 1).bit_length()
     return order, v, (D - 1) // 2**v
 
@@ -175,66 +205,94 @@ def census_frame(D: int, parts: list[dict[str, int]]) -> tuple[int, int, int]:
 D1 = 2**65 - 3**41
 C = 2**65 + 3**41
 D130 = 2**130 - 3**82
-assert D130 == D1 * C
-assert product(D1_FACTORS) == D1
-assert product(C_FACTORS) == C
+if D130 != D1 * C:
+    raise AssertionError('D130 != D1 * C')
+if product(D1_FACTORS) != D1:
+    raise AssertionError('D1_FACTORS product mismatch')
+if product(C_FACTORS) != C:
+    raise AssertionError('C_FACTORS product mismatch')
 
 parts130 = components(D1_FACTORS | C_FACTORS)
 order130, v130, H130 = census_frame(D130, parts130)
-assert (H130 + 1) // 2 == 47532
+if (H130 + 1) // 2 != 47532:
+    raise AssertionError(
+        f'expected 47532 odd values at (130,82), got {(H130 + 1) // 2}'
+    )
 
-anchor_exp = next(s for s in range(1, 83)
-                  if diagonal_member(pow(3, s, D130), parts130))
-assert anchor_exp == 2
+anchor_exp = next(s for s in range(1, 83) if diagonal_member(pow(3, s, D130), parts130))
+if anchor_exp != 2:
+    raise AssertionError(f'expected anchor_exp == 2 at (130,82), got {anchor_exp}')
 anchor130 = 3**anchor_exp
 
 plus130 = [y for y in range(1, H130 + 1, 2) if diagonal_member(y, parts130)]
-twin130 = [y for y in range(1, H130 + 1, 2)
-           if diagonal_member((-y) % D130, parts130)]
-assert plus130 == [1, 9, 81, 729, 6561, 21903, 59049, 91171]
-assert twin130 == []
+twin130 = [y for y in range(1, H130 + 1, 2) if diagonal_member((-y) % D130, parts130)]
+if plus130 != [1, 9, 81, 729, 6561, 21903, 59049, 91171]:
+    raise AssertionError(f'unexpected plus130 census: {plus130}')
+if twin130:
+    raise AssertionError(f'expected empty twin130 census, got {twin130}')
 plus_chains = chains(plus130, anchor130)
 roots130 = nonanchor_roots(plus_chains)
-assert roots130 == [21903, 91171]
-assert len(roots130) == 2  # the refutation: two nonanchor roots on one sign
-print(f"(130,82): domain {(H130+1)//2} odd values; plus census {plus130}; "
-      f"twin empty; nonanchor roots {roots130} -- law refuted")
+if roots130 != [21903, 91171]:
+    raise AssertionError(f'unexpected nonanchor roots at (130,82): {roots130}')
+if len(roots130) != 2:  # the refutation: two nonanchor roots on one sign
+    raise AssertionError(f'expected 2 nonanchor roots at (130,82), got {len(roots130)}')
+print(
+    f'(130,82): domain {(H130 + 1) // 2} odd values; plus census {plus130}; '
+    f'twin empty; nonanchor roots {roots130} -- law refuted'
+)
 
 # --- check 2: the fiber-product mutation ----------------------------------
 
 parts_d1 = components(D1_FACTORS)
 parts_c = components(C_FACTORS)
 blocks_only = [
-    y for y in range(1, H130 + 1, 2)
+    y
+    for y in range(1, H130 + 1, 2)
     if diagonal_member(y % D1, parts_d1) and diagonal_member(y % C, parts_c)
 ]
-assert len(blocks_only) == 17
-assert set(plus130) < set(blocks_only)
-assert all(diagonal_member(y, parts130) == (y in set(plus130))
-           for y in blocks_only)
-print(f"(130,82) mutation: block memberships alone admit {len(blocks_only)}; "
-      f"cross-block dlog compatibility rejects "
-      f"{len(blocks_only) - len(plus130)} of them -- leg load-bearing")
+if len(blocks_only) != 17:
+    raise AssertionError(f'expected 17 blocks-only members, got {len(blocks_only)}')
+if not (set(plus130) < set(blocks_only)):
+    raise AssertionError('plus130 is not a strict subset of blocks_only')
+if not all(diagonal_member(y, parts130) == (y in set(plus130)) for y in blocks_only):
+    raise AssertionError('diagonal membership mismatch on blocks_only')
+print(
+    f'(130,82) mutation: block memberships alone admit {len(blocks_only)}; '
+    f'cross-block dlog compatibility rejects '
+    f'{len(blocks_only) - len(plus130)} of them -- leg load-bearing'
+)
 
 # --- check 3: the (110,66) roots ------------------------------------------
 
 D110 = 2**110 - 3**66
-assert D110 % (2**5 - 3**3) == 0
-assert product(F110) == D110
+if D110 % (2**5 - 3**3) != 0:
+    raise AssertionError('5 does not divide D110')
+if product(F110) != D110:
+    raise AssertionError('F110 product mismatch')
 parts110 = components(F110)
 order110, v110, H110 = census_frame(D110, parts110)
-assert (H110 + 1) // 2 == 1023613
+if (H110 + 1) // 2 != 1023613:
+    raise AssertionError(
+        f'expected 1023613 odd values at (110,66), got {(H110 + 1) // 2}'
+    )
 
-anchor_exp110 = next(s for s in range(1, 67)
-                     if diagonal_member(pow(3, s, D110), parts110))
-assert anchor_exp110 == 66  # no proper power of 3 lies in <2>: chains trivial
+anchor_exp110 = next(
+    s for s in range(1, 67) if diagonal_member(pow(3, s, D110), parts110)
+)
+if anchor_exp110 != 66:  # no proper power of 3 lies in <2>: chains trivial
+    raise AssertionError(f'expected anchor_exp110 == 66, got {anchor_exp110}')
 for member in (1, 180999, 294849):
-    assert diagonal_member(member, parts110)
-assert not diagonal_member(3, parts110)
-assert not diagonal_member((-1) % D110, parts110)
-print(f"(110,66): domain {(H110+1)//2} odd values; recorded plus members "
-      f"{{1, 180999, 294849}} verified, control 3 rejected; anchor exponent "
-      f"{anchor_exp110} -- both nontrivial members are nonanchor roots; "
-      f"law refuted (full scan: util/full_scan_110_66.py)")
+    if not diagonal_member(member, parts110):
+        raise AssertionError(f'expected {member} in <2> mod D110')
+if diagonal_member(3, parts110):
+    raise AssertionError('control 3 unexpectedly in <2> mod D110')
+if diagonal_member((-1) % D110, parts110):
+    raise AssertionError('-1 unexpectedly in <2> mod D110')
+print(
+    f'(110,66): domain {(H110 + 1) // 2} odd values; recorded plus members '
+    f'{{1, 180999, 294849}} verified, control 3 rejected; anchor exponent '
+    f'{anchor_exp110} -- both nontrivial members are nonanchor roots; '
+    f'law refuted (full scan: util/full_scan_110_66.py)'
+)
 
-print("ALL CHECKS PASS")
+print('ALL CHECKS PASS')

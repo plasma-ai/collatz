@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T13:20:00Z
-updated: 2026-12-02T13:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_proof
@@ -47,7 +47,7 @@ $$
 
 For any 2-adic integer $x$ write $X=-243(x+1)/32$. A parity word of
 length $N$ fixes its 2-adic integer modulo $2^N$, and the first $k$
-runs with their even steps are $5+p_{k-1}+k$ letters. So if $x$ has
+runs with their even steps are $5+p_{k-1}+k$ letters. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) So if $x$ has
 the first $k$ runs of the word, each with its even step, then
 
 $$

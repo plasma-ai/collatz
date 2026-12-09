@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/zeta/ef_reduction_window_landing_l270
 desc: |
-  Approaches to the two bounds L270's window-landing decomposition leaves
-  unproved: the sharp collapse of the near term G -- measured to reach the
-  atom count by j ~ A + L against the proved cutoff j ~ L + A log2 3, an
-  equidistribution question with power savings for x_d(V) mod 2^j -- and
-  any bound on the far term F once the near-critical cells
-  |2^A - 3^k| < 3^k 2^{A-L-1} activate (A large relative to L). Where that
-  condition binds (A - L - 1 negative enough) the cells are convergent
-  territory of log2 3 and a Diophantine convergent-gap bound would enter
-  through L270's interface; for A >= L + 1 it admits every k with
-  3^k (1 + 2^{A-L-1}) > 2^A and no longer selects convergent cells.
+  Two unproved bounds in L270's window-landing decomposition: sharp
+  near-term G collapse (measured to hit atom count by j ~ A + L vs proved
+  j ~ L + A log2 3; power-saving equidistribution of x_d(V) mod 2^j), and
+  any far-term F bound once near-critical cells |2^A - 3^k| < 3^k
+  2^{A-L-1} activate. For sufficiently negative A - L - 1, cells are
+  log2 3 convergents (accepting a Diophantine convergent-gap bound); for
+  A >= L + 1, all k with 3^k(1 + 2^{A-L-1}) > 2^A enter.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270

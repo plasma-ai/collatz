@@ -4,7 +4,7 @@ desc: "Source-conditioned lag interpolation, modular carry lifting and signed pe
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T10:57:18Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/residue_lag_transport
@@ -98,7 +98,7 @@ original primitive odd period first, odd maximum second.
 
 The joint least-source supplier is equivalent to L526 in the vacuous
 sense that L526 makes its domain empty and the supplier would contradict
-any least source. It has no referee-confirmed strictly weaker status.
+any least source. It has no independently confirmed strictly weaker status.
 
 ## Failure scope and next mathematical obligation
 

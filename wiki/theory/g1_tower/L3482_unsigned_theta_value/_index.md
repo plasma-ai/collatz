@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T16:03:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A negative-rational exclusion for the unsigned theta phases
@@ -71,3 +71,7 @@ The checker reconstructs the polynomials, checks their exact cancellation
 window and first surviving coefficient, and verifies their cleared evaluations,
 primitive content, and exact dyadic residual order. The infinite conclusion
 uses the proof, not extrapolation of the finite checks.
+
+## Roadmap
+
+The stated directional nonpositive rational exclusion for unsigned theta phases is closed at author standing (tier 0; no independent review or Lean formalization). Extending exclusions to signed four-phase combinations and the strict Thue-Morse calibration in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/phase_auxiliaries|the phase-auxiliary analysis]] remains open.

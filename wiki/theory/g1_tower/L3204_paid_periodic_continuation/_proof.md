@@ -4,7 +4,7 @@ desc: "Author-recorded proof of a literal periodic continuation yields a positiv
 tags: []
 sources: []
 created: 2026-10-27T09:30:00Z
-updated: 2026-10-27T09:30:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3204_paid_periodic_continuation/_proof
@@ -35,6 +35,7 @@ shortcut recurrence: each even-letter deposit is a power of two divided by
 an odd power of three, and the unused tail has valuation tending to infinity.
 Equivalently, induction on the number of shortcut steps proves that a binary
 word of length $H$ specifies exactly one residue of $M$ modulo $2^H$.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 The periodic rational source $-1-f_{\rm per}(\theta)=-b/a$ belongs to that
 residue. The actual prefix and the periodic continuation share their first
 $H$ letters, so $aM+b$ is divisible by $2^H$ for every integer realizing

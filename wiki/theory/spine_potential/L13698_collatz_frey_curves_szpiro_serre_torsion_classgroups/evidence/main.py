@@ -22,7 +22,18 @@ import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+LN10 = arb(10).log()
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
 
 
 def v_p(n_val: int, p_val: int) -> int:
@@ -313,46 +324,57 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Clause (b): Dominance, (64/27)^(1/6), Dedekind cancellation, divisor bound
-    dom_ok = abs((64.0 / 27.0) ** (1.0 / 6.0) - 2.0 / math.sqrt(3.0)) < 1e-12
+    lhs_64_27 = (arb(64) / 27) ** (arb(1) / 6)
+    rhs_2_s3 = 2 / arb(3).sqrt()
+    dom_ok = (
+        64 == (2**6)
+        and 27 == (3**3)
+        and lhs_64_27.overlaps(rhs_2_s3)
+        and bool(abs(lhs_64_27 - rhs_2_s3) < arb(1) / 10**50)
+    )
     for m_v in range(20):
         arg_abc = 12 * m_v + 90
         n_min = 6 * m_v + 5
         arg_szp = 12 * n_min + 150
-        if arg_szp != 72 * m_v + 210 or arg_szp <= 2.33 * arg_abc:
+        if arg_szp != 72 * m_v + 210 or 100 * arg_szp <= 233 * arg_abc:
             dom_ok = False
     chk.check(
         'Clause (b) L13637 vs L13669.OverRationals (72m + 210 vs 12m + 90) and (64/27)^(1/6) = 2/sqrt(3)',
         dom_ok,
     )
 
-    def ll_sub_23(m_sub: int) -> float:
-        fl_v = math.floor(math.log2(2 * (m_sub + 1))) + 1
+    def ll_sub_23(m_sub: int) -> arb:
+        fl_v = (2 * (m_sub + 1)).bit_length()
         return (
-            76.0 * math.log2(96.0)
-            + 7.0
-            + 6.0 * math.log2(m_sub + 1)
-            + 7.0 * math.log2(fl_v)
+            76 * log2_arb(arb(96))
+            + 7
+            + 6 * log2_arb(arb(m_sub + 1))
+            + 7 * log2_arb(arb(fl_v))
         )
 
-    log10_of = 160.0 * math.log10(24.0) + math.log10(1764.0)
+    log10_of = 160 * (arb(24).log() / LN10) + (arb(1764).log() / LN10)
     ll_sub_m0 = ll_sub_23(1)  # m_sub = m + 1 for exponent 1 + 1/(m + 1)
     chk.check(
         'Clause (b) exact constant crossovers on M <= C|D|^(1+1/(m+1)): L13637 < L13653 (m<=39), L13653 < L13669_Rat (m>=5) & < L13637 (m>=40)',
-        524.55 < ll_sub_m0 < 524.56
-        and 90.0 < 210.0 < ll_sub_m0
-        and ll_sub_23(5) > 72 * 4 + 210
-        and ll_sub_23(6) < 72 * 5 + 210
-        and ll_sub_23(40) > 12 * 39 + 90
-        and ll_sub_23(41) < 12 * 40 + 90
-        and 570.0 * math.log10(2.0) < log10_of
-        and 224.08 < log10_of < 224.09,
+        bool(arb(52455) / 100 < ll_sub_m0)
+        and bool(ll_sub_m0 < arb(52456) / 100)
+        and bool(arb(210) < ll_sub_m0)
+        and bool(ll_sub_23(5) > 72 * 4 + 210)
+        and bool(ll_sub_23(6) < 72 * 5 + 210)
+        and bool(ll_sub_23(40) > 12 * 39 + 90)
+        and bool(ll_sub_23(41) < 12 * 40 + 90)
+        and bool(log10_of > 570 * (LN2 / LN10))
+        and bool(arb(22408) / 100 < log10_of)
+        and bool(log10_of < arb(22409) / 100),
     )
 
     # Direct (e, f) splitting in F = Q(sqrt(-3)) (D_F = -3, d = 2) at primes p | N_E = 174
     n_ex = radical(3 * 32 * 29)
     d_field = -3
     deg_f = 2
-    log_tame_f = 0.0
+    log_tame_f = arb(0)
+    tame_pow = 1
+    efg_ok = True
     for p_v in factorize(n_ex):
         if p_v == 3:
             # Ramified: e = 2, f = 1, g = 1
@@ -367,26 +389,32 @@ def main(argv: list[str] | None = None) -> int:
             # Inert: e = 1, f = 2, g = 1
             e_p, f_p, g_p = 1, 2, 1
         if e_p * f_p * g_p != deg_f:
-            log_tame_f = -1.0
-        log_tame_f += (g_p * f_p / deg_f) * math.log(p_v)
+            efg_ok = False
+        log_tame_f += (arb(g_p * f_p) / deg_f) * arb(p_v).log()
+        tame_pow *= p_v ** (g_p * f_p)
     # Each prime P | p above p | N_E contributes (f_p / deg_f) * log p (sum f_p = g_p * f_p = deg_f / e_p).
+    log_n_ex = arb(n_ex).log()
+    tame_total = log_tame_f + arb(abs(d_field)).log() / deg_f
     chk.check(
         'Clause (b) Dedekind base-change cancellation from direct (e, f) splitting on Q(sqrt(-3)) (N_E = 174)',
-        n_ex == 174
-        and log_tame_f > 0.0
-        and log_tame_f < math.log(n_ex)
-        and abs((log_tame_f + math.log(abs(d_field)) / deg_f) - math.log(n_ex)) < 1e-12,
+        efg_ok
+        and n_ex == 174
+        and tame_pow * abs(d_field) == n_ex**deg_f
+        and bool(log_tame_f > 0)
+        and bool(log_tame_f < log_n_ex)
+        and tame_total.overlaps(log_n_ex)
+        and bool(abs(tame_total - log_n_ex) < arb(1) / 10**50),
     )
 
     div_ok = True
     for j_v in range(1, 10):
         p_t = 2**j_v
         for n_v in range(1, 40):
-            if p_t ** (n_v / j_v) < n_v:
+            if p_t**n_v < n_v**j_v:
                 div_ok = False
-        max_r = max(n_v / (2.0 ** (n_v / j_v)) for n_v in range(1, 40 * j_v + 10))
-        if max_r >= j_v:
-            div_ok = False
+        for n_v in range(1, 40 * j_v + 10):
+            if n_v**j_v >= (j_v**j_v) * (1 << n_v):
+                div_ok = False
     chk.check(
         'Clause (b) elementary divisor bound prod v_p(Delta) <= j^(2^j) |Delta|^(1/j) < (2j)^(2^j) B^(12/j)',
         div_ok,
@@ -416,10 +444,10 @@ def main(argv: list[str] | None = None) -> int:
         [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47], 1
     ):
         primorial *= p_v
-        if primorial >= 3 and idx > 1.3841 * math.log(primorial) / math.log(
-            math.log(primorial)
-        ):
-            robin_ok = False
+        if primorial >= 3:
+            ln_prim = arb(primorial).log()
+            if not bool(arb(idx) <= (arb(13841) / 10000) * ln_prim / ln_prim.log()):
+                robin_ok = False
     chk.check(
         'Clause (d1) Robin 1983 elementary 2-descent bound on primorials beats L13644 l-descent',
         robin_ok,

@@ -4,7 +4,7 @@ desc: "A fixed translated interval of negative anchors gives a positive integer 
 tags: []
 sources: []
 created: 2026-10-24T14:56:03Z
-updated: 2026-10-24T14:56:20Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L1400_finite_pole_budget/_proof
@@ -13,7 +13,7 @@ Write A_H(x) for the number of odd entries among x,T(x),...,T^(H-1)(x),
 and d_H(n)=A_H(n)-A_H(n+1). T acts on all integers for the identities below,
 but the bound being refuted is applied only at positive integer starts.
 
-If two integers differ by v*2^K, then their first K parities agree. Induction
+If two integers differ by v*2^K, then their first K parities agree. (This finite parity-prefix shift identity is part of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Induction
 on the common branches gives
 
 ~~~text

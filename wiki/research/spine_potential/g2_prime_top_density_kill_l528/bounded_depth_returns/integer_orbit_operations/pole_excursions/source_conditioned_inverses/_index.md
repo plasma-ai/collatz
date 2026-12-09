@@ -5,7 +5,7 @@ desc: "Paid refills beyond integer contact, a complete known-cycle bridge exclus
 tags: []
 sources: []
 created: "2026-10-28T00:20:00Z"
-updated: 2026-12-04T04:16:31Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Actual-source inverse guards and finite-quota barriers
@@ -51,7 +51,7 @@ D_n(t)=max_(v>=0)(3d(T^(t+v)n)-2v). H2 means finite liminf D.
 4. Such a branch contradicts minimum completion. Only one merge is needed:
    [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/pole_excursions/source_conditioned_inverses/contact_accounting|the common-tail identity preserves its strict ratio forever]].
    The unrestricted missing input is L528-equivalent by this consumer and
-   vacuity, not a referee-confirmed smaller keystone.
+   vacuity, not an independently confirmed smaller keystone.
 
 The separate nonmerging companion route still needs cofinal acquisition under
 one strict completion cap and later exits with one uniform bound on full D.

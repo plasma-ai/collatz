@@ -4,7 +4,7 @@ desc: "An invariant interval for formal constants and a binary block constructio
 tags: []
 sources: []
 created: 2026-10-27T17:35:00Z
-updated: 2026-10-27T17:35:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L5502_uniform_palette_exception/_proof
@@ -51,7 +51,7 @@ with residues x modulo 2^k. To see this inductively, take a compatible
 class x=x0+2^k t. Its k-step image is b+3^q t, with q the prefix's odd
 count. Since 3^q is odd, t=0 or 1 selects the next parity uniquely.
 Consequently two 2-adic starts have the same first k parity letters if
-and only if they agree modulo 2^k. Nested classes give every infinite
+and only if they agree modulo 2^k. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Nested classes give every infinite
 parity sequence, and this correspondence preserves the 2-adic metric.
 
 The first required source residues are compatible with odd Z:

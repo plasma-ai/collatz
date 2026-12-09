@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/quotient_zero_rederivation
@@ -29,3 +29,7 @@ Scripts (`explore.py`, `area3_j7_parallel.py`), the per-level stdout
 receipts, and `candidate_slices.tsv` (every candidate slice with its
 exact `v_2/v_3` inventory). All verdict comparisons are exact integer
 arithmetic.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

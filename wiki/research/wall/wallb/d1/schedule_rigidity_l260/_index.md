@@ -1,18 +1,17 @@
 ---
 name: research/wall/wallb/d1/schedule_rigidity_l260
 desc: |
-  What remains of G2' after L260's schedule rigidity. T2 puts every
-  supercritical periodic core on the minus sign, T3 caps agreement
-  with any fixed supercritical profile at logarithmic length, and the H2
-  pinch tolerates O(log N) defect density -- so a G2' killer must read
-  the aperiodic bulk of the entropy class (near-supercritical words
-  minus all periodic cores) and adaptive, block-varying profiles
-  outside T3's hypothesis. Attacks from the cores' side must read the
-  sign of c; L261's profile-uniform floors take first steps on the bulk.
+  Residual of G2' after L260's schedule rigidity. T2 puts every
+  supercritical periodic core on minus sign, T3 caps agreement with any
+  fixed supercritical profile at logarithmic length, and H2 pinch
+  tolerates O(log N) defect density -- so a G2' killer must read the
+  aperiodic entropy bulk (near-supercritical words minus periodic cores)
+  and adaptive block-varying profiles outside T3. Core-side attacks must
+  read c's sign; L261's profile-uniform floors start on the bulk.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:59Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/schedule_rigidity_l260

@@ -1,18 +1,17 @@
 ---
 name: research/wall/wallb/d1/recert_quantum_l296
 desc: |
-  Two open faces of L296's re-certification quantum. The corridor
-  floor cell (17, 27) survives the claim's arithmetic -- funded
-  (124^17 >= 41^17 2^27), ramp tight at 51 = 51 -- so (funded form,
-  ramp) cannot kill it; L307's kill of it reads orbit integrality,
-  which the word does not carry. Ramps at M >= 3: the cone gives
-  3M <= 2k at every depth, but the exact deficit is computed here only
-  at M = 2; at M >= 3 a bounded deficit cannot close the wide
-  corridor, and the per-M gauge lives on L299/L300/L532.
+  Two open faces of L296's re-certification quantum. Corridor floor cell
+  (17, 27) survives claim arithmetic -- funded (124^17 >= 41^17 2^27),
+  ramp tight (51 = 51) -- so funded form + ramp cannot kill it; L307's
+  kill consumes orbit integrality absent from the word. Ramps at M >= 3:
+  cone gives 3M <= 2k at every depth, but exact deficit is computed here
+  only at M = 2; at M >= 3 bounded deficits miss the wide corridor, and
+  per-M gauges live on L299/L300/L532.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-19T07:39:26Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/recert_quantum_l296

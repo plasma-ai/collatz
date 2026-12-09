@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L1401]
 created: 2026-10-24T16:31:00Z
-updated: 2026-10-24T16:39:41Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/L1001_initial_budget_downward_jumps
@@ -80,3 +80,7 @@ the exact integer inverse selector used in the proof, and verifies the
 outward and holding-clock families at their stated finite fixtures.
 These checks support the formulas; they do not replace the proof of the
 unbounded-jump conclusion.
+
+## Roadmap
+
+The stated downward-jump obstruction for stationary coercive bounded-drift potentials is closed at author standing (tier 0; no independent review or Lean formalization). Resolving the surviving signed-transfer or annulus-dependent gap in [[research/spine_potential/adjacent_pair_trace/actual_clock_repair|the actual-clock attempt]] remains open.

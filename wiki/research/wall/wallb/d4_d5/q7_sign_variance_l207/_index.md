@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d4_d5/q7_sign_variance_l207
 desc: |
-  The dormant continuation of the q = 7 sign-variance result ((7, +1)
-  attains the bar at every r; the (7, -1) INTO-1 inventory is empty at
-  every r): reading the letter as a 2-adic point coordinate
-  e(v) = v_2(v + c/q), the distance to the map's odd pole, and asking
-  whether the dichotomy instantiates a point-fixed truth flip. The flip
-  question graduated to L208, which proves a flip with the point held
-  fixed at p_3 = -1/3 (q = 3); the q = 7 dichotomy moves its pole under
-  the sign swap and does not by itself qualify. Pushing the coordinate
-  reading beyond the flip belongs to the flip-atom rows L255-L258.
+  Dormant continuation of q = 7 sign-variance ((7, +1) attains bar at all
+  r; (7, -1) INTO-1 inventory empty at all r): reading letter as 2-adic
+  point coordinate e(v) = v_2(v + c/q) (distance to odd pole) and testing
+  whether dichotomy instantiates a point-fixed truth flip. Flip question
+  graduated to L208 (proved with point fixed at p_3 = -1/3, q = 3); q = 7
+  moves its pole under sign swap and does not qualify alone. Further
+  coordinate reading sits on flip-atom rows L255-L258.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:36:36Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d4_d5/q7_sign_variance_l207

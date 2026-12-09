@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Definitions for twisted heights and coefficient costs
@@ -142,8 +142,8 @@ length $\binom nk$.
 ## Coverage
 
 **Read status: claims checked for these definitions; no source proof verified.**
-Images checked: printed p513 (file1), pp518–520 (files6–8), p523 (file11),
-pp534–536 (files22–24), including (2.1)–(2.15), the Section 3 coefficient
+Images checked: printed p 513 (file 1), pp 518–520 (files 6–8), p 523 (file 11),
+pp 534–536 (files 22–24), including (2.1)–(2.15), the Section 3 coefficient
 conventions and Sections 6.1–6.3. Only the stated definitions and elementary
 normalization consequences are extracted. The definitions do not supply
 small-product, coefficient-growth or exceptional-space avoidance estimates

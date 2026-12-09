@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11600", "L11610"]
 created: 2026-10-29T12:10:00Z
-updated: 2026-10-29T12:26:04Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # The scale and carry scope of binary spanning
@@ -30,3 +30,7 @@ Author-recorded, tier 0. Read [[theory/models_computation/growing_burst_arithmet
 ## Scope and remaining question
 
 The [[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/terminal_lifts/directional_charge|directional construction and its cumulative gap]] places this result in the one-source proof sketch. No cofinal bounded-price estimate is asserted.
+
+## Roadmap
+
+The stated nonzero-source scale frequency and zero-run bounds are closed at author standing (tier 0; no independent review or Lean formalization). Establishing a source-conditioned cofinal spanning and bounded-price theorem in [[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/terminal_lifts/directional_charge|the directional-charge sketch]] remains open.

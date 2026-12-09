@@ -5,7 +5,7 @@ desc: An exact entry factorization preserves the whole original price; bounded-c
 tags: []
 sources: []
 created: 2026-10-28T22:37:28Z
-updated: 2026-10-29T05:34:19Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Fully paid GE entries
@@ -78,7 +78,7 @@ has H2. C is closed under finite inverse prefixes and actual mergers.
 The supplier at a hypothetical minimum is logically equivalent to the
 restricted exclusion, by attainment. Its strength supplies no reason to
 abandon a contradiction proof, and no claim that it is strictly weaker
-has been referee-confirmed.
+has been independently confirmed.
 
 ## What the entry reduction decides
 

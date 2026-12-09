@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:10:01Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L239 (corner reduction theorem)
@@ -92,7 +92,7 @@ then C^j(y) and C^j(z) agree mod 2, so they take the same branch b;
 if b = 0 the difference halves, if b = 1 it is multiplied by 3/2 --
 in both cases the valuation drops by exactly 1 (3 is a 2-adic unit).
 So parities agree at every step j < v, and at j = v the difference
-has valuation 0: parities differ. Agreement length is exactly v. QED
+has valuation 0: parities differ. Agreement length is exactly v. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) QED
 
 **Lemma W2 (affine composition).** If x in Z_2 has W(x) starting with
 V (length A, k ones), then C^A(x) = (3^k x + c(V))/2^A.

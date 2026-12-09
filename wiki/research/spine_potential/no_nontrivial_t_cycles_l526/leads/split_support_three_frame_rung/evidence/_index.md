@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:39:10Z
-updated: 2026-10-07T22:37:25Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/split_support_three_frame_rung/evidence
@@ -101,3 +101,7 @@ two lack both, the last two lack `F1_shift_patterns`. A rerun reproduces
 every retained member of those tables exactly and adds the missing ones;
 `assets/base_census/`, `assets/shift_patterns_j7/` and
 `assets/shift_patterns_j8/` carry both.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: [L13057]
 created: 2026-10-30T08:58:42Z
-updated: 2026-10-30T09:09:43Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13060_paired_digit_hulls
@@ -57,3 +57,7 @@ The exact first tests check complete unit cosets modulo $2^k$ through
 $k=15$ and modulo $3^k$ through $k=9$, together with rational seeds
 and their ordinary finite-prefix height charges. The infinite conclusion
 uses the proof, not extrapolation from these tests.
+
+## Roadmap
+
+The stated digit-shift hull and non-finite-graph obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Constructing height-dependent or growing-state covers for ordinary periodic points in [[research/g0_cycles/paired_input_cylinders/_index|the exact-cylinder approach]] remains open.

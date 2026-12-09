@@ -5,7 +5,7 @@ desc: "An odd constant and a coefficient cone give positive-original nonvanishin
 tags: []
 sources: []
 created: 2026-10-30T09:09:51Z
-updated: 2026-10-30T10:07:57Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Padé contacts in the triangular exponent variable
@@ -64,7 +64,7 @@ The proposed chain is:
 homogeneous short-contact count below does not place a vector in (U).
 The statement is sufficient for excluding positive ordinary values of
 this calibration. No converse, strict weakening of the full arithmetic
-target, or referee-confirmed keystone is asserted. The construction
+target, or independently confirmed keystone is asserted. The construction
 brings a sparse rational coefficient matrix, a single constant-term
 parity condition and an explicit real coefficient cone into use; it
 does not inherit a bound for them from the earlier contact modules.

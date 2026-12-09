@@ -1,19 +1,18 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps
 desc: |
-  Open route: one-sided order-statistic gaps of the carry spectrum at
-  the multiples x·Delta — the p-adic depth wall's sole survivor. At
-  toys near-target windows are nowhere A-independent, x-blind, or
-  rank-determined. The universal-prefix lemma (lead evidence, no
-  ledger row and no tier; refutation-failed under independent review)
-  resolves the shape layer, leaving the displacement layer against a
-  universal ruler as the live content. Posed: a one-sided near-target
-  gap bound that never evaluates membership.
+  Open route: one-sided order-statistic gaps of carry spectrum at
+  multiples x·Delta -- sole survivor of p-adic depth wall. At toys,
+  near-target windows are neither A-independent, x-blind, nor
+  rank-determined. Universal-prefix lemma (lead evidence, no ledger
+  row/tier; refutation-failed under independent review) resolves shape
+  layer, leaving displacement against a universal ruler as live content.
+  Posed: one-sided near-target gap bound without membership evaluation.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T16:20:00Z
-updated: 2026-10-07T20:38:24Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/carry_spectrum_order_gaps

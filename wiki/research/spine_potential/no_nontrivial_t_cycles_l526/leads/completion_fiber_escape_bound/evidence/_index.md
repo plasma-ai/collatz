@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/completion_fiber_escape_bound/evidence
@@ -34,3 +34,7 @@ a fixed-k decomposition alone would not remove.
 
 - `escape_probe.py` — refutation + corrected-form battery + fiber ratios.
 - `scale_audit.py`, `scale_audit.md` — the large-modulus regime arithmetic.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

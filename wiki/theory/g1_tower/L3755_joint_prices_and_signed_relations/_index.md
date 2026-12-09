@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L3752, L3753]
 created: 2026-10-28T21:41:17Z
-updated: 2026-10-28T21:41:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3755_joint_prices_and_signed_relations
@@ -65,3 +65,7 @@ still needs a cumulative signed estimate at a fixed positive graph scale.
 Read the full argument and run, from the repository root,
 `uv run --no-sync python -O wiki/theory/g1_tower/L3755_joint_prices_and_signed_relations/evidence/main.py`.
 No independent examination or target proof is claimed.
+
+## Roadmap
+
+The stated joint-tilt Jensen deficit, first signed term, and full-norm cost are closed at author standing (tier 0; no independent review or Lean formalization). Establishing a cumulative signed estimate at a fixed positive graph scale in [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/_index|the multiplicative-returns sketch]] remains open.

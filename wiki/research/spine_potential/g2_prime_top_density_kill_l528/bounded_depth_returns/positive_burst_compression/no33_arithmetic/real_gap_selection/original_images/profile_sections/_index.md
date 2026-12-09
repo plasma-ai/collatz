@@ -5,7 +5,7 @@ desc: "A uniform first nonzero original supplier, its precise pin gap, and compl
 tags: []
 sources: []
 created: 2026-10-30T01:34:00Z
-updated: 2026-10-30T03:56:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Complete evaluated profiles and integral section limits
@@ -69,7 +69,7 @@ The full source-exclusion sketch is:
    excludes eligible ramps only; steps 2 and 3 remain before L528.
 
 All new claims are author-recorded at tier zero. No whole-pillar proof,
-independent verification or referee-confirmed weaker keystone is claimed.
+independent verification or independently confirmed weaker keystone is claimed.
 The native-five algebra also works and retains negative credit in this
 binary-ramp setup. It is not a control for every possible schedule.
 

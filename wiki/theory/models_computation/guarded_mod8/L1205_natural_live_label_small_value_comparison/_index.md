@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: ["L1201", "L1202", "L1204"]
 created: 2026-10-24T11:22:40Z
-updated: 2026-10-24T15:06:57Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # theory/models_computation/guarded_mod8/L1205_natural_live_label_small_value_comparison
@@ -74,4 +74,8 @@ The [[theory/models_computation/guarded_mod8/L1207_natural_live_rule_removal_obs
 uses this comparison with the E4 invariant.
 Conjecture 4.13 remains open; certificate nonexistence is not a proof of
 termination. The relation of this comparison's strict strength to that
-conjecture has not been referee-confirmed.
+conjecture has not been independently confirmed.
+
+## Roadmap
+
+The stated natural-automaton small-value comparison is closed at author standing (tier 0; no independent review or Lean formalization). Resolving Conjecture 4.13 and termination of the guarded labelled system beyond natural scalar rule removal ([[theory/models_computation/guarded_mod8/L1207_natural_live_rule_removal_obstruction/_index|L1207]]) remains open.

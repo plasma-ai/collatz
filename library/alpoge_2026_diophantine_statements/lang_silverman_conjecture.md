@@ -2,17 +2,16 @@
 name: alpoge_2026_diophantine_statements/lang_silverman_conjecture
 title: "lang_silverman_conjecture: uniform Lang-Silverman height lower bound, height gap, and regulator bound, a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (LangSilvermanConjecture.lean, 381 lines, theorem statement : Statement :=
-  sorry; proofs unreleased). States the uniform higher-dimensional
-  Lang-Silverman Height Lower Bound Conjecture, unstable ground-field Néron
-  height and regulator bounds (OverGround), and uniform non-torsion height gap
-  and lattice-point count (HeightGap), with polynomial-in-degree constant
+  Provisional statements-only premise from Alpöge's statements_only.tar.gz
+  (LangSilvermanConjecture.lean, 381 lines; sorry, proofs unreleased). States
+  the uniform higher-dimensional Lang-Silverman Height Lower Bound Conjecture,
+  unstable ground-field Néron height and regulator bounds (OverGround), and
+  uniform non-torsion height gap and lattice-point count (HeightGap), with
   B(g, d) = (2 d)^(ack(32, g)) uniform over all ample projective embeddings.
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # lang_silverman_conjecture: uniform Lang-Silverman height lower bound, height gap, and regulator bound, a provisional premise

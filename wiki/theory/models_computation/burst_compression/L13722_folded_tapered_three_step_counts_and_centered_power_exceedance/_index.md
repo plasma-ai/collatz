@@ -1,16 +1,13 @@
 ---
 name: theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance
 desc: |
-  Unconditional integer counting records, architecture barriers, and
-  power-law centered exceedance for the three-step binary macro
-  language {110, 101}^infty (L9960): zero-import sub-0.32 record
-  N(X) << X^(31984/100000), six-digit folded-superdigit tapered record
-  N(X) << X^(277809/10^6) (via Schlickewei 1977) vs zero-import
-  architecture floor >= 2775/10000, exact physical additive energy
-  E_k(l) = (2^k + 2)^l and projection floor > 11/40, zero-import
-  power-law centered exceedance ||theta (9/8)^n|| > B_D + eps n^(-C_*)
-  (C_* = 0.090063868375... < 1/11, eps = 0.000007913314...), and
-  uncountability bracket [36/145, 496309/10^6] with dim_H > 5/6.
+  Unconditional integer counts, architecture barriers, and centered exceedance
+  for {110, 101}^infty (L9960): zero-import N(X) << X^(31984/100000); 6-digit
+  folded-superdigit tapered N(X) << X^(277809/10^6) (Schlickewei 1977) vs
+  floor >= 2775/10000; exact additive energy E_k(l) = (2^k + 2)^l and
+  projection floor > 11/40; exceedance ||theta(9/8)^n|| > B_D + eps n^(-C_*)
+  (C_* = 0.090063868375... < 1/11); and bracket [36/145, 496309/10^6] with
+  dim_H > 5/6.
 tags: []
 sources: []
 id: L13722
@@ -73,30 +70,28 @@ status: proved
 tier: 0
 depends_on: [L9971]
 created: 2026-12-08T14:46:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance
 
 [[theory/models_computation/burst_compression/_index|..]]
 
-[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_proof|_proof]]: Complete proof of L13722: zero-import sub-0.32 counting record via
-shared-ratio peeling, beta-integral Pade forms, Newman Tauberian
-theta(x) ~ x, and 38-box cover; L = 6 folded-superdigit tapered
-record via Schlickewei (1977); sharp taper limit and >= 2775/10000
-architecture barrier; exact physical additive energy E_k(l) =
-(2^k + 2)^l and projection floor > 11/40; zero-import Hankel
-determinant power-law centered exceedance > B_D + eps n^(-C_*); and
-six-step grouped uncountability bracket [36/145, 496309/10^6].
+[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/_proof|_proof]]: Proof of L13722: zero-import sub-0.32 count via shared-ratio peeling,
+beta-integral Pade forms, Newman Tauberian theta(x) ~ x, and 38-box cover; L
+= 6 folded-superdigit tapered count via Schlickewei (1977); sharp taper
+limit and >= 2775/10000 barrier; exact physical additive energy E_k(l) =
+(2^k + 2)^l and > 11/40 projection floor; zero-import Hankel centered
+exceedance > B_D + eps n^(-C_*); and 6-step grouped uncountability bracket
+[36/145, 496309/10^6].
 
-[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence/_index|evidence/]]: Exact rational, int64-exact, and 110-dps mpmath interval verification
-for L13722: full 38-box / 4096-cell Pade cover and Hermite majorant
-(< 0.31984), full L = 6 degree-48 folded-superdigit convolution and
-five folded norm bounds (< 0.277809), full dyadic subdivision for the
-> 2775/10000 architecture barrier, exact additive energy E_k(l) =
-(2^k + 2)^l and sigma(1) > 11/40, certified tail-bounded P(8/9),
-Hankel divisibility, 4096-bit word W, 36/145 split check, and full
-2-period 8^5-step band discrepancy scan for dim_H > 5/6.
+[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence/_index|evidence/]]: Exact rational, int64-exact, and 110-dps mpmath.iv verification for L13722:
+38-box / 4096-cell Pade cover and Hermite majorant (< 0.31984), L = 6
+degree-48 folded-superdigit convolution and five norm bounds (< 0.277809),
+dyadic subdivision for > 2775/10000 barrier, exact additive energy E_k(l) =
+(2^k + 2)^l and sigma(1) > 11/40, certified P(8/9), Hankel divisibility,
+4096-bit word W, 36/145 split check, and 2-period 8^5-step band discrepancy
+scan for dim_H > 5/6.
 
 ***
 

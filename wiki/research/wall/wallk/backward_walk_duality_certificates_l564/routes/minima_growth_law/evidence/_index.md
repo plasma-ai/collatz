@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-17T06:11:34Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/evidence
@@ -37,3 +37,7 @@ The leg-1 record these files carry is summarized on the route page's
 leg-1 block; FORMULATION fixes the classifier before computation, the
 drivers recompute the census freshly, and the verdict JSONs hold the
 certified rows.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

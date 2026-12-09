@@ -4,7 +4,7 @@ desc: "Automatic positive packet-tree heights reduce the fixed-dimensional route
 tags: []
 sources: []
 created: 2026-10-28T21:52:00Z
-updated: 2026-10-29T00:16:23Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/packet_trees
@@ -99,7 +99,7 @@ into one tree. No implication to an independent recognized open problem
 is known beyond the conditional Collatz reductions. For suppliers restricted to hypothetical divergent H1 histories, the
 conditional reduction and the lower consumer give equivalence to L527,
 with the reverse implication vacuous. This supplies no estimate and no
-strength classification of the unrestricted loss U. No referee-confirmed
+strength classification of the unrestricted loss U. No independently confirmed
 keystone is claimed.
 
 ## Controls and standing

@@ -2,7 +2,7 @@
 name: theory/models_computation/relational_induction/L8238_exact_anchor_decoders/_proof
 desc: "Author proof of L8238, including its exact arithmetic scope."
 created: 2026-10-27T21:58:31Z
-updated: 2026-10-27T21:58:31Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/relational_induction/L8238_exact_anchor_decoders/_proof
@@ -11,7 +11,7 @@ updated: 2026-10-27T21:58:31Z
 
 A word Q of length L and odd count q has a unique native input residue
 modulo 2^L. This follows inductively: the next input bit selects its next
-parity, since 3 is odd. Its residue is
+parity, since 3 is odd. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Its residue is
 
     x=-3^(-q)c_Q mod 2^L.
 

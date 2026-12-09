@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:41:20Z
-updated: 2026-10-27T11:47:57Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Three periodic endpoint families with immediate exits
@@ -46,3 +46,7 @@ The
 retain three other progressions and check six literal boundary fixtures,
 including their distinct time-to-odd ratios. No unrestricted boundary
 coverage follows from these three families.
+
+## Roadmap
+
+The stated immediate-exit modular identities on three repeated-past progressions are closed at author standing (tier 0; no independent review or Lean formalization). Excluding later returns to $D$ and covering general boundary families in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/phase_filters/parameter_covers|the parameter-covers note]] remain open.

@@ -1,14 +1,13 @@
 ---
 name: theory/g0_cycles/L588_corner_window_word_faithfulness
 desc: |
-  Open claim (candidate proof; its adversarial audits refuted the
-  dossier as stated on scope surfaces only, repairs pending): below the
-  convergent horizon 137528045312, word descent and integer descent agree at
-  every index of every Syracuse orbit prefix that stays above 8.32e21; word
-  ascent is faithful unconditionally from the positive +1 carry. A certified
-  one-sided continued-fraction envelope keeps every proper-prefix descent
-  threshold below that floor, strictly below the explicit odd corner window;
-  on j <= 122 the frame is deleted outright.
+  Open claim (candidate proof; adversarial audits refuted the dossier on scope
+  surfaces only, repairs pending): below convergent horizon 137528045312, word
+  and integer descent agree at every index of any Syracuse orbit prefix
+  staying above 8.32e21; word ascent is faithful unconditionally via the +1
+  carry. A certified one-sided CF envelope keeps every proper-prefix descent
+  threshold below that floor and below the odd corner window; on j <= 122 the
+  frame is deleted outright.
 tags: []
 sources: []
 id: L588
@@ -81,7 +80,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-10-07T20:37:28Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness

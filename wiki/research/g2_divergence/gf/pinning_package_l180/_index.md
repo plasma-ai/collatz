@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/gf/pinning_package_l180
 desc: |
-  Research around L180's radius-pinning walls for orbit generating
-  functions: whether any rationality criterion below radius 1 can
-  still be true (the MT1 target, fenced by the package's proven
-  constraints, with the odd-prime valuation-growth crossing shape
-  and its 5x+1 kill test), and whether the Remark-I
-  arithmetic-progression dichotomy for the value-set indicator
-  series resolves. The AP branch is narrowed 3-adically (3 | d,
-  offset prime to 3) but not closed, and resolving it yields no D2
+  Research on L180's radius-pinning walls for orbit generating functions:
+  whether any rationality criterion below radius 1 holds (MT1 target,
+  fenced by package constraints, with odd-prime valuation-growth crossing
+  shape and 5x+1 kill test), and whether Remark-I's arithmetic-progression
+  dichotomy for value-set indicator series resolves. AP branch is narrowed
+  3-adically (3 | d, offset prime to 3) but unclosed, and gives no D2
   leverage.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/gf/pinning_package_l180

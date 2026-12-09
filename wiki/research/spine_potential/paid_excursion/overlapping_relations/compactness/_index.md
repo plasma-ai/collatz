@@ -5,7 +5,7 @@ desc: "A polynomial Hilbert consumer, exact width and row payments, and the open
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T04:53:20Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Critical source tightness and overlapping energy
@@ -66,7 +66,7 @@ by 16^h.
 7. EC and the total carry bound give uniformly bounded energy. Steps 3
    and 2 contradict step 1, excluding the survivor; L6001 then gives L529.
    The universal EC assertion is a whole-target contradiction supplier.
-   It is not a referee-confirmed weaker keystone.
+   It is not an independently confirmed weaker keystone.
 
 The direct analytic supplier L12947 and the primitive-height alternatives
 remain open. L12948 identifies analytic cost with reciprocal source

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:12:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence
@@ -34,3 +34,6 @@ Tier-0 lead record.
 
 The runner is `RERUN.sh`; every decision is exact integer or rational
 arithmetic, and both load-bearing mutation controls fire.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

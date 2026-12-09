@@ -3,18 +3,16 @@ name: theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/re
 title: "Refutation review of L13486, the consecutive convergent criterion (cycle 1)"
 desc: |
   Refutation-charge whole-claim review of L13486 (consecutive convergent
-  criterion), examined 2026-11-29 by a fresh-context reviewer (Claude Opus
-  5.5), not the author. Attacks: a counterexample to clause (iv) by four
-  routes, the degenerate cases of the convergents, an enumeration of
-  convergents that does not use the rank the claim asserts, exact orbit
-  checks of clause (iii), and an exact recomputation of the card's table.
-  Two defects outside the statement field: a consequence sentence of the
-  card without its limit on the degrees, and an evidence leg that cannot
-  fail. Verdict: refutation-failed.
+  criterion), examined 2026-11-29 by a fresh-context non-author reviewer.
+  Attacks: four-route counterexample search on clause (iv), degenerate
+  convergent cases, rank-free convergent enumeration, exact orbit checks of
+  clause (iii), and exact table recomputation. Two defects outside statement:
+  an unquantified degree limit on a card consequence and a non-failing
+  evidence leg. Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-11-29T11:27:52Z
-updated: 2026-11-29T11:27:52Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13486, the consecutive convergent criterion (cycle 1)

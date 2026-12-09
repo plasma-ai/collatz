@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T20:30:00Z
-updated: 2026-10-26T22:31:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5481_shadow_cycle_compilation
@@ -59,3 +59,7 @@ The [[research/models_computation/recursive_source_guards/_index|recursive sourc
 uses the compiler while keeping the missing global selection argument open.
 The compiler alone gives no uniform bound on the suffix length L; its
 logarithmic cost is proved only for the displayed parameterized families.
+
+## Roadmap
+
+The stated conditional shadow-cycle merger compiler and parameterized families are closed at author standing (tier 0; no independent review or Lean formalization). Proving a global selection theorem with uniform suffix-length control in [[research/models_computation/recursive_source_guards/_index|the recursive source-guard sketch]] remains open.

@@ -301,7 +301,7 @@ def stale_views(root: PathLike) -> list[str]:
     result = []
     for name, content in generate_views(root).items():
         path = root / name
-        if not (path.is_file() and path.read_text(encoding='utf-8') == content):
+        if not (path.is_file() and path.read_bytes() == content.encode('utf-8')):
             result.append(name)
     # return the stale filenames in view order
     return result
@@ -325,7 +325,7 @@ def write_views(root: PathLike) -> list[str]:
     for name, content in generate_views(root).items():
         path = root / name
         # skip the write when the view is already current
-        if path.is_file() and path.read_text(encoding='utf-8') == content:
+        if path.is_file() and path.read_bytes() == content.encode('utf-8'):
             continue
         # rewrite the view
         path.write_text(content, encoding='utf-8')
@@ -351,9 +351,12 @@ def _read_claim(
     mathematics root.
     """
     # extract the frontmatter block
-    text = index.read_text(encoding='utf-8')
-    frontmatter, _ = format.extract_frontmatter(text.split('\n'))
     where = f'{relative}/{CLAIM_INDEX}'
+    try:
+        text = index.read_text(encoding='utf-8')
+    except UnicodeDecodeError as e:
+        return None, [f'{where}: not UTF-8 text ({e.reason})']
+    frontmatter, _ = format.extract_frontmatter(text.split('\n'))
     if not frontmatter:
         return None, [f'{where}: missing frontmatter']
     # read and validate each ledger field
@@ -446,9 +449,11 @@ def _view_frontmatter(path: pathlib.Path, seed: str) -> str:
     """
     # preserve the existing block byte-for-byte
     if path.is_file():
-        existing, _ = format.extract_frontmatter(
-            path.read_text(encoding='utf-8').split('\n')
-        )
+        try:
+            text = path.read_text(encoding='utf-8')
+        except UnicodeDecodeError:
+            return seed
+        existing, _ = format.extract_frontmatter(text.split('\n'))
         if existing:
             return existing + '\n'
     # seed a view generated from scratch

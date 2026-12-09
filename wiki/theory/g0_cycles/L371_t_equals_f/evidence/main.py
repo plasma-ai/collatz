@@ -40,9 +40,13 @@ sweep, K <= 60 all-A audit, two exhaustive prime sweeps to 2e7) takes
 a few minutes.
 """
 
+from __future__ import annotations
+
 import itertools
+import math
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser, log2_enclosure, syr_step, v2
 
@@ -66,14 +70,14 @@ B1_Q45 = 82
 # ------ word helpers (claim-local)
 
 
-def words(k, a):
+def words(k: Any, a: Any) -> Any:
     """Yield every word: composition of a into k positive parts."""
     for cuts in itertools.combinations(range(1, a), k - 1):
         bounds = (0, *cuts, a)
         yield tuple(bounds[i + 1] - bounds[i] for i in range(k))
 
 
-def carry_sum(word):
+def carry_sum(word: Any) -> Any:
     """S(w) = sum 3^{K-1-j} 2^{c_j} over prefix sums c_j."""
     k = len(word)
     total, c = 0, 0
@@ -83,7 +87,7 @@ def carry_sum(word):
     return total
 
 
-def block_count(word):
+def block_count(word: Any) -> Any:
     """m(w): cyclic maximal runs of letters >= 2."""
     big = [letter >= 2 for letter in word]
     if all(big):
@@ -93,22 +97,20 @@ def block_count(word):
     # rotate to start at a small letter, then count non-wrapping runs
     start = big.index(False)
     rotated = big[start:] + big[:start]
-    return sum(
-        1 for i, flag in enumerate(rotated) if flag and not rotated[i - 1]
-    )
+    return sum(1 for i, flag in enumerate(rotated) if flag and not rotated[i - 1])
 
 
-def e_star(m, k):
+def e_star(m: Any, k: Any) -> Any:
     """Theorem C closed form E*(m, K)."""
     return 3 ** (2 * m) * 2 ** (k - 2 * m + 2) - 5 * 2 ** (k + m) + 2**k
 
 
-def minimizer_word(m, k, a):
+def minimizer_word(m: Any, k: Any, a: Any) -> Any:
     """Theorem C's unique minimizer w* = 1^{K-2m+1} (2 1)^{m-1} (A-K-m+2)."""
     return (1,) * (k - 2 * m + 1) + (2, 1) * (m - 1) + (a - k - m + 2,)
 
 
-def orbit_word(x, k, sign):
+def orbit_word(x: Any, k: Any, sign: Any) -> Any:
     """Follow k Syracuse (or twin) steps from odd x; return (word, back)."""
     word, current = [], x
     for _ in range(k):
@@ -117,7 +119,7 @@ def orbit_word(x, k, sign):
     return tuple(word), current == x
 
 
-def cycle_element_in_strip(k, a, sign):
+def cycle_element_in_strip(k: Any, a: Any, sign: Any) -> Any:
     """List odd cycle elements x of the (k, a) cell with x in [F, T]."""
     delta = 2**a - 3**k if sign == 1 else 3**k - 2**a
     if delta <= 0:
@@ -142,14 +144,14 @@ def cycle_element_in_strip(k, a, sign):
 # ------ exact enclosure helpers (rational interval arithmetic)
 
 
-def ln2_enclosure(terms):
+def ln2_enclosure(terms: Any) -> Any:
     """Exact (lo, hi) with lo <= ln 2 <= hi: ln 2 = sum 1/(n 2^n)."""
     partial = sum(Fraction(1, n * 2**n) for n in range(1, terms + 1))
     # tail: sum_{n > N} 1/(n 2^n) < 1/((N+1) 2^N)
     return partial, partial + Fraction(1, (terms + 1) * 2**terms)
 
 
-def threshold_enclosure(k, a, log3_bounds, ln2_bounds):
+def threshold_enclosure(k: Any, a: Any, log3_bounds: Any, ln2_bounds: Any) -> Any:
     """Exact (lo, hi) for T = 1/(2^{a - k log2 3} - 1) at a huge cell.
 
     Uses 2^d - 1 = e^y - 1 with y = d ln 2, and the elementary bounds
@@ -160,14 +162,15 @@ def threshold_enclosure(k, a, log3_bounds, ln2_bounds):
     ln2_lo, ln2_hi = ln2_bounds
     d_lo = a - k * log3_hi
     d_hi = a - k * log3_lo
-    assert 0 < d_lo <= d_hi < 1
+    if not (0 < d_lo <= d_hi < 1):
+        raise AssertionError('check failed: 0 < d_lo <= d_hi < 1')
     y_lo = d_lo * ln2_lo
     y_hi = d_hi * ln2_hi
     return 1 / (y_hi + y_hi * y_hi), 1 / y_lo
 
 
-def enclosed_floor(lo, hi):
-    """floor of a value certified in [lo, hi], or None if ambiguous."""
+def enclosed_floor(lo: Any, hi: Any) -> Any:
+    """Floor of a value certified in [lo, hi], or None if ambiguous."""
     candidate = lo.numerator // lo.denominator
     return candidate if candidate == hi.numerator // hi.denominator else None
 
@@ -175,7 +178,7 @@ def enclosed_floor(lo, hi):
 # ------ number-theory helpers
 
 
-def is_prime(n):
+def is_prime(n: Any) -> Any:
     """Trial division (evidence-scale inputs only)."""
     if n < 2:
         return False
@@ -187,7 +190,7 @@ def is_prime(n):
     return True
 
 
-def multiplicative_order(base, p):
+def multiplicative_order(base: Any, p: Any) -> Any:
     """ord_p(base) via the divisors of p - 1."""
     order = p - 1
     factors = set()
@@ -205,7 +208,7 @@ def multiplicative_order(base, p):
     return order
 
 
-def strip_residues(k, b1, p):
+def strip_residues(k: Any, b1: Any, p: Any) -> Any:
     """The three candidate numerators mod p: S0, S1, S_end."""
     s0 = (pow(3, k, p) - pow(2, k, p)) % p
     s1 = (pow(3, k, p) - pow(2, k - 1, p)) % p
@@ -213,24 +216,20 @@ def strip_residues(k, b1, p):
     return s0, s1, s_end
 
 
-def determinant_prime_sweep(k, a, bound):
+def determinant_prime_sweep(k: Any, a: Any, bound: Any) -> Any:
     """Every prime p < bound with p | 2^a - 3^k (sieve + two modexps)."""
     sieve = bytearray([1]) * bound
     sieve[0] = sieve[1] = 0
-    for i in range(2, int(bound**0.5) + 1):
+    for i in range(2, math.isqrt(bound) + 1):
         if sieve[i]:
             sieve[i * i :: i] = bytearray(len(sieve[i * i :: i]))
-    return [
-        p
-        for p in range(3, bound, 2)
-        if sieve[p] and pow(2, a, p) == pow(3, k, p)
-    ]
+    return [p for p in range(3, bound, 2) if sieve[p] and pow(2, a, p) == pow(3, k, p)]
 
 
 # ------ evidence legs
 
 
-def leg_identity(checker, quick):
+def leg_identity(checker: Checker, quick: bool) -> None:
     """Theorem A on a cell grid, both signs, exact Fractions."""
     top = 20 if quick else 40
     cells = 0
@@ -256,7 +255,7 @@ def leg_identity(checker, quick):
     checker.check(f'Theorem A (i)-(iv) exact at {cells} cells both signs', True)
 
 
-def leg_spectrum(checker, quick):
+def leg_spectrum(checker: Checker, quick: bool) -> None:
     """Theorem S by exhaustive enumeration."""
     top = 9 if quick else 11
     for k in range(2, top + 1):
@@ -276,14 +275,12 @@ def leg_spectrum(checker, quick):
                 and next_ok
                 and all(sw[0] % 3 != 0 for sw in sums)
             )
-            if not checker.check(
-                f'Theorem S at ({k},{a})', ok, f'low values {values}'
-            ):
+            if not checker.check(f'Theorem S at ({k},{a})', ok, f'low values {values}'):
                 return
     checker.check('Theorem S grid complete', True)
 
 
-def leg_seal_and_floor(checker, quick):
+def leg_seal_and_floor(checker: Checker, quick: bool) -> None:
     """Theorems B and C against enumerated minima."""
     top = 10 if quick else 12
     pairs = 0
@@ -302,9 +299,7 @@ def leg_seal_and_floor(checker, quick):
                     by_m[m] = (s, best[1], best[2] + 1)
             # Theorem B: min over m >= 2 is 3^K + 2^{K-2}
             seal = min(v[0] for m, v in by_m.items() if m >= 2)
-            checker.check(
-                f'Theorem B seal at ({k},{a})', seal == 3**k + 2 ** (k - 2)
-            )
+            checker.check(f'Theorem B seal at ({k},{a})', seal == 3**k + 2 ** (k - 2))
             # Theorem C: closed form, unique minimizer, feasibility scope
             for m in range(2, k):
                 feasible = k >= 2 * m and a >= k + m
@@ -325,7 +320,7 @@ def leg_seal_and_floor(checker, quick):
     checker.check(f'Theorem C verified at {pairs} (cell, m) pairs', pairs >= 8)
 
 
-def leg_realized_cycles(checker):
+def leg_realized_cycles(checker: Checker) -> None:
     """The wall receipts: cycles genuinely inhabiting or clearing the strip."""
     # trivial cycle, cell (1,2): x = 1 = F exactly
     word, closed = orbit_word(1, 1, 1)
@@ -337,7 +332,7 @@ def leg_realized_cycles(checker):
     word, closed = orbit_word(5, 2, -1)
     f_twin = Fraction(3**2 - 2**2, 3**2 - 2**3)
     checker.check(
-        'twin 5-cycle realizes the extremal word at F\' exactly',
+        "twin 5-cycle realizes the extremal word at F' exactly",
         closed and word == (1, 2) and block_count(word) == 1 and f_twin == 5,
     )
     # twin 17-cycle, cell (7,11): m = 2, S = 2363, strict seal with headroom
@@ -354,7 +349,7 @@ def leg_realized_cycles(checker):
     )
 
 
-def leg_classification(checker, quick):
+def leg_classification(checker: Checker, quick: bool) -> None:
     """The strip classification: enumeration, A-audit, sweep, crossover."""
     # (a) full enumeration + orbit gates at small cells, both signs
     top = 7 if quick else 9
@@ -387,17 +382,11 @@ def leg_classification(checker, quick):
                 and (3**k - 2 ** (k - g)) // delta % 2 == 1
                 for g in (0, 1)
             )
-            reduced = (
-                a == a_min
-                if sign == 1
-                else a in (k, k - 1, a_min - 1)
-            )
+            reduced = a == a_min if sign == 1 else a in (k, k - 1, a_min - 1)
             if hit and not reduced:
                 checker.check(f'A-reduction audit ({k},{a})', False)
                 return
-    checker.check(
-        f'A-reductions R2/R3 validated for K <= {top_audit}, all A', True
-    )
+    checker.check(f'A-reductions R2/R3 validated for K <= {top_audit}, all A', True)
     # (c) reduced sweep: forward A_min and twin reduced cells; candidates
     # are the two structural twin families plus the three realized extras
     top_sweep = 3000 if quick else 100000
@@ -447,7 +436,7 @@ def leg_classification(checker, quick):
     )
 
 
-def leg_census_criterion(checker, quick):
+def leg_census_criterion(checker: Checker, quick: bool) -> None:
     """Corollary B2 at every cell with Delta > 2^K."""
     top = 20 if quick else 30
     tested = inhabited = 0
@@ -469,12 +458,10 @@ def leg_census_criterion(checker, quick):
                 checker.check(f'Corollary B2 at ({k},{a})', False)
                 return
             tested += 1
-    checker.check(
-        f'Corollary B2 exact at {tested} cells ({inhabited} inhabited)', True
-    )
+    checker.check(f'Corollary B2 exact at {tested} cells ({inhabited} inhabited)', True)
 
 
-def leg_certificates(checker, quick):
+def leg_certificates(checker: Checker, quick: bool) -> None:
     """The corner, spine, and q45 ledger certificates, from scratch."""
     k, a, p = K_CORNER, A_CORNER, P_CORNER
     checker.check('17218217 is prime', is_prime(p))
@@ -484,9 +471,7 @@ def leg_certificates(checker, quick):
         shared == pow(3, k, p) == 5853653,
     )
     order = multiplicative_order(2, p)
-    checker.check(
-        'ord_p(2) = 40609, prime', order == ORD_CORNER and is_prime(order)
-    )
+    checker.check('ord_p(2) = 40609, prime', order == ORD_CORNER and is_prime(order))
     checker.check(
         'order form: 40609 divides neither A-K nor A-K+1',
         ((a - k) % order, (a - k + 1) % order) == (21174, 21175),
@@ -502,9 +487,7 @@ def leg_certificates(checker, quick):
     )
     checker.check('spine j = 2..8: p | Delta_j, all residues nonzero', spine_ok)
     checker.check('9343 is prime', is_prime(P_Q45))
-    checker.check(
-        '9343 | q45 Delta', pow(2, A_Q45, P_Q45) == pow(3, K_Q45, P_Q45)
-    )
+    checker.check('9343 | q45 Delta', pow(2, A_Q45, P_Q45) == pow(3, K_Q45, P_Q45))
     checker.check(
         'q45 residues = 4702/3547/7704',
         strip_residues(K_Q45, B1_Q45, P_Q45) == RESIDUES_Q45,
@@ -520,7 +503,7 @@ def leg_certificates(checker, quick):
         )
 
 
-def leg_enclosures(checker):
+def leg_enclosures(checker: Checker) -> None:
     """Window parameters and corner constants by exact rational enclosure."""
     log3 = log2_enclosure(3, 220)
     log10 = log2_enclosure(10, 220)
@@ -529,11 +512,11 @@ def leg_enclosures(checker):
     t_lo, t_hi = threshold_enclosure(K_CORNER, A_CORNER, log3, ln2)
     checker.check(
         'corner T = 1.1235001691e22 certified by enclosure',
-        112350016905 * 10**11 < t_lo and t_hi < 112350016915 * 10**11,
+        t_lo > 112350016905 * 10**11 and t_hi < 112350016915 * 10**11,
     )
     checker.check(
         'corner b1 = 74 certified: 2^74 <= 2T + 1 < 2^75',
-        2**74 <= 2 * t_lo + 1 and 2 * t_hi + 1 < 2**75,
+        2 * t_lo + 1 >= 2**74 and 2 * t_hi + 1 < 2**75,
     )
     # spine b1_j, j = 2..8: T_j from delta_j = j * delta
     spine_ok = True
@@ -545,11 +528,11 @@ def leg_enclosures(checker):
     t45_lo, t45_hi = threshold_enclosure(K_Q45, A_Q45, log3, ln2)
     checker.check(
         'q45 T = 2.505629422e24 certified by enclosure',
-        25056294215 * 10**14 < t45_lo and t45_hi < 25056294225 * 10**14,
+        t45_lo > 25056294215 * 10**14 and t45_hi < 25056294225 * 10**14,
     )
     checker.check(
         'q45 b1 = 82 certified',
-        2**82 <= 2 * t45_lo + 1 and 2 * t45_hi + 1 < 2**83,
+        2 * t45_lo + 1 >= 2**82 and 2 * t45_hi + 1 < 2**83,
     )
     # agreement digit count: floor(K log10(3/2)) at the corner
     value_lo = K_CORNER * (log3[0] - 1) / log10[1]
@@ -560,7 +543,7 @@ def leg_enclosures(checker):
     )
 
 
-def leg_closed_slice(checker, quick):
+def leg_closed_slice(checker: Checker, quick: bool) -> None:
     """The slice mechanism at small cells, exactly."""
     top = 24 if quick else 40
     cells = 0
@@ -608,15 +591,15 @@ def leg_closed_slice(checker, quick):
         if k <= 10:
             sums = {carry_sum(w) for w in words(k, a)}
             direct = not any(
-                s % delta == 0 and t < Fraction(s, delta) <= t + h_star
-                for s in sums
+                s % delta == 0 and t < Fraction(s, delta) <= t + h_star for s in sums
             )
             checker.check(f'slice enumeration cross-check at ({k},{a})', direct)
         cells += 1
     checker.check(f'closed slice verified at {cells} cells', cells >= 5)
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     parser = evidence_parser(
         'Verify L371: the T = F identity package -- identity, spectrum,'
         ' seal, graded floor, strip classification, ledger certificates,'

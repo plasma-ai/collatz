@@ -4,7 +4,7 @@ desc: "Complete author argument for L11977 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T10:50:00Z
-updated: 2026-10-29T10:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L11977_residue_green_moment_limits/_proof
@@ -16,7 +16,7 @@ updated: 2026-10-29T10:50:00Z
 
 For the normalized uniform residue law on 2^m classes, the first
 m parity bits of T are independent fair bits: the parity itinerary
-is a bijection on the residue classes. For m>=t>=s, the first s
+is a bijection on the residue classes. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) For m>=t>=s, the first s
 steps appear twice in f_s f_t and the remaining t-s steps once.
 This proves the product formula. Put k=kappa(q), l=kappa(2q).
 Both lie below one for 0<q<1/2. Summing the diagonal and the two

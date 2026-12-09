@@ -1,15 +1,13 @@
 ---
 name: theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair
 desc: |
-  L558, successor to refuted L301: exact horizon-family
-  responses with JUMP_X1 classified on its maximal parameter
-  classes; the pure-alpha row is asserted only on one fixed class
-  (in particular t == 3 mod 4). The necessary cone is nonempty,
-  so the registered class-family closure does not transport to the
-  horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
-  L198 and L199, both tier 0, and the class-unrealizability it
-  cites from L199 is open there, so no tier lift is filed. Map: T,
-  q = 3.
+  L558 (successor to refuted L301): exact horizon-family responses with
+  JUMP_X1 classified on maximal parameter classes; the pure-alpha row is
+  asserted only on one fixed class (t == 3 mod 4). The necessary cone is
+  nonempty, so class-family closure does not transport to the horizon. Parts
+  (i)-(ii) are self-contained; part (iii) uses tier-0 L198 and L199 (whose
+  class-unrealizability stays open there), so no tier lift is filed. Map: T, q
+  = 3.
 tags: []
 sources: []
 id: L558
@@ -109,7 +107,7 @@ status: proved
 tier: 0
 depends_on: [L198, L199]
 created: 2026-07-27T13:05:08Z
-updated: 2026-10-07T22:44:06Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair

@@ -5,7 +5,7 @@ desc: "The exact cofinal span supplier, its tested repairs, and the independent 
 tags: []
 sources: []
 created: 2026-10-29T15:45:00Z
-updated: 2026-10-29T15:45:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # The coupled index and real-factor obligation
@@ -19,7 +19,7 @@ $n$ choose a strict cutoff-two anchor $M\in\{18n,18n+1\}$ where integral
 vectors of height at most $R_n$ span the rational native kernel.
 [[theory/models_computation/burst_compression/L11441_adaptive_native_consumers/_index|The original-source consumer]]
 then excludes the same fixed ordinary integer value $F(z)$. Its relation
-to L528 itself is unknown, not referee-confirmed as strictly weaker.
+to L528 itself is unknown, not independently confirmed as strictly weaker.
 
 A sufficient geometric construction has these obligations:
 

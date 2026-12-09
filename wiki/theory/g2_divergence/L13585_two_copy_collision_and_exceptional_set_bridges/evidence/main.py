@@ -17,18 +17,43 @@ import math
 import sys
 import time
 from collections import defaultdict
+from fractions import Fraction
 
-import numpy as np
-from flint import arb, ctx
+from flint import acb, arb, arb_poly, ctx
 
 from tools import Checker, evidence_parser
 
 ctx.prec = 256
+LN2 = arb(2).log()
+PI = arb.pi()
 
 
 def log2_b(x: arb) -> arb:
     """Return log2(x) in flint.arb ball arithmetic."""
-    return x.log() / arb(2).log()
+    return x.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified integer ceiling of ball val, raising if ambiguous."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified integer floor of ball val, raising if ambiguous."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def frac_arb(val: Fraction) -> arb:
+    """Convert an exact Fraction to a certified arb ball."""
+    return arb(val.numerator) / val.denominator
 
 
 def check_1_constants(checker: Checker) -> None:
@@ -64,11 +89,11 @@ def check_1_constants(checker: Checker) -> None:
     )
 
 
-def check_2_double_parseval(checker: Checker, *, bmax: int, tol: float) -> None:
+def check_2_double_parseval(checker: Checker, *, bmax: int, tol: arb) -> None:
     """Verify double-Parseval identity, monotonicity, and diagonal mass at K = 4."""
-    alpha = math.log2(3.0)
-    theta = 1.0 / alpha
-    omt = 1.0 - theta
+    alpha = log2_b(arb(3))
+    theta = 1 / alpha
+    omt = 1 - theta
     K = 4
     mod3 = 3**K
     inv2 = (mod3 + 1) // 2
@@ -76,125 +101,156 @@ def check_2_double_parseval(checker: Checker, *, bmax: int, tol: float) -> None:
     for A in range(1, 80):
         inv2_p[A] = (inv2_p[A - 1] * inv2) % mod3
 
-    def E_K(u: int) -> float:
+    def E_K(u: int) -> arb:
         H = 4 * K + 60
-        c = np.zeros(H + 1, dtype=np.complex128)
-        c[0] = 1.0
+        c = [acb(0)] * (H + 1)
+        c[0] = acb(1)
+        two_pi = 2 * PI
         for j in range(1, K + 1):
-            s = np.zeros(H + 1, dtype=np.complex128)
-            val = 0.0j
+            s = [acb(0)] * (H + 1)
+            val = acb(0)
             for A in range(1, H + 1):
                 val = theta * c[A - 1] + omt * val
                 s[A] = val
             mod_m = 3 ** (K - j + 1)
             for A in range(j, H + 1):
                 r = (u * inv2_p[A]) % mod_m
-                ang = -2.0 * math.pi * (r / mod_m)
-                s[A] *= complex(math.cos(ang), math.sin(ang))
-            s[:j] = 0.0
+                s[A] *= acb(0, -two_pi * r / mod_m).exp()
+            for A in range(j):
+                s[A] = acb(0)
             c = s
-        return float(np.sum(np.abs(c) ** 2))
+        return sum((v.real * v.real + v.imag * v.imag for v in c), arb(0))
 
-    probs = [theta * (omt ** (b - 1)) for b in range(1, bmax + 1)]
-    dist: dict[tuple[int, int], float] = defaultdict(float)
-    diag_mass = 0.0
+    # Count exact integer multiplicities per (B4, X4) and per B4 (weights depend only on B4)
+    counts_by_b: dict[int, dict[int, int]] = defaultdict(lambda: defaultdict(int))
+    total_by_b: dict[int, int] = defaultdict(int)
     for b1 in range(1, bmax + 1):
-        p1 = probs[b1 - 1]
         B1 = b1
         X1 = inv2_p[B1]
         for b2 in range(1, bmax + 1):
-            p2 = p1 * probs[b2 - 1]
             B2 = B1 + b2
             X2 = (X1 + 3 * inv2_p[B2]) % mod3
             for b3 in range(1, bmax + 1):
-                p3 = p2 * probs[b3 - 1]
                 B3 = B2 + b3
                 X3 = (X2 + 9 * inv2_p[B3]) % mod3
                 for b4 in range(1, bmax + 1):
-                    p4 = p3 * probs[b4 - 1]
                     B4 = B3 + b4
                     X4 = (X3 + 27 * inv2_p[B4]) % mod3
-                    dist[(B4, X4)] += p4
-                    diag_mass += p4 * p4
+                    counts_by_b[B4][X4] += 1
+                    total_by_b[B4] += 1
 
-    by_B: dict[int, list[tuple[int, float]]] = defaultdict(list)
-    for (B, X), pr in dist.items():
-        by_B[B].append((X, pr))
-    pr_same_B = sum(sum(pr for _, pr in items) ** 2 for items in by_B.values())
-    diag_err = abs(diag_mass - (theta / (2.0 - theta)) ** K)
+    theta4 = theta**4
+    weight_b = {B4: theta4 * (omt ** (B4 - 4)) for B4 in total_by_b}
+    diag_mass = sum(
+        (arb(cnt) * (weight_b[B4] ** 2) for B4, cnt in total_by_b.items()), arb(0)
+    )
+    pr_same_B = sum(
+        ((arb(cnt) * weight_b[B4]) ** 2 for B4, cnt in total_by_b.items()), arb(0)
+    )
+    diag_err = abs(diag_mass - (theta / (2 - theta)) ** K)
     checker.check(
-        f'K=4 diagonal mass matches (theta/(2-theta))^4 within {tol:.0e} (bmax={bmax})',
-        diag_err < tol,
-        f'diag_err={diag_err:.3e}',
+        f'K=4 diagonal mass matches (theta/(2-theta))^4 within {float(tol.mid()):.0e} (bmax={bmax})',
+        bool(diag_err < tol),
+        f'diag_err={float(diag_err.mid()):.3e}',
     )
 
+    # Aggregate weighted pair mass per residue difference d in Z/mod3 Z
+    diff_mass = [arb(0)] * mod3
+    for B4, x_counts in counts_by_b.items():
+        pair_d = [0] * mod3
+        items = list(x_counts.items())
+        for X1, c1 in items:
+            for X2, c2 in items:
+                pair_d[(X1 - X2) % mod3] += c1 * c2
+        w2 = weight_b[B4] ** 2
+        for d in range(mod3):
+            if pair_d[d]:
+                diff_mass[d] += arb(pair_d[d]) * w2
+
+    e_cache = {u: E_K(u) for u in range(1, 8)}
     parseval_ok = True
     monotone_ok = True
-    max_diff = 0.0
-    prev_E = -1.0
+    max_diff = arb(0)
+    prev_E: arb | None = None
     for U in (1, 2, 4, 8):
-        lhs = 2.0 * sum((1.0 - u / U) * E_K(u) for u in range(1, U))
-        fejer_sum = 0.0
-        for items in by_B.values():
-            for X1, p1 in items:
-                for X2, p2 in items:
-                    d = (X1 - X2) % mod3
-                    if d == 0:
-                        F = float(U)
-                    else:
-                        xi = d / mod3
-                        F = (math.sin(math.pi * U * xi) / math.sin(math.pi * xi)) ** 2 / U
-                    fejer_sum += p1 * p2 * F
+        lhs = 2 * sum(((1 - arb(u) / U) * e_cache[u] for u in range(1, U)), arb(0))
+        fejer_sum = diff_mass[0] * U
+        for d in range(1, mod3):
+            if diff_mass[d] != 0:
+                xi = PI * d / mod3
+                f_val = ((U * xi).sin() / xi.sin()) ** 2 / U
+                fejer_sum += diff_mass[d] * f_val
         rhs = fejer_sum - pr_same_B
         diff = abs(lhs - rhs)
-        max_diff = max(max_diff, diff)
-        if diff >= tol:
+        max_diff = max_diff.max(diff)
+        if not bool(diff < tol):
             parseval_ok = False
-        if lhs < prev_E - 1e-15:
+        if prev_E is not None and not bool(lhs > prev_E):
             monotone_ok = False
         prev_E = lhs
 
     checker.check(
-        f'K=4 double-Parseval identity matches within {tol:.0e} for U in (1,2,4,8) (bmax={bmax})',
+        f'K=4 double-Parseval identity matches within {float(tol.mid()):.0e} for U in (1,2,4,8) (bmax={bmax})',
         parseval_ok,
-        f'max_diff={max_diff:.3e}',
+        f'max_diff={float(max_diff.mid()):.3e}',
     )
-    checker.check('K=4 collision excess E_K(U) is nondecreasing in U in (1,2,4,8)', monotone_ok)
+    checker.check(
+        'K=4 collision excess E_K(U) is nondecreasing in U in (1,2,4,8)', monotone_ok
+    )
 
 
 def check_3_physical_parseval(checker: Checker, *, levels: tuple[int, ...]) -> None:
     """Verify physical-space top-bit Parseval identity and diagonal mass on Z/2^l Z."""
-    theta = 1.0 / math.log2(3.0)
-    omt = 1.0 - theta
+    theta = 1 / log2_b(arb(3))
+    omt = 1 - theta
+    tol_eq = arb(1) / 10**50
     diag_ok = True
     parseval_ok = True
 
     for lvl in levels:
         N = 1 << lvl
-        n = np.arange(N, dtype=np.int64)
-        odd = np.zeros_like(n)
-        x = n.copy()
-        for _ in range(lvl):
-            b = x & 1
-            odd += b
-            x = np.where(b, (3 * x + 1) >> 1, x >> 1)
-        w = (theta**odd) * (omt ** (lvl - odd))
-        if abs(float(np.sum(w * w)) - (theta * theta + omt * omt) ** lvl) >= 1e-13:
+        theta_pows = [theta**k for k in range(lvl + 1)]
+        omt_pows = [omt**k for k in range(lvl + 1)]
+        w = []
+        for n_val in range(N):
+            x = n_val
+            odd = 0
+            for _ in range(lvl):
+                b = x & 1
+                odd += b
+                x = (3 * x + 1) >> 1 if b else x >> 1
+            w.append(theta_pows[odd] * omt_pows[lvl - odd])
+        diag_sum = sum((v * v for v in w), arb(0))
+        diag_ref = (theta * theta + omt * omt) ** lvl
+        if not (
+            diag_sum.overlaps(diag_ref) and bool(abs(diag_sum - diag_ref) < tol_eq)
+        ):
             diag_ok = False
-        m = np.fft.fft(w)
-        xi = np.arange(N, dtype=np.float64) / N
+
+        # Exact cyclic autocorrelation via certified arb_poly multiplication
+        prod_w = arb_poly(w) * arb_poly(w[::-1])
+        corr = [prod_w[N - 1]] + [
+            prod_w[N - 1 - d] + prod_w[2 * N - 1 - d] for d in range(1, N)
+        ]
+
+        # Certified DFT modes m[u] for u = 1..7
+        two_pi_over_n = 2 * PI / N
+        m_sq: dict[int, arb] = {}
+        for u in range(1, 8):
+            acc = acb(0)
+            for idx, w_val in enumerate(w):
+                acc += w_val * acb(0, -two_pi_over_n * ((u * idx) % N)).exp()
+            m_sq[u] = acc.real * acc.real + acc.imag * acc.imag
+
         for U in (1, 2, 4, 8):
-            lhs = 2.0 * sum((1.0 - u / U) * (abs(m[u]) ** 2) for u in range(1, U))
-            F = np.empty(N, dtype=np.float64)
-            F[0] = float(U)
-            F[1:] = (np.sin(math.pi * U * xi[1:]) / np.sin(math.pi * xi[1:])) ** 2 / U
-            if lvl == 8:
-                idx_diff = (np.arange(N)[:, None] - np.arange(N)[None, :]) % N
-                rhs = float(np.sum((w[:, None] * w[None, :]) * F[idx_diff])) - 1.0
-            else:
-                corr = np.real(np.fft.ifft(np.abs(m) ** 2))
-                rhs = float(np.sum(corr * F)) - 1.0
-            if abs(lhs - rhs) >= 1e-11:
+            lhs = 2 * sum(((1 - arb(u) / U) * m_sq[u] for u in range(1, U)), arb(0))
+            fejer_tot = corr[0] * U
+            for d in range(1, N):
+                xi = PI * d / N
+                f_val = ((U * xi).sin() / xi.sin()) ** 2 / U
+                fejer_tot += corr[d] * f_val
+            rhs = fejer_tot - 1
+            if not (lhs.overlaps(rhs) and bool(abs(lhs - rhs) < tol_eq)):
                 parseval_ok = False
 
     checker.check(
@@ -209,36 +265,67 @@ def check_3_physical_parseval(checker: Checker, *, levels: tuple[int, ...]) -> N
 
 def check_4_thresholds(checker: Checker) -> None:
     """Verify threshold and index inequalities in clauses (b) and (c)."""
-    alpha = math.log2(3.0)
-    theta = 1.0 / alpha
+    alpha = log2_b(arb(3))
+    theta = 1 / alpha
 
     col_ok = True
-    for a_prime in (0.01, 0.05, 0.2, 0.5, 1.5, 3.0):
+    for a_prime_fr in (
+        Fraction(1, 100),
+        Fraction(1, 20),
+        Fraction(1, 5),
+        Fraction(1, 2),
+        Fraction(3, 2),
+        Fraction(3, 1),
+    ):
+        a_prime_arb = frac_arb(a_prime_fr)
+        cand_a = theta * a_prime_arb / 4
+        if bool(cand_a < arb(1) / 4):
+            a_is_quarter = False
+            a_arb = cand_a
+        elif bool(cand_a > arb(1) / 4):
+            a_is_quarter = True
+            a_arb = arb(1) / 4
+        else:
+            col_ok = False
+            continue
         for K_star in (1, 10, 50):
-            a = min(0.25, theta * a_prime / 4.0)
-            l0 = max(math.ceil(2 * K_star / theta), math.ceil(alpha / a))
+            l0 = max(ceil_arb(2 * K_star / theta), ceil_arb(alpha / a_arb))
             for lvl in (l0, l0 + 1, l0 + 5, l0 + 50):
-                K0 = int((theta / 2.0) * lvl)
-                U = math.ceil(2 ** (a * lvl + 1))
+                K0 = floor_arb((theta / 2) * lvl)
+                if a_is_quarter and lvl % 4 == 0:
+                    u_ceil = arb(1 << (lvl // 4 + 1))
+                else:
+                    u_ceil = (arb(2) ** (a_arb * lvl + 1)).ceil()
                 for K in (K0 + 1, K0 + 2, lvl):
-                    if K_star > K or math.floor(2 ** (a_prime * K)) < U:
+                    exp_ak = a_prime_fr * K
+                    if exp_ak.denominator == 1:
+                        rhs_floor = arb(1 << exp_ak.numerator)
+                    else:
+                        rhs_floor = (arb(2) ** frac_arb(exp_ak)).floor()
+                    if K_star > K or not bool(rhs_floor >= u_ceil):
                         col_ok = False
 
     ex_ok = True
-    for a in (0.05, 0.2, 0.4, 0.8):
-        for c in (0.05, 0.2, 0.5, 0.9):
-            eps1 = min(a / (1.0 - a), c, 0.5)
-            N0 = max(4, math.ceil(2.0 / eps1))
+    for a_fr in (Fraction(1, 20), Fraction(1, 5), Fraction(2, 5), Fraction(4, 5)):
+        for c_fr in (Fraction(1, 20), Fraction(1, 5), Fraction(1, 2), Fraction(9, 10)):
+            eps1 = min(a_fr / (1 - a_fr), c_fr, Fraction(1, 2))
+            N0 = max(4, math.ceil(Fraction(2, 1) / eps1))
             for N in (N0, N0 + 1, N0 + 20):
-                j = int(eps1 * N)
+                j = math.floor(eps1 * N)
                 if not (2 <= j <= N // 2):
                     ex_ok = False
                 for lvl in range(N + 2, N + j + 1):
-                    if not (lvl - N - 1 < a * lvl and j - 1 - c * N < 0):
+                    if not (lvl - N - 1 < a_fr * lvl and j - 1 - c_fr * N < 0):
                         ex_ok = False
 
-    checker.check('clause (b) threshold checks: K >= K_* and ceil(2^(a l + 1)) <= floor(2^(a\' K))', col_ok)
-    checker.check('clause (c) threshold checks: 2 <= j <= N//2, l - N - 1 < a l, j - 1 - c N < 0', ex_ok)
+    checker.check(
+        "clause (b) threshold checks: K >= K_* and ceil(2^(a l + 1)) <= floor(2^(a' K))",
+        col_ok,
+    )
+    checker.check(
+        'clause (c) threshold checks: 2 <= j <= N//2, l - N - 1 < a l, j - 1 - c N < 0',
+        ex_ok,
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -257,7 +344,7 @@ def main(argv: list[str] | None = None) -> int:
     check_2_double_parseval(
         checker,
         bmax=14 if quick else 18,
-        tol=1e-10 if quick else 1e-12,
+        tol=arb(1) / 10**10 if quick else arb(1) / 10**12,
     )
     check_3_physical_parseval(checker, levels=(8,) if quick else (8, 10))
     check_4_thresholds(checker)

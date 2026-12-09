@@ -123,7 +123,11 @@ def check_identity(checker: Checker) -> None:
             if x % 2 == 0:
                 evens.append(steps - 1)
             x = shortcut(x)
-            left = n + 1 + sum((3**j * Q_STEP**s for j, s in enumerate(evens)), Fraction(0))
+            left = (
+                n
+                + 1
+                + sum((3**j * Q_STEP**s for j, s in enumerate(evens)), Fraction(0))
+            )
             right = Fraction(2**steps * (x + 1), 3 ** (steps - len(evens)))
             bad += left != right
     checker.check(
@@ -145,8 +149,10 @@ def check_grid(checker: Checker) -> None:
         found = None
         for k in range(1, mesh**count + 1):
             labels = [round(Fraction(100 * k * s, length)) for s in positions]
-            if all(abs(Fraction(100 * k * s, length) - label) <= Fraction(1, mesh)
-                   for s, label in zip(positions, labels, strict=True)):
+            if all(
+                abs(Fraction(100 * k * s, length) - label) <= Fraction(1, mesh)
+                for s, label in zip(positions, labels, strict=True)
+            ):
                 found = (k, labels)
                 break
         if found is None:
@@ -161,7 +167,10 @@ def check_grid(checker: Checker) -> None:
         top = max((abs(r) for r in residuals), default=0)
         for j, r in enumerate(residuals):
             coefficient = Fraction(6**top * 3**j) * Q_STEP**r
-            bad += coefficient.denominator != 1 or not 1 <= coefficient <= 9**top * 3**count
+            bad += (
+                coefficient.denominator != 1
+                or not 1 <= coefficient <= 9**top * 3**count
+            )
     checker.check(
         'the grid on 300 pseudo-random lists of at most 3 positions, with the mesh 4: a multiplier'
         ' k <= 4^e exists, the labels lie in [0, m], the residuals are at most (N/m)/4 + m, and the'
@@ -227,17 +236,24 @@ def order(poly: list[Fraction]) -> int:
     return next(i for i, c in enumerate(poly) if c != 0)
 
 
-def contact_matrix(series: list[int], order_m: int, degree: int) -> list[list[Fraction]]:
+def contact_matrix(
+    series: list[int], order_m: int, degree: int
+) -> list[list[Fraction]]:
     """Return the matrix of P - S A = 0 mod X^M in the coefficients of P, then of A, up to a degree."""
     rows = []
     for i in range(order_m):
         row = [Fraction(int(j == i)) for j in range(degree + 1)]
-        row += [Fraction(-series[i - a]) if 0 <= i - a < len(series) else Fraction(0) for a in range(degree + 1)]
+        row += [
+            Fraction(-series[i - a]) if 0 <= i - a < len(series) else Fraction(0)
+            for a in range(degree + 1)
+        ]
         rows.append(row)
     return rows
 
 
-def kernel(rows: list[list[Fraction]]) -> tuple[list[list[Fraction]], list[int], list[int]]:
+def kernel(
+    rows: list[list[Fraction]],
+) -> tuple[list[list[Fraction]], list[int], list[int]]:
     """Return a basis of the kernel by Cramer's rule, the pivot columns and the pivot rows.
 
     Each basis vector gives one free unknown the value of the pivot minor and the other free unknowns 0.
@@ -249,21 +265,32 @@ def kernel(rows: list[list[Fraction]]) -> tuple[list[list[Fraction]], list[int],
     order_of_rows = list(range(len(matrix)))
     rank = 0
     for column in range(columns):
-        pivot = next((i for i in range(rank, len(matrix)) if matrix[i][column] != 0), None)
+        pivot = next(
+            (i for i in range(rank, len(matrix)) if matrix[i][column] != 0), None
+        )
         if pivot is None:
             continue
         matrix[rank], matrix[pivot] = matrix[pivot], matrix[rank]
-        order_of_rows[rank], order_of_rows[pivot] = order_of_rows[pivot], order_of_rows[rank]
+        order_of_rows[rank], order_of_rows[pivot] = (
+            order_of_rows[pivot],
+            order_of_rows[rank],
+        )
         scale = matrix[rank][column]
         matrix[rank] = [x / scale for x in matrix[rank]]
         for i in range(len(matrix)):
             if i != rank and matrix[i][column] != 0:
                 factor = matrix[i][column]
-                matrix[i] = [x - factor * y for x, y in zip(matrix[i], matrix[rank], strict=True)]
+                matrix[i] = [
+                    x - factor * y for x, y in zip(matrix[i], matrix[rank], strict=True)
+                ]
         pivots.append(column)
         used_rows.append(order_of_rows[rank])
         rank += 1
-    minor = determinant([[rows[i][j] for j in pivots] for i in used_rows]) if pivots else Fraction(1)
+    minor = (
+        determinant([[rows[i][j] for j in pivots] for i in used_rows])
+        if pivots
+        else Fraction(1)
+    )
     basis = []
     for free in (c for c in range(columns) if c not in pivots):
         vector = [Fraction(0)] * columns
@@ -289,13 +316,15 @@ def determinant(matrix: list[list[Fraction]]) -> Fraction:
         result *= matrix[column][column]
         for i in range(column + 1, size):
             factor = matrix[i][column] / matrix[column][column]
-            matrix[i] = [x - factor * y for x, y in zip(matrix[i], matrix[column], strict=True)]
+            matrix[i] = [
+                x - factor * y for x, y in zip(matrix[i], matrix[column], strict=True)
+            ]
     return result
 
 
 def split(vector: list[Fraction], degree: int) -> tuple[list[Fraction], list[Fraction]]:
     """Return the pair (P, A) of a vector of coefficients."""
-    return trim(vector[: degree + 1]), trim(vector[degree + 1:])
+    return trim(vector[: degree + 1]), trim(vector[degree + 1 :])
 
 
 def check_pairs(checker: Checker) -> None:
@@ -307,14 +336,22 @@ def check_pairs(checker: Checker) -> None:
         support = rng.sample(range(top + 1), rng.randrange(1, 6))
         if trial % 3 == 0:
             support = [s for s in support if s >= 4] or [5]
-        series = [rng.randrange(1, 2**beta + 1) if i in support else 0 for i in range(top + 1)]
+        series = [
+            rng.randrange(1, 2**beta + 1) if i in support else 0 for i in range(top + 1)
+        ]
         for order_m in (9, 12):
             cases += 1
-            least = next(k for k in range(order_m + 1) if kernel(contact_matrix(series, order_m, k))[0])
+            least = next(
+                k
+                for k in range(order_m + 1)
+                if kernel(contact_matrix(series, order_m, k))[0]
+            )
             bad_structure += 2 * least > order_m
             basis, pivots, _ = kernel(contact_matrix(series, order_m, least))
             limit = math.factorial(len(pivots)) * 2 ** (beta * len(pivots))
-            bad_basis += any(x.denominator != 1 or abs(x) > limit for vector in basis for x in vector)
+            bad_basis += any(
+                x.denominator != 1 or abs(x) > limit for vector in basis for x in vector
+            )
             first_p, first_a = split(basis[0], least)
             bad_structure += not first_a
             common = gcd(first_p, first_a)
@@ -323,14 +360,24 @@ def check_pairs(checker: Checker) -> None:
             shifted += shift > 0
             reduced_p, reduced_a = first_p[shift:], first_a[shift:]
             bad_structure += len(gcd(reduced_p, reduced_a)) != 1
-            contact = subtract(reduced_p, multiply([Fraction(c) for c in series], reduced_a))
+            contact = subtract(
+                reduced_p, multiply([Fraction(c) for c in series], reduced_a)
+            )
             bad_structure += bool(contact) and order(contact) < order_m - shift
             if shift > 0:
                 bad_structure += not contact or order(contact) != order_m - shift
-            second_basis, second_pivots, _ = kernel(contact_matrix(series, order_m, order_m - least))
+            second_basis, second_pivots, _ = kernel(
+                contact_matrix(series, order_m, order_m - least)
+            )
             bad_structure += len(second_basis) < order_m - 2 * least + 2
-            limit = math.factorial(len(second_pivots)) * 2 ** (beta * len(second_pivots))
-            bad_basis += any(x.denominator != 1 or abs(x) > limit for vector in second_basis for x in vector)
+            limit = math.factorial(len(second_pivots)) * 2 ** (
+                beta * len(second_pivots)
+            )
+            bad_basis += any(
+                x.denominator != 1 or abs(x) > limit
+                for vector in second_basis
+                for x in vector
+            )
             independent = None
             for vector in second_basis:
                 other_p, other_a = split(vector, order_m - least)
@@ -346,8 +393,13 @@ def check_pairs(checker: Checker) -> None:
             for d in (2, 3):
                 x = Q_STEP**d
                 z = rng.randrange(1, 10**6)
-                for pair_p, pair_a, degree in ((first_p, first_a, least), (other_p, other_a, order_m - least)):
-                    contact = subtract(pair_p, multiply([Fraction(c) for c in series], pair_a))
+                for pair_p, pair_a, degree in (
+                    (first_p, first_a, least),
+                    (other_p, other_a, order_m - least),
+                ):
+                    contact = subtract(
+                        pair_p, multiply([Fraction(c) for c in series], pair_a)
+                    )
                     value = evaluate(contact, x)
                     if value != 0:
                         bad_sizes += value.numerator % 2 ** (d * order_m) != 0
@@ -385,12 +437,18 @@ def check_numbers(checker: Checker) -> None:
         bool((1 - alpha / 2) * arb('0.99') > arb('0.2054'))
         and bool(arb('1.99') * p < arb('0.73446'))
         and bool(arb('0.4002') / alpha < arb('0.25251'))
-        and Fraction(73446 + 25251 + 20, 10**5) < Fraction(9872, 10**4) < Fraction(99, 100) - 2 * W
+        and Fraction(73446 + 25251 + 20, 10**5)
+        < Fraction(9872, 10**4)
+        < Fraction(99, 100) - 2 * W
         and bool(p / 100 - 3 * w > 0)
         and bool(2 * p + 1 / alpha <= 2),
     )
     tiny = Fraction(1, 2**40)
-    good = Fraction(20000, 2**600) < tiny and 1010 <= 2**100 and Fraction(200, 2**700) < tiny
+    good = (
+        Fraction(20000, 2**600) < tiny
+        and 1010 <= 2**100
+        and Fraction(200, 2**700) < tiny
+    )
     # 2^(1/10) (L + 10) >= L + 11 for L >= 1000, since 2^(1/10) > 1.07 and 0.07 (L + 10) >= 1
     good = good and Fraction(107, 100) ** 10 < 2 and Fraction(7, 100) * 1010 >= 1
     good = good and Fraction(808, 100) * MESH + 4 * tiny < W
@@ -431,7 +489,8 @@ def check_numbers(checker: Checker) -> None:
 
     checker.check(
         'for U = 2^1000 the floor ((L - 2)^2 - 10^6)/400 is below 1.505 L at L = 1340 and above it at L = 1350',
-        floor(1340) < Fraction(1505, 1000) * 1340 and floor(1350) > Fraction(1505, 1000) * 1350
+        floor(1340) < Fraction(1505, 1000) * 1340
+        and floor(1350) > Fraction(1505, 1000) * 1350
         and bool(1 / (alpha.log() / arb(2).log()) < arb('1.506')),
     )
 
@@ -459,13 +518,15 @@ def check_controls(checker: Checker) -> None:
             good = good and x % 2 == 1
             x = shortcut(x)
         good = good and x % 2 == 0
-    checker.check('control: the start 2^N - 1 has no even term among its first N, and an even one next, for N <= 300',
-                  good)
+    checker.check(
+        'control: the start 2^N - 1 has no even term among its first N, and an even one next, for N <= 300',
+        good,
+    )
 
 
 def check_small_sizes(checker: Checker, bits: int) -> None:
     """Check 9: even terms at the sizes that can be computed."""
-    alpha = math.log2(3)
+    alpha = arb(3).log() / arb(2).log()
     least_count, least_ratio, where = None, None, None
     for n in range(1, 1 << bits):
         steps = 5 * (1 + n.bit_length())
@@ -480,12 +541,14 @@ def check_small_sizes(checker: Checker, bits: int) -> None:
     checker.check(
         f'data: on every start below 2^{bits}, the first 5 (1 + b(n)) terms hold at least 9 even ones for'
         ' b(n) >= 5, and at least 0.257 of them are even (least at 47)',
-        least_count == 9 and where == 47 and Fraction(257, 1000) < least_ratio < Fraction(258, 1000),
+        least_count == 9
+        and where == 47
+        and Fraction(257, 1000) < least_ratio < Fraction(258, 1000),
         f'least count {least_count}, least ratio {float(least_ratio):.4f} at {where}',
     )
     checker.check(
         'the elementary bound at the length 5 (1 + b(n)) is 2 even terms: 1 + alpha < 5 < 1 + alpha + alpha^2',
-        1 + alpha < 5 < 1 + alpha + alpha**2,
+        bool(1 + alpha < 5) and bool(1 + alpha + alpha**2 > 5),
     )
 
 
@@ -500,7 +563,11 @@ def check_reach_steps(checker: Checker) -> None:
     rng = random.Random(7)
     bad_count = bad_round = grids = 0
     for length in (32, 33, 100, 997, 3000):
-        pairs = [(Fraction(32), Fraction(0)), (Fraction(length), Fraction(0)), (Fraction(length), Fraction(1, 8))]
+        pairs = [
+            (Fraction(32), Fraction(0)),
+            (Fraction(length), Fraction(0)),
+            (Fraction(length), Fraction(1, 8)),
+        ]
         for _ in range(22):
             spacing = Fraction(rng.randrange(32 * 977, 977 * length + 1), 977)
             pairs.append((spacing, Fraction(rng.randrange(10**6), 10**6) * spacing))
@@ -509,31 +576,60 @@ def check_reach_steps(checker: Checker) -> None:
             start = rng.randrange(4 * length + 1)
             mesh_spacing = Fraction(math.floor(spacing * 100 * length), 100 * length)
             mesh_phase = Fraction(round(4 * phase), 4)
-            bad_count += not (31 <= mesh_spacing <= spacing and abs(mesh_phase - phase) <= Fraction(1, 8))
+            bad_count += not (
+                31 <= mesh_spacing <= spacing
+                and abs(mesh_phase - phase) <= Fraction(1, 8)
+            )
             bad_count += 2 * math.floor(length / mesh_spacing) * mesh_spacing < length
             far = [
                 x
                 for x in range(start, start + length)
-                if 3 * grid_distance(Fraction(x), start + mesh_phase, mesh_spacing) >= mesh_spacing
+                if 3 * grid_distance(Fraction(x), start + mesh_phase, mesh_spacing)
+                >= mesh_spacing
             ]
             bad_count += 10 * len(far) < length
-            bad_round += sum(4 * grid_distance(Fraction(x), start + phase, spacing) < spacing for x in far)
+            bad_round += sum(
+                4 * grid_distance(Fraction(x), start + phase, spacing) < spacing
+                for x in far
+            )
         for mesh_spacing in (Fraction(31), Fraction(length)):
-            for mesh_phase in (Fraction(0), Fraction(1, 4), Fraction(round(2 * mesh_spacing), 4)):
+            for mesh_phase in (
+                Fraction(0),
+                Fraction(1, 4),
+                Fraction(round(2 * mesh_spacing), 4),
+            ):
                 grids += 1
                 count = sum(
-                    3 * grid_distance(Fraction(x), mesh_phase, mesh_spacing) >= mesh_spacing for x in range(length)
+                    3 * grid_distance(Fraction(x), mesh_phase, mesh_spacing)
+                    >= mesh_spacing
+                    for x in range(length)
                 )
                 bad_count += 10 * count < length
     good = bad_count == 0 and bad_round == 0
     good = good and (Fraction(1, 6) - Fraction(1, 31) - Fraction(1, 10)) * 31 >= 1
-    good = good and all((4 * n + 5) * (4 * n + 1) * 100 * n * n <= 2500 * n**4 for n in range(3, 2000))
-    good = good and Fraction(72, 8) - 1 == Fraction(72, 9) and Fraction(1, 8) > Fraction(1, 9)
+    good = good and all(
+        (4 * n + 5) * (4 * n + 1) * 100 * n * n <= 2500 * n**4 for n in range(3, 2000)
+    )
+    good = (
+        good
+        and Fraction(72, 8) - 1 == Fraction(72, 9)
+        and Fraction(1, 8) > Fraction(1, 9)
+    )
     good = good and Fraction(32, 12) > Fraction(1, 4) + Fraction(1, 300)
-    good = good and all(Fraction(1, 8) + (Fraction(n, 32) + 2) / (100 * n) < Fraction(1, 4) for n in (1, 2, 32, 10**6))
-    good = good and 4 - 10 < -1 and 1 - Fraction(200, 9) < -1 and Fraction(1200, 6 * 10 * 2) == 10
+    good = good and all(
+        Fraction(1, 8) + (Fraction(n, 32) + 2) / (100 * n) < Fraction(1, 4)
+        for n in (1, 2, 32, 10**6)
+    )
+    good = (
+        good
+        and 4 - 10 < -1
+        and 1 - Fraction(200, 9) < -1
+        and Fraction(1200, 6 * 10 * 2) == 10
+    )
     for n in (10**3, 10**6, 10**12):
-        good = good and bool(1200 * arb(5 * n + 2).log() / (5 * n + 2) >= 200 * arb(n).log() / n)
+        good = good and bool(
+            1200 * arb(5 * n + 2).log() / (5 * n + 2) >= 200 * arb(n).log() / n
+        )
     checker.check(
         f'Proposition 7.1, its steps on {grids} grids in exact rationals: at least N/10 integers of a window are at'
         " distance >= d'/3 from a grid of the mesh, and each of them at distance >= d/4 from the grid that was"
@@ -544,9 +640,15 @@ def check_reach_steps(checker: Checker) -> None:
     bad = 0
     for _ in range(300):
         length = rng.randrange(64, 4097)
-        members = [rng.randrange(-(-i * length // 8), -(-(i + 1) * length // 8)) for i in range(8)]
+        members = [
+            rng.randrange(-(-i * length // 8), -(-(i + 1) * length // 8))
+            for i in range(8)
+        ]
         spacing = length + Fraction(rng.randrange(1, 35 * length), 7)
-        origins = [Fraction(rng.randrange(10**6), 10**6) * spacing, Fraction(members[0] + members[-1], 2)]
+        origins = [
+            Fraction(rng.randrange(10**6), 10**6) * spacing,
+            Fraction(members[0] + members[-1], 2),
+        ]
         for origin in origins:
             largest = max(grid_distance(Fraction(x), origin, spacing) for x in members)
             bad += 4 * largest < length
@@ -568,29 +670,41 @@ def check_reach_data(checker: Checker) -> None:
     """Check 13: a pseudo-random set with a smaller constant, as data."""
     rng = random.Random(13534)
     length = 4000
-    selected = [i for i in range(5 * length) if rng.random() < 100 * math.log(i + 2) / (i + 2)]
+    selected = [
+        i for i in range(5 * length) if rng.random() < 100 * math.log(i + 2) / (i + 2)
+    ]
     least = len(selected)
     eighths = True
+    eighth_len = length // 8
     for start in (0, length, 2 * length, 4 * length):
         window = [x for x in selected if start <= x < start + length]
         for i in range(8):
-            eighths = eighths and any(start + i * length / 8 <= x < start + (i + 1) * length / 8 for x in window)
+            eighths = eighths and any(
+                start + i * eighth_len <= x < start + (i + 1) * eighth_len
+                for x in window
+            )
         for _ in range(500):
-            spacing = rng.uniform(32, length)
-            phase = rng.uniform(0, spacing)
+            s_num, s_den = rng.uniform(32, length).as_integer_ratio()
+            p_num, p_den = rng.uniform(0, s_num / s_den).as_integer_ratio()
+            den = max(s_den, p_den)
+            s_scaled = s_num * (den // s_den)
+            p_scaled = p_num * (den // p_den)
             far = 0
             for x in window:
-                rest = (x - start - phase) % spacing
-                far += min(rest, spacing - rest) >= spacing / 4
+                rest = ((x - start) * den - p_scaled) % s_scaled
+                far += 4 * min(rest, s_scaled - rest) >= s_scaled
             least = min(least, far)
-    ratio = max(
-        sum(1 for x in selected if x < t) / math.log(t + 2) ** 2 for t in (10, 100, 1000, 10000, 5 * length)
-    )
+    ratios = [
+        arb(sum(1 for x in selected if x < t)) / (arb(t + 2).log() ** 2)
+        for t in (10, 100, 1000, 10000, 5 * length)
+    ]
+    ratio_ok = all(bool(r < 60) for r in ratios)
+    ratio_display = max(float(r.mid()) for r in ratios)
     checker.check(
         f'data, with the constant 100: for N = {length}, every one of 2000 pseudo-random grids leaves at least 16'
         f' members of its window at distance >= d/4 (least found: {least}); each eighth holds a member; and the set'
-        f' has at most {ratio:.1f} ln^2(t + 2) members below t at the sizes tried',
-        least >= 16 and eighths and ratio < 60,
+        f' has at most {ratio_display:.1f} ln^2(t + 2) members below t at the sizes tried',
+        least >= 16 and eighths and ratio_ok,
     )
 
 

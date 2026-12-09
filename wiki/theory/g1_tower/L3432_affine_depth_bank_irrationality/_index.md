@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T13:45:00Z
-updated: 2026-12-02T09:53:57Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3432_affine_depth_bank_irrationality
@@ -84,3 +84,7 @@ positive realizers are never substituted for that value.
 **How to verify.** Check the finite product coefficient by coefficient,
 the maximal denominator exponents, and strict growth of the tail
 valuations. The all-order argument is symbolic and self-contained.
+
+## Roadmap
+
+The stated rational-bank exclusion for eventually affine increasing depths with a fixed gap is closed at author standing (tier 0; no independent review or Lean formalization). Extending to bounded or periodic depth perturbations, nonperiodic calibrations, and arbitrary H1 tapes in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/_index|the short-coset transfer account]] remains open.

@@ -2,20 +2,17 @@
 name: matthews_leigh_1987_generalized_syracuse_fqx
 title: "Matthews–Leigh (1987): a generalization of the Syracuse algorithm in F_q[x]"
 desc: |
-  Matthews–Leigh (1987), J. Number Theory 25, 274–278: the Matthews–Watts
-  mappings on F_q[x] and its d-adic completion (mixing stated as there,
-  not proved here); two mappings on F_2[x] with provably divergent
-  trajectories (Examples 1–2, pages 275–278) whose residues mod x follow
-  a block pattern with no frequency limit, the second also with
-  periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period
-  2^n by its (2.22), a consequence the note does not state); L30's
-  matthews_cousin_falsifiers lead pins. PDF read; claims checked, proofs
-  unverified.
+  Matthews–Leigh (1987), J. Number Theory 25, 274–278: Matthews–Watts maps on
+  F_q[x] and its d-adic completion (mixing stated, unproved here); two F_2[x]
+  maps with provably divergent trajectories (Examples 1–2, pp. 275–278) whose
+  mod-x residues follow a block pattern with no frequency limit, the second
+  also having periodic points T^{2^n}(g_n) = g_n for n ≥ 1 (least period 2^n
+  by (2.22), unstated in note). PDF read; claims checked, proofs unverified.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T11:41:29Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Matthews–Leigh (1987): a generalization of the Syracuse algorithm in F_q[x]

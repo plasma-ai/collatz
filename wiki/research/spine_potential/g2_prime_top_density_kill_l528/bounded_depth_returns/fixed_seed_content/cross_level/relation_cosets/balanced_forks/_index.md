@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T22:00:00Z
-updated: 2026-10-27T00:10:49Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Genuine pd forks and the two-failure height problem
@@ -63,7 +63,7 @@ below are convergent controls.
    $2^{v_2(F(z_0))}\le |F(z_0)|\le z_0(|A|+|B|)$. Thus the
    supplier in step 5 contradicts the ordinary-integer consumer.
 
-This is a whole-win supplier obligation, not a referee-confirmed
+This is a whole-win supplier obligation, not an independently confirmed
 strictly weaker keystone. Occurrence and genuineness are established
 for this family; useful height is the sole missing implication in this
 particular sketch. Earlier singleton cosets and moving triples remain

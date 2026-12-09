@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T21:40:00Z
-updated: 2026-10-27T21:45:02Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3310_sparse_prescribed_integer_bank
@@ -60,3 +60,7 @@ not a solution of L527.
 Read the induction and prefix congruence in the proof. From the repository
 root run `uv run --no-sync python wiki/theory/g1_tower/L3310_sparse_prescribed_integer_bank/evidence/main.py`.
 The infinite assertions use the proof, not an extrapolation from these checks.
+
+## Roadmap
+
+The stated nonliteral prescribed-bank construction is closed at author standing (tier 0; no independent review or Lean formalization). Incorporating the full reset odd-part coefficient identity $c[p_j] = (2^{g_j}-1)2^{G_j}$ into the arithmetic exclusion in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/full_fibers/logical_scope|the full-source arithmetic argument]] remains open.

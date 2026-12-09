@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py`. Standard library only, exact integers, deterministic;
+Run `uv run --no-sync python wiki/research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/evidence/main.py`. Standard library only, exact integers, deterministic;
 the run prints every check and the re-derived census table. Exit 0 confirms
 every positive identity and both kills.
 

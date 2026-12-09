@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L328, L1053]
 created: 2026-10-24T20:30:00Z
-updated: 2026-10-24T20:36:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1065_intercept_run_cycle_exclusion
@@ -72,3 +72,7 @@ tail comparisons, reconstructs 47,453 admissible small literal words,
 tests inadmissible interval endpoints, and preserves the sign and
 multiplier controls. No open obligation remains in the stated exclusion
 under the disclosed published input.
+
+## Roadmap
+
+The stated single-interval raised-intercept exclusion is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Covering general staircases, noncoprime totals, and arbitrary words in [[research/g0_cycles/uniform_gcd_cycle_exclusion/_index|the full-target sketch]] remains open.

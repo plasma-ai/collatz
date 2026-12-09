@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T20:19:31Z
-updated: 2026-10-20T20:19:31Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Small rational models and the literal seed
@@ -164,7 +164,7 @@ It also converges at the real place, since g_n<=2^n
 and q<1/2, so G(q)>0. The real sign is not needed for
 the next argument.
 
-Binary parity coding is injective. If two infinite words
+Binary parity coding is injective. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) If two infinite words
 first differ at position t, their seed series agree through
 t-1. At t their difference has valuation exactly t, and
 all later summands have larger valuation. Thus their

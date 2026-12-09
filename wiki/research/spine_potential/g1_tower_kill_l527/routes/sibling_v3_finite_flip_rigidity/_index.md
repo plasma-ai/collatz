@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:15:00Z
-updated: 2026-10-07T21:03:37Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sibling_v3_finite_flip_rigidity
@@ -90,8 +90,7 @@ re-run from the tree.
 
 1. **Tape coordinates (HELD —
    [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]] proved tier 0,
-   [[theory/spine_potential/L689_tape_form_conjecture/_index|L689]] proved tier 0,
-   read live at filing).** L527 ⟺ TIF*_min: every H1 word's seed has
+   [[theory/spine_potential/L689_tape_form_conjecture/_index|L689]] proved tier 0).** L527 ⟺ TIF*_min: every H1 word's seed has
    infinite binary support; no DIV* hypothesis.
 2. **Per-fiber counting (this route's pose; tier-0 candidate).** Within any
    free-filler family, each Hamming-finite fiber holds at most one

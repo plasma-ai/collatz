@@ -1,19 +1,16 @@
 ---
 name: research/wall/drift/quantified_drift_floor_l63
 desc: |
-  Sharpening L63's floor. Open: the threshold residual of the
-  crash-stratum squeeze -- L111 carries the full super-logarithmic
-  exclusion strictly below the liminf threshold -1/(6 log 6); words
-  above it, or within a bounded offset of the threshold line, need
-  an input this floor lacks (a value floor, a window-discrepancy
-  statement, or an upper bound on D_p). Dormant:
-  the packing cap is attained at k_p = 3 (the orbit of 3 attains
-  C(3) = 128/81) and improves to E_p <= (1/3) log(1 + k_p/V) with a
-  verified value floor V as a named conditional input.
+  Sharpening L63's floor. Open: crash-stratum threshold residual -- L111
+  gives full super-logarithmic exclusion strictly below liminf -1/(6 log
+  6); words at or above it need missing inputs (value floor, window
+  discrepancy, or D_p upper bound). Dormant: packing cap attains at k_p =
+  3 (orbit of 3 gives C(3) = 128/81) and improves to E_p <= (1/3) log(1 +
+  k_p/V) given a verified value floor V as conditional input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/drift/quantified_drift_floor_l63

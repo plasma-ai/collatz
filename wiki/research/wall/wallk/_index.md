@@ -2,18 +2,16 @@
 name: research/wall/wallk
 desc: |
   The wallk family: what level-k counting engines and backward censuses
-  can read of the sign -- per-sign ancestry-rate equality at every fixed
-  level with exact Perron brackets at k = 2..5, the repaired attribution
-  guard, the slack-frontier law and its threshold criterion, blind-bar
-  attainment, the consumption-necessity cells, the OLA-1 face
-  identification, anchored census transport across signs, backward-walk
-  duality and the mirror calculus, the diagonal exact-mu form, the
-  distinct-chain refinement, the realized class congruence and the
-  pair's 2-adic datum.
+  read of sign -- per-sign ancestry-rate equality at every level with
+  exact Perron brackets (k = 2..5), repaired attribution guard,
+  slack-frontier law and threshold criterion, blind-bar attainment,
+  consumption-necessity cells, OLA-1 face identification, sign-transported
+  anchored censuses, backward-walk duality, mirror calculus, diagonal
+  exact-mu, distinct-chain refinement, class congruence, and 2-adic datum.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallk
@@ -37,15 +35,13 @@ classification. The kernel (K) door records the earlier 3-adic
 kernel results at their recorded standing, the aggregate-vs-pointwise
 gap being the residual L563 and L564 leave open.
 
-[[research/wall/wallk/backward_walk_duality_certificates_l564/_index|backward_walk_duality_certificates_l564/]]: Work on L564's backward-walk census: re-reading the off-stem minimum
-as the least y whose minimal-exponent backward walk W survives tau
-steps, making the residual pointwise gap an orbit question for W;
-carrying the tau >= 55 certificate via L548's F1 identity to the f=1
-end-class object; a four-move supply weld aimed at the
-coset-minimum center gate; a theorem-level prior-art reading; and
-a conjectured growth law min rep >= tau^(-C') (3/2)^tau mirroring
-Rozier's Lower Bound Hypothesis, trend-checked through tau = 61.
-None closes the general pointwise gap.
+[[research/wall/wallk/backward_walk_duality_certificates_l564/_index|backward_walk_duality_certificates_l564/]]: Work on L564's backward-walk census: re-reading off-stem minimum as
+least y whose minimal-exponent backward walk W survives tau steps
+(casting pointwise gap as one orbit question for W); carrying tau >= 55
+certificate via L548 F1 identity to f = 1 end-class; four-move supply
+weld targeting coset-minimum center gate; theorem-level prior-art
+reading; and conjectured floor min rep >= tau^(-C') (3/2)^tau mirroring
+Rozier's LBH (checked to tau = 61). General gap stays open.
 
 [[research/wall/wallk/blind_bar_attainment_l185/_index|blind_bar_attainment_l185/]]: The general-q side of L185: at odd q the bar (q^r - 2^r)/(q - 2) is
 attained by the all-ones-prefix mechanism exactly where a
@@ -83,23 +79,21 @@ and any violation must have v_r PROD(1 - 1/(q v_j)) < 1. Next: a
 bound-shaped search at q = 5, or a depth-uniform handle extending
 the q = 9 depth <= 2 argument.
 
-[[research/wall/wallk/mirror_calculus_package_l563/_index|mirror_calculus_package_l563/]]: Around L563's mirror-calculus package: two source components not
-reconstructible as theorems, the SBC criterion (definitions
-unrecovered, constants unsourced) and the departure chain behind
-clause (e)'s kernel (filed as a self-contained 2-adic lemma); and a
-route re-basing the package's classical clauses on published
-theorems (Bernstein's 2-adic expansion, Daudin–Pierre's window
-congruence, the Krasikov/Wirsching local rule and count), leaving
-L564(2)'s pruning completeness the one clause found unpublished.
+[[research/wall/wallk/mirror_calculus_package_l563/_index|mirror_calculus_package_l563/]]: Around L563's mirror-calculus package: two source parts not
+reconstructible as theorems -- SBC criterion (unrecovered definitions,
+unsourced constants) and departure chain behind clause (e) kernel (filed
+as self-contained 2-adic lemma) -- plus route re-basing classical
+clauses on published theorems (Bernstein 2-adic expansion, Daudin-Pierre
+window congruence, Krasikov/Wirsching local rule and count), leaving
+L564(2)'s pruning completeness as sole unpublished clause.
 
-[[research/wall/wallk/ola1_face_identification_l223/_index|ola1_face_identification_l223/]]: Residual questions on L223's identification of the per-step
-annotation v_2(v_t + 1) with a 2-adic read of c rho_t against 3^m:
-the tie case S_t = d is vacuous on realized chains (a size bound
-from the margin identity rules it out at every step with m >= 1,
-so the census's zero ties are forced); the FROM-1, any-root, and
-other-q analogs are unbuilt; and any consumer of the face must
-read the value distribution of the >= 2 branch, where genuine sign
-content could live, rather than the forced one-bit skeleton.
+[[research/wall/wallk/ola1_face_identification_l223/_index|ola1_face_identification_l223/]]: Residual questions on L223's identification of per-step annotation
+v_2(v_t + 1) with a 2-adic read of c rho_t against 3^m: tie case S_t = d
+is vacuous on realized chains (margin-identity size bound rules it out
+for all m >= 1, forcing zero census ties); FROM-1, any-root, and other-q
+analogs are unbuilt; and any consumer must read the >= 2 branch value
+distribution (where sign content can live) rather than the forced
+one-bit skeleton.
 
 [[research/wall/wallk/realized_class_congruence_l186/_index|realized_class_congruence_l186/]]: The class-shift question that L186's congruence makes well-posed:
 does the sign flip act on per-class census minima as the pure
@@ -119,15 +113,13 @@ with certified unequal per-sign rates would refute the theorem, and
 the windowed engine provably outside D'_3 would void its
 applicability there.
 
-[[research/wall/wallk/slack_frontier_law_l262/_index|slack_frontier_law_l262/]]: L262's open residual: the asymptotic fate of the failure frontier
-sigma_fail(r), hence the signs' widening-vs-collapse dichotomy,
-turns on the growth of the cheapest INTO-u spines B_u(r) over the
-beater anchor sets, exactly so as far as the frontier law holds
-(proved for r <= 7 only; frontier achievers in that window: u = 11,
-43 at c = -1; u = 85 at r = 1, then u = 5, at c = +1). The
-beater-entry minimum's per-rung increments are irregular; only the
-floor B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells is proved,
-and no growth law or mechanism is known.
+[[research/wall/wallk/slack_frontier_law_l262/_index|slack_frontier_law_l262/]]: L262's open residual: asymptotic fate of failure frontier sigma_fail(r)
+-- hence signs' widening-vs-collapse dichotomy -- turns on growth of
+cheapest INTO-u spines B_u(r) over beater anchor sets as far as the
+frontier law holds (proved for r <= 7 only; achievers: u = 11, 43 at c =
+-1; u = 85 at r = 1 then u = 5 at c = +1). Increments are irregular;
+only floor B_u(r + 1) >= B_u(r) + 1 on doubly-defined cells is proved,
+with no growth law or mechanism known.
 
 [[research/wall/wallk/two_adic_datum_entailed_l158/_index|two_adic_datum_entailed_l158/]]: Two kill routes against L158's verdicts on the pair's 2-adic datum.
 One would derive the mod-4/8 dichotomy in a pure word-statistics

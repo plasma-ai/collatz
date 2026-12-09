@@ -4,7 +4,7 @@ desc: Conditional Haar cylinders, a weighted exponent-walk occupation bound, ret
 tags: []
 sources: []
 created: 2026-10-28T17:30:31Z
-updated: 2026-10-28T17:30:31Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10053_native_pair_haar_coalescence/_proof
@@ -29,7 +29,7 @@ therefore a simple symmetric random walk.
 Two 2-adic integers share their first k parity bits exactly when they
 are congruent modulo 2^k. Along any common prefix their difference is
 multiplied by an odd unit and divided by 2^k. The first differing bit
-therefore has zero-based index v2(z-x). For e!=0 set
+therefore has zero-based index v2(z-x). (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) For e!=0 set
 v(e)=v2(3^e-1); elementary factorization gives v(e)=1 for odd e and
 v(e)=2+v2(|e|) for even e. With w=v2(c), interpreted as infinity when
 c=0, the holding time H including the next exponent move satisfies

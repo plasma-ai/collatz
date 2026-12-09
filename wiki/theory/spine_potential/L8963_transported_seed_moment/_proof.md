@@ -4,7 +4,7 @@ desc: "Exact weighted parity products give the transported source a finite 59/20
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L8963_transported_seed_moment/_proof
@@ -165,5 +165,6 @@ For completeness the finite parity bijection used above follows by lifting
 a residue modulo 2^i to its two residues modulo 2^(i+1). Its i-th
 iterates differ by an odd number, so exactly one lift has each next
 parity. Induction gives all first-K parity words exactly once.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 The analytic proof and rational exponent certificates are author evidence;
 finite progression and endpoint checks do not establish an all-horizon norm.

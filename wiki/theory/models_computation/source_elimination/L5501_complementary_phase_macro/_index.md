@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T16:00:00Z
-updated: 2026-10-27T16:13:39Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5501_complementary_phase_macro
@@ -35,3 +35,7 @@ variable-clock phase rule repairs an unbounded part of its even exit.
 The remaining exits and
 global fixed-original exhaustion remain open; the new companion is
 always compared with the originalR.
+
+## Roadmap
+
+The stated complementary earlier-guard macro and variable-clock even-exit repair are closed at author standing (tier 0; no independent review or Lean formalization). Closing the remaining exits and global fixed-original exhaustion remains open.

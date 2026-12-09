@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:00:00Z
-updated: 2026-10-27T09:30:38Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3297_cofinal_numerator_character
@@ -53,3 +53,7 @@ updates. [[theory/g1_tower/L3298_bounded_source_height_obstruction/_index|L3298]
 shows that bounded coefficients and nonrational reduction alone cannot
 give that bound. Rational cyclic sources fail the reduction hypothesis;
 no admissible cyclic root is removed.
+
+## Roadmap
+
+The stated cofinal integer-escaping numerator character is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a quantitative height and degree-gap bound for actual reset sources remains open in the linked integral-sources research argument.

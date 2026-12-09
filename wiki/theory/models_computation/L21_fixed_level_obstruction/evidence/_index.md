@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-10-03T02:23:58Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction/evidence
@@ -28,5 +28,4 @@ condition), which the claim's tier 1 cites.
 
 ***
 
-Run `python3 main.py` (full) or `python3 main.py --quick`;
-exit 0 means every check passed.
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L21_fixed_level_obstruction/evidence/main.py` (full) or add `--quick`; exit 0 means every check passed.

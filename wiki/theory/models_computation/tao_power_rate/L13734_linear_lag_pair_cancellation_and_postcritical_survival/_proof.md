@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_proof
 desc: |
-  Complete proof of L13734: Vandehey-free multi-stage fairness partition and
-  dual-partition logarithmic defect sum, effective full-range shift-RMS
-  word-state TV cancellation (zero Subspace Theorem), pointwise linear-lag
-  cancellation via Evertse-Schlickewei (2002) Theorem 3.1, sharp postcritical
-  high-component survival order k^(-1/2 - C^2/(2 C_*^2)), dyadic maximal-Azuma
-  log-free gradient O((1 + ell)^(-1/4)) and TV = 1 local wall, and
-  arbitrary-schedule fertile-head arrival kernel and moment criteria.
+  Proof of L13734: Vandehey-free multi-stage fairness partition and
+  dual-partition log defect sum; effective full-range shift-RMS word-state TV
+  cancellation (zero Subspace Theorem); pointwise linear-lag cancellation via
+  Evertse-Schlickewei (2002) Thm 3.1; sharp postcritical survival k^(-1/2 -
+  C^2/(2 C_*^2)); dyadic maximal-Azuma log-free gradient O((1+ell)^(-1/4)) and
+  TV = 1 local wall; and arbitrary-schedule fertile-head arrival kernel and
+  moment criteria.
 tags: []
 sources: []
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_proof

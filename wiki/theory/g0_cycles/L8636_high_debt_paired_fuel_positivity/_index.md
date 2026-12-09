@@ -15,7 +15,7 @@ statement: |
 status: "open"
 depends_on: []
 created: 2026-10-29T13:40:00Z
-updated: 2026-10-29T13:56:48Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L8636_high_debt_paired_fuel_positivity
@@ -103,3 +103,8 @@ A uniform bound would also exclude the
 described there. Restricting a supplier to both actual antipodes of one
 ordinary closed source may avoid that extra obligation; no such supplier
 is proved here.
+
+## Roadmap
+
+- [ ] Prove positivity of the ternary-free fuel at every current debt $e \ge 4$ (accounting for cumulative ternary precision loss and arbitrary packet concatenations), or construct a counterexample.
+- [ ] Alternatively, supply a restricted ordinary closed-source antipodal bound in [[research/g0_cycles/nonone_returns/fuel_packets/_index|the fuel-packets sketch]] that avoids the auxiliary cycle obligation of [[theory/g0_cycles/L8638_auxiliary_minus_seventeen_cycle_obligation/_index|L8638]].

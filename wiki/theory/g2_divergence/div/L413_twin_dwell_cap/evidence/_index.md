@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T17:21:22Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/div/L413_twin_dwell_cap/evidence
@@ -22,6 +22,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` (~0.5 s) or `python3 main.py` (full,
-~6 s; extends the chain walk from j = 300 to j = 2000 and the twin
-census from j = 12 to j = 14) from this folder.
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/div/L413_twin_dwell_cap/evidence/main.py --quick` (~0.5 s) or `uv run --no-sync python wiki/theory/g2_divergence/div/L413_twin_dwell_cap/evidence/main.py` (full, ~6 s; extends the chain walk from j = 300 to j = 2000 and the twin census from j = 12 to j = 14).

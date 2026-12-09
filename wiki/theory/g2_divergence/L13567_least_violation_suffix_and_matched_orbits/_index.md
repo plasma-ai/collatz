@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits
 desc: |
-  Two statements on what a failure of the linear floor would look
-  like. A least violation of t <= K (1 + b(n) + E_t(n)) ends one step
-  past K times its charge with K odd terms, and for K >= 7 the word
-  after its second block of even terms fixes the term there among
-  all starts of no more bits. And for two orbits whose even counts
-  stay within one and which do not meet, a weighted difference of the
-  terms exceeds 2^(N/4) after N steps when the first orbit has few
-  even terms for its length. Neither gives a second orbit or
-  excludes a violation.
+  Two structural constraints on hypothetical failures of the linear floor. Any
+  least violation of t <= K(1 + b(n) + E_t(n)) ends one step past K times its
+  charge with K odd terms, and for K >= 7 the word after its second even block
+  uniquely determines that term among starts of no more bits. For two disjoint
+  orbits whose even counts stay within 1, a weighted difference exceeds
+  2^(N/4) after N steps when the first has few even terms. Excludes no
+  violation.
 tags: []
 sources: []
 id: L13567
@@ -41,23 +39,20 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T20:16:44Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_proof|_proof]]: The proof of L13567. A least violation ends exactly one step past K
-times its charge, with K odd terms last, because each of its
-prefixes costs no more. Its first two blocks of odd terms are
-shorter than three times the bits of the start, so the second block
-of even terms ends early, and the long word after it fixes the term
-there among the integers of that size. For two orbits, a weighted
-difference is multiplied by 3/2 at each step where both terms are
-odd and loses at most a bounded factor elsewhere; when the even
-counts stay within one and the orbits do not meet, it vanishes in
-one block of odd terms at most. Complete on the page.
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_proof|_proof]]: Self-contained proof of L13567. By minimality of earlier prefixes, a least
+violation ends exactly one step past K times its charge with K trailing odd
+terms; its first two odd blocks have length < 3 b(n), so the second even
+block ends early and the suffix fixes the term among integers of that size.
+For two disjoint orbits with even counts within 1, a weighted difference
+scales by 3/2 on joint odd steps and loses boundedly elsewhere, vanishing in
+<= 1 odd block.
 
 [[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/evidence/_index|evidence/]]: Exact checks of the proof of L13567: the least violations for
 K = 1 and K = 2 with clause (a) on both, the two steps of clause

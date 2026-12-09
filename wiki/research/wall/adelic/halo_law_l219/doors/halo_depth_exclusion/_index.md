@@ -1,20 +1,18 @@
 ---
 name: research/wall/adelic/halo_law_l219/doors/halo_depth_exclusion
 desc: |
-  Walled door: decide cycle existence from halo data — the
-  word-computable 2-adic residues r_s(V) = x_d(V) mod 2^s and the
-  window-distance functional they determine — truncated at any
-  fixed depth. The wall is depth blindness, proved here: for every
-  s, explicit window pairs have IDENTICAL depth-s halo packages and
-  opposite truth (one window holds the word's fixed point, the other
-  does not), so no functional of depth-s halo data decides; the
-  decisive depth is exactly the rigidity threshold, and reaching it
-  re-poses the original problem.
+  Walled door: decide cycle existence from fixed-depth truncated halo data
+  -- word-computable 2-adic residues r_s(V) = x_d(V) mod 2^s and their
+  window-distance functional. Walled by depth blindness (proved here): for
+  every s, explicit window pairs share identical depth-s halo packages
+  with opposite truth (one holds fixed point, one does not), so no depth-s
+  halo functional decides; decisive depth equals rigidity threshold,
+  re-posing the original problem.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T22:40:00Z
-updated: 2026-10-07T21:04:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/adelic/halo_law_l219/doors/halo_depth_exclusion

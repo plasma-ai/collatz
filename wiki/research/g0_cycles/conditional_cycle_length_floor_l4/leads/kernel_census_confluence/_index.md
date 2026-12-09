@@ -1,21 +1,19 @@
 ---
 name: research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence
 desc: |-
-  Open lead: three areas name one missing build, two at the same
-  constants. This claim's kernel-verified-floor door estimates the
-  chunked kernel-decide ladder at H(2^32)/H(2^40)/H(2^48); L271's
-  only machine-certified basin bounds at c = +1 are exactly
-  V = 2^32 and V = 2^40 (128-bit C sweeps, program reliance); L19's
-  kernel census clause needs the same verified-reflection layer.
-  One build serves all three: a kernel floor at ladder height
-  (below the 2^71 premise), L271's V provenance, an L19 census
+  Open lead: three areas need one build, two at identical constants. This
+  claim's kernel-verified-floor door targets chunked kernel-decide ladder
+  H(2^32)/H(2^40)/H(2^48); L271's machine-certified c = +1 basin bounds
+  are V = 2^32 and V = 2^40 (128-bit C sweeps, program reliance); L19's
+  kernel census needs the same verified-reflection layer. One build yields
+  a kernel floor below 2^71, L271 V provenance, and an L19 census
   fragment.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:06:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/conditional_cycle_length_floor_l4/leads/kernel_census_confluence

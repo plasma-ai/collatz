@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence
@@ -265,7 +265,12 @@ crossing in the explicit family requires at least four runs.
 
 [[theory/g2_divergence/L11549_unbounded_finite_zero_lifts/_index|L11549_unbounded_finite_zero_lifts/]]: For each of the native shortcut alphabets {110,101}, {1101110,1110110}, and {11110111000,11110110100}, and every H, a positive ordinary integer realizes a finite word with at least H consecutive zero digits in its canonical original-lift expansion. Each witness keeps one original and its complete endpoints throughout. The originals vary with H; no infinite positive realization is asserted.
 
-[[theory/g2_divergence/L11550_signed_newton_carry_family/_index|L11550_signed_newton_carry_family/]]: For a positive integer path 8h_(n+1)=9h_n+s_n, s_n in {0,1}, the Newton carries C_N=(h_0+sum_(m<N)8^m Delta^m s_0)/8^N are integral on each valid prefix and satisfy C_N+sum_(j<L)8^j Delta^(N+j)s_0=8^L C_(N+L). For N=2^r, r>=3, the positive original h_0=8(8^N-1)/17 follows (01)^(N/2), has C_N=(2^N+16)/34, and then follows at least floor((r+6)/3) zero digits. Its native shifted original 2h_0-4 is already less than 8^N. Thus no polynomial-in-N carry bound holds uniformly after the ordinary-origin digit cutoff.
+[[theory/g2_divergence/L11550_signed_newton_carry_family/_index|L11550_signed_newton_carry_family/]]: For positive integer paths 8h_(n+1) = 9h_n + s_n (s_n in {0, 1}), Newton
+carries C_N = (h_0 + sum_(m<N) 8^m Delta^m s_0)/8^N are integral on valid
+prefixes and satisfy C_N + sum_(j<L) 8^j Delta^(N+j) s_0 = 8^L C_(N+L). For
+N = 2^r (r >= 3), h_0 = 8(8^N - 1)/17 follows (01)^(N/2) with C_N = (2^N +
+16)/34, then >= floor((r+6)/3) zero digits, while 2h_0 - 4 < 8^N. Hence no
+polynomial-in-N carry bound holds uniformly past the ordinary-origin cutoff.
 
 [[theory/g2_divergence/L11551_paid_mersenne_depth_family/_index|L11551_paid_mersenne_depth_family/]]: Let k>=3, a=1 for odd k and a=2 for even k, Z=a*2^(11k)-16, L=11k-10+v_2(a), and M=(Z-752)/256=2^(L+2)-3. The positive native input Z-1 is three-divisible, has depth four, and follows (11110111000)^k. The unchanged original M-1 is strictly J9-cheaper with price ratio <2^-40, has two actual even steps to 2^L-1, whole relative deposit 3/M over them, and complete initial D(M-1)=3L-4. This is a finite-head family and asserts neither infinite input realizability nor a failure of cofinal H2.
 
@@ -412,14 +417,13 @@ sqrt(X) consecutive odd steps almost wholly in such bands; for bands
 [L, 8L) the exponent is 0.6204. Asymptotic and not effective; it rests
 on a published Subspace theorem and on an exact finite count.
 
-[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506_paid_move_game_even_step_floor/]]: A finite game on the positive integers, with a free move x -> 27x/8 and
-a paid move within 44 of 3^b x / 8, reaches the shifted endpoint of
-every orbit with at most as many paid moves as the orbit has even
-steps, plus the number of decimal digits of the seed. So exponential
-growth of the game's maximum gives a linear floor on even steps that
-is uniform in the seed, the explicit form of L984; and that growth is
-equivalent to power decay, at the integers, of one explicit Fourier
-transform. Neither is proved. Exact maxima through seven paid moves.
+[[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506_paid_move_game_even_step_floor/]]: A finite game on positive integers (free move x -> 27x/8; paid move within
+44 of 3^b x / 8) reaches every orbit's shifted endpoint using at most its
+even-step count plus the seed's decimal digit count. Exponential growth of
+the game's maximum yields a seed-uniform linear floor on even steps
+(explicit form of L984) and is equivalent to power decay at integers of an
+explicit Fourier transform. Neither is proved; exact maxima through 7 paid
+moves.
 
 [[theory/g2_divergence/L13512_uniform_seed_even_step_floor/_index|L13512_uniform_seed_even_step_floor/]]: On every positive shortcut orbit the even steps before time t exceed
 every multiple of ln t, up to a constant times the logarithm of the
@@ -429,27 +433,21 @@ in the seed. It comes from a bound for the paid-move game of L13506:
 ln ln M_k = o(k). The constants are not effective, and L984 stays
 open.
 
-[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515_game_bound_digit_forms/]]: Equivalent forms of the two open bounds for the paid-move game of
-L13506. The exponential bound M_k <= A^(k+1) holds exactly when one
-explicit integer recursion grows at least like log n, and exactly
-when 2-adic valuations of sparse sums at 8/27 are linear in a cost.
-The polynomial bound ln M_k <= C (k+1)^d holds exactly when the
-number of non-zero digits of one division by 27/8 is at least a power
-of log m, and exactly when valuations of polynomials with few terms
-and small coefficients are polynomial in the number of terms. A
-bound for polynomials with increasing partial valuations would
-suffice. None of the bounds is proved.
+[[theory/g2_divergence/L13515_game_bound_digit_forms/_index|L13515_game_bound_digit_forms/]]: Equivalent forms of the two open bounds for L13506's paid-move game.
+Exponential bound M_k <= A^(k+1) is equivalent to >= c log n growth of an
+explicit integer recursion and to linear 2-adic valuation bounds for sparse
+sums at 8/27. Polynomial bound ln M_k <= C (k+1)^d is equivalent to a
+power-of-log-m floor on nonzero digits of one division by 27/8 and
+polynomial valuation bounds for sparse small-coefficient polynomials
+(increasing partial valuations suffice). None is proved.
 
-[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516_one_ratio_digit_hypothesis/]]: One unconditional inequality bounds the transform of L13506 at the
-shifted endpoint of an orbit from below by the number of even steps;
-so decay exp(-a (ln m)^beta) of the transform gives a floor
-t^beta / ln t on even steps. The hypothesis (T), that m (2/3)^j is
-far from the integers for at least c ln m indices j, is equivalent to
-a bound on paths of the map x -> (3x + a)/2 with few non-zero a, to
-a bound on 2-adic valuations, and to power Fourier decay for biased
-digits at ratio 2/3. It implies a floor of order sqrt(t) on even
-steps, uniform in the seed, and it follows from power decay of the
-transform. Neither hypothesis is proved.
+[[theory/g2_divergence/L13516_one_ratio_digit_hypothesis/_index|L13516_one_ratio_digit_hypothesis/]]: Unconditional lower bound on L13506's transform at an orbit's shifted
+endpoint from its even-step count, so decay exp(-a (ln m)^beta) gives an
+even-step floor t^beta / ln t. Hypothesis (T) — m(2/3)^j stays far from Z
+for >= c ln m indices j — is equivalent to bounds on x -> (3x+a)/2 paths
+with few nonzero a, 2-adic valuations, and power Fourier decay at ratio 2/3.
+(T) gives a seed-uniform sqrt(t) even-step floor and follows from power
+decay; neither is proved.
 
 [[theory/g2_divergence/L13522_counted_predecessor_paths_arc_bound/_index|L13522_counted_predecessor_paths_arc_bound/]]: For every t not divisible by 3 and every X >= 2^2^2^163 t, at least
 X / (t^(25/11) 2^2^2^163) odd starts in [X/32, X) reach the odd part
@@ -459,16 +457,13 @@ public formal development behind Lau's preprint; the statement names
 only the accelerated map. Tier 0: the check is outside the corpus's
 Lean tree.
 
-[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524_finite_horizon_criterion/]]: Count the n <= X that reach, within 10.46 log n steps, a value y >= 3
-that stays at or above y for kappa log n further steps. If this count
-is o(X) along one sequence, every orbit reaches 1; with strict
-inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
-Lau's preprint, whose formal statement a local Lean build checked.
-With no hypothesis: the part of the count with witness time below
-alpha log n saves a power for every alpha < 3/log(4/3), the time at
-which a typical orbit has come down; and the starts whose orbit stays
-above a power of log n up to a witness number O(X (log X)^(-A)). The
-converses are the separate claims L13525 and L13526.
+[[theory/g2_divergence/L13524_finite_horizon_criterion/_index|L13524_finite_horizon_criterion/]]: Count n <= X reaching within 10.46 log n steps a value y >= 3 staying >= y
+for kappa log n further steps: o(X) along one sequence implies every orbit
+reaches 1 (strict inequality excludes unbounded orbits), conditional on
+Lau's Theorem 1.3 (formal statement checked in a local Lean build).
+Unconditionally, witnesses before alpha log n save a power for alpha <
+3/log(4/3), and starts staying above a log power up to a witness number O(X
+(log X)^(-A)). Converses are L13525 and L13526.
 
 [[theory/g2_divergence/L13525_finite_horizon_converse/_index|L13525_finite_horizon_converse/]]: The converse of clause (b) of L13524: if every orbit reaches 1, the
 count N'_kappa(X) of L13524 is o(X) for every kappa > 0. Conditional
@@ -485,210 +480,151 @@ number below a cycle other than that of 1 falls into that cycle, and
 boundedness alone gives no such comparison. A counterexample would
 need a cycle other than that of 1.
 
-[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534_squared_log_even_step_floor/]]: On every positive shortcut orbit the number of even steps before
-time t is at least about (log2 t)^2/400: for every start n and time
-t, E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400 with
-U = max(2^1000, 100 (2 + b(n))). It comes from a local floor: among
-N >= 2^1000 steps from a start of at most N/5 bits there are more
-than (log2 N)/100 even ones. The proof is elementary and effective,
-by rational approximants at two orders to a sparse polynomial at a
-power of 2/3; it uses positivity and integrality once each. L984
-stays open.
+[[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534_squared_log_even_step_floor/]]: Every positive shortcut orbit has >= about (log2 t)^2/400 even steps before
+time t: E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400 with U =
+max(2^1000, 100(2 + b(n))). Follows from a local floor: N >= 2^1000 steps
+from <= N/5 bits contain > (log2 N)/100 even steps. Elementary, effective
+proof via rational approximants at two orders to a sparse polynomial at a
+power of 2/3, using positivity and integrality once each. L984 remains open.
 
-[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535_linear_even_floor_equivalent_forms/]]: Five open statements about the shortcut map stand or fall together:
-a uniform linear floor for the even steps of every orbit,
-E_t(n) >= c t - B (1 + b(n)); a uniform saving in the height of a
-term; the staircase bound, a uniform bound for the 2-adic valuation
-of y plus a sum of terms 3^(j-1) (2/3)^(p_j); a bound, with a loss
-below the critical saving, for the mixed moment over [0, 2^h) at
-the horizon kappa/(1 - p) = 6.528...; and the statement that, for
-some D and every large h, no positive start below 2^h has at most
-h/100 even steps among its first D h, which is also a signed sum
-over the last ternary digits of an endpoint. The passage from the
-moment to the floor uses L13522; the others use no hypothesis. Any
-admissible slope of L13523 gives them all. None is proved; L984 is
-weaker.
+[[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535_linear_even_floor_equivalent_forms/]]: Five open shortcut-map statements are equivalent: uniform linear even-step
+floor E_t(n) >= c t - B(1 + b(n)); uniform height saving; staircase 2-adic
+valuation bound for y + sum 3^(j-1)(2/3)^(p_j); mixed-moment bound on [0,
+2^h) at horizon kappa/(1-p) = 6.528... beating critical saving; and for some
+D and large h, no positive start < 2^h with <= h/100 even steps in D h steps
+(ternary-digit sum). Moment -> floor uses L13522; L13523 slopes imply all.
+None proved; L984 is weaker.
 
-[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536_few_even_steps_counts_and_fibers/]]: Counts of the starts of the shortcut map with few even steps. In any
-set of 2^h consecutive integers, at most K^(s+1) starts have at most
-s even steps among their first h^(1+eta). The integers with one
-clock, one endpoint and s even steps number at most C v^s for every
-v > 2^gamma = 1.581383..., gamma = max H_2(p)(1 - alpha p)/(1 - p),
-and at least (3/2)^s/(3s/2 + 1) for some endpoints; the same upper
-bound holds for a short interval of endpoints. With L13534 these give
-three bounds for the mixed moment on [0, 2^h) past the horizon
-6.528, each of which fails on the mirror interval.
+[[theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_index|L13536_few_even_steps_counts_and_fibers/]]: Counts of shortcut starts with few even steps. Among 2^h consecutive
+integers, <= K^(s+1) have <= s even steps in h^(1+eta) steps. Starts with
+fixed clock, endpoint (or short endpoint interval), and s even steps number
+<= C v^s for every v > 2^gamma = 1.581383..., gamma = max H_2(p)(1 - alpha
+p)/(1 - p), and >= (3/2)^s/(3s/2 + 1) for some endpoints. Combined with
+L13534, these give three mixed-moment bounds on [0, 2^h) past horizon 6.528
+that fail on the mirror interval.
 
-[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538_odd_count_horizon_criterion/]]: Count the starts below 2^h that have at least tau h odd terms among
-their first L h. If the count is o(2^h) along one sequence, for a
-threshold tau below (3/5)(L - 1), or below kappa + (3/5)(L - 2 kappa)
-at a horizon L past 2 kappa = 4.82, every orbit reaches 1. The same
-follows from a bound for the mixed mass with a loss below an explicit
-allowance, such as M(3419/2000, 21, 1/20) or M(17/16, 6, 1/256).
-These two clauses rest on L13522. With no hypothesis: past the
-horizon 2 kappa, a bound that holds on every set of 2^h consecutive
-integers has a loss above the allowance at every tilt, by
-(2/5)(L - 2 kappa) log2 z.
+[[theory/g2_divergence/L13538_odd_count_horizon_criterion/_index|L13538_odd_count_horizon_criterion/]]: Starts < 2^h with >= tau h odd terms in their first L h: o(2^h) along one
+sequence for tau < (3/5)(L-1), or tau < kappa + (3/5)(L - 2 kappa) past L >
+2 kappa = 4.82, implies every orbit reaches 1, as does a mixed-mass bound
+beating an allowance (e.g. M(3419/2000, 21, 1/20) or M(17/16, 6, 1/256)),
+via L13522. Unconditionally, past 2 kappa any bound over every 2^h
+consecutive integers loses more than the allowance by (2/5)(L - 2 kappa)
+log2 z at every tilt.
 
-[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540_neighbouring_row_repair_criterion/]]: A conditional statement: a linear floor for the even steps of every
-positive orbit follows from a bound on the quotients of one root
-descent of L772, on one pair of short rows that the proof supplies
-from the word alone. A start of few bits forces every short row onto
-one line of negative slope, positivity forces two neighbouring rows
-to be independent, and their descent must then be expensive. The
-bound on the quotients is open. Three rectangles of rows, a guard
-that puts a fixed factor in every value, and the common divisor of
-the values as a least common multiple of two orders.
+[[theory/g2_divergence/L13540_neighbouring_row_repair_criterion/_index|L13540_neighbouring_row_repair_criterion/]]: Conditional criterion: a linear even-step floor for every positive orbit
+follows from bounding the quotients of one L772 root descent on a
+word-determined pair of short rows. A small-bit start forces all short rows
+onto one negative-slope line, positivity makes two neighbouring rows
+independent, and their descent must be costly. The quotient bound stays
+open. Also covers three row rectangles, a fixed-factor value guard, and the
+common divisor as an lcm of two orders.
 
-[[theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index|L13542_discrete_digit_rank_obstruction/]]: No function that reads the binary digits of y with one fixed real
-matrix for each digit, and takes its values in a discrete group, is
-at once nonnegative, at most a multiple of log y, lower by at least
-1 after every odd step of the shortcut map in y = n + 1, and higher
-by at most a constant after every even step. Such a function would
-prove the linear floor for even steps. Every size, both reading
-orders and all real entries are covered; values with unbounded
-denominators are not. An author-recorded argument; the card says
-what was derived again, what was read, and what the claim does not
-give.
+[[theory/g2_divergence/L13542_discrete_digit_rank_obstruction/_index|L13542_discrete_digit_rank_obstruction/]]: No function reading binary digits of y with one fixed real matrix per digit
+and valued in a discrete group is simultaneously nonnegative, O(log y),
+decreasing by >= 1 at every odd shortcut step in y = n + 1, and rising by <=
+C at every even step (which would prove the linear even-step floor). Covers
+all matrix sizes, reading orders, and real entries; unbounded denominators
+are excluded. Author-recorded argument detailing what was re-derived, read,
+and not proved.
 
-[[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543_signed_two_order_walk_floor/]]: A signed form of the two-order estimate of L13534, and what it gives
-for walks of positive integers with 2 x' = 3 x + a, |a| <= 2: a walk
-from 1 with J edges has at least about (log2 J)^2/400 edges with a
-nonzero a, and an integer m has at least about
-(ln ln m)^2/(1600 (ln 2)^2) powers m (2/3)^j at distance at least
-eps from the integers. Every constant is explicit. The one-ratio
-hypothesis (T) of L13516 asks for ln m and stays open; this method
-stops at the square of a logarithm. An author-recorded proof,
-complete on its page.
+[[theory/g2_divergence/L13543_signed_two_order_walk_floor/_index|L13543_signed_two_order_walk_floor/]]: Signed form of L13534's two-order estimate for positive-integer walks 2 x' =
+3 x + a (|a| <= 2): a J-edge walk from 1 has >= about (log2 J)^2/400 edges
+with a != 0, and every integer m has >= about (ln ln m)^2/(1600 (ln 2)^2)
+powers m(2/3)^j at distance >= eps from the integers, with explicit
+constants. L13516's hypothesis (T) requires ln m and stays open; this method
+stops at (log)^2. Self-contained author-recorded proof.
 
-[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_index|L13545_path_cost_negative_base_weight/]]: The cost of the paths of L13516 is, up to the factor 5, the number
-of non-zero digits in base -3/2: d(m) + 1 <= w(m) <= 5 (d(m) + 1).
-So the one-ratio hypothesis (T) says that every integer has a
-positive proportion of non-zero digits in that base, and the floor
-of L13543 bounds the digit count from below. Costs of products are
-at most 34 times the product of the costs. The digit columns of
-consecutive squares are bounded from above by the cost of the root
-and from below by a second difference, and a polynomial floor for
-the cost is reduced, both ways, to a count of occupied columns. No
-hypothesis is proved. An author-recorded proof on two claims.
+[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_index|L13545_path_cost_negative_base_weight/]]: Up to factor 5, L13516's path cost w(m) equals the nonzero base-(-3/2) digit
+count d(m): d(m) + 1 <= w(m) <= 5(d(m) + 1). Thus hypothesis (T) asserts a
+positive share of nonzero base-(-3/2) digits, and L13543 lower-bounds d(m).
+Products satisfy w(ab) <= 34 w(a) w(b); consecutive-square digit columns are
+bounded above by root cost and below by a second difference; a polynomial
+cost floor reduces both ways to occupied columns. Unproved; author-recorded.
 
-[[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547_entropy_route_all_scale_count/]]: The all-scale count of the entropy route, as a claim: for every
-X > 0 and every target t prime to 3, at least
-floor(X / (t^(21/10) D_all)) odd n < X reach t within
-10.46 log(n/t) ordinary steps and 3.4881 log(n/t) Syracuse steps,
-with D_all = 2^(71 + (21/10) K) < 2^(2^(2^19)). Conditional on one
-imported exponential-sum bound, through L13549, and on two lemmas of
-Lau's preprint. The proof is the route's Sections 2 to 8 and 10 to
-13, with clause (a) of L13549. A fresh-context review and a separate
-grade are filed: tier 1, for the implication from the imported
-statements to the statement, while L13549 stands at tier 1.
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/_index|L13547_entropy_route_all_scale_count/]]: All-scale entropy-route count: for every X > 0 and target t coprime to 3, >=
+floor(X / (t^(21/10) D_all)) odd n < X reach t within 10.46 log(n/t)
+ordinary steps and 3.4881 log(n/t) Syracuse steps, with D_all = 2^(71 +
+(21/10) K) < 2^(2^(2^19)). Conditional on one imported exponential-sum bound
+via L13549(a) and two lemmas of Lau's preprint (Sections 2-8, 10-13).
+Fresh-context review and grade filed: tier 1 for the implication while
+L13549 stands at tier 1.
 
-[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548_entropy_route_density_constant/]]: The explicit lower density of the entropy route, as a claim: the
-starts whose Collatz orbit reaches 1 have lower natural density at
-least Delta = Lambda^N 3^(-q) 2^(-K) / (450 log(4/3)) >
-2^(-3^327513), with every deadline c log n for c > 3/log(4/3) and
-half of it at the critical deadline. Conditional on one imported
-exponential-sum bound, through L13549. No onset is given. The proof
-is the route's Sections 2 to 8 and 14, with clause (a) of L13549. A
-fresh-context review and a separate grade are filed: tier 1, for the
-implication from that bound to the statement, while L13549 stands at
-tier 1.
+[[theory/g2_divergence/L13548_entropy_route_density_constant/_index|L13548_entropy_route_density_constant/]]: Explicit lower density of the entropy route: starts reaching 1 have lower
+natural density >= Delta = Lambda^N 3^(-q) 2^(-K) / (450 log(4/3)) >
+2^(-3^327513), for every deadline c log n (c > 3/log(4/3)) and half that at
+the critical deadline, with no onset. Conditional on one imported
+exponential-sum bound via L13549(a) (Sections 2-8, 14). Fresh-context review
+and grade filed: tier 1 for the implication while L13549 stands at tier 1.
 
-[[theory/g2_divergence/L13549_common_total_modular_bridge/_index|L13549_common_total_modular_bridge/]]: The modular bridge of the entropy route, as a claim: from every
-positive integer prime to 3 there is a legal inverse path of exactly
-480000 odd steps and total valuation K = 240000 (2 * 3^327501 + 1)
-into any unit class mod 3^q, for every q up to 3570000, with
-K < 3^327513; and every unit class mod 3^(q + 480000) is reached by
-more than its share of the block words. Conditional on one imported
-exponential-sum bound, Theorem 5.1 of Vandehey, whose proof is not
-verified here. The proof is the route's Section 9. A fresh-context
-review and a separate grade are filed: tier 1, for the implication
-from that bound to the statement.
+[[theory/g2_divergence/L13549_common_total_modular_bridge/_index|L13549_common_total_modular_bridge/]]: Entropy-route modular bridge: from every positive integer coprime to 3, a
+legal inverse path of exactly 480000 odd steps and total valuation K =
+240000 (2 * 3^327501 + 1) < 3^327513 reaches any unit class mod 3^q for
+every q <= 3570000, and every unit class mod 3^(q + 480000) receives more
+than its uniform share of block words. Conditional on Vandehey's Theorem 5.1
+(proof unverified here); Section 9 proof. Fresh-context review and grade
+filed: tier 1 for the implication.
 
-[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553_linear_floor_above_critical_density/]]: What a linear floor for the even steps would give if its constant
-were above c_0 = 1 - log_3 2 = 0.369...: no divergent orbit, so both
-halves of the divergence question at once; at most
-1/(3 (2^gamma - 1)) cycles, gamma = 1/(1 - c) - log2 3; and every
-start in a cycle within C (1 + b(n)) steps. And the same floor for
-positive rationals with odd denominator, with the height in place of
-the bit length, fails for every constant above c_0, on the periodic
-rationals (3^K - 2^K)/(2^N - 3^K). An implication from an open
-hypothesis, with a complete proof; it proves nothing about an orbit.
+[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553_linear_floor_above_critical_density/]]: Consequences of a linear even-step floor with constant c > c_0 = 1 - log_3 2
+= 0.369...: no divergent orbit (resolving both halves of divergence), at
+most 1/(3(2^gamma - 1)) cycles with gamma = 1/(1 - c) - log2 3, and every
+start enters a cycle within C(1 + b(n)) steps. By contrast, the height-based
+analogue for odd-denominator positive rationals fails for every c > c_0 on
+(3^K - 2^K)/(2^N - 3^K). Complete implication from an open hypothesis;
+proves nothing unconditionally.
 
-[[theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index|L13554_top_reader_maximum_rank_obstruction/]]: No finite maximum of signed edge sums of one deterministic automaton
-that reads the binary digits of n + 1 from the top satisfies the two
-step inequalities of a rank for the even-step floor: if it falls by
-at least 1 at every odd step, its rise at even steps is unbounded.
-This covers a kind of reader that compares, which L13542 leaves out;
-it does not cover readers from the lowest digit or maxima over the
-runs of a nondeterministic automaton. The proof uses L5348 and
-L5983. It excludes a class of proofs and bounds no orbit.
+[[theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction/_index|L13554_top_reader_maximum_rank_obstruction/]]: No finite maximum of signed edge sums of a single deterministic top-down
+binary reader of n + 1 satisfies the rank inequalities for the even-step
+floor: falling by >= 1 at every odd step forces unbounded rise at even
+steps. Covers comparison readers omitted by L13542, but not bottom-up
+readers or maxima over nondeterministic runs. Proved from L5348 and L5983;
+excludes a proof class and bounds no orbit.
 
-[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555_squared_log_floor_two_sided_walks_and_rationals/]]: The squared-logarithm floor of L13534 in three wider settings, each
-with the constant 1/400: walks that may subtract one before halving
-y = n + 1 as well as add one; positive rationals with odd
-denominator, by the size of numerator plus denominator; and a form
-for words that are a product of few powers of short blocks, which a
-positive integer of at most N/5 bits follows for N steps only with
-a positive share of even letters. The clause behind them allows
-signed coefficients, a real loss of a bounded number of bits and an
-odd denominator. It gives no linear floor and nothing at the
-density 1 - log_3 2. An author-recorded proof, complete on its
-page.
+[[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555_squared_log_floor_two_sided_walks_and_rationals/]]: Extends L13534's (log)^2/400 floor to three settings: walks allowing -1 or
++1 before halving y = n + 1; odd-denominator positive rationals (by
+numerator + denominator); and products of few powers of short blocks, where
+a <= N/5-bit integer following N steps needs a positive even share. Core
+clause allows signed coefficients, bounded bit loss, and odd denominators.
+Gives no linear floor or density 1 - log_3 2; self-contained author-recorded
+proof.
 
-[[theory/g2_divergence/L13556_three_state_usage_record_pair/_index|L13556_three_state_usage_record_pair/]]: One explicit strict record pair, x' = T^84(x) with x + 1 and x' + 1
-odd, on which every automaton with at most three states that reads
-the binary digits of x + 1 from the top takes each of its edges
-equally often and ends in the same state. The two numerals have
-25,642,603 digits and differ by moving six ones across a fixed
-word. So no family of functions of such edge counts, with or
-without the depth v_2(x + 1), decreases along every record pair. A
-finite certificate, checked by program on the integers; nothing is
-claimed for four states or for readers from the lowest digit.
+[[theory/g2_divergence/L13556_three_state_usage_record_pair/_index|L13556_three_state_usage_record_pair/]]: Explicit strict record pair x' = T^84(x) (x + 1 and x' + 1 odd; 25,642,603
+binary digits differing by shifting six 1s across a fixed word) on which
+every <= 3-state deterministic top-down binary automaton traverses every
+edge equally often and ends in the same state. Hence no family of functions
+of such edge counts (with or without v_2(x + 1)) decreases along every
+record pair. Program-checked finite integer certificate; leaves >= 4 states
+and bottom-up readers open.
 
-[[theory/g2_divergence/L13559_pumping_record_pairs/_index|L13559_pumping_record_pairs/]]: Two explicit families of record pairs x, x' = T^t(x) whose binary
-numerals of x + 1 and x' + 1 differ in the length of one run and in
-nothing else: a run of zeros below the leading one, or the leading
-run of ones. The run can be as long as wanted and its growth a
-multiple of any period. So a family of max-plus readers of the
-digits, none with a cycle of negative weight on one of the two
-digits, with the depth v_2(x + 1), never falls along every record
-pair; this holds for every reader with weights at least 0. A signed
-reader with three states does fall on every pair of one family, so
-the condition on the cycles cannot be dropped. The least pair is
-1486, 2510.
+[[theory/g2_divergence/L13559_pumping_record_pairs/_index|L13559_pumping_record_pairs/]]: Two explicit record-pair families x, x' = T^t(x) whose binary numerals of
+x+1 and x'+1 differ only in one run length (a zero run below the leading 1,
+or the leading 1-run), arbitrarily long with growth a multiple of any
+period. Hence no max-plus digit-reader family without negative-weight
+single-digit cycles (even with v_2(x+1)) — including all nonnegative readers
+— decreases on all record pairs. A 3-state signed reader decreases on one
+family; least pair is (1486, 2510).
 
-[[theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors/_index|L13561_ceiling_three_halves_orbit_parity_floors/]]: Floors for both parities along every orbit of x -> ceil(3x/2). The
-orbit is a walk of the kind of L13543 that pays exactly at its odd
-terms, and the orbit plus one is a walk that pays exactly at its
-even terms. So L13543 (c) gives at least about (log2 J)^2/400 odd
-terms and as many even terms among the first J terms, for every
-start; and the hypothesis (T) of L13516, which is not proved, would
-give both parities a share of at least 1/H. On the orbit of 1 the
-share of odd terms is 0.492, 0.5059 and 0.49998 at 10^3, 10^4 and
-10^5 terms. The first clause is of use only beyond 2^1002 terms.
+[[theory/g2_divergence/L13561_ceiling_three_halves_orbit_parity_floors/_index|L13561_ceiling_three_halves_orbit_parity_floors/]]: Parity floors for every orbit of x -> ceil(3x/2). The orbit (resp. orbit +
+1) is an L13543 walk paying exactly at odd (resp. even) terms, so L13543(c)
+gives >= about (log2 J)^2/400 odd and even terms in the first J terms
+(useful only beyond 2^1002 terms), while unproved hypothesis (T) of L13516
+would give share >= 1/H for both. On the orbit of 1, odd shares are 0.492,
+0.5059, and 0.49998 at 10^3, 10^4, and 10^5 terms.
 
-[[theory/g2_divergence/L13563_power_of_three_correction_walks/_index|L13563_power_of_three_correction_walks/]]: Scaled by 3 to the number of even steps, an orbit of the shortcut
-map is a walk 2 W' = 3 W + a whose j-th nonzero correction is
-exactly 3^j, and the linear floor for even steps says that such a
-walk with k corrections has length at most a multiple of k + log W_0.
-That bound fails for the walks whose j-th correction is only asked
-to be at most 3^j in absolute value, which reach the length
-0.79 k^2, and for those whose j-th correction is a signed power of
-3 with exponent at most j, which reach k log2 k - 0.45 k; with a
-free exponent it fails at one correction. So a proof of the floor
-in this form has to use the exact exponent of each correction.
+[[theory/g2_divergence/L13563_power_of_three_correction_walks/_index|L13563_power_of_three_correction_walks/]]: Scaled by 3^(even steps), a shortcut orbit is a walk 2 W' = 3 W + a whose
+j-th nonzero correction is exactly 3^j, so the linear even-step floor asks
+for length <= C(k + log W_0) with k corrections. This fails if the j-th
+correction is only <= 3^j in magnitude (length 0.79 k^2) or any signed power
++-3^e with e <= j (length k log2 k - 0.45 k), and fails at k = 1 with free
+exponent. Thus any proof in this form must use the exact exponent of each
+correction.
 
-[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564_terminal_gap_even_step_floor/]]: The gap form of the squared-logarithm floor with the last block of
-even steps left out. Among the first N terms from n, with
-N >= 2^1000 and N >= 5 (1 + b(n)), and with rho blocks of even
-terms: rho > (log2 N)/100, or the even terms outside the block that
-holds the last term number more than 2.25e-7 N 2^(-20 rho). So a
-window with one long block that ends at least a quarter of the way
-in, and few even terms before it, has more than (log2 N)/101
-blocks; this covers every such window at the density 1 - log_3 2,
-from the original start. It uses clause (a) of L13555. Nothing for
-several long blocks in one window.
+[[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564_terminal_gap_even_step_floor/]]: Gap form of the squared-log floor excluding the final even block. Among the
+first N terms from n (N >= 2^1000, N >= 5(1 + b(n))) with rho even blocks,
+either rho > (log2 N)/100 or even terms outside the terminal block exceed
+2.25e-7 N 2^(-20 rho). Thus any window with one long block ending >= N/4 in
+and few prior even terms has > (log2 N)/101 blocks (covering density 1 -
+log_3 2 from the start). Uses L13555(a); does not handle several long
+blocks.
 
 [[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_index|L13565_subset_sum_multiplicity_form_of_linear_floor/]]: The linear floor for the even steps as a bound on coincidences of
 subset sums. For the values y_i = T^i(n) + 1, i < N, let M_N(n) be
@@ -699,25 +635,21 @@ every q > 4/3, with E the number of even steps. And the floor
 holds exactly when the base can be taken below 4/3, with no factor
 in n. An equivalent form; it proves no bound.
 
-[[theory/g2_divergence/L13566_slowly_displaced_correction_exponents/_index|L13566_slowly_displaced_correction_exponents/]]: The walk of an orbit, scaled by 3 to its number of even steps, adds
-3^j at its j-th payment. If the exponents may be permuted with a
-displacement at most g(j), for any g that tends to infinity however
-slowly, there is a walk of positive integers from 2 whose share of
-payments tends to 0; the same holds if the exponent may exceed j by
-at most g(j); and in both cases all the payments but a set of
-density 0 can keep their own exponent. So a proof of the linear
-floor has to use the exact exponent of almost every correction, up
-to a bounded displacement at most. No statement about an orbit.
+[[theory/g2_divergence/L13566_slowly_displaced_correction_exponents/_index|L13566_slowly_displaced_correction_exponents/]]: Scaled by 3^(even steps), a shortcut orbit walk adds 3^j at its j-th
+payment. If exponents may be permuted with displacement <= g(j) or exceed j
+by <= g(j) for any g(j) -> infinity (however slowly), a positive-integer
+walk from 2 exists whose payment share tends to 0, even keeping exact
+exponents outside a density-0 set. Thus any proof of the linear floor must
+use exact correction exponents almost everywhere (up to bounded
+displacement). No orbit claim.
 
-[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567_least_violation_suffix_and_matched_orbits/]]: Two statements on what a failure of the linear floor would look
-like. A least violation of t <= K (1 + b(n) + E_t(n)) ends one step
-past K times its charge with K odd terms, and for K >= 7 the word
-after its second block of even terms fixes the term there among
-all starts of no more bits. And for two orbits whose even counts
-stay within one and which do not meet, a weighted difference of the
-terms exceeds 2^(N/4) after N steps when the first orbit has few
-even terms for its length. Neither gives a second orbit or
-excludes a violation.
+[[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567_least_violation_suffix_and_matched_orbits/]]: Two structural constraints on hypothetical failures of the linear floor. Any
+least violation of t <= K(1 + b(n) + E_t(n)) ends one step past K times its
+charge with K odd terms, and for K >= 7 the word after its second even block
+uniquely determines that term among starts of no more bits. For two disjoint
+orbits whose even counts stay within 1, a weighted difference exceeds
+2^(N/4) after N steps when the first has few even terms. Excludes no
+violation.
 
 [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569_eightfold_band_pd_and_midpoint_counts/]]: Bands [L, 8L) with lower edges a factor 16 apart. (a) N consecutive odd
 values of any orbit, D_0 of them outside the bands, satisfy
@@ -1028,90 +960,69 @@ zero-external-paper effective elementary power law D(B) <<_d B^(-0.056032)
 in O_(d,C)(sqrt(z)) steps for every C < 9/2 (3x+1, 3x-1, 3x+5) and every
 C < 5^31 / 2^69 (5x+1, including C = 63/8).
 
-[[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/]]: Master barrier-predecessor duality converting fixed-barrier survival bounds
-E(X, B) or e_log(B) directly into no divergence and finitely many positive
-cycles: endpoint-uniform gamma > 1 (zero-import), single-barrier L5432
-equivalence at exponent 21/32, annular boxed floor [a, X] with liminf
-B e_log(B) = 0 => no divergence (relative to Vandehey-free entropy_route
-sections s02/s04/s08/s14.1-14.3), and multi-window critically-tilted
-dyadic-shell inequalities with thresholds Delta_(2,L) < 0.0219245066151...,
-Delta_(20,L) < 0.0008894562333..., bar_pi_L < 0.5292389043..., and cycle
-threshold p_c = 0.5662380382... .
+[[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/]]: Master barrier-predecessor duality turning barrier survival bounds E(X, B)
+or e_log(B) into no divergence and finitely many positive cycles:
+zero-import gamma > 1; L5432 equivalence at 21/32; annular floor [a, X] with
+liminf B e_log(B) = 0 => no divergence (relative to Vandehey-free
+entropy_route); and tilted dyadic-shell thresholds Delta_(2,L) <
+0.0219245066151..., Delta_(20,L) < 0.0008894562333..., bar_pi_L <
+0.5292389043..., p_c = 0.5662380382...
 
-[[theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index|L13710_uniform_post_horizon_tilted_parity_bias_cancellation/]]: 100% zero-import unconditional post-horizon critically-tilted parity-bias
-cancellation across all dyadic shells j in Z for m <= c log_2 L steps past
-the Terras horizon L (c < c_* = 0.2260795096590187...), exact zero-float
-h = 12 certificate proving pi_L^(j) < 0.521668064 < 0.5292389043... for all
-j in Z and all L >= 2^25, exact multiplicative orbit identity and strict
-checkpoint-cut equivalence with post-first-cut mass -> 1/2 and endpoint
-pruning theta < 0.8398522818046581..., plus exact Syracuse, Fourier-band,
-and shift-flip identities.
+[[theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index|L13710_uniform_post_horizon_tilted_parity_bias_cancellation/]]: Zero-import unconditional post-horizon tilted parity-bias cancellation
+across all dyadic shells j in Z for m <= c log_2 L steps past Terras horizon
+L (c < c_* = 0.2260795096590187...); exact zero-float h = 12 certificate
+giving pi_L^(j) < 0.521668064 < 0.5292389043... (all j in Z, L >= 2^25);
+orbit identity and checkpoint-cut equivalence (post-cut mass -> 1/2, pruning
+theta < 0.8398522818046581...); plus Syracuse, Fourier-band, and shift-flip
+identities.
 
-[[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index|L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/]]: Unconditional positive-rational linear-floor results: zero-import opposite-sign-cone
-lattice equivalence for (RF_c), concatenation failure S(UV)/(S(U)S(V)) < 6/2^m,
-and exact random-entropy peak 2/alpha = 1.2618595071...; Minkowski-optimal
-rational prefix floor log_2(P q) > (1 - eps) N for fixed even-step count e >= 0
-(zero (V2), via published Schlickewei 1977); zero-import golden-ratio third-run
-floor > 1.04596725... m and sharp 2-run cap d_2 + 1 < 0.92714362... m (m >= 3,
-h = 1); effective growing-(m, D) tube floor via L13555(a); and zero-import
-positive-cone certificate S(w) >= 2^(n/6)/24 on a 3^(D/2)-branching nonperiodic
-{110, 101}^infty macro family.
+[[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index|L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/]]: Unconditional positive-rational linear-floor results: zero-import
+opposite-sign-cone equivalence for (RF_c), concatenation failure
+S(UV)/(S(U)S(V)) < 6/2^m, random-entropy peak 2/alpha = 1.2618595071...;
+optimal prefix floor log_2(Pq) > (1-eps)N for fixed e >= 0 (Schlickewei
+1977, zero (V2)); golden-ratio 3rd-run floor > 1.04596725...m and sharp
+2-run cap < 0.92714362...m; growing-(m,D) tube floor (L13555(a)); S(w) >=
+2^(n/6)/24 on a 3^(D/2)-branching {110,101}^infty family.
 
-[[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index|L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/]]: Zero-import rational-slope floors for sparse-even shortcut orbits of
-reduced positive odd-denominator rationals a/q under uniform finite
-grid alignment: unrestricted all-odd-q slope log_2 H > 0.21921 N
-(fine-grid fixed point alpha(2 - alpha)/3 = 0.21927295758335045129...),
-degree-16 ten-contact Hasse-derivative Pade floor log_2 H > 0.30005 N
-outside an explicit ternary projective set of density < 2^(-0.0003 h)
-(generic degree-d limit 1/(2 alpha) = 0.31546487678572871854...), and
-zero-exception floor log_2 H > 0.3025 N whenever v_3(q) >= floor(3 N / 25).
+[[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index|L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/]]: Zero-import rational-slope floors for sparse-even shortcut orbits of reduced
+positive odd-denominator rationals a/q under uniform grid alignment:
+all-odd-q log_2 H > 0.21921 N (fixed point alpha(2-alpha)/3 =
+0.21927295758335045129...); degree-16 ten-contact Hasse-derivative Pade
+floor log_2 H > 0.30005 N outside a ternary projective set of density <
+2^(-0.0003 h) (limit 1/(2 alpha) = 0.31546487678572871854...); and
+exception-free log_2 H > 0.3025 N when v_3(q) >= floor(3N/25).
 
 [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/]]: Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
-L13506 paid-move game bound A < 3.155816165081, cubic-log transform decay
-B > 0.004179872198 and pinned-bridge decay B_pin > 0.005573162931
-retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k coupling
--ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k), exact b = 1/2
-endpoint local renewal with linear horizon, shifted/shortened
-quadratic-band dual obstruction c < 4933/100000, exceptional-moment
-bracket sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and
-exact 22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
+L13506 game bound A < 3.155816165081, cubic-log transform decay B >
+0.004179872198 and pinned B_pin > 0.005573162931 (A^2 B_pin <= (ln 2)^3/3),
+finite-k coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
+exact b = 1/2 endpoint renewal, quadratic-band obstruction c < 4933/100000,
+sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact M_11 =
+3,118,956,667,413,107,126,283.
 
-[[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/]]: Exact sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
-0.6285604205100511081018240... and two-sided exceptional count
-Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-Cantor/Collatz
-measure; exact even-integer Fourier moments chi_p(2 m) and collapsed
-physical critical-exponent brackets 1.668270112300 < theta_*(1/4) <
-1.683993121 and 1.219047923783 < theta_*(1/3) < 1.294994024 via
-claims-checked Shmerkin (2019) Theorem 1.11; exponential obstruction to
-positive-Fourier minorants at s >= 331/200; and zero-import depth-34 joint
-per-digit sequence (0.263, 0.0718), dyadic-neighbor defect law, and
-zero-entropy saturation upper bound.
+[[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/]]: Sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
+0.6285604205100511081018240... and two-sided count Q_X(gamma) = X^(theta_*
+gamma + o(1)) for the 2/3-Cantor/Collatz measure; exact moments chi_p(2m)
+and brackets 1.668270112300 < theta_*(1/4) < 1.683993121 and 1.219047923783
+< theta_*(1/3) < 1.294994024 via Shmerkin (2019) Thm 1.11; positive-Fourier
+minorant obstruction at s >= 331/200; zero-import depth-34 (0.263, 0.0718),
+dyadic defect law, and saturation bound.
 
-[[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index|L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/]]: Sharp 4/3 subset-sum multiplicity phase transition in L13565
-(crossing at tau_cross = 1/log_2(3/2) = 1.70951129..., sparse-layer
-M_N = 2^(o(N)), and pointwise fixed-E minimax base < 4/3); cubic-log
-(log b)^3 floor for >= b/16 individual squares (m + h)^2 in every
-short block and exact scalar equivalence U(V) asymp F_(1/6)(V) and
-U(m, H) asymp w(m^2) + D_(1/(24 H))(2 m) + log H (H >= 3); Fourier
-equivalence between (T) and power decay of the Collatz observable
-mu_(2/3) (with Frostman exponent 1 via Shmerkin 2019 Thm 1.11) and
-exact Mahler continuation threshold c_* > theta; plus unrestricted
-polynomial-doubling run floor B_N >> (ln N ln ln N)^(1/eta) (via
-Evertse-Ferretti 2013 Thm 3.1) and zero-import sharp harmonic-height
-and band-harmonic run floors.
+[[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index|L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/]]: Sharp 4/3 subset-sum transition in L13565 (tau_cross = 1/log_2(3/2) =
+1.70951129..., sparse-layer M_N = 2^(o(N)), pointwise base < 4/3); (log b)^3
+floor for >= b/16 squares (m+h)^2 per short block and equivalences U(V)
+asymp F_(1/6)(V), U(m,H) asymp w(m^2) + D_(1/(24H))(2m) + log H; Fourier
+equivalence of (T) with power decay of mu_(2/3) (Frostman exponent 1,
+Shmerkin Thm 1.11) and Mahler threshold c_* > theta; polynomial-doubling run
+floor (Evertse-Ferretti); harmonic run floors.
 
-[[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/]]: Wholly zero-import height slopes for substitution and
-stretched-exponential Collatz gap itineraries: computable effective slope
-for every uniform and growing primitive substitution, Two-Place
-Nonvanishing Lemma and universal slope >= 1/(2 log_2 3) =
-0.315464876785... > 3/10 for all two-state uniform substitutions,
-explicit slopes for Rudin-Shapiro and Baum-Sweet (>= 20019/90200
-joint, > 1/4 fixed gaps), all-difference Paperfolding (> 1/6),
-Leech (> 1/10, > 3/50), Fibonacci (> 7/25), and Tribonacci (> 1/6),
-co-countable transcendence and knife-edge theta = 1/2 irrationality
-and slope > 1/16 for floor(exp(4 sqrt(j))), plus adaptive
-polynomial-filter obstruction and exact 2^20-depth lattice certificates for j^3
-and unscaled theta = 1/2, 1/3.
+[[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/]]: Zero-import height slopes for substitution and stretched-exponential Collatz
+gap itineraries: computable slope for uniform/growing primitive
+substitutions; universal slope >= 1/(2 log_2 3) = 0.315464876785... > 3/10
+for 2-state uniform substitutions; explicit slopes for Rudin-Shapiro,
+Baum-Sweet (>= 20019/90200, > 1/4), Paperfolding (> 1/6), Leech (> 1/10, >
+3/50), Fibonacci (> 7/25), Tribonacci (> 1/6), floor(exp(4 sqrt(j))) (>
+1/16); filter barrier and 2^20 certificates.
 
 [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/]]: Unconditional sublinear growing-K(B) sawtooth Fejer-Parseval sub-1/2
 start-count bound ((5/7) s* = 0.4120361985... < 1/2, removing the fixed-K
@@ -1121,14 +1032,13 @@ fixed-pattern and unconditioned hard-slice H1 moment floors
 limit via Minkowski Q_k, and tightened Base-2 spectral bracket
 (0.4325111055, 0.4327130023).
 
-[[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/]]: Whole-interval hybrid L13587 threshold pinned to interval width 706187 / 10^15
-(0.113025579 pass vs 0.113025578293813 realizable obstruction), stratified
-physical-shell T1 Parseval, cubic passage, balanced-stratum ternary suffix
-filtering, 9-level inverse Perron through M = 3^10 = 59049, exact physical
-p = 2, 3, 4 moments through L = 24, positive-density unrestricted-complement
-block merger under prefix strip flatness, zero-import k = 8186 3-block
-automaton, and off-diagonal Fourier / second-moment-via-fourth-moment saving
-on the canonical 24/25 five-cell family.
+[[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/]]: Whole-interval hybrid L13587 threshold pinned to width 706187/10^15
+(0.113025579 pass vs 0.113025578293813 obstruction); stratified
+physical-shell T1 Parseval; cubic passage; balanced-stratum ternary suffix
+filtering; 9-level inverse Perron through M = 3^10 = 59049; physical p = 2,
+3, 4 moments through L = 24; positive-density complement block merger under
+prefix flatness; zero-import k = 8186 3-block automaton; and off-diagonal
+Fourier saving on the 24/25 five-cell family.
 
 [[theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index|L13741_uncut_physical_moment_and_post_handoff_obstructions/]]: Physical-shell obstructions to L13709(d)'s uncut 20-window moment
 (3x - 1 floor 4.937441899..., 3x + 5 cycle through 19 and hypothetical
@@ -1149,15 +1059,13 @@ to the two-band residual that owns kill(S). Proved (the
 reduction clause conditional on a recorded weld); map: T /
 Syracuse odd points.
 
-[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]: L396 (the CARRY depth split, re-scoped -- kill(CARRY) <=
-kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
-exhaustively by whether orbit depths are bounded, and any
-realization carries (F1) ramp density (ascent share > 2 - log2 3
-eventually); the deep-entry floor (F2), the patched telescope
-(F3), the survivor-class reading and the census value D(6) = 6
-are its open part, not proved in this tree. The CARRY program's
-carrier row; the conditional template L566 shares its depth split
-by classical logic and consumes none of its results. Map: T.
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396_carry_deep_sat_reduction/]]: L396 (CARRY depth split, re-scoped: kill(CARRY) <= kill(CARRY-DEEP) AND
+kill(CARRY-SAT(D))): CARRY splits exhaustively by bounded vs unbounded orbit
+depths, and every realization carries (F1) ramp density (ascent share > 2 -
+log2 3 eventually). Open (unproved in-tree): deep-entry floor (F2), patched
+telescope (F3), survivor-class reading, and D(6) = 6. Carrier row of CARRY;
+conditional template L566 shares the split logically without consuming its
+results. Map: T.
 
 [[theory/g2_divergence/L4000_complete_seed_pullback/_index|L4000_complete_seed_pullback/]]: Complete pullback isolates prefix powers of three and pays the exact ancestry of three nonzero family occurrences.
 
@@ -2311,16 +2219,13 @@ log2(3)-3/2 = 0.0849625... bits/step, and the +1 pole leaves the
 trivial cycle in every bounded-depth window. Open; (c) and the
 deficit enclosure verified in-tree. Map: T.
 
-[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]: L541 (the bounded-depth saturation ledger and DFA obstruction):
-proves the exact Kummer carry ledger and discounted conservation
-law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
-language (c), the finite theorem that no odd u survives four
-successive triplings in that language (d), and the seam identity
-s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e). Of the
-recorded two-gauge split (b), the Cesaro bound is proved as
-L785(b); its coboundary assertion and the identification of full
-positional saturation with the Fibonacci-counted no-00 language
-stay open. Map: T / Syracuse odd points.
+[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]: L541 (bounded-depth saturation ledger and DFA obstruction): proves the exact
+Kummer carry ledger and discounted conservation law (a), 0.694 < log2(phi) <
+0.695 for the no-00 language (c), that no odd u survives four successive
+triplings in no-00 (d), and s_2(3x+1) = s_2(x) - Z(x) on the saturated
+stratum (e). In two-gauge split (b), the Cesaro bound is proved as L785(b);
+its coboundary claim and identifying saturation with no-00 stay open. Map: T
+/ Syracuse odd points.
 
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542_bounded_depth_occupancy_split/]]: L542 (the bounded-depth occupancy split): proves the exact
 (B+1)-bonacci mass identity (M) sum_j F_B(j+1)2^{-j}=2^{B+3}-6

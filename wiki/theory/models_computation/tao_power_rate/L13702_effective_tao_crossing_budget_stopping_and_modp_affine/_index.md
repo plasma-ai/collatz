@@ -1,16 +1,13 @@
 ---
 name: theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine
 desc: |
-  Conditional on provisional Alpoge statements L13653, L13637, L13655,
-  L13639, and L13645, makes L1151 and L1153 §1 100% effective with
-  C_0(r) = floor(4^r (r + 1)^2 / ln 2) + 1 (C_0(2) = 208) and parameterized
-  top-height constant B_0 (worked example B_0 = 20), proves quantitative
-  fixed-R excess O_(R,B)(n (ln ln n)^(7/6) / (ln n)^(1/6)) and growing-R(n)
-  uniform exponential decay via L1153 §2 (O), records the sharp L1152/Tao
-  dimension chasm, establishes the linear-slope alpha / ln 2 = 2.286617...
-  bounded-gap stopping-time ceiling and witness gap floors, and proves
-  zero-entanglement mod-p Collatz affine expansion density 0.6975013584...
-  alongside the 3x - 1 sign-twin group identity and finite cycle census.
+  Conditional on provisional Alpoge statements L13653, L13637, L13655, L13639,
+  L13645: makes L1151 and L1153 §1 effective with C_0(r) = floor(4^r(r+1)^2/ln
+  2) + 1 (C_0(2) = 208) and top-height B_0 (worked B_0 = 20); proves fixed-R
+  excess O_(R,B)(n(ln ln n)^(7/6)/(ln n)^(1/6)) and growing-R(n) exponential
+  decay via L1153 §2(O); notes L1152/Tao chasm; gives stopping slope alpha/ln
+  2 = 2.286617...; proves mod-p affine density 0.6975013584... and 3x-1 twin
+  identity.
 tags: []
 sources: []
 id: L13702
@@ -119,7 +116,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13637, L13655, L13639, L13645, L13677, L13687, L13701, L1151, L1153, L1155, L934, L939, L13524, L13527]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine
@@ -134,13 +131,13 @@ bounded-gap stopping ceiling and witness gap floors, and zero-entanglement
 mod-p affine expansion density 0.6975013584... with 3x - 1 sign-twin group
 identity and finite cycle census.
 
-[[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/evidence/_index|evidence/]]: Exact Fraction, matrix-determinant, sieve, and orbit verification suite for
-L13702: unitriangular 3-adic frame determinants (r = 2..12), primitive
-3^(N_j) height floor, C_0(2) = 208, worked B_0 = 20 growing R(n) + L1153
-§2 (O) supermartingale ratio 0.3970 < 1/2, quantitative fixed-R excess,
-r = 2 L13653 vs L13637 crossover comparison, stopping-time slope 2.286617...,
-mod-p affine commutators (+ and -), rank-2 Artin density 0.6975013584...,
-and verified 3x - 1 finite census (6756/10000 at X = 10000).
+[[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/evidence/_index|evidence/]]: Exact Fraction, determinant, sieve, and orbit verification suite for L13702:
+unitriangular 3-adic frame determinants (r = 2..12), primitive 3^(N_j)
+height floor, C_0(2) = 208, B_0 = 20 growing R(n) + L1153 §2(O)
+supermartingale ratio 0.3970 < 1/2, fixed-R excess, r = 2 L13653 vs L13637
+crossover, stopping-time slope 2.286617..., mod-p affine commutators (+ and
+-), rank-2 Artin density 0.6975013584..., and 3x-1 census (6756/10000 at X =
+10000).
 
 ***
 

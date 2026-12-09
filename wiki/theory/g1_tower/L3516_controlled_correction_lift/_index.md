@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L3515]
 created: 2026-10-27T14:37:41Z
-updated: 2026-10-27T14:41:27Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Controlled literal lifts from correction images
@@ -54,3 +54,7 @@ one finite Bezout relation is fixed. Constants may depend on the word,
 the trial bank bound and the degree. This is not a uniform rate over all
 H1 words. All source arithmetic allows both offset signs and multiplier
 five; the displayed sign guard concerns a negative signed bank.
+
+## Roadmap
+
+The stated word-dependent correction-lift pricing and sign-guard criteria are closed at author standing (tier 0; no independent review or Lean formalization). Solving the inhomogeneous image problem and obtaining uniform rates across H1 words in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/modular_contact/image_lifts|the image-lifts sketch]] remain open.

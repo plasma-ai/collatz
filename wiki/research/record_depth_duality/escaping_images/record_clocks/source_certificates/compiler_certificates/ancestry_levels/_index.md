@@ -4,7 +4,7 @@ desc: "Original-source ancestry levels have an exact finite crossing oracle, a f
 tags: []
 sources: []
 created: 2026-10-29T01:35:00Z
-updated: 2026-10-29T07:08:08Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/record_depth_duality/escaping_images/record_clocks/source_certificates/compiler_certificates/ancestry_levels
@@ -85,8 +85,8 @@ Consequently the following two inputs imply boundedness:
 2. no divergent orbit has sigma_i<=g(R_i) eventually.
 
 Both are open at the proposed cutoffs. The conjunction has the vacuous
-converse, so it is equivalent to boundedness; neither input has a
-referee-confirmed strict-weakness status. L9543 supplies only the logarithmic
+converse, so it is equivalent to boundedness; neither input has an
+independently confirmed strict-weakness status. L9543 supplies only the logarithmic
 FAST cutoff C log2(y), C<=1/(log2(3)-1), including its boundary. It does not
 supply a statement about ell_i, a larger constant, or the polylogarithmic
 cutoff required by the qualified all-factor recurrence bound

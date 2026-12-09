@@ -5,7 +5,7 @@ desc: "An end-to-end L527 sketch with a paid quadratic supplier for every critic
 tags: []
 sources: []
 created: 2026-10-28T02:49:22Z
-updated: 2026-10-28T10:22:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Growing branches and paid original-bank specialization
@@ -85,7 +85,7 @@ All proved results in this construction are author-recorded at tier 0.
    to infinity. This proved consumer does not supply its nonzero premise.
 
 The hardest sufficient estimate has unknown logical strength relative to
-L527. No referee-confirmed strictly weaker keystone is claimed. Generic
+L527. No independently confirmed strictly weaker keystone is claimed. Generic
 paid-image equivalences do not automatically classify these fixed contact
 or simultaneous-height assertions.
 

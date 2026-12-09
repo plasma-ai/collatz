@@ -11,7 +11,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T22:00:00Z
-updated: 2026-10-28T22:06:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A failed integral basis has a paid family in the same space
@@ -23,3 +23,7 @@ updated: 2026-10-28T22:06:22Z
 ***
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/no33_arithmetic/real_gap_selection/ghost_recovery/evidence/_index|The exact witnesses and replay]] check these clauses by polynomial identities, rational module division, rank, Smith invariants and integer height comparisons. The [proof](_proof.md) explains the certificates and their limits. Neither the failing basis nor its successful repair decides [[theory/models_computation/burst_compression/L9965_cofinal_paid_ghost_supplier/_index|the cofinal height problem]].
+
+## Roadmap
+
+The stated finite center-witness basis failure and same-space integral repair are closed at author standing (tier 0; no independent review or Lean formalization). Resolving [[theory/models_computation/burst_compression/L9965_cofinal_paid_ghost_supplier/_index|the cofinal height problem L9965]] across arbitrary words remains open.

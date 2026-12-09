@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L328, L2280]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2910_dyadic_return_dwell_and_single_defect
@@ -55,3 +55,7 @@ Run from the repository root:
 ```sh
 uv run --no-sync python -O wiki/theory/g0_cycles/L2910_dyadic_return_dwell_and_single_defect/evidence/main.py
 ```
+
+## Roadmap
+
+The stated P/Q path dwell bound and single-R exclusion are closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Bounding multiple R returns and covering physical return words beyond the P/Q/R alphabet in [[research/g0_cycles/dyadic_hole_lifting/_index|the dyadic-hole lifting sketch]] remain open.

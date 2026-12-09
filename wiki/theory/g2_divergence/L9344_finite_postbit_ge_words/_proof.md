@@ -5,7 +5,7 @@ desc: "Powers of nine solve the exact finite-word congruence; the price and bit-
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Binary lifting of the odd-prehistory parameter
@@ -16,7 +16,7 @@ This is an author-recorded argument; no unexamined external theorem is
 used. The literal branch of $M_1$ is $(243x+251)/128$, with source
 residue 39 modulo 128. Every finite binary parity word of length $l$
 has one source residue modulo $2^l$: appending its next bit imposes one
-more bit on the original since the odd multiplier is a two-adic unit.
+more bit on the original since the odd multiplier is a two-adic unit. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Let $r_W$ be the least residue for $W$ modulo $2^{7K}$. Because $W$
 starts with $M_1$, $r_W\equiv39\pmod{128}$. Set

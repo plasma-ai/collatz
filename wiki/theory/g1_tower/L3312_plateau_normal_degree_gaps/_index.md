@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: [L3309]
 created: 2026-10-27T22:10:23Z
-updated: 2026-10-27T22:17:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3312_plateau_normal_degree_gaps
@@ -61,3 +61,7 @@ Read the explicit construction and degree/contact calculation. From the
 repository root run:
 
     uv run --no-sync python wiki/theory/g1_tower/L3312_plateau_normal_degree_gaps/evidence/main.py
+
+## Roadmap
+
+The stated unbounded Padé-degree-ratio construction and its positive-bank exclusion are closed at author standing (tier 0; no independent review or Lean formalization). Establishing an all-source exclusion or dichotomy across arbitrary irregular H1 words in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/pade_images/orbit_scope|the orbit-scope analysis]] remains open.

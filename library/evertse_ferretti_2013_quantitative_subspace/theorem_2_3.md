@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 2.3: height intervals outside a distinguished space
@@ -35,7 +35,7 @@ $w(U)/(n-\dim U)$, choosing minimal dimension among maximizers.
 The source establishes existence, uniqueness and definition over $K$
 (Lemma 15.2; statement recalled in (2.21)).
 
-The accompanying assertion on p522, using Proposition 17.5, is
+The accompanying assertion on p 522, using Proposition 17.5, is
 
 $$
 H_2(T)\le\left(\max_{v,i}H_2(L_i^{(v)})\right)^{4^n}.
@@ -83,11 +83,11 @@ no orbit-specific exclusion of $T$ is included.
 
 ## Coverage and proof location
 
-**Read status: claims checked; proof not verified.** Printed pp521–522
-(files9–10), definitions (2.19)–(2.21) and statement (2.22)–(2.25),
+**Read status: claims checked; proof not verified.** Printed pp 521–522
+(files 9–10), definitions (2.19)–(2.21) and statement (2.22)–(2.25),
 were checked on images with the complete common hypotheses. The auxiliary
-height definition was checked on pp534–536 (files22–24) and the displayed
-$4^n$ bound cross-checked at Proposition 17.5, p579 (file67).
+height definition was checked on pp 534–536 (files 22–24) and the displayed
+$4^n$ bound cross-checked at Proposition 17.5, p 579 (file 67).
 Only its advertised consequence for $T$ is extracted; the full filtration
 proposition is not extracted or verified. Lemma 15.2 and the proof of
 Theorem 2.3 in Sections 8–18 are dependencies, not verified proofs here.

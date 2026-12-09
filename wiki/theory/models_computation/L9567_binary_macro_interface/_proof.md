@@ -4,7 +4,7 @@ desc: "Exact guarded binary macro cylinders, positive-orbit growth, the source-f
 tags: []
 sources: []
 created: 2026-10-28T14:40:00Z
-updated: 2026-10-28T14:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/L9567_binary_macro_interface/_proof
@@ -18,7 +18,7 @@ class modulo $128$, obtained by solving $243x+b\equiv0\pmod{128}$.
 These classes are $91$ and $39$. The congruence is equivalent to the
 entire parity word, not merely integrality of its last image: for a parity
 word with $k$ odd positions, the usual affine numerator modulo $2^m$
-determines the word's unique source class inductively.
+determines the word's unique source class inductively. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Let $a=243/128>1$. At block anchors an infinite positive chain satisfies
 

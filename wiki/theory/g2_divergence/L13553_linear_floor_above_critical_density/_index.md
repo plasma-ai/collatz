@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13553_linear_floor_above_critical_density
 desc: |
-  What a linear floor for the even steps would give if its constant
-  were above c_0 = 1 - log_3 2 = 0.369...: no divergent orbit, so both
-  halves of the divergence question at once; at most
-  1/(3 (2^gamma - 1)) cycles, gamma = 1/(1 - c) - log2 3; and every
-  start in a cycle within C (1 + b(n)) steps. And the same floor for
-  positive rationals with odd denominator, with the height in place of
-  the bit length, fails for every constant above c_0, on the periodic
-  rationals (3^K - 2^K)/(2^N - 3^K). An implication from an open
-  hypothesis, with a complete proof; it proves nothing about an orbit.
+  Consequences of a linear even-step floor with constant c > c_0 = 1 - log_3 2
+  = 0.369...: no divergent orbit (resolving both halves of divergence), at
+  most 1/(3(2^gamma - 1)) cycles with gamma = 1/(1 - c) - log2 3, and every
+  start enters a cycle within C(1 + b(n)) steps. By contrast, the height-based
+  analogue for odd-denominator positive rationals fails for every c > c_0 on
+  (3^K - 2^K)/(2^N - 3^K). Complete implication from an open hypothesis;
+  proves nothing unconditionally.
 tags: []
 sources: []
 id: L13553
@@ -41,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13553_linear_floor_above_critical_density

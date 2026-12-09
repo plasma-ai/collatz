@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l566
 desc: |
-  Approaches to the obligations in L566's conditional two-branch
-  CARRY-face template. Doors on the SAT-side gaps -- G1
-  Cesaro-to-positive-density, the G2/SEAM seam, price(DRS) -- and on the
-  DEEP-side coset-coherence inequality, tied to the windowed
-  coset-minimum bound only through L567's conditional transfer, not by
-  identity. Leads ask where machine reformulations must place the +1
-  (undecidability, the Eskin-Fisher-Whyte fence, the shape barrier) and
-  offer Holte's carry law as G1's null model; a route fixes the coset
-  inequality's rung quantifier.
+  Approaches to L566's conditional two-branch CARRY-face template. Doors
+  address SAT gaps (G1 Cesaro-to-positive-density, G2/SEAM seam,
+  price(DRS)) and DEEP coset-coherence inequality (tied to windowed
+  coset-minimum bound via L567's conditional transfer, not identity).
+  Leads locate +1 in machine reformulations (undecidability,
+  Eskin-Fisher-Whyte fence, shape barrier) and offer Holte's carry law as
+  G1 null model; a route fixes the rung quantifier.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566

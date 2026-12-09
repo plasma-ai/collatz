@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:57:22Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (no arguments; about a minute — the independent
+Run `uv run --no-sync python wiki/research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/evidence/main.py` (no arguments; about a minute — the independent
 re-derivation's 713,686-bit even-tail completion dominates; `--quick`
 skips that leg). It launches the four `util/` legs with the running
 interpreter, writes their JSONs under `output/`, and exits 0 only if

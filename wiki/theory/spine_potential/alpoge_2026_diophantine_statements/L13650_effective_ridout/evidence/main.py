@@ -7,7 +7,11 @@ import math
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def padic_norm(prime: int, n: int) -> Fraction:
@@ -42,7 +46,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # 2. Sample Ridout inequality on alpha = sqrt(2), f(X) = X^2 - 2 (d = 2, ||f||_1 = 3):
     # (a) Pell convergents coprime to 6 satisfy rhs > y^(-3) directly.
-    alpha = math.sqrt(2.0)
+    alpha = arb(2).sqrt()
     coprime6_pairs = [(7, 5), (41, 29), (239, 169)]
     ridout_ok = True
     for x, y in coprime6_pairs:
@@ -52,16 +56,21 @@ def main(argv: list[str] | None = None) -> int:
         prod_s = Fraction(1, 1)
         for p in s_primes:
             prod_s *= padic_norm(p, x) * padic_norm(p, y)
-        rhs = abs(alpha - x / y) * float(prod_s)
-        if not (prod_s == 1 and rhs > y ** (-3.0)):
+        prod_s_arb = arb(prod_s.numerator) / prod_s.denominator
+        rhs = abs(alpha - arb(x) / y) * prod_s_arb
+        if not (prod_s == 1 and bool(rhs > arb(1) / (y**3))):
             ridout_ok = False
     # (b) Small-y necessity check: at (17, 12) (y = 12 = 2^2 * 3 is {2, 3}-smooth),
     # |sqrt(2) - 17/12| * |12|_2 * |12|_3 < 12^(-3), showing the threshold C(d, t) is essential.
     prod_17_12 = padic_norm(2, 12) * padic_norm(3, 12)
-    rhs_17_12 = abs(alpha - 17 / 12) * float(prod_17_12)
+    rhs_17_12 = (
+        abs(alpha - arb(17) / 12) * arb(prod_17_12.numerator) / prod_17_12.denominator
+    )
     chk.check(
         'sqrt(2) Pell convergents: coprime-to-6 exceed y^(-3); smooth (17, 12) falls below 12^(-3) (threshold needed)',
-        ridout_ok and prod_17_12 == Fraction(1, 12) and rhs_17_12 < 12 ** (-3.0),
+        ridout_ok
+        and prod_17_12 == Fraction(1, 12)
+        and bool(rhs_17_12 < arb(1) / (12**3)),
     )
 
     # 3. Inner exponent check of ridoutExplicit(d, t) at (d, t) = (2, 0):

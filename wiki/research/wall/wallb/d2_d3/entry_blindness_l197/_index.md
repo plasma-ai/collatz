@@ -7,12 +7,12 @@ desc: |
   five-family compound pattern of L167's K = 1 case is expected to
   close it (recorded in prose, no committed certificate); and
   adaptive or lookahead repairs of the schedule, which run into
-  L167's adaptive-window wall (Proposition 2, prose-level, bounded
-  windows k(x) <= K_max).
+  L167's adaptive-window wall (Proposition 2, proved in Lean at
+  tier 0, bounded windows k(x) <= K_max).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # research/wall/wallb/d2_d3/entry_blindness_l197
@@ -22,7 +22,7 @@ updated: 2026-10-07T21:49:57Z
 [[research/wall/wallb/d2_d3/entry_blindness_l197/doors/_index|doors/]]: Doors of L197: the a = 1 mechanization gap (open — the K = 1
 compound pattern closes it in prose, no committed certificate) and
 the adaptive/lookahead repair (walled — L167's adaptive-window
-wall, Proposition 2, prose-level and for bounded windows only; any
+wall, Proposition 2, proved in Lean at tier 0, bounded windows only; any
 registration confronts it first).
 
 ***

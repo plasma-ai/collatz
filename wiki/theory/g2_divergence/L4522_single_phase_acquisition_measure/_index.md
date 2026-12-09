@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:45:00Z
-updated: 2026-10-27T10:12:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A measure bound for acquisition of one inverse phase
@@ -62,3 +62,7 @@ uv run --no-sync python wiki/theory/g2_divergence/L4522_single_phase_acquisition
 
 The entry point recomputes the finite sums and a rational tail
 bound, rather than accepting rounded decimal output.
+
+## Roadmap
+
+The stated profinite acquisition-measure ceiling is closed at author standing (tier 0; no independent review or Lean formalization). Constructing a source-descent operation directly on a hypothetical least divergent integer in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/orbit_filter_descent/weighted_source_order|the weighted-source-order sketch]] remains open.

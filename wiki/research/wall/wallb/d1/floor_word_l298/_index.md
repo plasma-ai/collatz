@@ -1,21 +1,17 @@
 ---
 name: research/wall/wallb/d1/floor_word_l298
 desc: |
-  What L298's floor word leaves open. Realization: each ramp-tight
-  cell carries exactly one admissible word,
-  W*(O) = 0 1 (011)^((O-1)/2); five engineered integers realize a
-  funded floor segment at the tight cell (19, 30), each walking
-  W*(19), while natural batteries realize no funded M_seg <= 2
-  segment, so whether a divergent tail can walk the funded M = 2
-  corridor is open (its funded tight-cell segments must walk W*(O);
-  an exclusion closes the M = 2 corridor). Census: it stops at
-  N <= 45, and the counted non-tight words (slack-1 counts
-  12/13/14/15, affine in O; the first slack-2 cell (27, 43) counts
-  117) are uncharacterized.
+  Open around L298's floor word. Realization: each ramp-tight cell has one
+  admissible word W*(O) = 0 1 (011)^((O-1)/2); five engineered integers
+  realize funded segments at (19, 30) walking W*(19), while natural
+  batteries realize no funded M_seg <= 2 segment, leaving open whether a
+  divergent tail walks the funded M = 2 corridor (excluding W*(O) closes M
+  = 2). Census stops at N <= 45, leaving non-tight counts uncharacterized
+  (slack-1: 12/13/14/15; slack-2 (27, 43): 117).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/floor_word_l298

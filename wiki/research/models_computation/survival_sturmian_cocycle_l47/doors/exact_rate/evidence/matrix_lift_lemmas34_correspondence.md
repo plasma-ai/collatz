@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T12:57:20Z
-updated: 2026-09-17T15:18:18Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Matrix-lift Lemmas 3 and 4: correspondence
@@ -17,7 +17,7 @@ updated: 2026-09-17T15:18:18Z
 ***
 
 This exploratory construction targets the Construction and Lemmas 3–4 of
-[the matrix-lift argument](../mather_language_lift.md) as of 2026-09-15.
+[the matrix-lift argument](../mather_language_lift.md).
 It is outside the accepted Lean import closure and confers no verification tier.
 
 ## Result and standing

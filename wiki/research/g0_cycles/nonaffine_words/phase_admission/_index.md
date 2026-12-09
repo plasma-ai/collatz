@@ -4,7 +4,7 @@ desc: "Full-divisor phase quotients and variable-defect representations, with th
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T08:04:40Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/phase_admission
@@ -50,8 +50,8 @@ Leastness has not yet supplied it.
 
 The broader native supplier would imply L526, but its universal native
 statement is false. Restricted to the hypothetical least ordinary source,
-the gap is L526-equivalent by vacuity when L526 holds. It is not a
-referee-confirmed weaker keystone. An alternative strict descent still
+the gap is L526-equivalent by vacuity when L526 holds. It is not an
+independently confirmed weaker keystone. An alternative strict descent still
 owes a nonconstant positive ordinary target that closes and lowers the
 original primitive rank; a smaller seed or coalescing half target does not
 meet that obligation.

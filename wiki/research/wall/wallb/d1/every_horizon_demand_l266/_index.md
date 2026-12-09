@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d1/every_horizon_demand_l266
 desc: |
-  The frequency residual of L266's every-horizon demand: MF2 forces a
-  horizon-linear event from one anchor but not how often events
-  recur, because re-anchoring at a later pd time a costs the forward
-  Phi-dip Delta(a) = log2 Phi(x_a) - log2 min{Phi(x_k) : pd k >= a}.
-  Bounding that dip profile along a divergent tail turns the
-  event-size floor into event recurrence from every anchor (L291's
-  DL2; a counted frequency floor only on depth-capped stretches);
-  restarts are free at forward Phi minima and every dip is transient,
-  but no bound in either direction is known.
+  Frequency residual of L266's every-horizon demand: MF2 forces a
+  horizon-linear event from one anchor but not recurrence rate, as
+  re-anchoring at later pd time a costs forward Phi-dip Delta(a) = log2
+  Phi(x_a) - log2 min{Phi(x_k) : pd k >= a}. Bounding that dip profile
+  turns event-size floor into recurrence from every anchor (L291 DL2;
+  counted frequency only on depth-capped stretches); restarts are free at
+  forward Phi minima and dips are transient, but no bound is known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/every_horizon_demand_l266

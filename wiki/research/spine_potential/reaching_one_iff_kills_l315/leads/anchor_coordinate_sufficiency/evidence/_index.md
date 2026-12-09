@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/evidence
@@ -33,7 +33,7 @@ independent verification cycle; the card stays tier 0.
 Run the deterministic exact battery with
 
 ```sh
-python main.py /tmp/anchor-coordinate-output
+uv run --no-sync python wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/evidence/main.py /tmp/anchor-coordinate-output
 ```
 
 or use `--quick` for the smaller census caps. Output defaults beside the

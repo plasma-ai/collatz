@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality
 desc: |
-  The mintable bridge (candidate, tier 0): on every block word with
-  convergent ledger, Phi_j bounded along a subsequence IFF the
-  2-adic seed nu(w') has finitely many nonzero binary digits — with
-  the carry weld, the odd residue identification, and
-  nu = lim n_min in-statement.  Composes from three filed tier-0
-  carriers plus the A1 identity; THEOREM D discharges L647's A1
-  and pinch B1 on unit-gap depth >= 2 words.  Battery green on
-  7,380 short block words; the rep-clock census and deadline
-  anchors ride the same tree.
+  Mintable bridge (candidate, tier 0): on every block word with convergent
+  ledger, Phi_j bounded along a subsequence IFF 2-adic seed nu(w') has
+  finitely many nonzero binary digits -- with carry weld, odd residue
+  identification, and nu = lim n_min in-statement. Composes three filed
+  tier-0 carriers plus A1; THEOREM D discharges L647's A1 and pinch B1 on
+  unit-gap depth >= 2 words. Battery green on 7,380 short block words;
+  rep-clock census and deadline anchors share the tree.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T06:00:00Z
-updated: 2026-10-07T20:48:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality

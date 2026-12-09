@@ -2,7 +2,7 @@
 name: research/g0_cycles/nonone_returns/inverse_seed_cones
 desc: "An open seeded debt-height bound, false local interval and rank repairs, and a complete ternary inverse reduction for an infinite switching family."
 created: 2026-10-28T09:48:51Z
-updated: 2026-10-29T07:31:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonone_returns/inverse_seed_cones
@@ -21,7 +21,7 @@ $d=1,a=1,b=2$, and $M'=(3M+1)/4$ must be positive even. Hence
 $M\equiv5\pmod8$ and $M\ge5$, whereas the proposed bound gives
 $M<4$. This would supply the forward half of uniform seed
 confinement and hence paired order. It is a sufficient strengthening,
-not a referee-confirmed weaker keystone.
+not an independently confirmed weaker keystone.
 
 ## Local interval induction fails
 

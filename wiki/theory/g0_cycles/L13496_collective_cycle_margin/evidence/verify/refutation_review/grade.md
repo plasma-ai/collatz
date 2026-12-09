@@ -2,19 +2,17 @@
 name: theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/grade
 title: "Grade: refutation review of claim L13496"
 desc: |
-  Grade of the refutation-charge review of L13496, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the three weakest steps, reruns of the
-  frozen evidence and the reviewer's programs, a third computation of the
-  certificate, rulings on the findings with two required and two optional
-  corrections word for word. Grade pass; accepted verdict
-  refutation-failed; tier 1 asserted as of 2026-11-29 on the conditions
-  it lists, among them that the hypothesis (H68) is assumed and not
-  certified.
+  Grade of the refutation-charge review of L13496 by a separately started
+  fresh-context grader: assignment and contract checks, re-derivation of the
+  three weakest steps, reruns of frozen evidence and reviewer's programs, a
+  third certificate computation, and rulings on findings with two required and
+  two optional corrections verbatim. Grade pass; accepted verdict
+  refutation-failed; tier 1 asserted as of 2026-11-29 on its listed
+  conditions, including (H68) assumed and uncertified.
 tags: []
 sources: []
 created: 2026-11-29T11:13:03Z
-updated: 2026-11-29T11:13:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: refutation review of claim L13496

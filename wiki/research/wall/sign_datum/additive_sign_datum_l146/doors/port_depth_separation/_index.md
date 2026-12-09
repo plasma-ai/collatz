@@ -1,21 +1,19 @@
 ---
 name: research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation
 desc: |
-  Open door: separate the port-depth strata. Three linked
-  conjectures on the universal window schema W: that Port_d does
-  not entail W for chains of generation > d (no countermodel
-  construction exists); that W is PORT-UNBOUNDED for
-  inventory-induction-free fragments; and that with
-  generation-inventory induction the verdict is PORT-UNBOUNDED at
-  the enlarged fragment. The needed tool is a model construction,
-  the shape of L159's below-induction proposition, whose
-  construction L415 (open) records closed at Port_inf strength,
-  author-recorded and not held in this tree.
+  Open door: separate port-depth strata. Three linked conjectures on
+  universal window schema W: Port_d does not entail W for generation > d
+  chains (no countermodel exists); W is port-unbounded for
+  inventory-induction-free fragments; and with generation-inventory
+  induction, port-unbounded at the enlarged fragment. Needs a model
+  construction like L159's below-induction proposition, which open claim
+  L415 records closed at Port_inf strength (author-recorded, not held
+  in-tree).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:15:00Z
-updated: 2026-10-07T22:37:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation

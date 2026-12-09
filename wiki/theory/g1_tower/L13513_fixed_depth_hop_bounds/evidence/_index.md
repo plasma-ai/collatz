@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T21:57:00Z
-updated: 2026-11-30T21:57:00Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # theory/g1_tower/L13513_fixed_depth_hop_bounds/evidence
@@ -49,7 +49,7 @@ proof page.
    1, 2, 3, 5, 8 and 12 letters, the least follower and two larger
    ones: the parity word, step by step; the rows (1.1); the growth
    (1.2) with each multiplier between 2 and 8; every head is -1 modulo
-   `2^d` and `-v` modulo `A`; and the unrolled row (10).
+   `2^d` and `-v` modulo `A`; and the unrolled row (2.1).
 2. **Section 2, the polynomial pair.** On the same followers, for the
    orders `m = 1, ..., 4` at every cut that leaves `2m + 1` blocks: the
    pair `(Q, P)` has `Q(0)` not 0, joint degree `p <= m` and contact at

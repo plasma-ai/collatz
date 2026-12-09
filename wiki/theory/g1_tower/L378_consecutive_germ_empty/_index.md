@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-10-07T22:39:44Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L378_consecutive_germ_empty
@@ -137,9 +137,8 @@ priced law instead: the cofactor divides the carry —
 `g >= log2(m+1)` — on
 [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|L428's
 cofactor lead]] (the general window form is inside
-[[theory/g1_tower/L381_u2_collar/_index|L381]]'s proof). Readings of this row as
-"the anchor stream is forced perpetually fresh" are wrong and were repaired
-where they occurred.
+[[theory/g1_tower/L381_u2_collar/_index|L381]]'s proof). Reading this row as
+"the anchor stream is forced perpetually fresh" is wrong.
 
 ## Roadmap
 

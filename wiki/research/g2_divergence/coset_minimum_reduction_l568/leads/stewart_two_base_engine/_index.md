@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine
 desc: |
-  Open lead: Stewart's effective two-base digit-count theorem is
-  the published unconditional repulsion nearest this arithmetic (a
-  large integer cannot be digit-simple in base 2 and base 3 at once,
-  by Baker's method); carrying it to the ledgers of one rational at
-  the conductor is the open bridge. Bridge assessed:
-  the executed crossover shows valid swept floors never exceed one
-  nonzero digit against 18-bit window demands -- no gain at
-  computed scales; the asymptotic value sits behind ST-ALIGN,
-  ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
+  Open lead: Stewart's effective two-base digit-count theorem is the
+  closest published unconditional repulsion (via Baker's method, no large
+  integer is digit-simple in bases 2 and 3); bridging it to ledgers of one
+  rational at the conductor is open. Bridge assessed: crossover sweeps
+  never exceed one nonzero digit against 18-bit window demands -- no gain
+  at computed scales; asymptotic value sits behind ST-ALIGN, ST-LOCALIZE,
+  ST-SCALE. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-26T07:37:13Z
-updated: 2026-12-02T21:29:29Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine

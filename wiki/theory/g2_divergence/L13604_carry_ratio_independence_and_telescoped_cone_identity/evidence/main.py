@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import math
 import random
 from fractions import Fraction
 
@@ -127,8 +126,8 @@ def check_telescoped_orbits_and_rational_barrier(chk: Checker) -> None:
 
         m_grid = 10
         d_grid = n_steps // m_grid
-        ls = [round(o / d_grid) for o, _, _ in gaps]
-        us = [0] + [round(e1 / d_grid) for _, _, e1 in gaps]
+        ls = [round(Fraction(o, d_grid)) for o, _, _ in gaps]
+        us = [0] + [round(Fraction(e1, d_grid)) for _, _, e1 in gaps]
         rs = [o - d_grid * lv for (o, _, _), lv in zip(gaps, ls, strict=True)]
         ss = [0] + [
             e1 - d_grid * uv for (_, _, e1), uv in zip(gaps, us[1:], strict=True)
@@ -165,10 +164,11 @@ def check_telescoped_orbits_and_rational_barrier(chk: Checker) -> None:
 
     # Clause (c.2) periodic rational barrier.
     barrier_ok = True
-    delta_f = float(flint.arb(3).log() / ln2 - flint.arb(1))
     for r_rep in (2, 4, 8):
         k_per = 40
-        g_per = math.ceil(delta_f * k_per)
+        g_per = 1
+        while (1 << (k_per + g_per)) <= 3**k_per:
+            g_per += 1
         p_per = k_per + g_per
         den = (1 << p_per) - 3**k_per
         num = (1 << k_per) * ((1 << g_per) - 1)
@@ -184,8 +184,8 @@ def check_telescoped_orbits_and_rational_barrier(chk: Checker) -> None:
             1 << (r_rep * p_per), 3 ** (r_rep * k_per)
         ):
             barrier_ok = False
-        h_rat = max(num.bit_length(), den.bit_length()) / (r_rep * p_per)
-        if abs(h_rat - 1.0 / r_rep) >= 0.05:
+        h_rat = Fraction(max(num.bit_length(), den.bit_length()), r_rep * p_per)
+        if abs(h_rat - Fraction(1, r_rep)) >= Fraction(1, 20):
             barrier_ok = False
     chk.check(
         'Clause (c.2) periodic rational barrier identity and height ~ 1/r', barrier_ok
@@ -194,6 +194,7 @@ def check_telescoped_orbits_and_rational_barrier(chk: Checker) -> None:
 
 def check_exploratory_lll(chk: Checker, quick: bool) -> None:
     """Run exploratory small-r Stanley 3-AP-free LLL sanity check and planted positive control."""
+    ln2 = flint.arb(2).log()
     stanley = [
         x
         for x in range(1, 200)
@@ -209,12 +210,13 @@ def check_exploratory_lll(chk: Checker, quick: bool) -> None:
 
     m_bits = 260
     mod_val = 1 << m_bits
-    scale_s = 1 << int(0.30 * m_bits)
+    scale_s = 1 << ((30 * m_bits) // 100)
     rng = random.Random(2026)
-    delta_f = float(flint.arb(3).log() / flint.arb(2).log() - flint.arb(1))
     trials_per_r = 4 if quick else 25
     pool = [x for x in stanley if 10 <= x <= 150]
-    best_h = 1.0
+    height_floor = flint.arb(3869) / 10000
+    w_cap = flint.arb(1) / 10
+    low_height_ok = True
     congruences_ok = True
     for r_cnt in (3, 4, 5):
         for _ in range(trials_per_r):
@@ -223,11 +225,12 @@ def check_exploratory_lll(chk: Checker, quick: bool) -> None:
             prev_e = 0
             valid = True
             for o_val in os_list:
-                e_hi = min(int(delta_f * o_val), m_bits - o_val - 1)
+                e_delta = (3**o_val).bit_length() - 1 - o_val
+                e_hi = min(e_delta, m_bits - o_val - 1)
                 if e_hi <= prev_e:
                     valid = False
                     break
-                e_val = rng.randint(max(prev_e + 1, int(0.75 * e_hi)), e_hi)
+                e_val = rng.randint(max(prev_e + 1, (3 * e_hi) // 4), e_hi)
                 es_list.append(e_val)
                 prev_e = e_val
             if not valid:
@@ -260,20 +263,20 @@ def check_exploratory_lll(chk: Checker, quick: bool) -> None:
                     z_val + sum(c * tv for c, tv in zip(cs, t_list, strict=True))
                 ) % mod_val != 0:
                     congruences_ok = False
-                w_eff = math.log2(max(abs(c) for c in cs) + 1) / m_bits
-                h_eff = math.log2(z_val + 1) / m_bits
-                if w_eff <= 0.10 and h_eff < best_h:
-                    best_h = h_eff
+                w_eff = flint.arb(max(abs(c) for c in cs) + 1).log() / (ln2 * m_bits)
+                h_eff = flint.arb(z_val + 1).log() / (ln2 * m_bits)
+                if not bool(w_eff > w_cap) and not bool(h_eff >= height_floor):
+                    low_height_ok = False
     chk.check(
         'Stanley small-r LLL sanity check: congruences valid & zero low-height hits',
-        congruences_ok and best_h >= 0.3869,
+        congruences_ok and low_height_ok,
     )
 
     # Planted-witness positive control.
     m_pos = 200
     mod_pos = 1 << m_pos
     r_pos = 4
-    scale_pos = 1 << int(0.25 * m_pos)
+    scale_pos = 1 << (m_pos // 4)
     os_p = [27, 45, 81, 108]
     es_p = [12, 22, 40, 56]
     t_pos: list[int] = []
@@ -309,11 +312,11 @@ def check_exploratory_lll(chk: Checker, quick: bool) -> None:
         if z_r < 0:
             z_r = -z_r
             cs = [-c for c in cs]
-        w_r = math.log2(max(abs(c) for c in cs) + 1) / m_pos
-        h_r = math.log2(z_r + 1) / m_pos
+        w_r = flint.arb(max(abs(c) for c in cs) + 1).log() / (ln2 * m_pos)
+        h_r = flint.arb(z_r + 1).log() / (ln2 * m_pos)
         if (
-            w_r <= 0.05
-            and h_r < 0.31
+            bool(w_r <= flint.arb(1) / 20)
+            and bool(h_r < flint.arb(31) / 100)
             and (z_r + sum(c * tv for c, tv in zip(cs, t_pos, strict=True))) % mod_pos
             == 0
         ):

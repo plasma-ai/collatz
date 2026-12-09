@@ -4,7 +4,7 @@ desc: "Paid simultaneous content selection and complete-block transport, with fi
 tags: []
 sources: []
 created: 2026-10-27T09:30:00Z
-updated: 2026-10-27T13:27:35Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/guarded_blocks
@@ -77,4 +77,4 @@ That account gives the exact cross-determinant operator formula, its proposed
 phase payment, and fourteen finite contracting tests. The retained prefix
 counterexamples still require a source-dependent old-chart charge.
 The paired-gain question remains open; occurrence does not supply height.
-There is no referee-confirmed strictly weaker keystone claim.
+There is no independently confirmed strictly weaker keystone claim.

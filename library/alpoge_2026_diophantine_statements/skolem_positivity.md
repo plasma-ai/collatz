@@ -2,18 +2,17 @@
 name: alpoge_2026_diophantine_statements/skolem_positivity
 title: "skolem_positivity: effective sign dominance and decidability of positivity for simple, tame, and order-5 linear recurrences, a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (SkolemPositivity.lean, 215 lines, theorem statement : Statement := sorry;
-  proofs unreleased). States 10 results on integer linear recurrence sequences:
-  class-form existence and multiplicity bound modulo skolemPeriod(k), an
-  effective sign-dominance threshold for all integer LRS, decidability of
-  positivity and ultimate positivity for all simple LRS (arbitrary order), all
-  simple-dominant LRS, all order-<=5 LRS, and all tame LRS outside the exact
-  Ouaknine-Worrell critical class (dominantCount = 6 and IsCriticalClass 7).
+  Provisional statements-only premise from Alpöge's archive
+  (SkolemPositivity.lean, 215 lines; sorry, proofs unreleased). States 10
+  integer LRS results: class-form existence and multiplicity mod
+  skolemPeriod(k), an effective sign-dominance threshold for all integer LRS,
+  and decidability of (ultimate) positivity for simple, simple-dominant,
+  order-<=5, and tame LRS outside the Ouaknine-Worrell critical class
+  (dominantCount = 6, IsCriticalClass 7).
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # skolem_positivity: effective sign dominance and decidability of positivity for simple, tame, and order-5 linear recurrences, a provisional premise

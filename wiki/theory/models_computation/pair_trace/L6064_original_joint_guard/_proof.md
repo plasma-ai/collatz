@@ -4,7 +4,7 @@ desc: "Proof and exact scope of L6064."
 tags: []
 sources: []
 created: 2026-10-28T03:50:00Z
-updated: 2026-10-28T03:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6064_original_joint_guard/_proof
@@ -28,6 +28,7 @@ An actual additional u future binary symbols, together with the old
 word, select one n modulo 2^(t+u). This is the parity-word bijection:
 at each step the odd multiplier is invertible modulo powers of two,
 so each prescribed parity determines the next input bit uniquely.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Combining with (2), the compatible joint source cylinder has modulus
 
     2^(t+u) 3^max(P-O,0).                                     (3)

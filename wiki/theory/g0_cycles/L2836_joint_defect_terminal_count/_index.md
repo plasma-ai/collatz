@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L2830]
 created: 2026-10-27T13:00:00Z
-updated: 2026-10-27T13:11:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2836_joint_defect_terminal_count
@@ -83,3 +83,7 @@ uv run --no-sync python wiki/research/g0_cycles/coupled_height_excursions/height
 
 The [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/defect_phase/_index|joint-defect and cyclic-phase sketch]] states the
 remaining source-to-target gap and the scope of the controls.
+
+## Roadmap
+
+The stated joint-defect interval count is closed at author standing (tier 0; no independent review or Lean formalization). Evaluating or excluding the remaining single unit candidate in [[research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/unit_weighted_counts/defect_phase/_index|the joint-defect and cyclic-phase sketch]] remains open.

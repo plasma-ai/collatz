@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading
 desc: |
-  The rewriting reformulation read against the demand bar: Collatz is
-  published as termination of a mixed binary-ternary rewriting system
-  (Yolcu-Aaronson-Heule), a termination certificate is exactly a
-  Psi-form supplier with the bar's two clauses fused, and their printed
-  exclusion of natural matrix interpretations for Zantema's unary
-  system is a foreign echo of the (ii)-failure ledger; the bridge
-  obligation is presenting the residual cell as a rewriting
-  restriction, which is likely not finitely presentable.
+  Rewriting reformulation against demand bar: Collatz is published as
+  termination of a mixed binary-ternary rewriting system
+  (Yolcu-Aaronson-Heule); a termination certificate is a Psi-form supplier
+  fusing the bar's two clauses, and their exclusion of natural matrix
+  interpretations for Zantema's unary system echoes the (ii)-failure
+  ledger. Bridge obligation: presenting the residual cell as a rewriting
+  restriction, likely not finitely presentable.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T08:20:00Z
-updated: 2026-10-07T20:55:56Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/termination_certificate_reading

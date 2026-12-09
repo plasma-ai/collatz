@@ -30,11 +30,27 @@ from fractions import Fraction
 from itertools import combinations
 from typing import Any
 
+import flint
 import sympy as sp
 
 from tools import Checker, evidence_parser
 
-DELTA_F = math.log2(3.0) - 1.0
+flint.ctx.prec = 256
+LN2 = flint.arb(2).log()
+DELTA_ARB = flint.arb(3).log() / LN2 - 1
+
+
+def floor_arb(val: flint.arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    m = math.floor(float(val.mid()))
+    while bool(val < m):
+        m -= 1
+    while bool(val >= m + 1):
+        m += 1
+    if not (bool(flint.arb(m) <= val) and bool(val < m + 1)):
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return m
 
 
 def shortcut_step(x: int) -> int:
@@ -50,7 +66,7 @@ def check_singleton_gap_model(chk: Checker, quick: bool) -> None:
     for c1 in (Fraction(1, 10), Fraction(1, 1000)):
         zero_positions: list[int] = []
         for j_shell in range(10, j_max):
-            cnt = max(4, math.ceil(float(4 * c1) * (j_shell + 1)))
+            cnt = max(4, math.ceil(4 * c1 * (j_shell + 1)))
             shell_len = 1 << j_shell
             step = shell_len // (cnt + 1)
             if step < 2:
@@ -86,12 +102,13 @@ def check_singleton_gap_model(chk: Checker, quick: bool) -> None:
                     cnt_ab = bisect.bisect_left(
                         zero_positions, b_end
                     ) - bisect.bisect_left(zero_positions, a_start)
-                    if cnt_ab < float(c1 / 2) * math.log2(win_len):
+                    c1_half = flint.arb(c1.numerator) / (2 * c1.denominator)
+                    if not bool(
+                        flint.arb(cnt_ab) >= c1_half * flint.arb(win_len).log() / LN2
+                    ):
                         model_ok = False
                         break
-        expected_e = sum(
-            max(4, math.ceil(float(4 * c1) * (j + 1))) for j in range(10, j_max)
-        )
+        expected_e = sum(max(4, math.ceil(4 * c1 * (j + 1))) for j in range(10, j_max))
         if len(zero_positions) != expected_e:
             model_ok = False
             break
@@ -279,15 +296,15 @@ def check_pade_flooding_and_twins(chk: Checker, quick: bool) -> None:
             l1, l2 = m_grid // 5, (3 * m_grid) // 5
             o1 = d_oct * l1 + (d_oct // (2 * q_res))
             o2 = d_oct * l2 - (d_oct // (2 * q_res))
-            g1 = int(DELTA_F * o1 / 2)
-            g2 = int(DELTA_F * o2 / 2)
-            x1 = 2 * g1 / (DELTA_F * d_oct)
-            x2 = 2 * (g1 + g2) / (DELTA_F * d_oct)
-            err1 = abs(x1 - round(x1))
-            err2 = abs(x2 - round(x2))
-            bound1 = 1.0 / q_res + 2.0 / (DELTA_F * d_oct)
-            bound2 = 2.0 / q_res + 4.0 / (DELTA_F * d_oct)
-            if err1 > bound1 + 1e-12 or err2 > bound2 + 1e-12:
+            g1 = floor_arb(DELTA_ARB * o1 / 2)
+            g2 = floor_arb(DELTA_ARB * o2 / 2)
+            x1 = 2 * flint.arb(g1) / (DELTA_ARB * d_oct)
+            x2 = 2 * flint.arb(g1 + g2) / (DELTA_ARB * d_oct)
+            err1 = abs(x1 - round(float(x1.mid())))
+            err2 = abs(x2 - round(float(x2.mid())))
+            bound1 = flint.arb(1) / q_res + flint.arb(2) / (DELTA_ARB * d_oct)
+            bound2 = flint.arb(2) / q_res + flint.arb(4) / (DELTA_ARB * d_oct)
+            if not (bool(err1 <= bound1) and bool(err2 <= bound2)):
                 res_ok = False
                 break
         if not res_ok:
@@ -296,7 +313,9 @@ def check_pade_flooding_and_twins(chk: Checker, quick: bool) -> None:
 
     # Local-height periodic rational twin O^K E^G check (k = 3 gaps, E' = 0).
     k_twin = 12
-    g_twin = math.ceil(DELTA_F * k_twin)
+    g_twin = 1
+    while (1 << (k_twin + g_twin)) <= 3**k_twin:
+        g_twin += 1
     p_twin = k_twin + g_twin
     denom_twin = (1 << p_twin) - 3**k_twin
     z_rat = Fraction((1 << k_twin) * ((1 << g_twin) - 1), denom_twin)

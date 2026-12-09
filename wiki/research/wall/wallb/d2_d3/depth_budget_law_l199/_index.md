@@ -1,20 +1,17 @@
 ---
 name: research/wall/wallb/d2_d3/depth_budget_law_l199
 desc: |
-  Approaches around L199, the depth-budget law: the window bijection
-  leaves every-class families no depth budget at c = 1, each class
-  past the boundary keeping at most one member per scale, and
-  deep-ending horizon windows exist at every depth. Open here: do
-  they, or the single-class family past the boundary, re-arm L167's
-  jump directions at c = 1? The recorded lead points the door's
-  Krasikov-Lagarias-style backward-tree count at the root-uniform
-  predecessor floors (L40, L148, L149) and L130's windowed booking;
-  the fixed-root versus root-comparable regime and the C versus T map
-  are the gaps.
+  Approaches around L199 (depth-budget law): window bijection leaves
+  every-class families zero depth budget at c = 1 (<= 1 member per scale
+  past boundary), while deep-ending horizon windows exist at every depth.
+  Open: do they, or single-class families past boundary, re-arm L167 jumps
+  at c = 1? Lead links Krasikov-Lagarias backward-tree count to
+  root-uniform predecessor floors (L40, L148, L149) and L130 windowed
+  booking; fixed-root vs root-comparable and C vs T stay open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d2_d3/depth_budget_law_l199

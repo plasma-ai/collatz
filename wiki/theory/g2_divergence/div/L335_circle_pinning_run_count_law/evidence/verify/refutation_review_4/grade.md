@@ -2,18 +2,17 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/grade
 title: 'L335 Grade: Whole-Claim Refutation Review'
 desc: |
-  Grade of the L335 refutation-charge review of the statement frozen at
-  2026-11-11T00:28:46Z, by a fresh-context grader (Claude Opus 5.5) distinct
-  from author, preparer, commissioner and reviewer: the filing, assignment
-  and contract checks, reruns of the legs and the author evidence, the
-  grader's own tests K1 to K6, rulings R1 to R5, and part (e) read as
-  separate reports accepted together. Grade PASS, the tier-1 acceptance of
-  clauses (a)-(f), the GUARD and the FENCES, with five conditions and one
-  required correction; clause (g) not covered.
+  Grade of the L335 refutation-charge review of the 2026-11-11T00:28:46Z
+  frozen statement by an independent fresh-context grader: filing, assignment,
+  and contract checks, reruns of reviewer legs and author evidence,
+  independent tests K1-K6, rulings R1-R5, and part (e) read as jointly
+  accepted separate reports. Grade PASS, tier-1 acceptance of (a)-(f), GUARD,
+  and FENCES with five conditions and one required correction; clause (g) not
+  covered.
 tags: []
 sources: []
 created: 2026-11-11T02:59:46Z
-updated: 2026-11-11T02:59:46Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # L335 Grade: Whole-Claim Refutation Review

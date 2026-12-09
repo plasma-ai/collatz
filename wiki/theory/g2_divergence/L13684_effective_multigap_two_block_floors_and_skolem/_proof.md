@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:10:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_proof
@@ -83,7 +83,7 @@ $$
 Let $x_0 = A/B \in \mathbb{Z}_{(2)}$ ($\gcd(A, B) = 1$, $B \ge 1$ odd)
 have shortcut Collatz parity word beginning with $W_{K+1}$. By the
 $2$-adic parity-prefix bijection,
-$v_2(x_0 - x(c^{\mathrm{ext}})) \ge |W_{K+1}| = Q_{K+1} + L_1$.
+$v_2(x_0 - x(c^{\mathrm{ext}})) \ge |W_{K+1}| = Q_{K+1} + L_1$. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 Write $P/Q := (x_0^* - x_0)/\gamma \in \mathbb{Q}$ in lowest terms
 ($\gcd(P, Q) = 1$, $Q \ge 1$) and set $H_0 := \ln \max(|P|, Q) \ge 0$.

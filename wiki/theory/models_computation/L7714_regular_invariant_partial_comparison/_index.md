@@ -1,7 +1,14 @@
 ---
 name: theory/models_computation/L7714_regular_invariant_partial_comparison
 title: "A regular invariant and its partial well-founded comparison"
-desc: "For the halted shortcut map, U={n>=1:oddpart(3*oddpart(n)+1) lies in {1,5,13,17}} is regular, forward invariant, contained in L_4, contains 11 and excludes 7. The lexicographic order of K(n)=(0,sigma_odd(n),n) on U and (1,0,n) off U is a synchronous strict transitive well-founded comparison. It pays every edge inside U, every even edge and every entry into U, but fails at 9->14. No finite union of invariant bounded odd-step levels can complete this construction while retaining numerical order on its complement."
+desc: |
+  For the halted shortcut map, U = {n >= 1 : oddpart(3*oddpart(n)+1) in
+  {1,5,13,17}} is regular, forward invariant, in L_4, contains 11, and
+  excludes 7. Lexicographic order of K(n) = (0, sigma_odd(n), n) on U and (1,
+  0, n) off U is a synchronous strict transitive well-founded comparison
+  paying every edge in U, every even edge, and every entry into U, failing at
+  9 -> 14. No finite union of invariant bounded odd-step levels completes it
+  while keeping numerical order off U.
 tags: []
 sources: []
 id: L7714
@@ -10,7 +17,7 @@ status: proved
 tier: 0
 depends_on: ["L7713"]
 created: 2026-10-27T17:43:54Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # A regular invariant and its partial well-founded comparison

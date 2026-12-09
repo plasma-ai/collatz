@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence
@@ -78,97 +78,77 @@ congruence data can never certify about the tree of 1. The
 missing-ingredient characterization names, as a hypothesis, what
 must be added.
 
-[[research/g2_divergence/carry_deep_sat_reduction_l396/_index|carry_deep_sat_reduction_l396/]]: Approaches to two of the items L396's depth split leaves open. The
-forced-structure door seeks an independent pass on the forced-structure
-legs: (F1) ramp density is argued on the card (its liminf form also
-follows from L45(iii)/(i)), while (F2) the deep-entry floor has no
-argument in the tree. The survivor-gate door designs the gate lemma and
-the sigma-indexed census statement against the whole survivor class
-(R_S, Q_S and {s_2(x+1) <= S}, which the source record says all pass
-both fences; that reading is in the card's open part).
+[[research/g2_divergence/carry_deep_sat_reduction_l396/_index|carry_deep_sat_reduction_l396/]]: Approaches to two open items of L396's depth split. Forced-structure
+door seeks an independent pass on forced-structure legs: (F1) ramp
+density is argued on-card (liminf form also follows from L45(iii)/(i)),
+while (F2) deep-entry floor has no argument in-tree. Survivor-gate door
+designs the gate lemma and sigma-indexed census across the whole
+survivor class (R_S, Q_S, {s_2(x+1) <= S}; source says all pass both
+fences, in card's open part).
 
-[[research/g2_divergence/carry_four_gap_reduction_l417/_index|carry_four_gap_reduction_l417/]]: Approaches to the CARRY face's four-gap target map as L417 stated it
-(refuted as written; its four-gap core was refuted as stated in L566's
-verification, and L566 carries only a conditional branch template).
-Doors on the four gaps L417 named -- G1 Cesaro-to-positive-density,
-the G2/SEAM seam, the deep-run spray rate price(DRS), and the
-coset-coherence inequality it named as the DEEP residual -- and on a
-complexity-theoretic equivalent of a Collatz fragment; leads on where
-machine reformulations must place the +1; a route fixing which rung
-quantifier the coset inequality needs.
+[[research/g2_divergence/carry_four_gap_reduction_l417/_index|carry_four_gap_reduction_l417/]]: Approaches to L417's four-gap CARRY map (refuted as written; four-gap
+core refuted in L566 verification, L566 holds only a conditional
+template). Doors cover L417's four gaps (G1 Cesaro-to-positive-density,
+G2/SEAM seam, deep-run spray rate price(DRS), DEEP coset-coherence
+inequality) plus a complexity-theoretic Collatz-fragment equivalent;
+leads examine +1 placement in machine reformulations; a route fixes the
+coset inequality's rung quantifier.
 
-[[research/g2_divergence/carry_four_gap_reduction_l566/_index|carry_four_gap_reduction_l566/]]: Approaches to the obligations in L566's conditional two-branch
-CARRY-face template. Doors on the SAT-side gaps -- G1
-Cesaro-to-positive-density, the G2/SEAM seam, price(DRS) -- and on the
-DEEP-side coset-coherence inequality, tied to the windowed
-coset-minimum bound only through L567's conditional transfer, not by
-identity. Leads ask where machine reformulations must place the +1
-(undecidability, the Eskin-Fisher-Whyte fence, the shape barrier) and
-offer Holte's carry law as G1's null model; a route fixes the coset
-inequality's rung quantifier.
+[[research/g2_divergence/carry_four_gap_reduction_l566/_index|carry_four_gap_reduction_l566/]]: Approaches to L566's conditional two-branch CARRY-face template. Doors
+address SAT gaps (G1 Cesaro-to-positive-density, G2/SEAM seam,
+price(DRS)) and DEEP coset-coherence inequality (tied to windowed
+coset-minimum bound via L567's conditional transfer, not identity).
+Leads locate +1 in machine reformulations (undecidability,
+Eskin-Fisher-Whyte fence, shape barrier) and offer Holte's carry law as
+G1 null model; a route fixes the rung quantifier.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/_index|coset_minimum_reduction_l419/]]: Approaches to the object L419 reduces to (refuted as written; L568
-succeeds it): a lower bound on windowed <2>-coset minima at S-unit
-conductors |2^A - 3^K|, which nothing yet supplies. Doors hold the
-bound, the 18-point windowed-table recomputation (met at recorded
-standing on L568's door), and the scope-fence seam. Leads localize
-the missing repulsion to generic offsets, recast it as quiet windows
-or discrete-log avoidance, and test published engines; routes carry
-the transport induction and the dead planted-S-unit reduction.
+[[research/g2_divergence/coset_minimum_reduction_l419/_index|coset_minimum_reduction_l419/]]: Approaches to L419's reduction target (refuted as written; succeeded by
+L568): a lower bound on windowed <2>-coset minima at S-unit conductors
+|2^A - 3^K|, currently missing. Doors hold the bound, 18-point
+windowed-table recomputation (met on L568's door), and scope-fence seam.
+Leads localize repulsion to generic offsets, recast as quiet windows or
+discrete-log avoidance, and test published engines; routes hold
+transport induction and dead planted-S-unit reduction.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/_index|coset_minimum_reduction_l568/]]: What L568 leaves open: a lower bound on windowed <2>-coset minima at
-S-unit conductors D = |2^A - 3^K|, and the inventory theorem its
-reduction assumes (an exhaustive, bidirectional, lift- and
-anchor-carrying map from orbit geometries to anchored windows, with
-the 2/3-prime identification). Leads record transfer
-obstructions, lift and height budgets, supply censuses, and dead
-ground; routes attack the bound (repulsion, descent, deep-census caps,
-order imports, termination certificates) and the inventory (no-go
-results, congruence covers).
+[[research/g2_divergence/coset_minimum_reduction_l568/_index|coset_minimum_reduction_l568/]]: Open in L568: a lower bound on windowed <2>-coset minima at S-unit
+conductors D = |2^A - 3^K|, plus the assumed inventory theorem
+(exhaustive, bidirectional, lift- and anchor-carrying map from orbit
+geometries to anchored windows, with 2/3-prime identification). Leads
+cover transfer obstructions, lift/height budgets, supply censuses, and
+dead ground; routes attack the bound (repulsion, descent, deep-census
+caps, order imports, termination certificates) and inventory.
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/_index|coset_segment_dichotomy_l561/]]: Observations around L561's cube coset 2^{-1}<8> modulo 3^n, whose
-full-period minimum is the constant 4: the mod-9 localization is an
-equality, so a full period's value set is conductor-free and the open
-proper-segment question is where the inverse-cube orbit visits its
-small values, not which values occur; long-window character-sum
-bounds at q = 3^n (Korobov 1972; the lead cites the
-Konyagin-Shparlinski tract, not held) cap the size of a floor on a
-long window, not its growth. Author-recorded leads; the claim's
-warrants live in theory.
+[[research/g2_divergence/coset_segment_dichotomy_l561/_index|coset_segment_dichotomy_l561/]]: Observations on L561's cube coset 2^{-1}<8> mod 3^n (full-period minimum
+4): mod-9 localization is an equality, so full-period values are
+conductor-free and the open proper-segment question is where the
+inverse-cube orbit visits small values, not which occur; long-window
+character-sum bounds at q = 3^n (Korobov 1972; lead cites unheld
+Konyagin-Shparlinski tract) cap a long-window floor's size, not growth.
+Author-recorded leads; warrants in theory.
 
-[[research/g2_divergence/cyc/_index|cyc/]]: The cyc family, the cycle face B_cyc of the bad-set split B = B_div
-union B_cyc: the repaired best-approximation pin (Theorem BA) and its
-exact firing map over the number m of cycle minima, the both-signs
-block duty and the corner reduction theorem at the m = 92 corner
-cell, and the one-bit window form, which conditionally cuts the
-corner's analytic slack to a single bit. It complements g0_cycles,
-which owns the cycle equation itself. Every recorded door is dormant
-or walled; open is the cycle question itself from m = 92, the least
-open minima count, on, since none of these results removes a wedge
-cell.
+[[research/g2_divergence/cyc/_index|cyc/]]: The cyc family, cycle face B_cyc of B = B_div union B_cyc: repaired
+best-approximation pin (Theorem BA) and exact firing map over
+cycle-minima count m, both-signs block duty and corner reduction at the
+m = 92 corner cell, and one-bit window form conditionally cutting corner
+analytic slack to one bit. Complements g0_cycles (cycle equation). All
+recorded doors are dormant or walled; cycles stay open from m = 92
+onward, as no result removes a wedge cell.
 
-[[research/g2_divergence/deep_funnel_identification_l418/_index|deep_funnel_identification_l418/]]: The one item L418's funnel identification owes: welding L548's f = 1
-kernel identity, proved only at the power-of-three conductor
-3^{2k_1}, to L419's S-unit-conductor coset family. Until a
-conductor-transport or index-3 descent claim is filed, the weld only
-names the same residual and is not an identity. L418 itself is
-refuted as written (its registry predicate is false, and its
-one-object identification was refuted as stated in L567's
-verification); L419 is refuted as written too, with qualified
-successor L568. The live work continues under L567; this collection
-keeps the recorded door.
+[[research/g2_divergence/deep_funnel_identification_l418/_index|deep_funnel_identification_l418/]]: Open obligation of L418's funnel identification: welding L548's f = 1
+kernel identity (proved only at conductor 3^{2k_1}) to L419's
+S-unit-conductor coset family; without conductor-transport or index-3
+descent claims, the weld names one residual without proving identity.
+L418 is refuted as written (false registry predicate; identification
+refuted in L567 verification), as is L419 (qualified successor L568).
+Live work sits under L567; door retained here.
 
-[[research/g2_divergence/deep_funnel_identification_l567/_index|deep_funnel_identification_l567/]]: Approaches to the inventory map L567's conditional transfer assumes:
-matching kernel-pointwise events at 3-power conductors to L568
-windows. Author-recorded and open: the index-3 descent from <8> to
-<2> is statement work (2 is a primitive root mod 3^n, so <8>-coset
-minima are stride-3 <2>-coset events); divisibility transport from
-3^{2k_1} reaches only the sparse sub-family D = 2^A - 1 with
-2*3^{2k_1-1} | A, the K >= 1 conductors being prime to 3; and a
-suffix-tail exchange identity, probed but not filed, maps onto
-reduced S-unit conductors off its degenerate fibers, without the
-label-closure clause (false at the (19,12) rung) that would land it
-in L568's family. The windowed lower bound stays open on L568.
+[[research/g2_divergence/deep_funnel_identification_l567/_index|deep_funnel_identification_l567/]]: Approaches to L567's assumed inventory map (kernel-pointwise events at
+3-power conductors to L568 windows). Open: index-3 descent <8> -> <2> is
+statement work (2 primitive root mod 3^n, so <8> minima are stride-3 <2>
+events); divisibility transport from 3^{2k_1} hits only D = 2^A - 1 with
+2*3^{2k_1-1} | A (K >= 1 prime to 3); probed suffix-tail exchange maps
+to reduced S-unit conductors off degenerate fibers without label-closure
+(false at (19,12)). Bound open on L568.
 
 [[research/g2_divergence/div/_index|div/]]: The div family, the direct DIV-close program: emptying the divergent
 set through the reciprocal-sum floor and what a divergent orbit must
@@ -190,12 +170,11 @@ run-count bridge missing.
 
 [[research/g2_divergence/gf/_index|gf/]]: The gf family, the orbit generating-function line: a divergent orbit
 forces an irrational generating function (L172: rational generating
-functions force eventual periodicity, the Bell-Lagarias resolution),
-and L180's pinning package, wall theorems recording why the upgrade
-to transcendence-grade exclusions stalls at the level of convergence
-radii; the research places L172 against the literature and carries
-L180's open doors. Open: an analytic input distinguishing divergent
-from convergent orbit series.
+functions force eventual periodicity, Bell-Lagarias resolution), and
+L180's pinning package records why transcendence-grade upgrades stall at
+convergence radii; research situates L172 in literature and holds L180's
+open doors. Open: an analytic input separating divergent from convergent
+orbit series.
 
 [[research/g2_divergence/growth_ceiling_l984/_index|growth_ceiling_l984/]]: Attack on L984: no positive shortcut orbit has upper odd density one,
 the growth ceiling below log(3/2). This page has the target and its
@@ -205,25 +184,21 @@ folder (the surviving class, and the methods tried with the reason
 each stops), what would reopen the target, and the next attacks. No
 link toward the target has moved.
 
-[[research/g2_divergence/kl/_index|kl/]]: The kl family, the interlock between the S_W witness families and the
-KL counting machinery of density exponents: the KL-Count interlock,
-the routing of the second-attractor question Q(KL) onto named objects,
-and the transport of genuine KL profiles into the witnesses S_W(m).
-Its content ties counting statements to witness families. L716 records
-an author-recorded answer to literal Q(KL) under L715's counting
-premise. Open: L100's large-C1 grade, L102's covariance-breaking
-inputs, full all-live level-1 realization and the separate
-Perron/exponent problems.
+[[research/g2_divergence/kl/_index|kl/]]: The kl family, linking S_W witness families and KL density-exponent
+counting: KL-Count interlock, routing second-attractor question Q(KL)
+onto named objects, and transporting genuine KL profiles into S_W(m)
+witnesses. Connects counting statements to witness families; L716
+records an author-recorded answer to literal Q(KL) under L715's counting
+premise. Open: L100 large-C1 grade, L102 covariance-breaking inputs,
+all-live level-1 realization, and Perron/exponent problems.
 
-[[research/g2_divergence/ks_mass_closing_composite_l416/_index|ks_mass_closing_composite_l416/]]: Research around L416, the KS-mass closing composite (refuted as
-written on a bookkeeping predicate; its successor L565 was itself
-refuted as stated and carries only a conditional KS-mass cashing
-lemma). Its gaps G1--G4 are kept as doors: the composed write-up,
-the up-window tail past j = 100000, Lemma ST's scope, and the
-threshold pin. The volume-register reading of the tail (window
-classes as Haar tubes, per-level caps as sub-duplication
-statements) and the plus-side linear-cone occupancy reformulation
-are recorded with their evidence, author-recorded at tier 0.
+[[research/g2_divergence/ks_mass_closing_composite_l416/_index|ks_mass_closing_composite_l416/]]: Research on L416, the KS-mass closing composite (refuted as written on a
+bookkeeping predicate; successor L565 refuted as stated, carrying only a
+conditional KS-mass cashing lemma). Gaps G1-G4 remain as doors: composed
+write-up, up-window tail past j = 100000, Lemma ST's scope, and
+threshold pin. Volume-register tail reading (Haar tubes, sub-duplication
+caps) and plus-side linear-cone occupancy reformulation are recorded
+with evidence (author-recorded, tier 0).
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/_index|ks_mass_closing_composite_l565/]]: Research around L565, the conditional KS-mass cashing lemma: what
 would discharge its five hypotheses. Doors keep gaps G1--G4: composed
@@ -267,15 +242,13 @@ and the partial closing theorem killing the canonical mechanical word.
 Open: the full-family leg, rung availability beyond the certified
 ladder, and verification of the spliced pieces.
 
-[[research/g2_divergence/zeta/_index|zeta/]]: The zeta family, the realization zeta function: which words are
-realized by positive cycles (chi-completeness through the rotation
-identity), the realized-zeta atomicity and determinant identity
-encoding the census, the truncated explicit formula whose only
-sign-consuming term is the atom side's positivity bit, and the
-explicit-formula reduction's window landing. Cycle and realization
-questions as exact 2-adic bookkeeping; open are the quantitative
-bounds the exact identities leave, and no recorded route turns the
-positivity bit into an exclusion.
+[[research/g2_divergence/zeta/_index|zeta/]]: The zeta family, the realization zeta function: words realized by
+positive cycles (chi-completeness via rotation identity), realized-zeta
+atomicity and determinant identity encoding the census, truncated
+explicit formula whose sole sign-consuming term is the atom side's
+positivity bit, and explicit-formula window landing. Cycle/realization
+questions as exact 2-adic bookkeeping; quantitative bounds remain open,
+with no route turning the positivity bit into an exclusion.
 
 ***
 

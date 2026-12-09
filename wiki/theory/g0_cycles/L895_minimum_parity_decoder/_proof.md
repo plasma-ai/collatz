@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T05:27:47Z
-updated: 2026-10-21T05:27:47Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L895_minimum_parity_decoder/_proof
@@ -83,7 +83,7 @@ parity word, reduce its numerator condition
 `3^(|v|_1) r+S(v)=0 mod 2^l` modulo two. The first bit must agree
 with the parity of `r`. Divide the first affine step by two and
 apply the same argument to the remaining word. This induction also
-shows uniqueness. The argument applies to odd-denominator rationals
+shows uniqueness. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The argument applies to odd-denominator rationals
 after multiplying by their odd denominator.
 
 The rational point `x=S(w)/D` has periodic parity word `w`. Thus

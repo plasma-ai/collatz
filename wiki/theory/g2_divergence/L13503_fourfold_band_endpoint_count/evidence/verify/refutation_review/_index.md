@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13503 as frozen on
-  2026-11-30: the reviewer's report (verdict refutation-failed; one
-  false inequality whose conclusion holds, and two inaccurate remarks
-  outside the claim) with its four programs, and the separate grader's
-  grade (pass; tier 1 asserted as of 2026-11-30, as a theorem
-  conditional on a published Subspace theorem; seven corrections word
-  for word, none in the statement field and none required) with its
-  program; both by fresh-context sessions named by role and model; the
-  record L13503's tier 1 cites.
+  Refutation-charge whole-claim review of L13503 as frozen on 2026-11-30, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; one false inequality whose conclusion holds and
+  two inaccurate outside remarks) with four programs, and grader's grade
+  (pass; tier 1 asserted as of 2026-11-30 conditional on a published Subspace
+  theorem; seven optional verbatim corrections, none in statement) with its
+  program. Record cited by L13503's tier 1.
 tags: []
 sources: []
 created: 2026-11-30T01:32:53Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review
@@ -26,31 +24,24 @@ updated: 2026-12-04T02:15:00Z
 
 [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/endpoints.py|endpoints.py]]: ...
 
-[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13503, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the weakest steps, reruns of the frozen
-evidence and of the reviewer's four programs, checks by a third route
-of its own, rulings on five findings, and seven corrections word for
-word, none of them in the statement field and none required. It names
-three defects of the assignment and rules each immaterial. Grade pass;
-accepted verdict refutation-failed; tier 1 asserted as of 2026-11-30,
-as a theorem conditional on the published theorem, on the five
-conditions it lists.
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13503 by a separate fresh-context
+grader: assignment/contract checks (three immaterial defects), weakest-step
+re-derivation, reruns of frozen evidence and reviewer's four programs,
+third-route checks, rulings on five findings, and seven optional verbatim
+corrections outside statement. Grade pass; verdict refutation-failed; tier 1
+asserted as of 2026-11-30 conditional on the published theorem, on five
+conditions.
 
 [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
 
 [[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/orbit_b.py|orbit_b.py]]: ...
 
-[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13503 (the endpoint count in
-fourfold bands), examined 2026-11-30 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: every lemma re-derived, the
-published Subspace theorem's use checked hypothesis by hypothesis
-against the library's page, the constants recomputed in rational
-interval arithmetic, endpoints counted backward and over every band
-system up to X = 2^26, the step from equal bin sums to equal numerators
-tested at sizes up to 2^153, and the rank argument of clause (b)
-sampled with a control. Findings: one false inequality whose conclusion
-holds, and two inaccurate remarks outside the claim. Verdict:
+[[theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13503 (fourfold-band endpoint
+count), examined 2026-11-30 by a fresh-context non-author reviewer. Attacks:
+full lemma re-derivation, hypothesis-by-hypothesis Subspace-theorem check,
+rational-interval constants, backward endpoint counts over all band systems
+to X = 2^26, equal-bin-sum tests to 2^153, and rank sampling. Findings: one
+false inequality with valid conclusion and two outside remarks. Verdict:
 refutation-failed.
 
 ***

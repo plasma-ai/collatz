@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/b1/faces_only_pessimal_exponent_l150
 desc: |
-  Attempts against L150's faces-only pessimal exponent theta* in
-  (407/1024, 51/128), the bar showing that parity menus, the 2-of-3
-  sterility rule, and upper-face counting alone cannot certify a
-  predecessor floor above 51/128. The one door tried to reread the
-  displayed generating function f as the friendliest placement and
-  rebracket a lower pessimal floor; the realization lemma and exact
-  certificates refute it and its f_min successor recipe, leaving a closed
-  attack. The successor claims are L161, refuted as stated, and L173,
-  which repackages L161's surviving certificate layer.
+  Attacks on L150's faces-only pessimal exponent theta* in (407/1024,
+  51/128), showing parity menus, 2-of-3 sterility, and upper-face counts
+  alone cannot certify a predecessor floor > 51/128. The one door tried
+  rereading generating function f as friendliest placement to lower the
+  pessimal floor; the realization lemma and exact certificates refute it
+  and its f_min successor (closed attack). Successor claims: L161
+  (refuted) and L173 (surviving certificates).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:22:59Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/faces_only_pessimal_exponent_l150

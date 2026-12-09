@@ -4,7 +4,7 @@ desc: "Finite accessibility, a weighted event-clock Lyapunov function, and exact
 tags: []
 sources: []
 created: "2026-10-28T20:15:00Z"
-updated: "2026-10-28T20:15:00Z"
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10016_haar_affine_absorption/_proof
@@ -34,7 +34,7 @@ are independent fair bits. Indeed, a fixed word of length m has exactly one
 initial residue modulo 2^m: reconstruct it backwards using E inverse y->2y
 or O inverse y->(2y-1)/3, the latter division being by a 2-adic unit.
 On that cylinder T^m is an affine bijection onto Z_2 and sends conditioned
-Haar measure to Haar measure. This also justifies fresh fair bits after a
+Haar measure to Haar measure. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This also justifies fresh fair bits after a
 finite stopping-time prefix. At a current state, donor parity is
 q=p xor (c mod 2), and the exact uncancelled update is
 

@@ -1,19 +1,19 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy
 desc: |
-  Open route: the lambda ledger pins an in-strip plus-side ride into an
-  exact linear value cone. A windowed capacity pigeonhole then forces
-  positive-fraction occupancy of dyadic blocks on syndetic scales (gap at most
-  4B+2). Thus plus-side in-strip finiteness follows from
-  NO-PERSISTENT-DENSITY, or the weaker NO-SYNDETIC-DENSITY. The cone's
-  derivation is author-recorded; the evidence certifies the witness boxes and
-  checks the cone at every witness prefix. Both occupancy statements remain
-  open. Tier-0 route material.
+  Open route: lambda ledger pins an in-strip plus-side ride into an exact
+  linear value cone. Windowed capacity pigeonhole then forces
+  positive-fraction dyadic-block occupancy on syndetic scales (gap <=
+  4B+2), so plus-side in-strip finiteness follows from
+  NO-PERSISTENT-DENSITY or weaker NO-SYNDETIC-DENSITY. Cone derivation is
+  author-recorded; evidence certifies witness boxes and checks the cone on
+  every witness prefix. Both occupancy statements remain open. Tier-0
+  route.
 tags: []
 sources: []
 status: open
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T22:33:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416/routes/plus_side_linear_cone_occupancy

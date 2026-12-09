@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: [L4500, L4523]
 created: 2026-10-27T09:25:00Z
-updated: 2026-10-27T09:30:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Original-source descent at a change from depth two to depth three
@@ -60,3 +60,7 @@ uv run --no-sync python wiki/theory/g2_divergence/L4525_negative_shadow_pullback
 
 The infinite future condition is a separate premise; none of the
 finite witnesses is asserted to be divergent.
+
+## Roadmap
+
+The stated integral source pullbacks for nine finite return profiles are closed at author standing (tier 0; no independent review or Lean formalization). Covering arbitrary H2 profiles and paying arbitrarily long waits for profile changes remain open.

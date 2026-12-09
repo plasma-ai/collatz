@@ -1,20 +1,18 @@
 ---
 name: research/g2_divergence/realization/level3_density_barrier_l113/doors/plus1_native_modelhood
 desc: |
-  Open door: re-emit a +1-native level-3 witness whose cap has a
-  valid derivation. The draft accounting (odd-shift slop <= 1) is
-  refuted -- deficits double under even steps, exact counterexample
-  paths on the emitted witness -- and the corrected run-grouped
-  deficit lemma demands root size >= 10748, above the emitted
-  10059. The theorem does not need this door (the +1 barrier rides
-  L16 transport, and no +1 model is constructed); success would give
-  the first +1 modelhood proof and a second, transport-free proof of
-  the +1 barrier.
+  Open door: re-emit a +1-native level-3 witness with a valid cap
+  derivation. Draft accounting (odd-shift slop <= 1) is refuted (deficits
+  double under even steps, exact counterexamples on emitted witness);
+  corrected run-grouped deficit lemma needs root size >= 10748, above
+  emitted 10059. Theorem does not depend on this (+1 barrier rides L16
+  transport without constructing a +1 model); success yields the first +1
+  modelhood proof and a transport-free barrier proof.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T22:33:19Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors/plus1_native_modelhood

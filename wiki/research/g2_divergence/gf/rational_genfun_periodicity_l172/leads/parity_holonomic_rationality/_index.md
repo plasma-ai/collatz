@@ -1,20 +1,19 @@
 ---
 name: research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality
 desc: |-
-  Open lead: the holonomic grade that the mt2 door parks behind
-  Rubel's problem is already published for the parity object. A
-  D-finite power series with coefficients from a finite set is
-  rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
-  Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
-  door's iff chain gains a holonomic leg with no new gate, radius
-  1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-  the D2 stratum. Only van der Poorten-Shparlinski 1996 is carded.
+  Open lead: the holonomic grade that mt2 parks behind Rubel's problem is
+  already published for the parity object. Any D-finite power series with
+  finite coefficient set is rational (van der Poorten-Shparlinski 1996,
+  Thm 1.2 in Bell-Chen 2017); pi_n has {0,1} coefficients, adding a
+  holonomic leg to the probe door's iff chain with no new gate (radius 1
+  unless polynomial, no D2 split). Carlson 1921 scopes mt2's Rubel gate to
+  D2. Only van der Poorten-Shparlinski 1996 is carded.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:33:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality

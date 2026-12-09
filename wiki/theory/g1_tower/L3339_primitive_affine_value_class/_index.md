@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L3337]
 created: 2026-10-26T13:45:00Z
-updated: 2026-10-26T13:53:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L3339_primitive_affine_value_class
@@ -65,8 +65,8 @@ it does not identify that span with any one prescribed determinant.
 
 For [[theory/spine_potential/L527_g1_tower_kill/_index|L527]], one positive
 integer must still realize the full tape. This proposition neither
-asserts irrationality for a formal H1 bank nor makes that assertion a
-referee-confirmed weaker keystone. Its algebra transports to the odd
+asserts irrationality for a formal H1 bank nor makes that assertion an
+independently confirmed weaker keystone. Its algebra transports to the odd
 multiplier and sign controls.
 
 The finite nonzero-value requirement matters. A rational bank with an

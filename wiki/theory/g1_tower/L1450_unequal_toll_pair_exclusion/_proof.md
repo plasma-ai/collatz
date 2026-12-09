@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T17:12:54Z
-updated: 2026-10-24T17:12:54Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof
@@ -182,7 +182,7 @@ realizer of that tail, contradicting the preceding argument.
 
 Each finite parity word has one residue class modulo `2^N`: appending a
 letter chooses between the two lifts of the previous class, since adding
-`2^N` changes the next state by the odd number `3^O_N`. Therefore its least
+`2^N` changes the next state by the odd number `3^O_N`. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Therefore its least
 representatives satisfy `R_(N+1)=R_N+epsilon_N 2^N`, with `epsilon_N` zero
 or one. If they were bounded they would eventually be constant, producing
 an integer realizer of the whole word. Their unboundedness and monotonicity

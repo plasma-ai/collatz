@@ -2,20 +2,17 @@
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung
 title: 'Theorem M21-X: the mixed 2+1 rung (bar item 6)'
 desc: |
-  Candidate Theorem M21-X: at every level j >= 3, every rotation of the
-  standard word, and every letter-valid mixed magnitude-2 + magnitude-1
-  configuration on its cyclic necklace, D_j does not divide rho(w') --
-  uniform over every letter-valid site for j >= 7 (the adjacent carries
-  coalesce to one binomial defect before the Wronskian; frames T/H
-  close it), definition-first checks at j = 3,4,5,6 in both census
-  conventions. Discharges bar item 6 at candidate; a non-author
-  re-verification reproduced the mathematics and returned
-  refuted-as-stated on the exit contract alone (pre-adjudication,
-  contract repaired); bar item 7's audit stays open.
+  Candidate Theorem M21-X: at every j >= 3, rotation of standard word, and
+  letter-valid mixed magnitude-2 + magnitude-1 configuration on its cyclic
+  necklace, D_j does not divide rho(w') -- uniform for j >= 7 (adjacent
+  carries coalesce to one binomial defect before Wronskian; frames T/H
+  close it), exact checks at j = 3,4,5,6 in both conventions. Discharges
+  bar item 6 at candidate; non-author audit reproduced math and faulted
+  exit contract alone (repaired); bar item 7 open.
 tags: []
 sources: []
 created: 2026-07-30T02:24:28Z
-updated: 2026-10-07T21:24:50Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Theorem M21-X: the mixed 2+1 rung (bar item 6)

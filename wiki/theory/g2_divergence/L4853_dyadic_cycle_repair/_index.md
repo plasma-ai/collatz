@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: ["L4553"]
 created: 2026-10-27T08:30:00Z
-updated: 2026-10-27T08:59:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Dyadic centers with a paid negative-cycle repair
@@ -70,3 +70,7 @@ The [[theory/g2_divergence/L4853_dyadic_cycle_repair/evidence/_index|evidence sc
 includes the nine identities, four acquisitions, 192 finite ordinary paths,
 paid escape tests and cousin controls. Its finite checks imply no infinite
 ordinary realization.
+
+## Roadmap
+
+The stated finite positive companion repair for the explicit burst pattern is closed at author standing (tier 0; no independent review or Lean formalization). Closing the actual-source coverage gap in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/variable_gap|the variable-gap sketch]] remains open.

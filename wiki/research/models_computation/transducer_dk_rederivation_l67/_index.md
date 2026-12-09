@@ -1,18 +1,17 @@
 ---
 name: research/models_computation/transducer_dk_rederivation_l67
 desc: |
-  Around the algebra-free D_k re-derivation: extending the certified
-  anchor from k <= 6/6/5 to the algebra route's k <= 18/12/12 horizons,
-  blocked by the subset-construction blow-up of the compose ladder at
-  400,000 states while minimal |R_j| grows only like m^j (reversed
-  composition order is worse, an unreproduced datum; per-class affine
-  decomposition reintroduces the algebra),
-  and the exhausted refutation program over the claim's four failure
-  modes: padding closure, shared error, data rows, oracle coverage.
+  Around algebra-free D_k re-derivation: extending certified anchor from k
+  <= 6/6/5 to algebra route's k <= 18/12/12 is blocked by compose-ladder
+  subset-construction blow-up at 400,000 states while minimal |R_j| grows
+  like m^j (reversed order worse, unreproduced; per-class affine split
+  reintroduces algebra); plus exhausted refutation program over four
+  failure modes (padding closure, shared error, data rows, oracle
+  coverage).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/transducer_dk_rederivation_l67

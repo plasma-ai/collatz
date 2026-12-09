@@ -1,20 +1,17 @@
 ---
 name: research/models_computation/tie_forcing_theorem_l139
 desc: |
-  Two walled doors around the tie-forcing theorem: an attack program
-  (structural probes at seven moduli off the author's grid, folded
-  into the claim's evidence; an exhaustive disjunct-enumeration LP
-  search for a strictly T-monotone per-residue-affine survivor at
-  P = 4 and P = 8, reported empty by an independent review of which
-  no record is retained), and the
-  tempting strengthening that weak T-monotonicity collapses all rates,
-  refuted by A(n) = n [3 | n], which grows linearly on the 3-divisible
-  classes -- tie location is the strongest conclusion at this hypothesis
-  level.
+  Two walled doors around tie-forcing: an attack program (structural
+  probes at seven off-grid moduli folded into claim evidence; exhaustive
+  disjunct-enumeration LP search for a strictly T-monotone
+  per-residue-affine survivor at P = 4, 8, reported empty by an unretained
+  independent review), and the tempting strengthening that weak
+  T-monotonicity collapses all rates -- refuted by A(n) = n [3 | n], which
+  grows linearly on 3-divisible classes (tie location is sharp here).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/tie_forcing_theorem_l139

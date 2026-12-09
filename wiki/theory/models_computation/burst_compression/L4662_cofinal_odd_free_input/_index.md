@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: ["L4498"]
 created: 2026-10-28T18:40:00Z
-updated: 2026-10-28T21:16:09Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Cofinal terminating odd free inputs for binary ramps
@@ -25,7 +25,7 @@ updated: 2026-10-28T21:16:09Z
 
 This is the single-input selector TO. [[theory/models_computation/burst_compression/L4498_uniform_integral_graph/_index|L4498 defines its exact residual and proves its complete price and conditional ordinary-integer exclusion]]. The cofinal existence assertion is unproved. Retained exact terminal inputs establish only finite instances.
 
-The selector is sufficient for exclusion of binary-ramp ordinary sources. No reverse implication, implication from H2, arbitrary no-33 coverage or positive GE motif exclusion is known here. Its logical comparison with the whole L528 target is unknown and is not referee-confirmed. No exact implication to or from a separately recognized published open problem is established here: none known.
+The selector is sufficient for exclusion of binary-ramp ordinary sources. No reverse implication, implication from H2, arbitrary no-33 coverage or positive GE motif exclusion is known here. Its logical comparison with the whole L528 target is unknown and is not independently confirmed. No exact implication to or from a separately recognized published open problem is established here: none known.
 
 ## Roadmap
 

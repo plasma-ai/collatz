@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T05:45:00Z
-updated: 2026-10-29T05:45:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L12161_native_survivor_prefactor/_proof
@@ -55,7 +55,7 @@ A nearly flat factor on finitely many heights does not contradict this upper bou
 
 The two native facts used above have elementary proofs. A shortcut parity
 prefix fixes one residue modulo its length's power of two; choosing the
-next input lift selects either next parity. Thus the forced initial odd
+next input lift selects either next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus the forced initial odd
 bit leaves exactly the stated binomial count. At each proper odd prefix
 the cumulative valuation A_i is at most h. Consequently the full carry
 satisfies C/(3^t*x)=sum_{i=0}^{t-1}2^A_i/(3^(i+1)*x)<1/2. A surviving

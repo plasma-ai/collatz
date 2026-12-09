@@ -4,7 +4,7 @@ desc: Complete dual pairing and weighted convolution prove the original-source b
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L12402_weighted_complete_prefix_transport/_proof
@@ -95,7 +95,7 @@ silently removed.
 
 [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000 bounds the reciprocal sum on every finite distinct positive segment]].
 Its argument uses the bijection between length-k parity words and
-residues modulo 2^k. Words with at most 3k/5 odd steps send points at
+residues modulo 2^k. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Words with at most 3k/5 odd steps send points at
 most 2^k to distinct endpoints below 2*3^(3k/5). The exceptional count
 is at most(5/2)^k(3/2)^(-3k/5). Counting the final k points separately
 gives #{x_i<=2^k}<=4*2^(39k/40); the exponent comparisons follow from

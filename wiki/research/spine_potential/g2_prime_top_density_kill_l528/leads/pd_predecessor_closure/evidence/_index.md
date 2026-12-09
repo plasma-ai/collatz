@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:29:20Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/evidence
@@ -22,7 +22,7 @@ updated: 2026-09-17T13:24:44Z
 
 ***
 
-Standard library only; no third-party dependency. Run `python3 main.py`
+Standard library only; no third-party dependency. Run `uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/evidence/main.py`
 (no arguments; about three seconds). It prints one
 line per check and exits 0 only if the final line reads `RESULT GREEN`.
 

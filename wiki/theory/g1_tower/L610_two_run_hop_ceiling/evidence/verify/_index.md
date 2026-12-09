@@ -1,21 +1,17 @@
 ---
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify
 desc: |
-  Verification records for L610: the keeper harness of the batch review
-  that adjudicated the pre-repair card refuted-as-stated (an upper
-  enclosure of c_M used for lower-bound side conditions), whose Leg A
-  certifies them with lower enclosures; refutation_review/, the record of
-  the statement frozen on 2026-10-07 (refutation-failed; PASS, tier 1 for
-  that text only, conditional on L591 (A.4) and (C.2)); and
-  refutation_review_2/, the record of the statement frozen at
-  2026-11-11T00:20:14Z (refutation-failed; PASS, the tier-1 acceptance:
-  outright for (0.1)-(0.3), (1.2), (2.3) and the C->T lemma, otherwise
-  only an implication from L591 (A.4), (C.2) and (C.3), with L591 at
-  tier 0 and that antecedent unresolved).
+  Verification records for L610: keeper harness of the pre-repair batch review
+  (refuted-as-stated: upper enclosure of c_M used for lower-bound conditions;
+  Leg A certifies lower enclosures); refutation_review/ for 2026-10-07 text
+  (PASS, tier 1 conditional on L591 (A.4),(C.2)); and refutation_review_2/ for
+  2026-11-11T00:20:14Z text (PASS, tier-1 acceptance: outright for
+  (0.1)-(0.3),(1.2),(2.3),C->T; else conditional on tier-0 L591
+  (A.4),(C.2),(C.3)).
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify
@@ -30,17 +26,13 @@ five non-refuting findings) with its interval leg, and the grade (PASS,
 tier 1 asserted with conditions) with the grader's own leg; reviewer and
 grader are fresh-context sessions of Claude Opus 5.5.
 
-[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L610 as frozen at
-2026-11-11T00:20:14Z, the statement as repaired after the 2026-10-07
-review (its finding F1): the reviewer's report (verdict
-refutation-failed; four wording points and evidence findings E1-E6, none
-touching a truth value of the statement) with three legs; the grade
-(PASS; the tier-1 acceptance, outright for (0.1)-(0.3), (1.2), (2.3) and
-the C->T lemma, otherwise only an implication from L591 (A.4), (C.2) and
-(C.3) as filed, with L591 at tier 0 and that antecedent unresolved) with
-four checks; and an earlier VOID grade made before the report was filed.
-Reviewer and graders are fresh-context sessions of Claude Opus 5.5; one
-grader exposure is disclosed and ruled.
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L610 frozen
+2026-11-11T00:20:14Z (repaired after 2026-10-07 finding F1): reviewer's
+report (refutation-failed; four wording points and E1-E6, none affecting
+statement truth) with three legs; grade (PASS; tier-1 acceptance outright
+for (0.1)-(0.3),(1.2),(2.3),C->T, else implication from tier-0 L591
+(A.4),(C.2),(C.3)) with four checks; plus earlier VOID grade. Fresh-context
+sessions; one grader exposure disclosed.
 
 ***
 

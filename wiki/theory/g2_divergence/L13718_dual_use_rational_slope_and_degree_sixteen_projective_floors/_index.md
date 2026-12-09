@@ -1,14 +1,13 @@
 ---
 name: theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors
 desc: |
-  Zero-import rational-slope floors for sparse-even shortcut orbits of
-  reduced positive odd-denominator rationals a/q under uniform finite
-  grid alignment: unrestricted all-odd-q slope log_2 H > 0.21921 N
-  (fine-grid fixed point alpha(2 - alpha)/3 = 0.21927295758335045129...),
-  degree-16 ten-contact Hasse-derivative Pade floor log_2 H > 0.30005 N
-  outside an explicit ternary projective set of density < 2^(-0.0003 h)
-  (generic degree-d limit 1/(2 alpha) = 0.31546487678572871854...), and
-  zero-exception floor log_2 H > 0.3025 N whenever v_3(q) >= floor(3 N / 25).
+  Zero-import rational-slope floors for sparse-even shortcut orbits of reduced
+  positive odd-denominator rationals a/q under uniform grid alignment:
+  all-odd-q log_2 H > 0.21921 N (fixed point alpha(2-alpha)/3 =
+  0.21927295758335045129...); degree-16 ten-contact Hasse-derivative Pade
+  floor log_2 H > 0.30005 N outside a ternary projective set of density <
+  2^(-0.0003 h) (limit 1/(2 alpha) = 0.31546487678572871854...); and
+  exception-free log_2 H > 0.3025 N when v_3(q) >= floor(3N/25).
 tags: []
 sources: []
 id: L13718
@@ -56,7 +55,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L13555]
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors

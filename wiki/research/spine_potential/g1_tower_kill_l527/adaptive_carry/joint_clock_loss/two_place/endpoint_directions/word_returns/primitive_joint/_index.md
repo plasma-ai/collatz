@@ -4,7 +4,7 @@ desc: Positive partition content and explicit joint rational centers on complete
 tags: []
 sources: []
 created: 2026-10-28T19:44:17Z
-updated: 2026-10-29T08:46:32Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint
@@ -112,5 +112,5 @@ filter only. The
 distinguishes the H1-restricted cofinal supplier, equivalent to the absence
 of those histories under its consumer, from universal finite-chain
 U-phase, whose sufficient implication to L527 has no proved converse.
-Neither is a referee-confirmed strict weakening, and no equivalence with
+Neither is an independently confirmed strict weakening, and no equivalence with
 the full Collatz conjecture is asserted.

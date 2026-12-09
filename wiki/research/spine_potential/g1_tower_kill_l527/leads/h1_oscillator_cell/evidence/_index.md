@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T20:30:00Z
-updated: 2026-10-07T22:35:25Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/h1_oscillator_cell/evidence
@@ -23,7 +23,7 @@ updated: 2026-10-07T22:35:25Z
 
 ***
 
-`python3 main.py` reconstructs the witness word exactly and exits 0
+`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/h1_oscillator_cell/evidence/main.py` reconstructs the witness word exactly and exits 0
 only on all-green printed output; every check is decided by exact
 integer/`Fraction` comparison, with the gap/run ratios confined to
 report lines.

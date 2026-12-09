@@ -13,7 +13,7 @@ status: proved
 tier: 0
 depends_on: [L1453]
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:12:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3467_pd_anchor_height_growth
@@ -33,3 +33,7 @@ The proof is in [_proof.md](_proof.md). `evidence/main.py` checks the exact
 valuation count and two explicitly defined formal schedules; it proves no
 infinite integer realization. The stronger all-deep restriction is
 [[theory/g1_tower/L3468_parity_cylinder_reciprocal_bound/_index|L3468]].
+
+## Roadmap
+
+The stated superlinear anchor-height growth at present-dominated exits is closed at author standing (tier 0; no independent review or Lean formalization). Strengthening height growth to exclude the remaining shallow-gap and convergent real-source H1 branches toward [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

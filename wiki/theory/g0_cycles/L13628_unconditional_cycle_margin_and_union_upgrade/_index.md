@@ -1,15 +1,13 @@
 ---
 name: theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade
 desc: |
-  Removes the external 2^68 verification hypothesis from L13496's
-  n = ceil(K log_2 3) conclusion via a self-contained mod-2^16 descent
-  sieve on 1 <= x < 2^24 and an 8-multiplier 3q-grid absorbing-barrier
-  certificate (sum 1/x < 2.75190 < 4 ln 2, sum eta_C < 0.99254 < 1,
-  K >= 12276 unconditionally); sharpens collective cycle margins under
-  (H68) to < 4/25 < 1/6 and under (H71) to < 1/7; and lifts L13583's
-  occupation exponent beta = 9273/10000 to the union P of all nontrivial
-  cycles, more than doubling the flat-cycle decay exponent to
-  528529/92730000 > 1/176.
+  Removes the external 2^68 hypothesis from L13496's n = ceil(K log_2 3) via a
+  self-contained mod-2^16 descent sieve on 1 <= x < 2^24 and an 8-multiplier
+  3q-grid absorbing-barrier certificate (sum 1/x < 2.75190 < 4 ln 2, sum eta_C
+  < 0.99254 < 1, K >= 12276 unconditionally); sharpens collective cycle
+  margins to < 4/25 < 1/6 under (H68) and < 1/7 under (H71); lifts L13583's
+  beta = 9273/10000 to the union P of all nontrivial cycles (flat-cycle decay
+  exponent 528529/92730000 > 1/176).
 tags: []
 sources: []
 id: L13628
@@ -47,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L13496, L13533, L13583]
 created: 2026-12-07T10:45:41Z
-updated: 2026-12-07T10:55:05Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade

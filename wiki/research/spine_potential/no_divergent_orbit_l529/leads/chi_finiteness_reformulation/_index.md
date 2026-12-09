@@ -14,7 +14,7 @@ sources: []
 research_state: blocked
 review_status: unreviewed
 created: 2026-08-05T20:30:00Z
-updated: 2026-10-07T21:15:28Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/chi_finiteness_reformulation
@@ -43,12 +43,12 @@ ledger).
 
 ## The bridge (owed, reconstruction-owing)
 
-The bridges named at grading:
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read
-live) plus the extraction side through
+The bridges:
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0)
+plus the extraction side through
 [[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]](c)
-(tier 0, read live). The row exhibits neither direction's derivation —
-the bridge is flagged reconstruction-owing at filing: it cannot be
+(tier 0). The row exhibits neither direction's derivation —
+the bridge is reconstruction-owing: it cannot be
 carried as warrant, only reconstructed.
 
 ## Sign consumption, witnessed

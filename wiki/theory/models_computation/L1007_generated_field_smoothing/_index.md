@@ -9,7 +9,7 @@ statement: "For F_0=1 and F_m=K_m[phi*F_(m-2)] as defined in L1006, with termina
 status: open
 depends_on: [L1006]
 created: 2026-10-25T02:30:00Z
-updated: 2026-10-25T02:30:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L1007: Eventual smoothing of the generated positive field
@@ -41,3 +41,8 @@ to EO, and strict weakness relative to (H) or the conjecture are unknown.
 Its [proof](../L1006_generated_moment_smoothing/_proof.md) and
 [exact evidence](../L1006_generated_moment_smoothing/evidence/_index.md)
 give the finite comparisons and the stated scope of the obstructions.
+
+## Roadmap
+
+- [ ] Prove the eventual three-fifths 64th-moment smoothing bound (H-S64) on the original generated field $F_m$ (using the original boundary condition to control mass concentration outside nearly invariant intervals), or exhibit a counterexample.
+- [ ] Combine a proof with [[theory/models_computation/L1006_generated_moment_smoothing/_index|L1006]] to supply uniform exponential decay of $F_n$ and the joint mixing estimate (H).

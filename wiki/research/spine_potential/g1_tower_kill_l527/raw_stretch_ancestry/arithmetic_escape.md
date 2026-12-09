@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/arithmeti
 title: Evaluation rank, nonzero image and the remaining escape price
 desc: Cofinal rank and paid factor removal leave one precise arithmetic gap, the price of a direction transverse to a fixed integer root.
 created: 2026-10-28T20:41:00Z
-updated: 2026-10-28T23:07:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Evaluation rank, nonzero image and the remaining escape price
@@ -140,7 +140,7 @@ $\log_2\|r\|\leq(\eta_\beta-\varepsilon)n$ at cofinally many
 orders, for some fixed $\varepsilon>0$, or an evaluated pair with an
 equivalent positive valuation-height surplus. Bounding all successive
 minima would be stronger than needed. Its relation to the full win is
-unknown; no referee-confirmed keystone classification is claimed.
+unknown; no independently confirmed keystone classification is claimed.
 
 ## Tested routes that do not supply that price
 

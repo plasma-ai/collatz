@@ -10,7 +10,7 @@ tier: 0
 lean: Collatz.L5513.claim
 depends_on: [L5508, L5511]
 created: 2026-10-28T00:05:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5513_odd_companion_window
@@ -39,3 +39,10 @@ and the native witnesses used by the terminal construction.
 The [[research/models_computation/recursive_source_guards/_coverage_compiler|coverage sketch]]
 uses this local completeness theorem. It does not imply that a fixed
 source eventually enters a paying guard.
+
+## Roadmap
+
+The stated short-window odd-companion classification and even-normalization exception are closed at author standing (tier 0), with `Collatz.L5513.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Prove that an arbitrary fixed source eventually enters a paying guard in [[research/models_computation/recursive_source_guards/_coverage_compiler|the coverage sketch]].

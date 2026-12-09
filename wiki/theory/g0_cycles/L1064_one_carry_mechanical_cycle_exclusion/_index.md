@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: [L328, L1053]
 created: 2026-10-24T18:20:00Z
-updated: 2026-10-24T18:21:39Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1064_one_carry_mechanical_cycle_exclusion
@@ -74,3 +74,7 @@ The exact finite remainder is part of this proof. The entry point also
 checks the tail comparisons, direct-word numerator identities, sample
 field norms, and all required integer control cycles. No open obligation
 remains in the stated lemma, under the disclosed published input.
+
+## Roadmap
+
+The stated single-carry coprime mechanical exclusion is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Handling arbitrarily many modified prefixes, noncoprime $(A,K)$, and unrestricted words in [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|the full-target sketch]] remains open.

@@ -5,7 +5,7 @@ desc: "Exact charge and coupled carry identities keep the original source after 
 tags: []
 sources: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-28T22:54:28Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Native re-entry with the unchanged original power
@@ -202,6 +202,6 @@ The pointwise re-entry/aggregate bound and the gamma<1/8 late-bank
 supplier are OPEN. Under the stated induction premise H(R), a literal
 meeting with an originally cheaper donor pays this original; conversely
 termination eventually gives rank2<R. This conditional family-member
-equivalence supplies no referee-confirmed K or unrestricted Collatz
+equivalence supplies no independently confirmed K or unrestricted Collatz
 conclusion. No additional recognized published open-problem implication
 of MH alone is known for this interface. No unexamined published-tool survey is a premise here.

@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-08T23:43:14Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Power rates in the density frame
@@ -76,14 +76,12 @@ updated: 2026-12-08T23:43:14Z
 
 [[theory/models_computation/tao_power_rate/L1181_fixed_height_core_restart/_index|L1181_fixed_height_core_restart/]]: A cut-set bijection makes the residual depth hypergeometric and reduces one endpoint coefficient to one remaining-height band.
 
-[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511_rational_ratio_every_log_power/]]: A chain of positive integers with q x' = m x + d, bounded d and a fixed
-number of non-zero d is at most (1 + eta) log_q of its start long, up
-to a constant. Two consequences for a rational non-integer base p/q:
-the number of j with x (q/p)^j at distance at least eps from the
-integers outgrows every multiple of ln ln x, and the measure of a
-random series with integer digits in that base has Fourier decay
-faster than every power of the logarithm. The constants are not
-effective. Proved from one published theorem on sums of S-units.
+[[theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power/_index|L13511_rational_ratio_every_log_power/]]: A positive-integer chain q x' = m x + d with bounded d and a fixed count of
+nonzero d has length <= (1 + eta) log_q(start) + C. Hence for any
+non-integer rational base p/q, indices j with x(q/p)^j at distance >= eps
+from Z outgrow every multiple of ln ln x, and random series with integer
+digits in base p/q have Fourier decay faster than every power of log.
+Constants are ineffective; proved from one published S-unit sum theorem.
 
 [[theory/models_computation/tao_power_rate/L13521_low_depth_stretch_defect_bound/_index|L13521_low_depth_stretch_defect_bound/]]: A stretch of a shortcut orbit that parses into the blocks 110, 10 and
 0, with at most k blocks other than 110, has at most
@@ -91,35 +89,29 @@ effective. Proved from one published theorem on sums of S-units.
 of L13511 by one change of variable. The constant is not effective
 and nothing is said on its growth with k.
 
-[[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702_effective_tao_crossing_budget_stopping_and_modp_affine/]]: Conditional on provisional Alpoge statements L13653, L13637, L13655,
-L13639, and L13645, makes L1151 and L1153 §1 100% effective with
-C_0(r) = floor(4^r (r + 1)^2 / ln 2) + 1 (C_0(2) = 208) and parameterized
-top-height constant B_0 (worked example B_0 = 20), proves quantitative
-fixed-R excess O_(R,B)(n (ln ln n)^(7/6) / (ln n)^(1/6)) and growing-R(n)
-uniform exponential decay via L1153 §2 (O), records the sharp L1152/Tao
-dimension chasm, establishes the linear-slope alpha / ln 2 = 2.286617...
-bounded-gap stopping-time ceiling and witness gap floors, and proves
-zero-entanglement mod-p Collatz affine expansion density 0.6975013584...
-alongside the 3x - 1 sign-twin group identity and finite cycle census.
+[[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702_effective_tao_crossing_budget_stopping_and_modp_affine/]]: Conditional on provisional Alpoge statements L13653, L13637, L13655, L13639,
+L13645: makes L1151 and L1153 §1 effective with C_0(r) = floor(4^r(r+1)^2/ln
+2) + 1 (C_0(2) = 208) and top-height B_0 (worked B_0 = 20); proves fixed-R
+excess O_(R,B)(n(ln ln n)^(7/6)/(ln n)^(1/6)) and growing-R(n) exponential
+decay via L1153 §2(O); notes L1152/Tao chasm; gives stopping slope alpha/ln
+2 = 2.286617...; proves mod-p affine density 0.6975013584... and 3x-1 twin
+identity.
 
-[[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/]]: Superpolynomial Krasikov-Lagarias deficit 1 - gamma_k << k^(-1) exp(-b (ln k)^2)
-(b < 1/(4 ln K_*)) vs zero-import collective lower bound
-k^(-7/2) e^(-I(sigma) k)/ln k (e^(-I(sigma)) = 0.946504576832...) and
-exact stationary overlap identity, zero-float exact-integer KL ladder
-k = 19, 21, 22 (0.909437631 < gamma_19 < 0.909437632,
-0.92032 < gamma_21 < 0.92033, gamma_22 > 0.92465), all 5 uniform fast
-clocks (0.79701..0.89468 zero-import; 0.90851..0.95878 via Vandehey-free
-entropy route s08/s14.1-s14.3) plus clock-2 < 4/5 impossibility and
-finite-level pressure obstruction f <= gamma_L.
+[[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/]]: Superpolynomial KL deficit 1 - gamma_k << k^(-1) exp(-b(ln k)^2) (b < 1/(4
+ln K_*)) vs zero-import floor k^(-7/2) e^(-I(sigma) k)/ln k (e^(-I(sigma)) =
+0.946504576832...) and stationary overlap identity; exact KL ladder k = 19,
+21, 22 (gamma_19 in (0.909437631, 0.909437632), gamma_21 in (0.92032,
+0.92033), gamma_22 > 0.92465); all 5 fast clocks (0.79701..0.89468
+zero-import; 0.90851..0.95878 Vandehey-free entropy route); clock-2 < 4/5
+impossibility; f <= gamma_L.
 
 [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734_linear_lag_pair_cancellation_and_postcritical_survival/]]: Effective zero-Subspace-Theorem full-range shift-RMS word-state TV
-cancellation across all lambda < K_* - 1 with logarithmic defect sum
-O_K(p log(2k)) vs raw entropy asymp_K sqrt(k), pointwise linear-lag
-cancellation for lambda < (1/2) log_2 3 via Evertse-Schlickewei (2002)
-Theorem 3.1, exact sharp postcritical high-component survival
-k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...),
-log-free O((1 + ell)^(-1/4)) fair gradient and TV = 1 local wall, and
-arbitrary-schedule fertile-head arrival kernel and moment criteria.
+cancellation for all lambda < K_* - 1 with log defect O_K(p log(2k)) (vs raw
+entropy asymp_K sqrt(k)); pointwise linear-lag cancellation for lambda <
+(1/2) log_2 3 via Evertse-Schlickewei (2002) Thm 3.1; sharp postcritical
+survival k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...);
+log-free O((1+ell)^(-1/4)) gradient and TV = 1 wall; fertile-head arrival
+kernel and moment criteria.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

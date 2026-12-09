@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:28:19Z
-updated: 2026-12-05T03:59:31Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence
@@ -19,15 +19,12 @@ updated: 2026-12-05T03:59:31Z
 
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|verify/]]: Second-route check for L172 from the fresh-context adversarial
-round: an exotic-system sweep -- the claim is uniform in
-(a, k, sigma) but the primary evidence lives on 6 systems; this
-harness sweeps 100 (a in {3,5,7,9,11}, odd k in [-9, 9], both
-norms, seeds |n| <= 200; 14,708 closed orbits), verifying the
-Step-5 by-products a false proof would break (onset/period
-sharpening, return-map integrality, e >= 1, x* a cycle member,
-the C1 identity). Exit 0 = all survived. Beside it: a focused
-review of the C3 attribution (2026-12-05; no tier).
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|verify/]]: Second-route adversarial check for L172: exotic-system sweep over 100
+systems (a in {3,5,7,9,11}, odd k in [-9, 9], both norms, |n| <= 200; 14,708
+closed orbits, expanding on the 6 primary systems), verifying Step-5
+by-products (onset/period sharpening, return-map integrality, e >= 1, x* on
+cycle, C1 identity); exit 0 = all survived. Beside it: focused C3
+attribution review (2026-12-05; no tier).
 
 ***
 

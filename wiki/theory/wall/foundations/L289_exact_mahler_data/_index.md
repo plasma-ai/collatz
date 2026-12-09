@@ -1,15 +1,13 @@
 ---
 name: theory/wall/foundations/L289_exact_mahler_data
 desc: |
-  L289 (exact Mahler data): binomial-coefficient data of C-orbit
-  observables on Z_2 -- parity indicator and the C-step at decay
-  slope exactly 1; cylinder indicators with exact rational
-  generating function and level-m tail slope at least 1/2^(m-1);
-  the one-step composition operator U on Mahler coefficients,
-  row-finite with band 3k+1 (no U-stable window with K >= 1); the
-  slope dictionary making residue level a
-  coefficient-TAIL invariant. Proved infrastructure beside L290,
-  whose proof cites none of it. Map: C on Z_2.
+  L289 (exact Mahler data): binomial-coefficient data of C-orbit observables
+  on Z_2 — parity indicator and C-step at decay slope 1; cylinder indicators
+  with exact rational generating function and level-m tail slope >= 1/2^(m-1);
+  row-finite one-step composition operator U with band 3k+1 (no U-stable
+  window with K >= 1); and slope dictionary making residue level a
+  coefficient-tail invariant. Proved infrastructure beside L290 (not cited by
+  L290's proof). Map: C on Z_2.
 tags: []
 sources: []
 id: L289
@@ -66,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L30]
 created: 2026-07-23T21:30:00Z
-updated: 2026-10-07T23:42:19Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data

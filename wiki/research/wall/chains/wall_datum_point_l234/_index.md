@@ -1,19 +1,17 @@
 ---
 name: research/wall/chains/wall_datum_point_l234
 desc: |
-  Approaches to sign consumption at fixed integers, the residual L234
-  leaves after minting the pole p_{q,c} = -c/q as a point of Z_2. A
-  consuming mechanism must anchor on one of the two poles and draw an
-  integral-orbit conclusion that changes under the anchor swap
-  without regenerating the letter field. Nothing has passed this bar:
-  both known exhibits are sigma-variant and adjudicated blind -- the
-  shell order flip a faithful reader of the point's location, priced
-  at port depth zero, and the anchor-product law reading only the
-  product of map sign and anchor sign.
+  Approaches to sign consumption at fixed integers after L234 mints pole
+  p_{q,c} = -c/q in Z_2. A consuming mechanism must anchor on one pole and
+  derive an integral-orbit conclusion that flips under anchor swap without
+  regenerating the letter field. Nothing passes: both exhibits are
+  sigma-variant and adjudicated blind -- shell order flip faithfully reads
+  point location at port depth 0, and anchor-product law reads only map
+  sign times anchor sign.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:31:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/chains/wall_datum_point_l234

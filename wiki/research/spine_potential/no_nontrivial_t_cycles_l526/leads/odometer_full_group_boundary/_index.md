@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary
 desc: |-
-  Open literature lead: Juschenko-Monod (Theorem A) makes
-  topological full groups of minimal Cantor systems amenable. The
-  +1 map on Z_2 x Z_3 is a minimal odometer, and every multiplier-1
-  rcwa bijection with {2,3}-smooth moduli acts as piecewise powers
-  of it (the lead's own embedding argument, its upgrade check), so
-  the piecewise-translation stratum of the class-transposition world
-  is amenable -- far above the affine shadow. Paradox enters
-  CT_{2,3}(Z) only with nontrivial multipliers: sign-seeing
-  instruments must consume expansion data.
+  Open literature lead: Juschenko-Monod (Thm A) proves topological full
+  groups of minimal Cantor systems amenable. +1 on Z_2 x Z_3 is a minimal
+  odometer, and every multiplier-1 rcwa bijection with {2,3}-smooth moduli
+  acts as piecewise powers of it (lead's own embedding, its upgrade
+  check), making the piecewise-translation stratum of class transpositions
+  amenable -- above the affine shadow. Paradox enters CT_{2,3}(Z) only via
+  nontrivial multipliers: sign tools need expansion.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:37:48Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary

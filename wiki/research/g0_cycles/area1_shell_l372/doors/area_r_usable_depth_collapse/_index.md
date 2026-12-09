@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T21:45:00Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse
@@ -100,16 +100,13 @@ evidence/depth_free/rule_certify_j8.py.
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/_index|leads/]]: Leads attached to the area_r_usable_depth_collapse door — one
 directory per idea, filed at the standing its evidence supports.
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]: Candidate Theorem M21-X: at every level j >= 3, every rotation of the
-standard word, and every letter-valid mixed magnitude-2 + magnitude-1
-configuration on its cyclic necklace, D_j does not divide rho(w') --
-uniform over every letter-valid site for j >= 7 (the adjacent carries
-coalesce to one binomial defect before the Wronskian; frames T/H
-close it), definition-first checks at j = 3,4,5,6 in both census
-conventions. Discharges bar item 6 at candidate; a non-author
-re-verification reproduced the mathematics and returned
-refuted-as-stated on the exit contract alone (pre-adjudication,
-contract repaired); bar item 7's audit stays open.
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/mixed_rung|mixed_rung]]: Candidate Theorem M21-X: at every j >= 3, rotation of standard word, and
+letter-valid mixed magnitude-2 + magnitude-1 configuration on its cyclic
+necklace, D_j does not divide rho(w') -- uniform for j >= 7 (adjacent
+carries coalesce to one binomial defect before Wronskian; frames T/H
+close it), exact checks at j = 3,4,5,6 in both conventions. Discharges
+bar item 6 at candidate; non-author audit reproduced math and faulted
+exit contract alone (repaired); bar item 7 open.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/renewal_reach|renewal_reach]]: Candidate proof (tier 0): on a low-digit run (a_i <= 2) following a
 renewal digit a_{r+1} >= 3, (W2) holds via ONE application of L328

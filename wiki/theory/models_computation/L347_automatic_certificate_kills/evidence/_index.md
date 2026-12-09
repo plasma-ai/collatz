@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills/evidence
@@ -30,12 +30,11 @@ N = 4 window are documented in the module docstring and on the claim
 page. Exit 0 iff all checks pass; exact integer arithmetic in every
 verdict-bearing path; deterministic (fixed seeds).
 
-`main.py` imports the shared `tools` package and `numpy`; the second
-is not in the repository's dependency groups, so supply it on the
-command line. From the repository root:
+`main.py` imports the shared `tools` package and `numpy` (from the
+repository's `evidence` dependency group). From the repository root:
 
 ```sh
-uv run --no-sync --with numpy python wiki/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
+uv run --no-sync python wiki/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
 ```
 
 Add `--quick` for the reduced sweep (about 5 s); the full run takes

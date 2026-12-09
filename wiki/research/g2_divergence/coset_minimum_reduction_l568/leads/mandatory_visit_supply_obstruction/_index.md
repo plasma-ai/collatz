@@ -1,20 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction
 desc: |
-  The finite-local mandatory-read supply lower bound is ZERO,
-  exactly: in the exhaustive 2048-thread descending family, 100
-  threads are keyhole-admissible, 92 have zero reads at the three
-  designated states, 83 at EVERY visit of their actual orbits, with
-  terminating read-free witnesses — so a positive supply theorem
-  cannot be finite-local: L582 (tier 0) realizes every finite
-  nonzero parity word by a convergent orbit, hence no finite parity/residue
-  proxy implies divergent residual membership.  Tier 0.
+  Finite-local mandatory-read supply lower bound is ZERO, exactly: in the
+  exhaustive 2048-thread descending family, 100 threads are
+  keyhole-admissible, 92 have zero reads at the three designated states,
+  and 83 at every visit of their actual orbits, with terminating read-free
+  witnesses. Thus no finite-local positive supply theorem exists: L582
+  (tier 0) realizes every finite nonzero parity word by a convergent
+  orbit, so no finite parity/residue proxy implies divergence. Tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: reviewed
 created: 2026-07-31T22:34:59Z
-updated: 2026-10-07T20:58:26Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction

@@ -5,7 +5,7 @@ desc: "Exact carry membership, complete inverse minima and all-length terminal r
 tags: []
 sources: []
 created: "2026-10-29T22:45:00Z"
-updated: 2026-10-30T01:27:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Numerical carries with the whole original price
@@ -158,7 +158,7 @@ paid fixture is no longer a minimal unpaid instance.
 
 ## Controls and standing
 
-All statements are author-recorded. No independent tier, referee-confirmed
+All statements are author-recorded. No independent tier, independently confirmed
 strict weakening, pillar result or Collatz solution is asserted.
 The actual 3x-1 cycles through 5 and 17 and5x+1 cycles through 13 and 17
 are replayed. In particular 5x+1 admits7 --O E-->9 with s=v=1,

@@ -5,7 +5,7 @@ desc: "Positive branch-flow equations and a complete finite-dilation classificat
 tags: []
 sources: []
 created: "2026-10-30T00:49:09Z"
-updated: 2026-10-30T03:49:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Fixed-source functional survivors
@@ -73,8 +73,8 @@ No replacement by a moving source or an arbitrary q-adic leaf is permitted.
    and other orbit classes remain. Even three language exclusions do not
    discharge those obligations.
 
-This is an equivalent scalar formulation on its exact native domain, not a
-referee-confirmed weaker keystone. The construction and classification have
+This is an equivalent scalar formulation on its exact native domain, not an
+independently confirmed weaker keystone. The construction and classification have
 author-recorded tier 0 standing. No native positive intersection or eventual
 height theorem is proved.
 

@@ -2,20 +2,17 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_sketch
 title: "The unrestricted whole-conductor gap"
 desc: |
-  Combined cycle sketch with the exact surviving integral complement,
-  qualified fixed-defect and parse inputs, unrestricted affine rank
-  data and an exact algebra retaining every conductor component.
-  Twelve sufficient structural classes include repeated factors,
-  balanced block order and positive integral block cones. Subset-support
-  and integer-return consumers retain the original gcd. Dual rounding,
-  integral splitting, selected minors and trace estimates leave the
-  uniform exact-integrality supplier open. A qualified integral height
-  bound supplies a polynomial consumer; tested division operations
-  still lack its arithmetic and nonvanishing inputs.
+  Combined cycle sketch with surviving integral complement, qualified
+  fixed-defect/parse inputs, unrestricted affine rank data, and exact
+  algebra retaining all conductor components. Twelve sufficient classes
+  include repeated factors, balanced block order, and positive integral
+  block cones. Subset-support and integer-return consumers keep gcd; dual
+  rounding, splitting, minors, and traces leave uniform integrality open.
+  Division checks lack arithmetic/nonvanishing inputs.
 tags: []
 sources: []
 created: 2026-10-20T11:37:31Z
-updated: 2026-12-05T09:35:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # The unrestricted whole-conductor gap

@@ -5,7 +5,7 @@ desc: "Whole-language paid outputs, exact original excursion credit and finite-f
 tags: []
 sources: []
 created: 2026-10-29T16:00:00Z
-updated: 2026-10-29T16:13:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Forced original outputs and the joint acquisition gap
@@ -44,7 +44,7 @@ author standing; no unrestricted supplier or target result is claimed.
    floors through the whole event. Same-member cofinal full D remains OPEN.
 6. Combining actual acquisition, a divergence supplier and that same member's
    cofinal full D would contradict the minimum. The unrestricted supplier is
-   L528-equivalent, not a referee-confirmed weaker keystone.
+   L528-equivalent, not an independently confirmed weaker keystone.
 
 The next live arithmetic attempt combines signed cancellation over expanding
 returns with the original height debit for contracting rational shadows. It

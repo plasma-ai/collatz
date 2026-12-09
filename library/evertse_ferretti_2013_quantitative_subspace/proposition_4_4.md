@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T20:55:24Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Proposition 4.4: small-parameter cover and printed quantifier
@@ -26,7 +26,7 @@ S_Q(K)=\{x\in K^n:H_{\mathcal L,c,Q}(x)
  \le\Delta_{\mathcal L}^{1/n}Q^{-\delta}\}.
 $$
 
-Proposition 4.4, journal pp527–528 (files15–16), prints the following
+Proposition 4.4, journal pp 527–528 (files 15–16), prints the following
 quantifiers: there are proper $K$-linear spaces $T_1,\ldots,T_t\subset K^n$,
 with $t\le(80n)^{nd}$, such that for every
 
@@ -37,7 +37,7 @@ $$
 there is one $T_i$ containing **all** of $S_Q(K)$. The upper endpoint is
 excluded; $A=1$ is allowed. This single-space-per-$Q$ assertion is not
 retained as a valid premise: the example below contradicts it. The May 3,
-2012 author preprint pp19–20 has the same quantifier.
+2012 author preprint pp 19–20 has the same quantifier.
 
 ## What the class argument supports
 
@@ -102,9 +102,9 @@ the large-Q theorem.
 ## Coverage
 
 **Read status: printed statement and qualification checked; source proof not
-verified.** Journal pp525–530 (files13–18) were read on images for the
+verified.** Journal pp 525–530 (files 13–18) were read on images for the
 common assumptions, Proposition 4.2, Lemma 4.3's statement, Proposition
 4.4's statement and class proof, and its use in Theorem 2.2. The author's
-May 2012 pp19–20 were compared on images in the stated scope only. The
+May 2012 pp 19–20 were compared on images in the stated scope only. The
 witness was checked by substitution into the source definitions; this is
 an author check and does not promote the corpus claim or repair.

@@ -37,7 +37,7 @@ status: proved
 tier: 0
 depends_on: [L227, L228, L119, L183]
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T22:39:10Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L229_w92_window
@@ -57,15 +57,13 @@ premise ceiling xbar_max(91) with the 12.15 percent margin, and the
 second-window closure chain (X*(90) < xbar_max(91), the Cor-5 cap
 below xbar_max(90), the m2 = 90 premise above the cap).
 
-[[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction_map]]: The m = 92 obstruction map: the classical analytic channels recorded
-as spent at the surviving corner cell (q', p') -- fractional-parts
-bounds, irrationality measures, interpolation determinants,
-unit-equation counting, the places 2 and 3, counting at the cell,
-halo-depth functionals, telescoping -- each with the reason recorded
-for it, as author-recorded findings with no proof or verification
-record retained. With the band-scale honesty gaps and
-the priced procurement line (the floor raise to X* = 2^73.8676 that
-closes m = 92 outright).
+[[theory/g0_cycles/L229_w92_window/obstruction_map|obstruction_map]]: The m = 92 obstruction map: classical analytic channels recorded as spent at
+the surviving corner cell (q', p') (fractional parts, irrationality
+measures, interpolation determinants, unit equations, places 2 and 3, cell
+counts, halo-depth functionals, telescoping), each with its recorded reason,
+as author-recorded findings without retained proof or verification. Includes
+band-scale honesty gaps and the priced procurement line raising the floor to
+X* = 2^73.8676 to close m = 92.
 
 ***
 

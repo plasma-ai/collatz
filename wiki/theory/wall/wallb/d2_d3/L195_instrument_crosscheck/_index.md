@@ -1,15 +1,13 @@
 ---
 name: theory/wall/wallb/d2_d3/L195_instrument_crosscheck
 desc: |
-  L195 (door-2 instrument): a fresh exact evaluator (exact window
-  increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
-  arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
-  evaluator (L167's, imported at run time, never copied) on 371
-  seeded-random windows + 192 kill-family comparisons (156 distinct
-  windows); the endpoint identity
-  2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
-  membership is reproducible via one MT19937 binary-float comparison.
-  Proved; map: T, q = 3.
+  L195 (door-2 instrument): fresh exact evaluator (exact window increments,
+  s1/s2/s2a schedules, symbolic a + b log2(3) arithmetic) matches the
+  canonical L167 evaluator (imported at run time, not copied) exactly on (o,
+  D, h0, h1) across 371 seeded-random windows plus 192 kill-family comparisons
+  (156 distinct windows), asserting 2^k x_k = 3^o x_0 + cp on each random
+  window. Membership reproduced via MT19937 binary-float comparison. Proved;
+  map: T, q = 3.
 tags: []
 sources: []
 id: L195
@@ -73,7 +71,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:35:00Z
-updated: 2026-10-08T01:49:46Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/d2_d3/L195_instrument_crosscheck

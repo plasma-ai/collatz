@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:02:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L79_per_prime_window_collinearity/evidence
@@ -23,4 +23,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact-arithmetic checks (stdlib only) of L79: exact window enumeration at five toy floors via rational artanh brackets, the 2079/1000 determinant bound, collinearity below K0(B') with exact radii at B = 2^68 and 2^71, apparition progressions, box witnesses, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L79_per_prime_window_collinearity/evidence/main.py` (or `--quick`); exit 0 = green.

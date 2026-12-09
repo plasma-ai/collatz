@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:37:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/div/L169_index_fixed_record_identity/evidence
@@ -30,5 +30,5 @@ well-definedness reading. Exit 0 = all attacks survived.
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/div/L169_index_fixed_record_identity/evidence/main.py` (or `--quick`); both
 modes cover every check.

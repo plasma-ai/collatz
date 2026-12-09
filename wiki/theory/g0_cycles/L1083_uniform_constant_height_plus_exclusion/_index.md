@@ -14,7 +14,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-25T02:30:00Z
-updated: 2026-10-25T02:43:02Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1083_uniform_constant_height_plus_exclusion
@@ -44,3 +44,7 @@ or integer cycle exclusion. One source phase lies strictly between 1 and 2,
 so the full integer-source hypothesis fails. The sum-coordinate repair
 remains open as explained in
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences|the coupled-coordinate analysis]].
+
+## Roadmap
+
+The stated refutation is closed at author standing (tier 0; no independent review or Lean formalization). Retaining the coupled sum coordinate to cover all constant and changing heights in [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/twisted_differences|the coupled-coordinate analysis]] remains open.

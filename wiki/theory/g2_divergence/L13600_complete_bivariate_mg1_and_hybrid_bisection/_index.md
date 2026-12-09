@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L13564, L13555, L591]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13600_complete_bivariate_mg1_and_hybrid_bisection
@@ -135,3 +135,8 @@ subdivision vertices of the four `g`-intervals (`47/500`,
 `m = 1000` (`m = 400` under `--quick`), `(MG_1^term)` gap separation
 `p_end - t_1 > 0.066 N`, threshold `L >= 2^80`, and hybrid entrances
 `C_2^hyb = 45`, `C_3^hyb = 79`.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (consuming `L13564(a)`, `L13555(a)`, and `L591(A.1)`).
+- [ ] Overcome the double-resonance and Kronecker-defect obstructions in [[theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions/_index|L13601]] to resolve fixed-entrance-10 `(MG_k)` for `k >= 2`.

@@ -2,17 +2,16 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The 12 claim pages of the no-nontrivial-cycles problem, one per claimant's
-  result from outside the project: the exclusion ladder of Simons, Simons and
-  de Weger, and Hercher, accepted; pending, Sadeghi, Firsching and Žužić's
-  Lean reproof of Hercher's rung, the higher rungs of Wang's preprint, of
-  the Lean claims of Alick, Azad and Nimmagadda, Palmqvist and Marshall, and
-  of two papers of an agent forum that reach m ≤ 168, and Cochin's claim on
-  the negative integers; every one a partial claim on an open problem.
+  The 12 external claim pages on no-nontrivial-cycles, one per claimant:
+  accepted exclusion ladder of Simons, Simons–de Weger, and Hercher;
+  pending, Sadeghi–Firsching–Žužić's Lean reproof of Hercher, Wang's
+  preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, and
+  Marshall, two agent-forum papers reaching m ≤ 168, and Cochin's claim on
+  negative integers; all partial claims on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-12-05T07:13:33Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Claims on the no-nontrivial-cycles problem

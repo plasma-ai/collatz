@@ -2,21 +2,17 @@
 name: theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/report
 title: "Refutation review of L13504, the endpoint count in bands of width five and eight: refutation-failed"
 desc: |
-  Refutation-charge whole-claim review of L13504 (the endpoint count in
-  bands of width five and eight), examined 2026-11-30 by a fresh-context
-  reviewer (Claude Opus 5.5), not the author. Attacks: every section
-  re-derived, the published Subspace theorem's use checked hypothesis by
-  hypothesis against the library's statement, the finite certificate
-  recomputed on every cell by a forward recursion with residues, the
-  lemmas on labels and records run on true paths, endpoints counted
-  exhaustively up to Y = 2^21, and the step from equal bin sums to equal
-  numerators tested at Y = 3^27. Findings: the certificate holds, and
-  five points of wording outside the statement. Verdict:
-  refutation-failed.
+  Refutation-charge whole-claim review of L13504 (endpoint count in width-5
+  and width-8 bands), examined 2026-11-30 by a fresh-context non-author
+  reviewer. Attacks: full re-derivation, hypothesis-by-hypothesis Subspace
+  check, independent cell-by-cell certificate recomputation via forward
+  residue recursion, label/record lemma tests on true paths, exhaustive counts
+  to Y = 2^21, and bin-sum tests at Y = 3^27. Certificate holds; five outside
+  wording points. Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-11-30T04:03:31Z
-updated: 2026-11-30T04:03:31Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13504, the endpoint count in bands of width five and eight: refutation-failed

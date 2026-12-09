@@ -17,7 +17,36 @@ import random
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+ALPHA = arb(3).log() / LN2
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
 
 
 def v_p(val: int, prime: int) -> int:
@@ -32,14 +61,14 @@ def v_p(val: int, prime: int) -> int:
     return cnt
 
 
-def log2_log2_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> float:
-    """Return float log2(log2(B_Sub(r_dim, r_forms, deg, n_prec)))."""
-    t_log = math.floor(math.log2((deg + 1) * (n_prec + 1))) + 1
+def log2_log2_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> arb:
+    """Return certified log2(log2(B_Sub(r_dim, r_forms, deg, n_prec)))."""
+    t_log = ((deg + 1) * (n_prec + 1)).bit_length()
     return (
-        (3 * r_dim + 70) * math.log2(16 * (r_dim + r_forms + 1))
-        + 7.0 * math.log2(deg + 1)
-        + 6.0 * math.log2(n_prec + 1)
-        + 7.0 * math.log2(t_log)
+        (3 * r_dim + 70) * log2_arb(arb(16 * (r_dim + r_forms + 1)))
+        + 7 * log2_arb(arb(deg + 1))
+        + 6 * log2_arb(arb(n_prec + 1))
+        + 7 * log2_arb(arb(t_log))
     )
 
 
@@ -74,14 +103,13 @@ def main(argv: list[str] | None = None) -> int:
 
     chk = Checker()
     print(f'L13691 checks [{"quick" if quick else "full"}]')
-    alpha = math.log2(3.0)
 
     # 1. Exact block-law derivation of congruences in Z_(3)
     block_ok = True
     for e_val in (8, 10) if quick else (8, 10, 12):
         d_pow = 3**e_val
         c_val = 3**e_val - 2**e_val
-        a_val = math.floor(alpha * e_val) - 2
+        a_val = d_pow.bit_length() - 3
         t_val = 4
         for w1, w2, y1, y2 in (
             ([0, 1, 0, 1], [1, 1, 0, 0], 17, 29),
@@ -117,7 +145,7 @@ def main(argv: list[str] | None = None) -> int:
     for t_val in range(3, 12):
         for e_val in (2 * t_val + 2, 2 * t_val + 3, 2 * t_val + 10):
             d_pow = 3**e_val
-            a_val = math.floor(alpha * e_val) - 2
+            a_val = d_pow.bit_length() - 3
             s_val = sum(
                 Fraction(d_pow ** (i - 1), 1 << (a_val * i))
                 for i in range(1, t_val + 1)
@@ -130,20 +158,29 @@ def main(argv: list[str] | None = None) -> int:
 
     # 3. Parameter guards and L >= t
     param_ok = True
-    for c_param in (0.5, 1.0, 2.0, 3.0, 5.0, 10.0, 25.0):
-        t_val = math.floor(c_param / alpha) + 3
+    for c_fr in (
+        Fraction(1, 2),
+        Fraction(1),
+        Fraction(2),
+        Fraction(3),
+        Fraction(5),
+        Fraction(10),
+        Fraction(25),
+    ):
+        c_param = arb(c_fr.numerator) / c_fr.denominator
+        t_val = floor_arb(c_param / ALPHA) + 3
         e_min = 2 * t_val + 2
-        d_min = 20 + 2 * math.ceil(math.log2(t_val))
-        m_ct = c_param + 2.0 * alpha * (t_val - 1)
-        n_pure = math.ceil(m_ct / alpha)
-        n_out = math.ceil(m_ct / 4.0)
+        d_min = 20 + 2 * (t_val - 1).bit_length()
+        m_ct = c_param + 2 * ALPHA * (t_val - 1)
+        n_pure = ceil_arb(m_ct / ALPHA)
+        n_out = ceil_arb(m_ct / 4)
         if not (
             t_val >= 3
-            and (t_val + 1) * alpha - c_param > 4.5
-            and ((t_val + 1) * alpha - c_param) * e_min - 1.0 > 4.0 * e_min
+            and bool((t_val + 1) * ALPHA - c_param > arb(9) / 2)
+            and bool(((t_val + 1) * ALPHA - c_param) * e_min - 1 > 4 * e_min)
             and (1 << (d_min - 5)) // d_min >= t_val
-            and n_pure + 1 > m_ct / alpha
-            and n_out + 1 > m_ct / 4.0
+            and bool(arb(n_pure + 1) > m_ct / ALPHA)
+            and bool(arb(n_out + 1) > m_ct / 4)
         ):
             param_ok = False
     chk.check(
@@ -158,16 +195,17 @@ def main(argv: list[str] | None = None) -> int:
     outer_lambda_ok = True
     trials_per_c = 15 if quick else 40
     trials = 0
-    for c_param in (2.0, 4.0):
-        t_val = math.floor(c_param / alpha) + 3
-        m_ct = c_param + 2.0 * alpha * (t_val - 1)
-        n_pure = math.ceil(m_ct / alpha)
-        n_out = math.ceil(m_ct / 4.0)
+    for c_int in (2, 4):
+        c_param = arb(c_int)
+        t_val = floor_arb(c_param / ALPHA) + 3
+        m_ct = c_param + 2 * ALPHA * (t_val - 1)
+        n_pure = ceil_arb(m_ct / ALPHA)
+        n_out = ceil_arb(m_ct / 4)
         e_val = 2 * t_val + 4
         d_pow = 3**e_val
-        a_val = math.floor(alpha * e_val) - 2
+        a_val = d_pow.bit_length() - 3
         k_lo = a_val + 2
-        k_hi = math.floor(c_param * e_val)
+        k_hi = c_int * e_val
         for _ in range(trials_per_c):
             k_val = rng.randint(k_lo, k_hi)
             w1 = [rng.randint(0, 1) for _ in range(t_val)]
@@ -199,7 +237,7 @@ def main(argv: list[str] | None = None) -> int:
             u_vec = [val // g_j for val in z_j]
             h_u = max(abs(val) for val in u_vec)
             if (
-                math.log2(h_u) > m_ct * e_val + 1e-9
+                not bool(log2_arb(arb(h_u)) <= m_ct * e_val)
                 or v_p(g_j, 3) > (t_val - 1) * e_val
             ):
                 height_ok = False
@@ -219,7 +257,7 @@ def main(argv: list[str] | None = None) -> int:
                     1, 3 ** v_p(w_p, 3)
                 ):
                     pure_lambda_ok = False
-                if e_val * math.log(3.0) < math.log(h_u) / (n_pure + 1) - 1e-12:
+                if 3 ** (e_val * (n_pure + 1)) < h_u:
                     pure_lambda_ok = False
 
             sz_i = rng.randint(1, 2 * t_val)
@@ -237,7 +275,7 @@ def main(argv: list[str] | None = None) -> int:
                 height_ok = False
             x_out = [val // g_out for val in z_out]
             h_x = max(abs(val) for val in x_out)
-            if math.log2(h_x) > m_ct * e_val + 1e-9:
+            if not bool(log2_arb(arb(h_x)) <= m_ct * e_val):
                 height_ok = False
             a_vec = [rng.choice((-2, -1, 1, 2)) for _ in range(sz_i + 1)]
             s_cong = sum(a_vec[idx] * z_out[idx] for idx in range(sz_i + 1))
@@ -257,9 +295,7 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 if exact_out != expected_out:
                     outer_lambda_ok = False
-                if math.log(m_val) - t_val * e_val * math.log(3.0) >= -math.log(h_x) / (
-                    n_out + 1
-                ):
+                if (m_val ** (n_out + 1)) * h_x >= 3 ** (t_val * e_val * (n_out + 1)):
                     outer_lambda_ok = False
             trials += 1
 
@@ -302,21 +338,22 @@ def main(argv: list[str] | None = None) -> int:
 
     # 6. Concrete parameters (c in {1, 2, 5}) and small-c vacuity
     rec_ok = True
-    for c_param, exp_t, exp_np, exp_no in (
-        (1.0, 3, 5, 2),
-        (2.0, 4, 8, 3),
-        (5.0, 6, 14, 6),
+    for c_int, exp_t, exp_np, exp_no in (
+        (1, 3, 5, 2),
+        (2, 4, 8, 3),
+        (5, 6, 14, 6),
     ):
-        t_val = math.floor(c_param / alpha) + 3
-        m_ct = c_param + 2.0 * alpha * (t_val - 1)
+        c_param = arb(c_int)
+        t_val = floor_arb(c_param / ALPHA) + 3
+        m_ct = c_param + 2 * ALPHA * (t_val - 1)
         if not (
             t_val == exp_t
-            and math.ceil(m_ct / alpha) == exp_np
-            and math.ceil(m_ct / 4.0) == exp_no
-            and log2_log2_b(2 * t_val + 1, 2 * t_val + 2, 1, exp_no) > 500.0
+            and ceil_arb(m_ct / ALPHA) == exp_np
+            and ceil_arb(m_ct / 4) == exp_no
+            and bool(log2_log2_b(2 * t_val + 1, 2 * t_val + 2, 1, exp_no) > 500)
         ):
             rec_ok = False
-    vac_ok = all(math.floor(alpha * e_v) > e_v for e_v in range(10, 50))
+    vac_ok = all((3**e_v).bit_length() - 1 > e_v for e_v in range(10, 50))
     chk.check(
         'Concrete parameters (c in {1, 2, 5}) and small-c vacuity (c <= 1 for e >= 10)',
         rec_ok and vac_ok,

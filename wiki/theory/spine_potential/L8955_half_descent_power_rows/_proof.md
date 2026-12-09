@@ -4,7 +4,7 @@ desc: "Actual coasting orbit segments give unbounded incoming row ratios for eve
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L8955_half_descent_power_rows/_proof
@@ -42,7 +42,7 @@ For completeness, after l prescribed inputs the integer-valued affine
 formula is (3^o m+B_l)/2^l on one residue modulo 2^l. Its two lifts
 modulo 2^(l+1) differ in the next state by the odd number 3^o;
 exactly one has the next prescribed parity. Induction therefore gives
-a unique residue for every finite word. Choose a
+a unique residue for every finite word. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Choose a
 positive representative m in that residue sufficiently large. A full
 block has the affine form
 

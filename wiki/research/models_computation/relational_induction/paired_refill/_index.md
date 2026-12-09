@@ -2,7 +2,7 @@
 name: research/models_computation/relational_induction/paired_refill
 desc: "Original-priced paired refill runs, a complete seven-head bank, and the open guard coverage problem beyond its fixed-envelope obstruction."
 created: 2026-10-28T01:11:29Z
-updated: 2026-10-28T03:34:59Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/models_computation/relational_induction/paired_refill
@@ -62,7 +62,7 @@ The current sketch has the following links:
    A finite or recursively parameterized complete presentation is an
    additional desired construction, not an established weaker premise.
 
-No referee-confirmed strictly weaker keystone is asserted. The strength
+No independently confirmed strictly weaker keystone is asserted. The strength
 of the restricted exit problem relative to the whole target is unknown.
 
 ## Source family and complete phase supply

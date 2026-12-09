@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes
@@ -29,14 +29,13 @@ weaker than the KS-mass close, measured in occupancy mass rather
 than ledger positivity. Tier-0 lead material, not probed; the
 probed copy under L416 is the one to consume.
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing/]]: Open route: finance the ST-free charge honestly. The
-"chain factor ~0.66j" has no carrying clause in any filed row;
-the repair is the ST-priority / low-chain / high-chain three-way
-split forced by a gap-weighted census, which fails the 0.66j
-display at j = 10 and every level 16-30; the corridor dip-filter
-excludes nothing at any enumerable level (census-undecidable);
-leg (i) is GRAVED by exact horizon/saturation checks at tested levels;
-(DECAY) is the recorded sufficient target (sufficiency only).
+[[research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing/_index|st_free_charge_financing/]]: Open route: finance the ST-free charge honestly. "Chain factor ~0.66j"
+has no carrying clause in any filed row; repair is the ST-priority /
+low-chain / high-chain three-way split forced by gap-weighted census,
+failing 0.66j at j = 10 and every level 16-30; corridor dip-filter
+excludes nothing at enumerable levels (census-undecidable); leg (i) is
+graved by exact horizon/saturation checks at tested levels; (DECAY) is
+the recorded sufficient target.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/within_budget_transfer/_index|within_budget_transfer/]]: Route: the within-budget confined-walk bound — Terras partition exactness up to the digit budget plus a supermartingale tilt proposes an unconditional class bound for the exit-side census pose at its stated j^-4 target, author-recorded and not yet stated with constants or checked by a harness; g-constant, so the weighted leg stays open.
 

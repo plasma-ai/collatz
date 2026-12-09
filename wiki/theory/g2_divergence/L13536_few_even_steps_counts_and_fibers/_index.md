@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13536_few_even_steps_counts_and_fibers
 desc: |
-  Counts of the starts of the shortcut map with few even steps. In any
-  set of 2^h consecutive integers, at most K^(s+1) starts have at most
-  s even steps among their first h^(1+eta). The integers with one
-  clock, one endpoint and s even steps number at most C v^s for every
-  v > 2^gamma = 1.581383..., gamma = max H_2(p)(1 - alpha p)/(1 - p),
-  and at least (3/2)^s/(3s/2 + 1) for some endpoints; the same upper
-  bound holds for a short interval of endpoints. With L13534 these give
-  three bounds for the mixed moment on [0, 2^h) past the horizon
-  6.528, each of which fails on the mirror interval.
+  Counts of shortcut starts with few even steps. Among 2^h consecutive
+  integers, <= K^(s+1) have <= s even steps in h^(1+eta) steps. Starts with
+  fixed clock, endpoint (or short endpoint interval), and s even steps number
+  <= C v^s for every v > 2^gamma = 1.581383..., gamma = max H_2(p)(1 - alpha
+  p)/(1 - p), and >= (3/2)^s/(3s/2 + 1) for some endpoints. Combined with
+  L13534, these give three mixed-moment bounds on [0, 2^h) past horizon 6.528
+  that fail on the mirror interval.
 tags: []
 sources: []
 id: L13536
@@ -54,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13534]
 created: 2026-12-02T02:43:25Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13536_few_even_steps_counts_and_fibers

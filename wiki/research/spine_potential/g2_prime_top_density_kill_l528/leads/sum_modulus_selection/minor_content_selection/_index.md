@@ -2,18 +2,18 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/minor_content_selection
 title: Common minor content and integral congruence lifts
 desc: |
-  Tests the common-content circuit bound on actual signed low-collision
-  jump windows. A cyclic pivot quotient gives a different full rational
-  spanning construction from congruence lattices. Complete residue
-  covers and original-coordinate anchor completion isolate arithmetic
-  inputs. An all-witness obstruction and a first-failure selector make
-  level selection part of the remaining universal height argument.
-  Division at one completes a short sum-zero space or forces a long
-  exact prefix with a same-prime unit constant coefficient.
+  Tests common-content circuit bound on signed low-collision jump windows.
+  Cyclic pivot quotient gives a distinct full rational spanning
+  construction from congruence lattices. Complete residue covers and
+  original-coordinate anchor completion isolate arithmetic inputs. An
+  all-witness obstruction and first-failure selector tie level selection
+  to the universal height argument. Division at 1 completes a short
+  sum-zero space or forces a long exact prefix with same-prime unit
+  constant.
 tags: []
 sources: []
 created: 2026-10-20T20:15:55Z
-updated: 2026-10-21T03:58:33Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Common minor content and integral congruence lifts

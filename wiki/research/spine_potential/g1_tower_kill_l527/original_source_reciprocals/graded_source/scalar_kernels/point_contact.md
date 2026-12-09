@@ -4,7 +4,7 @@ desc: Exact universal-point contact reduction, full-image price failures and fin
 tags: []
 sources: []
 created: 2026-10-29T10:46:40Z
-updated: 2026-10-29T15:11:23Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/scalar_kernels/point_contact
@@ -235,7 +235,7 @@ in this triangular literal module, together with cofinal rank/normality
 where needed. It must make the degree-normalized minimum in (8) tend to
 infinity on one unchanged integer H1 source. The full actual-H1 supplier
 is target-equivalent by the consumer and converse vacuity, with no
-referee-confirmed strict weakening. The proposed tool is quantitative
+independently confirmed strict weakening. The proposed tool is quantitative
 elimination in the monomial horizontal source with the complete original
 metric, not another unpriced rank or index count.
 

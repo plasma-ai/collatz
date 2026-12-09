@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-10-24T18:42:40Z
-updated: 2026-10-24T18:42:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1060_signed_block_and_motif_calibration
@@ -63,3 +63,7 @@ they do not test gcds or reduced-denominator residues. The unbounded-word
 supplier in the
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|whole-target
 sketch]] remains open.
+
+## Roadmap
+
+The stated calibration on one-block, two-block, and repeated-motif words is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Supplying odd signed residuals for unrestricted words in [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|the whole-target sketch]] remains open.

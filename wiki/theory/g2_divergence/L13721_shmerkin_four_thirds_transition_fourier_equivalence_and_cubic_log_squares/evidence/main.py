@@ -19,7 +19,6 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
 import time
 from collections import Counter
@@ -232,13 +231,10 @@ def main(argv: list[str] | None = None) -> int:
     # 3. Clause (c): Fourier sandwich, Shmerkin L^q inequality, Mahler slack & m <= 15 step bound
     sandwich_ok = True
     for k_pt in range(1, 501):
-        t_iv = iv.mpf(2 * k_pt) / 500
-        lhs_iv = (1 + 4 * t_iv) * (1 - 4 * t_iv / 9)
-        if not (lhs_iv.a >= iv.mpf(1).a - iv.mpf('1e-100').b):
+        t_fr = Fraction(2 * k_pt, 500)
+        if not ((1 + 4 * t_fr) * (1 - 4 * t_fr / 9) >= 1):
             sandwich_ok = False
-        if not iv_lt(
-            iv.log(1 + 4 * t_iv), -9 * iv.log(1 - 4 * t_iv / 9) + iv.mpf('1e-100')
-        ):
+        if not ((1 + 4 * t_fr) * ((1 - 4 * t_fr / 9) ** 9) < 1):
             sandwich_ok = False
 
     lq_ok = True
@@ -246,7 +242,7 @@ def main(argv: list[str] | None = None) -> int:
         q_iv = iv.mpf(q_num) / q_den
         lhs_q = (iv.mpf(1) / 3) ** q_iv + (iv.mpf(2) / 3) ** q_iv
         rhs_q = (iv.mpf(2) / 3) ** (q_iv - 1)
-        if not iv_lt(lhs_q, rhs_q + iv.mpf('1e-100')):
+        if not iv_lt(lhs_q, rhs_q):
             lq_ok = False
 
     # Verify 1 + E_j(m) >= (j - 11)/2 for all 1 <= m <= 15 and 0 <= j <= 200
@@ -305,45 +301,51 @@ def main(argv: list[str] | None = None) -> int:
     alpha_ln_alpha = alpha * iv.log(alpha)
     harm_ok = iv_gt(log2_53, alpha_ln_alpha)
     # Sharp 1 <-> 2 cycle equality check: at x = 2, h = log_2 3 = alpha, h' = 1, 1/h == ln(h/h')/(alpha ln alpha)
-    sharp_12 = (
-        abs(
-            1.0 / math.log2(3.0)
-            - math.log(math.log2(3.0)) / (math.log2(3.0) * math.log(math.log2(3.0)))
-        )
-        < 1e-15
+    lhs_12 = 1 / alpha
+    rhs_12 = iv.log(alpha) / alpha_ln_alpha
+    sharp_12 = bool(
+        lhs_12.a <= rhs_12.b
+        and rhs_12.a <= lhs_12.b
+        and abs(lhs_12 - rhs_12) < iv.mpf('1e-95')
     )
 
-    coeff_h = 1.0 + 1.0 / math.log2(3.0)
-    const_den = math.log2(3.0) * math.log(math.log2(3.0))
-    al_f = math.log2(3.0)
-    de_f = al_f - 1.0
+    coeff_h = 1 + 1 / alpha
+    const_den = alpha_ln_alpha
+    w_band = iv.log(alpha)
+    h_cache: dict[int, Any] = {}
 
-    # Band E = [4.0, 6.0]: dist(y, E) <= 1 iff y in [3.0, 7.0], so W(E) <= ln(alpha) (exact max over [u, alpha*u] is ln(alpha))
-    w_band = math.log(al_f)
+    def log2_xp1(val: int) -> Any:
+        res = h_cache.get(val)
+        if res is None:
+            res = iv.log(val + 1) / ln2
+            h_cache[val] = res
+        return res
+
+    # Band E = [4, 6]: h(x) = log2(x+1) in [4, 6] iff 15 <= x <= 63
     band_ok = True
     for seed in (1, 2, 27, 31, 97, 255):
         orb = shortcut_orbit(seed, 300)
-        h_sum = 0.0
-        band_sum = 0.0
+        h_sum = iv.mpf(0)
+        band_sum = iv.mpf(0)
         b_runs = 0
         prev_even = False
-        h0 = math.log2(seed + 1)
+        h0 = log2_xp1(seed)
         for x_cur in orb[:300]:
-            h_cur = math.log2(x_cur + 1)
-            h_sum += 1.0 / h_cur
-            if 4.0 <= h_cur <= 6.0:
-                band_sum += 1.0 / h_cur
+            inv_h = 1 / log2_xp1(x_cur)
+            h_sum += inv_h
+            if 15 <= x_cur <= 63:
+                band_sum += inv_h
             if x_cur % 2 == 0:
                 if not prev_even:
                     b_runs += 1
                 prev_even = True
             else:
                 prev_even = False
-        rhs_h = coeff_h * (b_runs + 1) + math.log(h0) / const_den
-        rhs_band = ((al_f + 1.0) / de_f) * (b_runs + 1) * w_band + math.log(h0) / de_f
-        if h_sum > rhs_h + 1e-12:
+        rhs_h = coeff_h * (b_runs + 1) + iv.log(h0) / const_den
+        rhs_band = ((alpha + 1) / delta) * (b_runs + 1) * w_band + iv.log(h0) / delta
+        if not iv_lt(h_sum, rhs_h):
             harm_ok = False
-        if band_sum > rhs_band + 1e-12:
+        if not iv_lt(band_sum, rhs_band):
             band_ok = False
 
     chk.check(

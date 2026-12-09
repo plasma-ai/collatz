@@ -5,7 +5,7 @@ desc: "Exact compression of repeated-word rays, the failure of ordered transport
 tags: []
 sources: []
 created: 2026-10-29T22:00:00Z
-updated: 2026-10-29T22:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Matched words, ordered cones and the native cancellation gap
@@ -197,7 +197,7 @@ No quantitative estimate for those correlations is supplied here.
 The universal divergence-conditioned statement remains L529-equivalent
 by contradiction and vacuity, with the complete positive column hull
 as its acting tool. Its relation to the full seven-interface target is
-not a referee-confirmed strict weakening.
+not an independently confirmed strict weakening.
 
 The signed 3x-1 cycles through 5 and 17 have negative normalized
 increments and do not meet the positive-mass argument. The 5x+1 cycles

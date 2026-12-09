@@ -1,14 +1,12 @@
 ---
 name: theory/g0_cycles/L13501_subexponential_odd_step_ceiling
 desc: |
-  Every positive cycle of the shortcut map with K odd steps and m
-  circuits has ln K < 1070 m / ln(2 + m), and on every orbit segment of
-  M circuits the bit height of circuit starts grows by a factor at most
-  exp(530 M / ln(2 + M)). The proof counts crossings of factors 16 with
-  L13500 and bounds the least element of a cycle with L328. The bound
-  is asymptotic: it beats the published ceiling only above e^2323. The
-  segment bound gives every orbit a floor of order ln t ln ln t for its
-  runs, with explicit constants: the best floor proved for the runs.
+  Every positive shortcut cycle with K odd steps and m circuits satisfies ln K
+  < 1070 m / ln(2 + m), and on any M-circuit orbit segment the bit height of
+  circuit starts grows by at most exp(530 M / ln(2 + M)), proved from L13500
+  factor-16 crossing counts and L328 cycle-minimum bounds. Asymptotic (beats
+  the published ceiling only above e^2323), yielding an explicit-constant
+  universal orbit run-count floor of order ln t ln ln t.
 tags: []
 sources: []
 id: L13501
@@ -29,7 +27,7 @@ depends_on:
   - L328
   - L13500
 created: 2026-11-29T09:42:17Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13501_subexponential_odd_step_ceiling

@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence
 desc: |
-  The L528 exclusion mechanism's firing test, realizer-free: condition
-  (F) is exactly its M-uniform firing class, with a two-sided
-  height/window-excess dictionary. Branches: no DIV* word of
-  polynomial positional height and subexponential subword complexity
-  has a nonnegative-integer realizer, nor any with slope under
-  kappa = 1.7095. Kills L527's polynomial-height zero-entropy supply
-  stratum, W-star and the schedule family included; residual stated.
-  H1 forces no superlinear complexity; slope floor 19/10 on the
-  single-zero class, general H1 floor open. Candidate proof, tier 0.
+  Realizer-free firing test for L528 exclusion: condition (F) is its
+  M-uniform firing class with a two-sided height/window-excess dictionary.
+  No DIV* word of polynomial positional height and subexponential
+  complexity (or slope < kappa = 1.7095) has a nonnegative-integer
+  realizer, killing L527's polynomial-height zero-entropy supply stratum
+  (W-star, schedule family); residual stated. H1 forces no superlinear
+  complexity (19/10 single-zero floor; general open). Candidate, tier 0.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T20:28:07Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence

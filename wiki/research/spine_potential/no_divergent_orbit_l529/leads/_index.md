@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -108,14 +108,13 @@ equivalent to non-realization — no further coordinate change is
 progress. The remaining anchored-floor demand equals the original
 corner kill, not yet an instrument. Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/eff_family/_index|eff_family/]]: Reformulation lead (stronger direction): the effective family
-L529-eff(f) — for all n, max_k T^k(n) <= f(n) — is Pi01 with a
-decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
-L529 yields a provably-total excursion bound. Axiom-level proofs of
-any L529-eff(f) are impossible by the ghost family; any bound's
-proof must consume carry data. L529 implies the instance for the
-orbit-maximum f, so the price lies in an f given with a mechanism
-or proved total; a shelf lead, not itself an attack target.
+[[research/spine_potential/no_divergent_orbit_l529/leads/eff_family/_index|eff_family/]]: Reformulation lead (stronger direction): effective family L529-eff(f) --
+for all n, max_k T^k(n) <= f(n) -- is Pi01 with decidable matrix
+(pigeonhole within f(n)+1 steps), and PA-provable L529 yields a
+provably-total excursion bound. Ghost family bars axiom-level proofs of
+any L529-eff(f); proofs must consume carry data. L529 implies the
+orbit-maximum instance, so the price lies in an explicit or
+provably-total f; shelf lead, not an attack target.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master:
 every non-eventually-periodic anchor word with rho_N -> infinity
@@ -126,15 +125,13 @@ expanding words, no published partial. MI: L568's named-missing
 windowed coset-minimum bound, its three window regimes the three
 shells' filters. Bridge obligations stated. Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence testing by the ghost-model
-method run on each carrier -- test each carrier's abstract shadow
-(axioms, statistics, pd-depth laws, the coset dictionary, T=F) for
-a divergent model; a carrier whose shadow has one cannot kill L529
-alone (L34 (c)), while a shadow with no divergent model would
-itself prove L529, so the method yields negative information about
-carriers only. First task: axiomatize the zero-run dictionary as
-an abstract depth-sequence law and attempt the ghost construction
--- the ghost outcome is the informative one.
+[[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence testing via ghost models on each
+carrier -- test each carrier's abstract shadow (axioms, statistics,
+pd-depth laws, coset dictionary, T=F) for a divergent model; any shadow
+with one cannot kill L529 alone (L34(c)), while one without proves L529,
+so the test gives negative carrier info only. First task: axiomatize
+zero-run dictionary as an abstract depth-sequence law and attempt the
+ghost construction.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff V = max(id, V o T) has a pointwise-finite solution (minimal

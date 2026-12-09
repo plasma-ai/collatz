@@ -1,27 +1,18 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/evidence
 desc: |
-  Exact screens for the pd-threading route: clock-law witnesses at
-  thresholds 10 and 60 and a scaled scan, block-grammar entropy bounds,
-  the uniform-model onset, pin, canonical-passage and threading
-  identities, bounded canonical returns, merged-chain carry bounds and
-  span floors, quotient transport, long-window margins, growing-shift
-  costs, double-base and orbit-segment checks behind the term-count
-  reach, the residual block family, exact carry absorption, primitive
-  bank determinants, the Siegel kernel lattice certificates, a sparse
-  non-word control, the exact carry-coefficient transform, a gap-one
-  H1 word with positive even density, the orbit-value certificate on
-  actual orbits, a slack-one kernel screen, and the minimal Padé pair
-  with its shift lattice and saturation, distinct determinantal
-  contents, recurrence-gluing and second-endpoint controls, and the
-  quadratic certificate with L+1 constraints, its realizer controls,
-  four finite sign-floor schedules and exact linear-selector obstructions,
-  the exact-state lemmas and failed controls of two-window progress
-  orders, and guarded binary comparison and prefix-antichain controls.
+  Exact screens for pd-threading: clock-law witnesses (thresholds 10, 60),
+  scaled scan, block-grammar entropy, uniform-model/canonical/threading
+  identities, bounded canonical returns, merged-chain carry/span bounds,
+  quotient transport, long-window margins, shift costs,
+  term-count/double-base checks, residual blocks, bank determinants,
+  Siegel/slack-one/orbit-value/Padé/quadratic (L+1) kernel screens,
+  sign-floor/linear-selector controls, and two-window/prefix-antichain
+  orders.
 tags: []
 sources: []
 created: 2026-10-20T22:13:18Z
-updated: 2026-10-20T22:19:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/evidence

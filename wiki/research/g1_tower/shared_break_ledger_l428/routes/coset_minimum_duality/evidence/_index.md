@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/evidence
@@ -20,11 +20,11 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`probe.py` uses only Python's standard library and exact integer
-arithmetic.  From this directory:
+`probe.py` (enrolled as `# evidence: entry`) uses only Python's standard
+library and exact integer arithmetic. From the repository root:
 
 ```sh
-python3 probe.py
+uv run --no-sync python wiki/research/g1_tower/shared_break_ledger_l428/routes/coset_minimum_duality/evidence/probe.py
 ```
 
 It computes, exactly: the twelve height profiles (`min = 4`,

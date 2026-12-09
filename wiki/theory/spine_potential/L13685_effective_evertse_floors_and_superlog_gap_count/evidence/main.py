@@ -20,18 +20,48 @@ import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
+TOL = arb(1) / 10**50
 
-def log2_log2_single_bound(r_dim: int, r_forms: int, deg: int, n_eps: int) -> float:
-    """Compute log_2(log_2(L13653.singleBound(r, R, d, n)))."""
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def log2_log2_single_bound(r_dim: int, r_forms: int, deg: int, n_eps: int) -> arb:
+    """Compute certified log_2(log_2(L13653.singleBound(r, R, d, n)))."""
     dn = (deg + 1) * (n_eps + 1)
     lg = dn.bit_length() - 1
     return (
-        (3 * r_dim + 70) * math.log2(16 * (r_dim + r_forms + 1))
-        + 7.0 * math.log2(deg + 1)
-        + 6.0 * math.log2(n_eps + 1)
-        + 7.0 * math.log2(lg + 1)
+        (3 * r_dim + 70) * log2_arb(arb(16 * (r_dim + r_forms + 1)))
+        + 7 * log2_arb(arb(deg + 1))
+        + 6 * log2_arb(arb(n_eps + 1))
+        + 7 * log2_arb(arb(lg + 1))
     )
 
 
@@ -60,40 +90,47 @@ def main(argv: list[str] | None = None) -> int:
     print(f'L13685 checks [{"quick" if quick else "full"}]')
 
     # 1. Clause (a): L13511 / L13512 / L13521
-    q_val, b_val, eta = 8, 81, 1.0
-    theta = eta * math.log(q_val) / (math.log(q_val) + (1.0 + eta) * math.log(b_val))
-    rho = 1.0 + (1.0 + eta) * math.log(b_val / q_val) / math.log(q_val)
-    n_prec = math.ceil(1.0 / theta) - 1
+    q_val, b_val, eta = 8, 81, arb(1)
+    ln_q = arb(q_val).log()
+    ln_b = arb(b_val).log()
+    theta = eta * ln_q / (ln_q + (1 + eta) * ln_b)
+    rho = 1 + (1 + eta) * (arb(b_val) / q_val).log() / ln_q
+    n_prec = ceil_arb(1 / theta) - 1
+    theta_ref = 3 * LN2 / (3 * LN2 + 8 * LN3)
+    rho_ref = 1 + 2 * (arb(81) / 8).log() / arb(8).log()
     chk.check(
         'Clause (a3) L13512 exact parameters theta, rho, n_prec',
-        abs(theta - 3 * math.log(2) / (3 * math.log(2) + 8 * math.log(3))) < 1e-12
-        and 1.0 / (n_prec + 1) <= theta
-        and abs(rho - (1.0 + 2.0 * math.log(81 / 8) / math.log(8))) < 1e-12,
+        theta.overlaps(theta_ref)
+        and bool(abs(theta - theta_ref) < TOL)
+        and bool(arb(1) / (n_prec + 1) <= theta)
+        and rho.overlaps(rho_ref)
+        and bool(abs(rho - rho_ref) < TOL),
     )
 
     ok_exp = True
     exact_extra = (
-        7.0
-        + 6.0 * math.log2(n_prec + 1)
-        + 7.0 * math.log2((2 * (n_prec + 1)).bit_length())
+        7
+        + 6 * log2_arb(arb(n_prec + 1))
+        + 7 * log2_arb(arb((2 * (n_prec + 1)).bit_length()))
     )
     for r_val in [1, 5, 10, 50, 100, 500]:
         ll_b = log2_log2_single_bound(r_val + 1, r_val + 2, 1, n_prec)
-        rhs = (3 * r_val + 73) * math.log2(32 * r_val + 64) + exact_extra
-        if abs(ll_b - rhs) > 1e-9:
+        rhs = (3 * r_val + 73) * log2_arb(arb(32 * r_val + 64)) + exact_extra
+        if not (ll_b.overlaps(rhs) and bool(abs(ll_b - rhs) < TOL)):
             ok_exp = False
     chk.check(
         'Clause (a3) exact log_2 E(R+1, R+2, 1, n_prec) identity for R in {1..500}',
         ok_exp,
     )
 
-    for ln_k in [1e5, 1e6, 1e9, 1e12]:
-        r_opt = int(ln_k / (4.0 * math.log(ln_k)))
-        lhs_dom = (3 * r_opt + 73) * math.log2(32 * r_opt + 64) + 40.0
-        rhs_dom = (7.0 / 8.0) * (ln_k / math.log(2))
+    for ln_k in (10**5, 10**6, 10**9, 10**12):
+        ln_k_arb = arb(ln_k)
+        r_opt = floor_arb(ln_k_arb / (4 * ln_k_arb.log()))
+        lhs_dom = (3 * r_opt + 73) * log2_arb(arb(32 * r_opt + 64)) + 40
+        rhs_dom = (arb(7) / 8) * (ln_k_arb / LN2)
         chk.check(
             f'Clause (a3) optimal R(k) domination ((3R+73)log2(32R+64)+40 < 7/8 log2 k) at ln(k)={ln_k:.0e}',
-            lhs_dom < rhs_dom,
+            bool(lhs_dom < rhs_dom),
         )
 
     bad_blocks = 0
@@ -119,13 +156,14 @@ def main(argv: list[str] | None = None) -> int:
     q_s, b_s, d_s, h_s, x0_s = 8, 81, 10**6, 10**6, 8**6
     x_s = (x0_s * (b_s**6)) // (q_s**6)
     x_s1 = (b_s * x_s + d_s) // q_s
-    lhs_log = math.log(x_s1 + 2, q_s)
-    rhs_log = math.log(b_s, q_s) * math.log(max(h_s, 1), q_s) + math.log(
-        b_s + d_s + 2, q_s
+    ln_qs = arb(q_s).log()
+    lhs_log = arb(x_s1 + 2).log() / ln_qs
+    rhs_log = (arb(b_s).log() / ln_qs) * (arb(max(h_s, 1)).log() / ln_qs) + (
+        arb(b_s + d_s + 2).log() / ln_qs
     )
     chk.check(
         'Clause (a1) small-start (b/q)^s bound on extremal x_0 = 8^6, b = 81, D = h = 10^6',
-        x_s == 81**6 and lhs_log <= rhs_log,
+        x_s == 81**6 and bool(lhs_log <= rhs_log),
     )
 
     # 2. Clause (b): All-window gap floor & super-logarithmic all-orbit gap count
@@ -239,13 +277,19 @@ def main(argv: list[str] | None = None) -> int:
             rhs_c = (max(1, 2 * rho_b2) ** (k_rem + 1)) * (3**o_star) * (2**e_star)
             if prod_c > rhs_c:
                 b2_ok = False
-    for k_rem, eps_b2 in ((0, 0.5), (2, 0.1), (5, 0.01)):
+    for k_rem, eps_b2 in (
+        (0, Fraction(1, 2)),
+        (2, Fraction(1, 10)),
+        (5, Fraction(1, 100)),
+    ):
         n_floor = max(1 << 100, math.ceil(36 * ((k_rem + 1) ** 2) / (eps_b2**2)))
+        eps_arb = arb(eps_b2.numerator) / eps_b2.denominator
+        n_arb = arb(n_floor)
         # Verify 5*(eps/10) == eps/2 and tail N^(1/8) + (k+1)*log2(log2 N) <= (eps/3)*N
         if not (
-            abs(5.0 * (eps_b2 / 10.0) - eps_b2 / 2.0) < 1e-15
-            and (n_floor ** (1.0 / 8.0)) <= (eps_b2 / 6.0) * n_floor
-            and (k_rem + 1) * math.log2(math.log2(n_floor)) <= (eps_b2 / 6.0) * n_floor
+            5 * (eps_b2 / 10) == eps_b2 / 2
+            and bool(n_arb ** (arb(1) / 8) <= (eps_arb / 6) * n_arb)
+            and bool((k_rem + 1) * log2_arb(log2_arb(n_arb)) <= (eps_arb / 6) * n_arb)
         ):
             b2_ok = False
     chk.check(
@@ -322,9 +366,11 @@ def main(argv: list[str] | None = None) -> int:
         m_dim = 2 * rho_test + 1
         ll_b = log2_log2_single_bound(m_dim, m_dim + 1, 1, 15)
         formula = (
-            (6 * rho_test + 73) * math.log2(64 * rho_test + 64) + 31 + 7 * math.log2(6)
+            (6 * rho_test + 73) * log2_arb(arb(64 * rho_test + 64))
+            + 31
+            + 7 * log2_arb(arb(6))
         )
-        if abs(ll_b - formula) > 1e-9:
+        if not (ll_b.overlaps(formula) and bool(abs(ll_b - formula) < TOL)):
             exact_rho_check = False
     chk.check(
         'Clause (b1) exact log_2 log_2 B(2*rho+1, 2*rho+2, 1, 15) exponent identity',
@@ -342,14 +388,15 @@ def main(argv: list[str] | None = None) -> int:
         and octave_overlap < Fraction(16, 9),
     )
 
-    rho_min = math.ceil(10000.0 / (7.0 * math.log2(10000.0)))
+    rho_min = ceil_arb(arb(10000) / (7 * log2_arb(arb(10000))))
     lead_coeff = Fraction(3, 8) * Fraction(106, 749) * Fraction(9998, 10000)
     disjoint_ok = rho_min >= 108 and Fraction(1, 19) < lead_coeff < Fraction(1, 18)
+    log2_3 = LN3 / LN2
     for j_test in range(2, 51):
         j_lo = j_test // 4
         if not (
-            j_test - j_lo >= 0.75 * j_test
-            and (2 * j_lo + math.log2(3) + 100.0) > 0.25 * (2 * (j_test + 1) + 100.0)
+            4 * (j_test - j_lo) >= 3 * j_test
+            and bool(2 * j_lo + log2_3 + 100 > (arb(1) / 4) * (2 * (j_test + 1) + 100))
         ):
             disjoint_ok = False
     chk.check(
@@ -358,25 +405,29 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Clause (c): Sharp scaling obstructions
-    for ln_t in [1e4, 1e8, 1e16]:
-        l13512_rate = ln_t * math.log(ln_t) / math.log(math.log(ln_t))
-        l13534_rate = (ln_t / math.log(2)) ** 2 / 400.0
+    for ln_t in (10**4, 10**8, 10**16):
+        ln_t_arb = arb(ln_t)
+        l13512_rate = ln_t_arb * ln_t_arb.log() / ln_t_arb.log().log()
+        l13534_rate = ((ln_t_arb / LN2) ** 2) / 400
         chk.check(
             f'Clause (c1) L13512(L13653) < L13534 at ln(t)={ln_t:.0e}',
-            l13512_rate < l13534_rate,
+            bool(l13512_rate < l13534_rate),
         )
 
-    c_crit = 100.0 * (math.log(2) ** 2) / math.log(rho)
-    c40_coeff = (math.log(2) ** 2) / (4.0 * 40.0 * math.log(rho))
+    c_crit = 100 * (LN2**2) / rho.log()
+    c40_coeff = (LN2**2) / (160 * rho.log())
     chk.check(
-        f'Clause (c1) linear c = 40 < {c_crit:.4f} beats L13534 constant 1/400 ({c40_coeff:.6f} > 0.0025)',
-        41.014 < c_crit < 41.015 and c40_coeff > 1.0 / 400.0,
+        f'Clause (c1) linear c = 40 < {float(c_crit.mid()):.4f} beats L13534 constant 1/400'
+        f' ({float(c40_coeff.mid()):.6f} > 0.0025)',
+        bool(arb(41014) / 1000 < c_crit)
+        and bool(c_crit < arb(41015) / 1000)
+        and bool(c40_coeff > arb(1) / 400),
     )
 
     ll_15_base = log2_log2_single_bound(15, 16, 1, 0)
     chk.check(
         'Clause (c2) trivariate (MG_2) kept-band r = 15 base exponent log_2 E > 1000',
-        ll_15_base > 1000.0,
+        bool(ll_15_base > 1000),
     )
 
     print(f'Completed L13685 checks in {time.time() - t0:.2f}s.')

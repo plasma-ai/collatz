@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: ["L11045"]
 created: 2026-10-28T23:02:30Z
-updated: 2026-10-28T23:02:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11049_degree_one_head_faces
@@ -53,3 +53,7 @@ uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/origina
 Finite replay does not prove an all-order statement. The proposition above
 is closed at author standing; the [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/specialization_gap|source-value,
 content and original-height requirements]] remain open.
+
+## Roadmap
+
+The stated degree-one complete-head root and binary/ternary face identities are closed at author standing (tier 0; no independent review or Lean formalization). Closing the source-value, content, and original-height obligations in [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/specialization_gap|the specialization-gap note]] remains open.

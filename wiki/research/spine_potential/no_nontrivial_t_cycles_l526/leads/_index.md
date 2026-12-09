@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-21T02:25:41Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -125,14 +125,13 @@ The reduction closes exactly the within-prime nonconsecutive-repeat
 layer: prime-power maxima and cross-prime coupling stay
 independent, by exact controls. Tier 0.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition/_index|deviation_depth_decomposition/]]: Open lead: the exact deviation-depth decomposition of the one-sided
-near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
-the decoder tautology quarantined in the single FA term and the
-deviation obligations D_p living at explicit orbit functionals OFF
-the multiple lattice. Recorded 608/608 on the exhaustive A <= 11
-battery (aggregate retained, probe not). A crude depth-2 closure
-forecast is falsified; the refined pose is a barrier argument on
-the bounded-depth obligation family that needs no closure.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition/_index|deviation_depth_decomposition/]]: Open lead: exact deviation-depth decomposition of one-sided near-target
+gap -- Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) -- quarantining decoder
+tautology in FA while deviation obligations D_p live at explicit orbit
+functionals off the multiple lattice. Recorded 608/608 on exhaustive A
+<= 11 battery (aggregate retained, probe not). Crude depth-2 closure
+forecast is falsified; refined pose is a barrier argument on
+bounded-depth obligations needing no closure.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/franklin_involution_closure_fibers/_index|franklin_involution_closure_fibers/]]: Open lead (wild-card lane): a Franklin-style sign-reversing
 involution on enriched closure fibers targeting N_0 = 0 by the
@@ -160,14 +159,13 @@ outcome files: a bounded law is a structural handle; an unbounded r
 is a clean wall killing all fixed-template gap-arithmetic
 proposals. Cheap exhaustive probe at A <= 13, both completions.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]: Open lead: L153(d), kernel-held, proves a non-root closed +1
-backward-chain relation EQUIVALENT to a nontrivial 3n+1 cycle,
-stated in the domain-retaining germ calculus the GGT grave's Ore
-leg demands back. In groupoid language the cycle kill is essential
-principality -- trivial isotropy off the root orbit -- of the +1
-germ groupoid, so D3's implies-the-kill clause becomes a
-groupoid-local target, with the three -1 relations (the negative
-T-cycle components; L269's twin atoms) as pinned calibration.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy/_index|germ_groupoid_isotropy/]]: Open lead: kernel-held L153(d) proves a non-root closed +1
+backward-chain relation equivalent to a nontrivial 3n+1 cycle in the
+domain-retaining germ calculus demanded by the GGT grave's Ore leg. In
+groupoid terms, cycle kill is essential principality (trivial isotropy
+off root orbit) of the +1 germ groupoid, making D3's implies-the-kill
+clause groupoid-local, calibrated by the three -1 relations (negative
+T-cycles; L269 twin atoms).
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]: Closed (refuted): four geometric-group-theory kills with reopening conditions:
 BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
@@ -176,15 +174,13 @@ forward affine germ monoid's right-Ore condition. The first and third remain
 author-recorded pending their named probes; the Ore obstruction is elementary.
 Tier-0 ladder material.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side/]]: Open literature lead: the sandwich pins the poles -- amenable
-affine shadow, F_2 inside CT_{2,3}(Z) -- but not where G_T =
-<a, b, c> itself sits on the Tarski line, and the design law's
-bite on the D3 Schreier demand turns on exactly that. Piecewise
-translations of a Cantor set are the habitat of the Juschenko-Monod
-amenability method, named extensive amenability by Juschenko, Matte
-Bon, Monod and de la Salle, so "amenable or paradoxical, for the
-three-involution group itself" is a well-posed first probe with
-named machinery on both sides.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side/]]: Open literature lead: sandwich pins poles (amenable affine shadow, F_2
+inside CT_{2,3}(Z)) but not where G_T = <a, b, c> lies on the Tarski
+line, which governs the design law's bite on D3's Schreier demand.
+Piecewise Cantor translations are the setting of Juschenko-Monod
+amenability (extensive amenability, Juschenko-Matte Bon-Monod-de la
+Salle), making "amenable or paradoxical for the three-involution group"
+a well-posed first probe with named tools on both sides.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/keyhole_deposit_dictionary/_index|keyhole_deposit_dictionary/]]: Instrument lead (cycle face): at a word's own rung the bridge
 numerator of the periodic seed IS the deposit mod 2^E, oriented by
@@ -239,16 +235,13 @@ bridge is published, so the entry is pure domain freedom: any
 future positive argument may choose one AP to its liking. No
 corpus consumer yet; twin-transports verbatim (consumes nothing).
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Closed (refuted): no bounded-term reduction of the m-block closure equation
-by rescaling, recentering or absorption into x. Content-freeness
-blocks rescaling, wrap quantization blocks recentering, and x is
-word-determined, so "absorb the rest into x" fails; multiplicative
-independence of 2 and 3 keeps distinct block monomials distinct but
-does not prevent additive merging (3^k + 2*3^k = 3^(k+1)), so normal
-forms that merge terms by carries are not excluded. Fences
-proposals feeding the m-block demand to fixed-arity machinery.
-Reopen only with an explicit term-count-reducing identity checked
-at a toy cell.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Closed (refuted): no bounded-term reduction of m-block closure equation
+via rescaling, recentering, or absorption into x. Content-freeness
+blocks rescaling, wrap quantization blocks recentering, and
+word-determined x blocks absorption; multiplicative independence of 2, 3
+keeps distinct monomials distinct without blocking carry merging (3^k +
+2*3^k = 3^(k+1)). Fences feeding m-block demands to fixed-arity tools.
+Reopen only with an explicit toy-checked term-reducing identity.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no_conjugation_wall/]]: Closed (refuted): the classical vanishing-sum shelf does not transport to
 (Z/Delta)^x at unknown factorization. Every classical closer of
@@ -259,15 +252,13 @@ no Galois action, no norms, no conjugate sums. Reopen only for
 machinery whose load-bearing step is conjugation-free (the
 small-order gcd sieve is the recorded legal shape).
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]: Open literature lead: Juschenko-Monod (Theorem A) makes
-topological full groups of minimal Cantor systems amenable. The
-+1 map on Z_2 x Z_3 is a minimal odometer, and every multiplier-1
-rcwa bijection with {2,3}-smooth moduli acts as piecewise powers
-of it (the lead's own embedding argument, its upgrade check), so
-the piecewise-translation stratum of the class-transposition world
-is amenable -- far above the affine shadow. Paradox enters
-CT_{2,3}(Z) only with nontrivial multipliers: sign-seeing
-instruments must consume expansion data.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/odometer_full_group_boundary/_index|odometer_full_group_boundary/]]: Open literature lead: Juschenko-Monod (Thm A) proves topological full
+groups of minimal Cantor systems amenable. +1 on Z_2 x Z_3 is a minimal
+odometer, and every multiplier-1 rcwa bijection with {2,3}-smooth moduli
+acts as piecewise powers of it (lead's own embedding, its upgrade
+check), making the piecewise-translation stratum of class transpositions
+amenable -- above the affine shadow. Paradox enters CT_{2,3}(Z) only via
+nontrivial multipliers: sign tools need expansion.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|one_object_reduction/]]: Open lead: the one-object reduction of the Banach-Tarski program.
 Its instrument obligations type as four carrier demands -- operator,
@@ -367,15 +358,13 @@ is closed per-configuration by the repaired L576 bridge's mixed
 X2 shift, its filed audit ungraded. The shell's difficulty index is
 the seam count r (r + 1 collapse monomials), not the metric area.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: the tilt centers the
-log-multiplier at exactly zero, the conditioned mod-p walk mixes
-within `O(log p)` crossings on every computed prime (`10^2` to
-`10^6`), and the uniform-spectral-gap question is open. Open lemma
-re-posed as statement (R): cone-tilted equidistribution
-P_cone(p | N(U)) <= C/p at lags above a fixed multiple of `log2 p`,
-uniform outside an unconditionally Mertens-thin set, plus the
-centered-multiplier block-Doeblin lemma — a named bridge obligation,
-never a citation. Tier 0.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: tilt centers log-multiplier
+at zero, conditioned mod-p walk mixes in O(log p) crossings on computed
+primes (10^2 to 10^6), uniform spectral gap open. Re-posed as statement
+(R): cone-tilted equidistribution P_cone(p | N(U)) <= C/p at lags above
+a fixed multiple of log2 p, uniform outside an unconditionally
+Mertens-thin set, plus centered-multiplier block-Doeblin lemma (bridge
+obligation, not citation). Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the reviewed
 universal-prefix lemma needs on an MCLD residual cell — reduces via

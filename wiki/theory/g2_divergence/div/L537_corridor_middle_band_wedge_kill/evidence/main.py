@@ -18,16 +18,17 @@ from fractions import Fraction
 
 from tools import Checker, evidence_parser
 
-
 arguments = evidence_parser(
-    "Check exactly that the bare 0.94996j exponent beats the j^4 "
-    "charge from j=2311 onward; the source O(log j) term is excluded."
+    'Check exactly that the bare 0.94996j exponent beats the j^4 '
+    'charge from j=2311 onward; the source O(log j) term is excluded.'
 ).parse_args()
 checker = Checker()
 
 
 def ceil_log2(n: int) -> int:
-    assert n >= 1
+    """Compute ceil log2."""
+    if not (n >= 1):
+        raise AssertionError('check failed: n >= 1')
     return (n - 1).bit_length()
 
 
@@ -51,17 +52,16 @@ def dyadic_crossover(a: Fraction, k: int, j0: int) -> bool:
 deficit = Fraction(5004, 100_000)
 certificate = dyadic_crossover(deficit, 4, 2311)
 checker.check(
-    "0.05004j > 4 log2(j) for every integer j >= 2311 "
-    "(exact dyadic-block certificate)",
+    '0.05004j > 4 log2(j) for every integer j >= 2311 (exact dyadic-block certificate)',
     certificate,
 )
 checker.check(
-    "displayed exponent deficit is exactly 1 - 0.94996 = 0.05004",
+    'displayed exponent deficit is exactly 1 - 0.94996 = 0.05004',
     1 - Fraction(94_996, 100_000) == deficit,
 )
 
 print(
-    "scope note: this certifies only the bare-exponent ordering; "
-    "the O(log j) constant and exact window count are not in-tree."
+    'scope note: this certifies only the bare-exponent ordering; '
+    'the O(log j) constant and exact window count are not in-tree.'
 )
 sys.exit(checker.finish())

@@ -87,32 +87,36 @@ flow-verified -- the k = 8/k = 9 witnesses at moduli 6561/19683
 dominate).
 """
 
+from __future__ import annotations
+
 import json
 import sys
 from fractions import Fraction
 from math import gcd
 from pathlib import Path
+from typing import Any
 
 from tools import Checker, evidence_parser
 
 # ------------------------------------------------------------- system
 
-def avail(a, eps):
+
+def avail(a: Any, eps: Any) -> Any:
     """Odd preimage exists exactly at residues == 2 eps (mod 3)."""
     return a % 3 == (2 * eps) % 3
 
 
-def odd_edges(a, k, eps):
+def odd_edges(a: Any, k: Any, eps: Any) -> Any:
     """The 3 lifts d with 3d == 2a - eps (mod 3^k), for available a."""
     if not avail(a, eps):
         return []
-    m = 3 ** k
+    m = 3**k
     c = (2 * a - eps) % m
     base = c // 3
     return [(base + j * 3 ** (k - 1)) % m for j in range(3)]
 
 
-def preimages(m, eps):
+def preimages(m: Any, eps: Any) -> Any:
     """Positive-integer preimages of m under T_eps."""
     out = [2 * m]
     if (2 * m - eps) % 3 == 0:
@@ -122,7 +126,7 @@ def preimages(m, eps):
     return out
 
 
-def tree_elements(eps, bound, base=1):
+def tree_elements(eps: Any, bound: Any, base: Any = 1) -> Any:
     """tree_eps(base) cap [1, bound], by backward BFS."""
     seen, frontier = {base}, [base]
     while frontier:
@@ -136,23 +140,28 @@ def tree_elements(eps, bound, base=1):
     return sorted(seen)
 
 
-def beta(e, o):
-    return Fraction(2 ** (e + o), 3 ** o)
+def beta(e: Any, o: Any) -> Any:
+    """Compute beta."""
+    return Fraction(2 ** (e + o), 3**o)
 
 
-def shift(o, eps):
+def shift(o: Any, eps: Any) -> Any:
     """s(o): 0 at eps = +1, (3/2)^o - 1 at eps = -1."""
     return Fraction(0) if eps == +1 else Fraction(3, 2) ** o - 1
 
 
 # ----------------------------------------------- the coefficient flow
 
-def flow_run(k, eps, D, retire_cells, c, keep_f=False):
+
+def flow_run(
+    k: Any, eps: Any, D: Any, retire_cells: Any, c: Any, keep_f: Any = False
+) -> Any:
     """Definition G1 flow with binary full retirement at retire_cells.
 
     Returns (T, F) where T is the retired-totals vector and F maps
-    each cell to its arriving-flow vector (kept only if keep_f)."""
-    mod = 3 ** k
+    each cell to its arriving-flow vector (kept only if keep_f).
+    """
+    mod = 3**k
     lifts = [odd_edges(a, k, eps) for a in range(mod)]
     phi = {(0, 0): list(c)}
     T = [0] * mod
@@ -179,9 +188,9 @@ def flow_run(k, eps, D, retire_cells, c, keep_f=False):
     return T, F_out
 
 
-def game_values(k, eps, e_tot, o_tot, c):
+def game_values(k: Any, eps: Any, e_tot: Any, o_tot: Any, c: Any) -> Any:
     """L15 game DP W_c at every cell (e, o) with e <= e_tot, o <= o_tot."""
-    mod = 3 ** k
+    mod = 3**k
     lifts = [odd_edges(a, k, eps) for a in range(mod)]
     W = {(0, 0): list(c)}
     for d in range(1, e_tot + o_tot + 1):
@@ -199,11 +208,12 @@ def game_values(k, eps, e_tot, o_tot, c):
     return W
 
 
-def flow_bellman(k, eps, D, retire_cells, rounds=30):
-    """Bellman weight iteration through the flow (30 rounds, gcd
-    normalize, unit-indicator seed -- the L15 evidence algorithm with
-    the flow in place of the game). Returns (c, r), re-verified."""
-    mod = 3 ** k
+def flow_bellman(k: Any, eps: Any, D: Any, retire_cells: Any, rounds: Any = 30) -> Any:
+    """Bellman weight iteration through the flow (30 rounds, gcd normalize, unit-indicator seed -- the L15 evidence algorithm with the flow in place of the game).
+
+    Returns (c, r), re-verified.
+    """
+    mod = 3**k
     c = [0 if a % 3 == 0 else 1 for a in range(mod)]
     for _ in range(rounds):
         T, _ = flow_run(k, eps, D, retire_cells, c)
@@ -219,27 +229,31 @@ def flow_bellman(k, eps, D, retire_cells, rounds=30):
     if not ratios:
         return c, Fraction(0)
     r = min(ratios)
-    assert all(T[a] * r.denominator >= r.numerator * c[a]
-               for a in range(mod) if c[a] > 0)
+    if not (
+        all(T[a] * r.denominator >= r.numerator * c[a] for a in range(mod) if c[a] > 0)
+    ):
+        raise AssertionError(
+            'check failed: all(T[a] * r.denominator >= r.numerator * c[a] for a in range(mod) if c[a] > 0)'
+        )
     return c, r
 
 
-def gamma_truncation(r, bhi, digits=4):
+def gamma_truncation(r: Any, bhi: Any, digits: Any = 4) -> Any:
     """Largest p/10^digits with r^q >= bhi^p, exact integer test."""
     if r <= 1:
         return Fraction(0)
-    q = 10 ** digits
-    lo, hi, rq = 0, q, r ** q
+    q = 10**digits
+    lo, hi, rq = 0, q, r**q
     while lo < hi:
         mid = (lo + hi + 1) // 2
-        if rq >= bhi ** mid:
+        if rq >= bhi**mid:
             lo = mid
         else:
             hi = mid - 1
     return Fraction(lo, q)
 
 
-def window_cells(k_bhi, D):
+def window_cells(k_bhi: Any, D: Any) -> Any:
     """Cells (e, o) with 1 <= e + o <= D and Bhi/2 <= beta <= Bhi."""
     blo = k_bhi / 2
     out = []
@@ -253,7 +267,8 @@ def window_cells(k_bhi, D):
 
 # --------------------------------------------- leg 1: Lemma A on trees
 
-def z_grid(zmax):
+
+def z_grid(zmax: Any) -> Any:
     """Geometric off-lattice grid of Fractions in [10, zmax]."""
     grid, z = [], Fraction(21, 2)
     while z <= zmax:
@@ -262,16 +277,16 @@ def z_grid(zmax):
     return grid
 
 
-def check_lemma_a(eps, k, bound):
+def check_lemma_a(eps: Any, k: Any, bound: Any) -> Any:
     """Lemma A inequality + exact partition identity on tree_eps(1)."""
-    mod = 3 ** k
+    mod = 3**k
     inv2 = pow((mod + 1) // 2, 1, mod)  # 2^-1 = (3^k + 1)/2 mod 3^k
     elements = tree_elements(eps, bound)
     child_class = {}
     for m in elements:
         a = m % mod
         if avail(a, eps):
-            child_class[m] = (((2 * m - eps) // 3) % mod)
+            child_class[m] = ((2 * m - eps) // 3) % mod
     zmax = Fraction(2 * bound - eps, 3)
     for z in z_grid(zmax):
         f = [0] * mod
@@ -299,8 +314,7 @@ def check_lemma_a(eps, k, bound):
                 a = m % mod
                 f_y[a] += 1
                 if m in child_class:
-                    g_y[(a, child_class[m])] = g_y.get(
-                        (a, child_class[m]), 0) + 1
+                    g_y[(a, child_class[m])] = g_y.get((a, child_class[m]), 0) + 1
         for a in range(mod):
             if avail(a, eps):
                 total = sum(g_y.get((a, d), 0) for d in odd_edges(a, k, eps))
@@ -311,32 +325,38 @@ def check_lemma_a(eps, k, bound):
 
 # --------------------------------------------- leg 2: Lemma B residues
 
-def check_lemma_b(omax=30):
+
+def check_lemma_b(omax: Any = 30) -> Any:
     """X-free residues of B(i) and B(ii); B(ii) tight at eps = -1."""
     for eps in (+1, -1):
         for o in range(omax + 1):
             s, s1 = shift(o, eps), shift(o + 1, eps)
-            if s / 2 > s:                                   # (i): s/2 <= s
+            if s / 2 > s:  # (i): s/2 <= s
                 return False
             residue = s1 - (Fraction(3, 2) * s - Fraction(eps, 2))
-            if residue < 0:                                 # (ii)
+            if residue < 0:  # (ii)
                 return False
-            if eps == -1 and residue != 0:                  # tightness
+            if eps == -1 and residue != 0:  # tightness
                 return False
     return True
 
 
 # ------------------------------------------- leg 5: Lemma C on trees
 
-def check_lemma_c(eps, base, bound, c, r, bhi, D):
+
+def check_lemma_c(
+    eps: Any, base: Any, bound: Any, c: Any, r: Any, bhi: Any, D: Any
+) -> Any:
     """Phi(X) >= r Phi(X/Bhi - s(D)) on true data, exact arithmetic.
-    Returns (ok, nonvacuous_points)."""
+
+    Returns (ok, nonvacuous_points).
+    """
     mod = len(c)
     elements = tree_elements(eps, bound, base)
     s_d = shift(D, eps)
     checked = 0
     X = Fraction(41, 3)
-    while X <= bound:
+    while bound >= X:
         arg = X / bhi - s_d
         phi_x = sum(c[m % mod] for m in elements if m <= X)
         phi_arg = sum(c[m % mod] for m in elements if m <= arg)
@@ -350,7 +370,8 @@ def check_lemma_c(eps, base, bound, c, r, bhi, D):
 
 # ----------------------------------------------- leg 6: P2 at level 1
 
-def p2_threshold_family(rounds=10, top_depth=6):
+
+def p2_threshold_family(rounds: Any = 10, top_depth: Any = 6) -> Any:
     """v1 threshold policies over all width-2 windows, k = 1: best r."""
     best = Fraction(0)
     for eps in (+1, -1):
@@ -363,19 +384,17 @@ def p2_threshold_family(rounds=10, top_depth=6):
                 cells = window_cells(bhi, top_depth)
                 depths = sorted({ce + co for ce, co in cells})
                 for d0 in depths:
-                    retire = {cell for cell in cells
-                              if cell[0] + cell[1] >= d0}
-                    _, r = flow_bellman(1, eps, top_depth, retire,
-                                        rounds=rounds)
+                    retire = {cell for cell in cells if cell[0] + cell[1] >= d0}
+                    _, r = flow_bellman(1, eps, top_depth, retire, rounds=rounds)
                     best = max(best, r)
     return best
 
 
-def p2_all_subsets(D=4, seeds=((0, 1, 1), (1, 1, 1), (1, 2, 2))):
-    """Every nonempty binary retirement subset of the depth <= D
-    cells at k = 1, both signs, each seed: max min-ratio over the
-    seed's support, plus the two structural facts. Returns
-    (best_ratio, structure_ok, runs)."""
+def p2_all_subsets(D: Any = 4, seeds: Any = ((0, 1, 1), (1, 1, 1), (1, 2, 2))) -> Any:
+    """Every nonempty binary retirement subset of the depth <= D cells at k = 1, both signs, each seed: max min-ratio over the seed's support, plus the two structural facts.
+
+    Returns (best_ratio, structure_ok, runs).
+    """
     cells = [(e, d - e) for d in range(1, D + 1) for e in range(d + 1)]
     n = len(cells)
     best, structure_ok, runs = Fraction(0), True, 0
@@ -385,20 +404,20 @@ def p2_all_subsets(D=4, seeds=((0, 1, 1), (1, 1, 1), (1, 2, 2))):
             for c in seeds:
                 T, _ = flow_run(1, eps, D, retire, list(c))
                 runs += 1
-                if T[0] > c[0]:                       # fact (1)
+                if T[0] > c[0]:  # fact (1)
                     structure_ok = False
-                if c[0] == 0 and sum(T) > sum(c):     # fact (2)
+                if c[0] == 0 and sum(T) > sum(c):  # fact (2)
                     structure_ok = False
-                ratios = [Fraction(T[a], c[a]) for a in range(3)
-                          if c[a] > 0]
+                ratios = [Fraction(T[a], c[a]) for a in range(3) if c[a] > 0]
                 best = max(best, min(ratios))
     return best, structure_ok, runs
 
 
-def r2_cheat_totals():
-    """Split-compliant vs retire-AND-continue totals at k = 1,
-    retiring at (1,0) and (2,0), c = (0, 1, 1). Returns (T_split,
-    T_cheat)."""
+def r2_cheat_totals() -> Any:
+    """Split-compliant vs retire-AND-continue totals at k = 1, retiring at (1,0) and (2,0), c = (0, 1, 1).
+
+    Returns (T_split, T_cheat).
+    """
     c = [0, 1, 1]
     retire = {(1, 0), (2, 0)}
     T_split, _ = flow_run(1, +1, 2, retire, c)
@@ -414,13 +433,12 @@ def r2_cheat_totals():
                 if e > 0:
                     v += phi[(e - 1, o)][(2 * d) % 3]
                 if o > 0 and avail(d, +1):
-                    v += min(phi[(e, o - 1)][b]
-                             for b in odd_edges(d, 1, +1))
+                    v += min(phi[(e, o - 1)][b] for b in odd_edges(d, 1, +1))
                 cur[d] = v
             if (e, o) in retire:
                 for d in range(3):
                     T_cheat[d] += cur[d]
-            phi[(e, o)] = cur                        # forwarded anyway
+            phi[(e, o)] = cur  # forwarded anyway
     return T_split, T_cheat
 
 
@@ -432,7 +450,7 @@ L15_TABLE = [
     (4, (14, 5), Fraction(1093, 2500)),
 ]
 
-K2_BHI = Fraction(2 ** 19, 3 ** 4)
+K2_BHI = Fraction(2**19, 3**4)
 K2_D = 18
 K2_CELLS = {(12, 0), (13, 1), (13, 2), (14, 3), (14, 4)}
 K2_GAMMA = Fraction(3668, 10000)
@@ -453,75 +471,89 @@ TABLE_GAMMAS = {
     9: (None, Fraction(6887, 10000)),
 }
 # Trivial-baseline sign coverage per the table's honesty notes.
-TRIVIAL_SIGNS = {2: (+1, -1), 5: (+1, -1), 6: (+1, -1), 7: (+1, -1),
-                 8: (+1,), 9: ()}
+TRIVIAL_SIGNS = {2: (+1, -1), 5: (+1, -1), 6: (+1, -1), 7: (+1, -1), 8: (+1,), 9: ()}
 
 
-def load_witness(name):
+def load_witness(name: Any) -> Any:
+    """Compute load witness."""
     with open(ASSETS / name) as fh:
         return json.load(fh)
 
 
-def witness_shape(cert):
-    """Shape, nondegeneracy, and retire-cell window/depth membership
-    (c2_1 Definition 4) -- the flow-free half of the re-check."""
+def witness_shape(cert: Any) -> Any:
+    """Shape, nondegeneracy, and retire-cell window/depth membership (c2_1 Definition 4) -- the flow-free half of the re-check."""
     k, eps, D = cert['k'], cert['eps'], cert['D']
-    mod = 3 ** k
+    mod = 3**k
     blo, bhi = Fraction(*cert['blo']), Fraction(*cert['bhi'])
     retire = {tuple(cell) for cell in cert['retire']}
     c, r = list(cert['c']), Fraction(*cert['r'])
     gamma = Fraction(*cert['gamma'])
     p, q = gamma.numerator, gamma.denominator
-    return (k >= 1 and eps in (+1, -1) and D >= 1
-            and len(c) == mod and all(v >= 0 for v in c)
-            and any(c[a] > 0 for a in range(mod) if a % 3 != 0)
-            and r > 1 and bhi > 1 and 0 < blo <= bhi and retire
-            and all(1 <= e + o <= D and blo <= beta(e, o) <= bhi
-                    for e, o in retire)
-            and 0 <= gamma <= 1
-            and r.numerator ** q * bhi.denominator ** p
-            >= bhi.numerator ** p * r.denominator ** q)
+    return (
+        k >= 1
+        and eps in (+1, -1)
+        and D >= 1
+        and len(c) == mod
+        and all(v >= 0 for v in c)
+        and any(c[a] > 0 for a in range(mod) if a % 3 != 0)
+        and r > 1
+        and bhi > 1
+        and 0 < blo <= bhi
+        and retire
+        and all(1 <= e + o <= D and blo <= beta(e, o) <= bhi for e, o in retire)
+        and 0 <= gamma <= 1
+        and r.numerator**q * bhi.denominator**p >= bhi.numerator**p * r.denominator**q
+    )
 
 
-def witness_flow(cert):
-    """The flow half of the re-check: one Definition G1 flow pass,
-    then T_d >= r c_d on the support by exact cross-multiplication."""
+def witness_flow(cert: Any) -> Any:
+    """The flow half of the re-check: one Definition G1 flow pass, then T_d >= r c_d on the support by exact cross-multiplication."""
     retire = {tuple(cell) for cell in cert['retire']}
     c, r = list(cert['c']), Fraction(*cert['r'])
     T, _ = flow_run(cert['k'], cert['eps'], cert['D'], retire, c)
-    return all(T[a] * r.denominator >= r.numerator * c[a]
-               for a in range(len(c)) if c[a] > 0)
+    return all(
+        T[a] * r.denominator >= r.numerator * c[a] for a in range(len(c)) if c[a] > 0
+    )
 
 
-def transport_of(cert):
-    """The Corollary S relabel of a stored +1 witness: flip eps,
-    negate c class-wise, keep every class-blind component."""
+def transport_of(cert: Any) -> Any:
+    """The Corollary S relabel of a stored +1 witness: flip eps, negate c class-wise, keep every class-blind component."""
     mod = 3 ** cert['k']
-    return {'k': cert['k'], 'eps': -cert['eps'], 'D': cert['D'],
-            'blo': list(cert['blo']), 'bhi': list(cert['bhi']),
-            'retire': sorted(tuple(cell) for cell in cert['retire']),
-            'c': [cert['c'][(-a) % mod] for a in range(mod)],
-            'r': list(cert['r']), 'gamma': list(cert['gamma'])}
+    return {
+        'k': cert['k'],
+        'eps': -cert['eps'],
+        'D': cert['D'],
+        'blo': list(cert['blo']),
+        'bhi': list(cert['bhi']),
+        'retire': sorted(tuple(cell) for cell in cert['retire']),
+        'c': [cert['c'][(-a) % mod] for a in range(mod)],
+        'r': list(cert['r']),
+        'gamma': list(cert['gamma']),
+    }
 
 
-def same_certificate(a, b):
+def same_certificate(a: Any, b: Any) -> Any:
     """Certificate-field equality (provenance metadata ignored)."""
     keys = ('k', 'eps', 'D')
-    return (all(a[key] == b[key] for key in keys)
-            and Fraction(*a['blo']) == Fraction(*b['blo'])
-            and Fraction(*a['bhi']) == Fraction(*b['bhi'])
-            and sorted(tuple(cell) for cell in a['retire'])
-            == sorted(tuple(cell) for cell in b['retire'])
-            and list(a['c']) == list(b['c'])
-            and Fraction(*a['r']) == Fraction(*b['r'])
-            and Fraction(*a['gamma']) == Fraction(*b['gamma']))
+    return (
+        all(a[key] == b[key] for key in keys)
+        and Fraction(*a['blo']) == Fraction(*b['blo'])
+        and Fraction(*a['bhi']) == Fraction(*b['bhi'])
+        and sorted(tuple(cell) for cell in a['retire'])
+        == sorted(tuple(cell) for cell in b['retire'])
+        and list(a['c']) == list(b['c'])
+        and Fraction(*a['r']) == Fraction(*b['r'])
+        and Fraction(*a['gamma']) == Fraction(*b['gamma'])
+    )
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L58: Lemma A/B/C, the trivial-window regression '
         'against the L15 table, the fresh windowed k=2 row, level-1 '
-        'emptiness under windows, and sign transport.').parse_args()
+        'emptiness under windows, and sign transport.'
+    ).parse_args()
     quick = arguments.quick
     checker = Checker()
 
@@ -533,16 +565,23 @@ def main():
             checker.check(
                 f'Lemma A + partition identity on tree_eps(1), '
                 f'eps={eps:+d}, k={k}, bound {bound}',
-                check_lemma_a(eps, k, bound))
+                check_lemma_a(eps, k, bound),
+            )
 
     # leg 2: Lemma B residues
-    checker.check('Lemma B (i)-(ii) X-free residues >= 0, o <= 30, '
-                  'both signs; (ii) tight at eps=-1', check_lemma_b())
+    checker.check(
+        'Lemma B (i)-(ii) X-free residues >= 0, o <= 30, '
+        'both signs; (ii) tight at eps=-1',
+        check_lemma_b(),
+    )
     checker.check(
         'Lemma B (iii) ingredients on the k=2 window cells: '
         'beta <= Bhi and s(o) <= s(D)',
-        all(beta(e, o) <= K2_BHI and shift(o, -1) <= shift(K2_D, -1)
-            for e, o in K2_CELLS))
+        all(
+            beta(e, o) <= K2_BHI and shift(o, -1) <= shift(K2_D, -1)
+            for e, o in K2_CELLS
+        ),
+    )
 
     # leg 3: P1 regression against the L15 table
     rows = L15_TABLE[:1] if quick else L15_TABLE
@@ -551,55 +590,59 @@ def main():
         cell = {(e, o)}
         for eps in (+1, -1):
             # flow == game index-by-index at every cell below the top
-            c_seed = [0 if a % 3 == 0 else 1 for a in range(3 ** k)]
+            c_seed = [0 if a % 3 == 0 else 1 for a in range(3**k)]
             _, F = flow_run(k, eps, e + o, cell, c_seed, keep_f=True)
             W = game_values(k, eps, e, o, c_seed)
             checker.check(
                 f'P1: flow = game DP index-by-index, k={k}, '
                 f'eps={eps:+d}, all cells up to ({e},{o})',
-                all(F[cw] == W[cw] for cw in W))
+                all(F[cw] == W[cw] for cw in W),
+            )
         # Bellman through the flow reproduces the L15 row
         results = {}
         for eps in (+1, -1):
             c, r = flow_bellman(k, eps, e + o, cell)
             results[eps] = (c, r)
             checker.check(
-                f'P1: trivial-window Bellman certifies r > 1, k={k}, '
-                f'eps={eps:+d}', r > 1)
+                f'P1: trivial-window Bellman certifies r > 1, k={k}, eps={eps:+d}',
+                r > 1,
+            )
         r_plus, r_minus = results[+1][1], results[-1][1]
-        checker.check(f'P1: k={k} r bit-identical for both signs',
-                      r_plus == r_minus)
+        checker.check(f'P1: k={k} r bit-identical for both signs', r_plus == r_minus)
         checker.check(
             f'P1: k={k} table row gamma = {gamma} reproduced through '
             f'the flow engine (exact truncation + r^q >= beta^p)',
             gamma_truncation(r_plus, b_eo) == gamma
-            and r_plus ** gamma.denominator >= b_eo ** gamma.numerator)
+            and r_plus**gamma.denominator >= b_eo**gamma.numerator,
+        )
 
     # leg 4: the windowed k = 2 row, fresh
     cells = set(window_cells(K2_BHI, K2_D))
     checker.check(
         'windowed k=2: window [Bhi/2, Bhi], Bhi = 2^19/3^4, D = 18 '
-        'contains exactly the 5 expected cells', cells == K2_CELLS)
+        'contains exactly the 5 expected cells',
+        cells == K2_CELLS,
+    )
     win = {}
     for eps in (+1, -1):
         c, r = flow_bellman(2, eps, K2_D, cells)
         win[eps] = (c, r)
-        checker.check(f'windowed k=2: certificate r > 1, eps={eps:+d}',
-                      r > 1)
+        checker.check(f'windowed k=2: certificate r > 1, eps={eps:+d}', r > 1)
     r_plus, r_minus = win[+1][1], win[-1][1]
     c_plus, c_minus = win[+1][0], win[-1][0]
-    checker.check('windowed k=2: r bit-identical for both signs',
-                  r_plus == r_minus)
-    checker.check('windowed k=2: weight vectors exactly N-related',
-                  all(c_minus[a] == c_plus[(-a) % 9] for a in range(9)))
+    checker.check('windowed k=2: r bit-identical for both signs', r_plus == r_minus)
     checker.check(
-        'windowed k=2: gamma truncation = 3668/10000 and exact '
-        'r^2500 >= Bhi^917',
-        gamma_truncation(r_plus, K2_BHI) == K2_GAMMA
-        and r_plus ** 2500 >= K2_BHI ** 917)
-    checker.check('windowed k=2: strict gain over the fixed row, '
-                  '917/2500 > 283/1000',
-                  Fraction(917, 2500) > Fraction(283, 1000))
+        'windowed k=2: weight vectors exactly N-related',
+        all(c_minus[a] == c_plus[(-a) % 9] for a in range(9)),
+    )
+    checker.check(
+        'windowed k=2: gamma truncation = 3668/10000 and exact r^2500 >= Bhi^917',
+        gamma_truncation(r_plus, K2_BHI) == K2_GAMMA and r_plus**2500 >= K2_BHI**917,
+    )
+    checker.check(
+        'windowed k=2: strict gain over the fixed row, 917/2500 > 283/1000',
+        Fraction(917, 2500) > Fraction(283, 1000),
+    )
 
     # leg 5: Lemma C on true trees, eps = +1 (see docstring on -1)
     # (bound 100000 even in quick mode: below X ~ 65000 the windowed
@@ -608,31 +651,37 @@ def main():
     tree_bound = 100_000 if quick else 200_000
     c_triv, r_triv = flow_bellman(2, +1, 15, {(12, 3)})
     for base in (1, 5):
-        ok, pts = check_lemma_c(+1, base, tree_bound, c_plus, r_plus,
-                                K2_BHI, K2_D)
+        ok, pts = check_lemma_c(+1, base, tree_bound, c_plus, r_plus, K2_BHI, K2_D)
         checker.check(
             f'Lemma C, windowed k=2 witness on tree_+1({base}) '
-            f'({pts} non-vacuous points)', ok and pts > 0)
-        ok, pts = check_lemma_c(+1, base, tree_bound, c_triv, r_triv,
-                                beta(12, 3), 15)
+            f'({pts} non-vacuous points)',
+            ok and pts > 0,
+        )
+        ok, pts = check_lemma_c(+1, base, tree_bound, c_triv, r_triv, beta(12, 3), 15)
         checker.check(
             f'Lemma C, trivial k=2 witness on tree_+1({base}) '
-            f'({pts} non-vacuous points)', ok and pts > 0)
+            f'({pts} non-vacuous points)',
+            ok and pts > 0,
+        )
 
     # leg 6: P2 -- level 1 stays empty
     checker.check(
         'P2: threshold-policy family over all width-2 windows, '
         'tops e+o <= 6, both signs, certifies nothing',
-        p2_threshold_family() <= 1)
+        p2_threshold_family() <= 1,
+    )
     d_sub = 3 if quick else 4
     best, structure_ok, runs = p2_all_subsets(D=d_sub)
     checker.check(
         f'P2: ALL binary retirement subsets at D = {d_sub}, both '
         f'signs, 3 seeds ({runs} runs): min-ratio never exceeds 1',
-        best <= 1)
+        best <= 1,
+    )
     checker.check(
         'P2: structural facts hold in every run (T_0 <= c_0; mass '
-        'conserved when c_0 = 0)', structure_ok)
+        'conserved when c_0 = 0)',
+        structure_ok,
+    )
 
     # leg 7: Corollary S transport of the windowed k = 2 witness
     n_c = [c_plus[(-a) % 9] for a in range(9)]
@@ -641,20 +690,27 @@ def main():
     checker.check(
         'Corollary S: transported +1 witness is a -1 certificate at '
         'the same r (T_d >= r c_d on the support)',
-        all(T_m[a] * r_plus.denominator >= r_plus.numerator * n_c[a]
-            for a in range(9) if n_c[a] > 0))
-    checker.check('Corollary S: retired totals transport exactly, '
-                  'T^-_d = T^+_{-d}',
-                  all(T_m[a] == T_p[(-a) % 9] for a in range(9)))
+        all(
+            T_m[a] * r_plus.denominator >= r_plus.numerator * n_c[a]
+            for a in range(9)
+            if n_c[a] > 0
+        ),
+    )
+    checker.check(
+        'Corollary S: retired totals transport exactly, T^-_d = T^+_{-d}',
+        all(T_m[a] == T_p[(-a) % 9] for a in range(9)),
+    )
 
     # leg 8: Remark R2 -- the split constraint is load-bearing
     T_split, T_cheat = r2_cheat_totals()
     checker.check(
-        'R2: split-compliant flow retires exactly T = c (ratio 1, '
-        'no certificate)', T_split == [0, 1, 1])
+        'R2: split-compliant flow retires exactly T = c (ratio 1, no certificate)',
+        T_split == [0, 1, 1],
+    )
     checker.check(
-        'R2: the retire-AND-continue cheat would fake T = 2c '
-        '(ratio 2, refuted by P2)', T_cheat == [0, 2, 2])
+        'R2: the retire-AND-continue cheat would fake T = 2c (ratio 2, refuted by P2)',
+        T_cheat == [0, 2, 2],
+    )
 
     # leg 9: the stored witness assets behind the statement table
     flow_levels = {5} if quick else set(TABLE_GAMMAS)
@@ -671,31 +727,34 @@ def main():
         checker.check(
             f'assets: k={k} witness coverage matches the table notes',
             (+1, 'win') in witnesses
-            and ((-1, 'win') in witnesses
-                 or (-1, 'transport') in witnesses)
-            and all((eps, 'trivial') in witnesses
-                    for eps in TRIVIAL_SIGNS[k])
-            and not any((eps, 'trivial') in witnesses
-                        for eps in (+1, -1)
-                        if eps not in TRIVIAL_SIGNS[k]))
+            and ((-1, 'win') in witnesses or (-1, 'transport') in witnesses)
+            and all((eps, 'trivial') in witnesses for eps in TRIVIAL_SIGNS[k])
+            and not any(
+                (eps, 'trivial') in witnesses
+                for eps in (+1, -1)
+                if eps not in TRIVIAL_SIGNS[k]
+            ),
+        )
         checker.check(
-            f'assets: k={k} witness gammas pinned digit-exact to '
-            'the table',
-            all(Fraction(*w['gamma'])
+            f'assets: k={k} witness gammas pinned digit-exact to the table',
+            all(
+                Fraction(*w['gamma'])
                 == (triv_gamma if kind == 'trivial' else win_gamma)
-                for (_, kind), w in witnesses.items()))
+                for (_, kind), w in witnesses.items()
+            ),
+        )
         if (-1, 'transport') in witnesses:
             checker.check(
-                f'assets: k={k} m1_transport is the Corollary S '
-                'relabel of p1_win',
-                same_certificate(witnesses[(-1, 'transport')],
-                                 transport_of(witnesses[(+1, 'win')])))
+                f'assets: k={k} m1_transport is the Corollary S relabel of p1_win',
+                same_certificate(
+                    witnesses[(-1, 'transport')], transport_of(witnesses[(+1, 'win')])
+                ),
+            )
         checker.check(
-            f'assets: k={k} witnesses re-checked from scratch '
-            f'({mode})',
+            f'assets: k={k} witnesses re-checked from scratch ({mode})',
             all(witness_shape(w) for w in witnesses.values())
-            and (not run_flow
-                 or all(witness_flow(w) for w in witnesses.values())))
+            and (not run_flow or all(witness_flow(w) for w in witnesses.values())),
+        )
 
     return checker.finish()
 

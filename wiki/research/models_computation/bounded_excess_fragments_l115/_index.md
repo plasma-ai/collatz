@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/bounded_excess_fragments_l115
 desc: |
-  Approaches around L115's bounded-excess fragments of the m = 3 and
-  m = 5 survival cocycle. Open: how sup_E of the certified fragment
-  rates compares with the full family's rate; whether the uniform-in-E
-  anti-coverage statement, blocked for the window mechanism at the
-  E0 = 12 crossing (E in {7,...,11} undecided at L = 512; an
-  unretained L = 1024 probe narrows this to E = 7), reopens under a
-  stronger full-family lower constant; and how the excess ceiling E
-  relates to the carry bound C of the carry-bounded languages. Also
-  kept: the executed refutation program.
+  Approaches around L115's bounded-excess fragments of m = 3 and m = 5
+  survival cocycles. Open: comparing sup_E of certified fragment rates to
+  full-family rate; reopening uniform-in-E anti-coverage (blocked for
+  window mechanism at E0 = 12; E in {7..11} undecided at L = 512,
+  unretained L = 1024 probe narrows to E = 7) via stronger full-family
+  lower constant; and relating excess ceiling E to carry bound C of
+  carry-bounded languages. Keeps executed refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:25:03Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115

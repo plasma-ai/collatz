@@ -5,7 +5,7 @@ desc: "Exact window prices, localized fibers and the native index-25 lattice iso
 tags: []
 sources: []
 created: 2026-10-29T12:30:00Z
-updated: 2026-10-30T03:49:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Paid windows and native original-image quotients
@@ -145,7 +145,7 @@ Nor is an all-positive-y assertion automatically the commissioned native
 assertion. At 243/128 and 2187/2048 it has a larger domain. The conditional
 upper bound is equivalent by vacuity to absence of its hypothetical
 sources only after that domain is held fixed consistently. No
-referee-confirmed strictly weaker keystone is asserted.
+independently confirmed strictly weaker keystone is asserted.
 
 ## Small-source cylinders and finite calibration
 

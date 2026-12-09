@@ -1,19 +1,17 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors
 desc: |
-  Doors of L372: the two-defect corner/straddle frontier, the
-  mechanism's true boundary past the shell (open; the two-unit-defect
-  leg's candidate proof is L576 and the single-seam leg's is L587,
-  both open on the ledger pending audit), the r-seam staircase cover
-  with its usable depth collapse (open), the BCZ/subspace
-  gcd-upper-bound road on the necklace conductor (open), the
-  level-uniform certificate route made impractical by the saturation
-  law (dormant), and the recorded backlog of unexplored shell-ascent
-  approaches to the depth-ladder / trade-calculus ground (dormant).
+  Doors of L372: two-defect corner/straddle frontier past the shell (open;
+  two-unit-defect candidate L576 and single-seam candidate L587, both open
+  pending audit), r-seam staircase cover with usable depth collapse
+  (open), BCZ/subspace gcd-upper-bound road on necklace conductor (open),
+  level-uniform certificate route barred by saturation law (dormant), and
+  backlog of unexplored shell-ascent approaches on
+  depth-ladder/trade-calculus ground (dormant).
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors
@@ -45,15 +43,13 @@ input; at the deepest known prime (17218217 | D_43, full rank) the
 available pair rank ~1.6e13 sits seven orders below the needed
 ~2.4e20 (its own rank ell - 1 ~ 1.7e7 is some thirteen orders short).
 
-[[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated): extend the shell exclusion to the metric
-area-2 shell. The two-distinct-unit-defect leg's dossier (L576) is
-CANDIDATE-REPAIRED (Lemma SZ re-derived at exact integer
-predicates), one independent audit of the repair filed (refutation
-failed) and ungraded; the magnitude-2 single-defect leg is LANDED as
-L587 (open on the ledger: candidate proof awaiting audit). Live
-frontier: grading the filed audit; the r >= 3 family is
-re-classified by the area_r_usable_depth_collapse door. The 4-term
-S-unit premise and 92.8/76.0 split are repaired as unsupported.
+[[research/g0_cycles/area1_shell_l372/doors/two_defect_frontier/_index|two_defect_frontier/]]: Open door (bar stated): extend shell exclusion to metric area-2 shell.
+Two-distinct-unit-defect dossier L576 is CANDIDATE-REPAIRED (Lemma SZ at
+exact integer predicates), with one ungraded independent repair audit
+(refutation failed); magnitude-2 single-defect leg LANDED as L587 (open
+candidate awaiting audit). Frontier: grading that audit; r >= 3
+re-classified by area_r_usable_depth_collapse; 4-term S-unit premise and
+92.8/76.0 split repaired as unsupported.
 
 [[research/g0_cycles/area1_shell_l372/doors/unexplored_leads_shell_ascent/_index|unexplored_leads_shell_ascent/]]: Dormant door: the recorded backlog of unexplored approaches to the
 depth-ladder / trade-calculus ground of the shell ascent -- the

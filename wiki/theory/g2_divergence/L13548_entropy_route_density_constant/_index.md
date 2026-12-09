@@ -1,16 +1,12 @@
 ---
 name: theory/g2_divergence/L13548_entropy_route_density_constant
 desc: |
-  The explicit lower density of the entropy route, as a claim: the
-  starts whose Collatz orbit reaches 1 have lower natural density at
-  least Delta = Lambda^N 3^(-q) 2^(-K) / (450 log(4/3)) >
-  2^(-3^327513), with every deadline c log n for c > 3/log(4/3) and
-  half of it at the critical deadline. Conditional on one imported
-  exponential-sum bound, through L13549. No onset is given. The proof
-  is the route's Sections 2 to 8 and 14, with clause (a) of L13549. A
-  fresh-context review and a separate grade are filed: tier 1, for the
-  implication from that bound to the statement, while L13549 stands at
-  tier 1.
+  Explicit lower density of the entropy route: starts reaching 1 have lower
+  natural density >= Delta = Lambda^N 3^(-q) 2^(-K) / (450 log(4/3)) >
+  2^(-3^327513), for every deadline c log n (c > 3/log(4/3)) and half that at
+  the critical deadline, with no onset. Conditional on one imported
+  exponential-sum bound via L13549(a) (Sections 2-8, 14). Fresh-context review
+  and grade filed: tier 1 for the implication while L13549 stands at tier 1.
 tags: []
 sources:
   - Joseph Vandehey, Differencing methods for Korobov-type exponential
@@ -39,7 +35,7 @@ status: proved
 tier: 1
 depends_on: ["L13549"]
 created: 2026-12-03T01:20:00Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13548_entropy_route_density_constant

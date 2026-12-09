@@ -4,7 +4,7 @@ desc: "Primitive sparse controls, block contraction, paid orbit bands and the op
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T15:16:49Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/recursive_denominator_targets/source_conditioned_bounds
@@ -55,7 +55,7 @@ actual $c=1$.
    A nonbinary stress witness for one proposed consumer does not close it.
 6. **Held as an implication:** these links and both supplier gaps prove L526.
    L526 implies the least-source alternatives vacuously. Their strict weakness
-   relative to L526 is unknown; no referee-confirmed keystone is asserted.
+   relative to L526 is unknown; no independently confirmed keystone is asserted.
 
 The recognized external open problem is the Collatz conjecture, as stated
 in the Introduction of Lagarias, *The set of rational cycles for the 3x+1

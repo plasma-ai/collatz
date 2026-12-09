@@ -4,7 +4,7 @@ desc: "Concatenated near-return words give consecutive positive first descents w
 tags: []
 sources: []
 created: 2026-10-25T00:00:00Z
-updated: 2026-10-25T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L1410_near_return_chains/_proof
@@ -35,7 +35,7 @@ L1409's displays (2), (3) and (6).
 Let K>k>=1 with K>=2 and k<=L. Any finite parity word is followed by
 exactly one residue class modulo two to its length, by the lifting
 argument of L1409: adding 2^j to a residue changes the j-th image by an
-odd number and so flips its parity. Let r be the residue modulo 2^(KL)
+odd number and so flips its parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Let r be the residue modulo 2^(KL)
 for the word w^K, the K-fold concatenation. Since 2^(KL) is invertible
 modulo 3, the numbers r+1+2^(KL) and r+1+2^(KL+1) are not both divisible
 by 3. Let m=r+2^(KL)*j, with j in {1,2} chosen so that 3 does not divide

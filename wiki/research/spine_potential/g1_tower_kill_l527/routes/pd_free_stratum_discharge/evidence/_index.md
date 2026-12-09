@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T05:00:00Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/evidence
@@ -21,7 +21,7 @@ updated: 2026-10-19T19:53:44Z
 
 ***
 
-Run `python3 main.py` (stdlib only; ~2 min). The runner executes the two
+Run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge/evidence/main.py` (stdlib only; ~2 min). The runner executes the two
 staged probes under `util/` and re-asserts the content the route relies
 on: zero certificate violations at all 164,864 exact orbit points with
 the tightening mutation firing; zero missing later-dominance witnesses

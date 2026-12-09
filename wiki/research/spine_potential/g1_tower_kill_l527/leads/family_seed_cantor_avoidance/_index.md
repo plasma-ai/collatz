@@ -1,22 +1,20 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance
 desc: |
-  Lead (tier 0): the free-filler family's 2-adic seed set is an
-  explicitly addressed positive-dimension self-affine Cantor set, and
-  the demanded entropy-side integrality law, restricted to one
-  schedule, IS the digit-avoidance statement that the family seed set
-  avoids the nonnegative integers. The choice-tree embedding is
-  isometric; the seed map is the address map of the IFS
-  {2x, (2x-1)/3}; the Lopez-Stoll series is the printed closed form
-  for exact seeds of an aperiodic (Sturmian) family. A staged test
-  program is proposed.
+  Lead (tier 0): free-filler family's 2-adic seed set is an explicitly
+  addressed positive-dimension self-affine Cantor set, and the
+  entropy-side integrality law on one schedule IS the statement that this
+  seed set avoids nonnegative integers. Choice-tree embedding is
+  isometric; seed map is the IFS {2x, (2x-1)/3} address map; Lopez-Stoll
+  series gives the printed closed form for exact seeds of an aperiodic
+  (Sturmian) family. Staged test program proposed.
 tags: []
 sources:
   - "J. Lopez, P. Stoll, The 3x+1 conjugacy map over a Sturmian word, INTEGERS 9 (2009), #A13, 141-162; Theorem 1 + Corollary 2 pp. 144-145"
 research_state: ready
 review_status: unreviewed
 created: 2026-07-31T00:39:57Z
-updated: 2026-10-07T20:36:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/family_seed_cantor_avoidance

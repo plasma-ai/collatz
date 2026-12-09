@@ -2,13 +2,12 @@
 name: theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival
 desc: |
   Effective zero-Subspace-Theorem full-range shift-RMS word-state TV
-  cancellation across all lambda < K_* - 1 with logarithmic defect sum
-  O_K(p log(2k)) vs raw entropy asymp_K sqrt(k), pointwise linear-lag
-  cancellation for lambda < (1/2) log_2 3 via Evertse-Schlickewei (2002)
-  Theorem 3.1, exact sharp postcritical high-component survival
-  k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...),
-  log-free O((1 + ell)^(-1/4)) fair gradient and TV = 1 local wall, and
-  arbitrary-schedule fertile-head arrival kernel and moment criteria.
+  cancellation for all lambda < K_* - 1 with log defect O_K(p log(2k)) (vs raw
+  entropy asymp_K sqrt(k)); pointwise linear-lag cancellation for lambda <
+  (1/2) log_2 3 via Evertse-Schlickewei (2002) Thm 3.1; sharp postcritical
+  survival k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...);
+  log-free O((1+ell)^(-1/4)) gradient and TV = 1 wall; fertile-head arrival
+  kernel and moment criteria.
 tags: []
 sources: []
 id: L13734
@@ -108,14 +107,20 @@ depends_on:
   - L315
   - L1000
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival
 
 [[theory/models_computation/tao_power_rate/_index|..]]
 
-[[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_proof|_proof]]: Complete proof of L13734: Vandehey-free multi-stage fairness partition and dual-partition logarithmic defect sum, effective full-range shift-RMS word-state TV cancellation (zero Subspace Theorem), pointwise linear-lag cancellation via Evertse-Schlickewei (2002) Theorem 3.1, sharp postcritical high-component survival order k^(-1/2 - C^2/(2 C_*^2)), dyadic maximal-Azuma log-free gradient O((1 + ell)^(-1/4)) and TV = 1 local wall, and arbitrary-schedule fertile-head arrival kernel and moment criteria.
+[[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_proof|_proof]]: Proof of L13734: Vandehey-free multi-stage fairness partition and
+dual-partition log defect sum; effective full-range shift-RMS word-state TV
+cancellation (zero Subspace Theorem); pointwise linear-lag cancellation via
+Evertse-Schlickewei (2002) Thm 3.1; sharp postcritical survival k^(-1/2 -
+C^2/(2 C_*^2)); dyadic maximal-Azuma log-free gradient O((1+ell)^(-1/4)) and
+TV = 1 local wall; and arbitrary-schedule fertile-head arrival kernel and
+moment criteria.
 
 [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/evidence/_index|evidence/]]: Pure-Python 60-digit mpmath.iv and exact integer/Fraction verification suite for L13734 checking K_* - 1, C_*, delta_(1/16), reverse-gap max-atom <= (2/3)^r, exact fair gradient maxima for ell = 1..20, large-d coupling identity, TV = 1 local wall for j = 1..5, genuine theta = 1/16 fertile heads, exact marginal arrival-time kernel identity on actual tau_1, and recentering congruences.
 

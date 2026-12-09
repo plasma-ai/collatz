@@ -5,7 +5,7 @@ desc: "Exact word identities and odd-part inequalities give two uniform source-h
 tags: []
 sources: []
 created: 2026-10-27T08:00:00Z
-updated: 2026-10-27T09:30:17Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the weighted original-source pullbacks
@@ -21,7 +21,7 @@ c(w)=\sum_{i:w_i=1}2^i3^{\#\{j>i:w_j=1\}}.
 Its affine branch is $(3^a x+c(w))/2^L$. The word is literal on
 exactly one residue class modulo $2^L$, namely
 $x\equiv-3^{-a}c(w)\pmod{2^L}$. This follows by induction on
-the word length. In particular an integer input with an integral affine
+the word length. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) In particular an integer input with an integral affine
 endpoint has the stated word. Every literal step from a positive input
 stays positive.
 

@@ -4,7 +4,7 @@ desc: "Positive first descents with fixed valuation endpoints, bounded squared-l
 tags: []
 sources: []
 created: 2026-10-24T22:50:00Z
-updated: 2026-10-24T22:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L1409_first_descent_obstruction/_proof
@@ -65,7 +65,7 @@ B_(i+1)=3*B_i+2^i if q_i=1, and B_i otherwise.           (3)
 At stage i the current residue modulo 2^i has two lifts modulo 2^(i+1).
 Adding 2^i changes the i-th endpoint by the odd number 3^A_i, so exactly
 one lift has parity q_i. Induction constructs r in [0,2^L), and every
-positive m=r+2^L*k follows the word. This is a finite congruence argument,
+positive m=r+2^L*k follows the word. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This is a finite congruence argument,
 without randomizing high bits or claiming an infinite word is integral.
 
 Choose m in that progression with

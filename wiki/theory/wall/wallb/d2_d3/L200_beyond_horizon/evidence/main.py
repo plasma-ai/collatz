@@ -33,8 +33,11 @@ L195's claim, and the bijection engine is L199's):
 --quick == full (< 5 s); exit 0 = green.
 """
 
+from __future__ import annotations
+
 import random
 import sys
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -43,11 +46,13 @@ from tools import Checker, evidence_parser
 # ----------------------------------------------------------------------
 
 
-def t_map(x):
+def t_map(x: Any) -> Any:
+    """Compute t map."""
     return (3 * x + 1) >> 1 if x & 1 else x >> 1
 
 
-def word_and_end(x0, k):
+def word_and_end(x0: Any, k: Any) -> Any:
+    """Compute word and end."""
     x = x0
     bits = []
     for _ in range(k):
@@ -56,26 +61,33 @@ def word_and_end(x0, k):
     return ''.join(bits), x
 
 
-def s1_window(x, p, q):
-    assert x >= 1 and p >= 1 and q >= 1
+def s1_window(x: Any, p: Any, q: Any) -> Any:
+    """Compute s1 window."""
+    if not (x >= 1 and p >= 1 and q >= 1):
+        raise AssertionError('check failed: x >= 1 and p >= 1 and q >= 1')
     xb = x.bit_length() - 1
     K = max((p * xb) // q, 0)
-    xp = x ** p
+    xp = x**p
     while (1 << ((K + 1) * q)) <= xp:
         K += 1
     while K > 0 and (1 << (K * q)) > xp:
         K -= 1
-    assert (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp
+    if not ((1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp):
+        raise AssertionError(
+            'check failed: (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp'
+        )
     return K
 
 
-def main():
+def main() -> None:
+    """Run the evidence verification suite."""
     evidence_parser(
         'Verify L200 (beyond-horizon c > 1): word pinning stops at '
         'the class bit budget, the c = 2 window exceeds every '
-        'start\'s budget, the committed three-member exhibit '
+        "start's budget, the committed three-member exhibit "
         '(divergence at step 31), a fresh bijection instance, and a '
-        'random-class pinning probe.').parse_args()
+        'random-class pinning probe.'
+    ).parse_args()
     checker = Checker()
 
     # -- 1. word pinning, exhaustive at B = 8
@@ -94,7 +106,8 @@ def main():
         'word pinning at B = 8, exhaustive: class mod 2^B pins '
         'exactly the first B letters; the two lifts mod 2^(B+1) '
         'diverge at position B',
-        ok)
+        ok,
+    )
 
     # -- 2. fresh bijection instance (k, d) = (8, 5)
     k, d = 8, 5
@@ -106,7 +119,8 @@ def main():
     checker.check(
         'bijection instance (k, d) = (8, 5): all 2^13 classes yield '
         'distinct (word, endpoint mod 2^5) pairs',
-        len(seen) == mod)
+        len(seen) == mod,
+    )
 
     # -- 3. the c = 2 window exceeds the full bit budget at every scale
     ok = True
@@ -117,8 +131,9 @@ def main():
     checker.check(
         'c = 2 schedule: k0 = floor(2 log2 x) = 2n - 2 > n - 1 at '
         'the scale-n block base, n = 8..64 — the window is longer '
-        'than the start\'s entire bit budget',
-        ok)
+        "than the start's entire bit budget",
+        ok,
+    )
 
     # -- 4. the committed exhibit
     Bx = 30
@@ -141,14 +156,15 @@ def main():
         'exhibit: members r + i*2^30 (i in {1, 3, 5}, '
         'r = 2^30 + 12345) have windows k0 in [62, 65] > 30 and '
         'agree on the 30 pinned letters',
-        ok and shared)
+        ok and shared,
+    )
     checker.check(
         'exhibit: the words agree at positions 0..30 (30 pinned plus '
         'one step forced by the common class mod 2^31) and first '
         'diverge at position 31 '
         'exactly (>= 30 is all the theory needs)',
-        div == 31
-        and words[0][30] == words[1][30] == words[2][30])
+        div == 31 and words[0][30] == words[1][30] == words[2][30],
+    )
 
     # -- 5. random-class probe mod 2^40 (seeded)
     rng = random.Random(20260715)
@@ -165,7 +181,8 @@ def main():
     checker.check(
         'random-class probe mod 2^40 (seeded): 5 classes x 4 random '
         'lifts, all 40 pinned letters agree',
-        ok)
+        ok,
+    )
 
     sys.exit(checker.finish())
 

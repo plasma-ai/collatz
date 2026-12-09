@@ -13,41 +13,36 @@ Verifies:
 
 from __future__ import annotations
 
-import cmath
 import math
 import sys
 from fractions import Fraction
 
+from flint import acb, arb, ctx, fmpz_poly
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
 
-def poly_roots_durand_kerner(coeffs: list[int]) -> list[complex]:
-    """Find roots of polynomial coeffs[0]*x^d + ... + coeffs[d]."""
-    lead = float(coeffs[0])
-    norm = [float(v) / lead for v in coeffs]
-    deg = len(norm) - 1
-    roots = [cmath.exp(2j * math.pi * k / deg) * (1.3 + 0.1 * k) for k in range(deg)]
-    for _ in range(300):
-        for i in range(deg):
-            val = norm[0] + 0j
-            for coeff in norm[1:]:
-                val = val * roots[i] + coeff
-            denom = 1.0 + 0.0j
-            for j in range(deg):
-                if j != i:
-                    denom *= roots[i] - roots[j]
-            roots[i] -= val / denom
+
+def poly_roots_certified(coeffs: list[int]) -> list[acb]:
+    """Return certified 256-bit complex roots (with multiplicity) of coeffs[0]*x^d + ... + coeffs[d]."""
+    poly = fmpz_poly(list(reversed(coeffs)))
+    roots: list[acb] = []
+    for root, mult in poly.complex_roots():
+        roots.extend([root] * mult)
     return roots
 
 
-def poly_disc_from_roots(lead: int, roots: list[complex]) -> float:
-    """Compute |disc(f)| from leading coefficient and complex roots."""
+def poly_disc_from_roots(lead: int, roots: list[acb]) -> arb:
+    """Compute certified |disc(f)| from leading coefficient and certified complex roots."""
     deg = len(roots)
-    prod = 1.0 + 0.0j
+    prod = acb(1)
     for i in range(deg):
         for j in range(i + 1, deg):
             prod *= (roots[i] - roots[j]) ** 2
-    return abs((lead ** (2 * deg - 2)) * prod)
+    return abs(acb(lead ** (2 * deg - 2)) * prod)
 
 
 def log2_single_bound(r_dim: int, r_forms: int, deg: int, n_prec: int) -> int:
@@ -100,13 +95,15 @@ def main(argv: list[str] | None = None) -> int:
     for coeffs in test_polys:
         deg = len(coeffs) - 1
         a_d = abs(coeffs[0])
-        roots = poly_roots_durand_kerner(coeffs)
-        mahler = a_d * math.prod(max(1.0, abs(rt)) for rt in roots)
-        h_x0 = math.log(mahler) / deg
+        roots = poly_roots_certified(coeffs)
+        mahler = arb(a_d)
+        for rt in roots:
+            mahler *= arb(1).max(abs(rt))
+        h_x0 = mahler.log() / deg
         disc_f = poly_disc_from_roots(a_d, roots)
-        disc_g = (a_d ** ((deg - 1) * (deg - 2))) * disc_f
-        bound = (deg**deg) * math.exp((deg * deg * (deg - 1)) * h_x0)
-        if disc_g > bound * (1.0 + 1e-9):
+        disc_g = (arb(a_d) ** ((deg - 1) * (deg - 2))) * disc_f
+        bound = (arb(deg) ** deg) * ((deg * deg * (deg - 1)) * h_x0).exp()
+        if not bool(disc_g <= bound):
             hadamard_ok = False
     chk.check(
         'Clause (a): 3-line Hadamard discriminant bound across d = 1..5', hadamard_ok
@@ -118,16 +115,15 @@ def main(argv: list[str] | None = None) -> int:
         mod = 1 << (bit + 1)
         if (x_hensel * x_hensel - 17) % mod != 0:
             x_hensel += 1 << (bit - 1)
-    h_xi_exact = 0.5 * math.log(162.0)
-    h_xi_ub = 0.5 * math.log(17.0) + math.log(54.0)
-    r_9960 = (2.0 * math.log2(3.0)) / 3.0
+    r_9960 = (2 * (LN3 / LN2)) / 3
     chk.check(
         'Clause (a): sqrt(17) in Z_2 Hensel lift, h(xi) <= h(x0)+ln(54), Cond (1) subsumption, m(2, 1.1)=7',
         ((x_hensel * x_hensel - 17) % (1 << 20)) == 0
-        and h_xi_exact <= h_xi_ub
-        and math.log(9.0) / (1.0 + math.log(6.0)) < 1.0
+        and 162 <= 17 * (54**2)
+        and bool(arb(9).log() / (1 + arb(6).log()) < 1)
         and log2_single_bound(3, 4, 1, 1) > 10**150
-        and (1.1**7) < 2.0 * r_9960 < (1.1**8),
+        and bool((arb(11) / 10) ** 7 < 2 * r_9960)
+        and bool(2 * r_9960 < (arb(11) / 10) ** 8),
     )
 
     # 3. Clause (b): Odlyzko-Wilf factor-match <=> 2^m|(x_c-x_a), K(3), Higham 4/19, & dichotomy
@@ -144,7 +140,7 @@ def main(argv: list[str] | None = None) -> int:
             div_2m = (x_ow[c_idx] - x_ow[a_idx]) % 16 == 0
             if same_fac != div_2m:
                 stephan_ok = False
-    k3_approx = x_ow[-1] * ((2.0 / 3.0) ** (len(x_ow) - 1))
+    k3_approx = Fraction(x_ow[-1]) * (Fraction(2, 3) ** (len(x_ow) - 1))
     frac_parts = [
         v - int(v) for v in (Fraction(4, 19) * (Fraction(3, 2) ** k) for k in range(4))
     ]
@@ -157,8 +153,8 @@ def main(argv: list[str] | None = None) -> int:
     chk.check(
         'Clause (b): Odlyzko-Wilf factor match, K(3), Higham 4/19, eta<(q/p)^(d-1) dichotomy, composite Y_n LB',
         stephan_ok
-        and 1.622270 < k3_approx < 1.622271
-        and math.log2(1.5) < 0.585
+        and Fraction(1622270, 10**6) < k3_approx < Fraction(1622271, 10**6)
+        and bool((arb(3) / 2).log() / LN2 < arb(585) / 1000)
         and all(fp < Fraction(1, 2) for fp in frac_parts[:3])
         and frac_parts[3] == Fraction(27, 38)
         and Fraction(3, 2) * Fraction(3, 4) == Fraction(9, 8)
@@ -169,8 +165,8 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 4. Clause (c): L13598 (w_tm) 4-way obstruction at z = 1 and actual z = 4*(4/9)^(d+1) (d = 4)
-    arch_ridout = 2.0 - math.log(2.0, 3.0)
-    two_adic = 1.0 / math.log2(3.0)
+    arch_ridout = 2 - LN2 / LN3
+    two_adic = LN2 / LN3
     q_wtm = Fraction(4, 9)
     n_tr, m_tr = 6, 2
     terms = [((-1) ** thue_morse(k)) * (q_wtm ** (k * k)) for k in range(n_tr + 4)]
@@ -179,7 +175,8 @@ def main(argv: list[str] | None = None) -> int:
     l_ex = scale * (sum(terms, Fraction(0)) - sum(terms[: n_tr + 1], Fraction(0)))
     v2_lex = (abs(l_ex.numerator) & -abs(l_ex.numerator)).bit_length() - 1
     v3_xm1 = v3_int(x_m1)
-    log3_prod = math.log(abs(float(l_ex)), 3.0) - v2_lex * math.log(2.0, 3.0) - v3_xm1
+    l_ex_arb = arb(abs(l_ex.numerator)) / l_ex.denominator
+    log3_prod = l_ex_arb.log() / LN3 - v2_lex * (LN2 / LN3) - v3_xm1
     target_exp = -4 * (m_tr + 1) * n_tr + 2 * m_tr * m_tr - 2
 
     d_wtm = 4
@@ -196,19 +193,20 @@ def main(argv: list[str] | None = None) -> int:
     v2_lex_z = (abs(l_ex_z.numerator) & -abs(l_ex_z.numerator)).bit_length() - 1
     expected_v2_z = 2 * ((n_tr + 1) ** 2) + (2 * d_wtm + 4) * (n_tr + 1)
     v3_xm1_z = v3_int(x_m1_z)
-    log3_prod_z = (
-        math.log(abs(float(l_ex_z)), 3.0) - v2_lex_z * math.log(2.0, 3.0) - v3_xm1_z
-    )
+    l_ex_z_arb = arb(abs(l_ex_z.numerator)) / l_ex_z.denominator
+    log3_prod_z = l_ex_z_arb.log() / LN3 - v2_lex_z * (LN2 / LN3) - v3_xm1_z
     expected_exp_z = target_exp - 2 * (d_wtm + 1) * (m_tr + 1)
     chk.check(
         'Clause (c): L13598 (w_tm) Ridout=1.3690702...<2, 2-adic=0.6309297...<1, exact 2-adic cancel at z=1 & z=4(4/9)^5',
-        1.3690702 < arch_ridout < 1.3690703
-        and 0.6309297 < two_adic < 0.6309298
+        bool(arb(13690702) / 10**7 < arch_ridout)
+        and bool(arch_ridout < arb(13690703) / 10**7)
+        and bool(arb(6309297) / 10**7 < two_adic)
+        and bool(two_adic < arb(6309298) / 10**7)
         and v2_lex == 2 * ((n_tr + 1) ** 2)
         and v3_xm1 >= 2 * n_tr * n_tr - 2 * ((n_tr - m_tr) ** 2)
-        and abs(log3_prod - target_exp) < 1.0
+        and bool(abs(log3_prod - target_exp) < 1)
         and v2_lex_z == expected_v2_z
-        and abs(log3_prod_z - expected_exp_z) < 1.0,
+        and bool(abs(log3_prod_z - expected_exp_z) < 1),
     )
 
     return chk.finish()

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Delayed-bank height and exact gain accounting
@@ -27,8 +27,8 @@ seven-exit construction has primitive precision 30 but Q about 2^-180.
 Thus longer exact vanishing does not by itself provide a useful
 height estimate for this particular construction.
 
-This failure was repaired by adding another small dyadic column and
-optimizing the FULL saturated rank-two kernel. The constraints remain
+Adding another small dyadic column and optimizing the FULL saturated
+rank-two kernel avoids this failure. The constraints remain
 the moments and all evaluated zero shifts through R. Minimize original
 price under A odd and nonzero evaluation at R+1. Weighted Gauss reduction
 and a complete one-coordinate ellipsoid bound prove the price minimum.

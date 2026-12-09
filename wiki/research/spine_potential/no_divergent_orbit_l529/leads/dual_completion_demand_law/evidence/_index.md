@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/evidence
@@ -28,8 +28,8 @@ leg is seconds long; the lead's filed measurements are at `--max-n 6000`, which
 the same driver reproduces.
 
 ```sh
-python main.py rerun-default --max-n 600
-python main.py rerun-filed --max-n 6000
+uv run --no-sync python wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/evidence/main.py rerun-default --max-n 600
+uv run --no-sync python wiki/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/evidence/main.py rerun-filed --max-n 6000
 ```
 
 The mutations convicted (each must fail, or the leg exits nonzero):

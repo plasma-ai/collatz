@@ -243,29 +243,27 @@ def check_drop_telescope_on_orbits(chk: Checker, n_starts: int) -> None:
                 orb.append(x)
                 if x == 1 and len(orb) > 20:
                     break
-            # Compute D^mu_t backward from tail (exact on cycle {1, 2} where max depth is 1 at x=1)
-            # At x=1, d=1; at x=2, d=0 -> D^mu(1) = mu, D^mu(2) = max(0, mu - 1)
-            d_vals = [0.0] * len(orb)
-            # Suffix bound: compute directly over remaining horizon + periodic tail
+            # Compute D^mu_t scaled by mu_den (exact integers: mu_den * D^mu_t).
+            d_scaled = [0] * len(orb)
             for t in range(len(orb)):
-                best = 0.0
+                best = 0
                 for h in range(len(orb) - t):
-                    val = (mu_num / mu_den) * depth(orb[t + h]) - h
+                    val = mu_num * depth(orb[t + h]) - mu_den * h
                     if val > best:
                         best = val
-                d_vals[t] = best
+                d_scaled[t] = best
             seg_len = min(len(orb) - 10, 40)
             if seg_len <= 1:
                 continue
-            drop_sum = 0.0
+            drop_sum_scaled = 0
             for t in range(seg_len):
-                e_t = d_vals[t] + 1.0 - d_vals[t + 1]
-                if e_t < -1e-9 or e_t > 1.0 + (mu_num / mu_den) + 1e-9:
+                e_scaled = d_scaled[t] + mu_den - d_scaled[t + 1]
+                if e_scaled < 0 or e_scaled > mu_den + mu_num:
                     ok = False
-                if (orb[t] & 1) == 0 and e_t > 1.0 + 1e-9:
+                if (orb[t] & 1) == 0 and e_scaled > mu_den:
                     ok = False
-                drop_sum += e_t
-            if abs(drop_sum - (seg_len + d_vals[0] - d_vals[seg_len])) > 1e-9:
+                drop_sum_scaled += e_scaled
+            if drop_sum_scaled != seg_len * mu_den + d_scaled[0] - d_scaled[seg_len]:
                 ok = False
     chk.check(
         f'Drop bounds & telescope verified on {n_starts} orbits (mu in {{1, 6/5, 3/2}})',

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T17:21:44Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence
@@ -76,3 +76,7 @@ own chain), not a finite measurement — `r2_wedge_driver.py`'s 12-block audit
 verifies the proved inequalities and the pd inventory on the built range; the
 proof, not the audit, carries the infinite statement. Its `w_R` trend rows and
 the sub-critical control's β values remain finite measurements.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

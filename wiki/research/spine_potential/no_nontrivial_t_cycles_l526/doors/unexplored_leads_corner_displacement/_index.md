@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: dormant
 created: 2026-08-05T00:00:00Z
-updated: 2026-11-25T18:57:34Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/unexplored_leads_corner_displacement
@@ -139,7 +139,7 @@ pose.
   rather than the fenced per-candidate phase; hunt
   dist(seed + 4*Delta*j, 2^{K-3}*U) as a function of the CF data of
   log2 3, the cell address, the window edges, and j only. Overlap
-  check owed at filing time against
+  check owed against
   [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ostrowski_interleaving_law/_index|the
   ostrowski_interleaving_law lead]] (different object: positions vs
   interleaving). Sign: carry monomials via the seed identity. Not
@@ -366,7 +366,7 @@ pose.
   walling amendment is modulus-independent); with the
   completion-side collapse this leaves the above-bar omission hole
   as the whole conductor-flank prize -- which the program
-  page now carries.
+  page carries.
 - **Survivor-conditioning identity (dedupe record).** The
   assembly re-derives the charted program; recorded so the
   re-derivation is not mistaken for a new path.

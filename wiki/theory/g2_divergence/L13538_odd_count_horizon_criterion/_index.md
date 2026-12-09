@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13538_odd_count_horizon_criterion
 desc: |
-  Count the starts below 2^h that have at least tau h odd terms among
-  their first L h. If the count is o(2^h) along one sequence, for a
-  threshold tau below (3/5)(L - 1), or below kappa + (3/5)(L - 2 kappa)
-  at a horizon L past 2 kappa = 4.82, every orbit reaches 1. The same
-  follows from a bound for the mixed mass with a loss below an explicit
-  allowance, such as M(3419/2000, 21, 1/20) or M(17/16, 6, 1/256).
-  These two clauses rest on L13522. With no hypothesis: past the
-  horizon 2 kappa, a bound that holds on every set of 2^h consecutive
-  integers has a loss above the allowance at every tilt, by
-  (2/5)(L - 2 kappa) log2 z.
+  Starts < 2^h with >= tau h odd terms in their first L h: o(2^h) along one
+  sequence for tau < (3/5)(L-1), or tau < kappa + (3/5)(L - 2 kappa) past L >
+  2 kappa = 4.82, implies every orbit reaches 1, as does a mixed-mass bound
+  beating an allowance (e.g. M(3419/2000, 21, 1/20) or M(17/16, 6, 1/256)),
+  via L13522. Unconditionally, past 2 kappa any bound over every 2^h
+  consecutive integers loses more than the allowance by (2/5)(L - 2 kappa)
+  log2 z at every tilt.
 tags: []
 sources: []
 id: L13538
@@ -45,7 +42,7 @@ status: proved
 tier: 0
 depends_on: [L13522, L13523]
 created: 2026-12-02T10:21:48Z
-updated: 2026-12-02T10:22:44Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13538_odd_count_horizon_criterion

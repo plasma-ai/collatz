@@ -2,21 +2,20 @@
 name: lau_2026_explicit_positive_lower_density
 title: 'Lau (2026): explicit positive lower density for the Collatz conjecture'
 desc: |
-  Hexagon preprint, version 2, stating that for every N at least
-  floor(N/D_A) odd n < N reach 1 within floor(10.46 log n) ordinary steps,
-  D_A = 2^(2^(2^163)), and that every target t with 3 not dividing t gets the
-  effective constant t^(-25/11)/D_A; Appendix B bounds Mazur's constants by a
-  seven-fold tower. The paper says AxiomProver produced and formalized its
-  mathematics in Lean. Statements checked against the print. A local Lean
-  build checked the formal statement of Theorem 1.3, and two readings of the
-  written proof are on record; the proof is not otherwise verified here.
+  Hexagon preprint (v2) stating that for every N at least floor(N/D_A) odd n <
+  N reach 1 within floor(10.46 log n) ordinary steps, D_A = 2^(2^(2^163)), and
+  every target t with 3 not dividing t gets constant t^(-25/11)/D_A; Appendix
+  B bounds Mazur's constants by a 7-fold tower. Reports AxiomProver production
+  and Lean formalization. Statements checked against print; Theorem 1.3
+  checked in local Lean build; two written-proof readings on record; proof
+  otherwise unverified.
 tags: []
 sources:
 - Kenny Lau, Explicit positive lower density for the Collatz Conjecture,
   Hexagon preprint hexagon:2610.00249, version 2, October 21, 2026, 71 pages.
 license: CC-BY-4.0
 created: 2026-11-02T19:52:09Z
-updated: 2026-12-04T02:17:36Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Lau (2026): explicit positive lower density for the Collatz conjecture

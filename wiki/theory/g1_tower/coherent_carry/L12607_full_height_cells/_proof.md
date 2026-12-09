@@ -4,7 +4,7 @@ desc: Derivation of nested source-height precision, exact integer survival, and 
 tags: []
 sources: []
 created: 2026-10-29T16:53:56Z
-updated: 2026-10-29T16:53:56Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/coherent_carry/L12607_full_height_cells/_proof
@@ -20,7 +20,7 @@ $$
 There is a unique source residue modulo $2^n$ realizing the word. This
 follows inductively: the two lifts of a length-n residue give n-step
 values differing by the odd integer $3^{S_n}$, so exactly one has each
-next parity. Equivalently its residue is $-T_n3^{-S_n}\pmod{2^n}$.
+next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Equivalently its residue is $-T_n3^{-S_n}\pmod{2^n}$.
 The same residue construction is valid for rationals with odd denominator.
 
 Fix the one original ceiling $H\ge1$ throughout. All $T_N$ are

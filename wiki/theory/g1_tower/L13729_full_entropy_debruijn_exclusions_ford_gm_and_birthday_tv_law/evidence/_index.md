@@ -2,17 +2,16 @@
 name: theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/evidence
 desc: |
   Exact integer, Fraction, gmpy2, and 60-digit mpmath.iv verification suite
-  for L13729 checking all-word H_0 > 3 M for m = 1..7, exact two-tag cap
-  residues for m = 8..21, exact four-tag margins for m = 22..255, lossless
-  all-cut Ford checks for m = 1..8, table-free local rule single cycles for
-  m = 6..9, all 240/240 killed-Laplacian det A simple-path identities across
-  all roots for m = 2, 3, 4, structural Clause (b) checks, and exact drift
-  margins plus optional full C/gmpy2 product-tree replay for Ford 29 and
-  Split 26.
+  for L13729: all-word H_0 > 3 M (m = 1..7), two-tag residues (m = 8..21),
+  four-tag margins (m = 22..255), lossless all-cut Ford checks (m = 1..8),
+  table-free local-rule cycles (m = 6..9), all 240/240 killed-Laplacian det A
+  identities across roots (m = 2..4), structural Clause (b) checks, drift
+  margins, and optional full C/gmpy2 product-tree replay for Ford 29 and Split
+  26.
 tags: []
 sources: []
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/evidence

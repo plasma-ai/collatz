@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs/L5441_doubled_parity_horizon/_
 title: "A subfloor count through twice the parity horizon \u2014 proof"
 desc: "An injection into all finite parity words bounds early polynomial climbers beyond the initial uniform horizon."
 created: "2026-10-27T03:37:00Z"
-updated: 2026-10-27T04:00:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # A subfloor count through twice the parity horizon — proof
@@ -13,7 +13,7 @@ updated: 2026-10-27T04:00:45Z
 For every parity word of length \(t\), its ordinary integer realizations
 form one residue modulo \(2^t\). Inductively, the two lifts of a length-\(t\)
 residue have images differing by \(3^o\), which is odd, so they give the two
-opposite next parities. Thus distinct \(n<R=2^k\) have distinct length-\(t\)
+opposite next parities. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus distinct \(n<R=2^k\) have distinct length-\(t\)
 words whenever \(t\ge k\).
 
 For a word write \(a_i=1/2\) or \(3/2\),

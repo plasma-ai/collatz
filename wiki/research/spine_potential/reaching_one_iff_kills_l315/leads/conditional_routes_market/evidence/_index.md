@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/evidence
@@ -43,3 +43,6 @@ Expected sentinel:
 ```text
 ESS_BRIDGE_PROBE_PASS windows=149720
 ```
+
+`ess_bridge_probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

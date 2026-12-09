@@ -1,18 +1,17 @@
 ---
 name: research/models_computation/negation_pairing_law_l70
 desc: |
-  Around the negation pairing law: the open program for one joint
-  theorem unifying the four recorded presentations of the conjugation
-  (extension-state rig, prefix-relation transducer, tag-system pivot
-  reversal, spine certificate mirror), which must carry the affine
-  prefix identity and explain the exceptional-point asymmetry; and the
-  walled attack surface at the exceptional-class boundary, where a prose
-  clause once fell and the repaired law is described as having survived
-  a full independent attack, of which no record is retained.
+  Around the negation pairing law: open program for one joint theorem
+  unifying the four conjugation presentations (extension-state rig,
+  prefix-relation transducer, tag-system pivot reversal, spine certificate
+  mirror), carrying the affine prefix identity and explaining
+  exceptional-point asymmetry; plus walled attack surface at the
+  exceptional-class boundary, where a prose clause fell and the repaired
+  law reportedly survived full independent attack (no record retained).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/negation_pairing_law_l70

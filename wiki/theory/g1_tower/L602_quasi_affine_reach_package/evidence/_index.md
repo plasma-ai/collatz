@@ -1,19 +1,17 @@
 ---
 name: theory/g1_tower/L602_quasi_affine_reach_package/evidence
 desc: |
-  Four of the derivation package's drivers, run from their one home:
-  407 schedules with Lemma A checked exactly at every anchor and
-  Lemmas B-C and Theorem R only at the late anchors of each
-  long-enough window (short-window schedules skipped), R.2 against the
-  raw H1 definition; the exact VW threshold chart with integer
-  certificates; the independent census implementation producing
-  (3246, 219, 3027, 1464) with the lex-tie closure and the doubling
-  probe; and the K=4 brute-force audit. main.py runs all four and
-  asserts each all-green closing line.
+  Four derivation-package drivers run from their single home: 407 schedules
+  checking Lemma A at every anchor and Lemmas B-C / Theorem R at late anchors
+  of long-enough windows (short windows skipped), plus R.2 against raw H1;
+  exact VW threshold chart with integer certificates; independent census
+  giving (3246, 219, 3027, 1464) with lex-tie closure and doubling probe; and
+  K=4 brute-force audit. main.py runs all four and asserts each passing
+  closing line.
 tags: []
 sources: []
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T22:39:10Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/evidence

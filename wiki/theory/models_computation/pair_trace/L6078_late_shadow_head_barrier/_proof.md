@@ -4,7 +4,7 @@ desc: "Proof with full integer guards and the exact scope of the construction."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6078_late_shadow_head_barrier/_proof
@@ -21,7 +21,7 @@ The parity and compression argument of
 [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000]]
 applies to a finite nonrepeating positive orbit of U(t)=t/2 for even t
 and (3t-1)/2 for odd t. Here are the required changes and constants.
-Parity words still biject with residues modulo 2^k. From a source at most
+Parity words still biject with residues modulo 2^k. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) From a source at most
 2^k, a k-step value with a odd steps is at most 3^a, because all affine
 injections are negative. The number of words with a>3k/5 is at most
 (5/2)^k*(3/2)^(-3k/5)<2^(39k/40). The ordinary endpoints are below

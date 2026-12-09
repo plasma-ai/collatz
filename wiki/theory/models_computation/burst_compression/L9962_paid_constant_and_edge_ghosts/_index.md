@@ -12,7 +12,7 @@ tier: 0
 lean: Collatz.L9962.claim
 depends_on: []
 created: 2026-10-28T22:00:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Paid constant-window and edge-defect polynomial families
@@ -31,3 +31,10 @@ Lean corpus and passes the axiom audit (propext, Classical.choice,
 Quot.sound; no sorry, no native_decide). No `Fidelity.lean` pins and no
 independent whole-statement fidelity audit of that declaration are retained,
 so the tier stays as recorded (tier 0).
+
+## Roadmap
+
+The stated constant and edge-response ghost families with positive original surplus are closed at author standing (tier 0), with `Collatz.L9962.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Resolve [[theory/models_computation/burst_compression/L9965_cofinal_paid_ghost_supplier/_index|the open cofinal arbitrary-word paid ghost supplier L9965]].

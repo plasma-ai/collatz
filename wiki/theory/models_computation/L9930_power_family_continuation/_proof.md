@@ -5,7 +5,7 @@ desc: "An ordinary Mersenne source has a forced second core but can realize ever
 tags: []
 sources: []
 created: "2026-10-29T00:00:00Z"
-updated: "2026-10-29T00:00:00Z"
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Exact finite continuations of a power-linked creation family: proof
@@ -38,7 +38,7 @@ A length L parity word specifies exactly one residue modulo 2^L.
 Inductively, adding 2^j to a source preserving j parities adds
 3^o to its j-th iterate, toggling that parity without changing the
 earlier ones. This is the usual affine parity-cylinder argument,
-applied to one source, not separately chosen endpoints.
+applied to one source, not separately chosen endpoints. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Let the word begin with 1 and let s_0 in [0,2^L) be the unique
 exponent residue whose f value has that word. Then s_0 is odd.

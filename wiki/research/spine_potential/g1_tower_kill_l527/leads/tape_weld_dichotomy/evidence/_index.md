@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence
@@ -39,7 +39,7 @@ package as of 2026-07-31.
 
 ***
 
-`main.py` (`python3 main.py`, a few minutes, stdlib only) runs the five
+`main.py` (`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/main.py`, a few minutes, stdlib only) runs the five
 checkers beside it and exits 0 exactly when all 41 named checks pass with
 `RESULT PASS`, zero failures, and every required substring present.
 `mutation_audit.py` (`python3 mutation_audit.py`) patches scratch copies

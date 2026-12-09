@@ -38,28 +38,31 @@ Runtime: ~0.05 s (--quick), ~0.1 s (full; the cost is the 500-step
 5x+1 orbit at growing bit-size and the j <= 20 order table).
 """
 
+from __future__ import annotations
+
 import sys
+from typing import Any
 
 from tools import Checker, evidence_parser
 
 arguments = evidence_parser(
-    "Verify L169: the index-fixed window identity, the O(1) cocycle "
-    "recursion, seed washout, and the excluded depth-2 atom, fresh "
-    "on all three drivers."
+    'Verify L169: the index-fixed window identity, the O(1) cocycle '
+    'recursion, seed washout, and the excluded depth-2 atom, fresh '
+    'on all three drivers.'
 ).parse_args()
 checker = Checker()
 
 # Drivers: (name, q, d, p, seed, odd-step count; None = run to 1).
 five_steps = 120 if arguments.quick else 500
 DRIVERS = [
-    ("3x+1", 3, 1, 3, 27, None),
-    ("3n-1", 3, -1, 3, 17, 60),
-    ("5x+1", 5, 1, 5, 7, five_steps),
+    ('3x+1', 3, 1, 3, 27, None),
+    ('3n-1', 3, -1, 3, 17, 60),
+    ('5x+1', 5, 1, 5, 7, five_steps),
 ]
 DEPTHS = {3: [2, 3, 4, 5, 6, 8, 10, 12], 5: [2, 3, 4, 5, 6]}
 
 
-def orbit_letters(q, d, n0, steps):
+def orbit_letters(q: Any, d: Any, n0: Any, steps: Any) -> Any:
     """Odd points and letters of the odd-step map from odd n0."""
     points, letters = [n0], []
     n = n0
@@ -86,16 +89,14 @@ for p in (3, 5):
         for r in {2, p}:
             if order % r == 0 and pow(2, order // r, modulus) == 1:
                 orders_ok = False
-checker.check(
-    "ord(2 mod p^j) = (p-1) p^(j-1) on the tabled grid", orders_ok
-)
+checker.check('ord(2 mod p^j) = (p-1) p^(j-1) on the tabled grid', orders_ok)
 
 # --- 2-5. per-driver runs -----------------------------------------
 identity_ok = recursion_ok = True
 washout_ok = window_exact_ok = True
 excluded_ok = True
 seed_atom_hits = 0
-for name, q, d, p, n0, steps in DRIVERS:
+for _name, q, d, p, n0, steps in DRIVERS:
     points, letters = orbit_letters(q, d, n0, steps)
     count = len(letters)
     prefix = [0]
@@ -113,7 +114,8 @@ for name, q, d, p, n0, steps in DRIVERS:
                 gap = prefix[k] - prefix[k - m] if m <= k else None
                 # k >= j-1 >= m guarantees m <= k; keep the guard
                 # to make index errors loud rather than wrapped.
-                assert gap is not None
+                if not (gap is not None):
+                    raise AssertionError('check failed: gap is not None')
                 total += pow(q, m, modulus) * pow(inv2, gap, modulus)
             if d * total % modulus != direct[k]:
                 identity_ok = False
@@ -131,9 +133,7 @@ for name, q, d, p, n0, steps in DRIVERS:
         for wrong in (0, d % modulus):
             value = wrong
             for k in range(count - 1):
-                value = (
-                    d + q * pow(inv2, letters[k], modulus) * value
-                ) % modulus
+                value = (d + q * pow(inv2, letters[k], modulus) * value) % modulus
                 if k + 1 >= j and value != direct[k + 1]:
                     washout_ok = False
                 if k + 1 < j and value != direct[k + 1]:
@@ -162,9 +162,7 @@ for name, q, d, p, n0, steps in DRIVERS:
                 window_exact_ok = False
             suffix_records = {}
             for k in range(j - 1, count):
-                suffix_records.setdefault(letters[k - 1], set()).add(
-                    direct[k]
-                )
+                suffix_records.setdefault(letters[k - 1], set()).add(direct[k])
             if not any(len(s) > 1 for s in suffix_records.values()):
                 window_exact_ok = False
 
@@ -176,20 +174,19 @@ for name, q, d, p, n0, steps in DRIVERS:
     if (q * points[0] + d) % modulus == d % modulus:
         seed_atom_hits += 1
 
-checker.check("window identity (a) exact at every (k, j) tabled", identity_ok)
-checker.check("cocycle recursion (b) exact at every step", recursion_ok)
+checker.check('window identity (a) exact at every (k, j) tabled', identity_ok)
+checker.check('cocycle recursion (b) exact at every step', recursion_ok)
 checker.check(
-    "seed washout (c): wrong seeds converge by index j, not before",
+    'seed washout (c): wrong seeds converge by index j, not before',
     washout_ok,
 )
 checker.check(
-    "window exactness: equal windows force equal records; a_k "
-    "varies inside repeat groups; 1-letter suffixes do not suffice",
+    'window exactness: equal windows force equal records; a_k '
+    'varies inside repeat groups; 1-letter suffixes do not suffice',
     window_exact_ok,
 )
 checker.check(
-    "excluded atom d mod p^2 never hit at k >= 1; hit by the 3|n_0 "
-    "seed at k = 0",
+    'excluded atom d mod p^2 never hit at k >= 1; hit by the 3|n_0 seed at k = 0',
     excluded_ok and seed_atom_hits == 1,
 )
 

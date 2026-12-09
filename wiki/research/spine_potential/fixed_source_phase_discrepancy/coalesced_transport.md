@@ -4,7 +4,7 @@ desc: "Literal endpoint maxima remove merged-source multiplicity; exact comparis
 tags: []
 sources: []
 created: 2026-10-28T01:26:30Z
-updated: 2026-10-28T01:26:30Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/fixed_source_phase_discrepancy/coalesced_transport
@@ -341,7 +341,7 @@ and Cauchy estimates. The
 asks for a bound at one scale instead of the global fair-rate packing.
 Its live induction couples the full ternary phase, even-parent reserve
 and collision minimum at an explicit bit-crossing cut.
-Neither open bound is a referee-confirmed weaker keystone.
+Neither open bound is an independently confirmed weaker keystone.
 
 ## Evidence and standing
 

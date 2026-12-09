@@ -4,7 +4,7 @@ desc: "Shortcut steps transport bounded return displacements exactly, so the zer
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L1111_displacement_transport/_proof
@@ -84,6 +84,7 @@ density or residue independence is used.
 \(v=v_2(d)\) gives an injective map from a fixed prefix part into
 \(A_{3^{|u|_1}d/2^v}\); its displacement is odd. For a pair \(a\ne a'\),
 the parity-prefix bijection gives exactly \(j=v_2(a-a')\) common steps.
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 One has \(j<N\): a shared full word and a shared displacement would give
 \(D(a-a')=0\). The common affine prefix gives the displayed state
 difference. Subtracting the full numerator formulas gives

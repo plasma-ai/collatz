@@ -2,20 +2,17 @@
 name: seysen_1993_simultaneous_lattice_reduction
 title: "Seysen (1993): Simultaneous reduction of a lattice basis and its reciprocal basis"
 desc: |
-  Seysen (1993), Simultaneous reduction of a lattice basis and its
-  reciprocal basis, Combinatorica 13 (3), 363-376, read in print.
-  Theorem 7 (p. 368): every lattice of full rank in R^n has a basis
-  whose vectors b_i and reciprocal vectors b_i* satisfy
-  |b_i| |b_i*| <= exp(c_2 (ln n)^2) for every i, in the Euclidean norm,
-  with c_2 independent of n and given no value. Claims checked; the
-  proof was read for structure and is not verified. The paper also
-  defines S-reduction and gives an algorithm for S_2-reduction with no
-  proved bound.
+  Seysen (1993), Combinatorica 13(3), 363-376, read in print. Theorem 7 (p.
+  368): every full-rank lattice in R^n has a basis b_i with reciprocal basis
+  b_i* satisfying |b_i| |b_i*| <= exp(c_2 (ln n)^2) in Euclidean norm for all
+  i, with unquantified constant c_2 independent of n. Also defines S-reduction
+  and an S_2-reduction algorithm with no proved bound. Claims checked; proof
+  read for structure only, not verified.
 tags: []
 sources: []
 license: reserved
 created: '2026-10-29T00:00:00Z'
-updated: 2026-12-05T08:51:43Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Seysen (1993): Simultaneous reduction of a lattice basis and its reciprocal basis

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T21:10:00Z
-updated: 2026-10-24T21:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L1455_growing_carry_image_index/_proof
@@ -49,7 +49,7 @@ Every finite reset word has a positive-integer lift, by the elementary
 parity-prefix congruence: inductively each specified next letter fixes one
 new binary digit of the starting value, since the odd multiplier is
 invertible modulo powers of 2. The initial bank therefore has a prescribed
-odd residue r_n modulo 2^(T_n+2). Explicitly one may take
+odd residue r_n modulo 2^(T_n+2). (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Explicitly one may take
 
 ```
 r_n=-E_(n+1)*3^(-S_(n+1)) mod 2^(T_n+2),

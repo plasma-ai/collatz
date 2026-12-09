@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/evidence
@@ -23,8 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` for the fast pass (87 checks, ~2 s) or
-`python3 main.py` for the full run (the exhaustive j = 8 shell scan,
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L372_area1_shell/evidence/main.py --quick` for the fast pass (87 checks, ~2 s) or `uv run --no-sync python wiki/theory/g0_cycles/L372_area1_shell/evidence/main.py` for the full run (the exhaustive j = 8 shell scan,
 direct big-modulus sweeps at j = 9..11, the cross-level gcd table to
 j = 16, Theorem U's census to k = 140, and Theorem K's counts to CF
 depth 2997). Exact integer and Fraction arithmetic throughout; the

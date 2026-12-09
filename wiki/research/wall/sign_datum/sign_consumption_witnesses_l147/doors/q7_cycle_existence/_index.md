@@ -1,21 +1,18 @@
 ---
 name: research/wall/sign_datum/sign_consumption_witnesses_l147/doors/q7_cycle_existence
 desc: |
-  Open door: does M_{7,-1} have any integral cycle? The cycle
-  schema S_cyc's swap flip at q = 7 needs one to exist; the side
-  law only constrains the side of cycles that exist. The r = 1
-  case is provably empty, bounded scans find none, L207(ii) closes
-  the anchor at all lengths (the open question is anchor-free
-  cycles), and if M_{7,-1} is cycle-free then S_cyc is vacuously
-  true and swap-invariant at q = 7. The card certifies S_cyc's flip
-  at {3, 5}; the cycle through 1 witnesses it at every q = 2^k + 1,
-  but q = 7 is off that fiber and stays unwitnessed unless a cycle
-  lands; emptiness would make q = 7 vacuous.
+  Open door: does M_{7,-1} have any integral cycle? S_cyc's swap flip at q
+  = 7 needs one (side law constrains only existing cycles). r = 1 is
+  empty, bounded scans find none, L207(ii) closes anchor cycles at all
+  lengths (anchor-free cycles stay open), and cycle-free M_{7,-1} makes
+  S_cyc vacuously swap-invariant at q = 7. Card certifies flip at {3, 5};
+  1-cycle witnesses every q = 2^k + 1, leaving off-fiber q = 7 unwitnessed
+  unless a cycle lands.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T20:30:00Z
-updated: 2026-10-07T22:36:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/sign_datum/sign_consumption_witnesses_l147/doors/q7_cycle_existence

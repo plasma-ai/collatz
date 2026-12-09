@@ -4,7 +4,7 @@ desc: "Valuation identity, resonance, finite lift below 2^52 and Yu's Theorem 1 
 tags: []
 sources: []
 created: 2026-10-28T09:00:00Z
-updated: 2026-10-28T09:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10000_center_family_shadow_bound/_proof
@@ -23,7 +23,7 @@ even step returns x*. Hence the native word of x* is (O^kE) repeated.
 
 Two 2-adic integers have the same first m parity letters exactly when
 they agree modulo2^m, since the length-m parity vector is a bijection
-modulo2^m. As (3^A-10)-x*=(Q*3^A-P)/Q with Q odd, the two words agree
+modulo2^m. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) As (3^A-10)-x*=(Q*3^A-P)/Q with Q odd, the two words agree
 in exactly v letters.
 
 ## Valuation identity

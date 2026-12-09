@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence
@@ -19,16 +19,13 @@ updated: 2026-11-11T03:04:35Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Independent verification records for L335: refutation_review_4/, the
-graded review of the statement as frozen at 2026-11-11T00:28:46Z
-(verdict refutation-failed; grade PASS, the tier-1 acceptance the card
-cites; clause (g) not covered; an earlier VOID grade kept beside it);
-refutation_review_3/, the graded review of the statement as frozen on
-2026-10-07 (grade PASS, tier 1 for that text); refutation_review_2/, the
-graded review of the text before 2026-10-07 (grade PASS, tier 1 for that
-text); refutation_review/, the review before the (f) repair
-(refuted-as-stated; no tier); and main.py, an earlier harness kept as a
-leg without a report.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Independent verification records for L335: refutation_review_4/ for
+2026-11-11T00:28:46Z frozen text (refutation-failed; PASS, tier-1 acceptance
+cited by card; clause (g) uncovered; earlier VOID grade kept);
+refutation_review_3/ (2026-10-07, PASS, tier 1 for that text);
+refutation_review_2/ (pre-2026-10-07, PASS, tier 1 for that text);
+refutation_review/ (pre-(f)-repair, refuted-as-stated, no tier); and main.py
+(earlier harness without report).
 
 ***
 

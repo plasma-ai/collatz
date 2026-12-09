@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # library
@@ -517,13 +517,12 @@ Følner sequences, and cancellative semigroups. Context, one step removed,
 for the density arguments of the positive-density convergence frontier.
 
 [[belk_bleak_2017_undecidability_torsion_brin_thompson_2v/_index|belk_bleak_2017_undecidability_torsion_brin_thompson_2v/]]: Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), read as arXiv:1405.0982v1:
-the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
-(Theorem 1.1): a complete reversible Turing machine is conjugated to an
-element of 2V of finite order iff it is uniformly periodic, with
-Kari–Ollinger's theorem restated as Theorem 2.4; transducer periodicity and
-automata-group finiteness undecidable (Theorems 1.2, 1.3); Section 6
-completes incomplete machines for reachability. Claims checked; proofs
-unverified.
+the torsion problem in Brin–Thompson groups nV (n ≥ 2) is unsolvable
+(Theorem 1.1), conjugating a complete reversible Turing machine to an
+element of 2V of finite order iff it is uniformly periodic (Kari–Ollinger
+restated as Theorem 2.4); transducer periodicity and automata-group
+finiteness are undecidable (Theorems 1.2–1.3); Section 6 completes
+incomplete machines. Claims checked; proofs unverified.
 
 [[bell_2026_mahler_series_multiplicative_coefficients/_index|bell_2026_mahler_series_multiplicative_coefficients/]]: In characteristic zero, multiplicative coefficients f of a k-Mahler series
 are k-regular, with f(p^i m) = g(i) m^r chi(m) for one prime p and all m
@@ -881,13 +880,13 @@ with the strict event, normal-domain hypothesis and translated-lattice
 statement checked. Its boundary error is compared with the stronger
 uniform endpoint estimate the survival toolkit proves, author-recorded.
 
-[[carton_2020_direct_proof_agafonov_theorem/_index|carton_2020_direct_proof_agafonov_theorem/]]: Carton (2020), unrefereed arXiv preprint read as v3: a direct proof that
-finite-state selection preserves normality. Lemma 6, whose idea it says is
-borrowed from Schnorr and Stimm (1972), and Corollary 7, which it says is
-borrowed from them, state that a deterministic strongly connected automaton
-visits each state with its stationary frequency on a normal sequence, the
-bad words counted over every start state; p. 10 gives the snake automaton
-and its stationary law. Claims checked; proofs not verified.
+[[carton_2020_direct_proof_agafonov_theorem/_index|carton_2020_direct_proof_agafonov_theorem/]]: Carton (2020), unrefereed arXiv preprint (v3): direct proof that
+finite-state selection preserves normality. Lemma 6 (idea credited to
+Schnorr–Stimm 1972) and Corollary 7 (credited to them) state that a
+deterministic strongly connected automaton visits each state with stationary
+frequency on a normal sequence, counting bad words over every start state;
+p. 10 gives the snake automaton and its stationary law. Claims checked;
+proofs not verified.
 
 [[carton_orduna_2019_preservation_normality_transducers/_index|carton_orduna_2019_preservation_normality_transducers/]]: Carton and Orduna (2019), unrefereed arXiv preprint read as v1: output
 frequencies of a strongly connected sequential transducer on normal input
@@ -1290,15 +1289,12 @@ and logarithmic density both equal to the inclusion-exclusion limit A.
 Density-comparison context for the logarithmic-density and natural-density
 almost-all theorems of the positive-density convergence frontier.
 
-[[davenport_1956_indefinite_quadratic_forms_many_variables/_index|davenport_1956_indefinite_quadratic_forms_many_variables/]]: Davenport (1956), Indefinite quadratic forms in many variables,
-Mathematika 3, 81-101, read in print. It proves that a real indefinite
+[[davenport_1956_indefinite_quadratic_forms_many_variables/_index|davenport_1956_indefinite_quadratic_forms_many_variables/]]: Davenport (1956), Mathematika 3, 81-101, read in print: any real indefinite
 quadratic form with at least 37 positive and 37 negative squares takes
-values arbitrarily near 0 at integer points other than the origin. Its
-opening paragraph reports, as proved by Meyer in 1883, that an
-indefinite form with rational coefficients in 5 or more variables
-represents 0: the premise of the rational Gram-image construction. The
-paper applies Meyer's theorem by name once (p. 90) and gives neither a
-proof of it nor a reference for it.
+values arbitrarily near 0 at nonzero integer points. Its opening paragraph
+cites Meyer (1883) that a rational indefinite form in >= 5 variables
+represents 0 (premise of the rational Gram-image construction); the paper
+invokes Meyer's theorem once by name (p. 90) without proof or reference.
 
 [[davenport_1963_theorem_uniform_distribution/_index|davenport_1963_theorem_uniform_distribution/]]: For almost all alpha > 0 the multiples of alpha hit a union of intervals of
 positive density as often as its measure predicts when O(N^(2 - delta)) of
@@ -1340,13 +1336,12 @@ focused source comparison retained, source proofs unverified.
 [[de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems/]]: De Mol (2009): survey of the boundaries of solvability and unsolvability in
 tag systems, with computer-experimental results on very small tag systems.
 
-[[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de_weger_1987_exponential_diophantine_lattice_reduction/]]: B. M. M. de Weger (1987), J. Number Theory 26, 325–367: algorithms
-finding all solutions of 0 < x − y < y^δ (Section 4: Theorems 4.1, 4.3
-and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
-integers composed of fixed primes, from Gelfond–Baker bounds reduced by
-the L³ lattice basis reduction algorithm; the paper in which the 1989 tract
-says its Chapter 5 and Chapter 6 results were published. Publisher's PDF read;
-claims checked for the six theorems and Lemmas 2.1–2.3, no proof read.
+[[de_weger_1987_exponential_diophantine_lattice_reduction/_index|de_weger_1987_exponential_diophantine_lattice_reduction/]]: B. M. M. de Weger (1987), J. Number Theory 26, 325–367: algorithms finding
+all S-unit solutions of 0 < x − y < y^δ (Theorems 4.1, 4.3, 4.6) and x + y =
+z (Theorems 5.1, 5.3, 5.4) via Gelfond–Baker bounds reduced by L³ lattice
+basis reduction; the journal paper underlying Chapters 5–6 of the 1989
+tract. Publisher's PDF read; claims checked for the six theorems and Lemmas
+2.1–2.3, no proof read.
 
 [[de_weger_1989_algorithms_diophantine_equations/_index|de_weger_1989_algorithms_diophantine_equations/]]: de Weger (1989), CWI Tract 65: Yu's p-adic linear-forms lemma with its
 explicit constant table (Lemma 2.6, the 2-adic carrier of L591), and the
@@ -2246,11 +2241,10 @@ C_1(n, G), a bound depending only on n and G and not on the coefficients
 [[evertse_gyory_stewart_tijdeman_1988_s_unit_equations/_index|evertse_gyory_stewart_tijdeman_1988_s_unit_equations/]]: Evertse–Győry–Stewart–Tijdeman (1988): α_1 x + α_2 y = α_3 in S-units of a
 number field has at most two solutions outside finitely many S-equivalence
 classes (Theorem 1, ineffective), at most s + 1 outside explicitly
-height-bounded classes, and, once there are s + 2, an effective height
-ceiling on the solutions for an S-equivalent integral triple (Theorems 2–3,
-Baker's method, s = |S|); §5 shows no group-free bound exists in more than
-two unknowns. Read by the hop-ceiling route and the est_uniform_count_check
-lead.
+height-bounded classes, and an effective height bound for an S-equivalent
+integral triple once s + 2 solutions exist (Theorems 2–3, Baker's method, s
+= |S|); §5 rules out group-free bounds in > 2 unknowns. Used by the
+hop-ceiling route.
 
 [[evertse_schlickewei_2002_quantitative_absolute_subspace/_index|evertse_schlickewei_2002_quantitative_absolute_subspace/]]: The quantitative absolute and parametric Subspace Theorems, with the
 105-page author preprint distinguished from the journal version and
@@ -3358,14 +3352,13 @@ two prime divisors every nonnegative relation is built from rotated
 prime cycles. Context for root-of-unity sums on the orbit
 generating-function line and modulo 3^n; not consumed.
 
-[[lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/]]: Explicit bounds under the Riemann hypothesis for Dirichlet L-functions, a
-theorem (the transfer is the corpus's own reading, not independently
-reviewed): the least prime outside a proper subgroup of (Z/qZ)^* is at
-most (log q + B(q))^2 for q >= 3000, the least quadratic nonresidue
-modulo a prime q >= 5 lies below (log q)^2, and for q >= 20000 the
-least prime in a coset of a subgroup of index h > 1 is at most 10^9
-or ((h-1) log q + 3(h+1) + (5/2)(log log q)^2)^2. Claims checked on
-arXiv v3; proofs read only for the hypothesis they use.
+[[lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/_index|lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue/]]: Explicit GRH bounds for Dirichlet L-functions (transfer is the corpus's own
+reading, not independently reviewed): the least prime outside a proper
+subgroup of (Z/qZ)^* is <= (log q + B(q))^2 for q >= 3000; the least
+quadratic nonresidue mod prime q >= 5 is < (log q)^2; for q >= 20000 the
+least prime in a coset of index h > 1 is at most 10^9 or ((h-1) log q +
+3(h+1) + (5/2)(log log q)^2)^2. Claims checked on arXiv v3; proofs read only
+for hypotheses.
 
 [[land_2026_conditional_proof_irrationality_prime_series/_index|land_2026_conditional_proof_irrationality_prime_series/]]: Records a claimed, unreviewed 2026 research draft asserting that a large-x
 form of Kuperberg's uniform Hardy–Littlewood prime-tuples conjecture
@@ -3373,14 +3366,13 @@ implies that sum p_n/2^n is irrational, with the author's AI attribution
 and author-run Lean report. Context for the base-2 seed tails of L527's
 hop-cancellation lead and the generating-function line (L172).
 
-[[lau_2026_explicit_positive_lower_density/_index|lau_2026_explicit_positive_lower_density/]]: Hexagon preprint, version 2, stating that for every N at least
-floor(N/D_A) odd n < N reach 1 within floor(10.46 log n) ordinary steps,
-D_A = 2^(2^(2^163)), and that every target t with 3 not dividing t gets the
-effective constant t^(-25/11)/D_A; Appendix B bounds Mazur's constants by a
-seven-fold tower. The paper says AxiomProver produced and formalized its
-mathematics in Lean. Statements checked against the print. A local Lean
-build checked the formal statement of Theorem 1.3, and two readings of the
-written proof are on record; the proof is not otherwise verified here.
+[[lau_2026_explicit_positive_lower_density/_index|lau_2026_explicit_positive_lower_density/]]: Hexagon preprint (v2) stating that for every N at least floor(N/D_A) odd n <
+N reach 1 within floor(10.46 log n) ordinary steps, D_A = 2^(2^(2^163)), and
+every target t with 3 not dividing t gets constant t^(-25/11)/D_A; Appendix
+B bounds Mazur's constants by a 7-fold tower. Reports AxiomProver production
+and Lean formalization. Statements checked against print; Theorem 1.3
+checked in local Lean build; two written-proof readings on record; proof
+otherwise unverified.
 
 [[laurent_2008_two_logs_interpolation_ii/_index|laurent_2008_two_logs_interpolation_ii/]]: Michel Laurent, *Linear forms in two logarithms and interpolation
 determinants II*, Acta Arithmetica 133(4) (2008), 325-348
@@ -3427,13 +3419,12 @@ which whether n lies on a finite cycle is undecidable, posed after Collatz's
 1932 permutation. Both by a ternary coding of Turing machine computations.
 Claims checked; proofs not verified.
 
-[[lehtonen_2009_undecidable_permutation_natural_numbers/_index|lehtonen_2009_undecidable_permutation_natural_numbers/]]: Lehtonen, RP 2009, LNCS 5797, 120–126, read as a PDF assembled from page
-captures of the publisher's chapter (term reserved). Theorem 1: recursive
-sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
-2n, 2n + 1 on A_1, ..., A_5 a permutation for which it is undecidable
-whether a given n lies on a finite cycle, by a binary coding of Turing
-machine computations run upward by f and downward by its inverse; posed
-after Collatz's 1932 permutation. Claims checked; proof not verified.
+[[lehtonen_2009_undecidable_permutation_natural_numbers/_index|lehtonen_2009_undecidable_permutation_natural_numbers/]]: Lehtonen, RP 2009, LNCS 5797, 120–126 (PDF from publisher chapter captures;
+term reserved). Theorem 1: recursive partition A_1, ..., A_5 of N defines a
+permutation f(n) = n/2 − 1/2, n/2, n/2 + 1/2, 2n, 2n + 1 on A_1, ..., A_5
+with undecidable finite-cycle membership, via binary coding of Turing
+machines run upward by f and downward by f^{-1}; posed after Collatz's 1932
+permutation. Claims checked; proof not verified.
 
 [[lettl_sun_2008_covers_abelian_groups_cosets/_index|lettl_sun_2008_covers_abelian_groups_cosets/]]: For an m-cover of an abelian group by k cosets and a point covered exactly
 m times, the index N_a there obeys N_a ≤ 2^(k−m) and k ≥ m + f(N_a), f the
@@ -3598,14 +3589,12 @@ number of n <= x with sigma_3(n) < alpha n (alpha large), and the same for
 phi_3(n) > alpha n (alpha small). Weak background on iterating arithmetic
 functions for the divergence area.
 
-[[margenstern_matiyasevich_1999_binomial_representation_3x1/_index|margenstern_matiyasevich_1999_binomial_representation_3x1/]]: Margenstern and Matiyasevich, Acta Arith. 91 (1999) 367–378, read in the
-authors' copy: reachability Syr(2a, b) under the 3x+1 map as the oddness
-of a product of seven binomial coefficients in five existential variables
-(Theorem 1), and the conjecture as a for-all-exists binomial-parity
-sentence (Corollaries 1–3). The copy prints
-3((4w+4)t+a) + 2(4w+4)r + (4w+4)s where (18) gives
-(4w+4)(s+3t+2r) + a, which makes Theorem 1 false as printed; the Acta print was not read. Claims checked; proofs not
-verified.
+[[margenstern_matiyasevich_1999_binomial_representation_3x1/_index|margenstern_matiyasevich_1999_binomial_representation_3x1/]]: Margenstern–Matiyasevich, Acta Arith. 91 (1999) 367–378 (authors' copy):
+3x+1 reachability Syr(2a, b) as oddness of a product of 7 binomial
+coefficients in 5 existential variables (Theorem 1), and the conjecture as a
+for-all-exists binomial-parity sentence (Corollaries 1–3). The copy prints
+3((4w+4)t+a)+2(4w+4)r+(4w+4)s where (18) gives (4w+4)(s+3t+2r)+a, falsifying
+Theorem 1 as printed; Acta print unread. Claims checked; proofs unverified.
 
 [[margolis_2019_herzog_schonheim_conjecture_small_groups/_index|margolis_2019_herzog_schonheim_conjecture_small_groups/]]: Every partition of a group of order below 1440 into two or more cosets
 repeats an index (the Herzog-Schönheim conjecture there), and the indices
@@ -3662,15 +3651,12 @@ short-interval mean values.
 
 [[matthews_1992_borel_measures/_index|matthews_1992_borel_measures/]]: Profinite invariant measures and their heuristic relation to integer residue frequencies.
 
-[[matthews_leigh_1987_generalized_syracuse_fqx/_index|matthews_leigh_1987_generalized_syracuse_fqx/]]: Matthews–Leigh (1987), J. Number Theory 25, 274–278: the Matthews–Watts
-mappings on F_q[x] and its d-adic completion (mixing stated as there,
-not proved here); two mappings on F_2[x] with provably divergent
-trajectories (Examples 1–2, pages 275–278) whose residues mod x follow
-a block pattern with no frequency limit, the second also with
-periodic trajectories T^{2^n}(g_n) = g_n for every n ≥ 1 (least period
-2^n by its (2.22), a consequence the note does not state); L30's
-matthews_cousin_falsifiers lead pins. PDF read; claims checked, proofs
-unverified.
+[[matthews_leigh_1987_generalized_syracuse_fqx/_index|matthews_leigh_1987_generalized_syracuse_fqx/]]: Matthews–Leigh (1987), J. Number Theory 25, 274–278: Matthews–Watts maps on
+F_q[x] and its d-adic completion (mixing stated, unproved here); two F_2[x]
+maps with provably divergent trajectories (Examples 1–2, pp. 275–278) whose
+mod-x residues follow a block pattern with no frequency limit, the second
+also having periodic points T^{2^n}(g_n) = g_n for n ≥ 1 (least period 2^n
+by (2.22), unstated in note). PDF read; claims checked, proofs unverified.
 
 [[matthews_watts_1984_generalized_syracuse/_index|matthews_watts_1984_generalized_syracuse/]]: Residue-affine maps and Haar-typical residue frequencies on the d-adic completion.
 
@@ -3849,14 +3835,13 @@ trajectory on mu generating symbols has P(n) >= n + mu - 1), the
 complexity theorem the research pages cite as Morse-Hedlund; stated for
 two-sided trajectories.
 
-[[morse_hedlund_1940_sturmian_trajectories/_index|morse_hedlund_1940_sturmian_trajectories/]]: Morse–Hedlund (1940): the comparison (1-balance) condition on two-symbol
-cell-sequences; frequency and the irrational/skew/periodic trichotomy;
-representation by the mechanical sequences T(c, alpha), T'(c, alpha)
-(Theorem 5.3); n + 1 different n-chains for skew and irrational series,
-and for periodic ones below the period (Theorems 3.5-3.7); for irrational
-alpha the recurrency function R(n, alpha) = D_{nu+1} + D_nu + n - 1 for
-D_nu <= n < D_{nu+1} (Theorem 10.1 with (10.15) and (11.2)). The general
-complexity theorem is cited to the 1938 paper, not printed here.
+[[morse_hedlund_1940_sturmian_trajectories/_index|morse_hedlund_1940_sturmian_trajectories/]]: Morse–Hedlund (1940): the 1-balance condition on binary cell-sequences;
+frequency and the irrational/skew/periodic trichotomy; mechanical
+representations T(c, alpha), T'(c, alpha) (Theorem 5.3); n + 1 distinct
+n-chains for skew/irrational sequences and below the period for periodic
+ones (Theorems 3.5-3.7); for irrational alpha, recurrency R(n, alpha) =
+D_{nu+1} + D_nu + n - 1 on D_nu <= n < D_{nu+1} (Theorem 10.1, (10.15),
+(11.2)). Complexity theorem cited to 1938 paper.
 
 [[moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/_index|moser_tardos_2009_constructive_proof_general_lovasz_local_lemma/]]: An algorithmic Lovász local lemma: for bad events determined by independent
 variables under the asymmetric local-lemma condition, resampling the
@@ -3876,13 +3861,13 @@ applications to non-vanishing linear maps, additive bases and the index bound
 e^{c k log log k} for irredundant covers of an abelian group by k cosets.
 Context for residue-class partitions of Z in Kourovka 21.74.
 
-[[nashida_2026_arctic_interpretation_barriers/_index|nashida_2026_arctic_interpretation_barriers/]]: Revision r5 claims: on collatz-T, natural-number matrix interpretations of
-the Endrullis–Waldmann–Zantema form with top-left entries at least 1, and
-arctic interpretations with finite top-left entries, that weakly orient all
-11 rules strictly orient none, in any dimension, so rule removal with them
-alone removes no rule. Unrefereed, AI-assisted preprint; selected source
-statements checked, without a full proof audit. Guarded mechanisms are
-re-derived at author level, including the natural polynomial comparison.
+[[nashida_2026_arctic_interpretation_barriers/_index|nashida_2026_arctic_interpretation_barriers/]]: Revision r5 claims: on collatz-T, Endrullis–Waldmann–Zantema natural-number
+matrix interpretations (top-left >= 1) and arctic interpretations (finite
+top-left) that weakly orient all 11 rules strictly orient none in any
+dimension, so rule removal with them alone fails. Unrefereed, AI-assisted
+preprint; selected statements checked without full proof audit; guarded
+mechanisms re-derived at author level, including the natural polynomial
+comparison.
 
 [[nashida_2026_fixed_barrier_power_saving/_index|nashida_2026_fixed_barrier_power_saving/]]: Zenodo preprint, revision r8 of September 27, 2026: for all N0 >= 1 and
 X >= 0 at most K N0^(-c') X starts N <= X have an ordinary-map orbit that
@@ -4712,15 +4697,12 @@ multiplicative subgroups mod p (BGK, L84, L85).
 
 [[serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
 
-[[seysen_1993_simultaneous_lattice_reduction/_index|seysen_1993_simultaneous_lattice_reduction/]]: Seysen (1993), Simultaneous reduction of a lattice basis and its
-reciprocal basis, Combinatorica 13 (3), 363-376, read in print.
-Theorem 7 (p. 368): every lattice of full rank in R^n has a basis
-whose vectors b_i and reciprocal vectors b_i* satisfy
-|b_i| |b_i*| <= exp(c_2 (ln n)^2) for every i, in the Euclidean norm,
-with c_2 independent of n and given no value. Claims checked; the
-proof was read for structure and is not verified. The paper also
-defines S-reduction and gives an algorithm for S_2-reduction with no
-proved bound.
+[[seysen_1993_simultaneous_lattice_reduction/_index|seysen_1993_simultaneous_lattice_reduction/]]: Seysen (1993), Combinatorica 13(3), 363-376, read in print. Theorem 7 (p.
+368): every full-rank lattice in R^n has a basis b_i with reciprocal basis
+b_i* satisfying |b_i| |b_i*| <= exp(c_2 (ln n)^2) in Euclidean norm for all
+i, with unquantified constant c_2 independent of n. Also defines S-reduction
+and an S_2-reduction algorithm with no proved bound. Claims checked; proof
+read for structure only, not verified.
 
 [[shaik_2026_polylogarithmic_descent_natural_density/_index|shaik_2026_polylogarithmic_descent_natural_density/]]: Zenodo preprint, version 4.0.2, deposited on Hexagon, stating that for all
 U, R tending to infinity, natural density one of n have T^k(n) = Col^l(n)
@@ -4737,14 +4719,12 @@ its mixing coefficient C has log2 log2 log2 C below 176, against more than
 2^172 for Mazur's. Statements checked against the print; proof not
 verified here.
 
-[[sharpe_2026_collatz_critical_line/_index|sharpe_2026_collatz_critical_line/]]: An unrefereed public repository with Lean formalizations. Two of its
-papers exclude infinite parity itineraries for the shortcut map: the
-fixed point of the substitution 1 -> 110, 0 -> 011, by one Padé pair
-of the word's series at 8/9 carried along a functional equation of
-Mahler type; and the mechanical word of slope 1/sqrt 2, by a
-congruence between two orbit points on a periodic stretch. Prior work
-for the Padé mechanism of L13486. Papers read; claims checked, proofs
-not verified, nothing built.
+[[sharpe_2026_collatz_critical_line/_index|sharpe_2026_collatz_critical_line/]]: Unrefereed public repository with Lean formalizations. Two papers exclude
+infinite shortcut parity itineraries: the fixed point of 1 -> 110, 0 -> 011
+via a Padé pair of its series at 8/9 propagated by a Mahler-type functional
+equation, and the mechanical word of slope 1/sqrt 2 via a congruence between
+two orbit points on a periodic stretch. Prior work for L13486's Padé
+mechanism. Papers read; claims checked, proofs unverified, nothing built.
 
 [[shirandami_2023_dense_forests_constructed_grids/_index|shirandami_2023_dense_forests_constructed_grids/]]: Characterizes when finite unions of translated lattices are dense forests,
 and shows that, for almost all rotations, unions of enough rotated lattices
@@ -5450,15 +5430,12 @@ d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10) under
 and Ψ. L12989 consumes Theorem 1 for a fixed-prime exchange-price bound.
 Publisher's PDF read; claims checked, no proof read.
 
-[[yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89, 337–378: part II of the p-adic
-logarithmic forms and group varieties series, refining the 1998 part I.
-Theorem 1 (pages 338–339) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1
-≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
-the constant (1.10), which page 339 says lets part I's n^{n−1} become
-c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Theorem 1 supplies
-native terminal-carry height bounds and the rational 2-adic separation
-used in L10000 and L10004. Journal PDF held; claims checked, no proof
-verified.
+[[yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89, 337–378 (part II, refining 1998 part I).
+Theorem 1 (pp. 338–339) bounds ord_𝔭 Ξ for Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0
+by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2), (1.9) with (1.10),
+replacing part I's n^{n−1} by c_𝔭^{n−1}; Theorem 2 is the δ-form. Supplies
+terminal-carry height bounds and 2-adic separation for L10000 and L10004.
+Journal PDF held; claims checked, proofs unverified.
 
 [[yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
 forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of

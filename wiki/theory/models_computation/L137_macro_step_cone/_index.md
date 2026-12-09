@@ -1,15 +1,12 @@
 ---
 name: theory/models_computation/L137_macro_step_cone
 desc: |
-  L137 (macro-step cone): the MS certificate class restricted to
-  per-shape affine measures keyed mod M on the a-count and/or mod M'
-  on the pair-count is captured EXACTLY by a finite rational cone
-  system (satisfiable over Q iff the class is nonempty), and the
-  decision over the seeded 16-mode x 2-system grid is UNSAT in
-  every cell: 30 cells by on-disk Farkas dual, the j%16 pair by
-  theorem (L139 Corollary S via L138 on D, L138's D' corollary on
-  D'). Macro-stepping does not rescue affine or modulus-keyed
-  measures. Map: shortcut T.
+  L137 (macro-step cone): the MS certificate class restricted to per-shape
+  affine measures keyed mod M on the a-count and/or mod M' on the pair-count
+  is captured exactly by a finite rational cone system (Q-satisfiable iff
+  nonempty), and all 32 cells of the 16-mode x 2-system grid are UNSAT (30 by
+  on-disk Farkas duals; j%16 pair by theorem via L138/L139). Macro-stepping
+  does not rescue affine or modulus-keyed measures. Map: shortcut T.
 tags: []
 sources: []
 id: L137
@@ -55,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L17, L18, L138, L139]
 created: 2026-07-23T17:52:00Z
-updated: 2026-10-07T22:42:05Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/L137_macro_step_cone

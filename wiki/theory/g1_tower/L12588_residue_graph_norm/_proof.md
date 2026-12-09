@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-30T11:15:00Z
-updated: 2026-10-30T11:15:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # A paid residue graph for complete integer fibers — proof
@@ -105,7 +105,7 @@ This volume identity does not control a selected successive minimum.
 The second-moment certificate of L12582 can overpay even in rank one: with
 L=(1,1), Z=(H,0), H>=2, its cost is `1+sqrt(H-1)` while the actual minimum
 is 2. In (GC), r=(0,1), alpha=-1/H, b=0 gives **B=2 for every H>=2**.
-Thus this particular unbounded overpayment obstruction has been repaired.
+Thus (GC) avoids this unbounded overpayment obstruction.
 The new theorem compares cost functionals, not the output of LLL with their
 minimum.
 The proof uses only an integral splitting and a weighted Euclidean metric, so it applies to the general lattice in the statement. In the native application every coefficient, cap and contact tail is retained. The source-zero option permits all nonzero original source values.

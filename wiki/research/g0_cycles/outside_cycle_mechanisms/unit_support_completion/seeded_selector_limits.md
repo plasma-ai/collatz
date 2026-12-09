@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/seeded_selector_limits
@@ -78,8 +78,8 @@ even when every fixed-seed prime is placed in the raw source support.
 ## Exact standing
 
 The source-conditioned supplier remains unknown. Its universal successful form
-is equivalent to the target through the maximal-mean consumer; this is not a
-referee-confirmed weaker keystone. The linked digits, mirror bounds and local
+is equivalent to the target through the maximal-mean consumer; this is not an
+independently confirmed weaker keystone. The linked digits, mirror bounds and local
 prime checks do not prove that every selector is impossible. A frequency of
 zeros at individual primes is not a conclusion about simultaneous vanishing at
 every prime power of the entire conductor.

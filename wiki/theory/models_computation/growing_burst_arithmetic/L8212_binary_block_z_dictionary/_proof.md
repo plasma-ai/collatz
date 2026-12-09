@@ -5,7 +5,7 @@ desc: "The proof at the stated finite or conditional scope."
 tags: []
 sources: []
 created: "2026-10-28T20:43:07Z"
-updated: 2026-10-28T20:53:04Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Two expanding block classes and their Z-number implications
@@ -25,7 +25,7 @@ For the second pair, both offsets are 59 modulo128 and 2187=11 modulo128. The ac
 
 All guarded block starts, including the first, have this form. Conversely this integer recurrence gives g=13epsilon mod16, hence x=128g-17 is 2031 or 1647 modulo2048, the exact length-eleven residues of the words. Its affine endpoint is 128g'-17, so it also has the next guard. A positive ordinary x gives g>=1, and positive g gives positive x. A finite block without the next block's guard need not end in the chart.
 
-For completeness, endpoint integrality for a prescribed shortcut word determines its full parity residue. Inductively the two lifts of a length-j parity residue modulo2^(j+1) give opposite next parities, because the odd multiplier accumulated in j steps is odd. Thus every length-ell word has exactly one residue modulo2^ell; its affine numerator has odd x coefficient and hence the same unique residue. This justifies all intermediate parity conditions used in the converse.
+For completeness, endpoint integrality for a prescribed shortcut word determines its full parity residue. Inductively the two lifts of a length-j parity residue modulo2^(j+1) give opposite next parities, because the odd multiplier accumulated in j steps is odd. Thus every length-ell word has exactly one residue modulo2^ell; its affine numerator has odd x coefficient and hence the same unique residue. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This justifies all intermediate parity conditions used in the converse.
 
 Both affine block maps have multiplier greater than one and strictly positive offsets on positive x, so an infinite block path tends to infinity. In the normalized convention qy'=py+(p-q)epsilon, the first class has y=g, while the second has y=139g in the coset 0 modulo139. No coset is discarded.
 

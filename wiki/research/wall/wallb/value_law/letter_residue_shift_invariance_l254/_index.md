@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/value_law/letter_residue_shift_invariance_l254
 desc: |
-  Approaches to the general-E structure of the equality locus left
-  open by L254: whether EQ_c(r, .) is eventually periodic with period
-  dividing D_{r+1}, the observed constant-FALSE tails being the
-  period-1 case. The missing lemma is residue-pattern stability of the
-  rho-minimizing word past the strip, since P1 shifts single realized
-  words while EQ compares census minima; the recorded routes are a
-  growth law for cheapest INTO-u budgets (L264's question) and a
-  residue-pattern enumeration toward a hands-on r = 2 tail proof,
-  the r = 1 tail being proved for every E on L243.
+  General-E structure of equality locus left open by L254: whether EQ_c(r,
+  .) is eventually periodic with period dividing D_{r+1} (observed
+  constant-FALSE tails are period 1). Missing lemma: residue-pattern
+  stability of rho-minimizing word past the strip (P1 shifts single
+  realized words while EQ compares census minima); routes are a growth law
+  for cheapest INTO-u budgets (L264) and residue-pattern enumeration for
+  an r = 2 tail proof (r = 1 proved for all E on L243).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:38:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/value_law/letter_residue_shift_invariance_l254

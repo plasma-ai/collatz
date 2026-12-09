@@ -5,7 +5,7 @@ desc: "Paired even cuts expose a joint future-depth charge and the exact weighte
 tags: []
 sources: []
 created: 2026-10-28T23:00:00Z
-updated: 2026-10-28T23:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Actual even-step alignment and the complete minimum
@@ -117,4 +117,4 @@ bank sources, the formal 82/81 limit, the previously retained mixed deep
 continuations and the original Mersenne cases. Their finite tests have been
 run; the unknown input is a source-conditioned arithmetic inequality, not
 another finite maximum. The unrestricted supplier remains L528-equivalent;
-there is no referee-confirmed weaker keystone.
+there is no independently confirmed weaker keystone.

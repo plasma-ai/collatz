@@ -17,7 +17,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-26T12:54:00Z
-updated: 2026-10-26T13:03:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2113_forcing_covariant_half_cell_descent
@@ -53,3 +53,7 @@ This refutes a forcing-covariant supplier, not the literal positive integer
 rational cycle, with ordinary U but nonordinary S. It is not an ordinary
 integer source for that selector. The [research analysis](../../../research/g0_cycles/coupled_height_excursions/half_cell_occupancy.md)
 states exactly which premise a repaired argument must retain.
+
+## Roadmap
+
+The stated refutation of forcing-covariant half-cell descent is closed at author standing (tier 0; no independent review or Lean formalization). Retaining the ordinary sum-coordinate premise for the literal $3x+1$ selector remains open as documented in the linked half-cell occupancy analysis.

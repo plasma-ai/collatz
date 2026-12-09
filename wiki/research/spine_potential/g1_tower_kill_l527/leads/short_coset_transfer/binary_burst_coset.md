@@ -4,7 +4,7 @@ desc: Binary burst perturbations admit a nonvanishing parity class; explicit coo
 tags: []
 sources: []
 created: 2026-10-27T22:25:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/binary_burst_coset
@@ -30,7 +30,7 @@ at every contact order. This removes the nonvanishing requirement
 for that specified class. Its uniform ordinary cost is still open. A uniform
 cost estimate would exclude this binary family; arbitrary H1 still
 requires a selection or replacement argument. Neither statement is
-claimed as a referee-confirmed weaker keystone for L527.
+claimed as an independently confirmed weaker keystone for L527.
 
 ## A cost question with every prefix retained
 

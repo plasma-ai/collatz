@@ -1,14 +1,13 @@
 ---
 name: theory/g1_tower/L914_windowed_chain_finiteness
 desc: |
-  L914: the identity between two anchors, with the window carry expanded
-  into its even-step unit terms, is a primitive nondegenerate unit
-  equation whose only non-unit content is the two endpoint banks.
-  Conditional on Evertse, canonical passages with relative margin across
-  a bounded number of even steps are finite, globally; canonical gap-one
-  landings with pd-type sources are finite on every divergent orbit.
-  A pd source also supplies a uniform margin across two arbitrary
-  windows when their total number of even steps is bounded.
+  L914: the two-anchor identity with window carry expanded into even-step unit
+  terms is a primitive nondegenerate unit equation whose only non-unit content
+  is the two endpoint banks. Conditional on Evertse, canonical passages with
+  relative margin over boundedly many even steps are globally finite;
+  canonical gap-one landings with pd-type sources are finite on every
+  divergent orbit; and a pd source yields a uniform margin across two
+  arbitrary windows of bounded total even steps.
 tags: []
 sources: []
 id: L914
@@ -59,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L577]
 created: 2026-10-21T01:26:05Z
-updated: 2026-10-21T02:28:49Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L914_windowed_chain_finiteness

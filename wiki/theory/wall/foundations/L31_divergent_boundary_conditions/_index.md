@@ -102,7 +102,7 @@ status: proved
 tier: 1
 depends_on: [L29, L30]
 created: 2026-07-23T21:00:00Z
-updated: 2026-10-31T20:25:41Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions
@@ -117,14 +117,13 @@ no-11 ceiling, the cycle equation, and the block recoding,
 lemma, (v) by the valuation/0-run identity, (vi) by re-running
 the same accounting on the cousin maps.
 
-[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/_index|evidence/]]: Machine evidence for L31: the exact orbit algebra, golden-mean
-ceiling, de-logarithmed floor chain, and growth envelope at every
-C-step before arrival at 1 of exhaustive and large-starter sweeps
-with the rho closed form; tightness witnesses; the convergent 1/3
-tail; the exact C/T recoding ledger with the interpolation gap;
-the 0-run/valuation identity; the cycle facts with the reversed
-3n-1 comparisons; and the integer power certificates behind every
-constant, including the rigidity room 2^60 > 6^23.
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/_index|evidence/]]: Machine evidence for L31: exact orbit algebra, golden-mean ceiling,
+de-logarithmed floor chain, and growth envelope at every C-step before
+reaching 1 across exhaustive and large-starter sweeps with closed-form rho;
+tightness witnesses; convergent 1/3 tail; exact C/T recoding ledger with
+interpolation gap; 0-run/valuation identity; cycle facts with 3n-1
+comparisons; and integer-power certificates for all constants, including
+rigidity room 2^60 > 6^23.
 
 ***
 

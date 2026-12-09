@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/franklin_involution_closure_fibers/evidence
@@ -37,3 +37,7 @@ python3 cross_necklace_probe.py --max-A 18
 Both are exact enumerations ending `PROBE_OK`; retained finite census data
 is in `assets/closure_fibers.json` (necklace-local) and
 `assets/cross_necklace_census.json` (reflection).
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

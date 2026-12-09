@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 3.3: absolute height intervals
@@ -56,8 +56,8 @@ No bound for points in $T$ and no one-orbit exclusion of $T$ is supplied.
 ## Coverage and dependency
 
 **Read status: claims checked; proof not verified.** Theorem 3.3 on journal
-pp524–525 (files12–13) and the complete hypotheses on p523 (file11) were
-checked against images. The deduction on pp533–534 (files21–22) was read
+pp 524–525 (files 12–13) and the complete hypotheses on p 523 (file 11) were
+checked against images. The deduction on pp 533–534 (files 21–22) was read
 for its height substitution and descent of the exceptional space; it
 uses Theorem 2.3 and Lemmas 5.1–5.2. Those full dependencies and the main
 interval theorem's proof were not verified. In particular, the height bound

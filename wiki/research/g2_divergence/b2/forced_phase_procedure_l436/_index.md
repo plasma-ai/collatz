@@ -2,18 +2,16 @@
 name: research/g2_divergence/b2/forced_phase_procedure_l436
 desc: |
   L436's forced-phase procedure leaves open which mixed-offset Level-M
-  systems admit any Ax4 phase (theta, beta). The procedure forces
-  theta = beta q with one rational q per backward-tree point of a cycle
-  and rules out every phase whenever some genuine odd edge has
-  2q(z) - 1 != 0 with v3(2q(z) - 1) <= 0; the j = 2 menus (1, 5), a
-  Level-M member, and (1, 7), which fails (Nd), admit none, and
-  conjecturally no mixed-offset system does. The door names three
-  missing pieces: an infinite-tree escape argument, non-anchor cycles,
-  and cycle-free components.
+  systems admit an Ax4 phase (theta, beta). It forces theta = beta q (one
+  rational q per cycle backward-tree point) and rules out all phases when
+  a genuine odd edge has 2q(z) - 1 != 0 with v3(2q(z) - 1) <= 0; j = 2
+  menus (1, 5) (Level-M) and (1, 7) (fails (Nd)) admit none, conjecturally
+  no mixed-offset system does. Missing: infinite-tree escape, non-anchor
+  cycles, cycle-free components.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:24:10Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b2/forced_phase_procedure_l436

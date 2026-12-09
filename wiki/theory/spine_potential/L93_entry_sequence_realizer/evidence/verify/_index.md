@@ -2,19 +2,16 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
 desc: |
   Independent verification records for L93: refutation_review/
-  (verdict refuted-as-stated on two side clauses; grade PASS, no tier),
-  refutation_review_2/ on the text repaired after it (verdict as
-  written refutation-failed; grade FAIL on the verdict category only, the
-  explicitness side clause refuted-as-stated; no tier),
-  refutation_review_3/ on the text repaired again
-  (refutation-failed; PASS, tier 1 asserted for that text), and
-  refutation_review_4/ on the statement repaired after it
-  (refutation-failed; PASS, tier 1 accepted under conditions C1 to C3),
-  the acceptance the card's tier cites.
+  (refuted-as-stated on two side clauses; PASS, no tier); refutation_review_2/
+  on repaired text (report refutation-failed; grade FAIL on verdict category,
+  explicitness clause refuted; no tier); refutation_review_3/ on re-repaired
+  text (refutation-failed; PASS, tier 1 for that text); and
+  refutation_review_4/ on the subsequent repair (refutation-failed; PASS, tier
+  1 accepted under C1-C3, cited by card).
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
@@ -48,14 +45,12 @@ check; both by fresh-context sessions named by role and model; no
 exposure disclosed.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/_index|refutation_review_4/]]: Independent refutation-charge whole-claim review of L93 as of
-2026-11-11T00:49:26Z, the statement as repaired after
-refutation_review_3/: the reviewer's report (verdict
-refutation-failed; ten findings, none a counterexample) with three
-programs, and the separate grader's grade (PASS; tier 1 accepted under
-conditions C1 to C3, the acceptance L93's tier 1 cites; no tier 2)
-with four programs, both by fresh-context sessions named by role and
-model; an earlier VOID grade of the record before its report was
-filed; no exposure disclosed.
+2026-11-11T00:49:26Z (repaired after refutation_review_3/), by separate
+fresh-context sessions: reviewer's report (verdict refutation-failed; ten
+non-counterexample findings) with three programs, and grader's grade (PASS;
+tier 1 accepted under C1-C3, cited by L93's tier 1; no tier 2) with four
+programs; plus an earlier VOID grade before report filing. No exposure
+disclosed.
 
 ***
 

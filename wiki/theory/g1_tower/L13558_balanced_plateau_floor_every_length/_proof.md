@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T09:10:55Z
-updated: 2026-12-03T09:10:55Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L13558_balanced_plateau_floor_every_length/_proof
@@ -62,7 +62,7 @@ exactly when $x'\not\equiv x$ modulo $2^{\lambda+1}$. So the two
 classes modulo $2^{\lambda+1}$ inside that class have the two
 parities at the next term, and one of them follows the next letter.
 The classes of the prefixes of an infinite word are nested, and one
-2-adic integer lies in all of them. $\square$
+2-adic integer lies in all of them. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) $\square$
 
 ## 2. The follower of an eventually periodic word
 

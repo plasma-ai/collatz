@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/trajectory_forcing_kill_l41/doors/single_rate_reduction
 desc: |
-  Walled door: the attempt to prove the arctic/tropical kills via a
-  SINGLE global rate ("a max of finitely many linear-periodic
-  sequences is again eventually linear-periodic") is false for
-  reducible matrices -- the dim-3 witness on _proof.md has rate 1 on
-  even n and 0 on odd n. Walled by Lemma N on _proof.md, whose
-  per-residue form absorbs the reducible regime; a hostile
-  re-derivation of Lemma N's exchange and stabilization steps,
-  described here with no record retained, found no residual
-  single-rate assumption.
+  Walled door: proving arctic/tropical kills via a single global rate
+  ("max of finitely many linear-periodic sequences is eventually
+  linear-periodic") fails for reducible matrices -- dim-3 witness on
+  _proof.md has rate 1 on even n and 0 on odd n. Walled by Lemma N on
+  _proof.md, whose per-residue form absorbs reducible matrices; a hostile
+  re-derivation of Lemma N's exchange and stabilization steps (no record
+  retained) found no residual single-rate assumption.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:53:02Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/trajectory_forcing_kill_l41/doors/single_rate_reduction

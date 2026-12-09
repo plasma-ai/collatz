@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: ["L9560"]
 created: 2026-10-28T13:15:00Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/L9563_maximum_class_charge_obstructions
@@ -31,3 +31,7 @@ updated: 2026-10-28T13:18:20Z
 Author-recorded theorem, tier 0. The [[theory/models_computation/L9563_maximum_class_charge_obstructions/_proof|proof]] gives the argument.
 
 The [[research/record_depth_duality/escaping_images/cutoff_windows/_index|cutoff-window sketch]] states the conditional consumer and the exact remaining inputs. Its [[research/record_depth_duality/escaping_images/cutoff_windows/evidence/_index|executable evidence]] checks native witnesses and finite tests; it supplies no asymptotic premise or independent verification.
+
+## Roadmap
+
+The stated obstructions to fixed-lag interval-width contraction and single-class domination are closed at author standing (tier 0; no independent review or Lean formalization). Finding an alternative multi-class or variable-lag mechanism for [[theory/models_computation/L9562_cofinal_logarithmic_escape/_index|L9562]] in [[research/record_depth_duality/escaping_images/cutoff_windows/_index|the cutoff-window sketch]] remains open.

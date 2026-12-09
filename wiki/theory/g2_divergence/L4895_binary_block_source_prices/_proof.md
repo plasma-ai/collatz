@@ -5,7 +5,7 @@ desc: "Nested cylinder minima exactly encode the ordinary-source obstruction; pe
 tags: []
 sources: []
 created: 2026-10-28T14:20:00Z
-updated: 2026-10-28T14:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Block prices, periodic exclusion and bounded-lag descent
@@ -47,7 +47,7 @@ For an address sigma of k blocks, compose (1) to get
 
 A finite parity word has a unique binary residue cylinder: induction on
 its length determines the next original bit since the odd multiplier is
-invertible modulo two. Therefore the cylinder in (2) has least positive
+invertible modulo two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Therefore the cylinder in (2) has least positive
 representative
 
     r_sigma=(-B_sigma)*(243^k)^(-1) mod 2^(7k).   (3)

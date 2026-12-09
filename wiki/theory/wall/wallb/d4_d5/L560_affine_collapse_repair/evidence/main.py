@@ -76,7 +76,7 @@ def syracuse_orbit(n0: int, k: int, q: int, c: int) -> tuple[list[int], list[int
     for _ in range(k):
         a = v2(q * n + c)
         vals.append(a)
-        n = (q * n + c) // 2 ** a
+        n = (q * n + c) // 2**a
         terms.append(n)
     return terms, vals
 
@@ -92,13 +92,12 @@ def affine_identity_ok(depth: int, starts: tuple[int, ...]) -> bool:
             for i, n_i in enumerate(terms):
                 c_i = c * sum(q ** (i - 1 - j) * 2 ** partial[j] for j in range(i))
                 # Lemma 1: an identity between integers.
-                if n_i * 2 ** partial[i] != q ** i * n0 + c_i:
+                if n_i * 2 ** partial[i] != q**i * n0 + c_i:
                     return False
                 # Lemma 2: the label is a word-determined affine image.
                 for mod in ODD_MODULI:
                     transported = (
-                        (q ** i * (n0 % mod) + c_i)
-                        * pow(2 ** partial[i], -1, mod)
+                        (q**i * (n0 % mod) + c_i) * pow(2 ** partial[i], -1, mod)
                     ) % mod
                     if transported != n_i % mod:
                         return False
@@ -110,7 +109,7 @@ def joint_reconstruction_ok(depth: int, window_bits: int) -> bool:
     for q, c in GRID_QC:
         for mod in (3, 5):
             table: dict[tuple[int, tuple[int, ...]], tuple[int, ...]] = {}
-            for n0 in range(1, 2 ** window_bits, 2):
+            for n0 in range(1, 2**window_bits, 2):
                 terms, vals = syracuse_orbit(n0, depth, q, c)
                 word = tuple(a % 2 for a in vals)
                 joint = tuple(n % mod for n in terms)
@@ -131,13 +130,12 @@ def scaling_lemma_ok(max_s: int, max_k: int) -> bool:
             for a in range(1 << s):
                 period = 1 << (k + s + 1)
                 scaled = {
-                    (2 ** k * y) % period
-                    for y in range(period)
-                    if y % (1 << s) == a
+                    (2**k * y) % period for y in range(period) if y % (1 << s) == a
                 }
                 predicted = {
-                    x for x in range(period)
-                    if x % (1 << (k + s)) == (2 ** k * a) % (1 << (k + s))
+                    x
+                    for x in range(period)
+                    if x % (1 << (k + s)) == (2**k * a) % (1 << (k + s))
                 }
                 if scaled != predicted:
                     return False
@@ -173,7 +171,10 @@ def jump_z(t: int) -> int:
     """Return the JUMP_X parameter residue z_t = (2^(t+1) r_t - 1)/3."""
     r = 1 if t % 2 else 5
     z = ((1 << (t + 1)) * r - 1) // 3
-    assert 3 * z + 1 == (1 << (t + 1)) * r and r % 2 == 1
+    if not (3 * z + 1 == (1 << (t + 1)) * r and r % 2 == 1):
+        raise AssertionError(
+            'check failed: 3 * z + 1 == (1 << (t + 1)) * r and r % 2 == 1'
+        )
     return z
 
 
@@ -184,7 +185,8 @@ def jump_prices_ok(windows: tuple[int, ...], depths: tuple[int, ...]) -> bool:
             # JUMP_X1 union at depth >= t: {2^K y : y == -1 mod 2^t}
             period = 1 << (K + t + 2)
             j1 = [
-                x for x in range(period)
+                x
+                for x in range(period)
                 if x % (1 << K) == 0 and ((x >> K) + 1) % (1 << t) == 0
             ]
             if Fraction(len(j1), period) != Fraction(1, 1 << (K + t)):
@@ -193,7 +195,8 @@ def jump_prices_ok(windows: tuple[int, ...], depths: tuple[int, ...]) -> bool:
             z_t, mod = jump_z(t), 1 << (t + 2)
             period = 1 << (K - 1 + t + 3)
             jx = [
-                x for x in range(period)
+                x
+                for x in range(period)
                 if x % (1 << (K - 1)) == 0 and (x >> (K - 1)) % mod == z_t % mod
             ]
             if Fraction(len(jx), period) != Fraction(1, 1 << (K + t + 1)):
@@ -202,7 +205,8 @@ def jump_prices_ok(windows: tuple[int, ...], depths: tuple[int, ...]) -> bool:
             umod = 1 << (t + 1)
             ures = (-pow(3, -1, umod)) % umod
             jxu = [
-                x for x in range(period)
+                x
+                for x in range(period)
                 if x % (1 << (K - 1)) == 0 and (x >> (K - 1)) % umod == ures
             ]
             if Fraction(len(jxu), period) != Fraction(1, 1 << (K + t)):
@@ -222,8 +226,7 @@ def compound_prices_ok(depths: tuple[int, ...], unions: tuple[int, ...]) -> bool
     for t in depths:
         period = 1 << (t + 4)
         members = [
-            x for x in range(period)
-            if x % 2 == 0 and v2(3 * (x // 2) + 1) == t + 1
+            x for x in range(period) if x % 2 == 0 and v2(3 * (x // 2) + 1) == t + 1
         ]
         params = [z for z in range(period) if v2(3 * z + 1) == t + 1]
         member_mod, param_mod = 1 << (t + 3), 1 << (t + 2)
@@ -248,7 +251,8 @@ def compound_prices_ok(depths: tuple[int, ...], unions: tuple[int, ...]) -> bool
     for T in unions:
         period = 1 << (T + 3)
         union = [
-            x for x in range(period)
+            x
+            for x in range(period)
             if x % 2 == 0 and (3 * (x // 2) + 1) % (1 << (T + 1)) == 0
         ]
         umod = 1 << (T + 2)
@@ -270,10 +274,7 @@ def ledger_totals_ok(deep_offsets: tuple[int, ...]) -> bool:
             t_min = K + m + 6
             for offset in deep_offsets:
                 T = t_min + offset
-                total = (
-                    Fraction(1, 1 << T) * 2
-                    + Fraction(1, 1 << (K + T)) * 2
-                )
+                total = Fraction(1, 1 << T) * 2 + Fraction(1, 1 << (K + T)) * 2
                 if total != Fraction(1, 1 << (T - 1)) + Fraction(1, 1 << (K + T - 1)):
                     return False
                 if total <= 0:
@@ -290,21 +291,21 @@ def five_family_census_ok(K: int, T: int) -> bool:
     climb = {x for x in range(period) if (x + 1) % (1 << T) == 0}
     desc = {x for x in range(period) if x % (1 << T) == 0}
     jump_x1 = {
-        x for x in range(period)
-        if x % (1 << K) == 0 and ((x >> K) + 1) % (1 << T) == 0
+        x for x in range(period) if x % (1 << K) == 0 and ((x >> K) + 1) % (1 << T) == 0
     }
     jump_x = {
-        x for x in range(period)
-        if x % (1 << (K - 1)) == 0
-        and (3 * (x >> (K - 1)) + 1) % (1 << (T + 1)) == 0
+        x
+        for x in range(period)
+        if x % (1 << (K - 1)) == 0 and (3 * (x >> (K - 1)) + 1) % (1 << (T + 1)) == 0
     }
     compound = {
-        x for x in range(period)
+        x
+        for x in range(period)
         if x % 2 == 0 and (3 * (x // 2) + 1) % (1 << (T + 1)) == 0
     }
     families = (climb, desc, jump_x1, jump_x, compound)
     for i, a in enumerate(families):
-        for b in families[i + 1:]:
+        for b in families[i + 1 :]:
             if a & b:
                 return False
     four = Fraction(len(climb | desc | jump_x1 | jump_x), period)
@@ -319,12 +320,10 @@ def twin_transport_ok(depths: tuple[int, ...], unions: tuple[int, ...]) -> bool:
     for t in depths:
         period = 1 << (t + 4)
         primary = {
-            x for x in range(period)
-            if x % 2 == 0 and v2(3 * (x // 2) + 1) == t + 1
+            x for x in range(period) if x % 2 == 0 and v2(3 * (x // 2) + 1) == t + 1
         }
         mirrored = {
-            x for x in range(period)
-            if x % 2 == 0 and v2(3 * (x // 2) - 1) == t + 1
+            x for x in range(period) if x % 2 == 0 and v2(3 * (x // 2) - 1) == t + 1
         }
         mod = 1 << (t + 3)
         if len({x % mod for x in mirrored}) != 1:
@@ -345,11 +344,13 @@ def twin_transport_ok(depths: tuple[int, ...], unions: tuple[int, ...]) -> bool:
     for T in unions:
         period = 1 << (T + 3)
         prim = [
-            x for x in range(period)
+            x
+            for x in range(period)
             if x % 2 == 0 and (3 * (x // 2) + 1) % (1 << (T + 1)) == 0
         ]
         mirr = [
-            x for x in range(period)
+            x
+            for x in range(period)
             if x % 2 == 0 and (3 * (x // 2) - 1) % (1 << (T + 1)) == 0
         ]
         if Fraction(len(prim), period) != Fraction(1, 1 << (T + 2)):
@@ -384,7 +385,9 @@ def anchor_sheet_ok(max_s: int) -> bool:
             mod = 1 << s
             predicted = (-c * pow(q - 2, -1, mod)) % mod
             ones = tuple([1] * s)
-            if [x for x in range(mod) if parity_word(x, s, q, c) == ones] != [predicted]:
+            if [x for x in range(mod) if parity_word(x, s, q, c) == ones] != [
+                predicted
+            ]:
                 return False
     return True
 
@@ -393,11 +396,11 @@ def crt_shares_ok(depths: tuple[int, ...]) -> bool:
     """Check Lemma 9: 2-power-step APs meet every odd-M class once."""
     for t in depths:
         specs = (
-            ((1 << t) - 1, 1 << (t + 1)),          # CLIMB
-            (1 << t, 1 << (t + 1)),                # DESC
-            (2 * ((1 << t) - 1), 1 << (t + 2)),    # JUMP_X1 at K = 1
-            (jump_z(t), 1 << (t + 2)),             # JUMP_X at K = 1
-            (2 * jump_z(t), 1 << (t + 3)),         # EVEN3X1 (corrected)
+            ((1 << t) - 1, 1 << (t + 1)),  # CLIMB
+            (1 << t, 1 << (t + 1)),  # DESC
+            (2 * ((1 << t) - 1), 1 << (t + 2)),  # JUMP_X1 at K = 1
+            (jump_z(t), 1 << (t + 2)),  # JUMP_X at K = 1
+            (2 * jump_z(t), 1 << (t + 3)),  # EVEN3X1 (corrected)
         )
         for base, step in specs:
             for mod in ODD_MODULI:
@@ -429,7 +432,7 @@ def main() -> int:
     checker = Checker()
 
     # 1-2. the collapse identity, label transport, joint reconstruction
-    starts = (2 ** 180 + 1, 2 ** 180 + 3, 3 ** 40 + 2, 2 ** 61 - 1)
+    starts = (2**180 + 1, 2**180 + 3, 3**40 + 2, 2**61 - 1)
     depth = 6 if arguments.quick else 14
     checker.check(
         'affine identity + label transport, six (q, c), odd M in '
@@ -437,8 +440,7 @@ def main() -> int:
         affine_identity_ok(depth, starts),
     )
     checker.check(
-        'pointwise joint reconstruction from (label, word, c) on a full '
-        'residue window',
+        'pointwise joint reconstruction from (label, word, c) on a full residue window',
         joint_reconstruction_ok(4, 10 if arguments.quick else 13),
     )
 
@@ -498,7 +500,8 @@ def main() -> int:
     checker.check(
         'AP-tail positivity and the exact 1/M density band',
         ap_tail_instances_ok(
-            ((7, 1 << 8, 1 << 14),) if arguments.quick
+            ((7, 1 << 8, 1 << 14),)
+            if arguments.quick
             else ((7, 1 << 8, 1 << 16), (15, 1 << 10, 1 << 16))
         ),
     )

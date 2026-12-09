@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T00:43:51Z
-updated: 2026-12-02T00:43:51Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_proof
@@ -86,7 +86,7 @@ $w$, $i$ is the number of even letters of $w$, $a=h-i$, and
 $y_w=T^h(n_w)$. There is one such $n_w$: by clause (A) of
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]
 the first $h$ parities of an integer depend only on its residue modulo
-$2^h$, and each word comes from one residue. For $v\ge0$ put $G_w(v)=1$ if
+$2^h$, and each word comes from one residue. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) For $v\ge0$ put $G_w(v)=1$ if
 $E_{(D-1)h}(v)\le s-i$ and $G_w(v)=0$ otherwise, and for
 $0\le k\le a$ let $F_k(c)$ be the mean of $G_w$ over the integers
 $v\in[0,3^a)$ with $v\equiv c\pmod{3^k}$. When $\tau\le a$ for every

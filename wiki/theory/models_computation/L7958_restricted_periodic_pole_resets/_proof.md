@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T16:26:47Z
-updated: 2026-10-27T16:26:47Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/L7958_restricted_periodic_pole_resets/_proof
@@ -17,7 +17,7 @@ updated: 2026-10-27T16:26:47Z
 The parity map sends the $2^m$ input classes modulo $2^m$
 bijectively to binary words of length $m$. Inductively, the two
 lifts of one length-$m$ cylinder have $m$th iterates differing by an
-odd number, hence opposite next parities. The same assertion on
+odd number, hence opposite next parities. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The same assertion on
 $\mathbb Z_2$ implies that the number of initial agreeing parity
 bits of two distinct inputs equals the valuation of their difference.
 

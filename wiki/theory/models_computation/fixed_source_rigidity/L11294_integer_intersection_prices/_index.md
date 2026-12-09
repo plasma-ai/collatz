@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T10:15:00Z
-updated: 2026-10-29T10:22:12Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L11294: exact source prices of integer-intersection coordinates
@@ -43,3 +43,7 @@ exhausts 17552 complete cylinders at the native ratios and 3/2, and checks
 4096 sampled Newton identities plus the explicit counterexample. It retains
 all banks, native classes and endpoints. Finite cylinder realizers vary with
 the word and supply no infinite ordinary source.
+
+## Roadmap
+
+The stated two-sided CRT cylinder, backward-lifetime, and Newton-carry identities are closed at author standing (tier 0; no independent review or Lean formalization). Resolving the coupled small-interval survivor distribution question in [[research/models_computation/source_arithmetic_tools/rigidity/survivor_intersections|the survivor-intersections sketch]] remains open.

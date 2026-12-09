@@ -1,16 +1,12 @@
 ---
 name: theory/g2_divergence/L13545_path_cost_negative_base_weight
 desc: |
-  The cost of the paths of L13516 is, up to the factor 5, the number
-  of non-zero digits in base -3/2: d(m) + 1 <= w(m) <= 5 (d(m) + 1).
-  So the one-ratio hypothesis (T) says that every integer has a
-  positive proportion of non-zero digits in that base, and the floor
-  of L13543 bounds the digit count from below. Costs of products are
-  at most 34 times the product of the costs. The digit columns of
-  consecutive squares are bounded from above by the cost of the root
-  and from below by a second difference, and a polynomial floor for
-  the cost is reduced, both ways, to a count of occupied columns. No
-  hypothesis is proved. An author-recorded proof on two claims.
+  Up to factor 5, L13516's path cost w(m) equals the nonzero base-(-3/2) digit
+  count d(m): d(m) + 1 <= w(m) <= 5(d(m) + 1). Thus hypothesis (T) asserts a
+  positive share of nonzero base-(-3/2) digits, and L13543 lower-bounds d(m).
+  Products satisfy w(ab) <= 34 w(a) w(b); consecutive-square digit columns are
+  bounded above by root cost and below by a second difference; a polynomial
+  cost floor reduces both ways to occupied columns. Unproved; author-recorded.
 tags: []
 sources:
   - Lucia Rossi and Jörg M. Thuswaldner, A number system with base
@@ -57,21 +53,19 @@ status: proved
 tier: 0
 depends_on: ["L13516", "L13543"]
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13545_path_cost_negative_base_weight
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_proof|_proof]]: The proof of L13545. The division by -3/2 with digits 0, 1, 2 and
-its roundoff; the carries that turn an integer polynomial at -3/2
-into the digits of its value, and a count of the digits they leave;
-the two comparisons between the cost of a path and the number of
-non-zero digits; products; the columns of consecutive squares, from
-above by the cost of the root and from below by a second difference;
-and the two reductions of a polynomial floor for the cost to a count
-of occupied columns. Complete on the page.
+[[theory/g2_divergence/L13545_path_cost_negative_base_weight/_proof|_proof]]: Self-contained proof of L13545: base-(-3/2) division with digits {0, 1, 2}
+and roundoff; carry resolution from integer polynomials at -3/2 to digits
+and surviving-digit counts; two-sided comparison between path cost and
+nonzero digit count; product bound; consecutive-square column bounds (upper
+via root cost, lower via second difference); and two-way reduction of a
+polynomial cost floor to occupied column counts.
 
 [[theory/g2_divergence/L13545_path_cost_negative_base_weight/evidence/_index|evidence/]]: Exact checks for the comparison of path cost with the digits in base
 -3/2: the division and its uniqueness, the roundoff and the time a

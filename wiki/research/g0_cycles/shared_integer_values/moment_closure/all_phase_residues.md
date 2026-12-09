@@ -6,7 +6,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/moment_closure/all_phase_residues
@@ -66,7 +66,7 @@ L2180 gives G even, gcd(G,d)=1, H>0 and G|2(2^H-1). A fixture in the
 stated domain would satisfy G>=2M>2d. The estimate G<=2d for every
 positive rational unit cycle of minimum greater than one would therefore
 exclude it. **That estimate is open here.** It is neither inferred from
-the divisibility nor presented as a referee-confirmed weaker keystone.
+the divisibility nor presented as an independently confirmed weaker keystone.
 
 The complete 428 rotation classes with K<=8, 3^K<2^E<4^K and minimum
 greater than one have maximum G/(2d)=3/5, at (19,31,49)/5 with word

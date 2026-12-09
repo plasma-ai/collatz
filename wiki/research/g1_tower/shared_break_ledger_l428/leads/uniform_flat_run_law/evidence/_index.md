@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/evidence
@@ -32,3 +32,7 @@ score comparison.
 Both checkers are fail-loud and exit nonzero on any mismatch; the seed and
 its anchor quadruple are stated in the parent entry, so the kill is
 re-verifiable from this directory alone.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -1,14 +1,12 @@
 ---
 name: theory/spine_potential/L13530_no_long_core_above_half_floor
 desc: |
-  Open: no odd y has a core of at least 16 b(y) odd terms, with
-  16 G <= 7 j, whose terms all stay above half the bit length of y. By
-  L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
-  below 21/64 for the number of such y of h bits is already enough. The
-  exponent proved is 0.96446, below the 0.96664 that separate fourth
-  moments of chunks cannot pass; one block of free parities cannot give
-  less than about 0.95, and the model of independent parities predicts
-  no such y at large size. No such y exists below 2^40.
+  Open: no odd y has a core of >= 16 b(y) odd terms (16 G <= 7 j) all staying
+  above half the bit length of y. By L13529 this yields L13523 slope 16/7 and
+  L527 (exponent < 21/64 on h-bit counts already suffices). Proved exponent is
+  0.96446, beating the 0.96664 barrier of separate chunk fourth moments; one
+  free-parity block cannot pass ~0.95, while independent parities predict no
+  large y. None exists below 2^40.
 tags: []
 sources: []
 id: L13530
@@ -25,7 +23,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-12-01T15:03:21Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13530_no_long_core_above_half_floor

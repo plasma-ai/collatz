@@ -42,7 +42,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:15:13Z
-updated: 2026-12-07T09:33:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13596_sharp_bounded_depth_wait_and_reciprocal_mass
@@ -137,3 +137,8 @@ and parity-prefix injectivity on `[2^j, 2^(j+1))` (`j = 0..10`), exact
 rational truncation identities for `G_B(1/2) = 2^(B+2) - 2` and
 `sum_(j >= 1) F_B^(1)(j) / 2^j = 2^(B+1) - 2` (`B = 1..10`), and direct
 enumeration of `S_B` below `2^13` (`2^10` under `--quick`).
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Determine whether the residual unbounded-depth branch `E_10` of `FaceDIV` can be emptied without `L683` (`FLOOR`).

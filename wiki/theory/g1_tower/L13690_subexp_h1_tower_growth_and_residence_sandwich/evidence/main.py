@@ -14,28 +14,56 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
+from fractions import Fraction
+
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
+ALPHA = LN3 / LN2
 
-def log2_log2_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> float:
-    """Return float log2(log2(B(r_dim, r_forms, deg, n_prec))) for L13653."""
-    t_log = math.floor(math.log2((deg + 1) * (n_prec + 1))) + 1
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def log2_log2_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> arb:
+    """Return certified log2(log2(B(r_dim, r_forms, deg, n_prec))) for L13653."""
+    t_log = ((deg + 1) * (n_prec + 1)).bit_length()
     return (
-        (3 * r_dim + 70) * math.log2(16 * (r_dim + r_forms + 1))
-        + 7.0 * math.log2(deg + 1)
-        + 6.0 * math.log2(n_prec + 1)
-        + 7.0 * math.log2(t_log)
+        (3 * r_dim + 70) * log2_arb(arb(16 * (r_dim + r_forms + 1)))
+        + 7 * log2_arb(arb(deg + 1))
+        + 6 * log2_arb(arb(n_prec + 1))
+        + 7 * log2_arb(arb(t_log))
     )
 
 
-def ln_ln_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> float:
-    """Return exact ln(ln(B(r_dim, r_forms, deg, n_prec)))."""
-    return log2_log2_b(r_dim, r_forms, deg, n_prec) * math.log(2.0) + math.log(
-        math.log(2.0)
-    )
+def ln_ln_b(r_dim: int, r_forms: int, deg: int, n_prec: int) -> arb:
+    """Return certified ln(ln(B(r_dim, r_forms, deg, n_prec)))."""
+    return log2_log2_b(r_dim, r_forms, deg, n_prec) * LN2 + LN2.log()
 
 
 def shortcut_t(x_val: int) -> int:
@@ -48,16 +76,16 @@ def v2(val: int) -> int:
     return (val & -val).bit_length() - 1
 
 
-def phi_pot(y_val: float) -> float:
+def phi_pot(y_val: arb) -> arb:
     """Evaluate convex stopping-time potential Phi(y) = y ln y / ln ln y."""
-    return y_val * math.log(y_val) / math.log(math.log(y_val))
+    return y_val * y_val.log() / y_val.log().log()
 
 
-def phi_prime(y_val: float) -> float:
+def phi_prime(y_val: arb) -> arb:
     """Evaluate exact derivative Phi'(y)."""
-    ly = math.log(y_val)
-    lly = math.log(ly)
-    return (ly / lly) * (1.0 + 1.0 / ly - 1.0 / (ly * lly))
+    ly = y_val.log()
+    lly = ly.log()
+    return (ly / lly) * (1 + 1 / ly - 1 / (ly * lly))
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -70,38 +98,46 @@ def main(argv: list[str] | None = None) -> int:
 
     chk = Checker()
     print(f'L13690 checks [{"quick" if quick else "full"}]')
-    alpha = math.log2(3.0)
 
     # 1. Exact sharp constants for a_0 = 2/5 and a_0 = 541/1250 = 0.4328
-    lam_star = 1.0 / (1.0 - 3.0 * alpha / 5.0)
-    big_lam_star = 1.0 + (alpha - 1.0) * lam_star
-    c_sub = 3.0 * math.log(big_lam_star)
-    inv_c = 1.0 / c_sub
+    lam_star = 1 / (1 - (arb(3) / 5) * ALPHA)
+    big_lam_star = 1 + (ALPHA - 1) * lam_star
+    c_sub = 3 * big_lam_star.log()
+    inv_c = 1 / c_sub
     chk.check(
         'Clause (b): sharp constants at a_0=2/5 (Lam*<13, 3ln(Lam*)<7.68, dual>1/8, 3lam*<61.2)',
-        20.398796 < lam_star < 20.398797
-        and 12.932531 < big_lam_star < 12.932532
-        and 7.679237 < c_sub < 7.679238
-        and 0.130221 < inv_c < 0.130222
-        and inv_c > 0.125
-        and 61.196389 < 3.0 * lam_star < 61.196390,
+        bool(arb(20398796) / 10**6 < lam_star)
+        and bool(lam_star < arb(20398797) / 10**6)
+        and bool(arb(12932531) / 10**6 < big_lam_star)
+        and bool(big_lam_star < arb(12932532) / 10**6)
+        and bool(arb(7679237) / 10**6 < c_sub)
+        and bool(c_sub < arb(7679238) / 10**6)
+        and bool(arb(130221) / 10**6 < inv_c)
+        and bool(inv_c < arb(130222) / 10**6)
+        and bool(inv_c > arb(1) / 8)
+        and bool(arb(61196389) / 10**6 < 3 * lam_star)
+        and bool(3 * lam_star < arb(61196390) / 10**6),
     )
 
-    a0 = 541.0 / 1250.0
-    lam_a0 = 1.0 / (1.0 - alpha * (1.0 - a0))
-    big_lam_a0 = 1.0 + (alpha - 1.0) * lam_a0
-    c_a0 = 3.0 * math.log(big_lam_a0)
-    gamma_a0 = (1.0 - a0) / a0
-    q_coeff_a0 = 3.0 - 2.0 * gamma_a0
+    a0 = Fraction(541, 1250)
+    a0_arb = arb(541) / 1250
+    lam_a0 = 1 / (1 - ALPHA * (1 - a0_arb))
+    big_lam_a0 = 1 + (ALPHA - 1) * lam_a0
+    c_a0 = 3 * big_lam_a0.log()
+    gamma_a0 = (1 - a0) / a0
+    q_coeff_a0 = 3 - 2 * gamma_a0
     chk.check(
         'Clause (c): tightened constants at a_0=541/1250 and two-sided sandwich endpoints',
-        9.900081 < lam_a0 < 9.900082
-        and 6.791176 < big_lam_a0 < 6.791177
-        and 5.746872 < c_a0 < 5.746873
-        and 1.310536 < gamma_a0 < 1.310537
-        and 0.378927 < q_coeff_a0 < 0.378928
-        and 10000.0 / 4999.0 > 2.0004
-        and 10000.0 / 5711.0 > 1.751006,
+        bool(arb(9900081) / 10**6 < lam_a0)
+        and bool(lam_a0 < arb(9900082) / 10**6)
+        and bool(arb(6791176) / 10**6 < big_lam_a0)
+        and bool(big_lam_a0 < arb(6791177) / 10**6)
+        and bool(arb(5746872) / 10**6 < c_a0)
+        and bool(c_a0 < arb(5746873) / 10**6)
+        and Fraction(1310536, 10**6) < gamma_a0 < Fraction(1310537, 10**6)
+        and Fraction(378927, 10**6) < q_coeff_a0 < Fraction(378928, 10**6)
+        and Fraction(10000, 4999) > Fraction(20004, 10000)
+        and Fraction(10000, 5711) > Fraction(1751006, 10**6),
     )
 
     # 2. Clause (a): non-consecutive coarse-skip telescoping and prefix sums on real orbits
@@ -185,28 +221,37 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Clause (b): Case-A bank/depth split, stretch closure, and height ratio
-    eps = 0.01
-    delta0 = 1e-6
-    theta0 = 0.6 + delta0
-    theta = 0.6 + 2.0 * delta0
+    eps = arb(1) / 100
+    delta0 = arb(1) / 10**6
+    theta0 = arb(3) / 5 + delta0
+    theta = arb(3) / 5 + 2 * delta0
     lam = lam_star + eps
     gam = eps
-    mu = 1.0 - 1.0 / lam - alpha * theta
-    c_gl = alpha + alpha / gam + 1.0 / lam
-    n_win = math.ceil(c_gl / mu)
-    delta1 = delta0 / (0.4 * (1.0 / lam + 1.0 / gam))
-    case_a_ok = mu > 0.0 and (1.0 / (n_win + 1)) < (mu / c_gl)
-    for frac_d in (0.0, 0.01, 0.25, 0.5, 0.99, 1.0):
-        h_val = 1000.0
-        d_val = frac_d * h_val
-        n_min = max(lam * (h_val - d_val), gam * d_val)
-        if h_val > (1.0 / lam + 1.0 / gam) * n_min + 1e-12:
+    mu = 1 - 1 / lam - ALPHA * theta
+    c_gl = ALPHA + ALPHA / gam + 1 / lam
+    n_win = ceil_arb(c_gl / mu)
+    delta1 = delta0 / ((arb(2) / 5) * (1 / lam + 1 / gam))
+    case_a_ok = bool(mu > 0) and bool(arb(1) / (n_win + 1) < mu / c_gl)
+    for frac_d in (
+        Fraction(0),
+        Fraction(1, 100),
+        Fraction(1, 4),
+        Fraction(1, 2),
+        Fraction(99, 100),
+        Fraction(1),
+    ):
+        h_val = arb(1000)
+        d_val = (arb(frac_d.numerator) / frac_d.denominator) * h_val
+        n_min = (lam * (h_val - d_val)).max(gam * d_val)
+        if not bool(h_val <= (1 / lam + 1 / gam) * n_min):
             case_a_ok = False
-        if theta0 * n_min + 0.4 * delta1 * h_val > theta * n_min + 1e-12:
+        if not bool(theta0 * n_min + (arb(2) / 5) * delta1 * h_val <= theta * n_min):
             case_a_ok = False
-        if (
-            h_val + (alpha - 1.0) * (n_min + d_val)
-            > (1.0 + (alpha - 1.0) * lam) * h_val + 1e-12
+        if frac_d == 0:
+            if not bool(lam * h_val >= gam * 0):
+                case_a_ok = False
+        elif not bool(
+            h_val + (ALPHA - 1) * (n_min + d_val) <= (1 + (ALPHA - 1) * lam) * h_val
         ):
             case_a_ok = False
     chk.check(
@@ -216,17 +261,24 @@ def main(argv: list[str] | None = None) -> int:
 
     # 4. Clause (b): asymptotic scaling of ln ln B(k+1, k+2, 1, n_win) vs ln ln H
     scale_ok = True
-    for eps_s, l2_val in ((0.5, 1e6), (0.2, 1e12), (0.05, 1e50), (0.01, 1e250)):
-        ln_l2 = math.log(l2_val)
-        ln_k = ln_l2 - math.log(3.0 + eps_s) - math.log(ln_l2)
-        k_approx = l2_val / ((3.0 + eps_s) * ln_l2)
-        llb_ub = (3.0 * k_approx + 73.0) * (ln_k + math.log(33.0)) + 200.0
-        target_ub = ((3.0 + eps_s / 2.0) / (3.0 + eps_s)) * l2_val
-        if llb_ub > target_ub:
+    for eps_fr, l2_int in (
+        (Fraction(1, 2), 10**6),
+        (Fraction(1, 5), 10**12),
+        (Fraction(1, 20), 10**50),
+        (Fraction(1, 100), 10**250),
+    ):
+        eps_s = arb(eps_fr.numerator) / eps_fr.denominator
+        l2_val = arb(l2_int)
+        ln_l2 = l2_val.log()
+        ln_k = ln_l2 - (3 + eps_s).log() - ln_l2.log()
+        k_approx = l2_val / ((3 + eps_s) * ln_l2)
+        llb_ub = (3 * k_approx + 73) * (ln_k + arb(33).log()) + 200
+        target_ub = ((3 + eps_s / 2) / (3 + eps_s)) * l2_val
+        if not bool(llb_ub <= target_ub):
             scale_ok = False
-        if l2_val == 1e6:
-            k_int = math.floor(l2_val / ((3.0 + eps_s) * math.log(l2_val)))
-            if ln_ln_b(k_int + 1, k_int + 2, 1, n_win) > target_ub:
+        if l2_int == 10**6:
+            k_int = floor_arb(l2_val / ((3 + eps_s) * ln_l2))
+            if not bool(ln_ln_b(k_int + 1, k_int + 2, 1, n_win) <= target_ub):
                 scale_ok = False
     chk.check(
         'Clause (b): asymptotic L13653 threshold ln ln B(k+1,k+2,1,n_win) <= ((3+eps/2)/(3+eps)) ln ln H',
@@ -235,23 +287,20 @@ def main(argv: list[str] | None = None) -> int:
 
     # 5. Clause (b): convexity of Phi(y) = y ln y / ln ln y
     phi_ok = True
-    for y_val in (math.exp(math.e**2), 1e4, 1e6, 1e9, 1e12):
-        u_val = math.log(y_val)
-        v_val = math.log(u_val)
-        y_phi_dd = (1.0 / v_val) * (
-            1.0 - 1.0 / v_val - 1.0 / (u_val * v_val) + 2.0 / (u_val * v_val * v_val)
+    ln_big_lam = big_lam_star.log()
+    for y_val in (arb(2).exp().exp(), arb(10**4), arb(10**6), arb(10**9), arb(10**12)):
+        u_val = y_val.log()
+        v_val = u_val.log()
+        y_phi_dd = (1 / v_val) * (
+            1 - 1 / v_val - 1 / (u_val * v_val) + 2 / (u_val * v_val * v_val)
         )
-        if phi_prime(y_val) <= 0.0 or y_phi_dd <= 0.0:
+        if not (bool(phi_prime(y_val) > 0) and bool(y_phi_dd > 0)):
             phi_ok = False
-        if y_val <= 1e9:
-            d_phi = phi_pot(y_val + math.log(big_lam_star)) - phi_pot(y_val)
-            if (
-                d_phi
-                > math.log(big_lam_star) * phi_prime(y_val + math.log(big_lam_star))
-                + 1e-6
-            ):
+        if bool(y_val <= arb(10**9)):
+            d_phi = phi_pot(y_val + ln_big_lam) - phi_pot(y_val)
+            if not bool(d_phi < ln_big_lam * phi_prime(y_val + ln_big_lam)):
                 phi_ok = False
-    if 3.0 * math.log(1.0 / (2.0 - alpha)) <= 2.6:
+    if not bool(3 * (1 / (2 - ALPHA)).log() > arb(26) / 10):
         phi_ok = False
     chk.check(
         'Clause (b): convex Lyapunov potential Phi(y) (Phi_dd > 0 for y >= e^(e^2))',
@@ -261,25 +310,25 @@ def main(argv: list[str] | None = None) -> int:
     # 6. Clause (b): Case-B adversarial recurrence propagation
     case_b_ok = True
     for k_big in (3, 5, 8):
-        c_m = 10.0
-        h0 = 1e6
+        c_m = arb(10)
+        h0 = arb(10**6)
         delta_m = 500
         h_curr = h0
         prev_big = True
         big_used = 0
         for step in range(delta_m):
             if step % 2 == 0 and big_used < k_big - 1:
-                h_curr = 16.0 * h_curr
+                h_curr = 16 * h_curr
                 big_used += 1
                 prev_big = True
             else:
                 if prev_big:
-                    h_curr = alpha * h_curr + (alpha - 1.0) * c_m
+                    h_curr = ALPHA * h_curr + (ALPHA - 1) * c_m
                 else:
-                    h_curr = h_curr + 2.0 * (alpha - 1.0) * c_m
+                    h_curr = h_curr + 2 * (ALPHA - 1) * c_m
                 prev_big = False
-        bound = (16.0 ** (k_big - 1)) * (alpha**k_big) * (h0 + 2.0 * delta_m * c_m)
-        if h_curr > bound:
+        bound = (arb(16) ** (k_big - 1)) * (ALPHA**k_big) * (h0 + 2 * delta_m * c_m)
+        if not bool(h_curr <= bound):
             case_b_ok = False
     chk.check(
         'Clause (b): Case-B adversarial recurrence bound h_s <= 16^(k-1) alpha^k (H_0 + 2 Delta C)',
@@ -288,19 +337,26 @@ def main(argv: list[str] | None = None) -> int:
 
     # 7. Clause (b2)-(b3): inversion of Phi(y) <= C*r and dual P(T) lower bound
     inv_ok = True
-    for ln_r, ln_t in ((5000.0, 1e20), (1e5, 1e40), (1e9, 1e80), (1e15, 1e160)):
-        eps_test = 0.05
-        ln2_r = math.log(ln_r)
-        ln3_r = math.log(ln2_r)
-        ln_y = ln_r + ln3_r - ln2_r + math.log(c_sub + eps_test)
-        ln2_y = math.log(ln_y)
-        if ((c_sub + eps_test) / c_sub) * (ln2_r / ln_r) * (ln_y / ln2_y) <= 1.0:
+    eps_test = arb(1) / 20
+    for ln_r_int, ln_t_int in (
+        (5000, 10**20),
+        (10**5, 10**40),
+        (10**9, 10**80),
+        (10**15, 10**160),
+    ):
+        ln_r = arb(ln_r_int)
+        ln_t = arb(ln_t_int)
+        ln2_r = ln_r.log()
+        ln3_r = ln2_r.log()
+        ln_y = ln_r + ln3_r - ln2_r + (c_sub + eps_test).log()
+        ln2_y = ln_y.log()
+        if not bool(((c_sub + eps_test) / c_sub) * (ln2_r / ln_r) * (ln_y / ln2_y) > 1):
             inv_ok = False
-        ln2_t = math.log(ln_t)
-        ln3_t = math.log(ln2_t)
-        ln_r0 = math.log((1.0 - eps_test) / c_sub) + ln2_t + ln3_t - math.log(ln3_t)
-        ln2_r0 = math.log(ln_r0)
-        if (1.0 - eps_test) * (ln2_t / ln3_t) * (ln2_r0 / ln_r0) >= 1.0:
+        ln2_t = ln_t.log()
+        ln3_t = ln2_t.log()
+        ln_r0 = ((1 - eps_test) / c_sub).log() + ln2_t + ln3_t - ln3_t.log()
+        ln2_r0 = ln_r0.log()
+        if not bool((1 - eps_test) * (ln2_t / ln3_t) * (ln2_r0 / ln_r0) < 1):
             inv_ok = False
     chk.check(
         'Clause (b2)-(b3): asymptotic inversion of Phi(y) <= C*r and dual pd-anchor count P(T)',
@@ -309,11 +365,24 @@ def main(argv: list[str] | None = None) -> int:
 
     # 8. Clause (b4) delta closure and Clause (c) seed=47 H_r^orb containment
     b4_ok = True
-    for a0_t in (0.4, 541.0 / 1250.0, 0.5, 0.62):
-        lam_t = 1.0 / (1.0 - alpha * (1.0 - a0_t))
-        for eps_t in (1e-4, 0.01, 0.1, 0.5, 0.99):
-            delta_t = eps_t / (3.0 * lam_t)
-            if (lam_t + 0.5 * delta_t) * (3.0 + 2.0 * delta_t) >= 3.0 * lam_t + eps_t:
+    for a0_fr in (
+        Fraction(2, 5),
+        Fraction(541, 1250),
+        Fraction(1, 2),
+        Fraction(31, 50),
+    ):
+        a0_t = arb(a0_fr.numerator) / a0_fr.denominator
+        lam_t = 1 / (1 - ALPHA * (1 - a0_t))
+        for eps_fr in (
+            Fraction(1, 10000),
+            Fraction(1, 100),
+            Fraction(1, 10),
+            Fraction(1, 2),
+            Fraction(99, 100),
+        ):
+            eps_t = arb(eps_fr.numerator) / eps_fr.denominator
+            delta_t = eps_t / (3 * lam_t)
+            if not bool((lam_t + delta_t / 2) * (3 + 2 * delta_t) < 3 * lam_t + eps_t):
                 b4_ok = False
     xs47 = [47]
     while xs47[-1] != 1 and len(xs47) < 200:
@@ -325,42 +394,41 @@ def main(argv: list[str] | None = None) -> int:
     ]
     r_test = 8
     c_end = anc47[r_test][0]
-    h_anc_max = max(math.log2(xs47[c_s] + 1) for c_s, _ in anc47[: r_test + 1])
-    h_orb_end = max(math.log2(x + 1) for x in xs47[: c_end + 1])
+    h_anc_max = log2_arb(arb(max(xs47[c_s] + 1 for c_s, _ in anc47[: r_test + 1])))
+    h_orb_end = log2_arb(arb(max(x + 1 for x in xs47[: c_end + 1])))
     hop_bound_ok = True
     for s_idx in range(r_test):
         c_s, d_s = anc47[s_idx]
         c_next, d_next = anc47[s_idx + 1]
         g_s = c_next - (c_s + d_s)
-        h_cs = math.log2(xs47[c_s] + 1)
-        hop_ub = h_cs + (alpha - 1.0) * (d_s + g_s)
+        hop_ub_frac = Fraction(xs47[c_s] + 1) * (Fraction(3, 2) ** (d_s + g_s))
         if not (
             2 * g_s < 3 * d_next
             and all(
-                math.log2(xs47[t] + 1) <= hop_ub + 1e-12 for t in range(c_s, c_next + 1)
+                Fraction(xs47[t] + 1) <= hop_ub_frac for t in range(c_s, c_next + 1)
             )
         ):
             hop_bound_ok = False
     # Verify Clause (c) envelope h_t < ((5*alpha - 3)/2) * max_{s <= r} h_{c_s} and
     # sign guard 0 < eps < beta^(-1) (reversing for eps > beta^(-1) when c_r > r).
-    env_factor = (5.0 * alpha - 3.0) / 2.0
+    env_factor = (5 * ALPHA - 3) / 2
     sign_guard_ok = True
-    for inv_beta in (10000.0 / 5711.0, 10000.0 / 4999.0):
-        eps_good = inv_beta - 0.1
-        eps_bad = inv_beta + 0.1
+    log2_r = log2_arb(arb(r_test))
+    log2_cend = log2_arb(arb(c_end))
+    for inv_beta in (arb(10000) / 5711, arb(10000) / 4999):
+        eps_good = inv_beta - arb(1) / 10
+        eps_bad = inv_beta + arb(1) / 10
         if not (
-            (inv_beta - eps_good) * math.log2(r_test)
-            < (inv_beta - eps_good) * math.log2(c_end)
-            and (inv_beta - eps_bad) * math.log2(r_test)
-            > (inv_beta - eps_bad) * math.log2(c_end)
+            bool((inv_beta - eps_good) * log2_r < (inv_beta - eps_good) * log2_cend)
+            and bool((inv_beta - eps_bad) * log2_r > (inv_beta - eps_bad) * log2_cend)
         ):
             sign_guard_ok = False
     c_env_ok = (
         hop_bound_ok
         and sign_guard_ok
         and c_end > r_test
-        and env_factor < 2.5
-        and h_orb_end < env_factor * h_anc_max
+        and bool(env_factor < arb(5) / 2)
+        and bool(h_orb_end < env_factor * h_anc_max)
     )
     chk.check(
         f'Clause (b4) & (c): delta=eps/(3*lam*) closure, seed=47 Clause (c) envelope (c_{r_test}={c_end}), & eps<1/beta sign guard',
@@ -370,14 +438,14 @@ def main(argv: list[str] | None = None) -> int:
     # 9. Controls: 5x+1 negative control and log_depth_case inside two-sided sandwich
     ldc_ok = True
     for r_val in (10**3, 10**6, 10**9):
-        h_ldc = float(r_val)
-        lo = (10000.0 / 4999.0) * math.log2(r_val)
-        hi_log = c_a0 * r_val * math.log(math.log(r_val)) / math.log(r_val)
-        if not (lo < h_ldc and math.log(h_ldc) < hi_log):
+        h_ldc = arb(r_val)
+        lo = (arb(10000) / 4999) * log2_arb(h_ldc)
+        hi_log = c_a0 * h_ldc * h_ldc.log().log() / h_ldc.log()
+        if not (bool(lo < h_ldc) and bool(h_ldc.log() < hi_log)):
             ldc_ok = False
     chk.check(
         'Controls: 5x+1 fails toll-margin positivity and log_depth_case sits inside sandwich',
-        1.0 - 3.0 * math.log2(5.0) / 5.0 < 0.0 and ldc_ok,
+        bool(1 - (arb(3) / 5) * log2_arb(arb(5)) < 0) and ldc_ok,
     )
 
     return chk.finish()

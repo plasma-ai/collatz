@@ -4,7 +4,7 @@ desc: Complete author argument with exact integer guards and stated scope.
 tags: []
 sources: []
 created: 2026-10-26T16:17:00Z
-updated: 2026-10-26T16:17:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L1545_guarded_two_depth_descent/_proof
@@ -66,7 +66,7 @@ literal output110, with deposit5, and a depthD input block becomes
 the literal output0 1^D, with deposit2*(3^D-2^D). The two affine identities
 have integer endpoints. For any fixed binary word, its affine divisibility
 condition is its unique parity residue modulo2^length, so the endpoints
-ensure every prescribed intermediate parity. These are actual Collatz
+ensure every prescribed intermediate parity. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) These are actual Collatz
 steps, not just a formal relation between anchors.
 
 There is an essential original-prefix credit. Put r=d_0-2 and define

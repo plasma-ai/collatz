@@ -23,7 +23,7 @@ tier: 0
 lean: Collatz.L3515.claim
 depends_on: []
 created: 2026-10-27T14:37:41Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Exact images of high-degree correction sources
@@ -47,3 +47,10 @@ The odd congruence cannot be discarded, including when the odd gcd is
 divisible by the multiplier. Arithmetic identities apply to both offset
 signs; no sign guard or integer non-realization follows from the module
 identity.
+
+## Roadmap
+
+The stated finite-dimensional correction-image module description is closed at author standing (tier 0), with `Collatz.L3515.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Resolve the inhomogeneous image and sign-guarded cofinal cost problem in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/modular_contact/image_lifts|the modular-contact image-lifts sketch]].

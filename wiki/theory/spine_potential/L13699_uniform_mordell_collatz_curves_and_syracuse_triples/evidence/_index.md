@@ -1,18 +1,17 @@
 ---
 name: theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence
 desc: |
-  Exact integer and Fraction verification suite (10 checks) for L13699:
-  carry ceiling 3^m - 2^m and affine root separation, 4-square genus-5
-  Jacobian smoothness and 3-way genus agreement, degree-8 plane model
-  G_tilde with L^1 norm <= 9921 M_0^4 on x = 1 and nontrivial hit
-  x = 4489 = 67^2, K = 3 plateau-parity sum and x = 2 odd-offset witness,
-  superelliptic genus g(r, s) >= 2 classification, and L13656 Syracuse
-  OffLines kills, exact heights, height-0 controls, and degree-D scaling
-  with Q(3^(1/7)) ramification witness.
+  Exact integer and Fraction verification suite (10 checks) for L13699: carry
+  ceiling 3^m - 2^m and affine root separation, 4-square genus-5 Jacobian
+  smoothness and 3-way genus check, degree-8 plane model G_tilde (L^1 norm <=
+  9921 M_0^4 at x = 1, hit x = 4489 = 67^2), K = 3 plateau-parity sum and x =
+  2 odd-offset witness, superelliptic genus g(r,s) >= 2 classification, and
+  L13656 Syracuse OffLines kills, exact heights, height-0 controls, and
+  degree-D scaling with Q(3^(1/7)) witness.
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence

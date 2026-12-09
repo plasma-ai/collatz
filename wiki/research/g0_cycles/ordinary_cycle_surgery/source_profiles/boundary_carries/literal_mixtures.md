@@ -4,7 +4,7 @@ desc: "A pole-eight mixture passes thirty exact binary-source tests; two lower-p
 tags: []
 sources: []
 created: 2026-10-28T20:45:23Z
-updated: 2026-10-28T21:26:08Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/ordinary_cycle_surgery/source_profiles/boundary_carries/literal_mixtures
@@ -59,8 +59,8 @@ For binary sources the proposed supplier is
 
 The forcing-uniform version replaces 1 by arbitrary positive odd c.
 Neither version is proved in general. Nonbinary least sources remain a
-separate gap, so (M3) alone is not claimed equivalent to L526 or a
-referee-confirmed weaker keystone. The unrestricted ordinary strict-rank
+separate gap, so (M3) alone is not claimed equivalent to L526 or an
+independently confirmed weaker keystone. The unrestricted ordinary strict-rank
 supplier is target-equivalent. The proposed tool is an integer convex-hull
 construction using every row of the same full-determinant source.
 

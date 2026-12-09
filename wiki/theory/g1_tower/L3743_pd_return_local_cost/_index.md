@@ -24,7 +24,7 @@ tier: 0
 lean: Collatz.L3743.claim
 depends_on: []
 created: 2026-10-28T07:45:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3743_pd_return_local_cost
@@ -54,7 +54,9 @@ retained, so the tier stays as recorded (tier 0).
 The present examples require that update to allow local losses. They
 do not refute its cumulative estimate under divergent H1.
 
-**Roadmap.** The
+## Roadmap
+
+The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/coset_transport|remaining source mass estimate]]
 must use more than the displayed finite pair conditions, or compensate
 their cost across returns. No whole-target conclusion is claimed.

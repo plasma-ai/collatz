@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:15:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L69_terras_coding_nonregular/evidence
@@ -31,7 +31,6 @@ witnesses. Exit 0 = all legs green, 16/16 rows identical.
 
 ***
 
-Run `python3 main.py` (full, about 3.5 s) or
-`python3 main.py --quick` (about 0.1 s); exit 0 means green. The
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L69_terras_coding_nonregular/evidence/main.py` (full, about 3.5 s) or add `--quick` (about 0.1 s); exit 0 means green. The
 state machine lives in `util/coding.py`; both files use exact
 integer arithmetic only and are fully deterministic.

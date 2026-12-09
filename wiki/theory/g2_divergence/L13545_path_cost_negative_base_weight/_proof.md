@@ -1,18 +1,16 @@
 ---
 name: theory/g2_divergence/L13545_path_cost_negative_base_weight/_proof
 desc: |
-  The proof of L13545. The division by -3/2 with digits 0, 1, 2 and
-  its roundoff; the carries that turn an integer polynomial at -3/2
-  into the digits of its value, and a count of the digits they leave;
-  the two comparisons between the cost of a path and the number of
-  non-zero digits; products; the columns of consecutive squares, from
-  above by the cost of the root and from below by a second difference;
-  and the two reductions of a polynomial floor for the cost to a count
-  of occupied columns. Complete on the page.
+  Self-contained proof of L13545: base-(-3/2) division with digits {0, 1, 2}
+  and roundoff; carry resolution from integer polynomials at -3/2 to digits
+  and surviving-digit counts; two-sided comparison between path cost and
+  nonzero digit count; product bound; consecutive-square column bounds (upper
+  via root cost, lower via second difference); and two-way reduction of a
+  polynomial cost floor to occupied column counts.
 tags: []
 sources: []
 created: 2026-12-02T23:16:00Z
-updated: 2026-12-02T23:16:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13545_path_cost_negative_base_weight/_proof

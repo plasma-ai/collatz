@@ -42,9 +42,12 @@ Runtime: --quick ~0.1 s (census level A = 12); full (default) ~0.7 s
 (census level A = 18, the committed level).
 """
 
+from __future__ import annotations
+
 import os
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -57,8 +60,10 @@ CS = (1, -1)
 # ----------------------------------------------------------------------
 
 
-def nu2(n):
-    assert n != 0
+def nu2(n: Any) -> Any:
+    """Compute nu2."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     v = 0
     while n % 2 == 0:
         n //= 2
@@ -66,9 +71,8 @@ def nu2(n):
     return v
 
 
-def sign_l_q_minus_2(q):
-    """Exact sign of log2(q) - 2: positive iff q > 2^2 (integer
-    comparison; log2 is monotone)."""
+def sign_l_q_minus_2(q: Any) -> Any:
+    """Exact sign of log2(q) - 2: positive iff q > 2^2 (integer comparison; log2 is monotone)."""
     return (q > 4) - (q < 4)
 
 
@@ -77,18 +81,14 @@ def sign_l_q_minus_2(q):
 # ----------------------------------------------------------------------
 
 
-def one_class_identity_ok(i_max):
-    """{odd n mod 2^(i+1) : v_2(q n + c) = i} is one odd class, for
-    every (q, c) and i = 1..i_max, by full enumeration."""
+def one_class_identity_ok(i_max: Any) -> Any:
+    """{odd n mod 2^(i+1) : v_2(q n + c) = i} is one odd class, for every (q, c) and i = 1..i_max, by full enumeration."""
     for q in QS:
         for c in CS:
             for i in range(1, i_max + 1):
                 mod = 2 ** (i + 1)
                 # two full periods of odd residues mod 2^(i+1):
-                hits = [
-                    n for n in range(1, 2 * mod, 2)
-                    if nu2(q * n + c) == i
-                ]
+                hits = [n for n in range(1, 2 * mod, 2) if nu2(q * n + c) == i]
                 classes = {n % mod for n in hits}
                 if len(classes) != 1:
                     return False
@@ -96,7 +96,7 @@ def one_class_identity_ok(i_max):
                 if r % 2 != 1:
                     return False
                 # and the class is exactly q^(-1)(2^i - c) mod 2^(i+1):
-                if (q * r + c) % mod != 2 ** i % mod:
+                if (q * r + c) % mod != 2**i % mod:
                     return False
     return True
 
@@ -106,9 +106,8 @@ def one_class_identity_ok(i_max):
 # ----------------------------------------------------------------------
 
 
-def nu2_census(q, c, level):
-    """counts[i] = #{n odd, 0 < n < 2^(level+2) : v_2(q n + c) = i},
-    values > level bucketed at level + 1."""
+def nu2_census(q: Any, c: Any, level: Any) -> Any:
+    """Counts[i] = #{n odd, 0 < n < 2^(level+2) : v_2(q n + c) = i}, values > level bucketed at level + 1."""
     counts = {}
     for n in range(1, 2 ** (level + 2), 2):
         v = min(nu2(q * n + c), level + 1)
@@ -116,7 +115,8 @@ def nu2_census(q, c, level):
     return counts
 
 
-def census_ok(level, out_dir):
+def census_ok(level: Any, out_dir: Any) -> Any:
+    """Compute census ok."""
     tables = {}
     for q in QS:
         for c in CS:
@@ -137,14 +137,13 @@ def census_ok(level, out_dir):
         f'Counts of a(n) = i over odd n in (0, 2^{level + 2}), '
         f'IDENTICAL for all six (q, c) in {{3, 5, 9}} x {{+-1}}.',
         '',
-        '| i | count | claimed 2^(A+1-i), A = %d |' % level,
+        f'| i | count | claimed 2^(A+1-i), A = {level:d} |',
         '| - | ----- | ------------------------- |',
     ]
     for i in range(1, level + 1):
         lines.append(f'| {i} | {base[i]} | {2 ** (level + 1 - i)} |')
     lines.append(
-        f'| >{level} (bucket) | {base.get(level + 1, 0)} | 2 residual '
-        'classes |'
+        f'| >{level} (bucket) | {base.get(level + 1, 0)} | 2 residual classes |'
     )
     with open(os.path.join(out_dir, 'nu2_census.md'), 'w') as fh:
         fh.write('\n'.join(lines) + '\n')
@@ -156,7 +155,8 @@ def census_ok(level, out_dir):
 # ----------------------------------------------------------------------
 
 
-def conjugation_ok(n_max):
+def conjugation_ok(n_max: Any) -> Any:
+    """Compute conjugation ok."""
     for q in QS:
         for n in range(1, n_max, 2):
             lhs = q * n - 1
@@ -173,15 +173,14 @@ def conjugation_ok(n_max):
 # ----------------------------------------------------------------------
 
 
-def drift_port_ok():
-    """sign(L_q - 2) = sign(q - 4), and the comparator agrees with
-    its definition: L_q - 2 > 0 iff q > 2^2 (both sides integer)."""
+def drift_port_ok() -> Any:
+    """Sign(L_q - 2) = sign(q - 4), and the comparator agrees with its definition: L_q - 2 > 0 iff q > 2^2 (both sides integer)."""
     for q in QS:
         want = (q - 4 > 0) - (q - 4 < 0)
         if sign_l_q_minus_2(q) != want:
             return False
         # definitional witness: 2^(L_q - 2) sign = sign(q / 4 - 1)
-        if (q > 2 ** 2) != (want > 0) or (q < 2 ** 2) != (want < 0):
+        if (q > 2**2) != (want > 0) or (q < 2**2) != (want < 0):
             return False
     return True
 
@@ -191,10 +190,11 @@ def drift_port_ok():
 # ----------------------------------------------------------------------
 
 
-def geometric_mean_ok():
-    for K in list(range(1, 21)) + [60]:
-        s = sum(Fraction(i, 2 ** i) for i in range(1, K + 1))
-        if s != 2 - Fraction(K + 2, 2 ** K):
+def geometric_mean_ok() -> Any:
+    """Compute geometric mean ok."""
+    for K in [*list(range(1, 21)), 60]:
+        s = sum(Fraction(i, 2**i) for i in range(1, K + 1))
+        if s != 2 - Fraction(K + 2, 2**K):
             return False
     return True
 
@@ -202,7 +202,8 @@ def geometric_mean_ok():
 # ----------------------------------------------------------------------
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L302 (Tao-2019 mechanism classification): the '
         'one-odd-class identity behind the nu2 law, the exact '
@@ -213,9 +214,8 @@ def main():
     checker = Checker()
 
     level = 12 if arguments.quick else 18
-    n_max = 10 ** 4 if arguments.quick else 10 ** 5
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                           'output')
+    n_max = 10**4 if arguments.quick else 10**5
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
 
     checker.check(
         'one-odd-class identity: a(n) = i is one odd class mod '
@@ -240,8 +240,7 @@ def main():
         drift_port_ok(),
     )
     checker.check(
-        'T4: E[a] = 2 exact partial-sum identity '
-        '(K <= 20 ladder and K = 60)',
+        'T4: E[a] = 2 exact partial-sum identity (K <= 20 ladder and K = 60)',
         geometric_mean_ok(),
     )
 

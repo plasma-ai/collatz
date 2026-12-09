@@ -1,18 +1,16 @@
 ---
 name: theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13549 as frozen on
-  2026-12-03: the reviewer's report (verdict refutation-failed; six
-  findings, none against the statement) with its three programs, and
-  the separate grader's grade (pass; tier 1 asserted as of 2026-12-03
-  for the implication from Vandehey's Theorem 5.1 to the statement;
-  nine corrections word for word, none in the statement field and none
-  required) with its two programs; both by fresh-context sessions named
-  by role and model; the record L13549's tier 1 cites.
+  Refutation-charge whole-claim review of L13549 as frozen on 2026-12-03, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; six findings, none against statement) with three
+  programs, and grader's grade (pass; tier 1 asserted as of 2026-12-03 for the
+  implication from Vandehey's Theorem 5.1; nine optional verbatim corrections
+  outside statement) with two programs. Record cited by L13549's tier 1.
 tags: []
 sources: []
 created: 2026-12-03T03:33:14Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review
@@ -21,19 +19,13 @@ updated: 2026-12-03T04:29:09Z
 
 [[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/conductor_cover_interval.py|conductor_cover_interval.py]]: ...
 
-[[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13549, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the three weakest steps, reruns of the
-frozen evidence and of the reviewer's three programs, the conductor
-certificate recomputed in exact rational arithmetic, a check of the
-construction at small parameters by a third route, rulings on six
-findings, and nine corrections word for word, none of them in the
-statement field and none required. It names three defects of the
-assignment, one of them an exposure, and rules each immaterial or
-carries it as a condition. Grade pass; accepted verdict
-refutation-failed; tier 1 asserted as of 2026-12-03 for the implication
-from Vandehey's Theorem 5.1 to the statement, on the six conditions it
-lists.
+[[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13549 by a separate fresh-context
+grader: assignment/contract checks (three defects, one exposure ruled
+immaterial or carried as condition), weakest-step re-derivation, reruns of
+frozen evidence and reviewer's three programs, exact conductor certificate,
+third-route small-parameter check, rulings on six findings, and nine
+optional fixes. Grade pass; verdict refutation-failed; tier 1 asserted as of
+2026-12-03 on six conditions.
 
 [[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/grader_conductor_exact.py|grader_conductor_exact.py]]: ...
 
@@ -41,17 +33,13 @@ lists.
 
 [[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/premise_probe_small_moduli.py|premise_probe_small_moduli.py]]: ...
 
-[[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13549 (the common-total
-modular bridge), examined 2026-12-03 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: the Fourier cancellation,
-the use of the imported bound hypothesis by hypothesis against the
-library's page, the conductor certificate recomputed in interval
-arithmetic with the true coefficients, the passage from a congruence to
-a legal integer path, and the construction run end to end at small
-parameters by two routes. Findings: an unstated condition b >= 1 that
-the stated parameters meet, a theorem worded without its condition on
-the proof page, a reading of "reaches", and overstated evidence notes.
-Verdict: refutation-failed.
+[[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13549 (common-total modular
+bridge), examined 2026-12-03 by a fresh-context non-author reviewer.
+Attacks: Fourier cancellation, hypothesis check of Vandehey's bound,
+interval-arithmetic conductor certificate, congruence-to-legal-path lift,
+and two-route small-parameter runs. Findings: unstated b >= 1 (met by stated
+parameters), missing proof-page condition, reading of 'reaches', overstated
+notes. Verdict: refutation-failed.
 
 [[theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/small_parameter_bridge.py|small_parameter_bridge.py]]: ...
 

@@ -24,7 +24,7 @@ depends_on:
   - L11700
   - L11702
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T12:34:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11703_short_pair_shape_obstruction
@@ -45,3 +45,7 @@ The [shared exact evidence](../L11702_bounded_binary_basis_phase/evidence/_index
 includes complete finite examples. The author-recorded obstruction does
 not settle the selection gap in
 [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/binary_coupling|the fixed-source argument]].
+
+## Roadmap
+
+The stated skewed short-pair obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving the pair-selection gap in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/binary_coupling|the fixed-source binary-coupling argument]] remains open.

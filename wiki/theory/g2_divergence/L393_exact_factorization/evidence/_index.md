@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-02T23:49:13Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence
@@ -25,7 +25,7 @@ updated: 2026-10-02T23:49:13Z
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L393_exact_factorization/evidence/main.py` (or `--quick`); both
 modes cover every check (~1 s). The adopted harness runs from the
 repository root with the complete self-contained invocation recorded
 on the verify page (48 seeds, odd-cap 96, w-max 12, dip constant 3,

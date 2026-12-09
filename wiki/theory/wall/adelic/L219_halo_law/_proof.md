@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:25:32Z
-updated: 2026-10-07T19:27:41Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L219 (the halo law)
@@ -122,7 +122,7 @@ Delta(V) x_d(V) = d C(V) gives x_d(V) == -d C(V) 3^{-k} (mod 2^A).
 Bijectivity: the classes {y : W(y) begins with V} over the 2^A words
 V partition Z_2 (every y has exactly one length-A prefix), and each
 equals one residue class mod 2^A; a partition of Z_2/2^A Z_2 into
-2^A nonempty classes of singletons is a bijection. ∎
+2^A nonempty classes of singletons is a bijection. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) ∎
 
 ## Theorem H (the halo law)
 

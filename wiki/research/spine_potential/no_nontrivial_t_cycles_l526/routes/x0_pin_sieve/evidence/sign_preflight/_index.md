@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:00:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/sign_preflight
@@ -33,3 +33,6 @@ decisive-obstruction statement. The program recomputes the facts behind the
 route's cell-sign fence: both originally posed census cells sit on the
 Delta < 0 side, so the positive-window comparison there is vacuous for
 plus-side realized cycles.
+
+`sign_preflight.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

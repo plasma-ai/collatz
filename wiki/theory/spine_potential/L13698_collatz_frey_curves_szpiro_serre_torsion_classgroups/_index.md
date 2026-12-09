@@ -1,15 +1,13 @@
 ---
 name: theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups
 desc: |
-  Conditional on provisional Alpoge statements L13668, L13669, L13637,
-  L13653, L13644, L13663, L13670, L13660, and L13659, constructs globally
-  minimal everywhere-semistable Collatz Frey-Hellegouarch curves W_min and
-  universally non-CM 3-square Collatz elliptic curves, establishes the exact
-  precision-dependent L13653 / L13637 / L13669 / L13668 dominance hierarchy
-  and Dedekind base-change cancellation, proves uniform Serre surjectivity,
-  CM-torsion, canonical and Faltings height, and class-group l-torsion bounds
-  (beaten on Frey rank by elementary 2-descent), and proves a 4-part wild-prime
-  obstruction on DEN(c, C).
+  Conditional on provisional Alpoge statements L13668, L13669, L13637, L13653,
+  L13644, L13663, L13670, L13660, L13659: builds globally minimal semistable
+  Collatz Frey-Hellegouarch curves W_min and universally non-CM 3-square
+  elliptic curves; establishes the L13653/L13637/L13669/L13668 hierarchy and
+  Dedekind cancellation; proves uniform Serre surjectivity, CM-torsion,
+  height, and class-group l-torsion bounds (2-descent beats Frey rank); plus
+  4-part wild-prime DEN(c,C) barrier.
 tags: []
 sources: []
 id: L13698
@@ -122,7 +120,7 @@ status: proved
 tier: 0
 depends_on: [L328, L580, L4770, L13637, L13644, L13653, L13659, L13660, L13663, L13668, L13669, L13670, L13677, L13681]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups

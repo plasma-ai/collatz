@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs/L5442_quarter_block_transport/
 title: "Complete quarter-power transport with low endpoints paid \u2014 proof"
 desc: "A capped quarter-power potential isolates a complete high-endpoint budget; all lower endpoints and two initial blocks are controlled."
 created: "2026-10-27T03:37:00Z"
-updated: 2026-10-27T04:00:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Complete quarter-power transport with low endpoints paid — proof
@@ -28,6 +28,7 @@ where \(o\) is the number of odd inputs. The bound on \(b\) follows with
 the coding induction: before the next step a lifted representative has image
 less than \(2\cdot3^o\); its even or odd update has image respectively less
 than \(3^o\) or \(3^{o+1}\). The \(R\) residues give all words once.
+(This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Cycle killing can only decrease the first-block moment, and \(R^3>3^k\), so
 
 \[

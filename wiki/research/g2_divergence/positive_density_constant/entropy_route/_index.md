@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/positive_density_constant/entropy_route
 desc: |
-  An author-recorded derivation of an explicit
-  lower density for the starts reaching 1: at least Delta > 2^(-3^327513)
-  with every deadline above (3/log(4/3)) log n, and an all-scale count with
-  denominator 2^(71 + (21/10) K) < 2^(2^(2^19)) at Lau's clocks. An entropy
-  floor on a cylinder of depth 3561250 replaces Fourier mixing, and a routing
-  theorem resting on Vandehey's exponential-sum bound replaces the
-  single-letter seed. Claims L13547, L13548 and L13549 state the results.
-  Each has a fresh-context review and a separate grade on file and stands
-  at tier 1 for the implication from the statements it imports.
+  Author-recorded explicit lower density for starts reaching 1: Delta >
+  2^(-3^327513) with every deadline above (3/log(4/3)) log n, plus
+  all-scale count with denominator 2^(71 + (21/10) K) < 2^(2^(2^19)) at
+  Lau's clocks. An entropy floor on a depth-3561250 cylinder replaces
+  Fourier mixing; a routing theorem from Vandehey's exponential-sum bound
+  replaces the single-letter seed. Stated in L13547-L13549, each
+  fresh-context reviewed and graded tier 1 on imports.
 tags: []
 sources: []
 created: 2026-12-02T22:38:09Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/positive_density_constant/entropy_route

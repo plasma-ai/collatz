@@ -2,21 +2,17 @@
 name: research/kills_and_linear_floor/barriers
 title: What a proof of the linear floor or of a floor for gaps must use
 desc: |
-  The properties of a start that a proof of the linear floor, a gap
-  floor, or a kill has to use, and the proved structural ceilings on
-  separated moment, Fourier, multi-octave, dual-lattice, difference,
-  tame-depth, and Terras-horizon architectures: negative and Z[1/p]
-  controls, rational cycles at every density above 1 - log_3 2 and
-  (V2) sharpness (L13578), separated norm ceilings (L13590, L13607,
-  L13608, L13610, L13634), grid and Pade obstructions (L13616), signed
-  dual-lattice, w_tm, and adaptive-word barriers, and the sum-product and
-  provisional 41-statement Alpoge global multi-pillar obstructions (L13689,
-  L13706). Proved claims are cited; the rest is reported on the pages
-  linked. The page derives nothing.
+  Properties a proof of the linear floor, gap floors, or kills must use,
+  plus proved ceilings on separated norm, Fourier, multi-octave,
+  dual-lattice, difference, tame-depth, and Terras-horizon architectures:
+  negative and Z[1/p] controls, rational cycles above 1 - log_3 2 and (V2)
+  sharpness (L13578), norm ceilings (L13590, L13607, L13608, L13610,
+  L13634), grid/Pade (L13616), w_tm/adaptive barriers, and
+  sum-product/Alpoge obstructions (L13689, L13706). Derives nothing.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -843,7 +839,7 @@ pin exact architectural limits across all five pillars:
   unconditionally refutes `(HS)` at `log_2 S_h = (1/4) h^2 + O(h)` and
   decouples variable-depth `wall/wallb` (`L332`/`L334`/`L336`) from
   `L13725(c)`.
-  [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 0)]]
+  [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]]
   constructs unbounded-period primitive `(V2)` words (`q >= sqrt(D)`)
   for every `g >= 1` defeating all support-`<= 6` signed dual vectors
   and proves that no upper convergent or semiconvergent coprime word

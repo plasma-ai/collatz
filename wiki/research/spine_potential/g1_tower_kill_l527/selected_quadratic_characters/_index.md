@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-30T03:48:27Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Selected quadratic source characters
@@ -78,7 +78,7 @@ changing finite realizers cannot replace that quantifier.
    full-lattice regeneration.
 
 Both conditional suppliers imply L527 and follow from L527 by vacuity.
-Neither is a referee-confirmed weaker keystone. A particular character
+Neither is an independently confirmed weaker keystone. A particular character
 can be more restrictive than arbitrary source escape; failure of its price
 does not refute all Q2-ESC constructions.
 

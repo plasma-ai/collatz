@@ -3,15 +3,15 @@ name: theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold
 desc: |
   Exact integer, Fraction, 150-dps mpmath.iv, and Arb verification suite for
   L13714: exact strip entropy Lambda_all(S) and ceiling 3.836306920030330...,
-  28-digit binary crossing check, C = 21 and terminal 2^248764 inequalities,
-  rank-average 0.71 K^2 check, two-trajectory backward signed-difference sieve
-  test with nonzero nonwrap digits, live 2,832,622-candidate final-interval
-  S > 3.836307 certification, exact Farey bracket for u < 137,528,045,312,
-  upper-range binary spread inequalities, and small-z direct sweep.
+  28-digit binary crossing, C = 21 and terminal 2^248764 inequalities,
+  rank-average 0.71 K^2, backward signed-difference sieve test, live
+  2,832,622-candidate final-interval S > 3.836307 certification, exact Farey
+  bracket for u < 137,528,045,312, upper-range binary spread inequalities, and
+  small-z direct sweep.
 tags: []
 sources: []
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/evidence

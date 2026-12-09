@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L3348, L3350]
 created: 2026-10-27T10:40:00Z
-updated: 2026-10-27T10:50:26Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3353_rectangular_odd_filters
@@ -58,3 +58,7 @@ The source here is the full odd-index source. Its coefficients are
 neither the nonlinear three-phase moments nor the normalized affine
 tails. A scalar filter may preserve an already proved image precision
 even when the elementary precision bound at its new degree is smaller.
+
+## Roadmap
+
+The stated rectangular odd-content filter properties and one-deposit limitation are closed at author standing (tier 0; no independent review or Lean formalization). Proving the joint arithmetic bound in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/rectangular_contact|the rectangular-contact sketch]] remains open.

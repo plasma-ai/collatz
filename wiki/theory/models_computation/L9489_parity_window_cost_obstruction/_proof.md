@@ -5,7 +5,7 @@ desc: "Every reachable state has at least the initial one-tail rate, while same-
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-11-10T01:57:08Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof: Predecessor rates and parity-run transfer
@@ -59,7 +59,7 @@ count its ones. There is an integer B such that the affine branch formula is
 The usual parity-cylinder assertion here is elementary: the specified word
 is the parity prefix of exactly one residue modulo 2^S. Its residue is
 -B*3^(-o) modulo 2^S. It follows inductively from the two inverse branches,
-or from their affine compositions and invertibility of 3 modulo 2^S. Hence
+or from their affine compositions and invertibility of 3 modulo 2^S. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Hence
 any positive integer satisfying (2) with an integral endpoint has precisely
 the specified parities, as long as the resulting finite trajectory is
 positive. We ensure that by making every entry large.

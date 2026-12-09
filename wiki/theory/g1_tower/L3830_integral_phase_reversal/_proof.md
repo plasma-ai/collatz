@@ -4,7 +4,7 @@ desc: A parity-cylinder construction and a uniform future height fence prove the
 tags: []
 sources: []
 created: 2026-10-27T09:30:00Z
-updated: 2026-10-27T09:51:15Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3830_integral_phase_reversal/_proof
@@ -20,7 +20,7 @@ binary word of length n has exactly one shortcut parity residue modulo
 2^n. One elementary induction proves this: the two lifts of a residue
 modulo 2^n differ by 2^n, so after its n prescribed steps their images
 differ by an odd number and have opposite next parity. Start with the
-unique residue modulo two. The residue here is nonzero because the first
+unique residue modulo two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The residue here is nonzero because the first
 letter is one. Its least positive representative x_0 is below 2^|w|.
 Every state is a positive integer, so the complete prescribed word is
 realized by one orbit.

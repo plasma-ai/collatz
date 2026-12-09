@@ -2,20 +2,17 @@
 name: theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/grade
 title: "Grade: refutation review of L13494"
 desc: |
-  Grade of the refutation-charge review of L13494, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the proof and of the fallback with the
-  library's definitions page that the reviewer did not have, reruns of
-  the frozen evidence and the reviewer's programs, checks by a third
-  route, and ten corrections word for word, one of them a condition of
-  the grade. Grade pass; accepted verdict refutation-failed; tier 1
-  asserted as of 2026-11-29, as a theorem conditional on L13493 and
-  through it on a published theorem, on the conditions it lists. The tier
-  does not cover the fallback.
+  Grade of the refutation-charge review of L13494 by a separately started
+  fresh-context grader: assignment/contract checks, re-derivation of proof and
+  section 7 fallback using the library definitions page, reruns of frozen
+  evidence and reviewer's programs, third-route checks, and ten verbatim
+  corrections (one a grade condition). Grade pass; accepted verdict
+  refutation-failed; tier 1 asserted as of 2026-11-29 conditional on L13493
+  and its published theorem (excluding the fallback).
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:17:13Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: refutation review of L13494

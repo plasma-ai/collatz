@@ -1,21 +1,17 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads
 desc: |
-  Observations on the shared break ledger, one per directory. Four
-  aim at the demand rate law — the two-completion pin, the
-  re-anchoring nexus, the cross-break rate mint, and
-  one_purchase_both_horns — beside the carry/refill instruments and
-  designs (cofactor law, refill-occupancy drift, seam-refill depth
-  production, carry handoff, least-representative floors,
-  record-margin separation, prepaid agreement ledger, one injection
-  in two dresses, quantized record improvement) and the dead lanes
-  and bars (schedule-level insufficiency, uniform flat-run law,
-  tao-decay instrument, finite-modulus closure wall).
-  Author-recorded (tier 0).
+  Observations on shared break ledger, one per dir. Four target demand
+  rate law (two-completion pin, re-anchoring nexus, cross-break rate mint,
+  one_purchase_both_horns), beside carry/refill instruments (cofactor law,
+  refill-occupancy drift, seam-refill depth, carry handoff, least-rep
+  floors, record-margin separation, prepaid ledger, one injection in two
+  dresses, quantized record gain) and dead lanes (schedule insufficiency,
+  uniform flat-run, tao-decay, finite-modulus wall). Tier 0.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-31T22:24:38Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads
@@ -100,24 +96,20 @@ exit law and an unbounded completion count — leaving open the
 depth-only quotient's 2-adic rigidity bridge and QRI-2's
 consumption of the orbit-conditioned entry multiset.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]: Open lead: the named missing object — the divergent-side
-window-ledger demand law — is filed on both sides of the
-wall/g1_tower boundary un-cross-wired: L521's re-anchored
-deficit-window recurrence and L242's moving-window carrier priced
-afresh at each start. L304 proves the finite anchored dip carrier,
-so its H1 horn reduces to the deep-top face. One re-anchored-window
-rate law, to be minted in this claim's slot from L521's [d2] price
-and L380's ND rate/atlas, would discharge all three filings and pay
-L527's break_ledger_rate door.
+[[research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus/_index|re_anchoring_nexus/]]: Open lead: the divergent-side window-ledger demand law is filed across
+wall/g1_tower un-cross-wired: L521's re-anchored deficit-window
+recurrence and L242's freshly priced moving-window carrier. L304 proves
+the finite anchored dip carrier, reducing its H1 horn to the deep-top
+face. One re-anchored-window rate law in this slot, from L521's [d2]
+price and L380's ND rate/atlas, would discharge all three filings and
+pay L527's break_ledger_rate door.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation/_index|record_margin_separation/]]: The record margin is not free: a schedule obeying every structural
-law of a shortcut-T depth sequence has anchor depths tending to
-infinity yet fails H1, so this claim's original depth-quantified
-headline could not be read off THEOREM U plus the pd-record
-pullback -- and a twin schedule fails the FORWARD direction under
-the all-anchors reading. The exact repair, which L428 now carries:
-the anchor-stream condition equivalent to H1 is the clearance
-tending to infinity along pd anchors, not the depths.
+[[research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation/_index|record_margin_separation/]]: Record margin is not free: a schedule obeying all structural laws of a
+shortcut-T depth sequence has anchor depths -> infinity yet fails H1, so
+this claim's original depth headline did not follow from THEOREM U +
+pd-record pullback, and a twin schedule fails the forward direction
+under all-anchors. Exact repair now carried by L428: H1 is equivalent to
+clearance tending to infinity along pd anchors, not anchor depths.
 
 [[research/g1_tower/shared_break_ledger_l428/leads/refill_occupancy_drift_law/_index|refill_occupancy_drift_law/]]: Open lead (designed, missing mathematics): a Foster-Lyapunov
 drift law in the coordinates (v2(m+1), funding) -- the named

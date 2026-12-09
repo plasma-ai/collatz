@@ -2,28 +2,17 @@
 name: research/g2_divergence/growth_ceiling_l984/class_proportion_criteria
 title: The class of n + 1 modulo 3 and the linear floor
 desc: |
-  Two restatements of the uniform linear floor of the even steps as
-  statements about one congruence class, summed over every positive
-  integer. With weights 4^(-E_j(n)) / (n + 1)^2 the total mass S_j is
-  the weight of the cheapest start to a square root, the floor holds
-  exactly when S_j decays exponentially, the share c_j of the class
-  n + 1 = 0 mod 3 is below 5/12 at every clock, and the saving
-  5/12 minus the mean share lies between two multiples of the decay
-  rate, up to a constant under 10^-6: a saving above that constant
-  gives the floor, and the floor gives a positive saving. With weights
-  (n + 1)^(-3/2), the exponential decay of one signed sum gives the
-  floor and is a continuation property of one power series. Three
-  further propositions say what a proof of the saving has to use: it
-  is a bound on the starts of at most beta j bits at the clock j; the
-  step alone has almost invariant weights of share 5/12 away from any
-  finite set; and no family of constraints on the masses of cells of
-  shell and residue gives a rate. All of that is proved here. A
-  report adds a criterion for the class 1 modulo 4 at the odd
-  terms. None of it proves the floor.
+  Two congruence-class restatements of the even-step linear floor: with
+  weights 4^(-E_j(n))/(n+1)^2, the floor holds iff S_j decays
+  exponentially, with n+1 = 0 mod 3 share c_j < 5/12 and saving 5/12 -
+  mean(c_j) matching the rate up to < 10^-6; with (n+1)^(-3/2), signed-sum
+  decay gives the floor via continuation. Three proved propositions
+  delimit saving proofs (<= beta j bits, almost-invariant 5/12 weights,
+  cell-mass limits); a report adds 1 mod 4. Proves no floor.
 tags: []
 sources: []
 created: 2026-12-03T04:41:58Z
-updated: 2026-12-04T06:52:07Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # The class of n + 1 modulo 3 and the linear floor

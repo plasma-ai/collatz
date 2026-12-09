@@ -5,7 +5,7 @@ desc: All parity words give explicit first moments, which bound a finite odd-ste
 tags: []
 sources: []
 created: 2026-10-27T23:40:00Z
-updated: 2026-10-27T23:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Exact mean bound for complete parity banks proof
@@ -27,7 +27,7 @@ $S_h=h4^{h-1}$ for $h\ge1$.
 
 Every length-$h$ parity word corresponds to exactly one integer
 residue modulo $2^h$: induction successively solves one binary bit,
-using that the preceding branch multiplier is odd. An odd-step
+using that the preceding branch multiplier is odd. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) An odd-step
 progression therefore visits each word once in every $2^h$
 consecutive indices, in either orientation. Replacing every starting
 $z$ by its upper bound $Z$ bounds the sum over a complete period by

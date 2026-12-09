@@ -5,7 +5,7 @@ desc: "Exact recurrent residuals and one actual-source polynomial lift retain al
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T07:54:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Recurrent calibrations and coupled Schur lifting
@@ -16,7 +16,7 @@ The target remains a source-sensitive value or height theorem uniform in time,
 shifts and term count, at one unchanged positive ordinary original. The
 [[theory/models_computation/L11213_newton_useful_selection/_index|actual useful coefficient supplier]]
 and the [[theory/models_computation/L11185_weighted_odd_dual_distance/_index|weighted half-character metric]]
-remain open. No native transfer or referee-confirmed weaker keystone is claimed.
+remain open. No native transfer or independently confirmed weaker keystone is claimed.
 
 The [[theory/models_computation/L11216_quadratic_half_decomposition/_index|complete half-decomposition]]
 preserves the full tape correction. The

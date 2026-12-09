@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T19:29:13Z
-updated: 2026-10-26T20:38:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/projected_modules
@@ -422,7 +422,7 @@ samples selected from it, and the actual positive-integer H1
 hypothesis. Its quantitative obligation remains to construct, in the
 original bank with full prefix, finite-valued primitive polynomials
 whose valuation-minus-height divided by degree is unbounded.
-This is open and is not a referee-confirmed weaker keystone.
+This is open and is not an independently confirmed weaker keystone.
 The general convex-clock nonvanishing argument supplies some finite
 value minor, not full coefficient rank h+1. Applying the full-rank
 saturation and positive-cone construction on arbitrary selected clocks

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/collar_inertness/evidence
@@ -32,3 +32,6 @@ height).
 The scan validates no analytic constant: it is a consistency check on the
 explicit domain, and the constant instantiation is the route's posed
 sub-problem.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

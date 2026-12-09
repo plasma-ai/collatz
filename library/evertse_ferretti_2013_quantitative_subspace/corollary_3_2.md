@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Corollary 3.2: product inequality and unresolved cutoff
@@ -54,8 +54,8 @@ conditions. Zero is omitted from the ratios and may be added to the union.
 ## Cutoff limitation
 
 **The numerical cutoff is unresolved in this extraction.** On journal
-p524 the corollary uses $H_0$ without defining it there; the preceding
-Theorem 3.1 defines $C_1$. On p533 the proof of Theorem 3.1 writes
+p 524 the corollary uses $H_0$ without defining it there; the preceding
+Theorem 3.1 defines $C_1$. On p 533 the proof of Theorem 3.1 writes
 
 $$
 \bigl(\max\{(H^*)^{1/(3RD)},n^{n/\varepsilon}\}\bigr)^{1+\varepsilon/n}
@@ -81,8 +81,8 @@ the later corollary by substitution.
 
 **Read status: partial statement coverage; not a complete claims-checked
 numerical result.** The journal's product setup, count and printed $H_0$
-condition, p524 (file12), were compared with its image, together with
-(3.1)–(3.6) p523 and the $H_0$ occurrence in the proof on p533 (file21).
+condition, p 524 (file 12), were compared with its image, together with
+(3.1)–(3.6) p 523 and the $H_0$ occurrence in the proof on p 533 (file 21).
 The full proof of the cited product reduction remains unread for this
 purpose. No correction to the held text or independently verified repair
 is asserted.

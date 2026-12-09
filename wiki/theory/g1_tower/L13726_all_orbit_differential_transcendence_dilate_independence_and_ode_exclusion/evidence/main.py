@@ -19,7 +19,6 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
 import time
 from bisect import bisect_right
@@ -116,10 +115,9 @@ def check_two_field_and_hankel() -> bool:
                 # Minimum valuation over all permutations (for monotone E(k),
                 # every diagonal sum >= sum_{i=0}^{m-1} E(i + pi(i)); check
                 # exact lower bound against the sorted anti-diagonal/minimum)
-                b_est = e_vals[2 * m - 2] / (2 * m - 2) if m > 1 else 0.0
+                b_est = Fraction(e_vals[2 * m - 2], 2 * m - 2)
                 eps_m = max(abs(e_vals[k] - b_est * k) for k in range(2 * m - 1))
-                lb = math.floor(b_est * m * (m - 1) - m * eps_m - 1e-12)
-                if _v3(det_val) < lb:
+                if Fraction(_v3(det_val)) < b_est * m * (m - 1) - m * eps_m:
                     return False
     return True
 

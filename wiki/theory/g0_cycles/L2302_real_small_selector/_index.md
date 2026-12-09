@@ -9,7 +9,7 @@ status: "refuted"
 tier: 0
 depends_on: []
 created: 2026-10-27T07:40:00Z
-updated: 2026-10-27T08:08:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2302_real_small_selector
@@ -43,3 +43,7 @@ uv run --no-sync python -O wiki/theory/g0_cycles/L2302_real_small_selector/evide
 
 The replay reconstructs literal sources and coefficient vectors. Exact zero
 is retained as zero, never counted as a strict norm certificate.
+
+## Roadmap
+
+The stated refutation of real-small zero-sum selection on rational cycles is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a strict unit-selection certificate for integer cycles in [[research/g0_cycles/dyadic_hole_lifting/unit_selection/selector_analysis/_index|the selector analysis]] remains open.

@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l416
 desc: |
-  Research around L416, the KS-mass closing composite (refuted as
-  written on a bookkeeping predicate; its successor L565 was itself
-  refuted as stated and carries only a conditional KS-mass cashing
-  lemma). Its gaps G1--G4 are kept as doors: the composed write-up,
-  the up-window tail past j = 100000, Lemma ST's scope, and the
-  threshold pin. The volume-register reading of the tail (window
-  classes as Haar tubes, per-level caps as sub-duplication
-  statements) and the plus-side linear-cone occupancy reformulation
-  are recorded with their evidence, author-recorded at tier 0.
+  Research on L416, the KS-mass closing composite (refuted as written on a
+  bookkeeping predicate; successor L565 refuted as stated, carrying only a
+  conditional KS-mass cashing lemma). Gaps G1-G4 remain as doors: composed
+  write-up, up-window tail past j = 100000, Lemma ST's scope, and
+  threshold pin. Volume-register tail reading (Haar tubes, sub-duplication
+  caps) and plus-side linear-cone occupancy reformulation are recorded
+  with evidence (author-recorded, tier 0).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l416

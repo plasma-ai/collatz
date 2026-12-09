@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/positive_density_constant/evidence
 desc: |
-  Four programs. The entry point checks that the backward tree with
-  letters at most 6 reaches every unit class mod 3^K at the minimal
-  depths 1, 7, 8 and 11 for K = 1 to 4, plus the target-side growth
-  identity. One probe tabulates the offset law's Fourier decay and
-  pointwise minima up to level 15. One checks the partner cycle and
-  measures the coverage recursion against the independent model and
-  dilated intervals. One finds the least depth at which the tree from
-  1 alone meets every unit class, for K up to 14.
+  Four programs: entry point verifies the backward tree (letters <= 6)
+  hits every unit class mod 3^K at minimal depths 1, 7, 8, 11 for K = 1..4
+  plus target-side growth identity; one probe tabulates offset-law Fourier
+  decay and pointwise minima to level 15; one checks partner cycle and
+  compares coverage recursion to independent model and dilated intervals;
+  one finds minimal depth where the tree from 1 alone meets every unit
+  class for K <= 14.
 tags: []
 sources: []
 created: 2026-11-03T17:44:56Z
-updated: 2026-12-01T20:12:28Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/positive_density_constant/evidence

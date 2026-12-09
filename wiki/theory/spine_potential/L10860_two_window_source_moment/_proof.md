@@ -4,7 +4,7 @@ desc: "Complete original-weight Holder proof of the second sampled-window estima
 tags: []
 sources: []
 created: 2026-10-29T01:24:48Z
-updated: 2026-10-29T01:24:48Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L10860_two_window_source_moment/_proof
@@ -33,7 +33,7 @@ throughout each head. An infinite head is not discarded.
 ## Original-source two-window estimate
 
 For a source z in B_H, let o be its number of odd inputs in the first H
-steps and y=R(z). The parity-prefix bijection and the positive/negative
+steps and y=R(z). The parity-prefix bijection (the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only) and the positive/negative
 integer affine comparison used in L10858 give
 
 ```text

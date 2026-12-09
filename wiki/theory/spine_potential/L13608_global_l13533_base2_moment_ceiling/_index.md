@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L13608_global_l13533_base2_moment_ceiling
@@ -146,3 +146,8 @@ against exact Base-2 moments `A_(k,b)(z)` (`b in {1, 2, 4, 6}`),
 certifies clause (c.1) in 256-bit `flint.arb`, and certifies clause
 (c.2) using strictly decidable 256-bit `flint.arb` monotonicity
 enclosures (`N = 4000` subintervals, sound `min_lb.min(cand)` minima).
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Surpass the Base-2 block-moment ceiling via non-Base-2 pair moments such as [[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609]]'s Base-3 dual construction.

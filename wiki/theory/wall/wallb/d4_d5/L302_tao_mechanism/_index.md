@@ -1,15 +1,13 @@
 ---
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism
 desc: |
-  STALE VERIFICATION — supply repointed onto tier-0 L571 (i); the repointed
-  row was adjudicated refuted-as-stated (2026-07-31); the row states
-  M3's drift as a mean, and sigma-blindness as not proved, awaiting a
-  joint-invariance bridge. Proved: M2, M5, partial-sum identity,
-  multiplier sign. L302 (Tao-2019 mechanism classification): the
-  strongest known measure-relaxed decrease, reconstructed as M1-M5;
-  the family leg inverts drift fuel at q = 5. Source fence: binds to
-  the reconstruction, not the paper. Map: Syracuse aggregation of
-  T_{q,c}.
+  STALE VERIFICATION — supply repointed to tier-0 L571(i), adjudicated
+  refuted-as-stated (2026-07-31); states M3 drift as a mean and
+  sigma-blindness as unproved pending a joint-invariance bridge. Proved: M2,
+  M5, partial-sum identity, multiplier sign. L302 (Tao-2019 mechanism
+  classification): reconstructs the strongest measure-relaxed decrease as
+  M1-M5 (family leg inverts drift fuel at q = 5); source fence binds to the
+  reconstruction, not the paper. Map: Syracuse of T_{q,c}.
 tags: []
 sources: []
 id: L302
@@ -96,7 +94,7 @@ tier: 0
 depends_on:
   - L571
 created: 2026-07-24T03:20:00Z
-updated: 2026-10-07T22:12:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism

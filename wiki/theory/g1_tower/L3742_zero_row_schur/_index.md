@@ -33,7 +33,7 @@ status: proved
 tier: 0
 depends_on: [L3740]
 created: 2026-10-28T07:45:00Z
-updated: 2026-10-28T08:09:37Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3742_zero_row_schur
@@ -56,7 +56,9 @@ standing or prove a bound at cofinal H1 cuts.
 [[theory/g1_tower/L3740_mixed_conditional_grams/_index|L3740 supplies the conditional reference and the inherited deep-return polynomial whose next complete return is tested]].
 The Schur identities themselves apply to any finite integer graph.
 
-**Roadmap.** The
+## Roadmap
+
+The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/coset_transport|source-conditioned cumulative construction]]
 must obtain <b_N,S_N^(-1)b_N>>=N+1-C(n) at cofinal complete
 returns. No such estimate is proved; eliminating the zero row removes

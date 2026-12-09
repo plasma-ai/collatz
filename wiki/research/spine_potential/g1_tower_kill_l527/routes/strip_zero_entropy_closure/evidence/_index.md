@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:39:47Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence
@@ -36,3 +36,7 @@ comparison, except `strip_complexity_quadratic.py`'s height-envelope shadow,
 which is log-space floating point and labeled as such. Each driver accepts
 an optional output path for its results JSON as its first argument and
 writes no file without one.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

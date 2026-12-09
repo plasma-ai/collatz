@@ -1,15 +1,13 @@
 ---
 name: theory/wall/strips/L320_pinch_width_classification
 desc: |
-  L320 (width classification of the pinch language): via the exact
-  gamma-reduction, the strip word language stratifies by width = 2B:
-  branching iff width > log2(3) (at log2(3) only at countably many
-  phases); below log2(3) FINITE for every phase; at log2(3) exactly
-  the mechanical/Sturmian stratum; above, every position extends
-  forever with entropy
-  h(B) >= (2B - log2(3))/log2(3) for rational B in (log2(3)/2, 1].
-  Sign-blind by design; no kill on either sign by itself. Proved;
-  map: the signed shortcut twins T_s.
+  L320 (pinch-language width classification): via exact gamma-reduction, strip
+  word languages stratify by width = 2B — finite for every phase below
+  log2(3), mechanical/Sturmian at log2(3) (branching at countably many phases
+  only), and branching everywhere above log2(3) with every position extending
+  infinitely and entropy h(B) >= (2B - log2(3))/log2(3) for rational B in
+  (log2(3)/2, 1]. Sign-blind by design; kills neither sign alone. Proved; map:
+  signed shortcut twins T_s.
 tags: []
 sources: []
 id: L320
@@ -54,7 +52,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T06:50:00Z
-updated: 2026-10-07T20:11:46Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/strips/L320_pinch_width_classification

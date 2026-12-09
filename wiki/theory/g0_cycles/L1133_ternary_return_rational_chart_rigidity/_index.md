@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T15:48:21Z
-updated: 2026-10-24T16:07:02Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1133_ternary_return_rational_chart_rigidity
@@ -80,3 +80,7 @@ they discard the orbit information needed by the proposed descent.
 Comparing only the sampled values $H(y)$ also discards intervening
 $T$-states. Expanding the displayed realizing paths retains the original cycle
 and its maximum.
+
+## Roadmap
+
+The stated rational-chart rigidity theorem is closed at author standing (tier 0; no independent review or Lean formalization). Finding an orbit-changing descent operation beyond bounded-clock two-parity rational maps in [[research/g0_cycles/ternary_return_descent/_index|the ternary-return descent sketch]] remains open.

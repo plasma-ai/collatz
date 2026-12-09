@@ -4,7 +4,7 @@ desc: "Changing the rational wall freezes a suffix cost while pumping the leadin
 tags: []
 sources: []
 created: 2026-10-24T22:18:40Z
-updated: 2026-10-24T22:18:40Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/guarded_mod8/L1220_top_zero_suffix_guarded_chains/_proof
@@ -31,7 +31,7 @@ D=a-2^m>0. Its unique 2-adic fixed point is p=-b/D. The parity
 coding of a block is the single residue -a^(-1)b modulo 2^m,
 which equals p modulo 2^m; applying each prefix therefore gives
 the stipulated parities at p. Repeating the block gives them at
-arbitrarily high precision.
+arbitrarily high precision. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 For 0=B_0<...<B_L, s>=m+7 and odd z divisible by 3 with
 2^(s+m B_L) z=b modulo D, set

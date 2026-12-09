@@ -1,19 +1,17 @@
 ---
 name: research/wall/foundations/shadow_episode_structure_l65
 desc: |
-  L65's episode theorem and linear depth budget bill every deep entry
-  exactly, and its depth bridge forces unboundedly deep 2-adic arrivals
-  near expanding periodic points along any positive regime-I orbit. The
-  approach here is the claim's open clause (iii), the entry-tracking
-  problem: rule out infinitely many arrivals at depths d_i -> infinity,
-  whose untracked part is a two-sided window, under a constraint stack
-  any mechanism must clear -- consume the 6-specific overshoot, use no
-  per-class congruence form, read arrival positions, carry a
-  germ-inventory bound, track the actual entry sequence.
+  L65's episode theorem and linear depth budget bill deep entries exactly,
+  while its depth bridge forces unboundedly deep 2-adic arrivals near
+  expanding periodic points on positive regime-I orbits. Approach targets
+  clause (iii), entry-tracking: rule out infinitely many arrivals with d_i
+  -> infinity (untracked part: two-sided window) while clearing the
+  constraint stack -- 6-specific overshoot, no per-class congruence form,
+  arrival positions, germ inventory, actual entry sequence.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:27Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/foundations/shadow_episode_structure_l65

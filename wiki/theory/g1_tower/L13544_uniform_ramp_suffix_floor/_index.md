@@ -1,14 +1,12 @@
 ---
 name: theory/g1_tower/L13544_uniform_ramp_suffix_floor
 desc: |
-  A floor that holds for every binary tape of the ramp with run
-  lengths 4j + 5 + w_j: a rational with odd denominator that writes
-  the 2n runs from run s on, n = floor(sqrt(s)/20), s >= 1600, has
-  height above 2^(s n), so a positive integer that starts there has
-  more than s^(3/2)/40 bits. The start is at the cut: for an orbit
-  that wrote the earlier runs the value at the cut is far larger
-  anyway, and nothing follows for its own start. No tape is excluded.
-  An author-recorded proof on one claim of the corpus.
+  Uniform suffix floor for every binary tape of the ramp with run lengths 4j +
+  5 + w_j: any odd-denominator rational following the 2n runs starting at run
+  s (n = floor(sqrt(s)/20), s >= 1600) has height > 2^(s n), so a positive
+  integer starting there has > s^(3/2)/40 bits. Applies only to the value at
+  the cut s (an orbit entering earlier is already larger, so nothing follows
+  for its start); excludes no tape. Author-recorded proof on one claim.
 tags: []
 sources: []
 id: L13544
@@ -38,21 +36,19 @@ status: proved
 tier: 0
 depends_on: ["L4787"]
 created: 2026-12-02T22:44:57Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13544_uniform_ramp_suffix_floor
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_proof|_proof]]: The proof of L13544. The reset of one run and its telescope along a
-segment of 2n runs give a polynomial with a rational point of high
-2-adic order; the strict convexity of the exponents makes a Hankel
-determinant nonzero for every tape, so the rows of order 2n have
-degree at least n and two of them have independent values; a row
-with bounded coefficients then gives a nonzero integer divisible by
-a large power of 2; and a reduced basis of the lattice of a longer
-word carries the bound to every later order.
+[[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_proof|_proof]]: Proof of L13544. Telescoping one-run resets over 2n runs yields a polynomial
+with a rational point of high 2-adic order; strict exponent convexity makes
+a Hankel determinant nonzero for every tape, forcing rows of order 2n to
+have degree >= n with two independent values. A bounded-coefficient row
+yields a nonzero integer divisible by a large power of 2, and a reduced
+basis of a longer word's lattice propagates the bound to every later order.
 
 [[theory/g1_tower/L13544_uniform_ramp_suffix_floor/evidence/_index|evidence/]]: Exact checks for the floor on a suffix of any binary ramp: the
 identity of a segment on real followers, integer and rational; the

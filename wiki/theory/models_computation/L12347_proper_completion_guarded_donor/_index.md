@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: ["L6000"]
 created: 2026-10-29T15:55:00Z
-updated: 2026-10-29T16:09:15Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # Proper native completion and a guarded decreasing donor
@@ -50,4 +50,8 @@ identifies the remaining useful-price and native-occurrence obligations.
 **Dependency roles.** [[theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_index|L6000 supplies the complete finite distinct-path reciprocal bound]].
 
 Author-recorded, tier 0. No uniform source supplier, pillar, whole
-conjecture, referee-confirmed keystone or independent examination is claimed.
+conjecture, independently confirmed keystone or independent examination is claimed.
+
+## Roadmap
+
+The stated global completion minimum and five-sixths paid donor construction are closed at author standing (tier 0; no independent review or Lean formalization). Discharging the useful-price and native-occurrence obligations across arbitrary divergent sources in [[research/models_computation/native_source_modules/completion_minimum|the completion-minimum research argument]] remains open.

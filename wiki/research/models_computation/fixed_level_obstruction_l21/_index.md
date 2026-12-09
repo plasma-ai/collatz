@@ -2,18 +2,16 @@
 name: research/models_computation/fixed_level_obstruction_l21
 desc: |
   Approaches around L21's fixed-level obstruction: never-dipped classes
-  exist at every level, first dips occur only at the Beatty levels, and
-  the exact survivor counts N3(k) run to k = 40. Two doors are
-  dormant: the decay N3(k)/2^k -> 0 (classical via Terras 1976, cited
-  but not derived on the claim) has an explicit geometric rate in L498,
-  leaving only a ballot-refinement proof on the door's own terms; and
-  the multiplier-3 versus multiplier-5 survivor contrast, whose
-  asymptotic statement lives in L493 and L492. Also kept: the walled
-  refutation program.
+  exist at all levels, first dips occur only at Beatty levels, exact
+  survivor counts N3(k) run to k = 40. Two dormant doors: N3(k)/2^k -> 0
+  (classical Terras 1976, cited not derived; L498 gives explicit geometric
+  rate, leaving only a ballot-refinement proof on this door's terms) and
+  multiplier-3 vs multiplier-5 survivor contrast (asymptotics in L493,
+  L492). Keeps walled refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/fixed_level_obstruction_l21

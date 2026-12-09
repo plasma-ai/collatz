@@ -1,20 +1,18 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form
 desc: |
-  The stretch+exit S-unit block form: a maximal near-critical gap-1
-  stretch composes through the bounded-bank bridge identity into a
-  fixed-place relation with all interior carries 1 — the exit hop is
-  the block's unique arithmetic-injection site, forcing any exit
-  price into the injection currencies. First exact quanta: the
-  ord-divisibility persistence law and the 3-adic write/erase
-  dictionary at exit gaps. Posed: the block-level census; the
-  record-increment law it was to price is dead on the rank-1 door's
-  three walls.
+  Stretch+exit S-unit block form: a maximal near-critical gap-1 stretch
+  composes via the bounded-bank bridge identity into a fixed-place
+  relation with all interior carries 1 -- the exit hop is the sole
+  arithmetic-injection site, forcing exit price into injection currencies.
+  First quanta: ord-divisibility persistence and 3-adic write/erase
+  dictionary at exit gaps. Posed: block census; its target
+  record-increment law is dead on rank-1's three walls.
 tags: []
 sources: []
 status: open
 created: 2026-07-30T00:10:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form

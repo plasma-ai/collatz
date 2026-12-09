@@ -4,7 +4,7 @@ desc: "Paid Pad\u00e9 coordinates expose a complete dual recurrence; fixed-scala
 tags: []
 sources: []
 created: 2026-10-29T13:25:00Z
-updated: 2026-10-29T13:37:15Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/trace_contact_balance/pade_reciprocal
@@ -81,7 +81,7 @@ w=2^(2k+25)/a^(2k+18), with a=3 and the multiplier-five control.
     from one arbitrary ordinary positive integer H1 orbit for L527.
 
 These sufficient estimates have no proved converse from the calibrated
-target or from Collatz. None has referee-confirmed strictly weaker keystone
+target or from Collatz. None has independently confirmed strictly weaker keystone
 standing. The native form is distinct from a uniform floor, L9913,
 cofinal b_h<a_h and R7 GAP M.
 

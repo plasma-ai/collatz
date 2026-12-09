@@ -1,19 +1,18 @@
 ---
 name: research/wall/wallb/d4_d5/valuation_windows_l303
 desc: |
-  The density question the valuation-window bar verdict does not need:
-  the natural density of the liminf validity set O_theta, the increasing
-  union of onset layers. Every layer has upper density <= 1/2 (exact
-  census shares ~p^-j at computed depths), but per-layer bounds below 1
-  do not transfer to an increasing union and no lower bound is known, so
-  it is undecided in both directions. A proof that d(O_theta) = 0 would
-  make the liminf recast a literal duty-1 fail too; the shape stays dead
-  either way. L303 carries a stale-verification mark (a fragment-survival
-  dependent of refuted L204).
+  Density question unneeded by valuation-window bar verdict: natural
+  density of liminf validity set O_theta (increasing union of onset
+  layers). Each layer has upper density <= 1/2 (census shares ~p^-j at
+  computed depths), but per-layer bounds < 1 do not pass to increasing
+  unions and no lower bound is known, leaving d(O_theta) undecided both
+  ways. Proving d(O_theta) = 0 also makes liminf recast a duty-1 fail;
+  shape is dead either way. L303 is marked stale (dependent of refuted
+  L204).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:38:14Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d4_d5/valuation_windows_l303

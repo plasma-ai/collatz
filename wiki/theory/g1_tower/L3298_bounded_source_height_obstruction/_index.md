@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:00:00Z
-updated: 2026-10-27T09:30:38Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3298_bounded_source_height_obstruction
@@ -43,3 +43,7 @@ The coefficients do not satisfy the exact reset rule: the next nonzero
 coefficient after $c_0=1$ is again 1, whereas that rule requires the next
 coefficient to be divisible by 2. The [source argument](../../../research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/_index.md)
 therefore retains the dyadic reset clock in its open quantitative input.
+
+## Roadmap
+
+The stated obstruction to inferring short-character bounds from bounded coefficients and nonrational reduction alone is closed at author standing (tier 0; no independent review or Lean formalization). Exploiting the exact dyadic reset clock to obtain a quantitative height bound remains open in the linked integral-sources argument.

@@ -5,7 +5,7 @@ desc: "Full negative and multiplier-five cycles test the exact scope of shadow c
 tags: []
 sources: []
 created: 2026-10-26T13:13:18Z
-updated: 2026-10-26T13:13:18Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Literal controls and the original integer
@@ -63,7 +63,7 @@ infinite positive integer orbit.
 The hardest global link remains GAP 1 and is C-equivalent. The restricted
 test family consisting of infinite w_h concatenations is only a hard
 instance: excluding that family would not by itself prove C. There is
-no referee-confirmed strictly weaker K statement here. In the unrestricted
+no independently confirmed strictly weaker K statement here. In the unrestricted
 problem the proposed tool remains a literal-word switching estimate that
 controls ternary escape and all positive debits at the fixed original
 integer. The scalar, normalization-only, cofactor, interval, mixed-place

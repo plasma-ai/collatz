@@ -14,7 +14,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T13:15:00Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/L9561_narrow_native_window_depth
@@ -28,3 +28,7 @@ updated: 2026-10-28T13:18:20Z
 Author-recorded theorem, tier 0. The [[theory/models_computation/L9561_narrow_native_window_depth/_proof|proof]] gives the argument.
 
 The [[research/record_depth_duality/escaping_images/cutoff_windows/_index|cutoff-window sketch]] states the conditional consumer and the exact remaining inputs. Its [[research/record_depth_duality/escaping_images/cutoff_windows/evidence/_index|executable evidence]] checks native witnesses and finite tests; it supplies no asymptotic premise or independent verification.
+
+## Roadmap
+
+The stated linear factor complexity and logarithmic length bound in a narrow multiplicative window are closed at author standing (tier 0; no independent review or Lean formalization). Closing the cofinal escape inputs in [[research/record_depth_duality/escaping_images/cutoff_windows/_index|the cutoff-window sketch]] remains open.

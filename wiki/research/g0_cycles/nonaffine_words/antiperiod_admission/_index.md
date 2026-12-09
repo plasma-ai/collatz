@@ -4,7 +4,7 @@ desc: "Full half-factor admission, coalescing seeds, a conditional family exclus
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T21:34:55Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/antiperiod_admission
@@ -81,7 +81,7 @@ though every target phase exceeds the source maximum.
 
 The joint supplier is equivalent to L526 on this least-source domain:
 a supplier contradicts leastness, while L526 makes the domain empty.
-No referee-confirmed strictly weaker keystone is claimed.
+No independently confirmed strictly weaker keystone is claimed.
 
 ## Consequence and limitation
 

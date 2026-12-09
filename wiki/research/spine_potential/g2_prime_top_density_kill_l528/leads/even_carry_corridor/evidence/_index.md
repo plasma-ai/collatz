@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/even_carry_corridor/evidence
@@ -23,4 +23,4 @@ updated: 2026-09-05T00:54:50Z
 The single driver certifies the corridor's U-clock identity and cap on
 real orbits, localizes the dips exactly on the mechanical CT word, and
 proves both mutation controls fire. Committed outputs carry zero
-evidentiary weight; re-run `python3 main.py` and require exit 0.
+evidentiary weight; re-run `uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/even_carry_corridor/evidence/main.py` and require exit 0.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles
@@ -620,16 +620,13 @@ rung's achievable rho-set is fully parametrized. Proved; map: T
 
 [[theory/g0_cycles/L12552_raw_unit_gcd_relation_mass/_index|L12552_raw_unit_gcd_relation_mass/]]: A unit-gcd native source has no nonzero raw relation of positive or negative coefficient mass below five.
 
-[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (the many-move delta-lattice hunt, honest negative): the rung
-arithmetic of the 2^n - 3^k lattice at the three named rungs
-(k = 971, 15601, 190537) -- the minimizing exponents n* and the
-exact bit-lengths of D(k) -- is proved in-tree by exact big-integer
-computation. Open, not proved in this tree (author-recorded): the
-hunt verdict -- window optima tracking the information floor
-D/3^|T|, no box-shaped rows, no feasible nodes, all 37 windows
-reproduced on the recorded rerun -- and the LLL-embedding
-diagnosis. The rung-lattice floor D(k) is this row's object, read
-sign-blind by the wall's batteries. Map: cycle-equation side.
+[[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (many-move delta-lattice hunt, honest negative): rung arithmetic of
+2^n - 3^k at k = 971, 15601, 190537 (minimizing exponents n* and exact
+bit-lengths of D(k)) is proved in-tree by exact big-integer computation.
+Open, author-recorded (unproved in-tree): hunt verdict (window optima
+tracking D/3^|T|, zero box-shaped rows/feasible nodes, all 37 windows
+reproduced) and LLL-embedding diagnosis. D(k) is read sign-blind by the
+wall's batteries. Map: cycle-equation side.
 
 [[theory/g0_cycles/L12662_ordinary_depth_balanced_relations/_index|L12662_ordinary_depth_balanced_relations/]]: Ordinary binary sources force same-depth balanced relations, with following-depth count balance at a larger explicit threshold.
 
@@ -758,14 +755,12 @@ of circuit starts take at most r circuits each. The proof applies the
 runs of each crossing, counts exponent profiles of bounded variation,
 and shows that crossings at separated scales give independent vectors.
 
-[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501_subexponential_odd_step_ceiling/]]: Every positive cycle of the shortcut map with K odd steps and m
-circuits has ln K < 1070 m / ln(2 + m), and on every orbit segment of
-M circuits the bit height of circuit starts grows by a factor at most
-exp(530 M / ln(2 + M)). The proof counts crossings of factors 16 with
-L13500 and bounds the least element of a cycle with L328. The bound
-is asymptotic: it beats the published ceiling only above e^2323. The
-segment bound gives every orbit a floor of order ln t ln ln t for its
-runs, with explicit constants: the best floor proved for the runs.
+[[theory/g0_cycles/L13501_subexponential_odd_step_ceiling/_index|L13501_subexponential_odd_step_ceiling/]]: Every positive shortcut cycle with K odd steps and m circuits satisfies ln K
+< 1070 m / ln(2 + m), and on any M-circuit orbit segment the bit height of
+circuit starts grows by at most exp(530 M / ln(2 + M)), proved from L13500
+factor-16 crossing counts and L328 cycle-minimum bounds. Asymptotic (beats
+the published ceiling only above e^2323), yielding an explicit-constant
+universal orbit run-count floor of order ln t ln ln t.
 
 [[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505_cycle_spread_five_halves/]]: Every nontrivial cycle of the shortcut map has an odd element above
 five halves of its least element, at every length; and for all positive
@@ -801,48 +796,35 @@ word of 6,843,900 letters has log2 q below n/25 - 4 log2(2n), and an
 infinite family has log2 q = o(n) with q not dividing the least common
 multiple of the proper cell denominators. No word with q = 1 is built.
 
-[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550_deepest_half_crossing_ceiling/]]: On any segment of a positive orbit of the shortcut map, fewer than
-r^22 e^(A r + 81) of the crossings of successive factors 16 in the
-bit height of circuit starts take at most r circuits each, with
-A = 17.66 against 47.5 in L13500. For cycles this gives
-ln K <= (C + delta) m / ln m once ln m >= T(delta), with C < 48.96
-against the constant 1070 of L13501, a ceiling below m ln(log2 3)
-once ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K,
-all with explicit thresholds. The proof keeps only the deepest half
-of the runs of a crossing and applies the 2013 quantitative Subspace
-Theorem of Evertse and Ferretti.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/_index|L13550_deepest_half_crossing_ceiling/]]: On any positive shortcut orbit segment, fewer than r^22 e^(A r + 81)
+factor-16 crossings of circuit-start bit height take <= r circuits each,
+with A = 17.66 (vs 47.5 in L13500). For cycles: ln K <= (C + delta) m / ln m
+for ln m >= T(delta) with C < 48.96 (vs 1070 in L13501), beating m ln(log2
+3) for ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K, with
+explicit thresholds. Proved by retaining the deepest half of runs via
+Evertse-Ferretti (2013).
 
-[[theory/g0_cycles/L13552_low_head_return_count/_index|L13552_low_head_return_count/]]: In a nontrivial positive cycle of the shortcut map with K odd
-elements, the odd elements whose next run of odd elements starts at a
-value at most Y number at most 10 c Y^(19/20) L(K)^2 ln Y, with
-c = 72/(ln 3)^3 < 54.31 and L(K) = max(ln K + 2/5, 10 ln 3); so for
-K >= 2^4400 fewer than K^(24/25) of them return to a start at most
-K, whatever the number of runs. One run that returns to the head y
-has at most c L(K)^2 ln y elements. Conditional on Theorem 3 of
-Bugeaud and Laurent (1996) at the prime 3; uses the count of L13496
-(a). It is not shown to exclude a cycle that no other claim excludes.
+[[theory/g0_cycles/L13552_low_head_return_count/_index|L13552_low_head_return_count/]]: In a nontrivial positive shortcut cycle with K odd elements, those whose
+next odd run starts <= Y number <= 10 c Y^(19/20) L(K)^2 ln Y, with c =
+72/(ln 3)^3 < 54.31 and L(K) = max(ln K + 2/5, 10 ln 3); for K >= 2^4400
+fewer than K^(24/25) return to a start <= K. One run returning to y has <= c
+L(K)^2 ln y elements. Conditional on Bugeaud-Laurent (1996) Theorem 3 at p =
+3; uses L13496(a); does not yet exclude cycles not already excluded.
 
-[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557_cycle_even_steps_outside_longest_gap/]]: The floor of L13534 counted by blocks of even steps, and what it
-gives for cycles. In N steps from a start of at most N/5 bits,
-either the even steps come in more than (log2 N)/100 blocks or they
-are more than 2.25e-7 N 2^(-20 rho) with rho blocks. For a positive
-cycle with K odd elements, the even elements outside its longest
-block of even elements number at least (log2 K)^2/402 - 2500; and
-when they are fewer than a power of K below 4/5, the cycle has about
-(log2 K)^2/445 circuits or more. Unconditional, with explicit
-constants, and empty below 2^1000. It rests on L13534 and on Rhin's
-measure as L328 states it.
+[[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557_cycle_even_steps_outside_longest_gap/]]: Block-counted form of L13534 and cycle corollaries. In N steps from <= N/5
+bits, even steps either form > (log2 N)/100 blocks or exceed 2.25e-7 N
+2^(-20 rho) with rho blocks. For a positive cycle with K odd elements, even
+elements outside the longest even block number >= (log2 K)^2/402 - 2500; if
+fewer than K^theta (theta < 4/5), circuits number roughly >= (log2 K)^2/445.
+Unconditional with explicit constants (empty below 2^1000), from L13534 and
+L328.
 
-[[theory/g0_cycles/L13562_block_power_cycle_word_length/_index|L13562_block_power_cycle_word_length/]]: A bound for the length of a positive cycle whose parity word is
-made of a few repeated blocks. For the word A^p H_1 B^q H_2, with
-S the total length of the two blocks and the two connectors, the
-cycle has at most 8 S + 500 terms, provided the points where the
-blocks begin are not the fixed points of the blocks, which holds
-at the least period. For r repeated blocks the length is below
-r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, with Theta a
-product of one factor between 1 and log2 3 for each block. Both
-rest on the irrationality measure of L328. The trivial cycle,
-written (10)^p (10)^q, shows that the proviso is needed.
+[[theory/g0_cycles/L13562_block_power_cycle_word_length/_index|L13562_block_power_cycle_word_length/]]: Length bounds for positive cycles with repeated-block parity words. For A^p
+H_1 B^q H_2 (total block + connector length S), cycle length is <= 8 S + 500
+provided block starts are not fixed points of their blocks (automatic at
+least period; trivial cycle (10)^p (10)^q shows necessity). For r repeated
+blocks, length < r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, Theta a
+product of factors in [1, log2 3]. Both use L328.
 
 [[theory/g0_cycles/L13570_step_b_criterion_on_one_two_words/_index|L13570_step_b_criterion_on_one_two_words/]]: For exponent words of 1s and 2s with positive conductor: every state
 is at least 1, and at length 3 or more the nonnegative vectors of the
@@ -916,36 +898,29 @@ run starts of runs of length >= k all lie in the single class
 cousin cycle) and a second, separation-route derivation of the
 m-log window ceiling shape. Proved; map: T.
 
-[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627_two_profile_conservation_crossing_ceiling/]]: Two-profile 3-adic conservation fast-crossing ceiling at factor B = 7/4
-giving A in (9.65524, 9.65525), C = A ln(7/4) in (5.40322, 5.40323)
-(over 9x lower than L13550), explicit threshold
-T(delta) = (4000/delta)(1 + ln(1/delta)), exact s = 2 bound at B_2 = 9/4
-forcing ln K < m ln(log_2 3) for all ln m >= 45 (over 10^49x lower in m
-than L13550), cycle circuit floor m > (ln K)(ln ln K)/(C + delta), and
-universal orbit even-step floor liminf E_t / (ln t ln ln t) >= 1/C > 0.18507.
-Self-contained proof from L328 and Evertse-Ferretti (2013) Theorem 3.1.
+[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627_two_profile_conservation_crossing_ceiling/]]: Two-profile 3-adic conservation fast-crossing ceiling at B = 7/4 giving A in
+(9.65524, 9.65525), C = A ln(7/4) in (5.40322, 5.40323) (>9x below L13550),
+threshold T(delta) = (4000/delta)(1 + ln(1/delta)), exact s = 2 bound at B_2
+= 9/4 forcing ln K < m ln(log_2 3) for ln m >= 45, cycle circuit floor m >
+(ln K)(ln ln K)/(C + delta), and universal orbit even-step floor liminf E_t
+/ (ln t ln ln t) >= 1/C > 0.18507. Proved from L328 and Evertse-Ferretti
+(2013) Thm 3.1.
 
-[[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628_unconditional_cycle_margin_and_union_upgrade/]]: Removes the external 2^68 verification hypothesis from L13496's
-n = ceil(K log_2 3) conclusion via a self-contained mod-2^16 descent
-sieve on 1 <= x < 2^24 and an 8-multiplier 3q-grid absorbing-barrier
-certificate (sum 1/x < 2.75190 < 4 ln 2, sum eta_C < 0.99254 < 1,
-K >= 12276 unconditionally); sharpens collective cycle margins under
-(H68) to < 4/25 < 1/6 and under (H71) to < 1/7; and lifts L13583's
-occupation exponent beta = 9273/10000 to the union P of all nontrivial
-cycles, more than doubling the flat-cycle decay exponent to
-528529/92730000 > 1/176.
+[[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628_unconditional_cycle_margin_and_union_upgrade/]]: Removes the external 2^68 hypothesis from L13496's n = ceil(K log_2 3) via a
+self-contained mod-2^16 descent sieve on 1 <= x < 2^24 and an 8-multiplier
+3q-grid absorbing-barrier certificate (sum 1/x < 2.75190 < 4 ln 2, sum eta_C
+< 0.99254 < 1, K >= 12276 unconditionally); sharpens collective cycle
+margins to < 4/25 < 1/6 under (H68) and < 1/7 under (H71); lifts L13583's
+beta = 9273/10000 to the union P of all nontrivial cycles (flat-cycle decay
+exponent 528529/92730000 > 1/176).
 
-[[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629_circular_factor_complexity_cycle_ceilings/]]: Universal circular factor-complexity floor for nontrivial positive
-shortcut T-cycles (p_w^circ(m) = n for m >= ceil(log_2 x_max) and an
-explicit prefix-discrepancy bound whenever p_w^circ(m) < n), together
-with effective finite K ceilings for linear circular complexity and
-bounded prefix discrepancy (kappa >= 1, delta >= 0, delta*kappa < 1).
-Combined with L13628's unconditional floor K >= 12276, unconditionally
-excludes Sturmian/Christoffel-complexity cycles (K <= 180),
-p_w^circ(m) <= (8/5) m + 1 cycles (K <= 2745), and bounded-discrepancy
-cycles at (Delta=10, kappa=10, C_0=10) (K <= 1043) and
-(Delta=100, kappa=50, C_0=10) (K <= 9482) without any external
-computation hypothesis.
+[[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629_circular_factor_complexity_cycle_ceilings/]]: Universal circular factor-complexity floor for nontrivial positive shortcut
+T-cycles (p_w^circ(m) = n for m >= ceil(log_2 x_max), with explicit
+prefix-discrepancy bound when p_w^circ(m) < n), plus effective finite K
+ceilings for linear circular complexity and bounded prefix discrepancy
+(kappa >= 1, delta >= 0, delta*kappa < 1). With L13628 (K >= 12276),
+unconditionally excludes Sturmian/Christoffel (K <= 180), (8/5)m+1 (K <=
+2745), and bounded-discrepancy cycles (K <= 1043, 9482).
 
 [[theory/g0_cycles/L13680_effective_few_circuit_cycles_and_crossover/_index|L13680_effective_few_circuit_cycles_and_crossover/]]: 100% effective L13499(i)-(ii) few-circuit cycle bounds from L13653 via
 L13677(b) and L328, >10^114 r = 2 constant dominance of L13637 over
@@ -966,15 +941,13 @@ cycle ceilings from L13653 (linear in 1 + ln rad(S_0), no (V2) needed), exact
 and conditional audit of L13505, L13496, and L13628 under L13637, L13653,
 and L13655.
 
-[[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136_q7_ladder_anatomy/]]: L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m
-ladder -- epsilon floor, flip threshold exponential in m,
-unconditional per-round cap, monotone weakening of every per-m
-input -- plus the R4 no-go in witness form (explicit convergents of
-log_2 3 satisfy the entire published input family for EVERY
-m >= 92, exceptions empty; the two escapes it names are floor
-growth and inputs that see the parity word), the m = 92 stall
-postdiction, and the certified exponential floor-growth law.
-Proved; map: T.
+[[theory/g0_cycles/L136_q7_ladder_anatomy/_index|L136_q7_ladder_anatomy/]]: L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m ladder
+(epsilon floor, exponential flip threshold, unconditional per-round cap,
+monotone weakening of per-m inputs), witness-form R4 no-go (explicit
+convergents of log_2 3 satisfy the published input family for every m >= 92
+with zero exceptions; the two escapes are floor growth and
+parity-word-sensitive inputs), m = 92 stall postdiction, and certified
+exponential floor-growth law. Proved; map: T.
 
 [[theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_index|L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/]]: Unconditional prime-support classification of nontrivial positive T-cycles
 (omega(C) >= 3 and effective prime/radical ceilings forcing omega(C) = 3
@@ -992,60 +965,45 @@ L13653, and L328) and exact rank-2 Collatz hit-lattice prime densities
 (0.69750135..., 0.576586..., 0.282951...) with coupled {2, 3}-adic
 entanglement and mod-24 parity laws from L13655, L13639, L13645, and L13687.
 
-[[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/]]: Unconditional cycle and periodic-point counts via paired two-path transfer
-operators (zero L13533/L13632): all-alphabet subcubic odd-spread counting
-through R = 78.9 (N_(78.9)(H) <<_eps H^(2.9999324434851 + eps)) and
-subquadratic through R = 8.87 (N_(8.87)(H) <<_eps H^(1.9997971225371 + eps));
-binary spread-256 dual-wall crossing at 0.446498; unrestricted binary cycle
-count N_bin(H) <<_eps H^(1.89524771751495 + eps) (< H^(1.90)) and distinct
-periods D_bin(H) <<_eps H^(37904954350299/67113444350299 + eps); sub-1/2 raw
-canonical CRT S(k, k) << 3^(0.498447 k) and 3^(k/36)-spread crossing
-3^(0.479162 k) < 3^(12 k / 25); direct forward ternary caps 3/4/5/infty;
-four zero-import structural obstructions; plus segregated L13505(b) companions.
+[[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/]]: Unconditional cycle counts via paired two-path transfer operators (zero
+L13533/L13632): all-alphabet subcubic odd-spread counting through R = 78.9
+and subquadratic through R = 8.87; binary spread-256 dual-wall crossing at
+0.446498; binary N_bin(H) <<_eps H^(1.89524771751495 + eps) and periods
+D_bin(H) <<_eps H^(37904954350299/67113444350299 + eps); CRT S(k,k) <<
+3^(0.498447 k) and spread 3^(k/36) < 3^(12k/25); ternary caps; four
+obstructions; L13505(b) companions.
 
-[[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/]]: Unconditional all-alphabet cycle spread and exponential-sum moment bounds
-(arbitrary valuation alphabets, arbitrary runs, arbitrary gcd(n, K)):
-correlated integer-projection large-period spread S > 1779/625 = 2.8464
-(published CLPY 2026 + Corvaja-Zannier 2005 + Wu-Wang 2014) and S > 2.8419
-(with L13505(b)); zero-import arbitrary-kernel obstruction c_(h, r) >
-806516/10^6 > 25/31 for all even h >= 12 and real r >= 1; zero-import
-explicit fourth-moment radius d_2^fin >= 311/194 (H >= 2^23); asymptotic
-individual-denominator moments d_2 >= 3503/2159 and d_3 >= 237804/118745
-(Robert-Sargos 2003, Bourgain 2017, Huxley 1996 / Vandehey 2014); and
-all-period K >= 2 all-alphabet spread S > 2.68179 (zero decoupling, via
-9,797,952-digit CF cylinder through 2^16777216 and L13505(b)).
+[[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/]]: Unconditional all-alphabet cycle spread and denominator-moment bounds
+(arbitrary alphabets, runs, gcd(n,K)): large-period S > 1779/625 = 2.8464
+(CLPY + Corvaja-Zannier + Wu-Wang) and S > 2.8419 (with L13505(b));
+zero-import kernel obstruction c_(h,r) > 806516/10^6 > 25/31 (even h >= 12,
+r >= 1); explicit d_2^fin >= 311/194 (H >= 2^23); asymptotic d_2 >=
+3503/2159, d_3 >= 237804/118745; and all-period (K >= 2) S > 2.68179 via
+9,797,952-digit CF cylinder and L13505(b).
 
-[[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/]]: 100% zero-import unconditional finite-window cycle exclusions and exact strip
-entropies: exact all-alphabet strip ceiling S_crit^all = 3.836306920030330...
-and 28-digit binary crossing 6.3873322829228203795060653220...; certified
-9,797,952-digit CF cylinder of log_2 3 through 2^16777216 with sharpened
-uniform constant C = 21 (z < 2^21 u^2) and terminal super-exponential spread
-S > 2^248764; full doubled-window all-alphabet S > 3.83525 (57,079 cases,
-zero survivors) and ceiling-breaking final dyadic interval S > 3.836307;
-all-alphabet z > 2^72 at S_* = 268435456/63701235; binary eightfold X > 8 z
-through 2^83; and binary upper-range S > 6.38722 (log_2 K >= 7,873,878) and
-S > 6.38727 (log_2 K >= 14,746,735) through 2^16777216.
+[[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/]]: Zero-import unconditional finite-window cycle exclusions and exact strip
+entropies: all-alphabet S_crit^all = 3.836306920030330... and binary
+crossing 6.3873322829228203795060653220...; 9,797,952-digit CF cylinder of
+log_2 3 through 2^16777216 with C = 21 (z < 2^21 u^2) and terminal S >
+2^248764; doubled-window S > 3.83525 (57,079 cases) and final-interval S >
+3.836307; z > 2^72 at S_* = 268435456/63701235; binary X > 8 z through 2^83;
+upper-range S > 6.38722, 6.38727.
 
 [[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index|L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/]]: Unconditional cycle-denominator floors: zero-import pointwise multi-cut
-equal-weight block denominator floor q(w) g_* W > Q^(max(L, floor(log_b(h-1))))
-across arbitrary unbounded block periods (killing all mixed 01 <-> 10 tapes
-and A V B substitutions with 3^(s-1) <= 2^l), zero-import moving-modulus
-almost-all floor log_2 q(w) >= log_2 Delta - eps n via Pr(rho(w) = b mod d)
-<= (ell + 1)(16/21)^ell, and explicit global exception count over all lengths
-for arbitrary fixed-r finite-dictionary motif runs via Evertse-Schlickewei
-(2002), Evertse-Schlickewei-Schmidt (2002), and L328.
+block floor q(w) g_* W > Q^(max(L, floor(log_b(h-1)))) across unbounded
+block periods (killing mixed 01 <-> 10 tapes and A V B substitutions with
+3^(s-1) <= 2^l); zero-import moving-modulus almost-all floor log_2 q(w) >=
+log_2 Delta - eps n via Pr(rho(w) = b mod d) <= (ell + 1)(16/21)^ell; and
+global exception counts for fixed-r finite-dictionary motif runs via
+Evertse-Schlickewei (2002), ESS (2002), and L328.
 
-[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/]]: Unconditional {110, 10} and Route 33 cycle bounds: zero-import single-congruence
-Holder obstruction d/(2-d) = 0.446889479201..., six-piece ternary floor 3d/4,
-and spread <= 4 valuation occupation q V^(213/500); six-copy {110, 10}
-transfer certificate F_q^(AB)(V) << q V^(5461/25000) driving arbitrary-spread
-cycles N^(AB)(H) <<_eps H^(224791421511/250000000000 + eps) (< H^(9/10)) via
-Schlickewei (1977) + Wu-Wang (2014) (and H^(5461/6000) via segregated L13505(b));
-superlogarithmic comparable-flank Route 33 log_2 q = n^(1-o(1)) via
-Evertse-Ferretti (2013) Thm 3.1 + L328 and balanced O(n^eps)-run log_2 q = Omega(n);
-exact 332-bit unrestricted & 347-bit restricted Route 33 valleys (99-digit K,
-15,989 switches) and coprimality-free 138-bit {110, 10} minimum (29-digit K,
-> 2,518 Hamming mismatches, > 247 trillion disjoint adjacent swaps).
+[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/]]: Unconditional {110, 10} and Route 33 cycle bounds: zero-import Holder
+obstruction d/(2-d) = 0.446889479201..., ternary floor 3d/4, and spread <= 4
+occupation q V^(213/500); six-copy {110, 10} transfer F_q^(AB)(V) << q
+V^(5461/25000) giving N^(AB)(H) <<_eps H^(224791421511/250000000000 + eps)
+(< H^(9/10)) via Schlickewei + Wu-Wang (and H^(5461/6000) via L13505(b));
+superlog Route 33 log_2 q = n^(1-o(1)) and O(n^eps)-run Omega(n);
+332/347-bit Route 33 and 138-bit {110, 10} valleys.
 
 [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739_unbounded_period_even_support_dual_vector_obstruction/]]: Unbounded-period obstruction to word-forced bounded-support dual vectors on
 primitive (V2) words for every fixed g = gcd(n, K) >= 1 (all nonempty signed
@@ -2767,14 +2725,13 @@ Regime W; magnitude 2 is the metric area-2 shell's single-seam
 component. Every mu >= 2 word is letter-invalid: formal-shell
 content, no cycle-exclusion consequence.
 
-[[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof; its adversarial audits refuted the
-dossier as stated on scope surfaces only, repairs pending): below the
-convergent horizon 137528045312, word descent and integer descent agree at
-every index of every Syracuse orbit prefix that stays above 8.32e21; word
-ascent is faithful unconditionally from the positive +1 carry. A certified
-one-sided continued-fraction envelope keeps every proper-prefix descent
-threshold below that floor, strictly below the explicit odd corner window;
-on j <= 122 the frame is deleted outright.
+[[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588_corner_window_word_faithfulness/]]: Open claim (candidate proof; adversarial audits refuted the dossier on scope
+surfaces only, repairs pending): below convergent horizon 137528045312, word
+and integer descent agree at every index of any Syracuse orbit prefix
+staying above 8.32e21; word ascent is faithful unconditionally via the +1
+carry. A certified one-sided CF envelope keeps every proper-prefix descent
+threshold below that floor and below the odd corner window; on j <= 122 the
+frame is deleted outright.
 
 [[theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index|L59_unipotent_transfer_matrix_identity/]]: L59 (unipotent transfer-matrix identity): the nested slot sums of
 the cycle-equation congruence frame are the corner entry of a

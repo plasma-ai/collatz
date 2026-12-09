@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: ["L11045", "L11046", "L11049", "L11051"]
 created: 2026-10-28T23:02:30Z
-updated: 2026-10-28T23:02:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11047_full_source_rank_prices
@@ -58,3 +58,7 @@ uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/origina
 Finite replay does not prove an all-order statement. The proposition above
 is closed at author standing; the [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/specialization_gap|source-value,
 content and original-height requirements]] remain open.
+
+## Roadmap
+
+The stated 58 finite full-source rank certificates are closed at author standing (tier 0; no independent review or Lean formalization). Discharging cofinal source-value, content, and original-height obligations in [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/specialization_gap|the specialization-gap note]] and arbitrary-H1 acquisition in [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/source_rank/_index|the complete-source sketch]] remains open.

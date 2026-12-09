@@ -25,7 +25,7 @@ depends_on:
   - L9154
   - L9158
 created: 2026-10-28T23:20:00Z
-updated: 2026-10-28T23:36:24Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9166 The 17/32 recoding pays consecutive native windows
@@ -49,6 +49,8 @@ open; the output need not lie in the binary source language.
 
     uv run --no-sync python wiki/research/g2_native_remainder/reduced_shadow_renewal/evidence/main.py
 
-**Research role and roadmap.** The
+## Roadmap
+
+The
 [[research/g2_native_remainder/reduced_shadow_renewal/recodings|recoding argument]]
 prices one-time phase selection and delayed entry separately.

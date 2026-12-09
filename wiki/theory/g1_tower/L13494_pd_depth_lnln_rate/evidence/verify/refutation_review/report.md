@@ -2,22 +2,17 @@
 name: theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/report
 title: "Refutation review of L13494: rate for depths at present-dominated times"
 desc: |
-  Refutation-charge whole-claim review of L13494 (rate of depth against
-  height at present-dominated times), examined 2026-11-29 by a
-  fresh-context reviewer (Claude Opus 5.5), not the author. Attacks: the
-  windows against L13493's statement field clause by clause, with other
-  runs between anchors and the order of the choices; the facts on
-  present-dominated times on real orbits by a forward scan with a proved
-  stopping rule; every numerical inequality in exact rationals; an
-  abstract sequence that satisfies everything the proof derives; and the
-  fallback of section 7 on its own, item by item against the library's
-  page. Findings are presentation and coverage notes, none in a step of
-  the proof. Verdict: refutation-failed; the fallback, ruled apart, also
-  survives.
+  Refutation-charge whole-claim review of L13494 (depth vs height rate at
+  present-dominated times), examined 2026-11-29 by a fresh-context non-author
+  reviewer. Attacks: L13493 window check with intervening runs, forward orbit
+  scan with proved stopping rule, exact rational inequality checks, abstract
+  sequence model, and item-by-item check of section 7's fallback. Findings are
+  presentation/coverage notes only. Verdict: refutation-failed (fallback
+  survives).
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:17:13Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13494: rate for depths at present-dominated times

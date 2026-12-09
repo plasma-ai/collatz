@@ -93,7 +93,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T22:43:59Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/wall/wallb/excursion/L288_m1g_reduction_legs
@@ -164,7 +164,7 @@ congruence format door is closed — any optimality proof must consume the
 magnitude data the relaxation provably discards]].
 
 **Standing.** Proved; recorded by the author (tier 0). The proofs
-of all three legs are rewritten in full on
+of all three legs appear in full in
 [_proof.md](_proof.md); machine evidence re-runs the port identity on
 the completed enumeration window, the independent BFS baselines at
 both signs, the tower battery with its sharpness control, and the

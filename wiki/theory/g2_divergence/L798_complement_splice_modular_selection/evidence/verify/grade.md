@@ -5,12 +5,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
-Package-relative code paths in this historical grade resolve under `../assets/verification_2026_10_20/`. References to unchanged deliveries describe the original frozen delivery; the public editorial changes are enumerated in the [filing account](../assets/verification_2026_10_20/../../verify/_index.md).
-
 # theory/g2_divergence/L798_complement_splice_modular_selection/evidence/verify/grade
+
+Package-relative code paths in this historical grade resolve under `../assets/verification_2026_10_20/`. References to unchanged deliveries describe the original frozen delivery; the public editorial changes are enumerated in the [filing account](../assets/verification_2026_10_20/../../verify/_index.md).
 
 **Disposition: pass for the complete frozen review at its expressly stated
 scopes.** This includes the entire literal L798 construction and its

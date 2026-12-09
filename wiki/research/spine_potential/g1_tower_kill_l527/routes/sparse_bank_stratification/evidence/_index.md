@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T04:35:00Z
-updated: 2026-10-07T22:34:53Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence
@@ -42,3 +42,6 @@ exits 0 and prints the report):
   `s_3(B) = s_3(m) + s_3(2^g − 1)` for `B = 3^d·m + (2^g − 1)`, checked
   on the orbit of 27 (printed table) and on all separated-face anchor
   hops of odd seeds `3 ≤ n < 20000` — 108,227 hops, zero failures.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

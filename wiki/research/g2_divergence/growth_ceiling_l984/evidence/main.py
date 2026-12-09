@@ -50,6 +50,7 @@ from fractions import Fraction
 
 import numpy as np
 import sparse_starts
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
 
@@ -60,7 +61,11 @@ U = Fraction(4, 3)
 ONE_EVEN_ROWS = ((85, 56, 72), (2858, 1270, 2836), (643921, 500108, 643878))
 
 # Proposition 5 of the class page: (L, u, eps) with the end point z = 2 * 3^L * u - 1, and (D, least start)
-ALMOST_INVARIANT = ((6, 1, Fraction(1, 100)), (8, 5, Fraction(1, 100)), (10, 1, Fraction(1, 1000)))
+ALMOST_INVARIANT = (
+    (6, 1, Fraction(1, 100)),
+    (8, 5, Fraction(1, 100)),
+    (10, 1, Fraction(1, 1000)),
+)
 ALMOST_INVARIANT_ROWS = ((8, 127), (9, 2559), (18, 1819))
 # Proposition 6 of the class page: (k, q), the block length and the odd modulus of the cells
 REARRANGEMENTS = ((1, 1), (3, 3), (8, 7))
@@ -69,7 +74,10 @@ REARRANGEMENTS = ((1, 1), (3, 3), (8, 7))
 MARK_START = 762345303179641433
 MARK_CLOCK = 53
 MARK_ROWS = (
-    *((height, 0, 30 - height, (2, 3, *range(7, 31 - height))) for height in range(17, 24)),
+    *(
+        (height, 0, 30 - height, (2, 3, *range(7, 31 - height)))
+        for height in range(17, 24)
+    ),
     (24, 6, 8, (8,)),
     (25, 9, 13, (11, 13)),
     (26, 9, 11, (11,)),
@@ -230,38 +238,64 @@ def class_start(clock: int, positions: tuple[int, ...]) -> int:
     return (-1 - total) % modulus
 
 
+def _log2_arb(val: arb) -> arb:
+    """Return certified ball log2(val) at current flint ctx precision."""
+    return val.log() / arb(2).log()
+
+
 def check_sparse(checks: Checker, quick: bool) -> None:
     """Check the table of least starts of sparse words and the chains among small starts."""
+    ctx.prec = 256
     good = True
-    excess, needed = ([], [])
+    excess_balls: list[arb] = []
+    needed_balls: list[arb] = []
     for clock, count, bits, positions, _, _ in SPARSE_ROWS:
         start = class_start(clock, positions)
         good = good and len(positions) == count and start.bit_length() == bits
         good = good and sparse_starts.replay(start, clock) == list(positions)
-        ratio = count / clock
-        entropy = -ratio * math.log2(ratio) - (1 - ratio) * math.log2(1 - ratio)
-        excess.append(math.log2(start) - clock + math.log2(math.comb(clock, count)))
-        needed.append(max(0.0, ((1 - entropy) * clock - math.log2(start)) / math.log2(clock)))
+        ratio = arb(count) / clock
+        entropy = -ratio * _log2_arb(ratio) - (1 - ratio) * _log2_arb(1 - ratio)
+        log2_start = _log2_arb(arb(start))
+        excess_balls.append(
+            log2_start - clock + _log2_arb(arb(math.comb(clock, count)))
+        )
+        raw_needed = ((1 - entropy) * clock - log2_start) / _log2_arb(arb(clock))
+        needed_balls.append(raw_needed if bool(raw_needed > 0) else arb(0))
     checks.check(
         f'each of the {len(SPARSE_ROWS)} pinned rows: the start of the pinned word has the'
         ' pinned bit length, and its first T letters are even exactly at the pinned positions',
         good,
     )
+    min_excess = min(excess_balls, key=lambda b: float(b.mid()))
+    max_excess = max(excess_balls, key=lambda b: float(b.mid()))
+    max_needed = max(needed_balls, key=lambda b: float(b.mid()))
+    min_ex_ok = all(bool(min_excess <= b) or min_excess is b for b in excess_balls)
+    max_ex_ok = all(bool(b <= max_excess) or b is max_excess for b in excess_balls)
+    max_nd_ok = all(bool(b <= max_needed) or b is max_needed for b in needed_balls)
     checks.check(
-        f'the pinned starts lie between {min(excess):+.2f} and {max(excess):+.2f} bits of'
-        f' 2^T / C(T, s); Hypothesis 2.2 needs at most C = {max(needed):.3f} on them',
-        -4.06 < min(excess) < -4.04 and 3.25 < max(excess) < 3.27 and 0.169 < max(needed) < 0.171,
+        f'the pinned starts lie between {float(min_excess.mid()):+.2f} and'
+        f' {float(max_excess.mid()):+.2f} bits of 2^T / C(T, s); Hypothesis 2.2 needs at most'
+        f' C = {float(max_needed.mid()):.3f} on them',
+        min_ex_ok
+        and max_ex_ok
+        and max_nd_ok
+        and bool(arb('-4.06') < min_excess)
+        and bool(min_excess < arb('-4.04'))
+        and bool(arb('3.25') < max_excess)
+        and bool(max_excess < arb('3.27'))
+        and bool(arb('0.169') < max_needed)
+        and bool(max_needed < arb('0.171')),
     )
     counts = [row[4] for row in SPARSE_ROWS]
     chains = [row[5] for row in SPARSE_ROWS]
-    mean = sum(counts) / len(counts)
-    variance = sum((count - mean) ** 2 for count in counts) / (len(counts) - 1)
+    mean_q = Fraction(sum(counts), len(counts))
+    variance_q = sum((count - mean_q) ** 2 for count in counts) / (len(counts) - 1)
     checks.check(
         f'the starts at most 64 * 2^T / C(T, s) number between {min(counts)} and {max(counts)},'
-        f' mean {mean:.1f}, variance {variance:.0f}; {sum(chains)} of the {sum(counts)} begin'
-        ' a chain',
+        f' mean {float(mean_q):.1f}, variance {float(variance_q):.0f}; {sum(chains)} of the'
+        f' {sum(counts)} begin a chain',
         (min(counts), max(counts), sum(counts), sum(chains)) == SPARSE_TOTALS
-        and 146 < variance < 148,
+        and 146 < variance_q < 148,
     )
     for row in SPARSE_ROWS:
         clock, count, bits, positions, expected, begin = row
@@ -269,14 +303,16 @@ def check_sparse(checks: Checker, quick: bool) -> None:
         if not cheap:
             continue
         found, _, _ = sparse_starts.search(clock, count, 6, count // 2, 1)
-        starts = {start: where for start, where in found}
+        starts = dict(found)
         least, where = found[0]
         closed = all(
             ((2 * start - 1) // 3 in starts) == (clock - 1 not in where)
             for start, where in found
             if start % 3 == 2
         )
-        bottoms = sum(1 for start, where in found if start % 3 != 2 or clock - 1 in where)
+        bottoms = sum(
+            1 for start, where in found if start % 3 != 2 or clock - 1 in where
+        )
         checks.check(
             f'T = {clock}, s = {count}: the search finds the least start of {bits} bits at'
             f' {list(positions)}, {len(found)} starts at most 64 * 2^T / C(T, s), and'
@@ -311,7 +347,9 @@ def even_counts(start: int, clock: int) -> list[int]:
     return counts
 
 
-def class_masses(depth: int) -> tuple[list[int], list[int], list[int], list[int], list[Fraction]]:
+def class_masses(
+    depth: int,
+) -> tuple[list[int], list[int], list[int], list[int], list[Fraction]]:
     """Enclose S_j and its part on 3 | n + 1 for j <= depth, as integers over 2^200 4^depth.
 
     The first depth parities of n depend on n modulo 2^depth alone, so the
@@ -359,14 +397,22 @@ def check_class_criteria(checks: Checker, depth: int) -> None:
         image = start // 2 if start % 2 == 0 else (3 * start + 1) // 2
         counts, after = (even_counts(start, 13), even_counts(image, 12))
         for j in range(12):
-            ratio = Fraction(4 ** after[j], 4 ** counts[j + 1]) * Fraction(image + 1, start + 1) ** 2
+            ratio = (
+                Fraction(4 ** after[j], 4 ** counts[j + 1])
+                * Fraction(image + 1, start + 1) ** 2
+            )
             if start % 2 == 0:
-                good = good and ratio == Fraction(1, 4) * Fraction(image + 1, 2 * image + 1) ** 2
+                good = (
+                    good
+                    and ratio
+                    == Fraction(1, 4) * Fraction(image + 1, 2 * image + 1) ** 2
+                )
                 good = good and Fraction(1, 16) < ratio <= Fraction(1, 9)
             else:
                 good = good and ratio == Fraction(9, 4) and (image + 1) % 3 == 0
     odd_parents = all(
-        ((image + 1) % 3 == 0) == ((2 * image - 1) % 3 == 0 and (2 * image - 1) // 3 % 2 == 1)
+        ((image + 1) % 3 == 0)
+        == ((2 * image - 1) % 3 == 0 and (2 * image - 1) // 3 % 2 == 1)
         for image in range(1, 3001)
     )
     checks.check(
@@ -389,27 +435,38 @@ def check_class_criteria(checks: Checker, depth: int) -> None:
         'every start up to 2^16 reaches 1; starts 1 to 15 enter {1, 2} after'
         ' 0 0 4 1 3 5 10 2 12 4 9 6 6 11 11 steps, and 2 E_j(m) >= j - 13 for j <= 400',
         entrance[1:16] == [0, 0, 4, 1, 3, 5, 10, 2, 12, 4, 9, 6, 6, 11, 11]
-        and all(2 * e >= j - 13 for m in range(1, 16) for j, e in enumerate(even_counts(m, 400))),
+        and all(
+            2 * e >= j - 13
+            for m in range(1, 16)
+            for j, e in enumerate(even_counts(m, 400))
+        ),
     )
 
     # the constants of Proposition 2 and its corollary
-    slope = 4 / 9 * (1 + 7 / (144 * math.log(2)))
+    ctx.prec = 256
+    ln2_arb = arb(2).log()
+    ln4_arb = arb(4).log()
+    slope_arb = (arb(4) / 9) * (1 + arb(7) / (144 * ln2_arb))
     checks.check(
         'Proposition 2: (y/(2y-1))^2 / 4 - 1/16 = (4y-1)/(16 (2y-1)^2), which decreases and is at most'
         ' 1/(8y), for 2 <= y <= 3000; its value at 2 is 7/144; delta_15 = 67/39204 and delta_N <='
         ' 1/(18 (N + 2)) < 10^-6 at N = 2^16; 0.4756 < A_1 < 0.4757; 1/(3 ln 4) > 0.2404;'
         ' A_1 ln(4)/100 < 0.0066 and 67/39204 + 0.0066 < 1/100',
         all(
-            Fraction(1, 4) * Fraction(y, 2 * y - 1) ** 2 - Fraction(1, 16) == share_gap(y)
+            Fraction(1, 4) * Fraction(y, 2 * y - 1) ** 2 - Fraction(1, 16)
+            == share_gap(y)
             and share_gap(y + 1) < share_gap(y) <= Fraction(1, 8 * y)
             for y in range(2, 3001)
         )
         and share_gap(2) == Fraction(7, 144)
         and Fraction(4, 9) * share_gap(17) == Fraction(67, 39204)
-        and Fraction(4, 9) * share_gap(limit + 2) <= Fraction(1, 18 * (limit + 2)) < Fraction(1, 10**6)
-        and 0.4756 < slope < 0.4757
-        and 1 / (3 * math.log(4)) > 0.2404
-        and slope * math.log(4) / 100 < 0.0066
+        and Fraction(4, 9) * share_gap(limit + 2)
+        <= Fraction(1, 18 * (limit + 2))
+        < Fraction(1, 10**6)
+        and bool(arb('0.4756') < slope_arb)
+        and bool(slope_arb < arb('0.4757'))
+        and bool(1 / (3 * ln4_arb) > arb('0.2404'))
+        and bool(slope_arb * ln4_arb / 100 < arb('0.0066'))
         and Fraction(67, 39204) + Fraction(66, 10000) < Fraction(1, 100),
     )
     checks.check(
@@ -424,13 +481,23 @@ def check_class_criteria(checks: Checker, depth: int) -> None:
     scale = 1 << 200
     below = [Fraction(marked_low[j], high[j]) for j in range(depth + 1)]
     above = [Fraction(marked_high[j], low[j]) for j in range(depth + 1)]
-    print('  c_j for j = 0, 1, ...: ' + ' '.join(f'{float(below[j]):.4f}' for j in range(depth + 1)))
-    exact = (math.pi**2 / 54) / (math.pi**2 / 6 - 1)
+    print(
+        '  c_j for j = 0, 1, ...: '
+        + ' '.join(f'{float(below[j]):.4f}' for j in range(depth + 1))
+    )
+    pi2_arb = arb.pi() ** 2
+    exact_c0 = (pi2_arb / 54) / (pi2_arb / 6 - 1)
+    below0_arb = arb(below[0].numerator) / below[0].denominator
+    above0_arb = arb(above[0].numerator) / above[0].denominator
     checks.check(
         f'for j <= {depth} the enclosure of c_j is narrower than 1/1000 and below 5/12,'
         ' and c_0 = (pi^2/54) / (pi^2/6 - 1)',
-        all(above[j] - below[j] < Fraction(1, 1000) and above[j] < Fraction(5, 12) for j in range(depth + 1))
-        and float(below[0]) - 1e-9 <= exact <= float(above[0]) + 1e-9,
+        all(
+            above[j] - below[j] < Fraction(1, 1000) and above[j] < Fraction(5, 12)
+            for j in range(depth + 1)
+        )
+        and bool(below0_arb <= exact_c0)
+        and bool(exact_c0 <= above0_arb),
     )
     checks.check(
         f'for j < {depth} the enclosures agree with S_(j+1) <= S_j and with'
@@ -445,7 +512,8 @@ def check_class_criteria(checks: Checker, depth: int) -> None:
     checks.check(
         f'for j <= {depth} the enclosures agree with M_j <= S_j <= 2 sqrt(M_j)',
         all(
-            largest[j] * scale <= high[j] and low[j] ** 2 <= 4 * largest[j] * scale**2 * 4**depth
+            largest[j] * scale <= high[j]
+            and low[j] ** 2 <= 4 * largest[j] * scale**2 * 4**depth
             for j in range(depth + 1)
         ),
     )
@@ -456,7 +524,9 @@ def push_weights(weights: dict[int, Fraction]) -> dict[int, Fraction]:
     out: dict[int, Fraction] = {}
     for m, weight in weights.items():
         even = 2 * m
-        out[even] = out.get(even, 0) + weight * Fraction((m + 1) ** 2, 4 * (2 * m + 1) ** 2)
+        out[even] = out.get(even, 0) + weight * Fraction(
+            (m + 1) ** 2, 4 * (2 * m + 1) ** 2
+        )
         if (m + 1) % 3 == 0:
             odd = (2 * m - 1) // 3
             out[odd] = out.get(odd, 0) + weight * Fraction(9, 4)
@@ -466,7 +536,9 @@ def push_weights(weights: dict[int, Fraction]) -> dict[int, Fraction]:
 def check_class_barriers(checks: Checker) -> None:
     """Check the weights of Proposition 5 and the round of Proposition 6 of the class page."""
     good = True
-    for (depth_floor, u, eps), (depth_found, least_start) in zip(ALMOST_INVARIANT, ALMOST_INVARIANT_ROWS, strict=True):
+    for (depth_floor, u, eps), (depth_found, least_start) in zip(
+        ALMOST_INVARIANT, ALMOST_INVARIANT_ROWS, strict=True
+    ):
         z = 2 * 3**depth_floor * u - 1
         level = {z: Fraction(1)}
         total = dict(level)
@@ -478,7 +550,9 @@ def check_class_barriers(checks: Checker) -> None:
             if depth >= depth_floor and mass <= eps * sum(masses):
                 break
             # the lower bound (9/4)^d along the odd parents, for d <= L
-            good = good and (depth + 1 > depth_floor or mass >= Fraction(9, 4) ** (depth + 1))
+            good = good and (
+                depth + 1 > depth_floor or mass >= Fraction(9, 4) ** (depth + 1)
+            )
             good = good and mass < (z + 1) ** 2
             level = following
             masses.append(mass)
@@ -487,16 +561,22 @@ def check_class_barriers(checks: Checker) -> None:
                 total[n] = total.get(n, 0) + weight
         norm = sum(total.values())
         pushed = push_weights(total)
-        defect = sum(abs(pushed.get(n, 0) - total.get(n, 0)) for n in set(pushed) | set(total))
+        defect = sum(
+            abs(pushed.get(n, 0) - total.get(n, 0)) for n in set(pushed) | set(total)
+        )
         share = sum(weight for n, weight in total.items() if (n + 1) % 3 == 0) / norm
         formula = Fraction(9, 4) * share * norm + sum(
             (Fraction(1, 16) + share_gap(n + 1)) * weight for n, weight in total.items()
         )
         eta = defect / norm
         good = good and (depth, min(total)) == (depth_found, least_start)
-        good = good and defect == mass + 1 and eta <= eps + Fraction(4, 9) ** depth_floor
+        good = (
+            good and defect == mass + 1 and eta <= eps + Fraction(4, 9) ** depth_floor
+        )
         good = good and sum(pushed.values()) == formula
-        good = good and -Fraction(4, 9) * (eta + Fraction(1, 8 * (least_start + 1))) <= share - Fraction(5, 12)
+        good = good and -Fraction(4, 9) * (
+            eta + Fraction(1, 8 * (least_start + 1))
+        ) <= share - Fraction(5, 12)
         good = good and share - Fraction(5, 12) <= Fraction(4, 9) * eta
         print(
             f'  L = {depth_floor}, u = {u}: D = {depth}, {len(total)} starts, the least {min(total)};'
@@ -523,7 +603,11 @@ def check_class_barriers(checks: Checker) -> None:
             good = good and (x + 1) % 2 ** read(h) == 0 and free >= read(h) + k
             good = good and all(read(h + i) + log_q + k <= h for i in range(k + 1))
             # the integer of the shell that is -1 modulo 2^free and x modulo q
-            moved = next(c for c in range(2**free - 1 + 2**h, 2 ** (h + 1), 2**free) if c % q == x % q)
+            moved = next(
+                c
+                for c in range(2**free - 1 + 2**h, 2 ** (h + 1), 2**free)
+                if c % q == x % q
+            )
             good = good and (moved - x) % (2 ** read(h) * q) == 0
             for _ in range(k):
                 good = good and moved % 2 == 1
@@ -534,7 +618,7 @@ def check_class_barriers(checks: Checker) -> None:
     checks.check(
         'Proposition 6 of the class page, 200 rounds from 2^60 - 1 for (k, q) = (1, 1), (3, 3), (8, 7) with'
         ' b_h = max(0, floor(9h/10) - 2k - 8): condition (3) holds, the moved integer is in the same cell, its'
-        ' next k steps are odd, and it lands in a shell h\' <= h + k in the class -1 modulo 2^(b_h\')',
+        " next k steps are odd, and it lands in a shell h' <= h + k in the class -1 modulo 2^(b_h')",
         good,
     )
 
@@ -546,7 +630,12 @@ def check_one_even(checks: Checker) -> None:
         width = clock - place
         u = (-pow(3, -place, 2**width)) % 2**width
         start = (u << place) - 1
-        good = good and u & 1 == 1 and (3**place * u + 1) % 2**width == 0 and start.bit_length() == bits
+        good = (
+            good
+            and u & 1 == 1
+            and (3**place * u + 1) % 2**width == 0
+            and start.bit_length() == bits
+        )
         if clock < 5000:
             good = good and follows(start, [1] * place + [0] + [1] * (width - 1))
     clock, _, bits = ONE_EVEN_ROWS[-1]
@@ -558,7 +647,10 @@ def check_one_even(checks: Checker) -> None:
         'one even letter: the starts 2^p u - 1 with u = -3^(-p) mod 2^(T - p) at (T, p) = (85, 56),'
         ' (2858, 1270) and (643921, 500108) have the word 1^p 0 1^(T-p-1) and 72, 2836 and 643878 bits;'
         ' the last forces C >= 1.15 in Hypothesis 2.2: 643921^215 <= 2^4155 and 41.55 <= 43 - 1.4427',
-        good and slack == 43 and clock**215 <= 2**4155 and Fraction(4155, 100) <= slack - Fraction(14427, 10**4),
+        good
+        and slack == 43
+        and clock**215 <= 2**4155
+        and Fraction(4155, 100) <= slack - Fraction(14427, 10**4),
     )
 
 
@@ -576,7 +668,9 @@ def mark_counts(x: int, steps: int) -> list[int]:
     return counts
 
 
-def band_marks(n: int, clock: int) -> tuple[list[tuple[int, int, int, frozenset[int]]], bool]:
+def band_marks(
+    n: int, clock: int
+) -> tuple[list[tuple[int, int, int, frozenset[int]]], bool]:
     """Return the marks (height, row, column, uncut neighbourhood) of the full band, and whether step 1 holds."""
     bits = n.bit_length()
     rows = [mark_counts(n >> i, clock) for i in range(bits)]
@@ -588,16 +682,28 @@ def band_marks(n: int, clock: int) -> tuple[list[tuple[int, int, int, frozenset[
         row = max(i for i in range(bits) if psi[i] < height)
         here, above = rows[row], rows[row + 1]
         splice = [here[j + 1] + above[clock - 1] - above[j] for j in range(clock)]
-        sound = sound and row <= bits - 2 and here[1] == 0 and splice[-1] == psi[row] and splice[0] >= height - 1
+        sound = (
+            sound
+            and row <= bits - 2
+            and here[1] == 0
+            and splice[-1] == psi[row]
+            and splice[0] >= height - 1
+        )
         sound = sound and all(abs(b - a) <= 1 for a, b in itertools.pairwise(splice))
-        drops = [j for j in range(clock - 1) if splice[j] == height and splice[j + 1] == height - 1]
+        drops = [
+            j
+            for j in range(clock - 1)
+            if splice[j] == height and splice[j + 1] == height - 1
+        ]
         if not drops:
             missed[row] = missed.get(row, 0) + 1
             sound = sound and height == splice[0] + 1
             continue
         last = drops[-1]
         column = row + 1 + last
-        odd = frozenset(row + 1 + k for k in range(last + 1) if here[k + 2] == here[k + 1])
+        odd = frozenset(
+            row + 1 + k for k in range(last + 1) if here[k + 2] == here[k + 1]
+        )
         sound = sound and column in odd
         found.append((height, row, column, odd))
     sound = sound and all(count <= 1 for count in missed.values())
@@ -605,7 +711,9 @@ def band_marks(n: int, clock: int) -> tuple[list[tuple[int, int, int, frozenset[
     by_row: dict[int, list[int]] = {}
     for _, row, column, _ in found:
         by_row.setdefault(row, []).append(column)
-    sound = sound and all(len(set(columns)) == len(columns) for columns in by_row.values())
+    sound = sound and all(
+        len(set(columns)) == len(columns) for columns in by_row.values()
+    )
     return (found, sound)
 
 
@@ -651,7 +759,9 @@ def check_marks(checks: Checker, quick: bool) -> None:
             n = (x + 1) * 2**clock - 1
             bits = n.bit_length()
             found, _ = band_marks(n, clock)
-            least = min(mark_counts(x >> k, clock)[clock] for k in range(x.bit_length()))
+            least = min(
+                mark_counts(x >> k, clock)[clock] for k in range(x.bit_length())
+            )
             upper = [(h, row, col, cols) for h, row, col, cols in found if row >= clock]
             lifts = lifts and n >> clock == x and mark_counts(n, clock)[clock] == 0
             lifts = lifts and bits == x.bit_length() + clock
@@ -693,7 +803,12 @@ def check_marks(checks: Checker, quick: bool) -> None:
         for _ in range(k + 1):
             parities.append(value & 1)
             value = value // 2 if value % 2 == 0 else (3 * value - q) // 2
-        sign = sign and value == start and parities == [1] * k + [0] and math.gcd(start, q) == 1
+        sign = (
+            sign
+            and value == start
+            and parities == [1] * k + [0]
+            and math.gcd(start, q) == 1
+        )
     checks.check(
         'marks, step 4: for q = 2^k - 1 and the map x/2, (x + q)/2 on the integers prime to q,'
         ' E_t(x) >= floor((t - b(x))/k), and q - 1 lies on the cycle of the q - 2^j with one even term;'
@@ -808,22 +923,22 @@ def main() -> int:
         q_at = sum(c * U**k for k, c in enumerate(q_coeffs))
         p_at = sum(c * U**k for k, c in enumerate(p_coeffs))
         den = max(q_at.denominator, p_at.denominator)
-        margins[n] = valuation - math.log2(den) - math.log2(abs(q_at) + abs(p_at))
+        margins[n] = Fraction(1 << valuation, 1) / (den * (abs(q_at) + abs(p_at)))
     checks.check(f'Q_n T_q - P_n has exact order 2n+1 for n <= {top}', order_ok)
     checks.check(
         f'remainder valuation at 4/3 is n(3n+1)/2 + 2(2n+1) for n <= {top}',
         valuation_ok,
     )
-    peak = max(margins, key=margins.get)
+    peak = max(margins, key=margins.__getitem__)
     checks.check(
         'the Liouville margin is largest at n = 17, between 24 and 25',
-        peak == 17 and 24 < margins[17] < 25,
+        peak == 17 and (1 << 24) < margins[17] < (1 << 25),
     )
     negative_from = 35
     checks.check(
         f'the margin is negative for {negative_from} <= n <= {top}',
-        all(margins[n] < 0 for n in range(negative_from, top + 1))
-        and margins[negative_from - 1] > 0,
+        all(margins[n] < 1 for n in range(negative_from, top + 1))
+        and margins[negative_from - 1] > 1,
     )
 
     # 3. the window identity 2^(L-t) y_L = 3^(O_L-O_t) y_t + sum over zeros j in [t, L)

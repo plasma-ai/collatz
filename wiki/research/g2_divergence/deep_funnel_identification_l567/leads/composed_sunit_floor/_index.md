@@ -1,21 +1,18 @@
 ---
 name: research/g2_divergence/deep_funnel_identification_l567/leads/composed_sunit_floor
 desc: |-
-  Open lead: four recorded links -- L564's off-stem census pushed
-  through L548's F1 identity (padded F1 segment floors), the
-  identity_weld door's factor-4 window comparison, the index-3
-  descent the sibling leads stage as a claim, and the door's
-  divisibility transport -- compose into the first non-vacuous
-  windowed floor at actual S-unit conductors in L568's sense:
-  min rep_D(2^e) > (5e9+5)/(4*3^{2k+1}), k the window's largest F1
-  offset, at D = 2^A - 1 with 2*3^{2k_1-1} | A; no such D is shown
-  to be a rung of L568's family. Tier-0 lead material.
+  Open lead: four links -- L564's off-stem census via L548's F1 identity
+  (padded F1 segment floors), identity_weld's factor-4 window comparison,
+  staged index-3 descent, and divisibility transport -- compose into the
+  first non-vacuous windowed floor at S-unit conductors in L568's sense:
+  min rep_D(2^e) > (5e9+5)/(4*3^{2k+1}) (k largest F1 offset) at D = 2^A -
+  1 with 2*3^{2k_1-1} | A; none shown to be an L568 rung. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:07:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l567/leads/composed_sunit_floor

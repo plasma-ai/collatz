@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/signed_residual_carry
@@ -24,3 +24,6 @@ updated: 2026-09-05T00:54:50Z
 
 Run: `python3 independent_recheck.py <output-dir>` (any Python 3,
 stdlib only). Outputs are regenerate-on-demand and never committed.
+
+`independent_recheck.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

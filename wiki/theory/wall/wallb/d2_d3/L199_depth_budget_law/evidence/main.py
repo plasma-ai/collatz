@@ -38,7 +38,10 @@ x/2 for even x):
    n in {16, 18} only (drops n = 20); full < 60 s.
 """
 
+from __future__ import annotations
+
 import sys
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -50,16 +53,20 @@ from tools import Checker, evidence_parser
 # ----------------------------------------------------------------------
 
 
-def nu2(n):
-    assert n != 0
+def nu2(n: Any) -> Any:
+    """Compute nu2."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     return (n & -n).bit_length() - 1
 
 
-def t_map(x):
+def t_map(x: Any) -> Any:
+    """Compute t map."""
     return (3 * x + 1) >> 1 if x & 1 else x >> 1
 
 
-def word_and_end(x0, k):
+def word_and_end(x0: Any, k: Any) -> Any:
+    """Compute word and end."""
     x = x0
     bits = []
     for _ in range(k):
@@ -68,26 +75,33 @@ def word_and_end(x0, k):
     return ''.join(bits), x
 
 
-def s1_window(x, p, q):
-    assert x >= 1 and p >= 1 and q >= 1
+def s1_window(x: Any, p: Any, q: Any) -> Any:
+    """Compute s1 window."""
+    if not (x >= 1 and p >= 1 and q >= 1):
+        raise AssertionError('check failed: x >= 1 and p >= 1 and q >= 1')
     xb = x.bit_length() - 1
     K = max((p * xb) // q, 0)
-    xp = x ** p
+    xp = x**p
     while (1 << ((K + 1) * q)) <= xp:
         K += 1
     while K > 0 and (1 << (K * q)) > xp:
         K -= 1
-    assert (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp
+    if not ((1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp):
+        raise AssertionError(
+            'check failed: (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp'
+        )
     return K
 
 
-def main():
+def main() -> None:
+    """Run the evidence verification suite."""
     args = evidence_parser(
         'Verify L199 (depth-budget law): bijection lemma instances, '
         'the restated budget boundary (guaranteed membership at every '
         'scale iff k + d <= n - 1) with the anchor-class boundary '
         'counterexample, the c = 1 horizon corollary input, and the '
-        'exhaustive sporadic deep-ender census.').parse_args()
+        'exhaustive sporadic deep-ender census.'
+    ).parse_args()
     checker = Checker()
     quick = getattr(args, 'quick', False)
 
@@ -101,7 +115,8 @@ def main():
         checker.check(
             f'bijection instance (k, d) = ({k}, {d}): all 2^{k + d} '
             'classes yield distinct (word, endpoint mod 2^d) pairs',
-            len(seen) == mod)
+            len(seen) == mod,
+        )
 
     # -- 2. budget boundary, exhaustively across the boundary
     for n in (10, 12):
@@ -117,14 +132,16 @@ def main():
                 checker.check(
                     f'boundary n = {n}, k + d = {kd} <= n - 1: every '
                     'class mod 2^(k+d) meets [2^(n-1), 2^n)',
-                    all_meet and max_members == (hi - lo) // mod)
+                    all_meet and max_members == (hi - lo) // mod,
+                )
             else:
                 checker.check(
                     f'boundary n = {n}, k + d = {kd} > n - 1: not '
                     'every class meets the scale window, and no class '
                     'has more than ONE member (sporadic, not '
                     'class-forced)',
-                    not all_meet and max_members == 1)
+                    not all_meet and max_members == 1,
+                )
 
     # -- 3. the anchor-class boundary counterexample
     ok_all = True
@@ -132,8 +149,9 @@ def main():
         lo, hi = 1 << (n - 1), 1 << n
         x_star = (1 << n) - 1
         # exactly one member of {x == 2^n - 1 mod 2^n} in the window
-        members = [x for x in (x_star - (1 << n), x_star, x_star + (1 << n))
-                   if lo <= x < hi]
+        members = [
+            x for x in (x_star - (1 << n), x_star, x_star + (1 << n)) if lo <= x < hi
+        ]
         ok = members == [x_star]
         # the class GUARANTEES word 1^(n-1) and odd endpoint: check on
         # lifts (every class member, any scale, shares the data)
@@ -147,7 +165,8 @@ def main():
         '1^(n-1) + odd endpoint (k + d = n > n - 1) with exactly one '
         'member per scale window, n = 8..16 — the boundary case is '
         'one-member, not empty',
-        ok_all)
+        ok_all,
+    )
 
     # -- 3b. the excess is unbounded: mod 2^(n+e) variant of the same
     # class pins word 1^(n-1) + endpoint mod 2^(e+1), so
@@ -173,7 +192,8 @@ def main():
         'excess unbounded: the mod 2^(n+e) variant class-guarantees '
         'word 1^(n-1) + endpoint mod 2^(e+1) (excess e + 1) and still '
         'holds exactly one member per scale — n = 12, e in {5, 12}',
-        ok_all)
+        ok_all,
+    )
 
     # -- 4. horizon input: s1 window at c = 1 is k0 = n - 1 at scale n
     ok = True
@@ -185,7 +205,8 @@ def main():
         's1 at c = 1: k(x) = floor(log2 x) = n - 1 across '
         '[2^(n-1), 2^n) (endpoints asserted at n = 16, 18, 20, 40) — '
         'zero depth budget for class-guaranteed families',
-        ok)
+        ok,
+    )
 
     # -- 5. sporadic census (exhaustive at the committed scales)
     scales = (16, 18) if quick else (16, 18, 20)
@@ -203,16 +224,20 @@ def main():
                 'census n = 18 histogram leads 65359, 33018, 16395 '
                 '(consistent with the 2^(n-1-d) heuristic) and one '
                 'member reaches depth 15 = k0 - 2',
-                hist.get(0) == 65359 and hist.get(1) == 33018
-                and hist.get(2) == 16395 and hist.get(15) == 1
-                and max(hist) == 15)
+                hist.get(0) == 65359
+                and hist.get(1) == 33018
+                and hist.get(2) == 16395
+                and hist.get(15) == 1
+                and max(hist) == 15,
+            )
         else:
             total = sum(hist.values())
             checker.check(
                 f'census n = {n}: exhaustive over 2^{n - 1} members, '
                 'deep-ending members exist (max depth '
                 f'{max(hist)} >= 10)',
-                total == 1 << (n - 1) and max(hist) >= 10)
+                total == 1 << (n - 1) and max(hist) >= 10,
+            )
 
     sys.exit(checker.finish())
 

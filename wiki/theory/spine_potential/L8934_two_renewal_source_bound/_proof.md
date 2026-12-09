@@ -4,7 +4,7 @@ desc: "Proof of L8934: Summable source-band bounds for two complete renewal segm
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L8934_two_renewal_source_bound/_proof
@@ -37,7 +37,7 @@ Lambda(m)Lambda(Rm) <= D0*2^(-k/4)*q0^o.                (2)
 The first k parity bits are a bijection from any complete residue system
 modulo 2^k to binary words. To prove this by induction, lifting a source
 by 2^k preserves its first k parities and changes its time-k endpoint by
-the odd number 3^o; hence it flips the next parity. Thus the band B_k
+the odd number 3^o; hence it flips the next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus the band B_k
 contains exactly the binomial multiplicities, and
 sum_(B_k) q0^(3o)=(1+q0^3)^k. Hölder with exponents 3/2 and 3, together
 with (m+1)^(-5/4)<=2^(-5k/4), now gives

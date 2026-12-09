@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable
 desc: |
-  The door bar's clause (1)(iii) word "non-tautologically" is not
-  adjudicable as an extensional condition: the bar quantifies over
-  invariants as functions, and if the positive-cycle census identity
-  holds, the tautological and harmless presentations are pointwise
-  equal, while if it fails the CLOSED branch is vacuous. The
-  admissibility theorem the clause seems to demand cannot exist as
-  posed. Two amendments proposed; the door's bar records Amendment A
-  as taken. Tier 0 (candidate proof awaiting adversarial audit).
+  Door bar clause (1)(iii) word "non-tautologically" is
+  extensional-unadjudicable: bar quantifies over invariants as functions,
+  so if positive-cycle census identity holds, tautological and harmless
+  presentations are pointwise equal, while if it fails, CLOSED is vacuous.
+  The demanded admissibility theorem cannot exist as posed. Two amendments
+  proposed; door bar adopts Amendment A. Tier 0 (candidate proof awaiting
+  adversarial audit).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T00:00:00Z
-updated: 2026-10-07T20:55:08Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable

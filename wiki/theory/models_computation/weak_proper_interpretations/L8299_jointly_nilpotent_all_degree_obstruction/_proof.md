@@ -4,7 +4,7 @@ desc: "Positive Walsh degrees, endpoint conditioning, arithmetic carry bounds an
 tags: []
 sources: []
 created: 2026-10-28T03:02:10Z
-updated: 2026-10-28T03:02:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8299_jointly_nilpotent_all_degree_obstruction/_proof
@@ -35,7 +35,7 @@ This is an average of actual finite native orbit segments, not a statement
 about a word ensemble substituted for a single integer orbit.
 
 If v is a parity vector, with ones at k_0<...<k_(o-1), then on its unique
-residue class modulo 2^j,
+residue class modulo 2^j (by the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only),
 
     T^j(n) = (3^o n + sum_i 3^(o-1-i) 2^k_i)/2^j.
 

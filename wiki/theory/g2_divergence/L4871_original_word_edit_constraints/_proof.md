@@ -5,7 +5,7 @@ desc: "Exact edit formulas, early-prefix and final-digit constraints, and comple
 tags: []
 sources: []
 created: 2026-10-27T19:15:00Z
-updated: 2026-10-27T23:27:30Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Whole-original constraints on equal-weight parity edits — proof
@@ -28,7 +28,7 @@ If m is positive integral, the integral endpoint condition places m in
 the unique residue modulo 2^L for w'. One can see this by reversing the
 last branch modulo two and then repeating; equivalently,
 3^s m+C(w')=0 modulo 2^L determines one residue, and the ordinary
-parity map also has one residue for each word. Thus w' is actual on m.
+parity map also has one residue for each word. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus w' is actual on m.
 Intermediate values are positive because both ordinary branches preserve
 positivity. The whole original prefix remains in (1).
 

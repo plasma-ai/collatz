@@ -16,7 +16,7 @@ tier: 0
 depends_on:
   - L5368
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:24:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5378_bounded_remainder_zero_phase_obstruction
@@ -38,3 +38,7 @@ Author-recorded, tier 0. There is no computational premise, independent
 review, or Lean proof. No simultaneous-base or arctic theorem is used.
 An unbounded remainder or a nonzero observed C phase row is outside
 the statement; this obstruction is not a Collatz cycle theorem.
+
+## Roadmap
+
+The stated bounded-remainder zero-phase-row obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving unbounded remainders and nonzero observed $C$ phase rows remains open.

@@ -1,14 +1,13 @@
 ---
 name: theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation
 desc: |
-  100% zero-import unconditional post-horizon critically-tilted parity-bias
-  cancellation across all dyadic shells j in Z for m <= c log_2 L steps past
-  the Terras horizon L (c < c_* = 0.2260795096590187...), exact zero-float
-  h = 12 certificate proving pi_L^(j) < 0.521668064 < 0.5292389043... for all
-  j in Z and all L >= 2^25, exact multiplicative orbit identity and strict
-  checkpoint-cut equivalence with post-first-cut mass -> 1/2 and endpoint
-  pruning theta < 0.8398522818046581..., plus exact Syracuse, Fourier-band,
-  and shift-flip identities.
+  Zero-import unconditional post-horizon tilted parity-bias cancellation
+  across all dyadic shells j in Z for m <= c log_2 L steps past Terras horizon
+  L (c < c_* = 0.2260795096590187...); exact zero-float h = 12 certificate
+  giving pi_L^(j) < 0.521668064 < 0.5292389043... (all j in Z, L >= 2^25);
+  orbit identity and checkpoint-cut equivalence (post-cut mass -> 1/2, pruning
+  theta < 0.8398522818046581...); plus Syracuse, Fourier-band, and shift-flip
+  identities.
 tags: []
 sources: []
 id: L13710
@@ -62,7 +61,7 @@ tier: 0
 depends_on:
   - L13709
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T21:55:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation
@@ -166,3 +165,8 @@ post-cut surviving mass stays $1/2 + o(1)$ across the entire $c\log_2 L$ range.
 Proved, tier 0: author-recorded by Plasma AI. 100% zero-import and
 self-contained. No tier-granting review record is filed under the verification
 contract, and no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Extend post-horizon tilted parity-bias cancellation from $m = O(\log L)$ to linear depth $m \asymp \delta L$ by retaining conditional phase cancellation, and improve full two-window $\bar\pi_L$ and 20-window $\Delta_{20, L}^{\mathrm{cut}}$.

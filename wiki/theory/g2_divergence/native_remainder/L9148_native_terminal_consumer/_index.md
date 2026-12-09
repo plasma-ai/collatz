@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T13:20:00Z
-updated: 2026-10-28T13:37:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9148 Compact terminal shadows transport the complete H2 future
@@ -41,3 +41,7 @@ independently reviewed or formally verified. No external theorem is used.
 The [[research/g2_native_remainder/terminal_shadows/evidence/_index|exact evidence]]
 checks the stated finite identities and controls; it does not supply an
 infinite height bound or prove L528.
+
+## Roadmap
+
+The stated conditional native-terminal divergence and pd-transport consumer is closed at author standing (tier 0; no independent review or Lean formalization). Proving eventual terminal compactness on a hypothetical least H2 original source remains open.

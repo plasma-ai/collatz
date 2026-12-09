@@ -6,7 +6,7 @@ desc: Deep original common futures extend restricted suppliers, while a positive
 tags: []
 sources: []
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T07:12:31Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Originally paid continuations with variable affine states
@@ -61,7 +61,7 @@ target or construct a positive infinite counterexample.
    L11544 is sufficient when it holds for the whole actual source word;
    its acquisition remains open.
 6. Supplying gaps 2,4,5 for every complete minimum would contradict step 1.
-   That unrestricted supplier is L528-equivalent, not a referee-confirmed
+   That unrestricted supplier is L528-equivalent, not an independently confirmed
    weaker keystone. Collatz implies the supplier vacuously because DIV is
    empty under Collatz. The finite-floor estimate refuted below is a different,
    stronger assertion and is not implied by this observation.

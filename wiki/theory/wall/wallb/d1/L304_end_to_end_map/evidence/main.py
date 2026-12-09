@@ -32,7 +32,7 @@ T1  the (x+1)-clock identity: T(x) + 1 = 3 (x + 1) / 2 exactly at
 A1  the m(n) sweep (FENCE DATUM, never evidence): m(n) = first
     k >= 1 with x_k = 1 or Phi(x_k) < Phi(n) is finite for every
     odd n in [3, 10^5) with max m = 137 at n = 82411 (full mode;
-    quick sweeps [3, 10^4), max m = 114 at n = 6631).
+    quick sweeps [3, 10^4), max m = 86 at n = 4441).
 A2  climbers 2^t - 1 (t = 20, 40, 60, 120, 181): m(n) = 1 — D3
     prepays the climb, Phi drops at the first step.
 A3  Phi strictly drops at every even step on [2, 4000) (so the

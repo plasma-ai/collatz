@@ -5,7 +5,7 @@ desc: "Exact argument and limitations of L4554."
 tags: []
 sources: []
 created: 2026-10-26T18:40:00Z
-updated: 2026-10-26T18:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # An original half-source descent with unbounded excursions — proof
@@ -36,7 +36,7 @@ start has an integer endpoint. A length-$L$ parity word has exactly
 one residue class modulo $2^L$, namely
 $3^O m+C(V)=0\pmod{2^L}$. This condition is equivalent to every
 intermediate prescribed bit being literal, as follows successively
-by reducing modulo two and dividing the corresponding branch.
+by reducing modulo two and dividing the corresponding branch. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 The whole $V$ token is therefore the actual output. Induction over
 tokens proves the entire infinite output from this same source $m$.
 Positivity follows from the positive actual shortcut dynamics.

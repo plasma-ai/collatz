@@ -75,8 +75,11 @@ the tight s = 1 weight at the 933/1600 frontier (root order 51200:
 recursion control's backward BFS and the forward sweeps to X = 2^18.
 """
 
+from __future__ import annotations
+
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, c_step, evidence_parser
 
@@ -136,9 +139,8 @@ F9 = (1, 2, 4, 5, 7, 8)
 # ------------------------------------------------------------- the maps
 
 
-def preimages(z, b=1):
-    """C-preimages of z for the map (n/2 even, 3n+b odd): always 2z,
-    plus the odd child ((z-b)/3) when it exists."""
+def preimages(z: Any, b: Any = 1) -> Any:
+    """C-preimages of z for the map (n/2 even, 3n+b odd): always 2z, plus the odd child ((z-b)/3) when it exists."""
     out = [2 * z]
     child, rem = divmod(z - b, 3)
     if rem == 0 and child > 0 and child % 2 == 1:
@@ -146,18 +148,18 @@ def preimages(z, b=1):
     return out
 
 
-def k0_of(w, b=1):
+def k0_of(w: Any, b: Any = 1) -> Any:
     """Smallest k with 2^k w a branch node, for odd fertile w.
-    b=1: k0 = 2 if w == 1 (mod 3) else 1; b=-1: swapped."""
+
+    b=1: k0 = 2 if w == 1 (mod 3) else 1; b=-1: swapped.
+    """
     if b == 1:
         return 2 if w % 3 == 1 else 1
     return 1 if w % 3 == 1 else 2
 
 
-def is_noncycle(w, cap=10**4):
-    """Is odd w off every C-cycle? Forward orbit: revisiting w means
-    cycle; reaching the trivial cycle {1, 2, 4} without revisiting w
-    means non-cycle (deterministic orbits)."""
+def is_noncycle(w: Any, cap: Any = 10**4) -> Any:
+    """Is odd w off every C-cycle? Forward orbit: revisiting w means cycle; reaching the trivial cycle {1, 2, 4} without revisiting w means non-cycle (deterministic orbits)."""
     if w in (1, 2, 4):
         return False
     v = c_step(w)
@@ -170,10 +172,11 @@ def is_noncycle(w, cap=10**4):
     raise RuntimeError(f'orbit of {w} undecided within cap')
 
 
-def reaches(n, m, cache, cap=10**4):
+def reaches(n: Any, m: Any, cache: Any, cap: Any = 10**4) -> Any:
     """Does the C-orbit of n hit m? Memoized on orbit values.
-    Exhaustion counts as False (undercount: a-fortiori valid for
-    lower-bound checks)."""
+
+    Exhaustion counts as False (undercount: a-fortiori valid for lower-bound checks).
+    """
     path = []
     v = n
     for _ in range(cap):
@@ -195,9 +198,8 @@ def reaches(n, m, cache, cap=10**4):
     return hit
 
 
-def box_count(w, box):
-    """P*_w(box): #{n : the whole C-path n -> w stays <= box}, by
-    exact backward BFS (preimages, pruned at the box)."""
+def box_count(w: Any, box: Any) -> Any:
+    """P*_w(box): #{n : the whole C-path n -> w stays <= box}, by exact backward BFS (preimages, pruned at the box)."""
     if box < w:
         return 0
     seen = {w}
@@ -214,12 +216,11 @@ def box_count(w, box):
 # ----------------------------------------------- class-system derivation
 
 
-def derive_tables(b=1):
-    """Re-derive the (s, r9) term tables of Lemma G3 from the map:
-    z_i = 2^{s_i} w, s_i = k0 + 2i, i = 0..8 (J = 1: nine branch
-    nodes); r9 is the child's EXACT mod-9 residue via Lemma D3(i).
-    b=1: r9 = ((z mod 27) - 1)/3; b=-1 (children (z+1)/3):
-    r9 = ((z mod 27) + 1)/3 mod 9. Keep fertile terms (3 nmid r9)."""
+def derive_tables(b: Any = 1) -> Any:
+    """Re-derive the (s, r9) term tables of Lemma G3 from the map: z_i = 2^{s_i} w, s_i = k0 + 2i, i = 0..8 (J = 1: nine branch nodes); r9 is the child's EXACT mod-9 residue via Lemma D3(i).
+
+    b=1: r9 = ((z mod 27) - 1)/3; b=-1 (children (z+1)/3): r9 = ((z mod 27) + 1)/3 mod 9. Keep fertile terms (3 nmid r9).
+    """
     out = {}
     for m in F27:
         terms = []
@@ -233,7 +234,7 @@ def derive_tables(b=1):
     return out
 
 
-def inth_root(n, k):
+def inth_root(n: Any, k: Any) -> Any:
     """floor(n^(1/k)) for integers n >= 0, k >= 1 (Newton)."""
     if n == 0:
         return 0
@@ -245,22 +246,19 @@ def inth_root(n, k):
         x = y
 
 
-def truncated(s):
-    """Exact branch rule at delta = 1/32: truncate shift s iff
-    alpha - s >= -delta, i.e. 3^32 >= 2^{32s - 1} (the rule depends
-    on delta only, not on theta)."""
-    return 3 ** DELTA_DEN >= 2 ** (DELTA_DEN * s - DELTA_NUM)
+def truncated(s: Any) -> Any:
+    """Exact branch rule at delta = 1/32: truncate shift s iff alpha - s >= -delta, i.e.
+
+    3^32 >= 2^{32s - 1} (the rule depends on delta only, not on theta).
+    """
+    return 2 ** (DELTA_DEN * s - DELTA_NUM) <= 3**DELTA_DEN
 
 
-def derive_weight(s, p, q, prec=48):
-    """A certified rational lower bound w(s) <= lambda^{-t(s)} at
-    lambda = 2^{p/q}, denominator 2^prec. Untruncated:
-    w^q <= 3^p 2^{q*prec - p*s} by Newton integer root. Truncated
-    (only s = 1 here): w^{q*32} <= 2^{q*32*prec - p}; at root order
-    q*32 > 4096 Newton from a bit-length seed is the killer, so the
-    root is FLOAT-SEEDED and then verified/adjusted by the exact
-    integer inequality -- tightness matters at this rung (see module
-    docstring), soundness is certified either way."""
+def derive_weight(s: Any, p: Any, q: Any, prec: Any = 48) -> Any:
+    """A certified rational lower bound w(s) <= lambda^{-t(s)} at lambda = 2^{p/q}, denominator 2^prec.
+
+    Untruncated: w^q <= 3^p 2^{q*prec - p*s} by Newton integer root. Truncated (only s = 1 here): w^{q*32} <= 2^{q*32*prec - p}; at root order q*32 > 4096 Newton from a bit-length seed is the killer, so the root is FLOAT-SEEDED and then verified/adjusted by the exact integer inequality -- tightness matters at this rung (see module docstring), soundness is certified either way.
+    """
     if truncated(s):
         big_q = q * DELTA_DEN
         bound = 2 ** (big_q * prec - p * DELTA_NUM)
@@ -270,127 +268,155 @@ def derive_weight(s, p, q, prec=48):
                 a += 1
         else:
             a = inth_root(bound, big_q)
-        while a ** big_q > bound:
+        while a**big_q > bound:
             a -= 1
     else:
-        a = inth_root(3 ** p * 2 ** (q * prec - p * s), q)
-        while a ** q * 2 ** (p * s) > 3 ** p * 2 ** (q * prec):
+        a = inth_root(3**p * 2 ** (q * prec - p * s), q)
+        while a**q * 2 ** (p * s) > 3**p * 2 ** (q * prec):
             a -= 1
-    return Fraction(a, 2 ** prec)
+    return Fraction(a, 2**prec)
 
 
-def weight_sound(s, w, p, q):
+def weight_sound(s: Any, w: Any, p: Any, q: Any) -> Any:
     """Hypothesis (a) as a pure integer inequality."""
     if truncated(s):
         big_q = q * DELTA_DEN
-        return (w.numerator ** big_q * 2 ** (p * DELTA_NUM)
-                <= w.denominator ** big_q)
-    return (w.numerator ** q * 2 ** (p * s)
-            <= 3 ** p * w.denominator ** q)
+        return w.numerator**big_q * 2 ** (p * DELTA_NUM) <= w.denominator**big_q
+    return w.numerator**q * 2 ** (p * s) <= 3**p * w.denominator**q
 
 
-def cert_margins(vector, tables, weights):
-    """rhs_m - c_m for hypothesis (b), exact Fractions; the lift-group
-    minimum cmin_{r9} = min over the three mod-27 lifts of r9."""
-    cmin = {g: min(vector[g], vector[g + 9], vector[g + 18])
-            for g in F9}
-    return {m: sum(cmin[g] * weights[s] for s, g in terms) - vector[m]
-            for m, terms in tables.items()}
+def cert_margins(vector: Any, tables: Any, weights: Any) -> Any:
+    """Rhs_m - c_m for hypothesis (b), exact Fractions; the lift-group minimum cmin_{r9} = min over the three mod-27 lifts of r9."""
+    cmin = {g: min(vector[g], vector[g + 9], vector[g + 18]) for g in F9}
+    return {
+        m: sum(cmin[g] * weights[s] for s, g in terms) - vector[m]
+        for m, terms in tables.items()
+    }
 
 
 # --------------------------------------------------------------- checks
 
 
-def check_tables(checker):
+def check_tables(checker: Checker) -> None:
+    """Check tables."""
     derived = derive_tables()
-    checker.check('term tables re-derived from the map == pinned '
-                  '(18 rows)', derived == TABLES)
-    checker.check('each row: six terms, each fertile r9 once',
-                  all(sorted(g for _, g in t) == sorted(F9)
-                      for t in TABLES.values()))
+    checker.check(
+        'term tables re-derived from the map == pinned (18 rows)', derived == TABLES
+    )
+    checker.check(
+        'each row: six terms, each fertile r9 once',
+        all(sorted(g for _, g in t) == sorted(F9) for t in TABLES.values()),
+    )
     smax = max(s for terms in TABLES.values() for s, _ in terms)
-    checker.check('smax = 18, attained fertile ((18,1) in class m=4)',
-                  smax == SMAX and (18, 1) in TABLES[4])
-    checker.check('truncation rule: 3^32 > 2^31 (truncate s = 1)',
-                  3 ** 32 > 2 ** 31)
-    checker.check('truncation rule: 3^32 < 2^63 (keep s = 2)',
-                  3 ** 32 < 2 ** 63)
+    checker.check(
+        'smax = 18, attained fertile ((18,1) in class m=4)',
+        smax == SMAX and (18, 1) in TABLES[4],
+    )
+    checker.check('truncation rule: 3^32 > 2^31 (truncate s = 1)', 3**32 > 2**31)
+    checker.check('truncation rule: 3^32 < 2^63 (keep s = 2)', 3**32 < 2**63)
 
 
-def check_certificate(checker):
+def check_certificate(checker: Checker) -> Any:
+    """Check certificate."""
     shifts = sorted({s for terms in TABLES.values() for s, _ in terms})
     weights = {s: derive_weight(s, THETA_P, THETA_Q) for s in shifts}
-    checker.check('weights: own derivation, all sound (integer form; '
-                  's = 1 at root order 8192, float-seeded + verified)',
-                  all(weight_sound(s, w, THETA_P, THETA_Q)
-                      for s, w in weights.items()))
-    checker.check('s = 1 weight is TIGHT (beats the closed form '
-                  '1 - 149/8192 by > 5e-3)',
-                  weights[1] - (1 - Fraction(149, 8192))
-                  > Fraction(5, 1000))
-    checker.check('class vector min-normalized: min c_m = c_25 = 1, '
-                  'c_max = c_17',
-                  min(CLASS_VECTOR.values()) == CLASS_VECTOR[25] == 1
-                  and max(CLASS_VECTOR.values()) == CLASS_VECTOR[17])
-    cmin = {g: min(CLASS_VECTOR[g], CLASS_VECTOR[g + 9],
-                   CLASS_VECTOR[g + 18]) for g in F9}
-    checker.check('lift-group minima: cmin = c_19, c_11, c_4, c_23, '
-                  'c_25, c_8 for r9 = 1, 2, 4, 5, 7, 8',
-                  cmin == {1: CLASS_VECTOR[19], 2: CLASS_VECTOR[11],
-                           4: CLASS_VECTOR[4], 5: CLASS_VECTOR[23],
-                           7: CLASS_VECTOR[25], 8: CLASS_VECTOR[8]})
+    checker.check(
+        'weights: own derivation, all sound (integer form; '
+        's = 1 at root order 8192, float-seeded + verified)',
+        all(weight_sound(s, w, THETA_P, THETA_Q) for s, w in weights.items()),
+    )
+    checker.check(
+        's = 1 weight is TIGHT (beats the closed form 1 - 149/8192 by > 5e-3)',
+        weights[1] - (1 - Fraction(149, 8192)) > Fraction(5, 1000),
+    )
+    checker.check(
+        'class vector min-normalized: min c_m = c_25 = 1, c_max = c_17',
+        min(CLASS_VECTOR.values()) == CLASS_VECTOR[25] == 1
+        and max(CLASS_VECTOR.values()) == CLASS_VECTOR[17],
+    )
+    cmin = {
+        g: min(CLASS_VECTOR[g], CLASS_VECTOR[g + 9], CLASS_VECTOR[g + 18]) for g in F9
+    }
+    checker.check(
+        'lift-group minima: cmin = c_19, c_11, c_4, c_23, '
+        'c_25, c_8 for r9 = 1, 2, 4, 5, 7, 8',
+        cmin
+        == {
+            1: CLASS_VECTOR[19],
+            2: CLASS_VECTOR[11],
+            4: CLASS_VECTOR[4],
+            5: CLASS_VECTOR[23],
+            7: CLASS_VECTOR[25],
+            8: CLASS_VECTOR[8],
+        },
+    )
     margins = cert_margins(CLASS_VECTOR, TABLES, weights)
-    checker.check('certificate inequalities: all EIGHTEEN margins > 0',
-                  all(v > 0 for v in margins.values()),
-                  'min m=25: %.2e, max m=17: %.2e'
-                  % (float(margins[25]), float(margins[17])))
-    checker.check('margin extremes at m = 25 (min) and m = 17 (max)',
-                  min(margins.values()) == margins[25]
-                  and max(margins.values()) == margins[17])
-    lhs = (C_3 * C_MAX) ** 256 * 2 ** 3576
-    checker.check('Step F: (c_3 c_max)^256 2^3576 <= 3^149 (certifies '
-                  'c_3 <= Delta (3/64)^(149/256))', lhs <= 3 ** 149,
-                  f'relative slack {float(1 - lhs / 3 ** 149):.1e}')
-    checker.check('Step B: c_3^256 2^894 <= 3^149 '
-                  '(c_3 <= (3/64)^(149/256))',
-                  C_3 ** 256 * 2 ** 894 <= 3 ** 149)
+    checker.check(
+        'certificate inequalities: all EIGHTEEN margins > 0',
+        all(v > 0 for v in margins.values()),
+        f'min m=25: {float(margins[25]):.2e}, max m=17: {float(margins[17]):.2e}',
+    )
+    checker.check(
+        'margin extremes at m = 25 (min) and m = 17 (max)',
+        min(margins.values()) == margins[25] and max(margins.values()) == margins[17],
+    )
+    lhs = (C_3 * C_MAX) ** 256 * 2**3576
+    checker.check(
+        'Step F: (c_3 c_max)^256 2^3576 <= 3^149 (certifies '
+        'c_3 <= Delta (3/64)^(149/256))',
+        lhs <= 3**149,
+        f'relative slack {float(1 - lhs / 3**149):.1e}',
+    )
+    checker.check(
+        'Step B: c_3^256 2^894 <= 3^149 (c_3 <= (3/64)^(149/256))',
+        C_3**256 * 2**894 <= 3**149,
+    )
     return weights
 
 
-def check_frontier(checker):
-    """A too-high exponent must fail hypothesis (b) with this class
-    vector (weights re-derived soundly at the higher exponent)."""
+def check_frontier(checker: Checker) -> None:
+    """A too-high exponent must fail hypothesis (b) with this class vector (weights re-derived soundly at the higher exponent)."""
     shifts = sorted({s for t in TABLES.values() for s, _ in t})
     for p, q, want_all, label in (
-            (75, 128, True, '150/256 = 0.5859'),
-            (933, 1600, False, '933/1600 = 0.5831')):
+        (75, 128, True, '150/256 = 0.5859'),
+        (933, 1600, False, '933/1600 = 0.5831'),
+    ):
         weights = {s: derive_weight(s, p, q) for s in shifts}
-        assert all(weight_sound(s, w, p, q) for s, w in weights.items())
+        if not (all(weight_sound(s, w, p, q) for s, w in weights.items())):
+            raise AssertionError(
+                'check failed: all(weight_sound(s, w, p, q) for s, w in weights.items())'
+            )
         margins = cert_margins(CLASS_VECTOR, TABLES, weights)
         failing = [m for m, v in margins.items() if v < 0]
         ok = (len(failing) == len(F27)) if want_all else bool(failing)
-        checker.check(f'frontier: theta = {label} FAILS '
-                      f'{"every class" if want_all else "feasibility"}',
-                      ok, f'{len(failing)}/18 classes fail')
+        checker.check(
+            f'frontier: theta = {label} FAILS '
+            f'{"every class" if want_all else "feasibility"}',
+            ok,
+            f'{len(failing)}/18 classes fail',
+        )
 
 
-def check_mirror(checker, weights):
+def check_mirror(checker: Checker, weights: Any) -> None:
     """3n-1 mirror: negation relabeling, identical margins."""
     mirror = derive_tables(b=-1)
-    iso = all(mirror[27 - m] == [(s, (9 - g) % 9) for s, g in TABLES[m]]
-              for m in F27)
-    checker.check('3n-1 mirror: term tables = negation relabeling '
-                  '(m -> 27-m, r9 -> 9-r9) of C tables', iso)
+    iso = all(mirror[27 - m] == [(s, (9 - g) % 9) for s, g in TABLES[m]] for m in F27)
+    checker.check(
+        '3n-1 mirror: term tables = negation relabeling '
+        '(m -> 27-m, r9 -> 9-r9) of C tables',
+        iso,
+    )
     relabeled = {27 - m: CLASS_VECTOR[m] for m in F27}
     mm = cert_margins(relabeled, mirror, weights)
     cm = cert_margins(CLASS_VECTOR, TABLES, weights)
-    checker.check('3n-1 mirror: relabeled vector satisfies the mirror '
-                  'certificate with IDENTICAL margins',
-                  sorted(mm.values()) == sorted(cm.values())
-                  and all(v > 0 for v in mm.values()))
+    checker.check(
+        '3n-1 mirror: relabeled vector satisfies the mirror '
+        'certificate with IDENTICAL margins',
+        sorted(mm.values()) == sorted(cm.values()) and all(v > 0 for v in mm.values()),
+    )
 
 
-def check_window(checker, w_top):
+def check_window(checker: Checker, w_top: Any) -> None:
     """Lemma D3 against the real map (not just residue algebra)."""
     ok_o = ok_terms = ok_lift = True
     for w in range(1, w_top + 1, 2):
@@ -398,12 +424,12 @@ def check_window(checker, w_top):
             continue
         k0 = k0_of(w)
         zs = [2 ** (k0 + 2 * i) * w for i in range(9)]
-        if sorted(z % 27 for z in zs) != [1, 4, 7, 10, 13, 16, 19,
-                                          22, 25]:
+        if sorted(z % 27 for z in zs) != [1, 4, 7, 10, 13, 16, 19, 22, 25]:
             ok_o = False
         terms = []
         for z in zs:
-            assert z % 6 == 4, (w, z)  # branch node on the real ray
+            if not (z % 6 == 4):  # branch node on the real ray
+                raise AssertionError((w, z))
             u = (z - 1) // 3
             if u % 3 != 0:
                 s = (z // w).bit_length() - 1
@@ -413,36 +439,44 @@ def check_window(checker, w_top):
         # D3(iv) on actual ray elements: the three mod-81 lift classes
         # of w send each term's child to the three mod-27 lifts of r9
         for s, g in TABLES[w % 27]:
-            got = {(2 ** s * (w + 27 * j) - 1) // 3 % 27
-                   for j in range(3)}
+            got = {(2**s * (w + 27 * j) - 1) // 3 % 27 for j in range(3)}
             if got != {g, g + 9, g + 18}:
                 ok_lift = False
-    checker.check(f'D3(iii) on the real map: nine branch nodes hit O '
-                  f'once each, fertile odd w <= {w_top}', ok_o)
-    checker.check(f'D3(i) on the real map: children match the class '
-                  f'table of w mod 27 term-by-term, w <= {w_top}',
-                  ok_terms)
-    checker.check(f'D3(iv) lift-image exactness on ray elements, '
-                  f'w <= {w_top}', ok_lift)
+    checker.check(
+        f'D3(iii) on the real map: nine branch nodes hit O '
+        f'once each, fertile odd w <= {w_top}',
+        ok_o,
+    )
+    checker.check(
+        f'D3(i) on the real map: children match the class '
+        f'table of w mod 27 term-by-term, w <= {w_top}',
+        ok_terms,
+    )
+    checker.check(f'D3(iv) lift-image exactness on ray elements, w <= {w_top}', ok_lift)
 
 
-def designated_child(m):
+def designated_child(m: Any) -> Any:
     """Step A: first fertile NON-CYCLE child of R(m)'s first triple.
-    Returns (u, s)."""
+
+    Returns (u, s).
+    """
     k0 = {4: 0, 2: 1, 1: 2, 5: 1}[m % 6]
     for i in range(3):
         s = k0 + 2 * i
-        u, rem = divmod(2 ** s * m - 1, 3)
+        u, rem = divmod(2**s * m - 1, 3)
         if rem == 0 and u % 3 != 0 and is_noncycle(u):
             return u, s
     return None
 
 
-def check_step_a(checker, m_top):
-    checker.check('Step A worked instances: m=1,2,4 -> u=5 at s=4,3,2',
-                  designated_child(1) == (5, 4)
-                  and designated_child(2) == (5, 3)
-                  and designated_child(4) == (5, 2))
+def check_step_a(checker: Checker, m_top: Any) -> None:
+    """Check step a."""
+    checker.check(
+        'Step A worked instances: m=1,2,4 -> u=5 at s=4,3,2',
+        designated_child(1) == (5, 4)
+        and designated_child(2) == (5, 3)
+        and designated_child(4) == (5, 2),
+    )
     ok = True
     for m in range(1, m_top + 1):
         if m % 3 == 0:
@@ -452,7 +486,7 @@ def check_step_a(checker, m_top):
             ok = False
             break
         u, s = got
-        if not (s <= 6 and 3 * u + 1 == 2 ** s * m and 3 * u < 64 * m):
+        if not (s <= 6 and 3 * u + 1 == 2**s * m and 3 * u < 64 * m):
             ok = False
             break
         v, hops = u, 0  # membership: forward orbit of u must hit m
@@ -461,21 +495,24 @@ def check_step_a(checker, m_top):
         if v != m:
             ok = False
             break
-    checker.check(f'Step A: designated fertile non-cycle child exists '
-                  f'with s <= 6, u < (64/3)m, u in Pred(m), all fertile '
-                  f'm <= {m_top}', ok)
+    checker.check(
+        f'Step A: designated fertile non-cycle child exists '
+        f'with s <= 6, u < (64/3)m, u in Pred(m), all fertile '
+        f'm <= {m_top}',
+        ok,
+    )
 
 
-def floor_quarter_pow2(mult, q4):
-    """floor(mult * 2^{q4/4}) for integers mult >= 0, q4 >= 0, exactly:
-    = floor((mult^4 2^q4)^(1/4))."""
-    return inth_root(mult ** 4 * 2 ** q4, 4)
+def floor_quarter_pow2(mult: Any, q4: Any) -> Any:
+    """Floor(mult * 2^{q4/4}) for integers mult >= 0, q4 >= 0, exactly: = floor((mult^4 2^q4)^(1/4))."""
+    return inth_root(mult**4 * 2**q4, 4)
 
 
-def check_recursion(checker, w_top, q4_top, deep):
-    """Lemma F at J = 1 on box-closure counts, QUARTER-INTEGER heights
-    y = q4/4 (boxes floored exactly via fourth roots); usable terms
-    s_i <= y. 0 violations required."""
+def check_recursion(checker: Checker, w_top: Any, q4_top: Any, deep: Any) -> None:
+    """Lemma F at J = 1 on box-closure counts, QUARTER-INTEGER heights y = q4/4 (boxes floored exactly via fourth roots); usable terms s_i <= y.
+
+    0 violations required.
+    """
     grid = []
     for w in range(5, w_top + 1, 2):
         if w % 3 == 0 or not is_noncycle(w):
@@ -492,48 +529,50 @@ def check_recursion(checker, w_top, q4_top, deep):
             s = k0_of(w) + 2 * i
             if 4 * s > q4:
                 break
-            z = 2 ** s * w
+            z = 2**s * w
             u = (z - 1) // 3
             if u % 3 != 0:
                 rhs += box_count(u, floor_quarter_pow2(z - 1, q4 - 4 * s))
         if lhs < rhs:
             violations += 1
-    checker.check(f'Lemma F recursion control at quarter-integer y: 0 '
-                  f'violations on {pairs} (w, y) pairs ({fractional} '
-                  f'fractional; fertile odd non-cycle w <= {w_top}, '
-                  f'y <= {Fraction(q4_top, 4)}, deep spots '
-                  f'{sorted(set(w for w, _ in deep))})',
-                  violations == 0, f'{violations} violations')
+    checker.check(
+        f'Lemma F recursion control at quarter-integer y: 0 '
+        f'violations on {pairs} (w, y) pairs ({fractional} '
+        f'fractional; fertile odd non-cycle w <= {w_top}, '
+        f'y <= {Fraction(q4_top, 4)}, deep spots '
+        f'{sorted({w for w, _ in deep})})',
+        violations == 0,
+        f'{violations} violations',
+    )
 
 
-def check_theorem(checker, roots, x_max):
-    """P_m(x) >= c_3 (x/m)^(149/256) for all real x in [m, x_max] via
-    arrival points: on [p_i, p_{i+1}) the count is i and the floor is
-    increasing, so the pure-integer check
-    (i den)^256 m^149 >= num^256 p_{i+1}^149 at every consecutive
-    pair (plus the tail at x_max) covers every real x."""
+def check_theorem(checker: Checker, roots: Any, x_max: Any) -> None:
+    """P_m(x) >= c_3 (x/m)^(149/256) for all real x in [m, x_max] via arrival points: on [p_i, p_{i+1}) the count is i and the floor is increasing, so the pure-integer check (i den)^256 m^149 >= num^256 p_{i+1}^149 at every consecutive pair (plus the tail at x_max) covers every real x."""
     num, den = C_3.numerator, C_3.denominator
-    num_q, den_q = num ** 256, den ** 256
+    num_q, den_q = num**256, den**256
     for m in roots:
         cache = {}
-        arrivals = [n for n in range(1, x_max + 1)
-                    if reaches(n, m, cache)]
-        m_p = m ** 149
+        arrivals = [n for n in range(1, x_max + 1) if reaches(n, m, cache)]
+        m_p = m**149
         ok = m in arrivals  # P_m(m) >= 1
         for i in range(1, len(arrivals)):
             if arrivals[i] <= m:
                 continue  # below the claim's range x >= m
-            if i ** 256 * den_q * m_p < num_q * arrivals[i] ** 149:
+            if i**256 * den_q * m_p < num_q * arrivals[i] ** 149:
                 ok = False
                 break
-        if len(arrivals) ** 256 * den_q * m_p < num_q * x_max ** 149:
+        if len(arrivals) ** 256 * den_q * m_p < num_q * x_max**149:
             ok = False
-        checker.check(f'theorem: floor holds for all real x in '
-                      f'[{m}, {x_max}], root m = {m} '
-                      f'(P = {len(arrivals)})', ok)
+        checker.check(
+            f'theorem: floor holds for all real x in '
+            f'[{m}, {x_max}], root m = {m} '
+            f'(P = {len(arrivals)})',
+            ok,
+        )
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L148: the 149/256 predecessor-pressure floor (ladder '
         'rung 3) and its exact-rational Perron certificate.'
@@ -546,10 +585,9 @@ def main():
     # quarter-grid recursion: quick w <= 13, y <= 41/4; full w <= 25,
     # y <= 51/4 plus deep spots straddling the s = 17, 18 thresholds
     rec_w_top, rec_q4_top = (13, 41) if quick else (25, 51)
-    deep = [] if quick else [(w, q4) for w in (5, 7, 13)
-                             for q4 in (69, 72, 73)]
+    deep = [] if quick else [(w, q4) for w in (5, 7, 13) for q4 in (69, 72, 73)]
     theorem_roots = [5, 7] if quick else [1, 4, 5, 7, 8, 11, 25]
-    x_max = 2 ** 13 if quick else 2 ** 18
+    x_max = 2**13 if quick else 2**18
 
     check_tables(checker)
     weights = check_certificate(checker)

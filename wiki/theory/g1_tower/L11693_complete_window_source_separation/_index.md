@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T05:27:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11693_complete_window_source_separation
@@ -49,3 +49,7 @@ explains why equal multipliers alone do not give the stated precision.
 The same divisibility holds for any odd multiplier. Positive ternary
 arithmetic enters applications through the native labels and bank bounds;
 this lemma by itself excludes neither a signed cycle nor a quinary orbit.
+
+## Roadmap
+
+The stated complete-window dyadic separation and primitive source form are closed at author standing (tier 0; no independent review or Lean formalization). Bounding the height of the source form and extending beyond small carry alphabets in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/carry_extension|the carry-extension analysis]] remain open.

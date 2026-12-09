@@ -5,7 +5,7 @@ desc: "Proofs of exact loop domains, finite all-power candidate bounds and nonre
 tags: []
 sources: []
 created: 2026-10-28T10:30:16Z
-updated: 2026-10-28T10:30:16Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Original-prefix domains and two-center cancellation
@@ -38,7 +38,7 @@ Proof: the rational original -kappa_i follows the actual prefix and then
 the loop forever. Its prefix pulls back the loop's fixed point. The paired
 line and equal return weights make this true on both tracks. A prescribed
 parity word of length N is one residue class modulo 2^N, since its affine
-numerator has odd linear coefficient. Thus agreeing with -kappa_i through
+numerator has odd linear coefficient. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Thus agreeing with -kappa_i through
 t_i+jL_i is exactly (P1). For inverse insertion only the prefix is needed:
 the reverse branch maps 2y and (2y-1)/3 prescribe their parity for every
 2-adic target y. Pulling the inserted word back through the prefix proves

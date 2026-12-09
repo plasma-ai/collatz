@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T20:15:55Z
-updated: 2026-10-20T20:15:55Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g2_divergence/L799_minor_content_height_separation/evidence
@@ -82,16 +82,11 @@ certify all of them. This is author evidence for a
 finite statement, not independent review or an
 unbounded-level reduction.
 
-**Author verification record.** The subject is
-`wiki/theory/g2_divergence/L799_minor_content_height_separation/`.
-On 2026-10-20 UTC its full `evidence/main.py` entry point,
+**Author evidence scope.** The full `evidence/main.py` entry point,
 `evidence/util/arithmetic.py` helper and retained
-`evidence/assets/signs.txt` were checked under
-`python -O`, with one thread and a 2 GiB process-tree ceiling.
-The run exited zero with `ALL CHECKS PASS (7 checks)`.
-It reproduced the actual-jump, rank, complete-scan, content
-and height values stated on the claim page. The exact
-convolution and all pair checks took about 57 seconds
-after the cofactor reconstruction. The mathematical
-bridges remain the author-recorded proofs of L799
-and L784; this execution is not independent review.
+`evidence/assets/signs.txt` run under `python -O`, with one thread
+and a 2 GiB process-tree ceiling, checking all 7 groups to
+reproduce the actual-jump, rank, complete-scan, content and height
+values stated on the claim page from freshly reconstructed cofactors.
+The mathematical bridges remain the author-recorded proofs of L799
+and L784; this script is author evidence, not independent review.

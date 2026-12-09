@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills/_proof
@@ -313,7 +313,7 @@ identity 2^k T^k(n) = 3^a n + c_w. (Induction on k: the parity of
 T^l(n) depends only on n mod 2^{l+1}; the identity composes one step
 at a time, an even step doubling the modulus and an odd step
 contributing its 2^i carry.) In particular 3^a s_w + c_w is congruent
-to 0 mod 2^k.
+to 0 mod 2^k. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Fix words (w, k, a) and (w', k', a') — k' = 0 with a' = 0,
 c_{w'} = 0 is the degenerate diagonal case — and integer margins

@@ -14,7 +14,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-29T15:25:00Z
-updated: 2026-10-29T15:31:11Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L10326_least_cycle_flat_record
@@ -55,3 +55,8 @@ also open. The rational injective-occupancy question in the
 premise or the target of this card. The
 [[theory/g0_cycles/L10327_anchored_block_source_capacity/_index|anchored-block capacity theorem]] excludes a specified language in a
 specified height range, without supplying this unrestricted statement.
+
+## Roadmap
+
+- [ ] Prove that the least nontrivial ordinary cycle under the displayed rank admits a flat record (no word in $\Gamma$), or exhibit a counterexample.
+- [ ] Pair a proof with the separate open exclusion $F$ of ordinary cycles having a flat record to resolve [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].

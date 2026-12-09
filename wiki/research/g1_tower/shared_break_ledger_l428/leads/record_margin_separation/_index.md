@@ -1,20 +1,18 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation
 desc: |
-  The record margin is not free: a schedule obeying every structural
-  law of a shortcut-T depth sequence has anchor depths tending to
-  infinity yet fails H1, so this claim's original depth-quantified
-  headline could not be read off THEOREM U plus the pd-record
-  pullback -- and a twin schedule fails the FORWARD direction under
-  the all-anchors reading. The exact repair, which L428 now carries:
-  the anchor-stream condition equivalent to H1 is the clearance
-  tending to infinity along pd anchors, not the depths.
+  Record margin is not free: a schedule obeying all structural laws of a
+  shortcut-T depth sequence has anchor depths -> infinity yet fails H1, so
+  this claim's original depth headline did not follow from THEOREM U +
+  pd-record pullback, and a twin schedule fails the forward direction
+  under all-anchors. Exact repair now carried by L428: H1 is equivalent to
+  clearance tending to infinity along pd anchors, not anchor depths.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T10:00:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/record_margin_separation

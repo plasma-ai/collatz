@@ -41,7 +41,7 @@ tier: 0
 lean: Collatz.L6.claim
 depends_on: []
 created: 2026-07-23T17:15:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L6_cycle_algebra_package
@@ -55,8 +55,7 @@ the bridge minimality-transfer step done in full.
 [[theory/g0_cycles/L6_cycle_algebra_package/evidence/_index|evidence/]]: Machine evidence for L6: composition and fixed-point identities,
 exhaustive realization for short words, integrality fixtures,
 pinch and cousin flip, the certified floor dead-test sweep, and
-the C<->T bridge on all four known cycles. Run: python main.py
-[--quick].
+the C<->T bridge on all four known cycles.
 
 ***
 

@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T14:40:00Z
-updated: 2026-10-27T15:02:25Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Uniform selected-zero block estimate for P5
@@ -27,7 +27,7 @@ updated: 2026-10-27T15:02:25Z
 ***
 
 **Standing.** Open. Neither the uniform estimate, P5 exclusion, nor L528
-is proved. No necessity, equivalence, or referee-confirmed strict weakness
+is proved. No necessity, equivalence, or independently confirmed strict weakness
 against L528 is asserted.
 
 The

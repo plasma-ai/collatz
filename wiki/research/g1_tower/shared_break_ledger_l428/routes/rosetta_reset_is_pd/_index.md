@@ -1,19 +1,18 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd
 desc: |
-  Open route (lead): the reset/pd dictionary on L577's anchor
-  stream. At positive clearance, L577(C)'s RESET branch attains
-  exactly at hops into pd anchors — the G2' reset chain and the G1
-  induced pd skeleton are one renewal process, three meters are one
-  account at three index sets, and the spacing law collapses the H2
-  enemy's schedule freedom to one axis. The biconditional is held as
-  L599(f) and the L305 join as L593's join clause; posed sub-problem:
-  mint the spacing law and the L241 residue with a fresh-context pass.
+  Open route (lead): reset/pd dictionary on L577's anchor stream. At
+  positive clearance, L577(C)'s RESET branch attains exactly at hops into
+  pd anchors -- G2' reset chain and G1 induced pd skeleton are one renewal
+  process, three meters are one account on three index sets, and the
+  spacing law collapses H2 enemy schedule freedom to one axis.
+  Biconditional held as L599(f), L305 join as L593; posed: mint spacing
+  law and L241 residue in fresh pass.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T20:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd

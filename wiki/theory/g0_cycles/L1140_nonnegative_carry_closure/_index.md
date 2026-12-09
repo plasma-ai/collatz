@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T15:33:02Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1140_nonnegative_carry_closure
@@ -59,3 +59,7 @@ tests for integer closure]].
 records why neither those tests nor pair separation supplies a uniform
 exclusion]]. No open obligation remains in this lemma; exclusion of primitive
 zero-carry words remains open.
+
+## Roadmap
+
+The stated nonnegative-carry closure criterion is closed at author standing (tier 0; no independent review or Lean formalization). Excluding primitive zero-carry words in [[research/g0_cycles/integer_root_arithmetic/_index|the integer-root sketch]] remains open.

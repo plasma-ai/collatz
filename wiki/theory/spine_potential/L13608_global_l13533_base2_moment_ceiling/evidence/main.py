@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+from fractions import Fraction
+
 import flint
-import numpy as np
 
 from tools import Checker, evidence_parser
 
@@ -15,10 +16,10 @@ def h2_arb(p_val: flint.arb, ln2: flint.arb) -> flint.arb:
     return (-p_val * p_val.log() - (1 - p_val) * (1 - p_val).log()) / ln2
 
 
-def exact_a_kb(b_len: int, k_ord: int, z_val: float) -> float:
-    """Compute exact Base-2 difference moment A_(k,b)(z) by FFT autocorrelation."""
+def exact_autocorr_int(b_len: int, z_val: Fraction) -> tuple[list[int], int]:
+    """Return exact scaled integer cyclic autocorrelation and denominator q^(2b)."""
     n = 1 << b_len
-    counts = np.zeros(n, dtype=np.int64)
+    counts = [0] * n
     for x in range(n):
         cur = x
         ones = 0
@@ -29,10 +30,10 @@ def exact_a_kb(b_len: int, k_ord: int, z_val: float) -> float:
             else:
                 cur >>= 1
         counts[x] = ones
-    weights = z_val**counts
-    f_w = np.fft.rfft(weights)
-    corr = np.fft.irfft(np.abs(f_w) ** 2, n=n)
-    return float(np.sum(np.maximum(corr, 0.0) ** k_ord))
+    p_z, q_z = z_val.numerator, z_val.denominator
+    weights = [(p_z**c) * (q_z ** (b_len - c)) for c in counts]
+    corr = [sum(weights[x] * weights[(x + d) % n] for x in range(n)) for d in range(n)]
+    return corr, q_z ** (2 * b_len)
 
 
 def sk_b2_strict_arb(
@@ -61,18 +62,20 @@ def sk_b2_strict_arb(
 
 
 def check_base2_lower_bounds(chk: Checker, quick: bool) -> None:
-    """Verify Clause (a) directly against exact A_(k,b)(z)."""
+    """Verify Clause (a) directly against exact rational A_(k,b)(z)."""
     b_list = (1, 2, 4) if quick else (1, 2, 4, 6)
+    z_list = (Fraction(1, 2), Fraction(1), Fraction(3, 2), Fraction(2), Fraction(3))
     ok = True
     for b_len in b_list:
-        for k_ord in (2, 3, 4, 8):
-            for z_val in (0.5, 1.0, 1.5, 2.0, 3.0):
-                a_val = exact_a_kb(b_len, k_ord, z_val)
-                lb_flat = (2.0 ** (b_len * (1 - k_ord))) * (
-                    (1.0 + z_val) ** (2 * k_ord * b_len)
+        for z_val in z_list:
+            corr, den_base = exact_autocorr_int(b_len, z_val)
+            for k_ord in (2, 3, 4, 8):
+                a_val = Fraction(sum(c**k_ord for c in corr), den_base**k_ord)
+                lb_flat = Fraction(1, 1 << (b_len * (k_ord - 1))) * (
+                    (1 + z_val) ** (2 * k_ord * b_len)
                 )
-                lb_diag = (1.0 + z_val * z_val) ** (k_ord * b_len)
-                if a_val < lb_flat * (1.0 - 1e-11) or a_val < lb_diag * (1.0 - 1e-11):
+                lb_diag = (1 + z_val * z_val) ** (k_ord * b_len)
+                if a_val < lb_flat or a_val < lb_diag:
                     ok = False
     chk.check(
         f'Clause (a) exact Base-2 flat and diagonal lower bounds for b in {b_list}', ok

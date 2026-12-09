@@ -5,7 +5,7 @@ desc: Two contact bands force integral Taylor coefficients to vanish below price
 tags: []
 sources: []
 created: 2026-10-29T11:20:00Z
-updated: 2026-10-29T11:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Small integral tuples occupy four image directions at a large burst
@@ -152,7 +152,7 @@ $$
 and set x_0=C-1. Backwards through a finite word, the even
 inverse x=2y is even and the odd inverse x=(2y-1)/3 is odd
 over Z_2. Their composition is a bijection from Z_2 onto one
-residue class modulo 2 to the word length. Its affine identity
+residue class modulo 2 to the word length. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Its affine identity
 for y=x+1 gives exactly (5). Thus every integer in that residue
 class follows the stated parities. Here C is odd and C!=1:
 the difference required for C=1 has valuation one, whereas the

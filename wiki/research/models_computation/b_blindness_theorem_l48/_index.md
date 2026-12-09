@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48
@@ -25,15 +25,13 @@ audit program for other constructions) and the dormant
 threshold_layer door (where the sign lives, with the hidden-sign
 audit design).
 
-[[research/models_computation/b_blindness_theorem_l48/leads/_index|leads/]]: Leads of L48: the mean-blindness brick -- the theorem's blindness
-run three levels up the amenable toolbox (invariant means,
-characters, twisted spectra), the sign-is-cone-data law with its
-binding naming caution, and the exemption clause re-pointing the
-amenable toolbox at L261's (R-b), since dissolved by L583 -- and the
-orbit-equivalence blindness level: by Dye and Connes-Feldman-Weiss
-the quarantined measured dynamics, passed to its natural extension,
-sits in the unique hyperfinite class, fencing every
-orbit-equivalence-level instrument.
+[[research/models_computation/b_blindness_theorem_l48/leads/_index|leads/]]: Leads of L48: mean-blindness brick -- running L48 three levels up the
+amenable toolbox (invariant means, characters, twisted spectra), the
+sign-is-cone-data law with naming caution, and the exemption re-pointing
+the toolbox at L261's (R-b) (dissolved by L583) -- plus
+orbit-equivalence blindness: by Dye and Connes-Feldman-Weiss, the
+quarantined measured dynamics' natural extension lies in the unique
+hyperfinite class, fencing every orbit-equivalence instrument.
 
 ***
 

@@ -5,7 +5,7 @@ desc: "Complete author derivation with original source, all denominator and cont
 tags: []
 sources: []
 created: 2026-10-29T15:55:00Z
-updated: 2026-10-29T15:55:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L12347
@@ -24,6 +24,7 @@ A_j=3^o_j/2^j and define t_j=x_j/A_j. Then
 sum_(j<=m)1/x_j<=K for every m, K=8/(1-2^(-1/40)). Its counting mechanism is: length-k parity words biject with residues modulo 2^k;
 those with more than 3k/5 odd letters number less than 2^(39k/40);
 the other starting values <=2^k have endpoints <2*3^(3k/5).
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 On one distinct ordinary path those nonterminal endpoints are distinct,
 and the last k states contribute at most k to the count. Dyadic shell
 summation proves the displayed reciprocal estimate. The exact numerical

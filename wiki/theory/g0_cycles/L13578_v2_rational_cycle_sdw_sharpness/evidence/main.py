@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
-"""Exact integer and 100-digit checks for L13578 (SDW sharpness on (V2) cycles).
+"""Exact integer and 1500-bit flint.arb checks for L13578 (SDW sharpness on (V2) cycles).
 
 Checks:
 
-1. Clause (a) constants for m >= 14: convergent 1054/665, |I(6, 1/3)| > 3/665,
-   k_14 = 1373 >= 665, log2(y_1) < 6.8354, and ratio > 0.28.
+1. Clause (a) constants for m >= 14: convergent 1054/665, |I(6, 1/3)| > 0.00742
+   > 0.00452 > 3/665, exact integer greedy sequence with k_14 = 1373 >= 665,
+   S_14 > 1077.57, G > 8, log2(y_1) < 6.8354, and ratio_lb > 0.287 > 0.28.
 2. Exact integer verification (primitivity, divisibility, closure, oddness,
-   a_j >= 1) of explicit (V2) witnesses for m = 1..13 (plus m = 14, 16, 18,
-   20, 22 in full mode) with min ratio over m = 1..13 exceeding 0.39.
-3. Clause (b) constants and direct 100-digit checks for all m in [650, 1500]
-   ([650, 750] with --quick): W(650) > 1, block step factor > 1.14,
-   b * Delta_b < 1.55, (3.79 + 1.55/26)*(25 + 24/26) < 100, and
-   (1 - ratio) * m < 100.
+   a_j >= 1) and certified 1500-bit ball-arithmetic ratio verification of
+   explicit (V2) witnesses for m = 1..13 (plus m = 14, 16, 18, 20, 22 in full
+   mode), confirming exact ratio = 1 on {1, 2} at m = 1 and min ratio > 0.399
+   > 0.28 on m = 1..13.
+3. Clause (b) constants and direct 1500-bit ball-arithmetic checks with exact
+   certified integer floors L(m) for all m in [650, 1500] ([650, 750] with
+   --quick): L(650) > 10^120, W(650) > 1.008 > 1,
+   (1 - 10^-100)^(10/133) * alpha^(250/133) > 2.3767, block step factor > 1.144
+   > 1, b * Delta_b < 1.503 < 1.55, (3.79 + 1.55/26)*(25 + 24/26) < 99.8 < 100,
+   and (1 - ratio) * m < 100.
 
 Run from the repository root:
 
-    uv run --no-sync python \
+    uv run --no-sync python -O \
         wiki/theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/evidence/main.py
 """
 
@@ -23,46 +28,63 @@ from __future__ import annotations
 
 import math
 import sys
-from decimal import Decimal, localcontext
+
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
 
-
-def log2_dec(x: Decimal) -> Decimal:
-    """Return log2(x) in the active Decimal context."""
-    return x.ln() / Decimal(2).ln()
+PREC_BITS = 1500
 
 
-def exp2_dec(x: Decimal) -> Decimal:
-    """Return 2^x in the active Decimal context."""
-    return (x * Decimal(2).ln()).exp()
+def rat_arb(num: int, den: int = 1) -> arb:
+    """Return a certified ball enclosing the exact rational num / den."""
+    return arb(num) / arb(den)
 
 
-def pow_dec(base: Decimal, exponent: Decimal) -> Decimal:
-    """Return base**exponent for positive Decimal base."""
-    return (exponent * base.ln()).exp()
+def log2_arb(x: arb) -> arb:
+    """Return a certified ball enclosing log2(x) in the active flint context."""
+    return x.log() / arb(2).log()
 
 
-def log2_int_dec(n: int) -> Decimal:
-    """Return log2(n) for an arbitrarily large positive int in the active Decimal context."""
-    bl = n.bit_length()
-    shift = max(0, bl - 120)
-    top = n >> shift
-    return Decimal(shift) + log2_dec(Decimal(top))
+def exp2_arb(x: arb) -> arb:
+    """Return a certified ball enclosing 2**x in the active flint context."""
+    return (x * arb(2).log()).exp()
+
+
+def certified_floor(x: arb) -> int:
+    """Return the unique exact integer floor(x), raising if the ball straddles an integer."""
+    z = x.floor().unique_fmpz()
+    if z is None:
+        msg = f'ambiguous integer floor for ball {x}'
+        raise RuntimeError(msg)
+    return int(z)
+
+
+def greedy_ks_exact(m: int, b: int) -> list[int]:
+    """Compute k_1 = b, k_{j+1} = floor(alpha * k_j - 1) using exact integer powers."""
+    ks = [b]
+    for _ in range(1, m):
+        p3 = 3 ** ks[-1]
+        kj1 = p3.bit_length() - 2
+        if not ((1 << (kj1 + 1)) < p3 < (1 << (kj1 + 2))):
+            msg = f'exact greedy floor failed at k={ks[-1]}'
+            raise RuntimeError(msg)
+        ks.append(kj1)
+    return ks
 
 
 def verify_v2_cycle_exact(
     ks: tuple[int, ...], ls: tuple[int, ...]
-) -> tuple[bool, Decimal]:
-    """Verify a (V2) cycle in exact integer arithmetic and return (is_primitive, ratio)."""
+) -> tuple[bool, arb, bool]:
+    """Verify a (V2) cycle in exact integers and return (ok_primitive, ratio_ball, exact_one)."""
     m = len(ks)
-    if any(k < 1 for k in ks) or any(lv < 1 for lv in ls):
-        return False, Decimal(0)
+    if m < 1 or len(ls) != m or any(k < 1 for k in ks) or any(lv < 1 for lv in ls):
+        return False, arb(0), False
     k_tot = sum(ks)
     n_tot = k_tot + sum(ls)
     delta = (1 << n_tot) - 3**k_tot
     if delta <= 0:
-        return False, Decimal(0)
+        return False, arb(0), False
 
     pairs = list(zip(ks, ls))
     is_prim = all(pairs[s:] + pairs[:s] != pairs for s in range(1, m))
@@ -82,7 +104,7 @@ def verify_v2_cycle_exact(
         rhs = (3 ** ks[j]) * cur + delta * ((1 << ls[j]) - 1)
         shift = ls[j] + ks[j + 1]
         if rhs & ((1 << shift) - 1):
-            return False, Decimal(0)
+            return False, arb(0), False
         cur = rhs >> shift
         nums.append(cur)
 
@@ -91,20 +113,23 @@ def verify_v2_cycle_exact(
     if (rhs_close & ((1 << shift_close) - 1)) != 0 or (
         rhs_close >> shift_close
     ) != num1:
-        return False, Decimal(0)
+        return False, arb(0), False
 
     if any((nj & 1) == 0 or nj < delta for nj in nums):
-        return False, Decimal(0)
+        return False, arb(0), False
 
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = log2_dec(Decimal(3))
-        log2_d = log2_int_dec(delta)
-        log2_ys = [Decimal(ks[j]) + log2_int_dec(nums[j]) - log2_d for j in range(m)]
-        log2_ymin = min(log2_ys)
-        s_m = (pow_dec(alpha, Decimal(m)) - Decimal(1)) / (alpha - Decimal(1))
-        ratio = Decimal(k_tot) / (s_m * log2_ymin)
-    return is_prim, ratio
+    # Exact minimum y_j = (2^{k_j} * nums[j]) / delta over all heads
+    y_min_num = min(nums[j] << ks[j] for j in range(m))
+    exact_one = m == 1 and k_tot == 1 and n_tot == 2 and delta == 1 and y_min_num == 2
+
+    with ctx.workprec(PREC_BITS):
+        alpha = log2_arb(arb(3))
+        log2_ymin = log2_arb(arb(y_min_num)) - log2_arb(arb(delta))
+        s_m = (alpha**m - arb(1)) / (alpha - arb(1))
+        ratio = arb(k_tot) / (s_m * log2_ymin)
+        if m >= 2 and not (ratio < arb(1)):
+            return False, arb(0), False
+    return is_prim, ratio, exact_one
 
 
 def find_witness(m: int) -> tuple[tuple[int, ...], tuple[int, ...]]:
@@ -115,9 +140,7 @@ def find_witness(m: int) -> tuple[tuple[int, ...], tuple[int, ...]]:
     best: tuple[float, tuple[int, ...], tuple[int, ...]] | None = None
     b_hi = min(20, int(0.65 * math.log2(s_m)) + 6)
     for b in range(4, b_hi):
-        ks_max = [b]
-        for _ in range(m - 1):
-            ks_max.append(max(1, math.floor(alpha_f * ks_max[-1] - 1.0)))
+        ks_max = greedy_ks_exact(m, b)
         k_hi = sum(ks_max)
         prefix_sum = sum(ks_max[:-1])
         k_lo = max(prefix_sum + 1, k_hi - 30000)
@@ -140,44 +163,53 @@ def find_witness(m: int) -> tuple[tuple[int, ...], tuple[int, ...]]:
 
 
 def check_clause_a_constants(checker: Checker) -> None:
-    """Verify the m >= 14 analytic constants of clause (a)."""
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = log2_dec(Decimal(3))
-        ln2 = Decimal(2).ln()
+    """Verify the m >= 14 analytic constants of clause (a) in 1500-bit ball arithmetic."""
+    with ctx.workprec(PREC_BITS):
+        ln2 = arb(2).log()
+        alpha = arb(3).log() / ln2
         p8, q8 = 1054, 665
-        err8 = abs(alpha - Decimal(p8) / Decimal(q8))
+        err8 = abs(alpha - rat_arb(p8, q8))
         checker.check(
             'convergent 1054/665 is coprime and within 1/665^2 of log2 3',
-            math.gcd(p8, q8) == 1 and err8 < Decimal(1) / Decimal(q8 * q8),
+            math.gcd(p8, q8) == 1 and err8 < rat_arb(1, q8 * q8),
         )
 
-        lo = (Decimal(2) / Decimal(3)) / (Decimal(64) * ln2)
-        hi = (Decimal(1) - Decimal(1) / Decimal(256)) / (Decimal(64) * ln2)
-        checker.check('|I(6, 1/3)| > 3/665', (hi - lo) > Decimal(3) / Decimal(q8))
-
-        ks = [6]
-        for _ in range(1, 15):
-            ks.append(int(alpha * Decimal(ks[-1]) - Decimal(1)))
-        k_min_14 = sum(ks[:13]) + 1
+        width_i = (rat_arb(1, 3) - rat_arb(1, 256)) / (arb(64) * ln2)
         checker.check(
-            'greedy sequence at b = 6 has k_14 = 1373 >= 665 and G > 8',
+            '|I(6, 1/3)| > 0.00742 > 0.00452 > 3/665',
+            width_i > rat_arb(742, 100000) and rat_arb(452, 100000) > rat_arb(3, q8),
+        )
+
+        ks = greedy_ks_exact(14, 6)
+        k_min_14 = sum(ks[:13]) + 1
+        s14 = (alpha**14 - arb(1)) / (alpha - arb(1))
+        lhs_14 = (alpha - arb(1)) * (arb(2) * s14 - arb(664))
+        step_inc = arb(2) * (alpha - arb(1)) * (alpha**14)
+        checker.check(
+            'greedy b = 6 has k_14 = 1373 >= 665, sum_{1..13} + 1 = 2371, S_14 > 1077.57, and G > m + 8',
             ks[13] == 1373
             and ks[13] >= q8
-            and Decimal('0.584') * Decimal(k_min_14) - Decimal(13) >= Decimal(8),
+            and k_min_14 == 2371
+            and all(ks[i + 1] > ks[i] for i in range(13))
+            and s14 > rat_arb(107757, 100)
+            and arb(3) * (alpha - arb(1)) - arb(1) > rat_arb(754, 1000)
+            and lhs_14 > arb(872)
+            and step_inc > arb(738),
         )
 
-        c_star = Decimal(2) / (alpha - Decimal(1))
-        r_ub = Decimal(2) * exp2_dec(-Decimal(6) * (alpha - Decimal(1)))
-        delta_lb = (Decimal(2) / Decimal(3) - exp2_dec(Decimal(-7))) * exp2_dec(
-            Decimal(-6)
-        )
-        log2_y1_ub = log2_dec((Decimal(1) + r_ub) / delta_lb)
-        s14 = (pow_dec(alpha, Decimal(14)) - Decimal(1)) / (alpha - Decimal(1))
-        ratio_lb = ((Decimal(6) - c_star) - Decimal(664) / s14) / Decimal('6.8354')
+        c_star = arb(2) / (alpha - arb(1))
+        r_ub = arb(2) * exp2_arb(-arb(6) * (alpha - arb(1)))
+        delta_lb = (rat_arb(2, 3) - rat_arb(1, 128)) * rat_arb(1, 64)
+        log2_y1_ub = log2_arb((arb(1) + r_ub) / delta_lb)
+        ratio_lb = ((arb(6) - c_star) - arb(664) / s14) / rat_arb(68354, 10000)
+        ratio_lb_printed = (
+            (arb(6) - c_star) - arb(664) / rat_arb(107757, 100)
+        ) / rat_arb(68354, 10000)
         checker.check(
-            'm >= 14 satisfies log2(y_1) < 6.8354 and monotone ratio bound > 0.28',
-            log2_y1_ub < Decimal('6.8354') and ratio_lb > Decimal('0.28'),
+            'm >= 14 satisfies log2(y_1) < 6.8354 and monotone ratio bound > 0.287 > 0.28',
+            log2_y1_ub < rat_arb(68354, 10000)
+            and ratio_lb > rat_arb(287, 1000)
+            and ratio_lb_printed > rat_arb(287, 1000),
         )
 
 
@@ -194,92 +226,94 @@ def check_clause_a_witnesses(checker: Checker, quick: bool) -> None:
         witnesses[m] = find_witness(m)
 
     all_ok = True
-    min_ratio_1_13 = Decimal(10)
-    for m, (ks, ls) in sorted(witnesses.items()):
-        is_prim, ratio = verify_v2_cycle_exact(ks, ls)
-        if not is_prim:
-            all_ok = False
-        if m <= 13 and ratio < min_ratio_1_13:
-            min_ratio_1_13 = ratio
+    m1_exact_one = False
+    with ctx.workprec(PREC_BITS):
+        ratio_thresh = rat_arb(399, 1000)
+        min_1_13_ok = True
+        for m, (ks, ls) in sorted(witnesses.items()):
+            is_prim, ratio, exact_one = verify_v2_cycle_exact(ks, ls)
+            if not is_prim:
+                all_ok = False
+            if m == 1:
+                m1_exact_one = exact_one
+            if m <= 13 and not (ratio > ratio_thresh):
+                min_1_13_ok = False
     checker.check(
-        'all explicit witnesses are exact primitive (V2) cycles with min ratio on m = 1..13 exceeding 0.39',
-        all_ok and min_ratio_1_13 > Decimal('0.39'),
+        'all explicit witnesses are exact primitive (V2) cycles ({1,2} = 1 at m = 1, min ratio > 0.399 on m = 1..13)',
+        all_ok and m1_exact_one and min_1_13_ok,
     )
 
 
 def check_clause_b(checker: Checker, quick: bool) -> None:
     """Verify clause (b) threshold m >= 650, block monotonicity, and m in [650, 1500]."""
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = log2_dec(Decimal(3))
-        ln2 = Decimal(2).ln()
-        c_star = Decimal(2) / (alpha - Decimal(1))
-        exp_10_133 = Decimal(10) / Decimal(133)
+    with ctx.workprec(PREC_BITS):
+        ln2 = arb(2).log()
+        alpha = arb(3).log() / ln2
+        c_star = arb(2) / (alpha - arb(1))
+        exp_10_133 = rat_arb(10, 133)
 
         b0, m0 = 26, 650
-        l_lb0 = int(
-            ((Decimal(b0) - c_star) / Decimal(b0)) * pow_dec(alpha, Decimal(m0 - 1))
+        l_lb0 = certified_floor(((arb(b0) - c_star) / arb(b0)) * (alpha ** (m0 - 1)))
+        gap_ub0 = arb(3) * ((arb(360) / arb(l_lb0)) ** exp_10_133)
+        width_lb0 = (rat_arb(1, b0) - rat_arb(1, 1 << (b0 + 2))) / (arb(1 << b0) * ln2)
+        w650 = width_lb0 / gap_ub0
+        l_step = ((arb(1) - arb(10) ** (-100)) ** exp_10_133) * (
+            alpha ** rat_arb(250, 133)
         )
-        gap_ub0 = Decimal(3) * pow_dec(Decimal(360) / Decimal(l_lb0), exp_10_133)
-        width_lb0 = (Decimal(1) / Decimal(b0) - exp2_dec(Decimal(-b0 - 2))) / (
-            exp2_dec(Decimal(b0)) * ln2
-        )
-        step_factor = (Decimal(b0) / Decimal(2 * (b0 + 1))) * pow_dec(
-            alpha, Decimal(250) / Decimal(133)
-        )
+        step_factor = rat_arb(b0, 2 * (b0 + 1)) * l_step
         checker.check(
-            'm = 650 satisfies W(650) > 1 and block step factor > 1.14',
-            width_lb0 > gap_ub0
-            and step_factor > Decimal('1.14')
-            and Decimal(l_lb0) > Decimal('1e120'),
+            'm = 650 satisfies L(650) > 10^120, W(650) > 1.008, l_step > 2.3767, and block factor > 1.144',
+            l_lb0 > 10**120
+            and w650 > rat_arb(1008, 1000)
+            and l_step > rat_arb(23767, 10000)
+            and l_step < rat_arb(2377, 1000)
+            and rat_arb(26, 54) > rat_arb(4814, 10000)
+            and step_factor > rat_arb(1144, 1000),
         )
 
-        term1_ok = Decimal(52) * exp2_dec(
-            Decimal(-26) * (alpha - Decimal(1))
-        ) < Decimal('0.0014')
-        term2_ok = Decimal(26) * exp2_dec(Decimal(-27)) < Decimal('2e-7')
-        term3_ok = Decimal(25) / Decimal(26) - exp2_dec(Decimal(-27)) > Decimal(
-            '0.96153'
-        )
+        s650 = (alpha**650 - arb(1)) / (alpha - arb(1))
+        tail_ratio_ok = (alpha**649) / s650 < rat_arb(37, 100)
+        c_plus_tail_ok = c_star + rat_arb(37, 100) < rat_arb(379, 100)
+        term1_ok = arb(52) * exp2_arb(-arb(26) * (alpha - arb(1))) < rat_arb(14, 10000)
+        term2_ok = rat_arb(26, 1 << 27) < rat_arb(2, 10**7)
+        term3_ok = rat_arb(25, 26) - rat_arb(1, 1 << 27) > rat_arb(96153, 100000)
         b_delta_ub = (
-            Decimal('0.0014') + Decimal('1.000001') / Decimal('0.96153')
+            rat_arb(14, 10000) + rat_arb(1000001, 1000000) / rat_arb(96153, 100000)
         ) / ln2
-        analytic_100 = (Decimal('3.79') + Decimal('1.55') / Decimal(26)) * (
-            Decimal(25) + Decimal(24) / Decimal(26)
+        analytic_100 = (rat_arb(379, 100) + rat_arb(155, 2600)) * (
+            arb(25) + rat_arb(24, 26)
         )
         checker.check(
-            'analytic Delta_b bound satisfies b*Delta_b < 1.55 and (3.79 + 1.55/26)*(25 + 24/26) < 100',
-            term1_ok
+            'analytic Delta_b bound satisfies b*Delta_b < 1.503 < 1.55 and (3.79 + 1.55/26)*(25 + 24/26) < 99.8 < 100',
+            tail_ratio_ok
+            and c_plus_tail_ok
+            and term1_ok
             and term2_ok
             and term3_ok
-            and b_delta_ub < Decimal('1.55')
-            and analytic_100 < Decimal(100),
+            and b_delta_ub < rat_arb(1503, 1000)
+            and analytic_100 < rat_arb(998, 10),
         )
 
         m_end = 750 if quick else 1500
         all_m_ok = True
         for m in range(650, m_end + 1):
             b = m // 25
-            l_lb = int(
-                ((Decimal(b) - c_star) / Decimal(b)) * pow_dec(alpha, Decimal(m - 1))
-            )
-            gap_ub = Decimal(3) * pow_dec(Decimal(360) / Decimal(l_lb), exp_10_133)
-            width_lb = (Decimal(1) / Decimal(b) - exp2_dec(Decimal(-b - 2))) / (
-                exp2_dec(Decimal(b)) * ln2
-            )
-            r_ub = Decimal(2) * exp2_dec(Decimal(-b) * (alpha - Decimal(1)))
-            delta_fac = Decimal(1) - Decimal(1) / Decimal(b) - exp2_dec(Decimal(-b - 1))
-            log2_y1_ub = Decimal(b) + log2_dec((Decimal(1) + r_ub) / delta_fac)
-            ratio_lb = (Decimal(b) - Decimal('3.79')) / log2_y1_ub
+            l_lb = certified_floor(((arb(b) - c_star) / arb(b)) * (alpha ** (m - 1)))
+            gap_ub = arb(3) * ((arb(360) / arb(l_lb)) ** exp_10_133)
+            width_lb = (rat_arb(1, b) - rat_arb(1, 1 << (b + 2))) / (arb(1 << b) * ln2)
+            r_ub = arb(2) * exp2_arb(-arb(b) * (alpha - arb(1)))
+            delta_fac = arb(1) - rat_arb(1, b) - rat_arb(1, 1 << (b + 1))
+            log2_y1_ub = arb(b) + log2_arb((arb(1) + r_ub) / delta_fac)
+            ratio_lb = (arb(b) - rat_arb(379, 100)) / log2_y1_ub
             if not (
                 width_lb > gap_ub
-                and Decimal(b) * (log2_y1_ub - Decimal(b)) < Decimal('1.55')
-                and (Decimal(1) - ratio_lb) * Decimal(m) < Decimal(100)
+                and arb(b) * (log2_y1_ub - arb(b)) < rat_arb(155, 100)
+                and (arb(1) - ratio_lb) * arb(m) < arb(100)
             ):
                 all_m_ok = False
                 break
         checker.check(
-            f'direct 100-digit check passes for every m in [650, {m_end}]',
+            f'direct 1500-bit ball check with certified exact floors L(m) passes for every m in [650, {m_end}]',
             all_m_ok,
         )
 

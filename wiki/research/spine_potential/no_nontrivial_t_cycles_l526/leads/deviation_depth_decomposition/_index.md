@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition
 desc: |
-  Open lead: the exact deviation-depth decomposition of the one-sided
-  near-target gap — Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) — with
-  the decoder tautology quarantined in the single FA term and the
-  deviation obligations D_p living at explicit orbit functionals OFF
-  the multiple lattice. Recorded 608/608 on the exhaustive A <= 11
-  battery (aggregate retained, probe not). A crude depth-2 closure
-  forecast is falsified; the refined pose is a barrier argument on
-  the bounded-depth obligation family that needs no closure.
+  Open lead: exact deviation-depth decomposition of one-sided near-target
+  gap -- Gap+(x·|Delta|) = min(min_p 2^p·D_p, FA) -- quarantining decoder
+  tautology in FA while deviation obligations D_p live at explicit orbit
+  functionals off the multiple lattice. Recorded 608/608 on exhaustive A
+  <= 11 battery (aggregate retained, probe not). Crude depth-2 closure
+  forecast is falsified; refined pose is a barrier argument on
+  bounded-depth obligations needing no closure.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T20:30:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/deviation_depth_decomposition

@@ -1,21 +1,18 @@
 ---
 name: research/models_computation/trajectory_forcing_kill_l41/doors/beyond_the_five_classes
 desc: |
-  Open door: what the claim does NOT kill. Per-shape affine measures
-  with residue-keyed coefficients fall to L51 for every finite
-  modulus (and to L43's exact cones at modulus 2), per-residue
-  polynomial trajectories to L90 and L139, and lexicographic pairs
-  with a v_2(n+1)-keyed secondary to L140; still live are matrix
-  shapes without the standard-form convention (permutation blocks
-  realize the mod-p refinements), measures whose values do not
-  factor through Q_{>=0} (other lexicographic pairs, ordinal
-  targets), and non-per-step schemes (macro-step measures on
-  T-segments, RFC-style orders, match-bound certificates). Open.
+  Open door: what L41 does NOT kill. Residue-keyed affine measures fall to
+  L51 (all finite moduli) and L43 (mod 2 cones), per-residue polynomial
+  trajectories to L90/L139, and v_2(n+1)-keyed secondary lexicographic
+  pairs to L140. Still live: non-standard-form matrix shapes (permutation
+  blocks realize mod-p refinements), targets not factoring through Q_{>=0}
+  (other lexicographic pairs, ordinals), and non-per-step schemes
+  (macro-step on T-segments, RFC orders, match-bounds).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T20:53:02Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/trajectory_forcing_kill_l41/doors/beyond_the_five_classes

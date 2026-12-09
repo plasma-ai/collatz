@@ -1,18 +1,17 @@
 ---
 name: research/g0_cycles/w92_window_l229
 desc: |
-  Emptying the m = 92 corner window without the brute-force floor raise
-  to X*. Target: the residue statement (M92)/(M92+) -- no admissible
-  corner word realizes a cycle with minimum in the window; closing
-  arguments must use Delta > 0. Dormant reformulation: (M92) as
-  emptiness of a product of per-prime zero-bin and block-constraint
-  automata, hinging on block-granularity regularity of the residual
-  word-class; leads supply its halves, a first test at p = 17218217,
-  and a match with L568's coset-minimum event.
+  Emptying m = 92 corner window without raising floor to X*. Target:
+  (M92)/(M92+) -- no admissible corner word realizes a cycle with minimum
+  in the window; closing arguments must use Delta > 0. Dormant
+  reformulation: (M92) as emptiness of per-prime zero-bin and
+  block-constraint automata product, hinging on block-granularity
+  regularity; leads supply its halves, first test at p = 17218217, and
+  match with L568's coset-minimum event.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/w92_window_l229

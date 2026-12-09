@@ -189,7 +189,7 @@ def check_general_mahler(chk: Checker) -> None:
         r_star = max(r_d, r_e)
         rho = Fraction(r_star, base_b - 1) + Fraction(max(0, r_n - r_star), base_b)
         num_d = ALPHA_HI * rho - Fraction(e0, base_b - 1)
-        deg_d = max(1, math.floor(float(num_d / (2 - ALPHA_HI))) + 1)
+        deg_d = max(1, math.floor(num_d / (2 - ALPHA_HI)) + 1)
 
         d0 = int(d_poly.nth(0))
         f_seq = [0] * n_ser
@@ -452,12 +452,13 @@ def check_explicit_tm_pd_pf(chk: Checker) -> None:
     )
 
     # Collatz replay on pos/neg/rat starts and on L9960 / L1206 at M = 12.
-    alpha_f = float(flint.arb(3).log() / flint.arb(2).log())
+    ln2 = flint.arb(2).log()
+    alpha_arb = flint.arb(3).log() / ln2
     m_blocks = 24
     seqs = [
-        (tm[:m_blocks], 3, 6, m_blocks / 2.0),
-        (pd[:m_blocks], 6, 12, (m_blocks + 25) / 6.0),
-        (pf[:m_blocks], 6, 10, (2 * m_blocks + 12) / 5.0),
+        (tm[:m_blocks], 3, 6, Fraction(m_blocks, 2)),
+        (pd[:m_blocks], 6, 12, Fraction(m_blocks + 25, 6)),
+        (pf[:m_blocks], 6, 10, Fraction(2 * m_blocks + 12, 5)),
     ]
     replay_ok = True
     for wa, wb in (('110', '10'), ('1110', '110'), ('100', '10')):
@@ -499,10 +500,13 @@ def check_explicit_tm_pd_pf(chk: Checker) -> None:
                 diff = q_r * sum(fseq[m] * (v_val**m) for m in range(m_blocks)) - p_r
                 if diff.denominator % 2 != 1 or diff.numerator % mod_val != 0:
                     replay_ok = False
-                slope = (o_c - d_c * max(1.0, alpha_f * ones / lam)) / (4.0 * o_c)
-                if math.log2(abs(p_r) + abs(q_r)) <= slope * n_bits - math.log2(
-                    l1_bound
-                ):
+                slope = (o_c - d_c * flint.arb(1).max(alpha_arb * ones / lam)) / (
+                    4 * o_c
+                )
+                l1_arb = flint.arb(l1_bound.numerator) / l1_bound.denominator
+                lhs_bits = flint.arb(abs(p_r) + abs(q_r)).log() / ln2
+                rhs_bits = slope * n_bits - l1_arb.log() / ln2
+                if not bool(lhs_bits > rhs_bits):
                     replay_ok = False
     for u_c, v_c in (
         ('110', '101'),
@@ -530,9 +534,11 @@ def check_explicit_tm_pd_pf(chk: Checker) -> None:
             cur = step_t(cur)
         p_r = -(3**o_c) * (2 * (3**o_c - (1 << lam_c)) * z0_c + (ju_c + jv_c))
         q_r = (ju_c - jv_c) * (3**o_c - (1 << lam_c))
-        if ''.join(out_c) != full_c or math.log2(abs(p_r) + abs(q_r)) <= float(
-            (2 - Fraction(o_c, lam_c) * ALPHA_HI) / 8
-        ) * n_c - math.log2(m_c / 2):
+        slope_c = (2 - Fraction(o_c, lam_c) * ALPHA_HI) / 8
+        slope_c_arb = flint.arb(slope_c.numerator) / slope_c.denominator
+        lhs_c = flint.arb(abs(p_r) + abs(q_r)).log() / ln2
+        rhs_c = slope_c_arb * n_c - (flint.arb(m_c) / 2).log() / ln2
+        if ''.join(out_c) != full_c or not bool(lhs_c > rhs_c):
             replay_ok = False
     chk.check(
         'exact Collatz replays on pos/neg/rat starts and L9960/L1206 at M=12', replay_ok

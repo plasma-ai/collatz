@@ -5,7 +5,7 @@ desc: "A negative periodic affine constant gives a positive literal source on an
 tags: []
 sources: []
 created: 2026-10-27T01:20:00Z
-updated: 2026-10-27T01:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Original-source descent from a periodic negative constant — proof
@@ -41,7 +41,7 @@ For a shortcut word of length $\ell$ and $a$ odd bits, the formal
 identity has the form $T_w(z)=(3^az+c_w)/2^\ell$. Integrality
 of this endpoint forces the unique residue of $z$ modulo $2^\ell$
 corresponding to the word; induction over its branches proves that
-the word is literal. Thus the entry $17n-10$ is valid on the entire
+the word is literal. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus the entry $17n-10$ is valid on the entire
 named cylinder.
 
 ## The periodic constant pays the source coefficient

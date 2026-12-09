@@ -12,22 +12,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:14:37Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/marf_checker_benchmarks_l179/doors
 
 [[research/g0_cycles/marf_checker_benchmarks_l179/_index|..]]
 
-[[research/g0_cycles/marf_checker_benchmarks_l179/doors/basin_certificates/_index|basin_certificates/]]: Door (walled): MARF-class certification of basin descent --
-"every orbit above n0 descends into the known cycle basin" -- for
-the 3n-1 twin or for T. Walled by L167: the expressiveness kill
-transports to the twin (B3: at n0 = 136, with every x in [1, 136]
-audited into the three twin cycles, all 148 zoo rows die by family
-witnesses above the basin), so the class cannot express basin
-descent; and a language strong enough to certify twin basin
-descent would be deciding a statement of the open conjecture's own
-strength.
+[[research/g0_cycles/marf_checker_benchmarks_l179/doors/basin_certificates/_index|basin_certificates/]]: Door (walled): MARF-class certification of basin descent above n0 for
+3n-1 or T. Walled by L167 transported to the twin (B3: at n0 = 136, with
+[1, 136] audited into the three twin cycles, all 148 zoo rows die by
+family witnesses above the basin), so MARF cannot express basin descent;
+any language certifying twin basin descent decides a statement of the
+open conjecture's strength.
 
 [[research/g0_cycles/marf_checker_benchmarks_l179/doors/nu2_native_termination/_index|nu2_native_termination/]]: Door (open): positive use of the certificate language -- exact
 termination certification for nu2-native shift-and-add loops

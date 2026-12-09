@@ -9,7 +9,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-27T03:35:00Z
-updated: 2026-10-27T03:54:33Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2301_pair_norm_gap_supplier
@@ -72,3 +72,7 @@ uv run --no-sync python -O wiki/theory/g0_cycles/L2301_pair_norm_gap_supplier/ev
 
 Zero is never counted as a certificate. No finite search bound is used
 to infer a statement about all integer cycles.
+
+## Roadmap
+
+The stated refutation of the odd-pair norm-gap supplier is closed at author standing (tier 0; no independent review or Lean formalization). Resolving the broader close-gap supplier admitting canonical annular triangles in [[research/g0_cycles/dyadic_hole_lifting/unit_selection/_index|the whole-target unit-selection sketch]] remains open.

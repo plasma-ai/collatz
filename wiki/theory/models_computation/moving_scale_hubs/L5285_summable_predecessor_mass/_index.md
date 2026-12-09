@@ -8,7 +8,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:15:00Z
-updated: 2026-10-27T11:32:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Summable predecessor mass and a uniformly controlled finite truncation
@@ -78,3 +78,7 @@ integers. The dyadic crossing uses ternary growth; for the quinary map use
 \([A,3A)\), or the full tail supremum. No quinary upper bound or
 divergence assertion follows. This equivalence is not a strictly weaker
 keystone than boundedness.
+
+## Roadmap
+
+The stated summable predecessor-potential identities and boundedness equivalence are closed at author standing (tier 0; no independent review or Lean formalization). Supplying an arithmetic upper estimate for the potential or the Green-cost bound in [[research/models_computation/moving_scale_hubs/predecessor_density|the predecessor-density comparison]] remains open.

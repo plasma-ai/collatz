@@ -5,7 +5,7 @@ desc: Dropping visits pay a distinct low arrival; non-dropping visits have an en
 tags: []
 sources: []
 created: 2026-10-27T17:11:09Z
-updated: 2026-10-27T17:11:09Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of drop-charged occupancy
@@ -42,7 +42,7 @@ Indeed log_2 3<8/5, since 3^5<2^8, and
 
 A length-k parity word determines one residue modulo 2^k. To see this
 directly, the affine identity is 2^k x_(t+k)=3^o x_t+B; since 3^o is odd,
-it determines x_t modulo 2^k. Every shell value is smaller than 2^k,
+it determines x_t modulo 2^k. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Every shell value is smaller than 2^k,
 so distinct values in the shell have distinct words. The number of words
 with at least 3k/5 odd bits is at most 2^(k h(3/5)), where h is binary
 entropy. This binomial-tail bound follows by assigning Bernoulli weight

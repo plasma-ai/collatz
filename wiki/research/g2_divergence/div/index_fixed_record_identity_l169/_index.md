@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/div/index_fixed_record_identity_l169
 desc: |
-  Approaches around L169's window identity for mod p^j records of the
-  odd-step map: the Lean formalization by induction in ZMod (p^j),
-  complete as Collatz.L169.claim, whose scaffolding L170 can reuse; a pair-collision refinement of
-  the long-orbit tail decomposition, testing whether block-length >= 2
-  letter correlations explain the ~0.30 conditional concentration gap;
-  and mass-scale record columns for the 3n-1 and 5x+1 drivers (the
-  3n-1 column first needs its own stop-set and cycle semantics). The
-  Lean port is complete and the other two are dormant.
+  Approaches around L169's mod p^j odd-step window identity: Lean
+  formalization by induction in ZMod (p^j), complete as Collatz.L169.claim
+  (scaffolding reusable by L170); pair-collision refinement of long-orbit
+  tail decomposition testing if block-length >= 2 correlations explain the
+  ~0.30 conditional concentration gap; and mass-scale record columns for
+  3n-1 and 5x+1 (3n-1 needs stop-set/cycle semantics). Lean port complete;
+  other two dormant.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-11T18:08:17Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/index_fixed_record_identity_l169

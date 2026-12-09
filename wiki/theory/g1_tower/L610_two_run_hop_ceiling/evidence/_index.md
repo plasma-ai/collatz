@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence
@@ -24,17 +24,13 @@ updated: 2026-11-11T03:04:35Z
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/two_run_sweep.py|two_run_sweep.py]]: ...
 
-[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/_index|verify/]]: Verification records for L610: the keeper harness of the batch review
-that adjudicated the pre-repair card refuted-as-stated (an upper
-enclosure of c_M used for lower-bound side conditions), whose Leg A
-certifies them with lower enclosures; refutation_review/, the record of
-the statement frozen on 2026-10-07 (refutation-failed; PASS, tier 1 for
-that text only, conditional on L591 (A.4) and (C.2)); and
-refutation_review_2/, the record of the statement frozen at
-2026-11-11T00:20:14Z (refutation-failed; PASS, the tier-1 acceptance:
-outright for (0.1)-(0.3), (1.2), (2.3) and the C->T lemma, otherwise
-only an implication from L591 (A.4), (C.2) and (C.3), with L591 at
-tier 0 and that antecedent unresolved).
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/_index|verify/]]: Verification records for L610: keeper harness of the pre-repair batch review
+(refuted-as-stated: upper enclosure of c_M used for lower-bound conditions;
+Leg A certifies lower enclosures); refutation_review/ for 2026-10-07 text
+(PASS, tier 1 conditional on L591 (A.4),(C.2)); and refutation_review_2/ for
+2026-11-11T00:20:14Z text (PASS, tier-1 acceptance: outright for
+(0.1)-(0.3),(1.2),(2.3),C->T; else conditional on tier-0 L591
+(A.4),(C.2),(C.3)).
 
 ***
 

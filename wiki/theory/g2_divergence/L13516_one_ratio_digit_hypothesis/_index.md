@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13516_one_ratio_digit_hypothesis
 desc: |
-  One unconditional inequality bounds the transform of L13506 at the
-  shifted endpoint of an orbit from below by the number of even steps;
-  so decay exp(-a (ln m)^beta) of the transform gives a floor
-  t^beta / ln t on even steps. The hypothesis (T), that m (2/3)^j is
-  far from the integers for at least c ln m indices j, is equivalent to
-  a bound on paths of the map x -> (3x + a)/2 with few non-zero a, to
-  a bound on 2-adic valuations, and to power Fourier decay for biased
-  digits at ratio 2/3. It implies a floor of order sqrt(t) on even
-  steps, uniform in the seed, and it follows from power decay of the
-  transform. Neither hypothesis is proved.
+  Unconditional lower bound on L13506's transform at an orbit's shifted
+  endpoint from its even-step count, so decay exp(-a (ln m)^beta) gives an
+  even-step floor t^beta / ln t. Hypothesis (T) — m(2/3)^j stays far from Z
+  for >= c ln m indices j — is equivalent to bounds on x -> (3x+a)/2 paths
+  with few nonzero a, 2-adic valuations, and power Fourier decay at ratio 2/3.
+  (T) gives a seed-uniform sqrt(t) even-step floor and follows from power
+  decay; neither is proved.
 tags: []
 sources: []
 id: L13516
@@ -63,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L13506, L982]
 created: 2026-11-30T22:50:00Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13516_one_ratio_digit_hypothesis

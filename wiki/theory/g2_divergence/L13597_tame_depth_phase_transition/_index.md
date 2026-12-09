@@ -39,7 +39,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:15:13Z
-updated: 2026-12-07T09:33:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13597_tame_depth_phase_transition
@@ -132,3 +132,8 @@ explicit depth-2 escape control `0 (110)^10`, and an 8-epoch prefix of
 `w^*` (`6001` bits; 6-epoch `3515` bits under `--quick`) checking every
 height, depth, score-chain, pd, and clearance assertion on epochs
 `1..7` against epoch `8`.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Decide whether positive-integer realizability rules out depth-2 tame escape words like `w^*` without invoking `L683` (`FLOOR`).

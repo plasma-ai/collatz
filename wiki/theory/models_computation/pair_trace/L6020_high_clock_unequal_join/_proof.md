@@ -4,7 +4,7 @@ desc: "Exact word carries, the incoming modulus nine, and prefix clock bounds pr
 tags: []
 sources: []
 created: 2026-10-26T22:10:27Z
-updated: 2026-10-26T22:10:27Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6020_high_clock_unequal_join/_proof
@@ -22,7 +22,7 @@ determined by its residue modulo \(2^m\). Consequently, if \(s,x\)
 are positive integers and \(3^p s+C_b=2^m x\), then \(b\) is
 the actual word of \(s\). This also follows by induction on the first
 bit: the congruence modulo two forces that bit, after which the
-remaining congruence is divided by two.
+remaining congruence is divided by two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For \(w=1^k00\) and \(v=1101^{k-1}01\), the recurrence gives
 \[

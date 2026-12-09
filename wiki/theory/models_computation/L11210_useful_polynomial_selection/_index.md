@@ -16,7 +16,7 @@ statement: |
 status: open
 depends_on: [L11207]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-30T01:15:37Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Useful coefficient selection for the complete Thue source
@@ -26,7 +26,7 @@ updated: 2026-10-30T01:15:37Z
 ***
 
 **Standing.** Open. This is an actual-source selection problem, with no
-referee-confirmed weaker-keystone classification. Its all-binary-tape version,
+independently confirmed weaker-keystone classification. Its all-binary-tape version,
 with the same constants, would be stronger and is not presumed.
 
 [[theory/models_computation/L11207_polynomial_quadratic_kernel/_index|The homogeneous coefficient theorem]]

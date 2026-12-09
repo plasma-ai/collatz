@@ -5,7 +5,7 @@ desc: "Native-adic separation, repeated-window endpoint sections, and the open c
 tags: []
 sources: []
 created: "2026-10-30T11:40:00Z"
-updated: 2026-10-30T14:06:55Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Native escape and paid complete sections
@@ -80,7 +80,7 @@ those generic arguments. The finite construction is available; the
 uniform price is missing.
 
 All new established claims have author-recorded tier 0. No proof of L528,
-no independent review, and no referee-confirmed weaker keystone is asserted.
+no independent review, and no independently confirmed weaker keystone is asserted.
 
 
 ## Claims and evidence

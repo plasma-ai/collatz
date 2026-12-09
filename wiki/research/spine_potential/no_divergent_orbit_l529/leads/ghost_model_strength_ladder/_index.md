@@ -1,22 +1,20 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder
 desc: |
-  Open lead: semantic independence testing by the ghost-model
-  method run on each carrier -- test each carrier's abstract shadow
-  (axioms, statistics, pd-depth laws, the coset dictionary, T=F) for
-  a divergent model; a carrier whose shadow has one cannot kill L529
-  alone (L34 (c)), while a shadow with no divergent model would
-  itself prove L529, so the method yields negative information about
-  carriers only. First task: axiomatize the zero-run dictionary as
-  an abstract depth-sequence law and attempt the ghost construction
-  -- the ghost outcome is the informative one.
+  Open lead: semantic independence testing via ghost models on each
+  carrier -- test each carrier's abstract shadow (axioms, statistics,
+  pd-depth laws, coset dictionary, T=F) for a divergent model; any shadow
+  with one cannot kill L529 alone (L34(c)), while one without proves L529,
+  so the test gives negative carrier info only. First task: axiomatize
+  zero-run dictionary as an abstract depth-sequence law and attempt the
+  ghost construction.
 tags: []
 sources: []
 research_state: ready
 review_status: reviewed
 last_reviewed: 2026-10-03
 created: 2026-08-05T20:35:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder

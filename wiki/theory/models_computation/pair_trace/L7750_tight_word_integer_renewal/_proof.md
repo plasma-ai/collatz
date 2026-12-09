@@ -4,7 +4,7 @@ desc: "Future prefix minima factor positive words and preserve every ordinary-in
 tags: []
 sources: []
 created: 2026-10-27T08:41:12Z
-updated: 2026-10-27T08:41:12Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L7750_tight_word_integer_renewal/_proof
@@ -77,7 +77,7 @@ $P_wm+B_w\equiv0\pmod {Q_w}$. For completeness, this follows inductively
 from the parity bijection. For a prefix of length $u$, its realized inputs
 form one residue $r$ modulo $2^u$. Replacing $r$ by $r+2^u$ changes its
 integer endpoint by the odd number $P$, so exactly one of these two lifts
-has either desired next parity. The affine numerator congruence identifies
+has either desired next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The affine numerator congruence identifies
 that unique lift because $P_w$ is odd.
 
 For $r_w=-P_w^{-1}B_w\bmod Q_w$, define

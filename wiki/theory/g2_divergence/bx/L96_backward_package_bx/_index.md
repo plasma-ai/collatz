@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/bx/L96_backward_package_bx
 desc: |
-  L96 (backward package BX): the Krasikov-Lagarias backward kit as
-  an axiom package on class-A systems -- unique even preimage,
-  3-adic label transport losing one level per odd backward step,
-  the odd-preimage law with per-point branch counts, eps-gauge,
-  and the difference-inequality system with C1-windows.
-  Genuine T and T_minus comply at every level; j = 1 members with
-  3|b refute every labeling, so BX is strictly beyond Ax1-Ax3; the
-  ghost-ray member S* fails BX1. Proved; map: class-A shortcut
-  systems.
+  L96 (backward package BX): Krasikov-Lagarias backward kit as an axiom
+  package on class-A systems — unique even preimage, 3-adic label transport
+  losing one level per odd backward step, odd-preimage branch counts,
+  eps-gauge, and difference-inequality system with C1-windows. Genuine T and
+  T_minus comply at every level; j = 1 members with 3|b refute every labeling
+  (strictly beyond Ax1-Ax3); ghost-ray S* fails BX1. Proved; map: class-A
+  shortcut systems.
 tags: []
 sources:
   - https://arxiv.org/pdf/math/0309224
@@ -62,7 +60,7 @@ tier: 0
 lean: Collatz.L96.claim
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/bx/L96_backward_package_bx

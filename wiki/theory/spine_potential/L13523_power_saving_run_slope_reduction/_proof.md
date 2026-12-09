@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T07:27:01Z
-updated: 2026-12-01T21:09:34Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L13523_power_saving_run_slope_reduction/_proof
@@ -114,7 +114,7 @@ $$
 $$
 
 For independent positive geometric $e_i$ with weights $2^{-e_i}$, failure has probability $O_\varepsilon(2^{-c_\varepsilon h})$. The centered moment generating functions for one letter are $e^{-2t}e^t/(2-e^t)$ and $\cosh(t/2)$; their logarithms are $O(t^2)$ near zero. Apply the exponential Markov inequality in both directions and sum over $l$. Every successful length-$r$ cylinder needs only $1+\sum_{i<r}e_i<h-1$ parity digits for large $h$. Its conditional proportion among odd $h$-bit starts is exactly $2^{-\sum e_i}$ by the parity bijection. Thus failure on the positive integer shell has the same bound. The bijection is
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118, clause (A)]].
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118, clause (A)]]. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 On a successful block from $v$, $\log_2(y_l/v)=-\nu l+O(\varepsilon h)+o(1)$ uniformly. The exact formula
 

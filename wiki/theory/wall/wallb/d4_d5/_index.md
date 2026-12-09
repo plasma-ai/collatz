@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/d4_d5
@@ -80,15 +80,13 @@ level-2 sweep decides the first confined cells: three attain,
 one is empty -- no gap cell exhibited anywhere. Proved; map:
 charter family per L206.
 
-[[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]: REFUTED AS STATED — the frozen BAR-verdict proof consumes the
-L204 exclusion ledger (tier 0 at filing, since refuted as
-stated). L249 (general affine collapse):
-every Syracuse-orbit label n_i mod m is a word-affine function
-of the initial label, so joint value-residue exceptional sets
-are (initial-label class) x (word data). The initial label
-cannot eat (exact 1/m CRT shares) and carries no sign (six
-identical censuses; twin = relabeling r -> -r): shapes s4 and
-s4b are dead. Map: Syracuse over shortcut T_{q,c}.
+[[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249_affine_collapse/]]: REFUTED AS STATED — frozen BAR-verdict proof relies on L204's exclusion
+ledger (tier 0 at filing, since refuted as stated). L249 (general affine
+collapse): every Syracuse label n_i mod m is a word-affine function of the
+initial label, so joint value-residue exceptional sets factor as (initial
+class) x (word data). Initial labels give exact 1/m CRT shares and carry no
+sign (six identical censuses; twin = relabeling r -> -r), killing shapes s4
+and s4b. Map: Syracuse over T_{q,c}.
 
 [[theory/wall/wallb/d4_d5/L250_anchor_product_law/_index|L250_anchor_product_law/]]: L250 (anchor-product law): INTO-a chains of the charter (q, c)
 map over odd nonzero integers obey the anchored margin identity
@@ -150,15 +148,13 @@ replacement spec (the open door). Carries the program charge,
 five-leg admission bar, and leg-(iii) T1/T2/T3 protocol that
 bind the shape rows. Proved; map: charter family.
 
-[[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed onto tier-0 L571 (i); the repointed
-row was adjudicated refuted-as-stated (2026-07-31); the row states
-M3's drift as a mean, and sigma-blindness as not proved, awaiting a
-joint-invariance bridge. Proved: M2, M5, partial-sum identity,
-multiplier sign. L302 (Tao-2019 mechanism classification): the
-strongest known measure-relaxed decrease, reconstructed as M1-M5;
-the family leg inverts drift fuel at q = 5. Source fence: binds to
-the reconstruction, not the paper. Map: Syracuse aggregation of
-T_{q,c}.
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302_tao_mechanism/]]: STALE VERIFICATION — supply repointed to tier-0 L571(i), adjudicated
+refuted-as-stated (2026-07-31); states M3 drift as a mean and
+sigma-blindness as unproved pending a joint-invariance bridge. Proved: M2,
+M5, partial-sum identity, multiplier sign. L302 (Tao-2019 mechanism
+classification): reconstructs the strongest measure-relaxed decrease as
+M1-M5 (family leg inverts drift fuel at q = 5); source fence binds to the
+reconstruction, not the paper. Map: Syracuse of T_{q,c}.
 
 [[theory/wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: STALE VERIFICATION — the marking rule keeps this fragment-survival
 dependent of refuted L204 stale. The sanctioned note records

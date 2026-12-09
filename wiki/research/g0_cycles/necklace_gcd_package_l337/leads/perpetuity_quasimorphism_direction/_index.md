@@ -12,7 +12,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T22:29:34Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction
@@ -117,7 +117,7 @@ sign is not an ordinary 2-cocycle, failing already at the triple
 ((1), (1), (2)); log|rho/D| is exactly power-invariant and
 unbounded; and log2 rho - E has defects tending to infinity along
 u_n = (1)^n, v_n = (2)^(2n). This meets the letter of the
-previously recorded kill test for that candidate -- but the
+kill test for that candidate -- but the
 candidate is fixed by the twin flip (rho -> -rho fixes D), so it is
 not the sign-seeing instrument the refutation half above requires,
 and its death closes the direct transfer, not the entry. See
@@ -252,8 +252,8 @@ intercept by
 (proved, tier 0), where (R-a) and (R-b) are dissolved, not proved.
 
 **Upgrade condition.** The Kesten-Goldie applicability pin and the
-direct Rademacher transfer are both discharged above; the entry no
-longer rests on either, and the question it now carries is:
+direct Rademacher transfer are both discharged above, and the remaining
+question is:
 
   Is there a bounded-defect function on the word language that is
   twin-odd and has nonzero homogenization?

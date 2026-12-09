@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T23:49:06Z
-updated: 2026-10-20T23:49:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g2_divergence/L803_actual_jump_height_separation/evidence
@@ -91,16 +91,16 @@ cache: full mode reconstructs it from the literal signs each time.
 The finite evidence gives no reduction from finitely many inputs to
 an unbounded source statement.
 
-**Author verification record.** On 2026-10-20 UTC the complete
-`wiki/theory/g2_divergence/L803_actual_jump_height_separation/evidence/main.py`
-entry point and its retained literal `evidence/assets/window.json` were
-run under `python -O`, with one thread and a2GiB process-tree ceiling.
-All10 check groups passed. The reconstruction and32 exact convolution
-blocks took about93 seconds after the controls and qualification stage.
-The output reproduced r=8191, selected coordinate40, height41023bits,
-row norm258, quotient sum17 modulo23 and the strict rate-five crossing.
-It also reproduced r'=12287, selector height385, sum-2, the actual
-jump lower bound16382, both rank certificates and both complete signed
-scans. The weighted controls included weights18/32 and diagonal16.
-This is author evidence for L803 and the finite construction controls
-of L804, not independent verification or a universal source theorem.
+**Author evidence scope.** The complete `evidence/main.py` entry
+point and its retained literal `evidence/assets/window.json` run
+under `python -O`, with one thread and a 2 GiB process-tree ceiling,
+executing all 10 check groups including reconstruction and 32 exact
+convolution blocks after the controls and qualification stage. The
+checks reproduce r=8191, selected coordinate 40, height 41023 bits,
+row norm 258, quotient sum 17 modulo 23 and the strict rate-five
+crossing, together with r'=12287, selector height 385, sum -2, the
+actual jump lower bound 16382, both rank certificates, both complete
+signed scans, and weighted controls (including weights 18/32 and
+diagonal 16). This is author evidence for L803 and the finite
+construction controls of L804, not independent verification or a
+universal source theorem.

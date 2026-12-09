@@ -1,19 +1,16 @@
 ---
 name: theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_proof
 desc: |
-  Proof that a weak signed affine assignment for the eleven rules has
-  equal constants on the two sides of every rule, in every dimension:
-  the setting and the value of a numeral, the passage to a natural
-  weighted automaton at the price of the binary length, the two
-  comparisons of L1202 and the estimates of L1205 with that price
-  carried through, the integer segments with a tunable gain of length,
-  and the contradiction. Then three direct proofs by finite orbit
-  segments in dimensions two, three and four, the controls, and what
-  the argument uses.
+  Proof that any weak signed affine assignment for the 11 rules has equal
+  constants on both sides of every rule in every dimension: numeral values,
+  passage to a natural weighted automaton costing binary length, carrying that
+  cost through L1202 comparisons and L1205 estimates, tunable-length integer
+  segments, and contradiction; followed by three direct finite-orbit-segment
+  proofs in dimensions 2, 3, and 4, controls, and dependencies.
 tags: []
 sources: []
 created: 2026-12-01T01:51:02Z
-updated: 2026-12-01T02:14:21Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_proof
@@ -201,7 +198,7 @@ Write $\Xi_\lambda(i)$ for the detour weight at position $i$. Truncation, (L), a
 
 ## 4. Positive integer segments with a tunable length gain
 
-Write $\alpha=\log_2 3$. We shall choose a fixed odd-parity probability $p$ in $[3/5,2/3]$. Let $s=|P|$ and $r$ be the unsigned binary value of $P$, allowing initial zeros. Prescribe the first $s$ parities of $r\bmod 2^s$, then take $k$ independent Bernoulli$(p)$ parities. Put $m=s+k$. For this word let $R\in[0,2^m)$ be its unique parity residue, $A$ its number of odd steps, $Q=3^A$, and $c=T^m(R)$, using the even branch at zero for residues. Parity coding is bijective at each length. In fact the two lifts of a residue modulo $2^i$ have their $i$-th iterates differing by the odd multiplier $3^{A_i}$, so their next parities differ. Also $R\bmod 2^s=r$. For integers $t\ge1$,
+Write $\alpha=\log_2 3$. We shall choose a fixed odd-parity probability $p$ in $[3/5,2/3]$. Let $s=|P|$ and $r$ be the unsigned binary value of $P$, allowing initial zeros. Prescribe the first $s$ parities of $r\bmod 2^s$, then take $k$ independent Bernoulli$(p)$ parities. Put $m=s+k$. For this word let $R\in[0,2^m)$ be its unique parity residue, $A$ its number of odd steps, $Q=3^A$, and $c=T^m(R)$, using the even branch at zero for residues. Parity coding is bijective at each length. In fact the two lifts of a residue modulo $2^i$ have their $i$-th iterates differing by the odd multiplier $3^{A_i}$, so their next parities differ. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Also $R\bmod 2^s=r$. For integers $t\ge1$,
 
 $$
  x_0=2^m t+R,\qquad x_1=T^m(x_0)=Q t+c,\qquad 0\le c<Q. \tag{3}

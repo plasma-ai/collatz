@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:41:20Z
-updated: 2026-10-27T11:47:57Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Complete exact-power boundary cover through ten to the twentieth
@@ -43,3 +43,7 @@ This extends the finite interval available to the
 [[theory/g2_divergence/L1024_runwise_boundary_future_bound/_index|runwise consumer]].
 It supplies no asymptotic estimate in a and does not settle arbitrary
 fixed-parameter switching outside the displayed interval.
+
+## Roadmap
+
+The stated finite exact parameter-cylinder cover is closed at author standing (tier 0; no independent review or Lean formalization). Obtaining an asymptotic estimate in $a$ and handling arbitrary fixed-parameter switching outside the covered finite interval remain open.

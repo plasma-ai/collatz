@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T17:50:42Z
-updated: 2026-10-24T17:58:34Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L1451_affine_carry_certificates
@@ -73,3 +73,7 @@ uv run --no-sync python wiki/theory/g1_tower/L1451_affine_carry_certificates/evi
 
 The exact certificates and cyclic controls take a few seconds. The written
 proof carries the universal finite-certificate statement.
+
+## Roadmap
+
+The stated finite-prefix affine carry certificates and nonvanishing alternatives are closed at author standing (tier 0; no independent review or Lean formalization). Proving a uniform cofinal decrease of two independent affine forms, or controlling the zero exception of a single form across arbitrary H1 orbits in [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/_index|the adaptive-carry argument]], remains open.

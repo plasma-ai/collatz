@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l419
 desc: |
-  Approaches to the object L419 reduces to (refuted as written; L568
-  succeeds it): a lower bound on windowed <2>-coset minima at S-unit
-  conductors |2^A - 3^K|, which nothing yet supplies. Doors hold the
-  bound, the 18-point windowed-table recomputation (met at recorded
-  standing on L568's door), and the scope-fence seam. Leads localize
-  the missing repulsion to generic offsets, recast it as quiet windows
-  or discrete-log avoidance, and test published engines; routes carry
-  the transport induction and the dead planted-S-unit reduction.
+  Approaches to L419's reduction target (refuted as written; succeeded by
+  L568): a lower bound on windowed <2>-coset minima at S-unit conductors
+  |2^A - 3^K|, currently missing. Doors hold the bound, 18-point
+  windowed-table recomputation (met on L568's door), and scope-fence seam.
+  Leads localize repulsion to generic offsets, recast as quiet windows or
+  discrete-log avoidance, and test published engines; routes hold
+  transport induction and dead planted-S-unit reduction.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419

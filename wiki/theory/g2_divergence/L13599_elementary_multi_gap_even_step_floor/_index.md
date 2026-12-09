@@ -36,7 +36,7 @@ status: proved
 tier: 0
 depends_on: [L13564]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13599_elementary_multi_gap_even_step_floor
@@ -119,3 +119,8 @@ closed form for `k = 0..7`, certified integer values `C_0..C_10`
 against 256-bit `flint.arb` evaluations, and clause (a) on all shortcut
 orbits `1 <= x <= 500`, `0 <= L <= 40` (`1 <= x <= 100`, `0 <= L <= 20`
 under `--quick`).
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (consuming `L13564(a)` only).
+- [ ] Reduce multi-gap entrances beyond exponential growth in `k` toward fixed-entrance-10 `(MG_k)` for `k >= 2` and the unconditional gap floor `(GF)`.

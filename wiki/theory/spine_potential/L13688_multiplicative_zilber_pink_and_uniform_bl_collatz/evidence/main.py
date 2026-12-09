@@ -13,12 +13,15 @@ Verifies:
 
 from __future__ import annotations
 
-import cmath
 import sys
 import time
 from fractions import Fraction
 
+from flint import acb, arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def mat_mul(a_mat: list[list[int]], b_mat: list[list[int]]) -> list[list[int]]:
@@ -205,32 +208,51 @@ def main(argv: list[str] | None = None) -> int:
         uniform_wt_ok,
     )
 
+    two_pi_i = acb(0, 2 * arb.pi())
+    tol_acb = arb(1) / 10**50
     chis = [
         (Fraction(0), Fraction(0), Fraction(0)),
         (Fraction(1, 2), Fraction(0), Fraction(0)),
         (Fraction(0), Fraction(1, 3), Fraction(0)),
         (Fraction(0), Fraction(0), Fraction(1)),
     ]
-    c_consts = [1.0 + 0.0j, 2.5 - 1.0j, -0.7 + 3.1j, 4.2 + 0.5j]
-    s_pt = [0.17 + 0.23j, -0.41 + 0.09j, 0.63 - 0.14j]
+    c_consts = [
+        acb(1),
+        acb(arb(5) / 2, -1),
+        acb(-arb(7) / 10, arb(31) / 10),
+        acb(arb(42) / 10, arb(1) / 2),
+    ]
+    s_pt = [
+        acb(arb(17) / 100, arb(23) / 100),
+        acb(-arb(41) / 100, arb(9) / 100),
+        acb(arb(63) / 100, -arb(14) / 100),
+    ]
     thetas = [
         c_consts[i_i]
-        * cmath.exp(
-            -2j * cmath.pi * sum(float(chis[i_i][m_i]) * s_pt[m_i] for m_i in range(3))
-        )
+        * (
+            -two_pi_i
+            * sum(
+                (arb(chis[i_i][m_i].numerator) / chis[i_i][m_i].denominator) * s_pt[m_i]
+                for m_i in range(3)
+            )
+        ).exp()
         for i_i in range(4)
     ]
     n_exps = [2, 3, 1]
-    z_true = [cmath.exp(2j * cmath.pi * s_pt[m_i]) for m_i in range(3)]
+    z_true = [(two_pi_i * s_pt[m_i]).exp() for m_i in range(3)]
     z_rec = [
         ((thetas[0] / c_consts[0]) / (thetas[m_i + 1] / c_consts[m_i + 1]))
         ** n_exps[m_i]
         for m_i in range(3)
     ]
-    max_err = max(abs(z_true[m_i] - z_rec[m_i]) for m_i in range(3))
+    inv_ok = all(
+        z_true[m_i].overlaps(z_rec[m_i])
+        and bool(abs(z_true[m_i] - z_rec[m_i]) < tol_acb)
+        for m_i in range(3)
+    )
     chk.check(
-        'Clause (a2) 4-step L13676 existential-model dual-lattice coordinate inversion (< 1e-12)',
-        max_err < 1e-12,
+        'Clause (a2) 4-step L13676 existential-model dual-lattice coordinate inversion (256-bit acb)',
+        inv_ok,
     )
 
     # 3. Clause (b): L13671 k = 2 Kummer lift and k >= 3 obstruction
@@ -254,55 +276,63 @@ def main(argv: list[str] | None = None) -> int:
     # Enumerate all 3 * d^2 = 75 distinct complex projective lines on the generic k = 4, d = 5
     # Fermat hypersurface 2 X_1^5 + 3 X_2^5 + 5 X_3^5 + 7 X_4^5 = Z^5 in P^4(C),
     # placing omega_2 * mu in the final Z coordinate (index 4) and X_4 = 0 (index 3).
-    alphas_gen = (2.0, 3.0, 5.0, 7.0)
+    alphas_gen = (2, 3, 5, 7)
     d_fermat = 5
-    zeta_d = [cmath.exp(2j * cmath.pi * r_i / d_fermat) for r_i in range(d_fermat)]
+    zeta_d = [(two_pi_i * r_i / d_fermat).exp() for r_i in range(d_fermat)]
     pairings = (
         (0, 1, 2),  # (X_1, X_2) paired, (X_3, Z) paired
         (0, 2, 1),  # (X_1, X_3) paired, (X_2, Z) paired
         (1, 2, 0),  # (X_2, X_3) paired, (X_1, Z) paired
     )
-    line_sigs: set[tuple[tuple[int, int], ...]] = set()
+    plucker_vecs: list[list[acb]] = []
     all_lines_vanish = True
+    test_params = (
+        (acb(1, arb(3) / 10), acb(-arb(7) / 10, arb(1) / 2)),
+        (acb(-arb(2) / 5, arb(11) / 10), acb(arb(4) / 5, -arb(1) / 5)),
+    )
     for i1, i2, i3 in pairings:
-        base_w1 = (-alphas_gen[i1] / alphas_gen[i2]) ** (1.0 / d_fermat)
-        base_w2 = (alphas_gen[i3]) ** (1.0 / d_fermat)
+        base_w1 = acb(-arb(alphas_gen[i1]) / alphas_gen[i2]) ** (arb(1) / d_fermat)
+        base_w2 = acb(arb(alphas_gen[i3]) ** (arb(1) / d_fermat))
         for r1 in range(d_fermat):
             w1 = base_w1 * zeta_d[r1]
             for r2 in range(d_fermat):
                 w2 = base_w2 * zeta_d[r2]
                 # Two spanning points p_a (lam=1, mu=0) and p_b (lam=0, mu=1) in C^5
-                p_a = [0j] * 5
-                p_b = [0j] * 5
-                p_a[i1] = 1.0 + 0j
+                p_a = [acb(0)] * 5
+                p_b = [acb(0)] * 5
+                p_a[i1] = acb(1)
                 p_a[i2] = w1
-                p_b[i3] = 1.0 + 0j
+                p_b[i3] = acb(1)
                 p_b[4] = w2
-                # Canonical Plucker signature (10 coordinates normalized by largest entry)
+                # Canonical Plucker vector normalized by first certified nonzero coordinate
                 plucker = [
                     p_a[a_i] * p_b[b_i] - p_a[b_i] * p_b[a_i]
                     for a_i in range(5)
                     for b_i in range(a_i + 1, 5)
                 ]
-                lead = max(plucker, key=abs)
-                sig = tuple(
-                    (round((val / lead).real * 1e6), round((val / lead).imag * 1e6))
-                    for val in plucker
-                )
-                line_sigs.add(sig)
-                for lam_v, mu_v in (
-                    (1.0 + 0.3j, -0.7 + 0.5j),
-                    (-0.4 + 1.1j, 0.8 - 0.2j),
-                ):
+                lead = next(val for val in plucker if bool(abs(val) > arb(1) / 10))
+                plucker_vecs.append([val / lead for val in plucker])
+                for lam_v, mu_v in test_params:
                     pt = [lam_v * p_a[idx] + mu_v * p_b[idx] for idx in range(5)]
                     resid = sum(
                         alphas_gen[idx] * (pt[idx] ** d_fermat) for idx in range(4)
                     ) - (pt[4] ** d_fermat)
-                    if abs(resid) > 1e-10:
+                    if not (resid.overlaps(acb(0)) and bool(abs(resid) < tol_acb)):
                         all_lines_vanish = False
+    sep_tol = arb(1) / 1000
+    all_distinct = all(
+        any(
+            bool(abs(plucker_vecs[i][k] - plucker_vecs[j][k]) > sep_tol)
+            for k in range(10)
+        )
+        for i in range(len(plucker_vecs))
+        for j in range(i + 1, len(plucker_vecs))
+    )
     chk.check(
         'Clause (b2) generic k=4, d=5 Fermat (2,3,5,7): 75 distinct C-lines (Z-slot) violate GeneralType',
-        all_lines_vanish and len(line_sigs) == 3 * (d_fermat**2) == 75,
+        all_lines_vanish
+        and all_distinct
+        and len(plucker_vecs) == 3 * (d_fermat**2) == 75,
     )
 
     print(f'Completed L13688 checks in {time.time() - t0:.2f}s.')

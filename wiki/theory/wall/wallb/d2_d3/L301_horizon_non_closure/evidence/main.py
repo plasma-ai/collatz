@@ -38,104 +38,120 @@ Runtime: --quick ~0.2 s; full ~1 s (census n = 20 dominates).
 Exit 0 = all checks pass.
 """
 
+from __future__ import annotations
+
+import itertools
 import sys
+from typing import Any
 
 from tools import Checker, evidence_parser, v2
 
 # ----------------------------------------------------------- core (vendored)
 
-U_LABELS = ("x", "x+1", "x-1", "x+3", "3x+1")
+U_LABELS = ('x', 'x+1', 'x-1', 'x+3', '3x+1')
 
 
-def u_apply(i, x):
+def u_apply(i: Any, x: Any) -> Any:
+    """Compute u apply."""
     return (x, x + 1, x - 1, x + 3, 3 * x + 1)[i]
 
 
-def T(n):
+def T(n: Any) -> Any:
+    """Compute T."""
     return (3 * n + 1) // 2 if n & 1 else n // 2
 
 
-def horizon_k(x):
+def horizon_k(x: Any) -> Any:
+    """Compute horizon k."""
     return x.bit_length() - 1
 
 
-def window_profile(x0, k):
-    """Word, odd-step count, endpoint, and D_u over U_PRIMARY for the
-    length-k window from x0. D_u = nu2(u(end)) - nu2(u(x0)); a read of
-    u = 0 (outside the MARF domain) raises."""
+def window_profile(x0: Any, k: Any) -> Any:
+    """Word, odd-step count, endpoint, and D_u over U_PRIMARY for the length-k window from x0.
+
+    D_u = nu2(u(end)) - nu2(u(x0)); a read of u = 0 (outside the MARF domain) raises.
+    """
     x, word, o = x0, [], 0
     for _ in range(k):
         odd = x & 1
-        word.append("1" if odd else "0")
+        word.append('1' if odd else '0')
         o += odd
         x = T(x)
     D = []
     for i in range(5):
         a, b = u_apply(i, x0), u_apply(i, x)
         if a == 0 or b == 0:
-            raise ValueError("nu2(0) read: outside MARF domain")
+            raise ValueError('nu2(0) read: outside MARF domain')
         D.append(v2(b) - v2(a))
-    return "".join(word), o, x, tuple(D)
+    return ''.join(word), o, x, tuple(D)
 
 
-def fam_anchor(t):
+def fam_anchor(t: Any) -> Any:
+    """Compute fam anchor."""
     return (1 << t) - 1
 
 
-def fam_jump_x1(t):
+def fam_jump_x1(t: Any) -> Any:
+    """Compute fam jump x1."""
     return 2 * ((1 << t) - 1)
 
 
-def fam_jump_x(t):  # t odd
-    assert t % 2 == 1
+def fam_jump_x(t: Any) -> Any:  # t odd
+    """Compute fam jump x."""
+    if not (t % 2 == 1):
+        raise AssertionError('check failed: t % 2 == 1')
     z, r = divmod((1 << (t + 1)) - 1, 3)
-    assert r == 0
+    if not (r == 0):
+        raise AssertionError('check failed: r == 0')
     return 2 * z
 
 
-def fam_desc_climb(t, g):
+def fam_desc_climb(t: Any, g: Any) -> Any:
+    """Compute fam desc climb."""
     return (1 << t) * ((1 << (g + 1)) - 1)
 
 
-def lte_minus(j):  # nu2(3^j - 1) closed form
+def lte_minus(j: Any) -> Any:  # nu2(3^j - 1) closed form
+    """Compute lte minus."""
     return 1 if j % 2 == 1 else 2 + v2(j)
 
 
-def lte_plus(j):  # nu2(3^j + 1) closed form
+def lte_plus(j: Any) -> Any:  # nu2(3^j + 1) closed form
+    """Compute lte plus."""
     return 2 if j % 2 == 1 else 1
 
 
-def affine_dirs(vecs):
-    """Assert consecutive differences of integer vectors are constant;
-    return the common difference (None on failure)."""
-    dirs = {tuple(b - a for a, b in zip(u, v)) for u, v in zip(vecs, vecs[1:])}
+def affine_dirs(vecs: Any) -> Any:
+    """Assert consecutive differences of integer vectors are constant; return the common difference (None on failure)."""
+    dirs = {tuple(b - a for a, b in zip(u, v)) for u, v in itertools.pairwise(vecs)}
     return dirs.pop() if len(dirs) == 1 else None
 
 
 # ----------------------------------------------------------------- sections
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     args = evidence_parser(
-        "L301: family responses at the horizon schedule, the conditional "
-        "forced cone with alpha = 0, the depth-budget bijection, and the "
-        "sporadic deep-ender census."
+        'L301: family responses at the horizon schedule, the conditional '
+        'forced cone with alpha = 0, the depth-budget bijection, and the '
+        'sporadic deep-ender census.'
     ).parse_args()
     ch = Checker()
     quick = args.quick
 
     # -- A: L3 enclosure (sign decisions are integer power comparisons).
-    ch.check("2^84 < 3^53 (L3 > 84/53 > 1)", 2**84 < 3**53)
-    ch.check("3^306 < 2^485 (L3 < 485/306)", 3**306 < 2**485)
+    ch.check('2^84 < 3^53 (L3 > 84/53 > 1)', 2**84 < 3**53)
+    ch.check('3^306 < 2^485 (L3 < 485/306)', 3**306 < 2**485)
 
     # -- B: LTE closed forms on a range.
     jmax = 200 if quick else 1500
     ch.check(
-        "nu2(3^j - 1) = 1 (j odd) / 2 + nu2(j) (j even), j <= %d" % jmax,
+        f'nu2(3^j - 1) = 1 (j odd) / 2 + nu2(j) (j even), j <= {jmax:d}',
         all(v2(3**j - 1) == lte_minus(j) for j in range(1, jmax + 1)),
     )
     ch.check(
-        "nu2(3^j + 1) = 2 (j odd) / 1 (j even), j <= %d" % jmax,
+        f'nu2(3^j + 1) = 2 (j odd) / 1 (j even), j <= {jmax:d}',
         all(v2(3**j + 1) == lte_plus(j) for j in range(1, jmax + 1)),
     )
 
@@ -149,19 +165,26 @@ def main():
         x0 = fam_anchor(t)
         k0 = horizon_k(x0)
         word, o, end, D = window_profile(x0, k0)
-        ok &= k0 == t - 1 and word == "1" * (t - 1) and o == t - 1
+        ok &= k0 == t - 1 and word == '1' * (t - 1) and o == t - 1
         ok &= end == 2 * 3 ** (t - 1) - 1 and v2(end + 1) == 1
         ok &= D[0] == 0 and D[1] == 1 - t
         ok &= D[2] == lte_minus(t - 1) == 3  # t == 3 mod 4: t-1 == 2 mod 4
         ok &= D[3] == lte_plus(t - 1) == 1
         ok &= D[4] == lte_minus(t) == 1
         vecs.append((k0, o, D[1]))
-    ch.check("ANCHOR: word 1^(t-1), endpoint 2*3^(t-1)-1 at depth 1, "
-             "D_{x+1} = 1-t, LTE reads (3,1,1) on t == 3 mod 4", ok)
-    ch.check("ANCHOR: (k0, o, D_{x+1}) affine, direction (4, 4, -4)",
-             affine_dirs(vecs) == (4, 4, -4))
-    ch.check("ANCHOR grid reaches members >= 2^%d" % (180 if not quick else 60),
-             fam_anchor(grid[-1]).bit_length() >= (181 if not quick else 61))
+    ch.check(
+        'ANCHOR: word 1^(t-1), endpoint 2*3^(t-1)-1 at depth 1, '
+        'D_{x+1} = 1-t, LTE reads (3,1,1) on t == 3 mod 4',
+        ok,
+    )
+    ch.check(
+        'ANCHOR: (k0, o, D_{x+1}) affine, direction (4, 4, -4)',
+        affine_dirs(vecs) == (4, 4, -4),
+    )
+    ch.check(
+        f'ANCHOR grid reaches members >= 2^{180 if not quick else 60:d}',
+        fam_anchor(grid[-1]).bit_length() >= (181 if not quick else 61),
+    )
 
     # LTE ladders: reads 2 + s (non-affine response in t).
     smax = 9 if quick else 12
@@ -173,9 +196,8 @@ def main():
         t = 1 << s  # t even
         _, _, _, D = window_profile(fam_anchor(t), t - 1)
         ok2 &= D[4] == 2 + s and D[2] == 1 and D[3] == 2
-    ch.check("ladder t = 1 + 2^s: D_{x-1} = 2 + s (D_{3x+1} = 1)", ok1)
-    ch.check("ladder t = 2^s: D_{3x+1} = 2 + s (D_{x-1} = 1, D_{x+3} = 2)",
-             ok2)
+    ch.check('ladder t = 1 + 2^s: D_{x-1} = 2 + s (D_{3x+1} = 1)', ok1)
+    ch.check('ladder t = 2^s: D_{3x+1} = 2 + s (D_{x-1} = 1, D_{x+3} = 2)', ok2)
 
     # JUMP_X1
     vecs, ok = [], True
@@ -183,13 +205,15 @@ def main():
         x0 = fam_jump_x1(t)
         k0 = horizon_k(x0)
         word, o, end, D = window_profile(x0, k0)
-        ok &= k0 == t and word == "0" + "1" * (t - 1) and o == t - 1
+        ok &= k0 == t and word == '0' + '1' * (t - 1) and o == t - 1
         ok &= end == 2 * 3 ** (t - 1) - 1
-        ok &= D == (-1, 1, 1 + lte_minus(t - 1), 2, 1 + lte_minus(t))
-        vecs.append((k0, o) + D)
-    ch.check("JUMP_X1: same endpoint, D_{x+1} = +1 CONSTANT (absorbed)", ok)
-    ch.check("JUMP_X1: increment vector affine, direction (4,4,0,0,0,0,0)",
-             affine_dirs(vecs) == (4, 4, 0, 0, 0, 0, 0))
+        ok &= (-1, 1, 1 + lte_minus(t - 1), 2, 1 + lte_minus(t)) == D
+        vecs.append((k0, o, *D))
+    ch.check('JUMP_X1: same endpoint, D_{x+1} = +1 CONSTANT (absorbed)', ok)
+    ch.check(
+        'JUMP_X1: increment vector affine, direction (4,4,0,0,0,0,0)',
+        affine_dirs(vecs) == (4, 4, 0, 0, 0, 0, 0),
+    )
 
     # JUMP_X (t odd)
     grid_odd = [base_t - 2 + 2 * i for i in range(10)]
@@ -198,20 +222,24 @@ def main():
         x0 = fam_jump_x(t)
         k0 = horizon_k(x0)
         word, o, end, D = window_profile(x0, k0)
-        ok &= k0 == t and word == "01" + "0" * (t - 2) and o == 1
+        ok &= k0 == t and word == '01' + '0' * (t - 2) and o == 1
         ok &= end == 4 and D == (1, 0, 0, 0, 0)
-        vecs.append((k0, o) + D)
-    ch.check("JUMP_X: endpoint 4 literally, D = (+1,0,0,0,0) (absorbed)", ok)
-    ch.check("JUMP_X: direction (2,0,0,0,0,0,0)",
-             affine_dirs(vecs) == (2, 0, 0, 0, 0, 0, 0))
+        vecs.append((k0, o, *D))
+    ch.check('JUMP_X: endpoint 4 literally, D = (+1,0,0,0,0) (absorbed)', ok)
+    ch.check(
+        'JUMP_X: direction (2,0,0,0,0,0,0)', affine_dirs(vecs) == (2, 0, 0, 0, 0, 0, 0)
+    )
 
     # DESC degeneracy: 2^t rides exactly to 1 (x - 1 would read nu2(0)).
     x0 = 1 << 40
     end = x0
     for _ in range(horizon_k(x0)):
         end = T(end)
-    ch.check("DESC x0 = 2^40: k0 = 40 rides exactly to 1 (x-1 read is "
-             "outside the MARF domain)", horizon_k(x0) == 40 and end == 1)
+    ch.check(
+        'DESC x0 = 2^40: k0 = 40 rides exactly to 1 (x-1 read is '
+        'outside the MARF domain)',
+        horizon_k(x0) == 40 and end == 1,
+    )
 
     # DESC_CLIMB (g = 11: LTE reads constant on the grid)
     g, vecs, ok = 11, [], True
@@ -219,14 +247,15 @@ def main():
         x0 = fam_desc_climb(t, g)
         k0 = horizon_k(x0)
         word, o, end, D = window_profile(x0, k0)
-        ok &= k0 == t + g and word == "0" * t + "1" * g and o == g
+        ok &= k0 == t + g and word == '0' * t + '1' * g and o == g
         ok &= end == 2 * 3**g - 1
-        ok &= D == (-t, 1, 1 + lte_minus(g), 1 + lte_plus(g),
-                    1 + lte_minus(g + 1))
-        vecs.append((k0, o) + D)
-    ch.check("DESC_CLIMB: word 0^t 1^g, endpoint 2*3^g - 1, D_x = -t", ok)
-    ch.check("DESC_CLIMB: direction (4,0,-4,0,0,0,0)",
-             affine_dirs(vecs) == (4, 0, -4, 0, 0, 0, 0))
+        ok &= (-t, 1, 1 + lte_minus(g), 1 + lte_plus(g), 1 + lte_minus(g + 1)) == D
+        vecs.append((k0, o, *D))
+    ch.check('DESC_CLIMB: word 0^t 1^g, endpoint 2*3^g - 1, D_x = -t', ok)
+    ch.check(
+        'DESC_CLIMB: direction (4,0,-4,0,0,0,0)',
+        affine_dirs(vecs) == (4, 0, -4, 0, 0, 0, 0),
+    )
 
     # -- D: the forced cone, conditional form. Rows (slopes must be <= 0):
     #    JUMP_X1: alpha*(L3-1) <= 0; JUMP_X: -alpha <= 0  => alpha = 0;
@@ -234,22 +263,27 @@ def main():
     #    ladders GIVEN B1 = 0: b_{x-1} <= 0, b_{3x+1} <= 0.
     alpha, B0, B1, bxm1, b3x1 = 0, 1, 0, -1, -1  # interior point
     rows = [
-        alpha <= 0,          # JUMP_X1 slope alpha*(L3-1) <= 0 with L3 > 1
-        -alpha <= 0,         # JUMP_X
-        -B1 <= 0,            # ANCHOR (alpha = 0)
+        alpha <= 0,  # JUMP_X1 slope alpha*(L3-1) <= 0 with L3 > 1
+        -alpha <= 0,  # JUMP_X
+        -B1 <= 0,  # ANCHOR (alpha = 0)
         -(alpha + B0) <= 0,  # DESC_CLIMB
         (B1 != 0) or (bxm1 <= 0 and b3x1 <= 0),  # conditional ladder pair
     ]
-    ch.check("cone NONEMPTY: interior point (0, 1, 0, -1, -1) satisfies "
-             "every forced row incl. the conditional pair", all(rows))
+    ch.check(
+        'cone NONEMPTY: interior point (0, 1, 0, -1, -1) satisfies '
+        'every forced row incl. the conditional pair',
+        all(rows),
+    )
     # Conditionality demonstration: with B1 = 1, beta_{x-1} = +1 the ladder
     # response B1*(1 - t) + b_{x-1}*(2 + s) = -2^s + s + 2 recedes to
     # -infinity (strictly decreasing, eventually negative): no constraint
     # on beta_{x-1} is extracted when B1 > 0.
     vals = [-(1 << s) + s + 2 for s in range(3, 20)]
-    ch.check("conditionality: with B1 > 0 the -B1*t term dominates the "
-             "ladder read (response strictly decreasing and negative)",
-             all(a > b for a, b in zip(vals, vals[1:])) and vals[0] < 0)
+    ch.check(
+        'conditionality: with B1 > 0 the -B1*t term dominates the '
+        'ladder read (response strictly decreasing and negative)',
+        all(a > b for a, b in itertools.pairwise(vals)) and vals[0] < 0,
+    )
 
     # -- E: depth-budget bijection instances (L199's law): residue class
     #    mod 2^(k+d) -> (length-k word, endpoint mod 2^d) is a bijection.
@@ -261,20 +295,66 @@ def main():
             x = r + mod  # avoid tiny orbits; word/endpoint depend on r only
             word, _, end, _ = window_profile_word_only(x, k)
             seen.add((word, end % (1 << d)))
-        ch.check("depth-budget bijection at (k, d) = (%d, %d): %d classes "
-                 "-> %d distinct (word, endpoint mod 2^d) pairs"
-                 % (k, d, mod, mod), len(seen) == mod)
+        ch.check(
+            f'depth-budget bijection at (k, d) = ({k:d}, {d:d}): {mod:d} classes -> {mod:d} distinct (word, endpoint mod 2^d) pairs',
+            len(seen) == mod,
+        )
 
     # -- F: sporadic deep-ender census (exhaustive; depth = nu2(end + 1)).
     expected = {
-        16: {0: 16243, 1: 8356, 2: 4123, 3: 1981, 4: 1018, 5: 566, 6: 231,
-             7: 149, 8: 67, 9: 12, 10: 16, 11: 1, 12: 4, 13: 1},
-        18: {0: 65359, 1: 33018, 2: 16395, 3: 8072, 4: 4074, 5: 2184,
-             6: 941, 7: 535, 8: 291, 9: 80, 10: 73, 11: 14, 12: 22,
-             13: 12, 14: 1, 15: 1},
-        20: {0: 261749, 1: 131616, 2: 65532, 3: 32440, 4: 16396, 5: 8449,
-             6: 3934, 7: 2115, 8: 1123, 9: 399, 10: 288, 11: 84, 12: 94,
-             13: 46, 14: 11, 15: 11, 16: 1},
+        16: {
+            0: 16243,
+            1: 8356,
+            2: 4123,
+            3: 1981,
+            4: 1018,
+            5: 566,
+            6: 231,
+            7: 149,
+            8: 67,
+            9: 12,
+            10: 16,
+            11: 1,
+            12: 4,
+            13: 1,
+        },
+        18: {
+            0: 65359,
+            1: 33018,
+            2: 16395,
+            3: 8072,
+            4: 4074,
+            5: 2184,
+            6: 941,
+            7: 535,
+            8: 291,
+            9: 80,
+            10: 73,
+            11: 14,
+            12: 22,
+            13: 12,
+            14: 1,
+            15: 1,
+        },
+        20: {
+            0: 261749,
+            1: 131616,
+            2: 65532,
+            3: 32440,
+            4: 16396,
+            5: 8449,
+            6: 3934,
+            7: 2115,
+            8: 1123,
+            9: 399,
+            10: 288,
+            11: 84,
+            12: 94,
+            13: 46,
+            14: 11,
+            15: 11,
+            16: 1,
+        },
     }
     for n in [16] if quick else [16, 18, 20]:
         k0 = n - 1
@@ -285,23 +365,26 @@ def main():
                 end = T(end)
             dpt = v2(end + 1)
             hist[dpt] = hist.get(dpt, 0) + 1
-        ch.check("census n = %d: exhaustive endpoint-depth histogram over "
-                 "[2^%d, 2^%d) matches (max depth %d)"
-                 % (n, n - 1, n, max(expected[n])), hist == expected[n])
-    ch.check("census population = 2^(n-1) (all starts, both parities)",
-             sum(expected[16].values()) == 1 << 15)
+        ch.check(
+            f'census n = {n:d}: exhaustive endpoint-depth histogram over [2^{n - 1:d}, 2^{n:d}) matches (max depth {max(expected[n]):d})',
+            hist == expected[n],
+        )
+    ch.check(
+        'census population = 2^(n-1) (all starts, both parities)',
+        sum(expected[16].values()) == 1 << 15,
+    )
 
     return ch.finish()
 
 
-def window_profile_word_only(x0, k):
+def window_profile_word_only(x0: Any, k: Any) -> Any:
     """Word + endpoint only (used where U reads may hit tiny values)."""
     x, word = x0, []
     for _ in range(k):
-        word.append("1" if x & 1 else "0")
+        word.append('1' if x & 1 else '0')
         x = T(x)
-    return "".join(word), None, x, None
+    return ''.join(word), None, x, None
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

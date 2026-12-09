@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T21:41:17Z
-updated: 2026-10-28T21:41:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3756_frozen_shifted_limit
@@ -55,3 +55,7 @@ The universal conclusion is the proof. Finite product, sum, suffix and
 cycle identities are checked by
 [[theory/g1_tower/L3755_joint_prices_and_signed_relations/evidence/_index|the joint exact evidence]],
 which asserts no infinite divergent example. No independent review is claimed.
+
+## Roadmap
+
+The stated existence and tail bound for the frozen shifted limit are closed at author standing (tier 0; no independent review or Lean formalization). Obtaining either the signed upper estimate in [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/_index|the multiplicative-returns sketch]] or a normalized Diophantine tail rate and arithmetic class for $\xi_n$ remains open.

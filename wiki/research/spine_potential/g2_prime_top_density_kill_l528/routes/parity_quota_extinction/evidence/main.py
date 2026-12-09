@@ -1,5 +1,6 @@
-"""Evidence leg: the fuel-functional coordinate laws of the
-parity_quota_extinction route. Exact stdlib integers, deterministic.
+"""Evidence leg: fuel-functional coordinate laws of parity_quota_extinction.
+
+Exact stdlib integers, deterministic.
 
 Checks (all must pass; exit 0):
   1. Fuel table: for c = b+1 with phi = v_2(c), the incoming-d2 letter
@@ -20,12 +21,16 @@ output/results.json (regenerate-on-demand, not committed); this driver
 re-verifies the exact coordinate laws the page states.
 """
 
+from __future__ import annotations
+
 import random
 from fractions import Fraction
 
 
 def v2(n: int) -> int:
-    assert n != 0
+    """Return the 2-adic valuation of nonzero integer ``n``."""
+    if n == 0:
+        raise AssertionError('v2(0) is undefined')
     k = 0
     while n % 2 == 0:
         n //= 2
@@ -34,53 +39,65 @@ def v2(n: int) -> int:
 
 
 def check_fuel_table() -> None:
+    """Check the incoming-d2 fuel-table law over 20,000 random samples."""
     rng = random.Random(20260730)
     for _ in range(20000):
         phi = rng.choice([1, 2, 3, 4, 5, 6, 9, 12])
         u = rng.randrange(1, 1 << 40) * 2 + 1  # odd
-        c = u << phi                            # v_2(c) = phi exactly
+        c = u << phi  # v_2(c) = phi exactly
         v = v2(9 * c - 8)
         if phi == 1:
-            assert v == 1, (phi, v)
+            if v != 1:
+                raise AssertionError((phi, v))
         elif phi == 2:
-            assert v == 2, (phi, v)
+            if v != 2:
+                raise AssertionError((phi, v))
         elif phi == 3:
-            assert v >= 4, (phi, v)
-        else:
-            assert v == 3, (phi, v)
+            if v < 4:
+                raise AssertionError((phi, v))
+        elif v != 3:
+            raise AssertionError((phi, v))
 
 
 def check_kappa() -> None:
+    """Check that ``(2, 3)`` is the unique zero of ``2^e + 1 - 3^d`` on the grid."""
     # legal cells have e = 1 + d' with d' >= 1, so e >= 2
-    zeros = [(d, e) for d in range(1, 5) for e in range(2, 7)
-             if 2 ** e + 1 - 3 ** d == 0]
-    assert zeros == [(2, 3)], zeros
+    zeros = [(d, e) for d in range(1, 5) for e in range(2, 7) if 2**e + 1 - 3**d == 0]
+    if zeros != [(2, 3)]:
+        raise AssertionError(zeros)
 
 
 def check_fixed_point() -> None:
+    """Check the composed fixed-point exhibit ``pi = (2, 2, 2, 1)``."""
     z = Fraction(-7256, 139)
-    assert (2187 * z + 7256) / 2048 == z
-    assert 139 == 3 ** 7 - 2 ** 11
+    if (2187 * z + 7256) / 2048 != z:
+        raise AssertionError(f'fixed-point identity failed for z={z}')
+    if 3**7 - 2**11 != 139:
+        raise AssertionError('conductor identity 3^7 - 2^11 == 139 failed')
     # pattern (2,2,2,1): Delta = 7, E = L + Delta = 4 + 7 = 11
-    assert 2187 == 3 ** 7 and 2048 == 2 ** 11
+    if 3**7 != 2187 or 2**11 != 2048:
+        raise AssertionError('power constants for (2, 2, 2, 1) failed')
 
 
 def check_cone_cap() -> None:
+    """Check the cone-cap valuation bound ``v_2(b + 1) <= bit_length(3^D + 1)``."""
     rng = random.Random(4)
     for D in (5, 20, 100, 400):
-        bound = (3 ** D + 1).bit_length()  # >= log2(3^D + 1)
+        bound = (3**D + 1).bit_length()  # >= log2(3^D + 1)
         for _ in range(2000):
-            b = rng.randrange(1, 3 ** D)
-            assert v2(b + 1) <= bound, (D, b)
+            b = rng.randrange(1, 3**D)
+            if v2(b + 1) > bound:
+                raise AssertionError((D, b))
 
 
 def main() -> None:
+    """Run all four coordinate-law checks for parity_quota_extinction."""
     check_fuel_table()
     check_kappa()
     check_fixed_point()
     check_cone_cap()
-    print("parity_quota_extinction evidence: ALL CHECKS PASS")
+    print('parity_quota_extinction evidence: ALL CHECKS PASS')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

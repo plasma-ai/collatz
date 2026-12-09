@@ -4,7 +4,7 @@ desc: Native parity-prefix counting proves the first-block weight and Chernoff u
 tags: []
 sources: []
 created: 2026-10-28T22:50:00Z
-updated: 2026-10-28T22:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L9777_native_first_block_weight/_proof
@@ -18,7 +18,7 @@ n when defining a parity code. On a fixed length-i parity cylinder,
 T^i(n)=(3^k n+c)/2^i. The two lifts of a residue modulo 2^i differ by
 2^i; their next iterates differ by the odd integer 3^k. Thus one lift
 has either prescribed next parity, proving inductively that length-h
-parity words biject with residues modulo 2^h.
+parity words biject with residues modulo 2^h. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The odd sources in [2^h,2^(h+1)) represent each odd residue modulo 2^h
 once. Their first h parities therefore have first bit one and all

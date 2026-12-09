@@ -20,7 +20,7 @@ tier: 0
 lean: Collatz.L1084.claim
 depends_on: [L1069]
 created: 2026-10-25T02:39:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1084_constant_height_small_return_exclusion
@@ -54,3 +54,10 @@ changing height magnitudes. It repairs
 by retaining the sum coordinate. The
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|uniform reconstruction sketch]]
 still has those two coverage gaps and the separate coprime supplier gap.
+
+## Roadmap
+
+The stated constant-height small-return decrease is closed at author standing (tier 0), with `Collatz.L1084.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Close the large-reversal-output, changing-height, and coprime-supplier gaps recorded in [[research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/_index|the uniform reconstruction sketch]].

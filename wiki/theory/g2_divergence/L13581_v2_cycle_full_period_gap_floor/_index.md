@@ -24,8 +24,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: [L328]
-created: 2026-12-07T08:30:00Z
-updated: 2026-12-07T08:23:06Z
+created: 2026-12-07T08:23:06Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor

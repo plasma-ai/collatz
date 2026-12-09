@@ -4,7 +4,7 @@ desc: "Author argument for L10868 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T04:27:30Z
-updated: 2026-10-29T04:27:30Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L10868_joint_likelihood_consumer/_proof
@@ -36,7 +36,7 @@ in S. The forward-minimum argument in [[theory/spine_potential/L10864_higher_deg
 large bands are covered, actual half-descents also give the finite core.
 
 The first likelihood price is already bounded: original-weight Holder
-(9/8,9), the valuation ratio 2^63<3^40, and the first-H parity bijection
+(9/8,9), the valuation ratio 2^63<3^40, and the first-H parity bijection (the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only)
 give
 
 ```text

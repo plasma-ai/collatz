@@ -1,18 +1,17 @@
 ---
 name: research/wall/wallb/d1/coast_pin_l294
 desc: |
-  CP4's residual (III), the coast face L294 leaves open: a divergent
-  tail with cofinally many coasts whose maximal-chain odd parts
-  eventually have storage D3(y) <= D0. Deep coasting self-defeats (a
-  chain over large D3(y) manufactures an exit arrival of depth >=
-  floor(D3(y)/3), feeding the score horn), so the surviving face is
-  flat: bounded-storage states revisited cofinally as log2 x diverges.
-  (III) does not bound chain entry depth; a closure must read
-  something else, such as flat-return costs (L295).
+  CP4's residual (III), open coast face of L294: divergent tail with
+  cofinally many coasts whose maximal-chain odd parts eventually satisfy
+  storage D3(y) <= D0. Deep coasting self-defeats (large D3(y) forces exit
+  arrival depth >= floor(D3(y)/3), feeding score horn), leaving a flat
+  face: bounded-storage states revisited cofinally as log2 x diverges.
+  (III) does not bound chain entry depth; closure must read other inputs,
+  such as flat-return costs (L295).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/coast_pin_l294

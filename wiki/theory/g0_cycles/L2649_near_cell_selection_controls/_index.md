@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L2646, L2648]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T18:23:06Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2649_near_cell_selection_controls
@@ -53,3 +53,7 @@ uv run --no-sync python -O wiki/research/g0_cycles/trace_integrality/selection_g
 
 The [[research/g0_cycles/trace_integrality/selection_geometry/evidence/_index|evidence contract]] specifies the complete domains.
 No ordinary-source target-existence theorem or independent review is claimed.
+
+## Roadmap
+
+The stated finite signed repairs and stratum-minimum controls are closed at author standing (tier 0; no independent review or Lean formalization). Establishing an ordinary-source target-existence theorem in [[research/g0_cycles/trace_integrality/selection_geometry/_index|the selection-geometry sketch]] remains open.

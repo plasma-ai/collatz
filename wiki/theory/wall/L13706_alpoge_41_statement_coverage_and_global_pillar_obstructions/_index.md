@@ -2,14 +2,12 @@
 name: theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions
 desc: |
   Master capstone cataloguing all 41 provisional Alpoge statements
-  L13636-L13676 across the 29 downstream conditional cards L13677-L13705
-  (partitioning the 41 catalogued IDs into 12 primary, 19 specialized/replaceable,
-  8 dominated/target-slice, and 2 unverified/incomplete specializations),
-  unconditional L13533(a) (0.2) boundary witnesses and local 1-hop H1 stretch
-  realizations, the five-wall L526 obstruction synthesis with the g0_cycles
-  inventory, and the six-wall almost-all / L528 / L529 / (LF) and
-  four-invariant-wall synthesis showing that the displayed applications leave
-  L526-L529 and (LF) unresolved.
+  L13636-L13676 across the 29 conditional cards L13677-L13705 (12 primary, 19
+  specialized/replaceable, 8 dominated/target-slice, 2 unverified/incomplete),
+  unconditional L13533(a) (0.2) boundary witnesses and 1-hop H1 stretch
+  realizations, five-wall L526 obstruction synthesis with g0_cycles inventory,
+  and six-wall / L528 / L529 / (LF) and four-invariant-wall synthesis showing
+  L526-L529 and (LF) stay unresolved.
 tags: []
 sources: []
 id: L13706
@@ -122,7 +120,7 @@ status: proved
 tier: 0
 depends_on: [L102, L328, L437, L934, L939, L940, L1151, L1153, L1166, L13493, L13494, L13524, L13527, L13533, L13572, L13578, L13607, L13608, L13624, L13626, L13627, L13628, L13630, L13631, L13632, L13633, L13636, L13637, L13638, L13639, L13640, L13641, L13642, L13643, L13644, L13645, L13646, L13647, L13648, L13649, L13650, L13651, L13652, L13653, L13654, L13655, L13656, L13657, L13658, L13659, L13660, L13661, L13662, L13663, L13664, L13665, L13666, L13667, L13668, L13669, L13670, L13671, L13672, L13673, L13674, L13675, L13676, L13677, L13678, L13679, L13680, L13681, L13682, L13683, L13684, L13685, L13686, L13687, L13688, L13689, L13690, L13691, L13692, L13693, L13694, L13695, L13696, L13697, L13698, L13699, L13700, L13701, L13702, L13703, L13704, L13705]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions
@@ -135,16 +133,13 @@ unconditional L13533(a) (0.2) boundary witnesses and local 1-hop H1 stretch
 realization, five-wall L526 obstruction synthesis with g0_cycles inventory,
 and six-wall almost-all / L528 / L529 / (LF) synthesis.
 
-[[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/evidence/_index|evidence/]]: Exact Fraction, annihilator, H1 stretch-realization, coverage-matrix, and
-multi-pillar barrier verification suite for L13706: 41-of-41 catalogued tier
-partition (12 + 19 + 8 + 2 = 41), L13533(a) exact modular annihilators (with
-M <= 2^(q - s_1 + 1) boundary witness) and Dirichlet pigeonhole witness,
-local 1-hop H1 stretch realization on [e_s, c_(s+1)) (and internal c_s + 1
-counterexample), five-wall L526 witnesses (L328 vs L13637 > 1200 bits,
-L13572 cofactor fence at r = 1, 2, SmoothPlane output constant 60^(4e15) ~=
-2^(2^(54.39...)) and EffectiveRoth input threshold 2^(2^(71.92...))),
-and six-wall witnesses (L102 bracket, L13607 ceiling, 3x - 1 finite census
-6756/10000, ratio test 0.053605... with floor-error witness).
+[[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/evidence/_index|evidence/]]: Exact Fraction, annihilator, H1 stretch, coverage-matrix, and barrier
+verification suite for L13706: 41-of-41 tier partition (12+19+8+2 = 41),
+L13533(a) annihilators (M <= 2^(q-s_1+1)) and pigeonhole witness, 1-hop H1
+stretch on [e_s, c_(s+1)) and c_s+1 counterexample, five-wall L526 witnesses
+(L328 vs L13637 > 1200 bits, L13572 cofactor fence, SmoothPlane 60^(4e15),
+EffectiveRoth 2^(2^(71.92...))), and six-wall witnesses (L102, L13607, 3x-1
+census 6756/10000, ratio 0.053605...).
 
 ***
 

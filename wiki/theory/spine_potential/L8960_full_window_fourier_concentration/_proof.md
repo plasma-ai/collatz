@@ -4,7 +4,7 @@ desc: "An affine fractional-moment bound and a ternary divisor moment prove both
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L8960_full_window_fourier_concentration/_proof
@@ -17,7 +17,7 @@ from strict concavity, since the two branch multipliers average to one.
 
 Over n in B_h the first h parity bits epsilon_i are uniform over all
 binary words. This follows by successive parity lifting: each specified
-word has exactly one initial residue modulo 2^h. Let c_i be 1/2 or 3/2
+word has exactly one initial residue modulo 2^h. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Let c_i be 1/2 or 3/2
 according to that bit. The exact affine formula is
 
 ```text

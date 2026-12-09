@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_proof
@@ -35,6 +35,7 @@ $x = 2 v + \varepsilon$ ($\varepsilon \in \{0, 1\}$,
 $v \bmod 2^{b-1}$), the first bit is $\varepsilon$ and the remaining
 $b - 1$ bits are $w_{b-1}(T(x))$, where $T(2 v) = v$ and
 $T(2 v + 1) = 3 v + 2$ are both bijections on $\mathbb{Z}/2^{b-1}\mathbb{Z}$.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Hence $\sum_{x \bmod 2^b} z^{a_b(x)} = (1 + z)^b$ and
 $\sum_{x \bmod 2^b} z^{2 a_b(x)} = (1 + z^2)^b$.
 

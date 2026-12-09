@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13566_slowly_displaced_correction_exponents
 desc: |
-  The walk of an orbit, scaled by 3 to its number of even steps, adds
-  3^j at its j-th payment. If the exponents may be permuted with a
-  displacement at most g(j), for any g that tends to infinity however
-  slowly, there is a walk of positive integers from 2 whose share of
-  payments tends to 0; the same holds if the exponent may exceed j by
-  at most g(j); and in both cases all the payments but a set of
-  density 0 can keep their own exponent. So a proof of the linear
-  floor has to use the exact exponent of almost every correction, up
-  to a bounded displacement at most. No statement about an orbit.
+  Scaled by 3^(even steps), a shortcut orbit walk adds 3^j at its j-th
+  payment. If exponents may be permuted with displacement <= g(j) or exceed j
+  by <= g(j) for any g(j) -> infinity (however slowly), a positive-integer
+  walk from 2 exists whose payment share tends to 0, even keeping exact
+  exponents outside a density-0 set. Thus any proof of the linear floor must
+  use exact correction exponents almost everywhere (up to bounded
+  displacement). No orbit claim.
 tags: []
 sources: []
 id: L13566
@@ -36,7 +34,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T20:16:44Z
-updated: 2026-12-03T20:17:55Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13566_slowly_displaced_correction_exponents

@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy
 desc: |-
-  Open lead: L153(d), kernel-held, proves a non-root closed +1
-  backward-chain relation EQUIVALENT to a nontrivial 3n+1 cycle,
-  stated in the domain-retaining germ calculus the GGT grave's Ore
-  leg demands back. In groupoid language the cycle kill is essential
-  principality -- trivial isotropy off the root orbit -- of the +1
-  germ groupoid, so D3's implies-the-kill clause becomes a
-  groupoid-local target, with the three -1 relations (the negative
-  T-cycle components; L269's twin atoms) as pinned calibration.
+  Open lead: kernel-held L153(d) proves a non-root closed +1
+  backward-chain relation equivalent to a nontrivial 3n+1 cycle in the
+  domain-retaining germ calculus demanded by the GGT grave's Ore leg. In
+  groupoid terms, cycle kill is essential principality (trivial isotropy
+  off root orbit) of the +1 germ groupoid, making D3's implies-the-kill
+  clause groupoid-local, calibrated by the three -1 relations (negative
+  T-cycles; L269 twin atoms).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:55:08Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy

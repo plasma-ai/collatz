@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j6_witness_kill
@@ -31,3 +31,6 @@ separating C from its only admissible quotient multiple t*D_6
 (e <= 32 searched; all kills land at e <= 2). `per_config.tsv` holds
 one row per configuration -- seams, signs, collapse, shift, t, remainder,
 killing modulus and both residues. Zero survivors.
+
+`witness.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

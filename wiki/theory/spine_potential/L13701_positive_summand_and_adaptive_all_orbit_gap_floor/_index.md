@@ -1,15 +1,13 @@
 ---
 name: theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor
 desc: |
-  Conditional on provisional Alpoge statement L13653 (via L13677), halves the
-  Evertse dimension of L13685 from 2 rho + 1 to rho + 1 via strictly positive
-  gap summands (zero vanishing subsums, zero small-gap cut), doubling the
-  all-window gap floor to (1/3 - o(1)) (log_2 log_2 N) / (log_2 log_2 log_2 N)
-  (3/10 at C = 3 and N_0 = 2^(2^(10^4)), sub-2 non-contracting entrance
-  alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
-  partition proving the all-orbit (zero H1) gap floor
-  1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
-  3.90x H1-only L13690 in matched log base).
+  Conditional on provisional Alpoge statement L13653 (via L13677): halves
+  L13685's Evertse dimension from 2 rho + 1 to rho + 1 via strictly positive
+  gap summands (no vanishing subsums or small-gap cut), doubling the
+  all-window gap floor to (1/3 - o(1))(log_2 log_2 N)/(log_2 log_2 log_2 N)
+  (3/10 at C = 3, N_0 = 2^(2^(10^4)), entrance alpha + 2 eps); and gives via
+  adaptive stopping-time partition the all-orbit (zero H1) floor
+  1/(3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20.
 tags: []
 sources: []
 id: L13701
@@ -80,7 +78,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13677, L13685, L13690, L13697]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor

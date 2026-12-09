@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T22:50:25Z
-updated: 2026-10-27T23:04:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5512_word_constant_compiler
@@ -27,3 +27,7 @@ Let A>=3,Y=3^A and a native word of length t from Y-10 have o odd letters and en
 The [proof](_proof.md) gives the complete argument; [executable evidence](evidence/_index.md) checks exact affine coefficients, guards and stated finite witnesses. Standing is author-recorded only.
 
 The [[research/models_computation/recursive_source_guards/_coverage_compiler|whole-source coverage sketch]] states the remaining global input and the scopes of the failed repairs.
+
+## Roadmap
+
+The stated finite-clock pure-exponent companion grammar is closed at author standing (tier 0; no independent review or Lean formalization). Extending finite-clock completeness to fixed-source coverage in [[research/models_computation/recursive_source_guards/_coverage_compiler|the whole-source coverage sketch]] remains open.

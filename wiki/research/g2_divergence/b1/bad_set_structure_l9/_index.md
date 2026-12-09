@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9
 desc: |
-  The gap L9 leaves open: density(B) = 0, via B = union of PredTree(m)
-  over never-dipping m > 2^68. The live door needs a within-window tree
-  bound plus a +1-specific excursion-control invariant; the
-  residue-class/scaled-cutoff route and the annealed Kesten tree bound
-  are dead. Leads test non-realization instruments (Furstenberg slicing,
-  Erdos ternary digits) after choice and compactness arguments failed,
-  and read the Applegate-Lagarias majorant as unprobed machinery for the
-  within-window alien-tree bound, the excursion wall untouched.
+  Open gap of L9: density(B) = 0, via B = union of PredTree(m) over
+  never-dipping m > 2^68. Live door needs a within-window tree bound plus
+  a +1-specific excursion-control invariant; residue-class/scaled-cutoff
+  and annealed Kesten tree routes are dead. Leads test non-realization
+  tools (Furstenberg slicing, Erdos ternary digits) after
+  choice/compactness failed, and read Applegate-Lagarias majorant for
+  within-window alien-tree bounds (excursion wall untouched).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9

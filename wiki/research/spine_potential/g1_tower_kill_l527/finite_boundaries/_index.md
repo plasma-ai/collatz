@@ -4,7 +4,7 @@ desc: Finite binary drift barriers, priced arithmetic resonances, canonical reco
 tags: []
 sources: []
 created: 2026-10-26T16:38:49Z
-updated: 2026-10-26T20:07:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/finite_boundaries
@@ -38,8 +38,8 @@ such that
 F(Tx)-F(x) <= gamma - 1_(a(x)>=s).                    (B1)
 ```
 
-This is a sufficient condition for L527, not a claimed equivalent or a
-referee-confirmed weaker keystone. In fact it imposes a condition on all
+This is a sufficient condition for L527, not a claimed equivalent or an
+independently confirmed weaker keystone. In fact it imposes a condition on all
 positive orbits, including ones not satisfying H1. Its advantage, if it
 could be constructed, would be an ordinary telescope on the actual finite
 binary word of one integer, retaining information erased by saturation of

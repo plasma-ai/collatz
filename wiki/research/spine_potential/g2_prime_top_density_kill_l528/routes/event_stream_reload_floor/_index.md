@@ -1,21 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor
 desc: |
-  The RC-floor face of the event-stream law, the corrected
-  reload-frequency pose: DIV* plus finite support forces the
-  deposit stream's rigid digits to produce cofinal deep agreements
-  (L528TapeForm read as an event floor), in the event dictionary
-  shared with the cap face. The conductor-phase stream is not a
-  third frontend: reload phases pull back to congruences on the pin
-  DEFICIT, above the cylinder window. The cap face is dead by
-  SUPPLY-ZERO, which also zeroes this face's deficit digits past an
-  explicit clock on every positive seed: a floor must charge the
-  word-determined pin, not supply digits.
+  RC-floor face of event-stream law (reload-frequency pose): DIV* + finite
+  support forces deposit stream's rigid digits into cofinal deep
+  agreements (L528TapeForm as event floor), sharing the cap face's
+  dictionary. Conductor-phase stream is not a third frontend: reload
+  phases pull back to pin-deficit congruences above cylinder window. Cap
+  face is dead by SUPPLY-ZERO, zeroing deficit digits past an explicit
+  clock on every positive seed: floors must charge word-determined pin.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T11:50:00Z
-updated: 2026-10-07T21:16:34Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor
@@ -41,7 +38,7 @@ condition) forces the deposit stream's rigid digits to produce cofinal deep
 agreements — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L528TapeForm]]
 read as an event floor
 ([[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]] the splitter;
-tiers read live at filing: both proved 0). The two horns' terminal gaps are
+both proved, tier 0). The two horns' terminal gaps are
 restated in ONE currency — not shortened, unified: neither face consumes
 the other.
 

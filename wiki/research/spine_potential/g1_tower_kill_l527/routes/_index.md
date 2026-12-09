@@ -1,18 +1,17 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes
 desc: |
-  Routes of L527: reformulations, end-to-end maps, candidate lemmas,
-  posed sub-problems and dead routes, one entry each. Two frame the
-  rest: the anchor-clearance reduction -- H1 restated exactly on the
-  anchor stream L379's THEOREM U governs, with the pd predicate
-  positional and the clearance carrying a one-block recursion -- and
-  the record-financing map, the numbered path from held rows to the
-  kill with its gap narrowed to one induced hop (the first-attainer
-  financing law, split into lower and upper laws).
+  Routes of L527: reformulations, end-to-end maps, candidate lemmas, posed
+  sub-problems, and dead routes. Two frame the rest: anchor-clearance
+  reduction (H1 restated on the anchor stream governed by L379's THEOREM
+  U, with positional pd predicate and one-block clearance recursion) and
+  record-financing map (numbered path from held rows to the kill,
+  narrowing the gap to one induced hop: first-attainer financing, split
+  into lower and upper laws).
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes
@@ -90,14 +89,13 @@ obstruction perimeter proving the lane exactly one theorem deep, and
 the exactly stated print gap (slowly-moving vs fully-coupled
 subspace technology).
 
-[[research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality/_index|clearance_inequality/]]: The clearance inequality k log2(1 + q) <= 1.01 h + C (k + 1) on chains
-of successive pd anchors, which would give L527. Core plateau,
-doubling, thin-set, density, drift, and audit results are now proved
-and sharpened with zero imports on tier-0 cards L13619 (d^2 engine and
-theta-Holder scaling), L13620 (Omega(d^3) bits and cubic clearance/
-doubling on almost all words), and L13622 (thin-set 9764/10000 < 42/43,
-density error 9769/10000 < 43/44, 12 U^(H_2(p_0)), and full audit).
-The full inequality remains open.
+[[research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality/_index|clearance_inequality/]]: Clearance inequality k log2(1 + q) <= 1.01 h + C (k + 1) on chains of
+successive pd anchors, which would give L527. Core plateau, doubling,
+thin-set, density, drift, and audit results are proved with zero imports
+on tier-0 cards L13619 (d^2 engine, theta-Holder scaling), L13620
+(Omega(d^3) bits, a.e. cubic clearance/doubling), and L13622 (thin-set
+9764/10000 < 42/43, density error 9769/10000 < 43/44, 12 U^(H_2(p_0)),
+full audit). Full inequality stays open.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance_rate_path/]]: End-to-end map for L527 through the clearance currency: the spine
 iff, the anchor-clearance reduction, the financing price board,
@@ -234,22 +232,13 @@ total. Names the kernel-vs-prose H1 convention seam, whose note
 L601's card carries. Posed sub-problem: mint the corollary and
 trichotomy. Tier 0.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/_index|pd_threading_demand/]]: Pd-threading demand sketch with exact window pins. The trial clock
-seed bounds are refuted at thresholds 10 and 60. L913 and L914
-exclude restricted canonical returns, conditional on Evertse. Long
-merged passages always meet a margin, but on polynomial free tails
-their spans grow linearly. Direct term-count finiteness misses tails
-with positive even density. For a nonrational word series, a seed
-certificate is nonzero somewhere in the full kernel at infinitely
-many levels. Its orbit-value form gives a floor with no sparsity or
-density hypothesis. With f^2 and L+1 constraints, affordable kernel
-vectors exist on words of regular even density, but a realizer forces
-their evaluations into one plane; excluding that is open. The
-sign-floor timing and two linear selectors leave that gap. A
-two-window progress order exists on an orbit at some threshold
-exactly when H1 fails there; coordinate and binary-weight orders
-rise on exact controls.
-No L527 proof.
+[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/_index|pd_threading_demand/]]: Pd-threading demand sketch with exact window pins: trial clock bounds
+refuted at thresholds 10, 60; L913/L914 exclude restricted canonical
+returns under Evertse; merged passages meet margins with linear span on
+polynomial free tails; term-count finiteness misses positive even
+density; nonrational word series give nonzero kernel certificates and
+density-free orbit-value floors; quadratic (f^2, L+1) realizer-plane
+exclusion and two-window progress orders stay open. No L527 proof.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|perron_orbit_theta_stratum/]]: Finite S-unit approximation proves seed transcendence on the
 positive-run, positive-gap primitive-matrix stratum at tier 1. A general cluster-ratio theorem supplies the arithmetic

@@ -13,7 +13,7 @@ license:
   rochev_2011_q_series_linear_independence_english.pdf: reserved
   rochev_2011_q_series_linear_independence_russian.pdf: reserved
 created: 2026-09-09T15:29:19Z
-updated: 2026-10-30T01:55:10Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Rochev (2011): linear independence of q-series values
@@ -184,7 +184,7 @@ is recorded.
 The
 [[../wiki/research/spine_potential/g1_tower_kill_l527/direct_confluence/polynomial_clocks/_index|polynomial-clock specialization]]
 checks the two-point window at q=243/64, alpha1=512/6561 and
-alpha2=128/2187 against English print pages179–180. Its
+alpha2=128/2187 against English print pages 179–180. Its
 [[../wiki/theory/g1_tower/L12399_shallow_clock_polynomial_exclusion/_index|L12399
 derivation]] proves the needed restricted irrationality by explicit
 binary moments and ternary coefficient-content bounds. It credits the

@@ -1,18 +1,17 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529
 desc: |
-  Attacks on L529, the open no-divergence target. Every known route
-  splits divergence at the kernel-proved horn partition and kills the
-  tower horn (L527) and the bounded-depth horn (L528) separately; the
-  cross-horn map records that chain's held links and five gaps, and the
-  three-cell partition restates the target without tameness vocabulary.
-  Plus equivalent reformulations (score dichotomy, Bellman and
-  record-jump forms), a strengthened Garcia-Tal occupancy ceiling,
-  floors on the divergence cells, and dead ends.
+  Attacks on L529, the open no-divergence target. Every known route splits
+  divergence at the kernel-proved horn partition to kill tower horn (L527)
+  and bounded-depth horn (L528) separately; cross-horn map tracks held
+  links and five gaps, while three-cell partition removes tameness
+  vocabulary. Includes equivalent reformulations (score dichotomy,
+  Bellman/record-jump forms), strengthened Garcia-Tal occupancy ceiling,
+  cell floors, and dead ends.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529
@@ -32,17 +31,13 @@ target, tape- and word-coordinate instruments and floors on the
 divergence cells, and the ghost-model and one-gate-three-cell
 method probes.
 
-[[research/spine_potential/no_divergent_orbit_l529/routes/_index|routes/]]: Routes of L529: the open cross-horn end-to-end map -- the kernel
-two-horn assembly exposes the G1 and G2' obligations, the map
-prosecutes the pd ledger on the tower horn and the DIV KS-mass
-and CARRY coset boards on the bounded-depth horn, and the same
-assembly recombines them; five held links, five gaps, and the
-DIV/CARRY-to-H2 interface named rather than assumed, narrowed to
-a tier-0 face freeze plus a reading choice. Beside it, the
-three-cell partition reformulation removes the tameness
-vocabulary from the target's statement, with a deep-entry budget
-on its bare cells, an occupancy-ceiling ladder on the sub-linear
-score band, and the residual-region value chart.
+[[research/spine_potential/no_divergent_orbit_l529/routes/_index|routes/]]: Routes of L529: open cross-horn end-to-end map -- kernel two-horn
+assembly exposes G1/G2' obligations, prosecuting pd ledger (tower) and
+DIV KS-mass/CARRY coset boards (bounded-depth) before recombining; five
+held links, five gaps, DIV/CARRY-to-H2 interface narrowed to tier-0 face
+freeze + reading choice. Beside it, three-cell partition drops tameness
+vocabulary, with deep-entry bare-cell budget, sub-linear score
+occupancy-ceiling ladder, and residual-region value chart.
 
 ***
 

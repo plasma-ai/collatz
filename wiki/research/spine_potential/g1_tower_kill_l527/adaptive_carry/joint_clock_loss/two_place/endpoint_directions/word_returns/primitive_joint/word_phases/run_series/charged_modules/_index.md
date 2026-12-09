@@ -4,7 +4,7 @@ desc: "Charged word-polynomial modules and positive compressions retain exact ar
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T17:41:08Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules
@@ -43,7 +43,7 @@ The target remains [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]. Th
 4. **Open quantitative supplier:** choose charged positive-degree certificates with a justified nonzero value whose margin tends to infinity cofinally on one hypothetical H1 history. This would contradict the fixed log2 M. Neither full rank, the ambient fixed-divisor lattice, primitive closure, nor a finite positive margin supplies this estimate.
 5. **Additional open link for positive compression on general complete words:** extend simultaneous coefficient positivity using actual toll structure, or supply another nonvanishing argument compatible with the quantitative selection. Coarse superexponential growth and increasing coefficient ratio are insufficient.
 
-The conditional consumer closes its whole-pillar route if both outstanding inputs are supplied on complete H1 histories. A toll-one theorem alone covers only that subclass. The universal finite-chain [[theory/g1_tower/L12059_actual_word_phase_loss/_index|U-phase statement]] and the cofinal fixed-B center-price route remain separate open alternatives. No strict weakening of L527 or referee-confirmed K classification is asserted.
+The conditional consumer closes its whole-pillar route if both outstanding inputs are supplied on complete H1 histories. A toll-one theorem alone covers only that subclass. The universal finite-chain [[theory/g1_tower/L12059_actual_word_phase_loss/_index|U-phase statement]] and the cofinal fixed-B center-price route remain separate open alternatives. No strict weakening of L527 or independently confirmed K classification is asserted.
 
 ## What moved, and its exact limit
 

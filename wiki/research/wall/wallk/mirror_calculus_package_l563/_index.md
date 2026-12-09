@@ -1,18 +1,17 @@
 ---
 name: research/wall/wallk/mirror_calculus_package_l563
 desc: |
-  Around L563's mirror-calculus package: two source components not
-  reconstructible as theorems, the SBC criterion (definitions
-  unrecovered, constants unsourced) and the departure chain behind
-  clause (e)'s kernel (filed as a self-contained 2-adic lemma); and a
-  route re-basing the package's classical clauses on published
-  theorems (Bernstein's 2-adic expansion, Daudin–Pierre's window
-  congruence, the Krasikov/Wirsching local rule and count), leaving
-  L564(2)'s pruning completeness the one clause found unpublished.
+  Around L563's mirror-calculus package: two source parts not
+  reconstructible as theorems -- SBC criterion (unrecovered definitions,
+  unsourced constants) and departure chain behind clause (e) kernel (filed
+  as self-contained 2-adic lemma) -- plus route re-basing classical
+  clauses on published theorems (Bernstein 2-adic expansion, Daudin-Pierre
+  window congruence, Krasikov/Wirsching local rule and count), leaving
+  L564(2)'s pruning completeness as sole unpublished clause.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:37:52Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallk/mirror_calculus_package_l563

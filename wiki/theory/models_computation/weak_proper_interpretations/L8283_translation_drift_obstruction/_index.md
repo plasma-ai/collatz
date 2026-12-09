@@ -19,7 +19,7 @@ tier: 0
 lean: Collatz.L8283.claim
 depends_on: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-11-22T20:45:43Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8283_translation_drift_obstruction
@@ -51,3 +51,10 @@ premise is used.
 [[theory/models_computation/weak_proper_interpretations/L8284_finite_zero_period_transfer/_index|Finite-period transfer]] and
 [[theory/models_computation/weak_proper_interpretations/L8285_period_three_covariance_obstruction/_index|the covariance certificate]] cover other specified singular
 classes. Arbitrary singular zero maps remain outside these theorems.
+
+## Roadmap
+
+The stated translation odd-map obstruction and singular boundary example are closed at author standing (tier 0), with `Collatz.L8283.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Extend the obstruction beyond the singular classes of [[theory/models_computation/weak_proper_interpretations/L8284_finite_zero_period_transfer/_index|L8284]] and [[theory/models_computation/weak_proper_interpretations/L8285_period_three_covariance_obstruction/_index|L8285]] to arbitrary singular zero maps.

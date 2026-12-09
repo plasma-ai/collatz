@@ -1,21 +1,19 @@
 ---
 name: research/g0_cycles/w92_window_l229/leads/m92_windowed_event
 desc: |-
-  Open lead: G0's (M92)/(M92+) residue target and G2''s windowed
-  coset-minimum center gate are instances of ONE statement shape --
-  L239's form (d) makes the corner a pure windowed
-  small-representative test on the word family V_92, L568's
-  re-scoped coset dictionary reads the same zero-run geometry at
-  S-unit conductors (its windowed reduction now conditional), the
-  corner Delta = 2^{p'} - 3^{q'} is the level-43 convergent
-  conductor, and the twin duty is L568's twin-dictionary sign split.
-  One repulsion mechanism advances both. Tier-0 lead material.
+  Open lead: G0's (M92)/(M92+) residue and G2''s windowed coset-minimum
+  center gate share one shape -- L239(d) makes the corner a windowed
+  small-representative test on V_92, L568's re-scoped coset dictionary
+  reads the same zero-run geometry at S-unit conductors (windowed
+  reduction now conditional), corner Delta = 2^{p'} - 3^{q'} is level-43
+  convergent conductor, and twin duty is L568's sign split. One repulsion
+  mechanism advances both. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:01:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/w92_window_l229/leads/m92_windowed_event

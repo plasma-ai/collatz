@@ -3,11 +3,14 @@
 
 from __future__ import annotations
 
-import cmath
 import math
 import sys
 
+from flint import acb, arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def ack(m: int, n: int) -> int:
@@ -46,13 +49,17 @@ def main(argv: list[str] | None = None) -> int:
 
     # 2. IsCM for roots of unity: y = zeta^(-1) satisfies e(y) = conj(e(zeta))
     # across all embeddings e : Q(zeta_n) -> C (k coprime to n).
+    two_pi = 2 * arb.pi()
+    tol = arb(1) / 10**50
     cm_roots_ok = True
     for n in range(1, 13):
         for k in range(1, n + 1):
             if math.gcd(k, n) == 1:
-                z = cmath.exp(2j * math.pi * k / n)
-                y = cmath.exp(-2j * math.pi * k / n)
-                if abs(y - z.conjugate()) > 1e-12:
+                z = acb(0, two_pi * k / n).exp()
+                y = acb(0, -two_pi * k / n).exp()
+                if not (
+                    y.overlaps(z.conjugate()) and bool(abs(y - z.conjugate()) < tol)
+                ):
                     cm_roots_ok = False
     chk.check(
         'CMFieldProperties: every root of unity zeta_n (n <= 12) has e(zeta^-1) = conj(e(zeta))',
@@ -61,14 +68,16 @@ def main(argv: list[str] | None = None) -> int:
 
     # 3. Negative control: Q(2^(1/3)) is not CM (complex conjugation does not commute
     # with embeddings: real root is fixed while non-real roots swap).
-    r = 2.0 ** (1.0 / 3.0)
-    w = cmath.exp(2j * math.pi / 3.0)
-    embs = (r + 0j, r * w, r * (w**2))
+    r = arb(2) ** (arb(1) / 3)
+    w = acb(0, two_pi / 3).exp()
+    embs = (acb(r), acb(r) * w, acb(r) * (w**2))
     # Any y in Q(2^(1/3)) fixing real embedding must equal r on e0, hence r*w on e1 != conj(r*w).
     non_cm_ok = (
-        abs(embs[0].conjugate() - embs[0]) < 1e-12
-        and abs(embs[1].conjugate() - embs[2]) < 1e-12
-        and abs(embs[1].conjugate() - embs[1]) > 1.0
+        embs[0].conjugate().overlaps(embs[0])
+        and bool(abs(embs[0].conjugate() - embs[0]) < tol)
+        and embs[1].conjugate().overlaps(embs[2])
+        and bool(abs(embs[1].conjugate() - embs[2]) < tol)
+        and bool(abs(embs[1].conjugate() - embs[1]) > 1)
     )
     chk.check(
         'Negative control: 2^(1/3) fails IsCM (conjugation fixes real embedding, swaps non-real)',

@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T21:30:00Z
-updated: 2026-10-26T21:47:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3343_carry_weight_specialization_defect
@@ -59,3 +59,7 @@ The [[research/spine_potential/g1_tower_kill_l527/normalized_tail/carry_weight_l
 states the remaining height problem, retains the entire prefix, and
 separates this source from both the original three-phase moments and
 the reset-index affine determinants.
+
+## Roadmap
+
+The stated carry-weight specialization defect and exact degree repair are closed at author standing (tier 0; no independent review or Lean formalization). Bounding the resulting specialized primitive height in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/carry_weight_lift|the carry-weight lifting calculation]] remains open.

@@ -5,7 +5,7 @@ desc: Exact terminal classifications, an unpaid unique-solution witness and a fi
 tags: []
 sources: []
 created: 2026-10-28T08:40:00Z
-updated: 2026-10-28T08:40:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Native terminal arithmetic with a changing carry
@@ -53,7 +53,7 @@ The remaining steps have these precise standings:
    incoming word can still pay it later; the exact donor rank is 1052<1820.
 
 The complete original-priced supplier remains [GAP 3], equivalent
-to convergence, with no referee-confirmed strictly weaker keystone
+to convergence, with no independently confirmed strictly weaker keystone
 claimed. The established leaves do not imply that every prescribed
 original enters a paying guard.
 

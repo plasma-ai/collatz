@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs/L5443_arithmetic_cell_contract
 title: "Exact quarter-power contraction on arithmetic cells \u2014 proof"
 desc: "A fixed upper virtual start couples all words of an odd-spaced integer cell, giving a deterministic contraction with explicit hypotheses."
 created: "2026-10-27T03:37:00Z"
-updated: 2026-10-27T04:00:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Exact quarter-power contraction on arithmetic cells — proof
@@ -12,7 +12,7 @@ updated: 2026-10-27T04:00:45Z
 
 Put \(r=493/500\). Since \(M\) is odd, the cell is a complete residue
 system modulo \(2^b\). Exact parity coding for either odd multiplier-3 map
-makes its length-\(b\) parity words all distinct. Use the words of the
+makes its length-\(b\) parity words all distinct. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Use the words of the
 unmodified integer paths even when the stopped path terminates early.
 
 For each word start a virtual real-valued walk at the same fixed value \(W\).

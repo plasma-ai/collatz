@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T20:31:09Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof
@@ -235,6 +235,7 @@ gives the same. There are `2^s` words and `2^s` classes, so a well-defined
 injection is a bijection. The construction used only that `q` is odd and `c` is
 an integer, so the argument runs verbatim for each of the six `(q, c)`; the six
 bijections are not the same map — their all-ones anchors already differ by (b).
+(In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Concretely, anchor equality across instances reduces to `3 == +-1`, `7 == +-1`,
 or `7 == +-3 mod 2^s`, all false for `s >= 4`, so the six anchors are pairwise
 distinct for every `s >= 4` (at `s = 2, 3` the unit group is too small to hold

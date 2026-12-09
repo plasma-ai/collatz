@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/evidence/e1_top_window_same_event
@@ -43,3 +43,7 @@ far from `Z`; exit 0 = green), `assets/same_event_census.json` and
 data). The bare-existential
 sentence this leg replaces is refuted by the exact one-block
 countermodel `(d,g) = (2,1)` and must not be restored.
+
+The Python scripts in this subdirectory are archived research probes with
+no standalone `main.py` or `# evidence: entry` declaration and are not
+invoked by the parent `evidence/main.py` or `collatz evidence`.

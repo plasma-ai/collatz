@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_proof
 desc: |
-  Proof of L13578: exact head formula on single-big-gap words, inductive
-  (V2) criterion for greedy run sequences, convergent Weyl-gap lemma,
-  unconditional sharpness for all m >= 1, and effective asymptotic
-  exactness >= 1 - 100/m for m >= 650 under L328.
+  Proof of L13578: (V2)-rational Simons-de Weger ceiling, exact head formula
+  on single-big-gap words, inductive (V2) criterion for greedy run sequences,
+  convergent Weyl-gap lemma, unconditional sharpness for all m >= 1, and
+  effective asymptotic exactness >= 1 - 100/m for m >= 650 under L328.
 tags: []
 sources: []
 created: 2026-12-07T08:23:06Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T06:52:00Z
 ---
 
 # theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_proof
@@ -17,11 +17,51 @@ updated: 2026-12-08T22:53:40Z
 
 ***
 
-Let $\alpha=\log_2 3$ and $S_m=(\alpha^m-1)/(\alpha-1)$. We follow six
-steps: an exact formula for $y_1$ on single-big-gap words, an inductive
-`(V2)` criterion on greedy run sequences, an elementary Weyl-gap lemma
-for irrational rotations, a target-interval bound, the unconditional
-proof of clause (a), and the `L328` proof of clause (b).
+Let $\alpha=\log_2 3$ and $S_m=(\alpha^m-1)/(\alpha-1)$. We first establish
+the `(V2)`-rational Simons–de Weger ceiling, and then proceed in six steps:
+an exact formula for $y_1$ on single-big-gap words, an inductive `(V2)`
+criterion on greedy run sequences, an elementary Weyl-gap lemma for
+irrational rotations, a target-interval bound, the unconditional proof of
+clause (a), and the `L328` proof of clause (b).
+
+## 0. The `(V2)`-rational Simons–de Weger ceiling
+
+Let a positive rational cycle of $T$ have parity word
+$O^{k_1}E^{l_1}\cdots O^{k_m}E^{l_m}$ ($m\ge1$, $k_j,l_j\ge1$), with
+heads $x_j$ and $y_j=x_j+1=2^{k_j}a_j$ ($v_2(a_j)=0$). Along each odd run
+$x\mapsto(3x+1)/2>x$ strictly increases, while $y=x+1\mapsto\frac32 y$
+strictly increases and $v_2(y)$ drops by $1$ per step, so $y/2^{v_2(y)}$
+strictly increases. Along each even run $x\mapsto x/2<x$ strictly
+decreases, and at every even state $y=x+1>1$ has odd numerator so
+$v_2(y)=0$ and $y>2^0$ holds automatically. Hence $x_{\min}=\min_j x_j$
+is attained at a head, and `(V2)` ($y\ge 2^{v_2(y)}$ at every cycle
+point) holds if and only if $a_j\ge1$ for all $1\le j\le m$.
+
+Assume `(V2)` and relabel cyclically so $x_1=x_{\min}$ (hence
+$y_1=x_{\min}+1$). At every head $j$, $a_j\ge1$ gives $2^{k_j}\le y_j$,
+so $k_j\le\log_2 y_j$, and $3^{k_j}a_j\ge3>1$. For each $1\le j\le m-1$,
+since $l_j\ge1$ ($2^{l_j}\ge2$), $3^{k_j}a_j-1\ge2>0$, $a_j\ge1$, and
+$\alpha=\log_2 3>1$,
+
+$$
+y_{j+1}=\frac{3^{k_j}a_j-1}{2^{l_j}}+1
+\le\frac{3^{k_j}a_j+1}{2}
+<3^{k_j}a_j
+\le 3^{k_j}a_j^{\alpha}
+=(2^{k_j}a_j)^{\alpha}
+=y_j^{\alpha}.
+$$
+
+By induction, $y_j\le y_1^{\alpha^{j-1}}$ for every $1\le j\le m$ (strict
+for $j\ge2$), so $k_j\le\log_2 y_j\le\alpha^{j-1}\log_2 y_1$. Summing
+over $1\le j\le m$ gives
+
+$$
+K=\sum_{j=1}^m k_j\le\sum_{j=1}^m\alpha^{j-1}\log_2 y_1
+=S_m\log_2(x_{\min}+1),
+$$
+
+with strict inequality for all $m\ge2$.
 
 ## 1. Exact closed form for $y_1$ on single-big-gap words
 
@@ -106,10 +146,17 @@ y_{j+1}=\frac{(3/2)^{k_j}y_j+1}{2}
 =2^{\alpha k_j-1}\ge 2^{k_{j+1}}.
 $$
 
-Thus $a_j\ge1$ at every head. Within each odd run, $y$ increases at
-every step while $v_2(y)$ drops by $1$ per step, and at every even
-state $v_2(y)=0$ with $y>1$, so `(V2)` holds at every point of the
-cycle. Moreover $x_{\min}+1=\min_j y_j\le y_1$.
+Thus $a_j\ge1$ at every head. In particular $y_j=2^{k_j}a_j\ge2$, so
+$x_j=y_j-1\ge1>0$; along odd run $j$ the $t$-th state has
+$y^{(t)}=3^t 2^{k_j-t}a_j$ with $v_2(y^{(t)})=k_j-t\ge1$ for
+$0\le t<k_j$ (so each of the $k_j$ steps is odd), and at $t=k_j$ the
+recurrence rearranges to
+$x^{(k_j)}=3^{k_j}a_j-1=2^{l_j}(2^{k_{j+1}}a_{j+1}-1)$, where
+$2^{k_{j+1}}a_{j+1}-1$ has odd numerator and odd denominator (since
+$k_{j+1}\ge1$ and $v_2(a_{j+1})=0$), so $v_2(x^{(k_j)})=l_j$ and the
+rational cycle literally realizes $O^{k_1}E^{l_1}\cdots O^{k_m}E^{l_m}$
+under $T$. By Section 0, `(V2)` holds at every point of the cycle and
+$x_{\min}+1=\min_j y_j\le y_1$.
 
 Now fix an integer $b\ge6$ and define the greedy sequence $k_1:=b$,
 $k_{j+1}:=\lfloor\alpha k_j-1\rfloor$ ($j\ge1$). Put
@@ -184,8 +231,9 @@ $\gamma=\{-K\alpha\}\in I(b,\eta)$ and $G=n-K-(m-1)\ge b+2$. Then:
 ## 5. Proof of clause (a) (unconditional for all $m\ge1$)
 
 **Case $m\ge14$.** Fix $b=6$, $\eta=1/3$, and the single convergent
-$p_8/q_8=1054/665$ of $\alpha=\log_2 3$. High-precision verification
-(checked in 100-digit arithmetic in `evidence/main.py`) confirms:
+$p_8/q_8=1054/665$ of $\alpha=\log_2 3$. Certified 1500-bit
+outward-rounded ball-arithmetic verification (`evidence/main.py`)
+confirms:
 
 1. $|I(6,1/3)|=(1/3-2^{-8})/(64\ln 2)>0.00742>0.00452>3/665$.
 2. For $b=6$, the greedy sequence satisfies $k_{14}=1373\ge665=q_8$ and
@@ -194,14 +242,17 @@ $p_8/q_8=1054/665$ of $\alpha=\log_2 3$. High-precision verification
    $[K_{\max}(m,6)-k_m+1,\,K_{\max}(m,6)]$ for every $m\ge14$.
 3. Every $K$ in this block satisfies $K\ge\sum_{j=1}^{13}k_j+1=2371$,
    and for $m\ge14$,
-   $K_{\max}(m,6)-q_8+1>(6-c_*)S_m+m c_*-664>2 S_m+3 m-664$; since
-   $S_m\ge S_{14}>1034.33$ and $S_m>m$, we obtain
-   $G>(\alpha-1)K-m>0.584(2371)-14>1140>8=b+2$ at $m=14$ (and
-   $(\alpha-1)K-m>(\alpha-1)(2S_m-664)>m+8$ for all $m\ge14$).
+   $K_{\max}(m,6)-q_8+1>(6-c_*)S_m+m c_*-664>2 S_m+3 m-664$. Since
+   $3(\alpha-1)-1>0.754>0$, we have
+   $G=n-K-(m-1)>(\alpha-1)K-m>(\alpha-1)(2S_m-664)$ for every $m\ge14$.
+   At $m=14$, $S_{14}>1077.57$ gives
+   $(\alpha-1)(2S_{14}-664)>872>22=14+8$, and stepping $m\to m+1$ adds
+   $2(\alpha-1)\alpha^m>738$ to the left-hand side against $1$ on the
+   right-hand side, so $G>m+8>8=b+2$ for all $m\ge14$.
 4. By Sections 3 and 4, some $K$ in the block has
    $\{-K\alpha\}\in I(6,1/3)$, giving a primitive $m$-run `(V2)` cycle
    with $\log_2(x_{\min}+1)\le\log_2 y_1<6.8354$ from (3) and
-   $K\ge(6-c_*)S_m-664$. Since $S_m\ge S_{14}>1034.33$,
+   $K\ge(6-c_*)S_m-664$. Since $S_m\ge S_{14}>1077.57$,
 
    $$
    \frac{K}{S_m\log_2(x_{\min}+1)}
@@ -212,8 +263,9 @@ $p_8/q_8=1054/665$ of $\alpha=\log_2 3$. High-precision verification
 constructs an explicit primitive $m$-run cycle and checks in exact
 integer arithmetic that $\Delta>0$, every head numerator $\Delta a_j$ is
 odd and satisfies $\Delta a_j\ge\Delta$, the recurrence closes exactly,
-and the minimum ratio over $1\le m\le 13$ exceeds $0.399>0.28$ (with
-$\{1,2\}$ attaining ratio $1$ at $m=1$). This proves clause (a).
+the cycle is primitive, `{1, 2}` attains ratio $1$ exactly at $m=1$, and
+the certified ball-arithmetic lower bound on the minimum ratio over
+$1\le m\le 13$ exceeds $0.399>0.28$. This proves clause (a).
 
 ## 6. Proof of clause (b) (asymptotic exactness under `L328`)
 
@@ -246,13 +298,15 @@ and $L:=\lfloor((b-c_*)/b)\alpha^{m-1}\rfloor$.
   $L(25b)>10^{120}$, so
   $L(25(b+1))=\lfloor x_{b+1}\rfloor>(1-10^{-100})\alpha^{25}L(25b)$.
   Thus $L^{10/133}$ multiplies by at least
-  $(1-10^{-100})^{10/133}\alpha^{250/133}>2.377$, while
+  $(1-10^{-100})^{10/133}\alpha^{250/133}>2.3767$, while
   $|I(b,1/b)|=(1-b\cdot 2^{-b-2})/(b 2^b\ln 2)$ multiplies by at least
   $b/(2(b+1))\ge 26/54>0.4814$ (as $1-b\cdot 2^{-b-2}$ increases in $b$
-  for $b\ge26$). Since $0.4814\cdot 2.377>1.144>1$, the sequence
-  $W(25b)$ is strictly increasing for $b\ge26$. At $b=26$, $m=650$,
-  100-digit verification (`evidence/main.py`) confirms
-  $W(650)>1.008>1$. Hence $W(m)>1$ for every $m\ge650$.
+  for $b\ge26$). Since $0.4814\cdot 2.3767=1.14414338>1.144>1$, the
+  sequence $W(25b)$ is strictly increasing for $b\ge26$. At $b=26$,
+  $m=650$, certified 1500-bit ball-arithmetic verification
+  (`evidence/main.py`) confirms $L(650)>10^{120}$,
+  $(1-10^{-100})^{10/133}\alpha^{250/133}>2.3767$, block step factor
+  $>1.144>1$, and $W(650)>1.008>1$. Hence $W(m)>1$ for every $m\ge650$.
 - **Ratio bound.** By Sections 3 and 4, a primitive $m$-run `(V2)` cycle
   exists for every $m\ge650$ and satisfies by (3):
 
@@ -284,5 +338,6 @@ and $L:=\lfloor((b-c_*)/b)\alpha^{m-1}\rfloor$.
   $$
 
   Hence $K/(S_m\log_2(x_{\min}+1))\ge 1-100/m$ for all $m\ge650$.
-  Combined with Simons–de Weger's ceiling $\le1$, the limit as
+  Combined with the `(V2)`-rational Simons–de Weger ceiling
+  $K/(S_m\log_2(x_{\min}+1))\le 1$ proved in Section 0, the limit as
   $m\to\infty$ equals $1$. $\square$

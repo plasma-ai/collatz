@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/foundations
@@ -45,15 +45,13 @@ Certificate grammars stated in such compactifications
 the mod-5^4 contrast exhibits the sign face exactly. Proved,
 self-contained; map: Syracuse form of M_{3,c}.
 
-[[theory/wall/foundations/L289_exact_mahler_data/_index|L289_exact_mahler_data/]]: L289 (exact Mahler data): binomial-coefficient data of C-orbit
-observables on Z_2 -- parity indicator and the C-step at decay
-slope exactly 1; cylinder indicators with exact rational
-generating function and level-m tail slope at least 1/2^(m-1);
-the one-step composition operator U on Mahler coefficients,
-row-finite with band 3k+1 (no U-stable window with K >= 1); the
-slope dictionary making residue level a
-coefficient-TAIL invariant. Proved infrastructure beside L290,
-whose proof cites none of it. Map: C on Z_2.
+[[theory/wall/foundations/L289_exact_mahler_data/_index|L289_exact_mahler_data/]]: L289 (exact Mahler data): binomial-coefficient data of C-orbit observables
+on Z_2 — parity indicator and C-step at decay slope 1; cylinder indicators
+with exact rational generating function and level-m tail slope >= 1/2^(m-1);
+row-finite one-step composition operator U with band 3k+1 (no U-stable
+window with K >= 1); and slope dictionary making residue level a
+coefficient-tail invariant. Proved infrastructure beside L290 (not cited by
+L290's proof). Map: C on Z_2.
 
 [[theory/wall/foundations/L290_mahler_windows_level_blind/_index|L290_mahler_windows_level_blind/]]: L290 (finite Mahler/Fourier windows level-blind and size-blind):
 exact dictionary finite Fourier data = finite residue level =

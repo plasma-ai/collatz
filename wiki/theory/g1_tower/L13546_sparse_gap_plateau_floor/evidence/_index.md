@@ -1,19 +1,17 @@
 ---
 name: theory/g1_tower/L13546_sparse_gap_plateau_floor/evidence
 desc: |
-  Checks for the floor on the integer entering a plateau with one even
-  step per block: the steps of the forcing criterion at every allowed
-  block length, on integers that follow real windows; the identity and
-  the two bounds behind the estimate at full contact; the constants;
-  the fifteen polynomials and a grid for the two inequalities of the
-  proof; three small plateaus; and, in certified arithmetic, the
-  failure of the older numerical test at one set of parameters. No
-  forced convergent occurs in the runs, so the conclusion of the
-  theorem is not tested where it has content.
+  Checks for the sparse-gap plateau entering-integer floor: forcing criterion
+  steps at every allowed block length on real-orbit windows, full-contact
+  identity and bounds, constants, 15 polynomials and a grid for both proof
+  inequalities, three small plateaus, and certified failure of the older
+  numerical test at one parameter set. Because no forced convergent occurs in
+  the test runs, checks verify proof steps rather than nontrivial theorem
+  instances.
 tags: []
 sources: []
 created: 2026-12-02T23:48:00Z
-updated: 2026-12-02T23:48:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13546_sparse_gap_plateau_floor/evidence

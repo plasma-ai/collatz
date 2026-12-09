@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2909_finite_adic_profile_obstruction
@@ -55,3 +55,7 @@ Run the exact checker from the repository root:
 ```sh
 uv run --no-sync python -O wiki/theory/g0_cycles/L2909_finite_adic_profile_obstruction/evidence/main.py
 ```
+
+## Roadmap
+
+The stated fixed finite-adic and continuous-profile obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Developing $H$-dependent profiles, growing-precision ranks, or whole-cycle integer-state arguments remains open outside this card.

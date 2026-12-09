@@ -1,18 +1,16 @@
 ---
 name: theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L22 as of 2026-09-18T14:25:53Z:
-  the reviewer's report (verdict refutation-failed; four findings, none a
-  counterexample or an unproved load-bearing step) with three runnable legs
-  and nine planted controls, and the separate grader's grade (PASS; the
-  tier-1 acceptance, conditioned on L20 and L21 standing at tier 1 at
-  filing) with the grader's own third-route audit, both by fresh-context
-  sessions identified by role and model; the record that warranted L22's
-  tier 1 for the statement as it stood before 2026-10-07.
+  Refutation-charge whole-claim review of L22 as of 2026-09-18T14:25:53Z, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; four findings, none a counterexample or unproved
+  load-bearing step) with three runnable legs and nine planted controls, and
+  grader's grade (PASS; tier-1 acceptance conditional on L20 and L21 at tier 1
+  at filing) with third-route audit. Warranted L22's tier 1 before 2026-10-07.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-10-07T20:41:57Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review

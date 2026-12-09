@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-11-29T13:45:39Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 20.1: simultaneous absolute inequalities
@@ -91,12 +91,12 @@ $k+2$, with $r=n+1$, $D=1$, $H=\sqrt n$ and $\delta=1/400$.
 
 **Read status: claims checked in the author preprint; proof not verified.**
 The hypotheses (20.1)–(20.8) and conclusion (20.9)–(20.11), printed/file
-pp90–91, were checked on images, with Section 3 pp9–10 and normalization
-p2. Section 20 derives this from Corollary 2.2; its proof is not re-derived.
-The introductory reference on p90 to the extension in “(3.7)” points to
-the wrong display: the extension is defined in (3.9) on p10. This extraction
+pp 90–91, were checked on images, with Section 3 pp 9–10 and normalization
+p 2. Section 20 derives this from Corollary 2.2; its proof is not re-derived.
+The introductory reference on p 90 to the extension in “(3.7)” points to
+the wrong display: the extension is defined in (3.9) on p 10. This extraction
 uses that actual definition and does not alter the held source.
 
-The 2013 paper's comparison (3.8), p523, uses $2^{3(n+9)^2}$ and its own
+The 2013 paper's comparison (3.8), p 523, uses $2^{3(n+9)^2}$ and its own
 sup-height setup and endpoint. Those bytes do not change the preprint's
 $2^{3(n+8)^2}$ here. Theorem 20.1 has not been compared with the 2002 journal edition.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T04:06:46Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Joint bank completion and the fixed-source supplier gap
@@ -53,7 +53,7 @@ recorded; none is a proof of that target.
 6. For one fixed positive integer z, every nonzero integer row f satisfies
    2^v2(f(z))<=|f(z)|<=z*||f||_1. This consumer contradicts step 5.
    On the hypothetical class that supplier is L528-equivalent by sufficiency
-   and vacuity, not a referee-confirmed strictly weaker keystone.
+   and vacuity, not an independently confirmed strictly weaker keystone.
 
 ## Which implications hold
 

@@ -48,6 +48,8 @@ Runtime: --quick < 1 s (92 checks, t = 1..5 + 87); full < 1 s
 (167 checks, t = 1..10 + 87). Exit 0 = all checks pass.
 """
 
+import sys
+
 from tools import Checker, evidence_parser, v2
 
 arguments = evidence_parser(
@@ -240,8 +242,8 @@ def main():
         leg_structure(t, src_v0)
     check('structural member t = 87: source v_0 >= 176 bits',
           (((1 << (2 * 87 + 5)) + 1) // 3).bit_length() >= 176)
-    checker.summary()
+    return checker.finish()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

@@ -1,18 +1,17 @@
 ---
 name: research/models_computation/threshold_boundary_resolved_l141
 desc: |
-  Around the threshold resolution: the (GM) frontier where every
-  surviving MS boundary must live (not eventually per-residue polynomial
-  for any fixed modulus), with two candidate routes in -- orbit-local
-  tie-forcing and L69's automata-side coverage structure; an attack
-  brief on the (c-finite) kill; walled presentation escapes; and two
-  leads: four monovariant-impossibility results meeting at the same (GM)
-  frontier, and Kohl's tame/wild dichotomy for rcwa mappings, whose
-  tameness theory is a candidate published toolbox there.
+  Around threshold resolution: the (GM) frontier for surviving MS
+  boundaries (not eventually per-residue polynomial at any fixed modulus),
+  with two candidate routes (orbit-local tie-forcing, L69 automata
+  coverage); attack brief on (c-finite) kill; walled presentation escapes;
+  and two leads -- four monovariant-impossibility families meeting at
+  (GM), and Kohl's tame/wild dichotomy for rcwa mappings as candidate
+  published toolbox.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141
@@ -27,15 +26,13 @@ points, DC1 layer), and the walled presentation-escape door
 (closed by the collapse criterion — the kill consumes the
 function, not its bank decomposition).
 
-[[research/models_computation/threshold_boundary_resolved_l141/leads/_index|leads/]]: Leads of L141: the growing-modulus confluence -- four
+[[research/models_computation/threshold_boundary_resolved_l141/leads/_index|leads/]]: Leads of L141: growing-modulus confluence -- four
 monovariant-impossibility families (MS boundaries, MARF potentials,
-schema v1, schema v2) terminating at the same growing-modulus
-frontier, one mechanism under the kills, one discharge interface
-(L24), and the crosswalk that would make kills transport -- and
-the tame/wild dichotomy -- the (GM) fence proposed as matching
-Kohl's published tame/wild divide for residue-class-wise affine
-mappings, whose tameness theory is the candidate toolbox for the
-surviving regime.
+schema v1, schema v2) hitting the same growing-modulus frontier via one
+mechanism and L24 discharge interface, with crosswalk for transporting
+kills -- and tame/wild dichotomy -- matching (GM) to Kohl's published
+tame/wild divide for residue-class-wise affine mappings, whose tameness
+theory is the candidate toolbox for the surviving regime.
 
 ***
 

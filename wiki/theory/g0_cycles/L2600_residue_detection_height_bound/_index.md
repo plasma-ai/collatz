@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T18:40:00Z
-updated: 2026-10-27T18:45:46Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2600_residue_detection_height_bound
@@ -48,3 +48,7 @@ controls have D<0 and do not satisfy the inverse-positivity premise.
 The remaining [[research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/_index|rank-lift
 problem]] is to exclude the integral alternative specifically for
 nontrivial positive multiplier-three unit sources.
+
+## Roadmap
+
+The stated residue-detection height bound is closed at author standing (tier 0; no independent review or Lean formalization). Excluding the integral alternative specifically for nontrivial positive multiplier-three unit sources in [[research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/_index|the rank-lift sketch]] remains open.

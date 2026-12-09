@@ -4,7 +4,7 @@ desc: "A positive-dimensional blocked 2-adic set obeys uniform logarithmic ratio
 tags: []
 sources: []
 created: "2026-10-28T15:30:00Z"
-updated: 2026-10-28T15:45:36Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10007_rational_separation_blockers/_proof
@@ -19,7 +19,7 @@ gives S_t<64/81. Give the two blocks probabilities 2^(-3s) and 2^(-4s).
 For a cylinder specifying m native letters its mass is at most
 2^(-s(m-7)): four initial letters and at most three incomplete block letters
 are the only loss. The native parity coding is an isometry for the binary
-prefix metric, so this is also the bound on 2-adic balls.
+prefix metric, so this is also the bound on 2-adic balls. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 For each rational rho of height H exclude its ball of depth
 floor(8 log2 H)+24. There are at most 4H+1 reduced rationals of exact

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/prepaid_agreement_ledger/evidence
@@ -27,3 +27,6 @@ affine window law, center sign, spend and prepayment laws, and the
 flagship residue exhaustion, and prints the four-hop and eight-hop
 window censuses as JSON. Both controls must fire for a run to count;
 no run output is committed.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

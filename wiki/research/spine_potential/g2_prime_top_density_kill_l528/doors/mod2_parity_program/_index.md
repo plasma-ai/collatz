@@ -1,19 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program
 desc: |
-  Open door, the mod-2/parity program: force the parity event on the
-  residual enemy class — the mod-8 branch criterion (GAP A) or the
-  one-parity-bit event b_N even infinitely often (GAP B, with its
-  quantitative density form at p*). One parity bit per hop refutes
-  realization; the banked ground is PT, the exact criticality and
-  budget theorems, the constant-2 kill, and the periodic-pattern
-  census (least period exactly 15 a gated theorem, periods 2-14 and
-  16-32 author-recorded computation). The bar is fixed in advance.
+  Open door, mod-2/parity program: force the parity event on the residual
+  enemy class -- mod-8 branch criterion (GAP A) or one-parity-bit event
+  b_N even infinitely often (GAP B, with quantitative density at p*). One
+  parity bit per hop refutes realization; banked ground covers PT, exact
+  criticality/budget theorems, constant-2 kill, and periodic-pattern
+  census (least period 15 gated theorem; periods 2-14 and 16-32
+  author-recorded computation). Bar fixed in advance.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T02:20:00Z
-updated: 2026-10-07T20:56:12Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program

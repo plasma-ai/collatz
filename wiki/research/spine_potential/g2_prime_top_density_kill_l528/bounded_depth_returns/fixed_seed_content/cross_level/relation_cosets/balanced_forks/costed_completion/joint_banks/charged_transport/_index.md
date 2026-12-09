@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:32:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Charged transport between actual exit squares
@@ -68,7 +68,7 @@ many such t at bounded depth. Excursions and return gaps are unrestricted.
    attempts to prove the required selector from DIV+H2.
 
 The full supplier obligation remains equivalent to the target on its
-hypothetical class by sufficiency and vacuity. No referee-confirmed
+hypothetical class by sufficiency and vacuity. No independently confirmed
 strictly weaker keystone is asserted. All new closed statements have
 author standing only; L528 remains open.
 

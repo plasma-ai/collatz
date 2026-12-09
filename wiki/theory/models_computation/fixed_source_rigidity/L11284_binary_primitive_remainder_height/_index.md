@@ -9,7 +9,7 @@ statement: "For each triple (p,q,c0) in {(9,8,0),(243,128,106),(2187,2048,0)}, s
 status: open
 depends_on: ["L11283"]
 created: 2026-10-29T04:26:09Z
-updated: 2026-10-29T04:26:09Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # L11284: a binary-specific primitive remainder height supplier
@@ -18,7 +18,7 @@ updated: 2026-10-29T04:26:09Z
 
 ***
 
-**Standing.** Open; no tier and no referee-confirmed claim of a strictly
+**Standing.** Open; no tier and no independently confirmed claim of a strictly
 weaker keystone. This conditional height statement would exclude the
 corresponding positive integer language. Conversely, language termination
 makes the conditional statement vacuous; its qualitative truth is therefore

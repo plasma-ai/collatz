@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Quadratic binary recurrence rigidity
@@ -40,3 +40,7 @@ Lean proof is claimed. The finite checks are described in
 [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|the deterministic evidence index]]. From the
 repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite checks do
 not replace a proof or construct an infinite ordinary source.
+
+## Roadmap
+
+The stated quadratic-length binary recurrence rigidity theorem is closed at author standing (tier 0; no independent review or Lean formalization). Closing the gap between quadratic length and linear-threshold filter separation in [[theory/models_computation/L10900_fourfold_binary_filter_separation/_index|L10900]] remains open.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:32:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L73_divisor_lattice_structure/evidence
@@ -19,4 +19,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact-integer checks of all six parts of L73 across every prime factor of |D| on 1 <= n <= 40, 1 <= k <= 25, with fundamental-domain point counts wherever ord_p(2) * ord_p(3) <= 2 * 10^5. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L73_divisor_lattice_structure/evidence/main.py` (under a second; or `--quick`); exit 0 = green.

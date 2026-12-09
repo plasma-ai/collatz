@@ -1,22 +1,19 @@
 ---
 name: research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source
 desc: |-
-  Open lead: a candidate printed source for L135's Part B run-start
-  separation in the ergodic line -- Sinai's Structure Theorem realizes
-  each Syracuse valuation word by a SINGLE arithmetic progression,
-  printed as Theorems 5.1(iii) and 5.2 of the
-  Kontorovich-Lagarias restatement. Run-start separation would be the
-  all-ones specialization; neither primary source prints it, so that
-  specialization and the Pi-domain reconciliation are the corpus's own
-  computation from the printed theorem. The print covers positive run
-  starts prime to 3 only; negative and 3-divisible starts need a
-  separate line.
+  Open lead: candidate printed source for L135 Part B run-start separation
+  in the ergodic line -- Sinai's Structure Theorem realizes each Syracuse
+  valuation word by one arithmetic progression (Kontorovich-Lagarias Thms
+  5.1(iii), 5.2). Neither primary source prints the all-ones
+  specialization, so that step and Pi-domain reconciliation remain corpus
+  computation; print covers positive run starts prime to 3 only (negative
+  and 3-divisible starts need another line).
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135/leads/sinai_structure_source

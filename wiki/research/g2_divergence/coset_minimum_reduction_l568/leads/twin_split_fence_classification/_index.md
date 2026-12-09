@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification
 desc: |-
-  Open lead: one sign-split predicate stands under four names --
-  this claim's twin-split criterion at S-unit conductors (-1 in <2>
-  mod D), L273's transport fence, L207's ord-parity law at
-  non-Wieferich prime powers, L147's 2-power fiber inside the
-  symmetric side -- with most pairings unwired. Deciding it at
-  composite D is the CRT move L251's habitat door names; the
-  per-rung verdict decides whether the full twin cosets are
-  independent data before any repulsion attempt (windowed twin
-  rows also need the anchor transported). Tier-0 lead material.
+  Open lead: one sign-split predicate appears under four names -- this
+  claim's twin-split criterion at S-unit conductors (-1 in <2> mod D),
+  L273's transport fence, L207's ord-parity law at non-Wieferich prime
+  powers, L147's 2-power fiber inside the symmetric side -- mostly
+  unwired. Deciding composite D is L251's CRT move; per-rung verdict tests
+  whether full twin cosets are independent before repulsion attempts
+  (windowed twin rows also need anchor transport). Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:32:21Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification

@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T21:00:00Z
-updated: 2026-10-26T21:10:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5482_integral_cut_relay
@@ -37,3 +37,7 @@ The [[research/models_computation/recursive_source_guards/_index|recursive guard
 uses this as a transition through a nonperiodic integral shadow, alongside
 [[theory/models_computation/source_elimination/L5481_shadow_cycle_compilation/_index|L5481's periodic-root compiler]].
 Neither result supplies a complete selector on the complementary guards.
+
+## Roadmap
+
+The stated integral-cut shadow relay from $-3$ to $-5$ is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a complete selector on complementary guards that preserves the original rank threshold in [[research/models_computation/recursive_source_guards/_index|the recursive source-guard sketch]] remains open.

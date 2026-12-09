@@ -4,7 +4,7 @@ desc: "Complete author argument for L11959 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-10-29T07:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L11959_dyadic_band_horizon_windows/_proof
@@ -23,7 +23,7 @@ u_t(K)=2^(-t-qt) sum_(o=0..t) binom(t,o)3^(qo)=kappa^t.
 The affine map of a fixed K-step word has slope 3^o/2^K. Hence adding
 2^K to a adds 3^o to its endpoint. Nonnegative a stays nonnegative,
 while a-2^K stays negative under T, proving 0<=rho<3^o. The two
-next source-bit lifts differ by 3^o and have opposite parity. This
+next source-bit lifts differ by 3^o and have opposite parity. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This
 proves the stated two-child recurrence, including the ordinary integer
 odd predecessor guard y=2 mod 3 when it is inverted.
 

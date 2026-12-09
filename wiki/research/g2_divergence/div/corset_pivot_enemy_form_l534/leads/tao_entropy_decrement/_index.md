@@ -1,22 +1,19 @@
 ---
 name: research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement
 desc: |-
-  Open lead: Tao's entropy decrement argument (Forum Math. Pi 2016)
-  is a published non-counting cross-scale mechanism of exactly the
-  type this claim's capacity-honesty leg demands -- persistent
-  correlation priced as a telescoping mutual-information cost,
-  forcing sparse scales of near-independence with no counting
-  ceiling. The budget half of the argument transfers to one orbit,
-  and L31 frames the single-orbit entropy ledger; the per-scale
-  cost has no source in-tree: the return-gap pin (L341/L338)
-  prices an entry in pinned 2-adic bits, which is not yet a cost
-  in the ledger's currency. Tier-0 lead material.
+  Open lead: Tao's entropy decrement (Forum Math. Pi 2016) is a published
+  non-counting cross-scale tool matching this claim's capacity-honesty leg
+  -- pricing persistent correlation as telescoping mutual-information cost
+  to force sparse near-independent scales. Budget half transfers to one
+  orbit (L31 frames the single-orbit entropy ledger); per-scale cost lacks
+  an in-tree source: return-gap pin (L341/L338) prices 2-adic bits, not
+  ledger currency. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-04T04:03:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534/leads/tao_entropy_decrement

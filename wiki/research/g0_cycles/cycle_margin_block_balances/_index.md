@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T22:45:00Z
-updated: 2026-11-29T22:49:48Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/cycle_margin_block_balances
@@ -347,8 +347,8 @@ below 1 has `n = ceil(K theta)`. ∎
 
 **What is the preprint's.** Nikzad, Frinkle and Bagherzadeh, *On Bounds
 for Reciprocal Sums and Residues in Collatz Orbits, and Their
-Consequences* (hexagon:2611.00033v1, dated 26 October 2026, unrefereed;
-read at its address on 2026-11-29). For one finite path whose inputs are
+Consequences* (hexagon:2611.00033v1, dated 26 October 2026, unrefereed).
+For one finite path whose inputs are
 distinct, it has the two counts (its Lemma 2.14), the bound for the
 inputs above `2^1001` (its display (139)), the balance with its
 one-step bound and the negative test (its displays (140) to (142) and

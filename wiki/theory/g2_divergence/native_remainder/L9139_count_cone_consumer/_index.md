@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L9134]
 created: 2026-10-28T06:43:00Z
-updated: 2026-10-28T07:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9139 A future count cone forces divergent bounded-depth returns
@@ -42,3 +42,7 @@ $1/3$, but no supplier is proved.
 verification. The theorem is a consumer, not a solution of L528 or of its
 arbitrary-H2 extraction problem. Positive forcing is essential to growth:
 the $3x-1$ shifted cycle passes the count cone and remains periodic.
+
+## Roadmap
+
+The stated conditional two-sided count-cone consumer is closed at author standing (tier 0; no independent review or Lean formalization). Proving [[theory/g2_divergence/native_remainder/L9136_original_height_zero_budget/_index|the open original-height zero budget L9136]] and resolving arbitrary-H2 extraction remain open.

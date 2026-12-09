@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-12-05T02:46:56Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -39,16 +39,14 @@ L217's record-family geography. beta = 1/L3 reciprocates the
 ladder. No g2/z page outside this claim's lead folder cites
 L187.
 
-[[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing/]]: Open lead: three needs in three areas name one three-distance
-object -- (R-b)'s uniform-intercept timing lemma, L261's F3
-decomposition, L497's certified Sturmian frequency weights --
-while L217's geography pins three-distance necessity of first
-entrances on the record family and L188's rung-15601 census
-realizes the same rays in vivo. First-entrance timing on record
-families is the rotation-tracking clause (R-b) asks for, a
-defect-count form L583 bypasses (it records (R-b) dissolved in
-the values form); no g2/z or wall page outside this claim's lead
-folder references L217.
+[[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/record_family_timing/_index|record_family_timing/]]: Open lead: three areas name one three-distance object -- (R-b)'s
+uniform-intercept timing lemma, L261's F3 decomposition, L497's
+certified Sturmian frequency weights -- while L217 pins three-distance
+necessity of record-family first entrances and L188's rung-15601 census
+realizes them. Record-family first-entrance timing supplies (R-b)'s
+rotation-tracking clause, a defect-count form bypassed by L583
+(dissolving (R-b) in values form); no other g2/z or wall page cites
+L217.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/sep_intercept_supply/_index|sep_intercept_supply/]]: Open lead: the (R-b) door fences its timing machinery as literature
 "NOT consumed in-tree" -- but the tree holds it at tier 0: L381's

@@ -1,14 +1,13 @@
 ---
 name: theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion
 desc: |
-  Differential transcendence (hypertranscendence) of the Collatz generating
-  series F(X) on all zero-lower-even-density orbits, formal algebraic
-  independence of dilates F(X^(K_j)) on every not eventually periodic orbit
-  with R < 1, all-orbit exclusion of every explicit rational first-order ODE
-  and autonomous first-order ADE, exact integer-tail O(r^(d+2)) / Mahler U_d /
-  affine-dilate redistribution ceilings, single-scale linear-complexity shell
-  exclusion, signed literal threshold < 3.15582780 with N/ln N shortest-vector
-  growth, and live 250-run literal C = 1 height certificate H > 2^3737852.
+  Differential transcendence of Collatz generating series F(X) on all
+  zero-lower-even-density orbits, formal algebraic independence of dilates
+  F(X^(K_j)) on every non-eventually-periodic orbit with R < 1, all-orbit
+  exclusion of explicit rational first-order ODEs and autonomous first-order
+  ADEs, integer-tail O(r^(d+2)) / Mahler U_d / affine-dilate redistribution
+  ceilings, linear-complexity shell exclusion, signed literal threshold <
+  3.15582780 (N/ln N), and 250-run H > 2^3737852.
 tags: []
 sources: []
 id: L13726
@@ -114,7 +113,7 @@ tier: 0
 depends_on:
   - L13534
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T21:40:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion

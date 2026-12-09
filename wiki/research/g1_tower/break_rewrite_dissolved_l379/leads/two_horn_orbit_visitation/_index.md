@@ -1,22 +1,19 @@
 ---
 name: research/g1_tower/break_rewrite_dissolved_l379/leads/two_horn_orbit_visitation
 desc: |
-  Open lead: L379's break targets and the g2 kernel's F1 pointwise
-  object are windowed positional-visitation events for ONE cyclic
-  object -- the 2-orbit mod 3^n (2 a primitive root, so -1's
-  <2>-coset IS the orbit; L561's M_n(k) reads its index-3 <8>
-  sub-orbit) -- so one visitation law pays L527's break-ledger rate
-  and the power-of-three face of L528's coset-minimum gate at once,
-  with L567's priced index-3 descent the only seam between them (the
-  gate's S-unit conductors still need transport); L561's full-period
-  no-go transports -- both horns' floors must be windowed. Tier-0,
-  not probed.
+  Open lead: L379's break targets and g2 kernel's F1 pointwise object are
+  windowed positional-visitation events for one cyclic object -- the
+  2-orbit mod 3^n (2 primitive root, -1's <2>-coset is the orbit; L561's
+  M_n(k) reads its index-3 <8> sub-orbit) -- so one law pays L527's
+  break-ledger rate and L528's 3-power coset-minimum face via L567's
+  index-3 descent (S-unit conductors still need transport); L561's no-go
+  forces windowed floors. Tier-0, unprobed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:03:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/break_rewrite_dissolved_l379/leads/two_horn_orbit_visitation

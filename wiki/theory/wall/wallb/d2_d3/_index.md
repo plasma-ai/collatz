@@ -10,22 +10,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/d2_d3
 
 [[theory/wall/wallb/_index|..]]
 
-[[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): a fresh exact evaluator (exact window
-increment data, the s1/s2/s2a schedules, symbolic a + b log2(3)
-arithmetic) agrees MATCH-EXACT on (o, D, h0, h1) with the canonical
-evaluator (L167's, imported at run time, never copied) on 371
-seeded-random windows + 192 kill-family comparisons (156 distinct
-windows); the endpoint identity
-2^k x_k = 3^o x_0 + cp is asserted per random window. Seeded-random
-membership is reproducible via one MT19937 binary-float comparison.
-Proved; map: T, q = 3.
+[[theory/wall/wallb/d2_d3/L195_instrument_crosscheck/_index|L195_instrument_crosscheck/]]: L195 (door-2 instrument): fresh exact evaluator (exact window increments,
+s1/s2/s2a schedules, symbolic a + b log2(3) arithmetic) matches the
+canonical L167 evaluator (imported at run time, not copied) exactly on (o,
+D, h0, h1) across 371 seeded-random windows plus 192 kill-family comparisons
+(156 distinct windows), asserting 2^k x_k = 3^o x_0 + cp on each random
+window. Membership reproduced via MT19937 binary-float comparison. Proved;
+map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L196_four_family_farkas/_index|L196_four_family_farkas/]]: L196 (door-2 bar-FAIL, s1 with c < 1): for every rational c in
 (0, 1) there is NO growing-window certificate (R, delta > 0, n0)
@@ -130,15 +128,13 @@ kill's LP closure cannot be reproduced through class families at
 c = 1. Not a validity statement: the class is conditionally
 dead on H_Fa (L247). Map: T, q = 3.
 
-[[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558_horizon_non_closure_repair/]]: L558, successor to refuted L301: exact horizon-family
-responses with JUMP_X1 classified on its maximal parameter
-classes; the pure-alpha row is asserted only on one fixed class
-(in particular t == 3 mod 4). The necessary cone is nonempty,
-so the registered class-family closure does not transport to the
-horizon. Parts (i)--(ii) are self-contained; part (iii) consumes
-L198 and L199, both tier 0, and the class-unrealizability it
-cites from L199 is open there, so no tier lift is filed. Map: T,
-q = 3.
+[[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558_horizon_non_closure_repair/]]: L558 (successor to refuted L301): exact horizon-family responses with
+JUMP_X1 classified on maximal parameter classes; the pure-alpha row is
+asserted only on one fixed class (t == 3 mod 4). The necessary cone is
+nonempty, so class-family closure does not transport to the horizon. Parts
+(i)-(ii) are self-contained; part (iii) uses tier-0 L198 and L199 (whose
+class-unrealizability stays open there), so no tier lift is filed. Map: T, q
+= 3.
 
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559_chain_ledger_repair/]]: L559 (quantifier-honest successor to L246): horizon-window
 validity telescopes along composable shortcut-map hop chains.
@@ -158,14 +154,13 @@ within d steps (k*+1 <= j <= k*+1+d); an in-window l=1 event with
 m <= -5 is confined to a <= 3-step layer at Q in [t, t+2].
 Candidate proof, tier 0. Map: T, q = 3.
 
-[[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644_drift_carry_identity_and_p1/]]: L644 (the drift/carry defect identity and the P+ arm): eta_j =
-zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j on every
-agreed itinerary (I); every positive-margin event must spend the
-companion's 2l-bit lead first (P1), forcing S_j >= 2l (C1); the
-H2-conditional epoch corridor for in-window l=1 events (K);
-addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
-of the door's published identity), valuation-1 run rigidity (V),
-the valuation budget (B). Candidate proof, tier 0. Map: T, q = 3.
+[[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644_drift_carry_identity_and_p1/]]: L644 (drift/carry defect identity and P+ arm): exact identity eta_j =
+zeta_j - zeta'_j 2^(-e_j) gives eta_j < zeta_j on every agreed itinerary (I); every
+positive-margin event spends the companion's 2l-bit lead first (P1), forcing
+S_j >= 2l (C1); H2-conditional epoch corridor for in-window l = 1 events
+(K); plus addenda for offset = log-ratio of 3^(j+1)/h (L), valuation-1 run
+rigidity (V), and valuation budget (B). Candidate proof, tier 0. Map: T, q =
+3.
 
 [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645_drift_threshold/]]: L645 (the drift-threshold lemma, repaired T0-T6 + the event-pair
 law T7-T9): the all-epoch transition law (GT) with explicit

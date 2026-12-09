@@ -2,19 +2,17 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall
 title: The p-adic depth wall at the corner's pivot cell
 desc: |
-  The carry target's local structure is exactly the dynamics: mod 2^h
-  the carry set decodes to the forward orbit (Terras-Everett), mod
-  3^m to the branching backward orbit. The 2-adic one is closed by a
-  certified deficit >= 9.8e19 bits, the 3-adic one empty by theorem
-  below depth A/6 (open above it), and every invertible modulus up to
-  ~1.2e20 is blind. Each listed local direction is thus dynamics,
-  fenced or walled below its threshold; the proposed survivor is a
-  global oriented comparison at the full modulus. Tier 0, rungs per
-  result.
+  Carry target's local structure is the dynamics: mod 2^h decodes to
+  forward orbit (Terras-Everett), mod 3^m to branching backward orbit.
+  2-adic side is closed by certified deficit >= 9.8e19 bits, 3-adic empty
+  by theorem below depth A/6 (open above), and every invertible modulus up
+  to ~1.2e20 is blind. Every listed local direction is thus dynamics,
+  walled below threshold; proposed survivor is global oriented comparison
+  at full modulus. Tier 0, rungs per result.
 tags: []
 sources: []
 created: 2026-07-31T14:29:00Z
-updated: 2026-10-07T21:35:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # The p-adic depth wall at the corner's pivot cell

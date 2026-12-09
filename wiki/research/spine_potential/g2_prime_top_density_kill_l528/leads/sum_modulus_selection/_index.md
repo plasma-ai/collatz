@@ -13,7 +13,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-09-09T00:40:00Z
-updated: 2026-10-22T00:19:22Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection
@@ -78,28 +78,27 @@ and witness heights at most 6, the end-defect and EF28 controls with
 lambda_(r+1) = g_0, interior controls, witness shapes, and EF28 with a
 declared Thue-Morse tail. Finite; decides nothing infinite.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/integrated_selector_sketch/_index|integrated_selector_sketch/]]: Composes integral lifting with the same-level modular consumer and
-weighted order and height with their separate escape condition.
-Exact modular corrections and grouped remainder lifts pay supplied
-character classes. A qualified whole-family failure rejects a local
-contraction; its finite repair does not supply unbounded favorable
-levels. The weighted output quotient has a paid correction but no
-escaping-height bound. Real separation is paid on a fixed paired
-source class. Both general source estimates remain open.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/integrated_selector_sketch/_index|integrated_selector_sketch/]]: Composes integral lifting with same-level modular consumer and weighted
+order/height with their separate escape condition. Exact modular
+corrections and grouped remainder lifts pay supplied character classes.
+Qualified whole-family failure rejects local contraction; its finite
+repair gives no unbounded favorable levels. Weighted output quotient has
+paid correction without escaping-height bound. Real separation pays on a
+fixed paired class. General source estimates open.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/lower_degree_selection/_index|lower_degree_selection/]]: A lower-degree family pays for every admissible polynomial shift and
 supplies rational joint-root escape. A bilinear integral construction
 has an explicit sufficient cost. A finite normal prefix defeats a
 stronger global scalar-map bound, leaving actual-source selection open.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/minor_content_selection/_index|minor_content_selection/]]: Tests the common-content circuit bound on actual signed low-collision
-jump windows. A cyclic pivot quotient gives a different full rational
-spanning construction from congruence lattices. Complete residue
-covers and original-coordinate anchor completion isolate arithmetic
-inputs. An all-witness obstruction and a first-failure selector make
-level selection part of the remaining universal height argument.
-Division at one completes a short sum-zero space or forces a long
-exact prefix with a same-prime unit constant coefficient.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/minor_content_selection/_index|minor_content_selection/]]: Tests common-content circuit bound on signed low-collision jump windows.
+Cyclic pivot quotient gives a distinct full rational spanning
+construction from congruence lattices. Complete residue covers and
+original-coordinate anchor completion isolate arithmetic inputs. An
+all-witness obstruction and first-failure selector tie level selection
+to the universal height argument. Division at 1 completes a short
+sum-zero space or forces a long exact prefix with same-prime unit
+constant.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/modular_fiber_count|modular_fiber_count]]: Exact weighted fiber counts characterize short modular witnesses.
 The proposed inverse-concentration import lacks its polynomial

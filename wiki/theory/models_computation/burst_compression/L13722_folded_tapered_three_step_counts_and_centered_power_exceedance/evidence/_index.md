@@ -1,18 +1,17 @@
 ---
 name: theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence
 desc: |
-  Exact rational, int64-exact, and 110-dps mpmath interval verification
-  for L13722: full 38-box / 4096-cell Pade cover and Hermite majorant
-  (< 0.31984), full L = 6 degree-48 folded-superdigit convolution and
-  five folded norm bounds (< 0.277809), full dyadic subdivision for the
-  > 2775/10000 architecture barrier, exact additive energy E_k(l) =
-  (2^k + 2)^l and sigma(1) > 11/40, certified tail-bounded P(8/9),
-  Hankel divisibility, 4096-bit word W, 36/145 split check, and full
-  2-period 8^5-step band discrepancy scan for dim_H > 5/6.
+  Exact rational, int64-exact, and 110-dps mpmath.iv verification for L13722:
+  38-box / 4096-cell Pade cover and Hermite majorant (< 0.31984), L = 6
+  degree-48 folded-superdigit convolution and five norm bounds (< 0.277809),
+  dyadic subdivision for > 2775/10000 barrier, exact additive energy E_k(l) =
+  (2^k + 2)^l and sigma(1) > 11/40, certified P(8/9), Hankel divisibility,
+  4096-bit word W, 36/145 split check, and 2-period 8^5-step band discrepancy
+  scan for dim_H > 5/6.
 tags: []
 sources: []
 created: 2026-12-08T14:46:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence

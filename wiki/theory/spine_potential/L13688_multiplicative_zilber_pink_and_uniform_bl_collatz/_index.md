@@ -1,14 +1,13 @@
 ---
 name: theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz
 desc: |
-  Conditional on provisional Alpoge statements L13675, L13676, and
-  L13671, constructs an explicit MixedShimura.Datum realizing G_m^d(C),
-  proves uniform word-length-independent bounds <= ack(26, d + 6) on
-  algebraic seeds along post-gap Collatz curves C'_d admitting any two
-  multiplicative relations modulo <mu_infty, 2, 3> with arbitrary wild
-  primes p >= 5 (plus a 4-step L13676 height/degree bridge), and proves
-  the L13671 k = 2 Kummer lift over arbitrary Q(t) alongside the sharp
-  k >= 3 affine-line wall.
+  Conditional on provisional Alpoge statements L13675, L13676, L13671:
+  constructs an explicit MixedShimura.Datum realizing G_m^d(C); proves uniform
+  word-length-independent bounds <= ack(26, d+6) on algebraic seeds along
+  post-gap Collatz curves C'_d admitting any two multiplicative relations mod
+  <mu_infty, 2, 3> with arbitrary wild primes p >= 5 (plus a 4-step L13676
+  height/degree bridge); and proves the L13671 k = 2 Kummer lift over Q(t)
+  alongside the sharp k >= 3 affine-line wall.
 tags: []
 sources: []
 id: L13688
@@ -78,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L580, L13499, L13503, L13671, L13675, L13676]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz

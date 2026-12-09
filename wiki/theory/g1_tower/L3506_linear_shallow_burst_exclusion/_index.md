@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:17:05Z
-updated: 2026-10-27T09:17:05Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Original-bank exclusion of linear shallow bursts
@@ -42,3 +42,7 @@ fully charged affine certificates. Its
 [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/limits|nonuniform transfer]] remains open. The
 [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/evidence/_index|portable evidence]] reconstructs the polynomials and tests their
 orders, complete contents, literal norms and sign guards.
+
+## Roadmap
+
+The stated exclusion of the growing shallow-burst formal H1 family is closed at author standing (tier 0; no independent review or Lean formalization). Establishing nonuniform transfer to arbitrary H1 tapes in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/limits|the compressed-sources limits analysis]] remains open.

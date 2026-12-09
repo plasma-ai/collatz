@@ -5,7 +5,7 @@ desc: "An exact selected-price recurrence, its unproved acquisition estimate, an
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Selected normal-order replenishment — proof
@@ -94,7 +94,7 @@ would therefore prove the desired contradiction. This observation does
 not prohibit such a proof. The acquisition estimate under actual H1 is
 unknown here; neither finite tests nor homogeneous shortness supplies it.
 The full conditional Q2-ESC supplier is equivalent to L527 by this consumer
-and vacuity, not a referee-confirmed weaker keystone.
+and vacuity, not an independently confirmed weaker keystone.
 
 ## Fixed rational spans require new directions
 

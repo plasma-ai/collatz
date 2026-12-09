@@ -1,20 +1,17 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 desc: |
-  Independent verification records for L325: refutation_review_3/ holds
-  the third fresh-context refutation-charge whole-claim review, of the
-  statement as frozen at 2026-11-11T00:26:38Z with the base time of (e)
-  fixed -- the reviewer's report (verdict refutation-failed), the separate
-  grader's grade (PASS; the tier-1 acceptance) and an earlier VOID grade of
-  the same record -- the record the card's tier 1 cites; refutation_review_2/
-  and refutation_review/ hold the second and the first, of the statement as
-  it stood on 2026-10-07 and on 2026-09-18, each graded PASS for that text;
-  beside them, the earlier log-bracket leg main.py and the
-  kernel_correspondence note, neither a tier record.
+  Independent verification records for L325: refutation_review_3/ holds the
+  third fresh-context review of the statement frozen 2026-11-11T00:26:38Z with
+  base time of (e) fixed (verdict refutation-failed; grade PASS, tier-1
+  acceptance cited by L325; earlier VOID grade kept); refutation_review_2/ and
+  refutation_review/ hold the 2026-10-07 and 2026-09-18 reviews (both PASS for
+  those texts); plus non-tier log-bracket leg main.py and
+  kernel_correspondence note.
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
@@ -31,14 +28,12 @@ whole-statement audit is the open tier-2 gate.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L325 as of
-2026-09-18: the reviewer's report (verdict refutation-failed on
-the whole statement; six findings, none load-bearing) and the separate
-grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
-fresh-context sessions identified by role and model, with the reviewer's
-two runnable legs, the eight planted controls as run and the grader's
-spot-check; the record L325's tier 1 cited for the statement as it stood
-before 2026-10-07.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L325 as of 2026-09-18,
+by separate fresh-context reviewer and grader sessions: reviewer's report
+(verdict refutation-failed on whole statement; six non-load-bearing
+findings) with two runnable legs and eight planted controls, and grader's
+grade (PASS; tier-1 acceptance, tier 2 declined) with spot-check. Record
+cited by L325's tier 1 for the pre-2026-10-07 statement.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Second refutation-charge whole-claim review of L325, of the statement as
 corrected on 2026-10-07: the reviewer's report (Opus 5.5; verdict
@@ -47,15 +42,13 @@ refutation-failed, four wording findings) and the separate grader's grade
 2 declined), with the reviewer's legs and the grader's spot-check; it
 does not warrant the statement as repaired after it.
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Third refutation-charge whole-claim review of L325, of the statement as
-frozen at 2026-11-11T00:26:38Z with the base time of (e) fixed: the
-reviewer's report (Claude Opus 5.5; verdict refutation-failed, five
-findings, none a counterexample or an unproved load-bearing step) with
-its 28 independent checks and its sealed rerun of the author evidence,
-the separate grader's grade (Claude Opus 5.5; PASS, the tier-1
-acceptance L325's tier 1 cites, x_{s_0} and x_k in (e) read as T-clock
-values, the Scope paragraph's tame-face exclusion outside it) with its
-checks, and an earlier VOID grade made before the report was filed.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Third refutation-charge whole-claim review of L325 frozen
+2026-11-11T00:26:38Z (base time of (e) fixed): fresh-context reviewer's
+report (verdict refutation-failed; five findings, none a counterexample or
+unproved load-bearing step) with 28 checks and sealed rerun of author
+evidence; separate fresh-context grader's grade (PASS; tier-1 acceptance
+cited by L325, x_{s_0}, x_k in (e) as T-clock values, Scope tame-face
+exclusion outside it) with checks; plus earlier VOID grade.
 
 ***
 

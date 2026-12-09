@@ -34,7 +34,7 @@ depends_on:
   - L2
   - L3
 created: 2026-07-23T17:10:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L5_real_relaxation_barrier
@@ -48,7 +48,6 @@ consequences with the exact list of relaxed constraints.
 [[theory/g0_cycles/L5_real_relaxation_barrier/evidence/_index|evidence/]]: Machine evidence for L5: certified upper-convergent enumeration,
 exact witness inequalities at small floors, the certified
 witness condition at the 2^71 floor, and floor/sign controls.
-Run: python main.py [--quick].
 
 ***
 

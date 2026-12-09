@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:40:00Z
-updated: 2026-10-07T21:18:08Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/storage_immune_window
@@ -50,7 +50,7 @@ schedules the Mersenne factor is 1 and the display reads
 `− Sum_i 2^{r_i + d_i} 3^{−(d_0 + ... + d_i)}` (formula verified against
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s carry recurrence — the
 independent carry and block-series computations agree modulo `2^{10000}` on
-every tested schedule; tier read live at filing: L601 proved 0).
+every tested schedule; L601 is proved, tier 0).
 
 Discovery: every INTEGER-ratio geometric schedule (`c >= 2`) lies outside
 the window and is already storage-dead — the window forces the

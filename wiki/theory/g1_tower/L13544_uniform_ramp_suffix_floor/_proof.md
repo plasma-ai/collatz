@@ -1,18 +1,16 @@
 ---
 name: theory/g1_tower/L13544_uniform_ramp_suffix_floor/_proof
 desc: |
-  The proof of L13544. The reset of one run and its telescope along a
-  segment of 2n runs give a polynomial with a rational point of high
-  2-adic order; the strict convexity of the exponents makes a Hankel
-  determinant nonzero for every tape, so the rows of order 2n have
-  degree at least n and two of them have independent values; a row
-  with bounded coefficients then gives a nonzero integer divisible by
-  a large power of 2; and a reduced basis of the lattice of a longer
-  word carries the bound to every later order.
+  Proof of L13544. Telescoping one-run resets over 2n runs yields a polynomial
+  with a rational point of high 2-adic order; strict exponent convexity makes
+  a Hankel determinant nonzero for every tape, forcing rows of order 2n to
+  have degree >= n with two independent values. A bounded-coefficient row
+  yields a nonzero integer divisible by a large power of 2, and a reduced
+  basis of a longer word's lattice propagates the bound to every later order.
 tags: []
 sources: []
 created: 2026-12-02T22:45:00Z
-updated: 2026-12-02T22:45:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13544_uniform_ramp_suffix_floor/_proof

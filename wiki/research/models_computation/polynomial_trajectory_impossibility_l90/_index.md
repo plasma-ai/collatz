@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/polynomial_trajectory_impossibility_l90
 desc: |
-  Around the polynomial trajectory kill: the residual gap outside the
-  killed class (non-integer or super-polynomial growth, unbounded
-  2-adic keying, lexicographic or ordinal targets, non-factoring
-  measures), where any surviving shape must live; a d = 2
-  trajectory-window grid reported as run (28 systems, all UNSAT,
-  Farkas duals independently re-verified) with no record retained;
-  and the walled adversarial program (existence attack,
-  re-derivation, definition-order probe, D' falsifier, segment
-  census).
+  Around polynomial trajectory kill: residual gap outside killed class
+  (non-integer/super-polynomial growth, unbounded 2-adic keying,
+  lexicographic/ordinal targets, non-factoring measures) where survivors
+  must live; a reported d = 2 trajectory-window grid (28 UNSAT systems,
+  independently re-verified Farkas duals; no record retained); and walled
+  adversarial program (existence attack, re-derivation, definition-order
+  probe, D' falsifier, segment census).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:34:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90

@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-28T22:54:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Uniform height of a minimum binary recurrence
@@ -38,3 +38,7 @@ Lean proof is claimed. The finite checks are described in
 [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|the deterministic evidence index]]. From the
 repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite checks do
 not replace a proof or construct an infinite ordinary source.
+
+## Roadmap
+
+The stated uniform primitive binary-recurrence height bound is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a low-complexity or high-complexity condition on actual integer orbits beyond [[theory/models_computation/L10896_paid_low_recurrence_source_bound/_index|L10896]] (proved, tier 0) remains unresolved.

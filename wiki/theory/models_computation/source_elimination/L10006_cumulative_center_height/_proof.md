@@ -4,7 +4,7 @@ desc: "A repeated seven-letter block makes the sum of successive pulled-back cen
 tags: []
 sources: []
 created: "2026-10-28T10:00:00Z"
-updated: 2026-10-28T11:05:44Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10006_cumulative_center_height/_proof
@@ -14,7 +14,7 @@ updated: 2026-10-28T11:05:44Z
 ## Finite original lifts and blocking
 
 Put W=OOEOOOE, F_m=OOOO W^m and L=4+7m. Each finite native
-word determines a unique source residue modulo 2^L. Pin its endpoint
+word determines a unique source residue modulo 2^L. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Pin its endpoint
 odd to determine a residue Y modulo 2^(L+1). Its initial OOOO makes
 Y=9 modulo 16. The progression A=A0+DA*j, A0=121033243190,
 DA=125524238436, parametrizes all such Y residues: LTE gives

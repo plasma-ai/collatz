@@ -5,7 +5,7 @@ desc: "Exact proof, controls and limitations of L4601."
 tags: []
 sources: []
 created: 2026-10-26T21:36:42Z
-updated: 2026-10-26T21:36:42Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Bernoulli rational-affine companions coalesce or have unbounded discrepancy — argument
@@ -60,6 +60,7 @@ Thus infinitely many selections give the asserted drift when biased and
 cannot give a bounded discrepancy when unbiased. Finitely many selections
 give identical aligned parity tails. Parity coding is injective on $\mathbb
 Z_2$, because each initial $j$-bit word specifies one residue modulo $2^j$.
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 The aligned orbit values therefore agree from that time onward.
 
 Conditioning on the initial integrality cylinder does not change future fresh

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry
 """Exact toy fibers: scalar q-period law, deformed control, phase stabilizers."""
 import json, math
 

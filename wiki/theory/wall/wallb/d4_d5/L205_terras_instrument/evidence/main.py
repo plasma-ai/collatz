@@ -71,10 +71,13 @@ calculus of the wallb evidence corpus and is verified in-file
 Runtime: --quick ~1 s; full (default) ~4 s.
 """
 
+from __future__ import annotations
+
 import json
 import os
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -83,11 +86,13 @@ from tools import Checker, evidence_parser
 # ----------------------------------------------------------------------
 
 
-def step(x, q=3, c=1):
+def step(x: Any, q: Any = 3, c: Any = 1) -> Any:
+    """Compute step."""
     return x // 2 if x % 2 == 0 else (q * x + c) // 2
 
 
-def word_of(x, k, q=3, c=1):
+def word_of(x: Any, k: Any, q: Any = 3, c: Any = 1) -> Any:
+    """Compute word of."""
     w = []
     for _ in range(k):
         w.append(x % 2)
@@ -95,7 +100,8 @@ def word_of(x, k, q=3, c=1):
     return tuple(w)
 
 
-def orbit(x, k, q=3, c=1):
+def orbit(x: Any, k: Any, q: Any = 3, c: Any = 1) -> Any:
+    """Compute orbit."""
     xs = [x]
     for _ in range(k):
         x = step(x, q, c)
@@ -103,32 +109,34 @@ def orbit(x, k, q=3, c=1):
     return xs
 
 
-def window_affine(w, q=3, c=1):
+def window_affine(w: Any, q: Any = 3, c: Any = 1) -> Any:
     """(o, c_w) with x_k 2^k = q^o x_0 + c_w on the word's class."""
     o, cw = 0, 0
     for i, letter in enumerate(w):
         if letter == 1:
-            o, cw = o + 1, q * cw + c * 2 ** i
+            o, cw = o + 1, q * cw + c * 2**i
     return o, cw
 
 
-def bijection_ok(k, q, c):
+def bijection_ok(k: Any, q: Any, c: Any) -> Any:
+    """Compute bijection ok."""
     seen = set()
-    base = 2 ** (k + 6) * 2 ** k
-    for a in range(2 ** k):
+    base = 2 ** (k + 6) * 2**k
+    for a in range(2**k):
         w = word_of(a + base, k, q, c)
         if w in seen:
             return False
         seen.add(w)
-    return len(seen) == 2 ** k
+    return len(seen) == 2**k
 
 
-def window_identity_ok(samples, k, q, c):
+def window_identity_ok(samples: Any, k: Any, q: Any, c: Any) -> Any:
+    """Compute window identity ok."""
     for x0 in samples:
         xs = orbit(x0, k, q, c)
         w = word_of(x0, k, q, c)
         o, cw = window_affine(w, q, c)
-        if xs[k] * 2 ** k != q ** o * x0 + cw:
+        if xs[k] * 2**k != q**o * x0 + cw:
             return False
         if not (cw >= 0 if c == 1 else cw <= 0):
             return False
@@ -140,15 +148,20 @@ def window_identity_ok(samples, k, q, c):
 # ----------------------------------------------------------------------
 
 
-def o_star(q, K):
+def o_star(q: Any, K: Any) -> Any:
+    """Compute o star."""
     o = 0
-    while o + 1 <= K and q ** (o + 1) < 2 ** K:
+    while o + 1 <= K and q ** (o + 1) < 2**K:
         o += 1
-    assert q ** o < 2 ** K and (o == K or q ** (o + 1) >= 2 ** K)
+    if not (q**o < 2**K and (o == K or q ** (o + 1) >= 2**K)):
+        raise AssertionError(
+            'check failed: q ** o < 2 ** K and (o == K or q ** (o + 1) >= 2 ** K)'
+        )
     return o
 
 
-def binom(n, k):
+def binom(n: Any, k: Any) -> Any:
+    """Compute binom."""
     if k < 0 or k > n:
         return 0
     r = 1
@@ -157,79 +170,80 @@ def binom(n, k):
     return r
 
 
-def eps_budget(q, K):
+def eps_budget(q: Any, K: Any) -> Any:
+    """Compute eps budget."""
     os_ = o_star(q, K)
-    return Fraction(
-        sum(binom(K, j) for j in range(os_ + 1, K + 1)), 2 ** K
-    )
+    return Fraction(sum(binom(K, j) for j in range(os_ + 1, K + 1)), 2**K)
 
 
-def class_decision(K, a, q, c, n0):
-    """Exact per-class verdict at window K for the class a mod 2^K,
-    decided at the first member > n0 (the binding member: ratio
-    decreasing in x at c = +1; limit decision covers c = -1)."""
-    x = a + 2 ** K * ((n0 - a) // 2 ** K + 1)
+def class_decision(K: Any, a: Any, q: Any, c: Any, n0: Any) -> Any:
+    """Exact per-class verdict at window K for the class a mod 2^K, decided at the first member > n0 (the binding member: ratio decreasing in x at c = +1; limit decision covers c = -1)."""
+    x = a + 2**K * ((n0 - a) // 2**K + 1)
     w = word_of(x, K, q, c)
     o, cw = window_affine(w, q, c)
-    if abs(cw) > q ** o * 2 ** (K - o):
+    if abs(cw) > q**o * 2 ** (K - o):
         return None  # window-constant bound (the forcing slack input)
     os_ = o_star(q, K)
-    lhs = (q ** o * x + cw) ** 2
-    rhs = 2 ** K * q ** os_ * x ** 2
+    lhs = (q**o * x + cw) ** 2
+    rhs = 2**K * q**os_ * x**2
     exceptional = o > os_
     if not exceptional:
-        if c == -1 and q ** (2 * o) > 2 ** K * q ** os_:
+        if c == -1 and q ** (2 * o) > 2**K * q**os_:
             return None  # limit decision fails: REFUSED
         if lhs > rhs:
             return None  # finite check fails: REFUSED
         # constructive Terras ingredient: genuine below-start descent.
-        if not q ** o * x + cw < 2 ** K * x:
+        if not q**o * x + cw < 2**K * x:
             return None
     return {
-        "class": a,
-        "word": "".join(map(str, w)),
-        "o": o,
-        "c_w": cw,
-        "verdict": "EXCEPTIONAL" if exceptional else "VALID-DECREASE",
-        "check_x": x,
-        "lhs": lhs,
-        "rhs": rhs,
+        'class': a,
+        'word': ''.join(map(str, w)),
+        'o': o,
+        'c_w': cw,
+        'verdict': 'EXCEPTIONAL' if exceptional else 'VALID-DECREASE',
+        'check_x': x,
+        'lhs': lhs,
+        'rhs': rhs,
     }
 
 
-def build_certificate(K, q, c):
-    """Full per-class certificate at n0 = 2^(2K+6); returns None if
-    any admitted class is refused (i.e. n0 would need a raise --
-    the row claims it never does)."""
+def build_certificate(K: Any, q: Any, c: Any) -> Any:
+    """Full per-class certificate at n0 = 2^(2K+6); returns None if any admitted class is refused (i.e.
+
+    n0 would need a raise -- the row claims it never does).
+    """
     n0 = 2 ** (2 * K + 6)
     rows = []
-    for a in range(2 ** K):
+    for a in range(2**K):
         r = class_decision(K, a, q, c, n0)
         if r is None:
             return None
         rows.append(r)
-    n_exc = sum(1 for r in rows if r["verdict"] == "EXCEPTIONAL")
-    if Fraction(n_exc, 2 ** K) != eps_budget(q, K):
+    n_exc = sum(1 for r in rows if r['verdict'] == 'EXCEPTIONAL')
+    if Fraction(n_exc, 2**K) != eps_budget(q, K):
         return None
     return {
-        "q": q, "c": c, "K": K, "o_star": o_star(q, K), "n0": n0,
-        "delta_sym": f"(K - o_star*log2({q}))/2",
-        "eps_num": n_exc, "eps_den": 2 ** K, "classes": rows,
+        'q': q,
+        'c': c,
+        'K': K,
+        'o_star': o_star(q, K),
+        'n0': n0,
+        'delta_sym': f'(K - o_star*log2({q}))/2',
+        'eps_num': n_exc,
+        'eps_den': 2**K,
+        'classes': rows,
     }
 
 
-def twin_identity_ok(K):
-    """SIGMA leg arithmetic: identical exceptional word sets both
-    signs, twin admitted classes pass the limit decision."""
+def twin_identity_ok(K: Any) -> Any:
+    """SIGMA leg arithmetic: identical exceptional word sets both signs, twin admitted classes pass the limit decision."""
     plus = build_certificate(K, 3, 1)
     minus = build_certificate(K, 3, -1)
     if plus is None or minus is None:
         return False
-    e1 = {r["word"] for r in plus["classes"]
-          if r["verdict"] == "EXCEPTIONAL"}
-    e2 = {r["word"] for r in minus["classes"]
-          if r["verdict"] == "EXCEPTIONAL"}
-    return e1 == e2 and len(e1) == plus["eps_num"]
+    e1 = {r['word'] for r in plus['classes'] if r['verdict'] == 'EXCEPTIONAL'}
+    e2 = {r['word'] for r in minus['classes'] if r['verdict'] == 'EXCEPTIONAL'}
+    return e1 == e2 and len(e1) == plus['eps_num']
 
 
 # ----------------------------------------------------------------------
@@ -237,63 +251,61 @@ def twin_identity_ok(K):
 # ----------------------------------------------------------------------
 
 
-def anchor_exhibit_ok(K, q):
-    """Anchor family in the heavy class 1^K at members ~2^186; at
-    q = 3 the class is 2^K - 1; general q: -(q-2)^{-1} mod 2^K."""
+def anchor_exhibit_ok(K: Any, q: Any) -> Any:
+    """Anchor family in the heavy class 1^K at members ~2^186; at q = 3 the class is 2^K - 1; general q: -(q-2)^{-1} mod 2^K."""
     ones = tuple([1] * K)
     os_ = o_star(q, K)
-    if not K > os_:          # 1^K is heavy: o = K > o*
+    if not os_ < K:  # 1^K is heavy: o = K > o*
         return False
-    inv = pow(q - 2, -1, 2 ** K)
-    anchor_cls = (-inv) % 2 ** K
-    if q == 3 and anchor_cls != 2 ** K - 1:
+    inv = pow(q - 2, -1, 2**K)
+    anchor_cls = (-inv) % 2**K
+    if q == 3 and anchor_cls != 2**K - 1:
         return False
     maxbits = 0
     for t in (K + 6, 96, 186):
-        for w in (0, 5, 2 ** 40 + 3):
+        for w in (0, 5, 2**40 + 3):
             if q == 3:
-                x0 = 2 ** t * (2 * w + 1) - 1
+                x0 = 2**t * (2 * w + 1) - 1
             else:
-                x0 = anchor_cls + 2 ** K * (2 ** (t + 40) + w)
+                x0 = anchor_cls + 2**K * (2 ** (t + 40) + w)
             if word_of(x0, K, q, 1) != ones:
                 return False
-            if x0 % 2 ** K != anchor_cls:
+            if x0 % 2**K != anchor_cls:
                 return False
             maxbits = max(maxbits, x0.bit_length())
     # (C1) refutation signs: K(L_q - 1) > 0 (q^K > 2^K) and
     # delta > 0 (q^{o*} < 2^K), by integer power comparison.
-    return maxbits > 180 and q ** K > 2 ** K and q ** os_ < 2 ** K
+    return maxbits > 180 and q**K > 2**K and q**os_ < 2**K
 
 
-def jump_words_ok(K):
-    """Both jump words admitted for K >= 2 with exact decrease at a
-    large member of their classes; K = 1 note checked separately."""
-    assert K >= 2
+def jump_words_ok(K: Any) -> Any:
+    """Both jump words admitted for K >= 2 with exact decrease at a large member of their classes; K = 1 note checked separately."""
+    if not (K >= 2):
+        raise AssertionError('check failed: K >= 2')
     os_ = o_star(3, K)
     if os_ < 1:
         return False
     for t in (K + 6, 186):
-        u0 = 2 ** K * (2 ** t * (2 * 3 + 1) - 1)          # JUMP_X1
+        u0 = 2**K * (2**t * (2 * 3 + 1) - 1)  # JUMP_X1
         r_t = 1 if t % 2 == 1 else 5
         z = (2 ** (t + 1) * (6 * 3 + r_t) - 1) // 3
         if 3 * z + 1 != 2 ** (t + 1) * (6 * 3 + r_t):
             return False
-        v0 = 2 ** (K - 1) * z                             # JUMP_X
-        for x0, w_exp in ((u0, tuple([0] * K)),
-                          (v0, tuple([0] * (K - 1)) + (1,))):
+        v0 = 2 ** (K - 1) * z  # JUMP_X
+        for x0, w_exp in ((u0, tuple([0] * K)), (v0, (*tuple([0] * (K - 1)), 1))):
             w = word_of(x0, K)
             if w != w_exp:
                 return False
             o, cw = window_affine(w)
             if o > os_:
                 return False
-            x = x0 + 2 ** (2 * K + 8) * 2 ** K   # large class member
-            if (3 ** o * x + cw) ** 2 > 2 ** K * 3 ** os_ * x ** 2:
+            x = x0 + 2 ** (2 * K + 8) * 2**K  # large class member
+            if (3**o * x + cw) ** 2 > 2**K * 3**os_ * x**2:
                 return False
     return True
 
 
-def k1_word_note_ok():
+def k1_word_note_ok() -> Any:
     """o*_3(1) = 0 and the word (1) is heavy at K = 1."""
     return o_star(3, 1) == 0 and window_affine((1,))[0] > 0
 
@@ -303,16 +315,16 @@ def k1_word_note_ok():
 # ----------------------------------------------------------------------
 
 
-def log2_3_enclosure():
-    """Rational lo < log2 3 < hi by integer power comparison at
-    convergent scales: 3^b vs 2^a decides which side a/b sits on."""
+def log2_3_enclosure() -> Any:
+    """Rational lo < log2 3 < hi by integer power comparison at convergent scales: 3^b vs 2^a decides which side a/b sits on."""
     lo, hi = Fraction(1), Fraction(2)
     for a, b in ((1054, 665), (24727, 15601), (50508, 31867)):
-        if 3 ** b > 2 ** a:
+        if 3**b > 2**a:
             lo = max(lo, Fraction(a, b))
         else:
             hi = min(hi, Fraction(a, b))
-    assert lo < hi
+    if not (lo < hi):
+        raise AssertionError('check failed: lo < hi')
     return lo, hi
 
 
@@ -320,37 +332,25 @@ P8_LO = Fraction(615915520, 77288201481)
 P8_HI = Fraction(615956480, 77288111369)
 
 
-def p_star_8_bracket_ok():
-    """p*_3(8) = delta/(K(L_3 - 1) + s_K + delta) with K = 8,
-    o* = 5, s_8 = 2^-20 reduces to (8 - 5t)/(11t - 8 + 2^-19) at
-    t = log2 3 -- strictly decreasing in t on the relevant range, so
-    the enclosure of t converts to an enclosure of p*."""
+def p_star_8_bracket_ok() -> Any:
+    """P*_3(8) = delta/(K(L_3 - 1) + s_K + delta) with K = 8, o* = 5, s_8 = 2^-20 reduces to (8 - 5t)/(11t - 8 + 2^-19) at t = log2 3 -- strictly decreasing in t on the relevant range, so the enclosure of t converts to an enclosure of p*."""
     if o_star(3, 8) != 5:
         return False
 
-    def p_of(t):
-        return (8 - 5 * t) / (11 * t - 8 + Fraction(1, 2 ** 19))
+    def p_of(t: Any) -> Any:
+        return (8 - 5 * t) / (11 * t - 8 + Fraction(1, 2**19))
 
     tlo, thi = log2_3_enclosure()
-    p_lo, p_hi = p_of(thi), p_of(tlo)   # decreasing in t
-    return (
-        0 < p_lo <= p_hi
-        and P8_LO < P8_HI
-        and P8_LO <= p_lo
-        and p_hi <= P8_HI
-    )
+    p_lo, p_hi = p_of(thi), p_of(tlo)  # decreasing in t
+    return 0 < p_lo <= p_hi and P8_LO < P8_HI and p_lo >= P8_LO and p_hi <= P8_HI
 
 
-def forcing_instance_ok(q=3):
-    """The forcing engine replayed exactly on an explicit orbit
-    segment: per-block squared bounds (admitted: the class decision;
-    exceptional: (q^o s + c_w)^2 <= 4 q^{2K} s^2 from c_w <= q^K,
-    s >= 1) telescoped into one exact big-integer endpoint
-    inequality over the maximal prefix of block starts >= n0."""
+def forcing_instance_ok(q: Any = 3) -> Any:
+    """The forcing engine replayed exactly on an explicit orbit segment: per-block squared bounds (admitted: the class decision; exceptional: (q^o s + c_w)^2 <= 4 q^{2K} s^2 from c_w <= q^K, s >= 1) telescoped into one exact big-integer endpoint inequality over the maximal prefix of block starts >= n0."""
     K = 6
     os_ = o_star(q, K)
     n0 = 2 ** (2 * K + 6)
-    x0 = 2 ** 90 + 2 ** 41 + 9
+    x0 = 2**90 + 2**41 + 9
     xs = orbit(x0, K * 40, q, 1)
     good = bad = 0
     for j in range(40):
@@ -361,19 +361,19 @@ def forcing_instance_ok(q=3):
         o, cw = window_affine(w, q, 1)
         if o > os_:
             bad += 1
-            if cw > q ** K or s < 1:
+            if cw > q**K or s < 1:
                 return False
-            if (q ** o * s + cw) ** 2 > 4 * q ** (2 * K) * s ** 2:
+            if (q**o * s + cw) ** 2 > 4 * q ** (2 * K) * s**2:
                 return False
         else:
             good += 1
-            if (q ** o * s + cw) ** 2 > 2 ** K * q ** os_ * s ** 2:
+            if (q**o * s + cw) ** 2 > 2**K * q**os_ * s**2:
                 return False
     N = good + bad
     if N < 5:
         return False  # segment too short to exercise the telescoping
     lhs = xs[K * N] ** 2 * 2 ** (K * good) * 2 ** (2 * K * bad)
-    rhs = x0 ** 2 * q ** (os_ * good) * (4 * q ** (2 * K)) ** bad
+    rhs = x0**2 * q ** (os_ * good) * (4 * q ** (2 * K)) ** bad
     return lhs <= rhs
 
 
@@ -382,57 +382,44 @@ def forcing_instance_ok(q=3):
 # ----------------------------------------------------------------------
 
 
-def walk_minorant_ok(q, up, down, jmax=60):
-    """With A = up + down and B = down, the integer witness
-    q^B > 2^A makes W_j = A o_j - B j a walk with steps +up (odd
-    letter) / -down (even letter) such that q^o < 2^j forces
-    W <= -1: q^{Bo} < 2^{Bj} and 2^{Ao} < q^{Bo}, so Ao < Bj.
-    Checked as the witness plus the exhaustive implication window.
-    (q = 5: A, B = 30, 13 from 5^13 > 2^30; q = 9: A, B = 19, 6
-    from 9^6 > 2^19, the halved form of 9^12 > 2^38.)"""
+def walk_minorant_ok(q: Any, up: Any, down: Any, jmax: Any = 60) -> Any:
+    """With A = up + down and B = down, the integer witness q^B > 2^A makes W_j = A o_j - B j a walk with steps +up (odd letter) / -down (even letter) such that q^o < 2^j forces W <= -1: q^{Bo} < 2^{Bj} and 2^{Ao} < q^{Bo}, so Ao < Bj.
+
+    Checked as the witness plus the exhaustive implication window. (q = 5: A, B = 30, 13 from 5^13 > 2^30; q = 9: A, B = 19, 6 from 9^6 > 2^19, the halved form of 9^12 > 2^38.)
+    """
     A, B = up + down, down
-    if q ** B <= 2 ** A:
+    if q**B <= 2**A:
         return False
     for j in range(1, jmax + 1):
         for o in range(j + 1):
-            if q ** o < 2 ** j:
+            if q**o < 2**j:
                 if A * o - B * j > -1:
                     return False
     return True
 
 
-def certify_u(up, down, u_num, u_den):
-    """(u^up + u^-down)/2 <= 1 cleared of denominators:
-    u_num^(up+down) + u_den^(up+down) <= 2 u_den^up u_num^down."""
-    return (u_num ** (up + down) + u_den ** (up + down)
-            <= 2 * u_den ** up * u_num ** down)
+def certify_u(up: Any, down: Any, u_num: Any, u_den: Any) -> Any:
+    """(u^up + u^-down)/2 <= 1 cleared of denominators: u_num^(up+down) + u_den^(up+down) <= 2 u_den^up u_num^down."""
+    return u_num ** (up + down) + u_den ** (up + down) <= 2 * u_den**up * u_num**down
 
 
-def q5_cap_ok():
-    """u = 983/1000 admissible; cap (1 + u^18)/2 < 87/100."""
-    return (certify_u(17, 13, 983, 1000)
-            and 100 * 983 ** 18 < 74 * 1000 ** 18)
+def q5_cap_ok() -> Any:
+    """U = 983/1000 admissible; cap (1 + u^18)/2 < 87/100."""
+    return certify_u(17, 13, 983, 1000) and 100 * 983**18 < 74 * 1000**18
 
 
-def q9_cap_ok():
-    """u = 459/500 admissible; cap (1 + u^14)/2 < 2/3."""
-    return (certify_u(13, 6, 459, 500)
-            and 3 * 459 ** 14 < 500 ** 14)
+def q9_cap_ok() -> Any:
+    """U = 459/500 admissible; cap (1 + u^14)/2 < 2/3."""
+    return certify_u(13, 6, 459, 500) and 3 * 459**14 < 500**14
 
 
-def q3_control_ok():
-    """No admissible u = i/2000 for the q = 3 walk (steps +1/-2):
-    i^3 + 2000^3 <= 2 * 2000 * i^2 fails for every i in 1..1999."""
-    return all(
-        i ** 3 + 2000 ** 3 > 2 * 2000 * i ** 2 for i in range(1, 2000)
-    )
+def q3_control_ok() -> Any:
+    """No admissible u = i/2000 for the q = 3 walk (steps +1/-2): i^3 + 2000^3 <= 2 * 2000 * i^2 fails for every i in 1..1999."""
+    return all(i**3 + 2000**3 > 2 * 2000 * i**2 for i in range(1, 2000))
 
 
-def descent_density_table(q, kmax):
-    """Exact D_k = P(exists j <= k : q^{o_j} < 2^j) by DP over
-    (o, dipped) prefix states; parity prefixes are exactly uniform
-    mod 2^j, so D_k is the exact natural density of the
-    descend-within-k set."""
+def descent_density_table(q: Any, kmax: Any) -> Any:
+    """Exact D_k = P(exists j <= k : q^{o_j} < 2^j) by DP over (o, dipped) prefix states; parity prefixes are exactly uniform mod 2^j, so D_k is the exact natural density of the descend-within-k set."""
     states = {(0, False): 1}
     out = []
     for j in range(1, kmax + 1):
@@ -440,20 +427,19 @@ def descent_density_table(q, kmax):
         for (o, dipped), cnt in states.items():
             for letter in (0, 1):
                 o2 = o + letter
-                d2 = dipped or q ** o2 < 2 ** j
+                d2 = dipped or q**o2 < 2**j
                 key = (o2, d2)
                 nxt[key] = nxt.get(key, 0) + cnt
         states = nxt
-        dk = Fraction(
-            sum(cn for (_o, d), cn in states.items() if d), 2 ** j
-        )
+        dk = Fraction(sum(cn for (_o, d), cn in states.items() if d), 2**j)
         if out and dk < out[-1][1]:
             return None  # must be monotone increasing
         out.append((j, dk))
     return out
 
 
-def dp_pins_ok(tab5, tab3):
+def dp_pins_ok(tab5: Any, tab3: Any) -> Any:
+    """Compute dp pins ok."""
     d5 = dict(tab5)
     d3 = dict(tab3)
     cap5 = (1 + Fraction(983, 1000) ** 18) / 2
@@ -469,13 +455,14 @@ def dp_pins_ok(tab5, tab3):
 # Budgets + artifacts.
 # ----------------------------------------------------------------------
 
-BUDGET_KS = list(range(1, 13)) + [16, 20, 24, 32, 48, 64]
+BUDGET_KS = [*list(range(1, 13)), 16, 20, 24, 32, 48, 64]
 
 
-def budget_pins_ok():
+def budget_pins_ok() -> Any:
+    """Compute budget pins ok."""
     pins = (
         (3, 12, Fraction(397, 2048)),
-        (3, 64, Fraction(302210786238405829, 2 ** 64)),
+        (3, 64, Fraction(302210786238405829, 2**64)),
         (5, 12, Fraction(1255, 2048)),
         (5, 48, Fraction(118759443140415, 140737488355328)),
         (9, 12, Fraction(3797, 4096)),
@@ -483,73 +470,73 @@ def budget_pins_ok():
     if not all(eps_budget(q, K) == v for q, K, v in pins):
         return False
     # ceiling wobble: eps_3 -> 0 non-monotonically.
-    if not eps_budget(3, 2) == Fraction(1, 4) < eps_budget(3, 3) == \
-            Fraction(1, 2):
+    if not eps_budget(3, 2) == Fraction(1, 4) < eps_budget(3, 3) == Fraction(1, 2):
         return False
     # delta sign witness at every tabulated K: 3^{o*} < 2^K.
     for K in BUDGET_KS:
         for q in (3, 5, 9):
-            if q ** o_star(q, K) >= 2 ** K:
+            if q ** o_star(q, K) >= 2**K:
                 return False
     return True
 
 
-def emit_budgets(path):
+def emit_budgets(path: Any) -> Any:
+    """Compute emit budgets."""
     lines = [
-        "# L205 Terras-certificate budget tables (recomputed artifact)",
-        "",
-        "eps_q(K) = 2^-K sum_{j > o*_q(K)} C(K, j), exact;",
-        "o*_q(K) = max{o <= K : q^o < 2^K}. Twin (3, -1) budgets are",
-        "word-set identical to (3, +1) (asserted in the suite).",
-        "",
-        "| K | o*_3 | eps_3(K) | o*_5 | eps_5(K) | o*_9 | eps_9(K) |",
-        "|---|------|----------|------|----------|------|----------|",
+        '# L205 Terras-certificate budget tables (recomputed artifact)',
+        '',
+        'eps_q(K) = 2^-K sum_{j > o*_q(K)} C(K, j), exact;',
+        'o*_q(K) = max{o <= K : q^o < 2^K}. Twin (3, -1) budgets are',
+        'word-set identical to (3, +1) (asserted in the suite).',
+        '',
+        '| K | o*_3 | eps_3(K) | o*_5 | eps_5(K) | o*_9 | eps_9(K) |',
+        '|---|------|----------|------|----------|------|----------|',
     ]
     for K in BUDGET_KS:
         cells = [str(K)]
         for q in (3, 5, 9):
             cells += [str(o_star(q, K)), str(eps_budget(q, K))]
-        lines.append("| " + " | ".join(cells) + " |")
+        lines.append('| ' + ' | '.join(cells) + ' |')
     lines += [
-        "",
-        "eps_3(K) -> 0 non-monotonically (ceiling wobble in o*);",
-        "eps_5(K), eps_9(K) -> 1 (admitted threshold 1/L_q < 1/2).",
-        "Limits are prose-level; every tabulated value is exact.",
+        '',
+        'eps_3(K) -> 0 non-monotonically (ceiling wobble in o*);',
+        'eps_5(K), eps_9(K) -> 1 (admitted threshold 1/L_q < 1/2).',
+        'Limits are prose-level; every tabulated value is exact.',
     ]
-    with open(path, "w") as f:
-        f.write("\n".join(lines) + "\n")
+    with open(path, 'w') as f:
+        f.write('\n'.join(lines) + '\n')
     return True
 
 
-def emit_k1(tab5, tab3, path):
+def emit_k1(tab5: Any, tab3: Any, path: Any) -> Any:
+    """Compute emit k1."""
     lines = [
-        "# L205 K1 leg: descent-density arithmetic (recomputed "
-        "artifact)",
-        "",
-        "Exact D_k = density of {n : orbit goes below n within k "
-        "steps}.",
-        "",
-        "| k | D_k at q=5 (exact) | D_k at q=3 (exact) |",
-        "|---|--------------------|--------------------|",
+        '# L205 K1 leg: descent-density arithmetic (recomputed artifact)',
+        '',
+        'Exact D_k = density of {n : orbit goes below n within k steps}.',
+        '',
+        '| k | D_k at q=5 (exact) | D_k at q=3 (exact) |',
+        '|---|--------------------|--------------------|',
     ]
     for (k, d5), (_, d3) in zip(tab5, tab3):
-        lines.append(f"| {k} | {d5} | {d3} |")
+        lines.append(f'| {k} | {d5} | {d3} |')
     lines += [
-        "",
-        "q=5 uniform cap (every k): (1 + (983/1000)^18)/2 < 87/100;",
-        "q=9: (1 + (459/500)^14)/2 < 2/3; q=3 control: no admissible",
-        "u on the grid i/2000. Infinite-time never-descend form NOT",
-        "claimed (open door on the claim page).",
+        '',
+        'q=5 uniform cap (every k): (1 + (983/1000)^18)/2 < 87/100;',
+        'q=9: (1 + (459/500)^14)/2 < 2/3; q=3 control: no admissible',
+        'u on the grid i/2000. Infinite-time never-descend form NOT',
+        'claimed (open door on the claim page).',
     ]
-    with open(path, "w") as f:
-        f.write("\n".join(lines) + "\n")
+    with open(path, 'w') as f:
+        f.write('\n'.join(lines) + '\n')
     return True
 
 
 # ----------------------------------------------------------------------
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L205 (Terras certificate family): per-class '
         'certificates rebuilt at K <= 12 with no n0 raise, twin '
@@ -562,17 +549,14 @@ def main():
 
     # 1. vendored calculus.
     ks_bij = (1, 4, 8) if quick else (1, 4, 8, 12)
-    samples = [2 ** 40 + 7, 2 ** 180 + 11]
+    samples = [2**40 + 7, 2**180 + 11]
     for q in (3, 5, 9):
         for c in (1, -1):
             checker.check(
                 f'word<->class bijection + window identity + '
                 f'sign(c_w) = c (q={q}, c={c:+d})',
                 all(bijection_ok(k, q, c) for k in ks_bij)
-                and all(
-                    window_identity_ok(samples, k, q, c)
-                    for k in ks_bij
-                ),
+                and all(window_identity_ok(samples, k, q, c) for k in ks_bij),
             )
 
     # 2. certificates, no n0 raise, budget match, descent.
@@ -609,18 +593,15 @@ def main():
             anchor_exhibit_ok(K, 3),
         )
         checker.check(
-            f'jump words 0^K, 0^(K-1)1 admitted with exact decrease '
-            f'(K={K})',
+            f'jump words 0^K, 0^(K-1)1 admitted with exact decrease (K={K})',
             jump_words_ok(K),
         )
     for q in (5, 9):
         checker.check(
-            f'general-q anchor class -(q-2)^(-1) mod 2^K heavy '
-            f'(q={q}, K=8)',
+            f'general-q anchor class -(q-2)^(-1) mod 2^K heavy (q={q}, K=8)',
             anchor_exhibit_ok(8, q),
         )
-    checker.check('K = 1 note: o*_3(1) = 0, word (1) heavy',
-                  k1_word_note_ok())
+    checker.check('K = 1 note: o*_3(1) = 0, word (1) heavy', k1_word_note_ok())
 
     # 6. forcing.
     checker.check(
@@ -643,7 +624,7 @@ def main():
     checker.check(
         'q=9 walk minorant: 9^6 > 2^19 (halved 9^12 > 2^38, which '
         'also holds) and the exhaustive implication window',
-        walk_minorant_ok(9, 13, 6) and 9 ** 12 > 2 ** 38,
+        walk_minorant_ok(9, 13, 6) and 9**12 > 2**38,
     )
     checker.check(
         'q=5 supermartingale certificate u = 983/1000 + cap < 87/100',
@@ -661,17 +642,13 @@ def main():
     tab5 = descent_density_table(5, kmax)
     tab3 = descent_density_table(3, kmax)
     checker.check(
-        'descent DP exact + monotone + pinned values under the cap '
-        f'(k <= {kmax})',
-        tab5 is not None and tab3 is not None
-        and dp_pins_ok(tab5, tab3),
+        f'descent DP exact + monotone + pinned values under the cap (k <= {kmax})',
+        tab5 is not None and tab3 is not None and dp_pins_ok(tab5, tab3),
     )
 
     # 8. artifacts (full mode only: a --quick run computes k <= 12
     # DP tables and would truncate the committed full-chart files).
-    out_dir = os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), 'output'
-    )
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
     if not quick:
         os.makedirs(out_dir, exist_ok=True)
         checker.check(
@@ -682,9 +659,7 @@ def main():
         certs_dir = os.path.join(out_dir, 'certs')
         os.makedirs(certs_dir, exist_ok=True)
         for K, cert in certs.items():
-            with open(
-                os.path.join(certs_dir, f'terras_q3_c1_K{K}.json'), 'w'
-            ) as f:
+            with open(os.path.join(certs_dir, f'terras_q3_c1_K{K}.json'), 'w') as f:
                 json.dump(cert, f, indent=1, sort_keys=True)
         checker.check(
             'per-class certificates emitted to output/certs/',

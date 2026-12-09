@@ -42,29 +42,36 @@ Exit 0 iff all checks pass. Runtime: ~0.05 s (--quick), ~0.1 s
 (default; the difference is sample breadth and horizons).
 """
 
+from __future__ import annotations
+
+import itertools
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
 # ------------------------------------------------------------- the map
 
 SYSTEMS = (  # (a, k, sigma) covering 3x+1, 3x-1, 5x+1, both norms
-    (3, 1, 0), (3, 1, 1), (3, -1, 0), (3, -1, 1), (5, 1, 0), (5, 1, 1),
+    (3, 1, 0),
+    (3, 1, 1),
+    (3, -1, 0),
+    (3, -1, 1),
+    (5, 1, 0),
+    (5, 1, 1),
 )
 
 
-def u_step(x, a, k, sigma):
+def u_step(x: Any, a: Any, k: Any, sigma: Any) -> Any:
     """One step of U(x) = (ax+k)/2^sigma (x odd), x/2 (x even)."""
     if x % 2:
-        return (a * x + k) // 2 ** sigma
+        return (a * x + k) // 2**sigma
     return x // 2
 
 
-def orbit_data(n, a, k, sigma, max_steps):
-    """Iterate U from n until a value repeats; return
-    (values, preperiod, period) with values covering the full rho
-    shape, or (values, None, None) at horizon exhaustion."""
+def orbit_data(n: Any, a: Any, k: Any, sigma: Any, max_steps: Any) -> Any:
+    """Iterate U from n until a value repeats; return (values, preperiod, period) with values covering the full rho shape, or (values, None, None) at horizon exhaustion."""
     values, seen = [], {}
     x = n
     for m in range(max_steps + 1):
@@ -76,20 +83,19 @@ def orbit_data(n, a, k, sigma, max_steps):
     return values, None, None
 
 
-def extend(values, a, k, sigma, upto):
+def extend(values: Any, a: Any, k: Any, sigma: Any, upto: Any) -> Any:
     """Extend an orbit prefix in place to length upto."""
     while len(values) < upto:
         values.append(u_step(values[-1], a, k, sigma))
     return values
 
 
-def composite(word, a, k, sigma):
-    """Exact composition of the steps selected by the parity word:
-    returns (A, c, e) with the composite map x -> (A x + c)/2^e."""
+def composite(word: Any, a: Any, k: Any, sigma: Any) -> Any:
+    """Exact composition of the steps selected by the parity word: returns (A, c, e) with the composite map x -> (A x + c)/2^e."""
     A, c, e = 1, 0, 0
     for w in word:
         if w:  # odd step: (a x + k)/2^sigma after the current map
-            A, c, e = a * A, a * c + k * 2 ** e, e + sigma
+            A, c, e = a * A, a * c + k * 2**e, e + sigma
         else:  # even step: x/2
             e += 1
     return A, c, e
@@ -97,13 +103,16 @@ def composite(word, a, k, sigma):
 
 # ------------------------------------------------------------- helpers
 
-def minimal_word_onset_period(values, s, p):
-    """Eventual minimal period and onset of the parity word of an
-    (s, p) eventually periodic orbit given as a full rho prefix."""
+
+def minimal_word_onset_period(values: Any, s: Any, p: Any) -> Any:
+    """Eventual minimal period and onset of the parity word of an (s, p) eventually periodic orbit given as a full rho prefix."""
     word = [v % 2 for v in values]
-    cycle = word[s:s + p]
-    p_w = next(d for d in range(1, p + 1) if p % d == 0
-               and all(cycle[i] == cycle[i % d] for i in range(p)))
+    cycle = word[s : s + p]
+    p_w = next(
+        d
+        for d in range(1, p + 1)
+        if p % d == 0 and all(cycle[i] == cycle[i % d] for i in range(p))
+    )
     k_w = s
     while k_w > 0 and word[(k_w - 1) + p_w] == word[k_w - 1]:
         k_w -= 1
@@ -112,7 +121,8 @@ def minimal_word_onset_period(values, s, p):
 
 # -------------------------------------------------------------- checks
 
-def check_realization(checker):
+
+def check_realization(checker: Checker) -> None:
     """Leg 1: the realization table plus its 5x+1 companions."""
     # (a, k, sigma, seed, expected q or None)
     table = (
@@ -133,41 +143,68 @@ def check_realization(checker):
         values, s, p = orbit_data(seed, a, k, sigma, 200)
         checker.check(
             f'({a},{k},sigma={sigma}) seed {seed} lies on a cycle',
-            s == 0 and p is not None)
+            s == 0 and p is not None,
+        )
         cycle = values[:p]
         word = [v % 2 for v in cycle]
         o, e_direct = sum(word), 0
         for v in cycle:  # count halvings step by step
             e_direct += sigma if v % 2 else 1
         A, c, e = composite(word, a, k, sigma)
-        q = Fraction(A, 2 ** e)
-        x_star = Fraction(c, 2 ** e - A)
+        q = Fraction(A, 2**e)
+        x_star = Fraction(c, 2**e - A)
         checker.check(
             f'({a},{k},sigma={sigma}) seed {seed}: e = sigma*o + (P-o)'
             f' >= 1, composite exact, q != 1, x* = seed with odd'
             f' denominator',
-            A == a ** o and e == e_direct == sigma * o + (p - o)
-            and e >= 1 and q != 1 and x_star == seed
-            and x_star.denominator % 2 == 1)
+            a**o == A
+            and e == e_direct == sigma * o + (p - o)
+            and e >= 1
+            and q != 1
+            and x_star == seed
+            and x_star.denominator % 2 == 1,
+        )
         if q_expected is not None:
-            checker.check(f'({a},{k},sigma={sigma}) seed {seed}:'
-                          f' q = {q_expected}', q == q_expected)
+            checker.check(
+                f'({a},{k},sigma={sigma}) seed {seed}: q = {q_expected}',
+                q == q_expected,
+            )
         if q > 1:
             expanding += 1
         else:
             contracting += 1
-    checker.check('both return-map branches realized (expanding and'
-                  ' contracting cycles exist)',
-                  expanding >= 4 and contracting >= 1)
+    checker.check(
+        'both return-map branches realized (expanding and contracting cycles exist)',
+        expanding >= 4 and contracting >= 1,
+    )
 
     # the 17-cycle member list as displayed in _proof.md
     seventeen, _, p17 = orbit_data(17, 3, -1, 0, 40)
     checker.check(
-        '3x-1 C-norm 17-cycle: full period-18 member list matches'
-        ' _proof.md',
-        p17 == 18 and seventeen[:18] == [
-            17, 50, 25, 74, 37, 110, 55, 164, 82, 41, 122, 61, 182,
-            91, 272, 136, 68, 34])
+        '3x-1 C-norm 17-cycle: full period-18 member list matches _proof.md',
+        p17 == 18
+        and seventeen[:18]
+        == [
+            17,
+            50,
+            25,
+            74,
+            37,
+            110,
+            55,
+            164,
+            82,
+            41,
+            122,
+            61,
+            182,
+            91,
+            272,
+            136,
+            68,
+            34,
+        ],
+    )
 
     # mirror identity: the k=-1 cycles are the negated k=+1 cycles
     # of the negated seeds
@@ -175,26 +212,27 @@ def check_realization(checker):
         minus, _, p_minus = orbit_data(-seed, 3, 1, 0, 200)
         plus, _, p_plus = orbit_data(seed, 3, -1, 0, 200)
         checker.check(
-            f'mirror: (3,+1) cycle of {-seed} = negated (3,-1) cycle'
-            f' of {seed}',
-            p_minus == p_plus and minus[:p_minus]
-            == [-v for v in plus[:p_plus]])
+            f'mirror: (3,+1) cycle of {-seed} = negated (3,-1) cycle of {seed}',
+            p_minus == p_plus and minus[:p_minus] == [-v for v in plus[:p_plus]],
+        )
 
 
-def sample_seeds(quick):
+def sample_seeds(quick: bool) -> Any:
     """Per-system eventually periodic sample seeds."""
     bound = 20 if quick else 40
     both = [n for n in range(-bound, bound + 1) if n != 0]
-    resolving_5 = [1, 2, 3, 4, 5, 6, 8, 13, 16, 26, 32, 52, 64,
-                   -1, -2, -3, -4]
+    resolving_5 = [1, 2, 3, 4, 5, 6, 8, 13, 16, 26, 32, 52, 64, -1, -2, -3, -4]
     return {
-        (3, 1, 0): both + [27, 703], (3, 1, 1): both + [27, 703],
-        (3, -1, 0): both, (3, -1, 1): both,
-        (5, 1, 0): resolving_5, (5, 1, 1): resolving_5,
+        (3, 1, 0): [*both, 27, 703],
+        (3, 1, 1): [*both, 27, 703],
+        (3, -1, 0): both,
+        (3, -1, 1): both,
+        (5, 1, 0): resolving_5,
+        (5, 1, 1): resolving_5,
     }
 
 
-def check_periodic_samples(checker, quick):
+def check_periodic_samples(checker: Checker, quick: bool) -> Any:
     """Legs 2-4 over the battery; returns the sample count."""
     horizon = 500 if quick else 2000
     margin = 32
@@ -204,70 +242,81 @@ def check_periodic_samples(checker, quick):
         mutations = 0
         for n in seeds:
             values, s, p = orbit_data(n, a, k, sigma, horizon)
-            assert p is not None, (a, k, sigma, n)  # battery resolves
+            if not (p is not None):  # battery resolves
+                raise AssertionError((a, k, sigma, n))
             samples += 1
             extend(values, a, k, sigma, s + 2 * p + margin)
             # leg 2: (1 - z^p) F_n is a polynomial of degree < s + p
-            if not all(values[m + p] == values[m]
-                       for m in range(s, s + p + margin)):
-                checker.check(f'({a},{k},sigma={sigma}) seed {n}:'
-                              f' C1 identity', False)
+            if not all(values[m + p] == values[m] for m in range(s, s + p + margin)):
+                checker.check(f'({a},{k},sigma={sigma}) seed {n}: C1 identity', False)
             # leg 3: word onset/period = orbit onset/period
             k_w, p_w = minimal_word_onset_period(values, s, p)
             if not (k_w == s and p_w == p):
-                checker.check(f'({a},{k},sigma={sigma}) seed {n}:'
-                              f' onset sharpening', False)
+                checker.check(
+                    f'({a},{k},sigma={sigma}) seed {n}: onset sharpening', False
+                )
             # leg 4: parity structure along the whole sample
-            pairs = list(zip(values[:-1], values[1:]))
+            pairs = list(itertools.pairwise(values))
             if sigma == 0 and any(x % 2 and y % 2 for x, y in pairs):
-                checker.check(f'({a},{k},sigma={sigma}) seed {n}:'
-                              f' no consecutive odds', False)
+                checker.check(
+                    f'({a},{k},sigma={sigma}) seed {n}: no consecutive odds', False
+                )
             if sigma == 1 and any(x % 2 and y % 2 for x, y in pairs):
                 odd_to_odd_witness = True
             # leg 6: mutation controls where meaningful
             if s >= 1 and values[s - 1 + p] != values[s - 1]:
                 mutations += 1  # onset below minimum breaks leg 2
-            if p > 1 and any(values[m + p + 1] != values[m]
-                             for m in range(s, s + p + margin)):
+            if p > 1 and any(
+                values[m + p + 1] != values[m] for m in range(s, s + p + margin)
+            ):
                 mutations += 1  # period p+1 (never a multiple of p)
         checker.check(
             f'({a},{k},sigma={sigma}): legs 2-4 hold on all'
             f' {len(seeds)} samples; {mutations} mutation controls'
-            f' fired', mutations > 0)
-    checker.check('sigma = 1 odd-to-odd step witnessed (leg-4'
-                  ' non-vacuity)', odd_to_odd_witness)
+            f' fired',
+            mutations > 0,
+        )
+    checker.check(
+        'sigma = 1 odd-to-odd step witnessed (leg-4 non-vacuity)', odd_to_odd_witness
+    )
     return samples
 
 
-def check_divergent_control(checker, quick):
+def check_divergent_control(checker: Checker, quick: bool) -> None:
     """Leg 5: the 5x+1 orbit of 7 -- exhaustion is data."""
     horizon = 300 if quick else 720
-    values, s, p = orbit_data(7, 5, 1, 0, horizon)
+    values, _s, p = orbit_data(7, 5, 1, 0, horizon)
     checker.check(
         f'5x+1 C-norm orbit of 7: no repeated value in {horizon}'
         f' steps (no eventually-periodic shape with preperiod +'
         f' period below the horizon fits)',
-        p is None and len(set(values)) == len(values))
+        p is None and len(set(values)) == len(values),
+    )
 
 
-def check_fixed_point_mutation(checker):
+def check_fixed_point_mutation(checker: Checker) -> None:
     """Leg 6 (return-map side): a wrong fixed point must fail."""
     values, _, p = orbit_data(5, 3, -1, 0, 20)
     word = [v % 2 for v in values[:p]]
     A, c, e = composite(word, 3, -1, 0)
-    x_star = Fraction(c, 2 ** e - A)
-    psi = lambda x: Fraction(A * x + c, 2 ** e)
-    checker.check('return-map mutation: psi fixes x* and moves x*+1',
-                  psi(x_star) == x_star and psi(x_star + 1) != x_star + 1)
+    x_star = Fraction(c, 2**e - A)
+    psi = lambda x: Fraction(A * x + c, 2**e)
+    checker.check(
+        'return-map mutation: psi fixes x* and moves x*+1',
+        psi(x_star) == x_star and psi(x_star + 1) != x_star + 1,
+    )
 
 
 # ----------------------------------------------------------------- main
 
-def main():
+
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L172: return-map realization table, the C1 exact'
         ' identity, onset sharpening, parity structure, the divergent'
-        ' control, and mutation controls.').parse_args()
+        ' control, and mutation controls.'
+    ).parse_args()
     checker = Checker()
     check_realization(checker)
     samples = check_periodic_samples(checker, arguments.quick)

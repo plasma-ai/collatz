@@ -1,20 +1,19 @@
 ---
 name: research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers
 desc: |-
-  Open lead: one object -- the two-binade exit/entry letter
-  calculus -- serves three mathematical consumers. Four recorded legs compose:
-  the shared rotation engine (three doors, one missing extension), the
-  L93/L329/L335 integer-grade design fence, the cut-backchain chain
-  infrastructure (L413/L343), and the L536 bracket-engine weld
-  (L494/L495 plus L348(c)), one financing leg L565 lists. Built once,
-  it squeezes the spray residual, widens G0's multi-block front, and
-  discharges L536's factor-enumeration obligation.
+  Open lead: one object -- two-binade exit/entry letter calculus -- serves
+  three consumers. Four legs compose: shared rotation engine (three doors,
+  one missing extension), L93/L329/L335 integer-grade design fence,
+  cut-backchain infrastructure (L413/L343), and L536 bracket-engine weld
+  (L494/L495 + L348(c), a financing leg listed by L565). Built once, it
+  squeezes spray residual, widens G0's multi-block front, and discharges
+  L536 factor enumeration.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:31:59Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers

@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L3468]
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:12:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3470_two_sided_cylinder_consumer
@@ -48,3 +48,7 @@ Even a proof of the supplier under H1 would exclude only the divergent
 real-source branch. A primitive guarded supplier or another argument
 would still be needed for the convergent real-source branch of L527.
 No strictly weaker keystone standing is claimed.
+
+## Roadmap
+
+The stated conditional two-sided cylinder consumer and uniform-endpoint-charging counterexample are closed at author standing (tier 0; no independent review or Lean formalization). Supplying the height-window premise under H1 for the divergent real-source branch, and separately settling the convergent real-source branch of [[theory/spine_potential/L527_g1_tower_kill/_index|L527]], remain open.

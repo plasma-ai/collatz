@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-29T00:51:46Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 2.1: absolute parametric subspace count
@@ -55,17 +55,17 @@ this assertion.
 ## Edition and reading limits
 
 **Read status: claims checked in the author preprint; proof not verified.**
-Theorem 2.1 is on printed/file pp7–8, (2.14)–(2.18). Its definitions are
-checked on pp2,5–7 as recorded on the definitions page. The extraction was
+Theorem 2.1 is on printed/file pp 7–8, (2.14)–(2.18). Its definitions are
+checked on pp 2,5–7 as recorded on the definitions page. The extraction was
 compared clause by clause with those page images. The proof occupies
 Sections 5–19, with field-of-definition work in Section 4; it has not been
 re-derived here. Thus extraction alone does not turn an unrefereed version
 into a verified premise.
 
-The later journal paper's restatement on printed p520 has threshold
+The later journal paper's restatement on printed p 520 has threshold
 $Q\ge\max\{H_{\mathcal L}^{1/R},n^{2/\delta}\}$, in its own conventions.
 That is a separate textual subject. The 2002 journal edition prints
-Theorem 2.1 on printed p27 with the same displays (2.14)–(2.18) as the
+Theorem 2.1 on printed p 27 with the same displays (2.14)–(2.18) as the
 preprint, the strict threshold $Q>\max\{\mathcal H^{1/\binom rn},n^{2/\delta}\}$
 among them, compared on the page images; the journal's definitions that the
 statement cites were not compared. Do not silently replace $\binom rn$ by $r$ or $R$, or $>$ by $\ge$.

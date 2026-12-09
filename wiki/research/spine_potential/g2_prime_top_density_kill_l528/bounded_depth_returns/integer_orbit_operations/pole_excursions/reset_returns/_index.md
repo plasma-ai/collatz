@@ -5,7 +5,7 @@ desc: "A paid cleared-exponent return, full-unit height obstruction, ordinary co
 tags: []
 sources: []
 created: "2026-10-27T14:00:00Z"
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original residual returns and the full-depth exit gap
@@ -29,7 +29,7 @@ The target is [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L52
 3. **[GAP EXIT]** Each such companion needs some later exit with full depth at most one uniform finite $W$. There is no additional bound on delay or exit price. The exact cutoff decides a given exit but supplies no occurrence theorem.
 4. The strict original cap leaves finitely many possible $m$ because $K_m\ge m+1$. One recurs at cofinal entrance clocks, has bounded monotone $K_m$, and is divergent: a bounded ordinary orbit is eventually periodic and its even deposits make $K$ unbounded. The cofinal later exits make that same $m$ H2. Its completion is below $\kappa(n)$, a contradiction.
 
-Thus the joint unrestricted supplier is L528-equivalent by this implication and vacuity. Neither supplier is proved here, and no referee-confirmed weaker keystone is claimed.
+Thus the joint unrestricted supplier is L528-equivalent by this implication and vacuity. Neither supplier is proved here, and no independently confirmed weaker keystone is claimed.
 
 ## What the exact resets settle
 

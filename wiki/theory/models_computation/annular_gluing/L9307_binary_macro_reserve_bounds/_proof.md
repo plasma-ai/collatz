@@ -5,7 +5,7 @@ desc: "Complete author-recorded argument at the exact scope of the owning statem
 tags: []
 sources: []
 created: 2026-10-28T14:00:00Z
-updated: 2026-10-28T14:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of bounded reserve variation on binary expanding blocks
@@ -62,7 +62,7 @@ For a prescribed h-block word, write its shortcut composite as
 (243^h*m+B)/128^h. Its parity cylinder is one residue modulo 128^h:
 for the shortcut map, the parity of an integer chooses the unique branch,
 and backward induction with odd multiplier 3 gives one residue for every
-finite parity word. Prescribing the terminal residue 3 modulo 4 adds the
+finite parity word. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Prescribing the terminal residue 3 modulo 4 adds the
 next two odd parities, giving the residue
 
 \[

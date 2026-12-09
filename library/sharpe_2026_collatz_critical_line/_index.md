@@ -2,19 +2,17 @@
 name: sharpe_2026_collatz_critical_line
 title: "Sharpe (2026): Collatz at the Critical Line (repository; two itinerary exclusions)"
 desc: |
-  An unrefereed public repository with Lean formalizations. Two of its
-  papers exclude infinite parity itineraries for the shortcut map: the
-  fixed point of the substitution 1 -> 110, 0 -> 011, by one Padé pair
-  of the word's series at 8/9 carried along a functional equation of
-  Mahler type; and the mechanical word of slope 1/sqrt 2, by a
-  congruence between two orbit points on a periodic stretch. Prior work
-  for the Padé mechanism of L13486. Papers read; claims checked, proofs
-  not verified, nothing built.
+  Unrefereed public repository with Lean formalizations. Two papers exclude
+  infinite shortcut parity itineraries: the fixed point of 1 -> 110, 0 -> 011
+  via a Padé pair of its series at 8/9 propagated by a Mahler-type functional
+  equation, and the mechanical word of slope 1/sqrt 2 via a congruence between
+  two orbit points on a periodic stretch. Prior work for L13486's Padé
+  mechanism. Papers read; claims checked, proofs unverified, nothing built.
 tags: []
 sources: []
 license: MIT
 created: 2026-11-29T09:40:00Z
-updated: 2026-11-29T09:40:00Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Sharpe (2026): Collatz at the Critical Line (repository; two itinerary exclusions)

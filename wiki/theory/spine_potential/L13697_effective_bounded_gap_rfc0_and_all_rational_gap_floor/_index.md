@@ -1,14 +1,13 @@
 ---
 name: theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor
 desc: |
-  Conditional on provisional Alpoge statement L13653, absorbs (P_0, q) into
-  a single linear form L_sum at fixed n = 1 to prove effective bounded-gap
-  and bounded-even-step (RF_(c_0)) for every positive rational x_0 = a_0 / q
-  with arbitrary odd denominator q (no (V2) hypothesis, no denominator cap),
-  the first non-(V2) all-rational growing gap floor
-  (1/7) * log_2 log_2 R / log_2 log_2 log_2 R, an optimal linear-in-log_2 P_0
-  non-(V2) rational cycle period ceiling, and a critical-density dichotomy
-  upgrading L13582(1).
+  Conditional on provisional Alpoge statement L13653: absorbs (P_0, q) into
+  one linear form L_sum at n = 1 to prove effective bounded-gap and
+  bounded-even-step (RF_(c_0)) for every positive rational x_0 = a_0/q with
+  arbitrary odd q (no (V2), no denominator cap), the first non-(V2)
+  all-rational growing gap floor (1/7)*log_2 log_2 R / log_2 log_2 log_2 R, an
+  optimal linear-in-log_2 P_0 non-(V2) rational cycle period ceiling, and a
+  critical-density dichotomy upgrading L13582(1).
 tags: []
 sources: []
 id: L13697
@@ -58,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L13580, L13581, L13582, L13653, L13677, L13685]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor

@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L4404]
 created: 2026-10-28T09:20:54Z
-updated: 2026-10-28T09:20:54Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A fixed shallow tape with collisions and divergent logarithmic mass
@@ -69,3 +69,7 @@ the infinite construction or the rationality argument.
 [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/mixed_correlation/phase_bank/source_budget/signed_tail/conditional_products/carry_residue/source_corrections/endpoint_curvature/mixed_roots/anchored_source|The research sketch distinguishes this failed inference from the missing original-source supplier]].
 Large unweighted collision counts alone do not settle the logarithmic
 mass, and the necessary collision price has no converse supplied here.
+
+## Roadmap
+
+The stated non-orbit high-collision counterexample is closed at author standing (tier 0; no independent review or Lean formalization). Supplying an original-source arithmetic bound on logarithmic mass beyond unweighted collision counts in [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/mixed_correlation/phase_bank/source_budget/signed_tail/conditional_products/carry_residue/source_corrections/endpoint_curvature/mixed_roots/anchored_source|the anchored-source sketch]] remains open.

@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L3752, L3753, L3755]
 created: 2026-10-28T22:58:58Z
-updated: 2026-10-28T22:58:58Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3759_quadratic_pd_circuits
@@ -52,3 +52,7 @@ derived here without external theorem inputs.
 The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/even_corrections|longer-relation repair]]
 has actual depth-six witnesses outside this class and an open cumulative price.
+
+## Roadmap
+
+The stated quadratic phase-circuit classification and moment bounds are closed at author standing (tier 0; no independent review or Lean formalization). Bounding the cumulative price of longer mixed corrections in [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/even_corrections|the even-corrections repair]] remains open.

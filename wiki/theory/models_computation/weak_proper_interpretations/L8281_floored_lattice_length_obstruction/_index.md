@@ -15,7 +15,7 @@ status: proved
 tier: 0
 depends_on: ["L8280"]
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:13:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8281_floored_lattice_length_obstruction
@@ -45,3 +45,7 @@ The 87-comparison, 385-profile formula retained with L5985 stays UNKNOWN.
 A bare proper readout p_0 with zero synchronized rate is not excluded.
 The [[research/models_computation/weak_proper_interpretations/signed_affine_construction|signed affine construction]]
 is a different explicit remaining route.
+
+## Roadmap
+
+The stated obstruction to weak floored additive length-plus-counter readouts is closed at author standing (tier 0; no independent review or Lean formalization). Resolving bare proper readouts with zero synchronized rate and [[research/models_computation/weak_proper_interpretations/signed_affine_construction|the signed affine construction]] remains open.

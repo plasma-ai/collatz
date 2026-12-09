@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T11:29:23Z
-updated: 2026-10-29T11:29:23Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L12603_native_exchange_transport/_proof
@@ -18,7 +18,7 @@ For a word w with k ones, the affine identity
 2^h T^h(x)=3^k x+C(w) gives its source congruence.
 At each chronological bit the required parity fixes exactly one new
 binary digit of x, since every multiplier is odd. Thus induction gives
-a bijection between words and residues modulo 2^h. Choosing the unique
+a bijection between words and residues modulo 2^h. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Choosing the unique
 representative in [2^h,2^(h+1)) realizes the stated original. The first
 bit one selects odd originals.
 

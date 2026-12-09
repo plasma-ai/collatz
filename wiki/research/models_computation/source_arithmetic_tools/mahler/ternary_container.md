@@ -5,7 +5,7 @@ desc: "An exact integer-zero container has finite separation certificates; unifo
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Ternary escape at the complete original source
@@ -38,7 +38,7 @@ then give the contradiction in the
 [[research/models_computation/source_arithmetic_tools/mahler/construction|end-to-end construction]].
 S3 implies the corresponding quadratic-family exclusion theorem; its
 relation to the general target is not established as strictly weaker.
-It is not a referee-confirmed keystone. A useful vector can lie inside
+It is not an independently confirmed keystone. A useful vector can lie inside
 Gamma3, so S3 does not replace every slab, odd-coset or rank-two supplier.
 
 ## Exact finite certificates and controls

@@ -4,7 +4,7 @@ desc: "Exact compressed cyclic sums, a primitive obstruction to uniform power sa
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T19:48:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/cyclic_sum_factors
@@ -91,7 +91,7 @@ generalized logarithmic gcd bounded by epsilon times maximum coordinate
 height outside a finite union of proper subtorus translates. The slides'
 page 32 defines the gcd with nonnegative local contributions, including
 the archimedean place. The source statement was checked in the author
-exposition on 2026-10-28; the published proof was not examined. No source
+exposition; the published proof was not examined. No source
 theorem is promoted or used as an unconditional premise for a new
 exclusion here.
 

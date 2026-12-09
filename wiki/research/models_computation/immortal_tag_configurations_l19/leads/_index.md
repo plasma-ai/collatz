@@ -1,19 +1,16 @@
 ---
 name: research/models_computation/immortal_tag_configurations_l19/leads
 desc: |-
-  Leads of L19: the immortality-tradition citation pin -- Hooper
-  1966, Kari-Ollinger 2008, and Wang 1963, the three lineages the
-  novelty door names, pinned as the attribution baseline and
-  candidate census techniques for its still-unexecuted search; the
-  minimal-gap object, the first pass at the
-  minimal_programmable_extension door's bar, with the compiler probe,
-  three fences, and the itemized bridge obligation; the
-  hardness-frontier fence register; and the candidate
-  cycle-finiteness fence on Kourovka 21.74 for Kohl's CT(Z).
+  Leads of L19: immortality-tradition citation pin (Hooper 1966,
+  Kari-Ollinger 2008, Wang 1963 as attribution baseline and census
+  techniques for unexecuted novelty search); minimal-gap object (first
+  pass at minimal_programmable_extension's bar: compiler probe, three
+  fences, itemized bridge obligation); hardness-frontier fence register;
+  and candidate cycle-finiteness fence on Kourovka 21.74 for Kohl's CT(Z).
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-11-25T07:28:20Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads

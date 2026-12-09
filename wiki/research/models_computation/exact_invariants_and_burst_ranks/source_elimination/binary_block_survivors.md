@@ -5,7 +5,7 @@ desc: "Two exact expanding seven-letter blocks define GE_bin; finite native lift
 tags: []
 sources: []
 created: 2026-10-28T14:30:00Z
-updated: 2026-10-28T14:30:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # The ordinary integer binary-block survivor question
@@ -16,8 +16,8 @@ Let T(n)=n/2 for even positive n and T(n)=(3n+1)/2 for odd positive n. Define
 M0=1101110 and M1=1110110. GE_bin is the extra target that no ordinary
 positive integer has an infinite native parity word in {M0,M1}^omega.
 The current whole-source construction does not establish this exclusion.
-It is a necessary restricted target for C, with no claim here of a
-referee-confirmed strict weakening or a K result.
+It is a necessary restricted target for C, with no claim here of an
+independently confirmed strict weakening or a K result.
 
 ## Local maps, divergence and exact scope
 

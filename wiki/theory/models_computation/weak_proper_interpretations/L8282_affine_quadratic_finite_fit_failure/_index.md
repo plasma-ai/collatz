@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:13:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8282_affine_quadratic_finite_fit_failure
@@ -39,3 +39,7 @@ inputs, with no numerical tolerance. Author-recorded, tier 0; no independent
 review. Selected finite comparisons and structural properness do not give
 universal weakness. [[theory/models_computation/weak_proper_interpretations/L8283_translation_drift_obstruction/_index|The bounded-odd argument]] supplies the
 general structural obstruction for a contracting odd map.
+
+## Roadmap
+
+The stated finite-fit failure witness is closed at author standing (tier 0; no independent review or Lean formalization). Extending structural obstructions beyond the classes covered by [[theory/models_computation/weak_proper_interpretations/L8283_translation_drift_obstruction/_index|L8283]] (proved, tier 0) remains unresolved.

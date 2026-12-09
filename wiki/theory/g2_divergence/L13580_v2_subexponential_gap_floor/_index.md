@@ -26,8 +26,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: []
-created: 2026-12-07T08:26:00Z
-updated: 2026-12-07T08:23:06Z
+created: 2026-12-07T08:23:06Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L13580_v2_subexponential_gap_floor

@@ -4,7 +4,7 @@ desc: "Fractional transfer, exact profile failures, positive Green closure, and 
 tags: []
 sources: []
 created: 2026-10-27T18:40:00Z
-updated: 2026-10-27T18:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L7772_fractional_green_boundary/_proof
@@ -279,7 +279,7 @@ phi_s = [2^(-s)+(3/2)^s]/2 < 1.
 
 The parity-word bijection proves the equality; strict concavity of
 z^s for 0<s<1 proves the inequality, since the average of 1/2 and
-3/2 is one. That complete-period identity does not bound the
+3/2 is one. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) That complete-period identity does not bound the
 inhomogeneously weighted, fixed-source part (P9). In particular neither
 this mean nor the ternary mean in the initial profile calculation licenses discarding its
 small original sources. No bound for M_late was obtained.

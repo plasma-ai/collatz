@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T05:27:47Z
-updated: 2026-10-21T05:27:47Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L896_minimum_residue_stopping_equivalence/_proof
@@ -30,7 +30,7 @@ fixed points of the corresponding rotations. Each has odd
 denominator and the indicated parity: the rotation identity
 `2S_(i+1)=3^(b_i)S_i+b_iD`, together with `S_i=b_i mod 2`, proves
 this directly. The usual parity-cylinder induction gives a unique
-residue `r(w)` in `[0,2^A)` realizing the first `A` parities.
+residue `r(w)` in `[0,2^A)` realizing the first `A` parities. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For a positive integer orbit, no time before its first coefficient
 crossing can be a strict descent: if `lambda_i>=1`, (1) gives

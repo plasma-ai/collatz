@@ -1,20 +1,18 @@
 ---
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction
 desc: |
-  Dormant program door (R4): derive a contradiction from the DIV
-  face's own forced structure -- cofinal W-tame times + infinite
-  reciprocal sum + a sweeper demand -- by coupling the ninth-power
-  peak law and the (2/5)ln banking rate along one scale ladder.
-  Blocked on an instrument: it needs a proved sweeper pin ("cofinal
-  W-tame returns force near-exhaustive harmonic sweeping below the
-  running peak"), which no verified claim supplies. The face itself
-  is excluded by L683's floor composed with L325(e), so this door is
-  a second route only.
+  Dormant program door (R4): contradict the DIV face from its own forced
+  structure -- cofinal W-tame times, infinite reciprocal sum, and sweeper
+  demand -- by coupling ninth-power peak law and (2/5)ln banking rate
+  along one scale ladder. Blocked on instrument: needs a proved sweeper
+  pin ("cofinal W-tame returns force near-exhaustive harmonic sweeping
+  below running peak"), supplied by no verified claim. Face is already
+  excluded by L683 + L325(e); second route only.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction

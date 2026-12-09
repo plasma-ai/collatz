@@ -4,7 +4,7 @@ desc: "Exact cofactor and boundary changes retain literal integrality but leave 
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T22:13:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/cofactor_descent
@@ -64,7 +64,7 @@ remains open.
    positivity and original-rank decrease in every far and noncoprime case.
 
 The unrestricted least-source supplier is equivalent to the target. No
-referee-confirmed strictly weaker classification is claimed for U. The
+independently confirmed strictly weaker classification is claimed for U. The
 [[research/g0_cycles/trace_integrality/ordinary_cofactor/_index|ordinary-cofactor sketch]]
 keeps the alternative signed, cone, residual and window suppliers with
 their exact open inputs.

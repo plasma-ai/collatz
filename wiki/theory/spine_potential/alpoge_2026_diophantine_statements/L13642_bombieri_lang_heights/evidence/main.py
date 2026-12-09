@@ -6,7 +6,11 @@ from __future__ import annotations
 import math
 import sys
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def prime_factors(n: int) -> set[int]:
@@ -46,11 +50,13 @@ def main(argv: list[str] | None = None) -> int:
             cnt_ok = False
             continue
         ps = prime_factors(b_val)
-        count_val = sum(math.log(p) for p in ps)
-        rad_val = 1
-        for p in ps:
-            rad_val *= p
-        if abs(count_val - math.log(rad_val)) > 1e-12:
+        count_val = sum((arb(p).log() for p in ps), arb(0))
+        rad_val = math.prod(ps)
+        log_rad = arb(rad_val).log()
+        if not (
+            count_val.overlaps(log_rad)
+            and bool(abs(count_val - log_rad) < arb(1) / 10**50)
+        ):
             cnt_ok = False
     chk.check(
         'Off-boundary count(B, 3, (c, a)) equals log(rad(a*b*c)) on sample P^1 \\ {0, 1, inf} points',
@@ -66,8 +72,11 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Relative vs absolute height scaling across degrees d = 1..5
+    log9 = arb(9).log()
     scale_ok = all(
-        abs((d * math.log(9)) / d - math.log(9)) < 1e-12 for d in range(1, 6)
+        ((d * log9) / d).overlaps(log9)
+        and bool(abs((d * log9) / d - log9) < arb(1) / 10**50)
+        for d in range(1, 6)
     )
     chk.check(
         'Relative-to-absolute height normalization (log H_F)/d = h_abs verified',

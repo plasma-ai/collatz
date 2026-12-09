@@ -18,7 +18,7 @@ depends_on:
   - L5368
   - L5375
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:24:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5377_critical_stochastic_clock_obstruction
@@ -48,3 +48,7 @@ More general coupled critical components need not have a scalar
 accumulator or a positive common fixed clock column. They remain
 outside this statement. No strict loop certificate or cycle theorem
 is obtained here.
+
+## Roadmap
+
+The stated reduction of scalar accumulators over irreducible stochastic clocks to finite weighted automata is closed at author standing (tier 0; no independent review or Lean formalization). Treating coupled critical components without a scalar accumulator or a positive common fixed clock column remains open.

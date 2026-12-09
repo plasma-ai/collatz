@@ -49,40 +49,46 @@ import json
 import sys
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "output"
+OUT = Path(__file__).resolve().parent / 'output'
 FAIL: list[str] = []
 
 
-def check(name: str, ok: bool, detail: str = "") -> None:
-    tag = "PASS" if ok else "FAIL"
-    print(f"  [{tag}] {name}" + (f" -- {detail}" if detail else ""))
+def check(name: str, ok: bool, detail: str = '') -> None:
+    """Record and print one named verification check."""
+    tag = 'PASS' if ok else 'FAIL'
+    print(f'  [{tag}] {name}' + (f' -- {detail}' if detail else ''))
     if not ok:
         FAIL.append(name)
 
 
 def v2(x: int) -> int:
+    """Return the 2-adic valuation of a positive integer x."""
     return (x & -x).bit_length() - 1
 
 
 def T(x: int) -> int:
+    """Return one shortcut Collatz step on integer x."""
     return (3 * x + 1) // 2 if x & 1 else x // 2
 
 
 def hensel_ustar(kbits: int) -> int:
-    """u* mod 2^kbits with 9^{u*} == -7 (mod 2^{kbits+3}), bit by bit."""
+    """Return u* mod 2^kbits with 9^{u*} == -7 (mod 2^{kbits+3}), bit by bit."""
     u = 1  # 9^1 = 9 == -7 (mod 16): v2(9+7) = 4  -> start u=1
-    assert (9 + 7) % 16 == 0
+    if (9 + 7) % 16 != 0:
+        raise AssertionError('base congruence 9 + 7 == 0 (mod 16) failed')
     for k in range(1, kbits):
         # decide bit k of u*: need 9^u == -7 (mod 2^{k+4})
         m = 1 << (k + 4)
         if (pow(9, u, m) + 7) % m != 0:
             u += 1 << k
-            assert (pow(9, u, m) + 7) % m == 0, (k, u)
+            if (pow(9, u, m) + 7) % m != 0:
+                raise AssertionError(f'Hensel lift failed at k={k}, u={u}')
     return u
 
 
 def part1() -> int:
-    print("1. the 2-adic steering lemma, executed")
+    """Validate the 2-adic steering lemma v2(9^u + 7) = 3 + v2(u - u*)."""
+    print('1. the 2-adic steering lemma, executed')
     K = 64
     ustar = hensel_ustar(K)
     ok = True
@@ -92,19 +98,22 @@ def part1() -> int:
         if got != want:
             ok = False
             break
-    check("v2(9^u + 7) = 3 + v2(u - u*) on odd u in [1, 2000)", ok,
-          f"u* mod 2^16 = {ustar % (1 << 16)}")
+    check(
+        'v2(9^u + 7) = 3 + v2(u - u*) on odd u in [1, 2000)',
+        ok,
+        f'u* mod 2^16 = {ustar % (1 << 16)}',
+    )
     for u in range(2, 2000, 2):
         if v2(9**u + 7) != 3:
-            check("even u gives v2 = 3", False, f"u={u}")
+            check('even u gives v2 = 3', False, f'u={u}')
             break
     else:
-        check("even u gives v2(9^u + 7) = 3 exactly (so u* is odd)", True)
+        check('even u gives v2(9^u + 7) = 3 exactly (so u* is odd)', True)
     return ustar
 
 
-def family_member(V: int, ustar: int, index: int = 0):
-    """(D, q) for the index-th smallest member of THEOREM W's class."""
+def family_member(V: int, ustar: int, index: int = 0) -> tuple[int, int]:
+    """Return (D, q) for the index-th smallest member of THEOREM W's class."""
     D = -(-(V + 7) // 3)  # ceil
     mod = 1 << (D + 1)
     base = (ustar + (1 << D)) % mod
@@ -114,30 +123,36 @@ def family_member(V: int, ustar: int, index: int = 0):
 
 
 def part2(ustar: int) -> None:
-    print("2. family members: (W2)-(W4) finite content by modular arithmetic")
+    """Check finite modular content (W2)-(W4) across a ladder of V."""
+    print('2. family members: (W2)-(W4) finite content by modular arithmetic')
     for V in (1, 2, 5, 10, 20, 33, 50, 100, 1000):
         D, q = family_member(V, ustar)
         m = 1 << (D + 6)
         p9 = pow(9, q, m)
-        dep = v2((p9 + 7) % m) - 3          # = v2(y+1), exact since < D+3.. guard
+        dep = v2((p9 + 7) % m) - 3  # = v2(y+1), exact since < D+3.. guard
         ok = (
             q & 1 == 1
-            and v2((p9 - 1) % m) == 3       # (W2): three even steps exactly
-            and dep == D                     # (W3): depth exactly D
-            and 3 * D - 6 > V                # (W4): first link compliant
+            and v2((p9 - 1) % m) == 3  # (W2): three even steps exactly
+            and dep == D  # (W3): depth exactly D
+            and 3 * D - 6 > V  # (W4): first link compliant
         )
-        check(f"V={V}: q={q} (D={D})", ok,
-              f"v2(9^q-1)={v2((p9 - 1) % m)} depth={dep} 3D-6={3*D-6}")
+        check(
+            f'V={V}: q={q} (D={D})',
+            ok,
+            f'v2(9^q-1)={v2((p9 - 1) % m)} depth={dep} 3D-6={3 * D - 6}',
+        )
 
 
-def orbit_analysis(seed: int, cap: int = 2_000_000):
-    """All-times pd/Q analysis to first 1 (plus tail cycles); exact."""
+def orbit_analysis(
+    seed: int, cap: int = 2_000_000
+) -> tuple[list[tuple[int, int, int]], list[int], list[int]]:
+    """Run exact all-times pd/Q analysis to first 1 (plus tail cycles)."""
     xs, x = [seed], seed
     while xs[-1] != 1:
         x = T(x)
         xs.append(x)
         if len(xs) > cap:
-            raise RuntimeError("orbit cap")
+            raise RuntimeError('orbit cap')
     for _ in range(6):
         x = T(x)
         xs.append(x)
@@ -148,8 +163,7 @@ def orbit_analysis(seed: int, cap: int = 2_000_000):
     for k in range(n - 1, -1, -1):
         suf[k] = max(B[k], suf[k + 1])
     first_one = next(i for i, z in enumerate(xs) if z == 1)
-    anchors = [k for k in range(n)
-               if (xs[k] & 1) and (k == 0 or xs[k - 1] & 1 == 0)]
+    anchors = [k for k in range(n) if (xs[k] & 1) and (k == 0 or xs[k - 1] & 1 == 0)]
     pd_rows = []
     for r in anchors:
         if r > first_one:
@@ -162,11 +176,12 @@ def orbit_analysis(seed: int, cap: int = 2_000_000):
 
 
 def part3(ustar: int) -> None:
-    print("3. full-orbit verification of small members (W1)-(W6) + link-2 watch")
+    """Verify full orbits of small family members against (W1)-(W6)."""
+    print('3. full-orbit verification of small members (W1)-(W6) + link-2 watch')
     for V in (1, 2, 5, 10, 20):
         D, q = family_member(V, ustar)
         if 2 * q > 40000:
-            print(f"  [SKIP] V={V}: q={q} too large for full-orbit here")
+            print(f'  [SKIP] V={V}: q={q} too large for full-orbit here')
             continue
         n = (1 << (2 * q)) - 1
         pd_rows, anchors, a = orbit_analysis(n)
@@ -183,40 +198,50 @@ def part3(ustar: int) -> None:
         w5 = all(r[0] >= 2 * q for r in pd_rows[1:])
         # (W6) second pd anchor depth >= D
         w6 = len(pd_rows) > 1 and pd_rows[1][1] >= D
-        check(f"V={V} q={q}: (W1)-(W6)", w1 and w2 and w3 and w4 and w5 and w6,
-              f"Q0={p0[2]} p1=(rho={pd_rows[1][0]},d={pd_rows[1][1]},Q={pd_rows[1][2]})")
+        check(
+            f'V={V} q={q}: (W1)-(W6)',
+            w1 and w2 and w3 and w4 and w5 and w6,
+            f'Q0={p0[2]} p1=(rho={pd_rows[1][0]},d={pd_rows[1][1]},Q={pd_rows[1][2]})',
+        )
         # honest observation, not a claim: does link 2 comply here?
         link2 = pd_rows[1][2] > V
         k = 0
         while k < len(pd_rows) and pd_rows[k][2] > V:
             k += 1
         post = sum(1 for r in pd_rows[:k] if r[0] >= 2 * q)
-        print(f"        observed: Q_p1={pd_rows[1][2]} (link2 {'complies' if link2 else 'fails'}),"
-              f" post-tape compliant k={post}")
+        print(
+            f'        observed: Q_p1={pd_rows[1][2]} (link2 {"complies" if link2 else "fails"}),'
+            f' post-tape compliant k={post}'
+        )
 
 
 def part4(ustar: int) -> None:
+    """Run mutation controls that must falsify the theorem's inequalities."""
     print("4. mutation controls (each must FAIL the theorem's inequalities)")
     V = 10
     D, q = family_member(V, ustar)
     m = 1 << (D + 6)
     # (m1) wrong class: q ~= u* mod 2^D  -> depth != D
-    qbad = (q + (1 << (D - 1)))  # breaks the mod-2^D congruence, keeps parity
+    qbad = q + (1 << (D - 1))  # breaks the mod-2^D congruence, keeps parity
     dep_bad = v2((pow(9, qbad, m) + 7) % m) - 3
-    check("wrong-class mutation shifts the depth", dep_bad != D,
-          f"depth={dep_bad} != {D}")
+    check(
+        'wrong-class mutation shifts the depth', dep_bad != D, f'depth={dep_bad} != {D}'
+    )
     # (m2) even q: v2(9^q - 1) != 3 (the three-even-step prelude breaks)
     qe = q + 1
-    check("even-q mutation breaks the zero-anchor prelude",
-          v2((pow(9, qe, m) - 1) % m) != 3,
-          f"v2(9^q-1)={v2((pow(9, qe, m) - 1) % m)}")
+    check(
+        'even-q mutation breaks the zero-anchor prelude',
+        v2((pow(9, qe, m) - 1) % m) != 3,
+        f'v2(9^q-1)={v2((pow(9, qe, m) - 1) % m)}',
+    )
     # (m3) D one short never clears the bar: 3(D-1) - 6 <= V for every V
     ok = all(3 * (-(-(V2 + 7) // 3) - 1) - 6 <= V2 for V2 in range(1, 2000))
-    check("D-1 never clears the compliance bar (bar is tight)", ok)
+    check('D-1 never clears the compliance bar (bar is tight)', ok)
 
 
 def part5() -> None:
-    print("5. the m-block conditional chain (L600 THEOREM 1 mechanism), V=1 D=3 m=3")
+    """Demonstrate the m-block conditional chain at V=1, D=3, m=3."""
+    print('5. the m-block conditional chain (L600 THEOREM 1 mechanism), V=1 D=3 m=3')
     target = [1, 1, 1, 0] * 3  # (1^3 0)^3, H = 12
     H = len(target)
     found = None
@@ -234,8 +259,11 @@ def part5() -> None:
         if good:
             found = q
             break
-    check("THEOREM 1 existence: odd q < 2^H realizing (1^3 0)^3 post-tape",
-          found is not None, f"q={found}")
+    check(
+        'THEOREM 1 existence: odd q < 2^H realizing (1^3 0)^3 post-tape',
+        found is not None,
+        f'q={found}',
+    )
     if found is None:
         return
     q = found
@@ -249,17 +277,24 @@ def part5() -> None:
     while k < len(pd_rows) and pd_rows[k][2] > V:
         k += 1
     post = [r for r in pd_rows[:k] if r[0] >= 2 * q]
-    check("designed anchors exist at 2q+3, 2q+7, 2q+11 with depth 3",
-          all(t in anchors for t in designed) and deps == [3, 3, 3],
-          f"q={q} depths={deps}")
-    print(f"        designed pd status: "
-          f"{[(t, t in pd_set, pd_set.get(t, (0, 0, None))[2]) for t in designed]}")
-    print(f"        observed post-tape compliant k at V=1: {len(post)} "
-          f"(rows {[(r[0] - 2 * q, r[1], r[2]) for r in post[:6]]} rel. clocks)")
+    check(
+        'designed anchors exist at 2q+3, 2q+7, 2q+11 with depth 3',
+        all(t in anchors for t in designed) and deps == [3, 3, 3],
+        f'q={q} depths={deps}',
+    )
+    print(
+        f'        designed pd status: '
+        f'{[(t, t in pd_set, pd_set.get(t, (0, 0, None))[2]) for t in designed]}'
+    )
+    print(
+        f'        observed post-tape compliant k at V=1: {len(post)} '
+        f'(rows {[(r[0] - 2 * q, r[1], r[2]) for r in post[:6]]} rel. clocks)'
+    )
 
 
 def main() -> None:
-    print("THEOREM W DRIVER")
+    """Execute all five THEOREM W verification parts and write status JSON."""
+    print('THEOREM W DRIVER')
     ustar = part1()
     # precision guard: part2 goes up to D = 336, so extend u* well past it
     ustar = hensel_ustar(400)
@@ -268,14 +303,14 @@ def main() -> None:
     part4(ustar)
     part5()
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "theorem_w_status.json").write_text(
-        json.dumps({"failures": FAIL}, indent=2) + "\n"
+    (OUT / 'theorem_w_status.json').write_text(
+        json.dumps({'failures': FAIL}, indent=2) + '\n'
     )
     if FAIL:
-        print(f"THEOREM W DRIVER: {len(FAIL)} FAILURE(S): {FAIL}")
+        print(f'THEOREM W DRIVER: {len(FAIL)} FAILURE(S): {FAIL}')
         sys.exit(1)
-    print("THEOREM W DRIVER PASS")
+    print('THEOREM W DRIVER PASS')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

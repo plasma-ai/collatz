@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T07:29:46Z
-updated: 2026-10-27T07:29:46Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # A finite companion with both even and odd loops
@@ -87,7 +87,7 @@ positive integers by these guards. The affine identity implies
 
 Since 3^r is invertible modulo 2^L, y_start has the unique residue class
 whose literal L-bit parity word is v. This uniqueness follows inductively
-from the even and odd inverse branches. The actual positive orbit of
+from the even and odd inverse branches. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The actual positive orbit of
 that start therefore follows v and reaches the displayed positive endpoint.
 Consequently every finite bridge is literal, and all bridges concatenate
 on this same integer orbit. Endpoints are never independently chosen.

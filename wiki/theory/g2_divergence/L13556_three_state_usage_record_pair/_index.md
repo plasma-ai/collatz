@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13556_three_state_usage_record_pair
 desc: |
-  One explicit strict record pair, x' = T^84(x) with x + 1 and x' + 1
-  odd, on which every automaton with at most three states that reads
-  the binary digits of x + 1 from the top takes each of its edges
-  equally often and ends in the same state. The two numerals have
-  25,642,603 digits and differ by moving six ones across a fixed
-  word. So no family of functions of such edge counts, with or
-  without the depth v_2(x + 1), decreases along every record pair. A
-  finite certificate, checked by program on the integers; nothing is
-  claimed for four states or for readers from the lowest digit.
+  Explicit strict record pair x' = T^84(x) (x + 1 and x' + 1 odd; 25,642,603
+  binary digits differing by shifting six 1s across a fixed word) on which
+  every <= 3-state deterministic top-down binary automaton traverses every
+  edge equally often and ends in the same state. Hence no family of functions
+  of such edge counts (with or without v_2(x + 1)) decreases along every
+  record pair. Program-checked finite integer certificate; leaves >= 4 states
+  and bottom-up readers open.
 tags: []
 sources: []
 id: L13556
@@ -35,7 +33,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T08:23:17Z
-updated: 2026-12-03T09:25:53Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13556_three_state_usage_record_pair

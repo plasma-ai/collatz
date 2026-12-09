@@ -4,7 +4,7 @@ desc: Every finite prefix ending in 10 admits guarded signed-boundary extensions
 tags: []
 sources: []
 created: 2026-10-28T06:40:07Z
-updated: 2026-10-28T06:40:07Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3919_finite_prefix_signed_boundary_compiler/_proof
@@ -45,7 +45,7 @@ U=2^k*(2^L*Y+p+1)/3^k,
 Y=-(p+1)*2^(-L) mod3^k.
 ```
 
-Any finite binary word wq determines one source class modulo 2^(|wq|). To see this directly, compute its native carry C_full and odd count s_full: the class Y=-C_full*3^(-s_full) modulo 2^(|wq|) makes both endpoints integral. Every intermediate then lies both in Z[1/2] by forward evaluation and Z[1/3] by backward evaluation, so it is integral and has the literal prescribed parity. All forward branches preserve positivity. Thus this is the full ordinary source class, not merely a formal 2-adic shadow.
+Any finite binary word wq determines one source class modulo 2^(|wq|). To see this directly, compute its native carry C_full and odd count s_full: the class Y=-C_full*3^(-s_full) modulo 2^(|wq|) makes both endpoints integral. Every intermediate then lies both in Z[1/2] by forward evaluation and Z[1/3] by backward evaluation, so it is integral and has the literal prescribed parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) All forward branches preserve positivity. Thus this is the full ordinary source class, not merely a formal 2-adic shadow.
 
 Combine that binary class with the displayed ternary guard by CRT. There are arbitrarily large positive representatives Y. Choose
 

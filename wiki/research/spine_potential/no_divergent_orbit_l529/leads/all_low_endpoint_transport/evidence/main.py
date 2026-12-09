@@ -44,6 +44,8 @@ Leg 4 (THEOREM D, the digit formula): exhaustively over all binary words of
 Exit 0 iff every check passes and every mutation fires.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import sys
@@ -51,11 +53,13 @@ from itertools import product
 from pathlib import Path
 
 
-def t_step(x):
+def t_step(x: int) -> int:
+    """Return one shortcut Collatz step T(x)."""
     return (3 * x + 1) // 2 if x % 2 else x // 2
 
 
-def orbit_parity_ok(seed, word):
+def orbit_parity_ok(seed: int, word: list[int]) -> bool:
+    """Return whether ``seed`` realizes the parity prefix ``word``."""
     x = seed
     for wbit in word:
         if x % 2 != wbit:
@@ -64,14 +68,15 @@ def orbit_parity_ok(seed, word):
     return True
 
 
-def t_iter(seed, n):
+def t_iter(seed: int, n: int) -> int:
+    """Return ``T^n(seed)``."""
     x = seed
     for _ in range(n):
         x = t_step(x)
     return x
 
 
-def tape_R_dynamic(word):
+def tape_R_dynamic(word: list[int]) -> list[int]:
     """R_0..R_len grown by honest per-step lift selection (no formulas)."""
     rs = [0]
     r = 0
@@ -79,25 +84,26 @@ def tape_R_dynamic(word):
         lo, hi = r, r + (1 << n)
         lo_ok = orbit_parity_ok(lo, word[: n + 1])
         hi_ok = orbit_parity_ok(hi, word[: n + 1])
-        assert lo_ok != hi_ok, "exactly one residue lift realizes the prefix"
+        if lo_ok == hi_ok:
+            raise AssertionError('exactly one residue lift realizes the prefix')
         r = lo if lo_ok else hi
         rs.append(r)
     return rs
 
 
-def tape_cylinder(word):
+def tape_cylinder(word: list[int]) -> list[tuple[int, int, int]]:
     """(A_N, C_N, Q_N) for N = 0..len by L601's recurrence."""
     acq = [(1, 0, 1)]
     a, c = 1, 0
     for n, wbit in enumerate(word):
-        c = 3 ** wbit * c + wbit * (1 << n)
-        a = a * 3 ** wbit
+        c = 3**wbit * c + wbit * (1 << n)
+        a = a * 3**wbit
         acq.append((a, c, 1 << (n + 1)))
     return acq
 
 
-def anchor_state(ds, gs, upto):
-    """Transfer-page recursion through stage `upto`."""
+def anchor_state(ds: list[int], gs: list[int], upto: int) -> tuple[int, int, int]:
+    """Transfer-page recursion through stage ``upto``."""
     D = H = C = 0
     for n in range(upto):
         C = 3 ** ds[n] * C + (1 << H) * ((1 << gs[n]) - 1)
@@ -106,26 +112,34 @@ def anchor_state(ds, gs, upto):
     return D, H, C
 
 
-def main():
+def main() -> int:
+    """Run all four all-low endpoint transport verification legs."""
     ap = argparse.ArgumentParser()
-    ap.add_argument("--word-len", type=int, default=12,
-                    help="exhaustive tape-word length bound (legs 1 and 4)")
-    ap.add_argument("--max-stages", type=int, default=3)
-    ap.add_argument("--max-d", type=int, default=3)
-    ap.add_argument("--max-g", type=int, default=6)
-    ap.add_argument("--output", type=Path,
-                    default=Path(__file__).resolve().with_name("output") / "results.json")
+    ap.add_argument(
+        '--word-len',
+        type=int,
+        default=12,
+        help='exhaustive tape-word length bound (legs 1 and 4)',
+    )
+    ap.add_argument('--max-stages', type=int, default=3)
+    ap.add_argument('--max-d', type=int, default=3)
+    ap.add_argument('--max-g', type=int, default=6)
+    ap.add_argument(
+        '--output',
+        type=Path,
+        default=Path(__file__).resolve().with_name('output') / 'results.json',
+    )
     args = ap.parse_args()
 
     checks = failures = 0
-    rows = []
+    rows: list[dict[str, object]] = []
 
-    def report(name, ok, detail=""):
+    def report(name: str, ok: bool, detail: str = '') -> None:
         nonlocal checks, failures
         checks += 1
         failures += 0 if ok else 1
-        rows.append({"name": name, "ok": bool(ok), "detail": detail})
-        print(f"{'PASS' if ok else 'FAIL'} {name} :: {detail}")
+        rows.append({'name': name, 'ok': bool(ok), 'detail': detail})
+        print(f'{"PASS" if ok else "FAIL"} {name} :: {detail}')
 
     # ---- legs 1 and 4: exhaustive tape words -------------------------------
     words = low_bad = canon_bad = closed_bad = c3_bad = 0
@@ -171,21 +185,26 @@ def main():
     # tightness at the all-ones word
     ones = [1] * args.word_len
     rs1 = tape_R_dynamic(ones)
-    tight_ok = all(t_iter(rs1[n], n) == 3 ** n - 1 for n in range(1, args.word_len + 1))
+    tight_ok = all(t_iter(rs1[n], n) == 3**n - 1 for n in range(1, args.word_len + 1))
 
-    report("T1.all_low_endpoint", low_bad == 0, f"words={words} bad={low_bad}")
-    report("T1.canonical_form", canon_bad == 0, f"bad={canon_bad}")
-    report("T1.closed_residue", closed_bad == 0, f"bad={closed_bad}")
-    report("T1.three_never_divides_C", c3_bad == 0, f"bad={c3_bad}")
-    report("T1.tight_at_all_ones", tight_ok, f"length={args.word_len}")
-    report("T1.mutation_sign_flip_fires", mut_sign_fired > 0,
-           f"fired={mut_sign_fired}")
-    report("D.bit_rule", digit_bad == 0, f"bad={digit_bad}")
-    report("D.bits_reassemble_R", reassemble_bad == 0, f"bad={reassemble_bad}")
-    report("D.zero_letter_reduction", zero_reduce_bad == 0,
-           f"bad={zero_reduce_bad}")
-    report("D.mutation_drop_w_fires", mut_dropw_fired > 0,
-           f"fired={mut_dropw_fired}")
+    report('T1.all_low_endpoint', low_bad == 0, f'words={words} bad={low_bad}')
+    report('T1.canonical_form', canon_bad == 0, f'bad={canon_bad}')
+    report('T1.closed_residue', closed_bad == 0, f'bad={closed_bad}')
+    report('T1.three_never_divides_C', c3_bad == 0, f'bad={c3_bad}')
+    report('T1.tight_at_all_ones', tight_ok, f'length={args.word_len}')
+    report(
+        'T1.mutation_sign_flip_fires',
+        mut_sign_fired > 0,
+        f'fired={mut_sign_fired}',
+    )
+    report('D.bit_rule', digit_bad == 0, f'bad={digit_bad}')
+    report('D.bits_reassemble_R', reassemble_bad == 0, f'bad={reassemble_bad}')
+    report('D.zero_letter_reduction', zero_reduce_bad == 0, f'bad={zero_reduce_bad}')
+    report(
+        'D.mutation_drop_w_fires',
+        mut_dropw_fired > 0,
+        f'fired={mut_dropw_fired}',
+    )
 
     # ---- legs 2 and 3: anchor census ---------------------------------------
     cases = dict_bad = t3_bad = t4_bad = 0
@@ -205,14 +224,16 @@ def main():
                 for N in range(1, K + 1):
                     cases += 1
                     D, H, C = anchor_state(list(ds), list(gs), N)
-                    P, Q = 3 ** D, 1 << H
+                    P, Q = 3**D, 1 << H
                     rbar = (-C * pow(P, -1, Q)) % Q
                     num = P * rbar + C
-                    assert num % Q == 0
+                    if num % Q != 0:
+                        raise AssertionError(f'non-exact division: {num} % {Q}')
                     aa = num // Q
-                    tN = sum(ds[: N]) + sum(gs[: N]) + ds[N]
-                    if (1 << ds[0]) * rbar - 1 != rs[tN] or \
-                            t_iter(rs[tN], tN) + 1 != 3 ** ds[N] * aa:
+                    tN = sum(ds[:N]) + sum(gs[:N]) + ds[N]
+                    if (1 << ds[0]) * rbar - 1 != rs[tN] or t_iter(rs[tN], tN) + 1 != (
+                        3 ** ds[N] * aa
+                    ):
                         dict_bad += 1
                     if (1 << ds[0]) * rbar - 1 != rs[tN - 1]:
                         mut_index_fired += 1
@@ -232,35 +253,57 @@ def main():
                             if smallest_converse is None or key < smallest_converse:
                                 smallest_converse = key
 
-    report("L2.dictionary", dict_bad == 0, f"stage_cases={cases} bad={dict_bad}")
-    report("L2.mutation_index_shift_fires", mut_index_fired > 0,
-           f"fired={mut_index_fired}")
-    report("T3.aa_at_most_P", t3_bad == 0, f"bad={t3_bad}")
-    report("T4.boundary_divisibility", t4_bad == 0 and len(boundary) > 0,
-           f"boundary_cases={len(boundary)} bad={t4_bad}")
-    report("T4.no_boundary_in_scope",
-           all(gs[N - 1] % 2 == 0 for _, gs, N in boundary),
-           f"every boundary case has g_(N-1) even, i.e. outside the g-odd fence")
+    report('L2.dictionary', dict_bad == 0, f'stage_cases={cases} bad={dict_bad}')
+    report(
+        'L2.mutation_index_shift_fires',
+        mut_index_fired > 0,
+        f'fired={mut_index_fired}',
+    )
+    report('T3.aa_at_most_P', t3_bad == 0, f'bad={t3_bad}')
+    report(
+        'T4.boundary_divisibility',
+        t4_bad == 0 and len(boundary) > 0,
+        f'boundary_cases={len(boundary)} bad={t4_bad}',
+    )
+    report(
+        'T4.no_boundary_in_scope',
+        all(gs[N - 1] % 2 == 0 for _, gs, N in boundary),
+        'every boundary case has g_(N-1) even, i.e. outside the g-odd fence',
+    )
     mut_odd = sum(1 for _, gs, N in boundary if gs[N - 1] % 2 == 0)
-    report("T4.mutation_odd_version_fires",
-           mut_odd == len(boundary) and mut_odd > 0, f"violations={mut_odd}")
-    report("T4.converse_is_false", div_not_boundary > 0,
-           f"divisible={div_total} not_boundary={div_not_boundary} "
-           f"smallest={smallest_converse!r}")
+    report(
+        'T4.mutation_odd_version_fires',
+        mut_odd == len(boundary) and mut_odd > 0,
+        f'violations={mut_odd}',
+    )
+    report(
+        'T4.converse_is_false',
+        div_not_boundary > 0,
+        f'divisible={div_total} not_boundary={div_not_boundary} '
+        f'smallest={smallest_converse!r}',
+    )
 
-    result = {"checks": rows,
-              "close": {"checks": checks, "failures": failures,
-                        "words": words, "stage_cases": cases,
-                        "boundary_cases": len(boundary),
-                        "converse_not_boundary": div_not_boundary}}
+    result = {
+        'checks': rows,
+        'close': {
+            'checks': checks,
+            'failures': failures,
+            'words': words,
+            'stage_cases': cases,
+            'boundary_cases': len(boundary),
+            'converse_not_boundary': div_not_boundary,
+        },
+    }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.output, "w") as fh:
+    with open(args.output, 'w') as fh:
         json.dump(result, fh, indent=1, default=str)
-    print(f"\nchecks={checks} failures={failures} words={words} "
-          f"stage_cases={cases} boundary={len(boundary)}")
-    print(f"output={args.output}")
+    print(
+        f'\nchecks={checks} failures={failures} words={words} '
+        f'stage_cases={cases} boundary={len(boundary)}'
+    )
+    print(f'output={args.output}')
     return 1 if failures else 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

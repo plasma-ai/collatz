@@ -4,7 +4,7 @@ desc: "Proportional folds, monotone block paths and closed source clocks; ordina
 tags: []
 sources: []
 created: 2026-10-28T14:14:46Z
-updated: 2026-10-28T21:01:12Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/higher_support_literal_descent/source_transport
@@ -71,7 +71,7 @@ and the seam; no repetition changes the source rank.
    ordinary lower branch remains open, including coprime original totals.
 
 All new proofs are author-recorded, tier 0. The full supplier is equivalent
-to L526 by leastness and vacuity, not a referee-confirmed weaker keystone.
+to L526 by leastness and vacuity, not an independently confirmed weaker keystone.
 L526 is neither proved nor refuted here.
 
 ## What the tests decide

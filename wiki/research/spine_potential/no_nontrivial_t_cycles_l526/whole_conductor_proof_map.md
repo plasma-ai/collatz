@@ -2,18 +2,18 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_proof_map
 title: Candidate proofs of unrestricted cycle exclusion
 desc: |
-  Maps the full denominator-one extraction target through joint support,
-  dual rounding, positive block cones, exact integer returns and original
-  relations or traces. Binary coarsening preserves the original gcd but
+  Maps denominator-one extraction target via joint support, dual rounding,
+  positive block cones, exact integer returns, and original
+  relations/traces. Binary coarsening preserves original gcd but
   terminates at zero on integral inputs. Integer-tail extraction gives a
-  least-basin consumer; fixed periodic templates have an exact ternary
-  boundary limit. Adaptive run joins have exact gain families, but their
-  normalized permutation retains the original conductor. These consumers
-  do not supply the uniform exclusion.
+  least-basin consumer; fixed periodic templates have exact ternary
+  boundary limits. Adaptive run joins have exact gain families, but
+  normalized permutations retain original conductor. Does not supply
+  uniform exclusion.
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-12-05T09:35:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Candidate proofs of unrestricted cycle exclusion

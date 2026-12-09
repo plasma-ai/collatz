@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip
@@ -29,3 +29,6 @@ corrupted-H control, and the determinant-strip corollary. In
 digest of the computed corner G_d sequence from the succinct-identity
 scan output; it pins no file. The committed log is provenance only —
 re-run the probe.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

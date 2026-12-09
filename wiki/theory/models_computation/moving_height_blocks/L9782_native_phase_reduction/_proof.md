@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:50:00Z
-updated: 2026-10-29T00:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L9782_native_phase_reduction/_proof
@@ -206,7 +206,7 @@ t<=k+1 and A>=h+1 give
     sqrt(3^t/2^A) <= sqrt(3/2) sqrt(3^k/2^h).
 
 The initial native parity bijection gives exactly binom(h-1,k-1)
-originals of each k. Summing over all first originals, including any
+originals of each k. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Summing over all first originals, including any
 extra ones admitted by dropping the guards, proves
 
     sum_first sqrt(3^t/2^A)

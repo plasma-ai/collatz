@@ -1,18 +1,13 @@
 ---
 name: theory/g1_tower/L13558_balanced_plateau_floor_every_length
 desc: |
-  A floor for the height of every positive rational that follows a
-  balanced plateau, at every length. For d >= 4 and a balanced word b
-  of length M, a rational p/s with odd denominator whose orbit begins
-  1^d 0^(1+b_0) ... 1^d 0^(1+b_(M-1)) has
-  log2 max(p, s) >= (1 - (log2 3)/2) d M - d - 2. It comes from two
-  short facts: a word that begins like X Y Y ..., with a sparse period,
-  forces every positive follower to be large; and a balanced word has
-  two equal factors of half its length that start early. L13546 (c)
-  had the plateau for integers, with M at most 2^(d/2) and the
-  constant 1/25. The same statement for rotations coded by four arcs
-  is reported and not derived. It is a statement about one family of
-  words.
+  All-length height floor for positive rationals following a balanced plateau:
+  for d >= 4 and balanced binary word b of length M, any odd-denominator
+  rational p/s starting 1^d 0^(1+b_0) ... 1^d 0^(1+b_(M-1)) has log2 max(p, s)
+  >= (1 - (log2 3)/2) d M - d - 2. Follows from sparse-period X Y Y... forcing
+  and early equal half-length factors in balanced words (improving L13546(c)'s
+  M <= 2^(d/2), constant 1/25). A four-arc rotation analogue is reported
+  without derivation.
 tags: []
 sources: []
 id: L13558
@@ -42,7 +37,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:10:55Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13558_balanced_plateau_floor_every_length

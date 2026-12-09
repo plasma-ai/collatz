@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T22:42:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Saturated quadratic update certificates
@@ -44,3 +44,7 @@ verification is claimed. L527 remains open.
 **Area frame.** [[theory/g1_tower/_index|The tower chapter supplies the present-dominated depth problem motivating this construction]].
 
 **Research role.** [[research/spine_potential/g1_tower_kill_l527/selected_quadratic_characters/normal_order_replenishment|The selected-price sketch identifies the actual-H1 estimate left open by these results]].
+
+## Roadmap
+
+The stated finite saturated triples, extra-contact lifts, and fixed-pool exhaustion are closed at author standing (tier 0; no independent review or Lean formalization). Proving the actual-H1 acquisition estimate identified in [[research/spine_potential/g1_tower_kill_l527/selected_quadratic_characters/normal_order_replenishment|the selected-price sketch]] remains open.

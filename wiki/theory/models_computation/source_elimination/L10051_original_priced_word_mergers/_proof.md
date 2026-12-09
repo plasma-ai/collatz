@@ -4,7 +4,7 @@ desc: Complete fixed-original inputs, native endpoint reduction, exact word iden
 tags: []
 sources: []
 created: 2026-10-28T17:30:31Z
-updated: 2026-10-28T17:30:31Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10051_original_priced_word_mergers/_proof
@@ -107,7 +107,7 @@ Thus the first t native source letters are exactly fixed by j modulo
 2^(t-4), for t>=4 within this progression. Equivalently, powers 3^(DAj)
 run once through all residues congruent to 1 modulo 16 at that precision.
 The native-word residue bijection in L10050 identifies equality of these
-residues with equality of the t-letter words. The companion word is then
+residues with equality of the t-letter words. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The companion word is then
 forced by the unchanged initial state e=3,c=269.
 
 Taking t=902 or 13955 gives the claimed full guards. Adding an odd

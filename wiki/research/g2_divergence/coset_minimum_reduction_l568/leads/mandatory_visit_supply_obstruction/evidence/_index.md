@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:34:59Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence
@@ -68,6 +68,6 @@ claim is exit-determining; no floating-point value decides any verdict.
   `--mutate designated_only` control collapses the recount to the
   designated quantifier and must FAIL (83 becomes 92).
 
-Re-run: `python3 main.py` (optionally `--output-dir OUT`); each leg can
+Re-run: `uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/main.py` (optionally `--output-dir OUT`); each leg can
 also be run alone.  The full battery runs in about two minutes on one
 core.

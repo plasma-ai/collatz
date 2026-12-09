@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/c2/quantified_anchor_barrier_l57
 desc: |
-  Approaches to what L57 leaves open: whether the co-completeness
-  barrier survives value-pinned anchors below the pullback floor
-  3^k - 1, where no pullback or union-of-pullbacks countermodel
-  exists. The open door asks three questions -- a synthetic
-  below-floor model at k >= 2, the dilation band A in [2, 3^k - 1),
-  and a polylog-count witness for the k = 1 band A in [2, 8), which
-  lies at or above the k = 1 floor 2 and so has the pullback witness
-  -- while the walled door records that dilating a pullback model to
-  meet a sub-floor threshold is refuted by dilation rigidity for
-  every threshold A < 2.
+  Open past L57: whether the co-completeness barrier survives value-pinned
+  anchors below pullback floor 3^k - 1 (no pullback/union countermodel
+  exists). Open door asks for a synthetic below-floor model at k >= 2,
+  dilation band A in [2, 3^k - 1), and polylog-count witness for k = 1
+  band A in [2, 8) (at/above k = 1 floor 2, so pullback exists); walled
+  door notes dilation rigidity refutes dilating a pullback model for every
+  A < 2.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c2/quantified_anchor_barrier_l57

@@ -2,17 +2,16 @@
 name: alpoge_2026_diophantine_statements/uniform_mordell_count_sharp
 title: "uniform_mordell_count_sharp: sharp uniform Mordell count (ack 11) and effective Caporaso-Harris-Mazur strong uniformity (ack 18), a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (UniformMordellCountSharp.lean, 118 lines, theorem statement : Statement :=
-  sorry; proofs unreleased). States both Sharp Uniform Mordell (|C(F)| <=
-  ack(11, g + [F:Q] + 5) for every smooth curve C/F of genus g >= 2) and
-  Effective Strong Uniformity / Caporaso-Harris-Mazur (if |C(F)| > ack(18,
-  g + 5), then C admits an explicit bivariate model of bidegree <= ack(18,
-  g + 5) and height <= ack(18, g + [F:Q] + 5) * (1 + log |Delta_F|)).
+  Provisional statements-only premise from Alpöge's statements_only.tar.gz
+  (UniformMordellCountSharp.lean, 118 lines; sorry, proofs unreleased). States
+  Sharp Uniform Mordell (|C(F)| <= ack(11, g + [F:Q] + 5) for smooth genus g
+  >= 2 curves C/F) and Effective Strong Uniformity / Caporaso-Harris-Mazur
+  (|C(F)| > ack(18, g + 5) yields a bivariate model of bidegree <= ack(18, g +
+  5) and height <= ack(18, g + [F:Q] + 5) * (1 + log |Delta_F|)).
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # uniform_mordell_count_sharp: sharp uniform Mordell count (ack 11) and effective Caporaso-Harris-Mazur strong uniformity (ack 18), a provisional premise

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:14:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence
@@ -32,3 +32,7 @@ threshold, and the adaptive-split repair.
 The runner is `RERUN.sh`; every decision is exact integer or rational
 arithmetic, and the interpretation audit's countermodel family is
 checked alongside the display.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

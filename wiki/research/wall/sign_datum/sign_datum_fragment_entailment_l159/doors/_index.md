@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:37:47Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors
@@ -25,16 +25,14 @@ refutations of THIS direction fail through selector collapse and
 scale saturation, so the honest question is window-interior.
 Open in either direction inside the window.
 
-[[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction/]]: Open door: below the induction line the port does not
-substitute. Conjectured (with a proof sketch): over A0 -- L159's
-per-instance congruence arithmetic on closed numerals, with no
-exponent quantifier and no exponent-inventory induction -- no
-finite depth d makes A0 + Blind_F + Port_d(F) entail the
-universal S_att(M_{3,+1}). The sketch is a
-nonstandard-exponent compactness argument; the named gap is
-verifying that the committed sign-blind class data smuggles no
-exponent induction. The A0 row of the claim's verdict table is
-conditional on this door.
+[[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction/]]: Open door: below induction line, ports do not substitute. Conjectured
+(with proof sketch): over A0 -- L159's per-instance congruence
+arithmetic on closed numerals without exponent quantifier or
+exponent-inventory induction -- no finite depth d makes A0 + Blind_F +
+Port_d(F) entail universal S_att(M_{3,+1}). Sketch uses
+nonstandard-exponent compactness; named gap is verifying committed
+sign-blind class data smuggles no exponent induction. A0 verdict row
+depends on this.
 
 ***
 

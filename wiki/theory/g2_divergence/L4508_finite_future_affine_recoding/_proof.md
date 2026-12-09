@@ -5,7 +5,7 @@ desc: "A four-context residue obstruction removes arbitrary future memory; exact
 tags: []
 sources: []
 created: 2026-10-26T16:10:19Z
-updated: 2026-10-26T16:10:19Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Finite future affine recodings — argument
@@ -21,7 +21,7 @@ Use the conventions of the [statement](_index.md). The legal carries are
 The incoming carries are 5 and 19, respectively. A word of length K and
 weight a has source residue $-3^{-a}c(w)$ modulo $2^K$. Consequently
 distinct words of the same length and weight have distinct carries modulo
-$2^K$: otherwise they give the same parity itinerary of a residue.
+$2^K$: otherwise they give the same parity itinerary of a residue. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 ## Finite description at context r
 

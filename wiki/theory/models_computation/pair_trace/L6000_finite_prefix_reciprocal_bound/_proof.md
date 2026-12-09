@@ -4,7 +4,7 @@ desc: "Proof of L6000: Every finite nonrepeating shortcut orbit has an explicit 
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6000_finite_prefix_reciprocal_bound/_proof
@@ -16,7 +16,7 @@ biject with residues modulo 2^k: at a length-j residue r, write
 T^j(r)=(P*r+B)/2^j, with P odd. The two lifts r and r+2^j have
 endpoints differing by P, so exactly one has each requested next parity.
 Induction proves the bijection, with the zero residue represented by 2^k
-in {1,...,2^k}.
+in {1,...,2^k}. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For n<=2^k with a odd inputs, the homogeneous contribution to T^k(n)
 is at most 3^a. Each odd step injects 1/2. Dropping subsequent even

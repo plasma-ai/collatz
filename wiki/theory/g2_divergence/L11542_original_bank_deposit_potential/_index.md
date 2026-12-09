@@ -46,7 +46,7 @@ depends_on:
 - L4937
 - L11541
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T02:46:39Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Deposit potential of an originally paid finite bank
@@ -70,3 +70,7 @@ records one exact 33-source palette, its six common futures, and why the
 negative-reference criterion fails there without closing the positive
 residual repair. The [[research/g2_original_source_carry/run_clearing/evidence/_index|runnable evidence]]
 retains its exact original input. No independent verification is claimed.
+
+## Roadmap
+
+The stated lower-lift price preservation and conditional bank-deposit criteria are closed at author standing (tier 0; no independent review or Lean formalization). Supplying an upper bound on the bank potential and complete-depth exits in [[research/g2_original_source_carry/run_clearing/original_bank_balance|the original-bank balance analysis]] remains open.

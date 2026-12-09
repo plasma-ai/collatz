@@ -4,7 +4,7 @@ desc: A full-source rectangular supplier with paid scalar and affine-jet filters
 tags: []
 sources: []
 created: 2026-10-27T10:40:00Z
-updated: 2026-10-27T13:15:33Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/rectangular_contact
@@ -47,7 +47,7 @@ are open.
 
    Since 9/5-log2(3)>1/5, (R1) contradicts step 3. It is a
    target-equivalent conditional statement by the vacuity converse,
-   not a proved or referee-confirmed weaker keystone. Another paid
+   not a proved or independently confirmed weaker keystone. Another paid
    estimate with a strict exponent gap could replace (R1).
 
 ## What the extra coefficients buy

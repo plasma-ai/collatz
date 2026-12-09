@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:30:00Z
-updated: 2026-10-07T20:55:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/chain_discharge_theorem
@@ -43,7 +43,7 @@ form is free on this cell, with explicit constant — the repaired chain
 exponent is `(5 − 3·log2 3)/3` (twice the first-recorded `(5 − 3·log2 3)/6`,
 which remains valid as the weaker exponent via `3^3 < 2^5`).
 
-**Boundary repairs the audit found and the statement now carries:**
+**Boundary conditions carried by the statement:**
 
 1. If `B = liminf xhat = 0`, returns `xhat_t <= 2B` cannot be selected;
    selecting any fixed `C > B` (e.g. `B + 1`) restores the argument.
@@ -94,7 +94,7 @@ exactness, the clock bound, the case split, the four boundary repairs —
 all held). Then mint as a corollary beside surplus_demand_law's virtual
 LOCK with a note owed on
 [[theory/spine_potential/L687_tape_form_g1_horn_minimal/_index|L687]]'s card
-(tier read live at filing: L687 proved 0). Two sharpenings for the
+(L687: proved, tier 0). Two sharpenings for the
 mint (improvements, not repairs): (s1) `nu = 0 ⟹ w = 0^∞` has a two-line
 elementary proof — if `w` has its first one at position `p`, the carry
 recursion gives `v2(C_N) = p` for all `N > p`, hence `v2(nu) = p < ∞`; the

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower
@@ -743,27 +743,21 @@ depth. So a logarithmic-depth word followed by a positive integer meets
 each budget k at no more than that many late depths. The proof applies
 Evertse and Ferretti's Theorem 3.1 in every dimension up to k + 2.
 
-[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507_plateau_contact_row_lattice/]]: For a window of N near-critical blocks of one depth, the integer rows of
-degree at most m and contact N form a lattice on which every integer
-follower forces a divisibility. If a Hankel matrix has full column rank
-the forced value cannot vanish on the whole lattice, so a positive
-integer follower y has (m+1)(y+2) lambda D^(m+1) >= A^N, lambda the
-last successive minimum; one row whose value at A/D is not tiny gives
-the same bound with its own norm and no rank condition. A rational
-series gives a further bound by the sign. Two limits: a periodic
-family whose last minimum has about N^2/64 bits, and a word at every
-depth from 17 on which neither full rank nor periodic windows give
-the bound.
+[[theory/g1_tower/L13507_plateau_contact_row_lattice/_index|L13507_plateau_contact_row_lattice/]]: For N near-critical blocks of one depth, integer rows of degree <= m and
+contact N form a lattice where every integer follower forces a divisibility.
+Full-rank Hankel matrices force (m+1)(y+2) lambda D^(m+1) >= A^N for
+positive followers y (lambda the last successive minimum); a row non-tiny at
+A/D gives the bound without rank; rational series add a sign bound. Limits:
+a periodic family with ~N^2/64-bit last minimum, and a depth >= 17 word
+defeating both routes.
 
-[[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513_fixed_depth_hop_bounds/]]: Lower bounds for a positive integer X that follows k near-critical
-blocks of one depth d. For every word, log2 X > 4(k - d) through
-k <= a^2/8 blocks at large depth. For words made of the pairs 01 and
-10, the same through 2^(5d/3) blocks, which covers the plateau length
-2^(d-6). For plateau words of locally bounded spread, a bound above
-the plateau's own multiplier; for plateau words of width below one,
-4(k - 1 - d). So no positive integer follows a member of the
-logarithmic-depth family whose plateaus are paired at unbounded
-depths, or of locally bounded spread at all large depths.
+[[theory/g1_tower/L13513_fixed_depth_hop_bounds/_index|L13513_fixed_depth_hop_bounds/]]: Lower bounds for a positive integer X following k near-critical blocks of
+depth d: log2 X > 4(k - d) through k <= a^2/8 blocks for every word at large
+d, through 2^(5d/3) blocks (covering plateau length 2^(d-6)) for {01, 10}
+words, above the plateau's multiplier for locally bounded spread, and 4(k -
+1 - d) for width < 1. Excludes positive integer followers of
+logarithmic-depth families with paired plateaus at unbounded depths or
+locally bounded spread at all large depths.
 
 [[theory/g1_tower/L13514_finite_entry_price_and_box_capacity/_index|L13514_finite_entry_price_and_box_capacity/]]: Every positive integer that follows enough near-critical blocks of
 one depth d, of the order of d^2 of them, has about a^2 bits,
@@ -773,84 +767,60 @@ there. Grouping the blocks does not help: an explicit word passes
 many exact contacts and the next divisibility with a wrong next
 coefficient.
 
-[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539_alternating_ramp_exclusion/]]: A self-contained proof that no positive integer follows the ramp with
-run lengths 4j + 5 + (j mod 2) and single even steps, with a bound
-for finite prefixes: a start that follows k runs has more than
-k^2/65536 bits. The same at every slope and offset, for run lengths
-c j + d + (j mod 2), with a limit bound. The exclusions themselves
-were on file, on a published theorem. The proof is the mixed-grid
-determinant of L3335 with column spacing two: a unique least term
-gives its exact valuation, column differences give a common power of
-the variable, and the valuation exceeds the height by a positive
-multiple of the cube of the size.
+[[theory/g1_tower/L13539_alternating_ramp_exclusion/_index|L13539_alternating_ramp_exclusion/]]: Self-contained proof that no positive integer follows the ramp with run
+lengths 4j + 5 + (j mod 2) and single even steps, with finite-prefix bound >
+k^2/65536 bits after k runs, plus a limit bound for general ramps c j + d +
+(j mod 2). The exclusions were already on file from a published theorem;
+this proof uses L3335's mixed-grid determinant with column spacing 2, where
+a unique least term fixes the valuation and exceeds height by a positive
+cubic multiple of size.
 
-[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541_periodic_phase_ramp_exclusion/]]: No positive integer follows a ramp with run lengths 4j + 5 + b_j and
-single even steps when the bits b_j have period one, two or three,
-with a bound of order k^2 bits for a start that follows k runs, for
-every phase. The same for a family with free choices: 001 or 011 on
-each triple of indices, with 001 forced on a window at every scale;
-it has exponentially many prefixes and one constant. And for a class
-of bits that are not eventually periodic and have linearly many
-factors: the alternating phase, reversed at one place in every
-scale 4^m. The proof is the determinant of L13539 on the grid
-i + hj, with a larger common power of the variable, used also on a
-window in the middle of a word. At period four the same bound is
-negative.
+[[theory/g1_tower/L13541_periodic_phase_ramp_exclusion/_index|L13541_periodic_phase_ramp_exclusion/]]: No positive integer follows a ramp with run lengths 4j + 5 + b_j and single
+even steps when b_j has period 1, 2, or 3, with order-k^2 bit floor after k
+runs for every phase. Extends to an exponentially branching family (001/011
+triples with 001 forced on one window per scale) and a
+non-eventually-periodic linear-complexity alternating phase reversed once
+per scale 4^m, via L13539's determinant on grid i + hj (usable on interior
+windows). At period 4 the bound turns negative.
 
-[[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index|L13544_uniform_ramp_suffix_floor/]]: A floor that holds for every binary tape of the ramp with run
-lengths 4j + 5 + w_j: a rational with odd denominator that writes
-the 2n runs from run s on, n = floor(sqrt(s)/20), s >= 1600, has
-height above 2^(s n), so a positive integer that starts there has
-more than s^(3/2)/40 bits. The start is at the cut: for an orbit
-that wrote the earlier runs the value at the cut is far larger
-anyway, and nothing follows for its own start. No tape is excluded.
-An author-recorded proof on one claim of the corpus.
+[[theory/g1_tower/L13544_uniform_ramp_suffix_floor/_index|L13544_uniform_ramp_suffix_floor/]]: Uniform suffix floor for every binary tape of the ramp with run lengths 4j +
+5 + w_j: any odd-denominator rational following the 2n runs starting at run
+s (n = floor(sqrt(s)/20), s >= 1600) has height > 2^(s n), so a positive
+integer starting there has > s^(3/2)/40 bits. Applies only to the value at
+the cut s (an orbit entering earlier is already larger, so nothing follows
+for its start); excludes no tape. Author-recorded proof on one claim.
 
-[[theory/g1_tower/L13546_sparse_gap_plateau_floor/_index|L13546_sparse_gap_plateau_floor/]]: A linear floor for the integer that enters a plateau with one even
-step per block: for 64 <= M <= 2^(d/2) and a binary tape of spread
-at most one, every positive integer whose orbit begins with the M
-blocks 1^d 0^(1 + b_i) is at least 2^(dM/25). The forcing criterion
-of L13486 is shown to hold for every gap from one even step up, a
-forced convergent bounds the orbit at its full contact, and the
-numerical condition of L13487 is not used: it fails at these
-parameters. The bound is for the entering integer only. An
+[[theory/g1_tower/L13546_sparse_gap_plateau_floor/_index|L13546_sparse_gap_plateau_floor/]]: Linear floor for integers entering a plateau with one even step per block:
+for 64 <= M <= 2^(d/2) and any binary tape of spread <= 1, every positive
+integer whose orbit starts with M blocks 1^d 0^(1 + b_i) is >= 2^(dM/25).
+Extends L13486's forcing criterion to every gap >= 1 even step and bounds
+the orbit at full contact via a forced convergent, bypassing L13487's
+numerical test (which fails here). Bounds the entering integer only;
 author-recorded proof on two claims.
 
-[[theory/g1_tower/L13551_two_band_plateau_floor/_index|L13551_two_band_plateau_floor/]]: A floor for the integer that enters a plateau whose odd and even run
-lengths vary: if the excess of the odd runs over d and of the even
-runs over 1 each stay within a band about a line, and the two widths
-are small against d, then every positive integer whose orbit begins
-with the M blocks is at least 2^(dM/25), for d >= 600 and
-64 <= M <= 2^(d/2). The proof weighs the coefficients of the block
-identity at the places infinity, 2 and 3, forces a convergent of low
-degree, and bounds the orbit at its full contact. It covers two
-binary tapes of spread at most one, and every pair of binary tapes
-when M <= d/100.
+[[theory/g1_tower/L13551_two_band_plateau_floor/_index|L13551_two_band_plateau_floor/]]: Entering-integer floor for plateaus with varying odd/even run lengths: if
+odd excesses over d and even excesses over 1 stay in narrow bands about a
+line (widths small vs d), every positive integer starting with those M
+blocks is >= 2^(dM/25) for d >= 600, 64 <= M <= 2^(d/2). Proved by weighing
+block-identity coefficients at infinity, 2, 3 to force a low-degree
+convergent at full contact. Covers two spread-<=1 binary tapes, and all
+binary pairs for M <= d/100.
 
-[[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558_balanced_plateau_floor_every_length/]]: A floor for the height of every positive rational that follows a
-balanced plateau, at every length. For d >= 4 and a balanced word b
-of length M, a rational p/s with odd denominator whose orbit begins
-1^d 0^(1+b_0) ... 1^d 0^(1+b_(M-1)) has
-log2 max(p, s) >= (1 - (log2 3)/2) d M - d - 2. It comes from two
-short facts: a word that begins like X Y Y ..., with a sparse period,
-forces every positive follower to be large; and a balanced word has
-two equal factors of half its length that start early. L13546 (c)
-had the plateau for integers, with M at most 2^(d/2) and the
-constant 1/25. The same statement for rotations coded by four arcs
-is reported and not derived. It is a statement about one family of
-words.
+[[theory/g1_tower/L13558_balanced_plateau_floor_every_length/_index|L13558_balanced_plateau_floor_every_length/]]: All-length height floor for positive rationals following a balanced plateau:
+for d >= 4 and balanced binary word b of length M, any odd-denominator
+rational p/s starting 1^d 0^(1+b_0) ... 1^d 0^(1+b_(M-1)) has log2 max(p, s)
+>= (1 - (log2 3)/2) d M - d - 2. Follows from sparse-period X Y Y... forcing
+and early equal half-length factors in balanced words (improving L13546(c)'s
+M <= 2^(d/2), constant 1/25). A four-arc rotation analogue is reported
+without derivation.
 
-[[theory/g1_tower/L13560_word_follower_elementary_floors/_index|L13560_word_follower_elementary_floors/]]: Elementary floors on the rationals that follow a word of parities.
-For each letter 0 of the word, one negative rational that ends at -1
-forces every positive follower to be large; together they give
-log2 max(p, s) >= delta_N L - N - 1 for a word of length L with N
-letters 0, with delta_N = (log2 3 - 1)/((log2 3)^(N+1) - 1). Two
-rationals of heights H, H' share at most log2(2 H H') first letters.
-If the least positive pair of a word is not its least integer
-follower, the product of the two exceeds 2^L. And one letter 0
-changes the least positive height of 1^(2m) from 2^(2m-1) to below
-2^m, and the least negative height from 2 to above 2^m. Complete on
-the page; a floor of logarithmic order on the even steps, no more.
+[[theory/g1_tower/L13560_word_follower_elementary_floors/_index|L13560_word_follower_elementary_floors/]]: Elementary floors for parity-word followers. Negative rationals ending at -1
+give log2 max(p, s) >= delta_N L - N - 1 on length-L words with N zeros,
+delta_N = (log2 3 - 1)/((log2 3)^(N+1) - 1). Rationals of heights H, H'
+share <= log2(2 H H') letters; if least positive pair != least integer
+follower, their product > 2^L. One zero drops least positive height of
+1^(2m) from 2^(2m-1) to < 2^m and lifts negative height from 2 to > 2^m.
+Self-contained.
 
 [[theory/g1_tower/L13568_bounded_bend_block_tape_floor/_index|L13568_bounded_bend_block_tape_floor/]]: A positive integer that follows N letters of a word made of at most
 r powers of expanding blocks has log2(x + 1) at least lambda N
@@ -934,26 +904,21 @@ arbitrary unbounded wild primes via T = {2, 3} only), and uniform-in-k
 two-sided H1 rigidity (<= 49.8235426128...) with vanishing unsigned
 log-height variation and upper Banach density zero of macroscopic hops.
 
-[[theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index|L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/]]: Differential transcendence (hypertranscendence) of the Collatz generating
-series F(X) on all zero-lower-even-density orbits, formal algebraic
-independence of dilates F(X^(K_j)) on every not eventually periodic orbit
-with R < 1, all-orbit exclusion of every explicit rational first-order ODE
-and autonomous first-order ADE, exact integer-tail O(r^(d+2)) / Mahler U_d /
-affine-dilate redistribution ceilings, single-scale linear-complexity shell
-exclusion, signed literal threshold < 3.15582780 with N/ln N shortest-vector
-growth, and live 250-run literal C = 1 height certificate H > 2^3737852.
+[[theory/g1_tower/L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/_index|L13726_all_orbit_differential_transcendence_dilate_independence_and_ode_exclusion/]]: Differential transcendence of Collatz generating series F(X) on all
+zero-lower-even-density orbits, formal algebraic independence of dilates
+F(X^(K_j)) on every non-eventually-periodic orbit with R < 1, all-orbit
+exclusion of explicit rational first-order ODEs and autonomous first-order
+ADEs, integer-tail O(r^(d+2)) / Mahler U_d / affine-dilate redistribution
+ceilings, linear-complexity shell exclusion, signed literal threshold <
+3.15582780 (N/ln N), and 250-run H > 2^3737852.
 
-[[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index|L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/]]: Two-sided H1-only occupation shattered below 0.60 to
-O_orbit(X^(147/250)) = O_orbit(X^0.588) via 3-variable additive
-separation and the qualitative Subspace Theorem (within 0.0083 of the
-pd-maximality wall D_* = 0.579702...), elementary strip-collision
-occupation O_orbit(X^(1693/2500)), critical 10/7 crossing bounds
-(< 186/125 = 1.488 unrestricted with k_0 = (3 + 2 alpha)/5, < 0.794
-two-run, < 1 for 15-colored, < 0.336 monotone) via Evertse-Ferretti
-(2013) Thm 3.1, zero-import multi-plateau 2-adic Hankel Pade and
-changing-intercept pure-ramp exclusions (2^1920 > 3^1190), and
-qualitative-Subspace exclusion of all unbounded k-regular valuation
-tapes at slope 10/7.
+[[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_index|L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/]]: Two-sided H1-only occupation lowered below 0.60 to O_orbit(X^(147/250)) =
+O_orbit(X^0.588) via 3-variable additive separation and qualitative Subspace
+Theorem (0.0083 above wall D_* = 0.579702...); strip-collision
+O_orbit(X^(1693/2500)); critical 10/7 crossings (< 186/125 = 1.488
+unrestricted, < 0.794 two-run, < 1 15-colored, < 0.336 monotone) via
+Evertse-Ferretti Thm 3.1; multi-plateau Hankel Pade and pure-ramp exclusions
+(2^1920 > 3^1190); k-regular tape exclusion.
 
 [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/]]: Zero-import prefix-truncated log_depth_case exclusions breaching the 50%
 wild-corruption wall (42.03% high phase, 46.96% stabilizing, all
@@ -971,15 +936,13 @@ split (d m sqrt(M)) and heavy 2^(2 m / 7); exact killed-Laplacian
 birthday-scale TV law O((n^2 + n ell)/U); and Ford 29 / Split 26
 all-cut H_0 > 3 M certificates with replayable product-tree code.
 
-[[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/]]: Zero-import depth-15 plateau exclusions (unrestricted H_0 > 1350 across
-all 2^512 words for both signs, 43-bit continuation-qualified signed-head
-uniqueness giving < 2^(-204) cheap order-9 de Bruijn fraction, > 2^195
-certified order-9 cycles and > 2^497 36-bit slice at full H_0 > 1536,
-> 2.1B structured presentations), locked-Ford 2^(M/100) onset for
-3 <= q <= 9, complexity-free arithmetic-additivity poly-time encoders
-(E - O(q^(3/2) sqrt(M)) and E - O(M log q)), cyclotomic wrap obstruction
-(k >= 2, no half-turn period), and general-depth d >= 8 arbitrary-word
-feedback-polynomial exclusion on three structural classes.
+[[theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/_index|L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/]]: Zero-import depth-15 plateau exclusions (H_0 > 1350 across all 2^512 words
+both signs; 43-bit signed-head uniqueness giving < 2^(-204) cheap order-9 de
+Bruijn fraction; > 2^195 order-9 cycles and > 2^497 36-bit slice at H_0 >
+1536; > 2.1B presentations), locked-Ford 2^(M/100) onset (3 <= q <= 9),
+complexity-free additivity poly-time encoders, cyclotomic wrap obstruction
+(k >= 2, no half-turn period), and general-depth d >= 8 feedback-polynomial
+exclusion on three classes.
 
 [[theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index|L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/]]: Explicit positive nonintegral rational (V2) cycle with positive headroom
 (4 < m_i < 256, m_i == 1 mod 256) and clearance 116 or 118 forever, plus
@@ -1269,15 +1232,13 @@ nonnegative rational centers; bounded odd index alone does not force them.
 [[theory/g1_tower/L3289_one_sided_three_phase_supplier/_index|L3289_one_sided_three_phase_supplier/]]: An alternate nonvanishing proof for L3335's d=1 mixed-grid supplier,
 with the identical primitive polynomial and cubic margin.
 
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328_rhin87_effective_measure/]]: L328 (the anchored depth law): the named effective irrationality
-measure |log2(3) - p/q| > 1/(360 q^14.3) for all p and q >= 1 --
-EIM(14.3, 360, 1), two-sided, strict, no exceptional q --
-derived from Rhin's 1987 Proposition via a certified window and
-exact 10th-power arithmetic; equivalently the CF-denominator
-control q_(k+1) < 360 * q_k^13.3; under the u=1 depth-reduction
-formula the G1 u=1 / door G2'-Z kill fires at X_f >= 2^295
-(threshold certified in (294.03, 294.05) at N = O = 10^6). Proved;
-provenance grade stated on-page.
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328_rhin87_effective_measure/]]: L328 (anchored depth law): effective irrationality measure |log2(3) - p/q| >
+1/(360 q^14.3) for all p and q >= 1 (EIM(14.3, 360, 1), two-sided, strict,
+no exceptions), derived from Rhin (1987) via a certified window and exact
+10th-power arithmetic; equivalently CF-denominator bound q_(k+1) < 360 *
+q_k^13.3. Under u = 1 depth reduction, G1 u=1 / door G2'-Z fires at X_f >=
+2^295 (threshold in (294.03, 294.05) at N = O = 10^6). Proved; provenance
+grade on-page.
 
 [[theory/g1_tower/L3290_finite_ramp_window_transfer/_index|L3290_finite_ramp_window_transfer/]]: Mixed-grid Hasse bounds preserve the calibrated nonzero value on finite
 ramp cylinders and exclude sufficiently long regular windows in one orbit.
@@ -2577,15 +2538,13 @@ divergence-rate ceiling. No irrationality claim: the
 VW-conditional families stay on the source lead. Candidate proof.
 Map: T.
 
-[[theory/g1_tower/L603_collapse_no_cancellation/_index|L603_collapse_no_cancellation/]]: L603 (the collapse no-cancellation theorem): for every positive
-eventually quasi-affine block schedule, the aggregated coefficient
-of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
-the orbit count, unconditionally. Three elementary steps: orbits
-span at most two levels; 2-adic valuation ordering within a level;
-a forced split across two levels. Both point-count levers shut, the
-regrouping one on the ramp lead's R2. The 3-adic half IS satisfiable
-alone — the obstruction is positivity of the depth intercepts. No
-irrationality content. Candidate proof. Map: T.
+[[theory/g1_tower/L603_collapse_no_cancellation/_index|L603_collapse_no_cancellation/]]: L603 (collapse no-cancellation): for every positive eventually quasi-affine
+block schedule, the aggregated coefficient of every q^Z orbit of the
+Tschakaloff collapse is nonzero, so ell = orbit count unconditionally. Three
+elementary steps: orbits span <= 2 levels, 2-adic valuation order within a
+level, forced two-level split. Shuts both point-count levers (regrouping on
+R2); 3-adic half is satisfiable alone, obstruction is positive depth
+intercepts. Candidate proof; map: T.
 
 [[theory/g1_tower/L604_toll_transfer_seed_lift/_index|L604_toll_transfer_seed_lift/]]: L604 (the toll-transfer seed-lift law): a parity prefix containing
 1^d 0^g 1^d' at time t pins H = (T^t(M)+1)/2^d to the least toll
@@ -2639,17 +2598,13 @@ pigeonhole — no multiplicity bound forces a faster rate.
 Conditional on the repaired L580(b)/L611/L612 carriers. Prices the
 rank-1 door's supply-lane census currency. Map: T.
 
-[[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): an explicit anchor word with
-DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, with
-finite-prefix realizations above every floor, so no instrument whose
-bank conclusion at a fixed index is fixed by positional data, DIV*, H1
-and the displayed L577/L578/L598/L600/L610/L612/L613 statements can
-force a low bank on those realizations; route (i) of L600's
-trichotomy, consumed only as positional truth of the word, is
-insufficient there. A no-go; bounds nothing, kills a proof class. The
-corollaries are stated in this finite-prefix reading, since an ungraded
-reviewer verdict found the unrestricted reading refuted; (a)-(e)
-survive. Map: T.
+[[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614_supply_side_positional_saturation/]]: L614 (supply-side positional saturation): explicit anchor word with DIV* and
+H1 whose bank rises at every hop for every mantissa, with finite-prefix
+realizations above every floor. No instrument fixed by positional data,
+DIV*, H1, and displayed L577/L578/L598/L600/L610/L612/L613 statements forces
+a low bank there; route (i) of L600 fails positionally. No-go killing a
+proof class; corollaries use finite-prefix reading (unrestricted refuted);
+(a)-(e) survive. Map: T.
 
 [[theory/g1_tower/L696_doubling_ladder_mahler_class/_index|L696_doubling_ladder_mahler_class/]]: L696 (the doubled-pair Mahler class): every constant-gap word
 W_{D,g}=product_m(1^(D2^m)0^g)^2 is aperiodic, H1-TENDING,
@@ -2964,14 +2919,13 @@ excludes repeated canonical landings on deep all-pd gap-one tails
 and uniformly geometric depth growth. Slow growth and general pd
 windows remain outside the conclusion.
 
-[[theory/g1_tower/L914_windowed_chain_finiteness/_index|L914_windowed_chain_finiteness/]]: L914: the identity between two anchors, with the window carry expanded
-into its even-step unit terms, is a primitive nondegenerate unit
-equation whose only non-unit content is the two endpoint banks.
-Conditional on Evertse, canonical passages with relative margin across
-a bounded number of even steps are finite, globally; canonical gap-one
-landings with pd-type sources are finite on every divergent orbit.
-A pd source also supplies a uniform margin across two arbitrary
-windows when their total number of even steps is bounded.
+[[theory/g1_tower/L914_windowed_chain_finiteness/_index|L914_windowed_chain_finiteness/]]: L914: the two-anchor identity with window carry expanded into even-step unit
+terms is a primitive nondegenerate unit equation whose only non-unit content
+is the two endpoint banks. Conditional on Evertse, canonical passages with
+relative margin over boundedly many even steps are globally finite;
+canonical gap-one landings with pd-type sources are finite on every
+divergent orbit; and a pd source yields a uniform margin across two
+arbitrary windows of bounded total even steps.
 
 [[theory/g1_tower/L941_proper_binary_contact_spans/_index|L941_proper_binary_contact_spans/]]: Complete affordable binary contact spans can have formal rank two
 while missing one kernel dimension, throughout the logarithmic

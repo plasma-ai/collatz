@@ -5,7 +5,7 @@ desc: "Word entropy below one combines with an exact two-adic fibre period; dyad
 tags: []
 sources: []
 created: 2026-10-28T04:10:00Z
-updated: 2026-10-28T04:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Guarded cylinders and exact family fibres
@@ -19,7 +19,7 @@ In particular s=log_2(theta)<1.
 
 A specified word of time t is a single departure cylinder modulo
 2^t. On that cylinder the affine endpoint map is a bijection from
-its lifts modulo 2^(t+h) to residues modulo 2^h. The first crossing
+its lifts modulo 2^(t+h) to residues modulo 2^h. (This parity-vector residue bijection and affine shift law are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The first crossing
 of a time T has t in [T,T+3]. At precision k=T+7, its terminal
 depth-two-or-three guard occupies
 

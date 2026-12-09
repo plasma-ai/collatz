@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L11060]
 created: 2026-10-29T05:25:07Z
-updated: 2026-10-29T05:35:49Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L11064_signed_inverse_macro_targets
@@ -71,3 +71,7 @@ The signed inverse coordinate applies to every order of this literal
 template. A periodic choice of target words for an arbitrary such order
 remains open. The finite returning paths proved here are constructions,
 not a universal finite-state hypothesis.
+
+## Roadmap
+
+The stated signed inverse coordinate and six returning block-pattern constructions are closed at author standing (tier 0; no independent review or Lean formalization). Selecting a periodic target word for an arbitrary order of the literal template in [[research/g0_cycles/full_u_weighted_selection/target_admission|the target-admission sketch]] remains open.

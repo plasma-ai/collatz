@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T22:49:30Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Primitive scalar selection with original prices
@@ -60,7 +60,7 @@ coordinates refer to the same selected row.
    consumer Q<=z would then give a contradiction, but it cannot supply
    this dynamical estimate. No such estimate or no-supplier theorem is
    proved. The difficulty is still equivalent to the target in this
-   sketch, not a referee-confirmed weaker keystone.
+   sketch, not an independently confirmed weaker keystone.
 
 ## Tested alternatives and continuation
 

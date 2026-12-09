@@ -6,7 +6,7 @@ desc: An exact positive-path dictionary, a published E(alpha) implication, and f
 tags: []
 sources: []
 created: '2026-10-29T00:00:00Z'
-updated: '2026-10-29T00:00:00Z'
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Nearest-integer and local integer constraints
@@ -72,7 +72,7 @@ $$
 
 This is a historical source comparison, not a proof premise or a
 claim to have surveyed all later literature. The author-copy
-introduction and those two equations were checked on 2026-10-29;
+introduction and those two equations were checked;
 the cited bound's proof is not re-derived here. The displayed
 L528 implication is instead supplied by the elementary proof above.
 

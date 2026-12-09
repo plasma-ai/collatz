@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Corollary 2.2: descent to a prescribed subfield
@@ -53,8 +53,8 @@ conjugates coincide, but the theorem itself permits algebraic points.
 ## Coverage and proof location
 
 **Read status: claims checked in the author preprint; proof not verified.**
-Printed/file p8, (2.19)–(2.21), and the full hypotheses imported from
+Printed/file p 8, (2.19)–(2.21), and the full hypotheses imported from
 Theorem 2.1 were compared with page images. The proof location is Section 4
-and its dependence on Theorem 2.1, as the organization on p11 states.
+and its dependence on Theorem 2.1, as the organization on p 11 states.
 Neither that proof nor the 2002 journal version was checked. The threshold
 version limitation on the theorem page applies unchanged.

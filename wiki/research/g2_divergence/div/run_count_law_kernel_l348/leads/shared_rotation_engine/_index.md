@@ -2,19 +2,18 @@
 name: research/g2_divergence/div/run_count_law_kernel_l348/leads/shared_rotation_engine
 desc: |
   Open lead: L348 and L368 (g0_cycles) prove the same discrete-rotation
-  engine on the same object -- odd Syracuse points confined to one
-  window [P, 2P), the two-letter cut dichotomy, an exact integer image
-  gap reading the +1 of 3x+1 -- and their open doors ask for the same
-  extension under two names: cross_block_complexity here,
-  multi_block_cycles there, with L329's multiblock_pinning a third
-  face. Outside the leads, neither cluster cites the other. An
-  observation on corpus structure; it asserts no tier.
+  engine on one object -- odd Syracuse points in [P, 2P), two-letter cut
+  dichotomy, exact integer image gap reading 3x+1's +1 -- and their open
+  doors seek the same extension under two names: cross_block_complexity
+  here, multi_block_cycles there, with L329's multiblock_pinning a third
+  face. Outside leads, neither cluster cites the other. Corpus-structure
+  observation; no tier asserted.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T20:46:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads/shared_rotation_engine

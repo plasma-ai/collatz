@@ -22,7 +22,7 @@ depends_on:
   - L3483
   - L3485
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T21:16:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # The positive-cone bound converges to rational height
@@ -40,3 +40,7 @@ This is a theorem about a fixed 2-adic integer. It neither excludes an H1 realiz
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|signed-value research argument locates this result in the whole-target sketch]]. The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/evidence/_index|re-runnable exact evidence checks the declared finite domains and controls]]. Finite computations do not replace the general proof or establish a cofinal H1 gain.
 
 **Verification record.** The statement and proof are author-recorded. The linked checker reconstructs the finite examples with integer and rational arithmetic; it confers no independent verification tier.
+
+## Roadmap
+
+The stated positive-cone limit characterization for fixed 2-adic integers is closed at author standing (tier 0; no independent review or Lean formalization). Obtaining a cofinal H1 gain on actual orbits in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|the signed-values sketch]] remains open.

@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T06:43:00Z
-updated: 2026-10-28T07:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9137 A ternary obstruction to unchanged-prefix recoding payment
@@ -47,3 +47,7 @@ The [[research/g2_native_remainder/evidence/_index|evidence]] regenerates the
 36 phase rows and checks them on actual finite guarded sources. The
 [[research/g2_native_remainder/failures|failure log]] gives the changed-word
 repair and its remaining original-price gap.
+
+## Roadmap
+
+The stated unchanged-prefix payment obstruction for the three canonical recodings is closed at author standing (tier 0; no independent review or Lean formalization). Closing the original-price gap for changed-word repairs in [[research/g2_native_remainder/failures|the native-remainder failure log]] remains open.

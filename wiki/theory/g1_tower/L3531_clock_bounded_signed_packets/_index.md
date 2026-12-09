@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T17:44:38Z
-updated: 2026-10-26T17:52:54Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3531_clock_bounded_signed_packets
@@ -63,3 +63,7 @@ particular scalar loss examples, not
 [[research/spine_potential/g1_tower_kill_l527/resonance_transport/_index|transport
 supplier]] must obtain cofinal strong packets at one original integer
 with fixed width, or prove a suitable growing-width arithmetic bound.
+
+## Roadmap
+
+The stated fixed-width packet finiteness and finite cancellation constructions are closed at author standing (tier 0, consuming Evertse 1984 Theorem 2; no independent review or Lean formalization). Supplying cofinal fixed-width strong packets at one original integer (or a growing-width bound) in [[research/spine_potential/g1_tower_kill_l527/resonance_transport/_index|the resonance-transport sketch]] remains open.

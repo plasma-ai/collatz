@@ -1,18 +1,17 @@
 ---
 name: research/models_computation/carry_bounded_atoms_l128
 desc: |
-  Approaches around L128's lemma bundle on the carry-bounded languages
-  W^(C): Nerode classes as unions of binding-endpoint atoms, endpoint
-  arithmetic, sign symmetry, the two-sided-margin indistinguishability
-  depth bound, certified class lower bounds, and the periodic-word carry
-  law. The one open question is the A1' converse: are the live Nerode
-  classes exactly the binding-endpoint atoms? Machine-corroborated at
-  every feasible cell, consumed by nothing. Also kept: the executed
-  fresh-context refutation program.
+  Approaches around L128's lemma bundle on carry-bounded languages W^(C):
+  Nerode classes as unions of binding-endpoint atoms, endpoint arithmetic,
+  sign symmetry, two-sided-margin indistinguishability depth bound,
+  certified class lower bounds, and periodic-word carry law. Sole open
+  question is A1' converse (are live Nerode classes exactly
+  binding-endpoint atoms? Machine-corroborated at feasible cells,
+  unconsumed). Keeps executed fresh-context refutation program.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:24:52Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/carry_bounded_atoms_l128

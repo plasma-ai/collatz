@@ -5,7 +5,7 @@ desc: Fourth moments give a full-correction lower bound; private divisors and fi
 tags: []
 sources: []
 created: 2026-10-28T19:54:03Z
-updated: 2026-10-28T19:54:03Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Independent phases and compatible integer heads
@@ -84,7 +84,7 @@ Fix a finite word with total length L and full blocks 1^(d_i)0. Its
 initial parity residue r modulo 2^L can be constructed one bit at a
 time: changing the next unused input bit toggles the next parity because
 the relevant odd numerator multiplier is invertible modulo 2. Thus all
-n=r+2^L k realize the word. At its block heads the shifted values have
+n=r+2^L k realize the word. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) At its block heads the shifted values have
 the form y_i=A_i k+B_i, with positive integer A_i.
 
 Along an odd step both A and B scale by 3/2. Along an even step they

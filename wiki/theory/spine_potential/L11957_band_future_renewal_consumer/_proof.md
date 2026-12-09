@@ -4,14 +4,14 @@ desc: "Complete author argument for L11957 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-10-29T07:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L11957_band_future_renewal_consumer/_proof
 
 ***
 
-The parity bijection gives u_t(K)=kappa^t for t<=K, by L11959.
+The parity bijection gives u_t(K)=kappa^t for t<=K, by L11959. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 For 0<q<1 strict concavity of x^q gives
 (1+3^q)/2<2^q, while at q=1 equality holds. Thus kappa<=1.
 At the horizon define the probability

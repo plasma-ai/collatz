@@ -4,7 +4,7 @@ desc: "Complete argument for L12177, including admission, original prices and pr
 tags: []
 sources: []
 created: 2026-10-29T17:07:35Z
-updated: 2026-10-29T17:07:35Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/models_computation/minimum_heads/L12177_admitted_rational_scaling_chains/_proof
@@ -50,7 +50,7 @@ On another R=00 this state has R'=00 and successor (0,1). The initial
 price is 1/2, the intermediate scale is 2/3, and the last scale is one.
 In fact the join is already visible on the input 1^d 001 and output
 1^(d-1)011. This is an already available equal-deposit merging head
-(D(001)=D(011)=9), now expressed through the previously omitted intermediate
+(D(001)=D(011)=9), expressed through the intermediate
 state; it is not a new universal descent.
 
 Admission is exact. Write the invariant rational core as p/q in lowest

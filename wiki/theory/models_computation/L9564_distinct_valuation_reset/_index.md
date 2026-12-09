@@ -15,7 +15,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T13:15:00Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/L9564_distinct_valuation_reset
@@ -29,3 +29,7 @@ updated: 2026-10-28T13:18:20Z
 Author-recorded theorem, tier 0. The [[theory/models_computation/L9564_distinct_valuation_reset/_proof|proof]] gives the argument.
 
 The [[research/record_depth_duality/escaping_images/cutoff_windows/_index|cutoff-window sketch]] states the conditional consumer and the exact remaining inputs. Its [[research/record_depth_duality/escaping_images/cutoff_windows/evidence/_index|executable evidence]] checks native witnesses and finite tests; it supplies no asymptotic premise or independent verification.
+
+## Roadmap
+
+The stated unbounded two-step $v_2(x+1)$ replenishment construction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving the remaining cofinal escape inputs in [[research/record_depth_duality/escaping_images/cutoff_windows/_index|the cutoff-window sketch]] remains open.

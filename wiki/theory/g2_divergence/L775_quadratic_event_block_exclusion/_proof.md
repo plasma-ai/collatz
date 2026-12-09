@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:40:53Z
-updated: 2026-10-20T19:40:53Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the quadratic-event block exclusion
@@ -81,7 +81,7 @@ numerator modulo `2^(L-1)` forces integrality of the preceding
 numerator. Backward induction gives all intermediate integral states;
 at each step `3^(b_i)y_i+b_i` is even precisely when the parity of
 `y_i` equals `b_i`. This proves sufficiency and uniqueness of the
-residue. The residues nest under extension and determine one element
+residue. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The residues nest under extension and determine one element
 of `Z_2`.
 
 Apply this to the `N` macro words. Substituting `z=y+1` into the

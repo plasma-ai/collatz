@@ -56,26 +56,44 @@ import json
 from pathlib import Path
 
 STEP_CAP = 100_000
-SEEDS = list(range(1, 5000)) + [
-    2 ** 17 - 1, 2 ** 20 - 1, 27, 703, 9663, 77671, 113383, 159487,
-    626331, 837799, 1117065, 1501353, 1723519, 2298025, 3064033,
+SEEDS = [
+    *list(range(1, 5000)),
+    2**17 - 1,
+    2**20 - 1,
+    27,
+    703,
+    9663,
+    77671,
+    113383,
+    159487,
+    626331,
+    837799,
+    1117065,
+    1501353,
+    1723519,
+    2298025,
+    3064033,
 ]
 
 
 def v2(n: int) -> int:
-    assert n > 0, "v2 expects a positive integer"
+    """Compute v2."""
+    if not (n > 0):
+        raise AssertionError('v2 expects a positive integer')
     return (n & -n).bit_length() - 1
 
 
 def shortcut_t(n: int) -> int:
+    """Compute shortcut t."""
     return (3 * n + 1) // 2 if n & 1 else n // 2
 
 
 def orbit_to_one(seed: int) -> list[int]:
+    """Compute orbit to one."""
     orbit = [seed]
     while orbit[-1] != 1:
         if len(orbit) > STEP_CAP:
-            raise RuntimeError(f"seed {seed} did not reach 1 within {STEP_CAP}")
+            raise RuntimeError(f'seed {seed} did not reach 1 within {STEP_CAP}')
         orbit.append(shortcut_t(orbit[-1]))
     return orbit
 
@@ -89,9 +107,8 @@ def truncation_is_exact() -> bool:
 
 def sweep(mutate: str | None) -> tuple[dict[str, int], dict[str, int]]:
     """Run every check over the domain.  `mutate` names a check to perturb."""
-    fails = {k: 0 for k in ("A", "B", "C", "C2", "D", "E")}
-    work = {"times": 0, "anchors": 0, "blocks": 0, "hops": 0, "carries": 0,
-            "inner": 0}
+    fails = dict.fromkeys(('A', 'B', 'C', 'C2', 'D', 'E'), 0)
+    work = {'times': 0, 'anchors': 0, 'blocks': 0, 'hops': 0, 'carries': 0, 'inner': 0}
 
     for seed in SEEDS:
         orbit = orbit_to_one(seed)
@@ -107,13 +124,10 @@ def sweep(mutate: str | None) -> tuple[dict[str, int], dict[str, int]]:
             d3[k] = best + 2 * k
         pd = [d3[k] == 3 * dep[k] for k in range(n)]
 
-        anchors = [
-            k for k in range(n)
-            if dep[k] >= 1 and (k == 0 or dep[k - 1] == 0)
-        ]
+        anchors = [k for k in range(n) if dep[k] >= 1 and (k == 0 or dep[k - 1] == 0)]
         anchor_set = set(anchors)
-        work["times"] += n
-        work["anchors"] += len(anchors)
+        work['times'] += n
+        work['anchors'] += len(anchors)
 
         # ---- A: pd as an anchor-only record ----
         best_anchor_at_or_after: list[int | None] = [None] * (n + 1)
@@ -123,36 +137,36 @@ def sweep(mutate: str | None) -> tuple[dict[str, int], dict[str, int]]:
                 running = score[k] if running is None else max(running, score[k])
             best_anchor_at_or_after[k] = running
         for k in range(n):
-            work["inner"] += 1
+            work['inner'] += 1
             strict = best_anchor_at_or_after[k + 1] if k + 1 < n else None
-            bump = 1 if mutate == "A" else 0
+            bump = 1 if mutate == 'A' else 0
             predicted = strict is None or score[k] >= strict + bump
             if predicted != pd[k]:
-                fails["A"] += 1
+                fails['A'] += 1
 
         for idx, r in enumerate(anchors):
             d = dep[r]
             e = r + d
             if e >= n:
                 continue
-            work["blocks"] += 1
+            work['blocks'] += 1
             q = d3[e]
 
             # ---- B: closed anchor form ----
             later = [score[rho] + 2 * e for rho in anchors if rho > r]
-            work["inner"] += len(later)
-            pred_b = max([0] + later) + (1 if mutate == "B" else 0)
+            work['inner'] += len(later)
+            pred_b = max([0, *later]) + (1 if mutate == 'B' else 0)
             if pred_b != q:
-                fails["B"] += 1
+                fails['B'] += 1
 
             # ---- E: minimum pd depth over the whole block ----
             nxt = anchors[idx + 1] if idx + 1 < len(anchors) else n
             if pd[r]:
                 block = [dep[k] for k in range(r, nxt) if pd[k]]
-                divisor = 5 if mutate != "E" else 4
+                divisor = 5 if mutate != 'E' else 4
                 expected = 0 if q == 0 else -(-q // divisor)
                 if block and min(block) != expected:
-                    fails["E"] += 1
+                    fails['E'] += 1
 
             if idx + 1 >= len(anchors):
                 continue
@@ -160,87 +174,91 @@ def sweep(mutate: str | None) -> tuple[dict[str, int], dict[str, int]]:
             dp = dep[rp]
             g = rp - e
             ep = rp + dp
-            work["hops"] += 1
+            work['hops'] += 1
 
             # ---- D: THEOREM U in anchor coordinates, and autonomy ----
             m = (orbit[r] + 1) >> d
-            xe = 3 ** d * m - 1
+            xe = 3**d * m - 1
             g_auto = v2(xe)
             u = xe >> g_auto
             dp_auto = v2(u + 1)
             mp = (u + 1) >> dp_auto
-            carry = (2 ** g - 1) * (1 if mutate != "D" else 2)
+            carry = (2**g - 1) * (1 if mutate != 'D' else 2)
             autonomy_ok = (
-                g_auto == g and u == orbit[rp] and dp_auto == dp
-                and r + d + g == rp and dp_auto >= 1
+                g_auto == g
+                and u == orbit[rp]
+                and dp_auto == dp
+                and r + d + g == rp
+                and dp_auto >= 1
             )
-            if not autonomy_ok or mp * 2 ** (dp + g) != 3 ** d * m + carry:
-                fails["D"] += 1
+            if not autonomy_ok or mp * 2 ** (dp + g) != 3**d * m + carry:
+                fails['D'] += 1
 
             if ep >= n:
                 continue
             qp = d3[ep]
 
             # ---- C: one-block recursion ----
-            coef = 3 if mutate != "C" else 2
+            coef = 3 if mutate != 'C' else 2
             pred_c = max(0, coef * dp - 2 * g, qp - 2 * (dp + g))
             if pred_c != q:
-                fails["C"] += 1
+                fails['C'] += 1
 
             # ---- C2: carry/reset dichotomy ----
             if q > max(0, 3 * dp - 2 * g):
-                work["carries"] += 1
-                rate = 2 if mutate != "C2" else 3
+                work['carries'] += 1
+                rate = 2 if mutate != 'C2' else 3
                 if qp != q + rate * (dp + g):
-                    fails["C2"] += 1
+                    fails['C2'] += 1
 
     return fails, work
 
 
 def main() -> int:
+    """Run the evidence verification suite."""
     checks: dict[str, bool] = {}
-    checks["tail_truncation_exact"] = truncation_is_exact()
+    checks['tail_truncation_exact'] = truncation_is_exact()
 
     base, work = sweep(None)
     for key, count in base.items():
-        checks[f"check_{key}"] = count == 0
+        checks[f'check_{key}'] = count == 0
 
     controls: dict[str, bool] = {}
-    for key in ("A", "B", "C", "C2", "D", "E"):
+    for key in ('A', 'B', 'C', 'C2', 'D', 'E'):
         mutated, _ = sweep(key)
-        controls[f"control_{key}_detects_mutation"] = mutated[key] > 0
+        controls[f'control_{key}_detects_mutation'] = mutated[key] > 0
 
     # the sweep must have done real work; an empty sweep is not a pass
-    checks["domain_nonempty"] = (
-        work["times"] > 100_000 and work["blocks"] > 10_000
-        and work["hops"] > 10_000 and work["carries"] > 100
-        and work["inner"] > 100_000
+    checks['domain_nonempty'] = (
+        work['times'] > 100_000
+        and work['blocks'] > 10_000
+        and work['hops'] > 10_000
+        and work['carries'] > 100
+        and work['inner'] > 100_000
     )
 
     all_checks = {**checks, **controls}
     ok = all(all_checks.values())
 
-    out_dir = Path(__file__).parent / "output"
+    out_dir = Path(__file__).parent / 'output'
     out_dir.mkdir(exist_ok=True)
-    (out_dir / "results.json").write_text(
+    (out_dir / 'results.json').write_text(
         json.dumps(
-            {"checks": all_checks, "work": work, "failures": base,
-             "all_pass": ok},
+            {'checks': all_checks, 'work': work, 'failures': base, 'all_pass': ok},
             indent=2,
         )
-        + "\n"
+        + '\n'
     )
 
     for name, good in all_checks.items():
-        print(f"{'PASS' if good else 'FAIL'}  {name}")
+        print(f'{"PASS" if good else "FAIL"}  {name}')
     print(
-        "work: times={times} anchors={anchors} blocks={blocks} hops={hops} "
-        "carries={carries} inner={inner}".format(**work)
+        'work: times={times} anchors={anchors} blocks={blocks} hops={hops} '
+        'carries={carries} inner={inner}'.format(**work)
     )
-    print("anchor reduction holds on every tested orbit" if ok
-          else "REDUCTION DEFECT")
+    print('anchor reduction holds on every tested orbit' if ok else 'REDUCTION DEFECT')
     return 0 if ok else 1
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

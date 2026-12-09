@@ -1,15 +1,13 @@
 ---
 name: theory/wall/wallk/L262_slack_frontier_law
 desc: |
-  L262 (slack-frontier law): at q = 3, both signs, INTO-1 odd
-  domain, the first ladder-equality failure at depth r is
-  E_fail(r) = min_u[e_u + B_u(r)] over non-leaf anchor preimages u
-  (entry 2^(e_u) = 3u + c), restricted to entries landing on
-  ladder-defined cells; equality iff sigma < sigma_fail(r) is an
-  exact IFF, r <= 7. Both staked monotone profiles refuted as
-  window shadows; sign enters only via s = v_2(3 + c) and the
-  beater B-spines; spine growth irregular. Proved; map: charter
-  M_{3,c}, Syracuse form.
+  L262 (slack-frontier law): at q = 3, both signs, INTO-1 odd domain, first
+  ladder-equality failure at depth r is E_fail(r) = min_u[e_u + B_u(r)] over
+  non-leaf anchor preimages u (2^(e_u) = 3u + c) landing on ladder-defined
+  cells; equality iff sigma < sigma_fail(r) is exact for r <= 7. Both monotone
+  profiles are refuted as window shadows; sign enters only via s = v_2(3+c)
+  and beater B-spines (irregular spine growth). Proved; map: charter M_{3,c},
+  Syracuse form.
 tags: []
 sources: []
 id: L262
@@ -84,7 +82,7 @@ tier: 0
 lean: Collatz.L262.claim
 depends_on: [L212]
 created: 2026-07-23T23:20:00Z
-updated: 2026-11-05T19:35:16Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallk/L262_slack_frontier_law

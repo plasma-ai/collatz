@@ -5,7 +5,7 @@ desc: Complete coefficient kernels give paid nonzero images under critical orbit
 tags: []
 sources: []
 created: 2026-10-27T12:00:00Z
-updated: 2026-10-27T12:18:31Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Growing sources and the prescribed integer direction
@@ -71,7 +71,7 @@ The links are:
 The nonzero-image theorem does not use H1 beyond the assumed divergence.
 The missing direction estimate must use structure not shared by arbitrary
 critical-growth series. Its classification as weaker than or equivalent to
-L527 is unknown; no referee-confirmed keystone classification is asserted.
+L527 is unknown; no independently confirmed keystone classification is asserted.
 
 ## What is charged
 

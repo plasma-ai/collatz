@@ -2,18 +2,17 @@
 name: theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum
 title: 'The size-law addendum: the two-sided growth law for the depth-m cofactor'
 desc: |
-  Candidate addendum to the L618 dossier (tier 0; its non-author audit
-  returned refuted-as-stated, repairs open): a one-page Dirichlet-only
-  derivation of the two-sided growth law for the normalized depth-m
-  cofactor K_{r,j} -- the T-form statement of record (factor-two
-  bracket, c <= 4), the F-cap ledger form as its equivalent dual, the
-  exact valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier
-  fixtures (the m = 8 j = 11 four-bit margin, the (14,11) wall).
-  Independent 135-pair exact re-derivation GREEN, zero exceptions.
+  Candidate addendum to L618 (tier 0; non-author audit returned
+  refuted-as-stated, repairs open): one-page Dirichlet-only derivation of the
+  two-sided growth law for normalized depth-m cofactor K_{r,j} — T-form
+  statement (factor-two bracket, c <= 4), equivalent F-cap dual, exact
+  valuation law (v_2 = 0, v_3 = q_r for even m), and falsifier fixtures (m =
+  8, j = 11 four-bit margin; (14,11) wall). Independent 135-pair exact
+  re-derivation passed with zero exceptions.
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-10-07T20:29:18Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # The size-law addendum: the two-sided growth law for the depth-m cofactor

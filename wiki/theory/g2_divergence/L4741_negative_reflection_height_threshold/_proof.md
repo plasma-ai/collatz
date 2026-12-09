@@ -5,7 +5,7 @@ desc: "Positive affine forcing bounds every supplier; all possible periods of ea
 tags: []
 sources: []
 created: 2026-10-29T05:00:00Z
-updated: 2026-10-29T05:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Finite source catalog and exact reflection-height minima
@@ -33,6 +33,7 @@ y, and Q(U)>2^s. Its affine intercept is positive, so
 
 If U starts with w of length L, m and -u have the same literal parity prefix.
 The parity cylinder of any length-L word is a single residue modulo 2^L.
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 Consequently
 
     2^L divides m+u,    0 < m+u < n+B+u < n+u+3,

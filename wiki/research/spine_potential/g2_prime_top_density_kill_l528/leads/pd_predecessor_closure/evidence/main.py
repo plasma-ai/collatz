@@ -33,32 +33,38 @@ Exits 0 iff the final line reads RESULT GREEN.
 
 from __future__ import annotations
 
+import itertools
 import sys
-
 
 FAILURES: list[str] = []
 
 
-def check(name: str, ok: bool, detail: str = "") -> None:
-    print(f"[{'OK ' if ok else 'FAIL'}] {name}" + (f" -- {detail}" if detail else ""))
+def check(name: str, ok: bool, detail: str = '') -> None:
+    """Print and record a named verification check."""
+    print(f'[{"OK " if ok else "FAIL"}] {name}' + (f' -- {detail}' if detail else ''))
     if not ok:
         FAILURES.append(name)
 
 
 def v2(n: int) -> int:
-    assert n > 0
+    """Return the 2-adic valuation of positive integer ``n``."""
+    if n <= 0:
+        raise AssertionError(f'v2 expects positive integer, got {n}')
     return (n & -n).bit_length() - 1
 
 
 def T(x: int) -> int:
+    """Return one shortcut Collatz step T(x)."""
     return x // 2 if x % 2 == 0 else (3 * x + 1) // 2
 
 
 def depth(x: int) -> int:
+    """Return the odd-run depth ``v_2(x + 1)``."""
     return v2(x + 1)
 
 
 def orbit_to_repeat(seed: int, cap: int = 400_000) -> tuple[list[int], int]:
+    """Return states up to the first repeated value and the cycle start index."""
     seen: dict[int, int] = {}
     states: list[int] = []
     x = seed
@@ -66,11 +72,13 @@ def orbit_to_repeat(seed: int, cap: int = 400_000) -> tuple[list[int], int]:
         seen[x] = len(states)
         states.append(x)
         x = T(x)
-        assert len(states) < cap, "orbit cap"
+        if len(states) >= cap:
+            raise AssertionError('orbit cap')
     return states, seen[x]
 
 
 def pd_and_d3(states: list[int], cycle_start: int) -> tuple[list[bool], list[int]]:
+    """Compute exact pd flags and D3 scores along an eventually periodic orbit."""
     n = len(states)
     d3 = [3 * depth(x) for x in states]
     cyc = list(range(cycle_start, n))
@@ -88,12 +96,15 @@ def pd_and_d3(states: list[int], cycle_start: int) -> tuple[list[bool], list[int
     return [d3[t] == 3 * depth(states[t]) for t in range(n)], d3
 
 
-SEEDS = ([27, 703, 2223, 2463, 2919, 3711, 6171, 77031]
-         + [2**N - 1 for N in (24, 32, 40, 48, 64)]
-         + list(range(3, 60000, 3)))
+SEEDS = (
+    [27, 703, 2223, 2463, 2919, 3711, 6171, 77031]
+    + [2**N - 1 for N in (24, 32, 40, 48, 64)]
+    + list(range(3, 60000, 3))
+)
 
 
 def main() -> int:
+    """Run all pd-predecessor closure checks across the seed battery."""
     orbits = []
     for s in SEEDS:
         st, cs = orbit_to_repeat(s)
@@ -101,13 +112,16 @@ def main() -> int:
         orbits.append((s, st, cs, pd, d3))
 
     bad = tot = 0
-    for _, st, cs, pd, d3 in orbits:
+    for _, st, cs, _pd, d3 in orbits:
         for t in range(cs):
             tot += 1
             if d3[t] != max(3 * depth(st[t]), d3[t + 1] - 2):
                 bad += 1
-    check("per-step recurrence D3(x) = max(3 v_2(x+1), D3(Tx) - 2)", bad == 0,
-          f"{tot} preperiod times over {len(SEEDS)} orbits, {bad} failures")
+    check(
+        'per-step recurrence D3(x) = max(3 v_2(x+1), D3(Tx) - 2)',
+        bad == 0,
+        f'{tot} preperiod times over {len(SEEDS)} orbits, {bad} failures',
+    )
 
     bad = tot = 0
     for _, st, cs, pd, _ in orbits:
@@ -116,8 +130,11 @@ def main() -> int:
                 tot += 1
                 if pd[t] and not pd[t - 1]:
                     bad += 1
-    check("LEMMA R: pd propagates backward inside an odd run", bad == 0,
-          f"{tot} in-run pairs, {bad} failures")
+    check(
+        'LEMMA R: pd propagates backward inside an odd run',
+        bad == 0,
+        f'{tot} in-run pairs, {bad} failures',
+    )
 
     pairs = caseA = caseB = eqP = deepest = 0
     viol_S: list[tuple] = []
@@ -125,7 +142,7 @@ def main() -> int:
     tightS = None
     for s, st, cs, pd, _ in orbits:
         pdt = [t for t in range(cs) if pd[t]]
-        for t, tp in zip(pdt, pdt[1:]):
+        for t, tp in itertools.pairwise(pdt):
             pairs += 1
             dt, dtp = depth(st[t]), depth(st[tp])
             deepest = max(deepest, dt)
@@ -142,15 +159,24 @@ def main() -> int:
                 viol_P.append((s, t, tp, dt, dtp))
             if dt == dtp + 1:
                 eqP += 1
-    check("case split: consecutive pd times have t' = t+1 or t' >= t + d_t",
-          caseA + caseB == pairs, f"t'=t+1: {caseA}, t'>=t+d_t: {caseB}, total {pairs}")
-    check("LEMMA S: 2(t'-t) <= 3 d_{t'} + 2", not viol_S,
-          f"{pairs} consecutive pd pairs, {len(viol_S)} violations, tightest slack "
-          f"{tightS[0] if tightS else '-'} at (seed,t,t',d_t') "
-          f"{tightS[1] if tightS else '-'} -- the constant is sharp")
-    check("LEMMA P'': d_t <= d_{t'} + 1", not viol_P,
-          f"{pairs} pairs, {len(viol_P)} violations, {eqP} attain equality, deepest "
-          f"predecessor depth seen {deepest} -- the bound is sharp")
+    check(
+        "case split: consecutive pd times have t' = t+1 or t' >= t + d_t",
+        caseA + caseB == pairs,
+        f"t'=t+1: {caseA}, t'>=t+d_t: {caseB}, total {pairs}",
+    )
+    check(
+        "LEMMA S: 2(t'-t) <= 3 d_{t'} + 2",
+        not viol_S,
+        f'{pairs} consecutive pd pairs, {len(viol_S)} violations, tightest slack '
+        f"{tightS[0] if tightS else '-'} at (seed,t,t',d_t') "
+        f'{tightS[1] if tightS else "-"} -- the constant is sharp',
+    )
+    check(
+        "LEMMA P'': d_t <= d_{t'} + 1",
+        not viol_P,
+        f'{pairs} pairs, {len(viol_P)} violations, {eqP} attain equality, deepest '
+        f'predecessor depth seen {deepest} -- the bound is sharp',
+    )
 
     for V in range(5):
         Vp, M = V + 1, (3 * V + 2) // 2
@@ -172,11 +198,13 @@ def main() -> int:
                     bad_len += 1
                 if any(st[w] % 2 for w in range(u, tp)):
                     n_odd += 1
-        check(f"LEMMA C at V={V} (V'={Vp}, M={M}): predecessor in A_V', consecutive "
-              f"there, interval within M",
-              bad_in == 0 and bad_consec == 0 and bad_len == 0,
-              f"{n_pairs} checkpoints, {n_odd} predecessor intervals carry an odd "
-              f"step; violations in/consec/len = {bad_in}/{bad_consec}/{bad_len}")
+        check(
+            f"LEMMA C at V={V} (V'={Vp}, M={M}): predecessor in A_V', consecutive "
+            f'there, interval within M',
+            bad_in == 0 and bad_consec == 0 and bad_len == 0,
+            f'{n_pairs} checkpoints, {n_odd} predecessor intervals carry an odd '
+            f'step; violations in/consec/len = {bad_in}/{bad_consec}/{bad_len}',
+        )
 
     for V in range(5):
         n_h = n_odd = max_j = 0
@@ -184,7 +212,7 @@ def main() -> int:
         for _, st, cs, pd, _ in orbits:
             pdt = [t for t in range(cs) if pd[t]]
             sel = [i for i, t in enumerate(pdt) if depth(st[t]) <= V]
-            for ia, ib in zip(sel, sel[1:]):
+            for ia, ib in itertools.pairwise(sel):
                 u, tp = pdt[ia], pdt[ib]
                 j = ib - ia
                 if any(st[w] % 2 for w in range(u, tp)):
@@ -202,32 +230,42 @@ def main() -> int:
                         bad_val += 1
                     if tp - u != max(1, -(-3 * depth(st[tp]) // 2)):
                         bad_len += 1
-        check(f"LEMMA H at V={V}: odd-free consecutive A_V pairs have pd-distance 1, "
-              f"x_u = 2^(t'-u) x_t', length exactly max(1, ceil(3 d_t'/2)); "
-              f"odd-carrying pairs obey the iterated depth and length bounds",
-              bad_dist == 0 and bad_val == 0 and bad_len == 0
-              and bad_depth == 0 and bad_bound == 0,
-              f"{n_h} odd-free pairs (violations dist/value/length = "
-              f"{bad_dist}/{bad_val}/{bad_len}); {n_odd} odd-carrying pairs, max "
-              f"pd-distance {max_j} (violations depth/length = {bad_depth}/{bad_bound})")
+        check(
+            f'LEMMA H at V={V}: odd-free consecutive A_V pairs have pd-distance 1, '
+            f"x_u = 2^(t'-u) x_t', length exactly max(1, ceil(3 d_t'/2)); "
+            f'odd-carrying pairs obey the iterated depth and length bounds',
+            bad_dist == 0
+            and bad_val == 0
+            and bad_len == 0
+            and bad_depth == 0
+            and bad_bound == 0,
+            f'{n_h} odd-free pairs (violations dist/value/length = '
+            f'{bad_dist}/{bad_val}/{bad_len}); {n_odd} odd-carrying pairs, max '
+            f'pd-distance {max_j} (violations depth/length = {bad_depth}/{bad_bound})',
+        )
 
     for V in (0, 1, 2):
         worst = tot_int = 0
         for _, st, cs, pd, _ in orbits:
             sel = [t for t in range(cs) if pd[t] and depth(st[t]) <= V]
-            for a, b in zip(sel, sel[1:]):
+            for a, b in itertools.pairwise(sel):
                 tot_int += 1
-                runs = sum(1 for w in range(a, b)
-                           if st[w] % 2 and (w == a or st[w - 1] % 2 == 0))
+                runs = sum(
+                    1
+                    for w in range(a, b)
+                    if st[w] % 2 and (w == a or st[w - 1] % 2 == 0)
+                )
                 worst = max(worst, runs)
-        print(f"       (context) V={V}: {tot_int} consecutive A_V intervals, largest "
-              f"maximal-odd-run count {worst} -- the quantity (BRR) would have to "
-              f"bound, against M={(3 * V + 2) // 2} for the closure route")
+        print(
+            f'       (context) V={V}: {tot_int} consecutive A_V intervals, largest '
+            f'maximal-odd-run count {worst} -- the quantity (BRR) would have to '
+            f'bound, against M={(3 * V + 2) // 2} for the closure route'
+        )
 
     print()
-    print("RESULT " + ("GREEN" if not FAILURES else f"FAILURES: {FAILURES}"))
+    print('RESULT ' + ('GREEN' if not FAILURES else f'FAILURES: {FAILURES}'))
     return 0 if not FAILURES else 1
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

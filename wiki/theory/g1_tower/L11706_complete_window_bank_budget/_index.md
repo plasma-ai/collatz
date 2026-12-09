@@ -29,7 +29,7 @@ tier: 0
 depends_on:
   - L1452
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T18:56:03Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11706_complete_window_bank_budget
@@ -54,3 +54,7 @@ The positive rational spike model there is outside the integer domain.
 The [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/source_arithmetic/evidence/_index|finite evidence]] checks the complete inequalities and controls;
 it neither computes the ineffective constant nor proves the asymptotic
 consequences by sampling. No general H1 exclusion is asserted.
+
+## Roadmap
+
+The stated complete-window bank budget is closed at author standing (tier 0, using the published fixed-dimensional input of L1452; no independent review or Lean formalization). Controlling weighted thin spikes, arithmetic refunds, heights, and block counts in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/source_arithmetic/epoch_banks|the epoch-banks analysis]] remains open.

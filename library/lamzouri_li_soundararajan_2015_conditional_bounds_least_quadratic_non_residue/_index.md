@@ -2,19 +2,18 @@
 name: lamzouri_li_soundararajan_2015_conditional_bounds_least_quadratic_non_residue
 title: "Lamzouri–Li–Soundararajan (2015): Conditional bounds for the least quadratic non-residue and related problems"
 desc: |
-  Explicit bounds under the Riemann hypothesis for Dirichlet L-functions, a
-  theorem (the transfer is the corpus's own reading, not independently
-  reviewed): the least prime outside a proper subgroup of (Z/qZ)^* is at
-  most (log q + B(q))^2 for q >= 3000, the least quadratic nonresidue
-  modulo a prime q >= 5 lies below (log q)^2, and for q >= 20000 the
-  least prime in a coset of a subgroup of index h > 1 is at most 10^9
-  or ((h-1) log q + 3(h+1) + (5/2)(log log q)^2)^2. Claims checked on
-  arXiv v3; proofs read only for the hypothesis they use.
+  Explicit GRH bounds for Dirichlet L-functions (transfer is the corpus's own
+  reading, not independently reviewed): the least prime outside a proper
+  subgroup of (Z/qZ)^* is <= (log q + B(q))^2 for q >= 3000; the least
+  quadratic nonresidue mod prime q >= 5 is < (log q)^2; for q >= 20000 the
+  least prime in a coset of index h > 1 is at most 10^9 or ((h-1) log q +
+  3(h+1) + (5/2)(log log q)^2)^2. Claims checked on arXiv v3; proofs read only
+  for hypotheses.
 tags: []
 sources: []
 license: reserved
 created: 2026-11-25T06:50:42Z
-updated: 2026-11-25T08:44:34Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Lamzouri–Li–Soundararajan (2015): Conditional bounds for the least quadratic non-residue and related problems

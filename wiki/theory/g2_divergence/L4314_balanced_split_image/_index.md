@@ -31,7 +31,7 @@ tier: 0
 lean: Collatz.L4314.claim
 depends_on: []
 created: 2026-10-26T22:00:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Exact evaluation ideal and content of a balanced branch split
@@ -55,3 +55,10 @@ The [balanced-fork analysis](../../../research/spine_potential/g2_prime_top_dens
 retains both a formal-initial counterexample and genuine examples that
 beat their two constituent pair forms after complete normalization.
 Its evidence reconstructs every prefix from the stated source.
+
+## Roadmap
+
+The stated mixed-parity balanced-relation image ideal and content formula are closed at author standing (tier 0), with `Collatz.L4314.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Establish cofinal useful normalized ratios on actual divergent H2 orbits in the linked balanced-forks analysis.

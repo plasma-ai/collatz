@@ -4,7 +4,7 @@ desc: "Primitive rational-center chains give a complete paid finite cover; the c
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T08:46:32Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/center_chains
@@ -118,7 +118,7 @@ tests show that restricting to a large common divisor would miss a
 working finite mechanism. One must prove that the unchanged word forces
 suitable directions and alignment, or instead prove the logarithmic
 dimension-loss estimate. Merely extending the finite tables supplies
-neither. No referee-confirmed strict strength classification is known.
+neither. No independently confirmed strict strength classification is known.
 
 The [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/center_chains/evidence/_index|portable evidence]] recomputes all finite
 covers, retained witnesses and staircase boxes. The mathematical pages

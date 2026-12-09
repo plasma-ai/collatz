@@ -20,17 +20,37 @@ import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+ALPHA = arb(3).log() / LN2
 
-def log2_log2_b(r_v: int, big_r: int, d_v: int, n_v: int) -> float:
-    """Return exact log2(log2(B(r, R, d, n))) for L13653 singleBound."""
-    fl_v = math.floor(math.log2((d_v + 1) * (n_v + 1))) + 1
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def log2_log2_b(r_v: int, big_r: int, d_v: int, n_v: int) -> arb:
+    """Return certified log2(log2(B(r, R, d, n))) for L13653 singleBound."""
+    fl_v = ((d_v + 1) * (n_v + 1)).bit_length()
     return (
-        (3 * r_v + 70) * math.log2(16 * (r_v + big_r + 1))
-        + 7.0 * math.log2(d_v + 1)
-        + 6.0 * math.log2(n_v + 1)
-        + 7.0 * math.log2(fl_v)
+        (3 * r_v + 70) * log2_arb(arb(16 * (r_v + big_r + 1)))
+        + 7 * log2_arb(arb(d_v + 1))
+        + 6 * log2_arb(arb(n_v + 1))
+        + 7 * log2_arb(arb(fl_v))
     )
 
 
@@ -53,22 +73,24 @@ def main(argv: list[str] | None = None) -> int:
     t0 = time.time()
     print(f'L13697 checks [{"quick" if quick else "full"}]')
 
-    alpha = math.log2(3.0)
-    c0 = 1.0 - 1.0 / alpha
+    c0 = 1 - 1 / ALPHA
 
     # 1. Constants and Condition (1)
-    k_u = (1.0 + math.log(6.0)) / math.log(2.0)
-    k_rf = (1.0 + 1.0 / alpha) * k_u
+    k_u = (1 + arb(6).log()) / LN2
+    k_rf = (1 + 1 / ALPHA) * k_u
     chk.check(
         'Clause (a) exact constants (1 + ln 6)/ln 2 = 4.027657... < 4.03 and k_rf = 6.568826... < 7',
-        4.0276 < k_u < 4.0277 and 6.5688 < k_rf < 6.5689,
+        bool(arb(40276) / 10**4 < k_u)
+        and bool(k_u < arb(40277) / 10**4)
+        and bool(arb(65688) / 10**4 < k_rf)
+        and bool(k_rf < arb(65689) / 10**4),
     )
 
-    dom_ok = math.sqrt(3.0) < 2.0
+    dom_ok = bool(arb(3).sqrt() < 2)
     for m_v in range(2, 20):
         ll_b = log2_log2_b(m_v, m_v + 1, 1, 1)
-        lhs_ll = math.log2(math.log2((4**m_v) * ((m_v + 1) ** 2)))
-        if lhs_ll >= ll_b:
+        lhs_ll = log2_arb(log2_arb(arb((4**m_v) * ((m_v + 1) ** 2))))
+        if not bool(lhs_ll < ll_b):
             dom_ok = False
     chk.check(
         'Lemma 1 Condition (1) (sqrt(3) < 2) and 4^m (m + 1)^2 < B(m, m + 1, 1, 1) for m = 2..19',
@@ -76,7 +98,7 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     sum_dom_ok = all(
-        log2_log2_b(2 * rho + 1, 2 * rho + 2, 1, 1) > 500.0 for rho in range(1, 20)
+        bool(log2_log2_b(2 * rho + 1, 2 * rho + 2, 1, 1) > 500) for rho in range(1, 20)
     )
     chk.check(
         'Clause (b) top-factor domination B(2*rho + 1, 2*rho + 2, 1, 1) > 2^(2^500) -> N <= 5 * Pi(rho) * (1 + log_2 P_0)',
@@ -85,14 +107,15 @@ def main(argv: list[str] | None = None) -> int:
 
     # 2. Double-exponential inversion for 5 * Pi(rho) and 7 * Pi(rho)
     inv_ok = True
-    for l_val in [1e4, 2e4, 1e5, 1e6, 1e9, 1e15]:
-        rho = math.floor(l_val / (7.0 * math.log2(l_val)))
+    for l_val in (10**4, 2 * 10**4, 10**5, 10**6, 10**9, 10**15):
+        l_arb = arb(l_val)
+        rho = floor_arb(l_arb / (7 * log2_arb(l_arb)))
         if rho < 100:
             inv_ok = False
         ll_b_max = log2_log2_b(2 * rho + 1, 2 * rho + 2, 1, 1)
-        if ll_b_max + math.log2(2 * rho + 2) + 1.0 >= l_val:
+        if not bool(ll_b_max + log2_arb(arb(2 * rho + 2)) + 1 < l_arb):
             inv_ok = False
-        if ll_b_max + math.log2(2 * rho + 3) >= l_val:
+        if not bool(ll_b_max + log2_arb(arb(2 * rho + 3)) < l_arb):
             inv_ok = False
     chk.check(
         'Clauses (c)-(d) double-exponential inversion for both 5 * Pi(rho) and 7 * Pi(rho) at L >= 10^4',
@@ -107,8 +130,8 @@ def main(argv: list[str] | None = None) -> int:
         (Fraction(16, 15), 4),
         (Fraction(2, 3), 5),
     ]
-    k_u2 = (1.0 + math.log(12.0)) / math.log(2.0)
-    even_merge_ok = 5.0276 < k_u2 < 5.0277
+    k_u2 = (1 + arb(12).log()) / LN2
+    even_merge_ok = bool(arb(50276) / 10**4 < k_u2) and bool(k_u2 < arb(50277) / 10**4)
     even_rescue_ok = True
     for x0, n_ev in even_cases:
         q_v = x0.denominator
@@ -138,9 +161,9 @@ def main(argv: list[str] | None = None) -> int:
         if lhs_v != rhs_v:
             even_merge_ok = False
         if e_cnt == 1:
-            if math.log2(p0 + q_v) >= 1.0 + math.log2(p0):
+            if p0 + q_v >= 2 * p0:
                 even_rescue_ok = False
-        elif log2_log2_b(e_cnt + 1, e_cnt + 2, 1, 1) <= 500.0:
+        elif not bool(log2_log2_b(e_cnt + 1, e_cnt + 2, 1, 1) > 500):
             even_rescue_ok = False
     chk.check(
         'Clause (a) even-start (t_1 = 0) merge gives coeff P_0 + q in (P_0, 2 P_0) and |I_0| = e',
@@ -179,8 +202,8 @@ def main(argv: list[str] | None = None) -> int:
             traj.append(shortcut_t_rational(traj[-1]))
         if x0 == Fraction(26847, 5921):
             e98 = sum(1 for t_i in range(98) if traj[t_i].numerator % 2 == 0)
-            ratio = (98 * c0 - e98) / (1.0 + math.log2(p0))
-            witness_ok = e98 == 20 and ratio > 1.0105
+            ratio = (98 * c0 - e98) / (1 + log2_arb(arb(p0)))
+            witness_ok = e98 == 20 and bool(ratio > arb(10105) / 10**4)
         for n_h in horizons:
             par = [traj[t_i].numerator % 2 for t_i in range(n_h)]
             e_cnt = sum(1 for b_v in par if b_v == 0)
@@ -271,7 +294,8 @@ def main(argv: list[str] | None = None) -> int:
         for _ in range(n_per):
             cur = shortcut_t_rational(cur)
         if cur != x_cyc or not (
-            math.log2(p0_cyc) < n_per < (1.0 + alpha) * math.log2(p0_cyc) + 1.0
+            p0_cyc < (1 << n_per)
+            and bool(arb(n_per) < (1 + ALPHA) * log2_arb(arb(p0_cyc)) + 1)
         ):
             cyc_ok = False
     chk.check(

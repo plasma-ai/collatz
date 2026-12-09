@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L328, L2911]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T19:32:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2912_fixed_division_path_bound
@@ -50,3 +50,7 @@ The number d remains unrestricted above that range. Old suffixes
 containing additional divisions above one are outside the hypothesis.
 Neither this result nor its fixed-division premise proves L526 or
 has a claimed strictly weaker keystone classification.
+
+## Roadmap
+
+The stated constant-division path dwell bound and exponent-change cost are closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Covering arbitrary $d > 2$ and general old suffixes containing divisions above one remains open.

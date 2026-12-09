@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428
@@ -24,17 +24,13 @@ law — the named missing object, its candidate instruments (coset
 minima, the lock-pinch [d2] price, the L305 stretch meter), and
 what the door is not.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/_index|leads/]]: Observations on the shared break ledger, one per directory. Four
-aim at the demand rate law — the two-completion pin, the
-re-anchoring nexus, the cross-break rate mint, and
-one_purchase_both_horns — beside the carry/refill instruments and
-designs (cofactor law, refill-occupancy drift, seam-refill depth
-production, carry handoff, least-representative floors,
-record-margin separation, prepaid agreement ledger, one injection
-in two dresses, quantized record improvement) and the dead lanes
-and bars (schedule-level insufficiency, uniform flat-run law,
-tao-decay instrument, finite-modulus closure wall).
-Author-recorded (tier 0).
+[[research/g1_tower/shared_break_ledger_l428/leads/_index|leads/]]: Observations on shared break ledger, one per dir. Four target demand
+rate law (two-completion pin, re-anchoring nexus, cross-break rate mint,
+one_purchase_both_horns), beside carry/refill instruments (cofactor law,
+refill-occupancy drift, seam-refill depth, carry handoff, least-rep
+floors, record-margin separation, prepaid ledger, one injection in two
+dresses, quantized record gain) and dead lanes (schedule insufficiency,
+uniform flat-run, tao-decay, finite-modulus wall). Tier 0.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/_index|routes/]]: Routes to the demand rate law (gap g1 of L527's clearance_rate_path
 map), one per directory: the burned-seed word oracle, the depth-dlog

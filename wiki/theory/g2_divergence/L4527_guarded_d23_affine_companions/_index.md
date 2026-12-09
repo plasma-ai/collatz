@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L4506]
 created: 2026-10-27T09:55:00Z
-updated: 2026-10-27T10:12:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Two guarded affine companions on the D23 return language
@@ -56,3 +56,7 @@ not a closure or coverage theorem for their images.
 ~~~sh
 uv run --no-sync python wiki/theory/g2_divergence/L4527_guarded_d23_affine_companions/evidence/main.py
 ~~~
+
+## Roadmap
+
+The stated finite exact affine companion machines on two ternary guards are closed at author standing (tier 0; no independent review or Lean formalization). Achieving contraction at the return-start phase and full source coverage in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/orbit_filter_descent/weighted_source_order|the original-source descent sketch]] remain open.

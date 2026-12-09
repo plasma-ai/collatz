@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c2
@@ -63,25 +63,21 @@ axiom via odd-step elements so growth soundness extends to mixed
 moduli 2^j 3^k, where transfer holds but the doubling orbit reaches
 only (0 mod 2^j) x (unit mod 3^k).
 
-[[research/g2_divergence/c2/pin_graft_calculus_l162/_index|pin_graft_calculus_l162/]]: Approaches to the band L162 leaves open: for A in [1, ~894) the
-value-pin (vii''_{2,A}) is satisfiable in-class (the true data of
-tree_{-1}(1)) but no certified-exponent witness model is known. The
-door asks either for a certified-exponent R1 model with a class-1
-element below the cap constant -- a sharper Perron vector, or a
-certified-cap component grafted under the composition law -- or for
-a proof that the pin must cost exponent in the band; either outcome
-sharpens the missing-ingredient characterization.
+[[research/g2_divergence/c2/pin_graft_calculus_l162/_index|pin_graft_calculus_l162/]]: Open band of L162: for A in [1, ~894), value-pin (vii''_{2,A}) is
+satisfiable in-class (true data of tree_{-1}(1)) with no known
+certified-exponent witness model. Door seeks either a certified-exponent
+R1 model with a class-1 element below the cap (sharper Perron vector or
+certified-cap component grafted via composition law) or proof that the
+pin costs exponent in this band; either sharpens the missing-ingredient
+characterization.
 
-[[research/g2_divergence/c2/quantified_anchor_barrier_l57/_index|quantified_anchor_barrier_l57/]]: Approaches to what L57 leaves open: whether the co-completeness
-barrier survives value-pinned anchors below the pullback floor
-3^k - 1, where no pullback or union-of-pullbacks countermodel
-exists. The open door asks three questions -- a synthetic
-below-floor model at k >= 2, the dilation band A in [2, 3^k - 1),
-and a polylog-count witness for the k = 1 band A in [2, 8), which
-lies at or above the k = 1 floor 2 and so has the pullback witness
--- while the walled door records that dilating a pullback model to
-meet a sub-floor threshold is refuted by dilation rigidity for
-every threshold A < 2.
+[[research/g2_divergence/c2/quantified_anchor_barrier_l57/_index|quantified_anchor_barrier_l57/]]: Open past L57: whether the co-completeness barrier survives value-pinned
+anchors below pullback floor 3^k - 1 (no pullback/union countermodel
+exists). Open door asks for a synthetic below-floor model at k >= 2,
+dilation band A in [2, 3^k - 1), and polylog-count witness for k = 1
+band A in [2, 8) (at/above k = 1 floor 2, so pullback exists); walled
+door notes dilation rigidity refutes dilating a pullback model for every
+A < 2.
 
 [[research/g2_divergence/c2/rd_entailment_elimination_l132/_index|rd_entailment_elimination_l132/]]: Approaches to the residual L132 leaves after eliminating the parity
 candidate: the improved class ceiling's per-depth base still exceeds
@@ -92,14 +88,13 @@ product along the word -- or a genuine enrichment axis realized by a
 worst-case schedule, which would then face the entailment check that
 killed the parity candidate.
 
-[[research/g2_divergence/c2/window_schedule_certificates_l58/_index|window_schedule_certificates_l58/]]: Computational programs inside L58's certified class of window-schedule
-certificates; by soundness anything they find can only raise the
-certified windowed ladder. One door completes the sweeps whose caps
-bind (odd-cap at k = 6, 7, 8, both grid edges at k = 9, missing
-trivial baselines, independent eps = -1 searches at k = 8, 9). The
-other exercises the per-class partial-retirement schedules Definition
-G1 admits but no search has run, a plausible carrier of the gap to
-Krasikov-Lagarias's 0.84 alongside the binding caps.
+[[research/g2_divergence/c2/window_schedule_certificates_l58/_index|window_schedule_certificates_l58/]]: Computational programs inside L58's certified window-schedule
+certificates; by soundness hits can only raise the certified windowed
+ladder. One door finishes sweeps where caps bind (odd-cap k = 6, 7, 8,
+grid edges k = 9, missing trivial baselines, independent eps = -1
+searches k = 8, 9). The other tests per-class partial-retirement
+schedules (Def G1, unrun), a plausible carrier of the gap to
+Krasikov-Lagarias's 0.84 alongside binding caps.
 
 ***
 

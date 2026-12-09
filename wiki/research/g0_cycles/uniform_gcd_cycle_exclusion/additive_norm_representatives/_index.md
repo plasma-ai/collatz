@@ -4,7 +4,7 @@ desc: "Exact additive norm certificates, the original-order ideal minimum, a rep
 tags: []
 sources: []
 created: 2026-10-25T00:42:30Z
-updated: 2026-10-26T10:32:49Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/additive_norm_representatives
@@ -68,7 +68,7 @@ does not generally supply small norm. The
 has $G=\Delta/5$ but $\mu_B=\Delta$]]. It refutes the all-word
 equivalence between nonintegrality and strict additive norm saving.
 Primitive-root preprocessing repairs this example. The status of uniform
-primitive selection remains open, with no referee-confirmed weaker gap.
+primitive selection remains open, with no independently confirmed weaker gap.
 
 ## Two explicit original-order certificates
 

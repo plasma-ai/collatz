@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T11:28:17Z
-updated: 2026-11-29T11:30:44Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review
@@ -31,15 +31,13 @@ updated: 2026-11-29T11:30:44Z
 
 [[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/f2_witness.py|f2_witness.py]]: ...
 
-[[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13486, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of all four clauses, reruns of the frozen
-evidence and the reviewer's programs, a third route for the convergents
-and for the table, a witness that the uncovered case of the card's
-sentence occurs, and rulings on the findings with seven required and
-two optional corrections word for word. Grade pass; accepted verdict
-refutation-failed; tier 1 asserted as of 2026-11-29 on the conditions
-it lists.
+[[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13486 by a separately started
+fresh-context grader: assignment/contract checks, re-derivation of all four
+clauses, reruns of frozen evidence and reviewer's programs, a third route
+for convergents and table, a witness for the card sentence's uncovered case,
+and rulings with seven required and two optional corrections verbatim. Grade
+pass; accepted verdict refutation-failed; tier 1 asserted as of 2026-11-29
+on its listed conditions.
 
 [[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/grade_addendum|grade_addendum]]: Addendum to the grade of the review of L13486, by the same grader in
 the same role, in answer to one question from the commissioner: whether
@@ -53,14 +51,12 @@ the grade is restated with it. Grade, verdict and tier are unchanged.
 [[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/orbits_independent.py|orbits_independent.py]]: ...
 
 [[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13486 (consecutive convergent
-criterion), examined 2026-11-29 by a fresh-context reviewer (Claude Opus
-5.5), not the author. Attacks: a counterexample to clause (iv) by four
-routes, the degenerate cases of the convergents, an enumeration of
-convergents that does not use the rank the claim asserts, exact orbit
-checks of clause (iii), and an exact recomputation of the card's table.
-Two defects outside the statement field: a consequence sentence of the
-card without its limit on the degrees, and an evidence leg that cannot
-fail. Verdict: refutation-failed.
+criterion), examined 2026-11-29 by a fresh-context non-author reviewer.
+Attacks: four-route counterexample search on clause (iv), degenerate
+convergent cases, rank-free convergent enumeration, exact orbit checks of
+clause (iii), and exact table recomputation. Two defects outside statement:
+an unquantified degree limit on a card consequence and a non-failing
+evidence leg. Verdict: refutation-failed.
 
 [[theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/table_decimal.py|table_decimal.py]]: ...
 

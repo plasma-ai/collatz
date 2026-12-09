@@ -5,12 +5,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-09T06:13:26Z
 ---
 
-Package-relative code paths in this historical grade resolve under `../assets/verification_2026_10_20/`. References to unchanged deliveries describe the original frozen delivery; the public editorial changes are enumerated in the [filing account](../assets/verification_2026_10_20/../../verify/_index.md).
-
 # theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/verify/grade
+
+Package-relative code paths in this historical grade resolve under `../assets/verification_2026_10_20/`. References to unchanged deliveries describe the original frozen delivery; the public editorial changes are enumerated in the [filing account](../assets/verification_2026_10_20/../../verify/_index.md).
 
 **Grade: pass.** The complete frozen review satisfies the contract for the
 literal cascade seed's irrationality, its nonintegrality, and the exclusion

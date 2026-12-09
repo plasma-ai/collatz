@@ -1,16 +1,12 @@
 ---
 name: theory/g0_cycles/L13562_block_power_cycle_word_length
 desc: |
-  A bound for the length of a positive cycle whose parity word is
-  made of a few repeated blocks. For the word A^p H_1 B^q H_2, with
-  S the total length of the two blocks and the two connectors, the
-  cycle has at most 8 S + 500 terms, provided the points where the
-  blocks begin are not the fixed points of the blocks, which holds
-  at the least period. For r repeated blocks the length is below
-  r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, with Theta a
-  product of one factor between 1 and log2 3 for each block. Both
-  rest on the irrationality measure of L328. The trivial cycle,
-  written (10)^p (10)^q, shows that the proviso is needed.
+  Length bounds for positive cycles with repeated-block parity words. For A^p
+  H_1 B^q H_2 (total block + connector length S), cycle length is <= 8 S + 500
+  provided block starts are not fixed points of their blocks (automatic at
+  least period; trivial cycle (10)^p (10)^q shows necessity). For r repeated
+  blocks, length < r Theta (14.3 log2 K + 7.5 + 2 S) + (log2 3) S, Theta a
+  product of factors in [1, log2 3]. Both use L328.
 tags: []
 sources: []
 id: L13562
@@ -45,22 +41,20 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-03T10:17:45Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13562_block_power_cycle_word_length
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13562_block_power_cycle_word_length/_proof|_proof]]: The proof of L13562. A block A repeated p times at the start of a
-cycle word forces 2^(|A| p) to divide a nonzero integer made of the
-cycle point and the block, and the denominator of the cycle to
-divide a second integer made of the rest of the word. For two
-blocks the second fact, with the measure of L328 for the
-denominator, bounds both exponents. For any number of blocks the
-first fact, carried round the cycle from its least element, bounds
-each exponent by the height of the point where its block begins.
-Complete on the page apart from L328.
+[[theory/g0_cycles/L13562_block_power_cycle_word_length/_proof|_proof]]: Proof of L13562. A block A repeated p times at a cycle word's start forces
+2^(|A| p) to divide a nonzero integer built from the start point and block,
+while the cycle denominator divides a second integer from the remaining
+word. For two blocks, the second divisibility plus L328 bounds both
+exponents; for r blocks, the first divisibility applied from the least cycle
+element bounds each exponent by its block start's height. Complete except
+for L328.
 
 [[theory/g0_cycles/L13562_block_power_cycle_word_length/evidence/_index|evidence/]]: Exact checks of the steps of the proof of L13562: the formulas for
 words as affine maps; the lower bound for 2^n - 3^K for K up to

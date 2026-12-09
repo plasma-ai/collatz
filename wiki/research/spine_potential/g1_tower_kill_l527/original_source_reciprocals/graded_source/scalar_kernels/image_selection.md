@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/scalar_kernels/image_selection
 desc: "Exact final-image residue matching, adjacent-pencil repair and the remaining root-aware selected minimum."
 created: 2026-10-29T09:40:26Z
-updated: 2026-10-29T09:40:26Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/scalar_kernels/image_selection
@@ -211,7 +211,7 @@ For unrestricted formal tapes, a pair-only assertion can demand
 irrationality and need not have the strength of L527. The complete
 root-aware supplier QUANTIFIED ONLY OVER ACTUAL INTEGER H1 ORBITS
 is target-equivalent: its consumer contradicts such an orbit, and
-L527 makes the premise empty. No referee-confirmed strict weakening
+L527 makes the premise empty. No independently confirmed strict weakening
 or K claim is asserted.
 
 ## Post-mortem and next mathematical obligation

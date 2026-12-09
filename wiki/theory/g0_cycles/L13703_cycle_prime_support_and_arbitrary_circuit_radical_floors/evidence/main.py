@@ -19,7 +19,27 @@ import math
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3_2 = (arb(3) / 2).log()
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
 
 
 def prime_factors(n_val: int) -> dict[int, int]:
@@ -41,30 +61,30 @@ def sieve_primes(limit: int) -> list[int]:
     """Return all primes <= limit."""
     sieve = bytearray(b'\x01') * (limit + 1)
     sieve[0:2] = b'\x00\x00'
-    for i in range(2, int(limit**0.5) + 1):
+    for i in range(2, math.isqrt(limit) + 1):
         if sieve[i]:
             sieve[i * i : limit + 1 : i] = b'\x00' * ((limit - i * i) // i + 1)
     return [p for p in range(2, limit + 1) if sieve[p]]
 
 
-def log2_log2_single_bound(r_val: int, big_r: int, d_val: int, n_val: int) -> float:
-    """Return log_2(log_2(singleBound(r, R, d, n))) for L13653."""
-    fl_val = math.floor(math.log2((d_val + 1) * (n_val + 1))) + 1
+def log2_log2_single_bound(r_val: int, big_r: int, d_val: int, n_val: int) -> arb:
+    """Return certified log_2(log_2(singleBound(r, R, d, n))) for L13653."""
+    fl_val = ((d_val + 1) * (n_val + 1)).bit_length()
     return (
-        (3 * r_val + 70) * math.log2(16 * (r_val + big_r + 1))
-        + 7 * math.log2(d_val + 1)
-        + 6 * math.log2(n_val + 1)
-        + 7 * math.log2(fl_val)
+        (3 * r_val + 70) * log2_arb(arb(16 * (r_val + big_r + 1)))
+        + 7 * log2_arb(arb(d_val + 1))
+        + 6 * log2_arb(arb(n_val + 1))
+        + 7 * log2_arb(arb(fl_val))
     )
 
 
-def ln_ymax_ub(k_val: int) -> float:
-    """Return unconditional upper bound U(K) on ln(y_max)."""
+def ln_ymax_ub(k_val: int) -> arb:
+    """Return certified unconditional upper bound U(K) on ln(y_max)."""
     return (
-        (k_val - 1) * math.log(1.5)
-        + (1.0 / 6.0) * math.log((2 * k_val + 3) / 3.0)
-        + math.log(120.0 / math.log(2.0))
-        + 14.3 * math.log(k_val)
+        (k_val - 1) * LN3_2
+        + (arb(1) / 6) * (arb(2 * k_val + 3) / 3).log()
+        + (120 / LN2).log()
+        + (arb(143) / 10) * arb(k_val).log()
     )
 
 
@@ -83,15 +103,18 @@ def main(argv: list[str] | None = None) -> int:
     k_lim = 300 if quick else 1500
     odd_coprime6 = [n for n in range(5, 6 * k_lim) if n % 2 == 1 and n % 3 != 0]
     rank_ok = all(odd_coprime6[j - 1] >= 2 * j + 3 for j in range(1, k_lim))
-    log_prod = 0.0
+    log_prod = arb(0)
     harm_ok = True
     for k_val in range(1, k_lim):
-        log_prod += math.log(1.0 + 1.0 / (3.0 * (2 * k_val + 3)))
-        if log_prod >= (1.0 / 6.0) * math.log((2 * k_val + 3) / 3.0):
+        log_prod += (1 + arb(1) / (3 * (2 * k_val + 3))).log()
+        if not bool(log_prod < (arb(1) / 6) * (arb(2 * k_val + 3) / 3).log()):
             harm_ok = False
     dec_ks = (100, 200, 500, 1000, 5000, 12276, 50000, 10**6)
     dec_ok = all(
-        ln_ymax_ub(dec_ks[i + 1]) / dec_ks[i + 1] < ln_ymax_ub(dec_ks[i]) / dec_ks[i]
+        bool(
+            ln_ymax_ub(dec_ks[i + 1]) / dec_ks[i + 1]
+            < ln_ymax_ub(dec_ks[i]) / dec_ks[i]
+        )
         for i in range(len(dec_ks) - 1)
     )
     chk.check(
@@ -100,46 +123,54 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 2. Part (a): exact omega(C) = 2 cutoff K <= 132 (clears at K >= 134)
+    ln7 = arb(7).log()
     omega2_pass = all(
-        (k_val / 2.0) * math.log(7.0) > ln_ymax_ub(k_val)
+        bool((arb(k_val) / 2) * ln7 > ln_ymax_ub(k_val))
         for k_val in (134, 136, 200, 1000, 12276, 100000)
     )
-    omega2_edge = (132 / 2.0) * math.log(7.0) < ln_ymax_ub(132)
+    omega2_edge = bool(arb(66) * ln7 < ln_ymax_ub(132))
     chk.check(
         'Part (a): exact omega(C) = 2 cutoff (K = 132 fails, K >= 134 clears 7^(K/2) > exp(U(K)))',
         omega2_pass and omega2_edge,
     )
 
     # 3. Part (a): exhaustive omega(C) = 3 prime and radical ceilings at K >= 12276
-    r_12276 = ln_ymax_ub(12276) / 12276.0
-    req = 0.5 / r_12276
-    rem_q = req - 1.0 / math.log(5.0)
-    rem_r = req - 1.0 / math.log(5.0) - 1.0 / math.log(7.0)
-    r_max = math.exp(1.0 / rem_r)
-    rem_r_inf = 0.5 / math.log(1.5) - 1.0 / math.log(5.0) - 1.0 / math.log(7.0)
-    r_max_inf = math.exp(1.0 / rem_r_inf)
+    ln5 = arb(5).log()
+    r_12276 = ln_ymax_ub(12276) / 12276
+    req = (arb(1) / 2) / r_12276
+    rem_q = req - 1 / ln5
+    rem_r = req - 1 / ln5 - 1 / ln7
+    r_max = (1 / rem_r).exp()
+    rem_r_inf = (arb(1) / 2) / LN3_2 - 1 / ln5 - 1 / ln7
+    r_max_inf = (1 / rem_r_inf).exp()
     small_primes = (5, 7, 11, 13, 17, 19, 23, 29, 31)
     max_rc = 0
     for idx, p_val in enumerate(small_primes):
         if p_val > 11:
             break
         for q_val in small_primes[idx + 1 :]:
-            rem = req - 1.0 / math.log(p_val) - 1.0 / math.log(q_val)
-            if rem <= 0:
+            rem = req - 1 / arb(p_val).log() - 1 / arb(q_val).log()
+            if not bool(rem > 0):
                 continue
-            r_lim = math.exp(1.0 / rem)
-            if r_lim >= q_val + 2:
-                max_rc = max(max_rc, p_val * q_val * math.floor(r_lim))
+            r_lim = (1 / rem).exp()
+            if bool(r_lim >= q_val + 2):
+                max_rc = max(max_rc, p_val * q_val * floor_arb(r_lim))
     chk.check(
         'Part (a): omega(C) = 3 ceilings (p in {5,7,11}, q <= 31, r <= 6145850, R_C < 2.16e8)',
-        0.41694201 < r_12276 < 0.41694202
-        and 1.19920753 < req < 1.19920754
-        and 3.0 / math.log(13.0) < req < 3.0 / math.log(11.0)
-        and 2.0 / math.log(37.0) < rem_q < 2.0 / math.log(31.0)
-        and 6145850.0 < r_max < 6145851.0
-        and 27243.0 < r_max_inf < 27244.0
+        bool(arb(41694201) / 10**8 < r_12276)
+        and bool(r_12276 < arb(41694202) / 10**8)
+        and bool(arb(119920753) / 10**8 < req)
+        and bool(req < arb(119920754) / 10**8)
+        and bool(3 / arb(13).log() < req)
+        and bool(req < 3 / arb(11).log())
+        and bool(2 / arb(37).log() < rem_q)
+        and bool(rem_q < 2 / arb(31).log())
+        and bool(arb(6145850) < r_max)
+        and bool(r_max < arb(6145851))
+        and bool(arb(27243) < r_max_inf)
+        and bool(r_max_inf < arb(27244))
         and max_rc == 5 * 7 * 6145850
-        and max_rc < 2.16e8,
+        and max_rc < 216_000_000,
     )
 
     # 4. Part (b): L13653 singleBound(2, 3, 1, 0), exact Lambda = H^(-3) frames, & omega = 3 constants
@@ -171,21 +202,23 @@ def main(argv: list[str] | None = None) -> int:
             neg_frame_ok = False
     chk.check(
         'Part (b): L13653 log2(log2(B)) = 514.457..., exact Lambda = H^(-3) (pos & swapped neg), < 22 & < 83',
-        514.457 < ll_b2310 < 514.458
-        and math.log2(math.log2(144.0)) < ll_b2310
+        bool(arb(514457) / 1000 < ll_b2310)
+        and bool(ll_b2310 < arb(514458) / 1000)
+        and bool(log2_arb(log2_arb(arb(144))) < ll_b2310)
         and pos_frame_ok
         and neg_frame_ok
-        and 1.0 + math.log(6.0 * max_rc) < 22.0
-        and (6.0 / math.log(5.0)) * 22.0 < 83.0,
+        and bool(1 + arb(6 * max_rc).log() < 22)
+        and bool((6 / ln5) * 22 < 83),
     )
 
     # 5. Parts (b)-(c): Schoenfeld theta(p) < 1.000081*p
     p_lim = 50000 if quick else 300000
-    theta_sum = 0.0
+    schoenfeld_c = arb(1000081) / 10**6
+    theta_sum = arb(0)
     schoenfeld_ok = True
     for p_val in sieve_primes(p_lim):
-        theta_sum += math.log(p_val)
-        if theta_sum >= 1.000081 * p_val:
+        theta_sum += arb(p_val).log()
+        if not bool(theta_sum < schoenfeld_c * p_val):
             schoenfeld_ok = False
             break
     chk.check(
@@ -195,12 +228,17 @@ def main(argv: list[str] | None = None) -> int:
 
     # 6. Part (c): peak-drop exponent algebra & negative T-cycle (3x - 1) L77 controls
     peak_ok = True
-    for delta in (0.05, 0.1, 0.25, 0.5, 0.9):
-        n_delta = math.ceil(2.0 / delta)
-        eps_delta = 1.0 / (n_delta + 1)
+    for delta in (
+        Fraction(1, 20),
+        Fraction(1, 10),
+        Fraction(1, 4),
+        Fraction(1, 2),
+        Fraction(9, 10),
+    ):
+        n_delta = math.ceil(2 / delta)
+        eps_delta = Fraction(1, n_delta + 1)
         if not (
-            eps_delta < delta / 2.0
-            and (1.0 - delta) * (1.0 + eps_delta) < 1.0 - delta / 2.0
+            eps_delta < delta / 2 and (1 - delta) * (1 + eps_delta) < 1 - delta / 2
         ):
             peak_ok = False
     ctrl_ok = True

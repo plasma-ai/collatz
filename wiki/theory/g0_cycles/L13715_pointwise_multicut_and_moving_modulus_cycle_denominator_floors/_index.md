@@ -2,13 +2,12 @@
 name: theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors
 desc: |
   Unconditional cycle-denominator floors: zero-import pointwise multi-cut
-  equal-weight block denominator floor q(w) g_* W > Q^(max(L, floor(log_b(h-1))))
-  across arbitrary unbounded block periods (killing all mixed 01 <-> 10 tapes
-  and A V B substitutions with 3^(s-1) <= 2^l), zero-import moving-modulus
-  almost-all floor log_2 q(w) >= log_2 Delta - eps n via Pr(rho(w) = b mod d)
-  <= (ell + 1)(16/21)^ell, and explicit global exception count over all lengths
-  for arbitrary fixed-r finite-dictionary motif runs via Evertse-Schlickewei
-  (2002), Evertse-Schlickewei-Schmidt (2002), and L328.
+  block floor q(w) g_* W > Q^(max(L, floor(log_b(h-1)))) across unbounded
+  block periods (killing mixed 01 <-> 10 tapes and A V B substitutions with
+  3^(s-1) <= 2^l); zero-import moving-modulus almost-all floor log_2 q(w) >=
+  log_2 Delta - eps n via Pr(rho(w) = b mod d) <= (ell + 1)(16/21)^ell; and
+  global exception counts for fixed-r finite-dictionary motif runs via
+  Evertse-Schlickewei (2002), ESS (2002), and L328.
 tags: []
 sources: []
 id: L13715
@@ -72,7 +71,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors
@@ -184,3 +183,8 @@ Proved, tier 0: author-recorded by Plasma AI. Clauses (a) and (b) are 100%
 zero-import; Clause (c) uses `L328` and published Evertse–Schlickewei (2002) /
 Evertse–Schlickewei–Schmidt (2002). No tier-granting review record is filed
 under the verification contract, and no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import for Clauses (a)–(b); subject to `L328` and published Subspace Theorem imports in Clause (c)).
+- [ ] Extend pointwise cycle-denominator floors beyond equal-weight blocks and fixed-$r$ motif runs toward unrestricted arbitrary-alphabet words.

@@ -5,7 +5,7 @@ desc: "An unbounded odd-excess obstruction and a first-integer reference bound c
 tags: []
 sources: []
 created: "2026-10-30T07:48:05Z"
-updated: 2026-10-30T11:28:32Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Complete power-reference banks and ordinary entry
@@ -45,8 +45,8 @@ constrain that construction; neither supplies universal acquisition.
    arbitrary-original bridge.
 6. [GAP6 conditional assembly.] Strict decrease of positive stored
    originals terminates. Universal acquisition implies convergence, and
-   convergence supplies donor1. This supplier is C-equivalent, not a
-   referee-confirmed strictly weaker keystone.
+   convergence supplies donor1. This supplier is C-equivalent, not an
+   independently confirmed strictly weaker keystone.
 
 ## Exact family and held constraints
 

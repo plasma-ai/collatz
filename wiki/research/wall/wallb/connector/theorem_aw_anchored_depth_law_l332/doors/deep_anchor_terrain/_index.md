@@ -1,19 +1,18 @@
 ---
 name: research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/doors/deep_anchor_terrain
 desc: |
-  Open door: engineered deep-anchor populations. Realized anchor
-  batteries carry depths d in {2, 3} only, so the deep-d regime of
-  THEOREM AW rides the analytic proof alone; the Terras parity-word
-  lift is reported to reach d = 4..40 K-local anchors (an unretained
-  probe report; the joint event has density ~2^-(8d/3), invisible to
-  sweeps). Binding: full per-K predicate filtering. Any law failure
-  on realized terrain refutes the theorem; all-pass yields a
-  sharpness map and the test bench the undercut-ledger gap asks for.
+  Open door: engineered deep-anchor populations. Realized anchor batteries
+  cover depths d in {2, 3} only, so THEOREM AW's deep-d regime rests
+  solely on analytic proof; Terras parity-word lift reportedly reaches d =
+  4..40 K-local anchors (unretained probe; joint event density ~2^-(8d/3),
+  invisible to sweeps). Binding: full per-K predicate filtering. Any
+  failure on realized terrain refutes AW; all-pass yields a sharpness map
+  and test bench for undercut-ledger gap.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T22:40:00Z
-updated: 2026-10-07T22:37:26Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/doors/deep_anchor_terrain

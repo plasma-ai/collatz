@@ -1,18 +1,17 @@
 ---
 name: theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13496 as frozen on
-  2026-11-29: the reviewer's report (verdict refutation-failed; its
-  defects all on wording and on the evidence's account of its coverage)
-  with its four programs, and the separate grader's grade (pass; tier 1
-  asserted as of 2026-11-29 on its conditions, with the hypothesis
-  (H68) assumed and not certified; two required and two optional
-  corrections, word for word) with its programs; both by fresh-context
-  sessions named by role and model; the record L13496's tier 1 cites.
+  Refutation-charge whole-claim review of L13496 as frozen on 2026-11-29, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; findings only on wording and evidence coverage)
+  with four programs, and grader's grade (pass; tier 1 asserted as of
+  2026-11-29 on its conditions, with (H68) assumed and uncertified; two
+  required and two optional corrections verbatim) with its programs. Record
+  cited by L13496's tier 1.
 tags: []
 sources: []
 created: 2026-11-29T11:15:02Z
-updated: 2026-11-29T11:15:02Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review
@@ -23,26 +22,23 @@ updated: 2026-11-29T11:15:02Z
 
 [[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/compare_copies.py|compare_copies.py]]: ...
 
-[[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13496, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the three weakest steps, reruns of the
-frozen evidence and the reviewer's programs, a third computation of the
-certificate, rulings on the findings with two required and two optional
-corrections word for word. Grade pass; accepted verdict
-refutation-failed; tier 1 asserted as of 2026-11-29 on the conditions
-it lists, among them that the hypothesis (H68) is assumed and not
-certified.
+[[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13496 by a separately started
+fresh-context grader: assignment and contract checks, re-derivation of the
+three weakest steps, reruns of frozen evidence and reviewer's programs, a
+third certificate computation, and rulings on findings with two required and
+two optional corrections verbatim. Grade pass; accepted verdict
+refutation-failed; tier 1 asserted as of 2026-11-29 on its listed
+conditions, including (H68) assumed and uncertified.
 
 [[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/grade_check.py|grade_check.py]]: ...
 
-[[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13496 (collective cycle
-margin), examined 2026-11-29 by a fresh-context reviewer (Claude Opus
-5.5), not the author. Attacks: the counting recursion, the certificate
-recomputed by another construction, every transcendental comparison in
-exact rational intervals, the lemmas tested against the map, and a
-counterexample search in the maps (3x+q)/2. Findings on wording and on
-the evidence's account of its coverage, none in the statement field or
-the proof's steps. Verdict: refutation-failed.
+[[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13496 (collective cycle margin),
+examined 2026-11-29 by a fresh-context non-author reviewer. Attacks:
+counting recursion, independent certificate recomputation, exact
+rational-interval checks of every transcendental comparison, lemma tests
+against the map, and counterexample search in (3x+q)/2. Findings concern
+wording and evidence coverage only; none in statement or proof steps.
+Verdict: refutation-failed.
 
 [[theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/review_certificate.py|review_certificate.py]]: ...
 

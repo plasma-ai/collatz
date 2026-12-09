@@ -49,7 +49,7 @@ depends_on:
 - L4936
 - L4937
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T02:46:39Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Positive carry floor for a stripped original
@@ -80,3 +80,7 @@ retains this distinction, its countertests and the independent full-depth gap.
 [[research/g2_original_source_carry/run_clearing/evidence/_index|exact evidence]]
 with `uv run --no-sync python -O wiki/research/g2_original_source_carry/run_clearing/evidence/main.py`.
 No independent review or formal verification is claimed.
+
+## Roadmap
+
+The stated relative-carry floor on guarded finite cuts is closed at author standing (tier 0; no independent review or Lean formalization). Resolving bounded positive residual completion and the full-depth gap in [[research/g2_original_source_carry/run_clearing/original_bank_balance|the original-bank balance analysis]] remains open.

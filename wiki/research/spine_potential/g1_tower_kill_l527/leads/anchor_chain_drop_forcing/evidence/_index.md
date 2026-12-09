@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:56:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing/evidence
@@ -33,7 +33,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (no arguments; several minutes — the witness
+Run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing/evidence/main.py` (no arguments; several minutes — the witness
 re-hunt scans every odd seed below 400,000 twice). It launches
 `anchor_chain_drop.py`, `n5_drop_demand.py`, and
 `n2_refuted_verify.py` with the running interpreter and exits 0 only

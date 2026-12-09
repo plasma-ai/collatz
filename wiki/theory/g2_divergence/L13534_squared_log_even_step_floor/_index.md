@@ -1,15 +1,12 @@
 ---
 name: theory/g2_divergence/L13534_squared_log_even_step_floor
 desc: |
-  On every positive shortcut orbit the number of even steps before
-  time t is at least about (log2 t)^2/400: for every start n and time
-  t, E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400 with
-  U = max(2^1000, 100 (2 + b(n))). It comes from a local floor: among
-  N >= 2^1000 steps from a start of at most N/5 bits there are more
-  than (log2 N)/100 even ones. The proof is elementary and effective,
-  by rational approximants at two orders to a sparse polynomial at a
-  power of 2/3; it uses positivity and integrality once each. L984
-  stays open.
+  Every positive shortcut orbit has >= about (log2 t)^2/400 even steps before
+  time t: E_t(n) >= (max(log2 t - 2, 0)^2 - (log2 U)^2)/400 with U =
+  max(2^1000, 100(2 + b(n))). Follows from a local floor: N >= 2^1000 steps
+  from <= N/5 bits contain > (log2 N)/100 even steps. Elementary, effective
+  proof via rational approximants at two orders to a sparse polynomial at a
+  power of 2/3, using positivity and integrality once each. L984 remains open.
 tags: []
 sources: []
 id: L13534
@@ -38,7 +35,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor

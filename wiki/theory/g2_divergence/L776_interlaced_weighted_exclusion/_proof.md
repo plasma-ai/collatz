@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T22:02:05Z
-updated: 2026-10-20T22:02:05Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the interlaced weighted exclusion
@@ -177,7 +177,7 @@ shortcut word with bits `b_i`, the carry recurrence
 `K_(i+1)=3^b_i K_i+b_i 2^i`, `K_0=0`, gives the unique residue
 `y=-K_L 3^(-sum b_i) mod 2^L`. Backward induction on the
 numerators `3^(sum_(j<i)b_j)y+K_i` proves that this residue
-realizes every prescribed parity. These residues nest. For the
+realizes every prescribed parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) These residues nest. For the
 first `N` macro words, (7) identifies the anchor residue as
 `-c Psi_N mod 2^(9N+S_N)`; the omitted tail starts at valuation
 at least `9N+S_N+2`. Hence the unique anchor seed is `-c Psi`,

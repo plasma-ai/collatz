@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T12:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence/m_bound_negative_conductor
@@ -39,3 +39,7 @@ and asserts on every `D(C) < 0` tuple both conclusions of S3:
 `D(C') > 0` and `m - 1 <= M(k, h, k', h')`. Tightness is counted, not
 assumed: the bound is attained on 39,048 tuples, so it is exact where
 it bites.
+
+`m_bound_negative_conductor.py` has no standalone `main.py` or
+`# evidence: entry` declaration here; the parent `evidence/main.py` runs it
+at `K = 2..30` with output directed under `output/`.

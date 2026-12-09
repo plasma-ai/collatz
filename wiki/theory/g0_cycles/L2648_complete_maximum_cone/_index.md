@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T18:23:06Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2648_complete_maximum_cone
@@ -46,3 +46,7 @@ claimed. The [[research/g0_cycles/trace_integrality/selection_geometry/_index|se
 
 **Verification.** The proof is algebraic. Exact finite instances and controls
 are checked by the [[research/g0_cycles/trace_integrality/selection_geometry/evidence/_index|shared evidence entry point]].
+
+## Roadmap
+
+The stated positive-cofactor cone characterization is closed at author standing (tier 0; no independent review or Lean formalization). Bridging continuous cone feasibility to discrete dyadic integral words on ordinary sources in [[research/g0_cycles/trace_integrality/selection_geometry/_index|the selection-geometry sketch]] remains open.

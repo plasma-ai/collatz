@@ -57,7 +57,7 @@ depends_on:
   - L142
   - L271
 created: 2026-07-24T06:40:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict
@@ -71,15 +71,13 @@ every serialized row, the twin gate is mechanical, and the
 pricing clauses are exact margin computations at the ghost. The
 heavy steps are machine-checked; this page fixes the logic.
 
-[[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/evidence/_index|evidence/]]: Machine evidence for L278: the frozen E5 chain re-run in the
-registered order -- deterministic table rebuild (21 checks), LP
-serialization (14 c=+1 and 14 c=-1 systems at V = 2^32, the 8
-c=-1 type-P ones the controls), the (5,7) twin gate (9 checks),
-independent row-by-row re-verification of every committed
-exact-rational certificate point, the V = 2^40 c=+1 copy
-re-assembled in memory (6 checks), and the pricing
-account at the surviving ghost (9 checks). Orchestrated by
-main.py; certificates under assets/, frozen legs under util/.
+[[theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/evidence/_index|evidence/]]: Machine evidence for L278 re-running the frozen E5 chain in order:
+deterministic table rebuild (21 checks), LP serialization (14 c=+1 and 14
+c=-1 systems at V = 2^32, 8 c=-1 type-P controls), (5,7) twin gate (9
+checks), row-by-row exact-rational verification of committed certificates,
+in-memory V = 2^40 c=+1 copy (6 checks), and surviving-ghost pricing (9
+checks). Orchestrated by main.py; certificates in assets/, frozen legs in
+util/.
 
 ***
 

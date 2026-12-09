@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:39:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/full_modulus_m2
@@ -40,3 +40,7 @@ structurally independent audit, and the twin-spend certificate, run
 whole by run_all.py toward its AGGREGATE RESULT PASS line. The corner
 Delta is never constructed — the corner leg checks only the exact
 exponent inequalities of the proof.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

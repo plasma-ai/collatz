@@ -14,7 +14,7 @@ statement: |
 status: open
 depends_on: [L3653]
 created: 2026-10-26T23:01:58Z
-updated: 2026-10-27T09:34:28Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L3654_proportional_gap_coset_norm
@@ -25,7 +25,7 @@ updated: 2026-10-27T09:34:28Z
 
 [[theory/g1_tower/L3653_proportional_gap_odd_coset/_index|L3653 defines the nonempty coset and proves that this estimate would exclude every rational compatible bank]].
 The relation of this assertion to the strength of the fixed-tape
-integer exclusion is unknown; there is no referee-confirmed strict
+integer exclusion is unknown; there is no independently confirmed strict
 weakening. In particular this page is not a keystone certification.
 
 Finite sampled-generator calculations have positive margins at

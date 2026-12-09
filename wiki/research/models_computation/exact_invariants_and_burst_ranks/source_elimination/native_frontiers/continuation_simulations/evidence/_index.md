@@ -5,7 +5,7 @@ desc: "Exact native source reconstruction, completed root cutoffs and separately
 tags: []
 sources: []
 created: "2026-10-30T14:04:58Z"
-updated: 2026-10-30T14:07:07Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Evidence for continuation simulations
@@ -28,7 +28,7 @@ gmpy2 are used. No network, Lean, giant ordinary power or cached success
 verdict is needed. Every failure exits nonzero under Python optimization.
 
 The helper first_tests reconstructs the complete actual cut12, mode-checker
-calibrations and the previously stated small pruning fixture. It does not
+calibrations and the small pruning fixture. It does not
 rerun that earlier claim's all-smaller-original avoidance proof. The block
 helper computes complete one-block minima by a proved root cutoff; the
 separate adjacent helper independently uses the simpler a<v<N+7 bound.

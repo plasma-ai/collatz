@@ -1,21 +1,17 @@
 ---
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2
 desc: |
-  Independent refutation-charge whole-claim review of L610 as frozen at
-  2026-11-11T00:20:14Z, the statement as repaired after the 2026-10-07
-  review (its finding F1): the reviewer's report (verdict
-  refutation-failed; four wording points and evidence findings E1-E6, none
-  touching a truth value of the statement) with three legs; the grade
-  (PASS; the tier-1 acceptance, outright for (0.1)-(0.3), (1.2), (2.3) and
-  the C->T lemma, otherwise only an implication from L591 (A.4), (C.2) and
-  (C.3) as filed, with L591 at tier 0 and that antecedent unresolved) with
-  four checks; and an earlier VOID grade made before the report was filed.
-  Reviewer and graders are fresh-context sessions of Claude Opus 5.5; one
-  grader exposure is disclosed and ruled.
+  Independent refutation-charge whole-claim review of L610 frozen
+  2026-11-11T00:20:14Z (repaired after 2026-10-07 finding F1): reviewer's
+  report (refutation-failed; four wording points and E1-E6, none affecting
+  statement truth) with three legs; grade (PASS; tier-1 acceptance outright
+  for (0.1)-(0.3),(1.2),(2.3),C->T, else implication from tier-0 L591
+  (A.4),(C.2),(C.3)) with four checks; plus earlier VOID grade. Fresh-context
+  sessions; one grader exposure disclosed.
 tags: []
 sources: []
 created: 2026-11-11T02:59:24Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2
@@ -38,15 +34,13 @@ updated: 2026-11-11T03:54:09Z
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/filing_check.py|filing_check.py]]: ...
 
-[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L610 refutation-charge whole-claim review of the statement
-frozen at 2026-11-11T00:20:14Z, by a fresh-context grader distinct from
-the author and the reviewer (Claude Opus 5.5): filing, assignment,
-contract and independence checks, reruns of the reviewer's legs and the
-author evidence, a third-route certificate leg with a backward hop census,
-and re-derivations; one grader exposure disclosed; grade PASS, verdict
-refutation-failed, the tier-1 acceptance, with the L591-dependent displays
-accepted only as an implication from L591 (A.4), (C.2) and (C.3), under
-three conditions.
+[[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/grade|grade]]: Grade of L610 refutation-charge review of the 2026-11-11T00:20:14Z frozen
+statement by a fresh-context grader: filing, assignment, contract, and
+independence checks, reruns of reviewer's legs and author evidence,
+third-route certificate leg with backward hop census, and re-derivations;
+one grader exposure disclosed. Grade PASS, verdict refutation-failed, tier-1
+acceptance (L591-dependent displays accepted only as implications from L591
+(A.4),(C.2),(C.3)) under three conditions.
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/grader_certificates.out|grader_certificates.out]]: ...
 
@@ -57,13 +51,12 @@ three conditions.
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/hop_bruteforce.py|hop_bruteforce.py]]: ...
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L610 as frozen at
-2026-11-11T00:20:14Z, by a fresh-context reviewer (Claude Opus 5.5): three
-weakest steps re-derived (the two-face pinch, (3.1)-(3.2), (5.2)-(5.3)), a
-four-prong attack on (3.2), and three legs (interval certificates, a T-walk
-of 571,775 distinct hops, an audit of evidence notes); verdict
-refutation-failed, outright for (0.1)-(0.3), (1.2), (2.3) and the C->T
-lemma and, for the rest, as an implication from L591 (A.4), (C.2) and
-(C.3) as filed; four wording points and evidence findings E1-E6.
+2026-11-11T00:20:14Z by a fresh-context reviewer: re-derivation of three
+weakest steps (two-face pinch, (3.1)-(3.2), (5.2)-(5.3)), four-prong attack
+on (3.2), and three legs (interval certificates, 571,775-hop T-walk,
+evidence-note audit). Verdict: refutation-failed — outright for (0.1)-(0.3),
+(1.2), (2.3), and C->T lemma, and as an implication from L591 (A.4), (C.2),
+(C.3) for the rest; four wording points and E1-E6.
 
 [[theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/rerun_check.out|rerun_check.out]]: ...
 

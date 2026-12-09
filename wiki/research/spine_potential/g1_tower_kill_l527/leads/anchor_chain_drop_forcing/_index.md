@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T12:56:59Z
-updated: 2026-10-07T20:55:12Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing
@@ -81,7 +81,7 @@ L683 so the headroom recursion survives crossing a non-cascade step.
 **Net content: DL-6's forcing sharpens from "undercuts are forced" to
 "DEPTH-DROPPING undercuts are forced."**
 
-**Killed-lane check, run before filing.** This does NOT reopen the
+**Killed-lane check.** This does NOT reopen the
 walled H-REC/H-DROP lane
 ([[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]],
 the `t_{i+1} < 102 t_i + 89` / drop-floor pair) and does not resurrect

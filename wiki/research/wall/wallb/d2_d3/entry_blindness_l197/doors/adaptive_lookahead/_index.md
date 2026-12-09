@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: walled
 created: 2026-07-24T03:05:00Z
-updated: 2026-10-07T22:37:40Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # research/wall/wallb/d2_d3/entry_blindness_l197/doors/adaptive_lookahead
@@ -38,9 +38,9 @@ observables in disguise) guards the re-labeling escape. L167 carries
 no separate alias theorem: it states that reading as prose and
 mechanizes only the coupling identity nu2(3x+1) = nu2(T(x)) + 1 it
 rests on. Two honesty data travel with the brick and are part of
-this door's record: Proposition 2 is prose-level analysis by L167's
-own grading (its supporting identities are mechanized; the case
-analysis is not), and its scope is BOUNDED adaptive windows — a
+this door's record: Proposition 2 is proved in `Collatz.L167.claim`
+(axiom-audited, tier 0 without a fidelity audit), and its scope is
+BOUNDED adaptive windows — a
 lookahead schedule with unbounded k is outside it and would need
 the growing-window duties of this door's lane besides. The routing
 consequence is what this page carries: any registration of an

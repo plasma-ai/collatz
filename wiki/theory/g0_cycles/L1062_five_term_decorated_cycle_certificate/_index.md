@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T17:36:09Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1062_five_term_decorated_cycle_certificate
@@ -74,3 +74,7 @@ the proof, not on these finite checks.
 
 No open obligation remains in this lemma. Finding comparable cancellations
 in unrestricted words remains open.
+
+## Roadmap
+
+The stated decorated-word certificate is closed at author standing (tier 0; no independent review or Lean formalization). Constructing comparable fixed-support signed cancellations for unrestricted words in [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|the signed carry sketch]] remains open.

@@ -31,7 +31,7 @@ tier: 0
 depends_on:
   - L1568
 created: 2026-10-29T10:22:00Z
-updated: 2026-10-29T16:53:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L1569_prefix_correction_prices
@@ -84,3 +84,7 @@ missing input is a useful original-source row after all prices. It
 does not exclude a complete native binary language, prove a pillar,
 or give a strictly weaker keystone classification. The full
 [[research/frontiers|divergence frontier]] remains open.
+
+## Roadmap
+
+The stated denominator and full source-price analysis for Rudin–Shapiro prefix corrections is closed at author standing (tier 0; no independent review or Lean formalization). Acquiring an exceptionally cheap useful row that retains binary-language admission remains open on [[research/frontiers|the divergence frontier]].

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/evidence
@@ -51,7 +51,7 @@ updated: 2026-09-05T00:54:50Z
 ## Invocation
 
 ```sh
-python3 main.py
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/evidence/main.py
 ```
 
 Stdlib only, deterministic, single-threaded; measured runtime on the

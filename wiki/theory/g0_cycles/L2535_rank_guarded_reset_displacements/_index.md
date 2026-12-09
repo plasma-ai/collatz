@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:52:26Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2535_rank_guarded_reset_displacements
@@ -68,3 +68,7 @@ congruence modulo all of $G$.
 The [[research/g0_cycles/higher_support_literal_descent/joint_placements|joint-placement analysis]]
 gives exact failures of smaller dictionaries and their tested repairs.
 Arbitrary-source coverage and the whole cycle statement remain open.
+
+## Roadmap
+
+The stated conditional descent criterion is closed at author standing (tier 0; no independent review or Lean formalization). Proving nonvanishing of the permitted joint modular count in [[theory/g0_cycles/L2536_height_guarded_placement_count/_index|L2536]] and covering arbitrary ordinary sources in [[research/g0_cycles/higher_support_literal_descent/joint_placements|the joint-placement analysis]] remain open.

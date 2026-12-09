@@ -4,7 +4,7 @@ desc: "Explicit Fourier decay and invertibility control the arithmetic boundary;
 tags: []
 sources: []
 created: 2026-10-28T03:02:10Z
-updated: 2026-10-28T03:02:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8305_expanding_fourier_boundary/_proof
@@ -102,6 +102,6 @@ Every source average telescopes actual positive integer segments with fixed
 suffix and actual prefix. The carry computation retains the true top state
 X(C+h). The exponent comparison excludes a proposed representation only;
 no growing family of starts is treated as a divergent trajectory. The rule
-3x+1 supplies the multiplier C=3^o and the parity-residue bijection. Their
+3x+1 supplies the multiplier C=3^o and the parity-residue bijection. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Their
 analogues for another arithmetic map must be proved separately; bounded
 3x-1 and 5x+1 cycles are compatible with weak properness.

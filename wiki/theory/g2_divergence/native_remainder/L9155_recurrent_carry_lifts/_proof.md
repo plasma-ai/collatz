@@ -5,7 +5,7 @@ desc: A guarded negative rational pair gives two compatible parity cylinders at 
 tags: []
 sources: []
 created: 2026-10-28T15:40:00Z
-updated: 2026-10-28T15:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the recurrent carry lifts
@@ -29,7 +29,7 @@ Their difference initially is 11.
 
 A prescribed word of length $m$ has one residue class modulo $2^m$:
 backward branch substitution determines its parity cylinder, since
-each multiplier 3 is invertible modulo powers of two. Equivalently,
+each multiplier 3 is invertible modulo powers of two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Equivalently,
 two starting states congruent modulo $2^m$ follow the same first
 $m$ guarded branches; after each step their difference is divisible
 by one fewer factor of two. Thus $r_N$ and $r_N+11$ follow the two

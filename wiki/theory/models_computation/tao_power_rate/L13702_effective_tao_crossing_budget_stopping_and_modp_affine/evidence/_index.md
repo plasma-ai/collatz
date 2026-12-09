@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/evidence
 desc: |
-  Exact Fraction, matrix-determinant, sieve, and orbit verification suite for
-  L13702: unitriangular 3-adic frame determinants (r = 2..12), primitive
-  3^(N_j) height floor, C_0(2) = 208, worked B_0 = 20 growing R(n) + L1153
-  §2 (O) supermartingale ratio 0.3970 < 1/2, quantitative fixed-R excess,
-  r = 2 L13653 vs L13637 crossover comparison, stopping-time slope 2.286617...,
-  mod-p affine commutators (+ and -), rank-2 Artin density 0.6975013584...,
-  and verified 3x - 1 finite census (6756/10000 at X = 10000).
+  Exact Fraction, determinant, sieve, and orbit verification suite for L13702:
+  unitriangular 3-adic frame determinants (r = 2..12), primitive 3^(N_j)
+  height floor, C_0(2) = 208, B_0 = 20 growing R(n) + L1153 §2(O)
+  supermartingale ratio 0.3970 < 1/2, fixed-R excess, r = 2 L13653 vs L13637
+  crossover, stopping-time slope 2.286617..., mod-p affine commutators (+ and
+  -), rank-2 Artin density 0.6975013584..., and 3x-1 census (6756/10000 at X =
+  10000).
 tags: []
 sources: []
 created: 2026-12-08T06:30:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/evidence

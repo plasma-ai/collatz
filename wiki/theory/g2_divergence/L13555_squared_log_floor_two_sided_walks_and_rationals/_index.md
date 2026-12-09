@@ -1,17 +1,13 @@
 ---
 name: theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals
 desc: |
-  The squared-logarithm floor of L13534 in three wider settings, each
-  with the constant 1/400: walks that may subtract one before halving
-  y = n + 1 as well as add one; positive rationals with odd
-  denominator, by the size of numerator plus denominator; and a form
-  for words that are a product of few powers of short blocks, which a
-  positive integer of at most N/5 bits follows for N steps only with
-  a positive share of even letters. The clause behind them allows
-  signed coefficients, a real loss of a bounded number of bits and an
-  odd denominator. It gives no linear floor and nothing at the
-  density 1 - log_3 2. An author-recorded proof, complete on its
-  page.
+  Extends L13534's (log)^2/400 floor to three settings: walks allowing -1 or
+  +1 before halving y = n + 1; odd-denominator positive rationals (by
+  numerator + denominator); and products of few powers of short blocks, where
+  a <= N/5-bit integer following N steps needs a positive even share. Core
+  clause allows signed coefficients, bounded bit loss, and odd denominators.
+  Gives no linear floor or density 1 - log_3 2; self-contained author-recorded
+  proof.
 tags: []
 sources: []
 id: L13555
@@ -51,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T07:32:31Z
-updated: 2026-12-03T07:35:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-05T09:07:46Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
@@ -38,16 +38,14 @@ unexplored approaches and one walled door.
 first-arrival side branches, conditional completeness of fair search,
 and complete-forest counterexamples to greedy endpoint policies.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: fifty-one on the shelf -- forty-three open and eight
-closed (five refuted: the E-steady coset-minimum transposition, the
-H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
-supply census, the reset-toll ceiling; two resolved: the even-bank
-ledger cap, the shift-coordinate constant-2 kill; one stub folded
-into band_to_digit_transfer). The open ground spans coordinate
-frames and dictionaries, band/tape transfer and complexity
-instruments, reformulations and routing laws, conditional riders,
-and fences, censuses, imports, and baselines recorded against
-re-derivation.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: 51 on shelf -- 43 open, 8 closed (5 refuted: E-steady
+coset-minimum transposition, H2 flat/spike split, Hecke diagonal-path
+rigidity, refill supply census, reset-toll ceiling; 2 resolved:
+even-bank ledger cap, shift-coordinate constant-2 kill; 1 stub folded
+into band_to_digit_transfer). Open ground spans coordinate
+frames/dictionaries, band/tape transfer and complexity tools,
+reformulations/routing laws, conditional riders, fences, censuses,
+imports, and baselines.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/_index|orbit_resolvent_trace/]]: Fixed-source local trace and Hardy multiplier routes to L528 retain integer exponents and all shallow-pd projectors; their uniform analytic estimates remain open.
 

@@ -4,7 +4,7 @@ desc: Exact quadratic unit-phase content and binary precision, with quantitative
 tags: []
 sources: []
 created: 2026-10-30T05:18:08Z
-updated: 2026-10-30T08:27:36Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/cyclotomic_norms/unit_phases
@@ -214,5 +214,5 @@ and the separate full integral block selection. Varying phase primes
 also gives the
 [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/cyclotomic_norms/rational_circle|complete rational-circle optimization problem]].
 The whole-H1 unbounded-gain supplier remains target-equivalent, with no
-referee-confirmed strict weakening. The control and integrality
+independently confirmed strict weakening. The control and integrality
 distinctions of the projected-period page apply.

@@ -2,20 +2,17 @@
 name: theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/report
 title: "Refutation review of L13499, few-circuit cycle finiteness (first cycle)"
 desc: |
-  Refutation-charge whole-claim review of L13499 (finiteness of cycles
-  with few circuits), examined 2026-11-29 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: the application of
-  Evertse's Theorem 2 clause by clause against the library's page, the
-  use of L328 against its statement field, the proof's bookkeeping on
-  blocks built from prescribed parity words, a scan of claim (i) at two
-  runs that is complete over first depth up to 26, and models in which
-  the conclusion fails, with the failing step named in each. Findings are
-  in sentences about the proof and about outside sources, none in claims
-  (i) and (ii). Verdict: refutation-failed.
+  Refutation-charge whole-claim review of L13499 (few-circuit cycle
+  finiteness), examined 2026-11-29 by a fresh-context non-author reviewer.
+  Attacks: clause-by-clause check of Evertse's Theorem 2 and L328, parity-word
+  block bookkeeping, complete scan of claim (i) at two runs up to first depth
+  26, and failure-model diagnostics naming each failing step. Findings affect
+  only prose about the proof and outside sources, not claims (i)-(ii).
+  Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-11-29T12:39:37Z
-updated: 2026-11-29T12:39:37Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13499, few-circuit cycle finiteness (first cycle)

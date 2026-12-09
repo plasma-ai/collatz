@@ -11,7 +11,7 @@ depends_on:
 - L3693
 - L3695
 created: 2026-10-28T13:00:00Z
-updated: 2026-10-31T21:28:12Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3699_proportional_gap_quotient_covolume
@@ -75,3 +75,7 @@ The covolume bound plus a subquadratic excess of the last minimum over the
 mean logarithmic covolume length would suffice; that shape estimate is
 unproved. This is a sufficient decomposition, not an equivalence.
 [[research/spine_potential/g1_tower_kill_l527/proportional_gap/archimedean_source_modes|The three-mode continuation keeps the integral dual condition and its exact remaining gap]].
+
+## Roadmap
+
+The stated rank-55 quotient covolume bound is closed at author standing (tier 0, relative to the Bugeaud–Corvaja–Zannier fixed-base gcd theorem; no independent review or Lean formalization). Proving the shape estimate linking covolume to [[theory/g1_tower/L3697_proportional_gap_macroscopic_quotient_bound/_index|the open macroscopic quotient bound Q55]] in [[research/spine_potential/g1_tower_kill_l527/proportional_gap/archimedean_source_modes|the three-mode continuation]] remains open.

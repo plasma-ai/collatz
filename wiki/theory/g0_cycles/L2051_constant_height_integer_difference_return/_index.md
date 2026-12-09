@@ -26,7 +26,7 @@ tier: 0
 lean: Collatz.L2051.claim
 depends_on: []
 created: 2026-10-26T07:00:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L2051_constant_height_integer_difference_return
@@ -52,7 +52,7 @@ named in the `lean:` field, `Collatz.L2051.claim`, exists in the Lean corpus
 and passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
 no native_decide). No `Fidelity.lean` pins and no independent whole-statement
 fidelity audit of that declaration are retained, so the tier stays as
-recorded. No whole-pillar conclusion or referee-confirmed keystone strength is
+recorded. No whole-pillar conclusion or independently confirmed keystone strength is
 claimed.
 
 ## Roadmap

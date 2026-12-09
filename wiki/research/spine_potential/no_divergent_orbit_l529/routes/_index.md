@@ -1,21 +1,17 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/routes
 desc: |
-  Routes of L529: the open cross-horn end-to-end map -- the kernel
-  two-horn assembly exposes the G1 and G2' obligations, the map
-  prosecutes the pd ledger on the tower horn and the DIV KS-mass
-  and CARRY coset boards on the bounded-depth horn, and the same
-  assembly recombines them; five held links, five gaps, and the
-  DIV/CARRY-to-H2 interface named rather than assumed, narrowed to
-  a tier-0 face freeze plus a reading choice. Beside it, the
-  three-cell partition reformulation removes the tameness
-  vocabulary from the target's statement, with a deep-entry budget
-  on its bare cells, an occupancy-ceiling ladder on the sub-linear
-  score band, and the residual-region value chart.
+  Routes of L529: open cross-horn end-to-end map -- kernel two-horn
+  assembly exposes G1/G2' obligations, prosecuting pd ledger (tower) and
+  DIV KS-mass/CARRY coset boards (bounded-depth) before recombining; five
+  held links, five gaps, DIV/CARRY-to-H2 interface narrowed to tier-0 face
+  freeze + reading choice. Beside it, three-cell partition drops tameness
+  vocabulary, with deep-entry bare-cell budget, sub-linear score
+  occupancy-ceiling ladder, and residual-region value chart.
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-10-21T10:08:55Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes
@@ -39,15 +35,13 @@ carried; the DIV/CARRY-to-H2 scopes are explicit -- the global face
 freeze stands at tier 0 on L528's ladder, with the choice of face
 reading and the lanes' scope debts remaining.
 
-[[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill the sub-linear score band from the bottom up
-by an occupancy-ceiling ladder. Through the occupancy dictionary
-(L327, L343 and L547 tier 0) rung A kills every profile
-beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
-X") is equivalent modulo the score dichotomy to "the band is
-seedless" — a strengthening of Garcia-Tal's power-saving count
-(their window bound (6)); no o(X^epsilon) count was found in print.
-Fixed-modulus sieves cannot close it (L327 fence): the closer must
-couple occupancy across scales. Tier 0.
+[[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill sub-linear score band bottom-up via an
+occupancy-ceiling ladder. Through occupancy dictionary (L327, L343, L547
+tier 0), rung A kills beta < 1/(A+2), and full ceiling ("O(log X) odd
+points below X") is equivalent mod score dichotomy to a seedless band --
+strengthening Garcia-Tal's window bound (6) (no o(X^epsilon) count found
+in print). Fixed-modulus sieves fail (L327 fence): closer must couple
+occupancy across scales. Tier 0.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map/_index|residual_region_map/]]: The value-chart panel under cross_horn_live_board: the five-axis
 chart in tape coordinates, the horn partition's cells from L688,

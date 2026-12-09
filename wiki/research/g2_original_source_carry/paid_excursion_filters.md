@@ -5,7 +5,7 @@ desc: Fixed-source graph constructions, their exact mixed-bank failure, and the 
 tags: []
 sources: []
 created: 2026-10-28T04:50:46Z
-updated: 2026-10-28T08:51:40Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Originally paid filters and the mixed-excursion interface
@@ -17,7 +17,7 @@ bounded-depth pd times. Fix J9 and a minimum in DIV intersect H2 if that set
 is nonempty. A cheaper original with a common future, or with both divergence
 and a complete cofinal D bound, contradicts that minimum. This is the whole
 sketch; its arbitrary-H2 original-source supplier remains an equivalent open
-link, not a referee-confirmed weaker keystone.
+link, not an independently confirmed weaker keystone.
 
 [[theory/g2_divergence/L4688_paid_depth_two_filter/_index|The depth-two filter supplies a paid original on a complete short-even-gap language]].
 [[theory/g2_divergence/L4689_paid_excursion_atlases/_index|Three excursion atlases retain fixed paid originals across separated depths three, four or five]].

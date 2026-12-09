@@ -4,7 +4,7 @@ desc: "A finite floor crossing gives positive carry within O(b log A), using bou
 tags: []
 sources: []
 created: "2026-10-28T10:00:00Z"
-updated: 2026-10-28T11:05:44Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10004_changing_center_transport/_proof
@@ -118,7 +118,7 @@ Indeed the unreduced numerator is
 at most 3^(s+k). Its numerator is odd.
 
 If e is the absolute exit clock from this actual shadow, parity-vector
-bijectivity and (1) give
+bijectivity (the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only) and (1) give
 
     e=v2(3^A/z_(s,k)-1)
       <D(A)(s+k+3)<D(A)^2(s+3)+3D(A).                    (4)

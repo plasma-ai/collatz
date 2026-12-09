@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes
@@ -77,34 +77,29 @@ source statements, constants, degeneracies, and three consumption
 interfaces are pinned; the row is minted as L591 (tier 0); an
 independent fidelity audit is described without a retained record.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as claim L595 (proved, tier 0, conditional on the L591
-import row on its u ≠ 1 face): the bounded-bank consecutive-pd-pair
-exclusion — the archimedean three-log bound collides with the
-exponentially small telescope error on every low-low pd pair past an
-explicit depth δ*(M), giving under H1, qualitatively,
-max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no explicit rate).
-Sibling of dlog_linear_forms_trichotomy (same import gate,
-archimedean leg, no gap hypothesis). Statement and evidence live on
-L595.
+[[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion/]]: Realized as L595 (proved, tier 0, conditional on L591 import row on u ≠
+1 face): bounded-bank consecutive-pd-pair exclusion -- archimedean
+three-log bound collides with exponentially small telescope error on
+low-low pd pairs past explicit depth δ*(M), giving under H1
+qualitatively max(log2 m_n, log2 m_{n+1}) → ∞ along pd anchors (no
+explicit rate). Sibling of dlog_linear_forms_trichotomy (same import,
+archimedean leg, no gap hypothesis). Details on L595.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): the reset/pd dictionary on L577's anchor
-stream. At positive clearance, L577(C)'s RESET branch attains
-exactly at hops into pd anchors — the G2' reset chain and the G1
-induced pd skeleton are one renewal process, three meters are one
-account at three index sets, and the spacing law collapses the H2
-enemy's schedule freedom to one axis. The biconditional is held as
-L599(f) and the L305 join as L593's join clause; posed sub-problem:
-mint the spacing law and the L241 residue with a fresh-context pass.
+[[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/_index|rosetta_reset_is_pd/]]: Open route (lead): reset/pd dictionary on L577's anchor stream. At
+positive clearance, L577(C)'s RESET branch attains exactly at hops into
+pd anchors -- G2' reset chain and G1 induced pd skeleton are one renewal
+process, three meters are one account on three index sets, and the
+spacing law collapses H2 enemy schedule freedom to one axis.
+Biconditional held as L599(f), L305 join as L593; posed: mint spacing
+law and L241 residue in fresh pass.
 
-[[research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: The stretch+exit S-unit block form: a maximal near-critical gap-1
-stretch composes through the bounded-bank bridge identity into a
-fixed-place relation with all interior carries 1 — the exit hop is
-the block's unique arithmetic-injection site, forcing any exit
-price into the injection currencies. First exact quanta: the
-ord-divisibility persistence law and the 3-adic write/erase
-dictionary at exit gaps. Posed: the block-level census; the
-record-increment law it was to price is dead on the rank-1 door's
-three walls.
+[[research/g1_tower/shared_break_ledger_l428/routes/stretch_exit_block_form/_index|stretch_exit_block_form/]]: Stretch+exit S-unit block form: a maximal near-critical gap-1 stretch
+composes via the bounded-bank bridge identity into a fixed-place
+relation with all interior carries 1 -- the exit hop is the sole
+arithmetic-injection site, forcing exit price into injection currencies.
+First quanta: ord-divisibility persistence and 3-adic write/erase
+dictionary at exit gaps. Posed: block census; its target
+record-increment law is dead on rank-1's three walls.
 
 [[research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion/_index|sunit_lattice_bank_exclusion/]]: The S-unit-lattice bank exclusion: moving the endpoint mantissas
 from the coefficient to the S-unit variable role extends the

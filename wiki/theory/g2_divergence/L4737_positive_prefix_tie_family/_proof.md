@@ -5,7 +5,7 @@ desc: A paired affine relation survives a repeated block and is annihilated by t
 tags: []
 sources: []
 created: 2026-10-29T03:15:00Z
-updated: 2026-10-29T03:15:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Literal words, prefix prices and fixed-source restriction
@@ -23,7 +23,7 @@ source class modulo 2^L. Equivalently its residue is
 -C(w)3^(-k) modulo 2^L. Indeed, either lift of a length-L source
 class preserves its first L bits, and the two lifts change the next
 state's parity by the odd number 3^k, so exactly one lift has each
-specified next bit. Positive representatives have literal positive
+specified next bit. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Positive representatives have literal positive
 histories.
 
 ## The paired relation

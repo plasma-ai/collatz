@@ -4,7 +4,7 @@ desc: "Complete odd cancellation and actual-bank nonroot selection leave a cofin
 tags: []
 sources: []
 created: 2026-10-28T01:20:00Z
-updated: 2026-10-28T04:10:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection
@@ -69,8 +69,8 @@ none constitutes a whole-target proof or an independent review.
    \(O_Y(\log n)\) loss, so (N-U) would contradict it. The estimate
    is weaker than imposing the same bound on the prime-guard minimum.
    No proof of (N-U) is claimed. As a universal conditional assertion
-   on actual H1 orbits, it is target-equivalent by vacuity, not a
-   referee-confirmed strictly weaker keystone.
+   on actual H1 orbits, it is target-equivalent by vacuity, not an
+   independently confirmed strictly weaker keystone.
 
 Even common image content lowers both cost and precision; it gives
 no free gain. A minimizer has no odd common divisor, but the complete

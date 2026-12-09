@@ -1,17 +1,13 @@
 ---
 name: theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings
 desc: |
-  Universal circular factor-complexity floor for nontrivial positive
-  shortcut T-cycles (p_w^circ(m) = n for m >= ceil(log_2 x_max) and an
-  explicit prefix-discrepancy bound whenever p_w^circ(m) < n), together
-  with effective finite K ceilings for linear circular complexity and
-  bounded prefix discrepancy (kappa >= 1, delta >= 0, delta*kappa < 1).
-  Combined with L13628's unconditional floor K >= 12276, unconditionally
-  excludes Sturmian/Christoffel-complexity cycles (K <= 180),
-  p_w^circ(m) <= (8/5) m + 1 cycles (K <= 2745), and bounded-discrepancy
-  cycles at (Delta=10, kappa=10, C_0=10) (K <= 1043) and
-  (Delta=100, kappa=50, C_0=10) (K <= 9482) without any external
-  computation hypothesis.
+  Universal circular factor-complexity floor for nontrivial positive shortcut
+  T-cycles (p_w^circ(m) = n for m >= ceil(log_2 x_max), with explicit
+  prefix-discrepancy bound when p_w^circ(m) < n), plus effective finite K
+  ceilings for linear circular complexity and bounded prefix discrepancy
+  (kappa >= 1, delta >= 0, delta*kappa < 1). With L13628 (K >= 12276),
+  unconditionally excludes Sturmian/Christoffel (K <= 180), (8/5)m+1 (K <=
+  2745), and bounded-discrepancy cycles (K <= 1043, 9482).
 tags: []
 sources: []
 id: L13629
@@ -53,7 +49,7 @@ status: proved
 tier: 0
 depends_on: [L328, L13496, L13628]
 created: 2026-12-07T10:45:41Z
-updated: 2026-12-07T10:55:05Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings

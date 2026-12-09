@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13549_common_total_modular_bridge
 desc: |
-  The modular bridge of the entropy route, as a claim: from every
-  positive integer prime to 3 there is a legal inverse path of exactly
-  480000 odd steps and total valuation K = 240000 (2 * 3^327501 + 1)
-  into any unit class mod 3^q, for every q up to 3570000, with
-  K < 3^327513; and every unit class mod 3^(q + 480000) is reached by
-  more than its share of the block words. Conditional on one imported
-  exponential-sum bound, Theorem 5.1 of Vandehey, whose proof is not
-  verified here. The proof is the route's Section 9. A fresh-context
-  review and a separate grade are filed: tier 1, for the implication
-  from that bound to the statement.
+  Entropy-route modular bridge: from every positive integer coprime to 3, a
+  legal inverse path of exactly 480000 odd steps and total valuation K =
+  240000 (2 * 3^327501 + 1) < 3^327513 reaches any unit class mod 3^q for
+  every q <= 3570000, and every unit class mod 3^(q + 480000) receives more
+  than its uniform share of block words. Conditional on Vandehey's Theorem 5.1
+  (proof unverified here); Section 9 proof. Fresh-context review and grade
+  filed: tier 1 for the implication.
 tags: []
 sources:
   - Joseph Vandehey, Differencing methods for Korobov-type exponential
@@ -44,7 +41,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-12-03T01:20:00Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13549_common_total_modular_bridge

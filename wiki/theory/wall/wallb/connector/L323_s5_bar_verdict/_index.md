@@ -113,7 +113,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-23T23:50:00Z
-updated: 2026-10-07T20:42:36Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/wall/wallb/connector/L323_s5_bar_verdict
@@ -196,7 +196,7 @@ admitted is an instrument, never a theorem about orbits, with the
 theory program and the two-face spectrum held open as doors]].
 
 **Standing.** Open. The proved components — V1, TQ7a, TQ7, JP, AB, and the
-kill-only budget — are rewritten in full on
+kill-only budget — are proved in full in
 [[theory/wall/wallb/connector/L323_s5_bar_verdict/_proof|_proof]]; the row itself stays
 an open program result: what is admitted is an instrument, not a theorem about
 orbits, and the program it opens (descent, validity, connector re-acquisition)
@@ -217,8 +217,8 @@ budget.
 - [x] Admission delivered: the +7 coordinate escapes the standing
   kill (TQ7's two faces and the class-exit pair) and its climb gain
   is absorbed throughout 0 < beta_7 <= 5/272; the proved components
-  V1, TQ7a, TQ7, JP, AB, and the kill-only budget are rewritten in
-  full on
+  V1, TQ7a, TQ7, JP, AB, and the kill-only budget are proved in
+  full in
   [[theory/wall/wallb/connector/L323_s5_bar_verdict/_proof|_proof]].
 - [x] Machine evidence green — every load-bearing numeric re-derived
   fresh, grids to ~2^600, the absorption signs at exponent 816

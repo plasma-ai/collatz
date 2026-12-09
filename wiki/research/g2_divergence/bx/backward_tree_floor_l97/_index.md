@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/bx/backward_tree_floor_l97
 desc: |
-  Sharpening the exponent of L97's x^(1/4) ancestry floor: replace
-  worst-case steering by a phase average over the mod-9 doubling
-  6-cycle, from the same axiom subset, certified by an integer transfer
-  matrix and an exact rational Perron-type certificate, and refine
-  mod 27, 81, ... with deeper package levels. The first rungs are
-  realized (L95 at level 2; L103 and the windowed L130, above 7/16, at
-  level 3); open are the deep-level limit of the certified class-wide
-  exponent and a package-level axiomatization of the windowed format's
-  additive advantage.
+  Sharpening L97's x^(1/4) ancestry floor: replace worst-case steering by
+  a phase average over the mod-9 doubling 6-cycle from the same axioms,
+  certified by integer transfer matrix and exact rational Perron
+  certificate, refined mod 27, 81, .... First rungs are realized (L95
+  level 2; L103 and windowed L130, > 7/16, level 3); open are the
+  deep-level certified class-wide limit and package axiomatization of the
+  windowed format's additive advantage.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/bx/backward_tree_floor_l97

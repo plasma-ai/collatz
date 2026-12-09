@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T06:43:00Z
-updated: 2026-10-28T07:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9140 The shortest inverse bridge cannot pay late recoded endpoints
@@ -42,3 +42,7 @@ verification. The [[research/g2_native_remainder/failures|changed-word repair]]
 allows all zero-bridge lengths and gives an actual paid merger on one
 finite source. This theorem does not rule out that repair or any cofinal
 selector under divergence.
+
+## Roadmap
+
+The stated fourteen-step termination bound for the fixed inverse selector is closed at author standing (tier 0; no independent review or Lean formalization). Extending the changed-word repair in [[research/g2_native_remainder/failures|the native-remainder failure log]] to a cofinal selector under divergence remains open.

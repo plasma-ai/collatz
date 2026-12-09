@@ -3,16 +3,21 @@
 
 from __future__ import annotations
 
-import math
 import sys
+from fractions import Fraction
+
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
 
-def weil_term(s_primes: tuple[int, ...], eps: float, modulus_n: int) -> float:
+
+def weil_term(s_primes: tuple[int, ...], eps: Fraction, modulus_n: int) -> arb:
     """Compute weilTerm(S, eps, N) = (8 + eps)*log N + 2*(log 2 + sum_{p in S} log p)."""
-    return (8.0 + eps) * math.log(modulus_n) + 2.0 * (
-        math.log(2.0) + sum(math.log(p) for p in s_primes)
+    eps_arb = arb(eps.numerator) / eps.denominator
+    return (8 + eps_arb) * arb(modulus_n).log() + 2 * (
+        arb(2).log() + sum((arb(p).log() for p in s_primes), arb(0))
     )
 
 
@@ -35,20 +40,26 @@ def main(argv: list[str] | None = None) -> int:
 
     # 2. P^1 sign test at x = a/c (a + b = c, gcd(a, b) = 1):
     # h_K = -2 log c, h_D = 3 log c -> h_K + h_D = log c = h(x)
+    tol = arb(1) / 10**50
     p1_ok = True
     for c in (9, 64, 128):
-        h_k = -2.0 * math.log(c)
-        h_d = 3.0 * math.log(c)
-        if abs((h_k + h_d) - math.log(c)) > 1e-12:
+        log_c = arb(c).log()
+        h_k = -2 * log_c
+        h_d = 3 * log_c
+        if not ((h_k + h_d).overlaps(log_c) and bool(abs((h_k + h_d) - log_c) < tol)):
             p1_ok = False
     chk.check('P^1 Weil-function sign check: h_K + h_D = (-2 + 3) log c = h(P)', p1_ok)
 
     # 3. weilTerm checks: positive at S=empty, N=1, eps=1 (equals 2 log 2); strictly increases in S, N
-    wt0 = weil_term((), 1.0, 1)
-    wt1 = weil_term((2, 3), 1.0, 10)
+    wt0 = weil_term((), Fraction(1), 1)
+    wt1 = weil_term((2, 3), Fraction(1), 10)
+    two_log2 = 2 * arb(2).log()
     chk.check(
         'weilTerm(empty, 1, 1) = 2 log 2 > 0 and strictly increases with S and N',
-        abs(wt0 - 2.0 * math.log(2.0)) < 1e-12 and wt1 > wt0,
+        wt0.overlaps(two_log2)
+        and bool(abs(wt0 - two_log2) < tol)
+        and bool(wt0 > 0)
+        and bool(wt1 > wt0),
     )
 
     # 4. Tower inner-argument check at b = 0: 10^16 * 1^5 = 10^16, 2 * 10^15 * 1^5 = 2*10^15

@@ -4,7 +4,7 @@ desc: "Polynomial age retains exact outgoing boundaries and converts a source-pr
 tags: []
 sources: []
 created: 2026-10-29T00:04:10Z
-updated: 2026-10-29T00:04:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L10854_polynomial_age_head_reduction/_proof
@@ -68,7 +68,7 @@ converges because 2^63<3^40. The denominator supplies 2^(-63H/32).
 
 The first H parity bits biject with residues modulo 2^H: extending a
 prefix picks one of the two lifts of its residue, since its odd multiplier
-is invertible modulo 2. Thus every positive band B_H gives the exact count
+is invertible modulo 2. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus every positive band B_H gives the exact count
 
 ```text
 sum_(B_H)lambda_H(z)^s=2^H*phi(s)^H,

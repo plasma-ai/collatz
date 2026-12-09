@@ -29,7 +29,7 @@ tier: 0
 lean: Collatz.L4316.claim
 depends_on: [L4314, L4315]
 created: 2026-10-26T22:00:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Two original-source failures of a canonical balanced fork
@@ -57,3 +57,10 @@ The [balanced-fork analysis](../../../research/spine_potential/g2_prime_top_dens
 retains examples where the second row, and bounded mixtures of both
 raw rows, improve the normalized ratio. The [evidence](../../../research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/relation_cosets/balanced_forks/evidence/_index.md)
 keeps the original weights before content removal.
+
+## Roadmap
+
+The stated two-failure fork precision drop and original-prefix correction are closed at author standing (tier 0), with `Collatz.L4316.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Obtain cofinal normalized height-ratio improvement from bounded mixtures of raw rows in the linked balanced-forks analysis.

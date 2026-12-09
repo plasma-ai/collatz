@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential
 desc: |
-  Research on potential certificates and the three kill fronts: the
-  windowed-descent schemas and the impossibility theorems that closed
-  symbol-reading gauges (trailing-ones chains, the excursion at 105 mod
-  128), the entry-sequence line (germ-channel lock-in, the Syracuse
-  wedge price, the negation mirror), the Garcia-Tal floor, and the
-  attack collections for the open kills L526 (cycles), L527 (tower)
-  and L528 (top density), jointly equivalent to the conjecture by L315,
-  and for L529 (divergence), equivalent to L527 and L528 jointly.
+  Research on potential certificates and the three kill fronts:
+  windowed-descent schemas and impossibility theorems closing
+  symbol-reading gauges (trailing-ones chains, 105 mod 128 excursion),
+  entry-sequence line (germ-channel lock-in, Syracuse wedge price,
+  negation mirror), Garcia-Tal floor, and attack collections for open
+  kills L526 (cycles), L527 (tower), L528 (top density) -- jointly
+  equivalent to Collatz by L315 -- and L529 (divergence, equivalent to
+  L527+L528).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T02:00:45Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential
@@ -98,27 +98,21 @@ density (rests on L31's envelope), escape through parametric class
 families (outside the claim's scope), and the refutation probes (kept
 as evidence legs).
 
-[[research/spine_potential/no_divergent_orbit_l529/_index|no_divergent_orbit_l529/]]: Attacks on L529, the open no-divergence target. Every known route
-splits divergence at the kernel-proved horn partition and kills the
-tower horn (L527) and the bounded-depth horn (L528) separately; the
-cross-horn map records that chain's held links and five gaps, and the
-three-cell partition restates the target without tameness vocabulary.
-Plus equivalent reformulations (score dichotomy, Bellman and
-record-jump forms), a strengthened Garcia-Tal occupancy ceiling,
-floors on the divergence cells, and dead ends.
+[[research/spine_potential/no_divergent_orbit_l529/_index|no_divergent_orbit_l529/]]: Attacks on L529, the open no-divergence target. Every known route splits
+divergence at the kernel-proved horn partition to kill tower horn (L527)
+and bounded-depth horn (L528) separately; cross-horn map tracks held
+links and five gaps, while three-cell partition removes tameness
+vocabulary. Includes equivalent reformulations (score dichotomy,
+Bellman/record-jump forms), strengthened Garcia-Tal occupancy ceiling,
+cell floors, and dead ends.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/_index|no_nontrivial_t_cycles_l526/]]: Approaches to excluding nontrivial T-cycles (L526, open). The main
-line works the m = 92 corner cell that the cycle equation and the
-Hercher ladder leave open, seeking an oriented comparison at the
-full modulus Delta = 2^A - 3^K or a finite floor raise; other doors
-ask for uniform-in-m arithmetic consuming Delta > 0 beyond the
-proved barrier theorems, record the p >= 5 isometry wall, and hold
-recorded walls and untested leads; the leads record the corner
-checks' measured costs, full-modulus reformulations, residual-cell
-statistics, and the group-theoretic reading in Kohl's
-class-transposition group; the finite-support cycle route records the
-Hardy-space transfer obstructions L1130 and L1131, and the body links
-the cycle front's other attacks with recorded obstructions.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/_index|no_nontrivial_t_cycles_l526/]]: Approaches to L526 (no nontrivial T-cycles, open). Main line attacks m =
+92 corner cell left by cycle equation and Hercher ladder via oriented
+full-modulus Delta = 2^A - 3^K comparison or floor raise; other doors
+seek uniform-in-m Delta > 0 arithmetic past barriers, log the p >= 5
+isometry wall, and record walls/leads; leads cover corner costs,
+full-modulus forms, residual stats, and Kohl's class-transposition
+group; finite-support route holds Hardy-space walls L1130-L1131.
 
 [[research/spine_potential/paid_excursion/_index|paid_excursion/]]: Original-source coefficient excursion: a primitive predecessor rank, open arithmetic prices and exact certificate barriers.
 
@@ -161,14 +155,13 @@ obligation threshold boundary (blocked by the two-directional (C4)
 equivalence). Nothing remains open; the designs are kept to prevent
 rediscovery.
 
-[[research/spine_potential/schema_v2_reduction_l38/_index|schema_v2_reduction_l38/]]: Approaches around L38's schema-v2 reduction: the open firing wall --
-discharge the firing obligation (O1) for a concrete symbol-reading
-rule and partition, where congruence discharges of the give-back rule
-are killed within the finite-residue fragment (L39), as are
-prefix-density discharges conditionally on L31, and the parametric
-give-back case closes at L62 -- plus two walled doors, the attempted
-embedding of schema v1 (two exact witnesses) and the finite-model
-refutation search (designs kept for re-attack).
+[[research/spine_potential/schema_v2_reduction_l38/_index|schema_v2_reduction_l38/]]: Approaches around L38's schema-v2 reduction: open firing wall --
+discharge firing obligation (O1) for a concrete symbol-reading rule and
+partition (give-back congruence discharges killed in finite-residue
+fragment by L39, prefix-density discharges conditional on L31,
+parametric give-back closed at L62) -- plus two walled doors: attempted
+schema-v1 embedding (two exact witnesses) and finite-model refutation
+search (designs kept for re-attack).
 
 [[research/spine_potential/source_certificate_interfaces/_index|source_certificate_interfaces/]]: Explicit maps compare polynomial values, primitive affine images and weighted carry quotients, with kernel, content, root and height losses retained.
 

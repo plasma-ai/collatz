@@ -4,7 +4,7 @@ desc: "Source-only literal residue search, finite canonical parameters, and the 
 tags: []
 sources: []
 created: 2026-10-27T16:30:00Z
-updated: 2026-10-27T18:30:11Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/residue_transducer
@@ -68,7 +68,7 @@ has not been derived.
    period, or equal period and smaller maximum, contradicts leastness.
    Uniform step 4 would prove L526. L526 in turn makes the proposed
    least-source domain empty; the complete supplier is equivalent in
-   that vacuous sense, not a referee-confirmed weaker statement.
+   that vacuous sense, not an independently confirmed weaker statement.
 
 **Changed-count coupling.** This same-clock constructor keeps presented
 (K,A), but the [[theory/g0_cycles/L2798_changed_count_quotient_images/_index|cyclic-subsequence quotient constructor]]

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T14:51:00Z
-updated: 2026-10-26T14:51:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L4304
@@ -28,6 +28,7 @@ z\equiv-3^{-j}E_v\pmod {2^k}
 
 is the unique shifted source class realizing $v$. The inverse branch
 induction proves the bijection between words and parity cylinders.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Thus $v\mapsto E_v\bmod 2^k$ is injective among words with count $j$;
 in particular their integer deposits are distinct.
 

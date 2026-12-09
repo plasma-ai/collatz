@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T14:53:05Z
-updated: 2026-12-01T14:53:05Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L13528_starts_above_floor_counts/_proof
@@ -187,7 +187,7 @@ $M=2^m$.
 **The parities of one shell.** The first $N$ parities of the orbit of
 an integer depend only on its residue modulo $2^N$, and the map from
 residues to parity words is a bijection: clause (A) of
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]. The
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The
 integers of $h$ bits are $2^{h-1}$ consecutive integers, two complete
 systems of residues modulo $2^{h-2}$. So every word of $h-2$ parities
 is the word of exactly two integers of $h$ bits.

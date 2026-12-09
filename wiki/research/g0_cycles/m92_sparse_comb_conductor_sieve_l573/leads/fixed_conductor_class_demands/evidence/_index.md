@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/evidence
@@ -33,3 +33,7 @@ Run order: `xfree_identity_check.py` (no arguments);
 `independent_verify.py --instrument-output <scratch> --output-dir
 <scratch2>`; `conductor_factors.py 20000000`. All stdlib-only, exact
 integers; printed verdict lines decide, never exit codes alone.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

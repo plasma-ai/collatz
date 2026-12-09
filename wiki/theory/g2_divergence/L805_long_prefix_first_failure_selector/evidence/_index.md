@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T01:10:15Z
-updated: 2026-10-21T01:10:15Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g2_divergence/L805_long_prefix_first_failure_selector/evidence
@@ -98,13 +98,13 @@ The finite comparison is an input discriminator for the inverse
 construction. It does not repeat bad levels unboundedly in one source
 or prove universal occurrence of the long-prefix hypothesis.
 
-**Author verification record.** On2026-10-21 UTC the entire entry point
-`wiki/theory/g2_divergence/L805_long_prefix_first_failure_selector/evidence/main.py`
-was run under `python -O`, with one thread and a2GiB process-tree ceiling.
-All8 check groups passed. The fresh inverse, primitive quotient and65
-convolution blocks took about74 seconds after the qualification stage.
-The output gave r=8192, coordinate42, row norm258, height41023bits,
-sum6 modulo23 and the strict rate-five crossing. It also gave
-r'=12288, selector height383, sum2, the actual-jump lower bound16384,
-both rank certificates and both complete signed scans. This is author
-evidence at tier0, not independent verification or an occurrence theorem.
+**Author evidence scope.** The complete `evidence/main.py` entry
+point runs under `python -O`, with one thread and a 2 GiB process-tree
+ceiling, executing all 8 check groups including the fresh inverse,
+primitive quotient and 65 convolution blocks after the qualification
+stage. The checks reproduce r=8192, coordinate 42, row norm 258,
+height 41023 bits, sum 6 modulo 23 and the strict rate-five crossing,
+together with r'=12288, selector height 383, sum 2, the actual-jump
+lower bound 16384, both rank certificates and both complete signed
+scans. This is author evidence at tier 0, not independent verification
+or an occurrence theorem.

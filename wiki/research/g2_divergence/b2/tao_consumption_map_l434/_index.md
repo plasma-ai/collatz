@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434
 desc: |
-  The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
-  consumption map: the first-passage/restart implication ([GAP-FP]),
-  with no class-level proof, and the character-sum decay import
-  ([IMPORT-CS]), whose source quantifiers are pinned at Tao's
-  Proposition 1.17 in arXiv v7 while the class identification
-  and beta transfer remain open. Two literature leads bear on the
-  import: that Proposition 1.17 pin, which carries no digit-block
-  hypothesis, and Wegner's constant-offset 3x+k relation, checked on
-  its card as exact at distribution level with no character-sum form
-  or rate.
+  Two gaps between Ax1-Ax5 and Tao's conclusion left open by L434:
+  first-passage/restart ([GAP-FP], no class-level proof) and character-sum
+  decay import ([IMPORT-CS], source quantifiers pinned at Tao arXiv v7
+  Prop 1.17; class identification and beta transfer open). Two literature
+  leads bear on the import: that Prop 1.17 pin (no digit-block hypothesis)
+  and Wegner's constant-offset 3x+k relation (exact at distribution level,
+  no character-sum form or rate).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-19T01:01:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434

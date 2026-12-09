@@ -64,7 +64,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13605_rank1_mahler_two_block_exclusions_and_hankel_f2
@@ -181,3 +181,8 @@ and Collatz replays on positive, negative, and odd-denominator rational
 starts (including `L9960` and `L1206`), exact integer and `F_2` Hankel
 determinants and block recurrences, and the periodic and `5x + 1`
 barrier controls.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Extend two-block orbit exclusions beyond rank-1 `b`-Mahler automatic words toward arbitrary non-automatic schedules in `L9960`, `L9400`, and `L1206`.

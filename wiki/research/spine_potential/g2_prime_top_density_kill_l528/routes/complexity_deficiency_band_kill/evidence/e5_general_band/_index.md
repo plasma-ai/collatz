@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill/evidence/e5_general_band
@@ -39,4 +39,6 @@ exit 0 = green), and `assets/general_band_calibration.json` (retained
 finite calibration values and scope bounds).
 Scope: the `kappa = 2` contradiction is asymptotic only (crossover
 `N ≈ 3–5·10^3`); `theta = 1/2` sits outside the proved criterion and
-is not claimed.
+is not claimed. `general_band_probe.py` is enrolled as `# evidence: entry`;
+run it from the repository root with
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill/evidence/e5_general_band/general_band_probe.py`.

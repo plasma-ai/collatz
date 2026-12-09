@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L3430]
 created: 2026-10-26T13:45:00Z
-updated: 2026-10-26T13:45:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3431_sampled_primitive_cosets
@@ -77,3 +77,7 @@ for 3x+1, 3x-1, or 5x+1. Delta(s)=9(s-7)/4096 is unaffected.
 witness matrix, then the finite height dichotomy. In particular check
 the nonzero zeroth moment and the exclusion of even denominators before
 taking an infinite subsequence.
+
+## Roadmap
+
+The stated sparse-jet sampling and rational-bank equivalence are closed at author standing (tier 0; no independent review or Lean formalization). Proving that no positive integer realizes an H1 reset tape toward [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

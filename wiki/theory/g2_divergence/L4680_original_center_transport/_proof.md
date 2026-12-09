@@ -5,7 +5,7 @@ desc: Actual parity words retain the full ternary cancellation, binary contact q
 tags: []
 sources: []
 created: 2026-10-27T23:40:00Z
-updated: 2026-10-27T23:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Exact original-center transport and the joint height identity proof
@@ -25,7 +25,7 @@ The $\beta_s$ are nondecreasing: an odd step adds $1/(3P_s)$ and
 an even step leaves them fixed. Congruence of odd-denominator rationals
 modulo $2^L$ means that their difference has 2-adic valuation at least
 $L$. The parity-cylinder bijection follows inductively from the
-invertible odd multiplier at each division by two. Thus such congruence
+invertible odd multiplier at each division by two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus such congruence
 with $n$ supplies its first $L$ actual parities, but not the parity at cut $L$.
 
 ## Primitive pullback and contact

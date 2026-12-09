@@ -1,16 +1,13 @@
 ---
 name: theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions
 desc: |
-  100% zero-import unconditional finite-window cycle exclusions and exact strip
-  entropies: exact all-alphabet strip ceiling S_crit^all = 3.836306920030330...
-  and 28-digit binary crossing 6.3873322829228203795060653220...; certified
-  9,797,952-digit CF cylinder of log_2 3 through 2^16777216 with sharpened
-  uniform constant C = 21 (z < 2^21 u^2) and terminal super-exponential spread
-  S > 2^248764; full doubled-window all-alphabet S > 3.83525 (57,079 cases,
-  zero survivors) and ceiling-breaking final dyadic interval S > 3.836307;
-  all-alphabet z > 2^72 at S_* = 268435456/63701235; binary eightfold X > 8 z
-  through 2^83; and binary upper-range S > 6.38722 (log_2 K >= 7,873,878) and
-  S > 6.38727 (log_2 K >= 14,746,735) through 2^16777216.
+  Zero-import unconditional finite-window cycle exclusions and exact strip
+  entropies: all-alphabet S_crit^all = 3.836306920030330... and binary
+  crossing 6.3873322829228203795060653220...; 9,797,952-digit CF cylinder of
+  log_2 3 through 2^16777216 with C = 21 (z < 2^21 u^2) and terminal S >
+  2^248764; doubled-window S > 3.83525 (57,079 cases) and final-interval S >
+  3.836307; z > 2^72 at S_* = 268435456/63701235; binary X > 8 z through 2^83;
+  upper-range S > 6.38722, 6.38727.
 tags: []
 sources: []
 id: L13714
@@ -64,7 +61,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions
@@ -80,11 +77,11 @@ eightfold through 2^83, and upper-range binary spread through 2^16777216.
 
 [[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/evidence/_index|evidence/]]: Exact integer, Fraction, 150-dps mpmath.iv, and Arb verification suite for
 L13714: exact strip entropy Lambda_all(S) and ceiling 3.836306920030330...,
-28-digit binary crossing check, C = 21 and terminal 2^248764 inequalities,
-rank-average 0.71 K^2 check, two-trajectory backward signed-difference sieve
-test with nonzero nonwrap digits, live 2,832,622-candidate final-interval
-S > 3.836307 certification, exact Farey bracket for u < 137,528,045,312,
-upper-range binary spread inequalities, and small-z direct sweep.
+28-digit binary crossing, C = 21 and terminal 2^248764 inequalities,
+rank-average 0.71 K^2, backward signed-difference sieve test, live
+2,832,622-candidate final-interval S > 3.836307 certification, exact Farey
+bracket for u < 137,528,045,312, upper-range binary spread inequalities, and
+small-z direct sweep.
 
 ***
 
@@ -157,3 +154,8 @@ The complete proof is on [the proof page](_proof.md).
 Proved, tier 0: author-recorded by Plasma AI. 100% zero-import and
 self-contained. No tier-granting review record is filed under the verification
 contract, and no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Bridge the intermediate binary sixfold period window $2^{83} < K < 2^{7,873,878}$ and push full-window spread past the unconstrained averaged strip ceilings.

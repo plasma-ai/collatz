@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: ["L4550"]
 created: 2026-10-26T18:40:00Z
-updated: 2026-10-26T18:42:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Count-balanced positive-growth formal tapes with different horns
@@ -46,3 +46,7 @@ uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_
 
 The executable checks finite identities and literal finite histories. The
 written argument carries the infinite conditional conclusion.
+
+## Roadmap
+
+The stated count-balanced formal horn construction is closed at author standing (tier 0; no independent review or Lean formalization). Closing the source-coverage gap in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/excursion_transport/_index|the excursion-transport sketch]] remains open.

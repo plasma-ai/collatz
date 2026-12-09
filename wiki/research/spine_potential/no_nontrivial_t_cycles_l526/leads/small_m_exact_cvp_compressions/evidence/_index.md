@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/small_m_exact_cvp_compressions/evidence
@@ -27,3 +27,6 @@ One exact probe beside its formulation note: Gauss reduction over
 every three-block split of the toy cells, with held-out cells
 separating the crude claim from the idea. Committed logs are
 provenance only — re-run the probe; exit 0 is green.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

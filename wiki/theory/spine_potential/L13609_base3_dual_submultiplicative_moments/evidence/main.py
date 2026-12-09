@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import math
 from fractions import Fraction
 from itertools import combinations, product
 
@@ -12,11 +11,19 @@ import numpy as np
 from tools import Checker, evidence_parser
 
 flint.ctx.prec = 256
+LN2 = flint.arb(2).log()
+PI = flint.arb.pi()
+TWO_PI = 2 * PI
 
 
 def ceil_frac(val: Fraction) -> int:
     """Return exact integer ceiling of a Fraction."""
     return -((-val.numerator) // val.denominator)
+
+
+def frac_arb(val: Fraction) -> flint.arb:
+    """Convert an exact Fraction to a certified flint.arb ball."""
+    return flint.arb(val.numerator) / val.denominator
 
 
 def x_b_residue(gaps: tuple[int, ...], mod: int) -> int:
@@ -32,55 +39,82 @@ def x_b_residue(gaps: tuple[int, ...], mod: int) -> int:
     return acc
 
 
-def b_k_direct(g_arr: np.ndarray, k_ord: int) -> float:
-    """Compute B_k[G] directly by cyclic autocorrelation."""
+def b_k_direct_int(g_arr: list[int], k_ord: int) -> int:
+    """Compute B_k[G] exactly in integers by cyclic autocorrelation."""
     n = len(g_arr)
-    corr = np.zeros(n, dtype=np.float64)
+    total = 0
     for d in range(n):
-        corr[d] = float(np.sum(g_arr * np.roll(g_arr, -d)))
-    return float(np.sum(corr**k_ord))
+        c_d = sum(g_arr[i] * g_arr[(i + d) % n] for i in range(n))
+        total += c_d**k_ord
+    return total
 
 
-def b_k_fft(g_arr: np.ndarray, k_ord: int) -> float:
-    """Compute B_k[G] via real FFT autocorrelation."""
-    fg = np.fft.rfft(g_arr)
-    corr = np.maximum(np.fft.irfft(np.abs(fg) ** 2, n=len(g_arr)), 0.0)
-    return float(np.sum(corr**k_ord))
+def b_k_direct_frac(g_arr: list[Fraction], k_ord: int) -> Fraction:
+    """Compute B_k[G] exactly in Fractions by cyclic autocorrelation."""
+    n = len(g_arr)
+    total = Fraction(0)
+    for d in range(n):
+        c_d = sum((g_arr[i] * g_arr[(i + d) % n] for i in range(n)), Fraction(0))
+        total += c_d**k_ord
+    return total
 
 
-def exact_g_geometric(a_len: int, y_val: float) -> np.ndarray:
-    """Compute G_(a,y) on Z/3^a Z via the exact 3-adic recurrence."""
-    g_arr = np.zeros(3, dtype=np.float64)
-    g_arr[1] = (y_val * y_val) / (1.0 - y_val * y_val)
-    g_arr[2] = y_val / (1.0 - y_val * y_val)
+def b_k_arb(g_arr: list[flint.arb], k_ord: int) -> flint.arb:
+    """Compute B_k[G] via certified flint.arb_poly cyclic autocorrelation."""
+    n = len(g_arr)
+    prod = flint.arb_poly(g_arr) * flint.arb_poly(g_arr[::-1])
+    total = prod[n - 1] ** k_ord
+    for d in range(1, n):
+        c_d = prod[n - 1 - d] + prod[2 * n - 1 - d]
+        total += c_d**k_ord
+    return total
+
+
+def ifft_scaled_acb(vals: list[flint.arb]) -> list[flint.acb]:
+    """Compute certified sum_{x=0}^{N-1} vals[x] * exp(+2*pi*i*u*x/N) via Bluestein acb_poly."""
+    n = len(vals)
+    pi_over_n = PI / n
+    two_n = 2 * n
+    chirp = [flint.acb(0, pi_over_n * ((k * k) % two_n)).exp() for k in range(n)]
+    inv_chirp = [c.conjugate() for c in chirp]
+    pa = flint.acb_poly([vals[k] * chirp[k] for k in range(n)])
+    pb = flint.acb_poly([inv_chirp[abs(k - (n - 1))] for k in range(2 * n - 1)])
+    pc = pa * pb
+    return [pc[k + n - 1] * chirp[k] for k in range(n)]
+
+
+def exact_g_geometric_arb(a_len: int, y_val: flint.arb) -> list[flint.arb]:
+    """Compute G_(a,y) on Z/3^a Z via the exact 3-adic recurrence in flint.arb."""
+    y2 = y_val * y_val
+    inv_1m_y2 = 1 / (1 - y2)
+    g_arr = [flint.arb(0), y2 * inv_1m_y2, y_val * inv_1m_y2]
     for j in range(2, a_len + 1):
         mod = 3**j
-        period = 2 * (3 ** (j - 1))
+        prev_mod = 3 ** (j - 1)
+        period = 2 * prev_mod
         inv2 = (mod + 1) // 2
-        pow_inv2 = np.empty(period, dtype=np.int64)
+        pow_inv2 = [0] * period
+        dlog = [-1] * mod
         cur = 1
         for exp in range(period):
             pow_inv2[exp] = cur
+            dlog[cur] = exp
             cur = (cur * inv2) % mod
-        dlog = np.full(mod, -1, dtype=np.int64)
-        dlog[pow_inv2] = np.arange(period, dtype=np.int64)
-        a_vec = np.zeros(period, dtype=np.float64)
-        r_vals = (3 * np.arange(3 ** (j - 1), dtype=np.int64) + 1) % mod
-        a_vec[dlog[r_vals]] = g_arr
-        y_per = (
-            math.exp(period * math.log(y_val))
-            if period * math.log(y_val) > -700
-            else 0.0
-        )
-        k_vec = np.zeros(period, dtype=np.float64)
-        k_vec[0] = y_per / (1.0 - y_per)
-        exps = np.arange(1, period, dtype=np.float64)
-        log_vals = exps * math.log(y_val)
-        mask = log_vals > -700
-        k_vec[1:][mask] = np.exp(log_vals[mask]) / (1.0 - y_per)
-        conv = np.fft.irfft(np.fft.rfft(a_vec) * np.fft.rfft(k_vec), n=period)
-        g_new = np.zeros(mod, dtype=np.float64)
-        g_new[pow_inv2] = np.maximum(conv, 0.0)
+        a_vec = [flint.arb(0)] * period
+        for r_idx in range(prev_mod):
+            a_vec[dlog[(3 * r_idx + 1) % mod]] = g_arr[r_idx]
+        y_per = y_val**period
+        inv_1m_yper = 1 / (1 - y_per)
+        k_vec = [flint.arb(0)] * period
+        k_vec[0] = y_per * inv_1m_yper
+        y_pow = y_val
+        for exp in range(1, period):
+            k_vec[exp] = y_pow * inv_1m_yper
+            y_pow *= y_val
+        prod = flint.arb_poly(a_vec) * flint.arb_poly(k_vec)
+        g_new = [flint.arb(0)] * mod
+        for exp in range(period):
+            g_new[pow_inv2[exp]] = prod[exp] + prod[exp + period]
         g_arr = g_new
     return g_arr
 
@@ -88,6 +122,7 @@ def exact_g_geometric(a_len: int, y_val: float) -> np.ndarray:
 def check_submult_and_pair_moments(chk: Checker, quick: bool) -> None:
     """Check Clauses (a) and (b): general-weight submultiplicativity, B_(k,1), pair-moment bounds."""
     rng = np.random.default_rng(314159)
+    tol_eq = flint.arb(1) / 10**50
     pairs = (
         [(1, 1, 5), (2, 1, 4), (1, 2, 4)]
         if quick
@@ -96,30 +131,30 @@ def check_submult_and_pair_moments(chk: Checker, quick: bool) -> None:
     submult_ok = True
     for t_len, b_len, g_max in pairs:
         w1 = {
-            g: float(rng.uniform(0.1, 2.5))
+            g: int(rng.integers(1, 26))
             for g in product(range(1, g_max + 1), repeat=t_len)
         }
         w2 = {
-            h: float(rng.uniform(0.1, 2.5))
+            h: int(rng.integers(1, 26))
             for h in product(range(1, g_max + 1), repeat=b_len)
         }
-        g_t = np.zeros(3**t_len, dtype=np.float64)
+        g_t = [0] * (3**t_len)
         for g, wg in w1.items():
             g_t[x_b_residue(g, 3**t_len)] += wg
-        g_b = np.zeros(3**b_len, dtype=np.float64)
+        g_b = [0] * (3**b_len)
         for h, wh in w2.items():
             g_b[x_b_residue(h, 3**b_len)] += wh
-        g_tb = np.zeros(3 ** (t_len + b_len), dtype=np.float64)
+        g_tb = [0] * (3 ** (t_len + b_len))
         for g, wg in w1.items():
             for h, wh in w2.items():
                 g_tb[x_b_residue(g + h, 3 ** (t_len + b_len))] += wg * wh
         for k_ord in (1, 2, 3, 4):
-            lhs = b_k_direct(g_tb, k_ord)
-            rhs = b_k_direct(g_t, k_ord) * b_k_direct(g_b, k_ord)
+            lhs = b_k_direct_int(g_tb, k_ord)
+            rhs = b_k_direct_int(g_t, k_ord) * b_k_direct_int(g_b, k_ord)
             if k_ord == 1:
-                if abs(lhs - rhs) > 1e-11 * rhs:
+                if lhs != rhs:
                     submult_ok = False
-            elif lhs > rhs * (1.0 + 1e-12):
+            elif lhs > rhs:
                 submult_ok = False
     chk.check(
         'Clause (a) general non-exponential weight Base-3 submultiplicativity',
@@ -127,24 +162,34 @@ def check_submult_and_pair_moments(chk: Checker, quick: bool) -> None:
     )
 
     b1_ok = True
-    for y_val in (0.2, 1.0 / 3.0, 0.5, 0.7):
-        g1 = np.array(
-            [
-                0.0,
-                (y_val * y_val) / (1.0 - y_val * y_val),
-                y_val / (1.0 - y_val * y_val),
-            ]
-        )
+    for y_fr in (Fraction(1, 5), Fraction(1, 3), Fraction(1, 2), Fraction(7, 10)):
+        g1 = [
+            Fraction(0),
+            (y_fr * y_fr) / (1 - y_fr * y_fr),
+            y_fr / (1 - y_fr * y_fr),
+        ]
         for k_ord in (1, 2, 3, 4, 6):
-            direct = b_k_direct(g1, k_ord)
-            closed = ((y_val * y_val) / ((1.0 - y_val * y_val) ** 2)) ** k_ord * (
-                ((1.0 + y_val * y_val) ** k_ord) + 2.0 * (y_val**k_ord)
+            direct = b_k_direct_frac(g1, k_ord)
+            closed = ((y_fr * y_fr) / ((1 - y_fr * y_fr) ** 2)) ** k_ord * (
+                ((1 + y_fr * y_fr) ** k_ord) + 2 * (y_fr**k_ord)
             )
-            if abs(direct - closed) > 1e-13 * max(1.0, closed):
+            if direct != closed:
                 b1_ok = False
     chk.check('Clause (a) closed-form B_(k,1)(y)', b1_ok)
 
     u_list = (4, 6) if quick else (4, 6, 8)
+    max_u = max(u_list)
+    y_fr_list = (Fraction(3, 10), Fraction(1, 2))
+    g_cache: dict[tuple[int, Fraction], list[flint.arb]] = {}
+    bk_cache: dict[tuple[int, Fraction, int], flint.arb] = {}
+    for y_fr in y_fr_list:
+        y_arb = frac_arb(y_fr)
+        for a_len in range(1, max_u + 1):
+            g_arr = exact_g_geometric_arb(a_len, y_arb)
+            g_cache[(a_len, y_fr)] = g_arr
+            for k_ord in (1, 2, 3):
+                bk_cache[(a_len, y_fr, k_ord)] = b_k_arb(g_arr, k_ord)
+
     pair_ok = True
     for u_len in u_list:
         for a_cnt in range(u_len + 1):
@@ -176,31 +221,40 @@ def check_submult_and_pair_moments(chk: Checker, quick: bool) -> None:
                 for c2 in cs:
                     diff = c1 - c2
                     counts[diff] = counts.get(diff, 0) + 1
-            for y_val in (0.3, 0.5):
+            for y_fr in y_fr_list:
+                y_arb = frac_arb(y_fr)
+                log2_y = y_arb.log() / LN2
                 b1_map = {
-                    k_ord: ((y_val * y_val) / ((1.0 - y_val * y_val) ** 2)) ** k_ord
-                    * (((1.0 + y_val * y_val) ** k_ord) + 2.0 * (y_val**k_ord))
+                    k_ord: ((y_arb * y_arb) / ((1 - y_arb * y_arb) ** 2)) ** k_ord
+                    * (((1 + y_arb * y_arb) ** k_ord) + 2 * (y_arb**k_ord))
                     for k_ord in (1, 2, 3)
                 }
-                g3 = exact_g_geometric(3, y_val)
-                b3_map = {k_ord: b_k_fft(g3, k_ord) for k_ord in (1, 2, 3)}
-                ga = exact_g_geometric(a_cnt, y_val) if a_cnt >= 1 else None
+                b3_map = {k_ord: bk_cache[(3, y_fr, k_ord)] for k_ord in (1, 2, 3)}
                 for k_ord in (1, 2, 3):
                     norm_c_k = sum(v**k_ord for v in counts.values())
-                    if ga is not None and norm_c_k > (
-                        y_val ** (-2 * k_ord * u_len)
-                    ) * b_k_fft(ga, k_ord) * (1.0 + 1e-10):
-                        pair_ok = False
-                    c_k3 = (b1_map[k_ord] / (b3_map[k_ord] ** (1.0 / 3.0))) ** (
-                        (3 - 1) / (2.0 * k_ord)
+                    if a_cnt >= 1:
+                        rhs_g = (y_arb ** (-2 * k_ord * u_len)) * bk_cache[
+                            (a_cnt, y_fr, k_ord)
+                        ]
+                        if not bool(flint.arb(norm_c_k) < rhs_g):
+                            pair_ok = False
+                    c_k3 = (b1_map[k_ord] / (b3_map[k_ord] ** (flint.arb(1) / 3))) ** (
+                        flint.arb(2) / (2 * k_ord)
                     )
-                    f_k3 = math.log2(b3_map[k_ord]) / (2.0 * k_ord * 3)
-                    p_den = a_cnt / u_len
-                    rhs = c_k3 * (2.0 ** (u_len * (p_den * f_k3 - math.log2(y_val))))
-                    if (
-                        c_k3 < 1.0 - 1e-12
-                        or f_k3 < math.log2(y_val) - 1e-12
-                        or (norm_c_k ** (1.0 / (2.0 * k_ord))) > rhs * (1.0 + 1e-10)
+                    f_k3 = (b3_map[k_ord].log() / LN2) / (2 * k_ord * 3)
+                    p_den = flint.arb(a_cnt) / u_len
+                    rhs = c_k3 * (flint.arb(2) ** (u_len * (p_den * f_k3 - log2_y)))
+                    c_k3_ok = (
+                        c_k3.overlaps(flint.arb(1)) and bool(abs(c_k3 - 1) < tol_eq)
+                        if k_ord == 1
+                        else bool(c_k3 > 1)
+                    )
+                    if not (
+                        c_k3_ok
+                        and bool(f_k3 > log2_y)
+                        and bool(
+                            flint.arb(norm_c_k) ** (flint.arb(1) / (2 * k_ord)) < rhs
+                        )
                     ):
                         pair_ok = False
     chk.check(
@@ -213,67 +267,99 @@ def check_shells_and_3lift(chk: Checker, quick: bool) -> None:
     """Check Clause (d): 3-adic shell telescoping and exact 3-lift transfer identity."""
     a_max = 5 if quick else 7
     lift_max = 5 if quick else 6
+    tol_eq = flint.arb(1) / 10**40
+    tol_lift = flint.arb(1) / 10**25
     shell_ok = True
-    for y_val in (1.0 / 3.0, 0.4):
-        prev_phi: np.ndarray | None = None
-        u_list: list[float] = []
+    omega = flint.acb(0, TWO_PI / 3).exp()
+    omega_inv = omega.conjugate()
+    for y_fr in (Fraction(1, 3), Fraction(2, 5)):
+        y_arb = frac_arb(y_fr)
+        prev_phi: list[flint.acb] | None = None
+        u_list: list[flint.arb] = []
         for a_len in range(1, a_max + 1):
             mod = 3**a_len
-            ga = exact_g_geometric(a_len, y_val)
-            p_a = ga * (((1.0 - y_val) / y_val) ** a_len)
-            if abs(float(np.sum(p_a)) - 1.0) >= 1e-12:
+            ga = exact_g_geometric_arb(a_len, y_arb)
+            scale_a = ((1 - y_arb) / y_arb) ** a_len
+            p_a = [v * scale_a for v in ga]
+            sum_pa = sum(p_a, flint.arb(0))
+            if not (sum_pa.overlaps(flint.arb(1)) and bool(abs(sum_pa - 1) < tol_eq)):
                 shell_ok = False
-            phi = np.fft.ifft(p_a) * mod
-            t_from_b = (
-                (3**a_len) * (((1.0 - y_val) / y_val) ** (4 * a_len)) * b_k_fft(ga, 2)
-            )
-            t_from_phi = float(np.sum(np.abs(phi) ** 4))
-            if abs(t_from_b - t_from_phi) > 1e-10 * t_from_b:
-                shell_ok = False
-            if (
-                prev_phi is not None
-                and float(np.max(np.abs(phi[::3] - prev_phi))) >= 1e-11
+            phi = ifft_scaled_acb(p_a)
+            t_from_b = mod * (scale_a**4) * b_k_arb(ga, 2)
+            phi_abs4 = [(z.real * z.real + z.imag * z.imag) ** 2 for z in phi]
+            t_from_phi = sum(phi_abs4, flint.arb(0))
+            if not (
+                t_from_b.overlaps(t_from_phi)
+                and bool(abs(t_from_b - t_from_phi) < tol_eq * t_from_b)
             ):
                 shell_ok = False
-            mask_coprime = (np.arange(mod) % 3) != 0
-            u_a = float(np.sum(np.abs(phi[mask_coprime]) ** 4))
+            if prev_phi is not None:
+                for idx_p, prev_val in enumerate(prev_phi):
+                    cur_val = phi[3 * idx_p]
+                    if not (
+                        cur_val.overlaps(prev_val)
+                        and bool(abs(cur_val - prev_val) < tol_eq)
+                    ):
+                        shell_ok = False
+                        break
+            u_a = sum(
+                (phi_abs4[idx] for idx in range(mod) if idx % 3 != 0), flint.arb(0)
+            )
             u_list.append(u_a)
-            if abs(t_from_phi - (1.0 + sum(u_list))) >= 1e-10:
+            tele_sum = 1 + sum(u_list, flint.arb(0))
+            if not (
+                t_from_phi.overlaps(tele_sum)
+                and bool(abs(t_from_phi - tele_sum) < tol_eq * tele_sum)
+            ):
                 shell_ok = False
             if prev_phi is not None and a_len <= lift_max:
                 prev_mod = 3 ** (a_len - 1)
                 inv2 = (mod + 1) // 2
                 m_trunc = 80
+                tail_rad = y_arb**m_trunc
+                tail_box = flint.acb(flint.arb(0, tail_rad), flint.arb(0, tail_rad))
                 pows_inv2 = [pow(inv2, g, mod) for g in range(1, m_trunc + 1)]
                 weights = [
-                    (1.0 - y_val) * (y_val ** (g - 1)) for g in range(1, m_trunc + 1)
+                    (1 - y_arb) * (y_arb ** (g - 1)) for g in range(1, m_trunc + 1)
                 ]
-                omega = np.exp(2j * math.pi / 3.0)
-                u_lift = 0.0
+                roots_mod = [flint.acb(0, TWO_PI * r / mod).exp() for r in range(mod)]
+                u_lift = flint.arb(0)
                 for eta in range(1, prev_mod):
                     if eta % 3 == 0:
                         continue
-                    a_c = 0j
-                    b_c = 0j
+                    a_c = flint.acb(0)
+                    b_c = flint.acb(0)
                     for g in range(1, m_trunc + 1):
                         u_shift = (eta * pows_inv2[g - 1]) % mod
                         term = (
                             weights[g - 1]
-                            * np.exp(2j * math.pi * u_shift / mod)
+                            * roots_mod[u_shift]
                             * prev_phi[u_shift % prev_mod]
                         )
                         if g % 2 == 0:
                             a_c += term
                         else:
                             b_c += term
-                    for c_idx in (0, 1, 2):
-                        pred = (omega**c_idx) * a_c + (omega ** (-c_idx)) * b_c
-                        if abs(phi[eta + c_idx * prev_mod] - pred) >= 1e-10:
+                    a_c += tail_box
+                    b_c += tail_box
+                    preds = (
+                        a_c + b_c,
+                        omega * a_c + omega_inv * b_c,
+                        omega_inv * a_c + omega * b_c,
+                    )
+                    for c_idx, pred in enumerate(preds):
+                        got = phi[eta + c_idx * prev_mod]
+                        if not (
+                            got.overlaps(pred) and bool(abs(got - pred) < tol_lift)
+                        ):
                             shell_ok = False
-                    a2 = abs(a_c) ** 2
-                    b2 = abs(b_c) ** 2
-                    u_lift += 3.0 * (a2 * a2 + 4.0 * a2 * b2 + b2 * b2)
-                if abs(u_a - u_lift) >= 1e-10 * max(1.0, u_a):
+                    a2 = a_c.real * a_c.real + a_c.imag * a_c.imag
+                    b2 = b_c.real * b_c.real + b_c.imag * b_c.imag
+                    u_lift += 3 * (a2 * a2 + 4 * a2 * b2 + b2 * b2)
+                if not (
+                    u_a.overlaps(u_lift)
+                    and bool(abs(u_a - u_lift) < tol_lift * flint.arb(1).max(u_a))
+                ):
                     shell_ok = False
             prev_phi = phi
     chk.check(

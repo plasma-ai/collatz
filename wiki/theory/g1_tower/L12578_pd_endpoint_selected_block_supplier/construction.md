@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-30T03:48:27Z
-updated: 2026-10-30T04:57:11Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # A whole positive-prefix-square rebalance
@@ -125,7 +125,7 @@ integer lifts and new directions jointly to full mass and literal deposits,
 and to track source-nonvanishing at its endpoint. It is not a claim that
 every cap step has a small factor. A possible proof may replace the numeric
 allowance in (P17), or choose a cofinal subset of endpoints. The whole actual
-supplier remains target-equivalent, not a referee-confirmed weaker K.
+supplier remains target-equivalent, not an independently confirmed weaker K.
 
 **Inputs.** [[theory/g1_tower/L12573_complete_integral_quadratic_lifts/_index|The full cap fibers]] and [[theory/g1_tower/L12576_pd_endpoint_deposit_budget/_index|the pd-endpoint deposit budget]] give the held algebraic and counting links. The fixed-source integer consumer, distinct-state mass bound and qualitative escape are proved on [[research/spine_potential/g1_tower_kill_l527/selected_quadratic_characters/source_chain|the source chain]]. The complete recurrence remains [[theory/g1_tower/L12570_normal_order_replenishment/_index|L12570]].
 

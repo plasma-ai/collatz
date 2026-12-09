@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/fiber_lattice_repulsion_svp/evidence
@@ -51,3 +51,7 @@ uv run --no-sync python verify_certificates.py
 uv run --no-sync python reconcile_46075.py \
   --max-words 4194304 --max-translations 186624
 ```
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

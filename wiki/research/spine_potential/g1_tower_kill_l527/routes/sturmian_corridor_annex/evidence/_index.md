@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:29:08Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence
@@ -47,3 +47,7 @@ comparison); no output is committed — re-run each and require exit 0.
   closed form Q_{s_i} = 3 d_{i+1} - 2 g_i at every index 50–499, with
   a coefficient mutation control that must fire. Writes
   audit_output.json beside itself. Exit 0 = green.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

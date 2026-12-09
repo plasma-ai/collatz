@@ -49,7 +49,10 @@ agreement with the canonical evaluator is L195's claim):
 --quick == full (< 5 s); exit 0 = green.
 """
 
+from __future__ import annotations
+
 import sys
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -60,23 +63,25 @@ from tools import Checker, evidence_parser
 U_LABELS = ('x', 'x+1', 'x-1', 'x+3', '3x+1')
 
 
-def nu2(n):
-    assert n != 0
+def nu2(n: Any) -> Any:
+    """Compute nu2."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     return (n & -n).bit_length() - 1
 
 
-def t_map(x):
+def t_map(x: Any) -> Any:
+    """Compute t map."""
     return (3 * x + 1) >> 1 if x & 1 else x >> 1
 
 
-def u_reads(x):
+def u_reads(x: Any) -> Any:
+    """Compute u reads."""
     return (x, x + 1, x - 1, x + 3, 3 * x + 1)
 
 
-def window_data(x0, k, m=4):
-    """Exact K-window data: parity word, odd count o, increment
-    vector D_u over U_PRIMARY, gamma classes h0/h1 mod 2^m,
-    endpoint."""
+def window_data(x0: Any, k: Any, m: Any = 4) -> Any:
+    """Exact K-window data: parity word, odd count o, increment vector D_u over U_PRIMARY, gamma classes h0/h1 mod 2^m, endpoint."""
     x = x0
     bits = []
     for _ in range(k):
@@ -84,62 +89,80 @@ def window_data(x0, k, m=4):
         x = t_map(x)
     word = ''.join(bits)
     o = word.count('1')
-    d = tuple(nu2(ue) - nu2(us)
-              for us, ue in zip(u_reads(x0), u_reads(x)))
-    return {'word': word, 'o': o, 'D': d,
-            'h0': x0 % (1 << m), 'h1': x % (1 << m), 'x_end': x}
+    d = tuple(nu2(ue) - nu2(us) for us, ue in zip(u_reads(x0), u_reads(x)))
+    return {
+        'word': word,
+        'o': o,
+        'D': d,
+        'h0': x0 % (1 << m),
+        'h1': x % (1 << m),
+        'x_end': x,
+    }
 
 
-def s1_window(x, p, q):
-    assert x >= 1 and p >= 1 and q >= 1
+def s1_window(x: Any, p: Any, q: Any) -> Any:
+    """Compute s1 window."""
+    if not (x >= 1 and p >= 1 and q >= 1):
+        raise AssertionError('check failed: x >= 1 and p >= 1 and q >= 1')
     xb = x.bit_length() - 1
     K = max((p * xb) // q, 0)
-    xp = x ** p
+    xp = x**p
     while (1 << ((K + 1) * q)) <= xp:
         K += 1
     while K > 0 and (1 << (K * q)) > xp:
         K -= 1
-    assert (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp
+    if not ((1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp):
+        raise AssertionError(
+            'check failed: (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp'
+        )
     return K
 
 
-def lte_minus(j):
+def lte_minus(j: Any) -> Any:
     """nu2(3^j - 1), closed form."""
     return 1 if j % 2 == 1 else 2 + nu2(j)
 
 
-def lte_plus(j):
+def lte_plus(j: Any) -> Any:
     """nu2(3^j + 1), closed form."""
     return 2 if j % 2 == 1 else 1
 
 
-def traversing_ts(K, p, q):
+def traversing_ts(K: Any, p: Any, q: Any) -> Any:
     """All t with k(2^t - 1) = K under s1 with c = p/q."""
-    return [t for t in range(max(K + 1, 2), (K + 2) * q // p + 4)
-            if s1_window((1 << t) - 1, p, q) == K]
+    return [
+        t
+        for t in range(max(K + 1, 2), (K + 2) * q // p + 4)
+        if s1_window((1 << t) - 1, p, q) == K
+    ]
 
 
-def main():
+def main() -> None:
+    """Run the evidence verification suite."""
     evidence_parser(
         'Verify L198 (coupled per-K sweep): LTE closed forms, the '
         'c = 1/2 deep traversal realizing the fixed-K climb base at '
         'every K <= 24, the c = 1 shallow-edge traversal with LTE '
         'deltas and cone satisfiability, the c = 2 overshoot, and '
-        'the fiber tables as supporting data.').parse_args()
+        'the fiber tables as supporting data.'
+    ).parse_args()
     checker = Checker()
     M = 4
 
     # -- 1. LTE closed forms + boundedness
-    ok = all(nu2(3 ** j - 1) == lte_minus(j)
-             and nu2(3 ** j + 1) == lte_plus(j)
-             and lte_minus(j) <= 2 + j.bit_length()
-             and lte_plus(j) <= 2 + j.bit_length()
-             for j in range(1, 201))
+    ok = all(
+        nu2(3**j - 1) == lte_minus(j)
+        and nu2(3**j + 1) == lte_plus(j)
+        and lte_minus(j) <= 2 + j.bit_length()
+        and lte_plus(j) <= 2 + j.bit_length()
+        for j in range(1, 201)
+    )
     checker.check(
         'LTE closed forms, j = 1..200: nu2(3^j - 1) = 1 (j odd) / '
         '2 + nu2(j) (j even); nu2(3^j + 1) = 2 (j odd) / 1 (j even); '
         'both reads <= 2 + bitlen(j)',
-        ok)
+        ok,
+    )
 
     # -- 2. c = 1/2: deep traversal, exact C1 base at every K
     ok = True
@@ -148,16 +171,22 @@ def main():
         ok = ok and ts == [2 * K + 1, 2 * K + 2]
         for t in ts:
             wd = window_data((1 << t) - 1, K, M)
-            ok = (ok and t - K >= K + 1 and wd['word'] == '1' * K
-                  and wd['o'] == K and wd['D'] == (0, -K, 0, 0, 0)
-                  and wd['h0'] == wd['h1'] == (1 << M) - 1)
+            ok = (
+                ok
+                and t - K >= K + 1
+                and wd['word'] == '1' * K
+                and wd['o'] == K
+                and wd['D'] == (0, -K, 0, 0, 0)
+                and wd['h0'] == wd['h1'] == (1 << M) - 1
+            )
     checker.check(
         'c = 1/2 coupled traversal, K = 4..24: every K traversed '
         'exactly twice (t = 2K+1, 2K+2), endpoint depth '
         't - K >= K + 1 DEEP, response = the fixed-K CLIMB base '
         'vector exactly (o = K, D = (0, -K, 0, 0, 0), gamma classes '
-        'equal) — the kill\'s binding face realized at every K',
-        ok)
+        "equal) — the kill's binding face realized at every K",
+        ok,
+    )
 
     # -- 3. c = 1: shallow edge, C1 base + LTE deltas
     ok = True
@@ -165,13 +194,16 @@ def main():
         ts = traversing_ts(K, 1, 1)
         ok = ok and ts == [K + 1]
         wd = window_data((1 << (K + 1)) - 1, K, M)
-        ok = (ok and wd['word'] == '1' * K and wd['o'] == K
-              and wd['x_end'] == 2 * 3 ** K - 1
-              and nu2(wd['x_end'] + 1) == 1
-              and wd['D'] == (0, -K, lte_minus(K), lte_plus(K),
-                              lte_minus(K + 1))
-              and wd['h0'] == (1 << M) - 1
-              and wd['h1'] == (2 * 3 ** K - 1) % (1 << M))
+        ok = (
+            ok
+            and wd['word'] == '1' * K
+            and wd['o'] == K
+            and wd['x_end'] == 2 * 3**K - 1
+            and nu2(wd['x_end'] + 1) == 1
+            and wd['D'] == (0, -K, lte_minus(K), lte_plus(K), lte_minus(K + 1))
+            and wd['h0'] == (1 << M) - 1
+            and wd['h1'] == (2 * 3**K - 1) % (1 << M)
+        )
     checker.check(
         'c = 1 coupled traversal, K = 4..24: every K traversed '
         'exactly once at the shallow edge t = K + 1 (endpoint depth '
@@ -179,7 +211,8 @@ def main():
         'base modified by the LTE reads D_{x-1} = nu2(3^K - 1), '
         'D_{x+3} = nu2(3^K + 1), D_{3x+1} = nu2(3^(K+1) - 1), plus '
         'the gamma transition 15 -> (2*3^K - 1) mod 16',
-        ok)
+        ok,
+    )
 
     # -- 4. c = 1 survival: cone satisfiability along the sequence
     ok = True
@@ -198,7 +231,8 @@ def main():
         'traversed K, and with B1 = 0, beta_{3x+1} = -1 (rest 0) '
         'Delta R = -nu2(3^(K+1) - 1) <= -1 since the read is >= 1 at '
         'every K (closed form asserted to K = 200)',
-        ok)
+        ok,
+    )
 
     # -- 5. c = 2: overshoot, odd K only, no coupled instantiation
     # member-level half: every anchor member traverses exactly
@@ -206,7 +240,7 @@ def main():
     ok = True
     for t in range(3, 14):
         K = s1_window((1 << t) - 1, 2, 1)
-        ok = ok and K == 2 * t - 1 and K % 2 == 1 and K > t - 1
+        ok = ok and 2 * t - 1 == K and K % 2 == 1 and t - 1 < K
         wd = window_data((1 << t) - 1, K, M)
         ok = ok and wd['word'] != '1' * K
         # the climb is exactly t ones; the window runs past it into
@@ -223,19 +257,26 @@ def main():
         'climb: the coupled C1 instantiation table is EMPTY at every '
         'K in [4, 24] — nothing exists to survive or fail, the '
         'beyond-horizon verdict at member level',
-        ok)
+        ok,
+    )
 
     # -- 6. supporting fibers: bounded intervals, exact endpoints
     ok = True
     for K in range(4, 25):
         lo, hi = 1 << (2 * K), (1 << (2 * K + 2)) - 1
-        ok = (ok and s1_window(lo, 1, 2) == K == s1_window(hi, 1, 2)
-              and s1_window(lo - 1, 1, 2) == K - 1
-              and s1_window(hi + 1, 1, 2) == K + 1)
+        ok = (
+            ok
+            and s1_window(lo, 1, 2) == K == s1_window(hi, 1, 2)
+            and s1_window(lo - 1, 1, 2) == K - 1
+            and s1_window(hi + 1, 1, 2) == K + 1
+        )
         lo, hi = 1 << K, (1 << (K + 1)) - 1
-        ok = (ok and s1_window(lo, 1, 1) == K == s1_window(hi, 1, 1)
-              and s1_window(lo - 1, 1, 1) == K - 1
-              and s1_window(hi + 1, 1, 1) == K + 1)
+        ok = (
+            ok
+            and s1_window(lo, 1, 1) == K == s1_window(hi, 1, 1)
+            and s1_window(lo - 1, 1, 1) == K - 1
+            and s1_window(hi + 1, 1, 1) == K + 1
+        )
     # c = 2: K = 1 fiber is empty (no integer x with 2 <= x^2 < 4)
     ok = ok and not any(s1_window(x, 2, 1) == 1 for x in range(1, 8))
     checker.check(
@@ -244,7 +285,8 @@ def main():
         'c = 1: [2^K, 2^(K+1) - 1] for K = 4..24 (schedule asserted '
         'at lo-1, lo, hi, hi+1); c = 2 fibers are short and K = 1 is '
         'EMPTY — no kill family recesses inside a fixed-K fiber',
-        ok)
+        ok,
+    )
 
     # -- 7. s2a contrast: unbounded fibers carrying recession legs
     ok = True
@@ -264,7 +306,8 @@ def main():
         'fiber s = 0 alone carries even-start recession members '
         '(jump-x1 and descent starts) at every scale — the per-fiber '
         'axis kills s2a and not s1',
-        ok)
+        ok,
+    )
 
     sys.exit(checker.finish())
 

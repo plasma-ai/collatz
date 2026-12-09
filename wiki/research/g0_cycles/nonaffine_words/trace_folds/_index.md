@@ -4,7 +4,7 @@ desc: "Exact-slope CRT, source-derived trace decoding and a common-prefix fold, 
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T04:43:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/trace_folds
@@ -65,7 +65,7 @@ The [[research/g0_cycles/nonaffine_words/trace_folds/controls|controls]]
 show that E cancellation alone does not force u=v, even with every
 unit-rational phase above 3. Excluding all admitted primitive half-chains
 would leave the no-chain and coprime-count cases open; no strict logical
-weakening of L526 or referee-confirmed keystone is asserted.
+weakening of L526 or independently confirmed keystone is asserted.
 
 ## Trace consumer and exact word membership
 

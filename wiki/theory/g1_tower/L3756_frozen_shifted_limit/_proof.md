@@ -4,7 +4,7 @@ desc: A finite integer-prefix census gives reciprocal summability, convergence o
 tags: []
 sources: []
 created: 2026-10-28T21:41:17Z
-updated: 2026-10-28T21:41:17Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3756_frozen_shifted_limit/_proof
@@ -17,7 +17,7 @@ Let x_0,...,x_L be pairwise distinct positive states of the shortcut
 ternary map. For k>=0, the length-k parity words biject with residues
 modulo2^k. Indeed the two lifts of a residue modulo2^j have j-step
 endpoints differing by the odd affine numerator coefficient, so exactly
-one realizes each next parity. Represent residue zero by 2^k.
+one realizes each next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Represent residue zero by 2^k.
 
 For n<=2^k with a odd inputs, the homogeneous endpoint contribution is
 at most 3^a. An odd injection contributes 1/2 times the subsequent

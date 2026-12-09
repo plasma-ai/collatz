@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home
 desc: |-
-  Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is
-  the published home of the question shared by L548's F1
-  minimand, L379's break targets, and this claim's windowed minima
-  with their 3^tau analog -- powers of 2 entering shallow 3-adic
-  neighborhoods of small integers -- framed 3-adically like the
-  coset families, where the Stewart entry is framed by digit sums.
-  No shelf card, cited by no other lead on the sheet; L9's
-  Erdos-ternary lead records a different connection. Tier-0 lead
-  material.
+  Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is the
+  published home of the question shared by L548's F1 minimand, L379's
+  break targets, and this claim's windowed minima with their 3^tau analog
+  -- powers of 2 entering shallow 3-adic neighborhoods of small integers
+  -- framed 3-adically like the coset families (unlike Stewart's digit-sum
+  frame). No shelf card, uncited elsewhere; distinct from L9's
+  Erdos-ternary lead. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-11-25T08:44:18Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home

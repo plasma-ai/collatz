@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/evidence
@@ -24,4 +24,4 @@ The single driver certifies the bridge's dip checks on three
 templates, the S_B suffix bookkeeping, the real-orbit controls, and
 the all-odd mutation convicting omission of the
 reciprocal-divergence input. Committed outputs carry zero
-evidentiary weight; re-run `python3 main.py` and require exit 0.
+evidentiary weight; re-run `uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/evidence/main.py` and require exit 0.

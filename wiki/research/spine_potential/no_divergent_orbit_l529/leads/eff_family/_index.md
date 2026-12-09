@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/eff_family
 desc: |
-  Reformulation lead (stronger direction): the effective family
-  L529-eff(f) — for all n, max_k T^k(n) <= f(n) — is Pi01 with a
-  decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
-  L529 yields a provably-total excursion bound. Axiom-level proofs of
-  any L529-eff(f) are impossible by the ghost family; any bound's
-  proof must consume carry data. L529 implies the instance for the
-  orbit-maximum f, so the price lies in an f given with a mechanism
-  or proved total; a shelf lead, not itself an attack target.
+  Reformulation lead (stronger direction): effective family L529-eff(f) --
+  for all n, max_k T^k(n) <= f(n) -- is Pi01 with decidable matrix
+  (pigeonhole within f(n)+1 steps), and PA-provable L529 yields a
+  provably-total excursion bound. Ghost family bars axiom-level proofs of
+  any L529-eff(f); proofs must consume carry data. L529 implies the
+  orbit-maximum instance, so the price lies in an explicit or
+  provably-total f; shelf lead, not an attack target.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T20:16:00Z
-updated: 2026-10-07T20:53:26Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/eff_family

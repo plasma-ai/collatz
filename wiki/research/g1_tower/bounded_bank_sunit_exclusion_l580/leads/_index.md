@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
@@ -27,14 +27,13 @@ sweep complete: the Evertse/ESS reverse citation graph touches 3x+1
 at one non-load-bearing point; the three non-cycle linear-forms
 contacts touch none of the claim's exclusions.
 
-[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/_index|ess_uniform_count/]]: Open lead: L580(b)'s endpoint-only bridge identity normalizes to an
-ESS equation of rank at most 2W+1 whose exponent word is
-recoverable from the normalized tuple, so the imported QUALITATIVE
-finiteness is replaceable by ESS Theorem 1.1's coefficient-uniform
-COUNT -- an explicit closed-form bound on the number of bounded-bank
-anchor pairs on any divergent orbit. Counts, does not locate:
-heights, moving banks, and pd transfer stay open. Tier-0; candidate
-proof that one independent pass failed to refute; minted as L612.
+[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/_index|ess_uniform_count/]]: Open lead: L580(b)'s endpoint-only bridge identity normalizes to an ESS
+equation of rank <= 2W+1 whose exponent word is recoverable, replacing
+imported qualitative finiteness with ESS Theorem 1.1's
+coefficient-uniform count -- explicit closed-form bound on bounded-bank
+anchor pairs per divergent orbit. Counts without locating: heights,
+moving banks, and pd transfer stay open. Tier-0; candidate proof
+unrefuted in one independent pass; minted as L612.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check/]]: Lead: the Erdos-Stewart-Tijdeman many-solutions check and the
 Evertse-1984 fidelity/novelty redo. The EST/EGST lower bounds do
@@ -64,15 +63,13 @@ unbounded Pplus, fresh-hop clause (v). The ESS census leg
 (conditional on L611) is vacuous for all N. Ineffective; H1-free;
 tier-0.
 
-[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|two_completion_bank_pinch/]]: Open lead, probed: the bounded-bank hop equation is pinched between
-the two completions -- L328's Archimedean measure bounds the
-two-log form from BELOW, the 2-adic valuation cap (LTE or
-Bugeaud-Laurent) bounds the Mersenne gap from ABOVE. Where the
-target bank is a 3-power multiple of the source, the pinch is
-EFFECTIVE: explicit depth cutoffs, exhaustive solution sets, count
-zero on any divergent orbit for the sixteen cells with banks
-<= 15. Tier-0; candidate proof that one independent pass failed
-to refute (no record retained).
+[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/two_completion_bank_pinch/_index|two_completion_bank_pinch/]]: Open lead, probed: bounded-bank hop equation pinched between two
+completions -- L328's Archimedean measure bounds the two-log form from
+below, 2-adic valuation cap (LTE or Bugeaud-Laurent) bounds the Mersenne
+gap from above. When target bank is a 3-power multiple of source, pinch
+is effective: explicit depth cutoffs, exhaustive solution sets, zero
+count on any divergent orbit for 16 cells with banks <= 15. Tier-0;
+candidate proof unrefuted (no record retained).
 
 ***
 

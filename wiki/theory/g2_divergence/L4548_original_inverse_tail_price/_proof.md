@@ -5,7 +5,7 @@ desc: "Derivation of the full original divisibility, attachment bound, price thr
 tags: []
 sources: []
 created: 2026-10-27T23:10:00Z
-updated: 2026-10-27T23:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Original-source inverse tails — argument
@@ -20,7 +20,7 @@ The length and weight are updated after this operation.
 
 A word prescribes one residue class modulo 2^l. Its affine endpoint is
 integral exactly on that class: induction on length proves this by checking
-the first branch and then dividing its parity congruence by two. Thus an
+the first branch and then dividing its parity congruence by two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus an
 ordinary source with an integral formal endpoint follows the entire word
 literally. If it is positive, all its intermediate T states are positive.
 

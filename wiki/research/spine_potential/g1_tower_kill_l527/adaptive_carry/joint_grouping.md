@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-25T01:16:04Z
-updated: 2026-10-25T01:16:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_grouping
@@ -114,7 +114,7 @@ law for an infinite orbit.
 ## Remaining link and a tested nonlinear alternative
 
 The complete root-aware all-prefix supplier remains equivalent to L527,
-without a referee-confirmed weakening. Its tool is reduction of the explicit
+without an independently confirmed weakening. Its tool is reduction of the explicit
 growing affine image with a root check. Actual-chain linear term-count loss
 U is another sufficient input by
 [[theory/g1_tower/L1453_pd_exit_mass_uniformity/_index|L1453's pd-exit mass

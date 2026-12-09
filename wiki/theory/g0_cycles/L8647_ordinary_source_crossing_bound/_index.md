@@ -15,7 +15,7 @@ statement: |
 status: "open"
 depends_on: []
 created: 2026-10-29T15:50:00Z
-updated: 2026-10-29T17:20:15Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L8647_ordinary_source_crossing_bound
@@ -43,7 +43,7 @@ consumer give this statement implies B. Thus, conditional on those
 author-recorded arguments, L8647 is equivalent to B. This is not an
 equivalence to the full cycle exclusion or the Collatz conjecture.
 The Collatz conjecture implies B and L8647; no converse to it is known.
-No referee-confirmed strictly weaker keystone is claimed. The wider
+No independently confirmed strictly weaker keystone is claimed. The wider
 [[theory/g0_cycles/L8625_seeded_debt_height_bound/_index|bound for arbitrary open crossing seeds]]
 would imply it, but also carries hypotheses outside this ordinary-source
 domain. No such stronger result is adopted here.

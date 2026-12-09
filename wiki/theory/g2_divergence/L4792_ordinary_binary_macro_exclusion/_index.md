@@ -12,7 +12,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T15:03:48Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Ordinary binary macro exclusion
@@ -29,7 +29,7 @@ exact-power family, periodic pasts or individually realized finite words.
 macro dictionary, divergence and a bounded-depth pd subsequence]].
 Consequently this exclusion is a necessary test for an
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528 proof]].
-No referee-confirmed strict weakness or equivalence is asserted.
+No independently confirmed strict weakness or equivalence is asserted.
 
 An infinite literal path would have nonrational code F and unbounded
 balanced polynomial approximation orders. It would be excluded if, at

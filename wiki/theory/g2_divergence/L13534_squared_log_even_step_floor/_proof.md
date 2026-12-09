@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T00:13:26Z
-updated: 2026-12-03T07:35:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L13534_squared_log_even_step_floor/_proof
@@ -464,7 +464,7 @@ $C\ln^2(t+2)$ even positions below $t$. For each $t$ some positive
 integer follows it up to $t$, by the correspondence between residues
 modulo $2^t$ and words of $t$ parities, which is clause (A) of
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]];
-nothing says that this integer is small. Only this sentence of the
+nothing says that this integer is small. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Only this sentence of the
 remark uses another claim.
 
 **What this does not say.**

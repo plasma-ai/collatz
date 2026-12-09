@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: ["L12342"]
 created: 2026-10-29T15:55:00Z
-updated: 2026-10-29T16:09:15Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # Exact contact forces a signed inverse gap
@@ -50,4 +50,8 @@ identifies the remaining useful-price and native-occurrence obligations.
 **Dependency roles.** [[theory/models_computation/L12342_native_full_conductor/_index|L12342 supplies the full rational image coordinates, norm and primitive refund]].
 
 Author-recorded, tier 0. No uniform source supplier, pillar, whole
-conjecture, referee-confirmed keystone or independent examination is claimed.
+conjecture, independently confirmed keystone or independent examination is claimed.
+
+## Roadmap
+
+The stated source-paid continuous sign bound is closed at author standing (tier 0; no independent review or Lean formalization). Resolving exact odd-image selection, source-zero cost, and native-occurrence obligations in [[research/models_computation/native_source_modules/dyadic_contact|the dyadic-contact research argument]] remains open.

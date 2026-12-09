@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-10-28T20:12:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Cofinal integral selection in the separated chart
@@ -40,4 +40,4 @@ Small quotient classes or an average height cannot replace the last lift.
 The direct [[theory/models_computation/burst_compression/L9954_cofinal_two_prime_last_minimum/_index|two-prime last-minimum supplier remains an alternative]].
 
 
-**Current standing.** Open, with no tier. No equivalence to L528 or referee-confirmed strict weakness is asserted.
+**Current standing.** Open, with no tier. No equivalence to L528 or independently confirmed strict weakness is asserted.

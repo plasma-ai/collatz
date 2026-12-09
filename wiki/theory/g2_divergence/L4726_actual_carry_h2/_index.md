@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T08:29:00Z
-updated: 2026-10-28T10:22:38Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Actual carry absorption and bounded-excess H2 transfer
@@ -167,3 +167,7 @@ The
 [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry/source_phase/carry_transfer/evidence/_index|finite evidence]]
 checks (1)--(5) on declared graphs and actual sources, together with
 controls. The infinite conclusions rest on the proof above, not the census.
+
+## Roadmap
+
+The stated subunit carry merging, bounded-excess H2 transfer, and halving-exponent bound are closed at author standing (tier 0; no independent review or Lean formalization). Extending H2 transfer to unbounded excess and constructing a useful ordinary companion in [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry/source_phase/carry_transfer/_index|the carry-transfer sketch]] remain open.

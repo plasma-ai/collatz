@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
 desc: |
-  Lead: the Garcia-Tal import lands FLOOR (L683, tier 0) — every
-  divergent positive shortcut orbit has convergent odd-point
-  reciprocal sum, via collision-free transversal embedding, the
-  window-uniform bound GT(6), and exact dyadic summation. Survived a
-  sealed independent six-rung verification (refutation-failed) and
-  the commissioning grading. With L325(e) (tier 1) it empties the
-  cofinally-tame side, no L393 clause consumed; through L393(a)
-  (tier 0; its (a)+(b) survived two ungraded cycles) it yields
-  kill(FD).
+  Lead: Garcia-Tal import lands FLOOR (L683, tier 0) -- every divergent
+  positive shortcut orbit has convergent odd-point reciprocal sum, via
+  collision-free transversal embedding, window-uniform GT(6), and exact
+  dyadic summation. Passed sealed six-rung independent verification
+  (refutation-failed) and grading. With L325(e) (tier 1) it empties the
+  cofinally-tame side (no L393 clause used); via L393(a) (tier 0; (a)+(b)
+  passed two ungraded cycles) it yields kill(FD).
 tags: []
 sources: []
 research_state: ready
 review_status: reviewed
 created: 2026-07-30T05:41:20Z
-updated: 2026-10-22T05:37:26Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import

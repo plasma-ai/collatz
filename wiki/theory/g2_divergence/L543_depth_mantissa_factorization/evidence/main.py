@@ -28,10 +28,9 @@ realizers form the entire class modulo 2^E" is false already for the word
 Syracuse letter 1.  The proposed card therefore says "occupy" modulo 2^E and
 uses the exact modulus 2^(E+1) for the unconditioned realizer class.
 
-All verdict paths use Python integers only, and every checked condition
-signals failure through an explicit ``CheckFailure`` rather than a bare
-``assert``, so the verdicts survive ``python -O`` (asserts remain only as
-input guards on helpers).  ``--quick`` uses odd x<2^11 and blocks j<=10; the
+All verdict paths use Python integers only, and every checked condition and
+helper guard raises explicitly rather than using bare ``assert``, so every
+check survives ``python -O``.  ``--quick`` uses odd x<2^11 and blocks j<=10; the
 default uses odd x<2^13 and blocks j<=12.  Both enumerate all letter words
 through E=10, all arrival scales ell<=4, and the full clause (e) supply grid.
 
@@ -61,33 +60,41 @@ def ensure(condition: bool, *context: object) -> None:
 
 def v2(n: int) -> int:
     """The 2-adic valuation of a nonzero integer."""
-    assert n != 0
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     n = abs(n)
     return (n & -n).bit_length() - 1
 
 
 def depth_mantissa(x: int) -> tuple[int, int]:
     """Return d,m with x+1=2^d m and m odd, for positive odd x."""
-    assert x > 0 and x & 1
+    if not (x > 0 and x & 1):
+        raise AssertionError('check failed: x > 0 and x & 1')
     d = v2(x + 1)
     m = (x + 1) >> d
-    assert d >= 1 and m & 1 and x + 1 == (1 << d) * m
+    if not (d >= 1 and m & 1 and x + 1 == (1 << d) * m):
+        raise AssertionError('check failed: d >= 1 and m & 1 and x + 1 == (1 << d) * m')
     return d, m
 
 
 def syracuse_letter(x: int) -> tuple[int, int]:
     """One odd-to-odd plus-lane step, returned as (arrival, valuation)."""
-    assert x > 0 and x & 1
+    if not (x > 0 and x & 1):
+        raise AssertionError('check failed: x > 0 and x & 1')
     y = 3 * x + 1
     a = v2(y)
     arrival = y >> a
-    assert arrival > 0 and arrival & 1 and y == (1 << a) * arrival
+    if not (arrival > 0 and arrival & 1 and y == (1 << a) * arrival):
+        raise AssertionError(
+            'check failed: arrival > 0 and arrival & 1 and y == (1 << a) * arrival'
+        )
     return arrival, a
 
 
 def realize_word(x: int, word: tuple[int, ...]) -> tuple[bool, int]:
     """Whether x has exactly this Syracuse-letter prefix, and its endpoint."""
-    assert x > 0 and x & 1
+    if not (x > 0 and x & 1):
+        raise AssertionError('check failed: x > 0 and x & 1')
     for wanted in word:
         x, got = syracuse_letter(x)
         if got != wanted:
@@ -97,7 +104,8 @@ def realize_word(x: int, word: tuple[int, ...]) -> tuple[bool, int]:
 
 def compositions(total: int) -> Iterator[tuple[int, ...]]:
     """All ordered compositions of positive integer ``total``."""
-    assert total >= 1
+    if not (total >= 1):
+        raise AssertionError('check failed: total >= 1')
     for cuts in range(1 << (total - 1)):
         word: list[int] = []
         last = 0
@@ -110,6 +118,7 @@ def compositions(total: int) -> Iterator[tuple[int, ...]]:
 
 
 def check_factorization(bound: int) -> None:
+    """Check factorization."""
     odds = list(range(1, bound, 2))
     registers = {x: depth_mantissa(x) for x in odds}
     pair_count = 0
@@ -124,10 +133,11 @@ def check_factorization(bound: int) -> None:
             ensure(m != mp)
             ensure(actual == d + v2(m - mp), x, xp, d, m, mp, actual)
             ensure(actual >= d + 1)
-    print(f"    factorization: {pair_count} distinct odd pairs below {bound}")
+    print(f'    factorization: {pair_count} distinct odd pairs below {bound}')
 
 
 def check_expulsion(bound: int) -> None:
+    """Check expulsion."""
     odds = list(range(1, bound, 2))
     registers = {x: depth_mantissa(x) for x in odds}
     scale_count = 0
@@ -144,12 +154,12 @@ def check_expulsion(bound: int) -> None:
             ensure((m - mp) % (1 << (ell - d)) == 0)
             ensure(v2(m - mp) >= ell - d)
     print(
-        f"    expulsion: {scale_count} high-scale congruences checked "
-        f"(ell<={max_ell})"
+        f'    expulsion: {scale_count} high-scale congruences checked (ell<={max_ell})'
     )
 
 
 def check_block_supply(max_j: int) -> None:
+    """Check block supply."""
     pair_count = 0
     for j in range(1, max_j + 1):
         odds = range((1 << j) | 1, 1 << (j + 1), 2)
@@ -158,12 +168,11 @@ def check_block_supply(max_j: int) -> None:
             ensure(0 < xp - x < 1 << j)
             for ell in range(j, max_j + 2):
                 ensure((xp - x) % (1 << ell) != 0)
-    print(
-        f"    block supply: {pair_count} in-block odd pairs through B_{max_j}"
-    )
+    print(f'    block supply: {pair_count} in-block odd pairs through B_{max_j}')
 
 
 def check_realizer_classes(max_budget: int = 10, max_ell: int = 4) -> None:
+    """Check realizer classes."""
     word_count = 0
     pinned_class_count = 0
     for E in range(1, max_budget + 1):
@@ -173,11 +182,7 @@ def check_realizer_classes(max_budget: int = 10, max_ell: int = 4) -> None:
             # Exact realizers form one class modulo 2^(E+1).  This entails
             # the quoted weaker phrase "occupy one class modulo 2^E".
             modulus = 1 << (E + 1)
-            exact = [
-                x
-                for x in range(1, modulus, 2)
-                if realize_word(x, word)[0]
-            ]
+            exact = [x for x in range(1, modulus, 2) if realize_word(x, word)[0]]
             ensure(len(exact) == 1, word, E, exact)
             ensure(len({x % (1 << E) for x in exact}) == 1)
 
@@ -209,16 +214,17 @@ def check_realizer_classes(max_budget: int = 10, max_ell: int = 4) -> None:
 
     ensure(word_count == (1 << max_budget) - 1)
     print(
-        f"    realizers: all {word_count} words with E<={max_budget}; "
-        f"{pinned_class_count} pinned odd-arrival classes through ell={max_ell}"
+        f'    realizers: all {word_count} words with E<={max_budget}; '
+        f'{pinned_class_count} pinned odd-arrival classes through ell={max_ell}'
     )
     print(
-        "    negative control: modulus 2^E is containment only; "
-        "exact unpinned modulus is 2^(E+1)"
+        '    negative control: modulus 2^E is containment only; '
+        'exact unpinned modulus is 2^(E+1)'
     )
 
 
 def check_realizer_supply(max_budget: int, max_ell: int, max_j: int) -> None:
+    """Check realizer supply."""
     row_count = 0
     dead_count = 0
     tight_count = 0
@@ -252,14 +258,15 @@ def check_realizer_supply(max_budget: int, max_ell: int, max_j: int) -> None:
                             tight_count += 1
                         row_count += 1
     print(
-        f"    realizer supply: {row_count} (word, arrival class, block) rows "
-        f"through E<={max_budget}, ell<={max_ell}, B_{max_j}; every count <= "
-        f"max(1, 2^(j-E-ell)), {tight_count} rows attain the bound, and all "
-        f"{dead_count} rows with E+ell>=j hold at most one realizer"
+        f'    realizer supply: {row_count} (word, arrival class, block) rows '
+        f'through E<={max_budget}, ell<={max_ell}, B_{max_j}; every count <= '
+        f'max(1, 2^(j-E-ell)), {tight_count} rows attain the bound, and all '
+        f'{dead_count} rows with E+ell>=j hold at most one realizer'
     )
 
 
 def record(checker: Checker, name: str, fn: Callable[[], None]) -> None:
+    """Compute record."""
     try:
         fn()
     except (CheckFailure, AssertionError) as error:
@@ -269,11 +276,12 @@ def record(checker: Checker, name: str, fn: Callable[[], None]) -> None:
 
 
 def main() -> None:
+    """Run the evidence verification suite."""
     args = evidence_parser(
         "Verify L543's elementary depth--mantissa factorization, "
-        "high-scale expulsion, in-block supply death, corrected "
-        "Syracuse-word realizer-class law, and per-block realizer "
-        "supply ceiling.",
+        'high-scale expulsion, in-block supply death, corrected '
+        'Syracuse-word realizer-class law, and per-block realizer '
+        'supply ceiling.',
     ).parse_args()
     checker = Checker()
     bound = 1 << (11 if args.quick else 13)
@@ -292,23 +300,23 @@ def main() -> None:
     )
     record(
         checker,
-        f"in-block supply death on every odd pair through B_{max_j}",
+        f'in-block supply death on every odd pair through B_{max_j}',
         lambda: check_block_supply(max_j),
     )
     record(
         checker,
-        "Syracuse-word realizer classes for every budget E<=10, ell<=4",
+        'Syracuse-word realizer classes for every budget E<=10, ell<=4',
         check_realizer_classes,
     )
     record(
         checker,
-        "realizer supply per block: at most max(1, 2^(j-E-l)) starts",
+        'realizer supply per block: at most max(1, 2^(j-E-l)) starts',
         lambda: check_realizer_supply(max_budget=8, max_ell=3, max_j=13),
     )
     elapsed = time.monotonic() - started
-    print(f"L543 finite checks completed in {elapsed:.3f}s")
+    print(f'L543 finite checks completed in {elapsed:.3f}s')
     sys.exit(checker.finish())
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

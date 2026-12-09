@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T11:44:49Z
-updated: 2026-11-29T11:44:49Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review
@@ -25,27 +25,23 @@ updated: 2026-11-29T11:44:49Z
 
 [[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/compare_copies.py|compare_copies.py]]: ...
 
-[[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13493, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the proof, reruns of the frozen evidence and
-the reviewer's programs, checks by primitives of its own, a ruling from
-the library's card on the one sentence the reviewer could not check,
-and five optional corrections word for word. Grade pass; accepted
-verdict refutation-failed; tier 1 asserted as of 2026-11-29, as a
-theorem conditional on the published theorem, on the conditions it
-lists.
+[[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13493 by a separate fresh-context
+grader: assignment/contract checks, proof re-derivation, reruns of frozen
+evidence and reviewer's programs, independent primitive checks, a
+library-card ruling on one sentence the reviewer could not check, and five
+optional verbatim corrections. Grade pass; accepted verdict
+refutation-failed; tier 1 asserted as of 2026-11-29 conditional on the
+published theorem, on its listed conditions.
 
 [[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
 
-[[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13493 (windows whose hop
-lengths increase), examined 2026-11-29 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: the application of the
-published theorem clause by clause against the library's pages, the
-count of profiles computed exactly, the proof's identities on windows
-read off forward orbits, the independence lemma with its hypothesis
-weakened, and the clause for one hop by exhaustive search. Findings are
-disclosures or cosmetic, none in the statement field or the proof's
-steps. Verdict: refutation-failed.
+[[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13493 (increasing-hop windows),
+examined 2026-11-29 by a fresh-context non-author reviewer. Attacks:
+clause-by-clause check of the published theorem against library pages, exact
+profile count, window identities on forward orbits, independence lemma under
+weakened hypotheses, and exhaustive check of the one-hop clause. Findings
+are disclosures or cosmetic only, none in statement or proof steps. Verdict:
+refutation-failed.
 
 [[theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/short_windows_search.py|short_windows_search.py]]: ...
 

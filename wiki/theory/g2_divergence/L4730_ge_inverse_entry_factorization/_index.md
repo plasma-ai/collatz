@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T22:37:28Z
-updated: 2026-10-28T22:37:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A GE inverse competitor factors through its entire entry price
@@ -50,3 +50,7 @@ The [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry
 supplier gap. The [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry/two_place_forms/paid_entries/evidence/_index|exact evidence]] checks
 the stated finite domains and witnesses; it does not establish an
 infinite source or an unproved coverage statement.
+
+## Roadmap
+
+The stated GE inverse-entry factorization is closed at author standing (tier 0; no independent review or Lean formalization). Closing the paid-entry supplier gap in [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry/two_place_forms/paid_entries/_index|the paid-entries sketch]] remains open.

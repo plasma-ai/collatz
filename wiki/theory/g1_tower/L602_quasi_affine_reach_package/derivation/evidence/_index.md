@@ -1,19 +1,17 @@
 ---
 name: theory/g1_tower/L602_quasi_affine_reach_package/derivation/evidence
 desc: |
-  Seven drivers, eight runs, four independent implementations: the
-  collapse/family battery at two 2-adic precisions; the exact VW
-  threshold chart; Lemma A at every anchor and Lemmas B-C and Theorem R
-  at late anchors of 407 schedules; R.1's negative direction via the
-  exact carry recursion;
-  the no-cancellation sweep; the independent census with lex-tie
-  closure and doubling probe; and the fourth independent K=4 brute-force
-  audit. main.py aggregates and asserts every all-green closing line
-  (exit 0 = green).
+  Seven drivers, eight runs, four independent implementations: collapse/family
+  battery at two 2-adic precisions; exact VW threshold chart; Lemma A at every
+  anchor and Lemmas B-C / Theorem R at late anchors of 407 schedules; R.1
+  negative direction via exact carry recursion; no-cancellation sweep;
+  independent census with lex-tie closure and doubling probe; and fourth
+  independent K=4 brute-force audit. main.py aggregates and asserts every
+  passing closing line (exit 0).
 tags: []
 sources: []
 created: 2026-07-31T12:05:00Z
-updated: 2026-10-07T22:41:02Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation/evidence

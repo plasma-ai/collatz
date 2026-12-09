@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/evidence
@@ -72,3 +72,7 @@ coverage; assertion fields are cached observations and do not replace rerunning.
 The parameterized probes accept an explicit output path. Use `output/` for
 new runs and compare the mathematical fields against assets; do not overwrite
 the retained witnesses with a cached success summary.
+
+`common.py` is a shared helper module imported by the probe scripts under
+`util/`; this folder has no `main.py` or `# evidence: entry` point enrolled
+in `collatz evidence`, and the scripts are archived research probes.

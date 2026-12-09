@@ -2,23 +2,17 @@
 name: theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/grade
 title: "Grade: refutation review of claim L13549 (common-total modular bridge)"
 desc: |
-  Grade of the refutation-charge review of L13549, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the three weakest steps, reruns of the
-  frozen evidence and of the reviewer's three programs, the conductor
-  certificate recomputed in exact rational arithmetic, a check of the
-  construction at small parameters by a third route, rulings on six
-  findings, and nine corrections word for word, none of them in the
-  statement field and none required. It names three defects of the
-  assignment, one of them an exposure, and rules each immaterial or
-  carries it as a condition. Grade pass; accepted verdict
-  refutation-failed; tier 1 asserted as of 2026-12-03 for the implication
-  from Vandehey's Theorem 5.1 to the statement, on the six conditions it
-  lists.
+  Grade of the refutation-charge review of L13549 by a separate fresh-context
+  grader: assignment/contract checks (three defects, one exposure ruled
+  immaterial or carried as condition), weakest-step re-derivation, reruns of
+  frozen evidence and reviewer's three programs, exact conductor certificate,
+  third-route small-parameter check, rulings on six findings, and nine
+  optional fixes. Grade pass; verdict refutation-failed; tier 1 asserted as of
+  2026-12-03 on six conditions.
 tags: []
 sources: []
 created: 2026-12-03T03:33:14Z
-updated: 2026-12-03T03:33:14Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: refutation review of claim L13549 (common-total modular bridge)

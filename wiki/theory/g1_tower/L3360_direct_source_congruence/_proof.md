@@ -4,7 +4,7 @@ desc: "Independent parity congruence permits full rational source lifts; complet
 tags: []
 sources: []
 created: 2026-10-27T15:56:59Z
-updated: 2026-10-27T15:56:59Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3360_direct_source_congruence/_proof
@@ -13,7 +13,7 @@ updated: 2026-10-27T15:56:59Z
 
 Let a>=3 be odd and eta in {1,-1}. From the entire first e parities
 of the shortcut map compute 2^e*x_e=a^o*x_0+eta*C_e. Since a is
-odd, its unique seed residue is rho_x=-eta*C_e/a^o modulo 2^e.
+odd, its unique seed residue is rho_x=-eta*C_e/a^o modulo 2^e. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 In the chart Y=(a-2)x_0+eta use rho=(a-2)*rho_x+eta and
 
     Gamma_e={(u,v) in Z^2: u*rho+v=0 modulo 2^e}

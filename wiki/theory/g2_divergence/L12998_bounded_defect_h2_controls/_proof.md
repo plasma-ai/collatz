@@ -5,7 +5,7 @@ desc: "Exact prefix expansion and a primitive-root lift prove the bounded-defect
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Block identities and positive convergent lifts
@@ -69,7 +69,7 @@ multiples of2*3^(O-1) ensures h>=2 and2^(L+h)>C, and makes
 an arbitrarily large positive integer. Its total affine numerator is
 divisible by2^L. For a fixed length-L word, this is exactly its unique
 residue class modulo2^L, since3^O is odd. Equivalently, the usual
-one-bit induction gives the parity-word bijection. Thus this integer
+one-bit induction gives the parity-word bijection. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus this integer
 n follows precisely w and reaches2^h, not merely the same formal
 affine endpoint under a different word.
 

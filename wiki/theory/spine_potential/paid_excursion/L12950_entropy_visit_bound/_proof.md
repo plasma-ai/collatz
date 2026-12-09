@@ -5,7 +5,7 @@ desc: "Entropy visit bounds with the terminal correction."
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # L12950: Entropy visit bounds with the terminal correction
@@ -20,7 +20,7 @@ N(k)=#{i<=L:x_i<=2^k}.
 Two elementary facts include their finite boundary. First, a k-step
 parity word determines exactly one residue modulo 2^k, by inductively
 solving the branch equation; odd multipliers are invertible modulo powers
-of two. Thus distinct positive n<=2^k have distinct length-k words.
+of two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus distinct positive n<=2^k have distinct length-k words.
 Second, if such a word has a odd steps, then T^k(n)<2*3^a: its initial
 term is at most 3^a, and its additive term is a sub-sum of
 sum_(r=0)^(k-1)3^a 2^(r-k)<3^a.

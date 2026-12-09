@@ -13,22 +13,21 @@ tags: []
 sources: []
 status: dead
 created: 2026-08-01T06:58:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence/_index|evidence/]]: Exact grounding suite for the criticality-import route:
-ground_checks.py (six exact-integer legs: the zero-run law against
-literal iteration, the steering family, the criticality inequality,
-the Terras bijection, the band-criticality identity, the Rozier
-Lemma 2.4 replication), plus the Lemma-24
-adjudication legs — diagonal_unit_gap.py (the brick's five-witness
-2-adic unit gap), prescribed_accumulation.py (distinct bounded
-suffix values) and lemma24_statement_refutation.py (the
-cycle-grafted hybrid witness). Exit 0 each.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence/_index|evidence/]]: Exact grounding suite for criticality-import route: ground_checks.py
+(six exact-integer legs: zero-run law vs literal iteration, steering
+family, criticality inequality, Terras bijection, band-criticality
+identity, Rozier Lemma 2.4 replication), plus Lemma-24 adjudication legs
+-- diagonal_unit_gap.py (five-witness 2-adic unit gap),
+prescribed_accumulation.py (distinct bounded suffixes), and
+lemma24_statement_refutation.py (cycle-grafted hybrid witness). Exit 0
+each.
 
 ***
 

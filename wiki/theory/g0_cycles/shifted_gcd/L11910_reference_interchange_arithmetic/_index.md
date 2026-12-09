@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T10:33:42Z
-updated: 2026-10-29T10:47:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L11910: Exact arithmetic of compatible reference changes
@@ -70,3 +70,7 @@ uv run --no-sync python wiki/research/g0_cycles/shared_integer_values/moment_clo
 
 The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/evidence/_index|evidence page states the finite inputs, arithmetic and limits]].
 The [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/_index|source-conditioned exclusion sketch uses this result while retaining its selection gap]].
+
+## Roadmap
+
+The stated reference-interchange arithmetic is closed at author standing (tier 0; no independent review or Lean formalization). Closing the source-conditioned selection gap in [[research/g0_cycles/shared_integer_values/moment_closure/shifted_gcd/same_radius_switching/_index|the same-radius switching sketch]] remains open.

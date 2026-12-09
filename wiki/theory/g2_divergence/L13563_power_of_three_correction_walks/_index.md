@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13563_power_of_three_correction_walks
 desc: |
-  Scaled by 3 to the number of even steps, an orbit of the shortcut
-  map is a walk 2 W' = 3 W + a whose j-th nonzero correction is
-  exactly 3^j, and the linear floor for even steps says that such a
-  walk with k corrections has length at most a multiple of k + log W_0.
-  That bound fails for the walks whose j-th correction is only asked
-  to be at most 3^j in absolute value, which reach the length
-  0.79 k^2, and for those whose j-th correction is a signed power of
-  3 with exponent at most j, which reach k log2 k - 0.45 k; with a
-  free exponent it fails at one correction. So a proof of the floor
-  in this form has to use the exact exponent of each correction.
+  Scaled by 3^(even steps), a shortcut orbit is a walk 2 W' = 3 W + a whose
+  j-th nonzero correction is exactly 3^j, so the linear even-step floor asks
+  for length <= C(k + log W_0) with k corrections. This fails if the j-th
+  correction is only <= 3^j in magnitude (length 0.79 k^2) or any signed power
+  +-3^e with e <= j (length k log2 k - 0.45 k), and fails at k = 1 with free
+  exponent. Thus any proof in this form must use the exact exponent of each
+  correction.
 tags: []
 sources: []
 id: L13563
@@ -36,7 +33,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T10:32:41Z
-updated: 2026-12-03T20:16:44Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13563_power_of_three_correction_walks

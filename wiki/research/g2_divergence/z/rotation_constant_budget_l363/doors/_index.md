@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:38:53Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors
@@ -24,15 +24,13 @@ is void: the two kills have opposite value-bound directions and
 disjoint word objects. Walled as a transport; the reopen price is
 a genuinely new bridging lemma.
 
-[[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt/]]: The M1 leg of the composed closure: the general-consecutive-pair
-zero-window, demand, and membership lemmas the canonical-core
-closure still assumes. Verification debt, not open mathematics, on
-the certified ladder -- the proofs are filed at sibling claim L441
-(the lock's partial closing theorem) for its ten certified
-convergents, author-recorded at tier 0, so the door's
-verified-grade condition is not yet met; the canonical-core
-composed closure still owes that grade and its statement of record
-before it sheds its last hypothesis.
+[[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt/]]: M1 leg of composed closure: general-consecutive-pair zero-window,
+demand, and membership lemmas assumed by canonical-core closure.
+Verification debt, not open math, on the certified ladder -- proofs live
+at sibling claim L441 (partial closing theorem) for its ten certified
+convergents, author-recorded at tier 0, leaving verified-grade unmet;
+canonical-core composed closure still owes that grade and its statement
+of record to shed its last hypothesis.
 
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family/]]: The M3 leg: extending the per-scale kill from the canonical word
 to the full slope-1/L3 mechanical family. Two exact branches --

@@ -4,7 +4,7 @@ desc: Stdlib-only exact-arithmetic drivers for the W_dB Horn-B construction — 
 tags: []
 sources: []
 created: 2026-07-31T07:12:25Z
-updated: 2026-10-19T07:40:27Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class/evidence
@@ -30,3 +30,7 @@ trusting the block criterion; every verdict against `log₂3` uses
 `word_tools.py`'s rigorous rational interval. Each driver takes an
 output directory and exits 0 when its finite checks pass — the
 asymptotic claims are carried by `derivation.md`, not here.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

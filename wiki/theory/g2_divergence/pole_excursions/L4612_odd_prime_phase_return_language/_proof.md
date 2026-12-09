@@ -5,7 +5,7 @@ desc: Exact argument and scope of L4612.
 tags: []
 sources: []
 created: 2026-10-27T00:38:47Z
-updated: 2026-10-27T00:38:47Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # An odd-prime guard gives a paid recurrent phase language — argument
@@ -158,7 +158,7 @@ For any word $w$ of length $L$, weight $O$, and affine carry $C$,
 $T_w(x)=(3^O x+C)/2^L$. Since $3^O$ is odd, a positive integer $x$
 follows $w$ if and only if this affine expression is an integer. This
 follows from the unique residue modulo $2^L$, or by induction on the
-first parity bit.
+first parity bit. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The identities are $T_U A=A T_U$, $T_{E_o}A=G T_{E_i}$,
 $T_U G=G T_U$, and $T_{H_o}G=G T_{H_i}$. In both exceptional input

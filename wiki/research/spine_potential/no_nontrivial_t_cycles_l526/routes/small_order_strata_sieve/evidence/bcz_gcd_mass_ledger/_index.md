@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger
@@ -41,3 +41,7 @@ sequence for d <= 20000 as the succinct-identity scan reports it and as
 this scan recomputes it. `aggregate_mass_bounds.json` carries
 `product_H_sha256_big_endian`, the digest of the computed
 2,084,082-bit product of all nontrivial `H_d` in big-endian bytes.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

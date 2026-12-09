@@ -3,7 +3,7 @@ name: research/models_computation/unit_return_trace
 title: "Integer-height literal unit-return traces"
 desc: "Literal height and phase constructions, exact mechanical-word exclusions, and open signed arithmetic boundary estimates."
 created: 2026-10-27T16:48:27Z
-updated: 2026-10-28T05:34:54Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Integer-height literal unit-return traces
@@ -87,7 +87,7 @@ Let \(V_H=\{3,5,\ldots,H\}\). With zero boundary data at 1 and above \(H\), seek
  w_H(n)-w_H(\operatorname{oddpart}(3n+1))=1\qquad(n\in V_H).
 \]
 
-A nonterminal cycle contained in \(V_H\) makes this impossible by telescoping. Conversely an acyclic finite graph gives the solution as the integer time to its first boundary hit. Therefore a uniform construction for every \(H\), using arithmetic rather than an assumed absence of cycles, would settle the target. This is an equivalent reformulation, not a referee-confirmed weaker keystone.
+A nonterminal cycle contained in \(V_H\) makes this impossible by telescoping. Conversely an acyclic finite graph gives the solution as the integer time to its first boundary hit. Therefore a uniform construction for every \(H\), using arithmetic rather than an assumed absence of cycles, would settle the target. This is an equivalent reformulation, not an independently confirmed weaker keystone.
 
 The first test at heights 255, 1023, 4095 and 16383 succeeds for production three and keeps upper exits separate from edges to 1. The maximum corrections are 17, 33, 61 and 68. All required cycle controls make the corresponding equation inconsistent. The value \(w_H(25)=7\), \(w_H(19)=6\) also shows why the correction is outside the failed width-four class, whose feature vectors coincide there.
 

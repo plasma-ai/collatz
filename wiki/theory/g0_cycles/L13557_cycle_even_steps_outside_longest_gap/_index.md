@@ -1,16 +1,13 @@
 ---
 name: theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap
 desc: |
-  The floor of L13534 counted by blocks of even steps, and what it
-  gives for cycles. In N steps from a start of at most N/5 bits,
-  either the even steps come in more than (log2 N)/100 blocks or they
-  are more than 2.25e-7 N 2^(-20 rho) with rho blocks. For a positive
-  cycle with K odd elements, the even elements outside its longest
-  block of even elements number at least (log2 K)^2/402 - 2500; and
-  when they are fewer than a power of K below 4/5, the cycle has about
-  (log2 K)^2/445 circuits or more. Unconditional, with explicit
-  constants, and empty below 2^1000. It rests on L13534 and on Rhin's
-  measure as L328 states it.
+  Block-counted form of L13534 and cycle corollaries. In N steps from <= N/5
+  bits, even steps either form > (log2 N)/100 blocks or exceed 2.25e-7 N
+  2^(-20 rho) with rho blocks. For a positive cycle with K odd elements, even
+  elements outside the longest even block number >= (log2 K)^2/402 - 2500; if
+  fewer than K^theta (theta < 4/5), circuits number roughly >= (log2 K)^2/445.
+  Unconditional with explicit constants (empty below 2^1000), from L13534 and
+  L328.
 tags: []
 sources: []
 id: L13557
@@ -42,7 +39,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L328, L13555]
 created: 2026-12-03T08:23:17Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap

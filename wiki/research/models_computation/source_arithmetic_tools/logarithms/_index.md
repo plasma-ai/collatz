@@ -5,7 +5,7 @@ desc: "A source-sensitive arithmetic sketch with exact primitive prices, seven a
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-30T01:37:21Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Fully priced logarithmic forms at one source
@@ -74,7 +74,7 @@ Its roots vary; its counterexample does not resolve the fixed-source target.
 [[research/models_computation/source_arithmetic_tools/logarithms/real_tails|The real-tail argument proves a lower-bound application but still needs a uniform asymptotic upper margin]].
 
 All new retained results have author standing. No uniform supplier for
-L527, L528 or the conjecture follows, and no referee-confirmed weaker
+L527, L528 or the conjecture follows, and no independently confirmed weaker
 keystone is asserted. The evidence is finite and re-runnable; changing
 the source between fixtures supplies no infinite ordinary original.
 

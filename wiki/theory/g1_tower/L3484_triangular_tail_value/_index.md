@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T19:03:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Triangular tails exclude positive rational seeds after every finite prefix
@@ -56,3 +56,7 @@ prefix transport are derived in the proof; no external value theorem is a
 premise. Executable examples check the construction and both multiplier
 comparisons. They do not replace the infinite argument or independently
 verify it.
+
+## Roadmap
+
+The stated triangular-tail and finite-prefix-splice exclusion is closed at author standing (tier 0; no independent review or Lean formalization). Transferring unbounded primitive bounds to shallow-burst and arbitrary H1 tails toward [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

@@ -5,7 +5,7 @@ desc: "Exact argument, ordinary guards, controls and limitations."
 tags: []
 sources: []
 created: "2026-10-27T16:30:00Z"
-updated: 2026-10-27T16:56:07Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Paid complete excursions can replenish without bound: proof
@@ -100,7 +100,7 @@ is even. Append that even guard, and choose n in this binary cylinder and
 n=6 mod103. The resulting m is integral and every asserted output bit is
 literal: the original m is integral, and the terminal relation makes the
 output word map integral. For an odd-affine shortcut word Z, integrality of
-T_Z(m) is precisely its binary parity-cylinder congruence. The actual
+T_Z(m) is precisely its binary parity-cylinder congruence. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The actual
 positive orbit therefore follows every bit of Z. The same reasoning
 applies to the entire paired prefix, not only its terminal state.
 Equivalently, invert the terminal affine relation from a sufficiently large

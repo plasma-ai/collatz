@@ -5,7 +5,7 @@ desc: "Guarded actual payments and three tested repairs leave the global native 
 tags: []
 sources: []
 created: 2026-10-28T14:30:00Z
-updated: 2026-10-28T23:28:55Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Native exit transport with an unchanged original price
@@ -354,7 +354,7 @@ justify a strictly cheaper covered switch. The hard input is native
 selection with the original-price bound. No source-free sign, rational
 shadow equality, fixed palette or finite-cylinder existence supplies
 it. The all-source assembly remains C-equivalent; there is no
-referee-confirmed strict weakening.
+independently confirmed strict weakening.
 
 ## Reproduction and standing
 

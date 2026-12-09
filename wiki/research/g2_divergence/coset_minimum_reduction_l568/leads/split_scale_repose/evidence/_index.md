@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/evidence
@@ -30,13 +30,12 @@ identities, Lemma W's bijection premise, the factorization identity,
 and every measured figure reproduce within stated tolerance. No
 outputs are committed; the figures regenerate on demand.
 
-`util/driver.py` and `util/verify.py` import `numpy`, which is not
-in the repository's dependency groups; `main.py` runs both under its
-own interpreter, so supply it on the command line. From the
-repository root:
+`util/driver.py` and `util/verify.py` import `numpy` (from the
+repository's `evidence` dependency group); `main.py` runs both under
+its own interpreter. From the repository root:
 
 ```sh
-uv run --no-sync --with numpy python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/evidence/main.py
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/evidence/main.py
 ```
 
 The battery takes about half a minute.

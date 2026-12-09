@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/alpha_survivor_cylinder_floor/evidence
@@ -38,3 +38,7 @@ a filed claim.
 - `periodic_cylinder.py` — all periods through 128 (`--max-period 128`),
   contraction inequality and buffer computation exact.
 - `cylinder_certificate.md` — the derivation the scripts check.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

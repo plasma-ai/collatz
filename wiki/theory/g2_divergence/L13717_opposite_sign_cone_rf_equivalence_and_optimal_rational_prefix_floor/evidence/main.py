@@ -28,12 +28,14 @@ mp: Any = _mp
 
 
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
-    """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
+    """Return True iff iv_val lies strictly inside (prefix, prefix + 1 ULP)."""
     dot = prefix_str.index('.')
     digits = len(prefix_str) - dot - 1
-    lo = mp.mpf(prefix_str)
-    hi = lo + mp.mpf(10) ** (-digits)
-    return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
+    scaled = int(prefix_str.replace('.', ''))
+    den = mp.iv.mpf(10**digits)
+    lo = mp.iv.mpf(scaled) / den
+    hi = mp.iv.mpf(scaled + 1) / den
+    return bool(lo < iv_val < hi)
 
 
 def shortcut_t_rat(x: Fraction) -> Fraction:
@@ -157,7 +159,6 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Clause (c): 2-run cap for m = 3..60 (when h = 1) and sharpness controls at m = 2, 3, 4
-    cap_f = math.log2(3.0) * (math.log2(3.0) - 1.0)
     cap_ok = True
     h1_count = 0
     for m_val in range(3, 61):
@@ -169,7 +170,7 @@ def main(argv: list[str] | None = None) -> int:
             cap_ok = False
         if h_val == 1:
             h1_count += 1
-            if not (d2 + 1 < cap_f * m_val):
+            if not bool(iv.mpf(d2 + 1) < cap_slope * m_val):
                 cap_ok = False
 
     # Sharpness controls: m = 2 -> 1/3 (g=1, h=1, d2+1=2 > 1.854); m = 3 -> 3/5 (h=2); m = 4 -> 1/15 (h=2)
@@ -192,17 +193,30 @@ def main(argv: list[str] | None = None) -> int:
 
     # 4. Clause (d): L13555(a) tube-margin inequalities
     tube_ok = True
+    log2_6 = iv.log(6) / ln2
     for m_val in (100, 200, 1000, 10000):
         d_val = 65536 * m_val
-        k_val = math.ceil(m_val * (5 * m_val + math.log2(2 * m_val + 2)) + 1)
-        lhs_k = k_val + 5 * m_val + math.log2(4 * (m_val + 1)) + 2
-        if not (lhs_k <= 6 * m_val * m_val < 1e-4 * m_val * d_val):
+        k_expr = iv.mpf(m_val) * (5 * m_val + iv.log(2 * m_val + 2) / ln2) + 1
+        k_lo = int(mp.ceil(k_expr.a))
+        k_hi = int(mp.ceil(k_expr.b))
+        if k_lo != k_hi:
             tube_ok = False
+        k_val = k_hi
+        lhs_k = iv.mpf(k_val + 5 * m_val + 2) + iv.log(4 * (m_val + 1)) / ln2
         if not (
-            0.00334 * m_val * d_val + m_val * math.log2(6.0) < 0.1984 * m_val * d_val
+            bool(lhs_k <= iv.mpf(6 * m_val * m_val))
+            and 6 * m_val * m_val * 10000 < m_val * d_val
         ):
             tube_ok = False
-        if not (0.2 * m_val * d_val + m_val * math.log2(6.0) < 0.2001 * m_val * d_val):
+        if not bool(
+            (iv.mpf(334) / 100000) * m_val * d_val + m_val * log2_6
+            < (iv.mpf(1984) / 10000) * m_val * d_val
+        ):
+            tube_ok = False
+        if not bool(
+            (iv.mpf(1) / 5) * m_val * d_val + m_val * log2_6
+            < (iv.mpf(2001) / 10000) * m_val * d_val
+        ):
             tube_ok = False
     chk.check(
         'Clause (d) L13555(a) tube-margin inequalities verified for m in {100, 200, 1000, 10000}',

@@ -5,7 +5,7 @@ desc: "Exact storage and mixed-switch costs isolate a uniform source-budget supp
 tags: []
 sources: []
 created: 2026-10-29T10:43:52Z
-updated: 2026-10-29T11:58:38Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Literal renewal by paid schedules of original rays
@@ -71,7 +71,7 @@ does not assert causal availability in the earlier endpoint bank.
 Links 1, 2 and 5 are elementary author arguments. Link 6 is conditional
 on the published theorem; its proof is not reconstructed or independently
 reviewed here. Link 3 defines a tested construction. Link 4 is unknown.
-The whole counterexample-conditioned supplier is not a referee-confirmed
+The whole counterexample-conditioned supplier is not an independently confirmed
 strictly weaker keystone. Combined with the consumer it excludes L528
 counterexamples; if L528 holds, its conditional assertion is vacuous.
 

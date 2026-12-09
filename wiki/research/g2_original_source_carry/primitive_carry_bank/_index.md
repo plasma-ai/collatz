@@ -5,7 +5,7 @@ desc: "Originally paid anchors, complete-depth counterfamilies and exact re-anch
 tags: []
 sources: []
 created: 2026-10-28T18:25:55Z
-updated: 2026-10-29T01:27:52Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original paid banks and primitive relative carries
@@ -89,7 +89,7 @@ $D(n)=\sup_{s\ge0}(3d(T^sn)-2s)$. Let $S$ consist of divergent H2 sources.
    D for the same selected original would close the consumer. A finite list
    of affine endpoints or unrelated source windows does not supply those
    hypotheses. The unrestricted minimum-conditioned supplier remains
-   L528-equivalent, with no referee-confirmed weaker keystone.
+   L528-equivalent, with no independently confirmed weaker keystone.
 
 The [[research/g2_original_source_carry/run_clearing/_index|variable-run
 instrument]] proves a state-dependent original price, including every carried

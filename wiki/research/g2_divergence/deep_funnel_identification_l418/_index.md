@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/deep_funnel_identification_l418
 desc: |
-  The one item L418's funnel identification owes: welding L548's f = 1
-  kernel identity, proved only at the power-of-three conductor
-  3^{2k_1}, to L419's S-unit-conductor coset family. Until a
-  conductor-transport or index-3 descent claim is filed, the weld only
-  names the same residual and is not an identity. L418 itself is
-  refuted as written (its registry predicate is false, and its
-  one-object identification was refuted as stated in L567's
-  verification); L419 is refuted as written too, with qualified
-  successor L568. The live work continues under L567; this collection
-  keeps the recorded door.
+  Open obligation of L418's funnel identification: welding L548's f = 1
+  kernel identity (proved only at conductor 3^{2k_1}) to L419's
+  S-unit-conductor coset family; without conductor-transport or index-3
+  descent claims, the weld names one residual without proving identity.
+  L418 is refuted as written (false registry predicate; identification
+  refuted in L567 verification), as is L419 (qualified successor L568).
+  Live work sits under L567; door retained here.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:26:52Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/deep_funnel_identification_l418

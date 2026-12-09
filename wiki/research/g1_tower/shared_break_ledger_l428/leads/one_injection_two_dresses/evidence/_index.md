@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/evidence
@@ -26,3 +26,6 @@ P3 as tested, probe.py checks the odd-bank and even-bank identities
 and the W-tameness/bank-floor equivalence with Fractions only, and
 prints the counts as JSON. Both mutation controls must fire on their
 one-step witnesses for a run to count; no run output is committed.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

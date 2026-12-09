@@ -1,18 +1,16 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L325 as of
-  2026-09-18: the reviewer's report (verdict refutation-failed on
-  the whole statement; six findings, none load-bearing) and the separate
-  grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
-  fresh-context sessions identified by role and model, with the reviewer's
-  two runnable legs, the eight planted controls as run and the grader's
-  spot-check; the record L325's tier 1 cited for the statement as it stood
-  before 2026-10-07.
+  Independent refutation-charge whole-claim review of L325 as of 2026-09-18,
+  by separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed on whole statement; six non-load-bearing
+  findings) with two runnable legs and eight planted controls, and grader's
+  grade (PASS; tier-1 acceptance, tier 2 declined) with spot-check. Record
+  cited by L325's tier 1 for the pre-2026-10-07 statement.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-11-11T02:56:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review

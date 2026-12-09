@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L3435]
 created: 2026-10-26T17:20:00Z
-updated: 2026-12-04T00:21:21Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3436_corner_determinantal_divisors
@@ -63,3 +63,7 @@ to the one original binary bank. No orbit, finite residue family, or
 rational approximation is substituted for that integer in the final
 norm argument. The actual constant-bank controls for 3x+1, 3x-1 and
 5x+1, and Delta(s)=9(s-7)/4096, are unaffected.
+
+## Roadmap
+
+The stated local corner-divisor identities and endpoint defects are closed at author standing (tier 0; no independent review or Lean formalization). Coupling local determinantal divisors to exact prefix transport with positive approximation margin in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/_index|the short-coset route]] remains open.

@@ -4,7 +4,7 @@ desc: "Moving the last odd input of a negative cycle pays an integral affine cha
 tags: []
 sources: []
 created: 2026-10-28T17:30:00Z
-updated: 2026-10-28T19:58:53Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/L9570_negative_cycle_z_transfer/_proof
@@ -18,7 +18,7 @@ congruence $2^b\mid3^a x+B_w$ is equivalent to that whole cylinder.
 For completeness, its reduction modulo two forces the first specified bit:
 the offset is odd exactly when that bit is one. Apply that first native step,
 divide the congruence by two, and repeat for the remaining suffix. This
-proves the equivalence inductively, also for negative $x$.
+proves the equivalence inductively, also for negative $x$. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The fixed word has an odd input, since division by $2^b$ fixes no negative
 integer. Thus its offset is positive. For the negative fixed point,

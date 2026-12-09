@@ -1,15 +1,12 @@
 ---
 name: theory/g0_cycles/L13552_low_head_return_count
 desc: |
-  In a nontrivial positive cycle of the shortcut map with K odd
-  elements, the odd elements whose next run of odd elements starts at a
-  value at most Y number at most 10 c Y^(19/20) L(K)^2 ln Y, with
-  c = 72/(ln 3)^3 < 54.31 and L(K) = max(ln K + 2/5, 10 ln 3); so for
-  K >= 2^4400 fewer than K^(24/25) of them return to a start at most
-  K, whatever the number of runs. One run that returns to the head y
-  has at most c L(K)^2 ln y elements. Conditional on Theorem 3 of
-  Bugeaud and Laurent (1996) at the prime 3; uses the count of L13496
-  (a). It is not shown to exclude a cycle that no other claim excludes.
+  In a nontrivial positive shortcut cycle with K odd elements, those whose
+  next odd run starts <= Y number <= 10 c Y^(19/20) L(K)^2 ln Y, with c =
+  72/(ln 3)^3 < 54.31 and L(K) = max(ln K + 2/5, 10 ln 3); for K >= 2^4400
+  fewer than K^(24/25) return to a start <= K. One run returning to y has <= c
+  L(K)^2 ln y elements. Conditional on Bugeaud-Laurent (1996) Theorem 3 at p =
+  3; uses L13496(a); does not yet exclude cycles not already excluded.
 tags: []
 sources:
   - Y. Bugeaud and M. Laurent, Minoration effective de la distance
@@ -41,7 +38,7 @@ tier: 0
 depends_on:
   - L13496
 created: 2026-12-03T05:50:30Z
-updated: 2026-12-06T05:04:04Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13552_low_head_return_count

@@ -4,7 +4,7 @@ desc: Exact binary complement identities, irrational phase recurrence, a paid po
 tags: []
 sources: []
 created: 2026-10-29T17:32:00Z
-updated: 2026-10-29T17:32:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L1571_geometric_defect_source_exclusion/_proof
@@ -164,7 +164,7 @@ Conversely, an integral endpoint of a proposed
 length \(\ell\) affine parity word forces every intermediate guard:
 the final divisibility modulo \(2^\ell\) reduces modulo two to the
 first prescribed parity. After that step, divide out its factor two
-and repeat. This is also checked for every finite evidence trajectory.
+and repeat. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This is also checked for every finite evidence trajectory.
 The exclusion of all integer \(y\) in particular excludes the
 positive native paths in these charts.
 

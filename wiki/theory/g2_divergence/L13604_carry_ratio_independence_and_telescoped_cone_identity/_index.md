@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: [L328, L591, L13555, L13602]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13604_carry_ratio_independence_and_telescoped_cone_identity
@@ -151,3 +151,8 @@ same-stride telescoped identity on six Collatz orbits (`27, 31, 63,
 `r in {2, 4, 8}`, and includes an exploratory small-`r` (`d = 1`)
 Stanley 3-AP-free LLL sanity check with a planted-witness positive
 control.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion.
+- [ ] Combine the carry-ratio floor and monotone multiplicative independence with an exact `Z in Z` integrality argument to resolve the general cone clause.

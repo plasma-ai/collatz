@@ -35,22 +35,22 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-07T08:18:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T06:56:03Z
 ---
 
 # theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_proof|_proof]]: Proof of L13578: exact head formula on single-big-gap words, inductive
-(V2) criterion for greedy run sequences, convergent Weyl-gap lemma,
-unconditional sharpness for all m >= 1, and effective asymptotic
-exactness >= 1 - 100/m for m >= 650 under L328.
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_proof|_proof]]: Proof of L13578: (V2)-rational Simons-de Weger ceiling, exact head formula
+on single-big-gap words, inductive (V2) criterion for greedy run sequences,
+convergent Weyl-gap lemma, unconditional sharpness for all m >= 1, and
+effective asymptotic exactness >= 1 - 100/m for m >= 650 under L328.
 
-[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/evidence/_index|evidence/]]: Exact integer cycle verification and 100-digit Decimal constant checks for
-L13578: uniform sharpness constants, explicit primitive (V2) witnesses for
-m = 1..13 (plus m = 14, 16, 18, 20, 22), and effective asymptotic exactness
-checks across m in [650, 1500].
+[[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/evidence/_index|evidence/]]: Exact integer cycle verification and 1500-bit flint.arb ball-arithmetic
+constant checks for L13578: uniform sharpness constants, explicit primitive
+(V2) witnesses for m = 1..13 (plus m = 14, 16, 18, 20, 22), and effective
+asymptotic exactness checks with certified floors L(m) across m in [650, 1500].
 
 ***
 
@@ -165,10 +165,7 @@ Simons–de Weger ceiling on `(V2)` rational cycles.
 ## Standing
 
 **Proved, tier 0 (author-recorded).** No tier-granting review record is
-filed in the corpus, and no Lean proof covers this claim. An independent
-second reader audited the proof line by line on 2026-12-07 and verified
-all constants and exact witnesses in 60-digit arithmetic
-(`refutation-failed`).
+filed in the corpus, and no Lean proof covers this claim.
 
 **Dependency roles.** Clause (a) has no claim dependencies. Clause (b)
 consumes

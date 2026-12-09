@@ -51,9 +51,12 @@ Runtime: ~0.1 s (--quick), ~0.3 s (default = full; the cost is the
 direct window maxima of leg 4 and the exhaustive legs 1 and 6).
 """
 
+from __future__ import annotations
+
 import random
 import sys
 from itertools import combinations, product
+from typing import Any
 
 from tools import Checker, evidence_parser
 from tools.core.dyadic import v2, vp
@@ -61,12 +64,12 @@ from tools.core.dyadic import v2, vp
 # ---------------------------------------------------------------- frame
 
 
-def step(y, d):
+def step(y: Any, d: Any) -> Any:
     """One signed shortcut step T_d on an integer (any sign)."""
     return y // 2 if y % 2 == 0 else (3 * y + d) // 2
 
 
-def C_of(V):
+def C_of(V: Any) -> Any:
     """C(V) = sum_i v_i 3^{sigma_i} 2^i via the append recursion."""
     c = 0
     for i, v in enumerate(V):
@@ -76,13 +79,12 @@ def C_of(V):
     return c
 
 
-def C_closed(V):
+def C_closed(V: Any) -> Any:
     """C(V) by the closed form (independent cross-check)."""
-    return sum(
-        V[i] * 3 ** sum(V[i + 1:]) * (1 << i) for i in range(len(V)))
+    return sum(V[i] * 3 ** sum(V[i + 1 :]) * (1 << i) for i in range(len(V)))
 
 
-def agreement(y, V, d, cap):
+def agreement(y: Any, V: Any, d: Any, cap: Any) -> Any:
     """Letters of agreement of W(y) with V^infinity, capped at cap."""
     A = len(V)
     for i in range(cap):
@@ -95,14 +97,15 @@ def agreement(y, V, d, cap):
 # ------------------------------------------------------- leg 1: Theorem H
 
 
-def check_theorem_h(checker, a_max):
+def check_theorem_h(checker: Checker, a_max: Any) -> None:
     """Both twins, all words A <= a_max, all |y| <= 40: H exact."""
     tested = 0
     ok = True
     for A in range(1, a_max + 1):
         for V in product((0, 1), repeat=A):
             C = C_of(V)
-            assert C == C_closed(V)
+            if not (C_closed(V) == C):
+                raise AssertionError('check failed: C == C_closed(V)')
             Delta = (1 << A) - 3 ** sum(V)
             for d in (1, -1):
                 for y in range(-40, 41):
@@ -116,20 +119,24 @@ def check_theorem_h(checker, a_max):
                     tested += 1
     checker.check(
         f'Theorem H exhaustive: v2(Delta y - d C) = agreement length, '
-        f'both twins, A <= {a_max}, |y| <= 40 ({tested} triples)', ok)
+        f'both twins, A <= {a_max}, |y| <= 40 ({tested} triples)',
+        ok,
+    )
 
 
 # ------------------------------------------------ leg 2: residue normal form
 
 
-def check_lemma_r(checker, a_max, a_prefix):
+def check_lemma_r(checker: Checker, a_max: Any, a_prefix: Any) -> None:
     """Bijectivity of V -> -d C 3^{-k} mod 2^A; prefix realization."""
     ok_bij = True
     for A in range(1, a_max + 1):
         Mod = 1 << A
         for d in (1, -1):
-            images = {(-d * C_of(V) * pow(3, -sum(V), Mod)) % Mod
-                      for V in product((0, 1), repeat=A)}
+            images = {
+                (-d * C_of(V) * pow(3, -sum(V), Mod)) % Mod
+                for V in product((0, 1), repeat=A)
+            }
             ok_bij &= len(images) == Mod
     ok_pre = True
     for A in range(1, a_prefix + 1):
@@ -142,13 +149,14 @@ def check_lemma_r(checker, a_max, a_prefix):
     checker.check(
         f'Lemma R: word -> residue mod 2^A bijective (A <= {a_max}, '
         f'both twins); classes realize their prefix (A <= {a_prefix})',
-        ok_bij and ok_pre)
+        ok_bij and ok_pre,
+    )
 
 
 # ------------------------------------------------------ leg 3: realization
 
 
-def check_lemma_f(checker, a_max):
+def check_lemma_f(checker: Checker, a_max: Any) -> None:
     """Rotation identity exact (A <= 12); itinerary of x_d(V) = V^inf."""
     ok_rot = True
     for A in range(1, 13):
@@ -174,13 +182,15 @@ def check_lemma_f(checker, a_max):
     checker.check(
         f'Lemma F: rotation identity exact (all words A <= 12); parity '
         f'itinerary of x_d(V) is V^infinity to 3A letters '
-        f'(A <= {a_max}, both twins)', ok_rot and ok_dyn)
+        f'(A <= {a_max}, both twins)',
+        ok_rot and ok_dyn,
+    )
 
 
 # --------------------------------------- leg 4: window-distance formula
 
 
-def ell_max_direct(V, d, b):
+def ell_max_direct(V: Any, d: Any, b: Any) -> Any:
     """max_n in [1, 2^b - 1] of v2(Delta n - d C); None = infinite."""
     C, A = C_of(V), len(V)
     Delta = (1 << A) - 3 ** sum(V)
@@ -193,7 +203,7 @@ def ell_max_direct(V, d, b):
     return best
 
 
-def ell_max_formula(V, d, b, prec_bits):
+def ell_max_formula(V: Any, d: Any, b: Any, prec_bits: Any) -> Any:
     """Zero-run formula from the bits of x = x_d(V); None = infinite."""
     C, A = C_of(V), len(V)
     Mod = 1 << prec_bits
@@ -207,12 +217,11 @@ def ell_max_formula(V, d, b, prec_bits):
     return b + v2(hi | (1 << (prec_bits - b)))
 
 
-def check_window_formula(checker, quick):
+def check_window_formula(checker: Checker, quick: bool) -> None:
     """Formula vs direct maximum, random + crafted words."""
     b, wlen, n_words = (8, 16, 60) if quick else (12, 24, 200)
     rng = random.Random(20260723)
-    words = [tuple(rng.randint(0, 1) for _ in range(wlen))
-             for _ in range(n_words)]
+    words = [tuple(rng.randint(0, 1) for _ in range(wlen)) for _ in range(n_words)]
     # crafted zero-class cases: itinerary prefixes of n0 = 2^b * odd
     crafted = []
     for j in (1, 3, 5):
@@ -237,16 +246,18 @@ def check_window_formula(checker, quick):
     checker.check(
         f'window-distance formula == direct maximum on [1, 2^{b} - 1] '
         f'({len(words)} seeded {wlen}-letter words, both twins; zero-class '
-        f'and cycle-word edge cases exact)', ok)
+        f'and cycle-word edge cases exact)',
+        ok,
+    )
 
 
 # --------------------------------------------- leg 5: Prop O witnesses
 
 
-def check_prop_o(checker):
+def check_prop_o(checker: Checker) -> None:
     """Identical depth-s packages, opposite truth, both twins."""
     v17 = (1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0)
-    C17, D17 = C_of(v17), (1 << 11) - 3 ** 7
+    C17, D17 = C_of(v17), (1 << 11) - 3**7
     ok = C17 == 2363 == 17 * 139 and D17 == -139
     ok &= -1 * C17 == D17 * 17  # x_{-1}(V17) = 17 exactly
     # 17 closes its orbit in 11 steps
@@ -259,8 +270,7 @@ def check_prop_o(checker):
     ok &= C_of(v10) == 1 and (1 << 2) - 3 == 1  # x_{+1} = 1, 2-cycle
     ok &= step(step(1, 1), 1) == 1
     for s in range(7, 13):
-        for (x, V, d, C, Delta) in ((17, v17, -1, C17, D17),
-                                    (1, v10, 1, 1, 1)):
+        for x, V, d, C, Delta in ((17, v17, -1, C17, D17), (1, v10, 1, 1, 1)):
             twin = x + (1 << s)
             # identical depth-s residues, identical truncated agreement
             ok &= x % (1 << s) == twin % (1 << s)
@@ -274,13 +284,14 @@ def check_prop_o(checker):
         'Prop O: depth-s packages of {17} vs {17 + 2^s} (d = -1) and '
         '{1} vs {1 + 2^s} (d = +1) identical for s = 7..12; truth '
         'differs (exact orbits close; shifted points agree exactly s)',
-        ok)
+        ok,
+    )
 
 
 # ------------------------------------------------- leg 6: O2 wild primes
 
 
-def run_multiset(w, N):
+def run_multiset(w: Any, N: Any) -> Any:
     """Multiset of maximal constant runs of the pointed word's bits."""
     bits = [1 if i in set(w) else 0 for i in range(N)]
     runs, cur, ln = [], bits[0], 1
@@ -294,27 +305,33 @@ def run_multiset(w, N):
     return tuple(sorted(runs))
 
 
-def S_of(w, K):
+def S_of(w: Any, K: Any) -> Any:
     """Pointed-word sum S_w = sum_{i<K} 3^{K-1-i} 2^{s_i}."""
-    return sum(3 ** (K - 1 - i) * 2 ** s for i, s in enumerate(w))
+    return sum(3 ** (K - 1 - i) * 2**s for i, s in enumerate(w))
 
 
-def check_o2(checker, p_max):
-    """p = 5 exact counterexample; sweep of all wild primes <= p_max."""
+def check_o2(checker: Checker, p_max: Any) -> None:
+    """P = 5 exact counterexample; sweep of all wild primes <= p_max."""
     wa, wb = (0, 1, 4, 5), (0, 1, 3, 4)
-    ok = (run_multiset(wa, 7) == run_multiset(wb, 7)
-          and S_of(wa, 4) == 125 and S_of(wb, 4) == 85
-          and vp(125, 5) == 3 and vp(85, 5) == 1)
-    primes = [p for p in (5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41,
-                          43, 47, 53, 59) if p <= p_max]
+    ok = (
+        run_multiset(wa, 7) == run_multiset(wb, 7)
+        and S_of(wa, 4) == 125
+        and S_of(wb, 4) == 85
+        and vp(125, 5) == 3
+        and vp(85, 5) == 1
+    )
+    primes = [
+        p
+        for p in (5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59)
+        if p <= p_max
+    ]
     found = set()
     for K in range(2, 9):
         for N in range(K + 1, 2 * K + 2):
             groups = {}
             for rest in combinations(range(1, N), K - 1):
-                w = (0,) + rest
-                groups.setdefault(run_multiset(w, N), []).append(
-                    S_of(w, K))
+                w = (0, *rest)
+                groups.setdefault(run_multiset(w, N), []).append(S_of(w, K))
             for Ss in groups.values():
                 if len(Ss) < 2:
                     continue
@@ -328,18 +345,21 @@ def check_o2(checker, p_max):
         f'run multisets); every wild prime p <= {p_max} has a same-cell '
         f'equal-multiset pair with different v_p within K <= 8 '
         f'({len(found)}/{len(primes)} witnessed)',
-        ok and len(found) == len(primes))
+        ok and len(found) == len(primes),
+    )
 
 
 # --------------------------------------------------------------- main
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L219: the halo law v2(Delta y - d C) = word-agreement '
         'length, its lemmas, the window-distance formula, the '
         'depth-blindness witnesses, and the wild-prime O2 legs, in '
-        'exact arithmetic.').parse_args()
+        'exact arithmetic.'
+    ).parse_args()
     quick = arguments.quick
     checker = Checker()
     check_theorem_h(checker, 6 if quick else 8)

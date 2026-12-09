@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # One literal source and the normal quadratic consumer
@@ -126,7 +126,7 @@ an escaping form with log2 ||A||_w <= (gamma-epsilon)m+o(m), for one fixed
 epsilon>0 along the orbit. Equations (1) and this upper bound would contradict
 each other for large m. Thus the conditional supplier implies L527 and is
 vacuous if L527 holds. It is target-equivalent at the actual-H1 conditional
-scope, not a referee-confirmed weaker K. There is no counterexample satisfying
+scope, not an independently confirmed weaker K. There is no counterexample satisfying
 the actual-H1 hypotheses.
 
 The polynomial source bound agrees with

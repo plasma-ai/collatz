@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:25:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free
@@ -65,8 +65,8 @@ updated: 2026-09-17T09:33:17Z
 
 ***
 
-Run: `python3 main.py --quick` (base table + j = 8, ~5 min) or
-`python3 main.py` (full, ~15-20 min; the j = 10..13 samples dominate).
+Run: `uv run --no-sync python wiki/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/main.py --quick` (base table + j = 8, ~5 min) or
+`uv run --no-sync python wiki/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/main.py` (full, ~15-20 min; the j = 10..13 samples dominate).
 Exit 0 iff every check passes; output under `output/`. The drivers in
 `util/` are the instruments of record for the depth-free frame; the
 samplers are deterministic (fixed LCG seeds), so reproduction is

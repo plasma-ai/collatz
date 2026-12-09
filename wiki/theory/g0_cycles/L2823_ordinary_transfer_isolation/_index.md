@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L2786]
 created: 2026-10-28T23:34:10Z
-updated: 2026-10-28T23:34:10Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2823_ordinary_transfer_isolation
@@ -40,3 +40,7 @@ or Lean warrant is claimed. The ordinary corollary is conditional on the logarit
 The [[theory/g0_cycles/L2823_ordinary_transfer_isolation/_proof|proof gives the exact reduction and scope]].
 The [[research/g0_cycles/nonaffine_words/source_constraints/evidence/_index|shared executable evidence checks its finite inputs and literal controls]].
 The [[research/g0_cycles/nonaffine_words/source_constraints/_index|whole-source sketch keeps ordinary coverage open]].
+
+## Roadmap
+
+The stated algebraic isolation criteria and conditional ordinary corollary are closed at author standing (tier 0; no independent review or Lean formalization). Discharging unrestricted ordinary-source coverage in [[research/g0_cycles/nonaffine_words/source_constraints/_index|the whole-source sketch]] remains open.

@@ -2,22 +2,17 @@
 name: theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/report
 title: "Refutation review of claim L13548: an explicit lower density for the Collatz basin of 1 (entropy route)"
 desc: |
-  Refutation-charge whole-claim review of L13548 (the explicit lower
-  density of the entropy route), examined 2026-12-03 by a fresh-context
-  reviewer (Claude Opus 5.5), not the author. Attacks: the floor 1/30 on
-  every lift of one cylinder, by analysis and by computation; the joint
-  mixing and the telescoping floor of Section 14; the routing count, the
-  first hit, the local limit and the order of limits; the use of L13549;
-  and every constant of the statement in exact arithmetic. The kernels,
-  the profile and the start-up sum are recomputed by routes of the
-  reviewer's own. Findings: nine, none a defect of the proof; among them
-  thin margins of the finite inputs, two appeals to a section outside the
-  subject that are not needed, and an overstated check label. Verdict:
-  refutation-failed, on the reading that L13549 holds as stated.
+  Refutation-charge whole-claim review of L13548 (entropy-route lower
+  density), examined 2026-12-03 by a fresh-context non-author reviewer.
+  Attacks: 1/30 lift floor; Section 14 joint mixing and telescoping; routing
+  count, first hit, local limit, and limit order; L13549 use; exact constant
+  arithmetic; and independent kernel/profile/start-up recomputation. Nine
+  non-proof findings (thin margins, unneeded section appeals, overstated
+  label). Verdict: refutation-failed (given L13549).
 tags: []
 sources: []
 created: 2026-12-03T04:20:49Z
-updated: 2026-12-03T04:20:49Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of claim L13548: an explicit lower density for the Collatz basin of 1 (entropy route)

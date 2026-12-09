@@ -49,7 +49,7 @@ tier: 0
 depends_on:
   - L30
 created: 2026-07-29T00:00:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T06:56:00Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form
@@ -247,6 +247,50 @@ which declared those three as consumed premises; the difference changes no
 statement and no proof step.  L30, the one consumed premise, reads tier 1
 on the refutation review filed under its `evidence/verify/`.
 
+**Open defects before tier 1 (fresh blind review, 2026-12-09).** A fresh-context
+blind refutation review (not filed for tier assertion) returned **proof
+defective; statement unresolved**, confirming the core symbolic lemmas on
+$\mathbb{Z}$ while identifying five concrete defects (`F1`–`F5`) that must be
+repaired before a fresh independent review can warrant tier 1:
+
+- **F1 (undefined D1–D3 interface and proof-vs-evidence mismatch):** `statement:`
+  and `_proof.md` never define the D1–D3 transported generators (`GEN_B`,
+  `GEN_C_+`, `GEN_C_-`), $P_+$, or $\tau_{0(2),1(2)}$, and never prove edge
+  inclusion or twin negation-conjugation ($N \circ \text{GEN\_B} \circ N = \text{GEN\_B}$,
+  $N \circ \text{GEN\_C}_+ \circ N = \text{GEN\_C}_-$) for the transported
+  subset. Moreover, `_proof.md`'s Clause (iii) asserts full functional-graph
+  edges with slopes $\{1/2, 3/2\}$ and cycle holonomy $3^k/2^E$, whereas
+  `evidence/util/cyclic_probe.py`'s partial-involution graph
+  $\langle \text{GEN\_B}, \text{GEN\_C}_+ \rangle$ has slopes
+  $\{1/2, 2/3, 1, 3/2, 2\}$ and omits cycle edges on $\{0\}$, $\{-1\}$,
+  $\{-5, -7, -10\}$, and the 11-cycle $\{-17, \dots, -34\}$, shattering them
+  into finite trees with trivial holonomy $1$.
+- **F2 (Clause (ii) codomain clash):** `statement:` and `_proof.md` define the
+  positive-ray mark as a boolean bit (`false` on `[0^\infty]`) yet equate it
+  to $c\,\operatorname{sgn}(2^E - 3^k) \in \{+1, -1\}$ (evaluating to `-1`, not
+  `false`, at $c = +1, K = \{-1\}$); the boolean predicate is $c(2^E - 3^k) > 0$
+  for $k \ge 1$, `false` for $k = 0$, and $u > 0$ on aperiodic classes.
+- **F3 (underspecified invariant domain and inverted $\tau_{0(2),1(2)}$ role):**
+  Clauses (iii) and (v) do not specify the category/domain of marked-interface
+  structures (over $c \in \{+1, -1\}$ alone, $\mathcal{I}_{+1} = \mathcal{I}_{-1}$
+  renders Clause (iii) vacuous via $c$ and Clause (v) trivial on a singleton),
+  and `_proof.md`'s literal integer-name reconstruction of $\mathbb{Z}$ also
+  reconstructs $\tau_{0(2),1(2)}$; excluding $\tau_{0(2),1(2)}$ is actually
+  needed for Clauses (iv)–(v) (since $\text{GEN\_A}(0) = 1$ breaks twin
+  isomorphism), not Clause (iii).
+- **F4 (`_proof.md` extraction hygiene and undeclared citations):** `_proof.md`
+  cites `L30(ii)` (though Lemma 3's $\nu_2$ proof is self-contained), uses
+  undefined external labels (`L526`, `L529`, `L315`) in Corollary A, and embeds
+  standing/grade references (`verification_record.md`, `evidence/verify/grade.md`)
+  inside the proof file.
+- **F5 (evidence harness defects):** `evidence/util/full_interface_probe.py`
+  neutralizes its zero-component mark check with `or base == 0` (passing
+  `(n=5, base=0)`), tests inline snippets rather than its real check functions
+  in mutations 1–4, and retains dead code `eventually_periodic()`;
+  `evidence/util/cyclic_probe.py`'s sharpness test checks `shortcut(1, ±1)`
+  rather than an interface invariant; and `evidence/main.py` spawns child
+  scripts without forwarding `-O` while recording `"optimized_mode_safe": True`.
+
 ## Roadmap
 
 - [x] Retain the sharp global sign bit and prove pair-form classification on
@@ -256,10 +300,15 @@ on the refutation review filed under its `evidence/verify/`.
 - [x] Replace the absent scratch-only checks with committed runnable primary
   evidence.
 - [x] Charge the whole full-interface statement to an independent verifier.
-- [ ] Tier 1 needs a repaired assignment, a fresh blind whole-statement
-  refutation review under the current extraction cut, and a valid independent
-  grade of it. The existing full-statement review is graded void and warrants
-  no tier.
+- [ ] Resolve blind-review findings `F1`–`F5` above (explicit D1–D3 generator
+  definitions and reconciliation of Clause (iii) with the transported edge
+  graph, Clause (ii) boolean codomain fix, explicit invariant domain and
+  $\tau_{0(2),1(2)}$ role in Clauses (iii)–(v), `_proof.md` standing/citation
+  cleanup, and `evidence/` harness fixes).
+- [ ] Tier 1 needs a repaired statement/proof/evidence subject, a repaired
+  assignment, a fresh blind whole-statement refutation review under the current
+  extraction cut, and a valid independent grade of it. The existing
+  full-statement review is graded void and warrants no tier.
 - [ ] The stronger non-tautology/walling inference is not this claim's
   obligation: the commissioning door records that its bar's clause (1)(iii)
   is not adjudicable as an extensional condition, and the remaining call

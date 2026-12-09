@@ -1,16 +1,13 @@
 ---
 name: theory/wall/wallb/connector/L402_am3_arrival_lock
 desc: |
-  L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
-  arrival mantissa is word-determined mod 3^o(s), proved in-tree
-  by the plus lane's affine transport and checked exhaustively;
-  and past the index (1/(L3 - 1)) log2 y_0, at the exact
-  coefficient, the mantissa is the canonical representative of its
-  class in [1, 3^o(s)), proved in-tree because an even step
-  multiplies y = x + 1 by at most 2/3. Open, not proved in this
-  tree (author-recorded): the GRQ-3 widening, and the reading of
-  the v3 wall as x2-x3 coset equidistribution. Map: T, plus lane,
-  per L336's setting.
+  L402 (Theorem AM-3, 3-adic arrival-mantissa lock): every arrival mantissa is
+  word-determined mod 3^o(s) (proved in-tree by plus-lane affine transport and
+  checked exhaustively), and past (1/(L3 - 1)) log2 y_0 it equals the
+  canonical representative in [1, 3^o(s)) (proved in-tree since even steps
+  multiply y = x + 1 by <= 2/3). Open, author-recorded (unproved in-tree):
+  GRQ-3 widening and v3-wall coset-equidistribution reading. Map: T, plus lane
+  (L336 setting).
 tags: []
 sources: []
 id: L402
@@ -53,7 +50,7 @@ tier: 0
 depends_on:
   - L336
 created: 2026-07-24T12:15:00Z
-updated: 2026-12-02T21:29:29Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock
@@ -68,14 +65,12 @@ is below 3^o(s) from the index log2(y_0)/(log2 3 - 1) on. Clauses
 (iii) and (iv) are the statement's open part and are not proved
 here.
 
-[[theory/wall/wallb/connector/L402_am3_arrival_lock/evidence/_index|evidence/]]: Machine evidence for L402 (i) and (ii). The word-determination
-congruence -- 2^(s+v_s) m_s mod 3^o(s) constant on every realized
-parity-word class -- checked exhaustively over all odd starts
-3 <= x_0 < 400000 at s = 12 and 16 (--quick: 3 <= x_0 < 60000,
-s = 12). The canonicalization -- the bound on y_s, the mantissa
-below 3^o(s) under the condition of the proof, and no mantissa at
-or above 3^o(s) past the threshold -- at every index up to 64 of
-every odd start below 100000 (--quick: below 10000).
+[[theory/wall/wallb/connector/L402_am3_arrival_lock/evidence/_index|evidence/]]: Machine evidence for L402 (i)-(ii): word-determination congruence (2^(s+v_s)
+m_s mod 3^o(s) constant on every realized parity-word class) checked
+exhaustively over odd starts 3 <= x_0 < 400000 at s = 12, 16 (--quick: <
+60000, s = 12); canonicalization (y_s bound, mantissa < 3^o(s) under proof
+condition, none >= 3^o(s) past threshold) checked at every index <= 64 of
+all odd starts < 100000 (--quick: < 10000).
 
 ***
 

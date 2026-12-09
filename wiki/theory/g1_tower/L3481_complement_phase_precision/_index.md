@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T16:03:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Precision lost by a shared complementary-phase approximation
@@ -64,3 +64,7 @@ records the finite tests and the repaired construction.
 Read the exposed proof. The finite research fixtures have a separate checker
 linked from the phase auxiliary note; they illustrate the construction and
 are not a finite reduction of this all-order theorem.
+
+## Roadmap
+
+The stated min-plus order identity and shared-approximation content loss are closed at author standing (tier 0; no independent review or Lean formalization). Obtaining additional divisibility gain or an alternative nonlinear construction in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/phase_auxiliaries|the phase-auxiliary analysis]] remains open.

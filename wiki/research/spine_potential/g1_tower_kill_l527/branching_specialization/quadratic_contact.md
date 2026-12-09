@@ -5,7 +5,7 @@ desc: "A complete quadratic count pays explicit growing Thue-Morse branch costs;
 tags: []
 sources: []
 created: 2026-10-28T06:20:00Z
-updated: 2026-10-28T10:22:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Quadratic contact, growing branches, and prescribed images
@@ -223,5 +223,5 @@ univariate count does not transfer directly. The
 nonetheless supplies a degree-at-most-two image with positive paid margin
 for every complete critical profile. Original-bank escape remains open;
 the [[research/spine_potential/g1_tower_kill_l527/branching_specialization/specialized_arithmetic|mixed-contact and conjugate repairs]]
-state the precise arithmetic class and denominator costs. The hardest sufficient estimate is not claimed to be a
-referee-confirmed weaker keystone than L527.
+state the precise arithmetic class and denominator costs. The hardest sufficient estimate is not claimed to be an
+independently confirmed weaker keystone than L527.

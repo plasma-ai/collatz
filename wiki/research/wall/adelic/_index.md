@@ -1,18 +1,17 @@
 ---
 name: research/wall/adelic
 desc: |
-  The adelic family: the wall stated place by place -- the ledger of R =
-  2^N 3^{-K} - 1 spends the places 2 and 3 in full per word, the
-  dichotomy theorem with its certified void and the halo law tie 2-adic
-  valuation to word agreement, anti-collision at the place 2 makes the
-  ultrametric half exact, and deep agreement forces genuine cycles.
-  Consequence: irrationality-measure improvements and linear forms in
-  logarithms gain nothing for per-word exclusion at the wedge, since the
-  frame never needs a lower bound on Lambda; open are the wild places.
+  The adelic family: wall stated place by place -- ledger of R = 2^N
+  3^{-K} - 1 spends places 2 and 3 in full per word, dichotomy theorem
+  (with certified void) and halo law tie 2-adic valuation to word
+  agreement, place-2 anti-collision makes the ultrametric half exact, and
+  deep agreement forces genuine cycles. Consequence: irrationality
+  measures and linear forms in logarithms gain nothing for per-word wedge
+  exclusion (never needs Lambda lower bound); wild places stay open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/adelic

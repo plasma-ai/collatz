@@ -4,7 +4,7 @@ desc: "Subtracting two affine word identities proves full-guard invariance and t
 tags: []
 sources: []
 created: 2026-10-26T22:10:27Z
-updated: 2026-10-26T22:10:27Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6022_word_preserving_transplant/_proof
@@ -25,7 +25,7 @@ and its endpoint is \(x\).
 Two integers share their first \(M\) parity bits exactly when
 they agree modulo \(2^M\). The forward direction follows by
 subtracting their affine word identities; the reverse follows
-bit by bit because odd multipliers preserve binary valuation.
+bit by bit because odd multipliers preserve binary valuation. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 This applies to negative integers too. Consequently \(-c\)
 has the same word as \(Y\) exactly when \(c\equiv-Y\pmod{2^M}\),
 and its endpoint is

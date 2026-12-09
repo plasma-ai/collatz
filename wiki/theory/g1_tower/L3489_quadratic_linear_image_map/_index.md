@@ -29,7 +29,7 @@ tier: 0
 depends_on:
   - L3480
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T21:16:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Quadratic sections preserve their image in a linear carry kernel
@@ -47,3 +47,7 @@ The map preserves the actual evaluated pair, its full gcd and its positive-integ
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|signed-value research argument locates this result in the whole-target sketch]]. The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/evidence/_index|re-runnable exact evidence checks the declared finite domains and controls]]. Finite computations do not replace the general proof or establish a cofinal H1 gain.
 
 **Verification record.** The statement and proof are author-recorded. The linked checker reconstructs the finite examples with integer and rational arithmetic; it confers no independent verification tier.
+
+## Roadmap
+
+The stated integral image-preserving map and conditional quadratic lift-norm ceiling are closed at author standing (tier 0; no independent review or Lean formalization). Relating the evaluated height to the coefficient lift norm and discharging the uniform reciprocal hypothesis in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|the signed-values sketch]] remain open.

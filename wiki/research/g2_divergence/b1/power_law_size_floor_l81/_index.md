@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/b1/power_law_size_floor_l81
 desc: |
-  Strengthening L81's bad-set size floor N_B(x) >= (1/4)
-  (x/(3m+1))^(9/40), which any root-uniform predecessor floor lifts
-  through the same floor-agnostic mod-3 bridge. The theta_ladder door
-  consumes sharper rungs (L104 at 27/64, up to L191 at 41/64); the
-  density_clash door aims at theta -> 1 (positive lower density of B),
-  which would clash only with a zero-density ceiling on B -- itself
-  open, the gap L9 leaves -- and is fenced by the covariance
-  obstruction and the two-track witness, with excursion control the
-  named +1-specific candidate input.
+  Strengthening L81's bad-set floor N_B(x) >= (1/4) (x/(3m+1))^(9/40),
+  lifted by any root-uniform predecessor floor via the floor-agnostic
+  mod-3 bridge. theta_ladder consumes sharper rungs (L104 at 27/64 to L191
+  at 41/64); density_clash aims at theta -> 1 (positive lower density of
+  B), clashing only with open density(B) = 0 (L9's gap), fenced by
+  covariance obstruction and two-track witness, with excursion control as
+  +1-specific candidate input.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/power_law_size_floor_l81

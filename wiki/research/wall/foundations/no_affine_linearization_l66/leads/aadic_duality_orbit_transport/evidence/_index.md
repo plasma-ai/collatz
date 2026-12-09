@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:24:07Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/evidence
@@ -49,3 +49,7 @@ page.
 File names. `collision_components.py` is the verifier's leg filed under the name
 of what it checks; its docstring and printed sentinels name the subject rather
 than the batch label it was frozen with, and no check was edited.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/evidence
@@ -26,3 +26,6 @@ probe.py builds the deterministic CRT hop schedule, verifies its
 tallies the refill totals against the record-only telescoping
 control; FORMULATION freezes the finite-prefix scope. No output is
 committed; re-run `python3 probe.py` and require exit 0.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

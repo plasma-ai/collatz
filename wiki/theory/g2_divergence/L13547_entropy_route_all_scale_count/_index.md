@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13547_entropy_route_all_scale_count
 desc: |
-  The all-scale count of the entropy route, as a claim: for every
-  X > 0 and every target t prime to 3, at least
-  floor(X / (t^(21/10) D_all)) odd n < X reach t within
-  10.46 log(n/t) ordinary steps and 3.4881 log(n/t) Syracuse steps,
-  with D_all = 2^(71 + (21/10) K) < 2^(2^(2^19)). Conditional on one
-  imported exponential-sum bound, through L13549, and on two lemmas of
-  Lau's preprint. The proof is the route's Sections 2 to 8 and 10 to
-  13, with clause (a) of L13549. A fresh-context review and a separate
-  grade are filed: tier 1, for the implication from the imported
-  statements to the statement, while L13549 stands at tier 1.
+  All-scale entropy-route count: for every X > 0 and target t coprime to 3, >=
+  floor(X / (t^(21/10) D_all)) odd n < X reach t within 10.46 log(n/t)
+  ordinary steps and 3.4881 log(n/t) Syracuse steps, with D_all = 2^(71 +
+  (21/10) K) < 2^(2^(2^19)). Conditional on one imported exponential-sum bound
+  via L13549(a) and two lemmas of Lau's preprint (Sections 2-8, 10-13).
+  Fresh-context review and grade filed: tier 1 for the implication while
+  L13549 stands at tier 1.
 tags: []
 sources:
   - Joseph Vandehey, Differencing methods for Korobov-type exponential
@@ -41,7 +38,7 @@ status: proved
 tier: 1
 depends_on: ["L13549"]
 created: 2026-12-03T01:20:00Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13547_entropy_route_all_scale_count

@@ -223,7 +223,7 @@ def _lint_generated(root: pathlib.Path) -> list[str]:
             issues.append(
                 f'{where}:1: missing generated {label} (run `collatz ledger`)'
             )
-        elif path.read_text(encoding='utf-8') != views[name]:
+        elif path.read_bytes() != views[name].encode('utf-8'):
             issues.append(f'{where}:1: stale generated {label} (run `collatz ledger`)')
     # return the findings
     return issues
@@ -1025,7 +1025,12 @@ def _manifest_rows(
     row. A missing ``compiler`` is never read as an empty list.
     """
     # parse the JSON (the declarations reader has already vetted the object)
-    data = json.loads(path.read_text(encoding='utf-8'))
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except UnicodeDecodeError as e:
+        return {}, {}, [f'{LEAN_MANIFEST}:1: not UTF-8 text ({e.reason})']
+    except json.JSONDecodeError as e:
+        return {}, {}, [f'{LEAN_MANIFEST}:1: malformed JSON ({e})']
     rows = data.get('claims')
     if not isinstance(rows, list):
         return {}, {}, [f'{LEAN_MANIFEST}:1: claims must be a list of claim rows']
@@ -1091,6 +1096,8 @@ def _manifest_declarations(path: pathlib.Path) -> set[str]:
     # parse the JSON
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
+    except UnicodeDecodeError as e:
+        raise ValueError(f'not UTF-8 text ({e.reason})') from e
     except json.JSONDecodeError as e:
         raise ValueError(f'malformed JSON ({e})') from e
     # unwrap the declarations array of the object form

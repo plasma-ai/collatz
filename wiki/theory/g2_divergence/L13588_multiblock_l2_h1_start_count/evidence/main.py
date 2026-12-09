@@ -2,22 +2,24 @@
 
 from __future__ import annotations
 
-import cmath
-import math
 import random
 import sys
-from decimal import Decimal, localcontext
 from fractions import Fraction
+
+from flint import acb, arb, ctx
 
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
 
-def _dec_log2(x: Decimal) -> Decimal:
-    return x.ln() / Decimal(2).ln()
+
+def _arb_log2(x: arb) -> arb:
+    return x.log() / LN2
 
 
-def _dec_h2(x: Decimal) -> Decimal:
-    return -x * _dec_log2(x) - (Decimal(1) - x) * _dec_log2(Decimal(1) - x)
+def _arb_h2(x: arb) -> arb:
+    return -x * _arb_log2(x) - (1 - x) * _arb_log2(1 - x)
 
 
 def _parity_word_and_numerator(x: int, length: int) -> tuple[tuple[int, ...], int]:
@@ -56,56 +58,58 @@ def _terras_residue(word: tuple[int, ...]) -> int:
 
 
 def check_constants(chk: Checker) -> None:
-    """Certify s*, (5/7) s*, 2 s* - 1, four-piece limit, and beta_0 in 100-digit Decimal."""
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = _dec_log2(Decimal(3))
-        p = Decimal(1) / alpha
-        q = (p - Decimal(2) / Decimal(5)) / (Decimal(3) / Decimal(5))
-        s_star = (Decimal(3) / Decimal(5)) * _dec_h2(q)
-        sawtooth_exp = (Decimal(5) / Decimal(7)) * s_star
-        beta_h1 = Decimal(2) * s_star - Decimal(1)
-        four_piece = (Decimal(4) * s_star - Decimal(3) / Decimal(5)) / Decimal(3)
+    """Certify s*, (5/7) s*, 2 s* - 1, four-piece limit, and beta_0 in 256-bit flint.arb."""
+    alpha = _arb_log2(arb(3))
+    p = 1 / alpha
+    q = (p - arb(2) / 5) / (arb(3) / 5)
+    s_star = (arb(3) / 5) * _arb_h2(q)
+    sawtooth_exp = (arb(5) / 7) * s_star
+    beta_h1 = 2 * s_star - 1
+    four_piece = (4 * s_star - arb(3) / 5) / 3
 
-        chk.check(
-            's* enclosure',
-            Decimal('0.5768506779') < s_star < Decimal('0.5768506780'),
-            f's*={str(s_star)[:18]}',
-        )
-        chk.check(
-            '(5/7) s* enclosure and < 1/2',
-            Decimal('0.4120361985') < sawtooth_exp < Decimal('0.4120361986')
-            and sawtooth_exp < Decimal('0.5'),
-            f'(5/7)s*={str(sawtooth_exp)[:18]}',
-        )
-        chk.check(
-            '2 s* - 1 enclosure',
-            Decimal('0.1537013559') < beta_h1 < Decimal('0.1537013560'),
-            f'2s*-1={str(beta_h1)[:18]}',
-        )
-        chk.check(
-            'four-piece separate-moment limit enclosure',
-            Decimal('0.56913423') < four_piece < Decimal('0.56913424'),
-            f'(4s*-3/5)/3={str(four_piece)[:18]}',
-        )
+    chk.check(
+        's* enclosure',
+        bool(arb(5768506779) / 10**10 < s_star)
+        and bool(s_star < arb(5768506780) / 10**10),
+        f's*={float(s_star.mid()):.12f}',
+    )
+    chk.check(
+        '(5/7) s* enclosure and < 1/2',
+        bool(arb(4120361985) / 10**10 < sawtooth_exp)
+        and bool(sawtooth_exp < arb(4120361986) / 10**10)
+        and bool(sawtooth_exp < arb(1) / 2),
+        f'(5/7)s*={float(sawtooth_exp.mid()):.12f}',
+    )
+    chk.check(
+        '2 s* - 1 enclosure',
+        bool(arb(1537013559) / 10**10 < beta_h1)
+        and bool(beta_h1 < arb(1537013560) / 10**10),
+        f'2s*-1={float(beta_h1.mid()):.12f}',
+    )
+    chk.check(
+        'four-piece separate-moment limit enclosure',
+        bool(arb(56913423) / 10**8 < four_piece)
+        and bool(four_piece < arb(56913424) / 10**8),
+        f'(4s*-3/5)/3={float(four_piece.mid()):.12f}',
+    )
 
-        # Unique root beta_0 of (1 - beta) H2((p - beta)/(1 - beta)) / (1 + beta) = 1/2
-        def g(beta: Decimal) -> Decimal:
-            y = (p - beta) / (Decimal(1) - beta)
-            return (Decimal(1) - beta) * _dec_h2(y) / (Decimal(1) + beta)
+    # Unique root beta_0 of (1 - beta) H2((p - beta)/(1 - beta)) / (1 + beta) = 1/2
+    def g(beta: arb) -> arb:
+        y = (p - beta) / (1 - beta)
+        return (1 - beta) * _arb_h2(y) / (1 + beta)
 
-        lo = Decimal('0.32999539')
-        hi = Decimal('0.32999540')
-        half = Decimal('0.5')
-        chk.check(
-            'beta_0 bracketed in (0.32999539, 0.32999540) < 2/5',
-            g(lo) > half > g(hi) and hi < Decimal('0.4'),
-            f'g(lo)={str(g(lo))[:14]}, g(hi)={str(g(hi))[:14]}',
-        )
-        # Check strict monotonicity on grid inside (0, p)
-        grid = [Decimal(k) / Decimal(100) for k in range(1, 63)]
-        monotone = all(g(grid[i]) > g(grid[i + 1]) for i in range(len(grid) - 1))
-        chk.check('g(beta) strictly decreasing on (0, p)', monotone)
+    lo = arb(32999539) / 10**8
+    hi = arb(32999540) / 10**8
+    half = arb(1) / 2
+    chk.check(
+        'beta_0 bracketed in (0.32999539, 0.32999540) < 2/5',
+        bool(g(lo) > half) and bool(half > g(hi)) and bool(hi < arb(2) / 5),
+        f'g(lo)={float(g(lo).mid()):.10f}, g(hi)={float(g(hi).mid()):.10f}',
+    )
+    # Check strict monotonicity on grid inside (0, p)
+    grid = [arb(k) / 100 for k in range(1, 63)]
+    monotone = all(bool(g(grid[i]) > g(grid[i + 1])) for i in range(len(grid) - 1))
+    chk.check('g(beta) strictly decreasing on (0, p)', monotone)
 
 
 def check_terras_bijection(chk: Checker, max_l: int) -> None:
@@ -189,52 +193,60 @@ def check_two_half_decomposition(chk: Checker, n_trials: int) -> None:
 
 def check_fejer_identities(chk: Checker) -> None:
     """Verify Fejer kernel nonnegativity, trigonometric form, arc floor, and 1 + pi^2/12 < 2."""
+    two_pi = 2 * arb.pi()
+    tol_eq = arb(1) / 10**50
 
-    def fejer_direct(h0: int, x: float) -> float:
-        s = sum(cmath.exp(2j * math.pi * n * x) for n in range(h0))
-        return (abs(s) ** 2) / h0
+    def fejer_direct(h0: int, x: arb) -> arb:
+        s = sum((acb(0, two_pi * n * x).exp() for n in range(h0)), acb(0))
+        return (s.real * s.real + s.imag * s.imag) / h0
 
-    def fejer_trig(h0: int, x: float) -> float:
-        total = 0.0
-        for n in range(-h0 + 1, h0):
-            total += (1.0 - abs(n) / h0) * math.cos(2.0 * math.pi * n * x)
+    def fejer_trig(h0: int, x: arb) -> arb:
+        total = arb(1)
+        for n in range(1, h0):
+            total += 2 * (arb(h0 - n) / h0) * (two_pi * n * x).cos()
         return total
 
     h0 = 37
     ident_ok = True
     arc_ok = True
     for k in range(200):
-        x = k / 200.0
+        x = arb(k) / 200
         v1 = fejer_direct(h0, x)
         v2 = fejer_trig(h0, x)
-        if abs(v1 - v2) > 1e-10 or v1 < -1e-12:
+        if not (v1.overlaps(v2) and bool(abs(v1 - v2) < tol_eq) and bool(v1 > 0)):
             ident_ok = False
             break
-        if x <= 1.0 / (6.0 * h0) and v1 < 0.25 * h0 - 1e-10:
+        if 6 * h0 * k <= 200 and not bool(v1 > arb(h0) / 4):
             arc_ok = False
             break
+    for num in range(1, 7):
+        x_arc = arb(num) / (36 * h0)
+        if not bool(fejer_direct(h0, x_arc) > arb(h0) / 4):
+            arc_ok = False
+            break
+    val_pi = 1 + (arb.pi() ** 2) / 12
     chk.check('Fejer kernel nonnegativity & trigonometric identity', ident_ok)
     chk.check('Fejer kernel >= H_0/4 on [0, 1/(6 H_0)]', arc_ok)
     chk.check(
         '1 + pi^2/12 < 2',
-        1.0 + (math.pi**2) / 12.0 < 2.0,
-        f'val={1.0 + math.pi**2 / 12.0:.12f}',
+        bool(val_pi < 2),
+        f'val={float(val_pi.mid()):.12f}',
     )
 
 
 def check_sawtooth_margins(chk: Checker) -> None:
     """Verify positive ideal P_3 and Q margins on sawtooth profiles for M = 2..20."""
-    alpha = math.log2(3.0)
-    p = 1.0 / alpha
-    q = (p - 0.4) / 0.6
-    peak_per_ell = (alpha - 1.0) * 0.4
-    slope_down = 1.0 - alpha * q  # = (2/3)(alpha - 1)
-    min_q1_margin_over_b = 10.0
+    alpha = _arb_log2(arb(3))
+    p = 1 / alpha
+    q = (p - arb(2) / 5) / (arb(3) / 5)
+    peak_per_ell = (alpha - 1) * arb(2) / 5
+    slope_down = 1 - alpha * q  # = (2/3)(alpha - 1)
+    min_q1_margin_over_b: arb | None = None
     min_m = -1
     all_pos = True
     for m_cells in range(2, 21):
         # Normalized to B = 1, L = 10/7, ell = (10/7)/M
-        ell = (10.0 / 7.0) / m_cells
+        ell = arb(10) / (7 * m_cells)
         # Ideal peak height on a cell
         peak = peak_per_ell * ell
         # Ideal midpoint d_1: cumulative free length = 0.5 * (3/5) L = (3/7) B
@@ -243,23 +255,26 @@ def check_sawtooth_margins(chk: Checker) -> None:
         half_cells = m_cells // 2
         if m_cells % 2 == 0:
             d1 = half_cells * ell
-            f_d1 = 0.0
+            f_d1 = arb(0)
         else:
             # Middle cell j = half_cells is split halfway through its free part (at 0.4 + 0.3 = 0.7 ell)
-            d1 = (half_cells + 0.7) * ell
-            f_d1 = peak - slope_down * (0.3 * ell)
+            d1 = (arb(10 * half_cells + 7) / 10) * ell
+            f_d1 = peak - slope_down * (arb(3) / 10) * ell
         # Since f_ideal(i) >= 0 everywhere on I_1, max_{i in I_1} (f(d_1) - f(i)) = f(d_1)
-        q1_margin = (10.0 / 7.0 - d1) - f_d1
-        p3_margin = 0.4 * ell
-        if q1_margin <= 0.0 or p3_margin <= 0.0:
+        q1_margin = (arb(10) / 7 - d1) - f_d1
+        p3_margin = (arb(2) / 5) * ell
+        if not (bool(q1_margin > 0) and bool(p3_margin > 0)):
             all_pos = False
-        if q1_margin < min_q1_margin_over_b:
+        if min_q1_margin_over_b is None or bool(q1_margin < min_q1_margin_over_b):
             min_q1_margin_over_b = q1_margin
             min_m = m_cells
     chk.check(
         'Ideal sawtooth P_3 and Q margins positive for M=2..20',
-        all_pos and min_m == 3 and min_q1_margin_over_b > 0.563,
-        f'min Q_1 margin={min_q1_margin_over_b:.6f} B at M={min_m}',
+        all_pos
+        and min_m == 3
+        and min_q1_margin_over_b is not None
+        and bool(min_q1_margin_over_b > arb(563) / 1000),
+        f'min Q_1 margin={float(min_q1_margin_over_b.mid()) if min_q1_margin_over_b is not None else 0.0:.6f} B at M={min_m}',
     )
 
 

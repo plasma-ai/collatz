@@ -4,7 +4,7 @@ desc: "Complete rational-center grids retain both heights and all primitive cont
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T02:57:39Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/complete_centers
@@ -119,7 +119,7 @@ conditional Collatz reductions. A supplier quantified only on hypothetical
 divergent H1 integer orbits is conditionally equivalent to excluding
 those orbits, with vacuity in the reverse direction. This observation
 supplies no estimate and does not classify unrestricted loss U.
-No referee-confirmed keystone or resolution of L527 is claimed.
+No independently confirmed keystone or resolution of L527 is claimed.
 
 ## Controls
 

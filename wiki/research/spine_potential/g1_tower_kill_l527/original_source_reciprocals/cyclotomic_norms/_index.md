@@ -4,7 +4,7 @@ desc: Complete source norms, fixed-window S-unit obstructions, exact circle opti
 tags: []
 sources: []
 created: 2026-10-30T01:41:47Z
-updated: 2026-10-30T12:19:30Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/cyclotomic_norms
@@ -96,7 +96,7 @@ The integer consumer gives g(J)<=log2 C. Dividing the entire coefficient
 content is included whenever J is called primitive. A cofinal H1 supplier
 with g unbounded would prove L527; on the hypothetical-H1 integer domain
 that supplier is target-equivalent by this consumer and converse vacuity.
-No strict weakening or referee-confirmed K is claimed.
+No strict weakening or independently confirmed K is claimed.
 
 ## Exact conjugate valuation and a variable-order failure
 

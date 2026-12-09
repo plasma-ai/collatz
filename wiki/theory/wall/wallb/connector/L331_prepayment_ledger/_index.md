@@ -1,15 +1,13 @@
 ---
 name: theory/wall/wallb/connector/L331_prepayment_ledger
 desc: |
-  L331 (the pre-payment ledger): the first theory act on the
-  admitted pair s5. Corridor entries are pre-paid at slope
-  2 beta_7 along the whole approach (the ramp), pre-payments are
-  value-funded (the ceiling), and residency depth is invisible to
-  every fixed integer shift at the (19, 30) residency ladder (the
-  one ladder machine-run): s5 taxes entries, not residency. The
-  residency reader is the cell core's own rational shift, a
-  countdown; 27/17 is the canonical pivot separating L3 from c.
-  Open program result; map: T.
+  L331 (pre-payment ledger): first theory act on admitted pair s5. Corridor
+  entries are pre-paid at slope 2 beta_7 along the approach (ramp),
+  pre-payments are value-funded (ceiling), and residency depth is invisible to
+  every fixed integer shift on the (19, 30) machine-run residency ladder: s5
+  taxes entries, not residency. The residency reader is the cell core's
+  rational shift (a countdown), with canonical pivot 27/17 separating L3 from
+  c. Open program result; map: T.
 tags: []
 sources: []
 id: L331
@@ -150,7 +148,7 @@ statement: |
 status: open
 depends_on: [L323]
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T22:43:22Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/wall/wallb/connector/L331_prepayment_ledger
@@ -236,7 +234,7 @@ corridor's two threshold walls resolve as meters of one pivot
 object]].
 
 **Standing.** Open. The proved components — CP1, CP2, FS, TG, CC, PV — are
-rewritten in full on
+proved in full in
 [[theory/wall/wallb/connector/L331_prepayment_ledger/_proof|_proof]]; the row stays an
 open program result: the ledger prices the instrument's use of the corridor and
 moves no validity question, and the program it points at — a residency-reading
@@ -257,7 +255,7 @@ sweep.
 - [x] The ledger delivered: pre-payment (CP1), the value ceiling
   (CP2), fixed-shift constancy at the residency ladder (FS), the
   countdown third germ (TG), Theorem CC with its committed witness
-  cycle, and the 27/17 pivot (PV), rewritten in full on
+  cycle, and the 27/17 pivot (PV), proved in full in
   [[theory/wall/wallb/connector/L331_prepayment_ledger/_proof|_proof]].
 - [x] Machine evidence green — every load-bearing numeric re-derived
   fresh (the ladder from (a, b), the constancy table with the

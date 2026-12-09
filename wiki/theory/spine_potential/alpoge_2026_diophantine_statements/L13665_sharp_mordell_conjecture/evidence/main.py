@@ -7,11 +7,15 @@ import math
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
 
-def proj_log_height_q(coords: list[Fraction]) -> float:
-    """Compute projective logarithmic height h([c_0 : ... : c_k]) over Q."""
+
+def proj_height_int_q(coords: list[Fraction]) -> int:
+    """Compute exact projective multiplicative height H([c_0 : ... : c_k]) over Q."""
     lcm_den = 1
     for c in coords:
         lcm_den = math.lcm(lcm_den, c.denominator)
@@ -20,9 +24,13 @@ def proj_log_height_q(coords: list[Fraction]) -> float:
     for v in ints:
         g = math.gcd(g, abs(v))
     if g == 0:
-        return 0.0
-    max_abs = max(abs(v) // g for v in ints)
-    return math.log(max_abs)
+        return 1
+    return max(abs(v) // g for v in ints)
+
+
+def proj_log_height_q(coords: list[Fraction]) -> arb:
+    """Compute certified projective logarithmic height h([c_0 : ... : c_k]) over Q."""
+    return arb(proj_height_int_q(coords)).log()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -59,9 +67,11 @@ def main(argv: list[str] | None = None) -> int:
         x = Fraction(c, a)
         pts = [Fraction(0), Fraction(1), x]
         diffs = [pts[i] - pts[j] for i in range(3) for j in range(3)]
+        dh_int = proj_height_int_q(diffs)
         dh = proj_log_height_q(diffs)
-        expected = math.log(max(a, b, c))
-        if abs(dh - expected) > 1e-12:
+        expected_int = max(a, b, c)
+        expected = arb(expected_int).log()
+        if dh_int != expected_int or not dh.overlaps(expected):
             diff_ok = False
     chk.check(
         'diffHeight({0, 1, c/a}) = log max(a, b, c) on coprime ABC triples',
@@ -71,11 +81,19 @@ def main(argv: list[str] | None = None) -> int:
     # 3. HasHeight positive sign check on P^1 with Z = {0, 1, 2}: h([1 : t]) = log max(|p|, |q|) > 0.
     sign_ok = True
     for t in (Fraction(5, 3), Fraction(17, 4), Fraction(101, 7)):
+        h_s_int = proj_height_int_q([Fraction(1), t])
+        h_b_int = proj_height_int_q([Fraction(1)])
         h_s = proj_log_height_q([Fraction(1), t])
         h_b = proj_log_height_q([Fraction(1)])
-        if abs((h_s - h_b) - math.log(max(abs(t.numerator), t.denominator))) > 1e-12:
+        expected_int = max(abs(t.numerator), t.denominator)
+        expected = arb(expected_int).log()
+        if (
+            h_s_int != expected_int
+            or h_b_int != 1
+            or not (h_s - h_b).overlaps(expected)
+        ):
             sign_ok = False
-        if h_s - h_b <= 0:
+        if not bool(h_s - h_b > 0):
             sign_ok = False
     chk.check(
         'HasHeight sign logHeight(a) - logHeight(b) > 0 matches +h(t) on P^1', sign_ok

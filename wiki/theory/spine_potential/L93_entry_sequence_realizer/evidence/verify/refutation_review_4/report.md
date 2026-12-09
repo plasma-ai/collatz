@@ -2,18 +2,17 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/report
 title: 'L93 Refutation-Charge Review: Entry Sequence Realizer, Stage 1'
 desc: |
-  Refutation-charge whole-claim review of L93 as of 2026-11-11T00:49:26Z
-  by a fresh-context session (Claude Opus 5.5): (V1) by a one-congruence
-  closed form against brute force on 48 maps, (V2)-(V4) on random pairs,
-  x_W two ways, 736 realizer schedules on 20 maps with five members each,
-  the gap-word paragraph, two exact witnesses against the strong reading
-  of "linked to divergence", four negative controls and a probe of the
-  author's harness; verdict refutation-failed; ten findings, none a
-  counterexample and none a load-bearing gap.
+  Refutation-charge whole-claim review of L93 as of 2026-11-11T00:49:26Z by a
+  fresh-context reviewer: (V1) closed form vs brute force on 48 maps,
+  (V2)-(V4) on random pairs, x_W two ways, 736 realizer schedules on 20 maps
+  (5 members each), gap-word paragraph, two exact witnesses against the strong
+  reading of 'linked to divergence', four negative controls, and harness
+  probe. Verdict: refutation-failed; ten findings, no counterexample or
+  load-bearing gap.
 tags: []
 sources: []
 created: 2026-11-11T02:59:51Z
-updated: 2026-11-11T02:59:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # L93 Refutation-Charge Review: Entry Sequence Realizer, Stage 1

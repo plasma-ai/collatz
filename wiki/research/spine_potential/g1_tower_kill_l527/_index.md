@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527
@@ -124,14 +124,13 @@ scopes and obstructions.
 packet resource, and the varying-reset normalization supplier still
 needed for the H1 exclusion.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/_index|routes/]]: Routes of L527: reformulations, end-to-end maps, candidate lemmas,
-posed sub-problems and dead routes, one entry each. Two frame the
-rest: the anchor-clearance reduction -- H1 restated exactly on the
-anchor stream L379's THEOREM U governs, with the pd predicate
-positional and the clearance carrying a one-block recursion -- and
-the record-financing map, the numbered path from held rows to the
-kill with its gap narrowed to one induced hop (the first-attainer
-financing law, split into lower and upper laws).
+[[research/spine_potential/g1_tower_kill_l527/routes/_index|routes/]]: Routes of L527: reformulations, end-to-end maps, candidate lemmas, posed
+sub-problems, and dead routes. Two frame the rest: anchor-clearance
+reduction (H1 restated on the anchor stream governed by L379's THEOREM
+U, with positional pd predicate and one-block clearance recursion) and
+record-financing map (numbered path from held rows to the kill,
+narrowing the gap to one induced hop: first-attainer financing, split
+into lower and upper laws).
 
 [[research/spine_potential/g1_tower_kill_l527/selected_quadratic_characters/_index|selected_quadratic_characters/]]: A whole-L527 sketch with exact boundary and binary-character reductions, full finite certificates and an open cofinal selected-price supplier.
 

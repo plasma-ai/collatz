@@ -5,7 +5,7 @@ desc: "Partial rank, degree-free depth lifts, parity, one-bit updates, and raw p
 tags: []
 sources: []
 created: 2026-10-29T05:10:00Z
-updated: 2026-10-29T05:10:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # False inputs and the precise repairs still available
@@ -84,4 +84,4 @@ The strongest live repair is the explicit body of [[theory/models_computation/bu
 Its exponent allowance is positive at native three, its finite literal tests
 include the period-ten obstruction and an aperiodic word, and it leaves a
 specific joint span/height theorem to prove. No claim of equivalence or strict
-weakness relative to L528 is made; no such relation is referee-confirmed.
+weakness relative to L528 is made; no such relation is independently confirmed.

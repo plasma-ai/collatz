@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:13:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8280_finite_phase_fair_word_transfer
@@ -41,3 +41,7 @@ Author-recorded, tier 0; no independent examination is retained.
 [[theory/models_computation/weak_proper_interpretations/L8281_floored_lattice_length_obstruction/_index|The length-plus-counter obstruction]] consumes this statement.
 Its evidence also checks finite tangent identities and tied-policy
 counterexamples, which do not certify this limit theorem.
+
+## Roadmap
+
+The stated finite-phase uniform-rate transfer theorem is closed at author standing (tier 0, consuming the published Bousch–Mairesse 2006 backward spectral theorem; no independent review or Lean formalization). Downstream proper-interpretation constructions beyond [[theory/models_computation/weak_proper_interpretations/L8281_floored_lattice_length_obstruction/_index|L8281]] remain open.

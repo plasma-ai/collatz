@@ -2,19 +2,17 @@
 name: theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/report
 title: "Refutation review of claim L13493: windows of k hops whose hop lengths increase"
 desc: |
-  Refutation-charge whole-claim review of L13493 (windows whose hop
-  lengths increase), examined 2026-11-29 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: the application of the
-  published theorem clause by clause against the library's pages, the
-  count of profiles computed exactly, the proof's identities on windows
-  read off forward orbits, the independence lemma with its hypothesis
-  weakened, and the clause for one hop by exhaustive search. Findings are
-  disclosures or cosmetic, none in the statement field or the proof's
-  steps. Verdict: refutation-failed.
+  Refutation-charge whole-claim review of L13493 (increasing-hop windows),
+  examined 2026-11-29 by a fresh-context non-author reviewer. Attacks:
+  clause-by-clause check of the published theorem against library pages, exact
+  profile count, window identities on forward orbits, independence lemma under
+  weakened hypotheses, and exhaustive check of the one-hop clause. Findings
+  are disclosures or cosmetic only, none in statement or proof steps. Verdict:
+  refutation-failed.
 tags: []
 sources: []
 created: 2026-11-29T11:44:02Z
-updated: 2026-11-29T11:44:02Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of claim L13493: windows of k hops whose hop lengths increase

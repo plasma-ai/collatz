@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:14:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/renormalized_value_identity_l92/doors
@@ -22,5 +22,4 @@ exact identities and (ii) is a product of interval memberships.
 
 ***
 
-The doors of L92: one walled refutation approach, one dormant
-strengthening.
+Doors for [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]]: [[research/spine_potential/renormalized_value_identity_l92/doors/refute_by_band_boundary/_index|refute_by_band_boundary]] is walled because (i)/(i') are exact identities and (ii) follows from interval memberships, while [[research/spine_potential/renormalized_value_identity_l92/doors/all_window_sharpening/_index|all_window_sharpening]] remains dormant as a strengthening from prefix ratios to all windows.

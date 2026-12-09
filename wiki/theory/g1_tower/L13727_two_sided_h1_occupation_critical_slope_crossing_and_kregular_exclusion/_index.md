@@ -1,17 +1,13 @@
 ---
 name: theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion
 desc: |
-  Two-sided H1-only occupation shattered below 0.60 to
-  O_orbit(X^(147/250)) = O_orbit(X^0.588) via 3-variable additive
-  separation and the qualitative Subspace Theorem (within 0.0083 of the
-  pd-maximality wall D_* = 0.579702...), elementary strip-collision
-  occupation O_orbit(X^(1693/2500)), critical 10/7 crossing bounds
-  (< 186/125 = 1.488 unrestricted with k_0 = (3 + 2 alpha)/5, < 0.794
-  two-run, < 1 for 15-colored, < 0.336 monotone) via Evertse-Ferretti
-  (2013) Thm 3.1, zero-import multi-plateau 2-adic Hankel Pade and
-  changing-intercept pure-ramp exclusions (2^1920 > 3^1190), and
-  qualitative-Subspace exclusion of all unbounded k-regular valuation
-  tapes at slope 10/7.
+  Two-sided H1-only occupation lowered below 0.60 to O_orbit(X^(147/250)) =
+  O_orbit(X^0.588) via 3-variable additive separation and qualitative Subspace
+  Theorem (0.0083 above wall D_* = 0.579702...); strip-collision
+  O_orbit(X^(1693/2500)); critical 10/7 crossings (< 186/125 = 1.488
+  unrestricted, < 0.794 two-run, < 1 15-colored, < 0.336 monotone) via
+  Evertse-Ferretti Thm 3.1; multi-plateau Hankel Pade and pure-ramp exclusions
+  (2^1920 > 3^1190); k-regular tape exclusion.
 tags: []
 sources: []
 id: L13727
@@ -67,21 +63,20 @@ tier: 0
 depends_on:
   - L1452
 created: 2026-12-08T15:15:00Z
-updated: 2026-12-08T21:50:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_proof|_proof]]: Complete proof of L13727: 3-variable additive separation and
-qualitative Subspace Theorem giving H1 occupation O_orbit(X^0.588),
-zero-import strip-collision occupation O_orbit(X^0.6772), short-hop
-coalescing (< 1.488 with k_0 = (3 + 2 alpha)/5) and two-run/15-colored
-(< 0.794, < 1) critical 10/7 crossings via Evertse-Ferretti Thm 3.1,
-zero-import multi-plateau Hankel Pade and 4-species changing-intercept
-pure-ramp exclusions, and qualitative-Subspace exclusion of all unbounded
-k-regular valuation tapes at slope 10/7.
+[[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/_proof|_proof]]: Proof of L13727: 3-variable additive separation and qualitative Subspace
+Theorem giving H1 occupation O_orbit(X^0.588), zero-import strip-collision
+O_orbit(X^0.6772), short-hop coalescing (< 1.488, k_0 = (3 + 2 alpha)/5) and
+two-run/15-colored (< 0.794, < 1) critical 10/7 crossings via
+Evertse-Ferretti Thm 3.1, zero-import multi-plateau Hankel Pade and
+4-species pure-ramp exclusions, and qualitative-Subspace exclusion of
+unbounded k-regular tapes at slope 10/7.
 
 [[theory/g1_tower/L13727_two_sided_h1_occupation_critical_slope_crossing_and_kregular_exclusion/evidence/_index|evidence/]]: Pure-Fraction and 110-dps mpmath.iv verification for L13727:
 full LP dual inequality checks (< 0.588 and < 0.6772), 500-cell exact

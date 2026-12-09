@@ -10,7 +10,7 @@ status: refuted
 tier: 0
 depends_on: [L5007, L5721]
 created: 2026-10-27T13:01:28Z
-updated: 2026-10-27T13:16:09Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Ordinary height descent at the first horizon exit
@@ -47,3 +47,7 @@ uv run --no-sync python wiki/theory/models_computation/annular_gluing/L5726_exit
 ```
 
 The [evidence specification](evidence/_index.md) distinguishes finite checks from the general argument.
+
+## Roadmap
+
+The stated refutation of universal exit-height descent is closed at author standing (tier 0; no independent review or Lean formalization). Resolving the universal exit-rank comparison repair in [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/critical|the critical profile-comparison analysis]] remains open.

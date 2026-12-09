@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:34:56Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/succinct_identity
@@ -32,3 +32,7 @@ The recorded JSON's `corner_G_sequence_sha256` is the digest of the
 computed `G_d` sequence for d <= 20000 (the rows `d:G_d` joined by
 newlines); the extended scan in `bcz_gcd_mass_ledger` reproduces it
 before extending the range.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

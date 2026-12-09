@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L75_ray_zsygmondy/evidence
@@ -19,4 +19,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact integer and Fraction checks of L75's ray-primitive primes and orders across seven rays of both signs, exception analysis, window-form equivalence, level stacking, and convergent determinant identity. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L75_ray_zsygmondy/evidence/main.py` (or `--quick`); exit 0 = green.

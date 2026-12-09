@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/value_law/spine_growth_skeleton_l264
 desc: |
-  L264's named open: what governs the increments of the cheapest
-  INTO-u spine budgets B_u(r), equivalently a shortest-vector law for
-  the realized residue-class complex mod D_r; the increments wobble in
-  {1, 2, 3, 4} with no period visible at r <= 7. The recorded program:
-  classify cheap-ray deaths at the frontier rungs, extend the
-  increment tables by a state-deduped level DP, keep L288's
-  residue-only blindness as a warning only, and work both signs, since
-  L273's transport does not carry the spine tables. No law or
-  mechanism is known.
+  L264's named open: what governs increments of cheapest INTO-u spine
+  budgets B_u(r) (equivalently a shortest-vector law for realized
+  residue-class complex mod D_r); increments wobble in {1, 2, 3, 4} with
+  no period at r <= 7. Program: classify cheap-ray deaths at frontier
+  rungs, extend tables by state-deduped level DP, treat L288's
+  residue-only blindness as warning only, and work both signs (L273
+  transport misses spine tables). No law or mechanism known.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/value_law/spine_growth_skeleton_l264

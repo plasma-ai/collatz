@@ -1,20 +1,17 @@
 ---
 name: research/g0_cycles/fast_crossing_count_l13500
 desc: |
-  One route to lower the count of fast crossings of L13500 from
-  e^(O(r)) to e^(o(r)), which would lower the order of the ceiling of
-  L13501. The route is closed by a missing step, and that is not a
-  proof that none exists. Granted an unproved lemma on semistable
-  weight systems, the count becomes r^O(1) 4^r, a better constant and
-  the same order; the recursion meant to remove the factor is not
-  written, because its elimination step loses the bits prime to 6 of
-  the eliminated coordinates and nothing keeps the eliminated point
-  outside the next exceptional space. The page states what was read
-  and not derived, and what would justify a new attempt.
+  Route to cut L13500's fast-crossing count from e^(O(r)) to e^(o(r)),
+  lowering L13501's ceiling order. Closed by a missing step (not a no-go):
+  an unproved semistable-weight lemma gives r^O(1) 4^r (better constant,
+  same order); the recursion to drop 4^r is unwritten because elimination
+  loses prime-to-6 bits of eliminated coordinates and nothing keeps the
+  reduced point off the next exceptional space. States what was read vs
+  derived and restart criteria.
 tags: []
 sources: []
 created: 2026-12-02T07:00:28Z
-updated: 2026-12-07T10:55:05Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/fast_crossing_count_l13500

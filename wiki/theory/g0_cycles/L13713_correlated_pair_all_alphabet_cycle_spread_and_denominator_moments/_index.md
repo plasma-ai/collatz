@@ -1,17 +1,13 @@
 ---
 name: theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments
 desc: |
-  Unconditional all-alphabet cycle spread and exponential-sum moment bounds
-  (arbitrary valuation alphabets, arbitrary runs, arbitrary gcd(n, K)):
-  correlated integer-projection large-period spread S > 1779/625 = 2.8464
-  (published CLPY 2026 + Corvaja-Zannier 2005 + Wu-Wang 2014) and S > 2.8419
-  (with L13505(b)); zero-import arbitrary-kernel obstruction c_(h, r) >
-  806516/10^6 > 25/31 for all even h >= 12 and real r >= 1; zero-import
-  explicit fourth-moment radius d_2^fin >= 311/194 (H >= 2^23); asymptotic
-  individual-denominator moments d_2 >= 3503/2159 and d_3 >= 237804/118745
-  (Robert-Sargos 2003, Bourgain 2017, Huxley 1996 / Vandehey 2014); and
-  all-period K >= 2 all-alphabet spread S > 2.68179 (zero decoupling, via
-  9,797,952-digit CF cylinder through 2^16777216 and L13505(b)).
+  Unconditional all-alphabet cycle spread and denominator-moment bounds
+  (arbitrary alphabets, runs, gcd(n,K)): large-period S > 1779/625 = 2.8464
+  (CLPY + Corvaja-Zannier + Wu-Wang) and S > 2.8419 (with L13505(b));
+  zero-import kernel obstruction c_(h,r) > 806516/10^6 > 25/31 (even h >= 12,
+  r >= 1); explicit d_2^fin >= 311/194 (H >= 2^23); asymptotic d_2 >=
+  3503/2159, d_3 >= 237804/118745; and all-period (K >= 2) S > 2.68179 via
+  9,797,952-digit CF cylinder and L13505(b).
 tags: []
 sources: []
 id: L13713
@@ -69,7 +65,7 @@ depends_on:
   - L13505
   - L13714
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments
@@ -85,12 +81,12 @@ saddle-Weyl bound, Robert-Sargos + Huxley-Vandehey + Bourgain asymptotic
 d_2/d_3 bounds, and all-period 2.68179 bootstrap.
 
 [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/evidence/_index|evidence/]]: Exact integer, Fraction, 150-dps mpmath.iv, and Arb verification suite for
-L13713: Lemma 1 signed-autocorrelation block Holder test on {0, 3, 4, 7} at
-h = 6, independent y_0 Wu-Wang / L13505(b) spread gates, 4-witness Gaussian
-PSD obstruction > 806516/10^6, exact d_2..d_6 rational recurrences and
-8-vertex Robert-Sargos box, live Fourier/polynomial supporting-plane gains,
-lag separations, all-period 2.68179/2.68170/2.70 bootstraps, and 8-unit
-scalar barrier; plus --all-heavy replay of B=2048 transfer and 2^24 CF cylinder.
+L13713: Lemma 1 signed-autocorrelation block Holder test on {0,3,4,7} (h =
+6), Wu-Wang / L13505(b) spread gates, 4-witness Gaussian PSD obstruction >
+806516/10^6, d_2..d_6 rational recurrences and 8-vertex Robert-Sargos box,
+live Fourier/polynomial supporting-plane gains, lag separations, all-period
+2.68179/2.68170/2.70 bootstraps, 8-unit barrier, and --all-heavy B=2048 /
+2^24 CF replay.
 
 ***
 
@@ -184,3 +180,8 @@ Clause (a2) is relative to `L13505(b)`, and Clauses (d2) and the conditional
 `2.70` benchmark in (d3) are relative to `L13505(b)` and `L13714(c1)`. No
 tier-granting review record is filed under the verification contract, and no
 Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (and library carding of the published journal-only imports cited in Clauses (a1) and (c2)).
+- [ ] Advance all-alphabet spread past $S = 3$ for large periods and supply the twelfth-moment seed required for all-period $S > 27/10$.

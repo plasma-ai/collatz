@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-11T18:08:17Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div
@@ -28,15 +28,13 @@ through L260's sign law, the Thue-Morse word W_TM killed through
 Bugeaud-Yao transcendence, and a letter-level truncation digit law
 whose run-exit density mechanism is unproved.
 
-[[research/g2_divergence/div/circle_pinning_run_count_law_l335/_index|circle_pinning_run_count_law_l335/]]: Doors into L335's hover-kill criterion (f). The open
-saturation/occupancy route seeks per-run dwell caps of the shape
-2^{beta j}, beta < 1, from the depth dial, with two named gaps
-(Cesaro-to-density and the seam-collapse pinch). Two dormant halves
-of an integer-realizability attack -- the
-effective-irrationality-measure hover cap, blocked on an
-archimedean-2-adic coupling lemma, and the residue miss-rate probe
--- are sharpening routes only, since the tier-0 dwell-cap theorem
-L343 closes the hover channel.
+[[research/g2_divergence/div/circle_pinning_run_count_law_l335/_index|circle_pinning_run_count_law_l335/]]: Doors into L335's hover-kill criterion (f). Open saturation/occupancy
+route seeks per-run dwell caps 2^{beta j} (beta < 1) from depth dial,
+with two gaps (Cesaro-to-density, seam-collapse pinch). Two dormant
+halves of integer-realizability attack --
+effective-irrationality-measure hover cap (blocked on archimedean-2-adic
+coupling) and residue miss-rate probe -- are sharpening routes only,
+since tier-0 dwell-cap theorem L343 closes the hover channel.
 
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/_index|corridor_entrance_band_package_l536/]]: Approaches to the two obligations L536's roadmap sets before any
 promotion: an independent recomputation of the n=1200 exact-rational
@@ -47,14 +45,13 @@ complexity bound, with one unverified identification -- the
 enumerated factors must be the Sturmian driving skeleton, not the
 confined words. No probe has been run.
 
-[[research/g2_divergence/div/corset_pivot_enemy_form_l534/_index|corset_pivot_enemy_form_l534/]]: Approaches to the mechanism L534's capacity fence demands: a
-non-counting, cross-scale argument forcing block-entry sparsity
-R_j = O(2^j/(j^2 (log j)^{1+eps})), since the up-entry count ceiling
-alone leaves a divergent j/18 envelope. The one lead reads Tao's
-entropy decrement argument as a published mechanism of that shape,
-with the return-gap pin as the candidate per-entry information cost
-and L31's limit-measure frame as the setting; no Collatz analog of
-its cross-scale transport is recorded in-tree.
+[[research/g2_divergence/div/corset_pivot_enemy_form_l534/_index|corset_pivot_enemy_form_l534/]]: Approaches to L534's capacity-fence demand: a non-counting, cross-scale
+argument forcing block-entry sparsity R_j = O(2^j/(j^2 (log
+j)^{1+eps})), since up-entry count ceilings leave a divergent j/18
+envelope. One lead reads Tao's entropy decrement as a published
+mechanism of that shape, with return-gap pin as candidate per-entry cost
+in L31's limit-measure frame; no Collatz cross-scale transport analog is
+recorded in-tree.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|divclose_equivalence_package_l325/]]: Doors of the reciprocal-sum floor program set up by L325's five-way
 equivalence (the floor is proved by L683). The live spray residual
@@ -100,14 +97,13 @@ below block capacity. Three walled doors record the fence theorem
 strip-language normalization mismatch, and the exact 4/9 density
 fence on dwell-1 entry pinning.
 
-[[research/g2_divergence/div/index_fixed_record_identity_l169/_index|index_fixed_record_identity_l169/]]: Approaches around L169's window identity for mod p^j records of the
-odd-step map: the Lean formalization by induction in ZMod (p^j),
-complete as Collatz.L169.claim, whose scaffolding L170 can reuse; a pair-collision refinement of
-the long-orbit tail decomposition, testing whether block-length >= 2
-letter correlations explain the ~0.30 conditional concentration gap;
-and mass-scale record columns for the 3n-1 and 5x+1 drivers (the
-3n-1 column first needs its own stop-set and cycle semantics). The
-Lean port is complete and the other two are dormant.
+[[research/g2_divergence/div/index_fixed_record_identity_l169/_index|index_fixed_record_identity_l169/]]: Approaches around L169's mod p^j odd-step window identity: Lean
+formalization by induction in ZMod (p^j), complete as Collatz.L169.claim
+(scaffolding reusable by L170); pair-collision refinement of long-orbit
+tail decomposition testing if block-length >= 2 correlations explain the
+~0.30 conditional concentration gap; and mass-scale record columns for
+3n-1 and 5x+1 (3n-1 needs stop-set/cycle semantics). Lean port complete;
+other two dormant.
 
 [[research/g2_divergence/div/logarithmic_corset_l547/_index|logarithmic_corset_l547/]]: Approaches around L547's logarithmic corset: for every c > 2/3 the
 runs of dwell at least c log2 j carry finite mass, so an orbit of
@@ -127,15 +123,13 @@ further. By L327's localization any fixed-modulus sieve sharpens
 only constants and prices, never closing the floor, so the door
 waits on a consumer needing sharper constants.
 
-[[research/g2_divergence/div/occupancy_criterion_capacity_l327/_index|occupancy_criterion_capacity_l327/]]: Approaches around L327's occupancy criterion: a summable-density
-bound on the dyadic occupancy V_j closes the floor on its orbit,
-while packing or sieving at any fixed modulus caps per-block density
-only at a constant. Both doors are walled by it: packing or sieving
-as sole closer, and return-word counting, whose per-gap pins leave
-2^{j-cg} classes at gap g but sum back to capacity order. What
-survives is cross-scale coupling, notably non-counting use of the
-same pins, as contraction across chained returns, on L325's
-chain-pinning door.
+[[research/g2_divergence/div/occupancy_criterion_capacity_l327/_index|occupancy_criterion_capacity_l327/]]: Approaches around L327's occupancy criterion: summable-density bound on
+dyadic occupancy V_j closes the floor on its orbit, while fixed-modulus
+packing/sieving caps per-block density only at a constant. Both doors
+are walled: packing/sieving as sole closer, and return-word counting
+(per-gap pins leave 2^{j-cg} classes at gap g, summing back to
+capacity). Surviving shape: cross-scale coupling, e.g. non-counting
+contraction across chained returns (L325 chain-pinning door).
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/_index|run_count_law_kernel_l348/]]: Approaches around L348's integer run-count law on windows [P, 2P):
 porting its recorded RunCount.lean stack into the Lean tree,
@@ -155,15 +149,13 @@ Measurements show letter-level non-degeneracy does not separate the
 drivers, so any rigidity mechanism must place its
 driver-distinguishing premises there.
 
-[[research/g2_divergence/div/supercritical_count_escape_l581/_index|supercritical_count_escape_l581/]]: Approaches around L581's supercritical-count escape on cofinally
-W-tame divergent tails. The band-form route sharpens the limsup to a
-full limit on the increment band T_{W+1} \ T_W with L326(iii) used
-once; an independent pass beside it found no refuting defect, and
-it awaits its mint as a claim. The H2-cap door (the DIV face
-without FLOOR) is retired: its object family is empty once L683 and
-L325(e) hold. The leads wall the diagonal-exposure cost species,
-prove the anchored Z-floor plus-only at depth >= 3, and find the
-Christoffel-cell pose undefined.
+[[research/g2_divergence/div/supercritical_count_escape_l581/_index|supercritical_count_escape_l581/]]: Approaches around L581's supercritical-count escape on cofinally W-tame
+divergent tails. Band-form route sharpens limsup to a full limit on
+T_{W+1} \ T_W using L326(iii) once; independent pass found no refuting
+defect, awaiting claim mint. H2-cap door (DIV face without FLOOR) is
+retired: object family empty under L683 + L325(e). Leads wall
+diagonal-exposure cost species, prove anchored Z-floor plus-only at
+depth >= 3, and find Christoffel-cell pose undefined.
 
 [[research/g2_divergence/div/taut_crash_absorption_l271/_index|taut_crash_absorption_l271/]]: Approaches around L271's taut-crash absorption (an odd point n of a
 basin-avoiding T-orbit at c = +1 has 3n >= V 2^D at pole depth D for

@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-12-04T02:20:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Three-step binary macro exclusion
@@ -40,4 +40,4 @@ and `101` has no two even steps in a row and its orbit diverges; the
 paper's Theorem 4.10, on the classes 2, 3, 4 and 6, does not give it.
 
 
-**Current standing.** Open, with no tier. No equivalence to L528 or referee-confirmed strict weakness is asserted.
+**Current standing.** Open, with no tier. No equivalence to L528 or independently confirmed strict weakness is asserted.

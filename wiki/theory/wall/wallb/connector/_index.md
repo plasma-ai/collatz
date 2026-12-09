@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:24:20Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/connector
@@ -26,15 +26,13 @@ pinned constants, and the coordinate's gain is absorbed for
 every beta_7 <= 5/272 (27/17 exact; 3^17 < 2^27). Open program
 result; map: T.
 
-[[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331_prepayment_ledger/]]: L331 (the pre-payment ledger): the first theory act on the
-admitted pair s5. Corridor entries are pre-paid at slope
-2 beta_7 along the whole approach (the ramp), pre-payments are
-value-funded (the ceiling), and residency depth is invisible to
-every fixed integer shift at the (19, 30) residency ladder (the
-one ladder machine-run): s5 taxes entries, not residency. The
-residency reader is the cell core's own rational shift, a
-countdown; 27/17 is the canonical pivot separating L3 from c.
-Open program result; map: T.
+[[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331_prepayment_ledger/]]: L331 (pre-payment ledger): first theory act on admitted pair s5. Corridor
+entries are pre-paid at slope 2 beta_7 along the approach (ramp),
+pre-payments are value-funded (ceiling), and residency depth is invisible to
+every fixed integer shift on the (19, 30) machine-run residency ladder: s5
+taxes entries, not residency. The residency reader is the cell core's
+rational shift (a countdown), with canonical pivot 27/17 separating L3 from
+c. Open program result; map: T.
 
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332_theorem_aw_anchored_depth_law/]]: L332 (THEOREM AW, the anchored depth law): at every K-local
 Phi-anchor of depth d >= 2 (x_p >= 13, K >= p + d - 1) the climb
@@ -63,16 +61,13 @@ budget < 25L + 35; post-repay stretches wash to < 3 bits; anchor
 depth obeys a linear speed limit. Realized two-hop cascade: 61
 members, least 2139. Proved; map: T, q = 3.
 
-[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402_am3_arrival_lock/]]: L402 (Theorem AM-3, the 3-adic arrival-mantissa lock): every
-arrival mantissa is word-determined mod 3^o(s), proved in-tree
-by the plus lane's affine transport and checked exhaustively;
-and past the index (1/(L3 - 1)) log2 y_0, at the exact
-coefficient, the mantissa is the canonical representative of its
-class in [1, 3^o(s)), proved in-tree because an even step
-multiplies y = x + 1 by at most 2/3. Open, not proved in this
-tree (author-recorded): the GRQ-3 widening, and the reading of
-the v3 wall as x2-x3 coset equidistribution. Map: T, plus lane,
-per L336's setting.
+[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402_am3_arrival_lock/]]: L402 (Theorem AM-3, 3-adic arrival-mantissa lock): every arrival mantissa is
+word-determined mod 3^o(s) (proved in-tree by plus-lane affine transport and
+checked exhaustively), and past (1/(L3 - 1)) log2 y_0 it equals the
+canonical representative in [1, 3^o(s)) (proved in-tree since even steps
+multiply y = x + 1 by <= 2/3). Open, author-recorded (unproved in-tree):
+GRQ-3 widening and v3-wall coset-equidistribution reading. Map: T, plus lane
+(L336 setting).
 
 ***
 

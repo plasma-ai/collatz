@@ -15,12 +15,21 @@ Verifies:
 from __future__ import annotations
 
 import itertools
-import math
 import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
 
 
 def rho_of_word(bits: list[int]) -> int:
@@ -84,15 +93,11 @@ def main(argv: list[str] | None = None) -> int:
                 rid_ok = False
             if n0 % 2 == 0 and k0 % 2 == 1:
                 a_v, b_v = n0 // 2, (k0 - 1) // 2
-                if (3**b_v) >= (1 << a_v) or b_v * math.log(3) < 0.5 * (
-                    n0 * math.log(2) - math.log(6)
-                ) - 1e-12:
+                if (3**b_v) >= (1 << a_v) or 6 * (3 ** (2 * b_v)) < (1 << n0):
                     rid_ok = False
             elif n0 % 2 == 1 and k0 % 2 == 0:
                 a_v, b_v = (n0 - 1) // 2, k0 // 2
-                if (3**b_v) < (1 << a_v) or a_v * math.log(2) < 0.5 * (
-                    n0 * math.log(2) - math.log(6)
-                ) - 1e-12:
+                if (3**b_v) < (1 << a_v) or 6 * (1 << (2 * a_v)) < (1 << n0):
                     rid_ok = False
             elif n0 % 2 == 1 and k0 % 2 == 1:
                 a_v, b_v = (n0 - 1) // 2, (k0 - 1) // 2
@@ -136,45 +141,46 @@ def main(argv: list[str] | None = None) -> int:
                 b_v, r2 = divmod(k0, p_v)
                 if r1 == 0 and r2 == 0:
                     roth_ok = False
-                if (
-                    b_v * math.log(3)
-                    < (n0 * math.log(2) - math.log(2) - (p_v - 1) * math.log(3)) / p_v
-                    - 1e-12
-                ):
+                if 2 * (3 ** (p_v * b_v + p_v - 1)) < (1 << n0):
                     roth_ok = False
-                pref = (p_v / 4.0) * (2.0 ** ((r1 + 3) / p_v)) * (3.0 ** (2 * r2 / p_v))
-                if pref <= 1.0:
+                if (p_v**p_v) * (1 << (r1 + 3)) * (3 ** (2 * r2)) <= (4**p_v):
                     roth_ok = False
     chk.check(
         'Clause (a2) prime-p L13651 base-p cyclotomic factorization, Capelli, and prefactor > 1',
         roth_ok,
     )
 
-    def ll_sub_23(t_idx: int) -> float:
-        fl_v = math.floor(math.log2(2 * (t_idx + 1))) + 1
+    def ll_sub_23(t_idx: int) -> arb:
+        fl_v = (2 * (t_idx + 1)).bit_length()
         return (
-            76.0 * math.log2(96.0)
-            + 7.0
-            + 6.0 * math.log2(t_idx + 1)
-            + 7.0 * math.log2(fl_v)
+            76 * log2_arb(arb(96))
+            + 7
+            + 6 * log2_arb(arb(t_idx + 1))
+            + 7 * log2_arb(arb(fl_v))
         )
 
     nat_log2_7 = (7).bit_length() - 1
-    roth_7_exp = 64 + round(math.log2((nat_log2_7 + 2) ** 5))
-    ll_abc_0 = 90.0
-    ll_abc_1 = 102.0
+    pow5_val = (nat_log2_7 + 2) ** 5
+    roth_7_exp = 64 + (pow5_val.bit_length() - 1)
+    ll_abc_0 = 90
+    ll_abc_1 = 102
     ll_sub_0 = ll_sub_23(0)
     ll_sub_1 = ll_sub_23(1)
-    ratio_rid_2p90 = 2.0 ** ((math.log2(32000.0) + 78.0) - 90.0)
+    ratio_rid_2p90 = Fraction(32000 * (1 << 78), 1 << 90)
     chk.check(
         'Clause (a2) 4-way hierarchy: 74 < 90/102 (L13637) < 514.46/524.55 (L13653) < 7.8125*2^90 (L13650) & n_abc=40 crossover',
-        roth_7_exp == 74
-        and roth_7_exp < ll_abc_0 < ll_abc_1 < ll_sub_0 < ll_sub_1
-        and 514.45 < ll_sub_0 < 514.46
-        and 524.55 < ll_sub_1 < 524.56
-        and ll_sub_23(40) > 12 * 39 + 90
-        and ll_sub_23(41) < 12 * 40 + 90
-        and abs(ratio_rid_2p90 - 7.8125) < 1e-9,
+        pow5_val == (1 << 10)
+        and roth_7_exp == 74
+        and roth_7_exp < ll_abc_0 < ll_abc_1
+        and bool(arb(ll_abc_1) < ll_sub_0)
+        and bool(ll_sub_0 < ll_sub_1)
+        and bool(arb(51445) / 100 < ll_sub_0)
+        and bool(ll_sub_0 < arb(51446) / 100)
+        and bool(arb(52455) / 100 < ll_sub_1)
+        and bool(ll_sub_1 < arb(52456) / 100)
+        and bool(ll_sub_23(40) > 12 * 39 + 90)
+        and bool(ll_sub_23(41) < 12 * 40 + 90)
+        and ratio_rid_2p90 == Fraction(78125, 10000),
     )
 
     # 2. Clause (b): Fueter-Polya odd-power reduction & fixed-point controls

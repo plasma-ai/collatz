@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-10-21T10:08:55Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -39,14 +39,13 @@ exclusion from L683 (tier 0) with L325(e) (tier 1). L565's
 conditional KS-mass route retains separate non-ledger obligations;
 its L651-based financing retirement remains tier-0 working advice.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program/_index|mod2_parity_program/]]: Open door, the mod-2/parity program: force the parity event on the
-residual enemy class — the mod-8 branch criterion (GAP A) or the
-one-parity-bit event b_N even infinitely often (GAP B, with its
-quantitative density form at p*). One parity bit per hop refutes
-realization; the banked ground is PT, the exact criticality and
-budget theorems, the constant-2 kill, and the periodic-pattern
-census (least period exactly 15 a gated theorem, periods 2-14 and
-16-32 author-recorded computation). The bar is fixed in advance.
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/mod2_parity_program/_index|mod2_parity_program/]]: Open door, mod-2/parity program: force the parity event on the residual
+enemy class -- mod-8 branch criterion (GAP A) or one-parity-bit event
+b_N even infinitely often (GAP B, with quantitative density at p*). One
+parity bit per hop refutes realization; banked ground covers PT, exact
+criticality/budget theorems, constant-2 kill, and periodic-pattern
+census (least period 15 gated theorem; periods 2-14 and 16-32
+author-recorded computation). Bar fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
 theorem on divergent orbits from L683, tier 0, and L325(e), tier 1)

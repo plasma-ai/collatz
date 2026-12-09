@@ -101,7 +101,7 @@ status: proved
 tier: 0
 depends_on: [L24, L63]
 created: 2026-07-24T02:40:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d1/L304_end_to_end_map
@@ -233,10 +233,6 @@ at exhibit grade, cited by alias only.
   mathematical verification, which this tier-0 row lacks, though Lean may be
   used earlier when it helps discovery; plank formalization, when it lands, is
   warranted through the corpus audit manifest.
-- [ ] The docstring of `evidence/main.py` says the quick sweep gives max
-  m = 114 at n = 6631. The program's own quick-mode expectation,
-  `SWEEP_EXPECT`, is 86 at n = 4441. Correcting the docstring line would
-  close this.
 
 **Next:**
 

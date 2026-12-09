@@ -2,18 +2,17 @@
 name: theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/grade
 title: "Grade: refutation review of L13487 (bounded-spread plateau exclusion)"
 desc: |
-  Grade of the refutation-charge review of L13487, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the proof, reruns of the frozen evidence and
-  the reviewer's programs, every number recomputed by a third route in
-  decimal arithmetic, rulings on the heights above the table's and on
-  compiled-cache files, and two optional corrections word for word. Grade
-  pass; accepted verdict refutation-failed; tier 1 asserted as of
-  2026-11-29 on the conditions it lists.
+  Grade of the refutation-charge review of L13487 by a separately started
+  fresh-context grader: assignment/contract checks, proof re-derivation,
+  reruns of frozen evidence and reviewer's programs, third-route decimal
+  recomputation of every number, rulings on heights above the table and
+  compiled-cache files, and two optional corrections verbatim. Grade pass;
+  accepted verdict refutation-failed; tier 1 asserted as of 2026-11-29 on its
+  listed conditions.
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:17:13Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: refutation review of L13487 (bounded-spread plateau exclusion)

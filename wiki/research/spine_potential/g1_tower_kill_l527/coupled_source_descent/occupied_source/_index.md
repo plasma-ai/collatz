@@ -4,7 +4,7 @@ desc: Deferred rational references, checkpoint pins and full source-margin tests
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T11:37:42Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/coupled_source_descent/occupied_source
@@ -92,8 +92,8 @@ have ordinary integer realizers.
    establish neither supplier.
 
 The entire numerical supplier in step 6 is equivalent to L527 by
-the least-source contradiction and converse vacuity. It is not a
-referee-confirmed weaker keystone. The individual algebraic interfaces
+the least-source contradiction and converse vacuity. It is not an
+independently confirmed weaker keystone. The individual algebraic interfaces
 have their stated narrower scopes.
 
 ## Integrality and the unchanged source

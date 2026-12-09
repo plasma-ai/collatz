@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T06:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/evidence
@@ -64,3 +64,7 @@ updated: 2026-09-05T00:54:50Z
   renewal laws R23/R32 with the exact two-condition continuation iff.
   534,488 exact checks. Run: `python3 nw_echo_battery_settlement.py
   output/nw_echo_battery_settlement.json`.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

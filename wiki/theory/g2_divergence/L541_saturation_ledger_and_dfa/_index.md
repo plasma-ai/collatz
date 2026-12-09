@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L541_saturation_ledger_and_dfa
 desc: |
-  L541 (the bounded-depth saturation ledger and DFA obstruction):
-  proves the exact Kummer carry ledger and discounted conservation
-  law (a), the bracket 0.694 < log2(phi) < 0.695 for the no-00
-  language (c), the finite theorem that no odd u survives four
-  successive triplings in that language (d), and the seam identity
-  s_2(3x+1) = s_2(x) - Z(x) on the saturated stratum (e). Of the
-  recorded two-gauge split (b), the Cesaro bound is proved as
-  L785(b); its coboundary assertion and the identification of full
-  positional saturation with the Fibonacci-counted no-00 language
-  stay open. Map: T / Syracuse odd points.
+  L541 (bounded-depth saturation ledger and DFA obstruction): proves the exact
+  Kummer carry ledger and discounted conservation law (a), 0.694 < log2(phi) <
+  0.695 for the no-00 language (c), that no odd u survives four successive
+  triplings in no-00 (d), and s_2(3x+1) = s_2(x) - Z(x) on the saturated
+  stratum (e). In two-gauge split (b), the Cesaro bound is proved as L785(b);
+  its coboundary claim and identifying saturation with no-00 stay open. Map: T
+  / Syracuse odd points.
 tags: []
 sources: []
 id: L541
@@ -67,7 +64,7 @@ tier: 0
 depends_on:
   - L325
 created: 2026-07-26T00:00:00Z
-updated: 2026-12-05T07:56:18Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa

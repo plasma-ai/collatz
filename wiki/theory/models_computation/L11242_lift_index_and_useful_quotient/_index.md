@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: ["L11241"]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T21:10:45Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Toric lift indices and a complete useful source quotient
@@ -44,3 +44,7 @@ The
 [[research/models_computation/source_arithmetic_tools/logarithms/homogeneous_contacts|cofinal useful-height sketch]]
 states the exact sufficient native rate. Finite changing-source rows do
 not establish it.
+
+## Roadmap
+
+The stated toric saturation index and rank-two quotient lift theorem are closed at author standing (tier 0; no independent review or Lean formalization). Bounding the second quotient minimum and source-zero lifting cost in [[research/models_computation/source_arithmetic_tools/logarithms/homogeneous_contacts|the cofinal useful-height sketch]] remains open.

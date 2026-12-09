@@ -4,7 +4,7 @@ desc: "Source-conditioned carry selection with exact identity scope, rational ha
 tags: []
 sources: []
 created: 2026-10-28T19:10:00Z
-updated: 2026-10-28T20:50:48Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection
@@ -98,7 +98,7 @@ Any universal supplier with the stated nontriviality and strict maximum
 conditions is equivalent to L526: use least maximum in one direction
 and vacuity in the other. This remains true with extra construction
 restrictions. A local decoding or coverage subclaim is not thereby
-equivalent. No strictly weaker referee-confirmed keystone is asserted.
+equivalent. No strictly weaker independently confirmed keystone is asserted.
 Full Collatz implies L526, while the converse is not supplied because
 divergent orbits are separate. The recognition of nontrivial cycles as
 an open Collatz obstruction is background in

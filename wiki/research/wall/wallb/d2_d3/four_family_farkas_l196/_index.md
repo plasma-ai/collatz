@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d2_d3/four_family_farkas_l196
 desc: |
-  Approaches around L196, the four-family Farkas kill of s1 at
-  rational c in (0, 1) over (m, U_PRIMARY). The open face is
-  extending the kill to arbitrary finite templates U by re-basing
-  the jump families — j = 2 restores a constant D_{x+2} read
-  (machine-checked at c = 1/2; the general lemma is unproved). The
-  leads record that this re-basing lemma is the same missing object
-  as L167's per-form augmentation cure and the general-U proviso on
-  L202 and L203, and how it composes with L199's window bijection
-  across the d2_d3 claims.
+  Approaches around L196, four-family Farkas kill of s1 at rational c in
+  (0, 1) over (m, U_PRIMARY). Open face: extend kill to arbitrary finite
+  templates U by re-basing jump families -- j = 2 restores constant
+  D_{x+2} read (machine-checked at c = 1/2; general lemma unproved). Leads
+  identify this re-basing lemma with L167's per-form augmentation cure and
+  the general-U proviso on L202/L203, showing how it composes with L199's
+  window bijection across d2_d3.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:35:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d2_d3/four_family_farkas_l196

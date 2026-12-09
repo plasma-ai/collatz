@@ -4,7 +4,7 @@ desc: "Exact binary cylinders, positive parameter growth, complete insertion run
 tags: []
 sources: []
 created: 2026-10-28T10:12:00Z
-updated: 2026-10-28T10:24:48Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L9390_expanding_pole_grammar/_proof
@@ -25,7 +25,7 @@ $$
 The parity word is literal in precisely one residue class of $x$
 modulo $2^h$: lift one bit at a time, observing that changing the
 initial value by $2^i$ flips the parity at clock $i$ while preserving
-all earlier branches. This also proves necessity of the cylinder.
+all earlier branches. This also proves necessity of the cylinder. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For $U=0101101101100101111$ and $V=0111110110111010100$, the exact
 calculations are:

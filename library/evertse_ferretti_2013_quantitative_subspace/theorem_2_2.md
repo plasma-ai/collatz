@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T20:55:24Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 2.2: printed small-parameter count and conditional union bound
@@ -40,13 +40,13 @@ $Q=1$ is included; $Q=C_0$ is excluded.
 **The printed single-space conclusion is contradicted.** The rational
 example on the Proposition 4.4 page satisfies the hypotheses and gives two
 independent points at $Q=2<C_0=16$. This is not a transcription error.
-The May 2012 preprint p11 prints the same wording. No author-issued erratum
+The May 2012 preprint p 11 prints the same wording. No author-issued erratum
 has been established by the bounded version comparison.
 
 ## The printed count does not follow from the final simplification
 
 The class argument supports a finite union, but its combination on
-journal p530 does not justify that union with the printed $t_1$ bound.
+journal p 530 does not justify that union with the printed $t_1$ bound.
 The final strict numerical comparison, after cancelling its common
 $3\delta^{-1}\log\log(3H_{\mathcal L}^{1/R})$ term and multiplying
 by $\delta$, requires
@@ -89,7 +89,7 @@ $n\ge2$, fixed independent local tuples of $K$-linear forms, their finite
 distinct-form set of size $r\le R$, and fixed finitely supported weights
 whose sum is zero at every place and whose summed local maxima are at
 most one. Let $0<\delta\le1$ be fixed. Assume the class-cover statement
-of Lemma 4.3 on p527, with the norm factors in (4.7), as recorded on the
+of Lemma 4.3 on p 527, with the norm factors in (4.7), as recorded on the
 [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4|conditional interval-union page]].
 That lemma's externally cited proof has not been re-derived here.
 
@@ -140,7 +140,7 @@ For $A\ge B$ and $A\le Q<A^a$, a point of $S_Q(K)$ consequently
 satisfies $H_A(x)<D_0A^{-\delta/2}$: use
 $Q^{-\delta}\le A^{-\delta}$ and $Q/A<A^{\delta/2}$.
 For any $n$ such $K$-points, the local determinant estimates in the proof
-of Proposition 4.2, pp526–527, yield
+of Proposition 4.2, pp 526–527, yield
 
 $$
 \prod_{v\in M_K}\|\det(x_1,\ldots,x_n)\|_v
@@ -213,14 +213,14 @@ to arbitrary algebraic points or subexponential dimension control.
 
 **Read status: printed statement checked; single-space conclusion refuted,
 same-count union unresolved; replacement bound conditional and
-author-recorded. Source proof not verified.** The journal statement p521
-(file9), definitions (2.1)–(2.15) on pp518–520 (files6–8), the gap and
-class arguments on pp525–528 (files13–16), and the proof of Theorem 2.2
-on pp529–530 (files17–18) were compared on images at those scopes.
+author-recorded. Source proof not verified.** The journal statement p 521
+(file 9), definitions (2.1)–(2.15) on pp 518–520 (files 6–8), the gap and
+class arguments on pp 525–528 (files 13–16), and the proof of Theorem 2.2
+on pp 529–530 (files 17–18) were compared on images at those scopes.
 The local determinant and interval derivation above is an author check,
 conditional on the stated Lemma 4.3, whose external proof is not covered.
 It does not inherit independent coverage of an earlier extraction.
-May 2012 preprint p11 was checked for the same statement wording, not
+May 2012 preprint p 11 was checked for the same statement wording, not
 whole-version equivalence or the validity of its count derivation. The
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_1|large-Q theorem]]
 uses a different deduction; no defect in it follows from these findings.

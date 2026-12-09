@@ -4,7 +4,7 @@ desc: "Literal cyclic convolution, integer-spacing rank guards, exact constructi
 tags: []
 sources: []
 created: 2026-10-27T13:22:00Z
-updated: 2026-10-27T13:45:18Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/positive_convolution
@@ -78,7 +78,7 @@ source. The same full equation D|C_w must supply target positivity,
 coefficient-denominator admissibility and either primitive-period loss
 or the rank guard. These conditions cannot be supplied by separate
 unrelated words. This universal least-source supplier is equivalent to
-the win in the vacuous sense, not a referee-confirmed weaker keystone.
+the win in the vacuous sense, not an independently confirmed weaker keystone.
 
 ## Exact constructions
 

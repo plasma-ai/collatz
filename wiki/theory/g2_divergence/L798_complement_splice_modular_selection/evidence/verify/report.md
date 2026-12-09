@@ -5,12 +5,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
-Package-relative code paths in this historical record resolve under `../assets/verification_2026_10_20/review/`; its Markdown links below have been relocated mechanically.
-
 # theory/g2_divergence/L798_complement_splice_modular_selection/evidence/verify/report
+
+Package-relative code paths in this historical record resolve under `../assets/verification_2026_10_20/review/`; its Markdown links below have been relocated mechanically.
 
 **Subject.** Independent reviewer; model: gpt-6-astra. The reviewer neither authored nor helped construct the subject
 and began in a fresh, blind, sealed context. The project's mathematics is

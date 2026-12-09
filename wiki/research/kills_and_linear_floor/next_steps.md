@@ -2,18 +2,17 @@
 name: research/kills_and_linear_floor/next_steps
 title: Proposed next steps and rules for an argument on the floor and the kills
 desc: |
-  Proposals, not results. Pillar priority ranking for the open kills
-  (L527 first, L526 second, L528 and the uniform linear floor third),
-  five prioritized post-barrier routes with targets, filed inputs,
-  mechanisms, verifiable milestones, and fast falsification checks, a
-  table of fifteen proved structural ceilings not to re-tune, fifteen
-  rules for an argument drawn from filed pages, a summary of the
-  provisional 41-statement Alpoge conditional audit (L13677-L13706), and
-  the thirty-card unconditional cross-pillar suite (L13707-L13736).
+  Proposals, not results. Pillar priority ranking (L527 first, L526
+  second, L528 and uniform linear floor third), five prioritized
+  post-barrier routes with targets, inputs, mechanisms, milestones, and
+  fast falsification checks, fifteen proved structural ceilings not to
+  re-tune, fifteen argument rules from filed pages, provisional
+  41-statement Alpoge conditional audit summary (L13677-L13706), and
+  30-card unconditional cross-pillar suite (L13707-L13736).
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -192,7 +191,7 @@ bits have at least `26`, `34`, and `42` gaps.
   Width-8 and `H1` framework:
   [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1)]],
   [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0)]],
-  [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]],
+  [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]],
   and Statement 6 of
   [[research/g2_divergence/band_residence/count_of_centers|the page on counting centers]].
 - **Mechanism.** Every separated single-group Hölder decoupling
@@ -549,8 +548,7 @@ bits have at least `26`, `34`, and `42` gaps.
 
 ### Settled exploratory targets and formalized-library scans
 
-Several narrower exploratory targets previously listed as open
-proposals are settled on file (all tier 0):
+Several narrower exploratory targets are settled on file (all tier 0):
 
 - **Rational cycles with every quotient at least `1` (`(V2)`).**
   [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
@@ -776,7 +774,7 @@ Each rule is drawn from a filed page or proved claim.
     unconditionally refutes `(HS)` at `log_2 S_h = (1/4) h^2 + O(h)`
     and decouples variable-depth `wall/wallb` (`L332`/`L334`/`L336`)
     from `L13725(c)`;
-    [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 0)]]
+    [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]]
     refutes word-forced support-`<= 6` dual-vector suppliers at
     unbounded period for every `g >= 1` and rules out `h >= 2`
     positive-conductor splits on upper convergents and semiconvergents;

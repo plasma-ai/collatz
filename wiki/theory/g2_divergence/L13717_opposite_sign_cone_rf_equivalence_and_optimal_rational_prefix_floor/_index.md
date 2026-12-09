@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor
 desc: |
-  Unconditional positive-rational linear-floor results: zero-import opposite-sign-cone
-  lattice equivalence for (RF_c), concatenation failure S(UV)/(S(U)S(V)) < 6/2^m,
-  and exact random-entropy peak 2/alpha = 1.2618595071...; Minkowski-optimal
-  rational prefix floor log_2(P q) > (1 - eps) N for fixed even-step count e >= 0
-  (zero (V2), via published Schlickewei 1977); zero-import golden-ratio third-run
-  floor > 1.04596725... m and sharp 2-run cap d_2 + 1 < 0.92714362... m (m >= 3,
-  h = 1); effective growing-(m, D) tube floor via L13555(a); and zero-import
-  positive-cone certificate S(w) >= 2^(n/6)/24 on a 3^(D/2)-branching nonperiodic
-  {110, 101}^infty macro family.
+  Unconditional positive-rational linear-floor results: zero-import
+  opposite-sign-cone equivalence for (RF_c), concatenation failure
+  S(UV)/(S(U)S(V)) < 6/2^m, random-entropy peak 2/alpha = 1.2618595071...;
+  optimal prefix floor log_2(Pq) > (1-eps)N for fixed e >= 0 (Schlickewei
+  1977, zero (V2)); golden-ratio 3rd-run floor > 1.04596725...m and sharp
+  2-run cap < 0.92714362...m; growing-(m,D) tube floor (L13555(a)); S(w) >=
+  2^(n/6)/24 on a 3^(D/2)-branching {110,101}^infty family.
 tags: []
 sources: []
 id: L13717
@@ -73,7 +71,7 @@ depends_on:
   - L13555
   - L13582
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor
@@ -172,3 +170,8 @@ Proved, tier 0: author-recorded by Plasma AI. Zero-import in Clauses (a), (c),
 and (e); published Schlickewei (1977) in Clause (b); `L13555(a)` in Clause (d).
 No tier-granting review record is filed under the verification contract, and
 no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import for Clauses (a), (c), (e); subject to Schlickewei 1977 in Clause (b) and `L13555(a)` in Clause (d)).
+- [ ] Establish uniform `(RF_{c_0})` across unbounded even-step counts and unrestricted words toward `L529`.

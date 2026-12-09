@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry
 """Exact Bad_M(H) profiles and an executability audit of the first probe.
 
 Canonical profiles computed

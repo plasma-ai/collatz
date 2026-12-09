@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:10:00Z
-updated: 2026-10-07T22:29:20Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence
@@ -36,3 +36,7 @@ The runner is `RERUN.sh`, for `probe.py` and `join_probe.py` only;
 `spacing_probe.py` requires `--seed-max`, `--step-cap`, `--V-max` and
 `--output`, whose values are not recorded. Every decision is exact
 integer arithmetic, and all named mutation controls fire.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

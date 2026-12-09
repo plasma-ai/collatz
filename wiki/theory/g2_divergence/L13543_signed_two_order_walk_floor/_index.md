@@ -1,15 +1,12 @@
 ---
 name: theory/g2_divergence/L13543_signed_two_order_walk_floor
 desc: |
-  A signed form of the two-order estimate of L13534, and what it gives
-  for walks of positive integers with 2 x' = 3 x + a, |a| <= 2: a walk
-  from 1 with J edges has at least about (log2 J)^2/400 edges with a
-  nonzero a, and an integer m has at least about
-  (ln ln m)^2/(1600 (ln 2)^2) powers m (2/3)^j at distance at least
-  eps from the integers. Every constant is explicit. The one-ratio
-  hypothesis (T) of L13516 asks for ln m and stays open; this method
-  stops at the square of a logarithm. An author-recorded proof,
-  complete on its page.
+  Signed form of L13534's two-order estimate for positive-integer walks 2 x' =
+  3 x + a (|a| <= 2): a J-edge walk from 1 has >= about (log2 J)^2/400 edges
+  with a != 0, and every integer m has >= about (ln ln m)^2/(1600 (ln 2)^2)
+  powers m(2/3)^j at distance >= eps from the integers, with explicit
+  constants. L13516's hypothesis (T) requires ln m and stays open; this method
+  stops at (log)^2. Self-contained author-recorded proof.
 tags: []
 sources: []
 id: L13543
@@ -44,7 +41,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T22:10:00Z
-updated: 2026-12-03T06:18:01Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13543_signed_two_order_walk_floor

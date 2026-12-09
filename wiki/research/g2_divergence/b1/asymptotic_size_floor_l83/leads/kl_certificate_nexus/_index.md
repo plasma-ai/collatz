@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus
 desc: |
-  Open lead: the certificate nexus -- one exact-rational feasible
-  point for the Krasikov-Lagarias LP at k = 3 (9 principal
-  variables, the classes m = 2 mod 3 modulo 27) settles three debts
-  at once: it discharges part (c)'s provenance flag at the
-  certified-variant grade, supplies the certified lower bound L175's
-  dormant kl_separation door waits on (modulo L148's identity door),
-  and hands that identity a certified anchor. The machinery is
-  proven in-tree (L137, L282, L278); k = 11 recovers 0.84 certified.
-  Not probed.
+  Open lead: certificate nexus -- one exact-rational feasible point for
+  Krasikov-Lagarias LP at k = 3 (9 principal variables, classes m = 2 mod
+  3 modulo 27) settles three debts: discharges part (c)'s provenance flag
+  at certified-variant grade, supplies the certified bound L175's dormant
+  kl_separation door needs (modulo L148's identity door), and anchors that
+  identity. Machinery proved in-tree (L137, L282, L278); k = 11 recovers
+  0.84 certified. Unprobed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:29:16Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/kl_certificate_nexus

@@ -2,19 +2,18 @@
 name: morse_hedlund_1940_sturmian_trajectories
 title: "Morse–Hedlund (1940): Sturmian trajectories"
 desc: |
-  Morse–Hedlund (1940): the comparison (1-balance) condition on two-symbol
-  cell-sequences; frequency and the irrational/skew/periodic trichotomy;
-  representation by the mechanical sequences T(c, alpha), T'(c, alpha)
-  (Theorem 5.3); n + 1 different n-chains for skew and irrational series,
-  and for periodic ones below the period (Theorems 3.5-3.7); for irrational
-  alpha the recurrency function R(n, alpha) = D_{nu+1} + D_nu + n - 1 for
-  D_nu <= n < D_{nu+1} (Theorem 10.1 with (10.15) and (11.2)). The general
-  complexity theorem is cited to the 1938 paper, not printed here.
+  Morse–Hedlund (1940): the 1-balance condition on binary cell-sequences;
+  frequency and the irrational/skew/periodic trichotomy; mechanical
+  representations T(c, alpha), T'(c, alpha) (Theorem 5.3); n + 1 distinct
+  n-chains for skew/irrational sequences and below the period for periodic
+  ones (Theorems 3.5-3.7); for irrational alpha, recurrency R(n, alpha) =
+  D_{nu+1} + D_nu + n - 1 on D_nu <= n < D_{nu+1} (Theorem 10.1, (10.15),
+  (11.2)). Complexity theorem cited to 1938 paper.
 tags: []
 sources: []
 license: unstated
 created: 2026-09-09T20:49:41Z
-updated: 2026-12-04T02:09:50Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Morse–Hedlund (1940): Sturmian trajectories

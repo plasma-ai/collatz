@@ -17,7 +17,11 @@ import math
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def v2_int(val: int) -> int:
@@ -88,17 +92,20 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 3. Clause (a3): L13656 odd-run minimax gamma_0 = 3^(3/5)*2^(11/20) < 3 & exhaustive H_Q(c^-1)
-    gamma_0 = (3.0**0.6) * (2.0**0.55)
-    c1 = (3.0**0.4) * (2.0**0.55)
-    c2 = (3.0**0.4) * (2.0**0.85)
-    c4 = 3.0**0.6
-    margin_0 = math.log(3.0 / gamma_0)
-    sim_1 = math.log(gamma_0) + 0.4 * math.log(3.0)
-    sim_2 = math.log(gamma_0) + 0.55 * math.log(2.0)
+    ln2 = arb(2).log()
+    ln3 = arb(3).log()
+    gamma_0 = (arb(3) ** (arb(3) / 5)) * (arb(2) ** (arb(11) / 20))
+    c1 = (arb(3) ** (arb(2) / 5)) * (arb(2) ** (arb(11) / 20))
+    c2 = (arb(3) ** (arb(2) / 5)) * (arb(2) ** (arb(17) / 20))
+    c4 = arb(3) ** (arb(3) / 5)
+    margin_0 = (3 / gamma_0).log()
+    sim_1 = gamma_0.log() + (arb(2) / 5) * ln3
+    sim_2 = gamma_0.log() + (arb(11) / 20) * ln2
 
     exh_1_ok = True
     n_list_1 = (7, 9, 10, 13) if quick else (7, 9, 10, 11, 13, 17, 23, 50)
     for n_exp in n_list_1:
+        rhs_pow20 = (3 ** (12 * n_exp)) * (1 << (11 * n_exp))
         for d0 in range(1, n_exp + 5):
             q0 = (5 * d0 + 3 * n_exp - 1) // (5 * n_exp)
             r0 = d0 - n_exp * q0
@@ -113,7 +120,7 @@ def main(argv: list[str] | None = None) -> int:
                 p2_0_inv = Fraction(1, 1 << r0) if r0 >= 0 else Fraction(1 << (-r0), 1)
                 p2_2_inv = Fraction(1, 1 << r2) if r2 >= 0 else Fraction(1 << (-r2), 1)
                 h_cinv = h_q_vec_exact([p3_inv, p3_inv, -p2_0_inv, -p2_2_inv])
-                if math.log(h_cinv) > n_exp * math.log(gamma_0) + 1e-12:
+                if h_cinv**20 > rhs_pow20:
                     exh_1_ok = False
 
     offlines_1_ok = True
@@ -127,24 +134,28 @@ def main(argv: list[str] | None = None) -> int:
 
     chk.check(
         'Clause (a3): L13656 gamma_0 = 2.830344... < 3, exhaustive H_Q(c^-1) <= gamma_0^N, & OffLines',
-        2.830344 < gamma_0 < 2.830345
-        and c1 < gamma_0
-        and c2 < gamma_0
-        and c4 < gamma_0
-        and margin_0 > 1.0 / 18.0
-        and 1.47984 < sim_1 < 1.48
-        and 1.421629 < sim_2 < 1.421630
+        bool(arb(2830344) / 10**6 < gamma_0)
+        and bool(gamma_0 < arb(2830345) / 10**6)
+        and bool(c1 < gamma_0)
+        and bool(c2 < gamma_0)
+        and bool(c4 < gamma_0)
+        and bool(margin_0 > arb(1) / 18)
+        and bool(arb(147984) / 10**5 < sim_1)
+        and bool(sim_1 < arb(148) / 100)
+        and bool(arb(1421629) / 10**6 < sim_2)
+        and bool(sim_2 < arb(1421630) / 10**6)
         and exh_1_ok
         and offlines_1_ok,
     )
 
     # 4. Clause (b): L13656 2-run mantissa minimax gamma_1 = 3^(7/20)*2 < 3 & OffLines
-    gamma_1 = (3.0**0.35) * 2.0
-    margin_1 = math.log(3.0 / gamma_1)
-    sim_m = math.log(2.0) + 0.7 * math.log(3.0)
+    gamma_1 = (arb(3) ** (arb(7) / 20)) * 2
+    margin_1 = (3 / gamma_1).log()
+    sim_m = ln2 + (arb(7) / 10) * ln3
     exh_2_ok = True
     n_list_2 = (7, 9, 10) if quick else (7, 9, 10, 11, 13, 17)
     for n_exp in n_list_2:
+        rhs_pow20_1 = (3 ** (7 * n_exp)) * (1 << (20 * n_exp))
         r0_vals = [
             d0 - n_exp * ((20 * d0 + 13 * n_exp - 1) // (20 * n_exp))
             for d0 in range(1, n_exp + 1)
@@ -164,7 +175,7 @@ def main(argv: list[str] | None = None) -> int:
                     h_cinv = h_q_vec_exact(
                         [p3_inv, p2_1_inv, -p2_2_inv, Fraction(-1, 1)]
                     )
-                    if math.log(h_cinv) > n_exp * math.log(gamma_1) + 1e-12:
+                    if h_cinv**20 > rhs_pow20_1:
                         exh_2_ok = False
 
     offlines_2_ok = True
@@ -184,9 +195,11 @@ def main(argv: list[str] | None = None) -> int:
 
     chk.check(
         'Clause (b): L13656 mantissa gamma_1 = 2.937801... < 3, exhaustive H_Q(c^-1) <= gamma_1^N, & OffLines',
-        2.937801 < gamma_1 < 2.937802
-        and margin_1 > 1.0 / 49.0
-        and 1.46217 < sim_m < 1.47
+        bool(arb(2937801) / 10**6 < gamma_1)
+        and bool(gamma_1 < arb(2937802) / 10**6)
+        and bool(margin_1 > arb(1) / 49)
+        and bool(arb(146217) / 10**5 < sim_m)
+        and bool(sim_m < arb(147) / 100)
         and exh_2_ok
         and offlines_2_ok,
     )

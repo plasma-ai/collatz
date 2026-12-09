@@ -5,7 +5,7 @@ desc: "Fully admitted primitive words refute every contraction-weighted local ru
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Argument for L11380
@@ -21,7 +21,7 @@ map of V_r is
 
 For an odd multiplier, its complete congruence modulo 2^L is the
 unique admission congruence of a length-L parity word: induct on the
-first letter and divide its guarded numerator by two. Thus (1)
+first letter and divide its guarded numerator by two. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus (1)
 retains every parity guard, including the final zero tail.
 
 Every nonempty coefficient prefix of (110)^r exceeds one. During its final

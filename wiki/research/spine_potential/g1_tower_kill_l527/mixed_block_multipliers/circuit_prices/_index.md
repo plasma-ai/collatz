@@ -4,7 +4,7 @@ desc: Complete circuit prices, short integer ratio chains and growing covariance
 tags: []
 sources: []
 created: 2026-10-29T01:30:58Z
-updated: 2026-10-29T01:36:20Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/circuit_prices
@@ -66,7 +66,7 @@ All three results are author-recorded tier zero. The target remains open.
    all-level forcing, credit or accumulated phase from H1.
 6. Step 5 and the consumer in step 2 contradict divergence and would prove
    L527. On the hypothetical H1 class this sufficient estimate is a
-   whole-target contradiction condition, not a referee-confirmed strictly
+   whole-target contradiction condition, not an independently confirmed strictly
    weaker keystone.
 
 At actual cuts N_j put B_j=Z_(N_j), P_j=Z_(N_(j+1))-Z_(N_j), including

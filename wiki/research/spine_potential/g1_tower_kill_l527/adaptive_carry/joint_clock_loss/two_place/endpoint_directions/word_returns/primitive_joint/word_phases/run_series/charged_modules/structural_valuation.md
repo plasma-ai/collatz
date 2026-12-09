@@ -4,7 +4,7 @@ desc: "A tropical determinant valuation and legitimate odd saturation retain wor
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series/charged_modules/structural_valuation
@@ -75,9 +75,9 @@ original source is held fixed throughout each fixture, with 924 and
 For the ramp, n=6 uses 11 complete edges, K=188 and structural V=557.
 The module has rank 7 and paid bound 56.110; the endpoint-only bound
 is 94.445. For the shallow burst, n=4 uses 7 edges and K=104.
-Masking only by D parity gives rank 1 and bound -10.606. This raw
-mask failure was repaired: include masks by the joint clock N_j-S_j
-modulo 2, 3 and 4, retaining all corresponding row choices. The common
+Masking only by D parity gives rank 1 and bound -10.606. Including
+masks by the joint clock N_j-S_j modulo 2, 3 and 4, and retaining all
+corresponding row choices, avoids this raw mask failure. The common
 structural level is then V=254, rank is 5, the paid bound is 38.772,
 and a gcd family gives 38.658. The endpoint-only bound remains 51.663.
 The original source remains unchanged, and all intermediate valuations

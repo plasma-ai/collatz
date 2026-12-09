@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion
 desc: |
-  Closed (refuted): kept for its obstruction; no gap-financed H1 word sits
-  below the kappa complexity slope -- unbounded zero-gaps beside H1's
+  Closed (refuted): kept as obstruction; no gap-financed H1 word sits
+  below kappa complexity slope -- unbounded zero-gaps beside H1's
   unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
-  factors), so the would-be sub-kappa witness class of long-gap
-  constructions is empty and the unbounded-gap face of the multi-zero floor
-  question has floor at least 2, above the 19/10 single-zero floor. Reopens
-  only for shapes without two-sided long boundaries (bounded gaps, or long
-  gaps beside only short runs), which are a different idea. Tier 0.
+  factors), emptying the sub-kappa long-gap witness class and giving
+  unbounded-gap multi-zero floor >= 2 (> 19/10 single-zero floor). Reopens
+  only without two-sided long boundaries (bounded gaps, or long gaps with
+  short runs), which is a different idea. Tier 0.
 tags: []
 sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T03:40:00Z
-updated: 2026-10-07T21:10:27Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion

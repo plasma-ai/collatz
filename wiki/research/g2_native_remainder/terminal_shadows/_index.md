@@ -5,7 +5,7 @@ desc: A direct arbitrary-H2 consumer with fixed ordinary output, exact count and
 tags: []
 sources: []
 created: 2026-10-28T13:20:00Z
-updated: 2026-10-28T13:37:20Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Native terminal shadows and original payment
@@ -53,7 +53,7 @@ state precisely which simpler payment arguments are false.
    smaller orbit, including all interior times.
 5. That smaller H2 original contradicts the minimum. The restricted
    supplier in step 3 is sufficient and vacuously true if L528 holds,
-   so it is target-equivalent, not a referee-confirmed weaker keystone.
+   so it is target-equivalent, not an independently confirmed weaker keystone.
 
 This construction covers arbitrary source words. Binary extraction is
 no longer an additional premise of this sketch. The binary SH, HB,

@@ -5,7 +5,7 @@ desc: "Every finite integer half-affine identity palette with bounded synchronou
 tags: []
 sources: []
 created: "2026-10-29T17:08:00Z"
-updated: 2026-10-29T17:19:01Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # A forbidden factor for bounded half-affine identity parses — proof
@@ -31,7 +31,7 @@ Also, if the formal endpoint of a word at an integer is integral, all
 its parities are literal. At the first wrong parity the new value has
 odd numerator over two; subsequent branches with odd multiplier retain
 odd numerator over a strictly increasing power of two. They cannot
-restore integrality. This argument also applies to negative integers.
+restore integrality. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This argument also applies to negative integers.
 
 Offset zero is absorbing. An edge from $c=0$ starts with an even input.
 Choose a positive finite realizer of $u$ with endpoint parity $c'$.

@@ -10,21 +10,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor/evidence/verify
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/_index|..]]
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L63 as of
-2026-09-18: the reviewer's report (verdict refutation-failed on
-the whole statement; four findings, none load-bearing) and the separate
-grader's grade (PASS; the tier-1 acceptance), both by fresh-context
-sessions identified by role and model, with the reviewer's two programs
-and two planted controls, the grader's spot-check, and the outputs
-captured at filing; it warranted the statement as it stood before the
-repair of 2026-10-07, not the repaired statement.
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L63 as of 2026-09-18, by
+separate fresh-context reviewer and grader sessions: reviewer's report
+(verdict refutation-failed on whole statement; four non-load-bearing
+findings) with two programs and two planted controls, and grader's grade
+(PASS; tier-1 acceptance) with spot-check and captured outputs. Warranted
+the pre-2026-10-07 statement, not the repaired statement.
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Second refutation-charge whole-claim review of L63, on the statement as
 frozen on 2026-10-07: the fresh-context reviewer's report (Opus 5.5;

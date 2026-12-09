@@ -4,7 +4,7 @@ desc: "Complete parity means, literal source phases, ordered Fourier transport, 
 tags: []
 sources: []
 created: 2026-10-27T20:10:53Z
-updated: 2026-10-27T20:10:53Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L7775_ordered_source_phase_sampling/_proof
@@ -14,7 +14,7 @@ $e_Q(u)=\exp(2\pi i u/Q)$. Write $x_v=T^v(m)$ and
 $\lambda_v=3^{o_v}/2^v$. Every binary parity word of length $t$ has one
 source class modulo $2^t$. This follows inductively: two lifts differing by
 $2^{t-1}$ share the first $t-1$ parities, and their next states differ by
-the odd integer $3^{o_{t-1}}$. Thus the last parities are opposite.
+the odd integer $3^{o_{t-1}}$. Thus the last parities are opposite. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Weighted complete-word sums are consequently $(a+b)^t$.
 
 ## Source phase and conductor decomposition

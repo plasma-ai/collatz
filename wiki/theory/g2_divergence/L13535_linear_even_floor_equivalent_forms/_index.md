@@ -1,19 +1,13 @@
 ---
 name: theory/g2_divergence/L13535_linear_even_floor_equivalent_forms
 desc: |
-  Five open statements about the shortcut map stand or fall together:
-  a uniform linear floor for the even steps of every orbit,
-  E_t(n) >= c t - B (1 + b(n)); a uniform saving in the height of a
-  term; the staircase bound, a uniform bound for the 2-adic valuation
-  of y plus a sum of terms 3^(j-1) (2/3)^(p_j); a bound, with a loss
-  below the critical saving, for the mixed moment over [0, 2^h) at
-  the horizon kappa/(1 - p) = 6.528...; and the statement that, for
-  some D and every large h, no positive start below 2^h has at most
-  h/100 even steps among its first D h, which is also a signed sum
-  over the last ternary digits of an endpoint. The passage from the
-  moment to the floor uses L13522; the others use no hypothesis. Any
-  admissible slope of L13523 gives them all. None is proved; L984 is
-  weaker.
+  Five open shortcut-map statements are equivalent: uniform linear even-step
+  floor E_t(n) >= c t - B(1 + b(n)); uniform height saving; staircase 2-adic
+  valuation bound for y + sum 3^(j-1)(2/3)^(p_j); mixed-moment bound on [0,
+  2^h) at horizon kappa/(1-p) = 6.528... beating critical saving; and for some
+  D and large h, no positive start < 2^h with <= h/100 even steps in D h steps
+  (ternary-digit sum). Moment -> floor uses L13522; L13523 slopes imply all.
+  None proved; L984 is weaker.
 tags: []
 sources: []
 id: L13535
@@ -77,7 +71,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13522, L13523, L13534]
 created: 2026-12-02T00:43:51Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13535_linear_even_floor_equivalent_forms

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Evidence for L196 (s1 with c < 1: bar-FAIL, the four-family Farkas
-kill).
+"""Evidence for L196 (s1 with c < 1: bar-FAIL, the four-family Farkas kill).
 
 What this checks (exact arithmetic on every claim-bearing path; q = 3,
 T(x) = (3x+1)/2 for odd x, x/2 for even x; schedule s1: k(x) =
@@ -54,8 +53,12 @@ Runtime: --quick and full are identical (< 5 s); the grids are
 endpoint arithmetic on big ints.
 """
 
+from __future__ import annotations
+
+import itertools
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -66,19 +69,21 @@ from tools import Checker, evidence_parser
 # instrument's agreement with the canonical evaluator is L195's claim.
 # ----------------------------------------------------------------------
 
-assert 2 ** 84 < 3 ** 53 and 3 ** 306 < 2 ** 485
+if not (2**84 < 3**53 and 3**306 < 2**485):
+    raise AssertionError('check failed: 2 ** 84 < 3 ** 53 and 3 ** 306 < 2 ** 485')
 
 U_PRIMARY = ((1, 0), (1, 1), (1, -1), (1, 3), (3, 1))
-_POW_BIT_CAP = 10 ** 7
+_POW_BIT_CAP = 10**7
 
 
-def _cmp_L3_to_frac(p, q):
-    assert q > 0
+def _cmp_L3_to_frac(p: Any, q: Any) -> Any:
+    if not (q > 0):
+        raise AssertionError('check failed: q > 0')
     if p <= 0:
         return 1
     if p > _POW_BIT_CAP or q * 2 > _POW_BIT_CAP:
         raise OverflowError('power comparison beyond fail-loud cap')
-    lhs, rhs = 3 ** q, 1 << p
+    lhs, rhs = 3**q, 1 << p
     return (lhs > rhs) - (lhs < rhs)
 
 
@@ -87,23 +92,28 @@ class L3Lin:
 
     __slots__ = ('a', 'b')
 
-    def __init__(self, a=0, b=0):
+    def __init__(self, a: Any = 0, b: Any = 0) -> None:
+        """Initialize the instance."""
         self.a = Fraction(a)
         self.b = Fraction(b)
 
-    def __add__(self, other):
+    def __add__(self, other: Any) -> Any:
+        """Implement __add__."""
         o = other if isinstance(other, L3Lin) else L3Lin(other)
         return L3Lin(self.a + o.a, self.b + o.b)
 
-    def __sub__(self, other):
+    def __sub__(self, other: Any) -> Any:
+        """Implement __sub__."""
         o = other if isinstance(other, L3Lin) else L3Lin(other)
         return L3Lin(self.a - o.a, self.b - o.b)
 
-    def scale(self, r):
+    def scale(self, r: Any) -> Any:
+        """Compute scale."""
         r = Fraction(r)
         return L3Lin(self.a * r, self.b * r)
 
-    def sign(self):
+    def sign(self) -> Any:
+        """Compute sign."""
         if self.b == 0:
             return (self.a > 0) - (self.a < 0)
         r = -self.a / self.b
@@ -111,93 +121,119 @@ class L3Lin:
         return s if self.b > 0 else -s
 
 
-def nu2(n):
-    assert n != 0
+def nu2(n: Any) -> Any:
+    """Compute nu2."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     return (n & -n).bit_length() - 1
 
 
-def t_map(x):
+def t_map(x: Any) -> Any:
+    """Compute t map."""
     return (3 * x + 1) >> 1 if x & 1 else x >> 1
 
 
-def window_data(x0, k, m=4):
+def window_data(x0: Any, k: Any, m: Any = 4) -> Any:
+    """Compute window data."""
     xs = [x0]
     for _ in range(k):
         xs.append(t_map(xs[-1]))
     word = ''.join('1' if x & 1 else '0' for x in xs[:-1])
     o = word.count('1')
-    D = tuple(nu2(c * xs[k] + a) - nu2(c * xs[0] + a)
-              for (c, a) in U_PRIMARY)
+    D = tuple(nu2(c * xs[k] + a) - nu2(c * xs[0] + a) for (c, a) in U_PRIMARY)
     mask = (1 << m) - 1
-    cp = (xs[k] << k) - (3 ** o) * x0
-    assert cp >= 0
-    return {'o': o, 'D': D, 'h0': xs[0] & mask, 'h1': xs[k] & mask,
-            'cp': cp, 'word': word}
+    cp = (xs[k] << k) - (3**o) * x0
+    if not (cp >= 0):
+        raise AssertionError('check failed: cp >= 0')
+    return {
+        'o': o,
+        'D': D,
+        'h0': xs[0] & mask,
+        'h1': xs[k] & mask,
+        'cp': cp,
+        'word': word,
+    }
 
 
-def s1_window(x, p, q):
-    assert x >= 1 and p >= 1 and q >= 1
+def s1_window(x: Any, p: Any, q: Any) -> Any:
+    """Compute s1 window."""
+    if not (x >= 1 and p >= 1 and q >= 1):
+        raise AssertionError('check failed: x >= 1 and p >= 1 and q >= 1')
     xb = x.bit_length() - 1
     K = max((p * xb) // q, 0)
-    xp = x ** p
+    xp = x**p
     while (1 << ((K + 1) * q)) <= xp:
         K += 1
     while K > 0 and (1 << (K * q)) > xp:
         K -= 1
-    assert (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp
+    if not ((1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp):
+        raise AssertionError(
+            'check failed: (1 << (K * q)) <= xp and (1 << ((K + 1) * q)) > xp'
+        )
     return K
 
 
-def fam_anchor(t, w):
+def fam_anchor(t: Any, w: Any) -> Any:
+    """Compute fam anchor."""
     return (1 << t) * (2 * w + 1) - 1
 
 
-def fam_jump_x1(j, t, w):
-    assert j >= 1
+def fam_jump_x1(j: Any, t: Any, w: Any) -> Any:
+    """Compute fam jump x1."""
+    if not (j >= 1):
+        raise AssertionError('check failed: j >= 1')
     return (1 << j) * fam_anchor(t, w)
 
 
-def fam_desc(t, w):
+def fam_desc(t: Any, w: Any) -> Any:
+    """Compute fam desc."""
     return (1 << t) * (2 * w + 1)
 
 
-def fam_jump_x(j, t, wt_class=0):
-    assert j >= 1
+def fam_jump_x(j: Any, t: Any, wt_class: Any = 0) -> Any:
+    """Compute fam jump x."""
+    if not (j >= 1):
+        raise AssertionError('check failed: j >= 1')
     base = 1 if (t + 1) % 2 == 0 else 2
     wt = base + 6 * wt_class
     if wt % 2 == 0:
         wt += 3
     num = (1 << (t + 1)) * wt - 1
-    assert num % 3 == 0
+    if not (num % 3 == 0):
+        raise AssertionError('check failed: num % 3 == 0')
     z = num // 3
-    assert z % 2 == 1
+    if not (z % 2 == 1):
+        raise AssertionError('check failed: z % 2 == 1')
     return (1 << j) * z
 
 
-def assert_affine(vecs):
+def assert_affine(vecs: Any) -> Any:
     """Second differences vanish; return (base, first difference)."""
-    diffs = [tuple(b - a for a, b in zip(u, v))
-             for u, v in zip(vecs, vecs[1:])]
+    diffs = [tuple(b - a for a, b in zip(u, v)) for u, v in itertools.pairwise(vecs)]
     for d in diffs[1:]:
-        assert d == diffs[0], (diffs[0], d)
+        if not (d == diffs[0]):
+            raise AssertionError((diffs[0], d))
     return list(vecs[0]), list(diffs[0])
 
 
 M = 4
 
 
-def main():
+def main() -> None:
+    """Run the evidence verification suite."""
     evidence_parser(
         'Verify L196 (s1 with c < 1 bar-FAIL): four-family response '
         'profiles on grids to 2^207, exact Farkas closure over '
         'symbolic L3 pairs at five rationals in (0, 1), the equality '
         'refutation inputs, and the U_PRIMARY scope fence '
-        '(family-tuned x+2 read; j = 2 re-basing).').parse_args()
+        '(family-tuned x+2 read; j = 2 re-basing).'
+    ).parse_args()
     checker = Checker()
 
-    checker.check('enclosure: 2^84 < 3^53 and 3^306 < 2^485 (L3 > 1)',
-                  2 ** 84 < 3 ** 53 and 3 ** 306 < 2 ** 485
-                  and L3Lin(-1, 1).sign() == 1)
+    checker.check(
+        'enclosure: 2^84 < 3^53 and 3^306 < 2^485 (L3 > 1)',
+        2**84 < 3**53 and 3**306 < 2**485 and L3Lin(-1, 1).sign() == 1,
+    )
 
     # -- 2. family profiles at the two committed machine rates
     for p, q in ((1, 2), (2, 3)):
@@ -209,24 +245,35 @@ def main():
         for t in range(161, 161 + 10 * per, per):
             x0 = fam_anchor(t, 0)
             k0 = s1_window(x0, p, q)
-            assert k0 <= t - M
+            if not (k0 <= t - M):
+                raise AssertionError('check failed: k0 <= t - M')
             wd = window_data(x0, k0)
-            assert wd['word'] == '1' * k0 and wd['o'] == k0
-            assert wd['D'] == (0, -k0, 0, 0, 0)
-            assert wd['h0'] == wd['h1'] == (1 << M) - 1
-            assert wd['cp'] > 0
+            if not (wd['word'] == '1' * k0 and wd['o'] == k0):
+                raise AssertionError(
+                    "check failed: wd['word'] == '1' * k0 and wd['o'] == k0"
+                )
+            if not (wd['D'] == (0, -k0, 0, 0, 0)):
+                raise AssertionError("check failed: wd['D'] == (0, -k0, 0, 0, 0)")
+            if not (wd['h0'] == wd['h1'] == (1 << M) - 1):
+                raise AssertionError(
+                    "check failed: wd['h0'] == wd['h1'] == (1 << M) - 1"
+                )
+            if not (wd['cp'] > 0):
+                raise AssertionError("check failed: wd['cp'] > 0")
             corr_bounds.append(Fraction(2 * wd['cp'], (3 ** wd['o']) * x0))
             vecs.append((k0, wd['o'], wd['D'][0], wd['D'][1]))
             mem.append(x0.bit_length())
-        base, d = assert_affine(vecs)
+        _base, d = assert_affine(vecs)
         checker.check(
             f'{tag} ANCHOR: word 1^k0, D_x+1 = -k0, gamma constant, '
             'affine along the period subsequence, cp > 0',
-            d[0] == d[1] == -d[3] and d[2] == 0)
+            d[0] == d[1] == -d[3] and d[2] == 0,
+        )
         checker.check(
             f'{tag} ANCHOR equality-refutation bound 2cp/(3^o x0) '
             'strictly decreasing along the grid (corr -> 0)',
-            all(a > b for a, b in zip(corr_bounds, corr_bounds[1:])))
+            all(a > b for a, b in itertools.pairwise(corr_bounds)),
+        )
 
         # JUMP_X1
         vecs, mem1 = [], []
@@ -234,65 +281,91 @@ def main():
             x0 = fam_jump_x1(1, t, 0)
             k0 = s1_window(x0, p, q)
             r = k0 - 1
-            assert 0 <= r <= t - M
+            if not (0 <= r <= t - M):
+                raise AssertionError('check failed: 0 <= r <= t - M')
             wd = window_data(x0, k0)
-            assert wd['word'] == '0' + '1' * r and wd['o'] == r
-            assert wd['D'] == (-1, t - r, 1, 1, 1)
-            assert wd['h0'] == (1 << M) - 2 and wd['h1'] == (1 << M) - 1
+            if not (wd['word'] == '0' + '1' * r and wd['o'] == r):
+                raise AssertionError(
+                    "check failed: wd['word'] == '0' + '1' * r and wd['o'] == r"
+                )
+            if not (wd['D'] == (-1, t - r, 1, 1, 1)):
+                raise AssertionError("check failed: wd['D'] == (-1, t - r, 1, 1, 1)")
+            if not (wd['h0'] == (1 << M) - 2 and wd['h1'] == (1 << M) - 1):
+                raise AssertionError(
+                    "check failed: wd['h0'] == (1 << M) - 2 and wd['h1'] == (1 << M) - 1"
+                )
             vecs.append((k0, wd['o'], wd['D'][0], wd['D'][1]))
             mem1.append(x0.bit_length())
-        base, d = assert_affine(vecs)
+        _base, d = assert_affine(vecs)
         checker.check(
             f'{tag} JUMP_X1: word 0 1^(k0-1), D_x+1 = t - k0 + 1 grows '
             '(recession +e_x+1), other reads pinned',
-            d[0] == d[1] and d[2] == 0 and d[1] + d[3] == per)
+            d[0] == d[1] and d[2] == 0 and d[1] + d[3] == per,
+        )
 
         # DESC
         vecs = []
         for t in range(160, 160 + 10 * per, per):
             x0 = fam_desc(t, 0)
             k0 = s1_window(x0, p, q)
-            assert k0 <= t - M
+            if not (k0 <= t - M):
+                raise AssertionError('check failed: k0 <= t - M')
             wd = window_data(x0, k0)
-            assert wd['word'] == '0' * k0 and wd['o'] == 0
-            assert wd['cp'] == 0
-            assert wd['D'] == (-k0, 0, 0, 0, 0)
-            assert wd['h0'] == wd['h1'] == 0
+            if not (wd['word'] == '0' * k0 and wd['o'] == 0):
+                raise AssertionError(
+                    "check failed: wd['word'] == '0' * k0 and wd['o'] == 0"
+                )
+            if not (wd['cp'] == 0):
+                raise AssertionError("check failed: wd['cp'] == 0")
+            if not (wd['D'] == (-k0, 0, 0, 0, 0)):
+                raise AssertionError("check failed: wd['D'] == (-k0, 0, 0, 0, 0)")
+            if not (wd['h0'] == wd['h1'] == 0):
+                raise AssertionError("check failed: wd['h0'] == wd['h1'] == 0")
             vecs.append((k0, wd['o'], wd['D'][0], wd['D'][1]))
-        base, d = assert_affine(vecs)
+        _base, d = assert_affine(vecs)
         checker.check(
             f'{tag} DESC: word 0^k0, cp = 0 EXACT (Delta R = '
             '-k0(alpha + B0), no correction), D_x = -k0',
-            d[0] == -d[2] and d[1] == d[3] == 0)
+            d[0] == -d[2] and d[1] == d[3] == 0,
+        )
 
         # JUMP_X
         vecs, mem2 = [], []
         for t in range(161, 161 + 10 * per, per):
             x0 = fam_jump_x(1, t, 0)
             k0 = s1_window(x0, p, q)
-            assert 2 <= k0 <= t - M
+            if not (2 <= k0 <= t - M):
+                raise AssertionError('check failed: 2 <= k0 <= t - M')
             wd = window_data(x0, k0)
-            assert wd['word'] == '01' + '0' * (k0 - 2) and wd['o'] == 1
-            assert wd['D'] == (t - k0 + 1, 0, 0, 0, 0)
+            if not (wd['word'] == '01' + '0' * (k0 - 2) and wd['o'] == 1):
+                raise AssertionError(
+                    "check failed: wd['word'] == '01' + '0' * (k0 - 2) and wd['o'] == 1"
+                )
+            if not (wd['D'] == (t - k0 + 1, 0, 0, 0, 0)):
+                raise AssertionError(
+                    "check failed: wd['D'] == (t - k0 + 1, 0, 0, 0, 0)"
+                )
             vecs.append((k0, wd['o'], wd['D'][0], wd['D'][1]))
             mem2.append(x0.bit_length())
-        base, d = assert_affine(vecs)
+        _base, d = assert_affine(vecs)
         checker.check(
             f'{tag} JUMP_X: word 01 0^(k0-2), D_x = t - k0 + 1 grows '
             '(recession +e_x), other reads pinned 0',
-            d[1] == d[3] == 0 and d[0] + d[2] == per)
+            d[1] == d[3] == 0 and d[0] + d[2] == per,
+        )
 
         checker.check(
             f'{tag} grids reach members beyond 2^190 (maxima '
             f'{max(mem)}, {max(mem1)}, {max(mem2)} bits) and grow '
             'monotonically along t (uniformity in n0)',
             min(max(mem), max(mem1), max(mem2)) > 190
-            and all(a < b for a, b in zip(mem, mem[1:]))
-            and all(a < b for a, b in zip(mem1, mem1[1:]))
-            and all(a < b for a, b in zip(mem2, mem2[1:])))
+            and all(a < b for a, b in itertools.pairwise(mem))
+            and all(a < b for a, b in itertools.pairwise(mem1))
+            and all(a < b for a, b in itertools.pairwise(mem2)),
+        )
 
     # -- 3. Farkas closure, exact over L3 pairs, five rationals
-    def closure_holds(c):
+    def closure_holds(c: Any) -> Any:
         one = Fraction(1)
         # constraint-row coefficients as {var: L3Lin}
         A_row = {'alpha': L3Lin(-1, 1), 'B1': L3Lin(-1)}
@@ -300,7 +373,7 @@ def main():
         C_row = {'alpha': L3Lin(-1), 'B0': L3Lin(-1)}
         D_row = {'alpha': L3Lin(-c), 'B0': L3Lin(one - c)}
 
-        def combine(rows_weights):
+        def combine(rows_weights: Any) -> Any:
             acc = {}
             for row, wgt in rows_weights:
                 for v, coef in row.items():
@@ -309,25 +382,34 @@ def main():
 
         comb1 = combine([(A_row, one - c), (B_row, one)])
         comb2 = combine([(C_row, one - c), (D_row, one)])
-        return (comb1['B1'].sign() == 0
-                and (comb1['alpha'] - L3Lin(-1, 1)).sign() == 0
-                and comb2['B0'].sign() == 0
-                and (comb2['alpha'] - L3Lin(-1)).sign() == 0
-                and one - c > 0)
+        return (
+            comb1['B1'].sign() == 0
+            and (comb1['alpha'] - L3Lin(-1, 1)).sign() == 0
+            and comb2['B0'].sign() == 0
+            and (comb2['alpha'] - L3Lin(-1)).sign() == 0
+            and one - c > 0
+        )
 
-    rates = [Fraction(1, 2), Fraction(2, 3), Fraction(1, 3),
-             Fraction(3, 4), Fraction(9, 10)]
+    rates = [
+        Fraction(1, 2),
+        Fraction(2, 3),
+        Fraction(1, 3),
+        Fraction(3, 4),
+        Fraction(9, 10),
+    ]
     checker.check(
         'Farkas closure exact at c in {1/2, 2/3, 1/3, 3/4, 9/10}: '
         '(1-c)ANCHOR + JUMP_X1 = alpha(L3-1) with B1 canceled; '
         '(1-c)DESC + JUMP_X = -alpha with B0 canceled; weights '
         'positive (row coefficients affine in c, so two rationals '
         'already force the symbolic identity)',
-        all(closure_holds(c) for c in rates))
+        all(closure_holds(c) for c in rates),
+    )
     checker.check(
         'contradiction: alpha(L3-1) <= 0 forces alpha <= 0 (L3 > 1); '
         '-alpha <= 0 with the DESC strictness forces alpha > 0',
-        L3Lin(-1, 1).sign() == 1)
+        L3Lin(-1, 1).sign() == 1,
+    )
 
     # -- 4. the U_PRIMARY scope fence (family-tuned x+2 read)
     tuned = []
@@ -337,13 +419,15 @@ def main():
         xs = [x0]
         for _ in range(k0):
             xs.append(t_map(xs[-1]))
-        assert x0 + 2 == (1 << (t + 1)) * 1  # x0 + 2 = 2^(t+1)(2w+1), w = 0
+        if not (x0 + 2 == (1 << (t + 1)) * 1):  # x0 + 2 = 2^(t+1)(2w+1), w = 0
+            raise AssertionError('check failed: x0 + 2 == (1 << (t + 1)) * 1')
         tuned.append(nu2(xs[k0] + 2) - nu2(x0 + 2))
     checker.check(
         'scope fence: D_x+2 on j = 1 JUMP_X1 grows with t '
         '(-163, -167, -171, -175 at t = 162..174, c = 1/2) -- the '
         'pinned-reads premise fails for U_PRIMARY + {x+2}',
-        tuned == [-163, -167, -171, -175])
+        tuned == [-163, -167, -171, -175],
+    )
     rebased = set()
     for t in (162, 166, 170, 174):
         x0 = fam_jump_x1(2, t, 0)
@@ -355,7 +439,8 @@ def main():
     checker.check(
         're-basing fence (machine fact, NOT part of the claim): '
         'j = 2 restores a constant D_x+2 = -1 read',
-        rebased == {-1})
+        rebased == {-1},
+    )
 
     sys.exit(checker.finish())
 

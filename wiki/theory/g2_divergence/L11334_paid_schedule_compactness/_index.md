@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L11328, L11331]
 created: 2026-10-29T10:43:52Z
-updated: 2026-10-29T10:43:52Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Compactness and exclusion of uniformly paid original schedules
@@ -61,4 +61,4 @@ Prove that full-pd and permanent source-floor constraints supply paid
 schedules for arbitrarily long horizons with one source-dependent
 constant and exponent, or derive an actual descent. That implication
 is open. This conditional reduction does not prove L528 and has no
-referee-confirmed keystone classification.
+independently confirmed keystone classification.

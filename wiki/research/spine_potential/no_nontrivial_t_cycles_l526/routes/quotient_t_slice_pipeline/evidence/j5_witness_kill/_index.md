@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j5_witness_kill
@@ -41,3 +41,6 @@ With `evidence/j6_witness_kill/` this closes both bounded exceptional
 t-slices the trichotomy names; the remaining scan branch is j = 8
 (exceptional-subtorus classification first, then the raw enumeration
 only if the classification leaves residue).
+
+`witness_j5.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

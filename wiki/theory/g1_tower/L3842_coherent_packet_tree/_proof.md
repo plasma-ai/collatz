@@ -4,7 +4,7 @@ desc: Proof, finite scope and open application of L3842.
 tags: []
 sources: []
 created: 2026-10-27T17:50:00Z
-updated: 2026-10-27T17:50:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L3842_coherent_packet_tree/_proof
@@ -142,7 +142,7 @@ multiply complete ratios directly: (T3) must not be assumed.
 Trees with S_T=O(N) and J_T<=o(N) on the same cofinal H1 prefixes would
 contradict the positive margin. The corresponding weighted bound for each
 fixed epsilon would also suffice, with limits taken in order. Existence of
-such trees is **open**, not a referee-confirmed K statement.
+such trees is **open**, not an independently confirmed K statement.
 
 ### Exact first test
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:33:31Z
-updated: 2026-10-22T06:00:26Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L370_duty_atlas_descent/evidence
@@ -23,4 +23,4 @@ updated: 2026-10-22T06:00:26Z
 
 ***
 
-One evidence estate: the descent kernel re-run exactly, 25 checks.
+Deterministic exact-arithmetic verification (integers and Fractions, 25 checks) of the word-calculus batteries, the twin 17-cycle and exhaustive (14,22) twin enumeration, descent-rung boundary arithmetic, certified CF layer and corner floor, W92* odd census, and atlas accounting identities. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L370_duty_atlas_descent/evidence/main.py` (about a second; `--quick` under a second); exit 0 = green.

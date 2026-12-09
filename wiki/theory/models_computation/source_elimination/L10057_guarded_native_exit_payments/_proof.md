@@ -4,7 +4,7 @@ desc: "Three exact positive donor progressions beat the unchanged original rank,
 tags: []
 sources: []
 created: 2026-10-28T20:13:47Z
-updated: 2026-10-28T20:13:47Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10057_guarded_native_exit_payments/_proof
@@ -16,6 +16,7 @@ letters, its map is (3^o x+C)/2^t. An O at position i sends
 C to 3C+2^i; E leaves C unchanged. A fixed word specifies exactly one
 native residue modulo 2^t, as proved in
 [[theory/models_computation/source_elimination/L10050_native_meeting_cells/_index|L10050]].
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 Thus checking the base head and divisibility of each progression stride
 by the relevant binary modulus proves nativeness for every parameter.
 

@@ -82,7 +82,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d1/L193_kernel_replay_mu_census
@@ -192,12 +192,11 @@ this row neither uses nor checks.
   but checked nowhere here at r >= 4 because its residue shift 27 exits every
   enumerable exponent range of this census; see
   [[research/wall/wallb/d1/kernel_replay_mu_census_l193/doors/c2b_fence/_index|c2b_fence]].
-- [ ] `evidence/main.py` and `evidence/verify/main.py` each end `main()` with
-  a bare `checker.summary()`. That call returns the verdict line; it neither
-  prints it nor sets the exit status, so each program exits 0 when a check
-  fails. Ending with `sys.exit(checker.finish())` would close this. In the
-  verify leg the change alters no check, and that record's index page lists
-  it when it is made.
+- [ ] `evidence/verify/main.py` ends `main()` with a bare `checker.summary()`.
+  That call returns the verdict line; it neither prints it nor sets the exit
+  status, so the program exits 0 when a check fails. Ending with
+  `sys.exit(checker.finish())` would close this; the change alters no check,
+  and that record's index page lists it when it is made.
 
 **Next:**
 1. Consume L224's C2'b theorem (q = 3, r <= 6) as bookkeeping like

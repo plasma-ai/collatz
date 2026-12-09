@@ -5,7 +5,7 @@ desc: Exact free-block moments, growing source quotients and two-path repairs re
 tags: []
 sources: []
 created: 2026-10-27T20:08:25Z
-updated: 2026-10-27T20:08:25Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Source fibres of the complete mixed-block residual
@@ -62,7 +62,7 @@ the required cofinal energy estimate.
    supplier under attack.
 
 Steps 1--5 and 7 are held only at author standing. Step 6 is the
-whole-target source estimate, without a referee-confirmed weaker
+whole-target source estimate, without an independently confirmed weaker
 keystone claim.
 
 ## What the first tests decide

@@ -1,14 +1,12 @@
 ---
 name: theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power
 desc: |
-  A chain of positive integers with q x' = m x + d, bounded d and a fixed
-  number of non-zero d is at most (1 + eta) log_q of its start long, up
-  to a constant. Two consequences for a rational non-integer base p/q:
-  the number of j with x (q/p)^j at distance at least eps from the
-  integers outgrows every multiple of ln ln x, and the measure of a
-  random series with integer digits in that base has Fourier decay
-  faster than every power of the logarithm. The constants are not
-  effective. Proved from one published theorem on sums of S-units.
+  A positive-integer chain q x' = m x + d with bounded d and a fixed count of
+  nonzero d has length <= (1 + eta) log_q(start) + C. Hence for any
+  non-integer rational base p/q, indices j with x(q/p)^j at distance >= eps
+  from Z outgrow every multiple of ln ln x, and random series with integer
+  digits in base p/q have Fourier decay faster than every power of log.
+  Constants are ineffective; proved from one published S-unit sum theorem.
 tags: []
 sources: []
 id: L13511
@@ -42,7 +40,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T21:27:00Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/tao_power_rate/L13511_rational_ratio_every_log_power

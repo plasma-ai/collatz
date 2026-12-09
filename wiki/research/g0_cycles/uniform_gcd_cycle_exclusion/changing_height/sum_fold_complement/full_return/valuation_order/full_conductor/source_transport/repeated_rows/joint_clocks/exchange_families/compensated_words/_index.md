@@ -4,7 +4,7 @@ desc: "Complete conductor compensation through mixed resets, with the original r
 tags: []
 sources: []
 created: 2026-10-27T20:45:00Z
-updated: 2026-10-27T23:27:13Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/uniform_gcd_cycle_exclusion/changing_height/sum_fold_complement/full_return/valuation_order/full_conductor/source_transport/repeated_rows/joint_clocks/exchange_families/compensated_words
@@ -74,7 +74,7 @@ transport. Its universal existence on the actual-height source class is unknown.
 
 **Hardest link.** Actual-difference-conditioned full ordinary sum cancellation,
 or a replacement preserving both complete conductors and lowering original
-rank. Its strength relative to E_min is unknown; there is no referee-confirmed
+rank. Its strength relative to E_min is unknown; there is no independently confirmed
 strictly weaker keystone.
 
 ## What the failures decide
@@ -114,7 +114,7 @@ obligations remain separate. Local rigidity does not retire global descent.
 ## Controls and standing
 
 All new results are author-recorded at tier 0. No source theorem, inherited
-height reduction or referee ruling is strengthened. The source reconstruction
+height reduction or independent review ruling is strengthened. The source reconstruction
 is derived directly from affine composition; no new linear-form or minimum
 bound is consumed as a maximum bound.
 

@@ -4,7 +4,7 @@ desc: An elementary automaton estimate combined with actual integer parity cylin
 tags: []
 sources: []
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:19:35Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L3468_parity_cylinder_reciprocal_bound/_proof
@@ -24,7 +24,7 @@ word form one residue class modulo $2^\ell$. Equivalently, the unique
 solution of $3^Sn+C_w\equiv0\pmod{2^\ell}$ has the specified parity
 prefix: at each step the next division by two fixes the next binary digit.
 For an actual integer start the terminal value also lies in one class
-modulo $3^S$, since $2^\ell T_w(n)\equiv C_w\pmod{3^S}$.
+modulo $3^S$, since $2^\ell T_w(n)\equiv C_w\pmod{3^S}$. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Let $C_V(\ell)$ count prefixes starting with 1 in which each completed
 one-run has length at least $V$; a final unfinished run is permitted.

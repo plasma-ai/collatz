@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L541_saturation_ledger_and_dfa/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` from this folder; the default run and `--quick`
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L541_saturation_ledger_and_dfa/evidence/main.py` (or `--quick`); the default run and `--quick`
 execute the same checks.  Expected runtime is under half a minute.  The Cesàro
 bound and the bridge from its gauge to the no-\(00\) language remain named
 registry inputs, not results of this finite leg.  The 84-convention audit is a

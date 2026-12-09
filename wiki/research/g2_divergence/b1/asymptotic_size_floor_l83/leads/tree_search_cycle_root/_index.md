@@ -1,22 +1,18 @@
 ---
 name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root
 desc: |-
-  Open lead: both hypothetical routes of the dormant
-  cycle_root_effective_branch door exist in print in a carded library
-  paper. Applegate-Lagarias 1995 (tree-search) Thm 1.2 is a
-  general-target floor pi_a(x) >= c_a x^0.65 on signed integers for
-  all x >= |a| and every a != 0 mod 3, no cycle exclusion, constant
-  c_a unprinted and not stated effective, a signed-to-positive bridge
-  still owed (route 2); the p. 417 proof
-  of Thm 2.1 executes the off-cycle re-anchoring the door records as
-  original (route 3). Cycle roots pass the mod-3 hypothesis by L77's
-  corollary. Not probed.
+  Open lead: both routes of dormant cycle_root_effective_branch door exist
+  in Applegate-Lagarias 1995 (tree-search). Thm 1.2 gives signed-integer
+  floor pi_a(x) >= c_a x^0.65 for x >= |a|, a != 0 mod 3, no cycle
+  exclusion (c_a unprinted/ineffective; signed-to-positive bridge owed;
+  route 2); Thm 2.1's p. 417 proof executes off-cycle re-anchoring (route
+  3). Cycle roots pass mod-3 hypothesis via L77. Unprobed.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root

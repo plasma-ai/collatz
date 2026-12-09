@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:40:00Z
-updated: 2026-10-07T22:33:21Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/evidence
@@ -56,7 +56,7 @@ updated: 2026-10-07T22:33:21Z
 ## Invocation
 
 ```sh
-python3 main.py
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/rho_coset_identification/evidence/main.py
 ```
 
 Stdlib only, single-threaded, deterministic; measured runtime on the

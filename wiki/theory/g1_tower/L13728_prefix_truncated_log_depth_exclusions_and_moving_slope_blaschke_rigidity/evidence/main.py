@@ -21,7 +21,6 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
 import time
 from fractions import Fraction as F
@@ -55,15 +54,24 @@ def _box(j: int, s: F | int = 0, a: F = L_AL, b: F = U_AL) -> tuple[F, F]:
     return x % 1, y % 1
 
 
-def g_func_iv(t: Any, terms: int = 120) -> Any:
+def g_func_iv(t: Any, terms: int = 120, *, jump_n: int | None = None) -> Any:
     """Return certified interval enclosure for G(t) = 2 + sum_{n>=1} 2^{-n} {t - n alpha}."""
     total = iv.mpf(2)
     for n in range(1, terms + 1):
         val = t - n * ALPHA
-        fl = math.floor(float(val.a))
-        if float(val.b) - fl >= 1.0:
-            fl += 1
-        frac = val - fl
+        if n == jump_n:
+            int_val = int(_mp.nint(val.mid))
+            if not (val.a <= int_val <= val.b and val.b - val.a < _mp.mpf('1e-50')):
+                msg = f'expected exact integer jump at n={n}, got {val}'
+                raise ValueError(msg)
+            frac = iv.mpf(0)
+        else:
+            fl_a = int(_mp.floor(val.a))
+            fl_b = int(_mp.floor(val.b))
+            if fl_a != fl_b:
+                msg = f'ambiguous integer floor in g_func_iv at n={n}: {val}'
+                raise ValueError(msg)
+            frac = val - fl_a
         total += frac / iv.power(2, n)
     return total + iv.mpf([0, 1]) / iv.power(2, terms)
 
@@ -117,7 +125,7 @@ def check_clause_b_phase_enclosures() -> bool:
 
     # 60-digit {3 alpha}^+ check
     t3 = 3 * ALPHA - 4
-    g_t3 = g_func_iv(t3, terms=120)
+    g_t3 = g_func_iv(t3, terms=120, jump_n=3)
     h1 = g_t3 - iv.mpf('0.5')
     rhos_iv = (iv.mpf(3) / 4, iv.mpf(1) / 2, iv.mpf(1) / 4)
     hs = [h1]

@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T21:30:00Z
-updated: 2026-10-26T21:47:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3344_short_carry_weight_image
@@ -54,3 +54,7 @@ output to have that integer as an exact root. A second independent
 short image, or a proof that the selected root is inadmissible, remains
 necessary. Nonrationality of the formal source does not remove a root
 at the single point q=2/a.
+
+## Roadmap
+
+The stated first short affine image construction is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a second independent short image or proving root inadmissibility at the compatible integer bank in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/carry_weight_lift|the carry-weight lifting argument]] remains open.

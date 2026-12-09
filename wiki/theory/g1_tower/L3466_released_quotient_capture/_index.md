@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L3460, L3461]
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:12:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3466_released_quotient_capture
@@ -43,3 +43,7 @@ unweighted image minima.
 The bound is specific to $L=D+1$ with fixed original weights. It supplies
 no bound at a prescribed larger aspect ratio, no moving-cut estimate,
 and no cofinal primitive family for L527.
+
+## Roadmap
+
+The stated released-quotient determinant bound and eventual row capture at $L = D + 1$ are closed at author standing (tier 0; no independent review or Lean formalization). Establishing larger-aspect-ratio, moving-cut, or cofinal primitive bounds for [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

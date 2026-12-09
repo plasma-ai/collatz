@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-21T13:38:03Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l566/routes
@@ -24,17 +24,13 @@ long separators, but no conflicting upper bound is proved. Run-end
 rationality and forced whole-prefix repair are separate open alternatives;
 long local runs alone supply only two same-horizon smaller neighbors.
 
-[[research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route, determination landed: no consumer clause demands an
-every-rung bound. L568 (MISSING) and L567 (CONSEQUENCE) are
-first-increment consumers one rung satisfies; L566
-(DEEP)/(REDUCTION) fix no rung quantifier. Weakest kill reading:
-Q3U (rung and constants fixed BEFORE the orbit), owing a
-common-rung incidence lemma. The depth-to-rung weld is typed as
-the interface predicate R(O;k,s), so the Q2F/Q3U surcharges are
-well-formed conditionals. RIDER-fenced. Tier-0 lead material.
-Written against the pre-re-scope L566/L567/L568 clauses; all
-three were re-scoped to conditional templates (see the standing
-note).
+[[research/g2_divergence/carry_four_gap_reduction_l566/routes/rung_quantifier_lemma/_index|rung_quantifier_lemma/]]: Open route, determination landed: no consumer demands an every-rung
+bound. L568 (MISSING) and L567 (CONSEQUENCE) are first-increment
+consumers satisfied by one rung; L566 (DEEP)/(REDUCTION) fix no
+quantifier. Weakest kill reading: Q3U (rung/constants fixed before
+orbit), owing a common-rung incidence lemma. Depth-to-rung weld typed as
+R(O;k,s), making Q2F/Q3U surcharges well-formed conditionals.
+RIDER-fenced; tier-0 lead; predates L566-L568 re-scope.
 
 ***
 

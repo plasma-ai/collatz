@@ -15,7 +15,7 @@ statement: |
 status: open
 depends_on: ["L11425"]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T23:49:59Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # L11426: Open original-source primitive height estimate
@@ -29,7 +29,7 @@ updated: 2026-10-29T23:49:59Z
     16^h <= |S_0| < (h+1)M_h(m+1)(81/16)^h.
 
 It is a whole-target sufficient assertion through the coefficient-stopping
-bridge, not a referee-confirmed weaker keystone. The more flexible
+bridge, not an independently confirmed weaker keystone. The more flexible
 rectangular rate K<=kappa h+O(1), log||c||<=tau h+o(h),
 tau+kappa log(81/16)<log16 remains an alternative. No equivalence between
 the best rectangular supplier and this diagonal specialization is held.

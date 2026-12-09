@@ -11,7 +11,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T22:00:00Z
-updated: 2026-10-28T22:06:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Point independence can be recovered without increasing degree
@@ -23,3 +23,7 @@ updated: 2026-10-28T22:06:22Z
 ***
 
 The [proof](_proof.md) combines primitive fraction-free point elimination with reduction of a module containing the original rows. [[theory/models_computation/burst_compression/L9964_same_space_integral_height_repair/_index|An exact basis-height failure and same-space repair]] show why its missing height assertion matters.
+
+## Roadmap
+
+The stated degree-preserving rational-point recovery theorem is closed at author standing (tier 0; no independent review or Lean formalization). Supplying the missing height control required by [[theory/models_computation/burst_compression/L9965_cofinal_paid_ghost_supplier/_index|the open cofinal paid ghost supplier L9965]] remains open.

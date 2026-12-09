@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:50:00Z
-updated: 2026-11-25T12:15:20Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # A whole-conductor algebra with the torsion coordinate retained
@@ -184,7 +184,7 @@ linear elimination alone returns the original conductor condition.
 This is consistent with the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/cofactor_chain_boundary|cofactor-chain
 boundary]]; no second relation is obtained by changing the presentation.
-The previously recorded failure of bare norm-size comparison is also
+The failure of bare norm-size comparison is also
 not repaired by (3).
 
 One concrete algebraic target is a short nonparallel unit relation in

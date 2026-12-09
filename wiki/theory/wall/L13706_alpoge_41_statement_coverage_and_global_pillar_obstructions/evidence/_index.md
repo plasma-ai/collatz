@@ -1,20 +1,17 @@
 ---
 name: theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/evidence
 desc: |
-  Exact Fraction, annihilator, H1 stretch-realization, coverage-matrix, and
-  multi-pillar barrier verification suite for L13706: 41-of-41 catalogued tier
-  partition (12 + 19 + 8 + 2 = 41), L13533(a) exact modular annihilators (with
-  M <= 2^(q - s_1 + 1) boundary witness) and Dirichlet pigeonhole witness,
-  local 1-hop H1 stretch realization on [e_s, c_(s+1)) (and internal c_s + 1
-  counterexample), five-wall L526 witnesses (L328 vs L13637 > 1200 bits,
-  L13572 cofactor fence at r = 1, 2, SmoothPlane output constant 60^(4e15) ~=
-  2^(2^(54.39...)) and EffectiveRoth input threshold 2^(2^(71.92...))),
-  and six-wall witnesses (L102 bracket, L13607 ceiling, 3x - 1 finite census
-  6756/10000, ratio test 0.053605... with floor-error witness).
+  Exact Fraction, annihilator, H1 stretch, coverage-matrix, and barrier
+  verification suite for L13706: 41-of-41 tier partition (12+19+8+2 = 41),
+  L13533(a) annihilators (M <= 2^(q-s_1+1)) and pigeonhole witness, 1-hop H1
+  stretch on [e_s, c_(s+1)) and c_s+1 counterexample, five-wall L526 witnesses
+  (L328 vs L13637 > 1200 bits, L13572 cofactor fence, SmoothPlane 60^(4e15),
+  EffectiveRoth 2^(2^(71.92...))), and six-wall witnesses (L102, L13607, 3x-1
+  census 6756/10000, ratio 0.053605...).
 tags: []
 sources: []
 created: 2026-12-08T06:30:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/evidence

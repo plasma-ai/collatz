@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review
@@ -26,29 +26,23 @@ updated: 2026-11-29T13:20:03Z
 
 [[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/exact.py|exact.py]]: ...
 
-[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13487, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the proof, reruns of the frozen evidence and
-the reviewer's programs, every number recomputed by a third route in
-decimal arithmetic, rulings on the heights above the table's and on
-compiled-cache files, and two optional corrections word for word. Grade
-pass; accepted verdict refutation-failed; tier 1 asserted as of
-2026-11-29 on the conditions it lists.
+[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13487 by a separately started
+fresh-context grader: assignment/contract checks, proof re-derivation,
+reruns of frozen evidence and reviewer's programs, third-route decimal
+recomputation of every number, rulings on heights above the table and
+compiled-cache files, and two optional corrections verbatim. Grade pass;
+accepted verdict refutation-failed; tier 1 asserted as of 2026-11-29 on its
+listed conditions.
 
 [[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/grade_check.py|grade_check.py]]: ...
 
-[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13487 (exclusion of plateaus
-of bounded spread), examined 2026-11-29 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: a line-by-line
-re-derivation from L13486's statement field, with each use of it
-checked against its clause; every number of the Statement section
-recomputed by rational enclosures and thresholds built from the
-definitions; an exhaustive search for a counterexample over all plateau
-words below a proved height cap, complete at depths 7 to 13; and the
-claim read against six research pages. Findings: one observation on
-heights above the table's, one loose sentence and one overstated
-coverage sentence, none in the statement field or a step of the proof.
-Verdict: refutation-failed.
+[[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13487 (bounded-spread plateau
+exclusion), examined 2026-11-29 by a fresh-context non-author reviewer.
+Attacks: line-by-line re-derivation from L13486, rational-enclosure
+recomputation of Statement numbers, exhaustive counterexample search below a
+proved height cap (depths 7-13), and comparison with six research pages.
+Findings: one height-above-table note and two prose issues, none in
+statement or proof. Verdict: refutation-failed.
 
 [[theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/search.py|search.py]]: ...
 

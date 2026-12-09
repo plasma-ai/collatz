@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/evidence
@@ -28,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 (expected runtime ~40 s):
 
 ```sh
-python main.py
+uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/tif_demand_law_reduction/evidence/main.py
 ```
 
 1. `util/trajectory_checks.py` — the primary driver: three word families

@@ -1,21 +1,19 @@
 ---
 name: research/g0_cycles/deficit_ledger_trichotomy_l531/leads/translate_family_band_kill
 desc: |
-  Open lead: L369's full_window door needs a band-killing
-  amplification consuming the first-order candidates' structural
-  laws; this claim's Lemma T is a per-family kill law awaiting
-  exactly that population. Lemma T's translate w_s(k_i + s, k_j - s)
-  moves s odd letters between two blocks; L120's block-moves reach it
-  only as composites (one iterated L120 transfer pair has ratio 2,
-  not 2/3). If the corner slice's per-zero-run geometry factors into
-  translate families, the survivor trichotomy decides it
-  family-at-a-time — bands instead of points. Tier-0 lead material.
+  Open lead: L369's full_window door needs band-killing amplification on
+  first-order candidates; this claim's Lemma T gives that per-family kill
+  law. Translate w_s(k_i + s, k_j - s) moves s odd letters between two
+  blocks; L120 block-moves reach it only as composites (an iterated L120
+  transfer pair has ratio 2, not 2/3). If corner-slice zero-run geometry
+  factors into translate families, the survivor trichotomy decides bands
+  at once. Tier-0 lead.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:02:01Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/deficit_ledger_trichotomy_l531/leads/translate_family_band_kill

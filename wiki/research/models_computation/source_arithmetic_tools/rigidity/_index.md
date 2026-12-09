@@ -5,7 +5,7 @@ desc: "Cofinal useful contact forms with full original conductor and an exact pa
 tags: []
 sources: []
 created: 2026-10-29T04:26:09Z
-updated: 2026-10-30T07:06:38Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Fixed-source arithmetic rigidity
@@ -93,7 +93,7 @@ All continuing native entry and generation guards remain additional.
 
 The [[research/models_computation/source_arithmetic_tools/rigidity/quotient_height|editable quotient-height sketch]] states the full formulas,
 failed lift estimates and next coefficient question. All proved results
-are author-recorded tier 0. No referee-confirmed weaker keystone or proof
+are author-recorded tier 0. No independently confirmed weaker keystone or proof
 of a whole conjecture is asserted.
 
 ## Useful short-row construction

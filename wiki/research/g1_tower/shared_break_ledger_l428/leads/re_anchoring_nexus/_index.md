@@ -1,21 +1,19 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus
 desc: |-
-  Open lead: the named missing object — the divergent-side
-  window-ledger demand law — is filed on both sides of the
-  wall/g1_tower boundary un-cross-wired: L521's re-anchored
-  deficit-window recurrence and L242's moving-window carrier priced
-  afresh at each start. L304 proves the finite anchored dip carrier,
-  so its H1 horn reduces to the deep-top face. One re-anchored-window
-  rate law, to be minted in this claim's slot from L521's [d2] price
-  and L380's ND rate/atlas, would discharge all three filings and pay
-  L527's break_ledger_rate door.
+  Open lead: the divergent-side window-ledger demand law is filed across
+  wall/g1_tower un-cross-wired: L521's re-anchored deficit-window
+  recurrence and L242's freshly priced moving-window carrier. L304 proves
+  the finite anchored dip carrier, reducing its H1 horn to the deep-top
+  face. One re-anchored-window rate law in this slot, from L521's [d2]
+  price and L380's ND rate/atlas, would discharge all three filings and
+  pay L527's break_ledger_rate door.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/re_anchoring_nexus

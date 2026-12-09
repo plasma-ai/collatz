@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research
@@ -59,19 +59,13 @@ kill.
 
 [[research/g2_original_source_carry/_index|g2_original_source_carry/]]: A fixed-J9 route to L528: conditional carry consumers, completed coordinates, exact finite failures, and an open charge for changing rational centers.
 
-[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: A map of the open kills L526, L527, L528 and of the linear floor for
-the even steps, which reports and derives nothing: the targets and
-the implications between them at 1 - log_3 2; what a proof must use
-and the proved structural ceilings on separated norm, multi-octave,
-dual-lattice, difference-equation, and Terras-horizon methods; the
-routes tried and where each stopped or closed; open statements near
-the kills; the pillar priority ranking with five proposed
-post-barrier routes; the provisional 41-statement Alpoge archive
-sweep (L13677-L13706, conditional on unreleased proofs of
-L13636-L13676) with its global multi-pillar obstructions (L13689,
-L13706); and the thirty-card unconditional cross-pillar suite
-(L13707-L13736, zero Alpoge premises). Proved statements cite their
-claims.
+[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: Map of open kills L526-L528 and the even-step linear floor (reports,
+derives nothing): targets at 1 - log_3 2; proved ceilings on separated
+norm, multi-octave, dual-lattice, difference, and Terras-horizon
+methods; routes tried; open statements; pillar ranking with five
+post-barrier routes; provisional Alpoge sweep (L13677-L13706 on
+L13636-L13676) with global obstructions (L13689, L13706); and 30-card
+unconditional cross-pillar suite L13707-L13736.
 
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the
@@ -96,26 +90,25 @@ tools.
 and a complementary record-rate exclusion. Exact endpoint languages,
 narrow-strip pricing, wide-strip failures and guarded-block repairs.
 
-[[research/spine_potential/_index|spine_potential/]]: Research on potential certificates and the three kill fronts: the
-windowed-descent schemas and the impossibility theorems that closed
-symbol-reading gauges (trailing-ones chains, the excursion at 105 mod
-128), the entry-sequence line (germ-channel lock-in, the Syracuse
-wedge price, the negation mirror), the Garcia-Tal floor, and the
-attack collections for the open kills L526 (cycles), L527 (tower)
-and L528 (top density), jointly equivalent to the conjecture by L315,
-and for L529 (divergence), equivalent to L527 and L528 jointly.
+[[research/spine_potential/_index|spine_potential/]]: Research on potential certificates and the three kill fronts:
+windowed-descent schemas and impossibility theorems closing
+symbol-reading gauges (trailing-ones chains, 105 mod 128 excursion),
+entry-sequence line (germ-channel lock-in, Syracuse wedge price,
+negation mirror), Garcia-Tal floor, and attack collections for open
+kills L526 (cycles), L527 (tower), L528 (top density) -- jointly
+equivalent to Collatz by L315 -- and L529 (divergence, equivalent to
+L527+L528).
 
 [[research/verification_obligations|verification_obligations]]: Mathematical verification, reconstruction, and statement-fidelity
 gaps, with exact target scopes and links to the owning records.
 
 [[research/wall/_index|wall/]]: Research on the sign wall: which method classes cannot separate 3n+1
-from its 3n-1 twin, and what a resolving argument must consume of the
-+1. Families: the adelic ledger, INTO-1 chain formats and value floors
-(chains, value_floors), drift floors, the windowed format, 2-adic
-foundations, the sign datum, smooth-flow rigidity, near-critical
-strips, the mixed-scale signed-functional program (wallb), and level-k
-counting engines (wallk). Open, among each family's own doors: the +1
-strip floor, the uniform-in-r chain mechanism, the adelic wild places.
+from its 3n-1 twin, and what a resolving proof must consume of +1.
+Families: adelic ledger, INTO-1 chains and value floors, drift floors,
+windowed format, 2-adic foundations, sign datum, smooth-flow rigidity,
+near-critical strips, mixed-scale signed-functional program (wallb), and
+level-k counting engines (wallk). Open doors include +1 strip floor,
+uniform-in-r chain mechanism, and adelic wild places.
 
 ***
 

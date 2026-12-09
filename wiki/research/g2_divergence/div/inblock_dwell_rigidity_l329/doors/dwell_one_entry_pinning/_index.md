@@ -1,19 +1,18 @@
 ---
 name: research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/dwell_one_entry_pinning
 desc: |
-  Walled door: extend L329(c)'s residue pinning to dwell-1 runs
-  (empty internal word, E_min(1) = 0 -- the law prices nothing at
-  L = 1). Walled by an exact census-plus-derivation fence: the
-  dwell-1 entry-slot set has density EXACTLY 4/9 of block odds
-  (complete mod-24 x band-cell derivation), pinning exponent
-  log2(9/4) CONSTANT in j; slot sets are unions of residue classes
-  at bounded modulus and can never have density o(1/j^2), while
-  closing the spray residual needs more than 2 log2 j bits per entry.
+  Walled door: extend L329(c) residue pinning to dwell-1 runs (empty
+  internal word, E_min(1) = 0 -- unpriced at L = 1). Walled by exact
+  census-plus-derivation fence: dwell-1 entry-slot set has density EXACTLY
+  4/9 of block odds (complete mod-24 x band-cell derivation), pinning
+  exponent log2(9/4) constant in j; bounded-modulus residue unions never
+  achieve density o(1/j^2), whereas closing spray residual needs > 2 log2
+  j bits per entry.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T23:30:00Z
-updated: 2026-10-07T21:06:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/dwell_one_entry_pinning

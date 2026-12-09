@@ -9,22 +9,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify
 
 [[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/_index|..]]
 
-[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L13494 as frozen on
-2026-11-29: the reviewer's report (verdict refutation-failed; its
-findings presentation and coverage notes; the fallback of section 7
-ruled apart) with its two programs, and the separate grader's grade
-(pass; tier 1 asserted as of 2026-11-29, as a theorem conditional on
-L13493 and through it on a published theorem; ten corrections, word
-for word, one a condition; the fallback outside the tier) with its
-programs; both by fresh-context sessions named by role and model; the
-record L13494's tier 1 cites.
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L13494 as frozen on 2026-11-29, by
+separate fresh-context reviewer and grader sessions: reviewer's report
+(verdict refutation-failed; presentation/coverage notes only; section 7
+fallback ruled apart) with two programs, and grader's grade (pass; tier 1
+asserted as of 2026-11-29 conditional on L13493 and its published theorem;
+ten verbatim corrections, one a condition; fallback outside tier) with its
+programs. Record cited by L13494's tier 1.
 
 ***
 

@@ -1,16 +1,18 @@
 ---
 name: theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling
 desc: |
-  Two-profile 3-adic conservation fast-crossing ceiling at factor B = 7/4
-  giving A in (9.65524, 9.65525), C = A ln(7/4) in (5.40322, 5.40323)
-  (over 9x lower than L13550), explicit threshold
-  T(delta) = (4000/delta)(1 + ln(1/delta)), exact s = 2 bound at B_2 = 9/4
-  forcing ln K < m ln(log_2 3) for all ln m >= 45 (over 10^49x lower in m
-  than L13550), cycle circuit floor m > (ln K)(ln ln K)/(C + delta), and
-  universal orbit even-step floor liminf E_t / (ln t ln ln t) >= 1/C > 0.18507.
-  Self-contained proof from L328 and Evertse-Ferretti (2013) Theorem 3.1.
+  Two-profile 3-adic conservation fast-crossing ceiling at B = 7/4 giving A in
+  (9.65524, 9.65525), C = A ln(7/4) in (5.40322, 5.40323) (>9x below L13550),
+  threshold T(delta) = (4000/delta)(1 + ln(1/delta)), exact s = 2 bound at B_2
+  = 9/4 forcing ln K < m ln(log_2 3) for ln m >= 45, cycle circuit floor m >
+  (ln K)(ln ln K)/(C + delta), and universal orbit even-step floor liminf E_t
+  / (ln t ln ln t) >= 1/C > 0.18507. Proved from L328 and Evertse-Ferretti
+  (2013) Thm 3.1.
 tags: []
-sources: []
+sources:
+  - Evertse and Ferretti, A further improvement of the Quantitative Subspace
+    Theorem, Annals of Mathematics 177 (2013), 513-590, Theorem 3.1
+    (library/evertse_ferretti_2013_quantitative_subspace/theorem_3_1).
 id: L13627
 statement: |
   For the shortcut map T(x) = x/2 (x even), (3x + 1)/2 (x odd) on the
@@ -60,20 +62,20 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-07T10:45:41Z
-updated: 2026-12-07T10:55:05Z
+updated: 2026-12-09T07:07:00Z
 ---
 
 # theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_proof|_proof]]: Self-contained proof of L13627: elementary orbit identities (F1)-(F4),
-(F6), (F7); anchored crossings at B = 7/4; exact x >= 1025 floor and
-height-canceling L_H bound; exact 3-adic conservation law;
-toll-eliminating two-profile discretization and Evertse-Ferretti
-Theorem 3.1; separated-scale reverse-diagonal 2-adic determinant lemma;
-exact s = 2 bound at B_2 = 9/4 (q = 1, 242 types); and deductions of
-(b), (c1)-(c3), and (d).
+[[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_proof|_proof]]: Self-contained proof of L13627: orbit identities (F1)-(F4), (F6), (F7);
+anchored crossings at B = 7/4; x >= 1025 floor and height-canceling L_H
+bound; 3-adic conservation and two-profile discretization via
+Evertse-Ferretti Theorem 3.1; reverse-diagonal 2-adic determinant lemma;
+exact s = 2 bound at B_2 = 9/4 (q = 1, 242 types); deductions of (b),
+(c1)-(c3), and (d); and check of Theorem 3.1 hypotheses (3.1)-(3.10)
+and its L^infinity norm convention.
 
 [[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/evidence/_index|evidence/]]: Exact integer, Fraction, and 256-bit flint.arb verification suite for
 L13627: 1 <= x <= 1024 peak check, closed-form constant enclosures
@@ -81,8 +83,8 @@ L13627: 1 <= x <= 1024 peak check, closed-form constant enclosures
 (T1)-(T2) and L328 auxiliary bounds, crossing-vector and two-profile
 telescoping checks on 15 real orbit windows, separated-scale exact
 integer reverse-diagonal 2-adic determinants (s = 2, 3, 4) with
-singular negative control, and exact s = 2 certification of F_(9/4)(1)
-and psi(45) > 0 > psi(44).
+singular control, and exact s = 2 certification of F_(9/4)(1) and
+psi(45) > 0 > psi(44).
 
 ***
 
@@ -225,10 +227,18 @@ dependence on tier-0 `L13550` or `L13501`.
   `(d)` do not use `L328`.
 - [[../library/evertse_ferretti_2013_quantitative_subspace/theorem_3_1|Evertse and Ferretti (2013), Theorem 3.1]]
   (held in the library at read status *claims checked; proof not
-  verified*) supplies the subspace count `N_EF(s, eps)` over `Q` at
-  `S = {infinity, 2, 3}` in Step 3 (`s >= 2`, `eps = 37/10000`) and
-  Step 4 (`s = 2`, `eps_2 = 1/2`). Each hypothesis (3.1)-(3.10) is
-  checked explicitly on [the proof page](_proof.md).
+  verified*, with height conventions on
+  [[../library/evertse_ferretti_2013_quantitative_subspace/definitions|its definitions page]])
+  supplies the subspace count
+  `N_EF(s, eps) = 10^9 * 4^s * s^14 * eps^(-3) * ln(3 eps^(-1) (s + 1)) * ln(eps^(-1) ln(3 (s + 1)))`
+  over `Q` at `S = {infinity, 2, 3}` under the theorem's `L^infinity`
+  sup-norm convention (`||x||_v = max_j |x_j|_v`, projective sup-norm
+  height `H(x) = ||x||_infinity / gcd(x)`, inhomogeneous sup-norm
+  coefficient height `H*(L) = H(1, alpha_1, ..., alpha_s)`) in Section 3
+  (`s >= 2`, `eps = 37/10000`) and Section 4 (`s = 2`, `eps_2 = 1/2`).
+  Section 6 of [the proof page](_proof.md) states `N_EF(s, eps)`, checks
+  every hypothesis `(3.1)-(3.10)`, and verifies the `L^infinity` norm
+  convention explicitly.
 
 ## How to verify
 

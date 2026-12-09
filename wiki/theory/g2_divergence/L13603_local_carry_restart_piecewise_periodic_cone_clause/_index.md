@@ -52,7 +52,7 @@ status: proved
 tier: 0
 depends_on: [L328, L13602]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13603_local_carry_restart_piecewise_periodic_cone_clause
@@ -152,3 +152,8 @@ candidate, the `A' = s' = 0` carry-restart thresholds across
 `r in {5, 6, 10, 17, 100}`, and exact rational closed-form vs
 recursive piecewise-periodic floors for `r_min in {5, 17}` and
 `s in {2, 3, 4}`.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (consuming `L328` and `L13602`).
+- [ ] Remove the piecewise-periodic (`r_m >= 5`) block-structure hypothesis toward arbitrary non-periodic cone-clause candidates.

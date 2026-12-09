@@ -6,10 +6,8 @@ desc: |
   every occupied zero band; the uniform carry bound and H2 bridge are open.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T17:30:00Z
-updated: 2026-10-27T19:56:15Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # Lacunary bands and signed full-history pair counts

@@ -13,23 +13,21 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T01:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes, run by main.py: the exhaustive
-class/run/head quotient audit on all unit cosets at the three
-base rungs, the height-threshold verification, and the rung-local
-epsilon lemma's finite record with a mechanism-independent
-Stern-Brocot audit; beside them, standalone regenerate-on-demand
-batteries -- the (19,12) anchor/lemma/no-smooth spot checks and
-the coverage-diameter and head-attribution probe pair.  The
-threshold derivation and its audit sit in
-rung_local_epsilon_PROOF_AUDIT.md; the threshold comparisons run
-in util/height_threshold_check.py.
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/structured_strata_closure/evidence/_index|evidence/]]: Exact stdlib probes run by main.py: exhaustive class/run/head quotient
+audit on all unit cosets at the three base rungs, height-threshold
+verification, and rung-local epsilon lemma finite record with
+mechanism-independent Stern-Brocot audit; plus regenerate-on-demand
+batteries -- (19,12) anchor/lemma/no-smooth checks and
+coverage-diameter/head-attribution probes. Derivation/audit sit in
+rung_local_epsilon_PROOF_AUDIT.md; thresholds in
+util/height_threshold_check.py.
 
 ***
 

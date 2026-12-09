@@ -4,7 +4,7 @@ desc: "Pole five escapes the full binary literal cone, so any fully admitted lit
 tags: []
 sources: []
 created: 2026-10-28T23:49:45Z
-updated: 2026-10-28T23:49:45Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/ordinary_cycle_surgery/source_profiles/boundary_carries/literal_cones/pole_five
@@ -15,7 +15,7 @@ Target: L526 through the primitive-rank consumer. These are author arguments
 and exact first tests, not independent verification. No ordinary cycle is
 excluded by the finite certificates. The unrestricted ordinary strict-rank
 supplier is equivalent to L526; the binary restriction here has unknown strict
-strength and no referee-confirmed K classification.
+strength and no independently confirmed K classification.
 
 ## Whole conditional argument
 

@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T23:20:00Z
-updated: 2026-10-28T23:36:24Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9162 Fully reduced shadows follow both literal integer branches
@@ -50,6 +50,8 @@ and exit comparison, not a source-paid upper cancellation estimate.
 
     uv run --no-sync python wiki/research/g2_native_remainder/reduced_shadow_renewal/evidence/main.py
 
-**Research role and roadmap.** The
+## Roadmap
+
+The
 [[research/g2_native_remainder/reduced_shadow_renewal/coupling|joint renewal argument]]
 keeps the unbounded count, height and product obligations on this same pair.

@@ -2,19 +2,17 @@
 name: theory/g1_tower/L13486_consecutive_convergent_criterion/evidence/verify/refutation_review/grade
 title: "Grade of the refutation review of L13486 (cycle 1)"
 desc: |
-  Grade of the refutation-charge review of L13486, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of all four clauses, reruns of the frozen
-  evidence and the reviewer's programs, a third route for the convergents
-  and for the table, a witness that the uncovered case of the card's
-  sentence occurs, and rulings on the findings with seven required and
-  two optional corrections word for word. Grade pass; accepted verdict
-  refutation-failed; tier 1 asserted as of 2026-11-29 on the conditions
-  it lists.
+  Grade of the refutation-charge review of L13486 by a separately started
+  fresh-context grader: assignment/contract checks, re-derivation of all four
+  clauses, reruns of frozen evidence and reviewer's programs, a third route
+  for convergents and table, a witness for the card sentence's uncovered case,
+  and rulings with seven required and two optional corrections verbatim. Grade
+  pass; accepted verdict refutation-failed; tier 1 asserted as of 2026-11-29
+  on its listed conditions.
 tags: []
 sources: []
 created: 2026-11-29T11:27:52Z
-updated: 2026-11-29T11:27:52Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade of the refutation review of L13486 (cycle 1)

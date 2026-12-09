@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/staircase_descent_theorem/evidence
@@ -68,3 +68,7 @@ the finitely many closing lifts. Retained finite census data is in
 `assets/census.json`, and regenerates `checker_output/` on each run — the
 directory is not committed, and `orbit_audit.py` reads its
 `checker_output/results.json`; `checker_report.md` summarizes the run.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -19,14 +19,18 @@ import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def sieve_primes(limit: int) -> list[int]:
     """Return all primes up to limit via bytearray sieve."""
     sieve = bytearray(b'\x01') * (limit + 1)
     sieve[0:2] = b'\x00\x00'
-    for i_val in range(2, int(limit**0.5) + 1):
+    for i_val in range(2, math.isqrt(limit) + 1):
         if sieve[i_val]:
             sieve[i_val * i_val : limit + 1 : i_val] = b'\x00' * len(
                 sieve[i_val * i_val : limit + 1 : i_val]
@@ -66,7 +70,8 @@ def main(argv: list[str] | None = None) -> int:
     chk = Checker()
     t0 = time.time()
     sieve_limit = 50_000 if quick else 300_000
-    tol = 0.02 if quick else 0.01
+    tol = Fraction(2, 100) if quick else Fraction(1, 100)
+    tol_arb = arb(tol.numerator) / tol.denominator
     print(f'L13687 checks [{"quick" if quick else "full"}] (primes <= {sieve_limit})')
 
     primes_all = sieve_primes(sieve_limit)
@@ -74,12 +79,12 @@ def main(argv: list[str] | None = None) -> int:
     n_p = len(odd_primes)
 
     # 1. Artin constant, index-2 split, and Hasse 2-adic valuation partition
-    artin_a = 1.0
+    artin_a = arb(1)
     for q_val in primes_all[: min(5000, len(primes_all))]:
-        artin_a *= 1.0 - 1.0 / (q_val * (q_val - 1))
+        artin_a *= 1 - arb(1) / (q_val * (q_val - 1))
     chk.check(
         'Clause (b1) Artin constant A in (0.3739, 0.3740)',
-        abs(artin_a - 0.3739558136) < 1e-4,
+        bool(abs(artin_a - arb(3739558136) / 10**10) < arb(1) / 10**4),
     )
 
     c_a2 = 0
@@ -125,24 +130,31 @@ def main(argv: list[str] | None = None) -> int:
         i2_parity_ok and c_5mod8_k1 == 0,
     )
 
-    hasse_expected = {0: 7 / 24, 1: 7 / 24, 2: 1 / 3, 3: 1 / 24, 4: 1 / 48}
+    hasse_expected = {
+        0: Fraction(7, 24),
+        1: Fraction(7, 24),
+        2: Fraction(1, 3),
+        3: Fraction(1, 24),
+        4: Fraction(1, 48),
+    }
     hasse_ok = all(
-        abs(v2_ord_counts[k_v] / n_p - exp_d) < tol
+        abs(Fraction(v2_ord_counts[k_v], n_p) - exp_d) < tol
         for k_v, exp_d in hasse_expected.items()
     )
     chk.check(
         'Clause (b4) empirical Hasse partition matches (7/24, 7/24, 1/3, 1/24, 1/48)',
-        hasse_ok and abs(c_even / n_p - 17.0 / 24.0) < tol,
+        hasse_ok and abs(Fraction(c_even, n_p) - Fraction(17, 24)) < tol,
     )
 
-    thin_share = (0.5 * artin_a) / (7.0 / 24.0)
+    thin_share = (artin_a / 2) / (arb(7) / 24)
     chk.check(
         'Clause (b1) empirical A_2, I_2 = (3/4)A = A/2 + A/4, and thin-wall share ~ 64.1%',
-        abs(c_a2 / n_p - artin_a) < tol
-        and abs(c_i2 / n_p - 0.75 * artin_a) < tol
-        and abs(c_i2_7 / n_p - 0.5 * artin_a) < tol
-        and abs(c_i2_1 / n_p - 0.25 * artin_a) < tol
-        and 0.64 < thin_share < 0.642,
+        bool(abs(arb(c_a2) / n_p - artin_a) < tol_arb)
+        and bool(abs(arb(c_i2) / n_p - (arb(3) / 4) * artin_a) < tol_arb)
+        and bool(abs(arb(c_i2_7) / n_p - artin_a / 2) < tol_arb)
+        and bool(abs(arb(c_i2_1) / n_p - artin_a / 4) < tol_arb)
+        and bool(arb(64) / 100 < thin_share)
+        and bool(thin_share < arb(642) / 1000),
     )
 
     # 2. Family III single conjugacy class (via explicit semidirect-product conjugation),
@@ -194,7 +206,7 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     fam3_ok = True
-    fam3_tol = 0.35 if quick else 0.20
+    fam3_tol = Fraction(35, 100) if quick else Fraction(20, 100)
     for ell, exp_e in ((3, 1), (3, 2), (5, 1), (7, 1), (11, 1)):
         mod_le = ell**exp_e
         cnt_3 = 0
@@ -206,11 +218,13 @@ def main(argv: list[str] | None = None) -> int:
                 cnt_3 += 1
                 if pow(2, (p_val - 1) // ell, p_val) != 1:
                     cnt_3_not2 += 1
-        pred_3 = 1.0 / ((ell ** (2 * exp_e - 1)) * (ell - 1))
-        pred_3_not2 = 1.0 / (ell ** (2 * exp_e))
+        pred_3 = Fraction(1, (ell ** (2 * exp_e - 1)) * (ell - 1))
+        pred_3_not2 = Fraction(1, ell ** (2 * exp_e))
         if not (
-            abs(cnt_3 / n_p - pred_3) < max(0.006, fam3_tol * pred_3)
-            and abs(cnt_3_not2 / n_p - pred_3_not2) < max(0.006, fam3_tol * pred_3_not2)
+            abs(Fraction(cnt_3, n_p) - pred_3)
+            < max(Fraction(6, 1000), fam3_tol * pred_3)
+            and abs(Fraction(cnt_3_not2, n_p) - pred_3_not2)
+            < max(Fraction(6, 1000), fam3_tol * pred_3_not2)
         ):
             fam3_ok = False
     chk.check(
@@ -289,18 +303,17 @@ def main(argv: list[str] | None = None) -> int:
             b_sq = Fraction(x_c * (phi_d - x_c), phi_d - 1)
             if b_sq < 1:
                 ortho_ok = False
-            b_min = math.sqrt(float(b_sq))
             for w_len in (1, 17, math.isqrt(phi_d) - 1, phi_d // 2):
                 if w_len < 1 or w_len >= phi_d:
                     continue
-                main_term = w_len * x_c / phi_d
-                err_floor = b_min * (1.0 - w_len / phi_d)
-                if main_term + err_floor < 1.0 - 1e-12:
+                main_term = Fraction(w_len * x_c, phi_d)
+                err_sq = b_sq * (Fraction(phi_d - w_len, phi_d) ** 2)
+                if main_term < 1 and (1 - main_term) ** 2 > err_sq:
                     ortho_ok = False
                 if (
                     w_len * w_len * (phi_d - 1) <= (phi_d - w_len) ** 2
                     and 2 * x_c <= phi_d
-                    and err_floor < main_term - 1e-12
+                    and err_sq < main_term * main_term
                 ):
                     ortho_ok = False
     chk.check(
@@ -311,31 +324,34 @@ def main(argv: list[str] | None = None) -> int:
     units_15 = [u_v for u_v in range(1, 15) if math.gcd(u_v, 15) == 1]
     dlog3 = {1: 0, 2: 1}
     dlog5 = {1: 0, 2: 1, 4: 2, 3: 3}
-    chars: list[tuple[bool, dict[int, complex]]] = []
+    i_pow = ((1, 0), (0, 1), (-1, 0), (0, -1))
+    chars: list[tuple[bool, dict[int, tuple[int, int]]]] = []
     for a_i in range(2):
         for b_i in range(4):
-            chi = {
-                u_v: ((-1) ** (a_i * dlog3[u_v % 3])) * (1j ** (b_i * dlog5[u_v % 5]))
-                for u_v in units_15
-            }
+            chi: dict[int, tuple[int, int]] = {}
+            for u_v in units_15:
+                sgn = -1 if (a_i * dlog3[u_v % 3]) % 2 == 1 else 1
+                re_v, im_v = i_pow[(b_i * dlog5[u_v % 5]) % 4]
+                chi[u_v] = (sgn * re_v, sgn * im_v)
             chars.append((a_i == 0 and b_i == 0, chi))
 
     parseval_ok = len(units_15) == 8
     for y_val in range(1, 8):
         cy = sum(1 for n_i in range(1, y_val + 1) if math.gcd(n_i, 15) == 1)
-        sq_sum = 0.0
-        max_s = 0.0
+        sq_sum = 0
+        max_sq = 0
         for is_princ, chi in chars:
-            s_val = sum(
-                chi[n_i] for n_i in range(1, y_val + 1) if math.gcd(n_i, 15) == 1
+            re_s = sum(
+                chi[n_i][0] for n_i in range(1, y_val + 1) if math.gcd(n_i, 15) == 1
+            )
+            im_s = sum(
+                chi[n_i][1] for n_i in range(1, y_val + 1) if math.gcd(n_i, 15) == 1
             )
             if not is_princ:
-                sq_sum += abs(s_val) ** 2
-                max_s = max(max_s, abs(s_val))
-        if (
-            abs(sq_sum - cy * (8 - cy)) >= 1e-9
-            or max_s < math.sqrt(cy * (8 - cy) / 7.0) - 1e-12
-        ):
+                norm_sq = re_s * re_s + im_s * im_s
+                sq_sum += norm_sq
+                max_sq = max(max_sq, norm_sq)
+        if sq_sum != cy * (8 - cy) or 7 * max_sq < cy * (8 - cy):
             parseval_ok = False
     chk.check(
         'Clause (c3) exact Parseval identity over all 8 Dirichlet characters mod D = 15',

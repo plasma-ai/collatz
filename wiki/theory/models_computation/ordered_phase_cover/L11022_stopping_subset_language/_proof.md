@@ -4,7 +4,7 @@ desc: "Stopping-subset bijection, safe all-height count and the exact scope of u
 tags: []
 sources: []
 created: 2026-10-29T10:52:00Z
-updated: 2026-10-29T10:52:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/ordered_phase_cover/L11022_stopping_subset_language/_proof
@@ -27,7 +27,7 @@ positions 0=d_0<d_1<...<d_k<M, set
 At the first differing position d of two subsets, the inverse-three
 coefficient has the same index and is odd, while later terms are
 multiples of 2^(d+1). Their residues differ. There are 2^(M-1) subsets
-and the same number of odd residues, so this is a bijection.
+and the same number of odd residues, so this is a bijection. (In the odd-start form of the shortcut parity-vector bijection, this corresponds to [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 ## Native cycles and arbitrary heights
 

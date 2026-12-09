@@ -12,22 +12,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/_index|leads/]]: Leads of L573, all obstructions: the corner conductor Delta has no
-prime in any accessible cyclotomic family; the x-free identity
-b_A - S = Delta makes every fixed-divisor closure demand a pure
-counting question against the admissible completion set, which
-fails at every depth at the corner; and the structural omission
-lemma posed as that fence's reopening target is closed in both
-frames (refuted by witness on words, the corner kill itself on
-points). Surviving shapes: one more prime factor of Delta (none
-besides p = 17218217 below 1e11) or a demand modulo Delta itself.
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/_index|leads/]]: Leads of L573 (all obstructions): corner conductor Delta has no prime in
+accessible cyclotomic families; x-free identity b_A - S = Delta reduces
+fixed-divisor closure to counting against admissible completions,
+failing at all depths; structural omission target is closed in both
+frames (refuted on words, corner kill on points). Surviving shapes:
+another prime factor of Delta (only p = 17218217 below 1e11) or a demand
+modulo Delta itself.
 
 ***
 

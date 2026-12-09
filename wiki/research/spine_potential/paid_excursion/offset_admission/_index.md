@@ -5,7 +5,7 @@ desc: "Exact offset coding, source residues and native finite controls, with the
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T12:18:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original-source offset admission
@@ -113,7 +113,7 @@ old original maximum.
 ## Standing and continuation
 
 The hard upper comparison remains equivalent to the whole target at
-the inherited consumer, with no referee-confirmed weakening. The
+the inherited consumer, with no independently confirmed weakening. The
 forced-class statement and its stronger quantitative supplier remain
 open. Their native finite recurrence enables a concrete arithmetic
 escape attack, but neither the finite coverage nor the new growth

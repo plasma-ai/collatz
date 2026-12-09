@@ -1,19 +1,18 @@
 ---
 name: research/wall/wallb/d4_d5/anchor_product_law_l250
 desc: |
-  Questions left by the anchor-product law, under which every inventory
-  and attainment datum of a cell (q, r, c, a) depends only on s = c*a.
-  The anchor_relative_labeling door records why reading the
-  (3511^2, 2, -1) emptiness as "c = -1 is special" is walled: the label
-  is anchor-relative bookkeeping and s is the invariant. The dormant
-  sign_consumption_adjudication door asks whether the surviving
-  fixed-anchor flip instantiates the sign-consuming schema; L234's
-  (PROD) clause adjudicates it (sigma-variant, sign-consuming not
-  established), with L253/L254 as context.
+  Questions left by anchor-product law, where every inventory/attainment
+  datum of cell (q, r, c, a) depends only on s = c*a. Walled
+  anchor_relative_labeling door shows why reading (3511^2, 2, -1)
+  emptiness as "c = -1 is special" fails: label is anchor-relative
+  bookkeeping and s is the invariant. Dormant
+  sign_consumption_adjudication door asks if surviving fixed-anchor flip
+  instantiates sign consumption; L234(PROD) adjudicates it (sigma-variant,
+  not established), with L253/L254.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d4_d5/anchor_product_law_l250

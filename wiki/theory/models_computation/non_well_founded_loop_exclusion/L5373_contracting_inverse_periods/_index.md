@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:24:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5373_contracting_inverse_periods
@@ -48,3 +48,7 @@ along inverse integer trajectories, not a Collatz cycle exclusion.
 
 It supplies an input to
 [[theory/models_computation/non_well_founded_loop_exclusion/L5374_detector_vector_clock_obstruction/_index|the vector-clock detector obstruction]].
+
+## Roadmap
+
+The stated contracting-period inverse-predecessor theorem is closed at author standing (tier 0; no independent review or Lean formalization). Extending its downstream detector obstructions ([[theory/models_computation/non_well_founded_loop_exclusion/L5374_detector_vector_clock_obstruction/_index|L5374]]) to non-contracting or coupled critical matrix regimes remains open.

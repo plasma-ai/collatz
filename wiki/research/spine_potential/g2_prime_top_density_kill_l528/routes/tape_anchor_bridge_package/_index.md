@@ -12,22 +12,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:25:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/_index|evidence/]]: Exact Fraction/integer evidence for the bridge package: the affine
-bridge nu = 2^{d_0} m_* - 1 on all 340 boundary-compatible periodic
-words of period <= 4 (twin constant word included); both two-prime
-ladder congruences and dyadic nesting on the 64 prefixes of the
-single constant word (d, g) = (2, 1), whose closure rational is -1
-at every length; the periodization-semantics audit (returns exactly
-at d_N = d_0, 340/340 vs 0/340, hand witness (1,2,1)); firing
-bridge-constant and denominator mutations. main.py exit 0 = green;
-< 1 s.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/_index|evidence/]]: Exact Fraction/integer evidence for bridge package: affine bridge nu =
+2^{d_0} m_* - 1 on all 340 boundary-compatible periodic words of period
+<= 4 (twin constant word included); two-prime ladder congruences and
+dyadic nesting on 64 prefixes of (d, g) = (2, 1) (closure rational -1 at
+all lengths); periodization-semantics audit (returns at d_N = d_0,
+340/340 vs 0/340, hand witness (1,2,1)); firing bridge-constant and
+denominator mutations. main.py exit 0 (< 1 s).
 
 ***
 

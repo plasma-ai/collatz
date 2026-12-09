@@ -5,7 +5,7 @@ desc: "Filtered lifting maps and a paid order-24 repair isolate the missing unif
 tags: []
 sources: []
 created: 2026-10-28T17:00:00Z
-updated: 2026-10-28T20:12:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Boundary images and direct integral selection
@@ -108,7 +108,7 @@ avoid confusing the two uses.
 
 All new proved statements are author-recorded, tier 0. The cofinal
 suppliers and coverage steps remain open. No strict-weakness relation to
-L528 is referee-confirmed. Recognized open-problem implications of the
+L528 is independently confirmed. Recognized open-problem implications of the
 hardest paid integral-supplier gap: none known.
 
 ## Finite obstructions that decide the construction

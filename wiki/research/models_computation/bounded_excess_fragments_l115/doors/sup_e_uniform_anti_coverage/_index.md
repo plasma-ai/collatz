@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage
 desc: |
-  Open door: sup_E of the certified fragment rates versus the full
-  family's rate, and the uniform-in-E anti-coverage form blocked at
-  the E0 = 12 crossing. A stronger certified full-family lower
-  constant would reopen the mechanism; effective Diophantine
-  control on the driving Sturmian slope (L328) is the input shape
-  the failure analysis names as missing. A probe at L = 1024 by a
-  verification pass with no retained record blocks the window
-  mechanism below 19/10 for every E >= 8, leaving E = 7 the only
-  genuinely undecided value; it carries no standing.
+  Open door: sup_E of certified fragment rates vs full-family rate, and
+  uniform-in-E anti-coverage blocked at E0 = 12 crossing. A stronger
+  certified full-family lower constant would reopen the mechanism; failure
+  analysis names effective Diophantine control on the driving Sturmian
+  slope (L328) as missing input. An unretained L = 1024 verification probe
+  blocks the window mechanism below 19/10 for every E >= 8, leaving only E
+  = 7 undecided (carries no standing).
 tags: []
 sources: []
 status: open
 created: 2026-07-23T19:40:00Z
-updated: 2026-10-07T20:51:20Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage

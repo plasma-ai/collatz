@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion
 desc: |
-  Sketch-map: the coset-minimum reduction, if its inventory theorem
-  lands, casts the bounded-depth residual as two-base digit structure
-  at S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
-  two-base repulsion free of linear-forms input. Six links: one held,
-  one held in part (L568's reduction is conditional), one
-  held-as-source, three gaps with owners. The link-4
-  opening instantiation is refuted (no three-rung pump; a rung-8/9
-  residue survives); link 6 is specified to Yu's Theorem 1.5
-  windowed band-count, gated by the profiles' dimension sum.
+  Sketch-map: if its inventory theorem lands, coset-minimum reduction
+  casts the bounded-depth residual as two-base digit structure at S-unit
+  conductors -- Shmerkin-Wu-Yu slicing, two-base repulsion without linear
+  forms. Six links: one held, one partial (L568 reduction conditional),
+  one held-as-source, three gaps with owners. Link-4 opening instantiation
+  is refuted (no three-rung pump; rung-8/9 residue survives); link 6
+  targets Yu Thm 1.5 windowed band-count, gated by dimension sum.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion

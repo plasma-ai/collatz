@@ -28,7 +28,7 @@ tier: 0
 depends_on:
   - L3485
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T21:16:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Zero gaps certify nonlinear finite-jet rank
@@ -46,3 +46,7 @@ This supplies the finite-rank hypothesis of L3485 on H1, including the signed op
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|signed-value research argument locates this result in the whole-target sketch]]. The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/evidence/_index|re-runnable exact evidence checks the declared finite domains and controls]]. Finite computations do not replace the general proof or establish a cofinal H1 gain.
 
 **Verification record.** The statement and proof are author-recorded. The linked checker reconstructs the finite examples with integer and rational arithmetic; it confers no independent verification tier.
+
+## Roadmap
+
+The stated quadratic rank certificate and fixed-degree weighted Smith stop on H1 are closed at author standing (tier 0; no independent review or Lean formalization). Obtaining a cofinal H1 primitive-height gain in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/signed_values/_index|the signed-values sketch]] remains open.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:05:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence
@@ -74,4 +74,4 @@ retained, so it does not run from this tree; its recorded
 `prefix_dp_verdict.json` is reproduced by the independent DP leg of
 `audit_q1.py`, which recomputes every archived scale (main.py leg 3).
 
-Re-run: `python3 main.py` (runs all five legs in a temp copy, ~30 s).
+Re-run: `uv run --no-sync python wiki/research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/main.py` (runs all five legs in a temp copy, ~30 s).

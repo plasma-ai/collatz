@@ -4,7 +4,7 @@ desc: "Complete ternary and cyclic source-module counterexamples isolate the mis
 tags: []
 sources: []
 created: 2026-10-28T23:49:45Z
-updated: 2026-10-29T00:11:07Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/ordinary_cycle_surgery/source_profiles/boundary_carries/literal_cones/source_modules
@@ -32,7 +32,7 @@ a nonbinary word with strictly smaller original primitive rank. If the least
 source is nonbinary, [GAP 15] still needs an ordinary strict operation.
 These two gaps would close L526. The unrestricted ordinary strict-rank
 supplier is target-equivalent; the binary cone restriction has unknown
-strict strength and no referee-confirmed K classification.
+strict strength and no independently confirmed K classification.
 
 The present attempt asks whether geometric rounding, followed by a linear
 construction from all rotations of the same source, can supply GAP 16.

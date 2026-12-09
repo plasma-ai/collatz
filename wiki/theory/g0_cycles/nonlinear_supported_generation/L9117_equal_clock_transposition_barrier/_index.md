@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T20:50:48Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/nonlinear_supported_generation/L9117_equal_clock_transposition_barrier
@@ -43,3 +43,7 @@ Run from the repository root:
 The [[research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/joint_mixtures/evidence/_index|evidence scope]]
 distinguishes finite checks from the written all-period arguments.
 This result does not prove L526.
+
+## Roadmap
+
+The stated equal-clock transposition barrier is closed at author standing (tier 0; no independent review or Lean formalization). Whole ordinary-source coverage and frozen-support payment remain open in [[research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/joint_mixtures/_index|the joint carry and phase-mixture sketch]].

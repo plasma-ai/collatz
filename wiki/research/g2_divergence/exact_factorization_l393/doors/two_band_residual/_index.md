@@ -1,21 +1,18 @@
 ---
 name: research/g2_divergence/exact_factorization_l393/doors/two_band_residual
 desc: |
-  Open door: close the two-band residual (corridor middle band +
-  far band at the 2^j/j^{2+eps} count shape) that clause (d)
-  reduces kill(FD) to -- the same bands the L535 weld reduces
-  kill(S) to (L565, re-scoped, is only a conditional cashing
-  lemma). The floor is held by L683 (tier 0); a closure would
-  still buy, on the open L535 weld, kill(S) and a second route
-  to the floor through the unverified clause (d).
-  Carries the obstruction inventory O0-O4, led by the
-  Proposition-U screening law every fake-DIV witness model must
-  pass.
+  Open door: close the two-band residual (corridor middle band + far band
+  at 2^j/j^{2+eps} count shape) to which clause (d) reduces kill(FD) --
+  the same bands L535's weld reduces kill(S) to (re-scoped L565 is only a
+  conditional cashing lemma). Floor is held by L683 (tier 0); closure
+  still buys kill(S) on L535 and a second route to the floor via
+  unverified clause (d). Carries obstructions O0-O4, led by Proposition-U
+  screening for fake-DIV witnesses.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:33:36Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/doors/two_band_residual

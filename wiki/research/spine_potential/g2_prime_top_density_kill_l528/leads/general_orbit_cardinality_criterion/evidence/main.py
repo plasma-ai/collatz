@@ -25,15 +25,17 @@ from __future__ import annotations
 
 import sys
 from fractions import Fraction
-from math import gcd, log
+from math import gcd
 
-MAX_L = 8            # census scope
+MAX_L = 8  # census scope
 WORD_FUSE = 1 << 22  # exact-decision word fuse for this gate
 
 
 # ---------------------------------------------------------------- primitives
-def factorint(n):
-    f, d = {}, 2
+def factorint(n: int) -> dict[int, int]:
+    """Return the prime factorization of ``n`` by trial division."""
+    f: dict[int, int] = {}
+    d = 2
     while d * d <= n:
         while n % d == 0:
             f[d] = f.get(d, 0) + 1
@@ -44,16 +46,19 @@ def factorint(n):
     return f
 
 
-def euler_phi(n):
+def euler_phi(n: int) -> int:
+    """Return Euler's totient ``phi(n)``."""
     phi = 1
     for p, e in factorint(n).items():
         phi *= (p - 1) * p ** (e - 1)
     return phi
 
 
-def mult_order(a, n):
+def mult_order(a: int, n: int) -> int:
+    """Return the multiplicative order of ``a`` modulo ``n``."""
     a %= n
-    assert gcd(a, n) == 1
+    if gcd(a, n) != 1:
+        raise AssertionError(f'gcd({a}, {n}) != 1')
     order = euler_phi(n)
     for p, e in factorint(order).items():
         for _ in range(e):
@@ -64,7 +69,8 @@ def mult_order(a, n):
     return order
 
 
-def affine_numerator(pattern):
+def affine_numerator(pattern: tuple[int, ...]) -> int:
+    """Return the affine numerator ``C_pi`` of ``pattern``."""
     c, s = 0, 0
     for d in pattern:
         s += 1 + d
@@ -72,7 +78,8 @@ def affine_numerator(pattern):
     return c
 
 
-def window(pattern):
+def window(pattern: tuple[int, ...]) -> list[int]:
+    """Return the sorted half-base digit window ``Q_pi`` for ``pattern``."""
     vals, s = [0], 0
     for d in pattern:
         e = 1 + d
@@ -81,7 +88,8 @@ def window(pattern):
     return sorted(v // 2 for v in vals)
 
 
-def least_period(pattern):
+def least_period(pattern: tuple[int, ...]) -> int:
+    """Return the least period of ``pattern``."""
     L = len(pattern)
     for p in range(1, L + 1):
         if L % p == 0 and all(pattern[i] == pattern[i % p] for i in range(L)):
@@ -89,7 +97,10 @@ def least_period(pattern):
     return L
 
 
-def geometry(pattern):
+def geometry(
+    pattern: tuple[int, ...],
+) -> tuple[int, int, int, int, int, int, int, int]:
+    """Return ``(L, delta, S, 2^S, F, C, G, M_pi)`` for ``pattern``."""
     L, delta = len(pattern), sum(pattern)
     S = L + delta
     F = 3**delta - (1 << S)
@@ -99,30 +110,40 @@ def geometry(pattern):
 
 
 # ------------------------------------------------------------------ leg (1)
-def leg_closed_forms(pattern):
-    L, delta, S, B, F, C, G, M = geometry(pattern)
+def leg_closed_forms(pattern: tuple[int, ...]) -> list[int]:
+    """Verify the closed forms for ``|Q_pi|``, ``max Q_pi``, and ``theta``."""
+    _L, delta, S, B, _F, _C, _G, _M = geometry(pattern)
     Q = window(pattern)
-    assert len(Q) == 1 << delta, (pattern, "window size")
+    if len(Q) != 1 << delta:
+        raise AssertionError((pattern, 'window size'))
     s, tot = 0, 0
     for d in pattern:
-        tot += 1 << s                       # tot = sum_{i<L} 2^{s_i}, always odd
+        tot += 1 << s  # tot = sum_{i<L} 2^{s_i}, always odd
         s += 1 + d
-    assert max(Q) == (1 << (S - 1)) - (1 + tot) // 2, (
-        pattern, "window max closed form")
-    assert max(Q) < B // 2, (pattern, "window not below half-base")
-    theta = delta / S
-    assert 1.0 / (log(3) / log(2)) - 1e-12 <= theta <= 2.0 / 3 + 1e-12, pattern
+    if max(Q) != (1 << (S - 1)) - (1 + tot) // 2:
+        raise AssertionError((pattern, 'window max closed form'))
+    if max(Q) >= B // 2:
+        raise AssertionError((pattern, 'window not below half-base'))
+    # Exact integer equivalent of 1 / log2(3) <= delta / S <= 2 / 3.
+    if not (3**delta >= (1 << S) and 3 * delta <= 2 * S):
+        raise AssertionError(pattern)
     return Q
 
 
 # ------------------------------------------------------------------ leg (2)
-def leg_denominator_law(pattern, M_conductor=7, samples=200):
+def leg_denominator_law(
+    pattern: tuple[int, ...],
+    M_conductor: int = 7,
+    samples: int = 200,
+) -> int:
     """T1 against honest reduction, on reachable plus-lane states."""
-    L, delta, S, B, F, C, G, M_pi = geometry(pattern)
+    _L, _delta, _S, _B, F, C, G, M_pi = geometry(pattern)
     if M_pi == 1:
         return 0
-    coset = {(C // 2 // G) * pow(pow(3, v, M_pi), -1, M_pi) % M_pi
-             for v in range(mult_order(3, M_pi))}
+    coset = {
+        (C // 2 // G) * pow(pow(3, v, M_pi), -1, M_pi) % M_pi
+        for v in range(mult_order(3, M_pi))
+    }
     checked = 0
     for dprev in (1, 2):
         for b in range(1, 3 ** (M_conductor - dprev), 2):
@@ -134,8 +155,10 @@ def leg_denominator_law(pattern, M_conductor=7, samples=200):
             while t % 3 == 0:
                 t //= 3
                 r += 1
-            assert t == M_pi, (pattern, b, "reduced denominator not M_pi*3^r")
-            assert n % M_pi in coset, (pattern, b, "numerator off the <3>-coset")
+            if t != M_pi:
+                raise AssertionError((pattern, b, 'reduced denominator not M_pi*3^r'))
+            if n % M_pi not in coset:
+                raise AssertionError((pattern, b, 'numerator off the <3>-coset'))
             checked += 1
             if checked >= samples:
                 return checked
@@ -143,8 +166,11 @@ def leg_denominator_law(pattern, M_conductor=7, samples=200):
 
 
 # ------------------------------------------------------------ legs (3) & (4)
-def min_bound(q, delta, S):
-    best, bk, k = None, None, 1
+def min_bound(q: int, delta: int, S: int) -> tuple[int, int]:
+    """Return the optimal k-look-ahead cardinality bound and its witness k."""
+    best: int | None = None
+    bk: int | None = None
+    k = 1
     while True:
         val = (1 << (k * delta)) * (-(-q // (1 << (k * S))))
         if best is None or val < best:
@@ -152,10 +178,13 @@ def min_bound(q, delta, S):
         if (1 << (k * S)) >= q:
             break
         k += 1
+    if best is None or bk is None:
+        raise AssertionError('min_bound loop did not execute')
     return best, bk
 
 
-def r_tail(M_pi, omega, delta, S):
+def r_tail(M_pi: int, omega: int, delta: int, S: int) -> int:
+    """Return the certified finite-reduction cutoff ``r_0`` in exact integers."""
     sigma, t = 0, S
     while t % 3 == 0:
         sigma += 1
@@ -164,15 +193,23 @@ def r_tail(M_pi, omega, delta, S):
     while t % 3 == 0:
         a += 1
         t //= 3
-    theta = delta / S
-    num = (delta * log(2) + theta * log(M_pi) + (1 + sigma + a) * log(3)
-           - log(omega))
-    return max(1 + sigma + a, int(num / ((1 - theta) * log(3))) + 2)
+    # Exact integer equivalent of r > (delta*log(2) + (delta/S)*log(M_pi)
+    # + (1+sigma+a)*log(3) - log(omega)) / ((1 - delta/S)*log(3)).
+    lhs = (1 << (S * delta)) * (M_pi**delta) * (3 ** (S * (1 + sigma + a)))
+    omega_s = omega**S
+    step = S - delta
+    r = 0
+    rhs = omega_s
+    step_pow = 3**step
+    while rhs <= lhs:
+        r += 1
+        rhs *= step_pow
+    return max(1 + sigma + a, r + 1)
 
 
-def decide(pattern, r, Q):
+def decide(pattern: tuple[int, ...], r: int, Q: list[int]) -> tuple[bool, int]:
     """T5: exact maximal-invariant-subset decision.  True = an orbit survives."""
-    L, delta, S, B, F, C, G, M_pi = geometry(pattern)
+    _L, _delta, S, B, _F, _C, _G, M_pi = geometry(pattern)
     q = M_pi * 3**r
     k = 1
     while (1 << (k * S)) < q:
@@ -180,7 +217,8 @@ def decide(pattern, r, Q):
     Bk = 1 << (k * S)
     negq = (-q) % Bk
     tab = [[(negq * (a << (S * j))) % Bk for a in Q] for j in range(k)]
-    V, stack = set(), [0]
+    V: set[int] = set()
+    stack = [0]
     for j in range(k):
         stack = [(v + t) % Bk for v in stack for t in tab[j]]
     for v in stack:
@@ -195,7 +233,8 @@ def decide(pattern, r, Q):
     return bool(V), len(V)
 
 
-def main():
+def main() -> int:
+    """Run all five general orbit-cardinality criterion evidence legs."""
     killed = residual = decided = fused = degenerate = 0
     seen_patterns = 0
     for L in range(1, MAX_L + 1):
@@ -203,14 +242,14 @@ def main():
             pat = tuple(1 + ((mask >> (L - 1 - i)) & 1) for i in range(L))
             delta = sum(pat)
             if 3**delta <= (1 << (L + delta)):
-                continue                       # not supercritical
+                continue  # not supercritical
             if least_period(pat) != L:
-                continue                       # not primitive
+                continue  # not primitive
             seen_patterns += 1
             Q = leg_closed_forms(pat)
             _, delta, S, B, F, C, G, M_pi = geometry(pat)
             if M_pi == 1:
-                degenerate += 1        # pi = (2): the shift lead's own theorem
+                degenerate += 1  # pi = (2): the shift lead's own theorem
                 continue
             leg_denominator_law(pat)
             omega = mult_order(B % M_pi, M_pi)
@@ -234,30 +273,37 @@ def main():
                     fused += 1
                     continue
                 survives, _ = decide(pat, r, Q)
-                assert not survives, (pat, r, "surviving orbit found")
+                if survives:
+                    raise AssertionError((pat, r, 'surviving orbit found'))
                 decided += 1
 
     # ---------------------------------------------------------- leg (5) teeth
     pi = (1, 2, 2, 2, 2)
     _, delta, S, B, F, C, G, M_pi = geometry(pi)
     omega = mult_order(B % M_pi, M_pi)
-    assert min_bound(M_pi, delta, S)[0] < omega, "criterion should hold at r=0"
-    assert (1 << (delta + 1)) * (-(-M_pi // B)) < omega, (
-        "one freed separator bit should still be survivable")
-    widened = 1 << (delta + 2)                 # two separator bits freed
-    assert widened * (-(-M_pi // B)) >= omega, "widened-window tooth did not fire"
+    if min_bound(M_pi, delta, S)[0] >= omega:
+        raise AssertionError('criterion should hold at r=0')
+    if (1 << (delta + 1)) * (-(-M_pi // B)) >= omega:
+        raise AssertionError('one freed separator bit should still be survivable')
+    widened = 1 << (delta + 2)  # two separator bits freed
+    if widened * (-(-M_pi // B)) < omega:
+        raise AssertionError('widened-window tooth did not fire')
     # coset non-vacuity: the <3>-coset is a proper subset of the units
-    coset = {(C // 2 // G) * pow(pow(3, v, M_pi), -1, M_pi) % M_pi
-             for v in range(mult_order(3, M_pi))}
-    outside = [n for n in range(1, M_pi)
-               if gcd(n, M_pi) == 1 and n % M_pi not in coset]
-    assert outside, "coset clause is vacuous"
+    coset = {
+        (C // 2 // G) * pow(pow(3, v, M_pi), -1, M_pi) % M_pi
+        for v in range(mult_order(3, M_pi))
+    }
+    outside = [n for n in range(1, M_pi) if gcd(n, M_pi) == 1 and n % M_pi not in coset]
+    if not outside:
+        raise AssertionError('coset clause is vacuous')
 
     # wrong-exponent-pair tooth: the traveling identity holds at (Delta, S)
     # and must fail at (Delta, S+1)
     z = Fraction(C, F)
-    assert (3**delta - (1 << S)) * z == C, "traveling identity broken"
-    assert (3**delta - (1 << (S + 1))) * z != C, "wrong-exponent tooth did not fire"
+    if (3**delta - (1 << S)) * z != C:
+        raise AssertionError('traveling identity broken')
+    if (3**delta - (1 << (S + 1))) * z == C:
+        raise AssertionError('wrong-exponent tooth did not fire')
 
     # bridge tooth: honest shift-coordinate iteration must agree with the digit
     # prediction on reachable plus-lane states
@@ -271,13 +317,16 @@ def main():
         while it < 3:
             ok = True
             for d in pi:
-                bit = ((uu.numerator * pow(uu.denominator, -1, 1 << (2 + d)))
-                       % (1 << (2 + d))) >> (1 + d) & 1
+                bit = (
+                    (uu.numerator * pow(uu.denominator, -1, 1 << (2 + d)))
+                    % (1 << (2 + d))
+                ) >> (1 + d) & 1
                 if bit != 1:
                     ok = False
                     break
-                red = (uu.numerator * pow(uu.denominator, -1, 1 << (1 + d))) \
-                    % (1 << (1 + d))
+                red = (uu.numerator * pow(uu.denominator, -1, 1 << (1 + d))) % (
+                    1 << (1 + d)
+                )
                 uu = (uu - red) / (1 << (1 + d)) - Fraction(1, 3 ** (m + d))
                 m += d
             if not ok:
@@ -291,21 +340,25 @@ def main():
                 break
             x = (x - dig) / (1 << S)
             pred += 1
-        assert it == pred, ("bridge tooth", b, it, pred)
+        if it != pred:
+            raise AssertionError(('bridge tooth', b, it, pred))
         agree += 1
         if agree >= 400:
             break
-    assert agree >= 400, "bridge tooth under-sampled"
+    if agree < 400:
+        raise AssertionError('bridge tooth under-sampled')
 
-    print(f"general orbit-cardinality criterion: {seen_patterns} primitive "
-          f"supercritical patterns through L={MAX_L}; "
-          f"criterion killed {killed}, residual {residual} "
-          f"(exact decisions {decided}, fused {fused}), "
-          f"degenerate M_pi=1 {degenerate}; "
-          f"coset proper ({len(outside)} units outside); "
-          f"teeth fired (widened window, wrong exponent pair, bridge cross-check)")
+    print(
+        f'general orbit-cardinality criterion: {seen_patterns} primitive '
+        f'supercritical patterns through L={MAX_L}; '
+        f'criterion killed {killed}, residual {residual} '
+        f'(exact decisions {decided}, fused {fused}), '
+        f'degenerate M_pi=1 {degenerate}; '
+        f'coset proper ({len(outside)} units outside); '
+        f'teeth fired (widened window, wrong exponent pair, bridge cross-check)'
+    )
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

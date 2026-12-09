@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:33:43Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L375_c1_kernel/evidence
@@ -21,4 +21,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Exact-integer re-derivation of L375's bilinear laws, Wronskian rigidity, Christoffel floor identification, C1 across reduced slopes and rotations, power factorization, classical-cycle identities, exhaustive loophole window, cross-level divisor law, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L375_c1_kernel/evidence/main.py` (or `--quick`); exit 0 = green.

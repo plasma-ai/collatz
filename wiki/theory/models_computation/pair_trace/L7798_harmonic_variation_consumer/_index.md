@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: [L6000, L7778, L7795]
 created: 2026-10-28T10:00:00Z
-updated: 2026-10-28T10:17:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/models_computation/pair_trace/L7798_harmonic_variation_consumer
@@ -56,4 +56,4 @@ checks the combinatorial identities and exact variation budgets at depths
 Prove
 [[theory/models_computation/pair_trace/L7799_weighted_harmonic_variation/_index|the all-depth variation estimate]].
 Its relation to L529 in the opposite direction is unknown and has no
-referee-confirmed strict weakening.
+independently confirmed strict weakening.

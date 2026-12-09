@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:53:23Z
-updated: 2026-10-07T20:01:14Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L249 (the general affine collapse; death of shapes s4 and s4b)
@@ -147,7 +147,7 @@ signs.** Three facts:
    0^(a_1 - 1) ... 1 of length A + 1 (each Syracuse step of
    valuation a = one odd T-step + a - 1 even T-steps; the final
    letter 1 makes the last valuation exact), and length-k T-words
-   biject with residue classes mod 2^k. By CRT each regular cell
+   biject with residue classes mod 2^k. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) By CRT each regular cell
    counts exactly 3 * 2^N / (3 * 2^(A+1)) = 2^(N-A-1) -- c-free
    and q-free. The six (q, c) censuses are identical as dicts
    (one sha256 serializes all six). Every integer-side inventory a

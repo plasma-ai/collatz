@@ -4,7 +4,7 @@ desc: "Ordinary-source exclusions, native half-period failures, and tested repai
 tags: []
 sources: []
 created: 2026-10-28T23:34:10Z
-updated: 2026-10-29T00:53:02Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_constraints
@@ -83,7 +83,7 @@ exclude it. For equal-count halves, this is the ordinary portion of the
 flexible supplier problem; without halves, no general recognizer or
 exclusion is available. The held conditional conclusion contradicts
 leastness once these gaps close. Coverage on all such least sources is
-equivalent to L526, with no referee-confirmed strictly weaker keystone.
+equivalent to L526, with no independently confirmed strictly weaker keystone.
 
 All new results have author standing only. The logarithmic estimates are
 explicit inputs, not independently re-proved literature. No established

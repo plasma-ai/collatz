@@ -4,7 +4,7 @@ desc: "Full-conductor rotation transfers, complementary eliminants and a balance
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-30T03:52:53Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/rotation_eliminants
@@ -61,7 +61,7 @@ totals do not create a half cut, and no source recognizer or lower-rank
 target is supplied for this case.
 
 The unrestricted least-source supplier remains equivalent to L526 on
-its hypothetical domain, not a referee-confirmed weaker keystone.
+its hypothetical domain, not an independently confirmed weaker keystone.
 The [[research/g0_cycles/nonaffine_words/rotation_eliminants/transfer_limits|exact failure scopes]] preserve what
 can be repaired: another induced partition or an additional clock may
 escape the natural-partition obstruction, but still owes full admission,

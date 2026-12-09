@@ -5,7 +5,7 @@ desc: Distinct-orbit occupancy supplies summable forcing; exact source phases an
 tags: []
 sources: []
 created: 2026-10-27T08:58:52Z
-updated: 2026-10-28T13:51:21Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Seed residues and cross-scale carry
@@ -132,7 +132,7 @@ The [[research/spine_potential/g2_prime_top_density_kill_l528/seed_residue_carry
 contains the proofs of the reductions, finite comparisons, failed
 unit-content repair and precise next test. The paid inverse closes
 its preimage problem; it does not supply its input direction.
-Step 3 remains a whole-target gap, not a referee-confirmed weaker
+Step 3 remains a whole-target gap, not an independently confirmed weaker
 keystone. Positive rational and signed controls survive exactly where
 ordinary-integer nonvanishing does not apply to their own source.
 

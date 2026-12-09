@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor
 desc: |
-  The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
-  odd seed realizing a V-sustainable pd-interval of clock length L — any
-  growing G_V finitizes (S) with explicit F(B). The fixed-t rung is
-  candidate-proved and extends Rozier's Lemma 6.1 (t = 1); the floor
-  has no printed antecedent. Obstructions: (a) CLOSED by
-  the relaxation wall; (b) closes as a question (the pin-floor transfer
-  is an identity); the counting face must supply G_V, whose problem now
-  sits at the dip-survival frontier; its rateless form is
-  termination-strength.
+  Sustainable-class residue floor: ∃G_V ↑ ∞ lower-bounding least odd seed
+  of a V-sustainable pd-interval of clock length L -- any growing G_V
+  finitizes (S) with explicit F(B). Fixed-t rung is candidate-proved and
+  extends Rozier Lemma 6.1 (t = 1); no printed antecedent. Obstructions:
+  (a) closed by relaxation wall; (b) closes as a question (pin-floor
+  transfer is an identity); counting face must supply G_V at dip-survival
+  frontier (rateless form is termination-strength).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T09:20:00Z
-updated: 2026-10-07T20:37:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-10-21T10:18:08Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -102,16 +102,13 @@ Scope bar: the mechanism reaches initial-anchor windows only — at
 translated anchors its conclusion is false — and the orbit
 inventory remains open.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor/_index|event_stream_reload_floor/]]: The RC-floor face of the event-stream law, the corrected
-reload-frequency pose: DIV* plus finite support forces the
-deposit stream's rigid digits to produce cofinal deep agreements
-(L528TapeForm read as an event floor), in the event dictionary
-shared with the cap face. The conductor-phase stream is not a
-third frontend: reload phases pull back to congruences on the pin
-DEFICIT, above the cylinder window. The cap face is dead by
-SUPPLY-ZERO, which also zeroes this face's deficit digits past an
-explicit clock on every positive seed: a floor must charge the
-word-determined pin, not supply digits.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/event_stream_reload_floor/_index|event_stream_reload_floor/]]: RC-floor face of event-stream law (reload-frequency pose): DIV* + finite
+support forces deposit stream's rigid digits into cofinal deep
+agreements (L528TapeForm as event floor), sharing the cap face's
+dictionary. Conductor-phase stream is not a third frontend: reload
+phases pull back to pin-deficit congruences above cylinder window. Cap
+face is dead by SUPPLY-ZERO, zeroing deficit digits past an explicit
+clock on every positive seed: floors must charge word-determined pin.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor/]]: Re-scoped to a quoted-source base-rung candidate, unranked: L548's
 F1 weld composed with the quoted p-adic two-log lower bound
@@ -122,14 +119,13 @@ the source specialization, the Chim sharpening and the
 consumer-coverage census are owed. If landed it gives a published
 partial Phi-trigger on f1-collapsed cells.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route, equivalent direction: the H2 face freeze
-on the anchor stream. Global cofinal tameness localizes losslessly
-(same W at a fixed base) to all anchor boundaries, where it is a
-slope condition. H2 supplies cofinally bounded future clearance;
-its one-hop consequence is weaker. The exact scope composition
-leaves PF-H2-minus as the whole post-FLOOR residual. Neither the
-depth/gap ledger nor finite-depth mantissa residues close the face. Bounds
-nothing; lead language throughout.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form/]]: Open reformulation route (equivalent direction): H2 face freeze on
+anchor stream. Global cofinal tameness localizes losslessly (same W,
+fixed base) to all anchor boundaries as a slope condition. H2 gives
+cofinally bounded future clearance; its one-hop consequence is weaker.
+Exact scope composition leaves PF-H2-minus as the whole post-FLOOR
+residual. Neither depth/gap ledger nor finite-depth mantissa residues
+close the face. Bounds nothing; lead language.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/_index|fifth_wall_kick_forcing/]]: The E-steady realizer condition IS the pointwise x3-digit-window
 statement (identity I4, verified with converse): seed-window
@@ -303,15 +299,13 @@ lossless and fences coordinate changes. Posed: mint + audit. Tier 0.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill/]]: The all-theta-below-one-half complexity supplier on the entropy flank: arc-sharing plus near/far-split counting extends the theta-bracket middle-row kill from theta* = 0.3027 to every theta < 1/2; candidate proof after two audit repairs, with the certified mu-oracle swap and theta = 2/5 collision table delivered exact and the door-side scope priced.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence/]]: Kill the Thue-Morse member of the immune family by 2-adic
-irrationality of one Mahler value: n*(W_TM) = -287/115 +
-(4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
-realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
-(Wang 2006 Theorem 1 match, statement read, proof audit owed;
-in-corpus Liouville-quality collapse). Convention joint PINNED
-(nu = n* at 2^700); corner F(256/243) FIRES k <= 10; a
-same-function criterion 2^(2r) > 3^s is candidate-proved.
-Non-promotable subclass ground.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence/_index|tm_code_seed_transcendence/]]: Kill Thue-Morse member of immune family via 2-adic irrationality of one
+Mahler value: n*(W_TM) = -287/115 + (4/27)F(128/243) exactly, so
+F_2(128/243) not in Q forces no realizer and Phi_j -> infinity on W_TM.
+Import resolved two ways (Wang 2006 Thm 1 match, proof audit owed;
+in-corpus Liouville-quality collapse). Convention joint pinned (nu = n*
+at 2^700); corner F(256/243) fires k <= 10; same-function criterion
+2^(2r) > 3^s candidate-proved. Non-promotable subclass.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/transfer_reach_fence/_index|transfer_reach_fence/]]: Open route (lead), re-scoped to the exact finite/profile fence;
 unranked as a theorem route. Certified content is the finite
@@ -321,15 +315,13 @@ form — almost every {P,Q} residual word has finite reach via the
 010-junction decoder transport — is a named proof obligation, not
 established here.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the L683 dossier (tier 0)
-contains a strictly stronger per-window theorem — WINDOW-FLOOR:
-N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
-sharp in-tree exponent delta2 = 138/139. Composed with the
-realized height law through MASTER it empties every growth
-exponent in (1, 139/138) and every eventual envelope (little-o) —
-a census instrument, not a kill; it
-discharges L565's conclusion (filed as L651, tier 0, at the
-conservative exponent 139/140).
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before dyadic summation, L683 (tier 0) gives a strictly
+stronger per-window theorem -- WINDOW-FLOOR: N_J <= 8(J+1)*2^{J*delta2}
+points per dyadic block (J >= 29, sharp in-tree delta2 = 138/139).
+Composed with realized height law via MASTER, it empties every growth
+exponent in (1, 139/138) and every eventual little-o envelope -- a
+census tool, not a kill; discharges L565's conclusion (filed as L651,
+tier 0, conservative exponent 139/140).
 
 ***
 

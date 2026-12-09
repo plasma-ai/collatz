@@ -4,7 +4,7 @@ desc: "A narrow integer interval can contain no two bounded parity paths related
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L1115_adjacent_swap_isolation/_proof
@@ -33,7 +33,7 @@ m^{s+1}|a-b|+2^j\le m^{L+1}W+2^L<2^N,
 
 a contradiction. Literal unit forcing is used in both the nonvanishing
 argument and this size bound. Oddness of m supplies the parity-prefix
-bijection and permits cancellation modulo a power of two.
+bijection and permits cancellation modulo a power of two. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 For a swap at the last/first pair, T(a) and T(b) share their first N-2
 parities. Both lie in I, so they are congruent modulo \(2^{N-2}\)

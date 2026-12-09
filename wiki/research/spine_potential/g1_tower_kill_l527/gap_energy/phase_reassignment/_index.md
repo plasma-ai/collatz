@@ -4,7 +4,7 @@ desc: A complete fixed-bank route to L527 with paid normalization, coupled signe
 tags: []
 sources: []
 created: 2026-10-27T09:30:00Z
-updated: 2026-10-28T02:14:50Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment
@@ -311,8 +311,8 @@ GAP 1 remains the whole-proof upper supplier. GAP 2 remains the missing
 binary support/rank transport, and a generic count-only version is false:
 the fixed seed-one cycle has smooth re-expressions with o(N) terms and
 Phi=N. They lack the strict ordered raw-toll ancestry required by the
-live route. None of these accounting results is a proof of L527 or a
-referee-confirmed keystone.
+live route. None of these accounting results is a proof of L527 or an
+independently confirmed keystone.
 
 ## Controls and integrality
 

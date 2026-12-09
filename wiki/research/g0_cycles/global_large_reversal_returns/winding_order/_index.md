@@ -4,7 +4,7 @@ desc: "Two simultaneous winding divisors, the unequal-order integer control, and
 tags: []
 sources: []
 created: 2026-10-26T23:00:00Z
-updated: 2026-10-26T23:12:26Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/global_large_reversal_returns/winding_order
@@ -56,7 +56,7 @@ is supplied here.
    size-only substitutes tested here do not prove it.
 
 These are family results and exact route failures, not a complete supplier
-or a referee-confirmed keystone. The mathematical work on the remaining
+or an independently confirmed keystone. The mathematical work on the remaining
 complement is still necessary.
 
 ## Why the arithmetic distinction matters

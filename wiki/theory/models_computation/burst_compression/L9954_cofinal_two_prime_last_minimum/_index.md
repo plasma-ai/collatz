@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T17:00:00Z
-updated: 2026-10-28T20:12:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Cofinal last-direction bound for the two-prime kernel
@@ -30,7 +30,7 @@ exclude every fixed rational binary-ramp source with all prefix costs paid.
 [[theory/models_computation/burst_compression/L9953_logconcave_toeplitz_last_minimum/_index|The log-concave Toeplitz counterexample rules out deriving it from those generic properties alone]].
 
 **Current standing.** Open, with no tier. The sufficient bound is not
-asserted equivalent to L528 or referee-confirmed strictly weaker than it.
+asserted equivalent to L528 or independently confirmed as strictly weaker than it.
 
 The alternative
 [[theory/models_computation/burst_compression/L9956_separated_chart_paid_transfer/_index|separated-chart height transfer]]

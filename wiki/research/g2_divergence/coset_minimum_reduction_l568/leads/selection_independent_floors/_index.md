@@ -1,20 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors
 desc: |
-  Two selection-independent floors beside the budget-reach lemma of
-  anchor_transport_inventory: the per-slab supply cap (at most
-  2|Lambda| offsets per lift-bit slab s >= 2 carry any anchor, for
-  every selection functional; exactly 28/1705 per slab 9..60 at
-  (19,12)) and the covering cardinality/height floors (>= P/W anchors;
-  bounded-exponent families exponentially tall).  They close
-  bounded and scale-matched selection; the surviving shape is
-  full-density described selection.  Lead language throughout.
+  Two selection-independent floors beside anchor_transport_inventory's
+  budget-reach lemma: per-slab supply cap (<= 2|Lambda| offsets per
+  lift-bit slab s >= 2 carry any anchor under any selection functional;
+  exact 28/1705 per slab 9..60 at (19,12)) and covering cardinality/height
+  floors (>= P/W anchors; bounded-exponent families exponentially tall).
+  They close bounded/scale-matched selection, leaving full-density
+  described selection. Lead language.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T17:30:00Z
-updated: 2026-10-07T20:47:51Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors

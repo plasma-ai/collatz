@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:31:34Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L51_per_residue_affine_impossibility/evidence
@@ -22,6 +22,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py [--quick]` from this directory. Every check is
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L51_per_residue_affine_impossibility/evidence/main.py` (or `--quick`). Every check is
 corroboration of proof objects or corollary instances; the proof on
 the claim page is self-contained and consumes none of this.

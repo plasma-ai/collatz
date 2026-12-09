@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T18:45:00Z
-updated: 2026-10-29T18:56:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Literal deep-checkpoint controls for approximation and real mass
@@ -56,3 +56,7 @@ envelope. Neither family is asserted to be an orbit of a positive integer.
 These are controls for
 [[research/spine_potential/g1_tower_kill_l527/native_root_repairs|the approximation and real-tail repairs of native source-root selection]],
 not counterexamples to L527.
+
+## Roadmap
+
+The stated formal H1 control families are closed at author standing (tier 0; no independent review or Lean formalization). Developing coupled approximants and real-tail controls for actual positive integer H1 orbits in [[research/spine_potential/g1_tower_kill_l527/native_root_repairs|the native root-repairs analysis]] remains open.

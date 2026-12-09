@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T20:58:30Z
-updated: 2026-10-27T20:58:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Finite binary edits and full-alphabet morphisms do not give integral descent
@@ -44,3 +44,7 @@ The companion checks test all nonzero last-digit difference vectors
 through length 9 and the two-position affine condition for all
 nonconstant uniform morphisms through block length 4. These are
 finite countertests; the displayed universal conclusions use the proof.
+
+## Roadmap
+
+The stated finite-edit denominator and uniform-morphism obstructions are closed at author standing (tier 0; no independent review or Lean formalization). Establishing ordinary-integer coverage for infinite guarded block recodings in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/binary_companions|the binary-companions analysis]] remains open.

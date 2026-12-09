@@ -19,7 +19,7 @@ status: "proved"
 depends_on: ["L8635"]
 tier: 0
 created: 2026-10-29T13:40:00Z
-updated: 2026-10-29T13:56:48Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L8638_auxiliary_minus_seventeen_cycle_obligation
@@ -47,3 +47,7 @@ uv run --no-sync python -O wiki/theory/g0_cycles/L8638_auxiliary_minus_seventeen
 ```
 
 The [[research/g0_cycles/nonone_returns/fuel_packets/evidence/_index|shared evidence account]] gives exact domains, arithmetic and limitations. A successful finite replay confers no independent tier.
+
+## Roadmap
+
+The stated auxiliary $3N-17$ obligation and defect-16/32 exclusions are closed at author standing (tier 0; no independent review or Lean formalization). Discharging the remaining nonpure auxiliary-cycle obligation or isolating a pure ordinary-source supplier in [[research/g0_cycles/nonone_returns/fuel_packets/_index|the fuel-packets sketch]] remains open.

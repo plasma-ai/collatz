@@ -1,19 +1,17 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/evidence
 desc: |
-  Exact checks of primitive completion minors, mixed determinants,
-  natural prefix controls, retained integer auxiliary polynomials,
-  independent companion pairs, odd-saturated evaluation lattices,
-  depth panels with complete pd certificates and sharp controls,
-  iterated quotients, common-orbit absolute bounds, and ternary
-  matching with full content, integer defect spaces, a two-place
-  positive integral control, signed tail combinations, three-coordinate
-  trace minors and the two norms of the literal triangular inverse.
-  Finite certificates do not establish a whole-H1 exclusion.
+  Exact checks of primitive completion minors, mixed determinants, natural
+  prefix controls, retained integer auxiliary polynomials, independent
+  companion pairs, odd-saturated evaluation lattices, depth panels with
+  full pd certificates and sharp controls, iterated quotients,
+  common-orbit absolute bounds, ternary matching, integer defect spaces,
+  two-place positive integral control, signed tails, 3-coord trace minors,
+  and literal triangular inverse norms. No whole-H1 exclusion.
 tags: []
 sources: []
 created: 2026-10-20T22:41:28Z
-updated: 2026-10-20T22:41:28Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/evidence

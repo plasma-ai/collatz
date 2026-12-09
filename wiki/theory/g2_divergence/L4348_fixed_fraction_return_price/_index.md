@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: [L4345]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T22:49:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Moving short-return price at a fixed quality fraction
@@ -47,3 +47,7 @@ These checks do not prove the universal statement or award an independent tier.
 **Role in the target.** [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/primitive_windows/first_return_images/scalar_selection/_index|The scalar-selection sketch]] keeps
 the arbitrary DIV+H2 useful-height supplier open. This claim neither proves
 nor refutes L528.
+
+## Roadmap
+
+The stated fixed-fraction moving short-return price is closed at author standing (tier 0; no independent review or Lean formalization). Supplying an arbitrary DIV+H2 useful-height selection theorem in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/primitive_windows/first_return_images/scalar_selection/_index|the scalar-selection sketch]] remains open.

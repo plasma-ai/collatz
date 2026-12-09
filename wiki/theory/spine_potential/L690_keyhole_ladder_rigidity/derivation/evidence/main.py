@@ -26,28 +26,49 @@ Everything below is exhaustive where exhaustion is possible and exact
 
 from __future__ import annotations
 
-SPINE = [(3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29), (65, 41), (84, 53), (149, 94)]
+from typing import Any
+
+SPINE = [
+    (3, 2),
+    (5, 3),
+    (8, 5),
+    (19, 12),
+    (27, 17),
+    (46, 29),
+    (65, 41),
+    (84, 53),
+    (149, 94),
+]
 
 FAILURES: list[str] = []
 
 
-def check(name: str, got, want) -> None:
+def check(name: str, got: Any, want: Any) -> None:
+    """Compute check."""
     ok = got == want
-    print(f"{'OK ' if ok else 'FAIL'}  {name}: got={got!r}" + ("" if ok else f" want={want!r}"))
+    print(
+        f'{"OK " if ok else "FAIL"}  {name}: got={got!r}'
+        + ('' if ok else f' want={want!r}')
+    )
     if not ok:
         FAILURES.append(name)
 
 
-def report(name: str, value) -> None:
-    print(f"..    {name}: {value}")
+def report(name: str, value: Any) -> None:
+    """Compute report."""
+    print(f'..    {name}: {value}')
 
 
 def conductor(a: int, k: int) -> int:
+    """Compute conductor."""
     return abs(2**a - 3**k)
 
 
 class Rung:
+    """Define Rung."""
+
     def __init__(self, a: int, k: int) -> None:
+        """Initialize the instance."""
         self.a, self.k = a, k
         self.d = conductor(a, k)
         self.q, self.s = divmod(2**a, self.d)
@@ -60,7 +81,8 @@ class Rung:
         return r, i, self.q + (1 if r < self.s else 0)
 
     def __repr__(self) -> str:
-        return f"({self.a},{self.k})"
+        """Return a string representation."""
+        return f'({self.a},{self.k})'
 
 
 def reading(ladder: list[Rung], nu: int) -> tuple[tuple[int, ...], int, int]:
@@ -71,7 +93,8 @@ def reading(ladder: list[Rung], nu: int) -> tuple[tuple[int, ...], int, int]:
         rs.append(r)
         lo = -i if lo is None else max(lo, -i)
         hi = ell - 1 - i if hi is None else min(hi, ell - 1 - i)
-    assert lo is not None and hi is not None
+    if not (lo is not None and hi is not None):
+        raise AssertionError('check failed: lo is not None and hi is not None')
     return tuple(rs), lo, hi
 
 
@@ -79,18 +102,25 @@ def reading(ladder: list[Rung], nu: int) -> tuple[tuple[int, ...], int, int]:
 
 
 def check_ladder_condition() -> list[int]:
+    """Check ladder condition."""
     rows, good = [], []
     for idx in range(len(SPINE)):
         ru = Rung(*SPINE[idx])
         rows.append((str(ru), ru.d, ru.q, ru.q + 1))
-    report("spine rungs (rung, D, Q, max l)", rows)
+    report('spine rungs (rung, D, Q, max l)', rows)
     for idx in range(len(SPINE) - 1):
         lo, hi = Rung(*SPINE[idx]), Rung(*SPINE[idx + 1])
         holds = (lo.q + 1) + (hi.q + 1) - 2 < 2**lo.a
-        print(f"..    (LC) at {lo}->{hi}: {(lo.q + 1) + (hi.q + 1) - 2} < {2**lo.a} -> {holds}")
+        print(
+            f'..    (LC) at {lo}->{hi}: {(lo.q + 1) + (hi.q + 1) - 2} < {2**lo.a} -> {holds}'
+        )
         if holds:
             good.append(idx)
-    check("(LC) fails only at the degenerate D=1 rung (3,2)", good, list(range(1, len(SPINE) - 1)))
+    check(
+        '(LC) fails only at the degenerate D=1 rung (3,2)',
+        good,
+        list(range(1, len(SPINE) - 1)),
+    )
     return good
 
 
@@ -114,12 +144,21 @@ def exhaustive_fiber_test(ladder: list[Rung], label: str) -> dict[int, int]:
         if predicted != actual[key]:
             bad += 1
         sizes[hi - lo + 1] = sizes.get(hi - lo + 1, 0) + 1
-    check(f"{label}: predicted fiber == actual fiber for every seed", bad, 0)
-    check(f"{label}: 0 always admissible (lo<=0<=hi)",
-          all(lo <= 0 <= hi for _, lo, hi in data.values()), True)
+    check(f'{label}: predicted fiber == actual fiber for every seed', bad, 0)
+    check(
+        f'{label}: 0 always admissible (lo<=0<=hi)',
+        all(lo <= 0 <= hi for _, lo, hi in data.values()),
+        True,
+    )
     mn = min(ru.q for ru in ladder) + 1
-    check(f"{label}: largest fiber {max(sizes)} <= min_j l_j <= {mn}", max(sizes) <= mn, True)
-    report(f"{label}: fiber-size histogram (size -> #seeds)", dict(sorted(sizes.items())))
+    check(
+        f'{label}: largest fiber {max(sizes)} <= min_j l_j <= {mn}',
+        max(sizes) <= mn,
+        True,
+    )
+    report(
+        f'{label}: fiber-size histogram (size -> #seeds)', dict(sorted(sizes.items()))
+    )
     return sizes
 
 
@@ -140,18 +179,27 @@ def deep_window_defect(ru: Rung) -> None:
             windows_per_residue.append(len(vals))
             if (r0 % 2**s) + ell - 1 >= 2**s:
                 carry += 1
-        check(f"{ru} s={s}: window [s,A) has at most 2 values on every residue fiber",
-              max(windows_per_residue), 2)
-        check(f"{ru} s={s}: #ambiguous residues == carry count",
-              sum(1 for v in windows_per_residue if v > 1), carry)
-        report(f"{ru} s={s}: ambiguous residues", f"{carry} of {ru.d}"
-               f"  ({100.0 * carry / ru.d:.2f}%)")
+        check(
+            f'{ru} s={s}: window [s,A) has at most 2 values on every residue fiber',
+            max(windows_per_residue),
+            2,
+        )
+        check(
+            f'{ru} s={s}: #ambiguous residues == carry count',
+            sum(1 for v in windows_per_residue if v > 1),
+            carry,
+        )
+        report(
+            f'{ru} s={s}: ambiguous residues',
+            f'{carry} of {ru.d}  ({100.0 * carry / ru.d:.2f}%)',
+        )
 
 
 # --------------------------------- deep ladder: sampled, exact, no enumeration
 
 
 def deep_ladder_probe() -> None:
+    """Compute deep ladder probe."""
     ladder = [Rung(*SPINE[i]) for i in (1, 2, 3, 4, 5, 6, 7, 8)]
     top = 2 ** ladder[-1].a
     sizes: dict[int, int] = {}
@@ -171,22 +219,37 @@ def deep_ladder_probe() -> None:
             other = (nu + delta) % top
             if [ru.read(other)[0] for ru in ladder] == base:
                 bad_pos += 1
-    check("deep ladder: predicted translates reproduce the residue family; "
-          "one step outside breaks it", bad_pos, 0)
-    report("deep ladder (5,3)..(149,94): fiber-size histogram over 600 samples",
-           dict(sorted(sizes.items())))
-    check("deep ladder: no sampled fiber exceeds min_j l_j",
-          max(sizes) <= min(ru.q for ru in ladder) + 1, True)
+    check(
+        'deep ladder: predicted translates reproduce the residue family; '
+        'one step outside breaks it',
+        bad_pos,
+        0,
+    )
+    report(
+        'deep ladder (5,3)..(149,94): fiber-size histogram over 600 samples',
+        dict(sorted(sizes.items())),
+    )
+    check(
+        'deep ladder: no sampled fiber exceeds min_j l_j',
+        max(sizes) <= min(ru.q for ru in ladder) + 1,
+        True,
+    )
     # the corollary: residues everywhere + the lift index at ONE rung pin the seed
     worst = 0
     for j in range(1, 601):
         nu = (j * 6364136223846793005 + 1442695040888963407) % top
         _, lo, hi = reading(ladder, nu)
-        pinned = {delta for delta in range(lo, hi + 1)
-                  if ladder[0].read((nu + delta) % top)[1] == ladder[0].read(nu)[1]}
+        pinned = {
+            delta
+            for delta in range(lo, hi + 1)
+            if ladder[0].read((nu + delta) % top)[1] == ladder[0].read(nu)[1]
+        }
         worst = max(worst, len(pinned))
-    check("corollary: residues + lift index at the smallest rung leave exactly one seed",
-          worst, 1)
+    check(
+        'corollary: residues + lift index at the smallest rung leave exactly one seed',
+        worst,
+        1,
+    )
 
 
 def question3_impossibility() -> None:
@@ -202,45 +265,60 @@ def question3_impossibility() -> None:
             r0, i0, ell0 = ru.read(0)
             r1, i1, ell1 = ru.read(1)
             checked += 1
-            if not (r0 == r1 == 0 and i0 == 0 and i1 == 1
-                    and ell0 >= 2 and ell1 >= 2
-                    and (2**a + d - 1) // d >= 2):
+            if not (
+                r0 == r1 == 0
+                and i0 == 0
+                and i1 == 1
+                and ell0 >= 2
+                and ell1 >= 2
+                and (2**a + d - 1) // d >= 2
+            ):
                 bad += 1
-    check("Question 3: 0/1 collision, lift indices, and bound floor on "
-          f"{checked} admissible rungs", bad, 0)
+    check(
+        'Question 3: 0/1 collision, lift indices, and bound floor on '
+        f'{checked} admissible rungs',
+        bad,
+        0,
+    )
 
     ladder = [Rung(5, 3), Rung(8, 5), Rung(19, 12)]
     top = 2 ** ladder[-1].a
     zero_key = tuple(ru.read(0)[0] for ru in ladder)
     zero_fiber = [
-        nu for nu in range(top)
-        if tuple(ru.read(nu)[0] for ru in ladder) == zero_key
+        nu for nu in range(top) if tuple(ru.read(nu)[0] for ru in ladder) == zero_key
     ]
-    check("Question 3: pinned small-ladder zero fiber", zero_fiber, list(range(7)))
+    check('Question 3: pinned small-ladder zero fiber', zero_fiber, list(range(7)))
 
 
 def main() -> int:
-    print("== ladder condition ==")
+    """Run the evidence verification suite."""
+    print('== ladder condition ==')
     check_ladder_condition()
-    print("\n== rigidity Question 3: universal collision ==")
+    print('\n== rigidity Question 3: universal collision ==')
     question3_impossibility()
-    print("\n== exhaustive fiber tests ==")
-    exhaustive_fiber_test([Rung(5, 3), Rung(8, 5)], "ladder {(5,3),(8,5)} over 2^8 seeds")
-    exhaustive_fiber_test([Rung(8, 5), Rung(19, 12)], "ladder {(8,5),(19,12)} over 2^19 seeds")
-    exhaustive_fiber_test([Rung(5, 3), Rung(8, 5), Rung(19, 12)],
-                          "ladder {(5,3),(8,5),(19,12)} over 2^19 seeds")
-    print("\n== single-rung deep-window defect ==")
+    print('\n== exhaustive fiber tests ==')
+    exhaustive_fiber_test(
+        [Rung(5, 3), Rung(8, 5)], 'ladder {(5,3),(8,5)} over 2^8 seeds'
+    )
+    exhaustive_fiber_test(
+        [Rung(8, 5), Rung(19, 12)], 'ladder {(8,5),(19,12)} over 2^19 seeds'
+    )
+    exhaustive_fiber_test(
+        [Rung(5, 3), Rung(8, 5), Rung(19, 12)],
+        'ladder {(5,3),(8,5),(19,12)} over 2^19 seeds',
+    )
+    print('\n== single-rung deep-window defect ==')
     deep_window_defect(Rung(8, 5))
     deep_window_defect(Rung(19, 12))
-    print("\n== deep ladder probe ==")
+    print('\n== deep ladder probe ==')
     deep_ladder_probe()
     print()
     if FAILURES:
-        print(f"FAILURES ({len(FAILURES)}): {FAILURES}")
+        print(f'FAILURES ({len(FAILURES)}): {FAILURES}')
         return 1
-    print("ALL LADDER-RIGIDITY CHECKS PASS")
+    print('ALL LADDER-RIGIDITY CHECKS PASS')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

@@ -1,19 +1,16 @@
 ---
 name: research/g0_cycles/necklace_gcd_package_l337/leads
 desc: |
-  Leads of L337: the perpetuity/quasimorphism direction -- the
-  Kesten perpetuity at the E[A] = 1 boundary whose twin primitive
-  is -X in law, forcing sign-seeing instruments to be
-  cone-sensitive (quasimorphisms, bounded cohomology), with the
-  (rho, D) package and its Wronskian as the Collatz analog of the
-  Rademacher/Dedekind reciprocity data and its direct D-sign
-  Rademacher transfer dead as a bounded coboundary -- and two
-  literature leads serving that direction's instrument need:
-  Fukuhara symbol reconstruction and Rolli syllable weights.
+  Leads of L337: perpetuity/quasimorphism direction -- Kesten perpetuity
+  at E[A] = 1 with twin -X in law, forcing cone-sensitive sign-seeing
+  tools (quasimorphisms, bounded cohomology), with (rho, D) and Wronskian
+  as Rademacher/Dedekind reciprocity analog; direct D-sign Rademacher
+  transfer dead as bounded coboundary -- plus literature leads for
+  instruments: Fukuhara symbol reconstruction and Rolli syllable weights.
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/necklace_gcd_package_l337/leads

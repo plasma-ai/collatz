@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T22:10:00Z
-updated: 2026-10-27T22:10:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Positive integers and growing periodic parity approximants - proof
@@ -28,7 +28,7 @@ These rational points have the stated2-adic itineraries: the parity word of
 length L determines a unique residue modulo2^L. This follows inductively
 because its two possible extensions split the cylinder into its two lifts
 modulo2^(L+1); the odd branch multiplier3 is invertible modulo every power
-of two. The fixed-point and inverse-branch formulas select those residues.
+of two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The fixed-point and inverse-branch formulas select those residues.
 
 If a positive integer N agrees with W for L bits, it follows that
 ND+A is divisible by2^L. Positivity makes ND+A strictly positive. Hence

@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: ['L4396']
 created: 2026-10-27T16:47:25Z
-updated: 2026-10-27T16:47:25Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Exact two-ended binary lifts and the minimum-dependent extension test
@@ -48,3 +48,7 @@ lies outside the interval in the minimum-dependent question.
 It reconstructs the recurrence, checks both counterexample prefixes as
 literal positive Collatz histories, and regenerates the entire finite
 short interval. No binary-to-arbitrary-H2 extraction is claimed.
+
+## Roadmap
+
+The stated two-ended CRT lifts, growth criterion, and finite-state counterexample are closed at author standing (tier 0; no independent review or Lean formalization). Establishing the short-interval bound and arbitrary-H2 extraction in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/binary_carries|the binary-carries analysis]] remains open.

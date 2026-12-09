@@ -2,16 +2,16 @@
 name: theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/evidence
 desc: |
   Zero-assert exact Fraction and 80-dps outward mpmath.iv verifier for L13736:
-  full 17,193-box hybrid L13587 certificate, 36-term rational log-series realizable
-  obstruction, physical-shell T1 Parseval, all 8 asymptotic cubic bounds, ternary
-  suffix residue lists, all 9 inverse Perron levels through M = 59049 + 3 tilted
-  M = 2187 rows, k = 8186 automaton and physical q = 60 mergers, unnormalized
-  diagonal < 0.99003, live mod-256 additive-energy DP, and optional --replay-c
-  L = 12..24 C moment certification (assets/moments.c).
+  17,193-box hybrid L13587 certificate, 36-term rational log-series
+  obstruction, physical-shell T1 Parseval, all 8 cubic bounds, ternary suffix
+  lists, 9 inverse Perron levels through M = 59049 + 3 tilted M = 2187 rows, k
+  = 8186 automaton and q = 60 mergers, diagonal < 0.99003, live mod-256
+  additive-energy DP, and optional --replay-c L = 12..24 C moment check
+  (assets/moments.c).
 tags: []
 sources: []
 created: 2026-12-08T15:11:51Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/evidence

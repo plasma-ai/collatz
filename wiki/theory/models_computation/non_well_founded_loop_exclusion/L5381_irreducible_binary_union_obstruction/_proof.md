@@ -4,7 +4,7 @@ desc: "Perron pairing, mixed-cylinder rigidity, a finite reset, and prescribed f
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:55:01Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5381_irreducible_binary_union_obstruction/_proof
@@ -85,7 +85,7 @@ followed by the required parity bit.
 For the shortcut map, the first L parities are in bijection with
 residue classes modulo 2^L. Indeed, at each step division by two
 reveals the next high bit with an odd coefficient; induction gives
-exactly one extension of a residue for either next parity. Take the
+exactly one extension of a residue for either next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Take the
 length-(h+1) parity word corresponding to the required low bits and
 repeat it N times. A positive integer in the resulting residue class
 realizes this finite prescription. Adding a sufficiently large

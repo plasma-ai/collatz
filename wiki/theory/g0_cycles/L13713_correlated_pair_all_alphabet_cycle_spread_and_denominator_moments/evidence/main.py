@@ -814,25 +814,23 @@ def main(argv: list[str] | None = None) -> int:
     has_neg_w = min(w_pair(d) for d in range(-21, 22)) < 0
     rng = random.Random(20261208)
     lemma1_ok = has_neg_w and min(g_pot) > 0 and b_bound > 0
-    b_bound_f = float(b_bound)
     for _ in range(50):
-        raw_p = [rng.random() + 0.05 for _ in range(4)]
+        raw_p = [rng.randrange(50_000, 1_050_000) for _ in range(4)]
         tot_p = sum(raw_p)
-        nu = [x / tot_p for x in raw_p]
-        # Distribution of 3-sum X1 + X2 + X3 on {0, ..., 21}
-        s3 = [0.0] * 22
-        for i1, p1 in zip(sites_a, nu, strict=True):
-            for i2, p2 in zip(sites_a, nu, strict=True):
-                for i3, p3 in zip(sites_a, nu, strict=True):
+        # Exact scaled distribution of 3-sum X1 + X2 + X3 on {0, ..., 21}
+        s3 = [0] * 22
+        for i1, p1 in zip(sites_a, raw_p, strict=True):
+            for i2, p2 in zip(sites_a, raw_p, strict=True):
+                for i3, p3 in zip(sites_a, raw_p, strict=True):
                     s3[i1 + i2 + i3] += p1 * p2 * p3
-        exp_w = sum(
+        exp_w_num = sum(
             s3[a] * s3[b] * w_pair(a - b)
             for a in range(22)
-            if s3[a] > 0.0
+            if s3[a] > 0
             for b in range(22)
-            if s3[b] > 0.0
+            if s3[b] > 0
         )
-        if exp_w < b_bound_f * (1.0 - 1e-12):
+        if Fraction(exp_w_num, tot_p**6) < b_bound:
             lemma1_ok = False
     chk.check(
         'Clause (a) Lemma 1 signed-autocorrelation block Holder test on {0,3,4,7} at h=6 (50 random laws)',

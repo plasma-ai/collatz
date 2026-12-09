@@ -2,18 +2,17 @@
 name: theory/g0_cycles/L13496_collective_cycle_margin/evidence/verify/refutation_review/report
 title: "Refutation review of claim L13496 (collective cycle margin)"
 desc: |
-  Refutation-charge whole-claim review of L13496 (collective cycle
-  margin), examined 2026-11-29 by a fresh-context reviewer (Claude Opus
-  5.5), not the author. Attacks: the counting recursion, the certificate
-  recomputed by another construction, every transcendental comparison in
-  exact rational intervals, the lemmas tested against the map, and a
-  counterexample search in the maps (3x+q)/2. Findings on wording and on
-  the evidence's account of its coverage, none in the statement field or
-  the proof's steps. Verdict: refutation-failed.
+  Refutation-charge whole-claim review of L13496 (collective cycle margin),
+  examined 2026-11-29 by a fresh-context non-author reviewer. Attacks:
+  counting recursion, independent certificate recomputation, exact
+  rational-interval checks of every transcendental comparison, lemma tests
+  against the map, and counterexample search in (3x+q)/2. Findings concern
+  wording and evidence coverage only; none in statement or proof steps.
+  Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-11-29T11:13:03Z
-updated: 2026-11-29T11:13:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of claim L13496 (collective cycle margin)

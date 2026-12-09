@@ -1,23 +1,16 @@
 ---
 name: research/g1_tower/shifted_pairs_meeting
 desc: |
-  The share U_h(d) of the pairs of starts n and n + d below 2^h whose
-  orbits share no value within 21h + 5 steps. A count of the kind in
-  L13538 makes it small for every d, and its tending to zero for every
-  d gives the conjecture by L13522. The first step of a proof by
-  shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
-  where two starts that end in different cycles never meet: the
-  sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
-  16384 bits and stays there to 131072 bits. As far as the sample goes
-  the first step is false for the mirror map, so a proof of it for
-  3x + 1 must use the sign. For 3x + 1 itself, a share of the pairs
-  that is bounded below at every size measured first meet only near
-  the cycle of 1, so for them the first step is the statement that
-  both starts reach 1. No step is proved.
+  Share U_h(d) of pairs (n, n + d) below 2^h whose orbits stay disjoint
+  for 21h + 5 steps: L13538-type counts bound it, and U_h(d) -> 0 for all
+  d implies Collatz by L13522. At d = 2^floor(h/8) on the 3x - 1 mirror
+  map, the sampled disjoint share drops from 0.44 (64 bits) to 0.16 (16384
+  to 131072 bits), indicating any 3x + 1 proof must use sign; for 3x + 1,
+  a positive measured share first meets only near 1. No step is proved.
 tags: []
 sources: []
 created: 2026-12-02T10:59:00Z
-updated: 2026-12-04T02:19:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/shifted_pairs_meeting

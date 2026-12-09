@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T18:19:59Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2911_fixed_division_return_exclusion
@@ -50,3 +50,7 @@ Run from the repository root:
 ```sh
 uv run --no-sync python -O wiki/theory/g0_cycles/L2911_fixed_division_return_exclusion/evidence/main.py
 ```
+
+## Roadmap
+
+The stated common-division return exclusion is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Handling changing division exponents across the dyadic return graph in [[research/g0_cycles/dyadic_hole_lifting/complete_returns|the complete-return analysis]] remains open.

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-04T02:14:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower
@@ -28,16 +28,13 @@ sources remain unread) and a carry-chain length bound forcing the
 reset branch to recur with logarithmic gap on clearance > V
 stretches.
 
-[[research/g1_tower/arrival_depth_atlas_ii_l305/_index|arrival_depth_atlas_ii_l305/]]: Approaches built on L305's exact run/depth census of deep arrivals:
-whether the atlas's two unexecuted kill shapes -- deep-top banking
-and moving-window recurrence, with legs the (v, m) moving-window
-pinch and the ch-1 price-gap push -- can be carried out using
-L328's u = 1 kill line (threshold 2^295, certified by L328 as
-arithmetic under the u = 1 depth-reduction formula, which is
-L376's far clause (b)), the mantissa ledger's DL-5 repulsion, and
-the run-ledger family L265/L266. The live question is whether they
-close the bounded-mantissa/u = 1 face or only move its fences;
-nothing here asserts a kill.
+[[research/g1_tower/arrival_depth_atlas_ii_l305/_index|arrival_depth_atlas_ii_l305/]]: Approaches on L305's exact arrival run/depth census: whether its two
+unexecuted kill shapes (deep-top banking, moving-window recurrence;
+legs: (v, m) moving-window pinch, ch-1 price-gap push) can run via
+L328's u = 1 kill line (2^295 threshold under u = 1 depth reduction,
+L376 far clause (b)), DL-5 repulsion, and run ledgers L265/L266. Open
+whether they close the bounded-mantissa/u = 1 face or only shift fences;
+no kill asserted.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/_index|bounded_bank_sunit_exclusion_l580/]]: Approaches around L580's finiteness of low-bank hops and bridges on
 divergent orbits: making the ineffective Evertse import quantitative
@@ -67,30 +64,20 @@ shared with the g2 kernel's F1 object. A retracted terminal
 depth-drop bit is walled so it is not re-derived.
 
 [[research/g1_tower/consecutive_germ_empty_l378/_index|consecutive_germ_empty_l378/]]: Approaches around L378's zero law for consecutive germ returns:
-extending it to deeper thresholds w >= 3 for all mantissas
-(F_W-FIXED-POINT-FREE, a one-variable fixed-point question
-F_w(m) = m, recorded empty in the earlier record for m < 2^31 at
-w in {3, 4} and m < 2^20 at w = 5, re-checked by this tree's
-evidence for m < 2^16, open beyond), and the walled attempt to
-extend it to long-range germ returns, where per-return Diophantine
-floors bound only a rate (X^{-1/2}) and cannot give emptiness
-against growing words.
+extending to w >= 3 for all mantissas (F_W-FIXED-POINT-FREE, F_w(m) = m,
+empty for m < 2^31 at w in {3, 4} and m < 2^20 at w = 5 in earlier
+record, re-checked here for m < 2^16, open beyond), and the walled
+long-range germ-return extension, where per-return Diophantine floors
+bound only a rate (X^{-1/2}) and cannot force emptiness against growing
+words.
 
-[[research/g1_tower/mixed_mass_past_bit_length/_index|mixed_mass_past_bit_length/]]: The sum of z to the number of odd terms among the first L h terms,
-over 2^h consecutive starts, for horizons L past the bit length:
-exact tables at two tilts up to 36 bits on [0, 2^h) and on the mirror
-interval [-2^h, -1]; the lower bound that the start -1 gives on the
-mirror interval, which stops an argument that treats every interval
-alike at the horizon 1/log2(2z/(1+z)); the two limits of such
-arguments for the starts that do not descend, 3.995 at the tilt 8/5
-from the start -1 and 6.528 at every tilt from starts that merge;
-where the interval [0, 2^h) differs, in the endpoint after h steps;
-what a bound at the horizons 3 and 21 would give, and by L13538 at
-any horizon past 4.82 with a loss that no bound on every interval
-has; and the claims on
-file about the same sum, of which one bounds it on every interval at
-the horizons 133/100 and 181/100. No bound at the horizon 2 or
-beyond is proved.
+[[research/g1_tower/mixed_mass_past_bit_length/_index|mixed_mass_past_bit_length/]]: Sum of z^(odd count in L h steps) over 2^h consecutive starts past bit
+length: exact tables to 36 bits on [0, 2^h) and [-2^h, -1]; the -1 lower
+bound stopping interval-uniform arguments at L = 1/log2(2z/(1+z)), with
+limits 3.995 (z = 8/5) and 6.528 (merging starts); endpoint contrast on
+[0, 2^h); consequences at L = 3, 21, and past 4.82 via L13538; and
+proved interval-uniform bounds at L = 133/100, 181/100. No bound at L >=
+2 is proved.
 
 [[research/g1_tower/power_saving_count_l13523/_index|power_saving_count_l13523/]]: The measured state of the count E_(A,L)(H) of L13523, whose power
 saving at one pair (A, L) would give L527: an exact census of every
@@ -127,19 +114,12 @@ separation, and the dead lanes; the routes attack the rate via word
 oracles, coset-minimum duality, the depth-dlog ruler, and linear
 forms in logarithms.
 
-[[research/g1_tower/shifted_pairs_meeting/_index|shifted_pairs_meeting/]]: The share U_h(d) of the pairs of starts n and n + d below 2^h whose
-orbits share no value within 21h + 5 steps. A count of the kind in
-L13538 makes it small for every d, and its tending to zero for every
-d gives the conjecture by L13522. The first step of a proof by
-shifts, at d = 2^floor(h/8), is tested on the mirror map 3x - 1,
-where two starts that end in different cycles never meet: the
-sampled share of such pairs falls from 0.44 at 64 bits to 0.16 at
-16384 bits and stays there to 131072 bits. As far as the sample goes
-the first step is false for the mirror map, so a proof of it for
-3x + 1 must use the sign. For 3x + 1 itself, a share of the pairs
-that is bounded below at every size measured first meet only near
-the cycle of 1, so for them the first step is the statement that
-both starts reach 1. No step is proved.
+[[research/g1_tower/shifted_pairs_meeting/_index|shifted_pairs_meeting/]]: Share U_h(d) of pairs (n, n + d) below 2^h whose orbits stay disjoint
+for 21h + 5 steps: L13538-type counts bound it, and U_h(d) -> 0 for all
+d implies Collatz by L13522. At d = 2^floor(h/8) on the 3x - 1 mirror
+map, the sampled disjoint share drops from 0.44 (64 bits) to 0.16 (16384
+to 131072 bits), indicating any 3x + 1 proof must use sign; for 3x + 1,
+a positive measured share first meets only near 1. No step is proved.
 
 [[research/g1_tower/sqrt_recycling_cost_l426/_index|sqrt_recycling_cost_l426/]]: How to join L376's PW leg and L377's SQ leg into one
 square-root-of-height window bound for u = 1 mantissa returns below
@@ -165,23 +145,21 @@ Tschakaloff approximants whose golden window contains (3,2)). All
 entries are author-recorded; the transposition awaits independent
 verification.
 
-[[research/g1_tower/theorem_nd_l380/_index|theorem_nd_l380/]]: What stays open around THEOREM ND and the deep-top price atlas: the
-integrality residual (the arrival-mantissa face every atlas mechanism
-bounds but none kills; general-cycle closure on the deep top routes
-through it), the twin per-pair naked rate beyond Dd <= 2 (violated
-at Dd = 3 by a recorded witness, so the Dd <= 2 scope is sharp; any
-closure of the corner must consume the twin sign), and an unprobed
-lead: the twin all-tight equality cell (d, m) = (2, 1) is the 3n-1
-cycle {5, 7, 10} at which d1's tight-cell corridor saturates.
+[[research/g1_tower/theorem_nd_l380/_index|theorem_nd_l380/]]: Open around THEOREM ND and deep-top price atlas: the integrality
+residual (arrival-mantissa face bounded but unkilled; deep-top
+general-cycle closure routes through it), the twin per-pair naked rate
+beyond Dd <= 2 (violated at Dd = 3 by witness, so Dd <= 2 is sharp;
+corner closure must consume twin sign), and an unprobed lead: twin
+all-tight equality cell (d, m) = (2, 1) is the 3n-1 cycle {5, 7, 10}
+saturating d1's tight-cell corridor.
 
-[[research/g1_tower/u1_residual_collapse_l377/_index|u1_residual_collapse_l377/]]: What survives the u = 1 residual collapse below any census cutoff,
-and how to kill each survivor: the 178 free census rows at the 2^71
-floor below O = 10^12 (dwell rigidity at one exact quantized target
-per row), the 307 depth-taxed rows (reachability of start anchors
-of forced depth d_A > tax, so x_0 >= 2^{1+tax}), and returns with
-O beyond the census cutoff, where only the measure envelopes speak
-and the exponent-2 Dirichlet quality is the wall. A dormant door
-records what the reopened collapse route demanded.
+[[research/g1_tower/u1_residual_collapse_l377/_index|u1_residual_collapse_l377/]]: Survivors of u = 1 residual collapse below any census cutoff and their
+kill paths: 178 free census rows at 2^71 floor below O = 10^12 (dwell
+rigidity at one quantized target per row), 307 depth-taxed rows
+(reachability of start anchors of forced depth d_A > tax, x_0 >=
+2^{1+tax}), and returns with O past cutoff (only measure envelopes
+speak; exponent-2 Dirichlet quality is the wall). A dormant door logs
+reopened-collapse demands.
 
 [[research/g1_tower/u2_collar_l381/_index|u2_collar_l381/]]: Closing the u != 1 face the collar leaves open. The fiber-threading
 residual — escape through fresh ratios at their own exceptional

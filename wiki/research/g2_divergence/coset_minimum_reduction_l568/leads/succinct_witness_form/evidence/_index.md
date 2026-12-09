@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:48:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/evidence
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` for the full battery or `python3 main.py --quick` to omit
+Run `uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/evidence/main.py` for the full battery or `uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/evidence/main.py --quick` to omit
 only the quadratic all-window enumeration.  Pass `--output-dir PATH` to keep a
 verification rerun separate; the default is `output/` beside the driver.
 Expected full runtime is below ten seconds.  The script uses only Python's

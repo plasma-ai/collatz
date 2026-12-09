@@ -5,7 +5,7 @@ desc: Small binary-kernel vectors have a ternary nonvanishing certificate at eac
 tags: []
 sources: []
 created: 2026-10-27T08:58:52Z
-updated: 2026-10-27T08:58:52Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Two-place carry proof for the arbitrary-swap square bands
@@ -28,6 +28,7 @@ where B starts at zero and an appended bit v replaces it by
 `-3^(-O) B_t modulo 2^t`. These classes are compatible, and hence determine
 one element of the two-adic integers. Conversely each compatible class
 realizes the finite word: its two lifts have endpoints of opposite parity.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 This also proves that the least nonnegative residues stabilize precisely
 when that one source is an ordinary nonnegative integer.
 

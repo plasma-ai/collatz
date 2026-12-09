@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T03:30:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence
@@ -52,3 +52,7 @@ drivers and the convergence checks — rebuild the lead's objects
 shared-nothing and cross-check the same seed identities. Committed
 reports carry zero evidentiary weight; re-run each driver and require
 exit 0 on every leg.
+
+The four top-level Python scripts in this folder are archived research
+probes with no `main.py` or `# evidence: entry` declaration; only
+`pade_2adic_bound/main.py` is enrolled in `collatz evidence`.

@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: ["L9551"]
 created: 2026-10-28T13:15:00Z
-updated: 2026-10-28T13:18:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/L9559_cofinal_escape_fast_consumer
@@ -33,3 +33,7 @@ Author-recorded theorem, tier 0. The [[theory/models_computation/L9559_cofinal_e
 The [[research/record_depth_duality/escaping_images/cutoff_windows/_index|cutoff-window sketch]] states the conditional consumer and the exact remaining inputs. Its [[research/record_depth_duality/escaping_images/cutoff_windows/evidence/_index|executable evidence]] checks native witnesses and finite tests; it supplies no asymptotic premise or independent verification.
 
 **Dependency role.** [[theory/models_computation/L9551_distinct_residue_fast/_index|L9551]] excludes the infinitely often exponential rate under the matched distinct-source floor.
+
+## Roadmap
+
+The stated conditional exponential-growth implication and matched FAST consumer are closed at author standing (tier 0; no independent review or Lean formalization). Proving the open cofinal logarithmic first-exit bound [[theory/models_computation/L9562_cofinal_logarithmic_escape/_index|L9562]] in [[research/record_depth_duality/escaping_images/cutoff_windows/_index|the cutoff-window sketch]] remains open.

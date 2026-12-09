@@ -5,7 +5,7 @@ desc: "Complete original-price transfers, a single-contact positive-root obstruc
 tags: []
 sources: []
 created: 2026-10-29T22:30:00Z
-updated: 2026-10-30T00:31:01Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Paid binary block lifts and two-contact pole cancellation
@@ -300,7 +300,7 @@ acquiring such a representation on arbitrary literal orbits remains separate.
 The construction itself succeeds. Its cofinal source-dependent price
 does not follow from polynomial saturation, a nonzero determinant,
 finite nonvanishing or the finite census. It remains an actual-source
-arithmetic estimate, without a referee-confirmed strict weakening.
+arithmetic estimate, without an independently confirmed strict weakening.
 
 ## Tests, controls and the remaining application gaps
 
@@ -356,5 +356,5 @@ unpaid. It is a concrete live construction inside general cross-word
 cancellation; the three arithmetic families remain live as well.
 The universal divergence-conditioned
 native rate is still L529-equivalent by contradiction and vacuity; it is
-not a referee-confirmed weaker keystone. No full-target gap or proof
+not an independently confirmed weaker keystone. No full-target gap or proof
 standing is closed by the finite census.

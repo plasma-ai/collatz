@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence
@@ -18,16 +18,13 @@ updated: 2026-11-11T03:04:35Z
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify/]]: Independent verification records for L325: refutation_review_3/ holds
-the third fresh-context refutation-charge whole-claim review, of the
-statement as frozen at 2026-11-11T00:26:38Z with the base time of (e)
-fixed -- the reviewer's report (verdict refutation-failed), the separate
-grader's grade (PASS; the tier-1 acceptance) and an earlier VOID grade of
-the same record -- the record the card's tier 1 cites; refutation_review_2/
-and refutation_review/ hold the second and the first, of the statement as
-it stood on 2026-10-07 and on 2026-09-18, each graded PASS for that text;
-beside them, the earlier log-bracket leg main.py and the
-kernel_correspondence note, neither a tier record.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify/]]: Independent verification records for L325: refutation_review_3/ holds the
+third fresh-context review of the statement frozen 2026-11-11T00:26:38Z with
+base time of (e) fixed (verdict refutation-failed; grade PASS, tier-1
+acceptance cited by L325; earlier VOID grade kept); refutation_review_2/ and
+refutation_review/ hold the 2026-10-07 and 2026-09-18 reviews (both PASS for
+those texts); plus non-tier log-bracket leg main.py and
+kernel_correspondence note.
 
 ***
 

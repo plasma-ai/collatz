@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads
 desc: |
-  The claim's lead folder: observations on the
-  windowed coset-minimum object -- zone localization of the missing
-  repulsion, the ladder step identity, published-engine transfers
+  Lead folder on windowed coset-minimum object: zone localization of
+  missing repulsion, ladder step identity, published-engine transfers
   (Stewart two-base, subgroup-interval counts, number walls, BLMV
-  effective x2x3, Lagarias ternary), in-corpus imports (the
-  twin-split fence, the pruned-tower floor generator), g0
-  shared-wall imports, the single-seam composition, the
-  anchored-inventory, selection and read-supply layer, and the
-  recorded dead ground. Tier-0 by construction; one directory per
-  idea.
+  effective x2x3, Lagarias ternary), in-corpus imports (twin-split fence,
+  pruned-tower floor generator), g0 shared-wall imports, single-seam
+  composition, anchored-inventory/selection/read-supply layer, and dead
+  ground. Tier-0 by construction.
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-11-25T07:28:20Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -148,24 +145,21 @@ through a divisor with q > 2, four through the q = 2 branch), and
 absorbs the failure. Closed-form sign/beta/phase transport at every
 rung. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]: Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is
-the published home of the question shared by L548's F1
-minimand, L379's break targets, and this claim's windowed minima
-with their 3^tau analog -- powers of 2 entering shallow 3-adic
-neighborhoods of small integers -- framed 3-adically like the
-coset families, where the Stewart entry is framed by digit sums.
-No shelf card, cited by no other lead on the sheet; L9's
-Erdos-ternary lead records a different connection. Tier-0 lead
-material.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]: Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is the
+published home of the question shared by L548's F1 minimand, L379's
+break targets, and this claim's windowed minima with their 3^tau analog
+-- powers of 2 entering shallow 3-adic neighborhoods of small integers
+-- framed 3-adically like the coset families (unlike Stewart's digit-sum
+frame). No shelf card, uncited elsewhere; distinct from L9's
+Erdos-ternary lead. Tier-0 lead.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/_index|mandatory_visit_supply_obstruction/]]: The finite-local mandatory-read supply lower bound is ZERO,
-exactly: in the exhaustive 2048-thread descending family, 100
-threads are keyhole-admissible, 92 have zero reads at the three
-designated states, 83 at EVERY visit of their actual orbits, with
-terminating read-free witnesses — so a positive supply theorem
-cannot be finite-local: L582 (tier 0) realizes every finite
-nonzero parity word by a convergent orbit, hence no finite parity/residue
-proxy implies divergent residual membership.  Tier 0.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/_index|mandatory_visit_supply_obstruction/]]: Finite-local mandatory-read supply lower bound is ZERO, exactly: in the
+exhaustive 2048-thread descending family, 100 threads are
+keyhole-admissible, 92 have zero reads at the three designated states,
+and 83 at every visit of their actual orbits, with terminating read-free
+witnesses. Thus no finite-local positive supply theorem exists: L582
+(tier 0) realizes every finite nonzero parity word by a convergent
+orbit, so no finite parity/residue proxy implies divergence. Tier 0.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure/]]: Open lead: the L326-compatible countermodel family for the
 windowed_minimum_bound door's clause (iii) is wall-visible --
@@ -282,24 +276,21 @@ run the classifier; a persistent or growing dark fraction is
 finite evidence that bounded-term machinery is partial at the
 gate.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside the budget-reach lemma of
-anchor_transport_inventory: the per-slab supply cap (at most
-2|Lambda| offsets per lift-bit slab s >= 2 carry any anchor, for
-every selection functional; exactly 28/1705 per slab 9..60 at
-(19,12)) and the covering cardinality/height floors (>= P/W anchors;
-bounded-exponent families exponentially tall).  They close
-bounded and scale-matched selection; the surviving shape is
-full-density described selection.  Lead language throughout.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/selection_independent_floors/_index|selection_independent_floors/]]: Two selection-independent floors beside anchor_transport_inventory's
+budget-reach lemma: per-slab supply cap (<= 2|Lambda| offsets per
+lift-bit slab s >= 2 carry any anchor under any selection functional;
+exact 28/1705 per slab 9..60 at (19,12)) and covering cardinality/height
+floors (>= P/W anchors; bounded-exponent families exponentially tall).
+They close bounded/scale-matched selection, leaving full-density
+described selection. Lead language.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition/_index|single_seam_composition/]]: Open lead: five recorded candidates together arm most of the
-windowed-minimum door's named terrain -- the transport-recursion
-opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
-fence + Hasse, CRT at composite conductors), the d4_d5
-order/index ledger, a certified 3-power floor family
-(L564/L548/L561), and the weld's bounded descent half -- and
-proposes one seam, conductor transport across L557(c)'s fence, as
-the composition's residual beside the recorded lift, anchor and
-inventory obligations. Tier-0 lead material.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition/_index|single_seam_composition/]]: Open lead: five candidates cover most of windowed-minimum door's terrain
+-- transport-recursion opener (L337 N1/N5), per-rung twin-split verdicts
+(four-name fence + Hasse, CRT at composite conductors), d4_d5
+order/index ledger, certified 3-power floor family (L564/L548/L561), and
+weld's bounded descent half -- proposing one seam, conductor transport
+across L557(c)'s fence, as residual beside lift, anchor, and inventory
+obligations. Tier-0 lead.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/_index|split_scale_repose/]]: Split-scale re-pose of the k=2 fair-share obligation (candidate,
 tier 0): the exact factorization
@@ -320,15 +311,13 @@ Wieferich order stall. L251's own named need, the composite-q
 CRT criterion, IS the S-unit-conductor demand: one build pays
 both areas. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is
-the published unconditional repulsion nearest this arithmetic (a
-large integer cannot be digit-simple in base 2 and base 3 at once,
-by Baker's method); carrying it to the ledgers of one rational at
-the conductor is the open bridge. Bridge assessed:
-the executed crossover shows valid swept floors never exceed one
-nonzero digit against 18-bit window demands -- no gain at
-computed scales; the asymptotic value sits behind ST-ALIGN,
-ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is the
+closest published unconditional repulsion (via Baker's method, no large
+integer is digit-simple in bases 2 and 3); bridging it to ledgers of one
+rational at the conductor is open. Bridge assessed: crossover sweeps
+never exceed one nonzero digit against 18-bit window demands -- no gain
+at computed scales; asymptotic value sits behind ST-ALIGN, ST-LOCALIZE,
+ST-SCALE. Tier-0 lead.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/sub_period_convergence/_index|sub_period_convergence/]]: Open lead: g0 and g2 independently localize their residuals to
 one object -- minima/zero-fibers of incomplete <2>-orbit segments
@@ -365,15 +354,13 @@ tower census into a certified windowed-floor generator at
 power-of-three conductors. S-unit transport stays the recorded
 gap. Tier-0 lead material, not probed.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification/_index|twin_split_fence_classification/]]: Open lead: one sign-split predicate stands under four names --
-this claim's twin-split criterion at S-unit conductors (-1 in <2>
-mod D), L273's transport fence, L207's ord-parity law at
-non-Wieferich prime powers, L147's 2-power fiber inside the
-symmetric side -- with most pairings unwired. Deciding it at
-composite D is the CRT move L251's habitat door names; the
-per-rung verdict decides whether the full twin cosets are
-independent data before any repulsion attempt (windowed twin
-rows also need the anchor transported). Tier-0 lead material.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/twin_split_fence_classification/_index|twin_split_fence_classification/]]: Open lead: one sign-split predicate appears under four names -- this
+claim's twin-split criterion at S-unit conductors (-1 in <2> mod D),
+L273's transport fence, L207's ord-parity law at non-Wieferich prime
+powers, L147's 2-power fiber inside the symmetric side -- mostly
+unwired. Deciding composite D is L251's CRT move; per-rung verdict tests
+whether full twin cosets are independent before repulsion attempts
+(windowed twin rows also need anchor transport). Tier-0 lead.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate

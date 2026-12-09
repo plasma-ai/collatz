@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/resultant_trichotomy_check
@@ -39,3 +39,6 @@ Res = 7, 37, 8149 at d = 6, 18, 28 with the divisibility law exact at
 every prime through 97; the witness R_6 = (T-1)(T^3+1) and its
 d = 18, 28 analogs realize the resultant-zero degenerate branch. The
 captured output is `assets/resultant_cells.json`.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

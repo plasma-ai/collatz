@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:16:32Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/evidence
@@ -36,7 +36,7 @@ stays tier 0.
 Run:
 
 ```sh
-python3 main.py
+uv run --no-sync python wiki/research/spine_potential/reaching_one_iff_kills_l315/leads/coset_minimum_descent_sufficiency/evidence/main.py
 ```
 
 The positional output directory defaults to `output/` beside the driver; pass

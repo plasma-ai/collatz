@@ -1,7 +1,14 @@
 ---
 name: theory/models_computation/L9258_ordinary_discrepancy_content
 title: "Ordinary-source discrepancy and content"
-desc: "Let p=243,q=128,R=115 and let positive ordinary integers satisfy q v_(j+1)=p v_j-9+epsilon_j with binary epsilon. Put b_j=Rv_j-9 and w_j=b_j+epsilon_j. For an integer polynomial f with sum f_i w_i=0 and constant weighted columns before their first discrepancy a at j0, q divides a. If j0>=m, the L9257 certificate g_0, divided by its positive coefficient content D, has norm at least q^(m-1)/2^nu, where nu=v2(v_1-v_0). For every available r>=0, q^r divides v_(i+1)-v_i exactly when epsilon_i,...,epsilon_(i+r) are equal. These assertions require the endpoints and digits used by the formulas to exist; they do not assert an infinite binary source exists."
+desc: |
+  For p = 243, q = 128, R = 115 and positive ordinary integers with q v_(j+1)
+  = p v_j - 9 + epsilon_j (binary epsilon), b_j = R v_j - 9, w_j = b_j +
+  epsilon_j: any integer polynomial f annihilating w with constant columns
+  before first discrepancy a at j0 has q | a. If j0 >= m, L9257's primitive
+  certificate g_0/D has norm >= q^(m-1)/2^nu (nu = v2(v_1 - v_0)), and q^r |
+  (v_(i+1) - v_i) iff epsilon_i = ... = epsilon_(i+r). Assumes endpoints
+  exist; asserts no infinite source.
 tags: []
 sources: []
 id: "L9258"
@@ -10,7 +17,7 @@ status: "proved"
 tier: 0
 depends_on: ["L9257"]
 created: 2026-10-28T19:35:00Z
-updated: 2026-10-28T19:42:44Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Ordinary-source discrepancy and content

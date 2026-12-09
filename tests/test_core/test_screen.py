@@ -502,7 +502,7 @@ def test_c6_unreadable_precommit_configuration_blocks_without_running_hooks(
 ) -> None:
     """Test a malformed pre-commit configuration becomes C6 BLOCK, not an abort."""
     run_git(repo, 'checkout', '-q', 'lane')
-    write_page(repo / '.pre-commit-config.yaml', 'repos: [')
+    write_page(repo / '.pre-commit-config.yaml', 'repos: [', '  ' + 'a' * 250)
     lane_commit(repo, 'malformed pre-commit configuration')
     original = tools.core.screen._run_tool
 
@@ -525,6 +525,7 @@ def test_c6_unreadable_precommit_configuration_blocks_without_running_hooks(
     assert c6[0].startswith(
         '[BLOCK] C6 gates: pre-commit configuration: unreadable .pre-commit-config.yaml:'
     )
+    assert c6[0].endswith(' ...')
     assert '\n' not in c6[0]
     assert result.lines[-1].startswith('FINAL: BLOCK')
 

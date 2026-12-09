@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:22:46Z
-updated: 2026-10-19T19:53:44Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/evidence
@@ -23,4 +23,4 @@ updated: 2026-10-19T19:53:44Z
 
 ***
 
-Run: python3 main.py (stdlib only; PREC 2048).
+Exact 2-adic probe (integers only, modulo 2^2048; standard library only): checks the schedule-free node identity across five schedule families, three resonant-comb collapses with q-difference merge and a coefficient-mutation control, two resistance exhibits, and the non-resonant two-slope finite form. From the repository root, run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/evidence/main.py`; exit 0 = green.

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:10:00Z
-updated: 2026-10-07T21:16:46Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/atr_double_pin
@@ -50,8 +50,8 @@ choices past an explicit index `j_1(n) = log2 n + O(1)`.
 u-system normal form); the exact Z3-side class-splitting coordinate (dyadic
 carry position within each `(N,r)` class) with its own earned archimedean
 leg; the sharpened general form of
-[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]'s AM-3 mechanism (tier read
-live at filing: proved 0) in the full-state, every-index coordinate.
+[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]'s AM-3 mechanism (proved,
+tier 0) in the full-state, every-index coordinate.
 
 **Does NOT claim:** the tail-exclusion — that the Omega-word cannot stay in
 the residual cell — which is the full hard gap and remains open; any cycle

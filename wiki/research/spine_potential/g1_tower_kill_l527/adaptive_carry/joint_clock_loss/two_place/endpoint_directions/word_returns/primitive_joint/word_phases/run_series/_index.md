@@ -4,7 +4,7 @@ desc: "Original-source run-series certificates: finite ladders and sparse nonvan
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T15:22:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/word_returns/primitive_joint/word_phases/run_series
@@ -58,7 +58,7 @@ application of Evertse's theorem.
    degree; the stronger toll-one selection has degree exactly its size.
 5. Such a supplier would contradict the fixed finite value log2 M and
    prove L527. The all-H1 implication is a proposed whole-pillar route;
-   no strict weakening or referee-confirmed K claim is attached to it.
+   no strict weakening or independently confirmed K claim is attached to it.
 
 The preceding source-specific supplier is not proved. Its conditional
 consumer is elementary and complete. The universal finite-chain U-phase

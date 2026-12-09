@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-12-09T08:10:39Z
 ---
 
 # theory/g0_cycles/L118_joint_local_blindness/_proof
@@ -68,7 +68,11 @@ length-(N+1) word is therefore realized, and since there are
 2^{N+1} classes and 2^{N+1} words, the map is a bijection. ∎
 
 Lemma A1 is sign-agnostic: Lemma 0 holds on all of Z and the
-argument never uses positivity.
+argument never uses positivity. (This parity-vector residue bijection is
+[[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]],
+also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]],
+re-derived directly here; attribution only, nothing is consumed from
+either paper.)
 
 ## Circuit coordinates
 

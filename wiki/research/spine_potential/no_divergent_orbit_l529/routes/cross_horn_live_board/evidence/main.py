@@ -63,49 +63,60 @@ START, STOP = 3, 1000
 
 # the census the map's prose quotes, checked rather than restated
 EXPECTED = {
-    "seed_count": 499,
-    "positive_depth_pd_times": 10139,
-    "noncanonical_positive_depth_pd_times": 4606,
-    "complete_blocks": 5469,
-    "max_steps_to_first_one": 113,
+    'seed_count': 499,
+    'positive_depth_pd_times': 10139,
+    'noncanonical_positive_depth_pd_times': 4606,
+    'complete_blocks': 5469,
+    'max_steps_to_first_one': 113,
 }
 EXPECTED_FIRST_WITNESS = {
-    "seed": 3, "time": 1, "value": 5, "depth": 1,
-    "anchor_time": 0, "anchor_value": 3, "anchor_depth": 2,
+    'seed': 3,
+    'time': 1,
+    'value': 5,
+    'depth': 1,
+    'anchor_time': 0,
+    'anchor_value': 3,
+    'anchor_depth': 2,
 }
 
 
 def v2(n: int) -> int:
-    assert n > 0, "v2 expects a positive integer"
+    """Return the 2-adic valuation of a positive integer n."""
+    if n <= 0:
+        raise AssertionError('v2 expects a positive integer')
     return (n & -n).bit_length() - 1
 
 
 def shortcut_t(n: int) -> int:
+    """Return one shortcut Collatz step on integer n."""
     return (3 * n + 1) // 2 if n & 1 else n // 2
 
 
 def orbit_to_one(seed: int) -> list[int]:
+    """Follow the shortcut Collatz orbit from seed until it first reaches 1."""
     orbit = [seed]
     while orbit[-1] != 1:
         if len(orbit) > STEP_CAP:
-            raise RuntimeError(f"seed {seed} did not reach 1 within {STEP_CAP}")
+            raise RuntimeError(f'seed {seed} did not reach 1 within {STEP_CAP}')
         orbit.append(shortcut_t(orbit[-1]))
     return orbit
 
 
 def truncation_is_exact() -> bool:
+    """Verify that the 1, 2 tail cycle cannot beat the score at the first 1."""
     tail = [1 if i % 2 == 0 else 0 for i in range(512)]
     terms = [3 * tail[i] - 2 * i for i in range(len(tail))]
     return all(term <= terms[0] for term in terms)
 
 
 def sweep(mutate: str | None) -> dict[str, object]:
+    """Sweep all odd seeds in [START, STOP) and collect census and failure counts."""
     census = {
-        "seed_count": 0,
-        "positive_depth_pd_times": 0,
-        "noncanonical_positive_depth_pd_times": 0,
-        "complete_blocks": 0,
-        "max_steps_to_first_one": 0,
+        'seed_count': 0,
+        'positive_depth_pd_times': 0,
+        'noncanonical_positive_depth_pd_times': 0,
+        'complete_blocks': 0,
+        'max_steps_to_first_one': 0,
     }
     pullback_failures = 0
     clearance_failures = 0
@@ -114,12 +125,10 @@ def sweep(mutate: str | None) -> dict[str, object]:
     for seed in range(START, STOP):
         if not seed & 1:
             continue
-        census["seed_count"] += 1
+        census['seed_count'] += 1
         orbit = orbit_to_one(seed)
         n = len(orbit)
-        census["max_steps_to_first_one"] = max(
-            census["max_steps_to_first_one"], n - 1
-        )
+        census['max_steps_to_first_one'] = max(census['max_steps_to_first_one'], n - 1)
         dep = [v2(x + 1) for x in orbit]
         score = [3 * dep[k] - 2 * k for k in range(n)]
 
@@ -139,23 +148,27 @@ def sweep(mutate: str | None) -> dict[str, object]:
         for k in range(n):
             if not (pd[k] and dep[k] > 0):
                 continue
-            census["positive_depth_pd_times"] += 1
+            census['positive_depth_pd_times'] += 1
             if canonical[k]:
                 continue
-            census["noncanonical_positive_depth_pd_times"] += 1
+            census['noncanonical_positive_depth_pd_times'] += 1
             r = k
             while r > 0 and orbit[r - 1] & 1:
                 r -= 1
             # the control flips the load-bearing conclusion -- that the run
             # anchor is itself pd -- rather than a clause that holds trivially
-            anchor_pd = pd[r] if mutate != "P" else not pd[r]
+            anchor_pd = pd[r] if mutate != 'P' else not pd[r]
             if not (canonical[r] and anchor_pd and dep[r] >= dep[k]):
                 pullback_failures += 1
             if first_witness is None:
                 first_witness = {
-                    "seed": seed, "time": k, "value": orbit[k],
-                    "depth": dep[k], "anchor_time": r,
-                    "anchor_value": orbit[r], "anchor_depth": dep[r],
+                    'seed': seed,
+                    'time': k,
+                    'value': orbit[k],
+                    'depth': dep[k],
+                    'anchor_time': r,
+                    'anchor_value': orbit[r],
+                    'anchor_depth': dep[r],
                 }
 
         # ---- Q ----
@@ -165,9 +178,9 @@ def sweep(mutate: str | None) -> dict[str, object]:
             e = r + d
             if e >= n:
                 continue
-            census["complete_blocks"] += 1
+            census['complete_blocks'] += 1
             q = d3[e]
-            rate = 5 if mutate != "Q" else 4
+            rate = 5 if mutate != 'Q' else 4
             for a in range(1, d + 1):
                 if pd[e - a] != (rate * a >= q):
                     clearance_failures += 1
@@ -180,55 +193,65 @@ def sweep(mutate: str | None) -> dict[str, object]:
                 clearance_failures += 1
 
     return {
-        "census": census,
-        "pullback_failures": pullback_failures,
-        "clearance_failures": clearance_failures,
-        "first_witness": first_witness,
+        'census': census,
+        'pullback_failures': pullback_failures,
+        'clearance_failures': clearance_failures,
+        'first_witness': first_witness,
     }
 
 
 def main() -> int:
+    """Execute base and mutated sweeps, verify all checks, and write results JSON."""
     base = sweep(None)
-    census = base["census"]
-    assert isinstance(census, dict)
+    census = base['census']
+    if not isinstance(census, dict):
+        raise AssertionError(f'expected dict census, got {type(census)}')
 
     checks = {
-        "T_tail_truncation_exact": truncation_is_exact(),
-        "N_naive_bridge_falsified": (
-            census["noncanonical_positive_depth_pd_times"] > 0
+        'T_tail_truncation_exact': truncation_is_exact(),
+        'N_naive_bridge_falsified': (
+            census['noncanonical_positive_depth_pd_times'] > 0
         ),
-        "N_first_witness_as_quoted": base["first_witness"] == EXPECTED_FIRST_WITNESS,
-        "P_pullback_holds": base["pullback_failures"] == 0,
-        "Q_clearance_characterization_holds": base["clearance_failures"] == 0,
-        "C_quoted_census_reproduces": census == EXPECTED,
+        'N_first_witness_as_quoted': base['first_witness'] == EXPECTED_FIRST_WITNESS,
+        'P_pullback_holds': base['pullback_failures'] == 0,
+        'Q_clearance_characterization_holds': base['clearance_failures'] == 0,
+        'C_quoted_census_reproduces': census == EXPECTED,
     }
-    for tag, key in (("P", "pullback_failures"), ("Q", "clearance_failures")):
+    for tag, key in (('P', 'pullback_failures'), ('Q', 'clearance_failures')):
         mutated = sweep(tag)
         count = mutated[key]
-        assert isinstance(count, int)
-        checks[f"control_{tag}_detects_mutation"] = count > 0
+        if not isinstance(count, int):
+            raise AssertionError(f'expected int count for {key}, got {type(count)}')
+        checks[f'control_{tag}_detects_mutation'] = count > 0
 
     ok = all(checks.values())
 
-    out_dir = Path(__file__).parent / "output"
+    out_dir = Path(__file__).parent / 'output'
     out_dir.mkdir(exist_ok=True)
-    (out_dir / "results.json").write_text(
+    (out_dir / 'results.json').write_text(
         json.dumps(
-            {"checks": checks, "census": census,
-             "first_witness": base["first_witness"], "all_pass": ok},
+            {
+                'checks': checks,
+                'census': census,
+                'first_witness': base['first_witness'],
+                'all_pass': ok,
+            },
             indent=2,
         )
-        + "\n"
+        + '\n'
     )
 
     for name, good in checks.items():
-        print(f"{'PASS' if good else 'FAIL'}  {name}")
-    print("census: " + "  ".join(f"{k}={v}" for k, v in census.items()))
-    print(f"first witness: {base['first_witness']}")
-    print("weakest joint settled: the naive pd/anchor bridge is false" if ok
-          else "PROBE FAILURE")
+        print(f'{"PASS" if good else "FAIL"}  {name}')
+    print('census: ' + '  '.join(f'{k}={v}' for k, v in census.items()))
+    print(f'first witness: {base["first_witness"]}')
+    print(
+        'weakest joint settled: the naive pd/anchor bridge is false'
+        if ok
+        else 'PROBE FAILURE'
+    )
     return 0 if ok else 1
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

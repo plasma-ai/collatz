@@ -1,19 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form
 desc: |
-  Open reformulation route, equivalent direction: the H2 face freeze
-  on the anchor stream. Global cofinal tameness localizes losslessly
-  (same W at a fixed base) to all anchor boundaries, where it is a
-  slope condition. H2 supplies cofinally bounded future clearance;
-  its one-hop consequence is weaker. The exact scope composition
-  leaves PF-H2-minus as the whole post-FLOOR residual. Neither the
-  depth/gap ledger nor finite-depth mantissa residues close the face. Bounds
-  nothing; lead language throughout.
+  Open reformulation route (equivalent direction): H2 face freeze on
+  anchor stream. Global cofinal tameness localizes losslessly (same W,
+  fixed base) to all anchor boundaries as a slope condition. H2 gives
+  cofinally bounded future clearance; its one-hop consequence is weaker.
+  Exact scope composition leaves PF-H2-minus as the whole post-FLOOR
+  residual. Neither depth/gap ledger nor finite-depth mantissa residues
+  close the face. Bounds nothing; lead language.
 tags: []
 sources: []
 status: open
 created: 2026-07-29T12:20:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form

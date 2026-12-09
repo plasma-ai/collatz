@@ -2,20 +2,17 @@
 name: yu_1999_padic_logarithmic_forms_ii
 title: "Yu (1999): p-adic logarithmic forms and group varieties II"
 desc: |
-  Kunrui Yu (1999), Acta Arith. 89, 337–378: part II of the p-adic
-  logarithmic forms and group varieties series, refining the 1998 part I.
-  Theorem 1 (pages 338–339) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1
-  ≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
-  the constant (1.10), which page 339 says lets part I's n^{n−1} become
-  c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Theorem 1 supplies
-  native terminal-carry height bounds and the rational 2-adic separation
-  used in L10000 and L10004. Journal PDF held; claims checked, no proof
-  verified.
+  Kunrui Yu (1999), Acta Arith. 89, 337–378 (part II, refining 1998 part I).
+  Theorem 1 (pp. 338–339) bounds ord_𝔭 Ξ for Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0
+  by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2), (1.9) with (1.10),
+  replacing part I's n^{n−1} by c_𝔭^{n−1}; Theorem 2 is the δ-form. Supplies
+  terminal-carry height bounds and 2-adic separation for L10000 and L10004.
+  Journal PDF held; claims checked, proofs unverified.
 tags: []
 sources: []
 license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
-updated: 2026-10-28T08:57:57Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Yu (1999): p-adic logarithmic forms and group varieties II

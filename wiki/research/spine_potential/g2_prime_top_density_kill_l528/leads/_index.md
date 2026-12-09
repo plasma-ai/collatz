@@ -1,20 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads
 desc: |
-  Leads of L528: fifty-one on the shelf -- forty-three open and eight
-  closed (five refuted: the E-steady coset-minimum transposition, the
-  H2 flat/spike split, the Hecke diagonal-path rigidity, the refill
-  supply census, the reset-toll ceiling; two resolved: the even-bank
-  ledger cap, the shift-coordinate constant-2 kill; one stub folded
-  into band_to_digit_transfer). The open ground spans coordinate
-  frames and dictionaries, band/tape transfer and complexity
-  instruments, reformulations and routing laws, conditional riders,
-  and fences, censuses, imports, and baselines recorded against
-  re-derivation.
+  Leads of L528: 51 on shelf -- 43 open, 8 closed (5 refuted: E-steady
+  coset-minimum transposition, H2 flat/spike split, Hecke diagonal-path
+  rigidity, refill supply census, reset-toll ceiling; 2 resolved:
+  even-bank ledger cap, shift-coordinate constant-2 kill; 1 stub folded
+  into band_to_digit_transfer). Open ground spans coordinate
+  frames/dictionaries, band/tape transfer and complexity tools,
+  reformulations/routing laws, conditional riders, fences, censuses,
+  imports, and baselines.
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -187,15 +185,13 @@ implications close propositionally; the next step is to mint the
 equivalence and run a bounded-length realizer census, which awaits
 a finite-word pd cylinder convention.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR (L683, tier 0) — every
-divergent positive shortcut orbit has convergent odd-point
-reciprocal sum, via collision-free transversal embedding, the
-window-uniform bound GT(6), and exact dyadic summation. Survived a
-sealed independent six-rung verification (refutation-failed) and
-the commissioning grading. With L325(e) (tier 1) it empties the
-cofinally-tame side, no L393 clause consumed; through L393(a)
-(tier 0; its (a)+(b) survived two ungraded cycles) it yields
-kill(FD).
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: Garcia-Tal import lands FLOOR (L683, tier 0) -- every divergent
+positive shortcut orbit has convergent odd-point reciprocal sum, via
+collision-free transversal embedding, window-uniform GT(6), and exact
+dyadic summation. Passed sealed six-rung independent verification
+(refutation-failed) and grading. With L325(e) (tier 1) it empties the
+cofinally-tame side (no L393 clause used); via L393(a) (tier 0; (a)+(b)
+passed two ungraded cycles) it yields kill(FD).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead: the orbit-cardinality counting mechanism replacing the -1
 involution. Conditional on the sibling shift-coordinate lead's
@@ -234,24 +230,21 @@ genre; covering certificates audited through 2^60 (324,156
 leaves); the missing input is a uniform cross-rung finiteness
 statement. Tier 0.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: The exact block-capacity currency behind KILL-W, probed green:
-distinct odd points in one dyadic block j >= 1 fund strictly less
-than 1/6 bit — decided by exact sixth-power integer comparisons on
-every occupied block of four orbits, including the reconstructed
-302-bit geometric-tower realizer; capacities complete through
-j = 16; the duplicate-values control breaks the cap. KILL-W itself
-(the summable shave under Div + CT + H2) remains untested: finite
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/_index|kill_w_welded_bar/]]: Exact block-capacity currency behind KILL-W, probed green: distinct odd
+points in one dyadic block j >= 1 fund strictly < 1/6 bit -- verified by
+exact sixth-power integer comparisons on every occupied block of four
+orbits (including the 302-bit geometric-tower realizer); capacities
+complete through j = 16; duplicate-values control breaks cap. KILL-W
+itself (summable shave under Div + CT + H2) stays untested: finite
 convergent realizers cannot satisfy its antecedent.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: the coset-minimum reduction, if its inventory theorem
-lands, casts the bounded-depth residual as two-base digit structure
-at S-unit conductors — the grammar of Shmerkin–Wu–Yu slicing,
-two-base repulsion free of linear-forms input. Six links: one held,
-one held in part (L568's reduction is conditional), one
-held-as-source, three gaps with owners. The link-4
-opening instantiation is refuted (no three-rung pump; a rung-8/9
-residue survives); link 6 is specified to Yu's Theorem 1.5
-windowed band-count, gated by the profiles' dimension sum.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|ladder_slicing_two_base_repulsion/]]: Sketch-map: if its inventory theorem lands, coset-minimum reduction
+casts the bounded-depth residual as two-base digit structure at S-unit
+conductors -- Shmerkin-Wu-Yu slicing, two-base repulsion without linear
+forms. Six links: one held, one partial (L568 reduction conditional),
+one held-as-source, three gaps with owners. Link-4 opening instantiation
+is refuted (no three-rung pump; rung-8/9 residue survives); link 6
+targets Yu Thm 1.5 windowed band-count, gated by dimension sum.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving/]]: Lead: the per-window census upgrades the FORCED convergent ledger
 from exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity
@@ -347,17 +340,13 @@ positive-entropy family; the barrier is the Terras bijection —
 post-FLOOR laws are word properties, PF-H2-minus of the
 bijection; the depth-1 cocycle is FLOOR-ledger subsumed.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual/]]: PF-H2-minus, post-FLOOR residual — no n, V with Div and H2_V
-and NT and (F) — equivalent to L528 on L683 (tier 0) and L325(e). The
-forced package stays OUT of the statement; the out-(i) domination
-fence is one-way; the mantissa/clock bound ties bounded-depth
-ratios to the tame clock, Archimedean stabilization the
-distinguished (not proved sole) datum. NT does not separate the
-L34 ghost; the twin duty is non-transport; the transfer
-consumption leaves one firing statement, one named gap (G-W1).
-Local storage and nonlocal real-completion attempts retain exact
-certificate timing and a forced rounding event, but no payment.
-The signed density pinch does not exclude the NT fence words.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual/]]: PF-H2-minus, post-FLOOR residual -- no n, V with Div, H2_V, NT, (F) --
+equivalent to L528 via L683 (tier 0) and L325(e). Forced package stays
+outside statement; out-(i) domination is one-way; mantissa/clock links
+bounded-depth ratios to tame clock (Archimedean stabilization
+distinguished, not proved sole). NT misses L34 ghost; twin duty is
+non-transport; transfer leaves gap G-W1. Local/nonlocal attempts keep
+timing/rounding without payment; signed pinch misses NT words.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|published_frontier_baseline/]]: Baseline lead: six published-frontier facts divergence-side leads
 are read against. (a) Reciprocal sums on

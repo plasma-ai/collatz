@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:54:59Z
-updated: 2026-10-07T20:46:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/evidence
@@ -31,7 +31,6 @@ second PASS, no tier), answered by the 2026-10-07 repair.
 
 ***
 
-Run `python3 main.py --quick` (0.2 s measured) or `python3 main.py`
-(full; 3.2 s measured niced under concurrent load). Exit 0 iff every
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L115_bounded_excess_fragments/evidence/main.py --quick` (0.2 s measured) or `uv run --no-sync python wiki/theory/models_computation/L115_bounded_excess_fragments/evidence/main.py` (full; 3.2 s measured niced under concurrent load). Exit 0 iff every
 check passes. The builders live in `util/fragments.py`; everything
 is exact integer/Fraction arithmetic, deterministic, no sampling.

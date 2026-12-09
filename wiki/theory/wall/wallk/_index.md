@@ -1,18 +1,17 @@
 ---
 name: theory/wall/wallk
 desc: |
-  The wallk family: the skeptic program's engine and census terrain —
-  level-k ancestry-rate engines with their exact-rational Perron
-  brackets and gauge-transport sign-blindness theorem, the refuted
-  frozen attribution guard and its repaired nu-equivariant form, the
-  slack-frontier law with its threshold IFF at depths r <= 7, the
-  OLA-3 termwise identification, the anchored-census transport
-  theorem, the diagonal exact-mu closed form, and the distinct-chain
-  window refinement with its consolidated open set.
+  The wallk family: skeptic program engine and census terrain — level-k
+  ancestry-rate engines with exact-rational Perron brackets and
+  gauge-transport sign-blindness, the refuted frozen attribution guard and
+  repaired nu-equivariant form, the slack-frontier law (threshold IFF for r <=
+  7), OLA-3 termwise identification, anchored-census transport, diagonal
+  exact-mu closed form, and distinct-chain window refinement with consolidated
+  open set.
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallk
@@ -112,15 +111,13 @@ table cells sign-differ by elementary 2-adic force; real sign
 content, if any, lives in the >= 2 branch. Proved; map: charter
 M_{3,c}, Syracuse block form.
 
-[[theory/wall/wallk/L262_slack_frontier_law/_index|L262_slack_frontier_law/]]: L262 (slack-frontier law): at q = 3, both signs, INTO-1 odd
-domain, the first ladder-equality failure at depth r is
-E_fail(r) = min_u[e_u + B_u(r)] over non-leaf anchor preimages u
-(entry 2^(e_u) = 3u + c), restricted to entries landing on
-ladder-defined cells; equality iff sigma < sigma_fail(r) is an
-exact IFF, r <= 7. Both staked monotone profiles refuted as
-window shadows; sign enters only via s = v_2(3 + c) and the
-beater B-spines; spine growth irregular. Proved; map: charter
-M_{3,c}, Syracuse form.
+[[theory/wall/wallk/L262_slack_frontier_law/_index|L262_slack_frontier_law/]]: L262 (slack-frontier law): at q = 3, both signs, INTO-1 odd domain, first
+ladder-equality failure at depth r is E_fail(r) = min_u[e_u + B_u(r)] over
+non-leaf anchor preimages u (2^(e_u) = 3u + c) landing on ladder-defined
+cells; equality iff sigma < sigma_fail(r) is exact for r <= 7. Both monotone
+profiles are refuted as window shadows; sign enters only via s = v_2(3+c)
+and beater B-spines (irregular spine growth). Proved; map: charter M_{3,c},
+Syracuse form.
 
 [[theory/wall/wallk/L263_ola3_termwise_identification/_index|L263_ola3_termwise_identification/]]: L263 (OLA-3 closed; identification/bookkeeping genre): the
 faces-only inventory increment IS the channel generation term --

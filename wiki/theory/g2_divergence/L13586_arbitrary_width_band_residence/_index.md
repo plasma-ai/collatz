@@ -35,10 +35,10 @@ statement: |
   N <= (3 / eps) log2(X + 1) + (5 K_0(m) + 5m - 6) / eps.
   [map: shortcut T and odd-point Syracuse map O]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-12-07T09:00:00Z
-updated: 2026-12-07T09:24:43Z
+updated: 2026-12-09T06:56:03Z
 ---
 
 # theory/g2_divergence/L13586_arbitrary_width_band_residence
@@ -49,9 +49,10 @@ updated: 2026-12-07T09:24:43Z
 of rising odd transitions, telescoping envelope count for arbitrary real
 width W > 1, and H1 logarithmic-residence corollary.
 
-[[theory/g2_divergence/L13586_arbitrary_width_band_residence/evidence/_index|evidence/]]: Pure-Python exact checks for L13586: m = ceil(log_(3/2) W) for ten widths,
-W = 8 match with L13569, run and envelope identities, boundary cases, and
-14,430 random orbit stretches across W in {2, 3, 4, 5, 8, 12, 16, 32, 64, 100}.
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/evidence/_index|evidence/]]: Pure-Python exact integer and rational checks for L13586: m = ceil(log_(3/2) W)
+for ten widths, W = 8 match with L13569, run and envelope identities, boundary
+cases, and 14,430 tight-X random orbit stretches across
+W in {2, 3, 4, 5, 8, 12, 16, 32, 64, 100}.
 
 ***
 
@@ -156,14 +157,56 @@ $W=8$ instance of `L13569 (a)` was filed.
 
 ## Standing
 
-**Proved, tier 0 (author-recorded).** No tier-granting review record is
-filed in the corpus, and no Lean proof covers this claim. An independent
-second reader audited the proof line by line on 2026-12-07 and checked
-boundary cases (`m = 1`, `N = 0`, single visit, `3x - 1` control) and
-14,430 random stretches (`refutation-failed`).
+**Proved, tier 1.** Unconditional and effective for clause (a), and
+conditional on `H1` for clause (b), with zero corpus dependencies and no
+Lean declaration. On 2026-12-09 a fresh-context reviewer (`Gemini 4 Neon
+(XHigh)`), distinct from the author and given only its assignment, the
+review contract, and a frozen extraction of this claim (frozen
+`2026-12-09T05:47:22Z`), was charged to refute it and returned the verdict
+**refutation-failed**. A separate fresh-context grader (`Gemini 4 Neon
+(XHigh)`), distinct from both the author and the reviewer, graded the
+report **pass**, accepted the verdict **refutation-failed**, and asserted
+tier 1 as of 2026-12-09 on five conditions (all met at filing).
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/evidence/verify/refutation_review/_index|The filed record]]
+holds the report, the grade, and both exact-arithmetic programs
+(`independent_check.py` and `grader_check.py`), with the frozen extraction
+preserved under `evidence/assets/refutation_review/`. Zero excluded
+material reached the reviewer or grader (only general agent instructions
+carrying no mathematics and nothing about this claim were in context), so
+no exposure-materiality cure was required.
 
 **Dependency roles.** None; the proof is completely self-contained and
-effective.
+effective, consumes no claim of the corpus, and does not rely on
+`evidence/main.py`. Clause (b) explicitly assumes `H1`.
+
+**What the tier does not cover.** The tier covers the reviewed `statement:`
+field, `## Statement`, `_proof.md`, and the repaired `evidence/_index.md`
+and `evidence/main.py`. It does not cover other prose sections of this card
+outside the reviewed extraction (What it says, What it does not give, What
+was on file and what is new, Roadmap), nor does it verify `L13569`, which
+lay outside the blind review and grading read sets (its live constants at
+$W=8$ — $m=6$, $5(m+1)=35$, and additive constant $24$ in section 2 of its
+proof, $27$ in its statement — were checked at integration time as a
+non-load-bearing cross-check label).
+
+**Where the text differs from the reviewed text.** The `statement:` field,
+`## Statement`, and `_proof.md` are unchanged from the frozen text of
+`2026-12-09T05:47:22Z`. All 16 required word-for-word corrections specified
+by the grade for findings F1–F3 — all strictly outside the `statement:`
+field — were applied to `evidence/main.py` and `evidence/_index.md`:
+
+- **F1 (patches F1.1–F1.4):** added unconditional forward-horizon
+  `g_forward(x)` cross-checks, explicit Lemma 2(i) checks at every step
+  (including `x = 1`), and Lemma 1 Syracuse equivalence checks in
+  `evidence/main.py`, and updated item 3 of `evidence/_index.md`.
+- **F2 (patches F2.1–F2.3):** replaced the scalar float boundary check in
+  `evidence/main.py` with exact stretch-level boundary checks for $m=1$
+  ($W=1+10^{-9}$ and $W=3/2$), $N=0$, $N=1$, and tight $9\to 7$, and
+  updated item 2 of `evidence/_index.md`.
+- **F3 (patches F3.1–F3.9):** replaced IEEE-754 float checks and loose
+  `x_cap` in `evidence/main.py` with exact `Fraction` arithmetic
+  (`clause_a_exact_ok`) and tight `x_cap = bands[-1][1]` across all 14,430
+  stretches, and updated `evidence/_index.md`'s summary and intro line.
 
 ## How to verify
 
@@ -175,7 +218,8 @@ root:
 
 ## Roadmap
 
-- [ ] File an independent review under `docs/verification.md` to promote
-  to tier 1 (zero dependencies).
+No mathematical gap is known in the proof as written, and the tier-1
+refutation review found none.
+
 - [ ] Investigate whether slowly growing widths $W=W(X)$ can be coupled
   with explicit `H1` depth rates.

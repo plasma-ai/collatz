@@ -4,7 +4,7 @@ desc: "An ordinary-source selection sketch using the complete maximum cone, dens
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T20:13:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/selection_geometry
@@ -57,7 +57,7 @@ or a family of rational words, supplies every full-D congruence.
 7. Any supplied positive nonfixed ordinary target of lower original rank
    contradicts the source choice. None of gaps S, C, H or W has been closed
    in full. The full-rank supplier is equivalent to the target when asserted
-   universally; no referee-confirmed strictly weaker K claim is made.
+   universally; no independently confirmed strictly weaker K claim is made.
 
 The existing source restrictions, residual-order reductions and arbitrary-run
 gaps remain in the [[research/g0_cycles/trace_integrality/source_transport/_index|full transport sketch]] and

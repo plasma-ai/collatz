@@ -1,20 +1,17 @@
 ---
 name: research/wall/wallb/d2_d3
 desc: |
-  The d2_d3 strata of wallb, two closed doors. Door 2 asked whether a
-  window length growing with the start defeats the fixed-template
-  no-decrease kill; across its registered shapes it does not (the
-  four-family Farkas closure below the natural scale, the shallow-chain
-  kill at it, conditional on the chain-supply hypothesis H_Fa, the
-  beyond-horizon vacuity above it, parked rather than killed, entry
-  blindness). Door 3 asked whether vanishing or shaped decrease
-  schedules reopen the class; at K >= 2 they do not (the
-  schedule-uniform kill, the threshold table). The chain ledger
-  survives as a kill mechanism.
+  The d2_d3 strata of wallb, two closed doors. Door 2 asked if
+  start-growing window lengths defeat fixed-template no-decrease kills;
+  across registered shapes they do not (four-family Farkas closure below
+  natural scale, shallow-chain kill at it conditional on H_Fa, parked
+  beyond-horizon vacuity above it, entry blindness). Door 3 asked if
+  vanishing or shaped decrease schedules reopen the class; at K >= 2 they
+  do not (schedule-uniform kill, threshold table). Chain ledger survives.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # research/wall/wallb/d2_d3
@@ -47,16 +44,13 @@ refuted, while L558 re-derives alpha = 0 from JUMP_X1 on one fixed
 constancy class with JUMP_X, so the cone stands; the statement marks
 L301 refuted and cites L558's part (ii).
 
-[[research/wall/wallb/d2_d3/depth_budget_law_l199/_index|depth_budget_law_l199/]]: Approaches around L199, the depth-budget law: the window bijection
-leaves every-class families no depth budget at c = 1, each class
-past the boundary keeping at most one member per scale, and
-deep-ending horizon windows exist at every depth. Open here: do
-they, or the single-class family past the boundary, re-arm L167's
-jump directions at c = 1? The recorded lead points the door's
-Krasikov-Lagarias-style backward-tree count at the root-uniform
-predecessor floors (L40, L148, L149) and L130's windowed booking;
-the fixed-root versus root-comparable regime and the C versus T map
-are the gaps.
+[[research/wall/wallb/d2_d3/depth_budget_law_l199/_index|depth_budget_law_l199/]]: Approaches around L199 (depth-budget law): window bijection leaves
+every-class families zero depth budget at c = 1 (<= 1 member per scale
+past boundary), while deep-ending horizon windows exist at every depth.
+Open: do they, or single-class families past boundary, re-arm L167 jumps
+at c = 1? Lead links Krasikov-Lagarias backward-tree count to
+root-uniform predecessor floors (L40, L148, L149) and L130 windowed
+booking; fixed-root vs root-comparable and C vs T stay open.
 
 [[research/wall/wallb/d2_d3/entry_blindness_l197/_index|entry_blindness_l197/]]: Approaches around L197, the entry-blindness kill of the
 self-referential schedules s2 and s2a. Two faces: mechanizing the
@@ -64,18 +58,16 @@ a = 1 cell, where the jump-x direction couples to e_{3x+1} and the
 five-family compound pattern of L167's K = 1 case is expected to
 close it (recorded in prose, no committed certificate); and
 adaptive or lookahead repairs of the schedule, which run into
-L167's adaptive-window wall (Proposition 2, prose-level, bounded
-windows k(x) <= K_max).
+L167's adaptive-window wall (Proposition 2, proved in Lean at
+tier 0, bounded windows k(x) <= K_max).
 
-[[research/wall/wallb/d2_d3/four_family_farkas_l196/_index|four_family_farkas_l196/]]: Approaches around L196, the four-family Farkas kill of s1 at
-rational c in (0, 1) over (m, U_PRIMARY). The open face is
-extending the kill to arbitrary finite templates U by re-basing
-the jump families — j = 2 restores a constant D_{x+2} read
-(machine-checked at c = 1/2; the general lemma is unproved). The
-leads record that this re-basing lemma is the same missing object
-as L167's per-form augmentation cure and the general-U proviso on
-L202 and L203, and how it composes with L199's window bijection
-across the d2_d3 claims.
+[[research/wall/wallb/d2_d3/four_family_farkas_l196/_index|four_family_farkas_l196/]]: Approaches around L196, four-family Farkas kill of s1 at rational c in
+(0, 1) over (m, U_PRIMARY). Open face: extend kill to arbitrary finite
+templates U by re-basing jump families -- j = 2 restores constant
+D_{x+2} read (machine-checked at c = 1/2; general lemma unproved). Leads
+identify this re-basing lemma with L167's per-form augmentation cure and
+the general-U proviso on L202/L203, showing how it composes with L199's
+window bijection across d2_d3.
 
 [[research/wall/wallb/d2_d3/growth_amortization_l248/_index|growth_amortization_l248/]]: Approaches around L248, the amortization kills. The open corridor
 is reading A'': x-dependent corrections C(x) in the band
@@ -86,14 +78,13 @@ Theta(log bitlen) ceiling on chain length at every shrink schedule
 (not a proof), and that the c in (0, 1) kill subsumes the
 single-hop plain bar at every real c and every m.
 
-[[research/wall/wallb/d2_d3/horizon_non_closure_l301/_index|horizon_non_closure_l301/]]: Approaches around L301, the horizon non-closure statement refuted
-as stated and repaired at L558. The leads serve the repair: the
-exact closed form of the JUMP_X1 read vector, its maximal
-constancy classes C(eps, v) and why the t == 3 (mod 4) qualifier
-is needed, and finite-parameter boundary corrections to the class
-partition and the JUMP_X endpoint formula. The door is the re-arm
-front: deep-ending horizon windows exist at every depth (L199), and
-whether an affine family assembles from them is open.
+[[research/wall/wallb/d2_d3/horizon_non_closure_l301/_index|horizon_non_closure_l301/]]: Approaches around L301, horizon non-closure refuted as stated and
+repaired at L558. Leads serve the repair: exact closed form of JUMP_X1
+read vector, maximal constancy classes C(eps, v) and necessity of t == 3
+(mod 4) qualifier, and finite-parameter boundary corrections to class
+partition and JUMP_X endpoint formula. Door tracks re-arm front:
+deep-ending horizon windows exist at every depth (L199); whether an
+affine family assembles from them is open.
 
 [[research/wall/wallb/d2_d3/s3_confrontation_l203/_index|s3_confrontation_l203/]]: Approaches around L203, the s3 confrontation: potential-indexed
 schedules delta_r(R(x)) never open the MARF class. Two scope
@@ -122,15 +113,13 @@ finite-U remark, and a coding of the backward constructor's
 deep/shallow itinerary as a perturbed circle rotation by
 2 - log2 3, an inhomogeneous approximation view of F-a.
 
-[[research/wall/wallb/d2_d3/threshold_table_l201/_index|threshold_table_l201/]]: Approaches around L201, the anchor-family threshold table: every
-rate c/t(x)^p contradicts MARF schedule-validity on the anchor
-family for every MARF on the kill-cone side E_C >= 0, and the
-anchor face's exact survival boundary is the correction scale
-Theta(1/x). The door is that sliver, walled:
-L202 kills it inside the fixed-atom MARF format, and for it to
-matter divergent orbits would also have to be maximally-lingering
-sub-geometric. The lead notes that the G2 endpoint
-2^247 + 2^186 - 1 is stated in prose but unchecked by the evidence.
+[[research/wall/wallb/d2_d3/threshold_table_l201/_index|threshold_table_l201/]]: Approaches around L201, anchor-family threshold table: every rate
+c/t(x)^p contradicts MARF schedule-validity on anchor family for every
+kill-cone MARF (E_C >= 0), with exact survival boundary Theta(1/x).
+Walled door holds that sliver: L202 kills it inside fixed-atom MARF, and
+mattering would also require maximally-lingering sub-geometric divergent
+orbits. Lead notes G2 endpoint 2^247 + 2^186 - 1 is stated in prose but
+unchecked by evidence.
 
 ***
 

@@ -4,7 +4,7 @@ desc: "Proof of L6002: An attained first-dip carry maximum bounds every ordinary
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6002_maximal_first_dip_carry/_proof
@@ -29,7 +29,7 @@ floor(log_2(3^k)), so its coefficient exceeds one. The last step gives
 the first dip and the carry equals beta_a. A finite parity word has
 a positive integer realizer: lifting r modulo 2^j to r or r+2^j
 changes its affine endpoint by the odd number 3^A, giving exactly one
-lift of each next parity. This also proves uniqueness of its residue.
+lift of each next parity. This also proves uniqueness of its residue. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For an actual start m and endpoint y at the dip, put d=2^t-3^a>0.
 The affine identity and integrality give

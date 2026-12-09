@@ -4,7 +4,7 @@ desc: Cofinal rank-two return, complete prefix-capped primitive selection and th
 tags: []
 sources: []
 created: 2026-10-26T18:00:00Z
-updated: 2026-10-26T20:28:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/prefix_selection
@@ -85,7 +85,7 @@ the numerator polynomial $B_P$.
    arbitrary intervening shallow bursts.
 
 On the actual integer-H1 domain the complete supplier has the force of the
-target, by this implication and converse vacuity. It is not a referee-confirmed
+target, by this implication and converse vacuity. It is not an independently confirmed
 strictly weaker keystone.
 
 ## Repairs and remaining continuation

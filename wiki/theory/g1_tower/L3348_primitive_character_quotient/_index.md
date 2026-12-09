@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L3346]
 created: 2026-10-27T02:35:00Z
-updated: 2026-10-27T03:12:36Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3348_primitive_character_quotient
@@ -71,3 +71,7 @@ sufficient guard; it is not required by the primitive guard here.
 supplies the cofinal full-space rank criterion. The quotient theorem
 itself is elementary lattice algebra and does not depend on a source
 or an integer orbit.
+
+## Roadmap
+
+The stated two-dimensional primitive-quotient reduction is closed at author standing (tier 0; no independent review or Lean formalization). Establishing cofinal rank two in an affordable band and an upper bound on the two-dimensional lattice minimum remains open in the linked primitive-quotient application.

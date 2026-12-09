@@ -1,19 +1,17 @@
 ---
 name: theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13499 as frozen on
-  2026-11-29: the reviewer's report (verdict refutation-failed; its
-  findings in sentences about the proof and about outside sources) with
-  its four programs, and the separate grader's grade (pass; tier 1
-  asserted as of 2026-11-29, as a theorem conditional on a published
-  theorem read with its constant positive; three texts for the card,
-  four required and six optional corrections, word for word; the
-  statement field kept as read) with its programs; both by fresh-context
-  sessions named by role and model; the record L13499's tier 1 cites.
+  Refutation-charge whole-claim review of L13499 as frozen on 2026-11-29, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; findings only on prose about the proof and
+  outside sources) with four programs, and grader's grade (pass; tier 1
+  asserted as of 2026-11-29 conditional on the published theorem read with
+  positive constant; three card texts, four required and six optional
+  corrections; statement kept) with its programs.
 tags: []
 sources: []
 created: 2026-11-29T12:39:37Z
-updated: 2026-11-29T12:42:37Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review
@@ -24,29 +22,23 @@ updated: 2026-11-29T12:42:37Z
 
 [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/compare_copies.py|compare_copies.py]]: ...
 
-[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13499, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the weakest steps, reruns of the frozen
-evidence and the reviewer's programs, checks by routes of its own,
-rulings from two texts the reviewer did not have, three texts for the
-card, four required and six optional corrections word for word, and a
-ruling that the statement field stays as frozen. Grade pass; accepted
-verdict refutation-failed; tier 1 asserted as of 2026-11-29, as a
-theorem conditional on the published theorem read with its constant
-positive, on the conditions it lists.
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13499 by a separate fresh-context
+grader: assignment/contract checks, weakest-step re-derivation, reruns of
+frozen evidence and reviewer's programs, independent checks, rulings from
+two extra texts, three card texts, four required and six optional
+corrections verbatim, and keeping statement frozen. Grade pass; verdict
+refutation-failed; tier 1 asserted as of 2026-11-29 conditional on the
+published theorem's positive constant.
 
 [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
 
-[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13499 (finiteness of cycles
-with few circuits), examined 2026-11-29 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: the application of
-Evertse's Theorem 2 clause by clause against the library's page, the
-use of L328 against its statement field, the proof's bookkeeping on
-blocks built from prescribed parity words, a scan of claim (i) at two
-runs that is complete over first depth up to 26, and models in which
-the conclusion fails, with the failing step named in each. Findings are
-in sentences about the proof and about outside sources, none in claims
-(i) and (ii). Verdict: refutation-failed.
+[[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13499 (few-circuit cycle
+finiteness), examined 2026-11-29 by a fresh-context non-author reviewer.
+Attacks: clause-by-clause check of Evertse's Theorem 2 and L328, parity-word
+block bookkeeping, complete scan of claim (i) at two runs up to first depth
+26, and failure-model diagnostics naming each failing step. Findings affect
+only prose about the proof and outside sources, not claims (i)-(ii).
+Verdict: refutation-failed.
 
 [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/evidence/verify/refutation_review/review_blocks.py|review_blocks.py]]: ...
 

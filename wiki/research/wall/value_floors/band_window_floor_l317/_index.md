@@ -1,19 +1,17 @@
 ---
 name: research/wall/value_floors/band_window_floor_l317
 desc: |
-  L317 gives +1 INTO-1 chains in the band 2^E <= 2^B 3^r
-  (r >= B + 1 >= 2) the floor rho >= bar_3(r) + 2^B bar_3(r - B), a
-  premium above the blind bar that the 3n-1 diagonal chain violates
-  at every r >= B + 1. The
-  doors: transport to divergent orbits -- read the accumulated entry
-  premium over inter-anchor windows: either premiums accumulate at
-  positive rate or arrival depths dominate window lengths cofinally
-  (twin pole, anchor proxy, and zero-premium split open) -- and
-  dormant per-width sharpness above B = 1.
+  L317 gives +1 INTO-1 chains in band 2^E <= 2^B 3^r (r >= B + 1 >= 2) the
+  floor rho >= bar_3(r) + 2^B bar_3(r - B), a premium above the blind bar
+  violated by the 3n-1 diagonal for all r >= B + 1. Doors: transport to
+  divergent orbits -- accumulate entry premiums over inter-anchor windows
+  so premiums accumulate at positive rate or arrival depths dominate
+  cofinally (twin pole, anchor proxy, zero-premium split open) -- and
+  dormant sharpness for B > 1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:36Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/value_floors/band_window_floor_l317

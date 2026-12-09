@@ -1,21 +1,19 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation
 desc: |
-  Open lead: the off-stem census minimum (L564's min off-stem column,
-  not clause (5)'s odd minimum) equals a pure integer quantity — the
-  least y whose minimal-exponent backward walk survives tau steps —
-  because clause (1)'s walk reads each word's letters in reverse.
-  Consequences: the two stems of clause (3) are
-  exactly the basin of the walk's unique fixed point (proved), the
-  census table re-derives by an unrelated method (tau <= 32), and
-  the chapter's residual pointwise gap becomes one sentence about a
-  single deterministic orbit structure.
+  Open lead: off-stem census minimum (L564's min off-stem column, not
+  clause (5)'s odd minimum) equals a pure integer quantity -- least y
+  whose minimal-exponent backward walk survives tau steps -- because
+  clause (1)'s walk reverses word letters. Consequences: clause (3)'s two
+  stems are the basin of the walk's unique fixed point (proved), census
+  table re-derives independently (tau <= 32), and the chapter's pointwise
+  gap becomes one sentence on a single deterministic orbit.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T13:58:00Z
-updated: 2026-10-07T20:42:08Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation

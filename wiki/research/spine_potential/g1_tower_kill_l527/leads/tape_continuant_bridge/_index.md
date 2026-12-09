@@ -1,21 +1,20 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/tape_continuant_bridge
 desc: |
-  Tier-0 lead: the inverse-cylinder tape has an exact continuant-rung
-  presentation — re-encoding L601's own seed residue by a unit — and its
-  disjoint rung bands are divisibility/odd-state events for a generic
-  odd-denominator recurrence. Equivalent dictionary, unconditional,
-  proved; no difficulty reduction, infinitude, or minimum bound. Its
-  structured-numerator weld is CLOSED in the negative by
-  tape_weld_dichotomy: an unconstrained prefix-determined lift rule's
-  residue carries only what its author put there (height budget H < D
-  the reopening condition).
+  Tier-0 lead: inverse-cylinder tape has an exact continuant-rung
+  presentation (re-encoding L601's seed residue by a unit) whose disjoint
+  rung bands are divisibility/odd-state events for a generic
+  odd-denominator recurrence. Unconditional proved dictionary; no
+  difficulty reduction, infinitude, or minimum bound. Its
+  structured-numerator weld is closed negatively by tape_weld_dichotomy:
+  unconstrained prefix lift rules carry only authored residues (reopens at
+  height budget H < D).
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T13:27:09Z
-updated: 2026-10-07T21:07:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_continuant_bridge

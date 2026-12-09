@@ -1,22 +1,17 @@
 ---
 name: research/g0_cycles/area1_shell_l372/leads
 desc: |
-  The claim's lead folder: durable observations past the
-  proved shell -- the published frontier against the demand-set
-  clauses and tail-gcd legs; the four-term window bridge, reading
-  the two-defect corner/straddle residue and the g2_divergence
-  windowed coset-minimum center gate as one S-unit divisibility
-  family on the shared conductors |2^A - 3^K| (the two-defect
-  object is a three-monomial integer, not a fixed-coefficient
-  4-term S-unit equation); the one-instrument
-  composition making G0's first two ranked doors and the G2'
-  center gate one shared target on that family; and the
-  eliminability of L372's Regime W. Author-recorded, no tier;
-  one directory per idea.
+  Lead folder past proved shell: published frontier vs demand-set clauses
+  and tail-gcd legs; four-term window bridge reading two-defect residue
+  and g2_divergence coset-minimum center gate on shared conductors |2^A -
+  3^K| (two-defect object is a three-monomial integer, not a
+  fixed-coefficient 4-term S-unit equation); one-instrument composition
+  unifying G0's top two doors and G2' center gate; and eliminability of
+  L372 Regime W. Author-recorded, no tier.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:29:55Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/area1_shell_l372/leads

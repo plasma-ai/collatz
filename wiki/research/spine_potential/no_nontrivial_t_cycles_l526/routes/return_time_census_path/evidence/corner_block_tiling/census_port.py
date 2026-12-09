@@ -734,7 +734,7 @@ def main() -> None:
         "status": "completed exact bounded computation",
         "source_lineage": {
             "recurrence": "tracked shared_prefix_miniport; Angeltveit arXiv:2602.10466v1 Algorithm 2",
-            "pathmerge_engineering": "scout port of 2026-07-30; this probe supplies finite-band endpoint proof checks",
+            "pathmerge_engineering": "port from an earlier survey pass of 2026-07-30; this probe supplies finite-band endpoint proof checks",
             "new_component": "corner +1 budget identity and strict rational cap",
         },
         "constants": {

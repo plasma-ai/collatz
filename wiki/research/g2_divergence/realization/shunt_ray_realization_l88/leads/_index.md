@@ -10,23 +10,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:33:29Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization/shunt_ray_realization_l88/leads
 
 [[research/g2_divergence/realization/shunt_ray_realization_l88/_index|..]]
 
-[[research/g2_divergence/realization/shunt_ray_realization_l88/leads/gibbs_dual_transport/_index|gibbs_dual_transport/]]: Open lead: the rational-multiplier weak-duality format the corpus
-runs in two other areas -- L563(f)'s Gibbs certificate (sup of
-H(p)/Abar(p) under drift(p) >= 0 is <= 449/1250, by the single
-rational witness lambda = 1997017/500000) and L498's Chernoff
-tilt with endpoint relaxation -- as a candidate for gap R-b's
-open half gamma-model_k <= gamma*_k (L88's Remark R2 gives >=;
-the L89 and L113 witnesses bound both values from above). Such a
-certificate bounds a sup from above, the side the witnesses
-cover; it serves R-b only if recast to bound gamma*_k from below.
-First probe: k = 2 against L89's bracket. Tier-0.
+[[research/g2_divergence/realization/shunt_ray_realization_l88/leads/gibbs_dual_transport/_index|gibbs_dual_transport/]]: Open lead: rational-multiplier weak-duality format used elsewhere --
+L563(f)'s Gibbs certificate (sup H(p)/Abar(p) under drift(p) >= 0 is <=
+449/1250 via lambda = 1997017/500000) and L498's Chernoff tilt with
+endpoint relaxation -- as candidate for gap R-b's open half
+gamma-model_k <= gamma*_k (L88 Remark R2 gives >=; L89/L113 witnesses
+upper-bound both). Serves R-b only if recast to lower-bound gamma*_k.
+First probe: k = 2 vs L89's bracket. Tier-0.
 
 ***
 

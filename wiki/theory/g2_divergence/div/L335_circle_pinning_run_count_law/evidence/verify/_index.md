@@ -1,20 +1,17 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify
 desc: |
-  Independent verification records for L335: refutation_review_4/, the
-  graded review of the statement as frozen at 2026-11-11T00:28:46Z
-  (verdict refutation-failed; grade PASS, the tier-1 acceptance the card
-  cites; clause (g) not covered; an earlier VOID grade kept beside it);
-  refutation_review_3/, the graded review of the statement as frozen on
-  2026-10-07 (grade PASS, tier 1 for that text); refutation_review_2/, the
-  graded review of the text before 2026-10-07 (grade PASS, tier 1 for that
-  text); refutation_review/, the review before the (f) repair
-  (refuted-as-stated; no tier); and main.py, an earlier harness kept as a
-  leg without a report.
+  Independent verification records for L335: refutation_review_4/ for
+  2026-11-11T00:28:46Z frozen text (refutation-failed; PASS, tier-1 acceptance
+  cited by card; clause (g) uncovered; earlier VOID grade kept);
+  refutation_review_3/ (2026-10-07, PASS, tier 1 for that text);
+  refutation_review_2/ (pre-2026-10-07, PASS, tier 1 for that text);
+  refutation_review/ (pre-(f)-repair, refuted-as-stated, no tier); and main.py
+  (earlier harness without report).
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify
@@ -49,15 +46,13 @@ four legs, and the separate grader's grade (PASS; tier 1 asserted for
 clause (g) uncertified, conditional on L325's fresh grade); both Claude
 Opus 5.5.
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/_index|refutation_review_4/]]: Independent refutation-charge whole-claim review of L335 as frozen at
-2026-11-11T00:28:46Z, the statement with the repaired dwell_j
-definition, preserved under evidence/assets/frozen_subject/: the
-fresh-context reviewer's report (verdict refutation-failed; two defects
-outside theorem content) with three exact legs, and the fresh-context
-grader's grade (PASS; the tier-1 acceptance of (a)-(f), the GUARD and the
-FENCES, clause (g) not covered; five conditions, one required
-correction) with its checks; an earlier VOID grade made before the
-report was filed is kept beside them; all Claude Opus 5.5.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/_index|refutation_review_4/]]: Independent refutation-charge whole-claim review of L335 frozen
+2026-11-11T00:28:46Z (repaired dwell_j, under
+evidence/assets/frozen_subject/): fresh-context reviewer's report (verdict
+refutation-failed; two non-theorem defects) with three exact legs, separate
+fresh-context grader's grade (PASS; tier-1 acceptance of (a)-(f), GUARD,
+FENCES; clause (g) uncovered; five conditions, one required correction) with
+checks, and an earlier VOID grade kept beside them.
 
 ***
 

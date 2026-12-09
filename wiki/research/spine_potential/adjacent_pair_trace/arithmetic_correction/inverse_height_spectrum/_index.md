@@ -4,7 +4,7 @@ desc: Exact positive-source height and inverse spectra expose a moving-endpoint 
 tags: []
 sources: []
 created: 2026-10-26T10:05:00Z
-updated: 2026-10-27T04:13:59Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/adjacent_pair_trace/arithmetic_correction/inverse_height_spectrum
@@ -74,8 +74,8 @@ L_* would then be contradicted. The output may use a different count,
 length and an arbitrarily late endpoint; its entire source conductor
 must be retained. A rational word, a varying endpoint approximation,
 or a positive source whose budget tends to infinity is insufficient.
-This is a no-divergence-equivalent supplier at author scope, not a
-referee-confirmed weaker keystone. GAP C is unchanged.
+This is a no-divergence-equivalent supplier at author scope, not an
+independently confirmed weaker keystone. GAP C is unchanged.
 
 The
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/source_conditioned_join/source_height|complete inverse closure below the growing source maximum]]

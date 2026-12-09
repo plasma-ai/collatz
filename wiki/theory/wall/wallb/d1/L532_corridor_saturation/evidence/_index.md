@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T17:21:22Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/wall/wallb/d1/L532_corridor_saturation/evidence
@@ -23,6 +23,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` or `python3 main.py` (both ~0.1 s;
-full extends the witness table from N <= 40 to N <= 60) from this
-folder.
+From the repository root, run `uv run --no-sync python wiki/theory/wall/wallb/d1/L532_corridor_saturation/evidence/main.py` (or `--quick`; both ~0.1 s, full extends the witness table from N <= 40 to N <= 60).

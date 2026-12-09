@@ -113,7 +113,7 @@ status: proved
 tier: 0
 depends_on: [L288]
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T20:03:52Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/wall/wallb/excursion/L297_excursion_ledger
@@ -186,7 +186,7 @@ rate — the +1 hardness is that excursions barely out-price rides, and
 the reduction being an iff transmits any break exactly]].
 
 **Standing.** Proved; recorded by the author (tier 0). The four lemmas are
-rewritten in full on [_proof.md](_proof.md); machine evidence re-runs the census
+proved in full in [_proof.md](_proof.md); machine evidence re-runs the census
 at both signs, the decomposition regression against direct search, the surplus
 floors, the window dichotomy with its negative controls, and the
 consumed-premise legs in exact integer arithmetic. The certification story

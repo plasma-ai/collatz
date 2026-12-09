@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:55:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L228_w92_width_kill/evidence
@@ -22,6 +22,5 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (BITS = 500), then `python3 main.py --bits 700`
-for the stability rerun; exit 0 = green. Exact rational interval
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L228_w92_width_kill/evidence/main.py` (BITS = 500), then add `--bits 700` for the stability rerun; exit 0 = green. Exact rational interval
 arithmetic throughout; order predicates raise on straddle.

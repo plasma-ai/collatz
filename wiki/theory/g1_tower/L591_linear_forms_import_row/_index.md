@@ -356,7 +356,7 @@ status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-12-06T08:40:26Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -472,7 +472,7 @@ number, and not a better one. At `p = 2` the first three statements ask
 `v_2(alpha_i^g - 1) >= 2`, which the bases `(3, 1/m)` of (C.2) do not
 meet at `g = 1`, since `v_2(3 - 1) = 1`; at `g = 2` they would give
 twice the coefficient of (C.2). That condition is more than the print
-asks. The print was read for this on 6 December 2026, in the copy that
+asks. The print was read for this in the copy that
 [[../library/bugeaud_laurent_1996_padic_distance_powers/_index|the card of the source]]
 names, all of its 29 pages as page images. It has one definition of `g`
 for every prime, the least positive integer for which both `alpha_i^g`

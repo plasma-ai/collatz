@@ -5,7 +5,7 @@ desc: "Author-recorded proof of L13012, with finite coverage and remaining impli
 tags: []
 sources: []
 created: 2026-10-30T13:50:00Z
-updated: 2026-10-30T13:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L13012
@@ -26,7 +26,7 @@ integer(2n-1)/3<n is a predecessor. These give the stated congruences.
 
 For a word w, the integral backward expression determines the word's unique
 class modulo2^j, since3^u is odd. Equivalently, induction on the first parity
-bit in3^u m+c_w=2^j X_t verifies every branch. A positive integral expression
+bit in3^u m+c_w=2^j X_t verifies every branch. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) A positive integral expression
 therefore realizes w and is a component member, so cannot be below n.
 
 ## Exact bounded controls

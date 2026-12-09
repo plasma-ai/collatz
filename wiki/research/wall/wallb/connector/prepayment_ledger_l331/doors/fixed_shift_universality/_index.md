@@ -1,20 +1,18 @@
 ---
 name: research/wall/wallb/connector/prepayment_ledger_l331/doors/fixed_shift_universality
 desc: |
-  Open door: the structure of Theorem FS's constant as the shift
-  varies. The constancy is proved at the (19, 30) ladder for every
-  fixed integer shift by one congruence; the spectrum question is
-  which shifts read DEEP constants — at the (19, 30) ladder the
-  deep readers in a sweep to s = 10^4 are exactly s == 7 mod 16,
-  the 2-adic approximants of the core rational a/(4b), and only
-  s = 7 reads 29. Reopen condition: a mechanism candidate for an
-  m-reading shift family beyond fixed integers; a longer sweep
-  alone is worthless.
+  Open door: structure of Theorem FS's constant as shift varies. Constancy
+  is proved at (19, 30) ladder for every fixed integer shift via one
+  congruence; spectrum question asks which shifts read deep constants --
+  in a sweep to s = 10^4 at (19, 30), deep readers are exactly s == 7 mod
+  16 (2-adic approximants of core rational a/(4b)), with only s = 7
+  reading 29. Reopen only with an m-reading shift-family mechanism beyond
+  fixed integers; longer sweeps alone add nothing.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T00:20:00Z
-updated: 2026-10-07T21:11:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/connector/prepayment_ledger_l331/doors/fixed_shift_universality

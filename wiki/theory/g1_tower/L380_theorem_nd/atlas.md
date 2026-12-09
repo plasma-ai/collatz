@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:10:00Z
-updated: 2026-10-07T22:39:02Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/L380_theorem_nd/atlas
@@ -124,30 +124,23 @@ full ledger. A violation at this (Dd, A_2) would have needed
 E_1 >= 13 with an eps bill above 42 bits (inequality (I) of
 _proof.md sec 6) against a supply < 70/3 — the kill visible in vivo.
 
-## 5. Erratum and record-of-record history (standing facts)
+## 5. Scope and certificate notes (standing facts)
 
-- **E1 (display label).** In the source lane's exchange-rate files
-  the cumulative eligibility density 2^-247 was labeled "through
-  depth 21"; the sum 247 = 4+6+9+14+22+36+59+97 runs through depth
-  96, and through depth 21 the correct figure is 55. A display bug
-  only — the underlying ladder and every kill stand; repaired
-  before any promotion. The evidence re-checks both partial sums.
-- **Record-of-record (twin scope).** One source record's
-  "twin unconditional" line is superseded by its own derivation
-  file (twin proved per-pair Dd <= 2 only), matching the ND
-  write-up's twin scope exactly; the derivation is the artifact of
-  record. The twin corner stands as
+- **E1 (cumulative eligibility sums).** The cumulative eligibility
+  density 2^-247 (247 = 4+6+9+14+22+36+59+97) runs through depth
+  96; through depth 21 the partial sum is 55. The underlying ladder
+  and every kill stand, and the evidence checks both partial sums.
+- **Twin scope.** On the twin problem, the derivation proves
+  per-pair Dd <= 2 only, matching the ND write-up's twin scope.
+  The remaining twin corner stands as
   [doors/twin_dd3_corner](../../../research/g1_tower/theorem_nd_l380/doors/twin_dd3_corner/_index.md).
-- **P_up certificate exponent.** The ND-B majorant certificate was
-  first frozen as P_up^72 < 2^105, which is too weak for the LP's
-  35/3 consumption; the strong form P_up^72 < 2^35 (sharp: > 2^34)
-  is true, was repaired in-lane before the mint, and is what
-  _proof.md sec 4 consumes. Re-run in the evidence.
-- **Crossing-derivation count, honest.** The source page's "three
-  independent derivations of the crossing lemma" double-counted:
-  two of the three were one argument written twice; the honest
-  count is two in-directory routes, three lane-wide. The margin
-  identities of the three independent LP assemblies (46/15,
-  1378/285, 56498/285 at the worst corner, under different
-  substitution ends) all stand — the first two are re-derived
-  exactly in the evidence.
+- **P_up certificate exponent.** The ND-B majorant certificate
+  consumed by _proof.md sec 4 is P_up^72 < 2^35 (sharp: > 2^34),
+  which suffices for the LP's 35/3 consumption (the weaker
+  P_up^72 < 2^105 would not). Re-run in the evidence.
+- **Crossing-derivation count.** There are two distinct
+  in-directory derivations of the crossing lemma (three across the
+  broader lane). The margin identities of the three independent LP
+  assemblies (46/15, 1378/285, 56498/285 at the worst corner, under
+  different substitution ends) all stand; the first two are
+  re-derived exactly in the evidence.

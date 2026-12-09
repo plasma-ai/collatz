@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:54:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/spine_potential/L39_negative_cycle_shadows/evidence
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python main.py --quick` for the fast pass or `python main.py`
+Run `uv run --no-sync python wiki/theory/spine_potential/L39_negative_cycle_shadows/evidence/main.py --quick` for the fast pass or `uv run --no-sync python wiki/theory/spine_potential/L39_negative_cycle_shadows/evidence/main.py`
 for the full pass (deeper growth legs and a wider arrival-at-1 scan).
 The harness is standalone -- exact integer and rational arithmetic
 only, deterministic, no imports beyond the standard library.

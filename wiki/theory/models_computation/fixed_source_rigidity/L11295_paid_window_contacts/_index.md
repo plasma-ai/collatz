@@ -11,7 +11,7 @@ tier: 0
 lean: Collatz.L11295.claim
 depends_on: []
 created: "2026-10-29T12:30:00Z"
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L11295: window contacts with full original-source prices
@@ -44,3 +44,10 @@ Read [_proof.md](_proof.md), then run:
 The [[research/models_computation/source_arithmetic_tools/rigidity/evidence/_index|finite evidence]] preserves its exact
 inputs, full original affine contents and rational optimization bounds.
 Finite checks do not establish an infinite or eventual upper estimate.
+
+## Roadmap
+
+The stated balanced and unbalanced window-relation price comparison is closed at author standing (tier 0), with `Collatz.L11295.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Supply the remaining source-dependent height estimate and consumer input in [[research/models_computation/source_arithmetic_tools/rigidity/window_quotients|the window-quotients sketch]].

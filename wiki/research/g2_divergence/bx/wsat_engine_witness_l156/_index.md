@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/bx/wsat_engine_witness_l156
 desc: |
-  Open beyond L156's fenced W-SAT witness: a counting-compatible surgery
-  -- a witness violating SL(i)'s upper face while satisfying Ax1's
-  two-sided counting, which W-SAT cannot -- so full-class non-entailment
-  stays open; a threshold-rung engine consuming the odd-step bound only
-  above size T C1, unbuilt; and an exponent-mode witness at rate
-  2^(-31/32), where properness obstructs unbounded fast steps (that it
-  forces an amortized window is unproved). Walled: the unfenced form,
-  broken by five eps = -1 periodic roots and by u0 = 2 at eps = +1.
+  Open beyond L156's fenced W-SAT witness: counting-compatible surgery
+  violating SL(i)'s upper face while satisfying Ax1 two-sided counting
+  (beyond W-SAT), keeping full-class non-entailment open; unbuilt
+  threshold-rung engine using odd-step bound only above T C1; and
+  exponent-mode witness at rate 2^(-31/32), where properness blocks
+  unbounded fast steps (amortized window unproved). Walled: unfenced form,
+  broken by five eps = -1 periodic roots and u0 = 2 at eps = +1.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/bx/wsat_engine_witness_l156

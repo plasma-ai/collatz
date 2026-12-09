@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T05:27:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11695_affine_patch_source_cost
@@ -58,3 +58,7 @@ and the related
 The [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/nonlinear_forms|nonlinear tests]]
 explain the distinction between this obstruction and the known affine
 exclusion.
+
+## Roadmap
+
+The stated single affine-patch pullback obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Constructing multi-patch combinations or adaptive auxiliary forms for the nonlinear series in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/nonlinear_forms|the nonlinear-forms analysis]] remains open.

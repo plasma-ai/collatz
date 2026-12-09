@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T21:45:00Z
-updated: 2026-11-30T21:45:00Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # theory/g1_tower/L13513_fixed_depth_hop_bounds/_proof
@@ -81,7 +81,7 @@ most $m$.
 By (1.1), $X_i=-v+2^{b_i}sX_{i+1}$. For a window starting at $i$, put $c_0^{(i)}=1$, $c_j^{(i)}=2^{b_i+\cdots+b_{i+j-1}}$, and use $H_i(z)=\sum_j c_j^{(i)}z^j$, truncated at the available word length. For $N$ available hops,
 
 $$
- X_i=-v\sum_{j<N}c_j^{(i)}s^j+c_N^{(i)}s^N X_{i+N}.                 \tag{10}
+ X_i=-v\sum_{j<N}c_j^{(i)}s^j+c_N^{(i)}s^N X_{i+N}.                 \tag{2.1}
 $$
 
 The following finite criterion also applies individually to windows beyond the uniform range. Pick $m\ge1$, assume $k\ge2m+1$, and put $J=k-2m-1$. At each cut $0\le i\le J$ there is an integer polynomial pair $Q_i,P_i$ with $Q_i(0)\ne0$, of joint degree $p_i\le m$, such that
@@ -89,32 +89,32 @@ The following finite criterion also applies individually to windows beyond the u
 $$
  \operatorname{ord}_0(Q_i H_i-P_i)\ge m+p_i+1,\qquad
  \log\|Q_i\|_1\le4m^2,\qquad
- (Q_i(s),P_i(s))\ne(0,0).                                             \tag{11}
+ (Q_i(s),P_i(s))\ne(0,0).                                             \tag{2.2}
 $$
 
 To see this, choose coefficients of $Q$ of degree at most $m$ to kill the coefficients of $QH_i$ at $m+1,\ldots,2m$. For rank $r$, select $r$ independent equations and $r$ independent columns on those rows. Adjoin one other column. Alternating maximal minors give a nonzero integer kernel vector, supported on these columns. For rank zero take a unit vector. Each matrix entry is at most $2^{2m}$, so Hadamard gives
-$\|Q\|_1\le(m+1)m^{m/2}2^{2m^2}\le 2^{4m^2}$. Set $P=(QH_i)_{\le m}$. Divide both polynomials by their common initial power $z^t$. This costs $t$ in contact and lowers their joint degree by at least $t$. While both vanish at $s$, divide them by $Dz-A$. This primitive factor divides them over the integers, has nonzero constant, and preserves the contact order. The coefficient norm cannot grow, since $\|(Dz-A)T\|_1\ge(D-A)\|T\|_1$. This proves (11), including regularity at zero.
+$\|Q\|_1\le(m+1)m^{m/2}2^{2m^2}\le 2^{4m^2}$. Set $P=(QH_i)_{\le m}$. Divide both polynomials by their common initial power $z^t$. This costs $t$ in contact and lowers their joint degree by at least $t$. While both vanish at $s$, divide them by $Dz-A$. This primitive factor divides them over the integers, has nonzero constant, and preserves the contact order. The coefficient norm cannot grow, since $\|(Dz-A)T\|_1\ge(D-A)\|T\|_1$. This proves (2.2), including regularity at zero.
 
-For any pair satisfying the degree and contact conditions in (11), the inequality
-
-$$
- a(m+p_i+1)>(p_i+1)h+\log(X_i+2)+\log\|Q_i\|_1                     \tag{12}
-$$
-
-forces $X_iQ_i(s)+vP_i(s)=0$. In fact (10), applied at $N=m+p_i+1$, shows that the rational expression is divisible by $2^{aN}$ in rationals with odd denominator. Multiplying by $D^{p_i+1}$ gives an ordinary integer. Since the coefficients through degree $p_i$ of $P_i$ equal those of $Q_iH_i$, and $c_j^{(i)}s^j\le(2s)^j$, we have $|P_i(s)|<2\|Q_i\|_1$. Thus (12) forces that integer to vanish. This is where ordinary integrality enters. Also $Q_i(s)\ne0$, by (11).
-
-Suppose (12) holds at every cut. Then the rational functions $F_i=P_i/Q_i$ satisfy
+For any pair satisfying the degree and contact conditions in (2.2), the inequality
 
 $$
- F_i(z)=1+2^{b_i}z F_{i+1}(z)\qquad(0\le i<J).                      \tag{13}
+ a(m+p_i+1)>(p_i+1)h+\log(X_i+2)+\log\|Q_i\|_1                     \tag{2.3}
 $$
 
-Indeed $P_i(0)=Q_i(0)$. The polynomial $P_i^+=(P_i-Q_i)/(2^{b_i}z)$ paired with $Q_i$ has contact at least $m+p_i$ with $H_{i+1}$. At $s$, its ratio equals $-X_{i+1}/v$ by the hop equation. The cross determinant $P_i^+ Q_{i+1}-Q_iP_{i+1}$ has degree at most $p_i+p_{i+1}$ and order at zero at least that degree, since $p_i,p_{i+1}\le m$. It also vanishes at $s\ne0$. It vanishes identically, proving (13). The root $s$ supplies the extra condition at equality of order and degree.
+forces $X_iQ_i(s)+vP_i(s)=0$. In fact (2.1), applied at $N=m+p_i+1$, shows that the rational expression is divisible by $2^{aN}$ in rationals with odd denominator. Multiplying by $D^{p_i+1}$ gives an ordinary integer. Since the coefficients through degree $p_i$ of $P_i$ equal those of $Q_iH_i$, and $c_j^{(i)}s^j\le(2s)^j$, we have $|P_i(s)|<2\|Q_i\|_1$. Thus (2.3) forces that integer to vanish. This is where ordinary integrality enters. Also $Q_i(s)\ne0$, by (2.2).
 
-It follows from (13) and the last cut's contact that the first $k-m$ Taylor coefficients $f_0,\ldots,f_{k-m-1}$ of $F_0$ agree with $c_j^{(0)}$. Here the last cut is $J=k-2m-1$ and gives at least $m+1$ coefficients. Write $t_m=m(m+1)/2$. If
+Suppose (2.3) holds at every cut. Then the rational functions $F_i=P_i/Q_i$ satisfy
 
 $$
-                         k\ge m+t_m+2,                                 \tag{14}
+ F_i(z)=1+2^{b_i}z F_{i+1}(z)\qquad(0\le i<J).                      \tag{2.4}
+$$
+
+Indeed $P_i(0)=Q_i(0)$. The polynomial $P_i^+=(P_i-Q_i)/(2^{b_i}z)$ paired with $Q_i$ has contact at least $m+p_i$ with $H_{i+1}$. At $s$, its ratio equals $-X_{i+1}/v$ by the hop equation. The cross determinant $P_i^+ Q_{i+1}-Q_iP_{i+1}$ has degree at most $p_i+p_{i+1}$ and order at zero at least that degree, since $p_i,p_{i+1}\le m$. It also vanishes at $s\ne0$. It vanishes identically, proving (2.4). The root $s$ supplies the extra condition at equality of order and degree.
+
+It follows from (2.4) and the last cut's contact that the first $k-m$ Taylor coefficients $f_0,\ldots,f_{k-m-1}$ of $F_0$ agree with $c_j^{(0)}$. Here the last cut is $J=k-2m-1$ and gives at least $m+1$ coefficients. Write $t_m=m(m+1)/2$. If
+
+$$
+                         k\ge m+t_m+2,                                 \tag{2.5}
 $$
 
 the positive entry is impossible. The coefficients of a rational function of joint degree at most $m$, regular at zero, satisfy an order-$m$ homogeneous recurrence from index $m+1$ on. Pad its denominator coefficients by zeros if needed. For $n\ge1$ the state $(f_n,\ldots,f_{n+m-1})$ thus has one fixed linear update. All degree-two monomials in that state have a fixed linear update in dimension $t_m$. In particular
@@ -123,7 +123,7 @@ $$
                          (f_{n+1}-f_n)(f_{n+1}-2f_n)
 $$
 
-satisfies a monic linear recurrence of order at most $t_m$, by Cayley–Hamilton. This includes $m=1$, where $f_{n+1}$ is obtained by one state update. The displayed product vanishes for $n=1,\ldots,t_m$ by (14), so it vanishes for every $n\ge1$. Also $f_0=1$ and $f_1\in\{1,2\}$. Induction gives $0<f_n\le2^n$ for all $n$. Consequently the series converges at $s$, with $F_0(s)=\sum_n f_ns^n>0$. Forcing gave $X_0=-v F_0(s)<0$. The contradiction uses the sign of the entry.
+satisfies a monic linear recurrence of order at most $t_m$, by Cayley–Hamilton. This includes $m=1$, where $f_{n+1}$ is obtained by one state update. The displayed product vanishes for $n=1,\ldots,t_m$ by (2.5), so it vanishes for every $n\ge1$. Also $f_0=1$ and $f_1\in\{1,2\}$. Induction gives $0<f_n\le2^n$ for all $n$. Consequently the series converges at $s$, with $F_0(s)=\sum_n f_ns^n>0$. Forcing gave $X_0=-v F_0(s)<0$. The contradiction uses the sign of the entry.
 
 To check the constants, suppose $\log X\le4(k-d)$. Then $k>d$, since a head is at least $2^d-1$. By (1.2), $X_{i+1}+2<\mu_i(X_i+2)<8(X_i+2)$. In particular $\log(X_i+2)<7k+1$. Take $m=\lceil16k/a\rceil$. We have $a\ge 256$, $a<2d<2k$, $16k/a\le m\le18k/a$, and $4m^2\le (1296/256)k$. Then
 
@@ -132,7 +132,7 @@ $$
  >16k-3(m+1)>7k+1+4m^2.
 $$
 
-This proves (12). Also $2m+1\le k$ and $m+t_m+2\le (162/256)k+(27/256)k+2<k$, proving (14). This establishes the theorem. It makes no spread, repetition or frequency assumption on the bits.
+This proves (2.3). Also $2m+1\le k$ and $m+t_m+2\le (162/256)k+(27/256)k+2<k$, proving (2.5). This establishes the theorem. It makes no spread, repetition or frequency assumption on the bits.
 
 ## 3. All words through $a^2/8$ blocks
 
@@ -154,7 +154,7 @@ $$
       \|Q\|_1\le R_*,\qquad Q(s)\ne0 .
 $$
 
-The first nonzero coefficient has 2-valuation less than $a$, so its term at $s=A/D$ has strictly smallest valuation. Let $P=(Q\sum_{i<k}c_i z^i)_{\le m}$. The contact is at least $N$, and $|P(s)|<2\|Q\|_1$ as in (12). The integer $D^{m+1}(XQ(s)+vP(s))$ is divisible by $2^{aN}$ by (10) and contact.
+The first nonzero coefficient has 2-valuation less than $a$, so its term at $s=A/D$ has strictly smallest valuation. Let $P=(Q\sum_{i<k}c_i z^i)_{\le m}$. The contact is at least $N$, and $|P(s)|<2\|Q\|_1$ as in (2.3). The integer $D^{m+1}(XQ(s)+vP(s))$ is divisible by $2^{aN}$ by (2.1) and contact.
 
 This integer vanishes. Indeed $at\ge S-a$, $2<h-a<3$, and $hm>H+k-2a-2h$, so
 
@@ -171,7 +171,7 @@ $$
  P_j(z)=\frac{P-Q\sum_{i<j}c_i z^i}{c_jz^j},\qquad A_j=c_j/c_{j-p}.
 $$
 
-The coefficient of degree $b\ge0$ in $A_jP_j$ is the sum of $-Q_l c_{j+b-l}/c_{j-p}$ for $b<l\le m$. Each term is integral by the column divisibility, and the sum has absolute value at most $2^b R_*$. The vanishing row and (10) give $X_j Q(s)+vP_j(s)=0$. For $j<k$ the actual hop gives $X_j\equiv-v\bmod A$. As $v$ is odd at two, evaluating the integral polynomial $A_jP_j$ at $s\equiv0\bmod A$ gives
+The coefficient of degree $b\ge0$ in $A_jP_j$ is the sum of $-Q_l c_{j+b-l}/c_{j-p}$ for $b<l\le m$. Each term is integral by the column divisibility, and the sum has absolute value at most $2^b R_*$. The vanishing row and (2.1) give $X_j Q(s)+vP_j(s)=0$. For $j<k$ the actual hop gives $X_j\equiv-v\bmod A$. As $v$ is odd at two, evaluating the integral polynomial $A_jP_j$ at $s\equiv0\bmod A$ gives
 
 $$
   A_j(P_j(0)-Q(0))=-\sum_{l=0}^m Q_l c_{j-l}/c_{j-p}\equiv0\pmod A .
@@ -189,7 +189,7 @@ $$
  \frac{\log X}{k}\ \ge\
  \frac{\gamma}{2}(2\alpha-\tfrac12)-\frac{250}{d}
                          -\frac{150d+305}{k},\qquad
- \gamma=2(h-a)-1=3+2\{d\alpha\}.                                      \tag{15}
+ \gamma=2(h-a)-1=3+2\{d\alpha\}.                                      \tag{4.1}
 $$
 
 *In particular, for $d\ge10^7$ every follower of a paired word of even length $k\le2^d$ has $\log X>4(k-d)$.* At the plateau length $M_d=2^{d-6}$ the bound is $(3\alpha-3/4-o(1))M_d$, where $3\alpha-3/4=4.0048875\ldots$. The proof needs only integer heads that obey the rows (1.1); nothing is asked of the last head.
@@ -211,7 +211,7 @@ $$
 
 The rescaled digit sum is less than $1/(1-\sigma)<2$. The inequality $Z_i+2\le2^{\gamma i}(Z_0+2)$ follows by induction since $1-2\sigma>0$.
 
-Use the digit series $S_i(z)=\sum_{j\ge0}\epsilon_{i+j}z^j$ through the available digits. For $2m+1$ available groups the construction of (11), now with matrix entries 0 and 1, yields a pair $P_i,Q_i$ of joint degree $p_i\le m$, regular at zero, with contact at least $m+p_i+1$, and
+Use the digit series $S_i(z)=\sum_{j\ge0}\epsilon_{i+j}z^j$ through the available digits. For $2m+1$ available groups the construction of (2.2), now with matrix entries 0 and 1, yields a pair $P_i,Q_i$ of joint degree $p_i\le m$, regular at zero, with contact at least $m+p_i+1$, and
 
 $$
  \log\|Q_i\|_1\le \log(m+1)+(m/2)\log m.
@@ -226,7 +226,7 @@ $$
 
 Indeed $a'(m+p_i+1)-h'p_i\ge(h'-2\gamma)m+a'$. This is the use of integrality with a denominator independent of the word length.
 
-If $H>8k$, (15) follows at once from $H-\log X<5$, $k\ge100$ and $\gamma(2\alpha-1/2)/2<7$. Otherwise take
+If $H>8k$, (4.1) follows at once from $H-\log X<5$, $k\ge100$ and $\gamma(2\alpha-1/2)/2<7$. Otherwise take
 
 $$
  m_0=\left\lceil(H+20d)/G\right\rceil,\quad
@@ -236,7 +236,7 @@ $$
 
 Since $G>2.5d$, we have $m_0\le m_*\le5k/d+9$ and $J>m_0$ for $d\ge256,\ k\ge100$. The pair is forced at cut zero for every order $m_0,\ldots,m_*$, and at every cut $0,\ldots,J$ for order $m_*$.
 
-At one cut, the forced rational functions for orders $m$ and $m+1$, of actual degrees $p,p'$, coincide. Their cross determinant has order at least $\min(m+p+1,m+p'+2)\ge p+p'$, degree at most $p+p'$, and vanishes at $\sigma$. At adjacent cuts of common order $m_*$ apply the same determinant argument as in (13), using $(P_i-\epsilon_i Q_i)/z$. Thus one may start at cut zero with a pair $P_0,Q_0$ of order $m_0$, while following the identities $F_i=\epsilon_i+zF_{i+1}$ all the way to $J$. In particular
+At one cut, the forced rational functions for orders $m$ and $m+1$, of actual degrees $p,p'$, coincide. Their cross determinant has order at least $\min(m+p+1,m+p'+2)\ge p+p'$, degree at most $p+p'$, and vanishes at $\sigma$. At adjacent cuts of common order $m_*$ apply the same determinant argument as in (2.4), using $(P_i-\epsilon_i Q_i)/z$. Thus one may start at cut zero with a pair $P_0,Q_0$ of order $m_0$, while following the identities $F_i=\epsilon_i+zF_{i+1}$ all the way to $J$. In particular
 
 $$
  U_J(z)=\frac{P_0(z)-Q_0(z)\sum_{i<J}\epsilon_i z^i}{z^J}
@@ -256,7 +256,7 @@ $$
  \gamma n\le \frac{d+2\gamma}{G}\,H+50k/d+45d+100 .
 $$
 
-The ratio $G/(d+2\gamma)$ is less than 3 and differs from $2\alpha-1/2$ by at most $37/d$. Together with $H-\log X<5$ this gives (15). For $k\ge d^2/128,\ d\ge10^7$, the two error terms in (15) sum to less than $1/400$, while $3\alpha-3/4>4+1/260$ by $3^{65}>2^{103}$. Hence $\log X>4k$. The shorter lengths are covered by Theorem 2.1, since $a\ge1.5d$ gives $d^2/128\le a^2/256$. A final unpaired letter is also harmless in this range: apply the bound to the preceding even length, or Theorem 2.1 at the short lengths.
+The ratio $G/(d+2\gamma)$ is less than 3 and differs from $2\alpha-1/2$ by at most $37/d$. Together with $H-\log X<5$ this gives (4.1). For $k\ge d^2/128,\ d\ge10^7$, the two error terms in (4.1) sum to less than $1/400$, while $3\alpha-3/4>4+1/260$ by $3^{65}>2^{103}$. Hence $\log X>4k$. The shorter lengths are covered by Theorem 2.1, since $a\ge1.5d$ gives $d^2/128\le a^2/256$. A final unpaired letter is also harmless in this range: apply the bound to the preceding even length, or Theorem 2.1 at the short lengths.
 
 **Corollary 4.2 (the logarithmic-depth family).** *In the family, block $j\ge0$ has depth $d_j=\lfloor\log(j+1)\rfloor+6$ and gap $\lfloor(\alpha-1)d_j\rfloor-2+b_j$, for an infinite sequence of letters $b_j$; the blocks of depth $d$ form its plateau of depth $d$, of $M_d$ blocks. No positive integer follows a member of the family whose plateau words are paired at an unbounded set of depths, whatever its letters at the other depths.*
 
@@ -310,14 +310,14 @@ The last inequality uses $k\ge d^2/128,\ d\ge10^7$. This contradicts the assumed
 **Theorem 6.1.** *Let $d\ge10^6$, $k=M_d$ and $W=\lceil30k/d\rceil+100$. Suppose that for every contiguous factor of the word of at most $W$ letters there is a slope $\rho\in[0,1]$ such that every prefix of that factor, of length $j$ and weight $b'$, has $\lvert b'-\rho j\rvert\le d/100$. The slopes may differ from factor to factor. Then every follower $X$ of the word has*
 
 $$
-                          \log(X+2)>1.01\Lambda .                        \tag{16}
+                          \log(X+2)>1.01\Lambda .                        \tag{6.1}
 $$
 
 A global range $\max_j(B_j-\rho j)-\min_j(B_j-\rho j)\le d/100$ for one slope implies the local hypothesis, by subtraction of prefix discrepancies.
 
-With $C_j=B_{i+j}-B_i$ at a cut, take $l=\lceil d/100\rceil+1$. In the matrix for (11), weight column $j$ by $2^{\lfloor\rho j\rfloor}$ and row $n$ by $2^{l-\lfloor\rho n\rfloor}$. Each resulting entry is an integer power of two with exponent between 0 and $2l$, since $|C_{n-j}-\rho(n-j)|\le d/100$. Multiply the kernel entries obtained from minors by their respective column weights to recover $Q$. Thus $\log\|Q\|_1\le\delta m+d+1$, where $\delta=d/2+2l+1$, including at most $m$ bits for the column weights. This argument bounds the heights for one window without prescribing its slope anywhere else.
+With $C_j=B_{i+j}-B_i$ at a cut, take $l=\lceil d/100\rceil+1$. In the matrix for (2.2), weight column $j$ by $2^{\lfloor\rho j\rfloor}$ and row $n$ by $2^{l-\lfloor\rho n\rfloor}$. Each resulting entry is an integer power of two with exponent between 0 and $2l$, since $|C_{n-j}-\rho(n-j)|\le d/100$. Multiply the kernel entries obtained from minors by their respective column weights to recover $Q$. Thus $\log\|Q\|_1\le\delta m+d+1$, where $\delta=d/2+2l+1$, including at most $m$ bits for the column weights. This argument bounds the heights for one window without prescribing its slope anywhere else.
 
-Set $c_d=h-a,\ G=h-\delta-2c_d>d,\ H=\log(X+2)$. If $H>8k$ the conclusion follows immediately. Otherwise use $m_0=\lceil(H+10d)/G\rceil,\ m_*=\lceil(H+\Lambda+10d)/G\rceil,\ J=k-2m_*-1$. We have $m_*\le11k/d+11,\ m_0\le H/G+11,\ 2m_*+1\le W,\ J>m_0$. As $X_i+2\le2^{c_di-B_i}(X+2)$, (12) forces all orders from $m_0$ to $m_*$ at zero and order $m_*$ through cut $J$. This follows from $a(m+p+1)-(p+1)h\ge(h-2c_d)m-c_d$. Same-cut and adjacent-cut coherence apply as above.
+Set $c_d=h-a,\ G=h-\delta-2c_d>d,\ H=\log(X+2)$. If $H>8k$ the conclusion follows immediately. Otherwise use $m_0=\lceil(H+10d)/G\rceil,\ m_*=\lceil(H+\Lambda+10d)/G\rceil,\ J=k-2m_*-1$. We have $m_*\le11k/d+11,\ m_0\le H/G+11,\ 2m_*+1\le W,\ J>m_0$. As $X_i+2\le2^{c_di-B_i}(X+2)$, (2.3) forces all orders from $m_0$ to $m_*$ at zero and order $m_*$ through cut $J$. This follows from $a(m+p+1)-(p+1)h\ge(h-2c_d)m-c_d$. Same-cut and adjacent-cut coherence apply as above.
 
 At cut $J$ the numerator paired with the initial denominator $Q_0$ is
 
@@ -331,13 +331,13 @@ $$
              \Lambda\le \frac{2\delta+2c_d}{G}H+66k/d+26d+73.
 $$
 
-Here $h+\delta<2.11d$, $H-\log X<2$, and $G/(2\delta+2c_d)>1.022$ for $d\ge10^6$, using $\alpha>103/65$. Since $\Lambda>k=2^{d-6}$, these inequalities imply (16).
+Here $h+\delta<2.11d$, $H-\log X<2$, and $G/(2\delta+2c_d)>1.022$ for $d\ge10^6$, using $\alpha>103/65$. Since $\Lambda>k=2^{d-6}$, these inequalities imply (6.1).
 
 **Corollary 6.2 (the logarithmic-depth family).** *No positive integer follows a member of the family whose plateau words satisfy the hypothesis of Theorem 6.1 at every sufficiently large depth. In particular none follows a member whose plateau words have eventually bounded global range.*
 
-*Proof.* Let $H_d=\log(X_d+2)$ at entry to the plateau of depth $d$. By (1.2), $H_{d+1}\le H_d+\Lambda_d$. If (16) held at every sufficiently large depth, then $H_{d+1}/M_{d+1}\le(1+1/1.01)H_d/(2M_d)$ would force that ratio to zero. Yet $H_d/M_d>1.01$ at every such depth, because $\Lambda_d>M_d$. $\square$
+*Proof.* Let $H_d=\log(X_d+2)$ at entry to the plateau of depth $d$. By (1.2), $H_{d+1}\le H_d+\Lambda_d$. If (6.1) held at every sufficiently large depth, then $H_{d+1}/M_{d+1}\le(1+1/1.01)H_d/(2M_d)$ would force that ratio to zero. Yet $H_d/M_d>1.01$ at every such depth, because $\Lambda_d>M_d$. $\square$
 
-The bound (16) concerns the actual multiplier $\Lambda$. On its own it does not reach $4k$ for an arbitrary word with the spread hypothesis.
+The bound (6.1) concerns the actual multiplier $\Lambda$. On its own it does not reach $4k$ for an arbitrary word with the spread hypothesis.
 
 ## 7. Words of width below one
 

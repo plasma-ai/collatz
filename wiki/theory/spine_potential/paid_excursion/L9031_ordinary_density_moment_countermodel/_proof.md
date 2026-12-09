@@ -4,7 +4,7 @@ desc: "Author proof of L9031 with its precise domain and controls."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L9031_ordinary_density_moment_countermodel/_proof
@@ -23,7 +23,7 @@ For fixed integer t>=0 and n>=2^(t+1), the indicators g(n)>t and sigma(n)>t
 coincide. The modification at cubes changes a zero-density set.
 Thus {s(n)>t} has the same natural density as {sigma(n)>t}.
 The latter is exactly the number of live parity words of length t
-divided by2^t, by the parity-residue bijection. Inside every fixed
+divided by2^t, by the parity-residue bijection. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Inside every fixed
 arithmetic progression, the finite initial exception and the cubes
 still have zero relative density, so the conditional densities also
 agree. The conclusion concerns fixed t, not a growing horizon.

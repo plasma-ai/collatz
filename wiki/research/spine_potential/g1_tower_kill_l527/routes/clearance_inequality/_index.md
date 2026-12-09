@@ -2,19 +2,18 @@
 name: research/spine_potential/g1_tower_kill_l527/routes/clearance_inequality
 title: The clearance inequality on chains of pd anchors
 desc: |
-  The clearance inequality k log2(1 + q) <= 1.01 h + C (k + 1) on chains
-  of successive pd anchors, which would give L527. Core plateau,
-  doubling, thin-set, density, drift, and audit results are now proved
-  and sharpened with zero imports on tier-0 cards L13619 (d^2 engine and
-  theta-Holder scaling), L13620 (Omega(d^3) bits and cubic clearance/
-  doubling on almost all words), and L13622 (thin-set 9764/10000 < 42/43,
-  density error 9769/10000 < 43/44, 12 U^(H_2(p_0)), and full audit).
-  The full inequality remains open.
+  Clearance inequality k log2(1 + q) <= 1.01 h + C (k + 1) on chains of
+  successive pd anchors, which would give L527. Core plateau, doubling,
+  thin-set, density, drift, and audit results are proved with zero imports
+  on tier-0 cards L13619 (d^2 engine, theta-Holder scaling), L13620
+  (Omega(d^3) bits, a.e. cubic clearance/doubling), and L13622 (thin-set
+  9764/10000 < 42/43, density error 9769/10000 < 43/44, 12 U^(H_2(p_0)),
+  full audit). Full inequality stays open.
 tags: []
 sources: []
 status: open
 created: 2026-12-04T01:49:07Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # The clearance inequality on chains of pd anchors

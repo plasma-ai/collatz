@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:09:21Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/purchase_band_ladder/evidence/certified_band93
@@ -33,3 +33,7 @@ updated: 2026-09-05T01:00:21Z
 (the kill/stall cross-products), `band93_population.tsv`, and
 `band92_crosscheck.tsv` (the L227 reproduction). No float enters any
 verdict comparison.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

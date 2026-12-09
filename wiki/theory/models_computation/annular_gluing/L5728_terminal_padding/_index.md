@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: [L5721]
 created: 2026-10-27T13:02:34Z
-updated: 2026-10-27T13:16:09Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Terminal valuation padding gives infinite source certificates
@@ -46,3 +46,7 @@ uv run --no-sync python wiki/theory/models_computation/annular_gluing/L5728_term
 ```
 
 The [evidence specification](evidence/_index.md) distinguishes finite checks from the general argument.
+
+## Roadmap
+
+The stated terminal-padding P16 certificate family is closed at author standing (tier 0; no independent review or Lean formalization). Achieving uniform arithmetic source-height transfer and coverage of [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/deep|the remaining deep sources]] remains open.

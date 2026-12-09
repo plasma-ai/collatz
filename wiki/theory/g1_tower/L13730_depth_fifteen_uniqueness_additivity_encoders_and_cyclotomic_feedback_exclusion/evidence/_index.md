@@ -2,17 +2,16 @@
 name: theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/evidence
 desc: |
   Exact integer, Fraction, and 60-digit mpmath.iv verification suite for
-  L13730 checking q = 3..8 locked-Ford Bareiss counts and every-cut both-sign
-  floors, q = 9 256-trail enumeration and Bareiss cofactor (> 2^195), exact
-  2nd-order Bonferroni 43-bit bound (< 2^(-204)), modular-carry additivity
-  and q = 6 / q = 8 encoder controls, cyclotomic Phi_k(S) divisibility
-  (k = 2, 4, 8), a - alpha d / 2 > 3 for d = 8..50, exhaustive deg 2..7
-  feedback-polynomial exclusion, plus optional full C/ctypes replays of all
-  depth-15 screens (--replay-d15-1350, --replay-d15-1536).
+  L13730: q = 3..8 locked-Ford Bareiss counts and every-cut both-sign floors,
+  q = 9 256-trail enumeration and Bareiss cofactor (> 2^195), exact 2nd-order
+  Bonferroni 43-bit bound (< 2^(-204)), modular-carry additivity and q = 6, 8
+  encoder controls, cyclotomic Phi_k(S) divisibility (k = 2, 4, 8), a - alpha
+  d/2 > 3 (d = 8..50), deg 2..7 feedback-polynomial exclusion, and optional
+  C/ctypes depth-15 replays.
 tags: []
 sources: []
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13730_depth_fifteen_uniqueness_additivity_encoders_and_cyclotomic_feedback_exclusion/evidence

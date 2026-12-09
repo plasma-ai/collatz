@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:41:20Z
-updated: 2026-10-27T11:47:57Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Exact-power bound for arbitrary repeated future words
@@ -59,3 +59,7 @@ The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/phase_filters/evidence/_index|executable evidence]]
 checks finite specializations, literal histories and the controls. The
 universal proof and the published source are not certified by those checks.
+
+## Roadmap
+
+The stated P5 repetition bound is closed at author standing (tier 0, consuming the published Bugeaud–Laurent two-logarithm theorem; no independent review or Lean formalization). Bounding period changes and obtaining full boundary coverage in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/phase_filters/repetition_limits|the repetition-limits analysis]] remain open.

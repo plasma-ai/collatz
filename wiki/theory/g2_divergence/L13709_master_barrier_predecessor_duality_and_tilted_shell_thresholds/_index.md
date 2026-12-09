@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds
 desc: |
-  Master barrier-predecessor duality converting fixed-barrier survival bounds
-  E(X, B) or e_log(B) directly into no divergence and finitely many positive
-  cycles: endpoint-uniform gamma > 1 (zero-import), single-barrier L5432
-  equivalence at exponent 21/32, annular boxed floor [a, X] with liminf
-  B e_log(B) = 0 => no divergence (relative to Vandehey-free entropy_route
-  sections s02/s04/s08/s14.1-14.3), and multi-window critically-tilted
-  dyadic-shell inequalities with thresholds Delta_(2,L) < 0.0219245066151...,
-  Delta_(20,L) < 0.0008894562333..., bar_pi_L < 0.5292389043..., and cycle
-  threshold p_c = 0.5662380382... .
+  Master barrier-predecessor duality turning barrier survival bounds E(X, B)
+  or e_log(B) into no divergence and finitely many positive cycles:
+  zero-import gamma > 1; L5432 equivalence at 21/32; annular floor [a, X] with
+  liminf B e_log(B) = 0 => no divergence (relative to Vandehey-free
+  entropy_route); and tilted dyadic-shell thresholds Delta_(2,L) <
+  0.0219245066151..., Delta_(20,L) < 0.0008894562333..., bar_pi_L <
+  0.5292389043..., p_c = 0.5662380382...
 tags: []
 sources: []
 id: L13709
@@ -106,7 +104,7 @@ depends_on:
   - L5432
   - L13632
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds
@@ -289,3 +287,8 @@ Vandehey-free author-recorded `entropy_route` sections `s02`, `s04`, `s08`,
 and `s14` Sections 14.1–14.3 (not Sections 14.4–14.8 / `L13549`). No
 tier-granting review record is filed under the verification contract, and no
 Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (including the Vandehey-free `entropy_route` sections consumed by Clause (c)).
+- [ ] Supply an unconditional barrier survival decay bound $E(X, B)$ or critically-tilted shell moment bound crossing the thresholds established here toward divergence exclusion.

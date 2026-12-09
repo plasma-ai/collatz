@@ -2,20 +2,17 @@
 name: davenport_1956_indefinite_quadratic_forms_many_variables
 title: "Davenport (1956): Indefinite quadratic forms in many variables"
 desc: |
-  Davenport (1956), Indefinite quadratic forms in many variables,
-  Mathematika 3, 81-101, read in print. It proves that a real indefinite
+  Davenport (1956), Mathematika 3, 81-101, read in print: any real indefinite
   quadratic form with at least 37 positive and 37 negative squares takes
-  values arbitrarily near 0 at integer points other than the origin. Its
-  opening paragraph reports, as proved by Meyer in 1883, that an
-  indefinite form with rational coefficients in 5 or more variables
-  represents 0: the premise of the rational Gram-image construction. The
-  paper applies Meyer's theorem by name once (p. 90) and gives neither a
-  proof of it nor a reference for it.
+  values arbitrarily near 0 at nonzero integer points. Its opening paragraph
+  cites Meyer (1883) that a rational indefinite form in >= 5 variables
+  represents 0 (premise of the rational Gram-image construction); the paper
+  invokes Meyer's theorem once by name (p. 90) without proof or reference.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-27T08:16:14Z
-updated: 2026-12-05T08:51:43Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Davenport (1956): Indefinite quadratic forms in many variables

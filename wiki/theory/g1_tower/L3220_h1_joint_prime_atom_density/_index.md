@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L1452, L1453]
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:23:21Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3220_h1_joint_prime_atom_density
@@ -37,3 +37,7 @@ updated: 2026-10-27T18:23:21Z
 The [proof](_proof.md) gives the full argument. The [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/grouped_phase_budget/rectangular_moments/dual_lattice/_index|source-sensitive research sketch]] states the remaining arithmetic gap.
 
 **How to verify.** Read the proof and the dependency scopes. Run the [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/grouped_phase_budget/rectangular_moments/dual_lattice/evidence/_index|exact evidence]] for the finite controls; those computations do not prove an asymptotic H1 estimate.
+
+## Roadmap
+
+The stated positive two-prime diagonal atom density bound is closed at author standing (tier 0; no independent review or Lean formalization). Excluding the diagonal atom on an actual H1 integer orbit in [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/grouped_phase_budget/rectangular_moments/dual_lattice/_index|the dual-lattice research sketch]] remains open.

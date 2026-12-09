@@ -7,8 +7,8 @@ desc: |
   and witness exclusion via L13569 kept windows (clause (c)).
 tags: []
 sources: []
-created: 2026-12-07T09:25:00Z
-updated: 2026-12-07T09:24:43Z
+created: 2026-12-07T09:24:43Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L13591_width8_shifted_agreement_pass_count/_proof

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:39:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/div/L343_dwell_cap_theorem/evidence
@@ -25,6 +25,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` (censuses to j = 12, ~0.2 s) or
-`python3 main.py` (full, censuses to j = 18, ~0.6 s) from this
-folder; every other check runs identically in both modes.
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py --quick` (censuses to j = 12, ~0.2 s) or `uv run --no-sync python wiki/theory/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py` (full, censuses to j = 18, ~0.6 s); every other check runs identically in both modes.

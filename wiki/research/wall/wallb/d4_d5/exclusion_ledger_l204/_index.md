@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d4_d5/exclusion_ledger_l204
 desc: |
-  The minimal-budget question the exclusion ledger leaves open: at fixed
-  window K, the least density of the exceptional set of a VALID relaxed
-  MARF certificate. The ledger's frontier clause -- not the subject of
-  the row's refutation (the compound EVEN3X1 member figure), carried as
-  a premise in the open successor shell L572 -- makes every escaping
-  set's density positive with infimum 0 (no uniform floor); L205's
-  Terras family realizes validity at eps_3(K). The least budget is at
-  most eps_3(K) and positive if attained, and nothing in the corpus
-  decides where. The door routes through L572.
+  Minimal-budget question left by exclusion ledger: at fixed window K,
+  least exceptional-set density of a valid relaxed MARF certificate.
+  Frontier clause -- unaffected by the row's refutation (compound EVEN3X1
+  member figure) and carried as premise in open successor L572 -- makes
+  every escaping set's density positive with infimum 0 (no uniform floor);
+  L205's Terras family attains validity at eps_3(K). Least budget is <=
+  eps_3(K) and positive if attained; undecided. Routes via L572.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d4_d5/exclusion_ledger_l204

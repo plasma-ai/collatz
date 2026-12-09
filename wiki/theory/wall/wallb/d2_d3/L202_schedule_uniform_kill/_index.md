@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T03:45:00Z
-updated: 2026-10-07T20:06:53Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d2_d3/L202_schedule_uniform_kill
@@ -168,12 +168,12 @@ on inspection.
   datum.
 
 **Scope.** The MARF class, the block aggregates, and the killed
-fixed-delta class are L167's (cited bare). The general-U leg rides a
-prose-level argument (L167's proof section "General finite U:
-genericity, correctly scoped"), whose scoping L167's page records
-as a correction folded into its standing text; this row prices
-that leg as a PROVISO — a hypothesis the statement inherits, not a
-theorem citation — while the committed U_PRIMARY
+fixed-delta class are L167's (cited bare). The general-U leg rides the
+genericity argument of L167's proof section ("General finite U:
+genericity, correctly scoped"; L167's own fixed-window general-U kill is
+proved in `Collatz.L167.claim` at tier 0 without that proviso), which
+this row prices as a PROVISO — a hypothesis the statement inherits, not
+a theorem citation — while the committed U_PRIMARY
 class is certificate-grounded (the fixed-delta kill certificates it
 extends were re-verified through the canonical checker during
 adversarial verification). In-cluster: shares the family and

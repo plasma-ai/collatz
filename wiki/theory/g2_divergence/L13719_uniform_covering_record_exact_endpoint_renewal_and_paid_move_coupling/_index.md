@@ -2,14 +2,12 @@
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
 desc: |
   Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
-  L13506 paid-move game bound A < 3.155816165081, cubic-log transform decay
-  B > 0.004179872198 and pinned-bridge decay B_pin > 0.005573162931
-  retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k coupling
-  -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k), exact b = 1/2
-  endpoint local renewal with linear horizon, shifted/shortened
-  quadratic-band dual obstruction c < 4933/100000, exceptional-moment
-  bracket sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and
-  exact 22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
+  L13506 game bound A < 3.155816165081, cubic-log transform decay B >
+  0.004179872198 and pinned B_pin > 0.005573162931 (A^2 B_pin <= (ln 2)^3/3),
+  finite-k coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
+  exact b = 1/2 endpoint renewal, quadratic-band obstruction c < 4933/100000,
+  sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact M_11 =
+  3,118,956,667,413,107,126,283.
 tags: []
 sources: []
 id: L13719
@@ -70,7 +68,7 @@ status: proved
 tier: 0
 depends_on: [L13506, L13534, L13555]
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling

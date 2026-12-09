@@ -15,7 +15,7 @@ statement: |
 status: open
 depends_on: [L12610, L12612]
 created: 2026-10-29T19:37:44Z
-updated: 2026-10-29T21:40:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g1_tower/coherent_carry/L12613_original_height_odd_bill
@@ -55,7 +55,7 @@ has a positive odd source, and H1 is invariant under this deletion.
 Consequently this statement would imply
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]].
 No converse or strict weakening is asserted; this is an unproved
-sufficient estimate, not a referee-confirmed weaker keystone.
+sufficient estimate, not an independently confirmed weaker keystone.
 
 [[theory/g1_tower/coherent_carry/L12616_equivalent_depth_payments/_index|L12616 proves equivalence with a universal bounded-depth-average estimate and a fresh-depth second-moment bound]],
 allowing changed constants and source reserves. The explicit

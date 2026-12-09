@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T22:00:00Z
-updated: 2026-10-28T22:06:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Cofinal paid integral ghost selection
@@ -24,3 +24,8 @@ updated: 2026-10-28T22:06:22Z
 A sufficient split is a cofinal largest polynomial-kernel degree K<c n^2 with c<(120-68log2(3))/log2(9)=3.855785214..., together with evaluation-independent integral rows whose coordinate coefficient-sum logarithms are o(n^2). Neither split input is proved for all words. The joint price is weaker than this split and may be attacked directly. L9944 gives a conditional function-field product-height mechanism, not the required point-independent individual heights.
 
 The full-span consumer would exclude increasing binary-ramp sources. Arbitrary-no33 coverage, actual-H2 coverage, and same-positive-source nonvanishing for L9949, L9960 and L9961 remain separate. No equivalence to L528 or recognized-open-problem implication of this supplier is known.
+
+## Roadmap
+
+- [ ] Prove existence of cofinally paid integral polynomial rows with independent evaluations along an arbitrary fixed infinite binary word (either directly via the joint price or via the stated degree and coefficient-sum split), or exhibit a counterexample.
+- [ ] Separately address arbitrary-no33 coverage, actual-H2 coverage, and same-positive-source nonvanishing for L9949, L9960, and L9961.

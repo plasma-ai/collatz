@@ -4,7 +4,7 @@ desc: "The full argument to L527 and the joint arithmetic, metric and zero-pivot
 tags: []
 sources: []
 created: 2026-10-28T04:10:04Z
-updated: 2026-10-28T06:19:35Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection/full_prefix/sketch
@@ -47,7 +47,7 @@ updated: 2026-10-28T06:19:35Z
    \]
    Since \(2-\log_2 3>2/5\), this would contradict step 4 and
    prove L527. N-U is target-equivalent by vacuity under these
-   hypotheses, not a referee-confirmed weaker keystone.
+   hypotheses, not an independently confirmed weaker keystone.
 
 ## A concrete full-source version of the upper-bound attempt
 

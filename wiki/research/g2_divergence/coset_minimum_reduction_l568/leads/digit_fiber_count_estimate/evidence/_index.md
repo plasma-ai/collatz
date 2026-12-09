@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence
@@ -30,13 +30,12 @@ only when the two fold exhibits with their factor-local grading, the
 fold audit with order certificates all reproduce. No outputs are
 committed; the fence figures regenerate on demand.
 
-`util/fence_driver.py` and `util/fence_verify.py` import `numpy`,
-which is not in the repository's dependency groups; `main.py` runs
-both under its own interpreter, so supply it on the command line.
-From the repository root:
+`util/fence_driver.py` and `util/fence_verify.py` import `numpy`
+(from the repository's `evidence` dependency group); `main.py` runs
+both under its own interpreter. From the repository root:
 
 ```sh
-uv run --no-sync --with numpy python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence/main.py
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/evidence/main.py
 ```
 
 The battery takes a few seconds.

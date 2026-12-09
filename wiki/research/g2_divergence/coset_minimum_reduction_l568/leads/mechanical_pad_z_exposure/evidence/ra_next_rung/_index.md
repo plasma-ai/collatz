@@ -4,7 +4,7 @@ desc: 'The (R-a) next-rung battery for the mechanical-pad Z-exposure lead, struc
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/evidence/ra_next_rung
@@ -37,3 +37,7 @@ outputs, and the mechanical word that `indep_z.py --stage new`
 rebuilds by Beatty brackets is written under `output/`
 (`mech_352502.hex`) on the first run and read back from that cache
 thereafter, never from a committed checkpoint.
+
+The Python scripts in this subdirectory are archived research probes with
+no standalone `main.py` or `# evidence: entry` declaration and are not
+invoked by the parent `evidence/main.py` or `collatz evidence`.

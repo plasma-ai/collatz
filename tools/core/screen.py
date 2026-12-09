@@ -486,16 +486,16 @@ def run_screen(
             try:
                 files = set(tools.core.files.repository_files(wt))
             except RuntimeError as e:
-                detail = ' '.join(str(e)[-_FAILURE_DETAIL_LIMIT:].split())
-                c6_fail.append(f'pre-commit working-file enumeration: {detail}')
+                c6_fail.append(
+                    f'pre-commit working-file enumeration: {_head_detail(str(e))}'
+                )
             else:
                 # the configuration's own top-level filters decide what reaches
                 # a hook
                 try:
                     covers = tools.core.files.precommit_coverage(wt)
                 except ValueError as e:
-                    detail = ' '.join(str(e)[-_FAILURE_DETAIL_LIMIT:].split())
-                    c6_fail.append(f'pre-commit configuration: {detail}')
+                    c6_fail.append(f'pre-commit configuration: {_head_detail(str(e))}')
                 else:
                     outside = [
                         p
@@ -578,6 +578,14 @@ def _id_bounds(value: str | None) -> tuple[int, int] | None:
     return lo, hi
 
 
+def _head_detail(text: str) -> str:
+    """Return a single-line leading diagnostic bounded by ``_FAILURE_DETAIL_LIMIT``."""
+    folded = ' '.join(text.split())
+    return folded[:_FAILURE_DETAIL_LIMIT] + (
+        ' ...' if len(folded) > _FAILURE_DETAIL_LIMIT else ''
+    )
+
+
 def _failure_detail(result: subprocess.CompletedProcess) -> str:
     """Return a bounded combined-stream diagnostic, with an exit-code fallback."""
     detail = '\n'.join(part.strip() for part in (result.stdout, result.stderr) if part)
@@ -641,10 +649,7 @@ def _wiki_lint(wt: Path, root_name: str) -> str:
     except (ValueError, KeyError, TypeError):
         return _failure_detail(lint)
     if findings:
-        text = ' '.join('; '.join(findings).split())
-        return text[:_FAILURE_DETAIL_LIMIT] + (
-            ' ...' if len(text) > _FAILURE_DETAIL_LIMIT else ''
-        )
+        return _head_detail('; '.join(findings))
     if lint.returncode:
         return _failure_detail(lint)
     return ''

@@ -2,20 +2,17 @@
 name: research/g2_divergence/growth_ceiling_l984/mark_assignment
 title: Assigning marks to binary digits, a matching form of the linear floor, and why it is closed
 desc: |
-  A closed route to the linear floor of the even steps. Each height of
-  a band of even counts puts a mark on one binary prefix of n, and the
-  route asked for an assignment of the marks to the binary digits of n
-  with bounded load. The assignment at density delta is equivalent to
-  the floor at that density; at every clock it lies between the floor
-  at 1/50 and that floor with a statement (P) on the marks below the
-  top digit; and (P) is false, by an integer of 60 bits with ten marks
-  on nine digits. The page derives the equivalences, checks the two
-  counterexamples by program, and reports the rest as read. It proves
-  nothing about an orbit.
+  Closed route to the even-step linear floor. Each even-count band height
+  places a mark on a binary prefix of n, seeking bounded-load assignment
+  of marks to binary digits. Assignment at density delta is equivalent to
+  the floor at delta; at every clock it lies between the floor at 1/50 and
+  that floor plus (P) on marks below the top digit; (P) is false via a
+  60-bit integer with ten marks on nine digits. Derives equivalences,
+  verifies counterexamples; proves nothing on orbits.
 tags: []
 sources: []
 created: 2026-12-03T08:40:04Z
-updated: 2026-12-04T05:14:11Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Assigning marks to binary digits, a matching form of the linear floor, and why it is closed

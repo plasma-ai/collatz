@@ -4,7 +4,7 @@ desc: "Canonical quarter-window runs are exact bounded integer parity cylinders,
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L1145_canonical_window_transfer/_proof
@@ -17,7 +17,7 @@ A binary word of length \(L\) prescribes one residue modulo
 \(3^{s_L}a+\rho_L=0\pmod {2^L}\) has one solution, and
 successively reducing the affine prefix equations modulo two
 recovers exactly the prescribed parities. This also proves the
-usual parity bijection without a statistical assumption.
+usual parity bijection without a statistical assumption. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The canonical starting residue is that unique residue for \(w\).
 If \(r_i<B\), then \(T(r_i)<2^{N-1}\). The next canonical

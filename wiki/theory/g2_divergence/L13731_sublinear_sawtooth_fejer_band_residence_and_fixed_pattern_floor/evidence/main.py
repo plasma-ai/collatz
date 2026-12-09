@@ -36,6 +36,16 @@ ALPHA = iv.log(3) / LN2
 P0 = iv.mpf(1) / ALPHA
 
 
+def floor_iv(val: Any) -> int:
+    """Return certified integer floor of interval val, raising if ambiguous."""
+    lo = int(_mp.floor(val.a))
+    hi = int(_mp.floor(val.b))
+    if lo != hi:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return lo
+
+
 def h2_iv(x: Any) -> Any:
     """Return binary entropy H_2(x) in interval arithmetic."""
     return -(x * iv.log(x) + (1 - x) * iv.log(1 - x)) / LN2
@@ -53,10 +63,13 @@ def t0_int_iv(a0: Any) -> tuple[Any, int]:
         z2 = iv.sqrt(z1)
         c_w = iv.power(2, omega) - 1
         z_c = c_w / (1 + iv.sqrt(1 - c_w * c_w))
-        if float(z_c.b) <= float(z1.a):
+        if z_c.b <= z1.a:
             return h2_iv(q) - omega / 2
-        if float(z_c.a) >= float(z2.b):
+        if z_c.a >= z2.b:
             return h2_iv(q) / 2
+        if not (z_c.a > z1.b and z_c.b < z2.a):
+            msg = f'ambiguous phi_l13634 branch: z_c={z_c}, z1={z1}, z2={z2}'
+            raise ValueError(msg)
         return iv.log(1 + z_c * z_c) / (2 * LN2) - q * iv.log(z_c) / LN2
 
     best = None
@@ -64,7 +77,7 @@ def t0_int_iv(a0: Any) -> tuple[Any, int]:
     for k in range(1, 61):
         omega = iv.mpf(k - 1) / k
         val = 2 * (1 - a0) * phi_l13634(q0, omega) / (1 + iv.mpf(1) / k)
-        if best is None or float(val.b) < float(best.a):
+        if best is None or val.b < best.a:
             best = val
             best_k = k
     if best is None:
@@ -198,11 +211,11 @@ def check_all_420_menu_records(a0_25: Any) -> bool:
         v_lo = menu_val(a_lo, k_val, f_iv, z_iv)
         v_hi = menu_val(a_hi, k_val, f_iv, z_iv)
         v_25 = menu_val(a0_25, k_val, f_iv, z_iv)
-        if best_root_hi is None or float(v_hi.b) < float(best_root_hi.a):
+        if best_root_hi is None or v_hi.b < best_root_hi.a:
             best_root_lo = v_lo
             best_root_hi = v_hi
             best_root_pair = (k_val, rec['z'])
-        if best_25 is None or float(v_25.b) < float(best_25.a):
+        if best_25 is None or v_25.b < best_25.a:
             best_25 = v_25
             best_25_pair = (k_val, rec['z'])
 
@@ -264,19 +277,18 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     tile_ok = True
-    p0_float = float(P0.a)
     for t_val in range(2, 50 if quick else 120):
         n_tiles = 10
         u_val = 5 * t_val * n_tiles
         kj_list = [
-            math.floor(5 * p0_float * t_val * j)
-            - math.floor(5 * p0_float * t_val * (j - 1))
+            floor_iv(5 * P0 * t_val * j)
+            - (0 if j == 1 else floor_iv(5 * P0 * t_val * (j - 1)))
             - 2 * t_val
             for j in range(1, n_tiles + 1)
         ]
         if any(k < 0 or k > 3 * t_val - 1 for k in kj_list):
             tile_ok = False
-        if sum(2 * t_val + k for k in kj_list) != math.floor(p0_float * u_val):
+        if sum(2 * t_val + k for k in kj_list) != floor_iv(P0 * u_val):
             tile_ok = False
     chk.check(
         'Clause (b2): exact tile balance, arbitrary-u tail padding (r >= 7), & Raney rotation (14, 5)',

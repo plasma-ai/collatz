@@ -6,7 +6,7 @@ desc: A complete author-recorded argument with exact coefficient normalization a
 tags: []
 sources: []
 created: '2026-10-26T05:50:25Z'
-updated: '2026-10-26T05:50:25Z'
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of balanced excursion two period supply
@@ -30,7 +30,7 @@ E(vw)=3^O_w E(v)+2^(len v)E(w).
 The branch 1 requires z even and the branch 0 requires z odd. Because
 3 is a dyadic unit, integrality of the final affine value recursively
 implies these requirements at all earlier steps. Thus every length-t word
-has exactly one seed residue modulo `2^t`. Nested residues give one seed
+has exactly one seed residue modulo `2^t`. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Nested residues give one seed
 in Z_2. If two infinite words first differ at position M, their seed
 difference has valuation exactly M.
 

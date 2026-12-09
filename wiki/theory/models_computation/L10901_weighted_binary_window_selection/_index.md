@@ -18,7 +18,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-28T22:54:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Weighted spanning on noncolliding binary words
@@ -38,3 +38,8 @@ Lean proof is claimed. The finite checks are described in
 [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|the deterministic evidence index]]. From the
 repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite checks do
 not replace a proof or construct an infinite ordinary source.
+
+## Roadmap
+
+- [ ] Prove that $\liminf_{L \in K(s)} (\log_2 \mu_{2L, L} - 7L) = -\infty$ for aperiodic binary words meeting the window-distinctness hypothesis, or construct a counterexample.
+- [ ] Connect any resolution with the source-conditioned lower bound in [[research/models_computation/source_sensitive_nonvanishing/window_selection|the window-selection argument]] and explicit original-root credit in [[research/models_computation/source_sensitive_nonvanishing/applications|the applications note]].

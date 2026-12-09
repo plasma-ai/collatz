@@ -10,7 +10,7 @@ tier: 0
 lean: Collatz.L5508.claim
 depends_on: []
 created: 2026-10-27T22:50:25Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5508_uniform_packet_merger
@@ -32,3 +32,10 @@ audit (propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
 declaration are retained, and the tier stays as recorded.
 
 The [[research/models_computation/recursive_source_guards/_coverage_compiler|whole-source coverage sketch]] states the remaining global input and the scopes of the failed repairs.
+
+## Roadmap
+
+The stated uniform packet merger on clock-64 original families is closed at author standing (tier 0), with `Collatz.L5508.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Discharge the remaining global source-coverage input in [[research/models_computation/recursive_source_guards/_coverage_compiler|the whole-source coverage sketch]].

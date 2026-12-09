@@ -1,19 +1,17 @@
 ---
 name: theory/g1_tower/L13551_two_band_plateau_floor/evidence
 desc: |
-  Checks for the floor on the integer entering a plateau whose run
-  lengths stay in two bands: the block identity, the heights of its
-  coefficients at three places, the minors, and the size and
-  divisibility of the integer that forces a row, on windows of real
-  orbits with varying run lengths; the constants of the two ranges;
-  the comparison lemma's algebra; the spread of binary tapes; and the
-  conclusion on six words at the least depth of the claim. No forced
-  row occurs in the runs, so the conclusion of the theorem is not
-  tested where it has content.
+  Checks for the two-band plateau entering-integer floor: block identity,
+  coefficient heights at places infinity, 2, and 3, minors, and
+  size/divisibility of the row-forcing integer on real-orbit windows with
+  varying run lengths; range constants, comparison-lemma algebra, binary-tape
+  spread, and conclusion on six words at minimum depth. No forced row occurs
+  in the runs, so checks verify proof steps rather than nontrivial theorem
+  instances.
 tags: []
 sources: []
 created: 2026-12-03T03:31:00Z
-updated: 2026-12-03T03:31:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13551_two_band_plateau_floor/evidence

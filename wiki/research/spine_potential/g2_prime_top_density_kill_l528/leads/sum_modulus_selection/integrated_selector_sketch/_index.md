@@ -2,18 +2,17 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/integrated_selector_sketch
 title: Integral lifting and weighted exclusion interfaces
 desc: |
-  Composes integral lifting with the same-level modular consumer and
-  weighted order and height with their separate escape condition.
-  Exact modular corrections and grouped remainder lifts pay supplied
-  character classes. A qualified whole-family failure rejects a local
-  contraction; its finite repair does not supply unbounded favorable
-  levels. The weighted output quotient has a paid correction but no
-  escaping-height bound. Real separation is paid on a fixed paired
-  source class. Both general source estimates remain open.
+  Composes integral lifting with same-level modular consumer and weighted
+  order/height with their separate escape condition. Exact modular
+  corrections and grouped remainder lifts pay supplied character classes.
+  Qualified whole-family failure rejects local contraction; its finite
+  repair gives no unbounded favorable levels. Weighted output quotient has
+  paid correction without escaping-height bound. Real separation pays on a
+  fixed paired class. General source estimates open.
 tags: []
 sources: []
 created: 2026-10-20T21:14:00Z
-updated: 2026-10-20T21:14:00Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Integral lifting and weighted exclusion interfaces

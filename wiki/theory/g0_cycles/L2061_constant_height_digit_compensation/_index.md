@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: [L2057]
 created: 2026-10-26T13:00:00Z
-updated: 2026-10-26T13:12:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L2061_constant_height_digit_compensation
@@ -46,4 +46,4 @@ displayed proof; they are not an exhaustive proof of its unbounded scope.
 There is no open obligation within the stated hypotheses. The
 [[research/g0_cycles/global_large_reversal_returns/_index|full constant-height ordinary-source exclusion]] remains
 open beyond the families and conditional criteria proved here. No
-whole-pillar or referee-confirmed keystone conclusion is asserted.
+whole-pillar or independently confirmed keystone conclusion is asserted.

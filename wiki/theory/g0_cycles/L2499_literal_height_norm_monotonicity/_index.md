@@ -14,7 +14,7 @@ status: refuted
 tier: 0
 depends_on: [L2496]
 created: 2026-10-27T15:00:00Z
-updated: 2026-10-27T15:04:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2499_literal_height_norm_monotonicity
@@ -41,3 +41,7 @@ rematching of incoming and outgoing edges.
 The [[research/g0_cycles/shared_integer_values/balanced_returns/evidence/_index|exact evidence contract]] describes the
 retained witnesses and finite checks. Computation does not prove
 an unstated uniform supplier.
+
+## Roadmap
+
+The stated refutation of neutral-norm monotonicity under literal maximum descent is closed at author standing (tier 0; no independent review or Lean formalization). Resolving a forcing-sensitive strict norm supplier or height-descent supplier in [[research/g0_cycles/shared_integer_values/balanced_returns/_index|the balanced-returns sketch]] remains open.

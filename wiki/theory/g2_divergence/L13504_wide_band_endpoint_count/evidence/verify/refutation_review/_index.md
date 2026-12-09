@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13504 as frozen on
-  2026-11-30: the reviewer's report (verdict refutation-failed; the
-  finite certificate recomputed on every cell by an independent route,
-  and five points of wording outside the statement) with its two
-  programs, and the separate grader's grade (pass; tier 1 asserted as of
-  2026-11-30, as a theorem conditional on a published Subspace theorem;
-  five corrections word for word, none in the statement field and none
-  required) with its three programs; both by fresh-context sessions
-  named by role and model; the record L13504's tier 1 cites.
+  Refutation-charge whole-claim review of L13504 frozen 2026-11-30, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (refutation-failed; independent cell-by-cell certificate recomputation; five
+  outside wording points) with two programs, and grader's grade (pass; tier 1
+  asserted as of 2026-11-30 conditional on a published Subspace theorem; five
+  optional verbatim corrections outside statement) with three programs. Cited
+  by L13504's tier 1.
 tags: []
 sources: []
 created: 2026-11-30T04:03:31Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review
@@ -28,31 +26,23 @@ updated: 2026-12-04T02:15:00Z
 
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/finite_model.py|finite_model.py]]: ...
 
-[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13504, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the weakest steps, reruns of the frozen
-evidence and of the reviewer's two programs, a third exact route to the
-certificate that agrees with the filed program cell by cell, rulings on
-eleven findings, and five corrections word for word, none of them in
-the statement field and none required. It corrects two points of the
-report's reasoning and names three defects of the assignment, each
-ruled immaterial. Grade pass; accepted verdict refutation-failed; tier
-1 asserted as of 2026-11-30, as a theorem conditional on the published
-theorem, on the six conditions it lists.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13504 by a separate fresh-context
+grader: assignment/contract checks (three immaterial defects), weakest-step
+re-derivation, reruns of frozen evidence and reviewer's two programs, third
+exact cell-by-cell certificate check, rulings on 11 findings (two report
+corrections), and five optional verbatim corrections. Grade pass; verdict
+refutation-failed; tier 1 asserted as of 2026-11-30 conditional on the
+published theorem, on six conditions.
 
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/grader_certificate.py|grader_certificate.py]]: ...
 
-[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13504 (the endpoint count in
-bands of width five and eight), examined 2026-11-30 by a fresh-context
-reviewer (Claude Opus 5.5), not the author. Attacks: every section
-re-derived, the published Subspace theorem's use checked hypothesis by
-hypothesis against the library's statement, the finite certificate
-recomputed on every cell by a forward recursion with residues, the
-lemmas on labels and records run on true paths, endpoints counted
-exhaustively up to Y = 2^21, and the step from equal bin sums to equal
-numerators tested at Y = 3^27. Findings: the certificate holds, and
-five points of wording outside the statement. Verdict:
-refutation-failed.
+[[theory/g2_divergence/L13504_wide_band_endpoint_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13504 (endpoint count in width-5
+and width-8 bands), examined 2026-11-30 by a fresh-context non-author
+reviewer. Attacks: full re-derivation, hypothesis-by-hypothesis Subspace
+check, independent cell-by-cell certificate recomputation via forward
+residue recursion, label/record lemma tests on true paths, exhaustive counts
+to Y = 2^21, and bin-sum tests at Y = 3^27. Certificate holds; five outside
+wording points. Verdict: refutation-failed.
 
 ***
 

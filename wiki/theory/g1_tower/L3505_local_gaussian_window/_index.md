@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:17:05Z
-updated: 2026-10-27T09:17:05Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Local Gaussian windows with literal source cost
@@ -45,3 +45,7 @@ The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_so
 a specified family of H1 words with free shallow fillers. The
 [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/evidence/_index|executable checks]] reconstruct arbitrary finite prefixes,
 windows and tails and retain both offset signs and multiplier five.
+
+## Roadmap
+
+The stated local Gaussian run-window construction is closed at author standing (tier 0; no independent review or Lean formalization). Establishing occurrence of such windows or nonuniform transfer across arbitrary H1 words in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/entropy_family|the compressed-sources construction]] remains open.

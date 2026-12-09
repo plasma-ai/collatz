@@ -5,7 +5,7 @@ desc: "Arbitrary nonlinear functions of finitely many actual core heights, reset
 tags: []
 sources: []
 created: "2026-10-29T00:00:00Z"
-updated: 2026-10-29T02:54:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Finitely many local successor records cannot rank every core: proof
@@ -32,7 +32,7 @@ of O_d. The proof constructs every record from one ordinary integer.
 
 **A fixed actual prefix.** Write P=(1^9 0)^d 1. The parity bijection gives
 its residue r0 modulo 2^L, L=10d+1. Every sufficiently large integer in
-that residue has k=9,a=1 on its first d complete core transitions. Their
+that residue has k=9,a=1 on its first d complete core transitions. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Their
 common affine map is
 
 ```text

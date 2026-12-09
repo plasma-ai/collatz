@@ -11,7 +11,7 @@ depends_on:
 - L10557
 - L10558
 created: 2026-10-29T04:00:00Z
-updated: 2026-10-29T04:28:34Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L10561_proportional_gap_phase_irrationality
@@ -42,3 +42,7 @@ uv run --no-sync python -O wiki/research/spine_potential/g1_tower_kill_l527/prop
 arithmetic, witness provenance and reduced mode. Finite checks establish no
 cofinal estimate. [[research/spine_potential/g1_tower_kill_l527/proportional_gap/polynomial_descent|The research sketch]]
 keeps scalar escape and its complete price as a joint open obligation.
+
+## Roadmap
+
+The stated conditional equivalence with bank irrationality is closed at author standing (tier 0; no independent review or Lean formalization). Establishing scalar escape with its complete price for the fixed proportional-gap tape in [[research/spine_potential/g1_tower_kill_l527/proportional_gap/polynomial_descent|the polynomial-descent sketch]] remains open.

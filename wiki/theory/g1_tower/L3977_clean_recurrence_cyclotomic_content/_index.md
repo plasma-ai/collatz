@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T21:03:33Z
-updated: 2026-10-28T21:30:59Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3977_clean_recurrence_cyclotomic_content
@@ -40,3 +40,7 @@ The [shared exact evidence](../L3978_dyadic_defect_source_irrationality/evidence
 checks the divisor on complete polynomials with the actual rational
 parameters. This is distinct from a source valuation estimate.
 [[theory/g1_tower/L3978_dyadic_defect_source_irrationality/_index|L3978 uses this odd content to pay the shorter clean windows between powers-of-two defects]].
+
+## Roadmap
+
+The stated cyclotomic coefficient divisor for finite exponential forcing is closed at author standing (tier 0; no independent review or Lean formalization). Extending content and valuation control beyond the finite exponential forcing case handled with [[theory/g1_tower/L3978_dyadic_defect_source_irrationality/_index|L3978]] (proved, tier 0) to general recurrent defects remains unresolved.

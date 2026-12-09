@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L416_ks_mass_closing_composite/evidence/main.py` (or `--quick`); both
 modes cover every check (~0.3 s). The caps themselves are named
 hypotheses here -- their rows are not refiled in this corpus, and
 nothing in this leg certifies them.

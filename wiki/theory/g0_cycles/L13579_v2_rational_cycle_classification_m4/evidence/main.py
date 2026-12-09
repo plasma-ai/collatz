@@ -25,23 +25,30 @@ from __future__ import annotations
 import math
 import sys
 from collections import Counter
-from decimal import Decimal, localcontext
+
+from flint import arb, ctx
 
 from tools import Checker, evidence_parser
 
-ALPHA = math.log2(3)
-LN2 = math.log(2)
-LN3 = math.log(3)
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
+ALPHA = LN3 / LN2
 
 
-def log2_dec(x: Decimal) -> Decimal:
-    """Return log2(x) in the active Decimal context."""
-    return x.ln() / Decimal(2).ln()
+def log2_arb(x: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball x."""
+    return x.log() / LN2
 
 
-def pow_dec(base: Decimal, exponent: Decimal) -> Decimal:
-    """Return base**exponent for positive Decimal base."""
-    return (exponent * base.ln()).exp()
+def sound_floor_ub(x: arb) -> int:
+    """Return an integer guaranteed >= floor(v) for every v in ball x."""
+    m = math.floor(float(x.mid()))
+    while not bool(x < m + 1):
+        m += 1
+    while bool(x < m):
+        m -= 1
+    return m
 
 
 def check_tuple_exact(
@@ -99,63 +106,53 @@ def canonical_cycle(
     return canon[0], canon[1], len(set(rots)) == m
 
 
-def surviving_pairs_exact(m: int, k_lim: int) -> list[tuple[int, int, float]]:
-    """Compute exact surviving (K, n) pairs using 100-digit Decimal arithmetic."""
-    surv: list[tuple[int, int, float]] = []
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = log2_dec(Decimal(3))
-        ln2 = Decimal(2).ln()
-        ln3 = Decimal(3).ln()
-        s_m = (pow_dec(alpha, Decimal(m)) - Decimal(1)) / (alpha - Decimal(1))
-        for k_val in range(m, k_lim + 1):
-            n_min = int(Decimal(k_val) * alpha) + 1
-            n_max = int((Decimal(k_val) * ln3 + Decimal(m)) / ln2)
-            for n_val in range(n_min, n_max + 1):
-                lam = Decimal(n_val) * ln2 - Decimal(k_val) * ln3
-                if lam <= 0 or lam >= Decimal(m):
-                    continue
-                rhs = s_m * log2_dec(Decimal(1) + Decimal(m) / lam)
-                if Decimal(k_val) <= rhs + Decimal('1e-9'):
-                    surv.append((k_val, n_val, float(lam)))
+def surviving_pairs_exact(m: int, k_lim: int) -> list[tuple[int, int, arb]]:
+    """Compute exact surviving (K, n) pairs using 256-bit certified ball arithmetic."""
+    surv: list[tuple[int, int, arb]] = []
+    s_m = (ALPHA**m - 1) / (ALPHA - 1)
+    for k_val in range(m, k_lim + 1):
+        p3 = 3**k_val
+        n_min = max(1, sound_floor_ub(k_val * ALPHA))
+        while (1 << n_min) <= p3:
+            n_min += 1
+        while n_min > 1 and (1 << (n_min - 1)) > p3:
+            n_min -= 1
+        n_max = sound_floor_ub((k_val * LN3 + m) / LN2)
+        for n_val in range(n_min, n_max + 1):
+            lam = n_val * LN2 - k_val * LN3
+            if not bool(lam > 0) or not bool(lam < m):
+                continue
+            rhs = s_m * log2_arb(1 + arb(m) / lam)
+            if not bool(arb(k_val) > rhs):
+                surv.append((k_val, n_val, lam))
     return surv
 
 
 def check_l328_caps_and_pairs(
     checker: Checker,
-) -> dict[int, list[tuple[int, int, float]]]:
+) -> dict[int, list[tuple[int, int, arb]]]:
     """Verify the L328 K-caps and exact surviving pair counts for m = 1..4."""
     expected_caps = {1: 96, 2: 310, 3: 693, 4: 1356}
     expected_pairs = {1: (2, 1), 2: (11, 10), 3: (33, 29), 4: (84, 46)}
 
     caps_ok = True
-    with localcontext() as ctx:
-        ctx.prec = 100
-        alpha = log2_dec(Decimal(3))
-        ln2 = Decimal(2).ln()
-        exp_133 = Decimal(133) / Decimal(10)
-        for m, k_cap in expected_caps.items():
-            s_m = (pow_dec(alpha, Decimal(m)) - Decimal(1)) / (alpha - Decimal(1))
-            if not (Decimal(20) * s_m < Decimal(k_cap + 1)):
-                caps_ok = False
-            rhs_cap = s_m * log2_dec(
-                Decimal(1)
-                + (Decimal(360) / ln2) * Decimal(m) * pow_dec(Decimal(k_cap), exp_133)
-            )
-            rhs_next = s_m * log2_dec(
-                Decimal(1)
-                + (Decimal(360) / ln2)
-                * Decimal(m)
-                * pow_dec(Decimal(k_cap + 1), exp_133)
-            )
-            if not (Decimal(k_cap) < rhs_cap and Decimal(k_cap + 1) > rhs_next):
-                caps_ok = False
+    exp_133 = arb(133) / 10
+    for m, k_cap in expected_caps.items():
+        s_m = (ALPHA**m - 1) / (ALPHA - 1)
+        if not bool(20 * s_m < k_cap + 1):
+            caps_ok = False
+        rhs_cap = s_m * log2_arb(1 + (arb(360) / LN2) * m * (arb(k_cap) ** exp_133))
+        rhs_next = s_m * log2_arb(
+            1 + (arb(360) / LN2) * m * (arb(k_cap + 1) ** exp_133)
+        )
+        if not (bool(arb(k_cap) < rhs_cap) and bool(arb(k_cap + 1) > rhs_next)):
+            caps_ok = False
     checker.check(
         'L328 monotonicity and exact K caps 96, 310, 693, 1356 certified for m = 1..4',
         caps_ok,
     )
 
-    surv_by_m: dict[int, list[tuple[int, int, float]]] = {}
+    surv_by_m: dict[int, list[tuple[int, int, arb]]] = {}
     pairs_ok = True
     for m, k_cap in expected_caps.items():
         surv = surviving_pairs_exact(m, k_cap)
@@ -170,7 +167,7 @@ def check_l328_caps_and_pairs(
     return surv_by_m
 
 
-def classify_m1(surv: list[tuple[int, int, float]]) -> tuple[int, int, tuple[int, int]]:
+def classify_m1(surv: list[tuple[int, int, arb]]) -> tuple[int, int, tuple[int, int]]:
     """Exhaust all surviving m = 1 pairs."""
     pow2 = [1 << i for i in range(10)]
     pow3 = [3**i for i in range(10)]
@@ -189,13 +186,14 @@ def classify_m1(surv: list[tuple[int, int, float]]) -> tuple[int, int, tuple[int
 
 
 def classify_m2(
-    surv: list[tuple[int, int, float]],
+    surv: list[tuple[int, int, arb]],
 ) -> dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool]:
     """Exhaust all surviving m = 2 pairs."""
     n_lim = max(n for _, n, _ in surv) + 5
     k_lim = max(k for k, _, _ in surv) + 5
     pow2 = [1 << i for i in range(n_lim)]
     pow3 = [3**i for i in range(k_lim)]
+    inv_m1 = [arb(0)] + [arb(1) / ((1 << k) - 1) for k in range(1, k_lim)]
     found: dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool] = {}
     for k_val, n_val, lam in surv:
         e_val = n_val - k_val
@@ -206,7 +204,7 @@ def classify_m2(
             continue
         for k1 in range(1, k_val // 2 + 1):
             k2 = k_val - k1
-            if 1.0 / ((1 << k1) - 1) + 1.0 / ((1 << k2) - 1) < lam - 1e-12:
+            if bool(inv_m1[k1] + inv_m1[k2] < lam):
                 continue
             for l1 in range(1, e_val):
                 l2 = e_val - l1
@@ -219,13 +217,16 @@ def classify_m2(
 
 
 def classify_m3(
-    surv: list[tuple[int, int, float]],
+    surv: list[tuple[int, int, arb]],
 ) -> dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool]:
-    """Exhaust all surviving m = 3 pairs using sound minimal-head pruning."""
+    """Exhaust all surviving m = 3 pairs using sound certified ball-arithmetic pruning."""
     n_lim = max(n for _, n, _ in surv) + 5
     k_lim = max(k for k, _, _ in surv) + 5
     pow2 = [1 << i for i in range(n_lim)]
     pow3 = [3**i for i in range(k_lim)]
+    inv_m1 = [arb(0)] + [arb(1) / ((1 << k) - 1) for k in range(1, k_lim)]
+    log2_m1 = [arb(0)] + [log2_arb(arb((1 << k) - 1)) for k in range(1, k_lim)]
+    alpha_m1 = ALPHA - 1
     found: dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool] = {}
     for k_val, n_val, lam in surv:
         e_val = n_val - k_val
@@ -234,34 +235,27 @@ def classify_m3(
         delta = pow2[n_val] - pow3[k_val]
         if delta <= 0:
             continue
-        m_ub = math.log2(3.0 / lam + 1.0) + 1e-7
-        k1_max = min(k_val - 2, math.floor(m_ub))
+        m_ub = log2_arb(arb(3) / lam + 1)
+        k1_max = min(k_val - 2, sound_floor_ub(m_ub))
         for k1 in range(1, k1_max + 1):
-            log_y1p = k1 * (ALPHA - 1.0) + m_ub
-            k2_max = min(k_val - k1 - 1, math.floor(log_y1p) + 1)
+            log_y1p = k1 * alpha_m1 + m_ub
+            k2_max = min(k_val - k1 - 1, sound_floor_ub(log_y1p) + 1)
             for k2 in range(1, k2_max + 1):
                 k3 = k_val - k1 - k2
                 if k3 < 1:
                     continue
-                if (
-                    1.0 / ((1 << k1) - 1)
-                    + 1.0 / ((1 << k2) - 1)
-                    + 1.0 / ((1 << k3) - 1)
-                    < lam - 1e-12
-                ):
+                if bool(inv_m1[k1] + inv_m1[k2] + inv_m1[k3] < lam):
                     continue
-                l1_max = min(
-                    e_val - 2, math.floor(log_y1p - math.log2((1 << k2) - 1)) + 1
-                )
+                l1_max = min(e_val - 2, sound_floor_ub(log_y1p - log2_m1[k2]) + 1)
                 for l1 in range(1, l1_max + 1):
                     d1 = log_y1p - l1
-                    log_y2 = math.log2(2.0**d1 + 1.0) if d1 < 30.0 else d1 + 1e-6
-                    log_y2p = k2 * (ALPHA - 1.0) + log_y2
-                    if k3 > log_y2p + 1.0:
+                    log_y2 = log2_arb((arb(2) ** d1) + 1)
+                    log_y2p = k2 * alpha_m1 + log_y2
+                    if bool(arb(k3) > log_y2p + 1):
                         continue
                     l2_max = min(
                         e_val - l1 - 1,
-                        math.floor(log_y2p - math.log2((1 << k3) - 1)) + 1,
+                        sound_floor_ub(log_y2p - log2_m1[k3]) + 1,
                     )
                     for l2 in range(1, l2_max + 1):
                         l3 = e_val - l1 - l2
@@ -278,13 +272,16 @@ def classify_m3(
 
 
 def classify_m4(
-    surv: list[tuple[int, int, float]],
+    surv: list[tuple[int, int, arb]],
 ) -> dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool]:
-    """Exhaust all surviving m = 4 pairs using sound minimal-head pruning."""
+    """Exhaust all surviving m = 4 pairs using sound certified ball-arithmetic pruning."""
     n_lim = max(n for _, n, _ in surv) + 5
     k_lim = max(k for k, _, _ in surv) + 5
     pow2 = [1 << i for i in range(n_lim)]
     pow3 = [3**i for i in range(k_lim)]
+    inv_m1 = [arb(0)] + [arb(1) / ((1 << k) - 1) for k in range(1, k_lim)]
+    log2_m1 = [arb(0)] + [log2_arb(arb((1 << k) - 1)) for k in range(1, k_lim)]
+    alpha_m1 = ALPHA - 1
     found: dict[tuple[int, int, tuple[int, ...], tuple[int, ...]], bool] = {}
     for k_val, n_val, lam in surv:
         e_val = n_val - k_val
@@ -293,47 +290,38 @@ def classify_m4(
         delta = pow2[n_val] - pow3[k_val]
         if delta <= 0:
             continue
-        m_ub = math.log2(4.0 / lam + 1.0) + 1e-7
-        k1_max = min(k_val - 3, math.floor(m_ub))
+        m_ub = log2_arb(arb(4) / lam + 1)
+        k1_max = min(k_val - 3, sound_floor_ub(m_ub))
         for k1 in range(1, k1_max + 1):
-            log_y1p = k1 * (ALPHA - 1.0) + m_ub
-            k2_max = min(k_val - k1 - 2, math.floor(log_y1p) + 1)
+            log_y1p = k1 * alpha_m1 + m_ub
+            k2_max = min(k_val - k1 - 2, sound_floor_ub(log_y1p) + 1)
             for k2 in range(1, k2_max + 1):
-                l1_max = min(
-                    e_val - 3, math.floor(log_y1p - math.log2((1 << k2) - 1)) + 1
-                )
+                l1_max = min(e_val - 3, sound_floor_ub(log_y1p - log2_m1[k2]) + 1)
                 for l1 in range(1, l1_max + 1):
                     d1 = log_y1p - l1
-                    log_y2 = math.log2(2.0**d1 + 1.0) if d1 < 30.0 else d1 + 1e-6
-                    log_y2p = k2 * (ALPHA - 1.0) + log_y2
-                    k3_max = min(k_val - k1 - k2 - 1, math.floor(log_y2p) + 1)
+                    log_y2 = log2_arb((arb(2) ** d1) + 1)
+                    log_y2p = k2 * alpha_m1 + log_y2
+                    k3_max = min(k_val - k1 - k2 - 1, sound_floor_ub(log_y2p) + 1)
                     for k3 in range(1, k3_max + 1):
                         k4 = k_val - k1 - k2 - k3
                         if k4 < 1:
                             continue
-                        inv_sum = (
-                            1.0 / ((1 << k1) - 1)
-                            + 1.0 / ((1 << k2) - 1)
-                            + 1.0 / ((1 << k3) - 1)
-                            + 1.0 / ((1 << k4) - 1)
-                        )
-                        if inv_sum < lam - 1e-12:
+                        inv_sum = inv_m1[k1] + inv_m1[k2] + inv_m1[k3] + inv_m1[k4]
+                        if bool(inv_sum < lam):
                             continue
                         l2_max = min(
                             e_val - l1 - 2,
-                            math.floor(log_y2p - math.log2((1 << k3) - 1)) + 1,
+                            sound_floor_ub(log_y2p - log2_m1[k3]) + 1,
                         )
                         for l2 in range(1, l2_max + 1):
                             d2 = log_y2p - l2
-                            log_y3 = (
-                                math.log2(2.0**d2 + 1.0) if d2 < 30.0 else d2 + 1e-6
-                            )
-                            log_y3p = k3 * (ALPHA - 1.0) + log_y3
-                            if k4 > log_y3p + 1.0:
+                            log_y3 = log2_arb((arb(2) ** d2) + 1)
+                            log_y3p = k3 * alpha_m1 + log_y3
+                            if bool(arb(k4) > log_y3p + 1):
                                 continue
                             l3_max = min(
                                 e_val - l1 - l2 - 1,
-                                math.floor(log_y3p - math.log2((1 << k4) - 1)) + 1,
+                                sound_floor_ub(log_y3p - log2_m1[k4]) + 1,
                             )
                             for l3 in range(1, l3_max + 1):
                                 l4 = e_val - l1 - l2 - l3
@@ -359,10 +347,12 @@ def check_m2_unpruned_crosscheck(checker: Checker) -> None:
     pow3 = [3**i for i in range(105)]
     found_unpruned = 0
     for k_val in range(2, 101):
-        n_min = math.floor(k_val * ALPHA) + 1
+        n_min = max(1, sound_floor_ub(k_val * ALPHA))
         while pow2[n_min] <= pow3[k_val]:
             n_min += 1
-        n_max = math.floor((k_val * LN3 + 2.1) / LN2)
+        while n_min > 1 and pow2[n_min - 1] > pow3[k_val]:
+            n_min -= 1
+        n_max = sound_floor_ub((k_val * LN3 + arb(21) / 10) / LN2)
         for n_val in range(n_min, n_max + 1):
             e_val = n_val - k_val
             if e_val < 2:

@@ -2,22 +2,17 @@
 name: research/kills_and_linear_floor/open_statements
 title: Open statements near the kills that are not the linear floor
 desc: |
-  Open statements near the three kills that are not the linear floor,
-  each with what is on file on each side: a growth exponent for one
-  orbit (upgraded unconditionally to 10000/9219 > 13/12 by L13632);
-  the rational floor at and below 1 - log_3 2 (L13580-L13582); gap
-  and cone-clause floors (with (MG_1), (MG_k(C_k)), and overlap and
-  Sturmian cone floors proved in L13599-L13616); cycles (with (V2)
-  rational cycles settled in L13578-L13579 and L13627-L13629); the
-  log-depth entry inequality (L13619-L13621); width-8, two-block, and
-  ramp entries; provisional conditional Alpoge advances (L13677-L13706,
-  conditional on unreleased proofs of L13636-L13676, plus unconditional
-  omega(C) >= 3 in L13703); and a summable boundary. Proved parts cite
-  claims.
+  Open statements near L526-L528 (outside linear floor) with filed
+  standing: orbit growth exponent (10000/9219 > 13/12, L13632); rational
+  floor <= 1 - log_3 2 (L13580-L13582); gap/cone floors ((MG_1),
+  (MG_k(C_k)), L13599-L13616); cycles (L13578-L13579, L13627-L13629);
+  log-depth entry (L13619-L13621); width-8/two-block/ramp entries;
+  conditional Alpoge items (L13677-L13706 on L13636-L13676; omega(C) >= 3,
+  L13703); and a summable boundary. Proved parts cite claims.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Open statements near the kills that are not the linear floor

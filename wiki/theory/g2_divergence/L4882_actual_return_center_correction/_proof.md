@@ -5,7 +5,7 @@ desc: "Equal-weight affine subtraction, dyadic rigidity for a fixed center, and 
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Actual return centers: proof and counterexamples
@@ -48,7 +48,7 @@ gives c_next=81c/4096. Exactly binomial(12,4)=495 residue classes
 have a weight-four output, and hence return to lag one. They have
 495 distinct centers, with extrema -48168/4015 and 1557/4015.
 Distinctness follows from the parity-residue bijection for Cplus;
-the extrema can also be checked by the finite 495-word enumeration.
+the extrema can also be checked by the finite 495-word enumeration. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 At the ordinary n=4680482815, output clock 18 has (a,c)=(1,-4).
 The actual input u has output 001011010000 and ends at (1,0),

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # standing
@@ -6771,7 +6771,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13583 | [unconditional occupation exponent 9273](theory/g2_divergence/L13583_unconditional_occupation_exponent_9273/_index.md) | g2_divergence | proved | 0 |  |
 | L13584 | [tilt free geom and l2 energy bridges](theory/g2_divergence/L13584_tilt_free_geom_and_l2_energy_bridges/_index.md) | g2_divergence | proved | 0 |  |
 | L13585 | [two copy collision and exceptional set bridges](theory/g2_divergence/L13585_two_copy_collision_and_exceptional_set_bridges/_index.md) | g2_divergence | proved | 0 |  |
-| L13586 | [arbitrary width band residence](theory/g2_divergence/L13586_arbitrary_width_band_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13586 | [arbitrary width band residence](theory/g2_divergence/L13586_arbitrary_width_band_residence/_index.md) | g2_divergence | proved | 1 |  |
 | L13587 | [multiblock subspace separation](theory/g2_divergence/L13587_multiblock_subspace_separation/_index.md) | g2_divergence | proved | 0 |  |
 | L13588 | [multiblock l2 h1 start count](theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index.md) | g2_divergence | proved | 0 |  |
 | L13589 | [shallow record threshold and l13495 s8 bounds](theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index.md) | g1_tower | proved | 0 |  |
@@ -6924,6 +6924,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13736 | [realizable multiblock threshold stratified t1 and edit merger rigidity](theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index.md) | g2_divergence | proved | 0 |  |
 | L13737 | [positive headroom clearance cycle and p1b ceiling](theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index.md) | g1_tower | proved | 0 |  |
 | L13738 | [quadratic refutation of binary contact inverse hankel](theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index.md) | g1_tower | proved | 0 |  |
-| L13739 | [unbounded period even support dual vector obstruction](theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L13739 | [unbounded period even support dual vector obstruction](theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index.md) | g0_cycles | proved | 1 |  |
 | L13740 | [kummer ideal collapse primitive parseval and den spine](theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index.md) | g0_cycles | proved | 0 |  |
 | L13741 | [uncut physical moment and post handoff obstructions](theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index.md) | g2_divergence | proved | 0 |  |

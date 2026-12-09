@@ -1,22 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction
 desc: |
-  Closed (refuted): no bounded-term reduction of the m-block closure equation
-  by rescaling, recentering or absorption into x. Content-freeness
-  blocks rescaling, wrap quantization blocks recentering, and x is
-  word-determined, so "absorb the rest into x" fails; multiplicative
-  independence of 2 and 3 keeps distinct block monomials distinct but
-  does not prevent additive merging (3^k + 2*3^k = 3^(k+1)), so normal
-  forms that merge terms by carries are not excluded. Fences
-  proposals feeding the m-block demand to fixed-arity machinery.
-  Reopen only with an explicit term-count-reducing identity checked
-  at a toy cell.
+  Closed (refuted): no bounded-term reduction of m-block closure equation
+  via rescaling, recentering, or absorption into x. Content-freeness
+  blocks rescaling, wrap quantization blocks recentering, and
+  word-determined x blocks absorption; multiplicative independence of 2, 3
+  keeps distinct monomials distinct without blocking carry merging (3^k +
+  2*3^k = 3^(k+1)). Fences feeding m-block demands to fixed-arity tools.
+  Reopen only with an explicit toy-checked term-reducing identity.
 tags: []
 sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-07-31T05:20:35Z
-updated: 2026-10-07T22:37:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction

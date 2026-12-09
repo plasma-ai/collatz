@@ -4,7 +4,7 @@ desc: "Binary boundary limits, finite triangular path expansions and exact expan
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5356_positive_diagonal_triangular_real_obstruction/_proof
@@ -27,7 +27,7 @@ remaining nonempty case.
 Fix s>=1 and a residue r modulo 2^s. Let eta be the first s shortcut
 Collatz parities of r, allowing T(0)=0 for this coding calculation.
 Parity coding is bijective modulo 2^j: at each step the next parity selects
-one of the two lifts of a residue modulo 2^j. Equivalently the residue of
+one of the two lifts of a residue modulo 2^j. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Equivalently the residue of
 a parity word y_0,...,y_(j-1) is
 
     -sum_(y_i=1) 2^i 3^(-number of ones through i) modulo 2^j.

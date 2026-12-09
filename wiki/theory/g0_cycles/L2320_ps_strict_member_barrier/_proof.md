@@ -4,7 +4,7 @@ desc: "Author-level asymptotic barrier for strict original members; canonical no
 tags: []
 sources: []
 created: 2026-10-27T16:52:22Z
-updated: 2026-10-27T16:52:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L2320_ps_strict_member_barrier/_proof
@@ -499,7 +499,7 @@ not a numerical finite search, are what make the tail tend to zero.
 Finally, the product law contains M=4^Mc*2^Md equiprobable words.
 At label zero the full E-bit future parity string is different for every
 choice of blocks. The conjugacy of the shortcut map with parity prefixes
-makes its 2-adic residue modulo 2^E injective in these choices. On the
+makes its 2-adic residue modulo 2^E injective in these choices. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) On the
 other hand x0=O(1/Lambda)=O(K^kappa), and eventually that range is below
 2^E. Thus at most O(K^kappa) draws have integer x0, and
 

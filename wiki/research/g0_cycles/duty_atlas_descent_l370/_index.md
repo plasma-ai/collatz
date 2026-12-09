@@ -1,18 +1,17 @@
 ---
 name: research/g0_cycles/duty_atlas_descent_l370
 desc: |
-  Three open doors past L370. Pushing the descent-emptiness boundary
-  past m = 184 is provably equivalent to killing the m = 92 corner
-  window W92*, whose shadow the 184 sector is. Closing the hover branch
-  needs a norm floor about 66 bits stronger than the unconditional one
-  at the corner; hover content concentrates at the doubled corners of
-  successive continued-fraction generations. Extending the certified
-  atlas past m = 112 is compute with named hazards (per-rung v-box,
-  >= 256 fractional bits, real-window versus integer-live counts).
+  Three open doors past L370. Pushing descent-emptiness past m = 184 is
+  provably equivalent to killing m = 92 corner window W92* (whose shadow
+  the 184 sector is). Closing the hover branch needs a norm floor ~66 bits
+  stronger than unconditional at the corner; hover concentrates at doubled
+  corners of CF generations. Extending the certified atlas past m = 112 is
+  compute with named hazards (per-rung v-box, >= 256 fractional bits,
+  real-window vs integer-live counts).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:19:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/duty_atlas_descent_l370

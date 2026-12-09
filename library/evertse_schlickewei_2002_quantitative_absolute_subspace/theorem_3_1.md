@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 3.1: absolute product inequality
@@ -63,8 +63,8 @@ all solutions or for the covering spaces.
 ## Coverage and dependencies
 
 **Read status: claims checked in the author preprint; proof not verified.**
-Printed/file p11, (3.10)–(3.12), and hypotheses (3.6)–(3.9) on p10,
-height (3.1)–(3.2) on p9 and absolute values p2 were checked on page
+Printed/file p 11, (3.10)–(3.12), and hypotheses (3.6)–(3.9) on p 10,
+height (3.1)–(3.2) on p 9 and absolute values p 2 were checked on page
 images. The strict range $\delta<1$ and strict height cutoff are retained.
 Sections 20–21 deduce the result from Corollary 2.2, using the
 [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_20_1|simultaneous-inequality theorem]];

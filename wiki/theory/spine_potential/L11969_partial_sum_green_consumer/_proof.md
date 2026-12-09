@@ -4,7 +4,7 @@ desc: "Complete author argument for L11969 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T10:50:00Z
-updated: 2026-10-29T10:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L11969_partial_sum_green_consumer/_proof
@@ -35,7 +35,7 @@ at length n-1. In the odd case of length n+1, write
 (3a+1)/2=a0+2^n k with 0<=a0<2^n and k in {0,1,2}.
 The affine identity and induction give
 T^n(a0)+3^o_n(a0)k<3^o_n(a0)(1+k)<=3^(o_n(a0)+1).
-The original odd step contributes the extra one. Thus rho=T^n(a)
+The original odd step contributes the extra one. (This affine iterate law along residue classes modulo 2^n is part of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]] and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus rho=T^n(a)
 is the least residue of 2^(-n)c_v modulo 3^o. If o>=1, rho is
 nonzero modulo 3: the last odd image is 2 modulo 3, and later
 halvings preserve nondivisibility.

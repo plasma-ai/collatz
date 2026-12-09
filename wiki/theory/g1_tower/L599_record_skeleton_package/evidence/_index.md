@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g1_tower/L599_record_skeleton_package/evidence
@@ -35,14 +35,14 @@ plus a 64-step buffer so every future max is attained inside the
 window. Two modes, both ending `"result": "PASS"` with zero failures
 and all four controls firing:
 
-- Bare `python3 main.py` sweeps odd seeds `3..2000` plus the fixed
+- Bare `uv run --no-sync python wiki/theory/g1_tower/L599_record_skeleton_package/evidence/main.py` sweeps odd seeds `3..2000` plus the fixed
   extras 26623, 908577341, `2^20 − 1` and `2^31 − 1` — 1,003 orbits,
   under a second: 81,823 (a)-checks, 15,477 (b)-scans (15,477
   identities, 14,377 disjointness checks), 15,380 (c)-caps, 12,468
   THEOREM-U hops plus 1,003 telescopes, 16,310 (e)-attainers, 11,222
   (f)-iffs, 10,122 (g)-identities; controls M1 72,732 / M2 9,913 /
   M3 3,881 / M4 691.
-- `python3 main.py 20000` is the full documented run — odd seeds
+- `uv run --no-sync python wiki/theory/g1_tower/L599_record_skeleton_package/evidence/main.py 20000` is the full documented run — odd seeds
   `3..20000` plus the four extras, 10,003 orbits, a few seconds:
   969,298 (a)-checks, 193,182 (b)-scans (193,182 identities, 177,299
   disjointness checks), 187,302 (c)-caps, 163,173 THEOREM-U hops plus

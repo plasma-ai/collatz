@@ -2,21 +2,17 @@
 name: research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/merged_return_map
 title: Merged returns and the remaining arithmetic link
 desc: |
-  Proof map for the pd-threading demand: exact integer quotient
-  transport, automatic long-window margins, their asymptotic span on
-  polynomial depth tails, bounded-even-count canonical exclusion, the
-  failed adaptive-template, moment, determinant and carry-truncation
-  suppliers, and the reach of term-count theorems. A family-count
-  replacement has no discrepancy bound. The series lattice certificate
-  has qualitative nonvanishing but no short witness; its quadratic form
-  has affordable vectors on regular words, and nonvanishing is open.
-  A two-window progress order has no proved descent. Binary subsequence
-  simulation fails at every clearance floor, and exact prefix order has
-  an infinite antichain. The whole-H1 demand remains open.
+  Proof map for pd-threading demand: exact integer quotient transport,
+  automatic long-window margins and asymptotic span on polynomial depth
+  tails, bounded-even-count canonical exclusion, failed
+  adaptive-template/moment/determinant/carry-truncation suppliers, and
+  term-count reach. Family-count lacks discrepancy bounds; series lattice
+  certificate lacks short witnesses; quadratic nonvanishing, two-window
+  descent, binary simulation, and prefix antichains leave H1 open.
 tags: []
 sources: []
 created: 2026-10-21T02:28:49Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Merged returns and the remaining arithmetic link

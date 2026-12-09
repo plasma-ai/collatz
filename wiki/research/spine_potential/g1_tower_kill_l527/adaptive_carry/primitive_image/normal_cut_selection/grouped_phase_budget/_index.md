@@ -4,7 +4,7 @@ desc: Complete good-window occurrence is proved; normal and rectangular coeffici
 tags: []
 sources: []
 created: 2026-10-27T13:27:35Z
-updated: 2026-10-27T16:08:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/normal_cut_selection/grouped_phase_budget
@@ -124,7 +124,7 @@ The phase identity from
 [[theory/g1_tower/L3210_good_reset_primitive_image/_index|L3210]]
 controls ternary valuations of the unmerged tolls. It does not control the
 real cross-determinant sums in (2). Proving that control is the current
-hardest gap. No referee-confirmed strictly weaker keystone status is claimed.
+hardest gap. No independently confirmed strictly weaker keystone status is claimed.
 
 ## Why the supplier would close the target
 

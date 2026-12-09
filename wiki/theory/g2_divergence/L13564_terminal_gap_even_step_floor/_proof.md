@@ -1,19 +1,16 @@
 ---
 name: theory/g2_divergence/L13564_terminal_gap_even_step_floor/_proof
 desc: |
-  The proof of L13564. If the window ends inside a block of even
-  terms, the orbit is stopped at the start of that block: the term
-  there is divisible by a power of 2 as large as the block, so the
-  identity of the earlier even steps, less one term, is divisible by
-  2^N, and it has at most one negative coefficient. On the grid of
-  the starts of the blocks this is data that clause (a) of L13555
-  excludes, with the even steps of the last block left out of the
-  budget. Clause (b) applies clause (a) to the window that ends with
-  the long block. Complete on the page apart from L13555.
+  Proof of L13564. When the window ends inside an even block, stop at that
+  block's start: divisibility of that term by 2^(block length) makes the
+  earlier even-step identity minus one term divisible by 2^N with at most one
+  negative coefficient. On the block-start grid this contradicts L13555(a)
+  with the final block excluded from the budget; clause (b) applies clause (a)
+  to the prefix ending with the long block. Self-contained apart from L13555.
 tags: []
 sources: []
 created: 2026-12-03T14:35:04Z
-updated: 2026-12-03T14:35:04Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13564_terminal_gap_even_step_floor/_proof

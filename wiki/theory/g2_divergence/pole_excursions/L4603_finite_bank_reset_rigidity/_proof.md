@@ -5,7 +5,7 @@ desc: "Exact proof, controls and limitations of L4603."
 tags: []
 sources: []
 created: 2026-10-26T21:36:42Z
-updated: 2026-10-31T22:10:48Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Finite-bank resets become exact identities above a height threshold — argument
@@ -24,6 +24,7 @@ $$
 Indeed its homogeneous term is at most $3^a$. Dropping all even halvings
 can only increase the sum of its positive injections; the latter is at most
 $(3/2)^a-1<3^a$. There is one input residue modulo $2^k$ per parity word.
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 Thus the number of small input values having more than $3k/5$ ones is at most
 
 $$

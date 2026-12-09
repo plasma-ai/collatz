@@ -1,11 +1,14 @@
 """Executable continuous 256-bit arb verification for L13634.
 
 Verifies:
-  1. Clause (a): direct finite-b checks of F_(k,b)(z) >= F^(lb)(z; 1 - 1/k)
-     for b in {1..4}, k in {1..4}, z in {1/2, 3/4, 1, 3/2}, and independent
-     cross-checks of the three-branch Legendre transform Phi(q_0; w).
-  2. Clause (b): Floor_2(2/5) enclosure and convexity bound
-     Phi(q_0; w) <= (1 - w/2) H_2(q_0).
+  1. Clause (a): exact zero-tolerance rational polynomial checks of
+     F_(k,b)(z) >= F^(lb)(z; 1 - 1/k) for b in {1..4}, k in {1..4},
+     z in {1/2, 3/4, 1, 3/2}, and independent cross-checks of the
+     three-branch Legendre transform Phi(q_0; w) across all three regimes
+     (z_c <= z_1, z_1 < z_c < z_2, and interior z_c >= z_2) plus two-sided
+     straddling-ball enclosure soundness.
+  2. Clause (b): Floor_2(2/5) enclosure and convexity chord bound
+     Phi(q_0; w) <= (1 - w/2) H_2(q_0) with strict interior inequality.
   3. Clause (c): adaptive dyadic 256-bit flint.arb certifications across all
      w in [0, 1] at a_0 = 2/5, 173/400, 43250004/10^8, 43250005/10^8, 89/200.
 """
@@ -38,23 +41,45 @@ def h2_arb_pt(x: flint.arb) -> flint.arb:
 
 
 def phi_tilted_arb(q0: flint.arb, w: flint.arb) -> flint.arb:
-    """Certified 256-bit arb evaluation of Phi(q_0; w) for q_0 in (0, 1/2), w in [0, 1]."""
+    """Certified two-sided 256-bit arb enclosure of Phi(q_0; w) for q_0 in (0, 1/2), w in [0, 1]."""
+    if not (ZERO < q0 < HALF and ZERO <= w <= ONE):
+        raise ValueError('phi_tilted_arb requires q0 in (0, 1/2) and w in [0, 1]')
     hq = h2_arb_pt(q0)
     if w == ZERO:
         return hq
     if w == ONE:
         return HALF * hq
+    if not (ZERO < w < ONE):
+        raise ValueError('phi_tilted_arb: non-exact w ball touches endpoint 0 or 1')
     z1 = q0 / (ONE - q0)
     z2 = z1.sqrt()
     c_w = (arb(2) ** w) - ONE
+    if not (ZERO < c_w < ONE):
+        raise RuntimeError('phi_tilted_arb: c_w ball exited (0, 1)')
     zc = c_w / (ONE + (ONE - c_w * c_w).sqrt())
+    if not (ZERO < zc < ONE):
+        raise RuntimeError('phi_tilted_arb: zc ball exited (0, 1)')
     if zc <= z1:
         return hq - HALF * w
     if zc >= z2:
         return HALF * hq
     if z1 < zc < z2:
         return HALF * (ONE + zc * zc).log() / LN2 - q0 * zc.log() / LN2
-    return (hq - HALF * w).max(HALF * hq)
+    # Branch-straddling ball: form a certified two-sided hull over every branch
+    # whose domain intersects the ball (every branch formula is finite on 0 < zc < 1).
+    candidates: list[flint.arb] = []
+    if not (zc > z1):
+        candidates.append(hq - HALF * w)
+    if not (zc < z2):
+        candidates.append(HALF * hq)
+    if not (zc <= z1 or zc >= z2):
+        candidates.append(HALF * (ONE + zc * zc).log() / LN2 - q0 * zc.log() / LN2)
+    if not candidates:
+        raise RuntimeError('phi_tilted_arb: no active branch candidate for ball')
+    hull = candidates[0]
+    for cand in candidates[1:]:
+        hull = hull.union(cand)
+    return hull
 
 
 def check_clause_a_finite(chk: Checker) -> None:
@@ -78,34 +103,68 @@ def check_clause_a_finite(chk: Checker) -> None:
                 sum((wt[y] * wt[(y + d) % n] for y in range(n)), Fraction(0))
                 for d in range(n)
             ]
-            z_a = arb(zf.numerator) / arb(zf.denominator)
             for k in (1, 2, 3, 4):
                 ak = sum((g**k for g in gam), Fraction(0))
-                ak_a = arb(ak.numerator) / arb(ak.denominator)
-                f_kb = ak_a.log() / (arb(2 * k * b) * LN2)
-                w_a = ONE - ONE / arb(k)
-                f_lb = ((ONE + z_a).log() / LN2 - HALF * w_a).max(
-                    HALF * (ONE + z_a * z_a).log() / LN2
-                )
-                if not (f_kb + arb('1e-50') >= f_lb):
+                # Exact zero-tolerance rational polynomial forms of Clause (a):
+                #   diagonal:   A_(k,b)(z) > (1 + z^2)^(k b)
+                #   mean-shift: 2^(b(k - 1)) A_(k,b)(z) >= (1 + z)^(2 k b)
+                diag_ok = ak > (1 + zf * zf) ** (k * b)
+                mean_ok = (1 << (b * (k - 1))) * ak >= (1 + zf) ** (2 * k * b)
+                if not (diag_ok and mean_ok):
                     ok_lb = False
     chk.check(
-        'Clause (a) exact finite-b check F_(k,b)(z) >= F^(lb)(z; 1 - 1/k) for b<=4',
+        'Clause (a) exact zero-tolerance finite-b check F_(k,b)(z) >= F^(lb)(z; 1 - 1/k) for b<=4',
         ok_lb,
     )
 
-    # Cross-check Phi(q0; w) across all three regimes against numerical minimization + convexity
+    # Cross-check Phi(q0; w) across all three regimes (z_c <= z_1, z_1 < z_c < z_2,
+    # and interior z_c >= z_2) against numerical minimization + strict convexity chord.
+    # At a_0 = 2/5, exact thresholds are w_1 ~= 0.925484 and w_2 ~= 0.980490.
     a0_25 = arb(2) / arb(5)
     q0_25 = (P0 - a0_25) / (ONE - a0_25)
     hq_25 = h2_arb_pt(q0_25)
+    z1_25 = q0_25 / (ONE - q0_25)
+    z2_25 = z1_25.sqrt()
     q0_f = float(q0_25.mid())
+    w_grid = (
+        Fraction(0),
+        Fraction(1, 5),
+        Fraction(1, 2),
+        Fraction(4, 5),
+        Fraction(9, 10),
+        Fraction(93, 100),
+        Fraction(19, 20),
+        Fraction(97, 100),
+        Fraction(99, 100),
+        Fraction(1),
+    )
     phi_ok = True
-    for w_num in (0, 2, 5, 8, 9, 10):
-        w_a = arb(w_num) / arb(10)
-        w_f = w_num / 10.0
+    branch_hits = {'b1': 0, 'b2': 0, 'b3': 0}
+    for wf_frac in w_grid:
+        w_a = arb(wf_frac.numerator) / arb(wf_frac.denominator)
+        w_f = float(wf_frac)
         val_arb = phi_tilted_arb(q0_25, w_a)
-        if not (val_arb <= (ONE - HALF * w_a) * hq_25 + arb('1e-50')):
-            phi_ok = False
+        if wf_frac in (Fraction(0), Fraction(1)):
+            expected_end = hq_25 if wf_frac == 0 else HALF * hq_25
+            if not (val_arb.contains(expected_end) and expected_end.contains(val_arb)):
+                phi_ok = False
+        else:
+            # Strict convexity chord inequality for interior w in (0, 1) (zero tolerance)
+            if not (val_arb < (ONE - HALF * w_a) * hq_25):
+                phi_ok = False
+            c_w = (arb(2) ** w_a) - ONE
+            zc = c_w / (ONE + (ONE - c_w * c_w).sqrt())
+            if zc <= z1_25:
+                branch_hits['b1'] += 1
+            elif z1_25 < zc < z2_25:
+                branch_hits['b2'] += 1
+                # Strict Legendre gap over max(H_2 - w/2, H_2/2) on the middle branch
+                if not (val_arb > (hq_25 - HALF * w_a).max(HALF * hq_25)):
+                    phi_ok = False
+            elif zc >= z2_25:
+                branch_hits['b3'] += 1
+            else:
+                phi_ok = False
         res = minimize_scalar(
             lambda u, wf=w_f: (
                 max(
@@ -116,13 +175,46 @@ def check_clause_a_finite(chk: Checker) -> None:
             ),
             bounds=(-8.0, 4.0),
             method='bounded',
+            options={'xatol': 1e-12},
         )
         if abs(float(val_arb.mid()) - float(res.fun)) > 1e-8:
             phi_ok = False
+
+    # Verify two-sided soundness of phi_tilted_arb on a ball straddling w_1, and loud
+    # failure on out-of-domain inputs.
+    w1_exact = ((ONE + z1_25) ** 2 / (ONE + z1_25 * z1_25)).log() / LN2
+    eps = arb(1) / arb(1000)
+    w_straddle = (w1_exact - eps / arb(2)).union(w1_exact + eps)
+    hull_val = phi_tilted_arb(q0_25, w_straddle)
+    pt_lo = phi_tilted_arb(q0_25, w1_exact - eps / arb(4))
+    pt_mid = phi_tilted_arb(q0_25, w1_exact + eps / arb(2))
+    pt_hi = phi_tilted_arb(q0_25, w1_exact + eps)
+    # hull_val must enclose both Branch-1 and Branch-2 points inside w_straddle
+    straddle_ok = (
+        hull_val.contains(pt_lo)
+        and hull_val.contains(pt_mid)
+        and hull_val.contains(pt_hi)
+        and bool(pt_lo > pt_mid > pt_hi)
+    )
+    out_of_domain_raised = False
+    try:
+        phi_tilted_arb(q0_25, ZERO.union(arb(1) / arb(100)))
+    except ValueError:
+        out_of_domain_raised = True
+
+    all_regimes_hit = (
+        branch_hits['b1'] >= 1 and branch_hits['b2'] >= 1 and branch_hits['b3'] >= 1
+    )
     floor2_25 = (ONE - a0_25) * hq_25 / (arb(2) - hq_25)
     chk.check(
-        'Clause (a)-(b) Phi(q_0; w) 3-branch formula, convexity chord, and Floor_2(2/5)',
-        phi_ok and bool(arb('0.555421300378') < floor2_25 < arb('0.555421300379')),
+        'Clause (a)-(b) Phi(q_0; w) 3-branch formula '
+        f'(hits b1={branch_hits["b1"]}, b2={branch_hits["b2"]}, b3={branch_hits["b3"]}), '
+        'straddling-ball enclosure, convexity chord, and Floor_2(2/5)',
+        phi_ok
+        and all_regimes_hit
+        and straddle_ok
+        and out_of_domain_raised
+        and bool(arb('0.555421300378') < floor2_25 < arb('0.555421300379')),
     )
 
 

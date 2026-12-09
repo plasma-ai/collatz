@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/div/corset_pivot_enemy_form_l534
 desc: |
-  Approaches to the mechanism L534's capacity fence demands: a
-  non-counting, cross-scale argument forcing block-entry sparsity
-  R_j = O(2^j/(j^2 (log j)^{1+eps})), since the up-entry count ceiling
-  alone leaves a divergent j/18 envelope. The one lead reads Tao's
-  entropy decrement argument as a published mechanism of that shape,
-  with the return-gap pin as the candidate per-entry information cost
-  and L31's limit-measure frame as the setting; no Collatz analog of
-  its cross-scale transport is recorded in-tree.
+  Approaches to L534's capacity-fence demand: a non-counting, cross-scale
+  argument forcing block-entry sparsity R_j = O(2^j/(j^2 (log
+  j)^{1+eps})), since up-entry count ceilings leave a divergent j/18
+  envelope. One lead reads Tao's entropy decrement as a published
+  mechanism of that shape, with return-gap pin as candidate per-entry cost
+  in L31's limit-measure frame; no Collatz cross-scale transport analog is
+  recorded in-tree.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/corset_pivot_enemy_form_l534

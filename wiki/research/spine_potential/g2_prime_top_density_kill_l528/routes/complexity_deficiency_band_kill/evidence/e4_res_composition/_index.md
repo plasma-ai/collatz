@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-10-03T03:00:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill/evidence/e4_res_composition
@@ -50,3 +50,6 @@ horizons and an interior bit-flip mutation control; exit 0 = green),
 The finite complexity table (`p(8..32) = 26/101/190/308`, saturated
 across horizons) is data only and proves no asymptotic ceiling; the
 composition dies one hypothesis earlier, on the profile.
+`lane_a_probe.py` is enrolled as `# evidence: entry`; run it from the
+repository root with
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill/evidence/e4_res_composition/lane_a_probe.py`.

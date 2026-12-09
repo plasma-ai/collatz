@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_proof
@@ -202,7 +202,7 @@ $$
      $1 + \sum_{i < r} e_i \le 0.26 h + 1 \le h - 1$ shortcut parity bits, so
      by the parity bijection on the $2^{h-2}$ odd integers in $[2^{h-1}, 2^h)$
      (since $T^m(u + 2^m) = T^m(u) + 3^{o_m(u)}$ preserves the first $m$
-     parities and maps $\mathbb{Z}/2^m\mathbb{Z}$ bijectively onto $\{0,1\}^m$),
+     parities and maps $\mathbb{Z}/2^m\mathbb{Z}$ bijectively onto $\{0,1\}^m$; the parity-vector residue bijection and affine shift law of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]] and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], attribution only),
      the bad fraction equals the i.i.d. $\mathrm{Geom}(1/2)$ tail probability
      $O_\varepsilon(2^{-c_\varepsilon h})$ ($c_\varepsilon > 0$ by Chernoff on
      $\mathbb{E}[e^{u(e_1 - 2)}] = e^{-u}/(2 - e^u)$). On a good block from

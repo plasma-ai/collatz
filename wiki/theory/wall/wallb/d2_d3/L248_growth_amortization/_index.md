@@ -103,7 +103,7 @@ status: proved
 tier: 0
 depends_on: [L196, L200, L247, L558, L559]
 created: 2026-07-24T03:00:00Z
-updated: 2026-10-07T22:44:06Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d2_d3/L248_growth_amortization
@@ -171,8 +171,9 @@ covers adaptive/amortized schedules with k(x) <= K_max BOUNDED, via a
 sign dichotomy whose B1 > 0 case needs every window to end INSIDE the
 climb at trailing-ones depth t - k + 1, whose B0 > 0 case likewise
 needs bounded windows ending at depth t - k + 1 past the DESC entry,
-and whose two remaining cases spend the sign of alpha; that
-proposition is prose-level per its own closing note. At growing k both hypotheses fail: the horizon window
+and whose two remaining cases spend the sign of alpha; that proposition
+is proved in `Collatz.L167.claim` (axiom-audited, tier 0 without a
+fidelity audit). At growing k both hypotheses fail: the horizon window
 rides THROUGH the entire climb
 ([[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|L558]]:
 the JUMP_X1 `x+1` read is +1 while its full vector is class-dependent),

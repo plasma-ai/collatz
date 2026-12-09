@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-10-19T07:42:38Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity
@@ -71,14 +71,13 @@ by explicit matching enumeration at m <= 6, the gcd law with the
 (11, 4) = 23 instance and depth-3 coprimality, the closed forms and
 the W2S anchor. Deterministic, stdlib only, exit 0 iff all pass.
 
-[[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to the L618 dossier (tier 0; its non-author audit
-returned refuted-as-stated, repairs open): a one-page Dirichlet-only
-derivation of the two-sided growth law for the normalized depth-m
-cofactor K_{r,j} -- the T-form statement of record (factor-two
-bracket, c <= 4), the F-cap ledger form as its equivalent dual, the
-exact valuation law (v_2 = 0, v_3 = q_r [m even]), and falsifier
-fixtures (the m = 8 j = 11 four-bit margin, the (14,11) wall).
-Independent 135-pair exact re-derivation GREEN, zero exceptions.
+[[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]: Candidate addendum to L618 (tier 0; non-author audit returned
+refuted-as-stated, repairs open): one-page Dirichlet-only derivation of the
+two-sided growth law for normalized depth-m cofactor K_{r,j} — T-form
+statement (factor-two bracket, c <= 4), equivalent F-cap dual, exact
+valuation law (v_2 = 0, v_3 = q_r for even m), and falsifier fixtures (m =
+8, j = 11 four-bit margin; (14,11) wall). Independent 135-pair exact
+re-derivation passed with zero exceptions.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L618 size-law
 addendum (batch subject 5, frozen on 2026-07-31) — refuted-as-stated

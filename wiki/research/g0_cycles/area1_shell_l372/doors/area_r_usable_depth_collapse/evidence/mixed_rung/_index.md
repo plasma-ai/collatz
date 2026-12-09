@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/mixed_rung
@@ -35,3 +35,7 @@ planted controls); per_site_certificate.py certifies every letter-valid
 site; independent_audit.py rebuilds the j <= 8 census sharing no code
 with census.py; kill_tests.py runs bar item 7's five mechanical kill
 tests against the recorded artifacts.
+
+The Python scripts in this subdirectory are archived research probes with
+no standalone `main.py` or `# evidence: entry` declaration and are not
+invoked by the parent `evidence/main.py` or `collatz evidence`.

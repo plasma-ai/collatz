@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-24T21:23:56Z
-updated: 2026-10-24T21:23:56Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of positive completions preserving finite pd labels
@@ -26,7 +26,7 @@ C(v)=sum_(i odd in v) 2^i 3^(O_v-O_(i+1)).          (1)
 
 Induction on the word shows that exactly one residue modulo 2^L
 realizes it. That residue is `-C(v)3^(-O_v)` modulo 2^L: at the next
-step the two possible residue lifts produce opposite endpoint parities.
+step the two possible residue lifts produce opposite endpoint parities. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 Apply this to `v=w0^c`. Replacing its zero residue by the modulus leaves
 the prefix unchanged and ensures positivity. In all cases
 `n<=(q+1)2^(M+c)`.

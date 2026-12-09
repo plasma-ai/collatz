@@ -4,7 +4,7 @@ desc: Exact phase rectangles, paid rational-parameter polynomial witnesses, join
 tags: []
 sources: []
 created: 2026-10-26T23:01:58Z
-updated: 2026-10-30T00:18:45Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/proportional_gap/evidence
@@ -1078,7 +1078,7 @@ Required inputs live in `assets/scalar_fibers/`:
 
 The gzip files contain ordinary JSON exact integers or rationals, without
 result digests or private paths. Required binary assets over 1 MB have exact
-Git LFS entries. The checker also consumes the previously held original
+Git LFS entries. The checker also consumes the retained original
 $h=12$ pair in `assets/phase_polynomial/paid_pair_h12_a3.json`; its role is
 to identify the two fixed input lines and scalar directions.
 

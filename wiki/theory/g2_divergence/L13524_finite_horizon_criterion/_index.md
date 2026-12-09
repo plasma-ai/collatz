@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13524_finite_horizon_criterion
 desc: |
-  Count the n <= X that reach, within 10.46 log n steps, a value y >= 3
-  that stays at or above y for kappa log n further steps. If this count
-  is o(X) along one sequence, every orbit reaches 1; with strict
-  inequality, no orbit is unbounded. Conditional on Theorem 1.3 of
-  Lau's preprint, whose formal statement a local Lean build checked.
-  With no hypothesis: the part of the count with witness time below
-  alpha log n saves a power for every alpha < 3/log(4/3), the time at
-  which a typical orbit has come down; and the starts whose orbit stays
-  above a power of log n up to a witness number O(X (log X)^(-A)). The
-  converses are the separate claims L13525 and L13526.
+  Count n <= X reaching within 10.46 log n steps a value y >= 3 staying >= y
+  for kappa log n further steps: o(X) along one sequence implies every orbit
+  reaches 1 (strict inequality excludes unbounded orbits), conditional on
+  Lau's Theorem 1.3 (formal statement checked in a local Lean build).
+  Unconditionally, witnesses before alpha log n save a power for alpha <
+  3/log(4/3), and starts staying above a log power up to a witness number O(X
+  (log X)^(-A)). Converses are L13525 and L13526.
 tags: []
 sources:
   - Kenny Lau, Explicit positive lower density for the Collatz Conjecture,
@@ -44,7 +41,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13523, L13528]
 created: 2026-12-01T07:38:08Z
-updated: 2026-12-07T09:15:13Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13524_finite_horizon_criterion

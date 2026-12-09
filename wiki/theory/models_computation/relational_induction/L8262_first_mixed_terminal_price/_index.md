@@ -8,7 +8,7 @@ tier: 0
 lean: Collatz.L8262.claim
 depends_on: [L8242, L8258, L8261]
 created: 2026-10-28T00:00:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/relational_induction/L8262_first_mixed_terminal_price
@@ -52,3 +52,10 @@ pins, and no independent whole-statement fidelity audit of that declaration is
 retained (no report, grade or decision record naming its subject date, paths,
 scope and verdict), so the card is author-recorded (tier 0). No independent
 review is claimed.
+
+## Roadmap
+
+The stated first mixed-state contraction original-price bound is closed at author standing (tier 0), with `Collatz.L8262.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Cover the remaining exits and post-return boundaries in [[research/models_computation/relational_induction/guard_completion/_index|the guard-completion sketch]].

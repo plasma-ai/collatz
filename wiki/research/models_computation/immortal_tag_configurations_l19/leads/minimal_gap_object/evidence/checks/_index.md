@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T10:39:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/checks
@@ -50,3 +50,7 @@ The probes are exact-arithmetic programs, one file per named check,
 and each load-bearing probe is paired with a mutation audit that
 reruns it in planted-fault modes and must exit nonzero — a probe
 counts only while its detection power is demonstrated.
+
+These thirteen scripts have no standalone `main.py` or `# evidence: entry`
+declaration here; the parent `evidence/main.py` runs them as its decision
+battery (`five_class_floor_check.py` is omitted under `--quick`).

@@ -16,7 +16,7 @@ tier: 0
 depends_on:
   - L5368
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T09:42:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5375_irreducible_stochastic_phase_obstruction
@@ -46,3 +46,7 @@ column by a diagonal rescaling, giving the same conclusion. A reducible
 aggregate phase, a critical or larger mean remainder, or a phase
 without that common fixed column is outside the statement. The
 existence of a strict certificate in those classes remains open here.
+
+## Roadmap
+
+The stated jointly irreducible stochastic-phase obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving reducible aggregate phases, critical or expanding mean remainders, and phases without a positive common fixed column remains open.

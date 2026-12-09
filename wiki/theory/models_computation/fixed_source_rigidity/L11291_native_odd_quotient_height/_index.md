@@ -9,7 +9,7 @@ statement: "For each (p,q,c0) in {(9,8,0),(243,128,106),(2187,2048,0)}, suppose 
 status: open
 depends_on: ["L11287", "L11288"]
 created: 2026-10-29T07:00:00Z
-updated: 2026-10-29T07:24:30Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # L11291: eventual paid odd-quotient height at a native source
@@ -31,4 +31,4 @@ The [[research/models_computation/source_arithmetic_tools/rigidity/evidence/_ind
 
 ## Roadmap
 
-The assertion would contradict [[theory/models_computation/fixed_source_rigidity/L11288_paid_odd_quotient_norm/_index|L11288's exact floor mu>=2^K]] at any fixed s and unbounded d. Conversely absence of all the stated native scalar sources makes it vacuous. It therefore retains the hardness of those language exclusions; it is not a referee-confirmed weaker keystone. The [[theory/models_computation/fixed_source_rigidity/L11287_unit_contact_conductor/_index|cofinal selector supplies the eligible orders and full primitive conductor]], not this norm estimate. L11284 is the alternative module-remainder height statement on the native u domain. An all-y extension without native cosets would be a stronger comparison and is not part of either filed claim. For a full-conjecture consumer restrict to actual guarded native histories and retain admissible generation, original-source credit and occurrence. No implication from C to an unguarded broader system is asserted. The [[research/models_computation/source_arithmetic_tools/rigidity/quotient_height|editable height sketch states the tested repairs and next coefficient problem]].
+The assertion would contradict [[theory/models_computation/fixed_source_rigidity/L11288_paid_odd_quotient_norm/_index|L11288's exact floor mu>=2^K]] at any fixed s and unbounded d. Conversely absence of all the stated native scalar sources makes it vacuous. It therefore retains the hardness of those language exclusions; it is not an independently confirmed weaker keystone. The [[theory/models_computation/fixed_source_rigidity/L11287_unit_contact_conductor/_index|cofinal selector supplies the eligible orders and full primitive conductor]], not this norm estimate. L11284 is the alternative module-remainder height statement on the native u domain. An all-y extension without native cosets would be a stronger comparison and is not part of either filed claim. For a full-conjecture consumer restrict to actual guarded native histories and retain admissible generation, original-source credit and occurrence. No implication from C to an unguarded broader system is asserted. The [[research/models_computation/source_arithmetic_tools/rigidity/quotient_height|editable height sketch states the tested repairs and next coefficient problem]].

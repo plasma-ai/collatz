@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:11:16Z
-updated: 2026-10-07T21:32:45Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L260 (schedule rigidity)
@@ -49,7 +49,7 @@ Induction on l: for l = 1 it is the parity itself; for the step,
 fixing the first letter halves the residue class (the letter reads
 r mod 2, and T maps the class {r, r + 2^l} mod 2^{l+1} onto a full
 residue class mod 2^l, injectively per branch since both branches of
-T are injective affine maps with denominator 2). Hence the set of
+T are injective affine maps with denominator 2). (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Hence the set of
 2-adic points realizing a fixed infinite word is a nested
 intersection of single residue classes mod 2^l — at most one point.
 

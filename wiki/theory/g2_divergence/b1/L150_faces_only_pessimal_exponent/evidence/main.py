@@ -45,9 +45,12 @@ Runtime: ~0.3 s (--quick), ~1.5 s (default = full; the cost is the
 census range N = 10^6 for legs 2-3).
 """
 
+from __future__ import annotations
+
 import decimal
 import sys
 from fractions import Fraction
+from itertools import pairwise
 
 from tools import Checker, evidence_parser
 
@@ -56,78 +59,100 @@ from tools import Checker, evidence_parser
 BRACKET_PRECISION = 80
 
 
-def power_bracket(base_num, base_den, p, q):
-    """Exact rationals lo < (base_num/base_den)^(p/q) < hi, PROVED by
-    exact q-th powering; the decimal seed only proposes candidates."""
+def power_bracket(
+    base_num: int, base_den: int, p: int, q: int
+) -> tuple[Fraction, Fraction]:
+    """Return exact rationals lo < (base_num/base_den)^(p/q) < hi.
+
+    PROVED by exact q-th powering; the decimal seed only proposes candidates.
+    """
     decimal.getcontext().prec = BRACKET_PRECISION + 20
-    den = 10 ** BRACKET_PRECISION
+    den = 10**BRACKET_PRECISION
     seed = (decimal.Decimal(base_num) / decimal.Decimal(base_den)) ** (
-        decimal.Decimal(p) / q)
+        decimal.Decimal(p) / q
+    )
     center = int(seed * den)
     lo, hi = Fraction(center - 3, den), Fraction(center + 3, den)
     target = Fraction(base_num, base_den) ** p
-    assert 0 < lo and lo ** q < target < hi ** q, (base_num, p, q)
+    if not (lo > 0 and lo**q < target < hi**q):
+        raise RuntimeError(
+            f'power bracket failed for ({base_num}/{base_den})^({p}/{q})'
+        )
     return lo, hi
 
 
-def mass_bracket(numerator_exponents, p, q):
-    """Exact rational [lo, hi] containing
+def mass_bracket(
+    numerator_exponents: tuple[int, ...], p: int, q: int
+) -> tuple[Fraction, Fraction]:
+    """Return exact rational [lo, hi] containing M(p/q).
+
     M(p/q) = 3^(p/q) * (sum of z^e) / (1 - z^6), z = 2^(-p/q), for
     the placement whose per-period surviving exponents are given.
     M is increasing in both placeholders (z and 3^theta) separately,
-    so endpoint substitution is sound."""
+    so endpoint substitution is sound.
+    """
     z_lo, z_hi = power_bracket(1, 2, p, q)
     t_lo, t_hi = power_bracket(3, 1, p, q)
-    lo = t_lo * sum(z_lo ** e for e in numerator_exponents) / (1 - z_lo ** 6)
-    hi = t_hi * sum(z_hi ** e for e in numerator_exponents) / (1 - z_hi ** 6)
+    lo = t_lo * sum(z_lo**e for e in numerator_exponents) / (1 - z_lo**6)
+    hi = t_hi * sum(z_hi**e for e in numerator_exponents) / (1 - z_hi**6)
     return lo, hi
 
 
-KILL_SMALLEST = (4, 6)    # f_1: kill-{2, 8, 14, ...}, the claim's f
-KILL_MIDDLE = (2, 6)      # f_2: kill-{4, 10, 16, ...}
-KILL_LARGEST = (2, 4)     # f_3: kill-{6, 12, 18, ...}
-STRUCK_FMIN = (6, 8)      # the struck rider recipe -- NOT a placement
+KILL_SMALLEST = (4, 6)  # f_1: kill-{2, 8, 14, ...}, the claim's f
+KILL_MIDDLE = (2, 6)  # f_2: kill-{4, 10, 16, ...}
+KILL_LARGEST = (2, 4)  # f_3: kill-{6, 12, 18, ...}
+STRUCK_FMIN = (6, 8)  # the struck rider recipe -- NOT a placement
 
 THETA_BRACKET_LO = (407, 1024)
 THETA_BRACKET_HI = (51, 128)
 QUESTION_POINTS = ((27, 64), (21, 32))
 
 
-def check_mass_certificates(checker):
-    """Leg 1: claims (2)-(3) as exact bracket certificates."""
+def check_mass_certificates(checker: Checker) -> None:
+    """Check leg 1: claims (2)-(3) as exact bracket certificates."""
     lo, _ = mass_bracket(KILL_SMALLEST, *THETA_BRACKET_LO)
-    checker.check('claim (2): M(407/1024) > 1.0023 > 1 (certified lower '
-                  'bracket, the _proof.md margin)',
-                  lo > Fraction(10023, 10000))
+    checker.check(
+        'claim (2): M(407/1024) > 1.0023 > 1 (certified lower '
+        'bracket, the _proof.md margin)',
+        lo > Fraction(10023, 10000),
+    )
     _, hi = mass_bracket(KILL_SMALLEST, *THETA_BRACKET_HI)
-    checker.check('claim (2): M(51/128) < 0.9993 < 1 (certified upper '
-                  'bracket, the _proof.md margin)',
-                  hi < Fraction(9993, 10000))
+    checker.check(
+        'claim (2): M(51/128) < 0.9993 < 1 (certified upper '
+        'bracket, the _proof.md margin)',
+        hi < Fraction(9993, 10000),
+    )
     _, hi2764 = mass_bracket(KILL_SMALLEST, 27, 64)
-    checker.check('claim (3): M(27/64) < 0.9293 < 1',
-                  hi2764 < Fraction(9293, 10000))
+    checker.check('claim (3): M(27/64) < 0.9293 < 1', hi2764 < Fraction(9293, 10000))
     _, hi2132 = mass_bracket(KILL_SMALLEST, 21, 32)
-    checker.check('claim (3): M(21/32) < 0.50022 < 0.5003 (factor-2 miss)',
-                  hi2132 < Fraction(50022, 100000))
+    checker.check(
+        'claim (3): M(21/32) < 0.50022 < 0.5003 (factor-2 miss)',
+        hi2132 < Fraction(50022, 100000),
+    )
 
 
 # ------------------------------------------------- backward-step algebra
 
-def admissible_shifts(w, k_max):
-    """Shifts k <= k_max whose backward odd step from w lands on a
-    positive odd integer: n = (2^k w - 1)/3 in Z_{>=1}, n odd."""
+
+def admissible_shifts(w: int, k_max: int) -> list[int]:
+    """Return shifts k <= k_max whose backward odd step lands on a positive odd int.
+
+    That is, n = (2^k w - 1)/3 in Z_{>=1}, n odd.
+    """
     out = []
     for k in range(1, k_max + 1):
-        n, rem = divmod(2 ** k * w - 1, 3)
+        n, rem = divmod(2**k * w - 1, 3)
         if rem == 0 and n >= 1 and n % 2 == 1:
             out.append(k)
     return out
 
 
-def check_realization(checker, n_max, k_max=9):
-    """Legs 2-3: Lemma 1 (menus start at 1 or 2, step 2 -- never at 4)
-    and Lemma 2 (predecessors step by +1 mod 3; one sterile per
-    triple) over every fertile odd w <= n_max."""
+def check_realization(checker: Checker, n_max: int, k_max: int = 9) -> None:
+    """Check legs 2-3: Lemma 1 and Lemma 2 over every fertile odd w <= n_max.
+
+    Verifies menus start at 1 or 2 with step 2 (never at 4) and predecessors
+    step by +1 mod 3 with one sterile per triple.
+    """
     menus_ok = phase_ok = True
     for w in range(1, n_max + 1, 2):
         if w % 3 == 0:
@@ -138,71 +163,92 @@ def check_realization(checker, n_max, k_max=9):
         k0 = 1 if w % 3 == 2 else 2
         if menu != list(range(k0, k_max + 1, 2)):
             menus_ok = False
-        preds = [(2 ** k * w - 1) // 3 for k in menu]
-        if any((b - a) % 3 != 1 for a, b in zip(preds, preds[1:])):
+        preds = [(2**k * w - 1) // 3 for k in menu]
+        if any((b - a) % 3 != 1 for a, b in pairwise(preds)):
             phase_ok = False
         for j in range(len(preds) - 2):
-            if sum(1 for n in preds[j:j + 3] if n % 3 == 0) != 1:
+            if sum(1 for n in preds[j : j + 3] if n % 3 == 0) != 1:
                 phase_ok = False
-    checker.check(f'Lemma 1: menus are k0 + 2Z, k0 in {{1, 2}} by w mod 3, '
-                  f'never start-4 (fertile odd w <= {n_max})', menus_ok)
-    checker.check(f'Lemma 2: predecessors step +1 mod 3, exactly one '
-                  f'sterile per consecutive triple (w <= {n_max})', phase_ok)
+    checker.check(
+        f'Lemma 1: menus are k0 + 2Z, k0 in {{1, 2}} by w mod 3, '
+        f'never start-4 (fertile odd w <= {n_max})',
+        menus_ok,
+    )
+    checker.check(
+        f'Lemma 2: predecessors step +1 mod 3, exactly one '
+        f'sterile per consecutive triple (w <= {n_max})',
+        phase_ok,
+    )
 
 
 # --------------------------------------------------- placement structure
 
-def check_placements(checker):
-    """Legs 4-6: the placement inventory, termwise minimality of
-    kill-smallest, the struck recipe's non-membership and its
-    consequence control, and the supercritical alternatives."""
+
+def check_placements(checker: Checker) -> None:
+    """Check legs 4-6: placement inventory, minimality, and alternatives.
+
+    Checks termwise minimality of kill-smallest, the struck recipe's
+    non-membership and its consequence control, and supercritical alternatives.
+    """
     placements = {KILL_SMALLEST, KILL_MIDDLE, KILL_LARGEST}
-    checker.check('the three 2-of-3 placements survive as {4,6}, {2,6}, '
-                  '{2,4} per period; struck z^6+z^8 is NOT one of them',
-                  len(placements) == 3 and STRUCK_FMIN not in placements)
+    checker.check(
+        'the three 2-of-3 placements survive as {4,6}, {2,6}, '
+        '{2,4} per period; struck z^6+z^8 is NOT one of them',
+        len(placements) == 3 and STRUCK_FMIN not in placements,
+    )
 
     # termwise minimality at every bracket rational used in leg 1
     minimal = True
-    for p, q in (THETA_BRACKET_LO, THETA_BRACKET_HI) + QUESTION_POINTS:
+    for p, q in (THETA_BRACKET_LO, THETA_BRACKET_HI, *QUESTION_POINTS):
         for z in power_bracket(1, 2, p, q):
-            f1 = z ** 4 + z ** 6
-            f2 = z ** 2 + z ** 6
-            f3 = z ** 2 + z ** 4
+            f1 = z**4 + z**6
+            f2 = z**2 + z**6
+            f3 = z**2 + z**4
             if not f1 < f2 < f3:
                 minimal = False
-    checker.check('Lemma 3: kill-smallest numerator is the strict termwise '
-                  'minimum at every certificate rational', minimal)
+    checker.check(
+        'Lemma 3: kill-smallest numerator is the strict termwise '
+        'minimum at every certificate rational',
+        minimal,
+    )
 
     # alternative placements supercritical at all three question points
-    margins = {KILL_MIDDLE: (Fraction(140, 100), Fraction(102, 100),
-                             Fraction(146, 100)),
-               KILL_LARGEST: (Fraction(166, 100), Fraction(124, 100),
-                              Fraction(173, 100))}
+    margins = {
+        KILL_MIDDLE: (Fraction(140, 100), Fraction(102, 100), Fraction(146, 100)),
+        KILL_LARGEST: (Fraction(166, 100), Fraction(124, 100), Fraction(173, 100)),
+    }
     points = (QUESTION_POINTS[0], QUESTION_POINTS[1], THETA_BRACKET_HI)
     for exponents, floors in margins.items():
         for (p, q), floor in zip(points, floors):
             lo, _ = mass_bracket(exponents, p, q)
-            checker.check(f'any-placement floor: M_{exponents}({p}/{q}) > '
-                          f'{float(floor)} > 1 (supercritical)', lo > floor)
+            checker.check(
+                f'any-placement floor: M_{exponents}({p}/{q}) > '
+                f'{float(floor)} > 1 (supercritical)',
+                lo > floor,
+            )
 
     # consequence control: the struck recipe is far subcritical at the
     # certified bracket's lower end
     _, hi = mass_bracket(STRUCK_FMIN, *THETA_BRACKET_LO)
-    checker.check('control: struck f_min recipe is subcritical at 407/1024 '
-                  '(M_fmin < 0.6) -- the strike was consequential',
-                  hi < Fraction(6, 10))
+    checker.check(
+        'control: struck f_min recipe is subcritical at 407/1024 '
+        '(M_fmin < 0.6) -- the strike was consequential',
+        hi < Fraction(6, 10),
+    )
 
 
 # ----------------------------------------------------------------- main
 
-def main():
+
+def main() -> int:
+    """Run all L150 verification checks."""
     arguments = evidence_parser(
         'Verify L150: faces-only pessimal exponent bracket, the NOs, the '
         'realization and phase lemmas, and the placement structure.'
     ).parse_args()
     checker = Checker()
     check_mass_certificates(checker)
-    n_max = 10 ** 4 if arguments.quick else 10 ** 6
+    n_max = 10**4 if arguments.quick else 10**6
     check_realization(checker, n_max)
     check_placements(checker)
     return checker.finish()

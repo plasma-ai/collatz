@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: [L5511, L5513]
 created: 2026-10-28T00:05:00Z
-updated: 2026-10-28T00:13:15Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5514_terminal_window_guards
@@ -28,3 +28,7 @@ words for each identity are retained in [executable evidence](evidence/_index.md
 Standing is author-recorded only. The
 [[research/models_computation/recursive_source_guards/_coverage_compiler|coverage sketch]]
 still requires a rule for complementary guards of one fixed original.
+
+## Roadmap
+
+The stated terminal-window original guards and mergers are closed at author standing (tier 0; no independent review or Lean formalization). Constructing a rule covering complementary guards of one fixed original in [[research/models_computation/recursive_source_guards/_coverage_compiler|the coverage sketch]] remains open.

@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T09:25:00Z
-updated: 2026-10-27T09:30:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # An all-length odd-step obstruction at repeated depth-two targets
@@ -59,3 +59,7 @@ uv run --no-sync python wiki/theory/g2_divergence/L4525_negative_shadow_pullback
 
 The finite replay checks first entry into $5$ or a complete disjoint
 signed cycle. It assumes no conjecture about all signed rational orbits.
+
+## Roadmap
+
+The stated negative-shadow pullback exclusion on all-depth-two runs is closed at author standing (tier 0; no independent review or Lean formalization). Constructing descent operations using profile changes, additional ternary divisibility, or extra odd steps in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/orbit_filter_descent/weighted_source_order|the weighted-source-order sketch]] remains open.

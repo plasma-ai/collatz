@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/smooth_flow
@@ -27,15 +27,13 @@ the adaptive interval cover that certifies L178's upper bound. The
 machinery exists; no consumer yet needs the upper side for the
 undeformed map.
 
-[[research/wall/smooth_flow/stage2_annihilation_test_l178/_index|stage2_annihilation_test_l178/]]: L178 exhibits a slope-faithful deformation f_h* with connection
-modulus osc(E_h*) <= 0.000249547, below L171's certified floor, so
-the modulus is annihilable (interpolation decoration, not integer
-data). The one door asks if the infimum of osc(E[f_h]) over the
-slope-faithful family is exactly 0: the exact annihilator's Chebyshev
-truncations have float-estimated (uncertified) moduli decaying
-geometrically; missing is a continuity lemma for the Koenigs
-linearizers along the family, or a certified rung ladder with
-bounds -> 0.
+[[research/wall/smooth_flow/stage2_annihilation_test_l178/_index|stage2_annihilation_test_l178/]]: L178 exhibits slope-faithful deformation f_h* with connection modulus
+osc(E_h*) <= 0.000249547, below L171's certified floor, proving modulus
+annihilable (interpolation decoration, not integer data). One door asks
+whether inf osc(E[f_h]) over slope-faithful family is 0: exact
+annihilator's Chebyshev truncations show float-estimated geometric
+decay; missing is continuity of Koenigs linearizers along the family or
+a certified rung ladder -> 0.
 
 ***
 

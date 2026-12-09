@@ -1,16 +1,13 @@
 ---
 name: theory/g1_tower/L13539_alternating_ramp_exclusion
 desc: |
-  A self-contained proof that no positive integer follows the ramp with
-  run lengths 4j + 5 + (j mod 2) and single even steps, with a bound
-  for finite prefixes: a start that follows k runs has more than
-  k^2/65536 bits. The same at every slope and offset, for run lengths
-  c j + d + (j mod 2), with a limit bound. The exclusions themselves
-  were on file, on a published theorem. The proof is the mixed-grid
-  determinant of L3335 with column spacing two: a unique least term
-  gives its exact valuation, column differences give a common power of
-  the variable, and the valuation exceeds the height by a positive
-  multiple of the cube of the size.
+  Self-contained proof that no positive integer follows the ramp with run
+  lengths 4j + 5 + (j mod 2) and single even steps, with finite-prefix bound >
+  k^2/65536 bits after k runs, plus a limit bound for general ramps c j + d +
+  (j mod 2). The exclusions were already on file from a published theorem;
+  this proof uses L3335's mixed-grid determinant with column spacing 2, where
+  a unique least term fixes the valuation and exceeds height by a positive
+  cubic multiple of size.
 tags: []
 sources: []
 id: L13539
@@ -53,7 +50,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T10:31:27Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13539_alternating_ramp_exclusion

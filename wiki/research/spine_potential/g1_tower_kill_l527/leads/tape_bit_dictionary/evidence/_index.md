@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/evidence
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` (`python3 main.py`, about two minutes) runs
+`main.py` (`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/evidence/main.py`, about two minutes) runs
 `indep_dictionary.py 8 300`. Nothing in the checker reuses the design
 pass's construction: `R_N` is found by exhaustive search over residues
 mod `2^N` and its uniqueness is proved by the same search; `y_N` is the

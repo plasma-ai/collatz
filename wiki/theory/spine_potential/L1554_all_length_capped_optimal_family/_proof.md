@@ -4,7 +4,7 @@ desc: Complete integer-head reduction, a rederived signed reciprocal bound and t
 tags: []
 sources: []
 created: 2026-10-27T04:03:00Z
-updated: 2026-10-27T04:13:59Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L1554_all_length_capped_optimal_family/_proof
@@ -126,7 +126,7 @@ the endpoint M itself onto a cycle. Here is the complete reciprocal estimate for
 segments. Write S(x)=(3x-1)/2 at odd x and x/2 at even x. Its length-k
 parity words biject with residues modulo 2^k: the two lifts of a length-h
 residue differ at time h by the odd integer 3^a, so exactly one has either
-next parity. Represent the zero residue by 2^k. For an input n<=2^k with
+next parity. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Represent the zero residue by 2^k. For an input n<=2^k with
 a odd steps, positivity and the nonpositive additive term give
 
 ```text

@@ -52,6 +52,7 @@ Runtime: --quick < 1 s (42 checks; prefix caps shortened to
 (44 checks, stated caps 200/250/140). Exit 0 = all checks pass.
 """
 
+import sys
 from fractions import Fraction
 from math import factorial
 
@@ -147,8 +148,7 @@ def leg_a(tag, x0, pmax):
     checker.check(
         f'A2 [{tag}] packing cap on data: P_m^6 <= e_lo^3 m for every '
         'm <= p (lower enclosure, so the confirmation is certified)',
-        all(max(Fraction(3 ** j, 1 << S[j]) for j in range(m)) ** 6
-            <= E_LO ** 3 * m for m in range(1, p + 1)))
+        all((y[m] / x0) ** 6 <= E_LO ** 3 * m for m in range(1, p + 1)))
     maxR = Fraction(0)
     ok3 = ok5 = True
     maxx = 0
@@ -381,8 +381,8 @@ def main():
     b3_truncation(tks)
     b4_confrontation(tks, pks)
     b5_soundness(tks)
-    checker.summary()
+    return checker.finish()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

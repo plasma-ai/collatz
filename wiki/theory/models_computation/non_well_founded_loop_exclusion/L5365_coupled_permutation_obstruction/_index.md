@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T01:30:00Z
-updated: 2026-10-27T01:46:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5365_coupled_permutation_obstruction
@@ -177,3 +177,7 @@ All comparisons come from finite positive integers. The alignment
 result excludes a proposed supplier, rather than supplying an order
 for any of those systems. General sparse matrices with both binary
 ranks at least two remain a separate construction problem.
+
+## Roadmap
+
+The stated coupled three-coordinate permutation obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Constructing or obstructing general sparse matrix loop potentials with both binary ranks at least two in [[research/models_computation/non_well_founded_loop_exclusion/_index|the loop-exclusion construction]] remains open.

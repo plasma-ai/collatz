@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-10-07T22:39:47Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L539_chain_suffix_visit_cap/evidence
@@ -20,7 +20,7 @@ updated: 2026-10-07T22:39:47Z
 
 ***
 
-Run `python3 main.py --quick` from this folder.  Runtime is below one second.
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L539_chain_suffix_visit_cap/evidence/main.py` (or `--quick`). Runtime is below one second.
 The \(2^{0.9501j+o(j)}\) cap and the classification of window classes are
 L539's own statement, quoted at author-recorded standing; the leg checks only
 their displayed summability arithmetic.

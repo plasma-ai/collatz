@@ -1,18 +1,13 @@
 ---
 name: theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors
 desc: |
-  Wholly zero-import height slopes for substitution and
-  stretched-exponential Collatz gap itineraries: computable effective slope
-  for every uniform and growing primitive substitution, Two-Place
-  Nonvanishing Lemma and universal slope >= 1/(2 log_2 3) =
-  0.315464876785... > 3/10 for all two-state uniform substitutions,
-  explicit slopes for Rudin-Shapiro and Baum-Sweet (>= 20019/90200
-  joint, > 1/4 fixed gaps), all-difference Paperfolding (> 1/6),
-  Leech (> 1/10, > 3/50), Fibonacci (> 7/25), and Tribonacci (> 1/6),
-  co-countable transcendence and knife-edge theta = 1/2 irrationality
-  and slope > 1/16 for floor(exp(4 sqrt(j))), plus adaptive
-  polynomial-filter obstruction and exact 2^20-depth lattice certificates for j^3
-  and unscaled theta = 1/2, 1/3.
+  Zero-import height slopes for substitution and stretched-exponential Collatz
+  gap itineraries: computable slope for uniform/growing primitive
+  substitutions; universal slope >= 1/(2 log_2 3) = 0.315464876785... > 3/10
+  for 2-state uniform substitutions; explicit slopes for Rudin-Shapiro,
+  Baum-Sweet (>= 20019/90200, > 1/4), Paperfolding (> 1/6), Leech (> 1/10, >
+  3/50), Fibonacci (> 7/25), Tribonacci (> 1/6), floor(exp(4 sqrt(j))) (>
+  1/16); filter barrier and 2^20 certificates.
 tags: []
 sources: []
 id: L13724
@@ -75,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L13555]
 created: 2026-12-08T14:55:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors

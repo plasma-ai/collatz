@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984
@@ -35,24 +35,13 @@ E_t(a) <= p t/2 + C, so it needs an orbit that never reaches 1.
 A second reader judged that both stand. No system is known, and
 no floor follows.
 
-[[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|class_proportion_criteria]]: Two restatements of the uniform linear floor of the even steps as
-statements about one congruence class, summed over every positive
-integer. With weights 4^(-E_j(n)) / (n + 1)^2 the total mass S_j is
-the weight of the cheapest start to a square root, the floor holds
-exactly when S_j decays exponentially, the share c_j of the class
-n + 1 = 0 mod 3 is below 5/12 at every clock, and the saving
-5/12 minus the mean share lies between two multiples of the decay
-rate, up to a constant under 10^-6: a saving above that constant
-gives the floor, and the floor gives a positive saving. With weights
-(n + 1)^(-3/2), the exponential decay of one signed sum gives the
-floor and is a continuation property of one power series. Three
-further propositions say what a proof of the saving has to use: it
-is a bound on the starts of at most beta j bits at the clock j; the
-step alone has almost invariant weights of share 5/12 away from any
-finite set; and no family of constraints on the masses of cells of
-shell and residue gives a rate. All of that is proved here. A
-report adds a criterion for the class 1 modulo 4 at the odd
-terms. None of it proves the floor.
+[[research/g2_divergence/growth_ceiling_l984/class_proportion_criteria|class_proportion_criteria]]: Two congruence-class restatements of the even-step linear floor: with
+weights 4^(-E_j(n))/(n+1)^2, the floor holds iff S_j decays
+exponentially, with n+1 = 0 mod 3 share c_j < 5/12 and saving 5/12 -
+mean(c_j) matching the rate up to < 10^-6; with (n+1)^(-3/2), signed-sum
+decay gives the floor via continuation. Three proved propositions
+delimit saving proofs (<= beta j bits, almost-invariant 5/12 weights,
+cell-mass limits); a report adds 1 mod 4. Proves no floor.
 
 [[research/g2_divergence/growth_ceiling_l984/cone_clause|cone_clause]]: The cone clause says that Z + S(q^d, 2^(d')) is not divisible by
 2^(dM) when Z is a small integer and S has small coefficients on an
@@ -94,14 +83,12 @@ Five statements are the floor in other words; others are L526,
 L528 or the floor for the number of gaps; and two outside tools
 give nothing. Nothing here bounds an orbit.
 
-[[research/g2_divergence/growth_ceiling_l984/evidence/_index|evidence/]]: Exact finite checks of the growth-ceiling research page: the canonical
-word's seed, its Tschakaloff form and a 2^2048 non-realization control,
-the margins of L774's pair at q = 2/3, the shadow window identity,
-the window-density survey with pinned witness rows, and the table of
-the least starts of sparse words with the search that computes it;
-the finite facts of the page on the class of n + 1 modulo 3; and
-those of the page on the assignment of marks to binary digits, with
-the two integers on which its statement (P) fails.
+[[research/g2_divergence/growth_ceiling_l984/evidence/_index|evidence/]]: Exact finite checks of growth-ceiling research: canonical word's seed,
+Tschakaloff form, and 2^2048 non-realization control; L774's pair
+margins at q = 2/3; shadow window identity; window-density survey with
+pinned witnesses; table and search for least starts of sparse words;
+finite facts for n + 1 mod 3 class criteria; and binary-digit mark
+assignment, including the two integers falsifying statement (P).
 
 [[research/g2_divergence/growth_ceiling_l984/finite_game_and_transform|finite_game_and_transform]]: L13506 replaces the orbit by a game on the positive integers with
 free moves x -> 27x/8 and paid moves. A bound M_k <= A^(k+1) for the
@@ -137,16 +124,13 @@ inside one of them is 0 at one integer below the entrance. And
 comparisons of two positive histories that reach one value. None
 gives (G2).
 
-[[research/g2_divergence/growth_ceiling_l984/mark_assignment|mark_assignment]]: A closed route to the linear floor of the even steps. Each height of
-a band of even counts puts a mark on one binary prefix of n, and the
-route asked for an assignment of the marks to the binary digits of n
-with bounded load. The assignment at density delta is equivalent to
-the floor at that density; at every clock it lies between the floor
-at 1/50 and that floor with a statement (P) on the marks below the
-top digit; and (P) is false, by an integer of 60 bits with ten marks
-on nine digits. The page derives the equivalences, checks the two
-counterexamples by program, and reports the rest as read. It proves
-nothing about an orbit.
+[[research/g2_divergence/growth_ceiling_l984/mark_assignment|mark_assignment]]: Closed route to the even-step linear floor. Each even-count band height
+places a mark on a binary prefix of n, seeking bounded-load assignment
+of marks to binary digits. Assignment at density delta is equivalent to
+the floor at delta; at every clock it lies between the floor at 1/50 and
+that floor plus (P) on marks below the top digit; (P) is false via a
+60-bit integer with ten marks on nine digits. Derives equivalences,
+verifies counterexamples; proves nothing on orbits.
 
 [[research/g2_divergence/growth_ceiling_l984/one_ratio_numerals|one_ratio_numerals]]: Three reports on the numerals of L13545. The least multiple of 6^R
 whose numeral cuts into two nonzero integers has a cofactor of
@@ -175,15 +159,13 @@ hypothesis that holds on a window only if about 1/85 of its terms
 are even. A second reader judged and repaired each. Neither gives
 a floor.
 
-[[research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls|rational_twins_and_controls]]: Reports on rational and p-adic starts with properties of an integer
-orbit that a proof might use, and too few even steps or gaps: a
-start in Z[1/p] with the real size and the valuation inequality of
-an integer; cycles of long period and small height at every
-density above 1 - log_3 2; negative rationals of fixed height;
-cycles on which the estimates of Simons and de Weger hold (now sharp
-to constant 1 by L13578 and classified for m <= 4 by L13579); a
-rational with five gaps; and proved (GF+) / (RF_(c_0)) bounds and
-witnesses (L13580–L13582). A proof must exclude each control.
+[[research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls|rational_twins_and_controls]]: Reports on rational and p-adic starts sharing integer-orbit properties
+with too few even steps or gaps: Z[1/p] starts with integer real size
+and valuation inequality; long-period small-height cycles at every
+density > 1 - log_3 2; fixed-height negative rationals; Simons-de Weger
+cycles (sharp to constant 1 by L13578, classified for m <= 4 by L13579);
+a five-gap rational; and proved (GF+)/(RF_(c_0)) bounds and witnesses
+(L13580-L13582). Proofs must exclude each control.
 
 [[research/g2_divergence/growth_ceiling_l984/reported_obstructions|reported_obstructions]]: Twenty-one reports on proofs of floors for the even steps. Thirteen
 close ways to the uniform linear floor, by ranks, prices, scores

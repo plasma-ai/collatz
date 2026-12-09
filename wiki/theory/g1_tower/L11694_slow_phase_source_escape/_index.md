@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L11693]
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T05:27:47Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11694_slow_phase_source_escape
@@ -46,3 +46,7 @@ many shallow letters between deep anchors, and their complete carries
 need not have the small alphabet used here. The
 [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/carry_extension|carry extension]]
 records that remaining obstruction. L527 is not settled.
+
+## Roadmap
+
+The stated exclusion of the logarithmically growing-phase grammar is closed at author standing (tier 0; no independent review or Lean formalization). Handling general H1 orbits with shallow letters between deep anchors and larger carry alphabets in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/carry_extension|the carry-extension analysis]] remains open.

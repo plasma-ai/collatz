@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T11:20:00Z
-updated: 2026-10-07T20:52:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/residual_region_map
@@ -38,8 +38,8 @@ structure of the least-valuation term in the window digits of `n + S_N` (a
 tie = a window where no unique least term carries `v_2`).
 
 **The horn partition's cells (from
-[[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]], tier read live at
-filing: proved 0).**
+[[theory/spine_potential/L688_tape_form_horn_partition/_index|L688]], proved,
+tier 0).**
 
 - cell TIF*_min: `{H1 words}` — the cap face's domain; no DIV* labeling
   anywhere in this cell (H1-only scoping);

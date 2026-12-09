@@ -2,16 +2,16 @@
 name: theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/evidence
 desc: |
   Exact integer, Fraction, 150-dps mpmath.iv, and Arb verification suite for
-  L13713: Lemma 1 signed-autocorrelation block Holder test on {0, 3, 4, 7} at
-  h = 6, independent y_0 Wu-Wang / L13505(b) spread gates, 4-witness Gaussian
-  PSD obstruction > 806516/10^6, exact d_2..d_6 rational recurrences and
-  8-vertex Robert-Sargos box, live Fourier/polynomial supporting-plane gains,
-  lag separations, all-period 2.68179/2.68170/2.70 bootstraps, and 8-unit
-  scalar barrier; plus --all-heavy replay of B=2048 transfer and 2^24 CF cylinder.
+  L13713: Lemma 1 signed-autocorrelation block Holder test on {0,3,4,7} (h =
+  6), Wu-Wang / L13505(b) spread gates, 4-witness Gaussian PSD obstruction >
+  806516/10^6, d_2..d_6 rational recurrences and 8-vertex Robert-Sargos box,
+  live Fourier/polynomial supporting-plane gains, lag separations, all-period
+  2.68179/2.68170/2.70 bootstraps, 8-unit barrier, and --all-heavy B=2048 /
+  2^24 CF replay.
 tags: []
 sources: []
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/evidence

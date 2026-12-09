@@ -10,22 +10,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/fixed_level_obstruction_l21/doors
 
 [[research/models_computation/fixed_level_obstruction_l21/_index|..]]
 
-[[research/models_computation/fixed_level_obstruction_l21/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast/]]: Dormant door: a claim-grade statement about cousin survivor
-densities. The survivor DP depends only on the multiplier (proved
-on the claim page), and the multiplier-5 anchors N5(20), N5(40)
-checked by the evidence show a fraction near 0.2, not vanishing. The
-statement an opening asked for is proved (tier 0) in a sibling
-cluster: L493's all-k floor N5(k)/2^k >= c5 > 0 (explicit rational,
-~0.17319) and L492's assembled 3-vs-5 spectral-gap
-contrast; the door keeps only the contrast's home on this
-claim's terms.
+[[research/models_computation/fixed_level_obstruction_l21/doors/cousin_survivor_contrast/_index|cousin_survivor_contrast/]]: Dormant door: claim-grade cousin survivor density contrast. Survivor DP
+depends only on multiplier (proved on card); checked multiplier-5
+anchors N5(20), N5(40) sit near 0.2, not vanishing. The sought statement
+is proved (tier 0) in a sibling cluster: L493's all-k floor N5(k)/2^k >=
+c5 > 0 (explicit rational, ~0.17319) and L492's 3-vs-5 spectral-gap
+contrast; this door keeps only the contrast's home on L21's terms.
 
 [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law/]]: Walled door: the refutation program against the dip law and the
 count table — hunt a first dip at a non-Beatty level or a dip

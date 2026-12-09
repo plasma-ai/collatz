@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: [L5511, L5513, L5515]
 created: 2026-10-28T01:40:00Z
-updated: 2026-10-28T01:43:56Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5516_nested_original_guards
@@ -29,3 +29,7 @@ exception and scope limitation. [Exact evidence](evidence/_index.md)
 reconstructs the original witnesses. Standing is author-recorded only.
 The [[research/models_computation/recursive_source_guards/_nested_exits|nested-exit construction]]
 keeps complete original coverage and fixed-source exhaustion open.
+
+## Roadmap
+
+The stated nested-exit original-source mergers and expanding return are closed at author standing (tier 0; no independent review or Lean formalization). Resolving complete original coverage and fixed-source exhaustion in [[research/models_computation/recursive_source_guards/_nested_exits|the nested-exit construction]] remains open.

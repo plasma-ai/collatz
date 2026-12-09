@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T18:00:00Z
-updated: 2026-10-24T18:01:37Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1063_binary_carry_residual_or_descent
@@ -77,3 +77,7 @@ unit identity, the alternating descent identity, a failure without the
 size bound, and the sign and multiplier controls. These checks support
 the implementation and indexing; the proof establishes the unbounded
 statement. No open obligation remains in this lemma.
+
+## Roadmap
+
+The stated binary carry-decoration certificate and descent are closed at author standing (tier 0; no independent review or Lean formalization). Decomposing arbitrary cycle words into decorated copies or extending coverage in [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|the signed carry sketch]] remains open.

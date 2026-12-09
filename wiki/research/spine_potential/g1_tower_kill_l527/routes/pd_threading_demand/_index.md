@@ -1,27 +1,18 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand
 desc: |
-  Pd-threading demand sketch with exact window pins. The trial clock
-  seed bounds are refuted at thresholds 10 and 60. L913 and L914
-  exclude restricted canonical returns, conditional on Evertse. Long
-  merged passages always meet a margin, but on polynomial free tails
-  their spans grow linearly. Direct term-count finiteness misses tails
-  with positive even density. For a nonrational word series, a seed
-  certificate is nonzero somewhere in the full kernel at infinitely
-  many levels. Its orbit-value form gives a floor with no sparsity or
-  density hypothesis. With f^2 and L+1 constraints, affordable kernel
-  vectors exist on words of regular even density, but a realizer forces
-  their evaluations into one plane; excluding that is open. The
-  sign-floor timing and two linear selectors leave that gap. A
-  two-window progress order exists on an orbit at some threshold
-  exactly when H1 fails there; coordinate and binary-weight orders
-  rise on exact controls.
-  No L527 proof.
+  Pd-threading demand sketch with exact window pins: trial clock bounds
+  refuted at thresholds 10, 60; L913/L914 exclude restricted canonical
+  returns under Evertse; merged passages meet margins with linear span on
+  polynomial free tails; term-count finiteness misses positive even
+  density; nonrational word series give nonzero kernel certificates and
+  density-free orbit-value floors; quadratic (f^2, L+1) realizer-plane
+  exclusion and two-window progress orders stay open. No L527 proof.
 tags: []
 sources: []
 status: open
 created: 2026-10-20T22:13:18Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand
@@ -34,23 +25,14 @@ nonzero lattice certificate. Actual word coefficients have dyadic
 prefix sums. Their linear summation transform gives exactly the old
 certificate. A gap-one H1 control also retains positive even density.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/evidence/_index|evidence/]]: Exact screens for the pd-threading route: clock-law witnesses at
-thresholds 10 and 60 and a scaled scan, block-grammar entropy bounds,
-the uniform-model onset, pin, canonical-passage and threading
-identities, bounded canonical returns, merged-chain carry bounds and
-span floors, quotient transport, long-window margins, growing-shift
-costs, double-base and orbit-segment checks behind the term-count
-reach, the residual block family, exact carry absorption, primitive
-bank determinants, the Siegel kernel lattice certificates, a sparse
-non-word control, the exact carry-coefficient transform, a gap-one
-H1 word with positive even density, the orbit-value certificate on
-actual orbits, a slack-one kernel screen, and the minimal Padé pair
-with its shift lattice and saturation, distinct determinantal
-contents, recurrence-gluing and second-endpoint controls, and the
-quadratic certificate with L+1 constraints, its realizer controls,
-four finite sign-floor schedules and exact linear-selector obstructions,
-the exact-state lemmas and failed controls of two-window progress
-orders, and guarded binary comparison and prefix-antichain controls.
+[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/evidence/_index|evidence/]]: Exact screens for pd-threading: clock-law witnesses (thresholds 10, 60),
+scaled scan, block-grammar entropy, uniform-model/canonical/threading
+identities, bounded canonical returns, merged-chain carry/span bounds,
+quotient transport, long-window margins, shift costs,
+term-count/double-base checks, residual blocks, bank determinants,
+Siegel/slack-one/orbit-value/Padé/quadratic (L+1) kernel screens,
+sign-floor/linear-selector controls, and two-window/prefix-antichain
+orders.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/growing_shift_attempt|growing_shift_attempt]]: A growing-order signed cancellation attempt on irregular gap-one
 depth lists. Uniform truncation collapses exactly to the original
@@ -67,17 +49,13 @@ window length by the new source bank and depth. Small relative
 tails give neither an exact few-term equation nor an original-seed
 demand; signed cancellation and family estimates remain open.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/merged_return_map|merged_return_map]]: Proof map for the pd-threading demand: exact integer quotient
-transport, automatic long-window margins, their asymptotic span on
-polynomial depth tails, bounded-even-count canonical exclusion, the
-failed adaptive-template, moment, determinant and carry-truncation
-suppliers, and the reach of term-count theorems. A family-count
-replacement has no discrepancy bound. The series lattice certificate
-has qualitative nonvanishing but no short witness; its quadratic form
-has affordable vectors on regular words, and nonvanishing is open.
-A two-window progress order has no proved descent. Binary subsequence
-simulation fails at every clearance floor, and exact prefix order has
-an infinite antichain. The whole-H1 demand remains open.
+[[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/merged_return_map|merged_return_map]]: Proof map for pd-threading demand: exact integer quotient transport,
+automatic long-window margins and asymptotic span on polynomial depth
+tails, bounded-even-count canonical exclusion, failed
+adaptive-template/moment/determinant/carry-truncation suppliers, and
+term-count reach. Family-count lacks discrepancy bounds; series lattice
+certificate lacks short witnesses; quadratic nonvanishing, two-window
+descent, binary simulation, and prefix antichains leave H1 open.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/pd_threading_demand/orbit_value_certificate|orbit_value_certificate]]: The kernel certificate equals 2^(L+1) times an integer combination of
 the realizer's own odd-step values. Divisibility of those values by

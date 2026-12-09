@@ -5,7 +5,7 @@ desc: "Exact source cylinders and binary power lifting install arbitrary finite 
 tags: []
 sources: []
 created: 2026-10-26T13:05:14Z
-updated: 2026-10-26T13:05:14Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L5117
@@ -35,7 +35,7 @@ word has H=t=C=0. Appending w_h replaces this data by
 A shortcut parity word of length t specifies a unique residue modulo
 2^t. This follows inductively: after j specified steps the numerator
 has odd coefficient 3^k, so the parity at the next step specifies
-exactly one of the two lifts modulo 2^(j+1). Requiring the endpoint
+exactly one of the two lifts modulo 2^(j+1). (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Requiring the endpoint
 in (2) to be 3 modulo 8 therefore gives the unique residue
 
     r_a=((3*2^t-C)*(3^H)^(-1)) mod 2^(t+3).        (4)

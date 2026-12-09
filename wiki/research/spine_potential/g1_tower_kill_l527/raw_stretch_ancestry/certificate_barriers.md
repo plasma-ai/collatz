@@ -1,9 +1,17 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/certificate_barriers
 title: Barriers for certificates on words
-desc: Where several ways of certifying that no small integer follows a word give nothing. Grid determinants for the ramps 4j + 5 + b_j with a negative margin of precision over height, on the Thue–Morse bits at Hankel grids of dyadic stride and on every periodic tape at translated grids of stride five or more, with the bound that no grid of linear span separates the levels of the Thue–Morse tape. A family of words that a positive rational of small height follows while every positive integer follower is large, so that a floor read from the word alone fails there. A sparse word on which every polynomial with no integer root has a small margin while a form with a negative integer root has a linear one. On every class, polynomials of higher degree gain at most two bits per degree over the best affine form with no root at a positive follower. Sparse words on which a guard at any prime from a pair of nearby even letters caps the margin near the square root of the length. A report of sparse words on which every form of high margin needs a prime that divides no number 3^o - 2^l or 3^o + 2^l of a block of the word. Heights estimated block by block, with absolute values added or with nonnegative pieces, which cannot certify a linear margin although a cheap form exists. Sparse staircase words on which every approximating row, of any height, has a denominator with as many changes of sign as its excess of order over degree allows. No tape is excluded.
+desc: |
+  Barriers where word-certificate methods fail: negative-margin grid
+  determinants on ramps 4j + 5 + b_j, dyadic Hankel Thue-Morse grids (no
+  linear-span separation), and stride >= 5 periodic tapes; small-height
+  rational vs large integer followers; integer-root guards vs
+  negative-root linear forms; <= 2 bits/degree gain for higher degrees;
+  nearby-even prime guards; block-prime absences for 3^o +- 2^l;
+  block-by-block height bounds; and staircase sign changes. Excludes no
+  tape.
 created: 2026-12-02T14:47:31Z
-updated: 2026-12-04T04:16:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Barriers for certificates on words

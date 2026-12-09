@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T13:20:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/evidence
@@ -39,3 +39,7 @@ takes its output-report path as argument (no report is committed; each
 run writes its own), and is
 exit-determining in the content sense; the composition and tower legs
 carry firing mutation controls.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

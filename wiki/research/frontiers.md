@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-09T03:15:45Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/frontiers
@@ -46,7 +46,7 @@ multiplicities, so those summaries alone cannot supply the induction.
 These are author-recorded results. The open
 [[theory/models_computation/pair_trace/L7789_six_weight_window/_index|full window bound]]
 would exclude divergence at L6000's recorded standing; it is not a proved
-pillar or a referee-confirmed weaker keystone.
+pillar or an independently confirmed weaker keystone.
 
 The [[research/spine_potential/fixed_source_phase_discrepancy/harmonic_variation/ordered_transport/pair_energy/phase_density/anchored_current/finite_cut/_index|fixed finite-cut formulation]]
 removes the moving-cut obligation at bounded anchors. At L6000's recorded
@@ -1031,7 +1031,7 @@ at two through four laps, with every new determinant paid in full.
 The ordinary supplier must jointly pay the sum and difference congruences,
 including the new plus modulus, and leave the stable height range if it
 needs a new carry period. This supplier remains L526-equivalent, with no
-referee-confirmed weaker keystone.
+independently confirmed weaker keystone.
 
 The [[research/g0_cycles/outside_cycle_mechanisms/unit_support_completion/junction_separation|integral Pell-junction approach]]
 separates classification from actual cyclic extraction. L10642's matched

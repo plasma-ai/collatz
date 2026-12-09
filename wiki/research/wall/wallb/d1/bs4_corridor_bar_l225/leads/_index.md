@@ -8,23 +8,20 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:34:16Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225/leads
 
 [[research/wall/wallb/d1/bs4_corridor_bar_l225/_index|..]]
 
-[[research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|rrw_band_pricing/]]: Open lead (literature): the printed RRW large-deviations
-apparatus prices the corridor band. K-L eqs. 4.3-4.4's rate
-function g(a), M_RRW(theta) = (1/2)(2^theta + (2/3)^theta),
-costs a length-L window at tilted drift a at e^{-g(a)L} per
-seed, so band strata sustained for L = c log x carry model
-count x^{1 - c g(a) + o(1)} -- positive exactly when
-c g(a) < 1, throughout the band for c below about 28.8.
-Verdict: inhabited in the model at those window constants; an
-emptiness proof must consume input the model lacks. Tier-0
-context.
+[[research/wall/wallb/d1/bs4_corridor_bar_l225/leads/rrw_band_pricing/_index|rrw_band_pricing/]]: Open lead (literature): printed RRW large-deviations apparatus prices
+corridor band. K-L eqs. 4.3-4.4 rate function g(a), M_RRW(theta) =
+(1/2)(2^theta + (2/3)^theta), prices length-L windows at tilted drift a
+as e^{-g(a)L} per seed, giving model count x^{1 - c g(a) + o(1)} for L =
+c log x -- positive iff c g(a) < 1, across the band for c < ~28.8.
+Verdict: model-inhabited at those window constants; emptiness proofs
+must consume input the model lacks. Tier-0 context.
 
 ***
 

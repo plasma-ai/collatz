@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence
@@ -41,3 +41,7 @@ python3 \
   wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/padic_two_log_fit.py \
   --root "$PWD" --output-dir /tmp/l568-padic-two-log-fit
 ```
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

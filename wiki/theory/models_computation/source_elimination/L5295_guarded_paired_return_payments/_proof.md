@@ -5,7 +5,7 @@ desc: Literal paths, complete binary guards and exact rank inequalities establis
 tags: []
 sources: []
 created: '2026-10-27T00:00:00Z'
-updated: 2026-10-27T19:34:03Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Guarded paired-return payments: proof
@@ -62,7 +62,7 @@ For a word of length L and p odd letters, write its physical map as
 (3^p x+b)/2^L. Induction on the letters computes b; final integrality
 is equivalent to its unique native parity cylinder modulo 2^L. This
 also follows by reversing the letters: each later division condition
-reduces to the earlier one since powers of 3 are odd.
+reduces to the earlier one since powers of 3 are odd. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For the displayed W, L=36, p=18 and b=16795251878. Substituting
 x=U-1 gives its guard U=66266770059 modulo 2^36 and

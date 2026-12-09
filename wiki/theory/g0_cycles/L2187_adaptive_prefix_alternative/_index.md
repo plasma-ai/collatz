@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: [L2186]
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T02:17:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L2187_adaptive_prefix_alternative
@@ -52,7 +52,7 @@ argument]] has its separate logarithm premise.
 **Scope.** The branch q<=H contains every hypothetical integer cycle.
 A 27 transient refutes local nonvanishing, not a theorem using whole-cycle
 closure. The theorem supplies no contradiction in the integer branch,
-and does not prove L526 or a referee-confirmed weaker keystone.
+and does not prove L526 or an independently confirmed weaker keystone.
 
 ## Roadmap
 

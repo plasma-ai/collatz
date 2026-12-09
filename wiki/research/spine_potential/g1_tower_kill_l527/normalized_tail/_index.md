@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T08:39:05Z
-updated: 2026-10-28T01:37:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail
@@ -122,7 +122,7 @@ are different from the original nonlinear family defining L1467.
    pair-or-root supplier is equivalent to L527 at L1455's scope, by the
    integer ceiling and the converse vacuity argument. Its tool is reduction
    of the explicit congruence lattice with its admissible root retained.
-   This is not a referee-confirmed strictly weaker keystone.
+   This is not an independently confirmed strictly weaker keystone.
 6. [GAP 2] Actual-chain linear loss U is an alternative sufficient input.
    For every epsilon>0 it asks for constants A(epsilon),B(epsilon) with
    K-log2 M-sum_i log2 A_i-epsilon log2(2^K m_k)

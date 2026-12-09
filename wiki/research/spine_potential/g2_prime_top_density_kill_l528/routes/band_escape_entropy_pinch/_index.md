@@ -13,22 +13,20 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:10:00Z
-updated: 2026-10-19T15:56:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/_index|evidence/]]: Legs for the band pinch route: the band probe (greedy c=2
-certification to 60,000 anchors, window balance law (planted
-mutation), Theorem-A injectivity (firing tau+1 mutation), x0=27
-control, T-word complexities), the h_0/c_* rational enclosure,
-and the block parser (exhaustive, firing 3-letter mutation) —
-exact arithmetic; and the greedy floor normal form and
-rotation-language stabilization, a finite high-precision
-diagnostic (firing wrong-slope mutation). main.py runs all four
-(~15 s) and requires exit 0.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/_index|evidence/]]: Legs for band pinch route: band probe (greedy c=2 certification to
+60,000 anchors, window balance law with planted mutation, Theorem-A
+injectivity with tau+1 mutation, x0=27 control, T-word complexities),
+h_0/c_* rational enclosure, and exhaustive block parser (3-letter
+mutation) in exact arithmetic; plus greedy floor normal form and
+rotation-language stabilization (high-precision diagnostic, wrong-slope
+mutation). main.py runs all four (~15 s), exit 0 required.
 
 ***
 

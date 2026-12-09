@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Schlickewei, A quantitative version of the Absolute Subspace Theorem, 105-page author preprint linked with the 2002 publication.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-29T03:14:36Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Definitions for the absolute Subspace Theorems
@@ -133,8 +133,8 @@ common gcd for this identification.
 ## Coverage
 
 **Read status: claims checked for the definitions above; proofs not verified.**
-Page images checked: preprint p2, (1.7)–(1.8); pp5–7,
-(2.1)–(2.14); pp9–10, (3.1)–(3.2) and (3.6)–(3.9); p90,
+Page images checked: preprint p 2, (1.7)–(1.8); pp 5–7,
+(2.1)–(2.14); pp 9–10, (3.1)–(3.2) and (3.6)–(3.9); p 90,
 (20.1)–(20.6). File and printed pages agree. The primitive-integer
 identification and notation translations are elementary explanations of
 these definitions, not additional source theorems. No dimension-one

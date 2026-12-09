@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-12-05T02:34:31Z
+updated: 2026-12-09T06:13:10Z
 ---
 
 # verification
@@ -319,40 +319,50 @@ the statement reaches, a theorem by its type alone, Mathlib's boundary recorded
 by name and type and not expanded; `lean/Audit/Surface.lean`).
 `uv run --no-sync python scripts/claim_carry_forward.py <L-id> <bound-revision> [<head>]`
 computes conditions (1), (3) and (4) between two trees without Lean, and
-condition (2), `--check`, is the gate's part, where `<bound-revision>` is
-`git rev-list -1 --first-parent --before='<bound>' main`. A warrant bound before
-the surface field existed has a bound row without a surface, and its addition is
-no change in meaning: the check then runs in two legs, from the bound tree to
-the first first-parent tree whose row carries a surface by the same field set,
-the card field, the pins and the comment-only test of every changed module in
-the claim's import closure, where a `lakefile.toml` change that is not
-comment-only also ends coverage, since nothing in that leg fingerprints a Lean
-option; and from that tree to the head by the surface comparison; both legs are
-reported. Coverage, once ended, is restored in one way for each cause: after a
-change in meaning, by re-grading under the promotion requirements, a fresh
-fidelity review and grade (or a decision applying a filed grade) and a
-non-author clean gate of the new tree; after a toolchain or Mathlib pin change,
-by a fresh non-author clean gate of the new tree ([[compiler_trust]] "Toolchain
-changes and removal"), and when the rows also changed the meaning rule applies
-as well; the kernel-only pass of [[compiler_trust]] keeps its own re-binding
-rule as a named exception. A tier-2 card's standing carries one dated sentence
-naming the last run of the check, its date and the tree checked, replaced in
-place when the check is re-run, at closeout or by hand, not at every landing.
-While the history exists, the later changes are listed from the default branch's
-first-parent history with an explicit UTC bound, the record's UTC time when it
-carries one and otherwise `<date>T00:00:00Z`, over the build inputs with the
-pathspec that excludes documentation:
+condition (2), `--check`, is the gate's part. When `<bound>` is a commit's exact
+UTC time (including a branch commit merged into `main`, which
+`--first-parent --before='<bound>'` skips in favor of an earlier commit on
+`main`), resolve `<bound-revision>` across `main`'s full ancestry with
+`git rev-list -1 --after='<bound>' --before='<bound>' main`; when `<bound>` is a
+date-only bound `<date>T00:00:00Z` or falls between commits on `main`, use
+`git rev-list -1 --first-parent --before='<bound>' main`, and check the matched
+commit with `git show -s --format='%h %cI %s' <bound-revision>`. A warrant bound
+before the surface field existed has a bound row without a surface, and its
+addition is no change in meaning: the check then runs in two legs, from the
+bound tree to the first first-parent tree whose row carries a surface by the
+same field set, the card field, the pins and the comment-only test of every
+changed module in the claim's import closure, where a `lakefile.toml` change
+that is not comment-only also ends coverage, since nothing in that leg
+fingerprints a Lean option; and from that tree to the head by the surface
+comparison; both legs are reported. Coverage, once ended, is restored in one way
+for each cause: after a change in meaning, by re-grading under the promotion
+requirements, a fresh fidelity review and grade (or a decision applying a filed
+grade) and a non-author clean gate of the new tree; after a toolchain or Mathlib
+pin change, by a fresh non-author clean gate of the new tree ([[compiler_trust]]
+"Toolchain changes and removal"), and when the rows also changed the meaning
+rule applies as well; the kernel-only pass of [[compiler_trust]] keeps its own
+re-binding rule as a named exception. A tier-2 card's standing carries one dated
+sentence naming the last run of the check, its date and the tree checked,
+replaced in place when the check is re-run, at closeout or by hand, not at every
+landing. While the history exists, the later changes are listed from the default
+branch's first-parent history with an explicit UTC bound, the record's UTC time
+when it carries one and otherwise `<date>T00:00:00Z`, over the build inputs with
+the pathspec that excludes documentation:
 `git log --first-parent --since='<bound>' main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`,
-or
-`git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`;
+or, with `<bound-revision>` resolved by the exact-time or first-parent rule
+above,
+`git diff "<bound-revision>" main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`;
 `tests/test_lean_coverage_pathspec.py` checks that the pathspec lists exactly
-the build inputs. Never use a bare date or omit `--first-parent`: without it,
-`git log` misses merges whose branch commits are older than the date. The
-standing is checked against that list. Before any history reset, a binding audit
-covers every filed record, by date, and discloses on the owning page any change
-the standing does not yet carry; after the reset the dates and the standing are
-the record, and the reset commit counts as no change only when the squashed tree
-equals the default branch's tree before it.
+the build inputs. Never use a bare date, and never omit `--first-parent` from
+`git log` (without it, `git log` misses merges whose branch commits are older
+than the date) or from a date-only `--before` lookup; for a record that names a
+commit's exact UTC time, match that time across `main`'s full ancestry
+(`--after='<bound>' --before='<bound>'`) so a branch commit merged later is not
+skipped. The standing is checked against that list. Before any history reset, a
+binding audit covers every filed record, by date, and discloses on the owning
+page any change the standing does not yet carry; after the reset the dates and
+the standing are the record, and the reset commit counts as no change only when
+the squashed tree equals the default branch's tree before it.
 
 Records filed before the identity rule named commit, tree and blob identities;
 the identity sweep restates each as its UTC date, removes own-file digests and

@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/c2/window_schedule_certificates_l58
 desc: |
-  Computational programs inside L58's certified class of window-schedule
-  certificates; by soundness anything they find can only raise the
-  certified windowed ladder. One door completes the sweeps whose caps
-  bind (odd-cap at k = 6, 7, 8, both grid edges at k = 9, missing
-  trivial baselines, independent eps = -1 searches at k = 8, 9). The
-  other exercises the per-class partial-retirement schedules Definition
-  G1 admits but no search has run, a plausible carrier of the gap to
-  Krasikov-Lagarias's 0.84 alongside the binding caps.
+  Computational programs inside L58's certified window-schedule
+  certificates; by soundness hits can only raise the certified windowed
+  ladder. One door finishes sweeps where caps bind (odd-cap k = 6, 7, 8,
+  grid edges k = 9, missing trivial baselines, independent eps = -1
+  searches k = 8, 9). The other tests per-class partial-retirement
+  schedules (Def G1, unrun), a plausible carrier of the gap to
+  Krasikov-Lagarias's 0.84 alongside binding caps.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:25:32Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c2/window_schedule_certificates_l58

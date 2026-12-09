@@ -13,7 +13,6 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
 from fractions import Fraction
 
@@ -60,30 +59,48 @@ def main(argv: list[str] | None = None) -> int:
     q_const = 1 + 2 * b_const
 
     # 1. Clause (b): r = 2 constant comparison (L13637 vs L13653)
+    ln10 = arb(10).log()
     eps_abc = arb(1) / arb(7)
     lam_abc = (1 + 3 * eps_abc) / (1 - (1 + b_const) * eps_abc)
     eps_sub = arb(1) / arb(9)
     lam_sub = (1 + 2 * eps_sub) / (1 - (2 + b_const) * eps_sub)
     exp_sub_r2 = log2_single_bound(2, 3, 1, 8)
-    log10_abc_exp = 162.0 * math.log10(2.0)
-    log10_sub_exp = math.log10(exp_sub_r2)
+    log10_abc_exp = 162 * ln2 / ln10
+    log10_sub_exp = arb(exp_sub_r2).log() / ln10
     chk.check(
-        f'Clause (b): L13637 (n=6, 10^{log10_abc_exp:.2f}) beats L13653 (n=8, 10^{log10_sub_exp:.2f}) by >10^114',
+        f'Clause (b): L13637 (n=6, 10^{float(log10_abc_exp.mid()):.2f}) beats'
+        f' L13653 (n=8, 10^{float(log10_sub_exp.mid()):.2f}) by >10^114',
         bool(lam_abc < arb(2))
         and bool(lam_sub < arb(2))
-        and log10_sub_exp - log10_abc_exp > 114.0
-        and 48.766 < log10_abc_exp < 48.767
-        and 163.378 < log10_sub_exp < 163.379,
+        and bool(log10_sub_exp - log10_abc_exp > 114)
+        and bool(arb(48766) / 1000 < log10_abc_exp)
+        and bool(log10_abc_exp < arb(48767) / 1000)
+        and bool(arb(163378) / 1000 < log10_sub_exp)
+        and bool(log10_sub_exp < arb(163379) / 1000),
     )
 
     # 2. Clause (a2): explicit M_c inequality
     mc_ok = True
-    c_grid = (0.5, 1.0, 10.0) if quick else (0.1, 0.5, 1.0, 2.5, 10.0, 100.0)
+    c_grid = (
+        (Fraction(1, 2), Fraction(1), Fraction(10))
+        if quick
+        else (
+            Fraction(1, 10),
+            Fraction(1, 2),
+            Fraction(1),
+            Fraction(5, 2),
+            Fraction(10),
+            Fraction(100),
+        )
+    )
     for c_val in c_grid:
+        c_arb = arb(c_val.numerator) / c_val.denominator
         for m_val in (1, 2, 10, 100, 10000):
-            lhs = 4.0 * c_val * math.log(m_val)
-            rhs = m_val / 2.0 + 4.0 * c_val * math.log(8.0 * c_val) - 4.0 * c_val
-            if lhs > rhs + 1e-12:
+            if Fraction(m_val) == 8 * c_val:
+                continue
+            lhs = 4 * c_arb * arb(m_val).log()
+            rhs = arb(m_val) / 2 + 4 * c_arb * (8 * c_arb).log() - 4 * c_arb
+            if not bool(lhs < rhs):
                 mc_ok = False
     chk.check(
         'Clause (a2): explicit M_c inequality 4 c ln m <= m/2 + 4 c ln(8 c) - 4 c',

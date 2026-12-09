@@ -4,7 +4,7 @@ desc: Actual Gaussian size and released parameter polynomials leave precise root
 tags: []
 sources: []
 created: 2026-10-26T23:45:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/coefficient_suppliers
@@ -275,4 +275,4 @@ Cofinal nonvanishing, transfer to the determinant-defined binary tape,
 and a supplier for arbitrary actual H1 tapes with shallow bursts are open.
 The live repair has useful root-free rows in its first test and explicit
 missing inputs; the failed generic substitutes do not exhaust it. No
-referee-confirmed weaker keystone or proof of L527 is asserted.
+independently confirmed weaker keystone or proof of L527 is asserted.

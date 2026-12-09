@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/carry_deep_sat_reduction_l396
 desc: |
-  Approaches to two of the items L396's depth split leaves open. The
-  forced-structure door seeks an independent pass on the forced-structure
-  legs: (F1) ramp density is argued on the card (its liminf form also
-  follows from L45(iii)/(i)), while (F2) the deep-entry floor has no
-  argument in the tree. The survivor-gate door designs the gate lemma and
-  the sigma-indexed census statement against the whole survivor class
-  (R_S, Q_S and {s_2(x+1) <= S}, which the source record says all pass
-  both fences; that reading is in the card's open part).
+  Approaches to two open items of L396's depth split. Forced-structure
+  door seeks an independent pass on forced-structure legs: (F1) ramp
+  density is argued on-card (liminf form also follows from L45(iii)/(i)),
+  while (F2) deep-entry floor has no argument in-tree. Survivor-gate door
+  designs the gate lemma and sigma-indexed census across the whole
+  survivor class (R_S, Q_S, {s_2(x+1) <= S}; source says all pass both
+  fences, in card's open part).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/carry_deep_sat_reduction_l396

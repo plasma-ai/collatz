@@ -2,22 +2,17 @@
 name: theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/report
 title: "Refutation review of L13547: all-scale predecessor count (entropy route)"
 desc: |
-  Refutation-charge whole-claim review of L13547 (the all-scale count
-  of the entropy route), examined 2026-12-03 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: a sensitivity attack on the
-  positive cylinder with the kernel bounds, the seed mass, the profile and
-  the start-up sum recomputed by routes of the reviewer's own; the exact
-  gates for every generation below 3000; the transport, terminal, census,
-  clock and seed steps derived again; and the statements taken from Lau's
-  preprint checked against the print, item by item and use by use.
-  Findings: seven, none a defect of validity; three are gaps of
-  presentation that the report repairs, and one shows that the hypotheses
-  on Lau's preprint are stronger than the proof needs. Verdict:
-  refutation-failed, on the reading that L13549 holds as stated.
+  Refutation-charge whole-claim review of L13547 (entropy-route all-scale
+  count), examined 2026-12-03 by a fresh-context non-author reviewer. Attacks:
+  independent recomputation of cylinder, kernels, seed mass, profile, and
+  start-up sum; exact gates for generations < 3000; re-derivation of
+  transport, terminal, census, clock, and seed steps; check of Lau's preprint
+  against print. Seven non-validity findings (three presentation gaps fixed).
+  Verdict: refutation-failed (given L13549).
 tags: []
 sources: []
 created: 2026-12-03T04:24:25Z
-updated: 2026-12-03T04:24:25Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13547: all-scale predecessor count (entropy route)

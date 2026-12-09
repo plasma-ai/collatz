@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: []
 created: "2026-10-28T00:00:00Z"
-updated: 2026-10-28T08:30:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L8193: Exponential height in a binary Toeplitz kernel
@@ -35,3 +35,7 @@ reconstructs the recurrence kernels at t=8,16,32,64,128 and verifies the
 Toeplitz representation and the displayed height inequality. These are
 changing finite words, not prefixes of a demonstrated infinite positive
 Collatz orbit. No source-conditioned divergence estimate is refuted.
+
+## Roadmap
+
+The stated fixed-aspect binary Toeplitz exponential-height obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Constructing a single useful short direction (rather than a short full basis) for actual native sources in [[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/rectangular_images/signed_descent/native_kernels/digit_series/_index|the digit-series argument]] remains open.

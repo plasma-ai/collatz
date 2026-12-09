@@ -6,10 +6,8 @@ desc: |
   term; a shared variance identity isolates the open arithmetic supplier.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T19:53:23Z
-updated: 2026-10-27T22:06:32Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # Complete prefixes and a shared past-variance budget

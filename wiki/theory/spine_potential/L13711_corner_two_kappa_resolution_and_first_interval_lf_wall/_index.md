@@ -2,13 +2,12 @@
 name: theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall
 desc: |
   Unconditional negative resolution of corner (2, kappa) for L13523/L13527
-  (lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa, plus right
-  lower slope 1 - 3.4271503524...(L - kappa) via exact 11-arc ternary DP and
-  Wu-Wang 2014 Thm 1), L1174 natural-density descent implying
-  natural density 0 of the eventually periodic part of E_(A,L)^(d) and EXC,
-  exact zero-import uniform small-tilt pressure derivative L - (1/2) min(L, 2 kappa)
-  and unconditional mirror -1 (LF) wall, plus the EXC positive lower-density
-  frequency criterion at s_c = 0.0101781585... .
+  (lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa; right slope
+  1 - 3.4271503524...(L - kappa) via 11-arc ternary DP and Wu-Wang 2014 Thm
+  1); L1174 descent giving density 0 for eventually periodic parts of
+  E_(A,L)^(d) and EXC; zero-import uniform small-tilt pressure derivative L -
+  (1/2) min(L, 2 kappa) and mirror -1 (LF) wall; and EXC lower-density
+  criterion at s_c = 0.0101781585...
 tags: []
 sources: []
 id: L13711
@@ -79,7 +78,7 @@ depends_on:
   - L13527
   - L13538
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T22:00:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall
@@ -207,3 +206,8 @@ Proved, tier 0: author-recorded by Plasma AI. Unconditional on `L118`,
 `L1174`, `L13523`, `L13527`, `L13538`, and published Wu–Wang (2014) Theorem 1
 (claims-checked in `library/`). No tier-granting review record is filed under
 the verification contract, and no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (subject to `L118`, `L1174`, `L13523`, `L13527`, `L13538`, and published Wu–Wang 2014 Theorem 1).
+- [ ] Establish power saving for $E_{2, \kappa + \eta}$ (in particular $E_{2, 3}$) and resolve `(LF)` or zero lower logarithmic density of `EXC`.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T15:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/evidence
@@ -30,3 +30,6 @@ The witness schedule itself (4000-block machine check of the held board's
 schedule-expressible constraints) is stated in the parent entry with its
 exact parameters; this directory carries the genuine-coupling realizability
 leg, which is the constructive half no schedule argument can bypass.
+
+`realizability_probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

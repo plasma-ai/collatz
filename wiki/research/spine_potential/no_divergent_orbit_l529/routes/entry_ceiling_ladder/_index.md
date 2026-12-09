@@ -1,20 +1,18 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder
 desc: |
-  Route candidate: kill the sub-linear score band from the bottom up
-  by an occupancy-ceiling ladder. Through the occupancy dictionary
-  (L327, L343 and L547 tier 0) rung A kills every profile
-  beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
-  X") is equivalent modulo the score dichotomy to "the band is
-  seedless" — a strengthening of Garcia-Tal's power-saving count
-  (their window bound (6)); no o(X^epsilon) count was found in print.
-  Fixed-modulus sieves cannot close it (L327 fence): the closer must
-  couple occupancy across scales. Tier 0.
+  Route candidate: kill sub-linear score band bottom-up via an
+  occupancy-ceiling ladder. Through occupancy dictionary (L327, L343, L547
+  tier 0), rung A kills beta < 1/(A+2), and full ceiling ("O(log X) odd
+  points below X") is equivalent mod score dichotomy to a seedless band --
+  strengthening Garcia-Tal's window bound (6) (no o(X^epsilon) count found
+  in print). Fixed-modulus sieves fail (L327 fence): closer must couple
+  occupancy across scales. Tier 0.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T01:00:00Z
-updated: 2026-10-07T22:36:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder

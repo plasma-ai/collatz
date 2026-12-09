@@ -5,7 +5,7 @@ desc: "Exact endpoint content and logarithmic compression remove a dimension los
 tags: []
 sources: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-29T09:18:19Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Source-sensitive nonvanishing with growing term count
@@ -101,7 +101,7 @@ and L10901 open, with their original-root and endpoint prices still unpaid.
 The strongest universal tool requested here is still open. The three
 block exclusions, all other classes needed for L528, arbitrary-H1 L527,
 and the full conjecture retain their separate suppliers. There is no
-claim of a referee-confirmed strictly weaker keystone.
+claim of an independently confirmed strictly weaker keystone.
 
 The [selection analysis](selection_limits.md) keeps the exact failed
 shortcuts and tested repairs. The [applications](applications.md) record

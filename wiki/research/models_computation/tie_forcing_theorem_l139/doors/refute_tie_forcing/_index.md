@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing
 desc: |
-  Attack program against L139 and its Corollary S: re-verification
-  of the proof's objects at moduli off the author grid, and a
-  complete disjunct-enumeration LP search for a strictly T-monotone
-  per-residue-affine survivor at P = 4 and P = 8 with honest
-  eventually-semantics. The off-grid moduli are folded into the
-  claim's evidence, where every probe agrees; the LP search is
-  described as empty at P = 4 and P = 8 by an independent review
-  that left no record. Walled; reopens on a SAT pattern or an
+  Attack program against L139 and Corollary S: re-verification of proof
+  objects at off-grid moduli and complete disjunct-enumeration LP search
+  for a strictly T-monotone per-residue-affine survivor at P = 4, 8 with
+  honest eventually-semantics. Off-grid probes are folded into claim
+  evidence and all agree; the LP search was reported empty at P = 4, 8 by
+  an unretained independent review. Walled; reopens on a SAT pattern or
   off-grid probe failure.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T20:53:02Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/tie_forcing_theorem_l139/doors/refute_tie_forcing

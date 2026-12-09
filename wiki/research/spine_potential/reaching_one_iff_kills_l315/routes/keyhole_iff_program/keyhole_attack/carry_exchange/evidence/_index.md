@@ -1,18 +1,17 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_exchange/evidence
 desc: |
-  Exact integer and rational replay of ordered, count-changing and time-changing
-  joins, including different prefix lifts with long initial odd runs;
-  monotone and distributed insertions, exact relative affine states,
-  complete endpoint and core-tracking failures, affine reset boundaries,
-  point-specific escapes, negative-cycle shadows and their resets,
-  mixed same-count exchanges without consecutive source zeros,
-  adaptive-period guards and deep-endpoint separation,
-  and the finite state/count check for the fixed-count obstruction at 27.
+  Exact integer/rational replay of ordered, count-changing, and
+  time-changing joins (including prefix lifts with long initial odd runs);
+  monotone/distributed insertions, exact relative affine states,
+  endpoint/core-tracking failures, affine reset boundaries, point-specific
+  escapes, negative-cycle shadows and resets, mixed same-count exchanges
+  without consecutive source zeros, adaptive-period guards, deep-endpoint
+  separation, and fixed-count obstruction check at 27.
 tags: []
 sources: []
 created: 2026-10-20T22:44:14Z
-updated: 2026-10-20T22:44:14Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/keyhole_attack/carry_exchange/evidence

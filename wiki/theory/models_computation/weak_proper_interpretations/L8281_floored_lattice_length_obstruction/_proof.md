@@ -4,7 +4,7 @@ desc: "Exact integer endpoints with any common odd suffix and simultaneous fair 
 tags: []
 sources: []
 created: 2026-10-27T18:00:00Z
-updated: 2026-10-27T18:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/weak_proper_interpretations/L8281_floored_lattice_length_obstruction/_proof
@@ -14,7 +14,7 @@ updated: 2026-10-27T18:00:00Z
 Fix any odd j-bit suffix gamma. Choose t>=1 and s=j+t. Lift gamma to the
 unique r modulo 2^s whose shortcut parities at times j,...,s-1 are all odd.
 Each next parity is a bijective function of the next bit, once the preceding
-bits are fixed, because the relevant affine numerator has odd multiplier.
+bits are fixed, because the relevant affine numerator has odd multiplier. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Write T^s(z)=(q z+C)/2^s on this residue class, where q=3^o and o>=t.
 For K large let e=2^(s+1)+C and choose a simultaneously satisfying

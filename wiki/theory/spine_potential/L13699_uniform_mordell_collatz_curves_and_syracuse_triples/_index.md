@@ -1,15 +1,13 @@
 ---
 name: theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples
 desc: |
-  Conditional on provisional Alpoge statements L13673, L13672, L13649,
-  L13648, L13661, L13665, L13646, and L13656, proves word-length- and
-  shift-independent uniform Mordell point counts on smooth genus-5 4-square
-  Collatz curves (with exact plateau-parity word-sum), genus-2 5-square-product
-  curves, and superelliptic (r, s)-power Collatz transitions alongside
-  linear-in-n effective height bounds, and proves simultaneous N-independent
-  exponent-and-height ceilings on 2-step Syracuse N-th power triples for all
-  N >= 7, N != 8 (including exact degree-D number-field scaling and
-  ramification exclusions).
+  Conditional on provisional Alpoge statements L13673, L13672, L13649, L13648,
+  L13661, L13665, L13646, L13656: proves word-length- and shift-independent
+  uniform Mordell point counts on smooth genus-5 4-square curves (exact
+  plateau-parity sum), genus-2 5-square-product curves, and superelliptic
+  (r,s)-power transitions with linear-in-n height bounds, plus N-independent
+  exponent/height ceilings on 2-step Syracuse N-th power triples for N >= 7, N
+  != 8 (degree-D scaling, ramification).
 tags: []
 sources: []
 id: L13699
@@ -85,7 +83,7 @@ status: proved
 tier: 0
 depends_on: [L13646, L13648, L13649, L13656, L13661, L13665, L13672, L13673, L13695]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples
@@ -97,14 +95,13 @@ intersection and degree-8 plane model, plateau-parity word-sum, genus-2
 5-square-product curves, superelliptic (r, s)-power classification, and
 L13656 simultaneous exponent-and-height ceiling on 2-step Syracuse triples.
 
-[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence/_index|evidence/]]: Exact integer and Fraction verification suite (10 checks) for L13699:
-carry ceiling 3^m - 2^m and affine root separation, 4-square genus-5
-Jacobian smoothness and 3-way genus agreement, degree-8 plane model
-G_tilde with L^1 norm <= 9921 M_0^4 on x = 1 and nontrivial hit
-x = 4489 = 67^2, K = 3 plateau-parity sum and x = 2 odd-offset witness,
-superelliptic genus g(r, s) >= 2 classification, and L13656 Syracuse
-OffLines kills, exact heights, height-0 controls, and degree-D scaling
-with Q(3^(1/7)) ramification witness.
+[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence/_index|evidence/]]: Exact integer and Fraction verification suite (10 checks) for L13699: carry
+ceiling 3^m - 2^m and affine root separation, 4-square genus-5 Jacobian
+smoothness and 3-way genus check, degree-8 plane model G_tilde (L^1 norm <=
+9921 M_0^4 at x = 1, hit x = 4489 = 67^2), K = 3 plateau-parity sum and x =
+2 odd-offset witness, superelliptic genus g(r,s) >= 2 classification, and
+L13656 Syracuse OffLines kills, exact heights, height-0 controls, and
+degree-D scaling with Q(3^(1/7)) witness.
 
 ***
 

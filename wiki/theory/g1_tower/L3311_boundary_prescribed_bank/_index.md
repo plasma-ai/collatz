@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T22:10:23Z
-updated: 2026-10-27T22:17:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3311_boundary_prescribed_bank
@@ -68,3 +68,7 @@ Read the positive-margin induction and the convergent correction series.
 From the repository root run:
 
     uv run --no-sync python wiki/theory/g1_tower/L3311_boundary_prescribed_bank/evidence/main.py
+
+## Roadmap
+
+The stated boundary-preserving nonliteral bank construction is closed at author standing (tier 0; no independent review or Lean formalization). Exploiting the pointwise literal partial-sum identity $1 + \sum_{j<k} c[p_j] = 2^k$ in [[research/spine_potential/g1_tower_kill_l527/normalized_tail/integral_sources/full_fibers/logical_scope|the full-source arithmetic argument]] remains open.

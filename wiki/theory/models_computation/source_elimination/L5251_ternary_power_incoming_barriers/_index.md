@@ -10,7 +10,7 @@ tier: 0
 lean: Collatz.L5251.claim
 depends_on: []
 created: 2026-10-26T17:30:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5251_ternary_power_incoming_barriers
@@ -37,3 +37,10 @@ exact regression checks from the universal deductions.
 From the repository root, run:
 
     uv run --no-sync python wiki/research/models_computation/exact_invariants_and_burst_ranks/source_elimination/evidence/main.py
+
+## Roadmap
+
+The stated incoming-parent and inverse-depth barriers for powers of three are closed at author standing (tier 0), with `Collatz.L5251.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Address longer inverse paths and the global extinction problem in [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/_index|the source-elimination sketch]].

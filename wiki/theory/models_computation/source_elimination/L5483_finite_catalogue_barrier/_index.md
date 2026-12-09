@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: [L5253]
 created: 2026-10-26T21:00:00Z
-updated: 2026-10-26T21:10:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5483_finite_catalogue_barrier
@@ -38,3 +38,7 @@ The [[research/models_computation/recursive_source_guards/_index|recursive guard
 therefore keeps changing words and meetings. This theorem imposes no
 prohibition on an arbitrary well-order, arbitrary weights, or a fixed
 source receiving a certificate of unboundedly varying form.
+
+## Roadmap
+
+The stated product-adic barrier against finite catalogues of smaller-integer mergers is closed at author standing (tier 0; no independent review or Lean formalization). Constructing an unbounded recursive selector with changing words and meetings in [[research/models_computation/recursive_source_guards/_index|the recursive source-guard sketch]] remains open.

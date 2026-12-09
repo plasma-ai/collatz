@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-10-27T17:25:42Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 2.1: large-parameter absolute subspace count
@@ -51,13 +51,13 @@ forms, weights or dimension yields a new list.
 ## Coverage and dependencies
 
 **Read status: claims checked; proof not verified.** The journal statement,
-printed p520 (file8), (2.16)–(2.18), and all definitions (2.4)–(2.15) were
+printed p 520 (file 8), (2.16)–(2.18), and all definitions (2.4)–(2.15) were
 checked clause by clause on page images. The distinction between $Q\ge C_0$
 here and $Q<C_0$ in
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|Theorem 2.2]]
 is retained.
 
-The proof on pp528–529 (files16–17) derives this from
+The proof on pp 528–529 (files 16–17) derives this from
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_3|Theorem 2.3]]
 and Proposition 4.2's large-parameter gap principle. That short deduction
 was read for its quantifiers; the long proof of Theorem 2.3 was not verified.

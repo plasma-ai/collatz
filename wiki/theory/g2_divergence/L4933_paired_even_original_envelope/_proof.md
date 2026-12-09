@@ -5,7 +5,7 @@ desc: "Actual even-step alignment retains both affine coordinates and every depo
 tags: []
 sources: []
 created: 2026-10-28T23:00:00Z
-updated: 2026-10-29T01:27:52Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Proof of L4933
@@ -174,6 +174,6 @@ by this result. Exact native cycles and changed-map residuals are retained.
 
 The unrestricted supplier of a cheaper original with convergence of (8)
 and cofinal bounded (3) remains target-equivalent. The stronger finite-$E$
-supply criterion is sufficient; no necessity or referee-confirmed weaker
+supply criterion is sufficient; no necessity or independently confirmed weaker
 keystone is claimed. A finite list of successful cycle completions is
 not a supplier at a hypothetical divergent minimum.

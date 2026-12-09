@@ -4,7 +4,7 @@ desc: "Native comparison and variable-clock compilers give conditional source fl
 tags: []
 sources: []
 created: 2026-10-28T20:20:39Z
-updated: 2026-10-29T10:25:51Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/record_depth_duality/escaping_images/record_clocks/source_certificates/compiler_certificates
@@ -37,7 +37,7 @@ requires SLOW$_C$ (every divergent fixed source has rate $\rho\ge1/C$)
 and FAST$_{C'}$ (none has rate $\rho\ge1/C'$), for $C<C'$.
 Their conjunction is equivalent to boundedness by the vacuous converse.
 The individual inputs and the hard instances below have no
-referee-confirmed strict-weakness or keystone status.
+independently confirmed strict-weakness or keystone status.
 
 For the binary macro set $p=243,q=128,R=115,r=p/q$. The normalized
 input is $qg'=pg+106+\epsilon$, $\epsilon\in\{0,1\}$, with guards

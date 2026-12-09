@@ -2,18 +2,18 @@
 name: carton_2020_direct_proof_agafonov_theorem
 title: "Carton (2020): A direct proof of Agafonov's theorem and an extension to shifts of finite type"
 desc: |
-  Carton (2020), unrefereed arXiv preprint read as v3: a direct proof that
-  finite-state selection preserves normality. Lemma 6, whose idea it says is
-  borrowed from Schnorr and Stimm (1972), and Corollary 7, which it says is
-  borrowed from them, state that a deterministic strongly connected automaton
-  visits each state with its stationary frequency on a normal sequence, the
-  bad words counted over every start state; p. 10 gives the snake automaton
-  and its stationary law. Claims checked; proofs not verified.
+  Carton (2020), unrefereed arXiv preprint (v3): direct proof that
+  finite-state selection preserves normality. Lemma 6 (idea credited to
+  Schnorr–Stimm 1972) and Corollary 7 (credited to them) state that a
+  deterministic strongly connected automaton visits each state with stationary
+  frequency on a normal sequence, counting bad words over every start state;
+  p. 10 gives the snake automaton and its stationary law. Claims checked;
+  proofs not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-11-25T21:34:55Z
-updated: 2026-11-25T22:22:30Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Carton (2020): A direct proof of Agafonov's theorem and an extension to shifts of finite type

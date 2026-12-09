@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T18:56:03Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11708_literal_polynomial_source_forms
@@ -52,3 +52,7 @@ Its literal coefficients distinguish it from an invariant-profile
 argument. The [[theory/g1_tower/L11707_clean_index_source_barrier/_index|clean-index barrier]] limits the next possible inference:
 a native binary-phase bound remains necessary even if all outside
 index factors disappear. Transfer to arbitrary H1 carries is separate.
+
+## Roadmap
+
+The stated native polynomial precision implication and four finite guarded certificates are closed at author standing (tier 0; no independent review or Lean formalization). Proving a cofinal native binary-phase bound and transferring to arbitrary H1 carries in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/source_arithmetic/native_polynomials|the native-polynomials sketch]] remain open.

@@ -1,20 +1,18 @@
 ---
 name: research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime
 desc: |
-  Open door on L270: any bound on the far term F_d once near-critical
-  cells |2^A - 3^k| < 3^k 2^{A-L-1} activate (A large relative to L).
-  Where that condition binds (A - L - 1 negative enough) the cells are
-  convergent territory of log2 3, and the route is to consume a
-  Diophantine convergent-gap bound on the cell inventory through L270's
-  interface (proving one inside this lane would be
-  linear-forms-in-logarithms creep); for A >= L + 1, the A >> L regime
-  included, the condition admits every k with 3^k (1 + 2^{A-L-1}) > 2^A,
-  and a convergent-gap bound no longer selects the cells.
+  Open door on L270: bound far term F_d once near-critical cells |2^A -
+  3^k| < 3^k 2^{A-L-1} activate (large A relative to L). For sufficiently
+  negative A - L - 1, cells lie in log2 3 convergent territory, consuming
+  a Diophantine convergent-gap bound via L270's interface (proving one
+  here would be linear-forms creep); for A >= L + 1 (including A >> L),
+  all k with 3^k(1 + 2^{A-L-1}) > 2^A enter, and convergent-gap bounds
+  stop selecting the cells.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:25:00Z
-updated: 2026-10-07T22:34:07Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/f_bound_deep_regime

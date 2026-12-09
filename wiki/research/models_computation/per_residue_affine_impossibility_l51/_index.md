@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/per_residue_affine_impossibility_l51
 desc: |
-  Around the per-residue affine impossibility: the shapes it does not
-  cover -- non-polynomial magnitude (the polynomial lift is L90's),
-  growing-modulus keys, targets not factoring through Q_{>=0}
-  (lexicographic pairs, ordinals), and non-per-step macro-step or
-  amortized schemes -- each still facing L41's forcings and the D'
-  mirror filter; and the walled existence attack (cone sweeps at moduli
-  1..8 on D and D', a trajectory-level LP, hostile re-derivation of the
-  weakest steps), every instance reported UNSAT with verified Farkas
-  duals but no record of those sweeps retained; the retained machine
-  leg is the claim's own evidence grid.
+  Around per-residue affine impossibility: uncovered shapes
+  (non-polynomial magnitude -- polynomial lift is L90; growing-modulus
+  keys; non-Q_{>=0} targets like lexicographic pairs/ordinals;
+  macro-step/amortized schemes), all still facing L41 forcings and D'
+  mirror filter; plus walled existence attack (moduli 1..8 on D, D',
+  trajectory LP, hostile re-derivation), reported UNSAT with verified
+  Farkas duals (no sweep records retained; machine leg is claim's evidence
+  grid).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:26:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/per_residue_affine_impossibility_l51

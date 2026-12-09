@@ -1,19 +1,18 @@
 ---
 name: research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program
 desc: |
-  Dormant door recording the 3-adic kernel (K) results at their recorded
-  standing: the mirror slack calculus (filed as L563), the exact aggregate
-  (L545, an open row quoted with no proof in this tree), the pointwise
-  strata floors (refuted as worded; repaired narrowly as L548), and the
-  census certificates (L564) -- L563, L548 and L564 at tier 0, none
-  importing outside standing and none supplying a windowed coset-minimum
-  lower bound. SBC and NK's departure-chain semantics stay uncarded
-  leads; the pointwise gap is the residual.
+  Dormant door logging 3-adic kernel (K) results at recorded standing:
+  mirror slack calculus (L563), exact aggregate (L545, open row quoted
+  without in-tree proof), pointwise strata floors (refuted as worded;
+  narrowly repaired as L548), and census certificates (L564) -- L563,
+  L548, L564 at tier 0, importing no external standing and supplying no
+  windowed coset-minimum lower bound. SBC and NK departure-chain semantics
+  stay uncarded leads; pointwise gap is residual.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-24T12:20:00Z
-updated: 2026-10-07T22:10:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program

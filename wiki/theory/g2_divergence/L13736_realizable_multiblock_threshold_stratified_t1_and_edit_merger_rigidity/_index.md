@@ -1,14 +1,13 @@
 ---
 name: theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity
 desc: |
-  Whole-interval hybrid L13587 threshold pinned to interval width 706187 / 10^15
-  (0.113025579 pass vs 0.113025578293813 realizable obstruction), stratified
-  physical-shell T1 Parseval, cubic passage, balanced-stratum ternary suffix
-  filtering, 9-level inverse Perron through M = 3^10 = 59049, exact physical
-  p = 2, 3, 4 moments through L = 24, positive-density unrestricted-complement
-  block merger under prefix strip flatness, zero-import k = 8186 3-block
-  automaton, and off-diagonal Fourier / second-moment-via-fourth-moment saving
-  on the canonical 24/25 five-cell family.
+  Whole-interval hybrid L13587 threshold pinned to width 706187/10^15
+  (0.113025579 pass vs 0.113025578293813 obstruction); stratified
+  physical-shell T1 Parseval; cubic passage; balanced-stratum ternary suffix
+  filtering; 9-level inverse Perron through M = 3^10 = 59049; physical p = 2,
+  3, 4 moments through L = 24; positive-density complement block merger under
+  prefix flatness; zero-import k = 8186 3-block automaton; and off-diagonal
+  Fourier saving on the 24/25 five-cell family.
 tags: []
 sources: []
 id: L13736
@@ -122,7 +121,7 @@ depends_on:
   - L13587
   - L13632
 created: 2026-12-08T14:55:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity
@@ -136,12 +135,12 @@ under prefix strip flatness, zero-import k = 8186 3-block automaton, and off-dia
 second-moment-via-fourth-moment Fourier saving.
 
 [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/evidence/_index|evidence/]]: Zero-assert exact Fraction and 80-dps outward mpmath.iv verifier for L13736:
-full 17,193-box hybrid L13587 certificate, 36-term rational log-series realizable
-obstruction, physical-shell T1 Parseval, all 8 asymptotic cubic bounds, ternary
-suffix residue lists, all 9 inverse Perron levels through M = 59049 + 3 tilted
-M = 2187 rows, k = 8186 automaton and physical q = 60 mergers, unnormalized
-diagonal < 0.99003, live mod-256 additive-energy DP, and optional --replay-c
-L = 12..24 C moment certification (assets/moments.c).
+17,193-box hybrid L13587 certificate, 36-term rational log-series
+obstruction, physical-shell T1 Parseval, all 8 cubic bounds, ternary suffix
+lists, 9 inverse Perron levels through M = 59049 + 3 tilted M = 2187 rows, k
+= 8186 automaton and q = 60 mergers, diagonal < 0.99003, live mod-256
+additive-energy DP, and optional --replay-c L = 12..24 C moment check
+(assets/moments.c).
 
 ***
 

@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T11:17:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2537_monotone_height_edit_closure
@@ -68,3 +68,7 @@ height-feasible target remains unproved. The
 [[research/g0_cycles/higher_support_literal_descent/joint_placements|joint-placement analysis]]
 keeps that existence gap separate from the proved operation and from
 arbitrary-source grammar coverage.
+
+## Roadmap
+
+The stated forced-edit closure rule is closed at author standing (tier 0; no independent review or Lean formalization). Proving that an ordinary source always admits a conductor-preserving height-feasible target and extending grammar coverage in [[research/g0_cycles/higher_support_literal_descent/joint_placements|the joint-placement analysis]] remain open.

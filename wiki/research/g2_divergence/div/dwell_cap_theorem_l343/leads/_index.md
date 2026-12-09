@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:17:39Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/dwell_cap_theorem_l343/leads
@@ -16,13 +16,12 @@ updated: 2026-10-07T22:47:23Z
 [[research/g2_divergence/div/dwell_cap_theorem_l343/_index|..]]
 
 [[research/g2_divergence/div/dwell_cap_theorem_l343/leads/corset_chain_dependency_hub/_index|corset_chain_dependency_hub/]]: Open lead: L343 is the dependency hub of the div corset chain. Three
-displayed rows -- L533, L547, and (directly and again through L533) L534 --
-consume L343's clauses (a), (b), and (c) inside their own discharge
-arguments, so each is gated by L343's standing as well as by its own
-record. One retained verification of L343 lifts that gate on all three
-(each still needs its own, and L534 also waits on L533); no amount of
-work on the three lifts it.
-Author-recorded observation about the corpus's own citation structure.
+displayed rows -- L533, L547, and (directly and via L533) L534 --
+consume L343(a)-(c) inside their discharge arguments, gating each on
+L343's standing beside its own record. One retained verification of L343
+lifts that gate on all three (each still needs its own, and L534 waits
+on L533); working on the three alone cannot lift it. Author-recorded
+corpus citation note.
 
 ***
 

@@ -5,7 +5,7 @@ desc: "An exact price recurrence, finite saturated repairs, fixed-pool failures 
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-30T04:57:11Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Normal-order replenishment and the selected-price gap
@@ -31,7 +31,7 @@ mass polynomially. Homogeneous counting gives exponent
 H1 gives nonrationality and cofinal qualitative escape, with no same-order
 price. [GAP 1] Put escape and the affordable price in the same normal forms.
 The consumer would then contradict the fixed C. This supplier is equivalent
-to L527 by consumer and vacuity, not a referee-confirmed weaker keystone.
+to L527 by consumer and vacuity, not an independently confirmed weaker keystone.
 Bare squares preserve full contact and square both the source integer and
 the appropriate norm bound, but create no extra source margin.
 

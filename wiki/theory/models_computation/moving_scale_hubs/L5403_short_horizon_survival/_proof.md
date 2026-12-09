@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs/L5403_short_horizon_survival/_
 title: "Short parity horizons leave linearly many unfinished starts: argument"
 desc: "Exact argument and scope for the claim."
 created: 2026-10-26T17:05:24Z
-updated: 2026-10-26T17:05:24Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Short parity horizons leave linearly many unfinished starts: argument
@@ -15,7 +15,7 @@ Restrict starts to \(I=[A/4,A/2)\), an integer interval of length
 the parity map on residues modulo \(2^h\) is a bijection. One proof
 is induction, appending either lift modulo \(2^{j+1}\) to a length-\(j\)
 word; the two lifts' \(j\)-th iterates differ by the odd number \(3^s\),
-so have opposite next parity. Here \(2^h\) divides the length of \(I\).
+so have opposite next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Here \(2^h\) divides the length of \(I\).
 
 Drive a real process \(Y\) by these uniform bits, with \(Y_0=A/2\)
 and maps \(y/2,(3y+1)/2\). It dominates the corresponding integer path

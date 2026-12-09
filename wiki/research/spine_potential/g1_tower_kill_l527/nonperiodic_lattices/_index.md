@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T12:10:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/nonperiodic_lattices
@@ -38,7 +38,7 @@ integer root unless evaluation or a derivative supplies a valid root test.
 
 The hardest complete supplier [GAP 1] is equivalent to L527 on the
 integer-H1 slice, not a strictly weaker keystone. This is the elementary
-integer-ceiling/vacuity comparison, without a referee-confirmed K claim.
+integer-ceiling/vacuity comparison, without an independently confirmed K claim.
 The concrete tools on the equivalent form are the original-bank congruence
 lattice with its root retained, and the primitive weighted-bank polynomial
 families with exact values and jets in L3165--L3167. U and the fixed-tape

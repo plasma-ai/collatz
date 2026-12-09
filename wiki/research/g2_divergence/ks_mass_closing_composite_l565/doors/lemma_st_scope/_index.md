@@ -1,21 +1,18 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope
 desc: |
-  Open door (gap G3, L565's hypothesis (2)(i) scope, re-scoped):
-  Lemma ST -- the per-window dwell charge, said to be stated for
-  crossing windows and applied by the superseded composite to every
-  beyond-threshold non-dipping window -- has no reachable
-  statement anywhere, but every displayed constant decodes into
-  Terras's admissible-word count, so g*(j) is
-  definable in-tree as the L341(iii) census capacity crossing: the
-  resolution is a MINT act, not an import. Until the mint lands,
-  ST is consumed only as a named hypothesis, and the ST-free
-  fallback's financing stays open on st_free_charge_financing.
+  Open door (gap G3, L565 hypothesis (2)(i) scope, re-scoped): Lemma ST --
+  per-window dwell charge applied by the superseded composite to every
+  beyond-threshold non-dipping window -- has no reachable statement, but
+  its constants decode into Terras's admissible-word count, defining g*(j)
+  in-tree as L341(iii)'s census capacity crossing: resolution requires
+  minting, not importing. Until minted, ST stands as a named hypothesis;
+  ST-free fallback sits on st_free_charge_financing.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:33:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/doors/lemma_st_scope

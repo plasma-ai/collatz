@@ -5,7 +5,7 @@ desc: "Exact proof, controls and limitations of L4600."
 tags: []
 sources: []
 created: 2026-10-26T21:36:42Z
-updated: 2026-10-26T21:36:42Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Guarded returns between the 17/32 pole and the two B phases — argument
@@ -52,6 +52,7 @@ arrows themselves prove strong connectivity of the three distinguished vertices.
 
 An identity of rational affine maps is not alone a literal history. The unique
 input residue of a length-$L$ word is $-C_U3^{-O_U}$ modulo $2^L$.
+(This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 If an actual input follows $U$ and $\psi(T_U(x))$ is 2-adically integral,
 solving $T_Z(y)=\psi(T_U(x))$ backwards gives an integral $y$ with precisely
 word $Z$. By (1), this $y$ is $\phi(x)$. The endpoint maps here have only

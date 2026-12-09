@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:32:12Z
-updated: 2026-10-07T22:36:43Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/evidence
@@ -47,3 +47,7 @@ the calibrated reach probe, and two shared-nothing author-side checks
 whose protocol the appendix records as tier 0, not independent
 non-author verification. Committed logs carry zero evidentiary
 weight; re-run each driver (stdlib only) and require exit 0.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

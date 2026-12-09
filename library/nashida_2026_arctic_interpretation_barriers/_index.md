@@ -2,20 +2,20 @@
 name: nashida_2026_arctic_interpretation_barriers
 title: "Nashida (2026): Natural-number and arctic matrix interpretations alone make no progress on the Collatz rewriting system"
 desc: |
-  Revision r5 claims: on collatz-T, natural-number matrix interpretations of
-  the Endrullis–Waldmann–Zantema form with top-left entries at least 1, and
-  arctic interpretations with finite top-left entries, that weakly orient all
-  11 rules strictly orient none, in any dimension, so rule removal with them
-  alone removes no rule. Unrefereed, AI-assisted preprint; selected source
-  statements checked, without a full proof audit. Guarded mechanisms are
-  re-derived at author level, including the natural polynomial comparison.
+  Revision r5 claims: on collatz-T, Endrullis–Waldmann–Zantema natural-number
+  matrix interpretations (top-left >= 1) and arctic interpretations (finite
+  top-left) that weakly orient all 11 rules strictly orient none in any
+  dimension, so rule removal with them alone fails. Unrefereed, AI-assisted
+  preprint; selected statements checked without full proof audit; guarded
+  mechanisms re-derived at author level, including the natural polynomial
+  comparison.
 tags: []
 sources: []
 license:
   collatz_arctic_interpretation_barriers.tar.gz: Apache-2.0
   nashida_2026_arctic_interpretation_barriers.pdf: CC-BY-4.0
 created: 2026-10-24T00:01:50Z
-updated: 2026-11-25T14:39:13Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Nashida (2026): Natural-number and arctic matrix interpretations alone make no progress on the Collatz rewriting system

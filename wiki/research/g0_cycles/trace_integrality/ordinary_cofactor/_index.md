@@ -4,7 +4,7 @@ desc: "Ordinary integer-cofactor returns, exact failures of forcing-uniform mech
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T21:46:03Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/ordinary_cofactor
@@ -67,7 +67,7 @@ target.
 
 The unrestricted least-source descent supplier is equivalent to the
 target. The restricted uniform integer-return assertion has no
-referee-confirmed strictly weaker classification. All new results
+independently confirmed strictly weaker classification. All new results
 here are author-recorded; L526 remains open.
 
 ## Why the remaining input is ordinary

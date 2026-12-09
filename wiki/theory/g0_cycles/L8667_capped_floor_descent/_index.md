@@ -11,7 +11,7 @@ statement: >-
 status: open
 depends_on: []
 created: 2026-10-28T05:01:44Z
-updated: 2026-10-28T05:01:44Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L8667_capped_floor_descent
@@ -28,7 +28,7 @@ additional obligations are not consequences of cycle exclusion alone.
 
 **Standing.** Open. Complete finite tests at eight pairs (K,E) find
 no counterexample. The statement has not been proved uniformly and
-is not a referee-confirmed weaker keystone.
+is not an independently confirmed weaker keystone.
 
 ## How to verify the finite evidence
 

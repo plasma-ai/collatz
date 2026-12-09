@@ -10,7 +10,7 @@ tier: 0
 lean: Collatz.L5250.claim
 depends_on: [L5150, L5151]
 created: 2026-10-26T17:30:00Z
-updated: 2026-11-23T20:33:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5250_finite_source_stages
@@ -33,3 +33,10 @@ exact regression checks from the universal deductions.
 From the repository root, run:
 
     uv run --no-sync python wiki/research/models_computation/exact_invariants_and_burst_ranks/source_elimination/evidence/main.py
+
+## Roadmap
+
+The stated finite-stage normalization summability and residual-limit identification are closed at author standing (tier 0), with `Collatz.L5250.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Resolve the global residual-extinction problem in [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/_index|the source-elimination sketch]].

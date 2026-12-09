@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep
@@ -31,3 +31,7 @@ verdict from exact integers and prints it, coord_check.py independently
 confirms the raw-T coordinate identification on a sample of windows,
 and the MANIFEST states exactly what the driver checks. A reader re-runs
 the driver; no run output is committed.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

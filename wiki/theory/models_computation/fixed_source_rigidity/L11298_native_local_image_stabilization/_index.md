@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: ["L11295", "L11296", "L11297"]
 created: "2026-10-29T12:30:00Z"
-updated: 2026-10-29T12:52:21Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L11298: eventual native image congruence of index 25
@@ -38,3 +38,7 @@ Read [_proof.md](_proof.md), then run:
 The [[research/models_computation/source_arithmetic_tools/rigidity/evidence/_index|finite evidence]] preserves its exact
 inputs, full original affine contents and rational optimization bounds.
 Finite checks do not establish an infinite or eventual upper estimate.
+
+## Roadmap
+
+The stated GE native 5-primary image-lattice stabilization theorem is closed at author standing (tier 0; no independent review or Lean formalization). Bounding the stabilization horizon and real quotient price in [[research/models_computation/source_arithmetic_tools/rigidity/window_quotients|the window-quotients sketch]] remains open.

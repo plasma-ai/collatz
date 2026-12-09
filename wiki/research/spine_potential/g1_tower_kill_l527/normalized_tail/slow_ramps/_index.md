@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T00:04:00Z
-updated: 2026-10-27T16:48:19Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/slow_ramps
@@ -320,4 +320,4 @@ works at multiplier five, so it cannot on its own exclude that control.
 The unpadded h=5 volume coefficient is negative there. Constant-depth
 cycles fail the unbounded ramp hypothesis. The seed-seven root remains
 in its exact polynomial; only scalar content is divided. No proof of
-L527 or referee-confirmed strict weakening is claimed.
+L527 or independently confirmed strict weakening is claimed.

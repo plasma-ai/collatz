@@ -56,7 +56,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13606_aperiodic_automatic_two_block_cone_clause
@@ -159,3 +159,8 @@ analytic tail bound, checks all 6 rows of the certified table and
 `2^(min(P', A + s + O_j(k + t))) | I_j` and nonvanishing on a synthetic
 critical-density Thue–Morse two-block candidate for both `P' > W` and
 `P' < W`.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Extend aperiodic cone-clause height floors beyond rank-1 `b`-Mahler two-block sequences to arbitrary non-automatic cone-clause candidates.

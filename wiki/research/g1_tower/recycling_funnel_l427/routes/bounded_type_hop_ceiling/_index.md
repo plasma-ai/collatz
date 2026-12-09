@@ -12,7 +12,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-18T10:04:43Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling
@@ -488,7 +488,7 @@ classes + explicit heights) being EGST's own printed
 Theorem-1-vs-Theorems-2/3 split. HONESTY FLAGS: no H1 and no TENDING
 content — this registers on the demand side (L428/L427(b)) only; and
 the S-equivalence normalization must be unwound explicitly on this
-instance before any use (the named first probe; unprobed at filing).
+instance before any use (the named first probe; unprobed).
 Card standing: both theorems are carded (claims checked on the page
 images; proofs not verified), and two caveats travel with the link — the
 heights in Theorems 2–3 are the multiplicative `h` of display (5), so

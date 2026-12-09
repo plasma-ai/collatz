@@ -9,7 +9,7 @@ status: proved
 tier: 0
 depends_on: [L5252]
 created: 2026-10-26T17:30:00Z
-updated: 2026-10-26T17:48:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/source_elimination/L5253_packet_exit_inverse_reserve
@@ -30,3 +30,7 @@ exact regression checks from the universal deductions.
 From the repository root, run:
 
     uv run --no-sync python wiki/research/models_computation/exact_invariants_and_burst_ranks/source_elimination/evidence/main.py
+
+## Roadmap
+
+The stated inverse-clock blocking bound through the ternary reserve is closed at author standing (tier 0; no independent review or Lean formalization). Analyzing post-reserve odd steps, later forward meetings, and global extinction in [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/_index|the source-elimination sketch]] remains open.

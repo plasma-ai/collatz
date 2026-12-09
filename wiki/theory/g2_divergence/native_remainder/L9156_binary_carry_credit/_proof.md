@@ -5,7 +5,7 @@ desc: The first source switch has an explicit valuation price and forces positiv
 tags: []
 sources: []
 created: 2026-10-28T20:43:00Z
-updated: 2026-10-28T20:43:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L9156
@@ -136,7 +136,7 @@ Two rational two-adic integers congruent modulo $2^n$ have identical
 first $n$ native parity bits. This follows by induction: each identical
 branch divides their difference by two and multiplies it by an odd unit.
 Conversely a fixed $n$-letter word has one input residue modulo $2^n$,
-because its affine numerator has an odd coefficient of the input.
+because its affine numerator has an odd coefficient of the input. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The source's native word is binary forever. If $a$ has only $L$ legal
 initial bits, the common prefix cannot extend beyond $L$. This proves

@@ -5,7 +5,7 @@ desc: "Complete author-recorded argument for L12989, with its precise scope."
 tags: []
 sources: []
 created: 2026-10-30T00:21:54Z
-updated: 2026-10-30T00:21:54Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Proof of L12989
@@ -98,6 +98,6 @@ Corollary 2.3, printed page1219, equation(2.6)]], for a nonzero linear form,
 not a directly quoted bound on a multiplicative difference. The p-adic input
 is [[../library/yu_1998_padic_logarithmic_forms_i/_index|Yu (1998), Theorem1,
 printed page31, under equations(1.2),(1.8),(1.9) on pages30--31]]. Those page
-images were checked for these specializations on 2026-10-30. The source cards
+images were checked for these specializations. The source cards
 retain claims-checked, proof-unverified standing. This proof derives the
 specializations; it does not reconstruct either imported theorem.

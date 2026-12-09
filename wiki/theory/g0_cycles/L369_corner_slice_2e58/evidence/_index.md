@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:04:40Z
-updated: 2026-10-22T06:01:18Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence
@@ -36,7 +36,7 @@ exclusion; no larger exclusion or tier is asserted.
 
 ***
 
-Run `python3 main.py` (`--quick` omits the 2^54 slice kill); exit
+From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L369_corner_slice_2e58/evidence/main.py` (`--quick` omits the 2^54 slice kill); exit
 0 = green. `main.py` rebuilds the constants and censuses and re-kills
 the 2^50 and 2^54 slices from scratch; it reads none of the retained
 products in this directory. The bounded scanner, its h55 input record

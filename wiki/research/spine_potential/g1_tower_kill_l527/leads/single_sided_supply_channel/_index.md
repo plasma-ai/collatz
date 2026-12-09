@@ -1,21 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel
 desc: |
-  Structural narrowing of the rank-1 door's injection (b): L610's bank
-  escape, conditional on repaired L591, kills its two-sided face from
-  divergence alone (bounded-bank pairs stop, after an explicit count);
-  the sole surviving channel — a low landing from a high source —
-  carries the kappa = 1 share-of-bit-length floor as its cost. Not a
-  density law; the frequency question is the open object — answered
-  negatively for the display currency on finite-prefix realizations by
-  L614's corollaries (restated in that reading after a refuted-as-stated
-  verdict), pointing to the integrality lead.
+  Narrowing of rank-1 door's injection (b): L610's bank escape (on
+  repaired L591) kills the two-sided face from divergence alone
+  (bounded-bank pairs stop after an explicit count); sole surviving
+  channel -- low landing from high source -- pays kappa = 1
+  share-of-bit-length floor. Not a density law; open frequency question is
+  answered negatively for display currency on finite prefixes by L614's
+  corollaries (restated after refutation), pointing to integrality.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T06:40:00Z
-updated: 2026-10-07T22:13:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/single_sided_supply_channel

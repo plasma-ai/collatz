@@ -99,7 +99,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-24T01:33:10Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d1/L225_bs4_corridor_bar
@@ -222,10 +222,6 @@ the corridor band.
   [[research/wall/wallb/d1/bs4_corridor_bar_l225/doors/corridor_band/_index|corridor_band]]
   — neither realizability nor emptiness of the density-depth regime (delta*_3,
   ~1/L3] x Theta(log p) is decided.
-- [ ] `evidence/main.py` ends `main()` with a bare `checker.summary()`. That
-  call returns the verdict line; it neither prints it nor sets the exit
-  status, so the program exits 0 when a check fails. Ending with
-  `sys.exit(checker.finish())` would close this.
 
 **Next:**
 1. Attack the band from the emptiness side: no integral orbit

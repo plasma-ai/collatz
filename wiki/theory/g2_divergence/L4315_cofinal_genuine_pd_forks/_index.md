@@ -31,7 +31,7 @@ tier: 0
 lean: Collatz.L4315.claim
 depends_on: [L4314]
 created: 2026-10-26T22:00:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Cofinal genuine balanced forks on a divergent H2 history
@@ -62,3 +62,10 @@ histories. Those histories all converge and are controls only.
 The depth ceiling of the selected bank is $d+1$, at most one greater
 than the assumed H2 ceiling. Return gaps remain unrestricted. The
 relation's odd multiplier need not be minimal in its lattice.
+
+## Roadmap
+
+The stated conditional occurrence of genuine four-cut forks under H2 is closed at author standing (tier 0), with `Collatz.L4315.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Bound return gaps and supply useful primitive height for the selected forks toward [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]].

@@ -2,21 +2,17 @@
 name: theory/g2_divergence/L13503_fourfold_band_endpoint_count/evidence/verify/refutation_review/report
 title: "Refutation review of claim L13503: endpoint count in fourfold bands"
 desc: |
-  Refutation-charge whole-claim review of L13503 (the endpoint count in
-  fourfold bands), examined 2026-11-30 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: every lemma re-derived, the
-  published Subspace theorem's use checked hypothesis by hypothesis
-  against the library's page, the constants recomputed in rational
-  interval arithmetic, endpoints counted backward and over every band
-  system up to X = 2^26, the step from equal bin sums to equal numerators
-  tested at sizes up to 2^153, and the rank argument of clause (b)
-  sampled with a control. Findings: one false inequality whose conclusion
-  holds, and two inaccurate remarks outside the claim. Verdict:
+  Refutation-charge whole-claim review of L13503 (fourfold-band endpoint
+  count), examined 2026-11-30 by a fresh-context non-author reviewer. Attacks:
+  full lemma re-derivation, hypothesis-by-hypothesis Subspace-theorem check,
+  rational-interval constants, backward endpoint counts over all band systems
+  to X = 2^26, equal-bin-sum tests to 2^153, and rank sampling. Findings: one
+  false inequality with valid conclusion and two outside remarks. Verdict:
   refutation-failed.
 tags: []
 sources: []
 created: 2026-11-30T01:32:53Z
-updated: 2026-11-30T01:32:53Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of claim L13503: endpoint count in fourfold bands

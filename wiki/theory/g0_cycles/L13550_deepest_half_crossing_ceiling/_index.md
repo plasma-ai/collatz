@@ -1,16 +1,13 @@
 ---
 name: theory/g0_cycles/L13550_deepest_half_crossing_ceiling
 desc: |
-  On any segment of a positive orbit of the shortcut map, fewer than
-  r^22 e^(A r + 81) of the crossings of successive factors 16 in the
-  bit height of circuit starts take at most r circuits each, with
-  A = 17.66 against 47.5 in L13500. For cycles this gives
-  ln K <= (C + delta) m / ln m once ln m >= T(delta), with C < 48.96
-  against the constant 1070 of L13501, a ceiling below m ln(log2 3)
-  once ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K,
-  all with explicit thresholds. The proof keeps only the deepest half
-  of the runs of a crossing and applies the 2013 quantitative Subspace
-  Theorem of Evertse and Ferretti.
+  On any positive shortcut orbit segment, fewer than r^22 e^(A r + 81)
+  factor-16 crossings of circuit-start bit height take <= r circuits each,
+  with A = 17.66 (vs 47.5 in L13500). For cycles: ln K <= (C + delta) m / ln m
+  for ln m >= T(delta) with C < 48.96 (vs 1070 in L13501), beating m ln(log2
+  3) for ln m >= 159, and m > (ln K)(ln ln K)/(C + delta) for large K, with
+  explicit thresholds. Proved by retaining the deepest half of runs via
+  Evertse-Ferretti (2013).
 tags: []
 sources: []
 id: L13550
@@ -41,7 +38,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-12-03T03:05:06Z
-updated: 2026-12-07T10:55:05Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13550_deepest_half_crossing_ceiling
@@ -57,14 +54,12 @@ at separated scales, the count and its bound, the segment bound, the
 three statements for cycles, and the check of the theorem's
 hypotheses.
 
-[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/evidence/_index|evidence/]]: Exact checks of the steps in the proof of the count of fast crossings
-from the deepest half of their runs: the constants, the retention
-rule on lists of depths, the identities and inequalities on windows
-of orbits with omitted runs between the retained ones, the
-determinant step on families of windows, the count F(r) against
-r^22 e^(A r + 81), the numbers behind the thresholds, and three
-controls. No fast crossing occurs in the runs, so the checks test the
-steps of the proof and not instances of the claim.
+[[theory/g0_cycles/L13550_deepest_half_crossing_ceiling/evidence/_index|evidence/]]: Exact checks of proof steps for the deepest-half fast-crossing count:
+constants, depth-list retention rule, window identities and inequalities
+across omitted intermediate runs, determinant step on window families, F(r)
+against r^22 e^(A r + 81), threshold numerics, and three controls. Because
+no fast crossing appears in the test orbits, checks verify proof steps
+rather than claim instances.
 
 ***
 

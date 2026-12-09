@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:32:23Z
-updated: 2026-11-11T03:04:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence
@@ -19,15 +19,12 @@ updated: 2026-11-11T03:04:35Z
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py|main.py]]: ...
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/_index|verify/]]: Independent verification records for L93: refutation_review/
-(verdict refuted-as-stated on two side clauses; grade PASS, no tier),
-refutation_review_2/ on the text repaired after it (verdict as
-written refutation-failed; grade FAIL on the verdict category only, the
-explicitness side clause refuted-as-stated; no tier),
-refutation_review_3/ on the text repaired again
-(refutation-failed; PASS, tier 1 asserted for that text), and
-refutation_review_4/ on the statement repaired after it
-(refutation-failed; PASS, tier 1 accepted under conditions C1 to C3),
-the acceptance the card's tier cites.
+(refuted-as-stated on two side clauses; PASS, no tier); refutation_review_2/
+on repaired text (report refutation-failed; grade FAIL on verdict category,
+explicitness clause refuted; no tier); refutation_review_3/ on re-repaired
+text (refutation-failed; PASS, tier 1 for that text); and
+refutation_review_4/ on the subsequent repair (refutation-failed; PASS, tier
+1 accepted under C1-C3, cited by card).
 
 ***
 

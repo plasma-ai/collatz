@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T17:26:09Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Complete long-C return image and paid canonical reduction
@@ -48,3 +48,7 @@ proof of the universal statement or an independent verification warrant.
 **Role in the target.** [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/primitive_windows/first_return_images/_index|The first-return image construction]]
 retains these formulas in the whole L528 sketch. A useful primitive-height
 selection theorem remains open; this claim does not settle L528.
+
+## Roadmap
+
+The stated long-C return image and paid canonical reduction are closed at author standing (tier 0; no independent review or Lean formalization). Proving a useful primitive-height selection theorem in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/fixed_seed_content/cross_level/primitive_windows/first_return_images/_index|the first-return image construction]] remains open.

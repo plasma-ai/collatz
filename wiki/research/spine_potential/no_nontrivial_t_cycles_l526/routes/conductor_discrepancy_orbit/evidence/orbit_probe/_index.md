@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/conductor_discrepancy_orbit/evidence/orbit_probe
@@ -62,3 +62,7 @@ prime alone gives zero in-window state triples
 (`divisor_profile.tsv`). `z_states.tsv` lists the 57 letter-valid
 signed states. Exact integer arithmetic throughout; floats never
 decide.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

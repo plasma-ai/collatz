@@ -1,21 +1,19 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands
 desc: |
-  Lead (obstruction): the class-level demand any fixed prime p | Delta
-  forces at the corner is x-free -- b_A - S = Delta identically, so
-  closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
-  power is counting against the admissible completion set, which fails
-  at every depth: p = 17218217 is the only prime factor of Delta below
-  2e8, an exhibited L575-admissible 2^28 family surjects onto Z/p, the
-  counting/sweep crossover at k ~ 48.3. Its surviving shape, a
-  structural omission proof, is closed in both frames by the sibling
-  lead structural_omission_reduction.
+  Lead (obstruction): any fixed p | Delta forces an x-free corner demand
+  (b_A - S = Delta identically, so S == b_A == 0 mod d for d | Delta),
+  giving only counting against admissible completions, which fails at all
+  depths: p = 17218217 is Delta's sole prime factor below 2e8, an
+  L575-admissible 2^28 family surjects onto Z/p, crossover at k ~ 48.3.
+  Its surviving structural-omission shape is closed in both frames by
+  structural_omission_reduction.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-30T10:05:00Z
-updated: 2026-10-07T22:28:39Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands

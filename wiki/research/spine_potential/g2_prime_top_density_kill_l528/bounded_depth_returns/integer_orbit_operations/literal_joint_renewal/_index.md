@@ -5,7 +5,7 @@ desc: "A coupled polynomial consumer and paid new-direction repairs isolate the 
 tags: []
 sources: []
 created: 2026-10-29T04:22:11Z
-updated: 2026-10-29T10:43:52Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Literal renewal with a joint price and quality budget
@@ -183,7 +183,7 @@ the input reciprocal-quality cost automatically.
 
 The counterexample-conditioned supplier, together with the consumer,
 implies L528; conversely L528 implies it vacuously. Its classification is
-therefore equivalent at these premises, not a referee-confirmed weaker
+therefore equivalent at these premises, not an independently confirmed weaker
 keystone. No solution or independent tier is claimed.
 
 The same algebra works for native five and retains its positive cycles;

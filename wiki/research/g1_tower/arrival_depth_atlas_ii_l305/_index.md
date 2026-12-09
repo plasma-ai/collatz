@@ -1,20 +1,17 @@
 ---
 name: research/g1_tower/arrival_depth_atlas_ii_l305
 desc: |
-  Approaches built on L305's exact run/depth census of deep arrivals:
-  whether the atlas's two unexecuted kill shapes -- deep-top banking
-  and moving-window recurrence, with legs the (v, m) moving-window
-  pinch and the ch-1 price-gap push -- can be carried out using
-  L328's u = 1 kill line (threshold 2^295, certified by L328 as
-  arithmetic under the u = 1 depth-reduction formula, which is
-  L376's far clause (b)), the mantissa ledger's DL-5 repulsion, and
-  the run-ledger family L265/L266. The live question is whether they
-  close the bounded-mantissa/u = 1 face or only move its fences;
-  nothing here asserts a kill.
+  Approaches on L305's exact arrival run/depth census: whether its two
+  unexecuted kill shapes (deep-top banking, moving-window recurrence;
+  legs: (v, m) moving-window pinch, ch-1 price-gap push) can run via
+  L328's u = 1 kill line (2^295 threshold under u = 1 depth reduction,
+  L376 far clause (b)), DL-5 repulsion, and run ledgers L265/L266. Open
+  whether they close the bounded-mantissa/u = 1 face or only shift fences;
+  no kill asserted.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:30:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/arrival_depth_atlas_ii_l305

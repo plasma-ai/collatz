@@ -1,15 +1,13 @@
 ---
 name: theory/spine_potential/L13533_joint_projection_half_floor
 desc: |
-  The odd starts of H bits whose first 16H odd terms stay above half
-  their bit length number O(H^c 2^(0.9654 H)). Several pieces of a
-  parity word are separated at once and charged together through
-  projections, each piece by a moment of its pairs of the order with
-  which it is projected; the result is an estimate, on every set of
-  2^h consecutive integers, for the starts with many odd terms among
-  the first L h, and for the sums of z to that number. At the tilt 8/5
-  it bounds the sum on every such set at the horizons 133/100 and
-  181/100. The constants are not effective.
+  Odd H-bit starts whose first 16H odd terms stay above half their bit length
+  number O(H^c 2^(0.9654 H)). Separating several parity-word pieces
+  simultaneously and charging them jointly through projections (each piece via
+  a moment of matching order) yields uniform bounds over every 2^h consecutive
+  integers for starts with many odd terms in L h steps and for exponential
+  sums in z; at tilt 8/5 this bounds horizons 133/100 and 181/100. Constants
+  are ineffective.
 tags: []
 sources: []
 id: L13533
@@ -77,7 +75,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor

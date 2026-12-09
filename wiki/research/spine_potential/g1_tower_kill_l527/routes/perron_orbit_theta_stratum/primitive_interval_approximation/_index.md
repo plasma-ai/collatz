@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T00:00:00Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Primitive approximation on arbitrary depth plateaus
@@ -20,14 +20,13 @@ with linear additional logarithmic height. Exact projection supplies
 a positive width certificate or an upper bound on the entire original
 affordable span. Uniform binary width remains open.
 
-[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/arithmetic_cover/_index|arithmetic_cover/]]: Full evaluated 3-adic profiles compare a rational model with the
-ordered preceding runs and reduce the arithmetic degree cheaply.
-Signed height exits handle one-model contact spaces and
-structured denominators. A simple determinant root also gives
-an exact model-denominator divisor, and iterated root removal
-has a complete conditional height price. Uniform arithmetic
-division fails with sublinear degree slack; selective polynomial
-replacements retain an open supplier. Uniform coverage remains open.
+[[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/arithmetic_cover/_index|arithmetic_cover/]]: Full evaluated 3-adic profiles compare a rational model against ordered
+preceding runs and reduce arithmetic degree cheaply. Signed height exits
+handle one-model contact spaces and structured denominators. A simple
+determinant root yields an exact model-denominator divisor, with
+complete conditional height price for iterated removal. Uniform
+arithmetic division fails under sublinear degree slack; selective
+polynomial replacements retain an open supplier. Uniform coverage open.
 
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/arithmetic_selection/_index|arithmetic_selection/]]: A modular kernel residue need not lift. A full short integer span
 conditionally gives bounded saturation and an evaluation alternative.

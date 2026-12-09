@@ -23,7 +23,7 @@ status: "proved"
 depends_on: []
 tier: 0
 created: 2026-10-29T13:40:00Z
-updated: 2026-10-29T13:56:48Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L8635_ternary_free_paired_fuel
@@ -51,3 +51,7 @@ uv run --no-sync python -O wiki/theory/g0_cycles/L8635_ternary_free_paired_fuel/
 ```
 
 The [[research/g0_cycles/nonone_returns/fuel_packets/evidence/_index|shared evidence account]] gives exact domains, arithmetic and limitations. A successful finite replay confers no independent tier.
+
+## Roadmap
+
+The stated fuel laws, low-debt counterexample, and unbounded reset prices are closed at author standing (tier 0; no independent review or Lean formalization). Closing the cumulative-price gap and high-debt positivity in [[theory/g0_cycles/L8636_high_debt_paired_fuel_positivity/_index|L8636]] and [[research/g0_cycles/nonone_returns/fuel_packets/_index|the fuel-packets sketch]] remains open.

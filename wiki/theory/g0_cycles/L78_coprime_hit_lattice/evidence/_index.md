@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:47:22Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L78_coprime_hit_lattice/evidence
@@ -23,4 +23,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact-arithmetic checks of L78: Bezout-generator collapse, order/index identities, lam1 dichotomy, from-scratch Hermite bases and Lagrange-Gauss successive minima against Hadamard/Minkowski bounds, relation shapes, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L78_coprime_hit_lattice/evidence/main.py` (or `--quick`); exit 0 = green.

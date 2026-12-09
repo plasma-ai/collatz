@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T13:10:00Z
-updated: 2026-10-26T14:08:02Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g1_tower/L3430_primitive_coset_rational_obstruction
@@ -59,7 +59,11 @@ d_j=4j+5+b_j, with b_0=0. The theorem does not prove the compatible bank
 of any specified binary digit sequence irrational or nonintegral. A
 positive integer bank is one of the necessary rational exceptions. The
 argument permits modified affine forms with such a bank, so rank and
-covolume alone cannot remove it.
+covolume alone cannot remove it. The converse tests a reduced rational
+bank with denominator prime to six in the specified residue; a rational
+with reduced denominator divisible by three can pass all three lattice
+tests (for such a bank, 2(bX-a)^n lies in the parity module and escapes
+every residue modulo three).
 
 The construction is a sparse family of actual permutation products. Its
 near-reverse generator has dyadic coefficient-clock cost one. No equality

@@ -5,7 +5,7 @@ desc: 'A fixed-J9 route to L528: conditional carry consumers, completed coordina
 tags: []
 sources: []
 created: '2026-10-27T18:00:00Z'
-updated: 2026-10-29T16:13:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original paid sources and actual carry renewal
@@ -114,7 +114,7 @@ from L528 to the lower bound $E(9/8)\ge1/9$.
 
 The combined arbitrary-minimum supplier in steps 4--5 is L528-equivalent:
 the consumer gives one implication and absence of a divergent H2 minimum
-gives the other by vacuity. It is not a referee-confirmed weaker keystone.
+gives the other by vacuity. It is not an independently confirmed weaker keystone.
 
 ## What the tested repairs establish
 

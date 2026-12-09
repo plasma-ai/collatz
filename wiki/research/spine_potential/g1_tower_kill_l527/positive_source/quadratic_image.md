@@ -4,7 +4,7 @@ desc: The positive Gram output interval reduces primitive optimization to an exa
 tags: []
 sources: []
 created: 2026-10-27T08:16:24Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/positive_source/quadratic_image
@@ -174,7 +174,7 @@ whole-target link is to prove that actual H1 reset coefficients force
 eta_H(F_L)=o(2^H) along cofinal original-source precisions, or to obtain
 the corresponding integer-sensitive signed bound. Under the hypothetical
 positive integer realizer this would contradict the sharp ceiling above.
-It is target-equivalent on that H1 slice, not a referee-confirmed weaker K.
+It is target-equivalent on that H1 slice, not an independently confirmed weaker K.
 
 Increasing the moment rank, finding a local isotropic vector, or changing
 the weighted basis supplies no additional image restriction once d>=5.

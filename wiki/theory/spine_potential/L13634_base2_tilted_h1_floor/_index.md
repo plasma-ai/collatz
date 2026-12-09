@@ -31,10 +31,14 @@ statement: |
   (b) UNIVERSAL BASE-2 EXPONENTIALLY TILTED H1 FLOOR: for every a_0 in
   (0, p_0), every horizon L > 1 (g_L = 2(1 - 1/L)), every block length
   b >= 1, every finite tilt menu Z subset (0, infinity), and every nonempty
-  order menu K subset Z_(>=1) union {infinity}, the height-conditioned Base-2
-  single-point dual rate V_(g_L)(a_0, p_0) (using the minimum over the entropy
-  branch and all available z in Z, and inf_(k in K) over K) satisfies
-  L V_(g_L)(a_0, p_0) >= Floor_2^(tilt)(a_0) :=
+  order menu K subset Z_(>=1) union {infinity}, define
+  S_k(a_0, p_0) := min({((k + 1)/(2 k))(1 - a_0) H_2(q_0)} union
+  {(1 - a_0) F_(k,b)(z) - (p_0 - a_0) log_2 z : z in Z}) for integer k >= 1
+  (note S_1(a_0, p_0) = (1 - a_0) H_2(q_0) since F_(1,b)(z) = log_2(1 + z)),
+  S_infinity(a_0, p_0) := (1/2)(1 - a_0) H_2(q_0), and the height-conditioned
+  Base-2 single-point dual rate V_(g_L)(a_0, p_0) := sup_(ell >= 0)
+  [inf_(k in K) (S_k(a_0, p_0) + ell (1 - 1/k)) - ell g_L] (with 1/infinity = 0).
+  Then L V_(g_L)(a_0, p_0) >= Floor_2^(tilt)(a_0) :=
   inf_(w in [0, 1]) (2 (1 - a_0) Phi(q_0; w) / (2 - w)) >= Floor_2(a_0),
   with equality at a_* = 2 p_0 - 1 (where q_0 = 1/2 and
   Floor_2^(tilt)(a_*) = Floor_2(a_*) = 1 - a_* = 2(1 - p_0)) and strict
@@ -47,16 +51,18 @@ statement: |
       (vs Floor_2(2/5) in (0.55542130, 0.55542131));
   (2) Floor_2^(tilt)(173/400) in (0.50000007, 0.50000008) > 1/2;
   (3) the unique root a_tilt* in (0, p_0) of Floor_2^(tilt)(a_0) = 1/2
-      satisfies a_tilt* in (0.43250004, 0.43250005), so no Base-2
-      L13533-H1 moment instantiation at any finite b >= 1 and any L > 1
-      can reach 1/2 for any a_0 <= 43250004/10^8;
+      satisfies a_tilt* in (0.43250004, 0.43250005); in particular, for every
+      a_0 in (0, 43250004/10^8], every horizon L > 1, every block length
+      b >= 1, every finite tilt menu Z subset (0, infinity), and every nonempty
+      order menu K subset Z_(>=1) union {infinity},
+      L V_(g_L)(a_0, p_0) >= Floor_2^(tilt)(a_0) > 1/2;
   (4) Floor_2^(tilt)(89/200) in (0.47666934, 0.47666935).
   [map: shortcut T]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:21:24Z
 ---
 
 # theory/spine_potential/L13634_base2_tilted_h1_floor
@@ -76,12 +82,15 @@ over all w in [0, 1] at a_0 in {2/5, 173/400, 43250004/10^8, 43250005/10^8, 89/2
 
 ***
 
-**No Base-2 exponentially tilted moment instantiation of `L13533`-`H1` — at
-any finite block length $b \ge 1$, any finite tilt menu, any order menu,
-and any horizon $L > 1$ — can pass below
+**For every depth $a_0 \in (0, p_0)$, finite block length $b \ge 1$, finite
+tilt menu $\mathcal{Z} \subset (0, \infty)$, nonempty order menu
+$\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$, and horizon $L > 1$,
+the height-conditioned Base-2 single-point dual rate satisfies
+$L V_{g_L}(a_0, p_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(a_0)$, staying above
 $\mathrm{Floor}_2^{\mathrm{tilt}}(2/5) \in (0.55673219, 0.55673220)$ at
-`H1` depth $2/5$, or reach the quadratic threshold $1/2$ at any depth
-$a_0 \le 43250004/10^8$ (unique root $a_{\mathrm{tilt}}^* \in (0.43250004, 0.43250005)$).**
+$a_0 = 2/5$ and strictly above $1/2$ for every
+$a_0 \in (0, 43250004/10^8]$ (unique root
+$a_{\mathrm{tilt}}^* \in (0.43250004, 0.43250005)$).**
 
 ## Statement
 
@@ -127,10 +136,11 @@ odd steps in $b$ iterations of the shortcut map $T$.
   and any nonempty order menu $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$,
   put
   $S_k(a_0, p_0) := \min\bigl(\bigl\{\frac{k+1}{2k}(1 - a_0) H_2(q_0)\bigr\} \cup \bigl\{(1 - a_0) F_{k,b}(z) - (p_0 - a_0)\log_2 z : z \in \mathcal{Z}\bigr\}\bigr)$
-  ($S_1 = (1 - a_0) H_2(q_0)$, $S_\infty = \frac{1}{2}(1 - a_0) H_2(q_0)$)
-  and
-  $V_{g_L}(a_0, p_0) := \sup_{\ell \ge 0}\bigl[\inf_{k \in \mathcal{K}} (S_k(a_0, p_0) + \ell(1 - 1/k)) - \ell g_L\bigr]$.
-  Then
+  for integer $k \ge 1$ (note $S_1(a_0, p_0) = (1 - a_0) H_2(q_0)$ since
+  $F_{1,b}(z) = \log_2(1 + z)$),
+  $S_\infty(a_0, p_0) := \frac{1}{2}(1 - a_0) H_2(q_0)$, and
+  $V_{g_L}(a_0, p_0) := \sup_{\ell \ge 0}\bigl[\inf_{k \in \mathcal{K}} (S_k(a_0, p_0) + \ell(1 - 1/k)) - \ell g_L\bigr]$
+  (with $1/\infty = 0$). Then
 
   $$
   L\, V_{g_L}(a_0, p_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(a_0)
@@ -152,20 +162,33 @@ odd steps in $b$ iterations of the shortcut map $T$.
      ($173/400 = 0.4325$).
   3. The unique root $a_{\mathrm{tilt}}^* \in (0, p_0)$ of
      $\mathrm{Floor}_2^{\mathrm{tilt}}(a_0) = 1/2$ satisfies
-     $a_{\mathrm{tilt}}^* \in (0.43250004, 0.43250005)$; hence no Base-2
-     `L13533`-`H1` moment instantiation at any $b \ge 1$ and any $L > 1$
-     can reach $1/2$ for any $a_0 \le 43250004/10^8$.
+     $a_{\mathrm{tilt}}^* \in (0.43250004, 0.43250005)$; in particular, for
+     every $a_0 \in (0, 43250004/10^8]$, every horizon $L > 1$, every block
+     length $b \ge 1$, every finite tilt menu $\mathcal{Z} \subset (0, \infty)$,
+     and every nonempty order menu
+     $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$,
+     $L V_{g_L}(a_0, p_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(a_0) > 1/2$.
   4. $\mathrm{Floor}_2^{\mathrm{tilt}}(89/200) \in (0.47666934, 0.47666935)$.
 
 The complete proof is on [the proof page](_proof.md).
 
 ## What it says
 
-This claim establishes a uniform lower bound across all finite block
-lengths $b \ge 1$ and horizons $L > 1$ for the Base-2 `L13533`-`H1`
-joint-projection architecture (parallel to
-[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]]
-for unconditional occupation). Because the continuous-$w$ infimum over
+This claim establishes a self-contained uniform lower bound across all finite
+block lengths $b \ge 1$, finite tilt menus $\mathcal{Z} \subset (0, \infty)$,
+nonempty order menus $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$,
+and horizons $L > 1$ on the single-point variational functional
+$L V_{g_L}(a_0, p_0)$. In the height-conditioned `H1` joint-projection
+architecture developed in
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533 (tier 0)]],
+[[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611 (tier 0)]],
+and
+[[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612 (tier 0)]]
+(parallel to
+[[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608 (tier 0)]]
+for unconditional occupation; none of those cards are consumed as premises
+here), $L V_{g_L}(a_0, p_0)$ is the single-point Base-2 exponentially tilted
+dual rate at `H1` depth $a_0$. Because the continuous-$w$ infimum over
 $w \in [0, 1]$ relaxes the discrete order grid $w = 1 - 1/k$
 ($k \in \mathbb{Z}_{\ge 1} \cup \{\infty\}$), $\mathrm{Floor}_2^{\mathrm{tilt}}(a_0)$
 is a uniform lower bound rather than an exact infinite-$b$ limit (for

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-25T00:50:00Z
-updated: 2026-10-26T07:25:22Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Odd content in complementary returns
@@ -114,8 +114,8 @@ It is open whether all hypothetical positive integer H2 tapes admit
 cofinally useful primitive certificates from this or a larger return
 family. The unrestricted supplier in L1014 is equivalent to seed
 exclusion. The complementary-family supplier is sufficient, and
-neither necessity nor strict weakening is established. It is not a
-referee-confirmed keystone.
+neither necessity nor strict weakening is established. It is not an
+independently confirmed keystone.
 
 Formal H2 does not force the particular complementary prefixes.
 For independent fair bits in the 23/32 macro alphabet, the event

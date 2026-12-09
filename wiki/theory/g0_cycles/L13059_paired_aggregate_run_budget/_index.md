@@ -13,7 +13,7 @@ statement: |
 status: open
 depends_on: [L328, L12550, L13057, L13058]
 created: 2026-10-30T08:58:42Z
-updated: 2026-10-30T11:49:46Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13059_paired_aggregate_run_budget
@@ -67,3 +67,8 @@ At each reset, the next dyadic divisor is created by adding 35 or 42.
 The quotient recurrence retains that cancellation exactly. No bound
 on the sum of its regenerated valuations in terms of the original
 integer has been proved. A finite-depth cover does not remove this gap.
+
+## Roadmap
+
+- [ ] Prove the stated aggregate expansion budget on ordinary first returns (bounding the sum of regenerated dyadic valuations in terms of the original integer), or construct an ordinary counterexample.
+- [ ] Combine a proof with the proved conditional consumer in `_argument.md` to close the paired cycle branch in [[research/g0_cycles/paired_input_cylinders/_index|the exact-cylinder approach]].

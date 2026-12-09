@@ -1,49 +1,38 @@
 ---
 name: research/kills_and_linear_floor
 desc: |
-  A map of the open kills L526, L527, L528 and of the linear floor for
-  the even steps, which reports and derives nothing: the targets and
-  the implications between them at 1 - log_3 2; what a proof must use
-  and the proved structural ceilings on separated norm, multi-octave,
-  dual-lattice, difference-equation, and Terras-horizon methods; the
-  routes tried and where each stopped or closed; open statements near
-  the kills; the pillar priority ranking with five proposed
-  post-barrier routes; the provisional 41-statement Alpoge archive
-  sweep (L13677-L13706, conditional on unreleased proofs of
-  L13636-L13676) with its global multi-pillar obstructions (L13689,
-  L13706); and the thirty-card unconditional cross-pillar suite
-  (L13707-L13736, zero Alpoge premises). Proved statements cite their
-  claims.
+  Map of open kills L526-L528 and the even-step linear floor (reports,
+  derives nothing): targets at 1 - log_3 2; proved ceilings on separated
+  norm, multi-octave, dual-lattice, difference, and Terras-horizon
+  methods; routes tried; open statements; pillar ranking with five
+  post-barrier routes; provisional Alpoge sweep (L13677-L13706 on
+  L13636-L13676) with global obstructions (L13689, L13706); and 30-card
+  unconditional cross-pillar suite L13707-L13736.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/kills_and_linear_floor
 
 [[research/_index|..]]
 
-[[research/kills_and_linear_floor/barriers|barriers]]: The properties of a start that a proof of the linear floor, a gap
-floor, or a kill has to use, and the proved structural ceilings on
-separated moment, Fourier, multi-octave, dual-lattice, difference,
-tame-depth, and Terras-horizon architectures: negative and Z[1/p]
-controls, rational cycles at every density above 1 - log_3 2 and
-(V2) sharpness (L13578), separated norm ceilings (L13590, L13607,
-L13608, L13610, L13634), grid and Pade obstructions (L13616), signed
-dual-lattice, w_tm, and adaptive-word barriers, and the sum-product and
-provisional 41-statement Alpoge global multi-pillar obstructions (L13689,
-L13706). Proved claims are cited; the rest is reported on the pages
-linked. The page derives nothing.
+[[research/kills_and_linear_floor/barriers|barriers]]: Properties a proof of the linear floor, gap floors, or kills must use,
+plus proved ceilings on separated norm, Fourier, multi-octave,
+dual-lattice, difference, tame-depth, and Terras-horizon architectures:
+negative and Z[1/p] controls, rational cycles above 1 - log_3 2 and (V2)
+sharpness (L13578), norm ceilings (L13590, L13607, L13608, L13610,
+L13634), grid/Pade (L13616), w_tm/adaptive barriers, and
+sum-product/Alpoge obstructions (L13689, L13706). Derives nothing.
 
-[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Pillar priority ranking for the open kills
-(L527 first, L526 second, L528 and the uniform linear floor third),
-five prioritized post-barrier routes with targets, filed inputs,
-mechanisms, verifiable milestones, and fast falsification checks, a
-table of fifteen proved structural ceilings not to re-tune, fifteen
-rules for an argument drawn from filed pages, a summary of the
-provisional 41-statement Alpoge conditional audit (L13677-L13706), and
-the thirty-card unconditional cross-pillar suite (L13707-L13736).
+[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Pillar priority ranking (L527 first, L526
+second, L528 and uniform linear floor third), five prioritized
+post-barrier routes with targets, inputs, mechanisms, milestones, and
+fast falsification checks, fifteen proved structural ceilings not to
+re-tune, fifteen argument rules from filed pages, provisional
+41-statement Alpoge conditional audit summary (L13677-L13706), and
+30-card unconditional cross-pillar suite (L13707-L13736).
 
 [[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|number_of_terms_in_formalized_statements]]: A table of 29 rows, reported and not derived: the statements on the
 unit equation and on the Subspace theorem in an outside Lean library,
@@ -53,27 +42,21 @@ and its standing. Every row bounds a number of solutions or of
 subspaces, or gives finiteness only; none bounds a height or the
 length of a window. Nothing was built.
 
-[[research/kills_and_linear_floor/open_statements|open_statements]]: Open statements near the three kills that are not the linear floor,
-each with what is on file on each side: a growth exponent for one
-orbit (upgraded unconditionally to 10000/9219 > 13/12 by L13632);
-the rational floor at and below 1 - log_3 2 (L13580-L13582); gap
-and cone-clause floors (with (MG_1), (MG_k(C_k)), and overlap and
-Sturmian cone floors proved in L13599-L13616); cycles (with (V2)
-rational cycles settled in L13578-L13579 and L13627-L13629); the
-log-depth entry inequality (L13619-L13621); width-8, two-block, and
-ramp entries; provisional conditional Alpoge advances (L13677-L13706,
-conditional on unreleased proofs of L13636-L13676, plus unconditional
-omega(C) >= 3 in L13703); and a summable boundary. Proved parts cite
-claims.
+[[research/kills_and_linear_floor/open_statements|open_statements]]: Open statements near L526-L528 (outside linear floor) with filed
+standing: orbit growth exponent (10000/9219 > 13/12, L13632); rational
+floor <= 1 - log_3 2 (L13580-L13582); gap/cone floors ((MG_1),
+(MG_k(C_k)), L13599-L13616); cycles (L13578-L13579, L13627-L13629);
+log-depth entry (L13619-L13621); width-8/two-block/ramp entries;
+conditional Alpoge items (L13677-L13706 on L13636-L13676; omega(C) >= 3,
+L13703); and a summable boundary. Proved parts cite claims.
 
-[[research/kills_and_linear_floor/routes_tried|routes_tried]]: One paragraph for each route on the linear floor and on L526, L527,
-and L528 that the corpus records: the idea, the proved claims
-(including multi-gap floors, overlap and Sturmian cone clauses,
+[[research/kills_and_linear_floor/routes_tried|routes_tried]]: One paragraph per recorded route on the linear floor and L526-L528:
+idea, proved claims (multi-gap floors, overlap/Sturmian cone clauses,
 dual-spectral occupation and H1 bounds, cubic two-sided plateau
-divisibility, two-profile cycle conservation, and proved ceiling
-obstructions), the research page that holds the rest, and where
-each route stopped or closed. Thirty-seven routes in four groups,
-and the reasons that recur. The page reports and derives nothing.
+divisibility, two-profile cycle conservation, proved ceiling
+obstructions), holding research page, and stopping/closure point.
+Thirty-seven routes in four groups, with recurring failure modes.
+Reports and derives nothing.
 
 [[research/kills_and_linear_floor/targets|targets]]: The open kills L526, L527, L528 and the uniform linear floor for the
 even steps, with the implications between them on file. A floor

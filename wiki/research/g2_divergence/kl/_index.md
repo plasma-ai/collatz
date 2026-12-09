@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/kl
 desc: |
-  The kl family, the interlock between the S_W witness families and the
-  KL counting machinery of density exponents: the KL-Count interlock,
-  the routing of the second-attractor question Q(KL) onto named objects,
-  and the transport of genuine KL profiles into the witnesses S_W(m).
-  Its content ties counting statements to witness families. L716 records
-  an author-recorded answer to literal Q(KL) under L715's counting
-  premise. Open: L100's large-C1 grade, L102's covariance-breaking
-  inputs, full all-live level-1 realization and the separate
-  Perron/exponent problems.
+  The kl family, linking S_W witness families and KL density-exponent
+  counting: KL-Count interlock, routing second-attractor question Q(KL)
+  onto named objects, and transporting genuine KL profiles into S_W(m)
+  witnesses. Connects counting statements to witness families; L716
+  records an author-recorded answer to literal Q(KL) under L715's counting
+  premise. Open: L100 large-C1 grade, L102 covariance-breaking inputs,
+  all-live level-1 realization, and Perron/exponent problems.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:28:10Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/kl

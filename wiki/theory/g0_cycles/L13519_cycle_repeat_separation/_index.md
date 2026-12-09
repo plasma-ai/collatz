@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-01T02:28:29Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13519_cycle_repeat_separation
@@ -171,3 +171,7 @@ evidence from the repository root:
 
     uv run --no-sync python \
       wiki/theory/g0_cycles/L13519_cycle_repeat_separation/evidence/main.py
+
+## Roadmap
+
+The stated repeat-separation bound is closed at author standing (tier 0; no independent review or Lean formalization). Combining repeat separation with an integrality-sensitive obstruction beyond saturated rational cycles in [[research/g0_cycles/integer_root_arithmetic/roots_and_repeats|the roots-and-repeats analysis]] remains open.

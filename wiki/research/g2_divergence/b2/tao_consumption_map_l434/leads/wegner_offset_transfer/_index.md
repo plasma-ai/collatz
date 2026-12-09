@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer
 desc: |-
-  Open lead (literature): a constant-offset counterpart of the
-  [IMPORT-CS] beta != 1 transfer -- Wegner (arXiv:2101.08060,
-  carded) relates the mod 3^n Syracuse-iterate distributions of 3x+k
-  for all k prime to 6 exactly, P_{k,n}(x) = P_{1,n}(k^{-1}x), so
-  Tao's oscillation Osc_{m,n} is k-independent; the relation is
-  distribution-level only, and its integer-beta Fourier form follows
-  but is not printed. Constant offsets only; for [GAP-J2b]'s
-  offset words an unrecorded targeted search reported nothing.
-  Tier-0 context.
+  Open lead (literature): constant-offset counterpart of [IMPORT-CS] beta
+  != 1 transfer -- Wegner (arXiv:2101.08060, carded) links mod 3^n
+  Syracuse-iterate distributions of 3x+k for k prime to 6 exactly,
+  P_{k,n}(x) = P_{1,n}(k^{-1}x), making Tao's Osc_{m,n} k-independent;
+  distribution-level only (integer-beta Fourier form follows, unprinted).
+  Constant offsets only; an unrecorded targeted search for [GAP-J2b]
+  offset words found nothing. Tier-0 context.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-19T01:04:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b2/tao_consumption_map_l434/leads/wegner_offset_transfer

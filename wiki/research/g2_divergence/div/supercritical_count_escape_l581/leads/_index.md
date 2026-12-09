@@ -9,22 +9,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/_index|..]]
 
-[[research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation/]]: Lead (sign audit): at finite-depth late anchors the anchored cost
-Z asks the same 2-adic question on both lanes with opposite
-targets — Z+ = 0 iff 3^{O_a} = -1 mod 2^{d_a} (impossible at
-depth >= 3: -1 is not in <3>), while the mirror's Z- = 0 iff
-3^{O_a} = +1 (the group identity, generic). The Z-FLOOR is
-plus-only by a proved group fact; the diagonal exposure statement
-is sign-blind — it walls routes but cannot by itself supply the
-sign distinction a kill consuming L321's plus-only obstruction
-needs.
+[[research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation/]]: Lead (sign audit): at finite-depth late anchors, anchored cost Z poses
+the same 2-adic question on both lanes with opposite targets -- Z+ = 0
+iff 3^{O_a} = -1 mod 2^{d_a} (impossible for depth >= 3 since -1 not in
+<3>), while mirror Z- = 0 iff 3^{O_a} = +1 (group identity, generic).
+Z-FLOOR is plus-only by a proved group fact; diagonal exposure is
+sign-blind -- walls routes but cannot supply the sign distinction a kill
+consuming L321 needs.
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals/]]: Closed (refuted): crude formulation; Cell(V,W,N) was UNDEFINED as posed --
 three defensible finite models disagree on the extremum in 144 cells over

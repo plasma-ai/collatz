@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations
 desc: |
-  Open door: kill finite-modulus-KEYED limit representations of
-  p -> N_p — functions of the signature alone plus limit structure,
-  with no polynomial reading of (j, a, val). Incomparable to the
-  class killed by L109; not discharged here. Recipe on record: pump
-  one Parikh component along a compatible period (L108
-  (iii-b)/(iii-c), which treats only the m = 3 rigs) to get
-  unbounded d_p in one residue class mod M while rho grows on a
-  strictly different exponential scale; Lemma E supplies the scale
-  step, and keeping the words in one signature cell is still owed.
+  Open door: kill finite-modulus-keyed limit representations of p -> N_p
+  -- functions of signature alone plus limit structure, with no polynomial
+  reading of (j, a, val). Incomparable to L109's killed class;
+  undischarged. Recipe: pump one Parikh component along a compatible
+  period (L108 (iii-b)/(iii-c), m = 3 rigs only) for unbounded d_p in one
+  residue class mod M while rho grows on a strictly different exponential
+  scale (Lemma E); keeping words in one signature cell is owed.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T17:45:00Z
-updated: 2026-10-07T22:33:43Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations

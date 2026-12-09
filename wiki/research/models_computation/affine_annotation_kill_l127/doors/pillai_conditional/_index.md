@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/affine_annotation_kill_l127/doors/pillai_conditional
 desc: |
-  Superseded: an earlier draft of the composite leg-(iii)
-  assessment had the general case conditional on Pillai's theorem
-  (finitely many (j, a) with 2^j - m^a = c per fixed c; external,
-  ineffective). The unconditional closure via the denominator
-  realization engine (L108) displaced it on the m = 3 rigs, the
-  only ones L108 treats. Pillai remains relevant to the global
-  level-set form, where L328's measure discharges the ineffective
-  input on the log2-3 rigs (m = 3, 9; non-elementary); the
-  elementary form and the other odd-m rigs stay open.
+  Superseded: earlier composite leg-(iii) draft conditioned the general
+  case on Pillai's theorem (finitely many (j, a) with 2^j - m^a = c per
+  fixed c; external, ineffective). Unconditional closure via denominator
+  realization engine (L108) displaced it on m = 3 rigs (sole rigs L108
+  treats). Pillai still bears on global level sets, where L328's measure
+  discharges the ineffective input on log2-3 rigs (m = 3, 9;
+  non-elementary); elementary form and other odd-m rigs stay open.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T17:40:00Z
-updated: 2026-10-07T21:07:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/affine_annotation_kill_l127/doors/pillai_conditional

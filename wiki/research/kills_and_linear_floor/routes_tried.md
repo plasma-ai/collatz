@@ -2,18 +2,17 @@
 name: research/kills_and_linear_floor/routes_tried
 title: Routes tried on the linear floor and on the three kills, and where each stopped
 desc: |
-  One paragraph for each route on the linear floor and on L526, L527,
-  and L528 that the corpus records: the idea, the proved claims
-  (including multi-gap floors, overlap and Sturmian cone clauses,
+  One paragraph per recorded route on the linear floor and L526-L528:
+  idea, proved claims (multi-gap floors, overlap/Sturmian cone clauses,
   dual-spectral occupation and H1 bounds, cubic two-sided plateau
-  divisibility, two-profile cycle conservation, and proved ceiling
-  obstructions), the research page that holds the rest, and where
-  each route stopped or closed. Thirty-seven routes in four groups,
-  and the reasons that recur. The page reports and derives nothing.
+  divisibility, two-profile cycle conservation, proved ceiling
+  obstructions), holding research page, and stopping/closure point.
+  Thirty-seven routes in four groups, with recurring failure modes.
+  Reports and derives nothing.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -705,7 +704,7 @@ X.
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1): width 5 at the square root, and width 8 only above the exponent `0.6204...`]].
 The thresholds are not effective.
 [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0) treats width 8: by clause (a), on an orbit whose pd depths tend to infinity a stretch of odd values almost wholly in the bands has length `O(log X)`; by clauses (b1) and (b2), on any orbit a stretch of about `sqrt(X)` distinct values almost wholly in the bands holds a fixed share of pd values of depth one]].
-[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]]
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]]
 generalizes `L13569 (a)` effectively to arbitrary fixed width `W > 1`
 under `H1`.
 [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]

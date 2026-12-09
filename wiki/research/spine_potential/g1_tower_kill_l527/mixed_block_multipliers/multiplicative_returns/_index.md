@@ -5,7 +5,7 @@ desc: A shifted-graph consumer and explicit full-character corrections leave the
 tags: []
 sources: []
 created: 2026-10-28T19:54:03Z
-updated: 2026-10-28T22:58:58Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Shifted heads and complete conditional corrections
@@ -63,7 +63,7 @@ minimizer. No strictly weaker keystone or proof of L527 is claimed.
 
 Steps 1-3 and 5 are held at author standing. Step 4 is the hardest open
 link. With the consumer it is equivalent to the target in this conditional
-form, not a referee-confirmed weaker problem. The
+form, not an independently confirmed weaker problem. The
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/harmonic_overlap/_index|additive harmonic and logarithmic route]]
 remains another formulation of a source-conditioned upper-bound task;
 no transfer from shifted mass to additive mass is assumed.

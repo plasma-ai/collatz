@@ -1,17 +1,13 @@
 ---
 name: theory/g1_tower/L614_supply_side_positional_saturation
 desc: |
-  L614 (supply-side positional saturation): an explicit anchor word with
-  DIV* and H1 whose bank rises at EVERY hop for EVERY mantissa, with
-  finite-prefix realizations above every floor, so no instrument whose
-  bank conclusion at a fixed index is fixed by positional data, DIV*, H1
-  and the displayed L577/L578/L598/L600/L610/L612/L613 statements can
-  force a low bank on those realizations; route (i) of L600's
-  trichotomy, consumed only as positional truth of the word, is
-  insufficient there. A no-go; bounds nothing, kills a proof class. The
-  corollaries are stated in this finite-prefix reading, since an ungraded
-  reviewer verdict found the unrestricted reading refuted; (a)-(e)
-  survive. Map: T.
+  L614 (supply-side positional saturation): explicit anchor word with DIV* and
+  H1 whose bank rises at every hop for every mantissa, with finite-prefix
+  realizations above every floor. No instrument fixed by positional data,
+  DIV*, H1, and displayed L577/L578/L598/L600/L610/L612/L613 statements forces
+  a low bank there; route (i) of L600 fails positionally. No-go killing a
+  proof class; corollaries use finite-prefix reading (unrestricted refuted);
+  (a)-(e) survive. Map: T.
 tags: []
 sources: []
 id: L614
@@ -159,7 +155,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L600, L601, L379, L30, L34]
 created: 2026-07-30T11:04:09Z
-updated: 2026-10-07T21:52:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation

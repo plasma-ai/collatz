@@ -5,7 +5,7 @@ desc: "An exact cofactor criterion for integer cycle deletion, with terminal rec
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L5870
@@ -24,7 +24,7 @@ point is \(B(V)/D(V)\). Its denominator is odd, and it has exactly
 the stated branch parities: reducing the affine composition modulo
 \(2^s\) gives the unique parity cylinder of \(V\). Conversely an
 integer lies in that cylinder exactly when it has those first \(s\)
-parities. This also follows by successively solving each branch modulo 2.
+parities. This also follows by successively solving each branch modulo 2. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Both \(x\) and the integer \(h\) have prefix \(X\), so
 \(x-h\) is divisible by \(2^a\). Since \(x>0>h\), \(u\) is positive.

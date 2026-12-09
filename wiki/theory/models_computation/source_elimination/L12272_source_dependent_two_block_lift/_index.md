@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-10-29T07:20:36Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Source-dependent two-block native lift
@@ -61,3 +61,7 @@ uv run --no-sync python -O wiki/research/models_computation/exact_invariants_and
 [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/evidence/carry_lifting/_index|The shared evidence describes its exact finite coverage and required inputs]].
 The executable tests supplement the argument; they do not replace its
 unbounded quantifiers.
+
+## Roadmap
+
+The stated two-block ternary admission lift is closed at author standing (tier 0; no independent review or Lean formalization). Selecting a representative that pays the unchanged original source in [[research/models_computation/exact_invariants_and_burst_ranks/source_elimination/carry_lifting|the carry-lifting sketch]] remains open.

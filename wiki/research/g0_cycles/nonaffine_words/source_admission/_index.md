@@ -4,7 +4,7 @@ desc: "Exact source-admission obstructions, cyclic carry constructions and nonli
 tags: []
 sources: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T10:57:18Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonaffine_words/source_admission
@@ -81,8 +81,8 @@ primitive-period supplier is open.
 
 A lower nontrivial target contradicts leastness. Closing both gaps proves
 L526, while L526 makes their source domains empty. Thus their conjunction
-on this least-source domain is equivalent to the target; it is not a
-referee-confirmed strictly weaker keystone. No implication to a separate
+on this least-source domain is equivalent to the target; it is not an
+independently confirmed strictly weaker keystone. No implication to a separate
 recognized published open problem is asserted.
 
 ## Forcing algebra and its exact scope

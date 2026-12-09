@@ -5,7 +5,7 @@ desc: "Correlated inverse cylinders and mixed affine certificates supply guarded
 tags: []
 sources: []
 created: 2026-10-28T04:07:56Z
-updated: 2026-10-28T04:20:01Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original-source coverage and its exact barriers
@@ -52,7 +52,7 @@ Every result in this collection is author-recorded at tier 0.
 6. Any universal paid-source supplier contradicts the original minimum.
    Conditioned on that hypothetical minimum it is vacuous under L528,
    hence retains the whole-target difficulty. No strictly weaker keystone
-   or referee-confirmed weakening is claimed.
+   or independently confirmed weakening is claimed.
 
 The [failed suppliers](limits.md) state what each obstruction does and does
 not rule out. The [Mersenne comparison](mersenne.md) preserves the literal

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:21:24Z
 ---
 
 # theory/spine_potential/L13634_base2_tilted_h1_floor/_proof
@@ -23,10 +23,21 @@ updated: 2026-12-08T22:53:40Z
 ### Step 1: Lower bound $F_{k,b}(z) \ge F^{\mathrm{lb}}(z; w)$
 
 Fix integers $b \ge 1$, $k \ge 1$ ($w = 1 - 1/k \in [0, 1]$), and real
-$z > 0$. By Terras's parity-vector bijection, as $y$ ranges over
-$\mathbb{Z}/2^b\mathbb{Z}$, the first $b$ parity bits
-$(T^j(y) \bmod 2)_{j=0}^{b-1}$ range bijectively over $\{0, 1\}^b$. Hence
-for every real $t > 0$,
+$z > 0$. By induction on $0 \le j \le b$, for all $y, m \in \mathbb{Z}$,
+
+$$
+T^j(y + m 2^b) = T^j(y) + 3^{a_j(y)} m 2^{b - j}
+$$
+
+(immediate at $j = 0$; if it holds at $j < b$, then $b - j \ge 1$ gives
+$T^j(y + m 2^b) \equiv T^j(y) \pmod 2$, so applying $x \mapsto x/2$ or
+$(3x + 1)/2$ preserves the identity at $j + 1$). Hence the first $b$
+parity bits $(T^j(y) \bmod 2)_{j=0}^{b-1}$ are well-defined on
+$\mathbb{Z}/2^b\mathbb{Z}$. For $0 \le y_1 < y_2 < 2^b$, writing
+$y_2 - y_1 = 2^r u$ with $0 \le r < b$ and $u$ odd yields
+$T^r(y_2) - T^r(y_1) = 3^{a_r(y_1)} u \equiv 1 \pmod 2$, so the parity-vector
+map $\mathbb{Z}/2^b\mathbb{Z} \to \{0, 1\}^b$ is injective and hence
+bijective (Terras 1976). Therefore, for every real $t > 0$,
 
 $$
 \sum_{y \in \mathbb{Z}/2^b\mathbb{Z}} t^{a_b(y)}
@@ -142,9 +153,12 @@ unique minimum at:
   $\Phi(q; w) = g_2(z_c(w)) = \frac{1}{2}\log_2(1 + z_c(w)^2) - q \log_2 z_c(w)$.
 
 This establishes clause (a). Note also that for every fixed $q \in (0, 1)$
-and $z > 0$, $F^{\mathrm{lb}}(z; w)$ is non-increasing and continuous in
-$w \in [0, 1]$, so $\Phi(q; w)$ is non-increasing and continuous in
-$w \in [0, 1]$.
+and $z > 0$, $w \mapsto F^{\mathrm{lb}}(z; w) = \max\bigl(\log_2(1 + z) - \frac{w}{2},\, \frac{1}{2}\log_2(1 + z^2)\bigr)$
+is non-increasing and $\frac{1}{2}$-Lipschitz in $w \in [0, 1]$ uniformly in
+$z > 0$ (since $|\max(a - w_1/2, b) - \max(a - w_2/2, b)| \le \frac{1}{2}|w_1 - w_2|$).
+Taking the infimum over $z > 0$ therefore yields a non-increasing,
+$\frac{1}{2}$-Lipschitz (hence continuous) function $w \mapsto \Phi(q; w)$ on
+$[0, 1]$, satisfying $|\Phi(q; w_1) - \Phi(q; w_2)| \le \frac{1}{2}|w_1 - w_2|$.
 
 ## Proof of clause (b): universal tilted `H1` floor and monotonicity
 
@@ -171,10 +185,16 @@ $k \in \mathcal{K}$ with $w := 1 - 1/k \in [0, 1]$ ($1/\infty = 0$):
    $$
 
 2. Therefore, for every $k \in \mathcal{K}$ (with $w = 1 - 1/k \in [0, 1]$):
-   - $(1 - a_0)\frac{k + 1}{2 k} H_2(q_0) = (1 - a_0)\bigl(1 - \frac{w}{2}\bigr) H_2(q_0) \ge (1 - a_0)\Phi(q_0; w)$, and
-   - for every available $z \in \mathcal{Z}$,
+   - If $k = \infty$ ($w = 1$), by definition
+     $S_\infty(a_0, p_0) = \frac{1}{2}(1 - a_0) H_2(q_0) = (1 - a_0)\Phi(q_0; 1)$.
+   - If $k \in \mathcal{K} \cap \mathbb{Z}_{\ge 1}$ ($w = 1 - 1/k \in [0, 1)$),
+     the entropy branch satisfies
+     $(1 - a_0)\frac{k + 1}{2 k} H_2(q_0) = (1 - a_0)\bigl(1 - \frac{w}{2}\bigr) H_2(q_0) \ge (1 - a_0)\Phi(q_0; w)$
+     by Step 1, and for every available $z \in \mathcal{Z}$ clause (a) gives
      $(1 - a_0) F_{k,b}(z) - (p_0 - a_0)\log_2 z = (1 - a_0)\bigl[F_{k,b}(z) - q_0 \log_2 z\bigr] \ge (1 - a_0)\Phi(q_0; w)$
-     by clause (a).
+     (at $k = 1$, $A_{1,b}(z) = (1 + z)^{2 b}$ gives $F_{1,b}(z) = \log_2(1 + z)$
+     and hence $(1 - a_0) F_{1,b}(z) - (p_0 - a_0)\log_2 z \ge (1 - a_0) H_2(q_0)$
+     for every $z > 0$, so $S_1(a_0, p_0) = (1 - a_0) H_2(q_0)$).
 
    Hence $S_k(a_0, p_0) \ge (1 - a_0)\Phi(q_0; w)$ for every
    $k \in \mathcal{K}$ (including when $\mathcal{Z} = \emptyset$, where
@@ -323,5 +343,10 @@ witness checks in 256-bit `flint.arb`:
 Since $\mathrm{Floor}_2^{\mathrm{tilt}}(43250004/10^8) > 1/2 > \mathrm{Floor}_2^{\mathrm{tilt}}(43250005/10^8)$
 and $\mathrm{Floor}_2^{\mathrm{tilt}}$ is continuous and strictly
 decreasing on $(0, p_0)$ by clause (b), the unique root $a_{\mathrm{tilt}}^*$
-lies strictly inside $(0.43250004, 0.43250005)$. This completes the proof
-of clause (c). $\square$
+lies strictly inside $(0.43250004, 0.43250005)$. Consequently, for every
+$a_0 \in (0, 43250004/10^8]$, strict monotonicity gives
+$\mathrm{Floor}_2^{\mathrm{tilt}}(a_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(43250004/10^8) > 1/2$,
+so clause (b) yields $L V_{g_L}(a_0, p_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(a_0) > 1/2$
+for every $L > 1$, $b \ge 1$, finite $\mathcal{Z} \subset (0, \infty)$, and
+nonempty $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$. This
+completes the proof of clause (c). $\square$

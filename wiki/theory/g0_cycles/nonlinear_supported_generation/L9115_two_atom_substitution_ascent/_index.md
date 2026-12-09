@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L9113]
 created: 2026-10-28T19:10:00Z
-updated: 2026-10-28T19:20:12Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/nonlinear_supported_generation/L9115_two_atom_substitution_ascent
@@ -37,10 +37,12 @@ The [[research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_pa
 construction this result constrains and keeps ordinary source selection
 and frozen-support payment open.
 
-## Evidence and roadmap
+## Evidence
 
 Run the [[research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/evidence/_index|exact witnesses and complete finite graph checks]]:
 
     uv run --no-sync python -O wiki/research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/evidence/main.py
 
-This result does not prove L526 or supply a smaller ordinary cycle.
+## Roadmap
+
+The stated two-atom substitution ascent and reparsing obstruction are closed at author standing (tier 0; no independent review or Lean formalization). Ordinary source selection and frozen-support payment remain open in [[research/g0_cycles/nonlinear_supported_generation/cross_ratios/anchored_packets/dyadic_packets/carry_selection/_index|the source-conditioned carry sketch]]. This result does not prove L526 or supply a smaller ordinary cycle.

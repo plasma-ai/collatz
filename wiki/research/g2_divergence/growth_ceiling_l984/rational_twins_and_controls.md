@@ -2,19 +2,17 @@
 name: research/g2_divergence/growth_ceiling_l984/rational_twins_and_controls
 title: Rational and p-adic controls for proofs of the linear floor
 desc: |
-  Reports on rational and p-adic starts with properties of an integer
-  orbit that a proof might use, and too few even steps or gaps: a
-  start in Z[1/p] with the real size and the valuation inequality of
-  an integer; cycles of long period and small height at every
-  density above 1 - log_3 2; negative rationals of fixed height;
-  cycles on which the estimates of Simons and de Weger hold (now sharp
-  to constant 1 by L13578 and classified for m <= 4 by L13579); a
-  rational with five gaps; and proved (GF+) / (RF_(c_0)) bounds and
-  witnesses (L13580–L13582). A proof must exclude each control.
+  Reports on rational and p-adic starts sharing integer-orbit properties
+  with too few even steps or gaps: Z[1/p] starts with integer real size
+  and valuation inequality; long-period small-height cycles at every
+  density > 1 - log_3 2; fixed-height negative rationals; Simons-de Weger
+  cycles (sharp to constant 1 by L13578, classified for m <= 4 by L13579);
+  a five-gap rational; and proved (GF+)/(RF_(c_0)) bounds and witnesses
+  (L13580-L13582). Proofs must exclude each control.
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Rational and p-adic controls for proofs of the linear floor

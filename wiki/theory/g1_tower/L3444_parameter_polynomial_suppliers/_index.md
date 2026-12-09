@@ -28,7 +28,7 @@ tier: 0
 lean: Collatz.L3444.claim
 depends_on: [L3435]
 created: 2026-10-26T23:45:00Z
-updated: 2026-12-02T10:39:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3444_parameter_polynomial_suppliers
@@ -90,3 +90,10 @@ states the remaining size input with all prefix costs retained, and
 [[theory/g1_tower/L3448_shallow_burst_bank_exclusion/_index|the explicit burst
 construction]] supplies positive-bank nonvanishing on a different structured
 H1 tape. Neither statement discharges the calibrated short-body obligation.
+
+## Roadmap
+
+The stated short parameter-polynomial existence and bounded-digit root-exception control are closed at author standing (tier 0), with `Collatz.L3444.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Discharge the calibrated short-body evaluation obligation and shallow-burst transfer to arbitrary H1 tapes in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/coefficient_suppliers|the coefficient-supplier sketch]].

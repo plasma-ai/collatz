@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: ['L4396']
 created: 2026-10-27T16:47:25Z
-updated: 2026-10-27T16:47:25Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Binary rational-power confinement and charged filter limitations
@@ -49,3 +49,7 @@ Exact finite bridge tests distinguish finite integer prefixes from one
 infinite orbit. Filter tests include source-zero exceptions, conductor
 reductions and the changed quinary multiplier. The infinite implications
 are the written proof, not inferences from these finite domains.
+
+## Roadmap
+
+The stated fixed-source approximation reformulation and uniform-filter obstruction are closed at author standing (tier 0; no independent review or Lean formalization). Proving exclusion at the required narrower width and arbitrary-H2 alignment in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/binary_confinement|the binary-confinement analysis]] remains open.

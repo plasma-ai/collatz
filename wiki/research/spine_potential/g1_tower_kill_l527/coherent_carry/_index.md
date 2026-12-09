@@ -4,7 +4,7 @@ desc: Complete-word source carries and actual-orbit depth payment for L527, with
 tags: []
 sources: []
 created: 2026-10-29T16:53:56Z
-updated: 2026-10-29T21:40:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/coherent_carry
@@ -235,7 +235,7 @@ interval discards the integrality condition that (4) must exploit.
    [[theory/g1_tower/coherent_carry/L12613_original_height_odd_bill/_index|L12613]].
    This would bound the depth average and contradict step 4, proving
    L527. It is an unproved sufficient estimate, with no asserted
-   converse or referee-confirmed strict weakening.
+   converse or independently confirmed strict weakening.
 
 The unrestricted assertion that H1 forces cofinally nonzero original
 lifts is equivalent to the intended exclusion. That equivalence is

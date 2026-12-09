@@ -1,22 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/doors/digit_forcing
 desc: |
-  Open door: the 2-adic digit-forcing
-  branch, the reanchor pinch's ledger-level successor. Fixed bar:
-  prove H1's alignment windows force unbounded nu(w) digit support
-  on a stated SUB-critical sub-class, or establish the exact
-  obstruction. BAR MET AT CLAIM RUNG (L696-L699, tier 0, pending
-  independent audit): the doubled-pair Mahler family meets the
-  forcing horn. L822 excludes the literal cascade tower and L823
-  excludes every bounded-gap paired-dyadic word at author standing.
-  L824 reaches an arbitrary-choice near-critical linear-depth family.
-  General words satisfying every finite-cluster ratio bound remain
-  outside these value arguments.
+  Open door: 2-adic digit-forcing branch (reanchor pinch's ledger
+  successor). Bar: prove H1 alignment windows force unbounded nu(w) digit
+  support on a sub-critical subclass, or exact obstruction. Bar met at
+  claim rung (L696-L699, tier 0, pending audit): doubled-pair Mahler
+  family meets forcing horn. L822 excludes literal cascade tower, L823 all
+  bounded-gap paired-dyadic words (author standing), L824 an
+  arbitrary-choice linear-depth family. General ratio-bounded words stay
+  open.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:20:00Z
-updated: 2026-10-20T01:14:12Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing
@@ -40,7 +37,7 @@ explicitly untested representations remain open; no seed kill follows.
 **The bar (fixed in advance of any candidate; edited only as a deliberate
 correction).** Prove that H1's cofinal alignment windows force unbounded
 `ν(w)` digit support on a stated sub-class — or establish the exact
-obstruction. Full-strength reading, pinned at filing: the stated sub-class
+obstruction. Full-strength reading: the stated sub-class
 must meet the **sub-critical region** (`limsup −δ < ∞` over the word's
 all-one windows, the deficit `δ` of the bridge lead's THEOREM N1). The
 super-critical region is banked ground, not bar-meeting ground: THEOREM R2

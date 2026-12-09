@@ -2,19 +2,17 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/evidence/verify/review
 title: Review record for the survivor_qsd_diffusive_repose lead
 desc: |
-  First independent refutation-charge review of the lead, from a blind
-  extraction frozen on 2026-10-03. For the per-crossing walk of N(U)
-  modulo p the diffusive Theta((log p)^2) mixing claim, the "no spectral
-  gap uniform in p" reading, the planted control at p = 127 and the
-  sentence "tail bounds do not deliver emptiness" are refuted-as-stated;
-  the centering constant 8.9e-23, the Renyi-2 ceiling 1.1176... bits and
-  the 1/p null for the Perron root reproduce; statement (R) fails with any
-  uniform constant on its stated window and survives only above a
-  multiple of the logarithmic mixing time.
+  First independent refutation-charge review of lead (blind extraction,
+  2026-10-03). For per-crossing walk of N(U) mod p: diffusive Theta((log
+  p)^2) mixing, "no uniform spectral gap", p = 127 planted control, and
+  "tail bounds do not deliver emptiness" are refuted-as-stated; centering
+  constant 8.9e-23, Renyi-2 ceiling 1.1176... bits, and 1/p Perron null
+  reproduce; statement (R) fails uniformly on its stated window, surviving
+  only past a multiple of log mixing time.
 tags: []
 sources: []
 created: 2026-10-03T05:40:30Z
-updated: 2026-10-03T05:40:30Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # Review record for the survivor_qsd_diffusive_repose lead

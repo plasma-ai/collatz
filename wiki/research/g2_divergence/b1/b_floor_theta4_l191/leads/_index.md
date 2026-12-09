@@ -10,22 +10,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T21:17:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/b_floor_theta4_l191/leads
 
 [[research/g2_divergence/b1/b_floor_theta4_l191/_index|..]]
 
-[[research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass/_index|tree_search_fence_bypass/]]: Open lead: the tree-search fence bypass -- Applegate-Lagarias I's
-minorant-vector format (pruned depth-k trees, weight ledger,
-Chernoff bound) carries no advanced-term truncation toll, so
-L149's rung-five fence measures a format this mechanism never
-enters; its printed depth-30 exponent 0.654717 beats the
-certified 41/64 = 0.640625, and L191's pre-authorized two-line
-Step 4' consumes any re-certified rung with no interface work.
-Printed literature floats, unverified in-tree; exact
-re-derivation to upgrade. Not probed.
+[[research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass/_index|tree_search_fence_bypass/]]: Open lead: Applegate-Lagarias I's minorant-vector format (pruned depth-k
+trees, weight ledger, Chernoff bound) has no advanced-term truncation
+toll, bypassing L149's rung-five fence; printed depth-30 exponent
+0.654717 beats certified 41/64 = 0.640625, and L191's pre-authorized
+two-line Step 4' consumes any re-certified rung directly. Printed
+literature floats unverified in-tree; exact re-derivation needed.
+Unprobed.
 
 ***
 

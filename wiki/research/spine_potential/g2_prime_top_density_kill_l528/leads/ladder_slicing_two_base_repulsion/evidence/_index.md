@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:59:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/evidence
@@ -36,3 +36,6 @@ path.
 Re-run the program to check its conclusions. The refuted
 statement and the surviving residue are stated on the parent entry's
 link 4.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

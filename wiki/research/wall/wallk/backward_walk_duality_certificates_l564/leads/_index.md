@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallk/backward_walk_duality_certificates_l564/leads
 desc: |
-  Leads of L564: the walk-survival reformulation — the off-stem
-  census minimum re-read as the survival record of the
-  minimal-exponent backward walk, the residual pointwise gap as
-  one orbit question; the F1 off-stem census floor — clause (4)
-  along L548's F1 identity, flooring the f=1 end-class object and
-  early positions of L561's coset walk; the four-move supply
-  weld — prior-art rider, L557 any-defect identification, census
-  as floor generator, L543-to-L199 re-base, one line to the
-  center gate; and the theorem-level prior-art docket.
+  Leads of L564: walk-survival reformulation (off-stem census minimum as
+  survival record of minimal-exponent backward walk, casting pointwise gap
+  as one orbit question); F1 off-stem census floor (clause (4) via L548 F1
+  identity flooring f = 1 end-class and early L561 coset-walk positions);
+  four-move supply weld (prior-art rider, L557 any-defect identification,
+  census floor generator, L543-to-L199 re-base toward center gate); and
+  theorem-level prior-art docket.
 tags: []
 sources: []
 created: 2026-07-27T14:31:14Z
-updated: 2026-10-13T12:44:34Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/leads
@@ -47,15 +45,13 @@ walk system, minima law, class-tree measure, stall trace (Rozier
 §5(ii)). Neighbor checks A–L MC64-I and arXiv:1204.3904 done;
 Wirsching DM148 remains owed.
 
-[[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: the off-stem census minimum (L564's min off-stem column,
-not clause (5)'s odd minimum) equals a pure integer quantity — the
-least y whose minimal-exponent backward walk survives tau steps —
-because clause (1)'s walk reads each word's letters in reverse.
-Consequences: the two stems of clause (3) are
-exactly the basin of the walk's unique fixed point (proved), the
-census table re-derives by an unrelated method (tau <= 32), and
-the chapter's residual pointwise gap becomes one sentence about a
-single deterministic orbit structure.
+[[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: off-stem census minimum (L564's min off-stem column, not
+clause (5)'s odd minimum) equals a pure integer quantity -- least y
+whose minimal-exponent backward walk survives tau steps -- because
+clause (1)'s walk reverses word letters. Consequences: clause (3)'s two
+stems are the basin of the walk's unique fixed point (proved), census
+table re-derives independently (tau <= 32), and the chapter's pointwise
+gap becomes one sentence on a single deterministic orbit.
 
 ***
 

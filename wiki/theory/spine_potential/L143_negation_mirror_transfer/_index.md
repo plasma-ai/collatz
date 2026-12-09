@@ -1,15 +1,13 @@
 ---
 name: theory/spine_potential/L143_negation_mirror_transfer
 desc: |
-  L143 (negation mirror transfer): no valid descent certificate
-  for 3n+1 over the ingredient dialect has a check set invariant
-  under the mirror substitution (cells r -> -r, valuation anchors
-  c -> -c, step data b -> -b): a sign-invariant valid certificate
-  would certify 3n-1 descent on Z_{>=1}, refuted by the realized
-  3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates
-  outright and forces every candidate to spend a mu-breaking
-  check. Proved; map: shortcut T_{a,b}, 3n-1 falsifier
-  in-statement.
+  L143 (negation mirror transfer): no valid 3n+1 descent certificate over the
+  ingredient dialect has a check set invariant under the mirror substitution
+  (cells r -> -r, valuation anchors c -> -c, step data b -> -b), since a
+  sign-invariant certificate would certify 3n-1 descent on Z_{>=1}, refuted by
+  the 3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates outright
+  and forces a mu-breaking check. Proved; map: shortcut T_{a,b}, 3n-1
+  falsifier in-statement.
 tags: []
 sources: []
 id: L143
@@ -64,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L24, L38]
 created: 2026-07-23T13:30:00Z
-updated: 2026-10-07T20:08:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L143_negation_mirror_transfer

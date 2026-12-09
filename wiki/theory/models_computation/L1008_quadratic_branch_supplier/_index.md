@@ -9,7 +9,7 @@ statement: "For n>=3 define A_n=K_n[lift F_(n-2)] and B_n=K_n[cos(2*pi*r/3^n)*li
 status: open
 depends_on: [L1006]
 created: 2026-10-25T02:30:00Z
-updated: 2026-10-25T02:30:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L1008: Quadratic two-height supplier
@@ -38,3 +38,8 @@ relative to (H) or the conjecture are unknown.
 Its [proof](../L1006_generated_moment_smoothing/_proof.md) and
 [exact evidence](../L1006_generated_moment_smoothing/evidence/_index.md)
 give the finite comparisons and the stated scope of the obstructions.
+
+## Roadmap
+
+- [ ] Prove the eventual four-fifths weighted two-height 32nd-moment bound (H-Q2) retaining the coarse cosine correlation in the exact nine-lift identity, or exhibit a counterexample.
+- [ ] Combine a proof with [[theory/models_computation/L1006_generated_moment_smoothing/_index|L1006]] to obtain an eventual moment factor below $7/8$ and a positive uniform phase rate.

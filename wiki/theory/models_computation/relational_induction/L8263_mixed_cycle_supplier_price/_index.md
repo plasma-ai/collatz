@@ -7,7 +7,7 @@ status: proved
 tier: 0
 depends_on: [L8261]
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T19:41:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/relational_induction/L8263_mixed_cycle_supplier_price
@@ -44,3 +44,7 @@ uv run --no-sync python wiki/theory/models_computation/relational_induction/L826
 
 Verification is author-recorded, tier 0. There is no independent review
 or Lean warrant.
+
+## Roadmap
+
+The stated unpaid-supplier obstruction for the 5,7,10 negative cycle is closed at author standing (tier 0; no independent review or Lean formalization). Constructing original-head certificate traces or suppliers outside this cycle in [[research/models_computation/relational_induction/guard_completion/_index|the guard-completion sketch]] remains open.

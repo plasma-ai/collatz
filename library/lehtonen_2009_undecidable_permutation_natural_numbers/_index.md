@@ -2,18 +2,17 @@
 name: lehtonen_2009_undecidable_permutation_natural_numbers
 title: "Lehtonen (2009): an undecidable permutation of the natural numbers"
 desc: |
-  Lehtonen, RP 2009, LNCS 5797, 120–126, read as a PDF assembled from page
-  captures of the publisher's chapter (term reserved). Theorem 1: recursive
-  sets A_1, ..., A_5 partitioning N make f(n) = n/2 − 1/2, n/2, n/2 + 1/2,
-  2n, 2n + 1 on A_1, ..., A_5 a permutation for which it is undecidable
-  whether a given n lies on a finite cycle, by a binary coding of Turing
-  machine computations run upward by f and downward by its inverse; posed
-  after Collatz's 1932 permutation. Claims checked; proof not verified.
+  Lehtonen, RP 2009, LNCS 5797, 120–126 (PDF from publisher chapter captures;
+  term reserved). Theorem 1: recursive partition A_1, ..., A_5 of N defines a
+  permutation f(n) = n/2 − 1/2, n/2, n/2 + 1/2, 2n, 2n + 1 on A_1, ..., A_5
+  with undecidable finite-cycle membership, via binary coding of Turing
+  machines run upward by f and downward by f^{-1}; posed after Collatz's 1932
+  permutation. Claims checked; proof not verified.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-07T02:02:46Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Lehtonen (2009): an undecidable permutation of the natural numbers

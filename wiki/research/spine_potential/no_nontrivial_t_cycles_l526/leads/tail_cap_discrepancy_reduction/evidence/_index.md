@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:05:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence
@@ -85,3 +85,7 @@ The `CONVERGE_` terminal-line prefixes on the first-filing drivers are
 those drivers' own naming and identify the leg, nothing more; the
 adjudication drivers print `RESULT:` lines and record their JSON
 `--output` beside themselves.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

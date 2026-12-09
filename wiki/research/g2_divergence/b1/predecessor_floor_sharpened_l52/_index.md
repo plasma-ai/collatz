@@ -1,19 +1,16 @@
 ---
 name: research/g2_divergence/b1/predecessor_floor_sharpened_l52
 desc: |
-  Improving L52's k = 2 predecessor floor exponent 27/64. The
-  constant-polish door collects three mechanical slacks -- the J = 2
-  window truncation (J = 3 frontier ~0.4350), the delta lag on the
-  advanced term, and the rationalization margin -- all below the
-  untruncated k = 2 supremum ~0.4366. The finer-class-systems door
-  removes the structural min-over-lifts loss by tracking classes at
-  deeper 3-adic levels; its k = 3 and k = 4 systems became L148 and
-  L149; the unbuilt k >= 5 systems are projected to give diminishing
-  returns.
+  Improving L52's k = 2 predecessor floor exponent 27/64. Constant-polish
+  door tracks three mechanical slacks -- J = 2 truncation (J = 3 frontier
+  ~0.4350), advanced-term delta lag, rationalization margin -- all below
+  untruncated k = 2 supremum ~0.4366. Finer-class-systems door removes
+  min-over-lifts loss at deeper 3-adic levels; k = 3, 4 became L148, L149,
+  while unbuilt k >= 5 faces diminishing returns.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T19:53:00Z
-updated: 2026-10-20T19:53:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L785_bounded_depth_survivor_bounds/_proof
@@ -22,7 +22,7 @@ the induction hypothesis to the images and using that `3^b` is odd
 gives the congruence. Conversely, congruence modulo `2^j` gives the
 same first `j` parities by the same induction. Thus each interval of
 `2^j` consecutive integers realizes every length-`j` parity word
-exactly once.
+exactly once. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For odd `x`, write `x+1=2^t u`, with `u` odd. If `t>=2`,
 

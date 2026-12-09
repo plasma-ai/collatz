@@ -1,18 +1,16 @@
 ---
 name: theory/wall/wallb/connector/L402_am3_arrival_lock/evidence
 desc: |
-  Machine evidence for L402 (i) and (ii). The word-determination
-  congruence -- 2^(s+v_s) m_s mod 3^o(s) constant on every realized
-  parity-word class -- checked exhaustively over all odd starts
-  3 <= x_0 < 400000 at s = 12 and 16 (--quick: 3 <= x_0 < 60000,
-  s = 12). The canonicalization -- the bound on y_s, the mantissa
-  below 3^o(s) under the condition of the proof, and no mantissa at
-  or above 3^o(s) past the threshold -- at every index up to 64 of
-  every odd start below 100000 (--quick: below 10000).
+  Machine evidence for L402 (i)-(ii): word-determination congruence (2^(s+v_s)
+  m_s mod 3^o(s) constant on every realized parity-word class) checked
+  exhaustively over odd starts 3 <= x_0 < 400000 at s = 12, 16 (--quick: <
+  60000, s = 12); canonicalization (y_s bound, mantissa < 3^o(s) under proof
+  condition, none >= 3^o(s) past threshold) checked at every index <= 64 of
+  all odd starts < 100000 (--quick: < 10000).
 tags: []
 sources: []
 created: 2026-07-24T12:16:04Z
-updated: 2026-12-02T21:29:29Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/wallb/connector/L402_am3_arrival_lock/evidence

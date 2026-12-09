@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L540_carry_window_trilemma/evidence
@@ -19,6 +19,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` from this folder.  Expected runtime is about two
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L540_carry_window_trilemma/evidence/main.py` (or `--quick`). Expected runtime is about two
 seconds.  The quoted entropy construction and pin-ceiling theorem are not
 re-derived.

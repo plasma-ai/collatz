@@ -7,12 +7,12 @@ desc: |
   (T1)-(T2) and L328 auxiliary bounds, crossing-vector and two-profile
   telescoping checks on 15 real orbit windows, separated-scale exact
   integer reverse-diagonal 2-adic determinants (s = 2, 3, 4) with
-  singular negative control, and exact s = 2 certification of F_(9/4)(1)
-  and psi(45) > 0 > psi(44).
+  singular control, and exact s = 2 certification of F_(9/4)(1) and
+  psi(45) > 0 > psi(44).
 tags: []
 sources: []
 created: 2026-12-07T10:45:41Z
-updated: 2026-12-07T10:45:41Z
+updated: 2026-12-09T06:54:00Z
 ---
 
 # theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/evidence
@@ -30,10 +30,12 @@ Run from the repository root:
 
 Exit status 0 means every check passed. Both default and `--quick` runs
 complete in under one second under `python -O`. All crossing-vector
-identities, 3-adic conservation bounds, and separated-scale determinants
-use exact Python `int` and `Fraction` arithmetic; all logarithms and
-real inequalities use 256-bit `flint.arb` ball arithmetic. The program
-reads no external files and writes no files.
+identities, the integer 3-adic bound `3^(e_0) <= 3^mu H`, and
+separated-scale determinants use exact Python `int` and `Fraction`
+arithmetic; the logarithmic 3-adic conservation inequality
+`x_(s-2) <= 1 - mu_1 + log_2(s)/L_H + delta_om`, all logarithms, and
+all real inequalities use 256-bit `flint.arb` ball arithmetic. The
+program reads no external files and writes no files.
 
 **What is checked.**
 

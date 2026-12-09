@@ -5,7 +5,7 @@ desc: A direct arbitrary-H2 terminal-shadow consumer, open original payment, bin
 tags: []
 sources: []
 created: 2026-10-28T04:18:10Z
-updated: 2026-10-28T23:36:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Smaller originals through native temporal remainders
@@ -67,8 +67,8 @@ state exclusions do not close this alternative.
    output's complete future discounted depth. The same smaller
    ordinary original therefore has a cofinal shallow pd subsequence.
 5. This contradicts step 1. The restricted minimum-H2 supplier is
-   target-equivalent by sufficiency and vacuity; it is not a
-   referee-confirmed weaker keystone.
+   target-equivalent by sufficiency and vacuity; it is not an
+   independently confirmed weaker keystone.
 
 The [[research/g2_native_remainder/terminal_shadows/_index|terminal-shadow argument]]
 contains the full construction, the finite-prefix price, its rational

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-10-07T22:21:06Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors
@@ -25,15 +25,13 @@ the level j, the ceiling theorem killing per-letter Collatz-Wielandt
 certificates, and exact-rational CW brackets h_2, h_3, h_4, h_6 at n = 1200
 -- residual: the middle-band wedge. Author-recorded; caveats stated.
 
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction/]]: Dormant program door (R4): derive a contradiction from the DIV
-face's own forced structure -- cofinal W-tame times + infinite
-reciprocal sum + a sweeper demand -- by coupling the ninth-power
-peak law and the (2/5)ln banking rate along one scale ladder.
-Blocked on an instrument: it needs a proved sweeper pin ("cofinal
-W-tame returns force near-exhaustive harmonic sweeping below the
-running peak"), which no verified claim supplies. The face itself
-is excluded by L683's floor composed with L325(e), so this door is
-a second route only.
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction/_index|face_internal_contradiction/]]: Dormant program door (R4): contradict the DIV face from its own forced
+structure -- cofinal W-tame times, infinite reciprocal sum, and sweeper
+demand -- by coupling ninth-power peak law and (2/5)ln banking rate
+along one scale ladder. Blocked on instrument: needs a proved sweeper
+pin ("cofinal W-tame returns force near-exhaustive harmonic sweeping
+below running peak"), supplied by no verified claim. Face is already
+excluded by L683 + L325(e); second route only.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning/]]: The live program door: cap the block-run entry counts R_j at the
 summable log-weighted shape (R_j = O(2^j/(j^2 (log j)^(1+eps)))

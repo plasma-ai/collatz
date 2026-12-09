@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T23:52:00Z
-updated: 2026-10-28T00:08:26Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2937_ordinary_ternary_prefix_obstruction
@@ -57,3 +57,7 @@ From the repository root:
 
 All inputs are embedded. The argument is uniform in n; checking finitely
 many n is only a check of its exact formulas.
+
+## Roadmap
+
+The stated prefix-substitute obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Selecting a strict cyclic target from an arbitrary closed ordinary source for [[theory/g0_cycles/L2936_ternary_return_descent/_index|the L2936 cyclic descent construction]] remains open.

@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13548 as frozen on
-  2026-12-03: the reviewer's report (verdict refutation-failed; nine
-  findings, none a defect of the proof) with its six programs, and the
-  separate grader's grade (pass; tier 1 asserted as of 2026-12-03 for
-  the implication from Vandehey's Theorem 5.1 to the statement, on
-  seven conditions, the first that L13549 stands at tier 1; seven
-  corrections word for word, none in the statement field and none
-  required) with its four programs; both by fresh-context sessions
-  named by role and model; the record L13548's tier 1 cites.
+  Refutation-charge whole-claim review of L13548 as frozen on 2026-12-03, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; nine non-proof findings) with six programs, and
+  grader's grade (pass; tier 1 asserted as of 2026-12-03 for the implication
+  from Vandehey's Theorem 5.1 on seven conditions, starting with L13549 at
+  tier 1; seven optional verbatim corrections outside statement) with four
+  programs. Record cited by L13548's tier 1.
 tags: []
 sources: []
 created: 2026-12-03T04:20:49Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review
@@ -32,35 +30,23 @@ updated: 2026-12-03T04:29:09Z
 
 [[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/eta22_levels.py|eta22_levels.py]]: ...
 
-[[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13548, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the three weakest steps, reruns of the
-frozen evidence and of the reviewer's six programs from copies shown
-identical to the report's, the schedule of Section 8 run exactly for
-every generation below 4000, the start-up sum with one kernel level
-removed at a time, rulings on nine findings with three corrections to
-the report, and seven corrections to the text word for word, none of
-them in the statement field and none required. It names four defects
-of the assignment and two disclosures of its own, and rules each
-immaterial. Grade pass; accepted verdict refutation-failed; tier 1
-asserted as of 2026-12-03 for the implication from Vandehey's Theorem
-5.1 to the statement, on the seven conditions it lists, the first that
-L13549 stands at tier 1.
+[[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13548 by a separate fresh-context
+grader: assignment/contract checks (four immaterial defects, two
+disclosures), weakest-step re-derivation, reruns of frozen evidence and
+reviewer's six programs, exact Section 8 schedule for generations < 4000,
+leave-one-out start-up sum, rulings on nine findings (three report fixes),
+and seven optional text fixes. Grade pass; verdict refutation-failed; tier 1
+asserted as of 2026-12-03 on seven conditions.
 
 [[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
 
-[[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13548 (the explicit lower
-density of the entropy route), examined 2026-12-03 by a fresh-context
-reviewer (Claude Opus 5.5), not the author. Attacks: the floor 1/30 on
-every lift of one cylinder, by analysis and by computation; the joint
-mixing and the telescoping floor of Section 14; the routing count, the
-first hit, the local limit and the order of limits; the use of L13549;
-and every constant of the statement in exact arithmetic. The kernels,
-the profile and the start-up sum are recomputed by routes of the
-reviewer's own. Findings: nine, none a defect of the proof; among them
-thin margins of the finite inputs, two appeals to a section outside the
-subject that are not needed, and an overstated check label. Verdict:
-refutation-failed, on the reading that L13549 holds as stated.
+[[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13548 (entropy-route lower
+density), examined 2026-12-03 by a fresh-context non-author reviewer.
+Attacks: 1/30 lift floor; Section 14 joint mixing and telescoping; routing
+count, first hit, local limit, and limit order; L13549 use; exact constant
+arithmetic; and independent kernel/profile/start-up recomputation. Nine
+non-proof findings (thin margins, unneeded section appeals, overstated
+label). Verdict: refutation-failed (given L13549).
 
 [[theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/small_depth_model.py|small_depth_model.py]]: ...
 

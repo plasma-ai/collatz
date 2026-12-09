@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:48:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/evidence
@@ -75,5 +75,5 @@ exit-determining.
   tau - h -> tau + h (caught by the census pins), the strict up-step
   bound made non-strict (caught by window continuity).
 
-Re-run: `python3 main.py` (optionally `--output-dir OUT` for the
+Re-run: `uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach/evidence/main.py` (optionally `--output-dir OUT` for the
 certificates); each battery can also be run alone.

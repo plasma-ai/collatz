@@ -1,15 +1,13 @@
 ---
 name: theory/g1_tower/L13513_fixed_depth_hop_bounds
 desc: |
-  Lower bounds for a positive integer X that follows k near-critical
-  blocks of one depth d. For every word, log2 X > 4(k - d) through
-  k <= a^2/8 blocks at large depth. For words made of the pairs 01 and
-  10, the same through 2^(5d/3) blocks, which covers the plateau length
-  2^(d-6). For plateau words of locally bounded spread, a bound above
-  the plateau's own multiplier; for plateau words of width below one,
-  4(k - 1 - d). So no positive integer follows a member of the
-  logarithmic-depth family whose plateaus are paired at unbounded
-  depths, or of locally bounded spread at all large depths.
+  Lower bounds for a positive integer X following k near-critical blocks of
+  depth d: log2 X > 4(k - d) through k <= a^2/8 blocks for every word at large
+  d, through 2^(5d/3) blocks (covering plateau length 2^(d-6)) for {01, 10}
+  words, above the plateau's multiplier for locally bounded spread, and 4(k -
+  1 - d) for width < 1. Excludes positive integer followers of
+  logarithmic-depth families with paired plateaus at unbounded depths or
+  locally bounded spread at all large depths.
 tags: []
 sources: []
 id: L13513
@@ -52,7 +50,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-30T21:48:00Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13513_fixed_depth_hop_bounds

@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: [L3969, L3976, L3977]
 created: 2026-10-28T21:03:33Z
-updated: 2026-10-28T21:30:59Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3978_dyadic_defect_source_irrationality
@@ -52,3 +52,7 @@ infinite conclusion follows from the written argument.
 The [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/evaluated_kernel/folded_contacts/primitive_content/bounded_defect_lift/source_arithmetic/_index|whole-source sketch]]
 still lacks a paid family for general recurrent defects and selection
 on arbitrary H1. This family exclusion does not close L527.
+
+## Roadmap
+
+The stated rational-source exclusion for power-of-two defects is closed at author standing (tier 0; no independent review or Lean formalization). Constructing a paid family for general recurrent defects and arbitrary H1 selection in [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/primitive_image/evaluated_kernel/folded_contacts/primitive_content/bounded_defect_lift/source_arithmetic/_index|the whole-source sketch]] remains open.

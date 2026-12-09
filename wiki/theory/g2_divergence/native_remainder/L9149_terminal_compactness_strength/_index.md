@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L9148]
 created: 2026-10-28T13:20:00Z
-updated: 2026-10-28T13:37:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9149 Universal terminal compactness has full Collatz strength
@@ -37,3 +37,7 @@ independently reviewed or formally verified. No external theorem is used.
 The [[research/g2_native_remainder/terminal_shadows/evidence/_index|exact evidence]]
 checks the stated finite identities and controls; it does not supply an
 infinite height bound or prove L528.
+
+## Roadmap
+
+The stated equivalence between universal terminal compactness and Collatz (and the fifth-power stopping-time corollary) is closed at author standing (tier 0; no independent review or Lean formalization). Settling either universal compactness or its restricted H2 supplier for [[theory/g2_divergence/native_remainder/L9148_native_terminal_consumer/_index|L9148]] remains open.

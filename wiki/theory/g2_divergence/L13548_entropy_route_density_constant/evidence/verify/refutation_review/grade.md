@@ -2,24 +2,17 @@
 name: theory/g2_divergence/L13548_entropy_route_density_constant/evidence/verify/refutation_review/grade
 title: "Grade of the refutation review of claim L13548"
 desc: |
-  Grade of the refutation-charge review of L13548, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the three weakest steps, reruns of the
-  frozen evidence and of the reviewer's six programs from copies shown
-  identical to the report's, the schedule of Section 8 run exactly for
-  every generation below 4000, the start-up sum with one kernel level
-  removed at a time, rulings on nine findings with three corrections to
-  the report, and seven corrections to the text word for word, none of
-  them in the statement field and none required. It names four defects
-  of the assignment and two disclosures of its own, and rules each
-  immaterial. Grade pass; accepted verdict refutation-failed; tier 1
-  asserted as of 2026-12-03 for the implication from Vandehey's Theorem
-  5.1 to the statement, on the seven conditions it lists, the first that
-  L13549 stands at tier 1.
+  Grade of the refutation-charge review of L13548 by a separate fresh-context
+  grader: assignment/contract checks (four immaterial defects, two
+  disclosures), weakest-step re-derivation, reruns of frozen evidence and
+  reviewer's six programs, exact Section 8 schedule for generations < 4000,
+  leave-one-out start-up sum, rulings on nine findings (three report fixes),
+  and seven optional text fixes. Grade pass; verdict refutation-failed; tier 1
+  asserted as of 2026-12-03 on seven conditions.
 tags: []
 sources: []
 created: 2026-12-03T04:20:49Z
-updated: 2026-12-03T04:20:49Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade of the refutation review of claim L13548

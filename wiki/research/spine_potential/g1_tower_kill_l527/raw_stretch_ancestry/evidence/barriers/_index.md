@@ -1,8 +1,15 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/barriers
-desc: Exact checks for the page on barriers for certificates, namely the valuations of its two theorems on grid determinants at small sizes, the runs of its proposition on the Thue–Morse bits, its family of words with a positive rational follower on six sets of parameters, its word on which a guard against every integer root loses, the ceiling for higher degrees on every class modulo 64, the word whose pairs of even letters give no useful prime, the identities behind its two statements on heights estimated block by block, and the changes of sign of the rows of a small staircase.
+desc: |
+  Exact checks for certificate_barriers: valuations of both
+  grid-determinant theorems at small sizes, Thue-Morse proposition runs,
+  positive-rational-follower family on six parameter sets, word where
+  integer-root guards lose, higher-degree ceiling on every class mod 64,
+  word whose even-letter pairs yield no useful prime, identities behind
+  both block-by-block height statements, and sign changes of rows on a
+  small staircase.
 created: 2026-12-02T14:52:44Z
-updated: 2026-12-02T21:51:29Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/raw_stretch_ancestry/evidence/barriers

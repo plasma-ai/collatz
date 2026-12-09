@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L10265
@@ -98,7 +98,7 @@ propagates. The resulting X_i obey the required macro maps.
 The affine congruence for each block has a unique starting residue modulo q.
 Conversely that residue enforces the literal parity block: successive parity
 conditions determine one bit of the starting residue at each step, with an
-odd coefficient at every stage. Hence all intermediate shortcut states are
+odd coefficient at every stage. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Hence all intermediate shortcut states are
 ordinary integers of the designated block, not merely rational macro states.
 Formula (3) gives X_i tending to positive infinity. A nonpositive integer
 stays nonpositive under either shortcut branch, so all earlier X_i were

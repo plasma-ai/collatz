@@ -1,18 +1,13 @@
 ---
 name: theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions
 desc: |
-  Unconditional exclusions of linear-complexity, morphic, and Toeplitz
-  tapes as positive odd-denominator rational followers: joint-limit
-  d, e -> infinity linear complexity p_w(n) = O(n) and exponentially
-  growing prolongable morphisms (zero-import positive height slope and
-  Schlickewei slope 1/2), fixed-macro {110, 101}^infty superlinear
-  complexity lim p_s(L)/L = infinity and exponentially growing morphic
-  exclusion via Schlickewei (1977), growing-hole Toeplitz density floor
-  >= log_9 8 = 0.946394..., zero-import exclusion of 0^1 1^2 0^3 1^4...,
-  block-Toeplitz Cauchy-Binet exclusion through J = 100 equal slopes and
-  J = 50 single-exceptional slopes, and 19 pairwise distinct slopes
-  d(1..18, 39) via cyclotomic Phi_b(9, 8) divisors plus Theta(L^(1 + 1/j))
-  families.
+  Unconditional exclusions of linear-complexity, morphic, and Toeplitz tapes
+  as positive odd-denominator rational followers: joint-limit d,e -> infinity
+  p_w(n) = O(n) and exponentially growing morphisms (zero-import slope;
+  Schlickewei slope 1/2); {110,101}^infty lim p_s(L)/L = infinity and morphic
+  exclusion (Schlickewei 1977); growing-hole Toeplitz floor >= log_9 8 =
+  0.946394...; 0^1 1^2 0^3 1^4...; block-Toeplitz (J = 100 / 50); 19 slopes
+  via Phi_b(9,8) and Theta(L^(1+1/j)).
 tags: []
 sources: []
 id: L13723
@@ -79,22 +74,20 @@ status: proved
 tier: 0
 depends_on: [L9971]
 created: 2026-12-08T14:50:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions
 
 [[theory/models_computation/burst_compression/_index|..]]
 
-[[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_proof|_proof]]: Complete proof of L13723: joint-limit Rauzy short-cycle power
-decomposition and countable-weight Hilbert polynomial contradiction with
-Schlickewei K-span upgrade, fixed-macro {110, 101}^infty superlinear
-complexity and exponentially growing morphic exclusion via 8 h_(i+1) =
-9 h_i + s_i and Schlickewei (1977), growing-hole Toeplitz floor >=
-log_9 8, Cauchy-Binet Hankel exclusion of 0^1 1^2 0^3 1^4..., phase-rank
-block-Toeplitz exclusion through J = 100 / J = 50, and cyclotomic
-Phi_b(9, 8) exclusion of 19 distinct slopes plus Theta(L^(1 + 1/j))
-morphic families.
+[[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_proof|_proof]]: Proof of L13723: joint-limit Rauzy short-cycle decomposition and Hilbert
+polynomial contradiction with Schlickewei K-span upgrade; {110, 101}^infty
+superlinear complexity and morphic exclusion via 8 h_(i+1) = 9 h_i + s_i and
+Schlickewei (1977); growing-hole Toeplitz floor >= log_9 8; Cauchy-Binet
+Hankel exclusion of 0^1 1^2 0^3 1^4...; phase-rank block-Toeplitz exclusion
+(J = 100 / 50); and cyclotomic Phi_b(9,8) exclusion of 19 slopes plus
+Theta(L^(1+1/j)) families.
 
 [[theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/evidence/_index|evidence/]]: Exact rational and 110-dps mpmath interval verification for L13723:
 fixed-d rational cycle controls, fixed-macro recurrence and v_2(R_w)

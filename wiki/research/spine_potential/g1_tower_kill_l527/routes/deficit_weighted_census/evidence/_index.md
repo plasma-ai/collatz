@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T17:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_weighted_census/evidence
@@ -44,3 +44,7 @@ mkdir -p output
 python3 util/probe_weighted_census.py --max-N 40 --theta-num 1 --theta-den 4 --output output/weighted_census.json
 python3 util/probe_extinction_clock.py --max-J 30 --max-N 60 --output output/extinction_clock.json
 ```
+
+`common.py` is a shared helper module imported by the probe scripts under
+`util/`; this folder has no `main.py` or `# evidence: entry` point enrolled
+in `collatz evidence`, and the scripts are archived research probes.

@@ -4,7 +4,7 @@ desc: "Fixed-coefficient denominator descent, ordinary order exclusions, rationa
 tags: []
 sources: []
 created: 2026-10-29T09:05:00Z
-updated: 2026-10-29T12:15:27Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/full_u_weighted_selection/actual_order_selection
@@ -240,7 +240,7 @@ the present finite-design theorem does not refute them.
 Arbitrary physical-source block coverage remains a separate open link,
 even if this literal-template remainder were excluded. Constant absolute
 half-height and omitted parity are also separate. No ordinary nonfixed
-source, complete half-target implication, or referee-confirmed weaker
+source, complete half-target implication, or independently confirmed weaker
 keystone is claimed.
 
 The classical Collatz conjecture implies absence of nonfixed ordinary

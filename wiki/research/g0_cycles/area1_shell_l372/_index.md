@@ -1,47 +1,38 @@
 ---
 name: research/g0_cycles/area1_shell_l372
 desc: |
-  Approaches past L372's proved area-1 shell: the area-2 two-defect
-  frontier (L576, candidate pending audit); the r-free staircase
-  cover (Cond_r) for r signed unit seams and the usable depth
-  collapse, whose open residue is depth existence at Cond_3-failing
-  levels; the BCZ/subspace gcd-upper-bound recasting; the
-  certificate-prime route, impractical by the saturation law; and
-  leads reading the two-defect residue and g2_divergence's
-  coset-minimum gate as one 4-term S-unit family, a premise the
-  two-defect door records as unsupported.
+  Approaches past L372's proved area-1 shell: area-2 two-defect frontier
+  (L576, candidate pending audit); r-free staircase cover (Cond_r) for r
+  signed unit seams and usable depth collapse (open residue: depth
+  existence at Cond_3-failing levels); BCZ/subspace gcd-upper-bound
+  recasting; certificate-prime route (impractical by saturation law); and
+  leads reading two-defect residue and g2_divergence coset-minimum gate as
+  one 4-term S-unit family (unsupported per two-defect door).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/area1_shell_l372
 
 [[research/g0_cycles/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Doors of L372: the two-defect corner/straddle frontier, the
-mechanism's true boundary past the shell (open; the two-unit-defect
-leg's candidate proof is L576 and the single-seam leg's is L587,
-both open on the ledger pending audit), the r-seam staircase cover
-with its usable depth collapse (open), the BCZ/subspace
-gcd-upper-bound road on the necklace conductor (open), the
-level-uniform certificate route made impractical by the saturation
-law (dormant), and the recorded backlog of unexplored shell-ascent
-approaches to the depth-ladder / trade-calculus ground (dormant).
+[[research/g0_cycles/area1_shell_l372/doors/_index|doors/]]: Doors of L372: two-defect corner/straddle frontier past the shell (open;
+two-unit-defect candidate L576 and single-seam candidate L587, both open
+pending audit), r-seam staircase cover with usable depth collapse
+(open), BCZ/subspace gcd-upper-bound road on necklace conductor (open),
+level-uniform certificate route barred by saturation law (dormant), and
+backlog of unexplored shell-ascent approaches on
+depth-ladder/trade-calculus ground (dormant).
 
-[[research/g0_cycles/area1_shell_l372/leads/_index|leads/]]: The claim's lead folder: durable observations past the
-proved shell -- the published frontier against the demand-set
-clauses and tail-gcd legs; the four-term window bridge, reading
-the two-defect corner/straddle residue and the g2_divergence
-windowed coset-minimum center gate as one S-unit divisibility
-family on the shared conductors |2^A - 3^K| (the two-defect
-object is a three-monomial integer, not a fixed-coefficient
-4-term S-unit equation); the one-instrument
-composition making G0's first two ranked doors and the G2'
-center gate one shared target on that family; and the
-eliminability of L372's Regime W. Author-recorded, no tier;
-one directory per idea.
+[[research/g0_cycles/area1_shell_l372/leads/_index|leads/]]: Lead folder past proved shell: published frontier vs demand-set clauses
+and tail-gcd legs; four-term window bridge reading two-defect residue
+and g2_divergence coset-minimum center gate on shared conductors |2^A -
+3^K| (two-defect object is a three-monomial integer, not a
+fixed-coefficient 4-term S-unit equation); one-instrument composition
+unifying G0's top two doors and G2' center gate; and eliminability of
+L372 Regime W. Author-recorded, no tier.
 
 ***
 

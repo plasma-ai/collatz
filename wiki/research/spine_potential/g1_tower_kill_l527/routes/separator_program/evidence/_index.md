@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:26:17Z
-updated: 2026-10-07T22:34:53Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/separator_program/evidence
@@ -27,3 +27,6 @@ reach 1 or 2), then checks the connector gadget exhaustively on every
 tuple of length at most 5 with entries 0–5, asserting zero exceptions.
 It writes its counts to `counts.tsv` beside itself. Standard library
 only; every verdict is an assert, so exit 0 is green.
+
+`window_normal_form_probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

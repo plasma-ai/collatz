@@ -13,7 +13,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T13:20:00Z
-updated: 2026-10-28T13:37:20Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # L9151 A fifth-power price for native terminal shadows
@@ -37,7 +37,7 @@ by that computation.
 [[theory/g2_divergence/native_remainder/L9149_terminal_compactness_strength/_index|L9149]]
 shows that even unpriced universal compactness is equivalent to full
 Collatz; GP5 would additionally bound shortcut stopping time by
-$O((\log n)^2)$. It is not a minor or referee-confirmed weaker lemma.
+$O((\log n)^2)$. It is not a minor or independently confirmed weaker lemma.
 For L528 only eventual compactness on a hypothetical least H2 original
 would suffice by
 [[theory/g2_divergence/native_remainder/L9148_native_terminal_consumer/_index|L9148]].
@@ -69,3 +69,8 @@ on all smaller future ancestors supplies a delayed literal merger.
 The [[research/g2_native_remainder/terminal_shadows/controls|controls]]
 rule out replacing this full future information by a source floor or
 by inverse ancestry at a single endpoint.
+
+## Roadmap
+
+- [ ] Prove the fifth-power terminal-height bound (GP5) by jointly paying accumulated count and intercept over extensions of one original, or exhibit an ordinary counterexample.
+- [ ] Alternatively, prove eventual terminal compactness restricted to a hypothetical least H2 original to feed [[theory/g2_divergence/native_remainder/L9148_native_terminal_consumer/_index|L9148]], respecting the obstructions in [[research/g2_native_remainder/terminal_shadows/controls|the terminal-shadow controls]].

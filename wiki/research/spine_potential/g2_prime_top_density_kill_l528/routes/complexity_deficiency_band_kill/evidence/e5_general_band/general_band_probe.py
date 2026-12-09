@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry
 """Calibration of the generalized greedy-band ceiling.
 
 The gap-one greedy band on depths {1,2} tracking a concave target phi:

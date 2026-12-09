@@ -1,14 +1,12 @@
 ---
 name: theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction
 desc: |
-  No finite maximum of signed edge sums of one deterministic automaton
-  that reads the binary digits of n + 1 from the top satisfies the two
-  step inequalities of a rank for the even-step floor: if it falls by
-  at least 1 at every odd step, its rise at even steps is unbounded.
-  This covers a kind of reader that compares, which L13542 leaves out;
-  it does not cover readers from the lowest digit or maxima over the
-  runs of a nondeterministic automaton. The proof uses L5348 and
-  L5983. It excludes a class of proofs and bounds no orbit.
+  No finite maximum of signed edge sums of a single deterministic top-down
+  binary reader of n + 1 satisfies the rank inequalities for the even-step
+  floor: falling by >= 1 at every odd step forces unbounded rise at even
+  steps. Covers comparison readers omitted by L13542, but not bottom-up
+  readers or maxima over nondeterministic runs. Proved from L5348 and L5983;
+  excludes a proof class and bounds no orbit.
 tags: []
 sources: []
 id: L13554
@@ -35,7 +33,7 @@ depends_on:
   - L5348
   - L5983
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13554_top_reader_maximum_rank_obstruction

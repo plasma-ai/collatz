@@ -89,7 +89,7 @@ tier: 0
 lean: Collatz.L226.claim
 depends_on: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-12-04T02:10:50Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d1/L226_blocked_corner_read
@@ -189,7 +189,7 @@ fences (Lemma-P, VR1), binding disciplines rather than approaches.
 
 ## Roadmap
 
-Closed — nothing open on the mathematics; a replay-plus-read row whose yield is the two
+Closed — nothing open; a replay-plus-read row whose yield is the two
 lane-binding fences, and no door exists.
 
 - [x] Proved as stated: every formula machine-checked at every
@@ -203,7 +203,3 @@ lane-binding fences, and no door exists.
 - [x] The Lemma-P exclusion and the VR1 two-numerator test bind the
   lane's future sigma-variance and residue-floor rows — disciplines,
   not approaches, so they carry no door here.
-- [ ] `evidence/main.py` ends `main()` with a bare `checker.summary()`. That
-  call returns the verdict line; it neither prints it nor sets the exit
-  status, so the program exits 0 when a check fails. Ending with
-  `sys.exit(checker.finish())` would close this.

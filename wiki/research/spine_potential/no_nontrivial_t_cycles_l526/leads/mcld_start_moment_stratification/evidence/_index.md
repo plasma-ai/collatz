@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:47:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/mcld_start_moment_stratification/evidence
@@ -38,3 +38,7 @@ stratification prompt, not a wall saying MCLD is false.
 - `moment_probe.py` — annealed/quenched bracket engine.
 - `mixing_probe.py` — conditioned recycling counts.
 - `dickman_audit.py`, `dickman_audit.md` — the refutation-gap controls.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

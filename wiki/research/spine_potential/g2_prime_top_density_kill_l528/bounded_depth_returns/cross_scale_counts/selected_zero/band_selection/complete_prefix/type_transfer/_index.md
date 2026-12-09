@@ -5,10 +5,8 @@ desc: |
   Interior P5 occupancy and exact full-type phase sums expose the open interval-weighted joint estimate.
 tags: []
 sources: []
-research_state: candidate
-review_status: unreviewed
 created: 2026-10-27T22:10:00Z
-updated: 2026-10-27T23:39:40Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # Common intervals and bilateral type transfers

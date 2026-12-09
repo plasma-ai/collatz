@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps
@@ -114,3 +114,7 @@ sums), and `rederive_154_1_witnesses.py` re-derives every 154.1
 witness dynamics-first; the retained finite data is in
 `primitive_probe.json`, `window_rigidity.json`,
 `assets/carry_witnesses.json`.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

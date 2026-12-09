@@ -4,7 +4,7 @@ desc: "Balanced antipodes turn the paired-source problem into an open native ord
 tags: []
 sources: []
 created: 2026-10-28T07:00:00Z
-updated: 2026-10-28T07:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/nonone_returns/paired_return_order
@@ -66,7 +66,7 @@ is hidden in this final step.
 
 Paired return order concerns all ordinary open pairs and is a stronger
 sufficient assertion than this source consumer requires. Strict logical
-separation from the target has not been established or referee-confirmed.
+separation from the target has not been established or independently confirmed.
 
 ## What the balanced conductor says
 

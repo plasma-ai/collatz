@@ -15,7 +15,7 @@ status: refuted
 tier: 0
 depends_on: []
 created: 2026-10-27T09:17:05Z
-updated: 2026-10-27T09:17:05Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Volume and confinement do not force cheap rank
@@ -33,3 +33,7 @@ with additional, unproved Collatz-specific structure.
 The [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/limits|source-cost discussion]] uses this failure to keep volume,
 individual minima and literal lift costs distinct. Its
 [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/evidence/_index|evidence]] checks the exact constants.
+
+## Roadmap
+
+The stated refutation of the volume-confinement rank inference is closed at author standing (tier 0; no independent review or Lean formalization). Developing source-cost bounds that incorporate Collatz-specific structure in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/compressed_sources/limits|the compressed-sources limits discussion]] remains open.

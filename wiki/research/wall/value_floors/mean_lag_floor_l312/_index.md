@@ -1,18 +1,17 @@
 ---
 name: research/wall/value_floors/mean_lag_floor_l312
 desc: |
-  The other jaw of the pincer around L312's mean-lag floor
-  tau = 3c/(2c-3): an upper wall on the reader R_J on integral
-  divergent cap-2 orbits, for instance forcing limsup inter-chain mean
-  lag < tau against the floor. The bounded-lag certificate stream
-  satisfies every word-level wall clause and the floor, so the wall must
-  consume integrality, as an aggregate statement over the corridor
-  cells an orbit occupies. A dormant door extends the floor to deeper
-  depth caps through the per-cap ramps (cap 3 is L472).
+  Other jaw of pincer around L312's mean-lag floor tau = 3c/(2c-3): upper
+  wall on reader R_J for integral divergent cap-2 orbits, e.g. forcing
+  limsup inter-chain mean lag < tau against floor. Bounded-lag certificate
+  stream meets every word-level wall clause and floor, so the wall must
+  consume integrality as an aggregate statement over occupied corridor
+  cells. Dormant door extends floor to deeper depth caps via per-cap ramps
+  (cap 3 is L472).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:28Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/value_floors/mean_lag_floor_l312

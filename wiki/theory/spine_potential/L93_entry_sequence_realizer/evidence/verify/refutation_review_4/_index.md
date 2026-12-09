@@ -2,18 +2,16 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4
 desc: |
   Independent refutation-charge whole-claim review of L93 as of
-  2026-11-11T00:49:26Z, the statement as repaired after
-  refutation_review_3/: the reviewer's report (verdict
-  refutation-failed; ten findings, none a counterexample) with three
-  programs, and the separate grader's grade (PASS; tier 1 accepted under
-  conditions C1 to C3, the acceptance L93's tier 1 cites; no tier 2)
-  with four programs, both by fresh-context sessions named by role and
-  model; an earlier VOID grade of the record before its report was
-  filed; no exposure disclosed.
+  2026-11-11T00:49:26Z (repaired after refutation_review_3/), by separate
+  fresh-context sessions: reviewer's report (verdict refutation-failed; ten
+  non-counterexample findings) with three programs, and grader's grade (PASS;
+  tier 1 accepted under C1-C3, cited by L93's tier 1; no tier 2) with four
+  programs; plus an earlier VOID grade before report filing. No exposure
+  disclosed.
 tags: []
 sources: []
 created: 2026-11-11T02:59:51Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4
@@ -52,14 +50,13 @@ with optional corrections R1 to R4 outside the statement field.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/negative_controls.py|negative_controls.py]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/report|report]]: Refutation-charge whole-claim review of L93 as of 2026-11-11T00:49:26Z
-by a fresh-context session (Claude Opus 5.5): (V1) by a one-congruence
-closed form against brute force on 48 maps, (V2)-(V4) on random pairs,
-x_W two ways, 736 realizer schedules on 20 maps with five members each,
-the gap-word paragraph, two exact witnesses against the strong reading
-of "linked to divergence", four negative controls and a probe of the
-author's harness; verdict refutation-failed; ten findings, none a
-counterexample and none a load-bearing gap.
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/report|report]]: Refutation-charge whole-claim review of L93 as of 2026-11-11T00:49:26Z by a
+fresh-context reviewer: (V1) closed form vs brute force on 48 maps,
+(V2)-(V4) on random pairs, x_W two ways, 736 realizer schedules on 20 maps
+(5 members each), gap-word paragraph, two exact witnesses against the strong
+reading of 'linked to divergence', four negative controls, and harness
+probe. Verdict: refutation-failed; ten findings, no counterexample or
+load-bearing gap.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4/rerun_reviewer.out|rerun_reviewer.out]]: ...
 

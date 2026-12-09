@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/evidence/e2_bounded_depth_sign_rig
@@ -52,3 +52,7 @@ terminal `Z` fraction). Scope: the finite frontier is a realizer-free
 initial range, never an asymptotic bound — horizon minimizers are
 inconsistent across horizons; the exact open obligation is
 `Z_j -> infinity` for every adaptive code.
+
+`gate_separator.py` is an archived research probe with no standalone `main.py` or
+`# evidence: entry` declaration and is not invoked by the parent
+`evidence/main.py` or `collatz evidence`.

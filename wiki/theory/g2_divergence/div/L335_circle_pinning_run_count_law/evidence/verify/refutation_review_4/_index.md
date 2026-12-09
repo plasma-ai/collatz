@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4
 desc: |
-  Independent refutation-charge whole-claim review of L335 as frozen at
-  2026-11-11T00:28:46Z, the statement with the repaired dwell_j
-  definition, preserved under evidence/assets/frozen_subject/: the
-  fresh-context reviewer's report (verdict refutation-failed; two defects
-  outside theorem content) with three exact legs, and the fresh-context
-  grader's grade (PASS; the tier-1 acceptance of (a)-(f), the GUARD and the
-  FENCES, clause (g) not covered; five conditions, one required
-  correction) with its checks; an earlier VOID grade made before the
-  report was filed is kept beside them; all Claude Opus 5.5.
+  Independent refutation-charge whole-claim review of L335 frozen
+  2026-11-11T00:28:46Z (repaired dwell_j, under
+  evidence/assets/frozen_subject/): fresh-context reviewer's report (verdict
+  refutation-failed; two non-theorem defects) with three exact legs, separate
+  fresh-context grader's grade (PASS; tier-1 acceptance of (a)-(f), GUARD,
+  FENCES; clause (g) uncovered; five conditions, one required correction) with
+  checks, and an earlier VOID grade kept beside them.
 tags: []
 sources: []
 created: 2026-11-11T02:59:46Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4
@@ -36,14 +34,13 @@ updated: 2026-11-11T03:54:09Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/check_subject_drift.py|check_subject_drift.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/grade|grade]]: Grade of the L335 refutation-charge review of the statement frozen at
-2026-11-11T00:28:46Z, by a fresh-context grader (Claude Opus 5.5) distinct
-from author, preparer, commissioner and reviewer: the filing, assignment
-and contract checks, reruns of the legs and the author evidence, the
-grader's own tests K1 to K6, rulings R1 to R5, and part (e) read as
-separate reports accepted together. Grade PASS, the tier-1 acceptance of
-clauses (a)-(f), the GUARD and the FENCES, with five conditions and one
-required correction; clause (g) not covered.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/grade|grade]]: Grade of the L335 refutation-charge review of the 2026-11-11T00:28:46Z
+frozen statement by an independent fresh-context grader: filing, assignment,
+and contract checks, reruns of reviewer legs and author evidence,
+independent tests K1-K6, rulings R1-R5, and part (e) read as jointly
+accepted separate reports. Grade PASS, tier-1 acceptance of (a)-(f), GUARD,
+and FENCES with five conditions and one required correction; clause (g) not
+covered.
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4/grade_legs.output.txt|grade_legs.output.txt]]: ...
 

@@ -58,6 +58,16 @@ def max_cyclic_run(seq: list[int], target: int) -> int:
     return min(best, len(seq))
 
 
+def int_log(n: int, base: int) -> int:
+    """Return exact floor(log_base(n)) for integers n >= 1, base >= 2."""
+    exp = 0
+    cur = base
+    while cur <= n:
+        exp += 1
+        cur *= base
+    return exp
+
+
 def divisors(n: int) -> list[int]:
     """Return all divisors > 1 of positive integer n."""
     out: list[int] = []
@@ -119,7 +129,7 @@ def main(argv: list[str] | None = None) -> int:
         max_idx = rhos.index(max(rhos))
         l_run = max(max_cyclic_run(pattern, min_idx), max_cyclic_run(pattern, max_idx))
         b_cnt = len(set(pattern))
-        pigeon = math.floor(math.log(h_per - 1, b_cnt)) if h_per >= 2 else 0
+        pigeon = int_log(h_per - 1, b_cnt) if h_per >= 2 and b_cnt >= 2 else 0
         exp_req = max(l_run, pigeon)
         if not (q_w * g_star * w_span > q_blk**exp_req):
             clause_a_ok = False
@@ -173,7 +183,7 @@ def main(argv: list[str] | None = None) -> int:
                     acc += (3 ** (k_wt - 1 - idx)) * (1 << pos)
                 all_rhos.append(acc)
             for d_div in divisors(delta):
-                ell = min(math.floor(math.log(d_div, 3)), n_len // 8)
+                ell = min(int_log(d_div, 3), n_len // 8)
                 counts = Counter(r % d_div for r in all_rhos)
                 max_prob = Fraction(max(counts.values()), total_words)
                 binom_bound = Fraction(
@@ -190,7 +200,7 @@ def main(argv: list[str] | None = None) -> int:
     # Non-tautological Clause (b) checks: (16, 8, 58975) with ell = 2 (binom = 11/15 < 1)
     # and (72, 36, 2^72 - 3^36) with ell = 9 (exp bound < 1)
     d16 = (1 << 16) - (3**8)
-    ell16 = min(math.floor(math.log(d16, 3)), 16 // 8)
+    ell16 = min(int_log(d16, 3), 16 // 8)
     tot16 = math.comb(16, 8)
     cnt16: Counter[int] = Counter()
     for ones_pos in itertools.combinations(range(16), 8):
@@ -203,7 +213,7 @@ def main(argv: list[str] | None = None) -> int:
     exp16 = Fraction(ell16 + 1, 1) * (Fraction(16, 21) ** ell16)
 
     d72 = (1 << 72) - (3**36)
-    ell72 = min(math.floor(math.log(d72, 3)), 72 // 8)
+    ell72 = min(int_log(d72, 3), 72 // 8)
     bin72 = Fraction(
         sum(math.comb(72 - ell72, 36 - j) for j in range(ell72 + 1)),
         math.comb(72, 36),

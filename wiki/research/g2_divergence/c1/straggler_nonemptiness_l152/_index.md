@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/c1/straggler_nonemptiness_l152
 desc: |
-  The affine half of the coarsening question that L152 leaves open: L152
-  kills every pure-lattice key, and the standing conjecture is that
-  every fixed finite refinement by affine cuts (additive 2^j terms) also
-  leaves stragglers at every depth. L152's construction does not
-  transfer, because its pivot thresholds are themselves affine cuts; a
-  reduction sketch, not established, takes the question to a separation
-  statement between filtration generations, consumed from the g -> g+1
-  growth induction on L163's doors.
+  Open affine half of L152's coarsening question: L152 kills every
+  pure-lattice key; standing conjecture is that every fixed finite
+  affine-cut refinement (additive 2^j terms) also leaves stragglers at
+  every depth. L152's construction fails to transfer because its pivot
+  thresholds are affine cuts; an unestablished reduction sketch moves it
+  to separation between filtration generations, consuming L163's g -> g+1
+  growth induction door.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c1/straggler_nonemptiness_l152

@@ -1,17 +1,13 @@
 ---
 name: theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz
 desc: |
-  Conditional on provisional Alpoge statements L13651, L13650, L13658,
-  L13657, L13641-L13643, L13652, L13664, L13640, and L13662 (compared
-  against L13653, L13637, L13649, L13656, and L13669), proves effective
-  Archimedean lower bounds on |2^n - 3^K| via quadratic L13650 and
-  prime-degree-p L13651 (yielding log_2 log_2 N_Roth(7) = 74.000..., the
-  sharpest conditional constant in the archive on |2^n - 3^K|), proves
-  shift-uniform odd-power uniqueness via L13658/L13657 across all d in Q,
-  constructs general-type Collatz surfaces S_(a, b; N) filling N in {5, 6, 8}
-  via L13641-L13643, and establishes Shafarevich moduli bounds (with exact
-  4 r^(2|S|) even-r Kummer cosets and honest BMY stable-model scope) plus
-  L13662 zero-density slices.
+  Conditional on provisional Alpoge statements L13651, L13650, L13658, L13657,
+  L13641-L13643, L13652, L13664, L13640, L13662: proves effective |2^n - 3^K|
+  floors via L13650 and prime-degree-p L13651 (log_2 log_2 N_Roth(7) =
+  74.000..., sharpest archive constant), shift-uniform odd-power uniqueness
+  over Q (L13658/L13657), general-type Collatz surfaces S_(a,b;N) for N in
+  {5,6,8}, Shafarevich moduli bounds (4 r^(2|S|) even-r Kummer cosets; BMY
+  scope), and L13662 zero-density slices.
 tags: []
 sources: []
 id: L13700
@@ -106,7 +102,7 @@ status: proved
 tier: 0
 depends_on: [L328, L13637, L13640, L13641, L13642, L13643, L13649, L13650, L13651, L13652, L13653, L13656, L13657, L13658, L13662, L13664, L13669, L13677]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz
@@ -119,13 +115,13 @@ general-type Bombieri-Lang surfaces S_(a, b; N) with zero Q-rational
 lines, Shafarevich moduli bounds and BMY stable-model scope (4 r^(2|S|)
 Kummer cosets and Ptolemy cross-ratios), and L13662 zero-density slices.
 
-[[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/evidence/_index|evidence/]]: Exact integer and Fraction verification suite (10 checks) for L13700:
-L13650 dyadic factorization and 3 parity subcases, prime-degree-p L13651
-cyclotomic factorization with rothExplicitThreshold(7, 0) = 2^(2^74),
-L13658/L13657 odd-power sign reduction and fixed-point controls, zero
-Q-rational Fermat lines on S_(a, b; N), Shafarevich discriminant factors,
-Ptolemy cross-ratios, 2-twist smooth F_13 point-count distinction (10 != 18),
-4 r^(2|S|) even-r Kummer cosets, and L13662 growth/preimage bounds.
+[[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/evidence/_index|evidence/]]: Exact integer/Fraction verification suite (10 checks) for L13700: L13650
+dyadic factorization and 3 parity subcases, prime-degree-p L13651 cyclotomic
+factorization with rothExplicitThreshold(7, 0) = 2^(2^74), L13658/L13657
+odd-power sign reduction and fixed-point controls, zero Q-rational Fermat
+lines on S_(a,b;N), Shafarevich discriminant factors, Ptolemy cross-ratios,
+2-twist F_13 point-count split (10 != 18), 4 r^(2|S|) even-r Kummer cosets,
+and L13662 growth/preimage bounds.
 
 ***
 

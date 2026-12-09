@@ -4,7 +4,7 @@ desc: "Source-derived rotation integrality, bounded height descent and coupled c
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T14:18:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/source_descent
@@ -78,7 +78,7 @@ The all-source assertion that every least ordinary countercycle admits
 a lower-rank nontrivial ordinary target is equivalent to L526: L526
 makes it vacuous, and a supplied target contradicts leastness. The
 relative hardness of each restricted construction is not classified as
-strictly weaker. No referee-confirmed keystone claim is made.
+strictly weaker. No independently confirmed keystone claim is made.
 
 ## What the new implication supplies
 

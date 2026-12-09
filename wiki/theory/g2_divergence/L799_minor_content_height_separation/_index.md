@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: [L784]
 created: 2026-10-20T20:15:55Z
-updated: 2026-10-20T20:15:55Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L799_minor_content_height_separation
@@ -112,3 +112,7 @@ Even an unspecified eventual common-minor estimate
 remains distinct from the all-level estimate refuted
 here. The research sketch states that quantifier gap
 and the same-level SM interface.
+
+## Roadmap
+
+The stated finite level-12288 common-minor failure and alternative short integral span are closed at author standing (tier 0; no independent review or Lean formalization). Deciding whether every infinite source in the consumer class admits unbounded qualifying levels with a short full span in [[research/spine_potential/g2_prime_top_density_kill_l528/leads/sum_modulus_selection/minor_content_selection/_index|the minor-content selection sketch]] remains open.

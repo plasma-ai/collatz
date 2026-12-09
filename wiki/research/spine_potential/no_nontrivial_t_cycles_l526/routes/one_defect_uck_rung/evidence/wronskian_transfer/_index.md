@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T11:01:37Z
-updated: 2026-09-07T11:01:37Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence/wronskian_transfer
@@ -19,8 +19,7 @@ updated: 2026-09-07T11:01:37Z
 
 ***
 
-Run `python3 main.py` here, or `python3 main.py --quick` for the smaller
-core. Exact parameters and canonical-domain counts are pinned in
+From the repository root, run `uv run --no-sync python wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/evidence/wronskian_transfer/main.py` (or `--quick` for the smaller core). Exact parameters and canonical-domain counts are pinned in
 `assets/cover_spec.json`; the checker regenerates every row and fails on
 a mismatch. Full mode uses K <= 16 and quick mode K <= 12, both under
 the proved tail cap, together with the same explicit circuit parameter

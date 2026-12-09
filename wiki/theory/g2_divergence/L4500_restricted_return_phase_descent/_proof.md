@@ -5,7 +5,7 @@ desc: "Exact argument and scope of L4500."
 tags: []
 sources: []
 created: 2026-10-26T14:56:58Z
-updated: 2026-10-26T14:56:58Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Phase descent on two return alphabets — argument
@@ -23,7 +23,7 @@ has affine endpoint $(3^a x+c(w))/2^K$. Its source residue is uniquely
 $-3^{-a}c(w)\pmod{2^K}$. Consequently, an identity between integer
 endpoints with exactly this slope and carry forces the literal word.
 This last assertion follows either by induction on $K$ or by the unique
-parity itinerary of each residue modulo $2^K$.
+parity itinerary of each residue modulo $2^K$. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For depths two and three, direct evaluation of the phase combinations gives
 

@@ -4,7 +4,7 @@ desc: "The unresolved full-language consumer, its exact finite survivors, the ra
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L2430_complete_short_return_fold/consumer
@@ -114,5 +114,5 @@ The repaired problem is to use the induced three-piece permutation and
 the signed carry differences together with one ordinary source, or to
 find a stronger full-language argument. It cannot be repaired by
 repeating the invalid rank-rotation inference. All these questions
-remain below the still-open whole cycle target in scope, without a
-referee-confirmed strictly weaker keystone classification.
+remain below the still-open whole cycle target in scope, without an
+independently confirmed strictly weaker keystone classification.

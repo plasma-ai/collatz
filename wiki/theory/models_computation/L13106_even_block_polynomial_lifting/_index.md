@@ -11,7 +11,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T07:54:24Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Uniform denominator and norm bounds for even source blocks
@@ -45,3 +45,7 @@ checks all 132 rows of three complete finite free modules, their exact
 polynomial lifts, binary intersections and individual original prices.
 These finite replays support the proof; they do not replace its uniform
 argument or certify an infinite-source supplier.
+
+## Roadmap
+
+The stated shift-independent even-block polynomial lifting bound is closed at author standing (tier 0; no independent review or Lean formalization). Constructing an affordable useful tail in [[research/models_computation/source_arithmetic_tools/mahler/even_blocks|the useful-tail sketch]] remains open.

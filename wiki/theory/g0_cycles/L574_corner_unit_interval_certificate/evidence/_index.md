@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L574_corner_unit_interval_certificate/evidence
@@ -30,7 +30,7 @@ independent assessment of the repaired subject.
 
 ***
 
-Run `python3 main.py` (optionally `--out-dir <dir>`); exit 0 = green
+Run `uv run --no-sync python wiki/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py` (optionally `--out-dir <dir>`); exit 0 = green
 (both legs must pass). The depth-2 leg exits nonzero on any expected
 census mismatch; its output table records the exact tested predicate
 for every outer-box pair. `assets/depth2_bounds.json` retains the finite

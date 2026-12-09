@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation
@@ -577,15 +577,12 @@ terminates on every positive integer, an open question. An instance
 equivalence, not an undecidability reduction. Proved; author-recorded;
 tier 0.
 
-[[theory/models_computation/L137_macro_step_cone/_index|L137_macro_step_cone/]]: L137 (macro-step cone): the MS certificate class restricted to
-per-shape affine measures keyed mod M on the a-count and/or mod M'
-on the pair-count is captured EXACTLY by a finite rational cone
-system (satisfiable over Q iff the class is nonempty), and the
-decision over the seeded 16-mode x 2-system grid is UNSAT in
-every cell: 30 cells by on-disk Farkas dual, the j%16 pair by
-theorem (L139 Corollary S via L138 on D, L138's D' corollary on
-D'). Macro-stepping does not rescue affine or modulus-keyed
-measures. Map: shortcut T.
+[[theory/models_computation/L137_macro_step_cone/_index|L137_macro_step_cone/]]: L137 (macro-step cone): the MS certificate class restricted to per-shape
+affine measures keyed mod M on the a-count and/or mod M' on the pair-count
+is captured exactly by a finite rational cone system (Q-satisfiable iff
+nonempty), and all 32 cells of the 16-mode x 2-system grid are UNSAT (30 by
+on-disk Farkas duals; j%16 pair by theorem via L138/L139). Macro-stepping
+does not rescue affine or modulus-keyed measures. Map: shortcut T.
 
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138_ms_localization_theorem/]]: L138 (MS localization theorem): for any map phi from Z_{>=1} into
 any well-founded order, a macro-step certificate with boundary
@@ -1109,9 +1106,21 @@ well founded, and contain every nonterminal shortcut Collatz edge.
 
 [[theory/models_computation/L7713_regular_level_and_reachability_bounds/_index|L7713_regular_level_and_reachability_bounds/]]: Let L_r be the canonical binary words of positive integers reaching one with at most r odd shortcut steps. For every r>=1 and finite h>=r, any NFA recognizing A with L_r subset A subset L_h has at least 2*3^(r-1) states, in either reading direction. Strict halted forward reachability is not synchronous regular. Any LSB-first DFA separating strict forward reachability from its inverse and the diagonal has at least 170 states.
 
-[[theory/models_computation/L7714_regular_invariant_partial_comparison/_index|L7714_regular_invariant_partial_comparison/]]: For the halted shortcut map, U={n>=1:oddpart(3*oddpart(n)+1) lies in {1,5,13,17}} is regular, forward invariant, contained in L_4, contains 11 and excludes 7. The lexicographic order of K(n)=(0,sigma_odd(n),n) on U and (1,0,n) off U is a synchronous strict transitive well-founded comparison. It pays every edge inside U, every even edge and every entry into U, but fails at 9->14. No finite union of invariant bounded odd-step levels can complete this construction while retaining numerical order on its complement.
+[[theory/models_computation/L7714_regular_invariant_partial_comparison/_index|L7714_regular_invariant_partial_comparison/]]: For the halted shortcut map, U = {n >= 1 : oddpart(3*oddpart(n)+1) in
+{1,5,13,17}} is regular, forward invariant, in L_4, contains 11, and
+excludes 7. Lexicographic order of K(n) = (0, sigma_odd(n), n) on U and (1,
+0, n) off U is a synchronous strict transitive well-founded comparison
+paying every edge in U, every even edge, and every entry into U, failing at
+9 -> 14. No finite union of invariant bounded odd-step levels completes it
+while keeping numerical order off U.
 
-[[theory/models_computation/L7715_dense_word_readout_balances/_index|L7715_dense_word_readout_balances/]]: Let Phi(n) contain transition counts and the final-state indicator of the 20916-state reachable product of the two dense quotient tables in L7710, on canonical MSB-first ternary n>1, and set Phi(1)=0. No finite lexicographic tuple of signed real linear readouts of Phi strictly decreases on all ternary-unit shortcut edges. After adjoining v2(n), v2(n+1), v2(n+10) and binary length, with all features zero at one, the same exclusion holds whenever each coordinate coefficient on v2(n) is nonnegative; all other coefficients may be signed.
+[[theory/models_computation/L7715_dense_word_readout_balances/_index|L7715_dense_word_readout_balances/]]: Let Phi(n) hold transition counts and final-state indicator of the
+20916-state reachable product of L7710's two dense quotient tables on
+canonical MSB-first ternary n > 1, with Phi(1) = 0. No finite lexicographic
+tuple of signed real linear readouts of Phi strictly decreases on all
+ternary-unit shortcut edges. Adjoining v2(n), v2(n+1), v2(n+10), and binary
+length (all 0 at 1) keeps the same exclusion whenever each coordinate
+coefficient on v2(n) is nonnegative.
 
 [[theory/models_computation/L7716_joint_radix_windows/_index|L7716_joint_radix_windows/]]: Joint radix windows on an arithmetic progression.
 
@@ -1361,13 +1370,31 @@ map: certificate words over cousin rigs T_{m, b}.
 
 [[theory/models_computation/L9256_two_marker_binary_selector/_index|L9256_two_marker_binary_selector/]]: An explicit polynomial-height signed selector survives a pair of marker flips at distinct phases.
 
-[[theory/models_computation/L9257_first_discrepancy_kernel_repair/_index|L9257_first_discrepancy_kernel_repair/]]: For a binary tape epsilon through d+m-1, m>=2, let M[j,i]=epsilon_(i+j)-epsilon_i for 1<=j<m and 0<=i<=d. Let a nonzero integer polynomial f of degree ell have norm F and weighted columns s_j=sum f_i epsilon_(i+j), with s_j=t for j<j0, a=s_j0-t nonzero, j0>=m-1, d>=ell+j0-1, A=|a|, and B=max_(0<=l<=m-2)|s_(j0+l)-t|. Then the explicitly defined g_i=a^(m-1)E_i-U(a^(m-1)T^(-1)c_i), where U has columns X^(j0-k)f and T=MU, are integer kernel vectors rationally spanning ker M, each of norm at most A^(m-1)+F(m-1)(A+B)^(m-2). If the tape first differs from an m-periodic binary tape at t0>=2m-1, then at every d>=t0-1 its integer kernel is generated by vectors of norm at most 2^m-1, regardless of subsequent digits.
+[[theory/models_computation/L9257_first_discrepancy_kernel_repair/_index|L9257_first_discrepancy_kernel_repair/]]: For binary tape epsilon through d+m-1 (m >= 2) and M[j,i] = epsilon_(i+j) -
+epsilon_i (1 <= j < m, 0 <= i <= d): a nonzero integer polynomial f (deg
+ell, norm F) with constant weighted columns s_j = t for j < j0 (j0 >= m-1, d
+>= ell+j0-1) and first discrepancy a = s_j0 - t != 0 yields explicit integer
+kernel vectors rationally spanning ker M of norm <= A^(m-1) +
+F(m-1)(A+B)^(m-2). After a first deviation at t0 >= 2m-1 from an m-periodic
+tape, ker M has norm <= 2^m - 1 generators.
 
-[[theory/models_computation/L9258_ordinary_discrepancy_content/_index|L9258_ordinary_discrepancy_content/]]: Let p=243,q=128,R=115 and let positive ordinary integers satisfy q v_(j+1)=p v_j-9+epsilon_j with binary epsilon. Put b_j=Rv_j-9 and w_j=b_j+epsilon_j. For an integer polynomial f with sum f_i w_i=0 and constant weighted columns before their first discrepancy a at j0, q divides a. If j0>=m, the L9257 certificate g_0, divided by its positive coefficient content D, has norm at least q^(m-1)/2^nu, where nu=v2(v_1-v_0). For every available r>=0, q^r divides v_(i+1)-v_i exactly when epsilon_i,...,epsilon_(i+r) are equal. These assertions require the endpoints and digits used by the formulas to exist; they do not assert an infinite binary source exists.
+[[theory/models_computation/L9258_ordinary_discrepancy_content/_index|L9258_ordinary_discrepancy_content/]]: For p = 243, q = 128, R = 115 and positive ordinary integers with q v_(j+1)
+= p v_j - 9 + epsilon_j (binary epsilon), b_j = R v_j - 9, w_j = b_j +
+epsilon_j: any integer polynomial f annihilating w with constant columns
+before first discrepancy a at j0 has q | a. If j0 >= m, L9257's primitive
+certificate g_0/D has norm >= q^(m-1)/2^nu (nu = v2(v_1 - v_0)), and q^r |
+(v_(i+1) - v_i) iff epsilon_i = ... = epsilon_(i+r). Assumes endpoints
+exist; asserts no infinite source.
 
 [[theory/models_computation/L9259_moving_cutoff_short_spans/_index|L9259_moving_cutoff_short_spans/]]: For every positive ordinary chain 3b_(j+1)=4b_j+epsilon_j with epsilon_j in {0,1,2}, every m>=2 and 2m+1<=d0<d1<=3m, let M_(m,d)[j,i]=epsilon_(i+j)-epsilon_i, T_d=3^m/((b_0+2)(4/3)^d+2), and S_d be the rational span of its integer kernel vectors of l1 norm strictly below T_d. Then zero padding maps S_d0 into S_d1.
 
-[[theory/models_computation/L9260_trapped_source_recovery/_index|L9260_trapped_source_recovery/]]: Let p>q>=2 be coprime, R=p-q, rho=p/q, m>=2, d>=1, and let integers eps_0..eps_(d+m-1) and w_0..w_d satisfy q w_(i+1)-p w_i=q(eps_(i+1)-eps_i) for 0<=i<d. Let K be the rational kernel of M[j,i]=eps_(i+j)-eps_i (1<=j<m, 0<=i<=d), let g_i=p^i q^(d-i), and let S be a subset of K annihilating w that contains some gamma* with sum gamma*_i rho^i nonzero. Write (Dz)_i=q z_(i+1)-p z_i. Then the vectors z orthogonal to S for which Dz lies in the rational span of the D r_j, r_j the rows of M, and of Delta eps form exactly row(M)+Qw; if w is outside row(M), each such z outside row(M) determines a unique mu!=0 and row part r with q(z-r)/mu=w; the integer solutions of the difference equation are w+Zg, and w=w~-(gamma*.w~/gamma*.g)g for every rational solution w~. Replacing eps by c0-eps, for an integer c0, recovers -w. If S^perp=row(M)+Qw, a base p'/q' different from p/q recovers a vector outside row(M) only if eps satisfies a nonzero recurrence e(X)=(qX-p)a(X)-q(X-1) of degree at most m+1 with e(rho)=-R on positions 0..d-2. A kernel vector (qX-p)beta with beta in Z[X] and A||beta||_1<(rho^m-1)/R, A the alphabet width, annihilates every solution.
+[[theory/models_computation/L9260_trapped_source_recovery/_index|L9260_trapped_source_recovery/]]: For coprime p > q >= 2 (R = p-q, rho = p/q), m >= 2, d >= 1, and q w_(i+1) -
+p w_i = q(eps_(i+1) - eps_i), let K = ker_Q M (M[j,i] = eps_(i+j) - eps_i)
+and S subset K annihilate w with gamma*(rho) != 0 for some gamma* in S.
+Vectors z perp S with Dz in span(D rows(M), Delta eps) equal row(M) + Qw,
+recovering w uniquely mod row(M) and fixing integer solutions to w + Zg (g_i
+= p^i q^(d-i)); reversing eps gives -w; another base p'/q' escapes row(M)
+only under a deg <= m+1 recurrence.
 
 [[theory/models_computation/L9261_narrow_relations_boundary/_index|L9261_narrow_relations_boundary/]]: Two finite annihilators propagate their primitive gcd; a coprime pair has an exact boundary with its full integer denominator.
 

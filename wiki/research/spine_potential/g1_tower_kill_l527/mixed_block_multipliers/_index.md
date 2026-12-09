@@ -5,7 +5,7 @@ desc: Original-graph mixed corrections and exact causal innovations retain the l
 tags: []
 sources: []
 created: 2026-10-27T02:54:52Z
-updated: 2026-10-29T08:02:58Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Mixed-block multipliers at one integer source
@@ -174,7 +174,7 @@ cumulative H1 price remains open.
 
 Steps 1--3 and 5 are held at author standing. Step 4 is unknown on
 ordinary H1 sources. In that class this sufficient source estimate is a
-whole-target condition, not a referee-confirmed weaker keystone. Its
+whole-target condition, not an independently confirmed weaker keystone. Its
 consumer is the intended contradiction, not a method-exclusion theorem.
 The missing input is a joint cut-and-correction-level estimate; fixed-cut
 convergence and finite fits do not supply it.

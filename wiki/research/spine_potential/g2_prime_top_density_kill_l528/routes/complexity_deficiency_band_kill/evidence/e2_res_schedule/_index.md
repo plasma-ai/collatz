@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:16:11Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/complexity_deficiency_band_kill/evidence/e2_res_schedule
@@ -45,3 +45,7 @@ prefix 72335028, recorded as `schedule_sha256_prefix` in `verdict.json` and
 pre-step only) is stated in FORMULATION. The schedule binary is not committed
 here — it is deterministically re-materializable from `materialize.py`. Scope:
 word-level countermodel; no fixed realizer; (RES) not settled.
+
+The Python scripts in this subdirectory are archived research probes with
+no standalone `main.py` or `# evidence: entry` declaration and are not
+invoked by the parent `evidence/main.py` or `collatz evidence`.

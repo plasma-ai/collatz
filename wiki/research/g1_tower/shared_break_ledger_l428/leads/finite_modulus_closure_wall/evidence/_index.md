@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-10-07T22:29:56Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/finite_modulus_closure_wall/evidence
@@ -30,3 +30,6 @@ and explicit witnesses, among them the p = 7 consecutive-payment
 (no-quench) witness from seed 87, which the script does not recompute.
 A fresh rerun of the script, not a stored value, is what carries
 evidentiary weight.
+
+`03_congruence_forcing_checks.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

@@ -5,7 +5,7 @@ desc: "Exact pivots, integral degree thresholds and the actual character metric 
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T07:54:24Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Integral Newton classes and fully refunded polynomial images
@@ -16,7 +16,7 @@ The target is a useful nonzero affine value at one fixed positive ordinary
 original, after every source coefficient, denominator and primitive content
 has been charged. The complete quadratic Thue series is the calibration.
 The value theorem and its native transfers remain open. The results here
-have author standing only, with no referee-confirmed weaker keystone.
+have author standing only, with no independently confirmed weaker keystone.
 
 ## Complete argument and the remaining choice
 

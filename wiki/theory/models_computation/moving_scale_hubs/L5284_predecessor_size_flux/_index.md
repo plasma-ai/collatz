@@ -8,7 +8,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:15:00Z
-updated: 2026-10-27T11:32:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Exact predecessor size flux with the root boundary correction
@@ -37,3 +37,7 @@ checks exact root and parity corrections on complete ordinary-integer
 forests. The infinite identity is proved in prose; no finite census is a
 density premise. Standing is author-recorded, tier 0, without independent
 verification or Lean construction.
+
+## Roadmap
+
+The stated size-ordered reciprocal identity is closed at author standing (tier 0; no independent review or Lean formalization). Proving existence or positivity of predecessor density in [[research/models_computation/moving_scale_hubs/predecessor_density|the predecessor-density comparison]] remains open.

@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction
 desc: |
-  Primary-source transcription behind the q-difference fence: the
-  recorded ceiling B/A < 3/2 is only the Szász 1915 (beta = 0) slice
-  of Zudilin — the construction's optimized window is golden, and its
-  2-adic transposition puts (3,2) inside it (log2 3 < 144/89 < φ).
-  The AMV primary is retired NEGATIVE (window tops at 1.0725 <
-  log2 3); the published p-adic windows covering log2 3 are the
-  Väänänen–Wallisser pair (1989 imported on the ramp lead; 1991
-  measure strength) — the fence's force is entirely off-ray.
+  Primary-source check behind q-difference fence: recorded ceiling B/A <
+  3/2 is only Zudilin's Szász 1915 (beta = 0) slice -- the optimized
+  window is golden, whose 2-adic transposition puts (3,2) inside (log2 3 <
+  144/89 < φ). AMV primary is retired negative (window tops at 1.0725 <
+  log2 3); published p-adic windows covering log2 3 are Väänänen-Wallisser
+  (1989 imported on ramp lead; 1991 measure strength) -- fence force is
+  entirely off-ray.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T17:20:00Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction

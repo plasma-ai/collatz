@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-27T02:30:00Z
-updated: 2026-10-27T02:30:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/pade_images/orbit_scope
@@ -54,7 +54,7 @@ even exit is twice the following start. The entire orbit diverges.
 Thus L527 implies that no such bank is a positive integer. The same
 proof works for any nondecreasing depth tape with increments zero or
 one and depths tending to infinity, including a suitably initialized
-square-root-depth tape. No converse to L527 or referee-confirmed
+square-root-depth tape. No converse to L527 or independently confirmed
 strict weakening is asserted.
 
 ## A whole-prefix one-plateau bound

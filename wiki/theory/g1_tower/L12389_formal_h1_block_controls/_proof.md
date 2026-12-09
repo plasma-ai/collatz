@@ -4,7 +4,7 @@ desc: Complete future-score comparisons prove formal H1, while positive deposits
 tags: []
 sources: []
 created: '2026-10-29T19:50:00Z'
-updated: '2026-10-29T19:50:00Z'
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L12389_formal_h1_block_controls/_proof
@@ -71,7 +71,7 @@ residues modulo 2^length. To see this, the initial parity is fixed by
 the residue, and each shortcut step sends congruent starts modulo
 2^h to congruent next states modulo 2^(h-1); induction fixes the
 whole word. Conversely the affine terminal congruence has a unique
-initial residue because 3^i is invertible modulo 2^length. If two
+initial residue because 3^i is invertible modulo 2^length. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) If two
 words in this fixed-count family had the same b, they would therefore
 have the same residue and the same word. Their tolls are distinct.
 In Y=x+1 coordinates the toll is b+2^length-3^i, so the same conclusion

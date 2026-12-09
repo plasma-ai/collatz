@@ -50,9 +50,12 @@ Runtime: well under a second in both modes (~0.2 s --quick,
 ~0.3 s full).
 """
 
+from __future__ import annotations
+
 import sys
-from itertools import combinations, product
-from math import gcd
+from itertools import combinations, pairwise, product
+from math import gcd, isqrt
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -62,7 +65,7 @@ LARGE_ODD_M_WITNESS = 2_177_087_039
 BOX_K3_CAP = 40
 
 
-def order(x, p):
+def order(x: Any, p: Any) -> Any:
     """Multiplicative order of x mod p."""
     y, t = x % p, 1
     while y != 1:
@@ -71,16 +74,18 @@ def order(x, p):
     return t
 
 
-def primes_below(bound):
+def primes_below(bound: Any) -> Any:
+    """Compute primes below."""
     sieve = bytearray([1]) * bound
     sieve[:2] = b'\x00\x00'
-    for i in range(2, int(bound ** 0.5) + 1):
+    for i in range(2, isqrt(bound) + 1):
         if sieve[i]:
-            sieve[i * i::i] = bytearray(len(sieve[i * i::i]))
+            sieve[i * i :: i] = bytearray(len(sieve[i * i :: i]))
     return [i for i in range(bound) if sieve[i]]
 
 
-def lcm(a, b):
+def lcm(a: Any, b: Any) -> Any:
+    """Compute lcm."""
     return a * b // gcd(a, b)
 
 
@@ -90,9 +95,11 @@ class JointGroup:
     F_p^* is cyclic, so H is cyclic of order M = lcm(ord(2), ord(3));
     the canonical generator is h = g^((p-1)/M) for the smallest
     primitive root g (every claim checked is membership-level and
-    hence h-independent)."""
+    hence h-independent).
+    """
 
-    def __init__(self, p):
+    def __init__(self, p: Any) -> None:
+        """Initialize the instance."""
         self.p = p
         ord2 = order(2, p)
         self.M = lcm(ord2, order(3, p))
@@ -108,10 +115,11 @@ class JointGroup:
         self.beta = log[3 % p]
         self.d = gcd(self.alpha, self.M)
         self.T = self.M // self.d
-        assert self.T == ord2
+        if not (ord2 == self.T):
+            raise AssertionError('check failed: self.T == ord2')
 
 
-def staircase_value(gaps, k, t, p):
+def staircase_value(gaps: Any, k: Any, t: Any, p: Any) -> Any:
     """c(g) = sum_j t 3^{k-j} 2^{G_j} directly (G_1 = 0)."""
     total, position = 0, 0
     for j in range(1, k + 1):
@@ -121,7 +129,7 @@ def staircase_value(gaps, k, t, p):
     return total % p
 
 
-def normal_form_value(group, gaps, k, t, p):
+def normal_form_value(group: Any, gaps: Any, k: Any, t: Any, p: Any) -> Any:
     """c(g) via the two-shift normal form (i)."""
     h, alpha, beta, M = group.h, group.alpha, group.beta, group.M
     total, position = 0, 0
@@ -132,35 +140,49 @@ def normal_form_value(group, gaps, k, t, p):
     return (t * pow(h, (beta * k) % M, p) * total) % p
 
 
-def gap_sweep(T, k):
+def gap_sweep(T: Any, k: Any) -> Any:
     """Deterministic gap vectors crossing the period T."""
     values = sorted({1, 2, 3, max(1, T - 1), T, T + 1, T + 2})
     return list(product(values, repeat=k - 1))
 
 
-def spike_counts_enum(n, k, p, t=1):
+def spike_counts_enum(n: Any, k: Any, p: Any, t: Any = 1) -> Any:
     """(N_0^pinned, N_0^unpinned) by brute-force enumeration."""
     pinned = sum(
-        1 for rest in combinations(range(1, n), k - 1)
-        if (t * pow(3, k - 1, p) + sum(
-            t * pow(3, k - 1 - i, p) * pow(2, q, p)
-            for i, q in enumerate(rest, start=1))) % p == 0)
+        1
+        for rest in combinations(range(1, n), k - 1)
+        if (
+            t * pow(3, k - 1, p)
+            + sum(
+                t * pow(3, k - 1 - i, p) * pow(2, q, p)
+                for i, q in enumerate(rest, start=1)
+            )
+        )
+        % p
+        == 0
+    )
     unpinned = 0
     for qs in combinations(range(n), k):
-        if sum(t * pow(3, k - i, p) * pow(2, q, p)
-               for i, q in enumerate(qs, start=1)) % p == 0:
+        if (
+            sum(t * pow(3, k - i, p) * pow(2, q, p) for i, q in enumerate(qs, start=1))
+            % p
+            == 0
+        ):
             unpinned += 1
     return pinned, unpinned
 
 
-def box_set(group, k, p):
+def box_set(group: Any, k: Any, p: Any) -> Any:
     """S_k(p) = {s in [1, T]^{k-1} : c(s) = 0 (mod p)}."""
     T = group.T
-    return [s for s in product(range(1, T + 1), repeat=k - 1)
-            if staircase_value(s, k, 1, p) == 0]
+    return [
+        s
+        for s in product(range(1, T + 1), repeat=k - 1)
+        if staircase_value(s, k, 1, p) == 0
+    ]
 
 
-def tiling_counts(group, k, p, n):
+def tiling_counts(group: Any, k: Any, p: Any, n: Any) -> Any:
     """(N_0^pinned, N_0^unpinned) by the finite-box tiling formulas."""
     T = group.T
     pinned = unpinned = 0
@@ -179,7 +201,7 @@ def tiling_counts(group, k, p, n):
     return pinned, unpinned
 
 
-def solvable_direct(p, M):
+def solvable_direct(p: Any, M: Any) -> Any:
     """Solutions of 2^g = -3 (mod p) with 1 <= g <= M."""
     target, x, out = (-3) % p, 1, []
     for g in range(1, M + 1):
@@ -189,7 +211,8 @@ def solvable_direct(p, M):
     return out
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L85: the joint-group two-shift normal form, mod-T '
         'rigidity, finite-box spike formulas, the one-congruence '
@@ -201,14 +224,14 @@ def main():
 
     groups = {p: JointGroup(p) for p in BATTERY}
 
-    checker.check('battery strata as claimed: proper subgroup at '
-                  'p = 73, (M,d,T) = (16,2,8) at p = 17 and '
-                  '(232,8,29) at p = 233',
-                  groups[73].M < 72
-                  and (groups[17].M, groups[17].d, groups[17].T)
-                  == (16, 2, 8)
-                  and (groups[233].M, groups[233].d, groups[233].T)
-                  == (232, 8, 29))
+    checker.check(
+        'battery strata as claimed: proper subgroup at '
+        'p = 73, (M,d,T) = (16,2,8) at p = 17 and '
+        '(232,8,29) at p = 233',
+        groups[73].M < 72
+        and (groups[17].M, groups[17].d, groups[17].T) == (16, 2, 8)
+        and (groups[233].M, groups[233].d, groups[233].T) == (232, 8, 29),
+    )
 
     # 1. normal form + rigidity
     normal_ok, rigid_ok, cases = True, True, 0
@@ -229,11 +252,14 @@ def main():
                             if staircase_value(moved, k, t, p) != direct:
                                 rigid_ok = False
                     cases += 1
-    checker.check('normal form (i): c(g) == t h^{beta k} '
-                  f'Sigma h^(alpha G_j - beta j) on {cases} cases',
-                  normal_ok)
-    checker.check('mod-T rigidity: c(g) VALUE-invariant under +T, '
-                  '+2T coordinate shifts', rigid_ok)
+    checker.check(
+        'normal form (i): c(g) == t h^{beta k} '
+        f'Sigma h^(alpha G_j - beta j) on {cases} cases',
+        normal_ok,
+    )
+    checker.check(
+        'mod-T rigidity: c(g) VALUE-invariant under +T, +2T coordinate shifts', rigid_ok
+    )
 
     # 2. finite-box tiling formulas vs enumeration
     box_ok, box_cases = True, 0
@@ -245,13 +271,15 @@ def main():
             for n in (2, 3, T + 2, 2 * T + 3):
                 if n < k:
                     continue
-                if tiling_counts(group, k, p, n) != \
-                        spike_counts_enum(n, k, p):
+                if tiling_counts(group, k, p, n) != spike_counts_enum(n, k, p):
                     box_ok = False
                 box_cases += 1
-    checker.check('finite-box reduction (ii): tiling formulas == '
-                  f'enumeration, pinned and unpinned, {box_cases} '
-                  '(p, k, n) cases incl. n past 2T', box_ok)
+    checker.check(
+        'finite-box reduction (ii): tiling formulas == '
+        f'enumeration, pinned and unpinned, {box_cases} '
+        '(p, k, n) cases incl. n past 2T',
+        box_ok,
+    )
 
     # 3. k = 2 criterion + AP period + named witnesses
     criterion_ok, ap_ok = True, True
@@ -262,13 +290,14 @@ def main():
         if bool(solutions) != criterion:
             criterion_ok = False
         long_run = solvable_direct(p, 4 * M)
-        if solutions and {b - a for a, b in
-                          zip(long_run, long_run[1:])} != {T}:
+        if solutions and {b - a for a, b in pairwise(long_run)} != {T}:
             ap_ok = False
-    checker.check('criterion (iii): 2^g = -3 solvable iff M even '
-                  'and d | beta + M/2, whole battery', criterion_ok)
-    checker.check('solution set is an AP of period exactly T',
-                  ap_ok)
+    checker.check(
+        'criterion (iii): 2^g = -3 solvable iff M even '
+        'and d | beta + M/2, whole battery',
+        criterion_ok,
+    )
+    checker.check('solution set is an AP of period exactly T', ap_ok)
 
     scan_bound = 1200 if quick else 4000
     odd_m_primes, odd_m_avoiders = [], []
@@ -280,11 +309,13 @@ def main():
             odd_m_primes.append(p)
             if not solvable_direct(p, p):
                 odd_m_avoiders.append(p)
-    checker.check(f'odd-M scan (p < {scan_bound}): every odd-M prime '
-                  'avoids at ALL g < p; witnesses 23, 47, 71, 167, '
-                  '191 present',
-                  odd_m_avoiders == odd_m_primes
-                  and set(AVOIDER_WITNESSES) <= set(odd_m_avoiders))
+    checker.check(
+        f'odd-M scan (p < {scan_bound}): every odd-M prime '
+        'avoids at ALL g < p; witnesses 23, 47, 71, 167, '
+        '191 present',
+        odd_m_avoiders == odd_m_primes
+        and set(AVOIDER_WITNESSES) <= set(odd_m_avoiders),
+    )
 
     # large sporadic odd-M witness: primality by deterministic
     # Miller-Rabin (valid far beyond 2^32 with these bases), orders
@@ -302,7 +333,7 @@ def main():
     if m > 1:
         factors.add(m)
 
-    def mr_prime(x):
+    def mr_prime(x: Any) -> Any:
         d, r = x - 1, 0
         while d % 2 == 0:
             d //= 2
@@ -319,7 +350,7 @@ def main():
                 return False
         return True
 
-    def big_order(a):
+    def big_order(a: Any) -> Any:
         o = n1
         for q in factors:
             while o % q == 0 and pow(a, o // q, p_big) == 1:
@@ -327,13 +358,13 @@ def main():
         return o
 
     m_big = lcm(big_order(2), big_order(3))
-    checker.check(f'large sporadic odd-M witness p = {p_big:,}: '
-                  'prime, ord(2) = ord(3) = (p-1)/2 odd, hence M odd '
-                  'and p avoids at every window length by the M-odd '
-                  'corollary',
-                  mr_prime(p_big)
-                  and big_order(2) == big_order(3) == n1 // 2
-                  and m_big % 2 == 1)
+    checker.check(
+        f'large sporadic odd-M witness p = {p_big:,}: '
+        'prime, ord(2) = ord(3) = (p-1)/2 odd, hence M odd '
+        'and p avoids at every window length by the M-odd '
+        'corollary',
+        mr_prime(p_big) and big_order(2) == big_order(3) == n1 // 2 and m_big % 2 == 1,
+    )
 
     # 4. (d,T)-parity dichotomy
     dichotomy_bound = 300 if quick else 1000
@@ -342,20 +373,25 @@ def main():
         if p < 5:
             continue
         group = JointGroup(p)
-        admits = (group.d == 1 and group.T % 2 == 0) or \
-                 (group.d == 2 and group.T % 2 == 1)
+        admits = (group.d == 1 and group.T % 2 == 0) or (
+            group.d == 2 and group.T % 2 == 1
+        )
         if bool(solvable_direct(p, group.M)) != admits:
             dichotomy_ok = False
         if admits:
             cells.add((group.d, group.T % 2))
         if group.d > 2 and solvable_direct(p, group.M):
             dichotomy_ok = False
-    checker.check('(d,T)-parity dichotomy == direct search for every '
-                  f'prime 5 <= p < {dichotomy_bound}; admission '
-                  'impossible for d > 2', dichotomy_ok)
-    checker.check('both admitting cells realized on the sweep '
-                  '(d = 1 & T even; d = 2 & T odd)',
-                  cells == {(1, 0), (2, 1)})
+    checker.check(
+        '(d,T)-parity dichotomy == direct search for every '
+        f'prime 5 <= p < {dichotomy_bound}; admission '
+        'impossible for d > 2',
+        dichotomy_ok,
+    )
+    checker.check(
+        'both admitting cells realized on the sweep (d = 1 & T even; d = 2 & T odd)',
+        cells == {(1, 0), (2, 1)},
+    )
 
     # 5. coset itinerary (iv)
     coset_ok = True
@@ -372,12 +408,14 @@ def main():
                     r = (beta * (k - j)) % d
                     if pow((x * pow(h_inverse, r, p)) % p, T, p) != 1:
                         coset_ok = False
-    checker.check('coset itinerary (iv): t-free summand class in '
-                  'H/<2> is beta(k-j) mod d, gap-independent',
-                  coset_ok)
+    checker.check(
+        'coset itinerary (iv): t-free summand class in '
+        'H/<2> is beta(k-j) mod d, gap-independent',
+        coset_ok,
+    )
 
     # 6. d | K on ray primes (reference rung-prime pairs, k <= 8)
-    def small_primes(x):
+    def small_primes(x: Any) -> Any:
         out, f = set(), 2
         while f * f <= x:
             while x % f == 0:
@@ -396,9 +434,11 @@ def main():
                 if k % JointGroup(p).d != 0:
                     ray_ok = False
                 ray_pairs += 1
-    checker.check('d | K on ray primes: every reference rung-prime '
-                  f'pair (k <= 8, {ray_pairs} pairs) has d | k',
-                  ray_ok)
+    checker.check(
+        'd | K on ray primes: every reference rung-prime '
+        f'pair (k <= 8, {ray_pairs} pairs) has d | k',
+        ray_ok,
+    )
 
     return checker.finish()
 

@@ -5,7 +5,7 @@ desc: Actual terminal continuations select nonvanishing original pairs with full
 tags: []
 sources: []
 created: 2026-10-28T01:05:00Z
-updated: 2026-10-28T01:15:45Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Original clearing pairs with balanced terminal phases
@@ -218,7 +218,7 @@ The integer consumer says $2^\nu\le|An+B|\le n(|A|+|B|)$ for
 a nonzero primitive evaluation. An unbounded quality supplier would
 therefore contradict one fixed positive source.
 [[theory/g2_divergence/L1014_seed_certificate_characterization/_index|L1014 identifies the unrestricted supplier with the whole target]];
-the restricted terminal family has no referee-confirmed keystone
+the restricted terminal family has no independently confirmed keystone
 standing. Finite gains do not establish such a supplier.
 
 The content algebra also holds for native five-map pairs. Actual

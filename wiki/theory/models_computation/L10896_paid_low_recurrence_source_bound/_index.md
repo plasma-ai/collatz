@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: ["L10895"]
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-28T22:54:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A paid source bound for low recurrence complexity
@@ -45,3 +45,7 @@ Lean proof is claimed. The finite checks are described in
 [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|the deterministic evidence index]]. From the
 repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite checks do
 not replace a proof or construct an infinite ordinary source.
+
+## Roadmap
+
+The stated low-recurrence clock floor for $h \le B/10$ and consecutive Hankel-order bound are closed at author standing (tier 0; no independent review or Lean formalization). Extending the global clock floor to $h > B/10$ and closing the block exclusions in [[research/models_computation/source_sensitive_nonvanishing/applications|the source-sensitive applications]] remain open.

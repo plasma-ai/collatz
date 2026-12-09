@@ -1,15 +1,13 @@
 ---
 name: theory/g1_tower/L603_collapse_no_cancellation
 desc: |
-  L603 (the collapse no-cancellation theorem): for every positive
-  eventually quasi-affine block schedule, the aggregated coefficient
-  of every q^Z orbit of the Tschakaloff collapse is nonzero — ell IS
-  the orbit count, unconditionally. Three elementary steps: orbits
-  span at most two levels; 2-adic valuation ordering within a level;
-  a forced split across two levels. Both point-count levers shut, the
-  regrouping one on the ramp lead's R2. The 3-adic half IS satisfiable
-  alone — the obstruction is positivity of the depth intercepts. No
-  irrationality content. Candidate proof. Map: T.
+  L603 (collapse no-cancellation): for every positive eventually quasi-affine
+  block schedule, the aggregated coefficient of every q^Z orbit of the
+  Tschakaloff collapse is nonzero, so ell = orbit count unconditionally. Three
+  elementary steps: orbits span <= 2 levels, 2-adic valuation order within a
+  level, forced two-level split. Shuts both point-count levers (regrouping on
+  R2); 3-adic half is satisfiable alone, obstruction is positive depth
+  intercepts. Candidate proof; map: T.
 tags: []
 sources: []
 id: L603
@@ -101,22 +99,20 @@ status: proved
 tier: 0
 depends_on: [L601]
 created: 2026-07-31T15:10:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L603_collapse_no_cancellation
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L603_collapse_no_cancellation/evidence/_index|evidence/]]: The no-cancellation structural sweep, run from its home in the
-source lead's evidence: the orbit-span step, pairwise distinct
-per-residue 3-adic valuations inside a level (a step of the refuted
-v_3 proof) and the aggregated-orbit nonvanishing swept exhaustively
-over K <= 3, slopes 0..3, intercepts 1..3 — 2,958,876 schedules, 0
-orbit-span violations, 0 repeated 3-adic valuations inside a level,
-0 vanishing aggregated orbits; it does not check the replacement
-proof's 2-adic face order or two-level extrema. main.py runs the
-sweep and asserts its all-green closing line.
+[[theory/g1_tower/L603_collapse_no_cancellation/evidence/_index|evidence/]]: No-cancellation structural sweep run from the source lead's evidence: checks
+orbit-span, pairwise distinct per-residue 3-adic valuations within a level
+(from the refuted v_3 proof), and aggregated-orbit nonvanishing exhaustively
+over K <= 3, slopes 0..3, intercepts 1..3 (2,958,876 schedules: 0 violations
+of each). Does not test the replacement proof's 2-adic face order or
+two-level extrema. main.py runs the sweep and asserts its passing closing
+line.
 
 ***
 

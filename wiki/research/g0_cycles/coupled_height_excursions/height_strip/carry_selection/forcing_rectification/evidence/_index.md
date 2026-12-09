@@ -4,7 +4,7 @@ desc: "Exact source, crossing, fold, carry-edit and finite-path checks with comp
 tags: []
 sources: []
 created: 2026-10-27T09:25:43Z
-updated: 2026-10-27T20:17:14Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/coupled_height_excursions/height_strip/carry_selection/forcing_rectification/evidence
@@ -158,8 +158,8 @@ Those finite calibrations do not replace the general proofs.
 The same module exhausts all canonical target words in the four
 small control cells, checking minimum agreement costs 22 and 16
 and their selected full ordinary targets. No discovery solver is
-needed. Every new finite check runs also with --quick; only the
-two previously described large bounded path censuses are omitted.
+needed. Every finite check in this module runs also with --quick; only the
+two large bounded path censuses described above are omitted.
 
 The input `assets/quotient_bounds.json` retains the exact finite
 domains, counterexamples, selected targets and expected conclusions

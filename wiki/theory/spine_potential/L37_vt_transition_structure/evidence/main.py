@@ -47,15 +47,18 @@ pass.
 Runtime: ~0.05 s (--quick), ~0.2 s (default = full).
 """
 
+from __future__ import annotations
+
 import sys
+from typing import Any
 
 COLLATZ = (3, 1)
 
 
-def v2(n):
+def v2(n: Any) -> Any:
     """2-adic valuation of a nonzero integer."""
     if n == 0:
-        raise ValueError("v2(0) undefined")
+        raise ValueError('v2(0) undefined')
     v = 0
     while n % 2 == 0:
         n //= 2
@@ -63,31 +66,30 @@ def v2(n):
     return v
 
 
-def t_of(m):
+def t_of(m: Any) -> Any:
     """t(m) = v2(m+1) for odd m != -1 (both signs)."""
     if m % 2 == 0 or m == -1:
-        raise ValueError("t requires odd m != -1")
+        raise ValueError('t requires odd m != -1')
     return v2(m + 1)
 
 
-def syr(n, ab=COLLATZ):
+def syr(n: Any, ab: Any = COLLATZ) -> Any:
     """One Syracuse block: returns (Syr(n), v(n))."""
     a, b = ab
     x = a * n + b
     v = v2(x)
-    return x // 2 ** v, v
+    return x // 2**v, v
 
 
-def landing_class(v, t_next, ab=COLLATZ):
-    """The class of (iv): returns (r, mod), mod = 2^(v+t'+1), with
-    {odd n : v(n) = v, t(Syr(n)) = t'} = {n = r (mod mod)}."""
+def landing_class(v: Any, t_next: Any, ab: Any = COLLATZ) -> Any:
+    """The class of (iv): returns (r, mod), mod = 2^(v+t'+1), with {odd n : v(n) = v, t(Syr(n)) = t'} = {n = r (mod mod)}."""
     a, b = ab
     mod = 2 ** (v + t_next + 1)
-    rhs = (2 ** (v + t_next) - 2 ** v - b) % mod
+    rhs = (2 ** (v + t_next) - 2**v - b) % mod
     return (rhs * pow(a, -1, mod)) % mod, mod
 
 
-def odd_range(bound):
+def odd_range(bound: Any) -> Any:
     """All odd m with 0 < |m| < bound, both signs, excluding -1."""
     for n in range(1, bound, 2):
         yield n
@@ -96,10 +98,11 @@ def odd_range(bound):
     yield -bound + 1  # |m| = bound - 1 negative partner of the last
 
 
-def spine_holds(ab, bound):
-    """Exact spine on ab for all odd 3 <= n < bound: t >= 2 =>
-    v = 1 and t drops by exactly one. Returns first violation or
-    None."""
+def spine_holds(ab: Any, bound: Any) -> Any:
+    """Exact spine on ab for all odd 3 <= n < bound: t >= 2 => v = 1 and t drops by exactly one.
+
+    Returns first violation or None.
+    """
     a, b = ab
     for n in range(3, bound, 2):
         if a * n + b == 0:
@@ -111,34 +114,40 @@ def spine_holds(ab, bound):
     return None
 
 
-def check_reading_classes(bound):
+def check_reading_classes(bound: Any) -> None:
+    """Check reading classes."""
     for m in odd_range(bound):
         t = t_of(m)
-        hits = [tp for tp in range(1, 17)
-                if m % 2 ** (tp + 1) == 2 ** tp - 1]
+        hits = [tp for tp in range(1, 17) if m % 2 ** (tp + 1) == 2**tp - 1]
         want = [t] if t <= 16 else []
-        assert hits == want, f"(i) fails at m={m}: {hits} vs {want}"
-    hits = [tp for tp in range(1, 17)
-            if (-1) % 2 ** (tp + 1) == 2 ** tp - 1]
-    assert hits == [], "(i): -1 must match no reading class"
+        if not (hits == want):
+            raise AssertionError(f'(i) fails at m={m}: {hits} vs {want}')
+    hits = [tp for tp in range(1, 17) if (-1) % 2 ** (tp + 1) == 2**tp - 1]
+    if not (hits == []):
+        raise AssertionError('(i): -1 must match no reading class')
 
 
-def check_spine_branch(bound):
+def check_spine_branch(bound: Any) -> None:
+    """Check spine branch."""
     for n in odd_range(bound):
         t = t_of(n)
         m, v = syr(n)
         if t >= 2:
-            assert v == 1 and t_of(m) == t - 1, f"(ii) fails at n={n}"
+            if not (v == 1 and t_of(m) == t - 1):
+                raise AssertionError(f'(ii) fails at n={n}')
         else:
-            assert n % 4 == 1 and v >= 2, f"(iii) fails at n={n}"
+            if not (n % 4 == 1 and v >= 2):
+                raise AssertionError(f'(iii) fails at n={n}')
         if t == 1:
-            assert n % 4 == 1 and v >= 2, f"(iii) fails at n={n}"
+            if not (n % 4 == 1 and v >= 2):
+                raise AssertionError(f'(iii) fails at n={n}')
 
 
-def check_landing_forward(bound, mutation=None):
-    """Every odd n (both signs, symbols defined) lies in the class the
-    formula names for its own (v, t'). With a mutation, returns the
-    number of mismatches on (3,1) instead of asserting."""
+def check_landing_forward(bound: Any, mutation: Any = None) -> Any:
+    """Every odd n (both signs, symbols defined) lies in the class the formula names for its own (v, t').
+
+    With a mutation, returns the number of mismatches on (3,1) instead of asserting.
+    """
     mismatches = 0
     for ab in ((3, 1), (3, -1), (5, 1)):
         if mutation and ab != COLLATZ:
@@ -148,17 +157,18 @@ def check_landing_forward(bound, mutation=None):
             if m == -1:
                 continue  # landing t' undefined (exception set, leg 6)
             r, mod = landing_class(v, t_of(m), ab)
-            if mutation == "shift":
+            if mutation == 'shift':
                 r = (r + mod // 2) % mod
             if n % mod != r:
                 if mutation:
                     mismatches += 1
                 else:
-                    raise AssertionError(f"(iv) fails: ab={ab} n={n}")
+                    raise AssertionError(f'(iv) fails: ab={ab} n={n}')
     return mismatches
 
 
-def check_landing_converse(bound):
+def check_landing_converse(bound: Any) -> None:
+    """Check landing converse."""
     for v in range(1, 7):
         for t_next in range(1, 7):
             r, mod = landing_class(v, t_next)
@@ -166,109 +176,126 @@ def check_landing_converse(bound):
             for n0 in starts:
                 for n in range(n0, bound, mod):
                     m, v_got = syr(n)
-                    assert v_got == v and t_of(m) == t_next, \
-                        f"(iv) converse fails at n={n}"
+                    if not (v_got == v and t_of(m) == t_next):
+                        raise AssertionError(f'(iv) converse fails at n={n}')
                 for n in range(n0 - mod, -bound, -mod):
                     m, v_got = syr(n)
-                    assert m == -1 or (v_got == v and t_of(m) == t_next), \
-                        f"(iv) converse fails at n={n}"
-                    assert m != -1, \
-                        f"(iv) converse: exception inside a class, n={n}"
+                    if not (m == -1 or (v_got == v and t_of(m) == t_next)):
+                        raise AssertionError(f'(iv) converse fails at n={n}')
+                    if not (m != -1):
+                        raise AssertionError(
+                            f'(iv) converse: exception inside a class, n={n}'
+                        )
 
 
-def check_v1_column():
+def check_v1_column() -> None:
+    """Check v1 column."""
     for t_next in range(1, 11):
         r, mod = landing_class(1, t_next)
-        assert (r, mod) == (2 ** (t_next + 1) - 1, 2 ** (t_next + 2)), \
-            f"v=1 column fails at t'={t_next}"
+        if not ((r, mod) == (2 ** (t_next + 1) - 1, 2 ** (t_next + 2))):
+            raise AssertionError(f"v=1 column fails at t'={t_next}")
 
 
-def check_partition(K, D):
+def check_partition(K: Any, D: Any) -> None:
+    """Check partition."""
     for v in range(1, 5):
         for t_next in range(1, 5):
             r, mod = landing_class(v, t_next)
-            count = sum(1 for n in range(1, 2 ** K, 2) if n % mod == r)
-            assert count == 2 ** K // mod, f"(v) count fails at ({v},{t_next})"
-    classes = [(landing_class(v, t_next), v, t_next)
-               for v in range(1, D) for t_next in range(1, D)
-               if v + t_next + 1 <= D]
-    exceptions = {-(2 ** v + 1) // 3 for v in range(1, D + 2, 2)
-                  if (2 ** v + 1) % 3 == 0}
-    for n in odd_range(2 ** D):
-        hits = [(v, t_next) for ((r, mod), v, t_next) in classes
-                if n % mod == r]
+            count = sum(1 for n in range(1, 2**K, 2) if n % mod == r)
+            if not (count == 2**K // mod):
+                raise AssertionError(f'(v) count fails at ({v},{t_next})')
+    classes = [
+        (landing_class(v, t_next), v, t_next)
+        for v in range(1, D)
+        for t_next in range(1, D)
+        if v + t_next + 1 <= D
+    ]
+    exceptions = {-(2**v + 1) // 3 for v in range(1, D + 2, 2) if (2**v + 1) % 3 == 0}
+    for n in odd_range(2**D):
+        hits = [(v, t_next) for ((r, mod), v, t_next) in classes if n % mod == r]
         m, v = syr(n)
         if n in exceptions or n == -1:
             continue  # handled below
         if m == -1:
-            assert False, f"(v) unexpected exception at n={n}"
+            raise AssertionError(f'(v) unexpected exception at n={n}')
         own = (v, t_of(m))
         want = [own] if sum(own) + 1 <= D else []
-        assert hits == want, f"(v) partition fails at n={n}"
+        if not (hits == want):
+            raise AssertionError(f'(v) partition fails at n={n}')
     for n in sorted(exceptions):
         m, _ = syr(n)
-        assert m == -1, f"exception set wrong at n={n}"
-        hits = [(v, t_next) for ((r, mod), v, t_next) in classes
-                if n % mod == r]
-        assert hits == [], f"(v): -1-preimage {n} lies in a landing class"
+        if not (m == -1):
+            raise AssertionError(f'exception set wrong at n={n}')
+        hits = [(v, t_next) for ((r, mod), v, t_next) in classes if n % mod == r]
+        if not (hits == []):
+            raise AssertionError(f'(v): -1-preimage {n} lies in a landing class')
 
 
-def check_spine_scope(bound):
+def check_spine_scope(bound: Any) -> None:
+    """Check spine scope."""
     for ab in ((3, 1), (5, 3), (7, 5), (9, 7)):
-        assert spine_holds(ab, bound) is None, f"spine fails on {ab}"
+        if spine_holds(ab, bound) is not None:
+            raise AssertionError(f'spine fails on {ab}')
     _, v = syr(3, (5, 1))
-    assert (t_of(3), v) == (2, 4), "witness (5,1) n=3 changed"
-    for ab, cases in (((5, -1), {3: 3, 11: 2, 19: 4}),
-                      ((7, 1), {3: 2, 11: 3})):
-        assert v2(ab[0] - ab[1]) == 1
+    if not ((t_of(3), v) == (2, 4)):
+        raise AssertionError('witness (5,1) n=3 changed')
+    for ab, cases in (((5, -1), {3: 3, 11: 2, 19: 4}), ((7, 1), {3: 2, 11: 3})):
+        if not (v2(ab[0] - ab[1]) == 1):
+            raise AssertionError('check failed: v2(ab[0] - ab[1]) == 1')
         for n, t_expected in cases.items():
             m, v = syr(n, ab)
-            assert v == 1 and t_of(m) == t_expected, f"witness {ab} n={n}"
+            if not (v == 1 and t_of(m) == t_expected):
+                raise AssertionError(f'witness {ab} n={n}')
     m, _ = syr(7, (9, -1))
-    assert (t_of(7), t_of(m)) == (3, 5), "witness (9,-1) n=7 changed"
+    if not ((t_of(7), t_of(m)) == (3, 5)):
+        raise AssertionError('witness (9,-1) n=7 changed')
     for a in range(3, 10, 2):
         for b in range(-9, 10, 2):
             if a - b == 2 or b == 0:
                 continue
-            assert spine_holds((a, b), bound) is not None, \
-                f"scan: no spine counterexample on ({a},{b})"
+            if not (spine_holds((a, b), bound) is not None):
+                raise AssertionError(f'scan: no spine counterexample on ({a},{b})')
 
 
-def check_mutations(bound):
-    assert check_landing_forward(bound, mutation="shift") > 0, \
-        "mutation A undetected: shifted class formula scans clean"
-    assert spine_holds((7, 1), bound) is not None, \
-        "mutation B undetected: exact spine scans clean on (7,1)"
+def check_mutations(bound: Any) -> None:
+    """Check mutations."""
+    if not (check_landing_forward(bound, mutation='shift') > 0):
+        raise AssertionError('mutation A undetected: shifted class formula scans clean')
+    if not (spine_holds((7, 1), bound) is not None):
+        raise AssertionError('mutation B undetected: exact spine scans clean on (7,1)')
 
 
-def main():
-    quick = "--quick" in sys.argv[1:]
-    B1 = 2 ** 12 if quick else 2 ** 15   # reading classes
-    B2 = 2 ** 11 if quick else 2 ** 14   # spine/branch
-    B3 = 2 ** 12 if quick else 2 ** 15   # landing forward/converse
+def main() -> Any:
+    """Run the evidence verification suite."""
+    quick = '--quick' in sys.argv[1:]
+    B1 = 2**12 if quick else 2**15  # reading classes
+    B2 = 2**11 if quick else 2**14  # spine/branch
+    B3 = 2**12 if quick else 2**15  # landing forward/converse
     K, D = (10, 11) if quick else (12, 13)
-    SCAN = 2 ** 10 if quick else 2 ** 12
+    SCAN = 2**10 if quick else 2**12
 
     check_reading_classes(B1)
-    print("1. reading classes (i): forward + uniqueness + (-1) -- OK")
+    print('1. reading classes (i): forward + uniqueness + (-1) -- OK')
     check_spine_branch(B2)
-    print("2. spine and branch (ii)+(iii), both signs -- OK")
+    print('2. spine and branch (ii)+(iii), both signs -- OK')
     check_landing_forward(B3)
-    print("3. landing classes (iv) forward, 3 maps, both signs -- OK")
+    print('3. landing classes (iv) forward, 3 maps, both signs -- OK')
     check_landing_converse(B3)
     print("4. landing classes (iv) converse, v,t' <= 6, both signs -- OK")
     check_v1_column()
-    print("5. v = 1 column is the trailing-ones class -- OK")
+    print('5. v = 1 column is the trailing-ones class -- OK')
     check_partition(K, D)
-    print(f"6. partition (v): counts at K={K}, uniqueness to depth {D}, "
-          "exception set exact -- OK")
+    print(
+        f'6. partition (v): counts at K={K}, uniqueness to depth {D}, '
+        'exception set exact -- OK'
+    )
     check_spine_scope(SCAN)
-    print("7. spine scope: a-b = 2 exactly (witnesses + scan) -- OK")
+    print('7. spine scope: a-b = 2 exactly (witnesses + scan) -- OK')
     check_mutations(SCAN)
-    print("8. mutation falsifiability: both mutations detected -- OK")
-    print("L37 evidence: ALL GREEN")
+    print('8. mutation falsifiability: both mutations detected -- OK')
+    print('L37 evidence: ALL GREEN')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

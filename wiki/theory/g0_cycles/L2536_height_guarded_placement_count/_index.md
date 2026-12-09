@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2536_height_guarded_placement_count
@@ -61,3 +61,8 @@ powers is insufficient.
 
 A proof would still leave coverage of arbitrary least-source words
 open. It would not by itself prove L526.
+
+## Roadmap
+
+- [ ] Prove nonvanishing of the height-guarded full-conductor reset-displacement count using the source's full return equation, or exhibit a positive $V$-source with zero count.
+- [ ] Combine a proof with [[theory/g0_cycles/L2535_rank_guarded_reset_displacements/_index|the L2535 displacement criterion]] and separately extend grammar coverage to arbitrary least-source words.

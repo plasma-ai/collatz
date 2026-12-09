@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T17:02:28Z
-updated: 2026-10-27T17:05:35Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2448_bounded_charge_rigidity
@@ -54,3 +54,7 @@ Run the exact finite evidence from the repository root:
 ```sh
 uv run --no-sync python -O wiki/theory/g0_cycles/L2448_bounded_charge_rigidity/evidence/main.py
 ```
+
+## Roadmap
+
+The stated bounded-charge rigidity theorem is closed at author standing (tier 0; no independent review or Lean formalization). Supplying equal-total partitions and width control for arbitrary ordinary sources in [[research/g0_cycles/integral_return_folding/coupled_cycles|the whole-source folding problem]] remains open.

@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T01:45:00Z
-updated: 2026-10-27T01:46:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5366_singleton_phase_obstruction
@@ -146,3 +146,7 @@ are part of the argument. It supplies no certificate for the positive
 General block permutation structures with larger blocks on both sides,
 zero-column supports without a phase partition, and reducible carry
 slack remain outside its scope.
+
+## Roadmap
+
+The stated singleton-phase exchange obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Treating general block-permutation structures with larger blocks on both sides, non-partitioned zero-column supports, and reducible carry slack remains open.

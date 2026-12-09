@@ -6,7 +6,11 @@ from __future__ import annotations
 import math
 import sys
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def tower(height: int, x: int) -> int:
@@ -79,10 +83,10 @@ def main(argv: list[str] | None = None) -> int:
         if math.gcd(a, b) != 1 or a + b != c:
             inst_ok = False
             continue
-        h_x = math.log(c)
-        r_x = math.log(rad_int(a * b * c))
+        h_x = arb(c).log()
+        r_x = arb(rad_int(a * b * c)).log()
         # Even at n = 0 (slope 2), h(x) <= 2 * rad_Q(x) + 10 holds on these small triples
-        if not (h_x > 0.0 and r_x > 0.0 and h_x < 2.0 * r_x + 1.0):
+        if not (bool(h_x > 0) and bool(r_x > 0) and bool(h_x < 2 * r_x + 1)):
             inst_ok = False
     chk.check(
         'Non-vacuous Q instances (a+b=c): positive height/radical and well-formed abc ratios',

@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/div/supercritical_count_escape_l581
 desc: |
-  Approaches around L581's supercritical-count escape on cofinally
-  W-tame divergent tails. The band-form route sharpens the limsup to a
-  full limit on the increment band T_{W+1} \ T_W with L326(iii) used
-  once; an independent pass beside it found no refuting defect, and
-  it awaits its mint as a claim. The H2-cap door (the DIV face
-  without FLOOR) is retired: its object family is empty once L683 and
-  L325(e) hold. The leads wall the diagonal-exposure cost species,
-  prove the anchored Z-floor plus-only at depth >= 3, and find the
-  Christoffel-cell pose undefined.
+  Approaches around L581's supercritical-count escape on cofinally W-tame
+  divergent tails. Band-form route sharpens limsup to a full limit on
+  T_{W+1} \ T_W using L326(iii) once; independent pass found no refuting
+  defect, awaiting claim mint. H2-cap door (DIV face without FLOOR) is
+  retired: object family empty under L683 + L325(e). Leads wall
+  diagonal-exposure cost species, prove anchored Z-floor plus-only at
+  depth >= 3, and find Christoffel-cell pose undefined.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:27:41Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581

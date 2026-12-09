@@ -11,7 +11,7 @@ desc: >
 tags: []
 sources: []
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence
@@ -50,4 +50,4 @@ cylinder-obstruction pair proves no existential-lift
 finite-cylinder state space excludes the rails;
 weight_candidate_kill.py probes the recorded inverse-Jacobian weight
 candidate. Committed outputs carry zero evidentiary weight; re-run
-`python3 main.py` and the probes and require exit 0.
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/main.py` and the probes and require exit 0.

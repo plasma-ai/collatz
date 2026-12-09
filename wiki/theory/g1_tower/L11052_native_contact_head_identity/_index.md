@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: ["L11045"]
 created: 2026-10-29T02:20:00Z
-updated: 2026-10-29T02:26:45Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11052_native_contact_head_identity
@@ -53,3 +53,7 @@ uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/origina
 
 Finite evidence checks the stated constructions; it supplies no cofinal
 selected-height bound and no proof of L527.
+
+## Roadmap
+
+The stated normality and rank-one head determinant identity are closed at author standing (tier 0; no independent review or Lean formalization). Obtaining a cofinal selected-height bound for one fixed positive ordinary source toward [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

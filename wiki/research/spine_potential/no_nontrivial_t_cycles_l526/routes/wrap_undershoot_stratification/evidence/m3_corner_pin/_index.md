@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T08:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/wrap_undershoot_stratification/evidence/m3_corner_pin
@@ -27,3 +27,7 @@ updated: 2026-09-05T00:54:50Z
 Run both with python3 from this directory; walk_record_witness_test.py
 reads the witness profiles from the corner_window door's
 evidence/carry_collapse/ directory (profile.json, profile_B.json).
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

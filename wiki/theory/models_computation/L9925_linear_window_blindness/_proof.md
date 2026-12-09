@@ -5,7 +5,7 @@ desc: "Uniform approximate blindness to a linear binary window, even with the ac
 tags: []
 sources: []
 created: "2026-10-29T00:00:00Z"
-updated: 2026-10-29T02:54:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # A linear binary window cannot be uniformly invisible: proof
@@ -31,7 +31,7 @@ the evidence checks this finite table fact in full.
 The parity map x mod2^t to the first t shortcut parities is a bijection.
 Indeed on a fixed i-step parity cylinder, T^i(x)=(3^s*x+c)/2^i.
 Adding 2^i to x changes that iterate by the odd integer 3^s, so the
-two lifts have opposite next parities. Induction proves the assertion.
+two lifts have opposite next parities. Induction proves the assertion. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 This calculation uses the unhalted affine expression only to prescribe
 bits; all constructed large positive paths are checked to avoid 1.
 

@@ -22,7 +22,7 @@ status: "proved"
 depends_on: []
 tier: 0
 created: 2026-10-29T13:40:00Z
-updated: 2026-10-29T13:56:48Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L8640_balanced_antipodal_forcing_bound
@@ -50,3 +50,7 @@ uv run --no-sync python -O wiki/theory/g0_cycles/L8640_balanced_antipodal_forcin
 ```
 
 The [[research/g0_cycles/nonone_returns/fuel_packets/evidence/_index|shared evidence account]] gives exact domains, arithmetic and limitations. A successful finite replay confers no independent tier.
+
+## Roadmap
+
+The stated antipodal forcing bound and monotonicity counterexample are closed at author standing (tier 0; no independent review or Lean formalization). Closing the cumulative-price gap in [[research/g0_cycles/nonone_returns/fuel_packets/_index|the fuel-packets sketch]] remains open.

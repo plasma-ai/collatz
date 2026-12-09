@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T15:30:00Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/record_financing_map
@@ -30,8 +30,8 @@ the equivalence, and the entry-3 verdict's pass record follows L593's
 card (same-chain passes, an outside pass, tier 0).
 
 **Form: map-lead.** A numbered path from held rows to the L527 kill, gaps
-named with owners. Held tiers are read from [[lemmas|the claim ledger]] at
-filing time; the ledger row always wins. Nothing here is a claim of record:
+named with owners. Held tiers are read from [[lemmas|the claim ledger]];
+the ledger row always wins. Nothing here is a claim of record:
 the held entries hold at their cited rows' tiers, and every unproved entry
 is a gap.
 

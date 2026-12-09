@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/b1/root_uniform_predecessor_pressure_l40
 desc: |
-  Ways past L40's root-uniform predecessor floor at exponent 9/40. One
-  door inventories the proof's undercounts (worst-case exponent
-  charging, sterile rays and even nodes, single-level counting); its
-  class-tracked branch became the ladder rungs L52/L148/L149, and of
-  its remaining directions only a two-dimensional ray-mass count could
-  move theta. The literature-transfer door would import
-  Krasikov-Lagarias 2003's 0.84 exponent via Pred_T subset Pred_C at
-  the cost of an ineffective threshold (Theorem 6.1) or, at the
-  effective level (Theorem 2.2), a T-cycle target exclusion.
+  Ways past L40's root-uniform predecessor floor exponent 9/40. One door
+  inventories proof undercounts (worst-case charging, sterile rays/even
+  nodes, single-level counting); its class-tracked branch became
+  L52/L148/L149, leaving only a 2D ray-mass count to move theta.
+  Literature-transfer door imports Krasikov-Lagarias 2003's 0.84 via
+  Pred_T subset Pred_C at cost of an ineffective threshold (Thm 6.1) or,
+  effectively (Thm 2.2), a T-cycle target exclusion.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:23:41Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/root_uniform_predecessor_pressure_l40

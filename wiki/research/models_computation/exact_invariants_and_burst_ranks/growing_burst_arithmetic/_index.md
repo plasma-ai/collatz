@@ -4,7 +4,7 @@ desc: "One-source burst arithmetic for L529, with exact primitive-lattice result
 tags: []
 sources: []
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-29T09:07:23Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic
@@ -216,8 +216,8 @@ but the least realizers can change with its length. An exclusion must show
 that no fixed positive v_0 satisfies all of (5), or derive a restriction
 strong enough to pay the drift. Settling that subclass would still leave
 unbounded k or longer tails. It is not asserted to contain every divergent
-trajectory, to exist as an infinite positive trajectory, or to be a
-referee-confirmed weaker win.
+trajectory, to exist as an infinite positive trajectory, or to be an
+independently confirmed weaker win.
 
 The useful successor question is a source-sensitive restriction outside the
 automatic relation lattice: either an occurrence theorem that amortizes

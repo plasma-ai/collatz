@@ -4,7 +4,7 @@ desc: "Literal climb/descent product sources have bounded closing words, control
 tags: []
 sources: []
 created: 2026-10-27T16:52:22Z
-updated: 2026-10-27T16:52:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L2317_parity_separated_block_sources/_proof
@@ -88,7 +88,7 @@ For any literal source, x_i=2^(-a_(i-1)) modulo three. Interior climb
 states are two modulo three, and interior descent states one modulo three.
 For shortcut dynamics, equal first m parity bits are equivalent to equal
 residue modulo 2^m: after an equal parity bit the difference is multiplied
-by either 1/2 or 3/2. An odd exponent a has future parity string 1 followed
+by either 1/2 or 3/2. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) An odd exponent a has future parity string 1 followed
 by a-1 zeros. A climb future starts 11 or 1001, whereas a descent future
 starts 101 or 1000. Thus an interior climb-descent difference has v3=0
 and v2<=3. Junction labels are excluded from this last statement.

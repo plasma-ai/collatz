@@ -2,7 +2,7 @@
 name: research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/finite_letters
 desc: "Two localized charts close every cyclic concatenation of a and 0a for a in 5,6,7, with full denominator admission."
 created: 2026-10-29T17:40:00Z
-updated: 2026-10-29T17:40:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/adaptive_grouped_returns/arithmetic_closure/cyclic_transport/cyclic_selection/finite_letters
@@ -51,7 +51,7 @@ odd values, minimum floor 460, and
 
 The reduced denominator has 652 bits. H gives a literal661-step target
 with 417 ones,661 distinct values, minimum floor 653, and exactly the
-same reduced denominator. All nine previously named charts G,A,B,J,U,V,W,Z,Q
+same reduced denominator. All nine charts G,A,B,J,U,V,W,Z,Q
 fail one-lap return at every phase of this calibration. This checks a
 repair of that finite family; no assertion that every older filed language
 has been independently compared is needed.

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/bx
@@ -27,15 +27,13 @@ any exotic labeling rescues mixed j >= 2 members at level 1. A
 refutation there would turn the 'can fail' clause into a clean
 unmixed-iff-threshold dichotomy.
 
-[[research/g2_divergence/bx/backward_tree_floor_l97/_index|backward_tree_floor_l97/]]: Sharpening the exponent of L97's x^(1/4) ancestry floor: replace
-worst-case steering by a phase average over the mod-9 doubling
-6-cycle, from the same axiom subset, certified by an integer transfer
-matrix and an exact rational Perron-type certificate, and refine
-mod 27, 81, ... with deeper package levels. The first rungs are
-realized (L95 at level 2; L103 and the windowed L130, above 7/16, at
-level 3); open are the deep-level limit of the certified class-wide
-exponent and a package-level axiomatization of the windowed format's
-additive advantage.
+[[research/g2_divergence/bx/backward_tree_floor_l97/_index|backward_tree_floor_l97/]]: Sharpening L97's x^(1/4) ancestry floor: replace worst-case steering by
+a phase average over the mod-9 doubling 6-cycle from the same axioms,
+certified by integer transfer matrix and exact rational Perron
+certificate, refined mod 27, 81, .... First rungs are realized (L95
+level 2; L103 and windowed L130, > 7/16, level 3); open are the
+deep-level certified class-wide limit and package axiomatization of the
+windowed format's additive advantage.
 
 [[research/g2_divergence/bx/bx2_ancestry_structure_l98/_index|bx2_ancestry_structure_l98/]]: What L98 frames but does not settle: does any class-A member with the
 backward package BX(eps, infinity) have a divergent point? Repairing
@@ -55,14 +53,13 @@ relaxed corner s = C1 = 0 would pin an infinite backward orbit at
 size 0. The surviving witness shape, saturating Ax2's own window, is
 carried at L156.
 
-[[research/g2_divergence/bx/wsat_engine_witness_l156/_index|wsat_engine_witness_l156/]]: Open beyond L156's fenced W-SAT witness: a counting-compatible surgery
--- a witness violating SL(i)'s upper face while satisfying Ax1's
-two-sided counting, which W-SAT cannot -- so full-class non-entailment
-stays open; a threshold-rung engine consuming the odd-step bound only
-above size T C1, unbuilt; and an exponent-mode witness at rate
-2^(-31/32), where properness obstructs unbounded fast steps (that it
-forces an amortized window is unproved). Walled: the unfenced form,
-broken by five eps = -1 periodic roots and by u0 = 2 at eps = +1.
+[[research/g2_divergence/bx/wsat_engine_witness_l156/_index|wsat_engine_witness_l156/]]: Open beyond L156's fenced W-SAT witness: counting-compatible surgery
+violating SL(i)'s upper face while satisfying Ax1 two-sided counting
+(beyond W-SAT), keeping full-class non-entailment open; unbuilt
+threshold-rung engine using odd-step bound only above T C1; and
+exponent-mode witness at rate 2^(-31/32), where properness blocks
+unbounded fast steps (amortized window unproved). Walled: unfenced form,
+broken by five eps = -1 periodic roots and u0 = 2 at eps = +1.
 
 ***
 

@@ -62,7 +62,7 @@ status: proved
 tier: 0
 depends_on: [L13564, L328, L591, L13599, L13600]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13601_multi_gap_octave_cascade_and_trivariate_obstructions
@@ -174,3 +174,8 @@ bit-length constant `120 / ln 2 < 256`, the exact `sympy` 15-dimensional
 nullspace with `A_(0,0,0) = 0` identically, the Sylvester height
 bound `< 2^34` and resultant `L591(A.1)` constant `< 2^64`, and exact
 `Fraction` periodic rational twin identities `O^K E^G`.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion.
+- [ ] Establish an unconditional window gap floor `(GF)` or overcome the trivariate double-resonance and Kronecker-defect obstructions to fixed-entrance-10 `(MG_2)`.

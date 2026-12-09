@@ -57,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L10286]
 created: 2026-10-28T09:20:54Z
-updated: 2026-10-28T09:20:54Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Anchored source transport and bounded mixed corrections
@@ -92,3 +92,7 @@ output. General identities and bounded amortization have separate proofs.
 [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/mixed_correlation/phase_bank/source_budget/signed_tail/conditional_products/carry_residue/source_corrections/endpoint_curvature/mixed_roots/anchored_source|The research argument states the joint weighted-window estimate still needed]].
 Local failures do not refute that estimate, and bounded anchor corrections
 do not supply its required logarithmic magnitude.
+
+## Roadmap
+
+The stated fixed-point anchoring transport and bounded anchor correction are closed at author standing (tier 0; no independent review or Lean formalization). Proving the joint weighted-window logarithmic estimate in [[research/spine_potential/g2_prime_top_density_kill_l528/orbit_resolvent_trace/hardy_multiplier/mixed_correlation/phase_bank/source_budget/signed_tail/conditional_products/carry_residue/source_corrections/endpoint_curvature/mixed_roots/anchored_source|the anchored-source sketch]] remains open.

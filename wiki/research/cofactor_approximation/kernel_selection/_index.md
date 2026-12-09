@@ -5,7 +5,7 @@ desc: "Finite height exclusion, exact spanning obstructions and the unresolved u
 tags: []
 sources: []
 created: 2026-10-28T18:13:52Z
-updated: 2026-10-28T19:42:44Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Binary relation selection
@@ -211,7 +211,7 @@ additional recognized implication for the spanning supplier is established here.
 Mahler's base-3/2 Z-number problem is an analogy, not an implication or a
 proof of independence. Unrestricted original-preserving capture is equivalent
 to the target convergence conjecture; these restricted statements have no
-referee-confirmed strictly weaker status.
+independently confirmed strictly weaker status.
 
 ## Verification
 

@@ -5,16 +5,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T17:07:55Z
-updated: 2026-10-20T17:44:40Z
+updated: 2026-12-09T06:13:26Z
 ---
+
+# theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/verify/report
 
 Package-relative code paths in this historical record resolve under `../assets/verification_2026_10_20/review/`; its Markdown links below have been relocated mechanically.
 
 ---
 desc: "Adversarial review of the literal cascade seed irrationality and its orbit consequence"
 ---
-
-# theory/g1_tower/L822_cascade_tower_seed_irrationality/evidence/verify/report
 
 ## Subject and disposition
 

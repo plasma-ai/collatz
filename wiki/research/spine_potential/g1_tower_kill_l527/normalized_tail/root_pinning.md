@@ -4,7 +4,7 @@ desc: The full-source primitive supplier after exact root pinning, signed transp
 tags: []
 sources: []
 created: 2026-10-27T08:10:00Z
-updated: 2026-10-28T01:37:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/root_pinning
@@ -42,7 +42,7 @@ estimate remains open.
    log2(nu_n(Y)/(3^n*2^J_(n-1)))<=2n/5+o(n) suffices,
    since 3^5<2^8. This charges the full retained prefix precision.
    This conditional input is target-equivalent by the vacuity converse,
-   not a referee-confirmed weaker keystone.
+   not an independently confirmed weaker keystone.
 
 [[research/spine_potential/g1_tower_kill_l527/normalized_tail/nonroot_selection/_index|The complete nonroot continuation gives the exact lower bound, all-order odd-cancellation calibration and retained-prefix first tests]].
 Its missing estimate concerns both reduced directions over full

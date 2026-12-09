@@ -4,7 +4,7 @@ desc: "Full-dimensional signed transport and conditional rank descent, with exac
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T18:23:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/source_transport
@@ -70,7 +70,7 @@ All propositions and finite observations here are author-recorded.
 
 The unrestricted assertion that every least ordinary countercycle has a
 nontrivial lower-rank ordinary target is equivalent to L526. No strictly
-weaker, referee-confirmed keystone is claimed. The conditional algebra
+weaker, independently confirmed keystone is claimed. The conditional algebra
 and rank theorems do not solve L526.
 
 ## What the tests decide

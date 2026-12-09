@@ -5,7 +5,7 @@ desc: "Exact band projections and contact flags retain a selected-image gap: the
 tags: []
 sources: []
 created: 2026-10-30T07:06:38Z
-updated: 2026-10-30T07:06:38Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Contact flags and useful image selection
@@ -50,7 +50,7 @@ bound with constants depending on one original.
 
 The hardest link is Step 5. On the native infinite-path domain the
 sufficient rate retains its equivalence to exclusion; it has no
-referee-confirmed strictly weaker status. The broader uniform arithmetic
+independently confirmed strictly weaker status. The broader uniform arithmetic
 target has no proved reduction to a weaker selected-image estimate.
 
 ## Useful repairs and their scope

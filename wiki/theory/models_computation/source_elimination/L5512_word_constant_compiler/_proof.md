@@ -4,7 +4,7 @@ desc: "An exact finite grammar compiles all affine pure-exponent companions at a
 tags: []
 sources: []
 created: 2026-10-27T22:50:25Z
-updated: 2026-10-27T22:50:25Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L5512_word_constant_compiler/_proof
@@ -46,7 +46,7 @@ endpoint as the source. It is automatically native on the actual Y:
 for any finite shortcut word, integrality of its final affine numerator
 modulo 2^t is equivalent to its full native parity cylinder. This is
 proved inductively by first recovering the first parity modulo two and
-then dividing by two. Here equality to the native source endpoint
+then dividing by two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Here equality to the native source endpoint
 provides exactly that integrality. Positivity follows from the positive
 start and native T. The original eligibility test remains
 

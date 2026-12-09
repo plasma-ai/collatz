@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T03:35:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/evidence/e3_pade_r2
@@ -44,3 +44,7 @@ factors, the `v_3` wall, and the polynomial-identity grid proof; exit
 reproduction CONFIRMS the page prose — no number changed; the identity
 strengthens it (the degeneracy horn cannot be forced at `r = 2` by any
 parameter choice).
+
+The Python scripts in this subdirectory are archived research probes with
+no standalone `main.py` or `# evidence: entry` declaration and are not
+invoked by the parent `evidence/main.py` or `collatz evidence`.

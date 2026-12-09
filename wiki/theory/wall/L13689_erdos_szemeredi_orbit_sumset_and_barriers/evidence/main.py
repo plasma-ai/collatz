@@ -16,7 +16,6 @@ Verifies:
 
 from __future__ import annotations
 
-import cmath
 import itertools
 import math
 import sys
@@ -24,14 +23,29 @@ import time
 from collections import Counter
 from fractions import Fraction
 
+from flint import acb, arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
+ALPHA = LN3 / LN2
+THETA = LN2 / LN3
 
-def h2(p_val: float) -> float:
-    """Compute binary entropy H_2(p)."""
-    if p_val <= 0.0 or p_val >= 1.0:
-        return 0.0
-    return -p_val * math.log2(p_val) - (1.0 - p_val) * math.log2(1.0 - p_val)
+
+def h2_arb(p_val: arb) -> arb:
+    """Compute certified binary entropy H_2(p_val) for p_val in (0, 1)."""
+    return (-p_val * p_val.log() - (1 - p_val) * (1 - p_val).log()) / LN2
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
 
 
 def shortcut_t(x_val: int) -> int:
@@ -62,13 +76,9 @@ def projective_height_q(vec: list[Fraction]) -> Fraction:
     return Fraction(max(abs(v_i) // g_val for v_i in ints), 1)
 
 
-def sturmian_advances(n_len: int, phi: float = 0.0) -> list[int]:
-    """Compute Sturmian advance list of length n_len for alpha = log_2 3."""
-    alpha = math.log2(3.0)
-    return [
-        math.floor(phi + (j + 1) * alpha) - math.floor(phi + j * alpha)
-        for j in range(n_len)
-    ]
+def sturmian_advances(n_len: int) -> list[int]:
+    """Compute exact Sturmian advance list of length n_len for alpha = log_2 3."""
+    return [(3 ** (j + 1)).bit_length() - (3**j).bit_length() for j in range(n_len)]
 
 
 def legal_width8_charts(adv: list[int]) -> list[int]:
@@ -99,7 +109,7 @@ def sawtooth_carries(m_cells: int, ell: int) -> list[int]:
     """Construct exact L13610-style sawtooth carry integers."""
     f_len = (2 * ell) // 5
     free_len = ell - f_len
-    k_free = max(1, round((1.0 / math.log2(3.0) - 0.4) * ell))
+    k_free = max(1, round(float(((THETA - arb(2) / 5) * ell).mid())))
     cell_tails: list[list[int]] = []
     for idxs in itertools.combinations(range(free_len), k_free):
         tail = [0] * free_len
@@ -210,7 +220,7 @@ def main(argv: list[str] | None = None) -> int:
         'Clause (a1)/(a2) E = 0 pure GP gives |prods_2| = 2N-1, M_10 = 1, and L13565(a) holds at seed = 27',
         len(prods2_0) == 19
         and max(sums0.values()) == 1
-        and max(sums27.values()) >= ((4 / 3) ** 12) / (3 * 28),
+        and Fraction(max(sums27.values())) >= (Fraction(4, 3) ** 12) / (3 * 28),
     )
 
     # 2. Clause (a2): Weighted {2, 3}-unit height transfer and seed-7 collision
@@ -272,52 +282,63 @@ def main(argv: list[str] | None = None) -> int:
         and ys7[0] + ys7[2] - ys7[1] - ys7[4] == 0
         and u_star == Fraction(27, 16)
         and p_adic_norm(u_star, 2) == 16
-        and math.log(float(projective_height_q([Fraction(1), u_star])))
-        >= 4 * math.log(2.0),
+        and projective_height_q([Fraction(1), u_star]) >= 16,
     )
 
     # 3. Clause (b): Five sharp obstructions on L13565(c) / L13607 / 0.0781
-    theta = math.log(2.0) / math.log(3.0)
-    h_theta = h2(theta)
-    eta_star = 1.0 - h_theta
-    beta_fh = h_theta / (2.0 - h_theta)
-    eta_fh = 1.0 - beta_fh
+    h_theta = h2_arb(THETA)
+    eta_star = 1 - h_theta
+    beta_fh = h_theta / (2 - h_theta)
+    eta_fh = 1 - beta_fh
 
     m_mod = 16
     n1_arr = [2, 0, 1, 0, 0, 3, 0, 1, 0, 0, 2, 0, 1, 0, 0, 0]
     n2_arr = [0, 1, 0, 2, 1, 0, 0, 0, 3, 0, 0, 1, 0, 0, 2, 1]
     w1_s, w2_s = sum(n1_arr), sum(n2_arr)
+    two_pi_i = acb(0, 2 * arb.pi())
     hat1 = [
-        sum(n1_arr[b] * cmath.exp(-2j * math.pi * xi * b / m_mod) for b in range(m_mod))
+        sum(
+            (n1_arr[b] * (-two_pi_i * xi * b / m_mod).exp() for b in range(m_mod)),
+            acb(0),
+        )
         for xi in range(m_mod)
     ]
     hat2 = [
-        sum(n2_arr[b] * cmath.exp(-2j * math.pi * xi * b / m_mod) for b in range(m_mod))
+        sum(
+            (n2_arr[b] * (-two_pi_i * xi * b / m_mod).exp() for b in range(m_mod)),
+            acb(0),
+        )
         for xi in range(m_mod)
     ]
-    norm1 = (sum(abs(v) ** 2 for v in hat1) / m_mod) ** 0.5
-    norm2 = (sum(abs(v) ** 2 for v in hat2) / m_mod) ** 0.5
-    bfh_ok = norm1 * norm2 >= max(w1_s * w2_s / m_mod, math.sqrt(w1_s * w2_s)) - 1e-9
+    norm1 = (sum((abs(v) ** 2 for v in hat1), arb(0)) / m_mod).sqrt()
+    norm2 = (sum((abs(v) ** 2 for v in hat2), arb(0)) / m_mod).sqrt()
+    bfh_ok = bool(norm1 * norm2 >= arb(w1_s * w2_s) / m_mod) and bool(
+        norm1 * norm2 >= arb(w1_s * w2_s).sqrt()
+    )
+    eta_fh_ref = 2 * eta_star / (1 + eta_star)
     chk.check(
         'Clause (b1) L13607 beta_FH = 0.9046812318..., eta_FH < 1/10, and finite DFT floor on Z/16Z',
-        abs(beta_fh - 0.9046812318) < 1e-8
-        and abs(eta_fh - 2 * eta_star / (1 + eta_star)) < 1e-12
-        and eta_fh < 0.1
+        bool(abs(beta_fh - arb(9046812318) / 10**10) < arb(1) / 10**8)
+        and eta_fh.overlaps(eta_fh_ref)
+        and bool(abs(eta_fh - eta_fh_ref) < arb(1) / 10**50)
+        and bool(eta_fh < arb(1) / 10)
         and bfh_ok,
     )
 
-    alpha = math.log2(3.0)
-    ambient_ok = all(
-        h2(i / 1000.0) <= 1.0 + 1e-15 <= max(1.0, alpha * (i / 1000.0)) + 1e-15
-        for i in range(1001)
-    )
+    ambient_ok = True
+    for i in range(1, 1000):
+        p_i = arb(i) / 1000
+        if i != 500 and not bool(h2_arb(p_i) < 1):
+            ambient_ok = False
+        if not bool(arb(1) <= arb(1).max(ALPHA * p_i)):
+            ambient_ok = False
     ap_ok = True
     for n_ap in (10, 25, 40):
         a_ap = list(range(1, n_ap + 1))
         diff_c = Counter(a - b for a in a_ap for b in a_ap)
         if sum(v * v for v in diff_c.values()) != (2 * n_ap**3 + n_ap) // 3:
             ap_ok = False
-        if len({a * b for a in a_ap for b in a_ap}) <= 0.25 * n_ap * n_ap:
+        if 4 * len({a * b for a in a_ap for b in a_ap}) <= n_ap * n_ap:
             ap_ok = False
     chk.check(
         'Clause (b2) ambient-room inequality H_2(p) <= 1 <= c(p) and AP energy (2N^3+N)/3',
@@ -327,17 +348,19 @@ def main(argv: list[str] | None = None) -> int:
     w_u_list = (8, 9) if quick else (8, 9, 10)
     cw_ok = True
     for u_len in w_u_list:
-        a_cnt = math.floor(theta * u_len)
+        a_cnt = floor_arb(THETA * u_len)
         w_set = {
             sum((1 << pos) * (3 ** (a_cnt - 1 - idx)) for idx, pos in enumerate(ones))
             for ones in itertools.combinations(range(u_len), a_cnt)
         }
         prods_w = {x * y for x in w_set for y in w_set}
         max_sym = len(w_set) * (len(w_set) + 1) // 2
-        density = len(prods_w) / max_sym
-        exp_val = math.log(len(prods_w)) / math.log(len(w_set))
+        density = Fraction(len(prods_w), max_sym)
+        exp_val = arb(len(prods_w)).log() / arb(len(w_set)).log()
         if not (
-            len(w_set) == math.comb(u_len, a_cnt) and density > 0.80 and exp_val > 1.79
+            len(w_set) == math.comb(u_len, a_cnt)
+            and density > Fraction(4, 5)
+            and bool(exp_val > arb(179) / 100)
         ):
             cw_ok = False
     chk.check(
@@ -373,7 +396,7 @@ def main(argv: list[str] | None = None) -> int:
         w_band = [w for w in range(l_val, 8 * l_val) if w % 2 == 1]
         c_set = [(1 << a, 3**b) for a in range(5) for b in range(5)]
         prods_b = {w * p2 * p3 for w in w_band for p2, p3 in c_set}
-        if len(prods_b) / (len(w_band) * len(c_set)) < 0.5:
+        if 2 * len(prods_b) < len(w_band) * len(c_set):
             band_ok = False
         for w in w_band:
             chain = 1
@@ -395,7 +418,7 @@ def main(argv: list[str] | None = None) -> int:
     }
     chart_ok = True
     for n_st in (5, 6) if quick else (5, 6, 7):
-        adv = sturmian_advances(n_st, phi=0.0)
+        adv = sturmian_advances(n_st)
         c_vals = sorted(set(legal_width8_charts(adv)))
         prods_c = {
             c_vals[i] * c_vals[j]
@@ -405,7 +428,7 @@ def main(argv: list[str] | None = None) -> int:
         max_pairs = len(c_vals) * (len(c_vals) + 1) // 2
         if (len(c_vals), len(prods_c), max_pairs) != expected_sturmian[n_st]:
             chart_ok = False
-        if len(prods_c) / max_pairs <= 0.9298:
+        if Fraction(len(prods_c), max_pairs) <= Fraction(9298, 10000):
             chart_ok = False
     chk.check(
         'Clause (c3) exact width-8 Sturmian chart ratios (2056/2211, 6528/6903, 39305/40755)',
@@ -427,11 +450,13 @@ def main(argv: list[str] | None = None) -> int:
         w_ap[i] * w_ap[j] for i in range(len(w_ap)) for j in range(i, len(w_ap))
     }
     ap_pairs = len(w_ap) * (len(w_ap) + 1) // 2
-    stmt4_exp = 133.0 / (120.0 * alpha)
-    stmt5_exp = 130.0 / (120.0 * alpha)
+    stmt4_exp = arb(133) / (120 * ALPHA)
+    stmt5_exp = arb(130) / (120 * ALPHA)
     chk.check(
         'Clause (c3) AP control in [L, 8L) and Statement 4/5 saturation exponents (> 0.699, > 0.683)',
-        len(ap_prods) / ap_pairs > 0.50 and stmt4_exp > 0.699 and stmt5_exp > 0.683,
+        2 * len(ap_prods) > ap_pairs
+        and bool(stmt4_exp > arb(699) / 1000)
+        and bool(stmt5_exp > arb(683) / 1000),
     )
 
     print(f'Completed L13689 checks in {time.time() - t0:.2f}s.')

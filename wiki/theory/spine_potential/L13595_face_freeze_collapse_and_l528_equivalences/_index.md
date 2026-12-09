@@ -54,7 +54,7 @@ status: proved
 tier: 0
 depends_on: [L683]
 created: 2026-12-07T09:15:13Z
-updated: 2026-12-07T09:33:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences
@@ -157,3 +157,8 @@ checks (zero floating point) on the telescoping step product, exact
 multiplicative base-invariance of tameness, pd-anchor recurrence,
 clearance bound `Q_u <= 5 a_u`, and uniform tameness (`T_(0,W_0) = Z_(>=1)`)
 across complete orbits `n = 1..200` (`n = 1..50` under `--quick`).
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import for Clauses (a)–(b); consuming `L683` for Clause (c)).
+- [ ] Resolve `kill(FaceCARRY)` / `PF-H2-minus` to settle [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]], and determine whether `kill(E_10)` holds without `L683`.

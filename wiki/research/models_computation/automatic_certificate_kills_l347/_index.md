@@ -2,18 +2,16 @@
 name: research/models_computation/automatic_certificate_kills_l347
 desc: |
   Approaches around L347's kills of small padding-stable 2-tape DFA
-  descent certificates for the shortcut map. Open: the N = 5 uniform
-  window (sixty residues, compute-bound) and the third obligation
-  class any threshold-uniform impossibility proof needs. Dormant:
-  re-establishing the twelve N = 4 verdicts by re-runnable means, a
-  modulo-base certificate search at N = 6..16, and completing the
-  register-avoidance emptiness census. An open lead proposes
-  transporting the g0_cycles divisor lattice to the fooling census
-  via Lemma C.
+  descent certificates for the shortcut map. Open: N = 5 uniform window
+  (60 residues, compute-bound) and third obligation class required by
+  threshold-uniform impossibility. Dormant: re-establishing the twelve N =
+  4 verdicts by re-runnable means, modulo-base search at N = 6..16, and
+  register-avoidance emptiness census. Open lead proposes transporting
+  g0_cycles divisor lattice to the fooling census via Lemma C.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347
@@ -29,14 +27,12 @@ deterministic-emptiness program with the repaired census
 discipline, and the open third-obligation-class question any
 uniform impossibility proof must answer.
 
-[[research/models_computation/automatic_certificate_kills_l347/leads/_index|leads/]]: Leads of L347: the divisor-lattice transport -- Lemma C's
-divisibility events at zero margins are L6's integrality
-criterion at concatenated parity words, the same object under
-two names, and q = |2^K - 3^A| does not depend on the margins
-(the census itself requires (dalpha, dbeta) != (0, 0)), so the
-g0_cycles divisor chapter (L73's rank-2 lattice, L74's forced
-prime classes, L79's conditional ray structure) is proposed to
-transport to the depth-unbounded fooling census as an
+[[research/models_computation/automatic_certificate_kills_l347/leads/_index|leads/]]: Leads of L347: divisor-lattice transport -- Lemma C's zero-margin
+divisibility events are L6's integrality criterion on concatenated
+parity words, and q = |2^K - 3^A| is margin-independent (census requires
+(dalpha, dbeta) != (0, 0)), so g0_cycles's divisor chapter (L73 rank-2
+lattice, L74 forced prime classes, L79 conditional ray structure) is
+proposed to transport to the depth-unbounded fooling census as an
 arithmetic skeleton.
 
 ***

@@ -1,15 +1,13 @@
 ---
 name: theory/g1_tower/L328_rhin87_effective_measure
 desc: |
-  L328 (the anchored depth law): the named effective irrationality
-  measure |log2(3) - p/q| > 1/(360 q^14.3) for all p and q >= 1 --
-  EIM(14.3, 360, 1), two-sided, strict, no exceptional q --
-  derived from Rhin's 1987 Proposition via a certified window and
-  exact 10th-power arithmetic; equivalently the CF-denominator
-  control q_(k+1) < 360 * q_k^13.3; under the u=1 depth-reduction
-  formula the G1 u=1 / door G2'-Z kill fires at X_f >= 2^295
-  (threshold certified in (294.03, 294.05) at N = O = 10^6). Proved;
-  provenance grade stated on-page.
+  L328 (anchored depth law): effective irrationality measure |log2(3) - p/q| >
+  1/(360 q^14.3) for all p and q >= 1 (EIM(14.3, 360, 1), two-sided, strict,
+  no exceptions), derived from Rhin (1987) via a certified window and exact
+  10th-power arithmetic; equivalently CF-denominator bound q_(k+1) < 360 *
+  q_k^13.3. Under u = 1 depth reduction, G1 u=1 / door G2'-Z fires at X_f >=
+  2^295 (threshold in (294.03, 294.05) at N = O = 10^6). Proved; provenance
+  grade on-page.
 tags: []
 sources: []
 id: L328
@@ -46,7 +44,7 @@ tier: 1
 lean: Collatz.L328.claim
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-11-25T13:36:44Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure

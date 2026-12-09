@@ -1,16 +1,13 @@
 ---
 name: theory/g1_tower/L13551_two_band_plateau_floor
 desc: |
-  A floor for the integer that enters a plateau whose odd and even run
-  lengths vary: if the excess of the odd runs over d and of the even
-  runs over 1 each stay within a band about a line, and the two widths
-  are small against d, then every positive integer whose orbit begins
-  with the M blocks is at least 2^(dM/25), for d >= 600 and
-  64 <= M <= 2^(d/2). The proof weighs the coefficients of the block
-  identity at the places infinity, 2 and 3, forces a convergent of low
-  degree, and bounds the orbit at its full contact. It covers two
-  binary tapes of spread at most one, and every pair of binary tapes
-  when M <= d/100.
+  Entering-integer floor for plateaus with varying odd/even run lengths: if
+  odd excesses over d and even excesses over 1 stay in narrow bands about a
+  line (widths small vs d), every positive integer starting with those M
+  blocks is >= 2^(dM/25) for d >= 600, 64 <= M <= 2^(d/2). Proved by weighing
+  block-identity coefficients at infinity, 2, 3 to force a low-degree
+  convergent at full contact. Covers two spread-<=1 binary tapes, and all
+  binary pairs for M <= d/100.
 tags: []
 sources: []
 id: L13551
@@ -38,7 +35,7 @@ tier: 0
 depends_on:
   - L13486
 created: 2026-12-03T03:31:00Z
-updated: 2026-12-04T04:00:22Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13551_two_band_plateau_floor
@@ -53,15 +50,13 @@ force a row, the comparison that finds a forced row of low degree,
 the orbit at the full contact of that row, and the constants on two
 ranges of M.
 
-[[theory/g1_tower/L13551_two_band_plateau_floor/evidence/_index|evidence/]]: Checks for the floor on the integer entering a plateau whose run
-lengths stay in two bands: the block identity, the heights of its
-coefficients at three places, the minors, and the size and
-divisibility of the integer that forces a row, on windows of real
-orbits with varying run lengths; the constants of the two ranges;
-the comparison lemma's algebra; the spread of binary tapes; and the
-conclusion on six words at the least depth of the claim. No forced
-row occurs in the runs, so the conclusion of the theorem is not
-tested where it has content.
+[[theory/g1_tower/L13551_two_band_plateau_floor/evidence/_index|evidence/]]: Checks for the two-band plateau entering-integer floor: block identity,
+coefficient heights at places infinity, 2, and 3, minors, and
+size/divisibility of the row-forcing integer on real-orbit windows with
+varying run lengths; range constants, comparison-lemma algebra, binary-tape
+spread, and conclusion on six words at minimum depth. No forced row occurs
+in the runs, so checks verify proof steps rather than nontrivial theorem
+instances.
 
 ***
 

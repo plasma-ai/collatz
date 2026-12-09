@@ -4,7 +4,7 @@ desc: "A positive word gives contraction in mean; periodic alignment and Fourier
 tags: []
 sources: []
 created: 2026-10-27T00:57:52Z
-updated: 2026-10-27T00:57:52Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5363_positive_binary_product_obstruction/_proof
@@ -278,7 +278,7 @@ The map from integers modulo 2^s to their first s parities is bijective.
 An elementary induction proves this: at depth j, two lifts differing
 by 2^j have j-th iterates differing by 3^o, where o is the number of
 previous odd steps. This is odd, so the next parity selects exactly
-one lift.
+one lift. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For any K, prescribe K repetitions of v. The bijection supplies a
 residue modulo 2^{Ks} realizing these Ks parities. Add a sufficiently

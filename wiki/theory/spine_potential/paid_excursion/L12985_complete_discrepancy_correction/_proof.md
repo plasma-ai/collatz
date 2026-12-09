@@ -5,7 +5,7 @@ desc: "Author argument for the stated scope of L12985."
 tags: []
 sources: []
 created: 2026-10-30T00:00:00Z
-updated: 2026-10-30T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # L12985: Complete discrepancy correction and the missing direction
@@ -78,6 +78,7 @@ Each length-N parity word specifies one residue R modulo2^N. One can
 prove this inductively: after n prescribed branches the state is an
 integer affine expression with odd leading coefficient divided by2^n;
 the next parity selects exactly one of the two lifts modulo2^(n+1).
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 The positive realizers are m=R+t2^N>0. If none is r_CM, minimizing
 |m-r_CM| over this progression is achieved at a lattice index adjacent
 to (r_CM-first)/2^N, clipped at the first positive representative.

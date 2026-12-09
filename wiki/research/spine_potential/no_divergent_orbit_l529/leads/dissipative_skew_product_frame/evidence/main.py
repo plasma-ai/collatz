@@ -44,29 +44,49 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
+from collections.abc import Callable
 from fractions import Fraction
 from pathlib import Path
 from typing import Any
 
-Aff = tuple[Fraction, Fraction]          # x |-> slope * x + translation
+Aff = tuple[Fraction, Fraction]  # x |-> slope * x + translation
+
+
+def _euler_e_bounds(terms: int = 24) -> tuple[Fraction, Fraction]:
+    """Return exact rational bounds (e_lo, e_hi) with e_lo < e < e_hi."""
+    lo = Fraction(0)
+    fact = 1
+    for k in range(terms + 1):
+        if k:
+            fact *= k
+        lo += Fraction(1, fact)
+    hi = lo + Fraction(1, fact * terms)
+    return lo, hi
+
+
+E_LO, E_HI = _euler_e_bounds()
 
 
 # ------------------------------------------------------------------ C5 legs
 
+
 def T_plus(n: int) -> int:
+    """Return one shortcut 3n+1 step on integer n."""
     return n // 2 if n % 2 == 0 else (3 * n + 1) // 2
 
 
 def T_minus(n: int) -> int:
+    """Return one shortcut 3n-1 step on integer n."""
     return n // 2 if n % 2 == 0 else (3 * n - 1) // 2
 
 
 def affine_constant(word: list[int]) -> int:
-    """L261 Theorem B's c_w = sum over one-positions j of 3^{ones after j} 2^j."""
+    """Return L261 Theorem B's c_w = sum over 1-positions j of 3^{ones after j} 2^j."""
     total = 0
     for j, bit in enumerate(word):
         if bit:
-            total += 3 ** sum(word[j + 1:]) * 2**j
+            total += 3 ** sum(word[j + 1 :]) * 2**j
     return total
 
 
@@ -81,24 +101,29 @@ def bridge_identities(starts: list[int], steps: int) -> dict[str, Any]:
             r = sum(word)
             E = Fraction(3**r * start, 2**k)
             gamma = Fraction(affine_constant(word), 2**k)
-            assert Fraction(n) == E + gamma, ("(i)", start, k)
+            if Fraction(n) != E + gamma:
+                raise AssertionError(f'(i) failed: start={start}, k={k}')
             theta = gamma / n
-            assert 1 - theta == defect_product, ("(ii)", start, k)
-            assert E == n * defect_product, ("(iii)", start, k)
+            if 1 - theta != defect_product:
+                raise AssertionError(f'(ii) failed: start={start}, k={k}')
+            if n * defect_product != E:
+                raise AssertionError(f'(iii) failed: start={start}, k={k}')
             max_theta = max(max_theta, theta)
             if n % 2:
                 # (iv) strict increase on odd steps, by (1-theta)/(3n+1).
                 # gamma_{k+1} = (3 gamma_k + 1)/2 and n_{k+1} = (3n_k + 1)/2.
                 nxt_theta = (3 * gamma + 1) / (3 * n + 1)
-                assert nxt_theta - theta == (1 - theta) / (3 * n + 1), ("(iv)", start, k)
+                if nxt_theta - theta != (1 - theta) / (3 * n + 1):
+                    raise AssertionError(f'(iv) failed: start={start}, k={k}')
                 defect_product *= Fraction(3 * n, 3 * n + 1)
                 word.append(1)
             else:
-                assert gamma / 2 / (Fraction(n, 2)) == theta, ("(iv-even)", start, k)
+                if gamma / 2 / (Fraction(n, 2)) != theta:
+                    raise AssertionError(f'(iv-even) failed: start={start}, k={k}')
                 word.append(0)
             n = T_plus(n)
             checked += 1
-    return {"marked_steps_checked": checked, "max_theta_seen": str(max_theta)}
+    return {'marked_steps_checked': checked, 'max_theta_seen': str(max_theta)}
 
 
 def twin_identity(starts: list[int], steps: int) -> dict[str, Any]:
@@ -110,14 +135,18 @@ def twin_identity(starts: list[int], steps: int) -> dict[str, Any]:
             r = sum(word)
             E = Fraction(3**r * start, 2**k)
             gamma = Fraction(affine_constant(word), 2**k)
-            assert Fraction(n) == E - gamma, ("(i-)", start, k, n, E, gamma)
+            if Fraction(n) != E - gamma:
+                raise AssertionError(
+                    f'(i-) failed: start={start}, k={k}, n={n}, E={E}, gamma={gamma}'
+                )
             # so E_k >= n_k for the minus twin: the direction that is FREE
             # for 3n+1 (A -> +inf implies n -> +inf) is the OTHER one here.
-            assert E >= n
+            if n > E:
+                raise AssertionError(f'E < n on minus twin: start={start}, k={k}')
             word.append(n % 2)
             n = T_minus(n)
             checked += 1
-    return {"marked_steps_checked": checked, "orientation": "E_k >= n_k"}
+    return {'marked_steps_checked': checked, 'orientation': 'E_k >= n_k'}
 
 
 def defect_bound(starts: list[int], steps: int) -> list[dict[str, Any]]:
@@ -132,40 +161,72 @@ def defect_bound(starts: list[int], steps: int) -> list[dict[str, Any]]:
         distinct = sorted(set(odd_vals))
         s_distinct = sum(Fraction(1, 3 * v) for v in distinct)
         bound = sum(Fraction(1, 3 * (2 * i - 1)) for i in range(1, len(distinct) + 1))
-        assert s_distinct <= bound, (start, s_distinct, bound)
+        if s_distinct > bound:
+            raise AssertionError(
+                f'distinct-value defect bound failed: start={start}, '
+                f's_distinct={s_distinct}, bound={bound}'
+            )
         s_all = sum(Fraction(1, 3 * v) for v in odd_vals)
         rows.append(
             {
-                "start": start,
-                "odd_steps": len(odd_vals),
-                "distinct_odd_values": len(distinct),
-                "defect_sum_over_distinct": float(s_distinct),
-                "distinct_value_bound": float(bound),
-                "defect_sum_with_repeats": float(s_all),
-                "bound_survives_repeats": s_all <= bound,
+                'start': start,
+                'odd_steps': len(odd_vals),
+                'distinct_odd_values': len(distinct),
+                'defect_sum_over_distinct': float(s_distinct),
+                'distinct_value_bound': float(bound),
+                'defect_sum_with_repeats': float(s_all),
+                'bound_survives_repeats': s_all <= bound,
             }
         )
     return rows
 
 
 def harmonic_bound(max_r: int) -> dict[str, Any]:
-    """(1/3) sum_{i<=r} 1/(2i-1) <= (1/6) log r + 0.4236 for all r <= max_r."""
-    import math
+    """Certify (1/3) sum_{i<=r} 1/(2i-1) <= (1/6) log r + 0.4236 for r <= max_r.
 
-    total = 0.0
-    tightest = float("inf")
+    Uses directed-rounding integer fixed-point arithmetic at scale 2^80:
+    each harmonic term is rounded up and each positive atanh term of
+    log(i/(i-1)) = 2*atanh(1/(2i-1)) is rounded down, so total_hi <= rhs_lo
+    rigorously implies the exact real inequality.
+    """
+    scale = 1 << 80
+    const_lo = (4236 * scale) // 10000
+    total_hi = 0
+    log_lo = 0
+    tightest_scaled: int | None = None
     for i in range(1, max_r + 1):
-        total += 1.0 / (3 * (2 * i - 1))
-        rhs = math.log(i) / 6 + 0.4236
-        tightest = min(tightest, rhs - total)
-        assert total <= rhs, (i, total, rhs)
-    return {"max_r_checked": max_r, "tightest_margin": tightest}
+        denom = 3 * (2 * i - 1)
+        total_hi += (scale + denom - 1) // denom
+        if i >= 2:
+            m = 2 * i - 1
+            m2 = m * m
+            denom_pow = m
+            k = 0
+            while True:
+                term = (2 * scale) // ((2 * k + 1) * denom_pow)
+                if term == 0:
+                    break
+                log_lo += term
+                denom_pow *= m2
+                k += 1
+        rhs_lo = log_lo // 6 + const_lo
+        margin_scaled = rhs_lo - total_hi
+        if margin_scaled < 0:
+            raise AssertionError(
+                f'harmonic bound failed at i={i}: '
+                f'total_hi={total_hi / scale}, rhs_lo={rhs_lo / scale}'
+            )
+        if tightest_scaled is None or margin_scaled < tightest_scaled:
+            tightest_scaled = margin_scaled
+    tightest = 0.0 if tightest_scaled is None else tightest_scaled / scale
+    return {'max_r_checked': max_r, 'tightest_margin': tightest}
 
 
 # ------------------------------- the negation conjugacy (TWIN_CONJUGACY.md)
 
+
 def twin_conjugacy(n_max: int, steps: int, depth_max: int) -> dict[str, Any]:
-    """The leg the `nonsingular_category_twin_blindness` lead's card asks for.
+    """Verify the negation conjugacy leg for nonsingular_category_twin_blindness.
 
     (a) pointwise conjugacy on integer orbits: T_-^k(-n) = -T_+^k(n), both ways;
     (b) parity is preserved by x |-> -x at every step;
@@ -178,21 +239,26 @@ def twin_conjugacy(n_max: int, steps: int, depth_max: int) -> dict[str, Any]:
     for n in range(1, n_max + 1):
         plus, minus = n, -n
         for _ in range(steps):
-            assert (plus % 2 == 0) == (minus % 2 == 0), ("parity", n)
+            if (plus % 2 == 0) != (minus % 2 == 0):
+                raise AssertionError(f'parity mismatch for n={n}')
             plus = T_plus(plus)
             minus = minus // 2 if minus % 2 == 0 else (3 * minus - 1) // 2
-            assert minus == -plus, ("conjugacy", n, plus, minus)
+            if minus != -plus:
+                raise AssertionError(
+                    f'conjugacy mismatch: n={n}, plus={plus}, minus={minus}'
+                )
             orbit_steps += 1
 
     residue_depths = 0
     for k in range(1, depth_max + 1):
         mod = 1 << k
         images = {(-a) % mod for a in range(mod)}
-        assert images == set(range(mod)), ("residue bijection", k)
+        if images != set(range(mod)):
+            raise AssertionError(f'residue bijection failed at k={k}')
         residue_depths += 1
 
     # (d) cycle transport, with the parity words compared letter for letter
-    def cycle_word(start: int, odd_step) -> list[int]:
+    def cycle_word(start: int, odd_step: Callable[[int], int]) -> list[int]:
         word, x = [], start
         while True:
             word.append(abs(x) % 2)
@@ -204,25 +270,38 @@ def twin_conjugacy(n_max: int, steps: int, depth_max: int) -> dict[str, Any]:
     for seed in (-5, -17):
         w_plus = cycle_word(seed, lambda x: (3 * x + 1) // 2)
         w_minus = cycle_word(-seed, lambda x: (3 * x - 1) // 2)
-        assert w_plus == w_minus, ("cycle word", seed, w_plus, w_minus)
-        transports.append({"plus_seed": seed, "minus_seed": -seed,
-                           "parity_word": "".join(map(str, w_plus))})
+        if w_plus != w_minus:
+            raise AssertionError(
+                f'cycle word mismatch for seed={seed}: {w_plus} != {w_minus}'
+            )
+        transports.append(
+            {
+                'plus_seed': seed,
+                'minus_seed': -seed,
+                'parity_word': ''.join(map(str, w_plus)),
+            }
+        )
 
     return {
-        "orbit_steps_checked": orbit_steps,
-        "residue_depths_checked": residue_depths,
-        "cycle_transports": transports,
-        "scope_fence": "phi(Z_{>=1}) = Z_{<=-1}: the marked half-lattice is NOT preserved",
+        'orbit_steps_checked': orbit_steps,
+        'residue_depths_checked': residue_depths,
+        'cycle_transports': transports,
+        'scope_fence': (
+            'phi(Z_{>=1}) = Z_{<=-1}: the marked half-lattice is NOT preserved'
+        ),
     }
 
 
 # ------------------------------------------------------------------ C6 legs
 
+
 def comp(g: Aff, h: Aff) -> Aff:
+    """Compose two affine maps g and h."""
     return g[0] * h[0], g[0] * h[1] + g[1]
 
 
 def inv(g: Aff) -> Aff:
+    """Invert an affine map g with nonzero slope."""
     return 1 / g[0], -g[1] / g[0]
 
 
@@ -256,9 +335,16 @@ def dense_translations_return() -> dict[str, Any]:
                         break
                 if found:
                     break
-            assert found is not None, (a_exp, b_exp)
+            if found is None:
+                raise AssertionError(
+                    f'no returning translation found for ({a_exp}, {b_exp})'
+                )
             hits += 1
-    return {"slopes_realised": hits, "box": "|a|,|b| <= 4", "A": "[1,5/4] u [10,41/4]"}
+    return {
+        'slopes_realised': hits,
+        'box': '|a|,|b| <= 4',
+        'A': '[1,5/4] u [10,41/4]',
+    }
 
 
 def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
@@ -271,8 +357,6 @@ def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
     with r odd correspond to the C-cut k = m + r with a(k) = r, e(k) = m.  This
     leg certifies that correspondence and the identity in both coordinates.
     """
-    import math
-
     checked, capped = 0, 0
     for start in starts:
         # T-side
@@ -288,15 +372,22 @@ def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
                     n_c, a = 3 * n_c + 1, a + 1
                 else:
                     n_c, e = n_c // 2, e + 1
-            assert (a, e) == (r, m), ("cut mismatch", start, m, a, e, r)
-            assert n_c == n_t, ("orbit mismatch", start, m, n_c, n_t)
-            M = Fraction(3**a, 2**e)                      # L63's window multiplier
-            assert Fraction(n_t) == start * M * defect, ("L63(i)", start, m)
-            # L63(ii)'s packing cap -- asserted only while its hypothesis holds
-            # (odd-step values pairwise distinct), which is what divergence buys
-            # and what a cycle destroys.
+            if (a, e) != (r, m):
+                raise AssertionError(
+                    f'cut mismatch: start={start}, m={m}, (a, e)={(a, e)}, (r, m)={(r, m)}'
+                )
+            if n_c != n_t:
+                raise AssertionError(
+                    f'orbit mismatch: start={start}, m={m}, n_c={n_c}, n_t={n_t}'
+                )
+            M = Fraction(3**a, 2**e)  # L63's window multiplier
+            if Fraction(n_t) != start * M * defect:
+                raise AssertionError(f'L63(i) failed: start={start}, m={m}')
+            # L63(ii)'s packing cap: log(defect) <= 1/2 + (1/6) log(r)
+            # <=> defect^6 <= r * e^3, certified via exact rational E_LO < e.
             if injective and r >= 1:
-                assert math.log(float(defect)) <= 0.5 + math.log(r) / 6, ("L63(ii)", start, m)
+                if defect**6 > r * E_LO**3:
+                    raise AssertionError(f'L63(ii) failed: start={start}, m={m}')
                 capped += 1
             if n_t % 2:
                 if n_t in seen_odd:
@@ -309,11 +400,11 @@ def l63_transport(starts: list[int], t_steps: int) -> dict[str, Any]:
                 n_t //= 2
             checked += 1
     return {
-        "pairs_checked": checked,
-        "packing_cap_cuts_checked": capped,
-        "correspondence": "m T-steps with r odd  <->  C-cut k = m + r, a = r, e = m",
-        "identity": "n_p = n_0 M_p P_p  (L63(i), tier 1)  ==  n_k = E_k e^{D_k}",
-        "packing_cap": "log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 1)",
+        'pairs_checked': checked,
+        'packing_cap_cuts_checked': capped,
+        'correspondence': 'm T-steps with r odd  <->  C-cut k = m + r, a = r, e = m',
+        'identity': 'n_p = n_0 M_p P_p  (L63(i), tier 1)  ==  n_k = E_k e^{D_k}',
+        'packing_cap': 'log P_p <= 1/2 + (1/6) log r  (L63(ii), tier 1)',
     }
 
 
@@ -326,22 +417,34 @@ def l189_corridor(starts: list[int], p_max: int) -> list[dict[str, Any]]:
     lower bound on B_p, so confirming the corridor on M-maxima is the
     conservative direction.  This CITES L189 (tier 0); it does not re-prove it.
     """
-    import math
-
     rows = []
     for start in starts:
-        n, k, e, best = start, 0, 0, 0.0
+        n, k, e, best = start, 0, 0, Fraction(0)
         for _ in range(p_max):
-            best = max(best, 3.0**k / 2.0**e)
+            best = max(best, Fraction(3**k, 2**e))
             if n % 2:
                 n, k = 3 * n + 1, k + 1
             else:
                 n, e = n // 2, e + 1
             if n == 1:
                 break
+        # best > p_max^(5/6) / (3 * e^(1/2) * start)
+        # <=> (3 * start * best)^6 * e^3 > p_max^5, certified by E_LO < e < E_HI.
+        lhs_base = (3 * start * best) ** 6
+        rhs_pow = p_max**5
+        gt_lo = lhs_base * E_LO**3 > rhs_pow
+        gt_hi = lhs_base * E_HI**3 > rhs_pow
+        if gt_lo != gt_hi:
+            raise AssertionError(f'e enclosure too coarse in l189_corridor at {start}')
         floor = p_max ** (5 / 6) / (3 * math.exp(0.5) * start)
-        rows.append({"start": start, "prefix_max_multiplier": best,
-                     "l189_floor": floor, "corridor_respected": best > floor})
+        rows.append(
+            {
+                'start': start,
+                'prefix_max_multiplier': float(best),
+                'l189_floor': floor,
+                'corridor_respected': gt_lo,
+            }
+        )
     return rows
 
 
@@ -360,7 +463,7 @@ def basis_change_records(nmax: int) -> dict[str, Any]:
             num, den = den, num
         return num / den
 
-    def records(complexity, cap: int) -> list[int]:
+    def records(complexity: Callable[[int, int], int], cap: int) -> list[int]:
         bucket: dict[int, list[tuple[int, int]]] = {}
         for a in range(-2 * cap, 2 * cap + 1):
             for b in range(-2 * cap, 2 * cap + 1):
@@ -379,8 +482,9 @@ def basis_change_records(nmax: int) -> dict[str, Any]:
 
     std = records(lambda a, b: max(abs(a), abs(b)), nmax)
     shear = records(lambda a, b: max(abs(a - b), abs(b)), nmax)
-    assert std != shear, (std, shear)
-    return {"cap": nmax, "basis_2_3_thresholds": std, "basis_2_6_thresholds": shear}
+    if std == shear:
+        raise AssertionError(f'expected distinct record thresholds, got {std}')
+    return {'cap': nmax, 'basis_2_3_thresholds': std, 'basis_2_6_thresholds': shear}
 
 
 def word_length_ball(gens: list[Aff], length: int) -> list[Aff]:
@@ -401,123 +505,172 @@ def no_return_interval(ball: list[Aff]) -> tuple[Fraction, Fraction, int]:
     # a base point off every fixed point, then a radius beating every displacement
     x0 = Fraction(1, 7) + Fraction(1, 101)
     for lam, c in body:
-        assert lam != 1 or c != 0
-        if lam != 1:
-            assert x0 != c / (1 - lam), ("x0 is a fixed point", lam, c)
+        if lam == 1 and c == 0:
+            raise AssertionError('identity map unexpectedly present in ball body')
+        if lam != 1 and x0 == c / (1 - lam):
+            raise AssertionError(f'x0 is a fixed point of ({lam}, {c})')
     eps = min(abs((lam - 1) * x0 + c) / (2 + 2 * lam) for lam, c in body)
-    assert eps > 0
+    if eps <= 0:
+        raise AssertionError(f'expected positive radius eps, got {eps}')
     interval = [(x0 - eps, x0 + eps)]
     for g in body:
-        assert overlap(g, interval) == 0, ("return found", g)
+        if overlap(g, interval) != 0:
+            raise AssertionError(f'return found for g={g}')
     return interval[0][0], interval[0][1], len(body)
 
 
 def main() -> int:
+    """Run all C5, negation-conjugacy, and C6 legs and write JSON results."""
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path,
-                       default=Path(__file__).parent / "output" / "results.json")
-    parser.add_argument("--quick", action="store_true")
+    parser.add_argument(
+        '--output',
+        type=Path,
+        default=Path(__file__).parent / 'output' / 'results.json',
+    )
+    parser.add_argument('--quick', action='store_true')
     args = parser.parse_args()
 
     E: Aff = (Fraction(2), Fraction(0))
     O_plus: Aff = (Fraction(2, 3), Fraction(-1, 3))
     O_minus: Aff = (Fraction(2, 3), Fraction(1, 3))
 
-    print("== C5  the canonical-lift bridge, priced ==")
-    starts = list(range(1, 200)) + [27, 703, 9663, 77671, 106239]
+    print('== C5  the canonical-lift bridge, priced ==')
+    starts = [*range(1, 200), 27, 703, 9663, 77671, 106239]
     ident = bridge_identities(starts, 60)
-    print(f"(i)-(iv) exact on {ident['marked_steps_checked']} marked 3n+1 steps; "
-          f"largest +1-share theta_k = {float(Fraction(ident['max_theta_seen'])):.9f}")
+    print(
+        f'(i)-(iv) exact on {ident["marked_steps_checked"]} marked 3n+1 steps; '
+        f'largest +1-share theta_k = {float(Fraction(ident["max_theta_seen"])):.9f}'
+    )
     twin = twin_identity([5, 7, 10, 17, 11, 13, 23, 41], 40)
-    print(f"(i-) exact on {twin['marked_steps_checked']} marked 3n-1 steps; "
-          f"{twin['orientation']} -- the free direction swaps between the twins")
+    print(
+        f'(i-) exact on {twin["marked_steps_checked"]} marked 3n-1 steps; '
+        f'{twin["orientation"]} -- the free direction swaps between the twins'
+    )
     rows = defect_bound([27, 703, 9663, 77671], 130)
     for row in rows:
-        print(f"(v)  start={row['start']:<7} distinct odd values "
-              f"{row['distinct_odd_values']:<4} D-sum {row['defect_sum_over_distinct']:.6f} "
-              f"<= bound {row['distinct_value_bound']:.6f}"
-              f"{'' if row['bound_survives_repeats'] else '   (with repeats the bound BREAKS: '
-                 f'{row['defect_sum_with_repeats']:.4f} -- the orbit cycles)'}")
+        repeat_note = (
+            ''
+            if row['bound_survives_repeats']
+            else (
+                '   (with repeats the bound BREAKS: '
+                f'{row["defect_sum_with_repeats"]:.4f} -- the orbit cycles)'
+            )
+        )
+        print(
+            f'(v)  start={row["start"]:<7} distinct odd values '
+            f'{row["distinct_odd_values"]:<4} D-sum {row["defect_sum_over_distinct"]:.6f} '
+            f'<= bound {row["distinct_value_bound"]:.6f}{repeat_note}'
+        )
     transport = l63_transport([3, 7, 27, 703, 9663], 26)
-    print(f"(L63) transport certified on {transport['pairs_checked']} (T-step, C-cut) pairs "
-          f"({transport['packing_cap_cuts_checked']} with the packing cap in force): "
-          f"{transport['correspondence']}")
-    print(f"(L63) {transport['identity']}")
-    print(f"(L63) {transport['packing_cap']}")
+    print(
+        f'(L63) transport certified on {transport["pairs_checked"]} (T-step, C-cut) pairs '
+        f'({transport["packing_cap_cuts_checked"]} with the packing cap in force): '
+        f'{transport["correspondence"]}'
+    )
+    print(f'(L63) {transport["identity"]}')
+    print(f'(L63) {transport["packing_cap"]}')
     corridor = l189_corridor([27, 703, 9663, 77671], 60)
     for row in corridor:
-        print(f"(L189) start={row['start']:<7} prefix max multiplier "
-              f"{row['prefix_max_multiplier']:.4g} vs L189(2) floor "
-              f"{row['l189_floor']:.4g}  "
-              f"{'above' if row['corridor_respected'] else 'BELOW -- reread the row'}")
+        print(
+            f'(L189) start={row["start"]:<7} prefix max multiplier '
+            f'{row["prefix_max_multiplier"]:.4g} vs L189(2) floor '
+            f'{row["l189_floor"]:.4g}  '
+            f'{"above" if row["corridor_respected"] else "BELOW -- reread the row"}'
+        )
     hb = harmonic_bound(200000)
-    print(f"(v)  (1/3)sum_{{i<=r}}1/(2i-1) <= (1/6)log r + 0.4236 for all r <= "
-          f"{hb['max_r_checked']} (tightest margin {hb['tightest_margin']:.6f})")
+    print(
+        f'(v)  (1/3)sum_{{i<=r}}1/(2i-1) <= (1/6)log r + 0.4236 for all r <= '
+        f'{hb["max_r_checked"]} (tightest margin {hb["tightest_margin"]:.6f})'
+    )
 
-    print("\n== the negation conjugacy (TWIN_CONJUGACY.md) ==")
+    print('\n== the negation conjugacy (TWIN_CONJUGACY.md) ==')
     tc = twin_conjugacy(400, 80, 12)
-    print(f"phi(x) = -x conjugates the twins: T_-^k(-n) = -T_+^k(n) on "
-          f"{tc['orbit_steps_checked']} integer orbit steps, parity preserved throughout")
-    print(f"Haar at cylinder level: x |-> -x permutes residues mod 2^k for every "
-          f"k <= {tc['residue_depths_checked']}, so cylinders map to cylinders of equal measure")
-    for t in tc["cycle_transports"]:
-        print(f"cycle transport {t['plus_seed']} (3n+1)  <->  {t['minus_seed']} (3n-1); "
-              f"identical parity word {t['parity_word']}")
-    print(f"scope fence: {tc['scope_fence']}")
+    print(
+        f'phi(x) = -x conjugates the twins: T_-^k(-n) = -T_+^k(n) on '
+        f'{tc["orbit_steps_checked"]} integer orbit steps, parity preserved throughout'
+    )
+    print(
+        f'Haar at cylinder level: x |-> -x permutes residues mod 2^k for every '
+        f'k <= {tc["residue_depths_checked"]}, so cylinders map to cylinders of equal measure'
+    )
+    for t in tc['cycle_transports']:
+        print(
+            f'cycle transport {t["plus_seed"]} (3n+1)  <->  {t["minus_seed"]} (3n-1); '
+            f'identical parity word {t["parity_word"]}'
+        )
+    print(f'scope fence: {tc["scope_fence"]}')
 
-    print("\n== C6  the filtered-return dichotomy on G = Z[1/6] x| <2,3> ==")
+    print('\n== C6  the filtered-return dichotomy on G = Z[1/6] x| <2,3> ==')
     commutator = comp(comp(comp(E, O_plus), inv(E)), inv(O_plus))
-    assert commutator == (Fraction(1), Fraction(-1, 3))
-    assert comp((Fraction(1), Fraction(2, 3)), O_plus) == O_minus
-    print("generators: E=(2,0), O_+=(2/3,-1/3), O_-=(2/3,1/3); "
-          "[E,O_+] = tau_{-1/3}; O_- = tau_{2/3} O_+  (same group)")
+    if commutator != (Fraction(1), Fraction(-1, 3)):
+        raise AssertionError(f'unexpected commutator [E, O_+]: {commutator}')
+    if comp((Fraction(1), Fraction(2, 3)), O_plus) != O_minus:
+        raise AssertionError('expected tau_{2/3} O_+ == O_-')
+    print(
+        'generators: E=(2,0), O_+=(2/3,-1/3), O_-=(2/3,1/3); '
+        '[E,O_+] = tau_{-1/3}; O_- = tau_{2/3} O_+  (same group)'
+    )
     dense = dense_translations_return()
-    print(f"(a) all {dense['slopes_realised']} slopes with {dense['box']} return "
-          f"inside the FIXED set A = {dense['A']}  ->  delta_N(A) = Delta_N")
+    print(
+        f'(a) all {dense["slopes_realised"]} slopes with {dense["box"]} return '
+        f'inside the FIXED set A = {dense["A"]}  ->  delta_N(A) = Delta_N'
+    )
     balls = []
     for length in (2, 3, 4):
         ball = word_length_ball([E, O_plus], length)
         lo, hi, size = no_return_interval(ball)
-        balls.append({"word_length": length, "ball_size": size,
-                      "interval_lower": str(lo), "interval_upper": str(hi)})
-        print(f"(b) WORD-LENGTH ball <= {length}: {size} non-identity elements; "
-              f"interval ({float(lo):.12f}, {float(hi):.12f}) meets NO image "
-              f"-> delta = +infinity")
-    print("(b) so the word-length-filtered rate -- the only filtration that can "
-          "see the two branches' different translations -- does not exist.")
+        balls.append(
+            {
+                'word_length': length,
+                'ball_size': size,
+                'interval_lower': str(lo),
+                'interval_upper': str(hi),
+            }
+        )
+        print(
+            f'(b) WORD-LENGTH ball <= {length}: {size} non-identity elements; '
+            f'interval ({float(lo):.12f}, {float(hi):.12f}) meets NO image '
+            f'-> delta = +infinity'
+        )
+    print(
+        '(b) so the word-length-filtered rate -- the only filtration that can '
+        "see the two branches' different translations -- does not exist."
+    )
     basis = basis_change_records(120)
-    print(f"(c) the rate is basis-dependent, not relation-dependent: basis {{2,3}} "
-          f"gives thresholds {basis['basis_2_3_thresholds']}, basis {{2,6}} gives "
-          f"{basis['basis_2_6_thresholds']} (same group, same relation, same "
-          f"ratio set)")
+    print(
+        f'(c) the rate is basis-dependent, not relation-dependent: basis {{2,3}} '
+        f'gives thresholds {basis["basis_2_3_thresholds"]}, basis {{2,6}} gives '
+        f'{basis["basis_2_6_thresholds"]} (same group, same relation, same '
+        f'ratio set)'
+    )
 
     result = {
-        "status": "PASS",
-        "ladder_label": "tier 0, author-recorded; CONVERGE verdicts are rungs, not tiers",
-        "C5_bridge_identities": ident,
-        "C5_twin_identity": twin,
-        "C5_defect_bound": rows,
-        "C5_harmonic_bound": hb,
-        "C5_l63_transport": transport,
-        "C5_l189_corridor": corridor,
-        "twin_conjugacy": tc,
-        "C6_dense_translations": dense,
-        "C6_word_length_balls": balls,
-        "C6_basis_dependence": basis,
-        "scope": (
-            "Finite exact replay of the identities and of the interval "
-            "construction. The all-k identities, the divergence dichotomy, and "
-            "the dichotomy theorem itself are proved textually on the cited "
-            "claim cards and the lead page; no pointwise Collatz conclusion is "
-            "drawn."
+        'status': 'PASS',
+        'ladder_label': 'tier 0, author-recorded; CONVERGE verdicts are rungs, not tiers',
+        'C5_bridge_identities': ident,
+        'C5_twin_identity': twin,
+        'C5_defect_bound': rows,
+        'C5_harmonic_bound': hb,
+        'C5_l63_transport': transport,
+        'C5_l189_corridor': corridor,
+        'twin_conjugacy': tc,
+        'C6_dense_translations': dense,
+        'C6_word_length_balls': balls,
+        'C6_basis_dependence': basis,
+        'scope': (
+            'Finite exact replay of the identities and of the interval '
+            'construction. The all-k identities, the divergence dichotomy, and '
+            'the dichotomy theorem itself are proved textually on the cited '
+            'claim cards and the lead page; no pointwise Collatz conclusion is '
+            'drawn.'
         ),
-        "third_party_dependencies": [],
+        'third_party_dependencies': [],
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
-    print(f"\nPASS C5 and C6 exact legs; wrote {args.output}")
+    args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + '\n')
+    print(f'\nPASS C5 and C6 exact legs; wrote {args.output}')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

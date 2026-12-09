@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence
@@ -30,7 +30,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` (`python3 main.py`, under a minute, stdlib only) runs
+`main.py` (`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/main.py`, under a minute, stdlib only) runs
 both checkers and exits 0 exactly when all 8 named checks pass with
 `RESULT PASS`, zero failures, and every required substring present.
 `mutation_audit.py` (`python3 mutation_audit.py`) patches scratch copies

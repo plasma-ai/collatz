@@ -1,15 +1,13 @@
 ---
 name: theory/g0_cycles/L136_q7_ladder_anatomy
 desc: |
-  L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m
-  ladder -- epsilon floor, flip threshold exponential in m,
-  unconditional per-round cap, monotone weakening of every per-m
-  input -- plus the R4 no-go in witness form (explicit convergents of
-  log_2 3 satisfy the entire published input family for EVERY
-  m >= 92, exceptions empty; the two escapes it names are floor
-  growth and inputs that see the parity word), the m = 92 stall
-  postdiction, and the certified exponential floor-growth law.
-  Proved; map: T.
+  L136 (q7 ladder anatomy): exact anatomy of the Q7/Hercher per-m ladder
+  (epsilon floor, exponential flip threshold, unconditional per-round cap,
+  monotone weakening of per-m inputs), witness-form R4 no-go (explicit
+  convergents of log_2 3 satisfy the published input family for every m >= 92
+  with zero exceptions; the two escapes are floor growth and
+  parity-word-sensitive inputs), m = 92 stall postdiction, and certified
+  exponential floor-growth law. Proved; map: T.
 tags: []
 sources: []
 id: L136
@@ -63,7 +61,7 @@ status: proved
 tier: 0
 depends_on: [L2, L3, L5, L116, L183]
 created: 2026-07-23T16:50:00Z
-updated: 2026-11-30T19:38:10Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L136_q7_ladder_anatomy

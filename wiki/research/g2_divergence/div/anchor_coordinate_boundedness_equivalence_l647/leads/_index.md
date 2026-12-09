@@ -11,22 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T05:41:52Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/_index|..]]
 
-[[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/_index|bridge_nu_integrality/]]: The mintable bridge (candidate, tier 0): on every block word with
-convergent ledger, Phi_j bounded along a subsequence IFF the
-2-adic seed nu(w') has finitely many nonzero binary digits — with
-the carry weld, the odd residue identification, and
-nu = lim n_min in-statement.  Composes from three filed tier-0
-carriers plus the A1 identity; THEOREM D discharges L647's A1
-and pinch B1 on unit-gap depth >= 2 words.  Battery green on
-7,380 short block words; the rep-clock census and deadline
-anchors ride the same tree.
+[[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/_index|bridge_nu_integrality/]]: Mintable bridge (candidate, tier 0): on every block word with convergent
+ledger, Phi_j bounded along a subsequence IFF 2-adic seed nu(w') has
+finitely many nonzero binary digits -- with carry weld, odd residue
+identification, and nu = lim n_min in-statement. Composes three filed
+tier-0 carriers plus A1; THEOREM D discharges L647's A1 and pinch B1 on
+unit-gap depth >= 2 words. Battery green on 7,380 short block words;
+rep-clock census and deadline anchors share the tree.
 
 [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/lemma_ep_class_kill/_index|lemma_ep_class_kill/]]: The assembled EP kill (candidate, tier 0): eventually periodic
 corner words have no positive-integer realizer — L260's T2 sign

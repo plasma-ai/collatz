@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch
 desc: |
-  The quantitative re-anchor/realizer pinch: what strong H1 costs on
-  the integer slice, both constants optimal for their routes; candidate
-  proofs, tier 0. THEOREM P: a deep pd re-anchor after every zero,
-  height floor mu^L; mu sharp, c_* the balance point of its route. THEOREM T's cascade tower meets strong
-  H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
-  (LEMMA R) and the successor demand collapses to 2-adic digit
-  forcing. Least realizers sit at nearly full cylinder scale: the
-  remaining gap. Nothing closes L527.
+  Quantitative re-anchor/realizer pinch: strong H1's cost on integers,
+  both constants optimal for their routes (candidate proofs, tier 0).
+  THEOREM P: deep pd re-anchor after every zero gives height floor mu^L
+  (mu sharp, c_* route balance point). THEOREM T's cascade tower satisfies
+  strong H1 and DIV* with vacuous lock, making lock exclusion family-bound
+  (LEMMA R) and collapsing demand to 2-adic digit forcing. Least realizers
+  sit near full cylinder scale. Does not close L527.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T13:20:00Z
-updated: 2026-10-22T02:27:14Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch

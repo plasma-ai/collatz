@@ -5,7 +5,7 @@ desc: |
   Accepted independent comparison of the frozen Duverney extraction and
   E0250 specialization with the primary note; full proof review is excluded.
 created: 2026-09-17T12:29:42Z
-updated: 2026-12-04T02:14:56Z
+updated: 2026-12-09T06:58:40Z
 ---
 
 # Focused statement-fidelity review
@@ -39,9 +39,9 @@ campaign's earlier extraction pages of this note, then filed at
 Problem 250 page of that revision, all frozen here as the `subjects/*.txt`
 copies; the report and the manifest name the paths as of that date. The source's
 current pages are `_index.md`, `theoreme.md` and `lemme.md` of this card,
-complete reconstructions reviewed separately, and the current Problem 250
-page is `wiki/problems/irrationality/E0250/_index.md`; the current text is not the
-reviewed text.
+complete reconstructions reviewed separately, and the Problem 250 page
+in the `erdos` repository is `wiki/problems/irrationality/E0250/_index.md`; the
+current text is not the reviewed text.
 
 The rebased Duverney filing of 2026-09-17 in this repository adds the record
 as filed, the reviewer's `report.txt`, the `subject.json` manifest and the

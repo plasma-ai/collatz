@@ -5,7 +5,7 @@ desc: "Author proof of L4833: Exact affine words identify past decoding with a b
 tags: []
 sources: []
 created: 2026-10-27T21:30:00Z
-updated: 2026-10-27T21:30:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L4833
@@ -23,7 +23,7 @@ In particular, for F_N=sum_(t<N)s^t u^(x_t), the probability measures |F_N|^2/N 
 
 ## Past decoding is precisely the binary cutoff
 
-Every length-ell parity word specifies one residue modulo 2^ell. This follows inductively: changing a seed by 2^j changes its j-th iterate by an odd multiple of one and hence flips its next parity, while leaving earlier parities unchanged. Write x=r+q2^ell, 0<=r<2^ell. Its first ell parities agree with those of r, so
+Every length-ell parity word specifies one residue modulo 2^ell. This follows inductively: changing a seed by 2^j changes its j-th iterate by an odd multiple of one and hence flips its next parity, while leaving earlier parities unchanged. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Write x=r+q2^ell, 0<=r<2^ell. Its first ell parities agree with those of r, so
 
     T^ell(x)=T^ell(r)+q a^k.
 

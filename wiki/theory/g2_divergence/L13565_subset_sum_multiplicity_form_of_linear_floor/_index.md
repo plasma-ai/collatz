@@ -39,22 +39,19 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T20:16:44Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_proof|_proof]]: The proof of L13565. The values y_i = T^i(n) + 1 are a product
-gamma_i (y_0 + S_i) with gamma_i = 3^(i - E_i) / 2^i. The first m
-of them, m about log2(n + 1) - E log2 3, have distinct subset sums.
-Past them, a block of h values with no even step that starts where
-the earlier values are small is a multiple of 1, 3/2, ..., and a
-theorem of Shmerkin bounds the binary sums of those powers in an
-interval by q^h for any q > 4/3. At most 5E blocks are not of that
-kind. The lower bound is a count of integers. Complete on the page
-apart from the theorem in print.
+[[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/_proof|_proof]]: Proof of L13565. Writing y_i = T^i(n) + 1 = gamma_i (y_0 + S_i) with gamma_i
+= 3^(i - E_i)/2^i, the first m ~ log2(n+1) - E log2 3 values have distinct
+subset sums. Beyond them, every odd-only h-block starting where prior values
+are small scales 1, 3/2, ..., so Shmerkin's theorem bounds binary sums in an
+interval by q^h for any q > 4/3; at most 5E blocks are exceptions. Lower
+bound is an integer count. Self-contained apart from Shmerkin.
 
 [[theory/g2_divergence/L13565_subset_sum_multiplicity_form_of_linear_floor/evidence/_index|evidence/]]: Exact checks of the proof of L13565: the product formula for the
 values T^i(n) + 1, clause (a) with the largest multiplicity computed

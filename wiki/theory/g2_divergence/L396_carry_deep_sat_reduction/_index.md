@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L396_carry_deep_sat_reduction
 desc: |
-  L396 (the CARRY depth split, re-scoped -- kill(CARRY) <=
-  kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
-  exhaustively by whether orbit depths are bounded, and any
-  realization carries (F1) ramp density (ascent share > 2 - log2 3
-  eventually); the deep-entry floor (F2), the patched telescope
-  (F3), the survivor-class reading and the census value D(6) = 6
-  are its open part, not proved in this tree. The CARRY program's
-  carrier row; the conditional template L566 shares its depth split
-  by classical logic and consumes none of its results. Map: T.
+  L396 (CARRY depth split, re-scoped: kill(CARRY) <= kill(CARRY-DEEP) AND
+  kill(CARRY-SAT(D))): CARRY splits exhaustively by bounded vs unbounded orbit
+  depths, and every realization carries (F1) ramp density (ascent share > 2 -
+  log2 3 eventually). Open (unproved in-tree): deep-entry floor (F2), patched
+  telescope (F3), survivor-class reading, and D(6) = 6. Carrier row of CARRY;
+  conditional template L566 shares the split logically without consuming its
+  results. Map: T.
 tags: []
 sources: []
 id: L396
@@ -40,7 +38,7 @@ lean: Collatz.L396.claim
 depends_on:
   - L325
 created: 2026-07-24T12:10:00Z
-updated: 2026-11-05T19:35:16Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L396_carry_deep_sat_reduction

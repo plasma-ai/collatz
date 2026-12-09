@@ -11,7 +11,7 @@ tier: 0
 lean: Collatz.L1006.claim
 depends_on: [L1171]
 created: 2026-10-25T02:30:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L1006: moment contraction from generated-field smoothing
@@ -64,3 +64,10 @@ Neither input is known to be necessary or strictly weaker than (H).
 Run `uv run --no-sync python wiki/theory/models_computation/L1006_generated_moment_smoothing/evidence/main.py`.
 The [evidence description](evidence/_index.md) separates exact finite checks
 from optional floating diagnostics and the analytic proof.
+
+## Roadmap
+
+The stated moment-smoothing operator inequality and conditional mixing implication are closed at author standing (tier 0), with `Collatz.L1006.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Discharge one of the open sufficient smoothing inputs, [[theory/models_computation/L1007_generated_field_smoothing/_index|L1007]] or [[theory/models_computation/L1008_quadratic_branch_supplier/_index|L1008]], in [[research/models_computation/height_preserving_phases/whole_frequency_moments|the whole-frequency moments sketch]].

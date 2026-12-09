@@ -1,17 +1,17 @@
 ---
 name: theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/evidence
 desc: |
-  Exact integer and Fraction verification suite (10 checks) for L13700:
-  L13650 dyadic factorization and 3 parity subcases, prime-degree-p L13651
-  cyclotomic factorization with rothExplicitThreshold(7, 0) = 2^(2^74),
-  L13658/L13657 odd-power sign reduction and fixed-point controls, zero
-  Q-rational Fermat lines on S_(a, b; N), Shafarevich discriminant factors,
-  Ptolemy cross-ratios, 2-twist smooth F_13 point-count distinction (10 != 18),
-  4 r^(2|S|) even-r Kummer cosets, and L13662 growth/preimage bounds.
+  Exact integer/Fraction verification suite (10 checks) for L13700: L13650
+  dyadic factorization and 3 parity subcases, prime-degree-p L13651 cyclotomic
+  factorization with rothExplicitThreshold(7, 0) = 2^(2^74), L13658/L13657
+  odd-power sign reduction and fixed-point controls, zero Q-rational Fermat
+  lines on S_(a,b;N), Shafarevich discriminant factors, Ptolemy cross-ratios,
+  2-twist F_13 point-count split (10 != 18), 4 r^(2|S|) even-r Kummer cosets,
+  and L13662 growth/preimage bounds.
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/evidence

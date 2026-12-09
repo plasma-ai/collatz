@@ -1,18 +1,16 @@
 ---
 name: research/g2_divergence/growth_ceiling_l984/evidence
 desc: |
-  Exact finite checks of the growth-ceiling research page: the canonical
-  word's seed, its Tschakaloff form and a 2^2048 non-realization control,
-  the margins of L774's pair at q = 2/3, the shadow window identity,
-  the window-density survey with pinned witness rows, and the table of
-  the least starts of sparse words with the search that computes it;
-  the finite facts of the page on the class of n + 1 modulo 3; and
-  those of the page on the assignment of marks to binary digits, with
-  the two integers on which its statement (P) fails.
+  Exact finite checks of growth-ceiling research: canonical word's seed,
+  Tschakaloff form, and 2^2048 non-realization control; L774's pair
+  margins at q = 2/3; shadow window identity; window-density survey with
+  pinned witnesses; table and search for least starts of sparse words;
+  finite facts for n + 1 mod 3 class criteria; and binary-digit mark
+  assignment, including the two integers falsifying statement (P).
 tags: []
 sources: []
 created: 2026-11-03T19:56:24Z
-updated: 2026-12-03T10:34:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/growth_ceiling_l984/evidence

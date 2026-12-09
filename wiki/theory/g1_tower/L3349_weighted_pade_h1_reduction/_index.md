@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L577, L601, L3348]
 created: 2026-10-27T03:05:00Z
-updated: 2026-10-27T03:12:36Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # theory/g1_tower/L3349_weighted_pade_h1_reduction
@@ -65,4 +65,8 @@ No source-family identification or inverse norm premise is imported.
 
 The sufficient upper bound is target-equivalent on actual H1 sources:
 if L527 holds, those sources do not exist; the converse is the proved
-implication. It is not a referee-confirmed strictly weaker keystone.
+implication. It is not an independently confirmed strictly weaker keystone.
+
+## Roadmap
+
+The stated conditional H1 reduction and real-source norm identity are closed at author standing (tier 0; no independent review or Lean formalization). Proving the cofinal weighted primitive-quotient upper bound needed to resolve [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] remains open.

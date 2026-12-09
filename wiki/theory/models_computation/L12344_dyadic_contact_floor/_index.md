@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T15:55:00Z
-updated: 2026-10-29T16:09:15Z
+updated: 2026-12-09T09:10:34Z
 ---
 
 # Finite dyadic contact attains the primitive arithmetic floor
@@ -44,4 +44,8 @@ award no independent standing. The
 identifies the remaining useful-price and native-occurrence obligations.
 
 Author-recorded, tier 0. No uniform source supplier, pillar, whole
-conjecture, referee-confirmed keystone or independent examination is claimed.
+conjecture, independently confirmed keystone or independent examination is claimed.
+
+## Roadmap
+
+The stated primitive-floor positive lift theorem is closed at author standing (tier 0; no independent review or Lean formalization). Discharging the useful-price and native-occurrence obligations in [[research/models_computation/native_source_modules/dyadic_contact|the dyadic-contact research argument]] remains open.

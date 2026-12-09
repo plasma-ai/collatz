@@ -1,17 +1,13 @@
 ---
 name: theory/g2_divergence/L13559_pumping_record_pairs
 desc: |
-  Two explicit families of record pairs x, x' = T^t(x) whose binary
-  numerals of x + 1 and x' + 1 differ in the length of one run and in
-  nothing else: a run of zeros below the leading one, or the leading
-  run of ones. The run can be as long as wanted and its growth a
-  multiple of any period. So a family of max-plus readers of the
-  digits, none with a cycle of negative weight on one of the two
-  digits, with the depth v_2(x + 1), never falls along every record
-  pair; this holds for every reader with weights at least 0. A signed
-  reader with three states does fall on every pair of one family, so
-  the condition on the cycles cannot be dropped. The least pair is
-  1486, 2510.
+  Two explicit record-pair families x, x' = T^t(x) whose binary numerals of
+  x+1 and x'+1 differ only in one run length (a zero run below the leading 1,
+  or the leading 1-run), arbitrarily long with growth a multiple of any
+  period. Hence no max-plus digit-reader family without negative-weight
+  single-digit cycles (even with v_2(x+1)) — including all nonnegative readers
+  — decreases on all record pairs. A 3-state signed reader decreases on one
+  family; least pair is (1486, 2510).
 tags: []
 sources: []
 id: L13559
@@ -50,7 +46,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:24:59Z
-updated: 2026-12-03T09:25:53Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13559_pumping_record_pairs

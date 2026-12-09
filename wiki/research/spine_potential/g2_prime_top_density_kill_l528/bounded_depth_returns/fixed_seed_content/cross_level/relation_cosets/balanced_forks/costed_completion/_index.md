@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T23:00:00Z
-updated: 2026-10-27T02:10:56Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Costed completion on genuine moving banks
@@ -80,7 +80,7 @@ $$
 6. The ordinary integer consumer $2^{v_2(f(z))}\le|f(z)|\le z\|f\|_1$
    contradicts that unbounded ratio. Restricted to the hypothetical target
    class, the supplier is L528-equivalent by this implication and vacuity;
-   it is not a referee-confirmed weaker keystone.
+   it is not an independently confirmed weaker keystone.
 
 [[theory/g2_divergence/L4320_positive_lift_cost_threshold/_index|L4320]]
 gives a sharp fixed-budget calibration on a fully specified family of

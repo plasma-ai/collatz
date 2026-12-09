@@ -5,16 +5,15 @@ desc: |
   Evertse–Győry–Stewart–Tijdeman (1988): α_1 x + α_2 y = α_3 in S-units of a
   number field has at most two solutions outside finitely many S-equivalence
   classes (Theorem 1, ineffective), at most s + 1 outside explicitly
-  height-bounded classes, and, once there are s + 2, an effective height
-  ceiling on the solutions for an S-equivalent integral triple (Theorems 2–3,
-  Baker's method, s = |S|); §5 shows no group-free bound exists in more than
-  two unknowns. Read by the hop-ceiling route and the est_uniform_count_check
-  lead.
+  height-bounded classes, and an effective height bound for an S-equivalent
+  integral triple once s + 2 solutions exist (Theorems 2–3, Baker's method, s
+  = |S|); §5 rules out group-free bounds in > 2 unknowns. Used by the
+  hop-ceiling route.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-09T17:57:39Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Evertse–Győry–Stewart–Tijdeman (1988): S-unit equations in two unknowns

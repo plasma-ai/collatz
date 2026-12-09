@@ -1,20 +1,19 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar
 desc: |
-  The exact block-capacity currency behind KILL-W, probed green:
-  distinct odd points in one dyadic block j >= 1 fund strictly less
-  than 1/6 bit — decided by exact sixth-power integer comparisons on
-  every occupied block of four orbits, including the reconstructed
-  302-bit geometric-tower realizer; capacities complete through
-  j = 16; the duplicate-values control breaks the cap. KILL-W itself
-  (the summable shave under Div + CT + H2) remains untested: finite
+  Exact block-capacity currency behind KILL-W, probed green: distinct odd
+  points in one dyadic block j >= 1 fund strictly < 1/6 bit -- verified by
+  exact sixth-power integer comparisons on every occupied block of four
+  orbits (including the 302-bit geometric-tower realizer); capacities
+  complete through j = 16; duplicate-values control breaks cap. KILL-W
+  itself (summable shave under Div + CT + H2) stays untested: finite
   convergent realizers cannot satisfy its antecedent.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T22:15:27Z
-updated: 2026-10-07T21:14:04Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar

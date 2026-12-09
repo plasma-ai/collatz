@@ -5,7 +5,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-27T21:40:00Z
-updated: 2026-10-27T21:40:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/coupled_pencils/linear_coordinates
@@ -128,7 +128,7 @@ There are 12625 words.
 These tests retain actual coefficient witnesses. Neither proves q>1 for
 an arbitrary cycle. The
 four-state, dense ten-state, offset-five seventeen-state and 27-transient
-controls retain their previously recorded exact-zero scopes.
+controls retain their exact-zero scopes.
 
 ### Green-kernel integer rounding
 

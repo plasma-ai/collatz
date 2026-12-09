@@ -5,7 +5,7 @@ desc: Literal word formulas prove the merger and complete twelve-step acquisitio
 tags: []
 sources: []
 created: 2026-10-27T11:20:00Z
-updated: 2026-10-27T11:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Ordinary merger, original price and failed unchanged-prefix pullback
@@ -23,7 +23,7 @@ The carry starts at zero; appending a one at position i replaces it by
 a positive ternary-unit carry. A word of length l prescribes exactly one
 residue modulo 2^l. Conversely, integrality of the displayed endpoint
 implies that residue and all its intermediate literal parities: reduction
-modulo two fixes the first bit, and induction fixes the remaining bits.
+modulo two fixes the first bit, and induction fixes the remaining bits. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 ## The half-source merger
 

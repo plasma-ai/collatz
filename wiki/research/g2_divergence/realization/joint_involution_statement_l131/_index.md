@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/realization/joint_involution_statement_l131
 desc: |
-  Research around L131's negation involution: extending the derived
-  deviation-cell tables from m = 3 (the 12-cell table on l <= 22,
-  j <= 8) and the two m = 5 facts at l = 1 (the (1,1) flip, no (1,2)
-  cell) to general odd multipliers, matched across the three
-  formalisms. The chain recursion, transport lemma, boundary law, and
-  L106's trichotomy are already multiplier-generic, and L106's
-  evidence records an unclaimed m = 5 table on l <= 12, j <= 5; the
-  matched forward-formalism derivation of the tables is the open work.
+  Research on L131's negation involution: extending derived deviation-cell
+  tables from m = 3 (12-cell table, l <= 22, j <= 8) and two m = 5 facts
+  at l = 1 ((1,1) flip, no (1,2) cell) to general odd multipliers across
+  all three formalisms. Chain recursion, transport lemma, boundary law,
+  and L106's trichotomy are multiplier-generic, and L106's evidence holds
+  an unclaimed m = 5 table (l <= 12, j <= 5); matched forward-formalism
+  derivation remains open.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization/joint_involution_statement_l131

@@ -16,7 +16,6 @@ Verifies:
 
 from __future__ import annotations
 
-import math
 import sys
 import time
 from fractions import Fraction
@@ -226,18 +225,20 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     harm_ok = True
+    exp_two = arb(2).exp()
     for n in (27, 31, 41, 71, 97, 871):
         x = n
-        prod = 1.0
+        prod = Fraction(1)
         for k in range(1, 40):
             if x & 1:
-                prod *= 1.0 + 1.0 / (3.0 * x)
+                prod *= 1 + Fraction(1, 3 * x)
                 x = (3 * x + 1) // 2
             else:
                 x //= 2
             if x == 1:
                 break
-            if prod > math.exp(1.0 / 3.0) * ((2 * k + 1) ** (1.0 / 6.0)):
+            prod_arb = arb(prod.numerator) / arb(prod.denominator)
+            if not bool(prod_arb**6 <= exp_two * (2 * k + 1)):
                 harm_ok = False
     chk.check(
         'Distinct-values harmonic product bound on shortcut-T orbits',

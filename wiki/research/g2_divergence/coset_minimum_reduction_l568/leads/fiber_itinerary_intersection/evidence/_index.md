@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:00:00Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence
@@ -29,13 +29,13 @@ intersection and genesis identities, and individual witnesses all
 reproduce. No outputs are committed; the figures regenerate on
 demand.
 
-`util/driver.py` imports `numpy` for the direct A_2 enumeration at
-the 46075 row; it is not in the repository's dependency groups, and
-`main.py` runs the driver under its own interpreter, so supply it
-on the command line. From the repository root:
+`util/driver.py` imports `numpy` (from the repository's `evidence`
+dependency group) for the direct A_2 enumeration at the 46075 row;
+`main.py` runs the driver under its own interpreter. From the
+repository root:
 
 ```sh
-uv run --no-sync --with numpy python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence/main.py
+uv run --no-sync python wiki/research/g2_divergence/coset_minimum_reduction_l568/leads/fiber_itinerary_intersection/evidence/main.py
 ```
 
 The battery takes a few seconds.

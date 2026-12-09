@@ -11,22 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:42:57Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/all_degrees_annotation_kill_l109/doors
 
 [[research/models_computation/all_degrees_annotation_kill_l109/_index|..]]
 
-[[research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations/_index|keyed_limit_representations/]]: Open door: kill finite-modulus-KEYED limit representations of
-p -> N_p — functions of the signature alone plus limit structure,
-with no polynomial reading of (j, a, val). Incomparable to the
-class killed by L109; not discharged here. Recipe on record: pump
-one Parikh component along a compatible period (L108
-(iii-b)/(iii-c), which treats only the m = 3 rigs) to get
-unbounded d_p in one residue class mod M while rho grows on a
-strictly different exponential scale; Lemma E supplies the scale
-step, and keeping the words in one signature cell is still owed.
+[[research/models_computation/all_degrees_annotation_kill_l109/doors/keyed_limit_representations/_index|keyed_limit_representations/]]: Open door: kill finite-modulus-keyed limit representations of p -> N_p
+-- functions of signature alone plus limit structure, with no polynomial
+reading of (j, a, val). Incomparable to L109's killed class;
+undischarged. Recipe: pump one Parikh component along a compatible
+period (L108 (iii-b)/(iii-c), m = 3 rigs only) for unbounded d_p in one
+residue class mod M while rho grows on a strictly different exponential
+scale (Lemma E); keeping words in one signature cell is owed.
 
 [[research/models_computation/all_degrees_annotation_kill_l109/doors/refute_the_kill/_index|refute_the_kill/]]: Walled door: the adversarial re-verification program against L109
 — independent re-verification of every certificate against

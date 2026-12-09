@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing
@@ -31,14 +31,13 @@ exit 0; the (A) self-validation checks use floats, the rest
 exact integers/Fraction. exit_side_survival.py measures the
 confined-excursion survival rate (sampled, deterministic seeds).
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels/_index|extended_levels/]]: Extended-level census package (even j = 16-30, exhaustive, exact
-integer enumeration, two agreeing instruments sharing one forward
-core): the registered non-dipping filter excludes nothing at any
-enumerated level, the 0.66j+1 chained-run display fails at every
-enumerated level (violation share 25-40%, both proxies agreeing),
-and neither hypothesized count shape shows onset of decay
-through j = 30. Computational evidence at the enumerated levels;
-the crossover display (j ~ 44-46) is a display, not a theorem.
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels/_index|extended_levels/]]: Extended-level census package (even j = 16-30, exhaustive exact integer
+enumeration via two agreeing instruments sharing one forward core): the
+registered non-dipping filter excludes nothing at any level, the 0.66j+1
+chained-run display fails at every level (25-40% violations, both proxies
+agreeing), and neither count shape shows decay onset through j = 30.
+Computational evidence only; the j ~ 44-46 crossover is a display, not a
+theorem.
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/first_failure_replay.txt|first_failure_replay.txt]]: ...
 

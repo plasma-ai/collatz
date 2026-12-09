@@ -1,17 +1,20 @@
 ---
 name: theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_proof
 desc: |
-  Self-contained proof of L13627: elementary orbit identities (F1)-(F4),
-  (F6), (F7); anchored crossings at B = 7/4; exact x >= 1025 floor and
-  height-canceling L_H bound; exact 3-adic conservation law;
-  toll-eliminating two-profile discretization and Evertse-Ferretti
-  Theorem 3.1; separated-scale reverse-diagonal 2-adic determinant lemma;
-  exact s = 2 bound at B_2 = 9/4 (q = 1, 242 types); and deductions of
-  (b), (c1)-(c3), and (d).
+  Self-contained proof of L13627: orbit identities (F1)-(F4), (F6), (F7);
+  anchored crossings at B = 7/4; x >= 1025 floor and height-canceling L_H
+  bound; 3-adic conservation and two-profile discretization via
+  Evertse-Ferretti Theorem 3.1; reverse-diagonal 2-adic determinant lemma;
+  exact s = 2 bound at B_2 = 9/4 (q = 1, 242 types); deductions of (b),
+  (c1)-(c3), and (d); and check of Theorem 3.1 hypotheses (3.1)-(3.10)
+  and its L^infinity norm convention.
 tags: []
-sources: []
+sources:
+  - Evertse and Ferretti, A further improvement of the Quantitative Subspace
+    Theorem, Annals of Mathematics 177 (2013), 513-590, Theorem 3.1
+    (library/evertse_ferretti_2013_quantitative_subspace/theorem_3_1).
 created: 2026-12-07T10:45:41Z
-updated: 2026-12-07T10:45:41Z
+updated: 2026-12-09T06:54:00Z
 ---
 
 # theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_proof
@@ -317,11 +320,24 @@ $$
 Rescaling $d'_{k,v} := \kappa d_{k,v}$ with the type-fixed factor
 $\kappa := (s + \varepsilon)/(-\sum_{v,k} d_{k,v}) \in (0, 1)$ gives a
 fixed system with $\sum_{v,k} d'_{k,v} = -(s + \varepsilon)$ satisfying
-every hypothesis (3.1)-(3.9) of Evertse and Ferretti (2013), Theorem 3.1
+every hypothesis `(3.1)–(3.9)` of
+[[../library/evertse_ferretti_2013_quantitative_subspace/theorem_3_1|Evertse and Ferretti (2013), Theorem 3.1]]
 ($K = \mathbb{Q}$, $S = \{\infty, 2, 3\}$, $n = s \ge 2$, rank $s$ with
 $A_v = 1$, $H^* = D = 1$, $R = s + 1$, $\varepsilon = 37/10000$, and
-height cutoff $H \ge s^{s/\varepsilon}$). Types not realized by any
-eligible crossing contribute $0$ crossings and $0$ subspaces.
+height cutoff $H \ge s^{s/\varepsilon}$ under the theorem's $L^\infty$
+sup-norm convention; verified item by item in Section 6 below). Define
+the Theorem 3.1 subspace count at $n = s$, $R = s + 1$, $D = 1$ (with
+$2^{2s} = 4^s$ and natural logarithms):
+
+$$
+N_{\mathrm{EF}}(s, \varepsilon)
+:= 10^9 \cdot 4^s \cdot s^{14} \cdot \varepsilon^{-3}
+\ln\bigl(3\varepsilon^{-1}(s + 1)\bigr)
+\ln\bigl(\varepsilon^{-1}\ln(3(s + 1))\bigr).
+$$
+
+Types not realized by any eligible crossing contribute $0$ crossings and
+$0$ subspaces.
 
 The number of monotone sequences $(a_k)$ and $(b_k)$ is at most
 $\binom{\lfloor \rho s \rfloor + s - 2}{s - 2}\binom{\lfloor \rho s \rfloor + s - 1}{s - 1} \le \binom{\lfloor \rho s \rfloor + s}{s}^2$.
@@ -383,8 +399,9 @@ establishing **(a1)**.
 $T(x) = (3x + 1)/2 \le 2x$ ($b_e = 1$) gives
 $L_{H,\mathrm{hi}}(1)\cdot \frac{7}{4} < 4.87$ and $C(1) < 5.59$; setting
 $q(r) := \lceil \log_{7/4}(195000(r + 1)^3) \rceil \le 10(r + 1)$ still
-satisfies $\ln(\text{pref\_const}) < 98$ and $2 C(1) + 1 < 13$, leaving
-$T(\delta)$ unchanged.
+satisfies $\ln(\text{pref\_const}) < 98$ and $2 C(1) + 1 < 13$, with
+$r \ge 367 > 100$ in Section 5 (so $r + 1 \le 1.01 r$ and `(T1)` remain
+valid), leaving $T(\delta)$ unchanged.
 
 ## 4. Exact $s = 2$, $q = 1$, 2D-grid bound at $B_2 = 9/4$
 
@@ -422,17 +439,23 @@ $Z_0 + Z_1 = 2^N a_1$ ($N = g_0 + d_1$). Then:
   so $u_{0,2} < 1.005$. Discretizing the two nonzero exponents
   $(u_{0,2}, u_{k,3}) \in [0, 1.005] \times [0, 1]$ on step $1/10$
   ($11 \times 11$ grid $\times 2$ choices of $k \in \{0, 1\} = 242$
-  fixed types) and setting
-  $d_{1,\infty} := -(2 + 1/2) - d_{0,2} - d_{k,3} \le -1/2 < 0$
-  satisfies
-  $u_{1,\infty} > 2.71729 - (u_{0,2} + u_{k,3}) > 2.51729 + d_{0,2} + d_{k,3} > -d_{1,\infty}$.
+  fixed types) and applying Theorem 3.1 only to **realized** types
+  (unrealized grid pairs contribute $0$ crossings and $0$ subspaces),
+  setting
+  $d_{1,\infty} := -(2 + 1/2) - d_{0,2} - d_{k,3}$ gives
+  $u_{1,\infty} > 2.71729 - (u_{0,2} + u_{k,3}) > 2.51729 + d_{0,2} + d_{k,3} > -d_{1,\infty}$;
+  since every realized crossing satisfies $0 < u_{1,\infty} = \log_H(Z_0/Z_1) \le 1$,
+  every realized type satisfies $-1 < d_{1,\infty} \le -1/2 < 0$ and all
+  hypotheses `(3.1)–(3.9)` of Theorem 3.1 (Section 6).
 - For any two eligible scales $j_1 < j_2$, $U_{j_2} \ge \frac{9}{4} U_{j_1}$
   gives
   $N^{(2)} \ge d_1^{(2)} > 1.1368 \cdot 2.25 U_{j_1} > 2.55 U_{j_1} > \theta U_{j_1} + 1 > N^{(1)}$,
   so
   $\det \binom{Z_0^{(1)}\;\; Z_0^{(1)}+Z_1^{(1)}}{Z_0^{(2)}\;\; Z_0^{(2)}+Z_1^{(2)}} \equiv 2^{N^{(1)}}(\text{odd}) \pmod{2^{N^{(1)}+1}} \ne 0$:
   no two eligible crossings lie in the same proper subspace of
-  $\mathbb{Q}^2$ ($q = 1$). Hence
+  $\mathbb{Q}^2$ ($q = 1$). Evaluating
+  $N_{\mathrm{EF}}(2, 1/2) = 10^9 \cdot 4^2 \cdot 2^{14} \cdot 2^3 \ln(18)\ln(2\ln 9) = 10^9 \cdot 2^{21} \ln(18)\ln(2\ln 9)$
+  gives
   $F_{9/4}(1) \le 7 + 242 N_{\mathrm{EF}}(2, 1/2) < 2.18 \times 10^{18}$,
   establishing **(a2)**.
 
@@ -539,3 +562,84 @@ $$
   Letting $\delta \to 0^+$ yields
   $\liminf_{t \to \infty} \frac{E_t}{\ln t \ln\ln t} \ge \frac{1}{C} > 0.18507$.
   $\square$
+
+## 6. Evertse–Ferretti (2013), Theorem 3.1: hypotheses `(3.1)–(3.10)` and norm convention
+
+Sections 3 and 4 consume Theorem 3.1 (displays `(3.1)–(3.10)`, journal
+pp. 523–524) of
+[[../library/evertse_ferretti_2013_quantitative_subspace/theorem_3_1|Evertse and Ferretti (2013)]]
+(held in the library at read status *claims checked; proof not
+verified*), using the exact height and norm conventions recorded on
+[[../library/evertse_ferretti_2013_quantitative_subspace/definitions|its definitions page]].
+
+**Norm and height convention ($L^\infty$, not $L^2$).** Theorem 3.1 is
+stated with the **sup-norm ($L^\infty$)** at every place $v \in S$,
+$\|x\|_v = \max_j \|x_j\|_v$, the absolute projective **sup-norm**
+height $H(x) = \prod_{w \in M_E} \max_j \|x_j\|_w$, and the
+inhomogeneous **sup-norm** coefficient height
+$H^*(L) = H(1, \alpha_1, \dots, \alpha_n)$ for
+$L = \sum_{j=1}^n \alpha_j X_j$. For a nonzero integer vector
+$Z \in \mathbb{Z}^s$ with coordinate gcd $g = \gcd(Z_0, \dots, Z_{s-1})$,
+this gives $H(Z) = \|Z\|_\infty / g = \max_k |Z_k| / g$ identically,
+matching Section 2's $H$. Evertse and Ferretti define the Euclidean
+($L^2$) height $H_2$ separately in Section 6 for subspaces, not in
+Theorem 3.1. Consequently, an $L^2$-norm test vector such as the
+primitive pair $(Z_0, Z_1) = (901, 635)$ ($Z_0 + Z_1 = 3 \cdot 2^9$)
+does not violate Theorem 3.1 or Section 4: under Theorem 3.1's actual
+$L^\infty$ convention, $H^*(X_0 + X_1) = H(1, 1, 1) = 1$,
+$H(Z) = \max(901, 635) = 901$, $|F_{0,2}(Z)|_2 / \|Z\|_2 = 2^{-9}$, and
+$901^9 < 2^{90}$ holds (giving $2^{-9} \le H(Z)^{-9/10}$); the
+inequality $(901^2 + 635^2)^9 > 2^{180}$ applies only to the Euclidean
+height $H_2(Z)$, which is not the height in Theorem 3.1.
+
+**Item-by-item check of `(3.1)–(3.10)` (Sections 3 and 4).**
+
+- **Field and Galois group.** $K = \mathbb{Q}$. The normalized absolute
+  values on $\mathbb{Q}$ are $|\cdot|_\infty$ and $|\cdot|_p$. Since
+  $Z \in \mathbb{Q}^s$, $G_{\mathbb{Q}}$ acts trivially on $Z$ and the
+  Galois maximum $\max_{\sigma \in G_{\mathbb{Q}}}$ in `(3.7)` equals
+  the value at $Z$ itself.
+- **Dimension and places.** $n = s \ge 2$ (Section 3: $2 \le s \le r+1$;
+  Section 4: $s = 2$) and $S = \{\infty, 2, 3\} \subset M_{\mathbb{Q}}$
+  finite.
+- **Rank-$s$ forms, `(3.1)`.** At $v \in \{\infty, 3\}$, the $s$ forms
+  $(X_0, \dots, X_{s-1})$ are the coordinate basis; at $v = 2$, the $s$
+  forms $(\sum_{j=0}^{s-1} X_j, X_1, \dots, X_{s-1})$ have an
+  upper-triangular coefficient matrix with $1$'s on the diagonal. All
+  three tuples have rank $s$.
+- **Coefficient heights and degrees, `(3.2)`.** Every coefficient lies
+  in $\{0, 1\} \subset \mathbb{Q}$. Under the sup-norm definition
+  $H^*(L) = H(1, \alpha_1, \dots, \alpha_s)$, every form satisfies
+  $H^*(F_{k,v}) = 1$ (including $H^*(F_{0,2}) = H(1, 1, \dots, 1) = 1$)
+  and $[\mathbb{Q}(F_{k,v}):\mathbb{Q}] = 1$, so $H^* = 1$ and $D = 1$.
+- **Number of distinct forms, `(3.3)`.** The union across $v \in S$ is
+  $\{X_0, \dots, X_{s-1}, \sum_{j=0}^{s-1} X_j\}$, of cardinality
+  $s + 1$, so $R = s + 1$.
+- **Exponents, `(3.4)–(3.5)`.** For every realized type, all exponents
+  are nonpositive and fixed by the type alone (independent of $Z$), with
+  $\sum_{v,k} d'_{k,v} = -(s + \varepsilon)$ at
+  $\varepsilon = 37/10000 \in (0, 1]$ in Section 3 and
+  $\sum_{v,k} d_{k,v} = -(2 + \varepsilon_2)$ at
+  $\varepsilon_2 = 1/2 \in (0, 1]$ in Section 4.
+- **Determinants, `(3.6)`.** Each $s \times s$ coefficient matrix has
+  determinant $+1$, so $A_v = \|\det(F_{0,v}, \dots, F_{s-1,v})\|_v^{1/s} = 1$
+  for every $v \in S$.
+- **System inequalities, `(3.7)–(3.8)`.** For every nonzero crossing
+  vector $Z$ belonging to a realized type,
+  $\|F_{k,v}(Z)\|_v / \|Z\|_v = H(Z)^{-u_{k,v}} \le H(Z)^{d'_{k,v}} = A_v H(Z)^{d'_{k,v}}$
+  in Section 3 (and with $d_{k,v}$ in Section 4), using the theorem's
+  $L^\infty$ norm $\|Z\|_v = \max_k |Z_k|_v$ and sup height $H(Z)$.
+- **Height cutoff, `(3.9)`.**
+  $C_1 = \max\{(H^*)^{1/(3RD)}, n^{n/\varepsilon}\} = \max\{1, s^{s/\varepsilon}\} = s^{s/\varepsilon}$.
+  Section 2 certifies $H(Z) \ge s^{s/\varepsilon}$ for every eligible
+  scale $U \ge 10^6(r + 1)^3$ ($\varepsilon = 37/10000$); Section 4
+  certifies $H(Z) > 2^{226} > 16 = 2^{2/(1/2)}$ for every eligible scale
+  $U \ge 200$ ($s = 2, \varepsilon_2 = 1/2$).
+- **Subspace count, `(3.10)`.** Theorem 3.1 bounds the number of proper
+  $\overline{\mathbb{Q}}$-linear subspaces (all defined over
+  $\mathbb{Q}$) covering the solutions above $C_1$ by
+  $10^9 \cdot 2^{2n} n^{14} \varepsilon^{-3} \ln(3\varepsilon^{-1} R D) \ln(\varepsilon^{-1} \ln(3 R D))$
+  (natural logarithms). Substituting $n = s$, $R = s + 1$, $D = 1$, and
+  $2^{2s} = 4^s$ yields $N_{\mathrm{EF}}(s, \varepsilon)$ identically in
+  Section 3 and $N_{\mathrm{EF}}(2, 1/2) = 10^9 \cdot 2^{21} \ln(18)\ln(2\ln 9)$
+  in Section 4.

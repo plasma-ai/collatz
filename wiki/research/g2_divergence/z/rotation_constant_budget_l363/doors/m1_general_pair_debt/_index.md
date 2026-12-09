@@ -1,20 +1,18 @@
 ---
 name: research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt
 desc: |
-  The M1 leg of the composed closure: the general-consecutive-pair
-  zero-window, demand, and membership lemmas the canonical-core
-  closure still assumes. Verification debt, not open mathematics, on
-  the certified ladder -- the proofs are filed at sibling claim L441
-  (the lock's partial closing theorem) for its ten certified
-  convergents, author-recorded at tier 0, so the door's
-  verified-grade condition is not yet met; the canonical-core
-  composed closure still owes that grade and its statement of record
-  before it sheds its last hypothesis.
+  M1 leg of composed closure: general-consecutive-pair zero-window,
+  demand, and membership lemmas assumed by canonical-core closure.
+  Verification debt, not open math, on the certified ladder -- proofs live
+  at sibling claim L441 (partial closing theorem) for its ten certified
+  convergents, author-recorded at tier 0, leaving verified-grade unmet;
+  canonical-core composed closure still owes that grade and its statement
+  of record to shed its last hypothesis.
 tags: []
 sources: []
 status: open
 created: 2026-07-24T00:35:00Z
-updated: 2026-10-07T22:34:36Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt

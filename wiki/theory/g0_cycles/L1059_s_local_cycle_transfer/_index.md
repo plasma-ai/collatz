@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T18:42:40Z
-updated: 2026-10-24T18:42:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1059_s_local_cycle_transfer
@@ -60,3 +60,7 @@ sign and multiplier controls. The
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|uniform
 cycle sketch]] retains the distinction between this algebraic restriction
 and an operation on one hypothetical integer cycle.
+
+## Roadmap
+
+The stated affine and polynomial transfer criteria and obstructions are closed at author standing (tier 0; no independent review or Lean formalization). An integer-only operation exploiting additional divisibility or conditional branching in [[research/g0_cycles/uniform_gcd_cycle_exclusion/signed_carry_residuals|the uniform cycle sketch]] remains open.

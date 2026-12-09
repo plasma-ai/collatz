@@ -4,7 +4,7 @@ desc: "Proof of L8993."
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-28T02:25:59Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L8993_reinjected_finite_orbit_census/_proof
@@ -20,7 +20,7 @@ bounds their number by
     50^50 < 2^48 * 19^19 * 31^31.
 
 The length-k parity bijection counts at most this many exceptional
-starts in {1,...,2^k}. For a nonexceptional start n<=2^k, the
+starts in {1,...,2^k}. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) For a nonexceptional start n<=2^k, the
 elementary affine estimate is T^k(n)<2*3^(31k/50): its homogeneous
 part is at most 3^o, and all odd injections contribute at most
 (3/2)^o-1. Nonterminal starts inject into their distinct time-k

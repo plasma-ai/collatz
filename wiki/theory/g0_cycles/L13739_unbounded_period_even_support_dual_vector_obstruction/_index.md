@@ -72,10 +72,10 @@ statement: |
   admits a partition into h >= 2 positive-conductor blocks.
   [map: shortcut T]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-12-09T02:25:31Z
-updated: 2026-12-09T02:25:31Z
+updated: 2026-12-09T08:21:24Z
 ---
 
 # theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction
@@ -218,13 +218,56 @@ and the reduced-cell denominator spine.
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. No independent review record is
-filed under the verification contract, and no Lean declaration covers this
-claim.
+**Proved, tier 1.** Unconditional (effective for Clauses `(a2)`, `(b1)`, `(b2)`
+and asymptotic for Clause `(a1)`), with zero corpus dependencies
+(`depends_on: []`) and no Lean declaration. On 2026-12-09 a fresh-context
+independent reviewer (`Gemini 4 Neon (XHigh)`), distinct from the author and
+given the assignment, review contract, and frozen extraction (frozen
+`2026-12-09T07:01:31Z`), was charged to refute this claim and returned the
+verdict **refutation-failed** (with non-blocking findings `F1`–`F4`). A
+separate fresh-context independent grader (`Gemini 4 Neon (XHigh)`), distinct
+from both the author and the reviewer, graded the report **pass**, accepted the
+verdict **refutation-failed**, and ruled tier 1 warranted as of 2026-12-09 with
+zero subject-byte patches required.
+[[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/evidence/verify/refutation_review/_index|The filed record]]
+holds the report, the grade, and both pure-stdlib exact-arithmetic verification
+programs (`independent_check.py` and `grader_check.py`), with the frozen
+extraction preserved under `evidence/assets/refutation_review/`.
+
+**Exposure disclosure (`F1`) and materiality ruling.** The reviewer's frozen
+extraction supplied `subject/_index.md` as the unstripped card file (retaining
+`status: proved`, `tier: 0`, `## Standing`, and `## Roadmap`) rather than a
+stripped `statement.md` extract, and the reviewer read cited corpus cards
+(`L13578`, `L116`, `L13570`, `L13577`, `L13715`, `L13628`, and lines 1–120 of
+`wiki/theory/g0_cycles/_index.md`) read-only solely to confirm the corpus
+definition of `(V2)` and verify that none were load-bearing premises. Under
+`docs/verification.md`'s content test, the independent grader explicitly ruled
+this exposure **immaterial (non-material)**: the retained lines carried no
+prior review verdict or private advocacy, nothing load-bearing in the report
+relied on excluded prose, and the adversarial attacks and disjoint checks were
+unaffected.
 
 **Dependency roles.** None; the proof on [the proof page](_proof.md) is
 completely self-contained (elementary continued fractions, $2$-adic backward
-recurrence, binomial mode, and exact modular arithmetic).
+recurrence, binomial mode, and exact modular arithmetic). Condition `(V2)`
+($x + 1 \ge 2^{v_2(x + 1)}$ at every cycle point) is purely definitional corpus
+terminology verified directly in `_proof.md` without consuming any unproved
+assertion of `L13578`.
+
+**What the tier does not cover.** The tier covers Clauses `(a1)`, `(a2)`,
+`(b1)`, and `(b2)` as frozen on `2026-12-09T07:01:31Z`, together with
+`_proof.md` and `evidence/{_index.md, main.py}`. It does not cover signed dual
+vectors of unbounded support, arithmetic properties specific to integer orbits
+($q = 1$), exclusion of nontrivial cycles (`L526`), or the standing of
+contextually mentioned corpus cards (`L13570`, `L13577`, `L13578`, `L13715`,
+`L13628`, `L526`).
+
+**Where the text differs from the reviewed text.** None of the reviewed
+mathematical or computational files (`statement:`, `## Statement`, `_proof.md`,
+`evidence/main.py`, and the prose of `evidence/_index.md`) changed from the
+frozen text of `2026-12-09T07:01:31Z`; only this card's `tier`, `## Standing`,
+and `## Roadmap` were updated for tier-1 filing (and the generated `verify/`
+index row was added to `evidence/_index.md`).
 
 ## How to verify
 
@@ -241,8 +284,9 @@ integers and certified `flint.arb` arithmetic.
 
 ## Roadmap
 
-- [ ] File an independent fresh-context review under `docs/verification.md` to
-  promote to tier 1 (zero unreviewed dependencies).
+No mathematical gap is known in the proof as written, and the tier-1 refutation
+review found none.
+
 - [ ] Identify an arithmetic property specific to integer orbits ($q = 1$)
   that separates them from primitive `(V2)` words with $q \ge \sqrt{D}$ and
   exponential height $H$, toward

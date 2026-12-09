@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:47:30Z
-updated: 2026-10-08T00:02:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence/evidence
@@ -26,4 +26,4 @@ the record of L25's tier-1 standing.
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact-integer checks of L25: step-fusing identities, the induction micro-claim exhaustively up to 200,000 (20,000 with `--quick`), and three-way reach-1 agreement across C, T, and Syr. From the repository root, run `uv run --no-sync python wiki/theory/spine_potential/L25_reaching_one_equivalence/evidence/main.py` (about 4 s full, under a second `--quick`); exit 0 = green.

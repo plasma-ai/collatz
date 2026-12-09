@@ -1,20 +1,18 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence
 desc: |
-  Open lead: Lemma ST has no statement anywhere in the corpus —
-  L536(vi) is a one-sentence charge quote whose own fences decline
-  g*'s definition, the source door never names ST, and the two G3
-  door generations attribute the lemma to two different filed
-  packages (L536 vs L538). The G3 scope question is therefore a
-  missing-statement gap, not a reading act; the import verdict lead
-  finds no source statement to import, so its resolution is a mint
-  (state and prove ST on the census class, quantifier explicit).
+  Open lead: Lemma ST has no corpus statement -- L536(vi) gives a
+  one-sentence charge quote declining g*'s definition, the source door
+  never names ST, and the two G3 door generations attribute it to
+  different packages (L536 vs L538). Thus G3 is a missing-statement gap,
+  not a reading act; with no source statement to import, resolution
+  requires minting ST on the census class with explicit quantifiers.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T22:32:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_statement_absence

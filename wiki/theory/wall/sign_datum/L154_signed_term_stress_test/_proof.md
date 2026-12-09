@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:07:18Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of L154 (stress-test verdict)
@@ -85,7 +85,7 @@ x_N' - x_N = 3^{a_N} (x_0' - x_0)/2^N = 2 * 3^{a_N} t -- even, so
 parity N agrees too: the additive term cancels in the difference
 and the step is eps-free. Surjectivity: the two lifts of a class
 mod 2^N differ at x_N by the odd number 3^{a_N}, so both parity
-continuations are realized. Base: both parities occur mod 2. The
+continuations are realized. Base: both parities occur mod 2. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The
 run/gap dictionary at eps = -1 mirrors the eps = +1 one under
 x -> -x (for odd x, T_{-1}(x) - 1 = 3(x - 1)/2, so runs read
 v_2(z - 1) and gaps v_2(3^k u + 1)). QED

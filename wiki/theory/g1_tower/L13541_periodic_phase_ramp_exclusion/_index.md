@@ -1,18 +1,13 @@
 ---
 name: theory/g1_tower/L13541_periodic_phase_ramp_exclusion
 desc: |
-  No positive integer follows a ramp with run lengths 4j + 5 + b_j and
-  single even steps when the bits b_j have period one, two or three,
-  with a bound of order k^2 bits for a start that follows k runs, for
-  every phase. The same for a family with free choices: 001 or 011 on
-  each triple of indices, with 001 forced on a window at every scale;
-  it has exponentially many prefixes and one constant. And for a class
-  of bits that are not eventually periodic and have linearly many
-  factors: the alternating phase, reversed at one place in every
-  scale 4^m. The proof is the determinant of L13539 on the grid
-  i + hj, with a larger common power of the variable, used also on a
-  window in the middle of a word. At period four the same bound is
-  negative.
+  No positive integer follows a ramp with run lengths 4j + 5 + b_j and single
+  even steps when b_j has period 1, 2, or 3, with order-k^2 bit floor after k
+  runs for every phase. Extends to an exponentially branching family (001/011
+  triples with 001 forced on one window per scale) and a
+  non-eventually-periodic linear-complexity alternating phase reversed once
+  per scale 4^m, via L13539's determinant on grid i + hj (usable on interior
+  windows). At period 4 the bound turns negative.
 tags: []
 sources: []
 id: L13541
@@ -77,7 +72,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-02T13:20:00Z
-updated: 2026-12-04T02:03:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13541_periodic_phase_ramp_exclusion

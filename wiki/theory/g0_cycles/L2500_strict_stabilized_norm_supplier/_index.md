@@ -12,7 +12,7 @@ statement: >-
 status: open
 depends_on: [L2495]
 created: 2026-10-27T15:00:00Z
-updated: 2026-10-27T15:04:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2500_strict_stabilized_norm_supplier
@@ -43,3 +43,8 @@ certificate merely equals gcd(D,N), would not settle that gap.
 The [[research/g0_cycles/shared_integer_values/balanced_returns/evidence/_index|exact evidence contract]] describes the
 retained witnesses and finite checks. Computation does not prove
 an unstated uniform supplier.
+
+## Roadmap
+
+- [ ] Prove the strict stabilized-norm bound on primitive minimum-three integer unit sources (excluding the full-divisor unit-entry case), or refute it.
+- [ ] Pair a proof with [[theory/g0_cycles/L2495_anchored_stabilized_norm_consumer/_index|the L2495 consumer]] or the alternative literal-return route in [[research/g0_cycles/shared_integer_values/balanced_returns/_index|the balanced-returns sketch]] toward [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].

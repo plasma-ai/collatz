@@ -276,7 +276,7 @@ def main() -> int:
                 terras &= mass.a <= 2 ** (1 - depth) <= mass.b
                 continue
             scaled = mass * 2 ** (depth - 1)
-            below_fair &= scaled.a > 0.98 and scaled.b < 1
+            below_fair &= scaled.a > (iv.mpf(49) / 50).b and scaled.b < 1
             least = min(least, float(scaled.a))
             rhs = z**2 * iv.exp(h * (length + depth) * iv.log(2)) * mass
             for top in (2**length, 3 * 2 ** (length - 1), 2 ** (length + 1) - 1):
@@ -303,7 +303,7 @@ def main() -> int:
     checks.check(
         'CONTROL 2^(M-L) Psi(L, M) exceeds 2.2 at L = 9, M = 36: the deficit is '
         'not a law at long horizons',
-        long_ratio.a > 2.2,
+        long_ratio.a > (iv.mpf(11) / 5).b,
     )
 
     # Part 4: Fourier coefficients of mu_theta, duality and resonances

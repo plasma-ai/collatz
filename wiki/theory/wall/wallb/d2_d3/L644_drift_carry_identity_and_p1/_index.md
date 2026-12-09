@@ -1,14 +1,13 @@
 ---
 name: theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
 desc: |
-  L644 (the drift/carry defect identity and the P+ arm): eta_j =
-  zeta_j - zeta'_j 2^(-e_j) exactly, so eta_j < zeta_j on every
-  agreed itinerary (I); every positive-margin event must spend the
-  companion's 2l-bit lead first (P1), forcing S_j >= 2l (C1); the
-  H2-conditional epoch corridor for in-window l=1 events (K);
-  addenda: the offset is the log-ratio of 3^(j+1)/h (L, a division
-  of the door's published identity), valuation-1 run rigidity (V),
-  the valuation budget (B). Candidate proof, tier 0. Map: T, q = 3.
+  L644 (drift/carry defect identity and P+ arm): exact identity eta_j =
+  zeta_j - zeta'_j 2^(-e_j) gives eta_j < zeta_j on every agreed itinerary (I); every
+  positive-margin event spends the companion's 2l-bit lead first (P1), forcing
+  S_j >= 2l (C1); H2-conditional epoch corridor for in-window l = 1 events
+  (K); plus addenda for offset = log-ratio of 3^(j+1)/h (L), valuation-1 run
+  rigidity (V), and valuation budget (B). Candidate proof, tier 0. Map: T, q =
+  3.
 tags: []
 sources: []
 id: L644
@@ -125,7 +124,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-10-07T21:01:36Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -207,15 +206,12 @@ sqrt-composition fence; the negative-margin arm of (L) keeps
 |m_j| < eta_j < zeta_j at the FIRST event on the strength of T3
 and (I) as already filed.
 
-**Grading note (statement-strength audit of record).** Two
-thresholds in the source draft of (K) were found stronger than the
-argument forces and are weakened in the statement: the second
-display (now 2j >= b + d_j - 2; D_j <= j with the ledger forces
-exactly this, and the draft's "2j >= b + 2 - d_j" coincides with it
-only at d_j = 2), and the density floor (now carries its exact
--(2 - log2 3)/j boundary term). (L)'s uniform bound
-"|delta| < 2 zeta_j/(3*2^t)" was likewise unproved on the m > 0 arm
-as drafted and is replaced by the per-arm bounds displayed.
+**Statement-strength note.** In (K), D_j <= j with the ledger forces
+the second display 2j >= b + d_j - 2 (rather than 2j >= b + 2 - d_j,
+which coincides with it only at d_j = 2), and the density floor carries
+the exact -(2 - log2 3)/j boundary term. In (L), the uniform bound
+"|delta| < 2 zeta_j/(3*2^t)" does not extend to the m > 0 arm, so the
+statement gives the per-arm bounds displayed.
 
 **Wall-custody pricing.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,

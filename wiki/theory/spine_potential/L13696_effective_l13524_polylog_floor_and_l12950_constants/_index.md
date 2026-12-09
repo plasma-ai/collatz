@@ -1,14 +1,13 @@
 ---
 name: theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants
 desc: |
-  Conditional on provisional Alpoge statement L13653, slashes the L13524(d)
-  polylogarithmic floor exponent c_A by more than 35.9% to
-  (A + 2) / eta_nu = 12.793541...(A + 2) with zero +1 additive bit loss and
-  a 100% effective constant, derives a > 2.80x sharper Stieltjes reciprocal
-  tail and explicit N^(13/12) threshold for L13632, gives orbit-independent
-  explicit constants for L12950 (both unconditional and conditional),
-  parameterizes L13495 by its H1-modulus c_r, and completes a 15-card
-  effective-upgrade sweep audit.
+  Conditional on provisional Alpoge statement L13653: reduces L13524(d)'s
+  polylog floor exponent c_A by > 35.9% to (A+2)/eta_nu = 12.793541...(A+2)
+  with zero +1 bit loss and effective constant; gives a > 2.80x sharper
+  Stieltjes tail and explicit N^(13/12) threshold for L13632; supplies
+  orbit-independent explicit constants for L12950 (unconditional and
+  conditional); parameterizes L13495 by H1-modulus c_r; and completes a
+  15-card effective-upgrade audit.
 tags: []
 sources: []
 id: L13696
@@ -84,7 +83,7 @@ status: proved
 tier: 0
 depends_on: [L118, L328, L6000, L12950, L13495, L13506, L13516, L13522, L13524, L13528, L13533, L13535, L13553, L13555, L13564, L13567, L13580, L13581, L13582, L13609, L13632, L13653, L13677, L13678, L13697]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants

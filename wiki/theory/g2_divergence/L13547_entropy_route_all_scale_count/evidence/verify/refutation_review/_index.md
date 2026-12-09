@@ -1,21 +1,17 @@
 ---
 name: theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13547 as frozen on
-  2026-12-03: the reviewer's report (verdict refutation-failed; seven
-  findings, none a defect of validity, three of them gaps of
-  presentation that the report repairs) with its eight programs, and
-  the separate grader's grade (pass; tier 1 asserted as of 2026-12-03
-  for the implication from the imported statements to the statement,
-  on seven conditions, the first that L13549 stands at tier 1; six
-  corrections to pages word for word and one added certificate line,
-  none in the statement field and none required) with its three
-  programs; both by fresh-context sessions named by role and model;
-  the record L13547's tier 1 cites.
+  Refutation-charge whole-claim review of L13547 as frozen on 2026-12-03, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; seven non-validity findings, three presentation
+  gaps repaired in report) with eight programs, and grader's grade (pass; tier
+  1 asserted as of 2026-12-03 for the implication on seven conditions,
+  starting with L13549 at tier 1; six optional verbatim page corrections + one
+  certificate line) with three programs.
 tags: []
 sources: []
 created: 2026-12-03T04:24:25Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review
@@ -32,21 +28,13 @@ updated: 2026-12-04T02:15:00Z
 
 [[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/first_crossing_model.py|first_crossing_model.py]]: ...
 
-[[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13547, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the proof section by section, a reading of
-the three page images of Lau's print, reruns of the frozen evidence and
-of the reviewer's eight programs from copies shown identical to the
-report's, an exact model of the passage from L13549's clause (a) to
-routing words, the scalar constants recomputed at 60 decimal digits,
-rulings on seven findings with three remarks on the report, and six
-corrections to pages word for word with one added certificate line,
-none of them in the statement field and none required. It names five
-defects of the assignment, each immaterial, and one disclosure of its
-own, with no exposure. Grade pass; accepted verdict refutation-failed;
-tier 1 asserted as of 2026-12-03 for the implication from the imported
-statements to the statement, on the seven conditions it lists, the
-first that L13549 stands at tier 1.
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13547 by a separate fresh-context
+grader: assignment/contract checks (five immaterial defects, one no-exposure
+disclosure), section-by-section proof re-derivation, three Lau print pages,
+reruns of frozen evidence and reviewer's eight programs, L13549(a) routing
+model, 60-digit scalar checks, rulings on seven findings, and six optional
+fixes + one certificate line. Grade pass; verdict refutation-failed; tier 1
+asserted as of 2026-12-03.
 
 [[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/joint_mass_inverse_tree.py|joint_mass_inverse_tree.py]]: ...
 
@@ -54,18 +42,13 @@ first that L13549 stands at tier 1.
 
 [[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/profile_and_startup.py|profile_and_startup.py]]: ...
 
-[[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13547 (the all-scale count
-of the entropy route), examined 2026-12-03 by a fresh-context reviewer
-(Claude Opus 5.5), not the author. Attacks: a sensitivity attack on the
-positive cylinder with the kernel bounds, the seed mass, the profile and
-the start-up sum recomputed by routes of the reviewer's own; the exact
-gates for every generation below 3000; the transport, terminal, census,
-clock and seed steps derived again; and the statements taken from Lau's
-preprint checked against the print, item by item and use by use.
-Findings: seven, none a defect of validity; three are gaps of
-presentation that the report repairs, and one shows that the hypotheses
-on Lau's preprint are stronger than the proof needs. Verdict:
-refutation-failed, on the reading that L13549 holds as stated.
+[[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13547 (entropy-route all-scale
+count), examined 2026-12-03 by a fresh-context non-author reviewer. Attacks:
+independent recomputation of cylinder, kernels, seed mass, profile, and
+start-up sum; exact gates for generations < 3000; re-derivation of
+transport, terminal, census, clock, and seed steps; check of Lau's preprint
+against print. Seven non-validity findings (three presentation gaps fixed).
+Verdict: refutation-failed (given L13549).
 
 [[theory/g2_divergence/L13547_entropy_route_all_scale_count/evidence/verify/refutation_review/routing_translation_model.py|routing_translation_model.py]]: ...
 

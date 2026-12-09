@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb
 desc: |
-  The wallb family: the mixed-scale signed-functional program --
-  order-reading functionals over future 2-adic depth reads at
-  sign-dependent shift sets, built to escape the kills binding
-  fixed-finite-atom certificates. Its strata record the candidates
-  admitted through the kill-first bar and their verdicts (d1, the engine
-  on R_A1 = log2 x + (5/24) D3(x); d2_d3 and d4_d5, closed, door 2's
-  horizon kill conditionally on H_Fa and its c = 2 line parked) and, in
-  connector, excursion, and value_law, the anchored theorem chain and
-  INTO-1 census laws.
+  The wallb family: mixed-scale signed-functional program -- order-reading
+  functionals over future 2-adic depth reads at sign-dependent shift sets,
+  built to escape fixed-finite-atom kills. Strata record candidates
+  admitted through the kill-first bar and verdicts (d1, engine on R_A1 =
+  log2 x + (5/24) D3(x); d2_d3 and d4_d5 closed, door 2 horizon kill
+  conditional on H_Fa, c = 2 line parked) plus anchored theorem chain and
+  INTO-1 census laws in connector, excursion, and value_law.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:38:01Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb
@@ -37,27 +35,21 @@ with the supercritical sign theorem and the continued-fraction ladder
 of defect floors, the run, dip, and flat-return ledgers, and the
 end-to-end map. Its live face is the checkpoint-depth tower.
 
-[[research/wall/wallb/d2_d3/_index|d2_d3/]]: The d2_d3 strata of wallb, two closed doors. Door 2 asked whether a
-window length growing with the start defeats the fixed-template
-no-decrease kill; across its registered shapes it does not (the
-four-family Farkas closure below the natural scale, the shallow-chain
-kill at it, conditional on the chain-supply hypothesis H_Fa, the
-beyond-horizon vacuity above it, parked rather than killed, entry
-blindness). Door 3 asked whether vanishing or shaped decrease
-schedules reopen the class; at K >= 2 they do not (the
-schedule-uniform kill, the threshold table). The chain ledger
-survives as a kill mechanism.
+[[research/wall/wallb/d2_d3/_index|d2_d3/]]: The d2_d3 strata of wallb, two closed doors. Door 2 asked if
+start-growing window lengths defeat fixed-template no-decrease kills;
+across registered shapes they do not (four-family Farkas closure below
+natural scale, shallow-chain kill at it conditional on H_Fa, parked
+beyond-horizon vacuity above it, entry blindness). Door 3 asked if
+vanishing or shaped decrease schedules reopen the class; at K >= 2 they
+do not (schedule-uniform kill, threshold table). Chain ledger survives.
 
-[[research/wall/wallb/d4_d5/_index|d4_d5/]]: The d4_d5 strata of wallb, two closed doors. Door 4 asked whether a
-measure-relaxed decrease statement can be the sign-reading wall
-object; every registered shape is sigma-blind or bar-failed (the
-exclusion ledger, the Terras and Tao instruments, valuation windows,
-the affine collapse; L204 and L249 are refuted as stated, L571
-carries s4/s4b, L572 is open, L302 and L303 are stale), and only
-order and positivity structure of the values survives as sign data.
-Door 5 ran the pair-protocol terrain program (completion criterion,
-Wieferich collapse, anchor product law, F1-F3 bar verdicts) to the
-flip-atom face obituary.
+[[research/wall/wallb/d4_d5/_index|d4_d5/]]: The d4_d5 strata of wallb, two closed doors. Door 4 tested whether a
+measure-relaxed decrease statement is the sign-reading wall object;
+every registered shape is sigma-blind or bar-failed (exclusion ledger,
+Terras/Tao tools, valuation windows, affine collapse; L204/L249 refuted,
+L571 holds s4/s4b, L572 open, L302/L303 stale), leaving only value
+order/positivity as sign data. Door 5 ran pair-protocol terrain
+(completion, Wieferich, anchor product, F1-F3) to flip-atom obituary.
 
 [[research/wall/wallb/excursion/_index|excursion/]]: The excursion stratum of wallb: INTO-1 chains factored at the anchor
 -- in orbit order every INTO-1 chain is an off-anchor excursion then
@@ -67,14 +59,13 @@ this exact, the excursion ledger certifies it window by window, the
 floor law breaks at l = 22 by an exact contracting-ray mechanism, and
 the consumption battery tests which sign reads consume the datum.
 
-[[research/wall/wallb/value_law/_index|value_law/]]: The value_law stratum of wallb: exact laws for the census minima
-mu_c(r, E) of the anchored chain tables -- the margin-Collatz anchor
-law and its three-way comparison, the mu-equality locus of the
-trailing-one ladder, letter-residue shift invariance and its V-table
-period, and the spine-growth skeleton governing the census failure
-frontier. Open: the structure of the equality locus past its proved
-criterion (a slack-threshold law, eventual periodicity of the tail)
-and the mechanism behind spine-growth increments.
+[[research/wall/wallb/value_law/_index|value_law/]]: The value_law stratum of wallb: exact laws for census minima mu_c(r, E)
+of anchored chain tables -- margin-Collatz anchor law and three-way
+comparison, mu-equality locus of trailing-one ladder, letter-residue
+shift invariance and V-table period, and spine-growth skeleton governing
+census failure frontier. Open: equality-locus structure past proved
+criterion (slack-threshold law, eventual tail periodicity) and mechanism
+behind spine-growth increments.
 
 ***
 

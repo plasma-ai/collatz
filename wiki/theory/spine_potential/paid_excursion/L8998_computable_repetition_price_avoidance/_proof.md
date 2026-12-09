@@ -4,7 +4,7 @@ desc: "Proof of L8998."
 tags: []
 sources: []
 created: 2026-10-28T04:56:08Z
-updated: 2026-10-28T04:56:08Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L8998_computable_repetition_price_avoidance/_proof
@@ -41,7 +41,7 @@ eventual period, enlarged to a long multiple and repeated sufficiently,
 would give a forbidden event, so the code is not eventually periodic.
 
 Finite parity coding is a compatible bijection on residues modulo 2^u:
-each next source bit flips the next parity. Thus the computable code has
+each next source bit flips the next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus the computable code has
 a unique computable 2-adic source. This does not make it an ordinary integer.
 For any code made of these blocks, o_N>=3N/4-1/4 and every complete
 block multiplies lambda by 27/16. For N>=768, avoidance gives L<7N/6,

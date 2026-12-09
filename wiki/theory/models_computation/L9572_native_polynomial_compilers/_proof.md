@@ -4,7 +4,7 @@ desc: "Universal integer polynomial compilers into all native seven-step/five-od
 tags: []
 sources: []
 created: 2026-10-28T20:18:16Z
-updated: 2026-10-28T20:18:16Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/L9572_native_polynomial_compilers/_proof
@@ -20,7 +20,7 @@ For a fixed word of n shortcut steps, integrality of its composed endpoint
 (3^k x+B)/2^n is equivalent to all its intermediate parity guards.
 Indeed the word has a unique source residue modulo 2^n: reduce the
 endpoint congruence modulo two to recover the first parity, then
-divide the first affine step and repeat. This justifies using exact
+divide the first affine step and repeat. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) This justifies using exact
 offsets to recognize native words throughout the proof.
 
 ## A comparison orbit

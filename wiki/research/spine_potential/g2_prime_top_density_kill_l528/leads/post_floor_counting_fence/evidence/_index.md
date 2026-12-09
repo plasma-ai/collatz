@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/evidence
@@ -31,5 +31,5 @@ word_fence.py builds the schedule family and measures its post-FLOOR
 laws; cocycle_collapse.py proves the cocycle subsumption on cylinder
 realizers; main.py gates the fence legs at the three horizons plus
 the negative control. Committed outputs carry zero evidentiary
-weight; re-run `python3 main.py` and `python3 cocycle_collapse.py`
+weight; re-run `uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/evidence/main.py` and `python3 cocycle_collapse.py`
 and require exit 0 on both.

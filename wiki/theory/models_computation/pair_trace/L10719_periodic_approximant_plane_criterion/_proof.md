@@ -4,7 +4,7 @@ desc: "A complete two-place determinant bound and connected rational planes give
 tags: []
 sources: []
 created: 2026-10-29T08:20:00Z
-updated: 2026-10-29T08:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L10719_periodic_approximant_plane_criterion/_proof
@@ -35,7 +35,7 @@ $$
 This rational number is integral at two and has the 2-adic parity tape
 $UV^\infty$. Indeed each finite word W determines the unique residue
 $-C_W(3^{o(W)})^{-1}\pmod {2^{|W|}}$; the displayed periodic solution
-has those residues for its repeated prefixes. Agreement through L with
+has those residues for its repeated prefixes. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Agreement through L with
 the actual tape of m therefore gives
 
 $$

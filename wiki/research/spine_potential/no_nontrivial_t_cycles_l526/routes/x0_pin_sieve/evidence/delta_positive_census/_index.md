@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T23:02:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/x0_pin_sieve/evidence/delta_positive_census
@@ -55,3 +55,7 @@ in-window at (5, 4); 7,295,302 valid / 0 in-window at (7, 5));
 `survivors_j5.tsv` and `survivor_structure.json` carry the complete
 control-cell survivor record (`analyze_survivors.py` regenerates the
 structure). Floats never decide.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/realization/level3_density_barrier_l113
 desc: |
-  Research around L113's level-3 density barrier: two open questions.
-  First, re-emit a +1-native level-3 witness at the corrected root
-  size (>= 10748: the emitted root 10059 falls below the corrected
-  sufficient bound, and its original cap argument is refuted), giving
-  the +1 half its first modelhood proof, a second proof of the +1
-  barrier independent of L16 transport. Second, separate levels 2 and
-  3 strictly -- a level-3 floor above log2(191/125), or, for
-  stationary witnesses only, per-schedule lower bounds on rho -- the
-  strict-rise question Remark S leaves open.
+  Two open questions on L113's level-3 density barrier. First, re-emit a
+  +1-native level-3 witness at corrected root size >= 10748 (emitted 10059
+  falls short and its original cap argument is refuted), giving the first
+  +1 modelhood proof independent of L16 transport. Second, strictly
+  separate levels 2 and 3 -- level-3 floor > log2(191/125), or
+  per-schedule rho lower bounds for stationary witnesses -- addressing
+  Remark S's strict-rise question.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113

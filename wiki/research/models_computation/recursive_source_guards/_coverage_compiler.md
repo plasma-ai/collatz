@@ -4,7 +4,7 @@ desc: "Earlier packet coverage, complete odd-companion windows and periodic-exit
 tags: []
 sources: []
 created: 2026-10-27T22:56:33Z
-updated: 2026-10-28T04:57:54Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/models_computation/recursive_source_guards/_coverage_compiler
@@ -155,4 +155,4 @@ unresolved mass. Every finite exceptional parameter remains in the stated
 guards. The original OO entry at n=3 modulo4 fails literally for both
 3x-1 and5x+1, whose four complete positive control cycles keep their mass.
 The open global exhaustion claim has no asserted independent verification
-or referee-confirmed weaker-keystone status.
+or independently confirmed weaker-keystone status.

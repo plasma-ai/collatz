@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/backward_toll_window/evidence
@@ -33,3 +33,7 @@ keying-witness margin calculus with its plateau and drained-spike
 families, the depth-mass keying law on real orbits, and the
 clock-dilution padding word. Each runs stdlib-only and prints its own
 check counts; exit 0 is the only evidentiary state.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

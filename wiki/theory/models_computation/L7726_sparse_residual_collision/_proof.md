@@ -5,7 +5,7 @@ desc: "Author-recorded argument with its exact domain, guards and limitations."
 tags: []
 sources: []
 created: "2026-10-28T00:40:00Z"
-updated: 2026-10-28T00:48:33Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Sparse finite fits fail global unit descent: proof
@@ -82,7 +82,7 @@ For this second array, direct evaluation gives
 native unit source greater than one, and fails exactly 70 of the 191 unit
 sources in the existing literal packet. These finite checks are replayed
 from the arrays, not taken from stored solver output. The two terminal
-rows on the low words 2020 and 2200 are no longer equal; the earlier
-specific residual collision has been repaired, while all-input descent
-has not. This statement is about two explicit tuples, not every tuple in
+rows on the low words 2020 and 2200 are distinct; this second array
+avoids that specific residual collision, while all-input descent remains
+unproved. This statement is about two explicit tuples, not every tuple in
 the template.

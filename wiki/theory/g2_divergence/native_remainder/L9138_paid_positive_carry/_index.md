@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: [L9135]
 created: 2026-10-28T06:43:00Z
-updated: 2026-10-28T07:12:50Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9138 Positive carry with an original-paid comparison constant
@@ -51,3 +51,7 @@ The [[research/g2_native_remainder/evidence/_index|finite evidence]] replays
 the recurrence, switch price and comparison on all prefixes through fourteen
 blocks. The [[research/g2_native_remainder/_index|research sketch]] keeps
 the full-future count estimate and arbitrary-H2 coverage open.
+
+## Roadmap
+
+The stated post-switch carry positivity and original-height comparison are closed at author standing (tier 0; no independent review or Lean formalization). Supplying the full-future count estimate (paying $3^{K_i}$) and arbitrary-H2 coverage in [[research/g2_native_remainder/_index|the native-remainder sketch]] remains open.

@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-28T02:10:00Z
-updated: 2026-10-28T02:10:00Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # berthe_et_al_2015_acyclic_connected_tree_sets/theorem_4_7
@@ -14,13 +14,13 @@ updated: 2026-10-28T02:10:00Z
 
 **Source and standing.** The
 [[berthe_et_al_2015_acyclic_connected_tree_sets/_index|published source card]]
-identifies the inspected edition. Theorem4.7 is on page20, with proof
-on page21. Its statement is checked; the proof is not independently verified.
+identifies the inspected edition. Theorem 4.7 is on page 20, with proof
+on page 21. Its statement is checked; the proof is not independently verified.
 
 For a uniformly recurrent factorial language containing its alphabet,
 with every extension graph connected, the right first-return words of
 any factor generate the free group on that alphabet. For a tree language
-Theorem4.5 strengthens this to a basis. Example3.2 identifies Sturmian
+Theorem 4.5 strengthens this to a basis. Example 3.2 identifies Sturmian
 languages as tree languages. Thus a binary Sturmian factor has two
 first-return words generating the free group on its two letters.
 

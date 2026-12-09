@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:33:29Z
-updated: 2026-10-07T21:23:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors
@@ -26,26 +26,21 @@ bounded-window coverage failure on both sides — but no
 identification is proved or claimed; the correspondence is an
 open interface question.
 
-[[research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments/_index|refute_the_fragments/]]: Walled door: the refutation program against the fragment family —
-independent brute-force and state-DP recounts, semantic raw-orbit
-sweeps in all four rigs, an actual-window attack on the block
-superset behind the (ii) certificates, exactness of the crossing
-J1, threshold extremality, and witness re-realization by
-independent bit-lifting. Every prong terminated in a
-re-derivation; the one delta found is the recorded j = 1
-ledger-base convention, not a defect. The program missed the
-clause (ii) defect over num/den > 2 that a later independent
-review found, since repaired.
+[[research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments/_index|refute_the_fragments/]]: Walled door: refutation program against the fragment family --
+independent brute-force and state-DP recounts, semantic raw-orbit sweeps
+in all four rigs, actual-window attack on block superset behind (ii)
+certificates, crossing J1 exactness, threshold extremality, and
+independent bit-lifting witness re-realization. Every prong re-derived
+the result (sole delta: recorded j = 1 ledger-base convention). Missed
+the num/den > 2 clause (ii) defect later caught and repaired.
 
-[[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage/]]: Open door: sup_E of the certified fragment rates versus the full
-family's rate, and the uniform-in-E anti-coverage form blocked at
-the E0 = 12 crossing. A stronger certified full-family lower
-constant would reopen the mechanism; effective Diophantine
-control on the driving Sturmian slope (L328) is the input shape
-the failure analysis names as missing. A probe at L = 1024 by a
-verification pass with no retained record blocks the window
-mechanism below 19/10 for every E >= 8, leaving E = 7 the only
-genuinely undecided value; it carries no standing.
+[[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage/]]: Open door: sup_E of certified fragment rates vs full-family rate, and
+uniform-in-E anti-coverage blocked at E0 = 12 crossing. A stronger
+certified full-family lower constant would reopen the mechanism; failure
+analysis names effective Diophantine control on the driving Sturmian
+slope (L328) as missing input. An unretained L = 1024 verification probe
+blocks the window mechanism below 19/10 for every E >= 8, leaving only E
+= 7 undecided (carries no standing).
 
 ***
 

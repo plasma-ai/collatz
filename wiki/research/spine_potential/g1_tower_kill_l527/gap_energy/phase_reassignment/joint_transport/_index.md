@@ -4,7 +4,7 @@ desc: Exact coupled signed transfers, removable common-phase prices, and the ope
 tags: []
 sources: []
 created: 2026-10-27T15:30:00Z
-updated: 2026-10-27T17:53:11Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/gap_energy/phase_reassignment/joint_transport
@@ -153,7 +153,7 @@ integer. Equation (1), first at fixed epsilon and then as epsilon tends
 to zero, makes Phi_joint<=o(N). LOSS would preserve the positive
 linear margin, giving a contradiction. It allows the removable common
 phase and the full joint height to be arbitrarily large. A claim only
-about hypothetical H1 chains is not a referee-confirmed weaker keystone.
+about hypothetical H1 chains is not an independently confirmed weaker keystone.
 
 LOSS is open. Even its generic O(1) version is false: the fixed cycle
 source B0=3 has complete 2j-step row with j tolls and Phi_original=2j.

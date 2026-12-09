@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/terras_coding_nonregular_l69
 desc: |
-  Around the Terras coding nonregularity: the walled adversarial program
-  (constructive falsification of the C2 assembly at every target,
-  recomputation of the min-DFA table and saturation lengths, an
-  exhaustive tightness hunt on Lemmas A and B); the open per-length
-  saturation question (caps 2, 8, ..., 1024 for j <= 6 attained over
-  all lengths <= 22 by two retained codepaths, attainment at the single
-  length 22 observed but not retained, the length-uniform proof
-  missing); and the bounded-carry route around the wall, whose
-  fragments are studied on L114 and L115.
+  Around Terras coding nonregularity: walled adversarial program (C2
+  constructive falsification, min-DFA/saturation recomputation, Lemmas A/B
+  tightness hunt); open per-length saturation question (caps 2, 8, ...,
+  1024 for j <= 6 attained over lengths <= 22 by two retained codepaths,
+  single-length 22 observed unretained, length-uniform proof missing); and
+  bounded-carry route around the wall, with fragments studied on L114 and
+  L115.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:27:10Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/terras_coding_nonregular_l69

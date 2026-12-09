@@ -3,7 +3,7 @@ name: theory/g1_tower/L10441_complete_block_ancestry/_proof
 title: Proof of complete block ancestry
 desc: Prefix valuations identify every removed factor; full-word carries give the charged bounds and the forced-merge inequality.
 created: 2026-10-28T15:31:21Z
-updated: 2026-10-28T15:31:21Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of complete block ancestry
@@ -44,7 +44,7 @@ $2^dm-1$ to follow $d$ odd letters, then $w$, and to reach depth
 exactly $d'$ and bank $m'$. Each word has one binary residue cylinder:
 its affine endpoint numerator is divisible by $2^G$ exactly on that
 cylinder, since its linear coefficient $3^o$ is odd. Backward inversion
-of the two branches proves the parity of each preceding letter. The
+of the two branches proves the parity of each preceding letter. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The
 displayed equality puts $3^dm$ in that cylinder. Positivity of the native
 branches and oddness of $m'$ give the rest. This converse concerns exact
 carry membership; it does not say that no useful intermediate necessary

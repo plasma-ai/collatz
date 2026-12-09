@@ -103,7 +103,7 @@ and no exponential time estimate or cycle exclusion is certified.
 
 from __future__ import annotations
 
-import mpmath
+from flint import arb, ctx
 from util.adaptive_checks import adaptive_checks
 from util.address_checks import address_checks
 from util.exact_price_checks import exact_price_checks
@@ -146,7 +146,7 @@ def odd_orbit_max(start: int) -> int:
     """Return the largest odd value on the orbit of an odd start to one."""
     n, largest, steps = start, start, 0
     while n != 1:
-        n = 3*n + 1
+        n = 3 * n + 1
         while n % 2 == 0:
             n //= 2
         largest = max(largest, n)
@@ -166,16 +166,18 @@ def main() -> int:
     for t in range(2, 40):
         y = 2 * 3**t - 1
         for _ in range(t):
-            if (2*y - 1) % 3 != 0:
+            if (2 * y - 1) % 3 != 0:
                 chain_ok = False
                 break
-            y = (2*y - 1) // 3
-        chain_ok = chain_ok and y == 2**(t + 1) - 1
+            y = (2 * y - 1) // 3
+        chain_ok = chain_ok and y == 2 ** (t + 1) - 1
         leaf_ok = leaf_ok and ((8 * (2 * 3**t - 1) - 1) // 3) % 3 == 0
-    checks.check('t exponent-one steps lead from 2*3^t-1 to 2^(t+1)-1 for 2<=t<40',
-                 chain_ok)
-    checks.check('the exponent-three child of 2*3^t-1 is divisible by three for 2<=t<40',
-                 leaf_ok)
+    checks.check(
+        't exponent-one steps lead from 2*3^t-1 to 2^(t+1)-1 for 2<=t<40', chain_ok
+    )
+    checks.check(
+        'the exponent-three child of 2*3^t-1 is divisible by three for 2<=t<40', leaf_ok
+    )
 
     # partial masses at chain roots
     for s, t in CASES:
@@ -189,13 +191,19 @@ def main() -> int:
         ratio = complement / (dominant + complement)
         detail = f'x_1={dominant:.4g}, complement={complement:.4g}, ratio={ratio:.3g}'
         print(f'  s={s}, t={t}, n_t={n}: {detail}')
-        checks.check(f'partial complement ratio at s={s}, t={t} is below 0.9 s/600000',
-                     ratio < 0.9 * s / 600000, detail)
+        checks.check(
+            f'partial complement ratio at s={s}, t={t} is below 0.9 s/600000',
+            ratio < 0.9 * s / 600000,
+            detail,
+        )
 
     # the least odd start rising above the verified bound
     first = next(start for start in range(1, 4000, 2) if odd_orbit_max(start) > 200000)
-    checks.check('1819 is the least odd start whose orbit has an odd value above 200000',
-                 first == 1819, str(first))
+    checks.check(
+        '1819 is the least odd start whose orbit has an odd value above 200000',
+        first == 1819,
+        str(first),
+    )
     for label, passed in occupation_checks().items():
         checks.check(label, passed)
     for label, passed in adaptive_checks().items():
@@ -214,19 +222,49 @@ def main() -> int:
         checks.check(label, passed)
 
     # the first-moment speed of the averaged inverse map and the model constant
-    mpmath.mp.dps = 40
+    # speed(t) = ((t - 1) ln 3 - ln(2^t - 1)) / t; speed'(t) has the sign of
+    # h(t) = ln 3 + ln(2^t - 1) - t * 2^t * ln 2 / (2^t - 1), whose derivative
+    # h'(t) = t * 2^t * (ln 2)^2 / (2^t - 1)^2 > 0 for all t > 0.
+    ctx.prec = 256
+    ln2 = arb(2).log()
+    ln3 = arb(3).log()
 
-    def speed(theta: mpmath.mpf) -> mpmath.mpf:
-        return mpmath.log(3 ** (theta - 1) / (2**theta - 1)) / theta
+    def speed_arb(t: arb) -> arb:
+        return ((t - 1) * ln3 - ((t * ln2).exp() - 1).log()) / t
 
-    theta = mpmath.findroot(lambda x: mpmath.diff(speed, x), mpmath.mpf('1.35'))
-    k_avg = -1 / speed(theta)
-    gamma_avg = k_avg * mpmath.log(3, 2) + 1 / mpmath.log(2)
-    detail = f'theta={mpmath.nstr(theta, 8)}, K={mpmath.nstr(k_avg, 10)}, gamma={mpmath.nstr(gamma_avg, 10)}'
+    def deriv_num(t: arb) -> arb:
+        two_t = (t * ln2).exp()
+        return ln3 + (two_t - 1).log() - t * two_t * ln2 / (two_t - 1)
+
+    lo = arb(11) / 10
+    hi = arb(19) / 10
+    if not (bool(deriv_num(lo) < 0) and bool(deriv_num(hi) > 0)):
+        raise AssertionError('initial bracket does not straddle unique minimizer')
+    for _ in range(120):
+        mid = (lo + hi) / 2
+        val = deriv_num(mid)
+        if bool(val < 0):
+            lo = mid
+        elif bool(val > 0):
+            hi = mid
+        else:
+            break
+    theta_ball = lo.union(hi)
+    k_avg_ball = -1 / speed_arb(theta_ball)
+    gamma_avg_ball = k_avg_ball * (ln3 / ln2) + 1 / ln2
+    detail = (
+        f'theta={float(theta_ball.mid()):.8f}, '
+        f'K={float(k_avg_ball.mid()):.10f}, '
+        f'gamma={float(gamma_avg_ball.mid()):.10f}'
+    )
     print(f'  first-moment speed: {detail}')
-    checks.check('the averaged first-moment constant matches 41.677647 to within 10^(-6)',
-                 1 < theta < 2 and abs(gamma_avg - mpmath.mpf('41.677647')) < mpmath.mpf(10) ** -6,
-                 detail)
+    checks.check(
+        'the averaged first-moment constant matches 41.677647 to within 10^(-6)',
+        bool(theta_ball > 1)
+        and bool(theta_ball < 2)
+        and bool(abs(gamma_avg_ball - arb('41.677647')) < arb('1e-6')),
+        detail,
+    )
     return checks.finish()
 
 

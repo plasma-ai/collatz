@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:30:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L77_cycle_valuation_balance/evidence
@@ -21,4 +21,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact integer and rational checks of L77 on the four known nonzero integer T-cycles over their complete prime supports, exact rational fixed-point traversals of short parity words (length <= 12 full, <= 8 quick), and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/g0_cycles/L77_cycle_valuation_balance/evidence/main.py` (or `--quick`); exit 0 = green.

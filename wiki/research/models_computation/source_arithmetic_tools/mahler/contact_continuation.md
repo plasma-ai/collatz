@@ -5,7 +5,7 @@ desc: "Uniform formal degree and short-pair bounds leave a precise specializatio
 tags: []
 sources: []
 created: 2026-10-30T11:42:00Z
-updated: 2026-10-30T11:42:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Complete contact continuation and the specialized-pencil gap
@@ -142,7 +142,7 @@ If xi=N, (4) forces every sufficiently cheap pair to vanish at N.
 Conversely, if xi!=N and aN+b=0 for such a nonzero pair, then a!=0 and
 v2(a(xi-N))>=11+10R. But v2(a)<=log2|a|<=4log2(3)R+o(R), whereas
 v2(xi-N) is fixed, a contradiction for large R. Thus the escape
-formulation alone is not a weaker theorem. There is no referee-confirmed
+formulation alone is not a weaker theorem. There is no independently confirmed
 strict weakening of the program target here. Specialized pencil
 independence is a concrete sufficient tool with no proved converse.
 The actual recurrence and real decay, which the fixed-positive control

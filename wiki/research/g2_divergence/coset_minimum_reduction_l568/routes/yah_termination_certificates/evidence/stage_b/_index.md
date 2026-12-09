@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b
@@ -94,3 +94,7 @@ digest of the transition rows that run regenerates.
 the parent `evidence/output/`; no verdict, result or audit JSON is
 committed, and a rerun reproduces every member of the result and audit
 records but `elapsed_seconds`.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

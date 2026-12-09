@@ -70,9 +70,12 @@ m <= 20); full (default) ~0.5 s (pairing m <= 12, LTE m <= 300,
 census to the committed depths 44/48 with the depth-44 total).
 """
 
+from __future__ import annotations
+
 import os
 import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -81,8 +84,7 @@ SIGNS = (1, -1)
 PAIRING_PRIMES = (5, 7, 11)
 LTE_PRIMES = (5, 7, 11, 13)
 THETAS = (Fraction(1, 10), Fraction(1, 4), Fraction(1, 2))
-CENSUS_CONFIGS = ((5, 2, 44), (5, 3, 44), (5, 4, 48), (7, 2, 44),
-                  (11, 2, 44))
+CENSUS_CONFIGS = ((5, 2, 44), (5, 3, 44), (5, 4, 48), (7, 2, 44), (11, 2, 44))
 DEPTH44_TOTAL = 703693093818
 MEMBER_BITS = 186
 
@@ -92,8 +94,10 @@ MEMBER_BITS = 186
 # ----------------------------------------------------------------------
 
 
-def vp(n, p):
-    assert n != 0
+def vp(n: Any, p: Any) -> Any:
+    """Compute vp."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     v = 0
     while n % p == 0:
         n //= p
@@ -101,18 +105,21 @@ def vp(n, p):
     return v
 
 
-def step(x, q, c):
+def step(x: Any, q: Any, c: Any) -> Any:
+    """Compute step."""
     return x // 2 if x % 2 == 0 else (q * x + c) // 2
 
 
-def orbit(x, m, q, c):
+def orbit(x: Any, m: Any, q: Any, c: Any) -> Any:
+    """Compute orbit."""
     xs = [x]
     for _ in range(m):
         xs.append(step(xs[-1], q, c))
     return xs
 
 
-def word_of(x, m, q, c):
+def word_of(x: Any, m: Any, q: Any, c: Any) -> Any:
+    """Compute word of."""
     w = []
     for _ in range(m):
         w.append(x % 2)
@@ -120,18 +127,16 @@ def word_of(x, m, q, c):
     return tuple(w)
 
 
-def window_affine(w, q, c):
-    """(o, c_w) with x_m 2^m = q^o x_0 + c_w on w's class: even
-    letter fixes c_w, odd letter at index i maps
-    c_w -> q c_w + c 2^i."""
+def window_affine(w: Any, q: Any, c: Any) -> Any:
+    """(o, c_w) with x_m 2^m = q^o x_0 + c_w on w's class: even letter fixes c_w, odd letter at index i maps c_w -> q c_w + c 2^i."""
     o, cw = 0, 0
     for i, b in enumerate(w):
         if b:
-            o, cw = o + 1, q * cw + c * 2 ** i
+            o, cw = o + 1, q * cw + c * 2**i
     return o, cw
 
 
-def class_of_word(w, q, c):
+def class_of_word(w: Any, q: Any, c: Any) -> Any:
     """The residue a mod 2^m with word_of(x) = w iff x == a."""
     for a in range(2 ** len(w)):
         if word_of(a, len(w), q, c) == w:
@@ -139,7 +144,8 @@ def class_of_word(w, q, c):
     raise AssertionError(w)
 
 
-def mult_order(a, mod):
+def mult_order(a: Any, mod: Any) -> Any:
+    """Compute mult order."""
     x, k = a % mod, 1
     while x != 1:
         x = x * a % mod
@@ -152,23 +158,25 @@ def mult_order(a, mod):
 # ----------------------------------------------------------------------
 
 
-def calculus_ok(m_max):
+def calculus_ok(m_max: Any) -> Any:
+    """Compute calculus ok."""
     for q in FAMILIES:
         for c in SIGNS:
             for m in range(1, m_max + 1):
                 seen = {}
-                for a in range(2 ** m):
+                for a in range(2**m):
                     w = word_of(a, m, q, c)
-                    assert w not in seen
+                    if not (w not in seen):
+                        raise AssertionError('check failed: w not in seen')
                     seen[w] = a
-                if len(seen) != 2 ** m:
+                if len(seen) != 2**m:
                     return False
                 # window identity on every class at a large member
                 for w, a in list(seen.items())[:: max(1, 2 ** (m - 4))]:
                     o, cw = window_affine(w, q, c)
-                    x = a + 2 ** m * (2 ** (MEMBER_BITS - m) + 3)
+                    x = a + 2**m * (2 ** (MEMBER_BITS - m) + 3)
                     xs = orbit(x, m, q, c)
-                    if xs[m] * 2 ** m != q ** o * x + cw:
+                    if xs[m] * 2**m != q**o * x + cw:
                         return False
                 # jump words
                 oz, cz = window_affine((0,) * m, q, c)
@@ -185,47 +193,45 @@ def calculus_ok(m_max):
 # ----------------------------------------------------------------------
 
 
-def lte_pairs():
-    return [(p, q) for p in LTE_PRIMES for q in FAMILIES
-            if q % p != 0]
+def lte_pairs() -> Any:
+    """Compute lte pairs."""
+    return [(p, q) for p in LTE_PRIMES for q in FAMILIES if q % p != 0]
 
 
-def lte_constant(p, q):
+def lte_constant(p: Any, q: Any) -> Any:
+    """Compute lte constant."""
     d = mult_order(q * pow(2, -1, p) % p, p)
-    return d, vp(q ** d - 2 ** d, p)
+    return d, vp(q**d - 2**d, p)
 
 
-def anchor_ok(m_anchor, m_lte):
+def anchor_ok(m_anchor: Any, m_lte: Any) -> Any:
+    """Compute anchor ok."""
     for q in FAMILIES:
         for m in range(1, m_anchor + 1):
             o, cw = window_affine((1,) * m, q, 1)
-            if o != m or (q - 2) * cw != q ** m - 2 ** m:
+            if o != m or (q - 2) * cw != q**m - 2**m:
                 return False
     for p, q in lte_pairs():
         d, C = lte_constant(p, q)
         for m in range(1, m_lte + 1):
-            direct = vp(q ** m - 2 ** m, p)
+            direct = vp(q**m - 2**m, p)
             formula = (C + vp(m, p)) if m % d == 0 else 0
             if direct != formula:
                 return False
     return True
 
 
-def anchor_k0(p, q, theta):
-    """Exact K_0: least K with v_p(c_w(1^m)) < theta m for ALL
-    m >= K; direct scan below p^(s*+1), induction certificate
-    above (theta p^s > C' + s and theta p^s (p - 1) > 1 make the
-    per-interval margin increase with s)."""
+def anchor_k0(p: Any, q: Any, theta: Any) -> Any:
+    """Exact K_0: least K with v_p(c_w(1^m)) < theta m for ALL m >= K; direct scan below p^(s*+1), induction certificate above (theta p^s > C' + s and theta p^s (p - 1) > 1 make the per-interval margin increase with s)."""
     d, C = lte_constant(p, q)
     vq2 = vp(q - 2, p) if (q - 2) % p == 0 else 0
     Cp = C - vq2
 
-    def vp_anchor(m):
+    def vp_anchor(m: Any) -> Any:
         return (C + vp(m, p) - vq2) if m % d == 0 else 0
 
     s = 0
-    while not (theta * p ** s * (p - 1) > 1
-               and theta * p ** s > Cp + s):
+    while not (theta * p**s * (p - 1) > 1 and theta * p**s > Cp + s):
         s += 1
     s_star = s
     cap = p ** (s_star + 1)
@@ -235,17 +241,18 @@ def anchor_k0(p, q, theta):
             last_viol = m
     K0 = last_viol + 1
     for m in range(K0, cap + 1):
-        assert Fraction(vp_anchor(m)) < theta * m
+        if not (Fraction(vp_anchor(m)) < theta * m):
+            raise AssertionError('check failed: Fraction(vp_anchor(m)) < theta * m')
     return K0, s_star, d, C
 
 
-def k0_table_ok(rows_out):
+def k0_table_ok(rows_out: Any) -> Any:
+    """Compute k0 table ok."""
     for p, q in lte_pairs():
         for theta in THETAS:
             K0, s_star, d, C = anchor_k0(p, q, theta)
             rows_out.append((p, q, theta, d, C, K0, s_star))
-    pinned = [r for r in rows_out
-              if r[:3] == (5, 3, Fraction(1, 4))]
+    pinned = [r for r in rows_out if r[:3] == (5, 3, Fraction(1, 4))]
     return len(rows_out) == 33 and pinned and pinned[0][5] == 5
 
 
@@ -254,13 +261,14 @@ def k0_table_ok(rows_out):
 # ----------------------------------------------------------------------
 
 
-def pairing_grid_ok(m_max):
+def pairing_grid_ok(m_max: Any) -> Any:
+    """Compute pairing grid ok."""
     for p in PAIRING_PRIMES:
         for q in FAMILIES:
             for c in SIGNS:
                 for m in range(1, m_max + 1):
                     count = 0
-                    for bits in range(2 ** m):
+                    for bits in range(2**m):
                         w = tuple((bits >> i) & 1 for i in range(m))
                         _, cw = window_affine(w, q, c)
                         if cw % p == 0:  # includes c_w = 0
@@ -271,10 +279,9 @@ def pairing_grid_ok(m_max):
                         return False  # attainment: the zero word
                 # pair fact at depth m_max
                 for bits in range(2 ** (m_max - 1)):
-                    u = tuple((bits >> i) & 1
-                              for i in range(m_max - 1))
-                    _, c0 = window_affine(u + (0,), q, c)
-                    _, c1 = window_affine(u + (1,), q, c)
+                    u = tuple((bits >> i) & 1 for i in range(m_max - 1))
+                    _, c0 = window_affine((*u, 0), q, c)
+                    _, c1 = window_affine((*u, 1), q, c)
                     if c0 % p == 0 and c1 % p == 0:
                         return False
                     if c1 != q * c0 + c * 2 ** (m_max - 1):
@@ -287,8 +294,9 @@ def pairing_grid_ok(m_max):
 # ----------------------------------------------------------------------
 
 
-def census(p, j, q, c, m_max, snapshots=False):
-    mod = p ** j
+def census(p: Any, j: Any, q: Any, c: Any, m_max: Any, snapshots: Any = False) -> Any:
+    """Compute census."""
+    mod = p**j
     N = [[0] * mod for _ in range(m_max + 2)]
     N[0][0] = 1
     table = {0: {0: 1}}
@@ -312,7 +320,8 @@ def census(p, j, q, c, m_max, snapshots=False):
     return (table, snaps) if snapshots else table
 
 
-def census_ok(m_cap, full, totals_out):
+def census_ok(m_cap: Any, full: Any, totals_out: Any) -> Any:
+    """Compute census ok."""
     for p, j, m_committed in CENSUS_CONFIGS:
         m_max = m_committed if full else min(m_cap, m_committed)
         for q in FAMILIES:
@@ -324,10 +333,10 @@ def census_ok(m_cap, full, totals_out):
                 if sum(t[m].values()) > 2 ** (m - 1):
                     return False
             # tied to enumeration at small m
-            mod = p ** j
+            mod = p**j
             for m in range(1, min(10, m_max) + 1):
                 direct = {}
-                for bits in range(2 ** m):
+                for bits in range(2**m):
                     w = tuple((bits >> i) & 1 for i in range(m))
                     o, cw = window_affine(w, q, 1)
                     if cw % mod == 0:
@@ -335,8 +344,7 @@ def census_ok(m_cap, full, totals_out):
                 if direct != t[m]:
                     return False
             if (p, j, q) == (5, 2, 3):
-                totals_out.append(
-                    (m_max, sum(t[m_max].values())))
+                totals_out.append((m_max, sum(t[m_max].values())))
                 if full and sum(t[44].values()) != DEPTH44_TOTAL:
                     return False
     return True
@@ -347,32 +355,42 @@ def census_ok(m_cap, full, totals_out):
 # ----------------------------------------------------------------------
 
 
-def witness_ok(w, q, c, p, j, want_o, want_cw=None, want_class=None):
+def witness_ok(
+    w: Any,
+    q: Any,
+    c: Any,
+    p: Any,
+    j: Any,
+    want_o: Any,
+    want_cw: Any = None,
+    want_class: Any = None,
+) -> Any:
+    """Compute witness ok."""
     m = len(w)
     o, cw = window_affine(w, q, c)
     if o != want_o or cw == 0 or vp(cw, p) < j:
         return False
     if want_cw is not None and cw != want_cw:
         return False
-    if q ** o <= 2 ** m:
+    if q**o <= 2**m:
         return False  # must be climb-heavy
     a = class_of_word(w, q, c)
     if want_class is not None and a != want_class:
         return False
-    x = a + 2 ** m * (2 ** (MEMBER_BITS - m) + 3)
+    x = a + 2**m * (2 ** (MEMBER_BITS - m) + 3)
     if word_of(x, m, q, c) != w:
         return False
     # exact one-window increase: T^m(x) > x iff (q^o - 2^m) x > -c_w
-    if not (q ** o - 2 ** m) * x > -cw:
+    if not (q**o - 2**m) * x > -cw:
         return False
     xs = orbit(x, m, q, c)
-    return xs[m] * 2 ** m == q ** o * x + cw
+    return xs[m] * 2**m == q**o * x + cw
 
 
-def witnesses_ok():
+def witnesses_ok() -> Any:
+    """Compute witnesses ok."""
     flagship = (1, 1, 0, 0, 1, 1)
-    ok = witness_ok(flagship, 3, 1, 5, 3, want_o=4, want_cw=125,
-                    want_class=19)
+    ok = witness_ok(flagship, 3, 1, 5, 3, want_o=4, want_cw=125, want_class=19)
     # twin mirror: same word at c = -1
     o, cw = window_affine(flagship, 3, -1)
     ok = ok and cw == -125 and o == 4
@@ -380,10 +398,9 @@ def witnesses_ok():
     ok = ok and (45 + 19) % 64 == 0
     # the flagship climbs for ALL x > 0 in its class: 81 - 64 = 17 > 0
     # and c_w = 125 > 0, so (q^o - 2^m) x > -c_w for every x > 0.
-    ok = ok and 3 ** 4 - 2 ** 6 == 17 and 17 > 0 and 125 > 0
+    ok = ok and 3**4 - 2**6 == 17 and 17 > 0 and 125 > 0
     # q = 5 climb witness at (p, j) = (7, 2)
-    ok = ok and witness_ok((1, 1, 0, 1, 1, 0, 1, 1), 5, 1, 7, 2,
-                           want_o=6)
+    ok = ok and witness_ok((1, 1, 0, 1, 1, 0, 1, 1), 5, 1, 7, 2, want_o=6)
     return ok
 
 
@@ -392,10 +409,11 @@ def witnesses_ok():
 # ----------------------------------------------------------------------
 
 
-def sigma_ok(m_exh):
+def sigma_ok(m_exh: Any) -> Any:
+    """Compute sigma ok."""
     for q in FAMILIES:
         for m in range(1, m_exh + 1):
-            for bits in range(2 ** m):
+            for bits in range(2**m):
                 w = tuple((bits >> i) & 1 for i in range(m))
                 op, cp = window_affine(w, q, 1)
                 om, cm = window_affine(w, q, -1)
@@ -403,7 +421,7 @@ def sigma_ok(m_exh):
                     return False
     # census mirror with full state tables at (5, 2), q = 3
     p, j, q, m_max = 5, 2, 3, 16
-    mod = p ** j
+    mod = p**j
     tp, sp = census(p, j, q, 1, m_max, snapshots=True)
     tm, sm = census(p, j, q, -1, m_max, snapshots=True)
     if tp != tm:
@@ -419,11 +437,11 @@ def sigma_ok(m_exh):
 # ----------------------------------------------------------------------
 
 
-def write_tables(out_dir, k0_rows, totals):
+def write_tables(out_dir: Any, k0_rows: Any, totals: Any) -> None:
+    """Compute write tables."""
     os.makedirs(out_dir, exist_ok=True)
     lines = [
-        '# valuation-window tables (courtesy snapshot; zero '
-        'evidentiary weight)',
+        '# valuation-window tables (courtesy snapshot; zero evidentiary weight)',
         '',
         '## Anchor exclusion K_0(p, q, theta) (exact; '
         'induction-certified tails at s_star)',
@@ -432,12 +450,10 @@ def write_tables(out_dir, k0_rows, totals):
         '| - | - | ----- | - | - | --- | ------ |',
     ]
     for p, q, theta, d, C, K0, s_star in k0_rows:
-        lines.append(
-            f'| {p} | {q} | {theta} | {d} | {C} | {K0} | {s_star} |')
+        lines.append(f'| {p} | {q} | {theta} | {d} | {C} | {K0} | {s_star} |')
     lines += [
         '',
-        '## Census zero-column totals at (p, j) = (5, 2), q = 3, '
-        'c = +1',
+        '## Census zero-column totals at (p, j) = (5, 2), q = 3, c = +1',
         '',
         '| depth m | #{w : 25 | c_w} | share of 2^m |',
         '| ------- | ---------------- | ------------ |',
@@ -448,7 +464,8 @@ def write_tables(out_dir, k0_rows, totals):
         fh.write('\n'.join(lines) + '\n')
 
 
-def main():
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L303 (valuation-growth windows bar-fail): window '
         'calculus, anchor LTE arithmetic and the exact K_0 table, '
@@ -465,8 +482,7 @@ def main():
     m_pair = 9 if arguments.quick else 12
     m_census_cap = 20
     m_sigma = 8 if arguments.quick else 12
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                           'output')
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
 
     checker.check(
         f'window calculus: bijection + window identity at members '
@@ -494,8 +510,11 @@ def main():
     checker.check(
         'census DP: tied to enumeration (m <= 10), bounded by the '
         'pairing count at every depth, committed configs'
-        + (', depth-44 total 703693093818 at (5, 2, q=3)'
-           if full else f' (quick cap m <= {m_census_cap})'),
+        + (
+            ', depth-44 total 703693093818 at (5, 2, q=3)'
+            if full
+            else f' (quick cap m <= {m_census_cap})'
+        ),
         census_ok(m_census_cap, full, totals),
     )
     checker.check(

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T01:38:50Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # Residence in bands and below a ceiling
@@ -86,7 +86,7 @@ witness must contain, and one bounds a run below a ceiling.
 - [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1, conditional on the same theorem) does the same for bands of width five, and for bands of width eight only above the exponent 0.6204]].
 - [[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0, in part conditional on a published bound) proves that an orbit with H1 stays only O(log X) odd steps almost wholly in bands of width eight, and that without H1 a witness holds at least N/20 pd values of depth one that disagree at every offset]].
 - [[theory/g1_tower/L13495_h1_residence_exponent/_index|L13495 (tier 0) bounds a run of consecutive values at most X of a divergent orbit with H1 by X^(s* + o(1)), with s* = 0.5768...]].
-- [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0) generalizes L13569 (a) to every fixed real band width W > 1 with m = ceil(log_(3/2) W), proving logarithmic band residence under H1 at every fixed width]].
+- [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1) generalizes L13569 (a) to every fixed real band width W > 1 with m = ceil(log_(3/2) W), proving logarithmic band residence under H1 at every fixed width]].
 - [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0, conditional on a published Subspace theorem)]] and [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]] establish multi-block `(K + 1)`-variable Subspace separation and weighted Fejér `L^2` Parseval start counts, shattering the `0.56913...` separate-moment wall and beating `2^(B/2)` down to `2^((5/7) s* B + o(B))` on every macroscopic sawtooth cell length.
 - [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589 (tier 0) proves and sharpens the shallow-record reduction for quadratic H1 residence to Z^1_4 <= 368/10000, proves B_0 > 1433 for L13495 section 8 by exact integer CRT counterexamples, and proves the universal 2^(B - (41/50) k) expectation bound]].
 - [[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0) certifies all five finite width-8 computations in exact arithmetic and proves the universal separate-moment L^p wall above Y^(0.53761050) for all m >= 2, p_j >= 2, and clocks c >= 1]].

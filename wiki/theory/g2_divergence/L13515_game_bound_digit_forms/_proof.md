@@ -1,18 +1,16 @@
 ---
 name: theory/g2_divergence/L13515_game_bound_digit_forms/_proof
 desc: |
-  Proofs that the exponential bound for the paid-move game of L13506 is
-  equivalent to a logarithmic floor for one explicit integer recursion
-  and to a linear bound for 2-adic valuations of sparse sums at 8/27;
-  that the polynomial bound is equivalent to a bound for the digits of
-  one division by 27/8 and to a bound for valuations of polynomials
-  with few terms; and that a bound for polynomials with strictly
-  increasing partial valuations would suffice. The setting, the six
-  proofs, and what they do not give.
+  Proofs of L13515's six equivalences for L13506's paid-move game: exponential
+  bound <=> logarithmic floor for an explicit integer recursion <=> linear
+  2-adic valuation bound for sparse sums at 8/27; polynomial bound <=>
+  nonzero-digit bound for one division by 27/8 <=> valuation bound for sparse
+  polynomials; plus sufficiency of strictly increasing partial valuations.
+  Includes the setting and limits of these reductions.
 tags: []
 sources: []
 created: 2026-11-30T22:41:00Z
-updated: 2026-11-30T22:41:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13515_game_bound_digit_forms/_proof

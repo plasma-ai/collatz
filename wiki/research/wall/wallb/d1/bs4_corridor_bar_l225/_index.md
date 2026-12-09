@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d1/bs4_corridor_bar_l225
 desc: |
-  The corridor band, L225's open face: the regime (delta*_3, ~1/L3] x
-  Theta(log p) cadence outside the cascade horn, where a divergent
-  orbit consistent with the corridor demand would have to live.
-  Neither realizability nor emptiness is decided. A literature lead
-  reads the band against the Kontorovich-Lagarias repeated-random-walk
-  rate function: the model count x^{1 - c g(a) + o(1)} keeps a
-  positive exponent throughout the band for window constants c below
-  about 28.8, so an emptiness proof must consume integrality the
-  model lacks.
+  Corridor band, L225's open face: regime (delta*_3, ~1/L3] x Theta(log p)
+  cadence outside cascade horn where a divergent orbit matching corridor
+  demand must live; realizability and emptiness undecided. Literature lead
+  compares band to Kontorovich-Lagarias RRW rate function: model count
+  x^{1 - c g(a) + o(1)} keeps positive exponent across the band for window
+  constants c below ~28.8, so emptiness proofs must consume integrality
+  absent from the model.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:34:16Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d1/bs4_corridor_bar_l225

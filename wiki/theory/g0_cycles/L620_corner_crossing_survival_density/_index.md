@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-10-07T21:08:54Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -93,14 +93,13 @@ checks Lemma E's reported depth-3 figure against that bracket, plus
 planted controls. bracket_check.py re-derives the certified brackets
 from part (C)'s law by direct enumeration.
 
-[[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on
-three grounds (the universal bounded-depth threshold corollary, the
-capped sigma_1/sigma_2 rationals, the unsafe depth-3 width) with the
-stated core surviving by name, the owner-executed whole-statement
-repair filed on 2026-08-01, and the two examiner reports that read
-the repaired statement: a focused assessment of part (B) and a whole-statement
-examination with mixed scope findings and no accepted grade. No tier
-is asserted; L620 remains tier 0.
+[[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620: refuted-as-stated on three
+grounds (universal bounded-depth threshold corollary, capped sigma_1/sigma_2
+rationals, unsafe depth-3 width) with the stated core surviving by name;
+owner-executed whole-statement repair filed 2026-08-01; and two examiner
+reports on the repaired statement (focused part (B) assessment and
+whole-statement review with mixed scope findings and no accepted grade). No
+tier asserted; L620 remains tier 0.
 
 ***
 

@@ -6,7 +6,7 @@ tags: []
 sources:
 - Evertse and Ferretti, A further improvement of the Quantitative Subspace Theorem, Annals of Mathematics 177 (2013), 513-590.
 created: 2026-10-27T17:25:42Z
-updated: 2026-12-03T03:14:09Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Theorem 3.1: absolute simultaneous inequalities
@@ -117,14 +117,14 @@ checks each hypothesis against the statement above.
 
 ## Coverage and source reduction
 
-**Read status: claims checked; proof not verified.** Journal pp523–524
-(files11–12), (3.1)–(3.10), and height definitions p513 and Section 3.1
+**Read status: claims checked; proof not verified.** Journal pp 523–524
+(files 11–12), (3.1)–(3.10), and height definitions p 513 and Section 3.1
 were compared clause by clause with images. The proof is Section 5,
-pp530–533. Its displayed substitution uses
+pp 530–533. Its displayed substitution uses
 $\delta=\varepsilon/(n+\varepsilon)$ and
 $Q=H(x)^{1+\varepsilon/n}$, with conjugated forms over an extension,
 and a form-count bound $6(DR)^2$ in Theorem 2.1. The displayed threshold
-and final count comparison on p533 (file21) were checked; the full
+and final count comparison on p 533 (file 21) were checked; the full
 conversion estimates and long source theorem proof were not verified.
 The theorem's parameter $\varepsilon$ cannot simply be substituted for
 $\delta$ in the twisted-height count.

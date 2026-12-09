@@ -21,7 +21,7 @@ status: proved
 tier: 0
 depends_on: [L3442]
 created: 2026-10-26T23:45:00Z
-updated: 2026-10-27T00:03:55Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3445_gaussian_shift_transport
@@ -48,3 +48,7 @@ from the repository root with
 `uv run --no-sync python wiki/theory/g1_tower/L3443_gaussian_short_row_bound/evidence/main.py`.
 It checks both coordinates and all primitive contents, including negative
 shifts in the stated range. The written proof establishes the all-order law.
+
+## Roadmap
+
+The stated Gaussian shift-transport identity is closed at author standing (tier 0; no independent review or Lean formalization). Constructing genuinely distinct parameter families and root-aware height estimates in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/coefficient_suppliers|the coefficient-supplier comparison]] remains open.

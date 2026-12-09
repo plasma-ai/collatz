@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L542_bounded_depth_occupancy_split/evidence
@@ -18,6 +18,6 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py --quick` from this folder; the default run and `--quick`
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L542_bounded_depth_occupancy_split/evidence/main.py` (or `--quick`); the default run and `--quick`
 execute the same checks.  Expected runtime is a few seconds.  The finite orbit
 scans are corroboration, not a proof of L542's universal occupancy theorem.

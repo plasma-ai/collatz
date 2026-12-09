@@ -1,19 +1,17 @@
 ---
 name: research/wall/foundations/entry_chaining_rigidity_l94
 desc: |
-  The direction L94 leaves open. The run decomposition factors deep
-  arrivals into phase matches (exact ledger decay), ties (depth reset
-  beyond the ledger, only where lead = local height), and
-  exhaustion-separated cold re-entries (>= d_i halvings each); killing
-  infinite tie chains or cold re-entries is the residue of L65(iii).
-  Both channels occur (the 27-orbit realizes both tie flavors; the
-  evidence classifier realizes exhaustion steps), so any kill must be
-  asymptotic and consume 6-specific input (5x+1 satisfies the claim in
-  full).
+  Open direction past L94. Run decomposition splits deep arrivals into
+  phase matches (exact ledger decay), ties (depth reset beyond ledger,
+  only at lead = local height), and exhaustion-separated cold re-entries
+  (>= d_i halvings each); killing infinite tie chains or cold re-entries
+  is L65(iii)'s residue. Both channels occur (27-orbit realizes both ties;
+  classifier realizes exhaustion), so kills must be asymptotic and
+  6-specific (5x+1 satisfies L94).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:24Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/foundations/entry_chaining_rigidity_l94

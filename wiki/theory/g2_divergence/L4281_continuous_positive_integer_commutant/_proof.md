@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-26T08:49:52Z
-updated: 2026-10-26T08:49:52Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Continuous commutation gives a uniform finite window
@@ -20,7 +20,7 @@ Let \(\Sigma=\{0,1\}^{\mathbb N}\) have the product topology, and let
 [[theory/g2_divergence/L4280_finite_block_positive_integer_rigidity/_proof|L4280's parity-conjugacy argument]]
 gives inverse homeomorphisms \(Q:\mathbb Z_2\to\Sigma\) and \(\Phi\):
 each specified prefix of length m corresponds to exactly one residue class
-modulo \(2^m\). In particular \(QT=\sigma Q\) and
+modulo \(2^m\). (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) In particular \(QT=\sigma Q\) and
 \(T\Phi=\Phi\sigma\).
 
 Suppose H satisfies the hypotheses. Put \(F=QH\Phi\). This map is

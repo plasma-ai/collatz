@@ -4,7 +4,7 @@ desc: "Exact residue-block averaging and distinct native source-endpoint inciden
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T19:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L9026_mixed_supplier_stopping_consequence/_proof
@@ -97,7 +97,7 @@ terminal liveness 3^h>2^L and the binomial identity give
 The second inequality multiplies each eligible term by
 3^(h/2)/2^(L/2)>1; it does not assume independent parities of actual
 integer orbits. There is exactly one source residue for each parity
-word. Each residue contains at most X/2^L+1 positive n<X. Hence the
+word. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Each residue contains at most X/2^L+1 positive n<X. Hence the
 number of available originals is at most
 
     b^(M+1) ((3/2)^M/2+1) <= 2b (3b/2)^M.

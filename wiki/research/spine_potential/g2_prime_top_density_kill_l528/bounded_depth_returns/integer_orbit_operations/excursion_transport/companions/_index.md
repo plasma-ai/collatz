@@ -5,7 +5,7 @@ desc: "Finite algebraic rigidity, unbounded-slope H2 transport, exact reset fitt
 tags: []
 sources: []
 created: 2026-10-26T21:05:28Z
-updated: 2026-10-27T01:47:58Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Companion classification and separated pole-gap windows
@@ -67,7 +67,7 @@ versions, and neither structured supplier is declared quantitatively weaker.
    its independent scope and kernel/fidelity qualifications are unchanged.
 6. The least-source contradiction proves L528. Conversely L528 makes
    this unrestricted counterexample-conditioned supplier vacuous, so it
-   is equivalent to L528, not a referee-confirmed weaker keystone.
+   is equivalent to L528, not an independently confirmed weaker keystone.
 
 The concrete tool for GAP W is
 [[theory/g2_divergence/L4558_exact_reset_gap_optimization/_index|the exact finite slope arrangement]]

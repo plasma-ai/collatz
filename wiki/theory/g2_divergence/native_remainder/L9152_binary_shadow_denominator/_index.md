@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L9144]
 created: 2026-10-28T13:20:00Z
-updated: 2026-10-28T13:37:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L9152 Suffix agreement gives the exact ternary shadow denominator
@@ -37,3 +37,7 @@ independently reviewed or formally verified. No external theorem is used.
 The [[research/g2_native_remainder/terminal_shadows/evidence/_index|exact evidence]]
 checks the stated finite identities and controls; it does not supply an
 infinite height bound or prove L528.
+
+## Roadmap
+
+The stated ternary-valuation identity separating denominator relief from joint height is closed at author standing (tier 0; no independent review or Lean formalization). Bounding the joint numerator-and-denominator terminal height in [[theory/g2_divergence/native_remainder/L9151_fifth_power_terminal_price/_index|L9151]] remains open.

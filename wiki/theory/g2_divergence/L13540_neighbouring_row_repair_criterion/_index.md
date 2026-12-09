@@ -1,15 +1,13 @@
 ---
 name: theory/g2_divergence/L13540_neighbouring_row_repair_criterion
 desc: |
-  A conditional statement: a linear floor for the even steps of every
-  positive orbit follows from a bound on the quotients of one root
-  descent of L772, on one pair of short rows that the proof supplies
-  from the word alone. A start of few bits forces every short row onto
-  one line of negative slope, positivity forces two neighbouring rows
-  to be independent, and their descent must then be expensive. The
-  bound on the quotients is open. Three rectangles of rows, a guard
-  that puts a fixed factor in every value, and the common divisor of
-  the values as a least common multiple of two orders.
+  Conditional criterion: a linear even-step floor for every positive orbit
+  follows from bounding the quotients of one L772 root descent on a
+  word-determined pair of short rows. A small-bit start forces all short rows
+  onto one negative-slope line, positivity makes two neighbouring rows
+  independent, and their descent must be costly. The quotient bound stays
+  open. Also covers three row rectangles, a fixed-factor value guard, and the
+  common divisor as an lcm of two orders.
 tags: []
 sources: []
 id: L13540
@@ -80,7 +78,7 @@ status: proved
 tier: 0
 depends_on: [L772, L13535]
 created: 2026-12-02T11:55:00Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13540_neighbouring_row_repair_criterion

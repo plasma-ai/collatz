@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition
 desc: |-
-  Open lead: five recorded candidates together arm most of the
-  windowed-minimum door's named terrain -- the transport-recursion
-  opener (L337 N1/N5), per-rung twin-split verdicts (the four-name
-  fence + Hasse, CRT at composite conductors), the d4_d5
-  order/index ledger, a certified 3-power floor family
-  (L564/L548/L561), and the weld's bounded descent half -- and
-  proposes one seam, conductor transport across L557(c)'s fence, as
-  the composition's residual beside the recorded lift, anchor and
-  inventory obligations. Tier-0 lead material.
+  Open lead: five candidates cover most of windowed-minimum door's terrain
+  -- transport-recursion opener (L337 N1/N5), per-rung twin-split verdicts
+  (four-name fence + Hasse, CRT at composite conductors), d4_d5
+  order/index ledger, certified 3-power floor family (L564/L548/L561), and
+  weld's bounded descent half -- proposing one seam, conductor transport
+  across L557(c)'s fence, as residual beside lift, anchor, and inventory
+  obligations. Tier-0 lead.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:33:21Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/single_seam_composition

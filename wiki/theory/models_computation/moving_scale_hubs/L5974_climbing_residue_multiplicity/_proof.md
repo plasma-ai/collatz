@@ -3,7 +3,7 @@ name: theory/models_computation/moving_scale_hubs/L5974_climbing_residue_multipl
 title: "Climbing parity residues have unbounded ordinary first-hit multiplicity \u2014 proof"
 desc: "Common inverse-word residues can contain arbitrarily many distinct positive first hitters, even when the word multiplier is expanding."
 created: 2026-10-27T08:45:00Z
-updated: 2026-10-27T08:45:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Climbing parity residues have unbounded ordinary first-hit multiplicity — proof
@@ -15,7 +15,7 @@ formula as \(2^t v=3^o n+c\). The
 [[theory/models_computation/moving_scale_hubs/L5441_doubled_parity_horizon/_index|finite parity bijection]]
 ensures that an integer \(n\) satisfying its residue modulo \(2^t\)
 realizes the word. In particular a positive integral solution of this affine
-equation realizes that word, because \(3^o\) is invertible modulo \(2^t\).
+equation realizes that word, because \(3^o\) is invertible modulo \(2^t\). (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 For a prescribed \(m\), put \(t_0=2m-1\). The \(m\) words with their
 single odd bit at position \(2i\), \(0\le i<m\), have constants

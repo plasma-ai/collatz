@@ -1,20 +1,18 @@
 ---
 name: research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class
 desc: |
-  Dormant door: the residual gap outside the exactly bounded killed
-  class — non-integer growth exponents, super-polynomial forms,
-  polynomial pieces keyed on unbounded 2-adic data (not a
-  finite-modulus form), lexicographic/ordinal-valued targets, and
-  measures whose trajectories do not factor through Q>=0. Surviving
-  per-step or MS boundary shapes must consume data no fixed modulus
-  captures (unbounded 2-adic keying, for one), genuine
-  non-polynomial growth, or values that do not factor through Q>=0;
-  no candidate is formulated to decision-ready shape.
+  Dormant door: residual gap outside the bounded killed class --
+  non-integer growth exponents, super-polynomial forms, polynomial pieces
+  keyed on unbounded 2-adic data (non-finite-modulus),
+  lexicographic/ordinal targets, and measures whose trajectories do not
+  factor through Q>=0. Surviving per-step or MS boundary shapes must
+  consume unbounded 2-adic keying, genuine non-polynomial growth, or
+  non-Q>=0 values; no decision-ready candidate is formulated.
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T18:25:00Z
-updated: 2026-10-07T21:11:07Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class

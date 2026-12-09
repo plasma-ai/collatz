@@ -1,23 +1,17 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence
 desc: |
-  Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
-  harness. 15 convergent-fixture cells check door tame clock =
-  L325(e) W-tame set elementwise, A = R at odd points via Syracuse
-  cross-representation, and the tame-value bound; on the L34 ghost,
-  the last-tame-time boundary at widths 0-8 (width 0 sentinel; law
-  holds for W >= 1); plus the mantissa-clock two-sided bound on
-  bounded-depth pairs, dropped-factor control.
-  Alignment/separation only; proves nothing about divergent orbits.
-  Carry-balance controls also check exact row identities and separate
-  dynamic pd expiry from the delayed fixed horizon.
-  Nonlocal controls check real-tail rounding on 235 periods, the
-  quadratic-band remainder bounds and five actual rotated-prefix
-  joins. No payment or source-availability theorem is certified.
+  Corroborating leg for PF-H2-minus: clock-identity + ghost-law harness
+  (15 convergent cells check tame clock = L325(e) W-tame set, A = R at odd
+  points, tame-value bound; L34 ghost last-tame boundary at widths 0-8, W
+  >= 1; mantissa-clock two-sided bound with dropped-factor control),
+  carry-balance row/pd-expiry checks, and nonlocal controls (real-tail
+  rounding on 235 periods, quadratic-band remainders, 5 rotated-prefix
+  joins). Proves no payment or divergence result.
 tags: []
 sources: []
 created: 2026-07-30T11:25:00Z
-updated: 2026-10-21T20:36:41Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence
@@ -43,9 +37,12 @@ no payment inequality is certified.
 q2_clock_ghost.py aligns the door's tame clock with L325(e)'s tame
 set and separates the L34 ghost; mantissa_clock.py collapses the
 bounded-depth datum to the clock; main.py gates the harness with
-pinned arguments. Committed outputs carry zero evidentiary weight;
-re-run `python3 main.py` and `python3 mantissa_clock.py` and require
-exit 0 on both.
+pinned arguments. Committed outputs carry zero evidentiary weight; from the repository
+root, re-run
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence/main.py`
+and
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence/mantissa_clock.py`
+and require exit 0 on both.
 
 The parent entry point also runs `carry_balance/main.py`. Its local
 identities and high-integer certificate controls concern the linked

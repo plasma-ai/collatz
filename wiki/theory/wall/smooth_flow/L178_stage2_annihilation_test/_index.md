@@ -1,15 +1,13 @@
 ---
 name: theory/wall/smooth_flow/L178_stage2_annihilation_test
 desc: |
-  L178 (stage-2 annihilation test): the explicit quadratic
-  slope-faithful deformation f_h* = f_C + h* sin^2(pi x) (exact
-  dyadic Chebyshev coefficients n_k/2^40) has certified connection
-  modulus osc(E_h*) <= 0.000249547, strictly below L171's certified
-  floor for the undeformed map, in both unit conventions. The
-  modulus is ANNIHILABLE -- interpolation decoration, not
-  integer-data content; that smooth-level rigidity sees exactly
-  sign(2^A - 3^m) and nothing more is interpretation, not
-  certified. Proved; map: shortcut T via f_C.
+  L178 (stage-2 annihilation test): explicit quadratic slope-faithful
+  deformation f_h* = f_C + h* sin^2(pi x) (exact dyadic Chebyshev coefficients
+  n_k/2^40) has certified connection modulus osc(E_h*) <= 0.000249547,
+  strictly below L171's certified floor for f_C in both unit conventions. Thus
+  the modulus is annihilable interpolation decoration; the interpretation that
+  smooth rigidity sees only sign(2^A - 3^m) is uncertified. Proved; map:
+  shortcut T via f_C.
 tags: []
 sources: []
 id: L178
@@ -70,7 +68,7 @@ depends_on:
   - L171
   - L177
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T22:43:31Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test

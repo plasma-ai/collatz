@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-07T22:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -65,15 +65,13 @@ NW-CARRY-FRAME, NW-RUNG-SUB, NW-TO-WCM. Venue verified (Duke
 Math. J.). Low odds, high ceiling, cheap first test. Tier-0
 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is
-the published unconditional repulsion nearest this arithmetic (a
-large integer cannot be digit-simple in base 2 and base 3 at once,
-by Baker's method); carrying it to the ledgers of one rational at
-the conductor is the open bridge. Bridge assessed:
-the executed crossover shows valid swept floors never exceed one
-nonzero digit against 18-bit window demands -- the engine yields
-nothing at computed scales; the asymptotic value sits behind ST-ALIGN,
-ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/stewart_two_base_engine/_index|stewart_two_base_engine/]]: Open lead: Stewart's effective two-base digit-count theorem is the
+closest published unconditional repulsion (via Baker's method, no large
+integer is digit-simple in bases 2 and 3); bridging it to ledgers of one
+rational at the conductor is open. Bridge assessed: crossover sweeps
+never exceed one nonzero digit against 18-bit window demands -- zero
+gain at computed scales; asymptotic value sits behind ST-ALIGN,
+ST-LOCALIZE, ST-SCALE. Tier-0 lead.
 
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/window_zone_localization/_index|window_zone_localization/]]: Open lead: the board's pinned danger witnesses all sit
 period-deep, far from the anchored windows -- the center gate

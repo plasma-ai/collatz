@@ -1,19 +1,17 @@
 ---
 name: research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
 desc: |
-  Leads of L573, all obstructions: the corner conductor Delta has no
-  prime in any accessible cyclotomic family; the x-free identity
-  b_A - S = Delta makes every fixed-divisor closure demand a pure
-  counting question against the admissible completion set, which
-  fails at every depth at the corner; and the structural omission
-  lemma posed as that fence's reopening target is closed in both
-  frames (refuted by witness on words, the corner kill itself on
-  points). Surviving shapes: one more prime factor of Delta (none
-  besides p = 17218217 below 1e11) or a demand modulo Delta itself.
+  Leads of L573 (all obstructions): corner conductor Delta has no prime in
+  accessible cyclotomic families; x-free identity b_A - S = Delta reduces
+  fixed-divisor closure to counting against admissible completions,
+  failing at all depths; structural omission target is closed in both
+  frames (refuted on words, corner kill on points). Surviving shapes:
+  another prime factor of Delta (only p = 17218217 below 1e11) or a demand
+  modulo Delta itself.
 tags: []
 sources: []
 created: 2026-07-30T10:05:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads
@@ -29,15 +27,13 @@ residue-shaped instruments. Folded in: the power-residue forced-class
 law -- conductor scarcity is FORCED and future hunts sieve in the
 forced classes. Lead language.
 
-[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/_index|fixed_conductor_class_demands/]]: Lead (obstruction): the class-level demand any fixed prime p | Delta
-forces at the corner is x-free -- b_A - S = Delta identically, so
-closure gives S == b_A == 0 (mod d) for every d | Delta -- its whole
-power is counting against the admissible completion set, which fails
-at every depth: p = 17218217 is the only prime factor of Delta below
-2e8, an exhibited L575-admissible 2^28 family surjects onto Z/p, the
-counting/sweep crossover at k ~ 48.3. Its surviving shape, a
-structural omission proof, is closed in both frames by the sibling
-lead structural_omission_reduction.
+[[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/fixed_conductor_class_demands/_index|fixed_conductor_class_demands/]]: Lead (obstruction): any fixed p | Delta forces an x-free corner demand
+(b_A - S = Delta identically, so S == b_A == 0 mod d for d | Delta),
+giving only counting against admissible completions, which fails at all
+depths: p = 17218217 is Delta's sole prime factor below 2e8, an
+L575-admissible 2^28 family surjects onto Z/p, crossover at k ~ 48.3.
+Its surviving structural-omission shape is closed in both frames by
+structural_omission_reduction.
 
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/_index|structural_omission_reduction/]]: Lead (obstruction): the structural omission lemma posed as reopening
 condition 1 is closed in both frames. Word frame: refuted by witness

@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: [L1140, L328]
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T15:33:02Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1141_uniform_dyadic_cycle_criterion
@@ -71,3 +71,7 @@ some canonical carry is negative is equivalent, with the stated input, to
 a strictly weaker keystone. The
 [[research/g0_cycles/integer_root_arithmetic/_index|whole argument]] records
 the failed suppliers and the precise remaining gap.
+
+## Roadmap
+
+The stated equivalence of integer closure with quarter-modulus, half-modulus, and zero-carry tests is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Proving that every primitive word of length at least three has a negative canonical carry in [[research/g0_cycles/integer_root_arithmetic/_index|the integer-root sketch]] remains open.

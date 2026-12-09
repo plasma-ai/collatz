@@ -38,6 +38,7 @@ __all__ = [
     'test_depends_on_ids_must_name_existing_claims',
     'test_cited_standings_must_agree_with_the_ledger',
     'test_a_list_of_cited_claims_must_agree_with_the_ledger',
+    'test_a_status_citation_negated_in_its_own_clause_is_not_live',
     'test_retired_conventions_paths_are_findings_outside_listed_records',
     'test_swap_note_markers_belong_to_the_verification_guide_alone',
     'test_reserved_conventions_names_at_the_mathematics_root_are_findings',
@@ -296,12 +297,23 @@ def test_a_page_that_is_not_utf8_is_a_finding_and_the_rest_are_linted(
     # a Latin-1 page holding a broken link, beside a UTF-8 page with one
     (repo / 'docs' / 'latin.md').write_bytes(b'# caf\xe9\n\nSee [x](missing.md).\n')
     write_page(repo / 'docs' / 'broken.md', 'See [gone](absent.md).')
+    # a non-UTF-8 generated view and manifest are findings, not lint aborts
+    (repo / 'wiki' / 'standing.md').write_bytes(b'\xff\xfe')
+    (repo / 'lean').mkdir()
+    (repo / 'lean' / 'Manifest.json').write_bytes(b'\xff\xfe')
     report = lint_references(repo)
-    assert len(report.issues) == 2, report.issues
     assert (
         'docs/latin.md:1: not UTF-8 text (invalid continuation byte)' in report.issues
     )
     assert "docs/broken.md:1: broken reference 'absent.md'" in report.issues
+    assert (
+        'wiki/standing.md:1: stale generated standing view (run `collatz ledger`)'
+        in report.issues
+    )
+    assert any(
+        issue.startswith('lean/Manifest.json:1: not UTF-8 text (')
+        for issue in report.issues
+    ), report.issues
 
 
 def test_library_canonicals_are_outside_the_markdown_sweeps(

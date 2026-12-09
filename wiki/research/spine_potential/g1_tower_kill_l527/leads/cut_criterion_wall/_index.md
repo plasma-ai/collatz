@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-29T15:12:00Z
-updated: 2026-10-19T01:45:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall
@@ -84,7 +84,7 @@ criteria: one omitted term, one linear form `P_n = b·3^{J_n}(z + S_n)`. It
 does not wall two-form Padé/Siegel-type 2-adic constructions; those meet
 their own fence, primary-source-corrected
 ([[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|the
-window correction]]): the previously recorded `B/A < 3/2` ceiling
+window correction]]): the `B/A < 3/2` ceiling
 transcribes only the β = 0 (Szász 1915) slice of the q-difference
 measure — the construction's own optimized window is golden (`ω < φ`;
 Tschakaloff 1919, Bundschuh 1974, re-proved in Zudilin math/0506086),

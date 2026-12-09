@@ -19,7 +19,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T23:34:10Z
-updated: 2026-10-28T02:23:43Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L2610_cyclic_interval_propagation
@@ -53,4 +53,4 @@ passes the modulus-24 floors and is strict at d=1 and d=2, so this domain
 is nonempty. It does not test central-size loss. The
 [[research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/mixed_residual_area/cyclic_intervals/_index|research sketch]]
 states the surviving construction and the exact failed suppliers. No
-referee-confirmed weaker-keystone status is claimed.
+independently confirmed weaker-keystone status is claimed.

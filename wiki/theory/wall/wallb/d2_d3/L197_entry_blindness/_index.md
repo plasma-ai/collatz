@@ -60,7 +60,7 @@ status: proved
 tier: 0
 depends_on: [L195]
 created: 2026-07-24T03:05:00Z
-updated: 2026-10-07T22:43:23Z
+updated: 2026-12-09T08:11:30Z
 ---
 
 # theory/wall/wallb/d2_d3/L197_entry_blindness
@@ -113,8 +113,9 @@ remark, and the same five-family compound pattern closes it — that
 closure is recorded as prose, not as a committed certificate (the
 door below). Nothing is claimed about schedules that read the
 window's own data (path potential ahead); those are adaptive/
-lookahead shapes, walled for fixed atoms at L167 (its prose-level
-Proposition 2, adaptive window length, for windows k(x) <= K_max),
+lookahead shapes, walled for fixed atoms at L167 (Proposition 2,
+adaptive window length, for windows k(x) <= K_max, proved in
+`Collatz.L167.claim` at tier 0),
 and any such registration must confront that proposition first —
 that routing is this page's product, not a new theorem.
 

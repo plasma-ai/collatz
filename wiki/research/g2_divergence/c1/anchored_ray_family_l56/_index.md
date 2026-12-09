@@ -1,18 +1,17 @@
 ---
 name: research/g2_divergence/c1/anchored_ray_family_l56
 desc: |
-  Two continuations of L56. Live: the missing ingredient clause (e)
-  states -- depth-uniform, value-pinned (+1-specific) control of
-  unit-anchor membership at depths growing like log x / log log x --
-  with why cheaper substitutes fail (modulus closure, class-blind level
-  data, coefficient-only mechanisms, classical counting) and the
-  barrier-side fence posts. Dormant: sharpening the crude per-depth
-  word bound (base floor((d + floor(log_2 x))/2) + 4, exponent d) to
-  true asymptotics for #(A_d cap [1, x]), which nothing yet needs.
+  Two continuations of L56. Live: clause (e)'s missing ingredient --
+  depth-uniform, value-pinned (+1-specific) control of unit-anchor
+  membership at depths ~ log x / log log x -- with why cheaper substitutes
+  fail (modulus closure, class-blind level data, coefficient-only tools,
+  classical counting) and barrier fence posts. Dormant: sharpening crude
+  per-depth word bound (base floor((d + floor(log_2 x))/2) + 4, exponent
+  d) to true #(A_d cap [1, x]) asymptotics.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:25:11Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/c1/anchored_ray_family_l56

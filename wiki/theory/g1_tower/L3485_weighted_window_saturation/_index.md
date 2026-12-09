@@ -32,7 +32,7 @@ tier: 0
 depends_on:
   - L3483
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T21:16:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Finite-jet saturation of valuation-weighted quadratic windows
@@ -69,3 +69,7 @@ external value theorem. The exact finite jets and weighted modules are
 reconstructed by the linked checker. Its finite domains do not independently
 review the proof. The separate zero-gap proof, rather than those finite
 tests, supplies availability on H1.
+
+## Roadmap
+
+The stated conditional finite-jet saturation theorem is closed at author standing (tier 0; no independent review or Lean formalization). Proving a cofinal directional-cone value estimate under the tending-pd condition in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/weighted_windows|the weighted-window note]] remains open.

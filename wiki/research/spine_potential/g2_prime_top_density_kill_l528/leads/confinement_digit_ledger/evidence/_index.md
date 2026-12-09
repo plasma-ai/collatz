@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T00:20:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/evidence
@@ -49,3 +49,7 @@ Committed reports carry zero evidentiary weight; all six drivers are
 deterministic and their outputs are byte-reproducible across runs and
 environments (the package battery's report was reproduced byte for byte in
 four independent reruns).
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

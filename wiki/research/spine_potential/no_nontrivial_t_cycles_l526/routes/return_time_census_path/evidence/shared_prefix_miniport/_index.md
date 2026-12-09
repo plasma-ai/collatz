@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:26:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/return_time_census_path/evidence/shared_prefix_miniport
@@ -30,3 +30,6 @@ prunes, survivors, direct steps, wall time, and DFS memory high-water
 per band. The port still owes the production path-merging,
 odd-even-even, mod-9, and corner-budget sieves; nothing here touches
 the corner window itself.
+
+`miniport.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

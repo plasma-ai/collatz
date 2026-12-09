@@ -2,19 +2,17 @@
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify/refutation_review_2/grade
 title: 'Grade: L610 Whole-Claim Refutation Review'
 desc: |
-  Grade of the L610 refutation-charge whole-claim review of the statement
-  frozen at 2026-11-11T00:20:14Z, by a fresh-context grader distinct from
-  the author and the reviewer (Claude Opus 5.5): filing, assignment,
-  contract and independence checks, reruns of the reviewer's legs and the
-  author evidence, a third-route certificate leg with a backward hop census,
-  and re-derivations; one grader exposure disclosed; grade PASS, verdict
-  refutation-failed, the tier-1 acceptance, with the L591-dependent displays
-  accepted only as an implication from L591 (A.4), (C.2) and (C.3), under
-  three conditions.
+  Grade of L610 refutation-charge review of the 2026-11-11T00:20:14Z frozen
+  statement by a fresh-context grader: filing, assignment, contract, and
+  independence checks, reruns of reviewer's legs and author evidence,
+  third-route certificate leg with backward hop census, and re-derivations;
+  one grader exposure disclosed. Grade PASS, verdict refutation-failed, tier-1
+  acceptance (L591-dependent displays accepted only as implications from L591
+  (A.4),(C.2),(C.3)) under three conditions.
 tags: []
 sources: []
 created: 2026-11-11T02:59:24Z
-updated: 2026-11-11T02:59:24Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade: L610 Whole-Claim Refutation Review

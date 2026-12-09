@@ -12,31 +12,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T17:44:56Z
-updated: 2026-12-03T04:29:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/positive_density_constant
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/positive_density_constant/entropy_route/_index|entropy_route/]]: An author-recorded derivation of an explicit
-lower density for the starts reaching 1: at least Delta > 2^(-3^327513)
-with every deadline above (3/log(4/3)) log n, and an all-scale count with
-denominator 2^(71 + (21/10) K) < 2^(2^(2^19)) at Lau's clocks. An entropy
-floor on a cylinder of depth 3561250 replaces Fourier mixing, and a routing
-theorem resting on Vandehey's exponential-sum bound replaces the
-single-letter seed. Claims L13547, L13548 and L13549 state the results.
-Each has a fresh-context review and a separate grade on file and stands
-at tier 1 for the implication from the statements it imports.
+[[research/g2_divergence/positive_density_constant/entropy_route/_index|entropy_route/]]: Author-recorded explicit lower density for starts reaching 1: Delta >
+2^(-3^327513) with every deadline above (3/log(4/3)) log n, plus
+all-scale count with denominator 2^(71 + (21/10) K) < 2^(2^(2^19)) at
+Lau's clocks. An entropy floor on a depth-3561250 cylinder replaces
+Fourier mixing; a routing theorem from Vandehey's exponential-sum bound
+replaces the single-letter seed. Stated in L13547-L13549, each
+fresh-context reviewed and graded tier 1 on imports.
 
-[[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Four programs. The entry point checks that the backward tree with
-letters at most 6 reaches every unit class mod 3^K at the minimal
-depths 1, 7, 8 and 11 for K = 1 to 4, plus the target-side growth
-identity. One probe tabulates the offset law's Fourier decay and
-pointwise minima up to level 15. One checks the partner cycle and
-measures the coverage recursion against the independent model and
-dilated intervals. One finds the least depth at which the tree from
-1 alone meets every unit class, for K up to 14.
+[[research/g2_divergence/positive_density_constant/evidence/_index|evidence/]]: Four programs: entry point verifies the backward tree (letters <= 6)
+hits every unit class mod 3^K at minimal depths 1, 7, 8, 11 for K = 1..4
+plus target-side growth identity; one probe tabulates offset-law Fourier
+decay and pointwise minima to level 15; one checks partner cycle and
+compares coverage recursion to independent model and dilated intervals;
+one finds minimal depth where the tree from 1 alone meets every unit
+class for K <= 14.
 
 [[research/g2_divergence/positive_density_constant/loss_ledger|loss_ledger]]: Loss ledger for the explicit density constants of Lau, Shaik and
 Mazur. It traces each exponential level to the estimate or

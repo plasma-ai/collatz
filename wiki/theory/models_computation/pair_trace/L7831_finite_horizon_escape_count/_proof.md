@@ -4,7 +4,7 @@ desc: "Complete argument and precise limits for L7831."
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L7831_finite_horizon_escape_count/_proof
@@ -30,7 +30,7 @@ The first \(k\) parities of sources \(1,\ldots,2^k\) run
 through all binary words once. Induct on \(k\): the two lifts of a
 source class modulo \(2^k\) have the same first \(k\) parities,
 and their \(k\)-th images differ by the odd integer \(3^{o_k}\),
-so their next parities differ. Thus uniform sampling of those **actual
+so their next parities differ. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Thus uniform sampling of those **actual
 integer sources** makes \(Z_t\), \(0\le t\le k\), a
 nonnegative martingale with one-step multipliers \(3/2,1/2\), each
 of conditional probability \(1/2\).

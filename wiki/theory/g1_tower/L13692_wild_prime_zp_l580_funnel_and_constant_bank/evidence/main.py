@@ -14,12 +14,26 @@ Verifies:
 from __future__ import annotations
 
 import itertools
-import math
 import sys
 from collections.abc import Iterator, Sequence
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
+LN2 = arb(2).log()
+ALPHA = arb(3).log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
 
 
 def shortcut_t(x_val: int) -> int:
@@ -148,7 +162,6 @@ def main(argv: list[str] | None = None) -> int:
 
     chk = Checker()
     print(f'L13692 checks [{"quick" if quick else "full"}]')
-    alpha = math.log2(3.0)
 
     # 1. Clause (a): MixedShimura.Datum(7) realizing G_m^6
     d_dim = 6
@@ -239,18 +252,18 @@ def main(argv: list[str] | None = None) -> int:
         for g1 in range(1, g_lim):
             c0 = (1 << g0) - 1
             c1 = (1 << g1) - 1
-            d1_min = math.ceil((g0 + g1) / (alpha - 1.0))
+            d1_min = ceil_arb(arb(g0 + g1) / (ALPHA - 1))
             if (
                 c1 * (1 << (g0 + d1_min)) - c0 * (3**d1_min) > 0
                 or 3 ** (d1_min + 1) <= c0 * c1
             ):
                 perm_ok = False
-            h_perm = (alpha / (alpha - 1.0)) * (g0 + g1)
+            h_perm = (ALPHA / (ALPHA - 1)) * (g0 + g1)
             for d1 in range(1, d1_min + 1):
                 den = c1 * (1 << (g0 + d1)) - c0 * (3**d1)
                 if den > 0 and (c0 * c1) % den == 0:
                     m1 = (c0 * c1) // den
-                    if d1 + math.log2(m1) >= h_perm:
+                    if not bool(d1 + arb(m1).log() / LN2 < h_perm):
                         perm_ok = False
     chk.check(
         'Clause (a): HNF trinomial reduction, rank-3 independence, and Perm 1/2 elimination (a1)&(a2)',
@@ -343,11 +356,13 @@ def main(argv: list[str] | None = None) -> int:
 
     max_rhin_d = 0
     for d_val in range(2, 200):
-        if 2.0 * (2.0 ** (-d_val)) > math.log(2.0) / (360.0 * (d_val**13.3)):
+        if bool(
+            2 * (arb(2) ** (-d_val)) > LN2 / (360 * (arb(d_val) ** (arb(133) / 10)))
+        ):
             max_rhin_d = d_val
     sols: list[tuple[int, int, int]] = []
     for d_val in range(1, max_rhin_d + 5):
-        g_hi = math.floor(math.log2((3**d_val - 1) / (2**d_val - 1))) + 1
+        g_hi = ((3**d_val - 1) // ((1 << d_val) - 1)).bit_length()
         for g_val in range(1, g_hi + 2):
             den = (1 << (g_val + d_val)) - (3**d_val)
             num = (1 << g_val) - 1

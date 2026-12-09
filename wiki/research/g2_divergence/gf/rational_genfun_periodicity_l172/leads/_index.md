@@ -12,22 +12,20 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/_index|..]]
 
-[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21a/_index|lagarias_1990_cor21a/]]: Open lead: directly above the sibling reading's p. 37 dichotomy,
-the same scan carries Cor. 2.1a (p. 37, proved from Thm 2.1, with
-a direct proof due to Coppersmith): for fixed k the integers
-sum_{i=0}^k 2^{a_i} 3^i with a_0 > ... > a_k >= 0 are pairwise
-distinct -- failing
-across k (2^4 + 3 = 2^2 + 2*3 + 3^2 = 19). Published prior art
-for the rho-peeling core of L212's determination, and
-across-word per-rung nondegeneracy for the rho numerators L120
-parametrizes and L135 differences within a cycle.
+[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21a/_index|lagarias_1990_cor21a/]]: Open lead: directly above the sibling reading's p. 37 dichotomy, the
+same scan gives Cor. 2.1a (p. 37, from Thm 2.1, direct proof by
+Coppersmith): for fixed k, integers sum_{i=0}^k 2^{a_i} 3^i with a_0 >
+... > a_k >= 0 are pairwise distinct -- failing across k
+(2^4 + 3 = 2^2 + 2*3 + 3^2 = 19). Prior art for L212's rho-peeling core
+and across-word per-rung nondegeneracy for rho numerators in L120 and
+L135 cycle differences.
 
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/lagarias_1990_cor21b/_index|lagarias_1990_cor21b/]]: Open lead: the prior_art_positioning door's citation task, read
 against the held journal scan of Lagarias, Acta Arith. 56
@@ -47,14 +45,13 @@ natural-boundary pi_n, Carlson scoping the Rubel gate to D2
 only; the L325/L327 narrowing 3-adically pins Remark I's open
 AP branch. No single link delivers more than one.
 
-[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|parity_holonomic_rationality/]]: Open lead: the holonomic grade that the mt2 door parks behind
-Rubel's problem is already published for the parity object. A
-D-finite power series with coefficients from a finite set is
-rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
-Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
-door's iff chain gains a holonomic leg with no new gate, radius
-1 unless pi_n is a polynomial, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-the D2 stratum. Only van der Poorten-Shparlinski 1996 is carded.
+[[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|parity_holonomic_rationality/]]: Open lead: the holonomic grade that mt2 parks behind Rubel's problem is
+already published for the parity object. Any D-finite power series with
+finite coefficient set is rational (van der Poorten-Shparlinski 1996,
+Thm 1.2 in Bell-Chen 2017); pi_n has {0,1} coefficients, adding a
+holonomic leg to the probe door's iff chain with no new gate (radius 1
+unless polynomial, no D2 split). Carlson 1921 scopes mt2's Rubel gate to
+D2. Only van der Poorten-Shparlinski 1996 is carded.
 
 ***
 

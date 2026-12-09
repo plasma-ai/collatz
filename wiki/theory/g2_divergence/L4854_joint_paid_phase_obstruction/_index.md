@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T08:30:00Z
-updated: 2026-10-27T08:59:53Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Four paid phases can have jointly unbounded output envelopes
@@ -65,3 +65,7 @@ uv run --no-sync python -O wiki/theory/g2_divergence/L4854_joint_paid_phase_obst
 The [[theory/g2_divergence/L4854_joint_paid_phase_obstruction/evidence/_index|evidence page]]
 distinguishes finite ordinary replay from exact symbolic certificates for
 the very large convergent completions.
+
+## Roadmap
+
+The stated fixed-menu envelope obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Constructing cofinal later-exit or adaptive phase selectors in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/variable_gap_phase_selection|the phase-selection argument]] remains open.

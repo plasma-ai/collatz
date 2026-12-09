@@ -5,7 +5,7 @@ desc: "Paid no-exit returns, complete original inverse costs, and a finite condi
 tags: []
 sources: []
 created: 2026-10-27T21:49:07Z
-updated: 2026-10-28T00:28:46Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Ordinary ancestors and negative-cycle bridges
@@ -82,7 +82,7 @@ This branch uses nonmerging companions. [[research/spine_potential/g2_prime_top_
    additional bounded-delay or new exit-price obligation.
 
 This unrestricted supplier is equivalent to L528 via the conditional
-consumer and vacuity. It is not a referee-confirmed smaller keystone.
+consumer and vacuity. It is not an independently confirmed smaller keystone.
 
 ## Results that change the next attempt
 

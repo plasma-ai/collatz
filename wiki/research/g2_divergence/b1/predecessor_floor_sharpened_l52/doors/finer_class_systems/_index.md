@@ -1,19 +1,18 @@
 ---
 name: research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems
 desc: |
-  Dormant door (main branch graduated): replace the lossy
-  min-over-lifts by tracking classes at deeper 3-adic levels. The
-  child's mod-9 class needs w mod 27 -- the k = 3 system (18 fertile
-  classes mod 27) and k = 4 (54 classes mod 81) graduated to the
-  rung claims L148 and L149. k >= 5 systems are unbuilt: class count
-  triples per level while the certified increment shrank ~0.37x at
-  the last rung, so the certified ladder plausibly flattens below the
-  untruncated Krasikov-Lagarias ladder (gamma_11 ~ 0.842).
+  Dormant door (main branch graduated): replace lossy min-over-lifts by
+  tracking deeper 3-adic classes. Child's mod-9 class needs w mod 27; k =
+  3 (18 fertile classes mod 27) and k = 4 (54 classes mod 81) graduated to
+  L148 and L149. k >= 5 stays unbuilt: class count triples per level while
+  certified increment shrank ~0.37x at the last rung, so the certified
+  ladder plausibly flattens below untruncated Krasikov-Lagarias (gamma_11
+  ~ 0.842).
 tags: []
 sources: []
 status: dormant
 created: 2026-07-23T20:35:00Z
-updated: 2026-10-07T22:31:13Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems

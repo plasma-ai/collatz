@@ -6,7 +6,7 @@ desc: A 23-step rational transient forces long output odd runs; the global origi
 tags: []
 sources: []
 created: '2026-10-27T18:00:00Z'
-updated: '2026-10-27T18:00:00Z'
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of the full initial-depth escape and its minimum limitation
@@ -116,7 +116,7 @@ The exact deposit of $v=w0^c$ is
 $E(v)=\sum_{s:v_s=0}2^s3^{\sum_{s<r<M}v_r}<3^O2^M$.
 The parity correspondence gives
 $\operatorname{seed}(v)=(-E(v)3^{-O}-1)\bmod 2^M$, with the inverse
-taken modulo $2^M$. Thus $n+1\le4\cdot2^M$ and
+taken modulo $2^M$. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Thus $n+1\le4\cdot2^M$ and
 $T^Mn+1=(3^O(n+1)+E(v))/2^M<5\cdot3^O$.
 The definition of $c$ gives $(5\cdot3^O+1)^3<2^{2c}\le2^{2M}$;
 this proves the terminal bound for every member of the family.

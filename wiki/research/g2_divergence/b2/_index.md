@@ -11,32 +11,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-19T01:01:25Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b2
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/b2/class_a_statistics_l32/_index|class_a_statistics_l32/]]: Attacks on and refinements of L32, deriving Terras-type stopping (rate
-exp(-k/200)) and Korec-type dips (theta = 0.97) for every (2,3) parity
-system from Ax1-Ax3 alone. The walled door spent Ax3's full C2 N^(1/2)
-slack on heavy itinerary words; the proof's own counting kills it
-(o(N) at fixed depth, O(N^0.85) at the proof's depth k* ~ 0.35 log2 N,
-inside Ax3's depth cap k <= (1/2) log2 N). The dormant door would
-sharpen the rate toward the binomial rate D(11/20 || 1/2) and lower
-the dip exponent toward ~0.896 under Ax3's depth cap, short of the
-Korec exponent log 3 / log 4; no consumer needs it.
+[[research/g2_divergence/b2/class_a_statistics_l32/_index|class_a_statistics_l32/]]: Attacks and refinements on L32, deriving Terras stopping (rate
+exp(-k/200)) and Korec dips (theta = 0.97) for (2,3) parity systems from
+Ax1-Ax3. Walled door spent Ax3's C2 N^(1/2) slack on heavy words; proof
+counting kills it (o(N) fixed depth, O(N^0.85) at k* ~ 0.35 log2 N <=
+(1/2) log2 N). Dormant door sharpens toward D(11/20 || 1/2) and dip
+exponent ~0.896 under Ax3's depth cap, short of log 3 / log 4; no
+consumer needs it.
 
 [[research/g2_divergence/b2/forced_phase_procedure_l436/_index|forced_phase_procedure_l436/]]: L436's forced-phase procedure leaves open which mixed-offset Level-M
-systems admit any Ax4 phase (theta, beta). The procedure forces
-theta = beta q with one rational q per backward-tree point of a cycle
-and rules out every phase whenever some genuine odd edge has
-2q(z) - 1 != 0 with v3(2q(z) - 1) <= 0; the j = 2 menus (1, 5), a
-Level-M member, and (1, 7), which fails (Nd), admit none, and
-conjecturally no mixed-offset system does. The door names three
-missing pieces: an infinite-tree escape argument, non-anchor cycles,
-and cycle-free components.
+systems admit an Ax4 phase (theta, beta). It forces theta = beta q (one
+rational q per cycle backward-tree point) and rules out all phases when
+a genuine odd edge has 2q(z) - 1 != 0 with v3(2q(z) - 1) <= 0; j = 2
+menus (1, 5) (Level-M) and (1, 7) (fails (Nd)) admit none, conjecturally
+no mixed-offset system does. Missing: infinite-tree escape, non-anchor
+cycles, cycle-free components.
 
 [[research/g2_divergence/b2/ghost_ray_divergence_l34/_index|ghost_ray_divergence_l34/]]: Repair history and scope of L34's no-go: a divergent ghost ray
 adjoined to the shortcut map inside class A, so Ax1-Ax3 cannot exclude
@@ -62,16 +58,13 @@ result covers constant offsets only, so decay for offset words
 selected by the 2-adic co-itinerary is unproved; closing it would
 extend Tao's mechanism to mixed-offset Level-M systems.
 
-[[research/g2_divergence/b2/tao_consumption_map_l434/_index|tao_consumption_map_l434/]]: The two gaps between Ax1-Ax5 and Tao's conclusion left open by L434's
-consumption map: the first-passage/restart implication ([GAP-FP]),
-with no class-level proof, and the character-sum decay import
-([IMPORT-CS]), whose source quantifiers are pinned at Tao's
-Proposition 1.17 in arXiv v7 while the class identification
-and beta transfer remain open. Two literature leads bear on the
-import: that Proposition 1.17 pin, which carries no digit-block
-hypothesis, and Wegner's constant-offset 3x+k relation, checked on
-its card as exact at distribution level with no character-sum form
-or rate.
+[[research/g2_divergence/b2/tao_consumption_map_l434/_index|tao_consumption_map_l434/]]: Two gaps between Ax1-Ax5 and Tao's conclusion left open by L434:
+first-passage/restart ([GAP-FP], no class-level proof) and character-sum
+decay import ([IMPORT-CS], source quantifiers pinned at Tao arXiv v7
+Prop 1.17; class identification and beta transfer open). Two literature
+leads bear on the import: that Prop 1.17 pin (no digit-block hypothesis)
+and Wegner's constant-offset 3x+k relation (exact at distribution level,
+no character-sum form or rate).
 
 [[research/g2_divergence/b2/tao_grade_boundary_l437/_index|tao_grade_boundary_l437/]]: The remainder of L437's boundary: does the O(1)-slack tight counting
 class admit any divergent member at all? Neither kill lemma covers its

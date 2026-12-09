@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:13:12Z
-updated: 2026-10-21T00:13:12Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L875_joint_prefix_survivor_completion/_proof
@@ -112,7 +112,7 @@ first parity `b` gives next-value difference `3^b(x-y)/2`, divisible
 by `2^(m-1)`. Conversely, equal first parity and equal remaining
 words force divisibility of that difference by `2^(m-1)`; oddness
 of `3^b` then gives `2^m | x-y`. There are equally many residues
-and words, so injectivity gives the bijection.
+and words, so injectivity gives the bijection. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 The realizer class for `u` satisfies
 `3^q x+c=0 (mod 2^m)` by the exact affine composition of its branches.

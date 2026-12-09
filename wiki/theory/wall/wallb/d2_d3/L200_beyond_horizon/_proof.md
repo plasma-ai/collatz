@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:30:00Z
-updated: 2026-10-07T19:33:14Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L200_beyond_horizon/_proof
@@ -30,7 +30,7 @@ share them. It determines no more: the class's two lifts mod
 2^(B+1) are distinct classes at the finer modulus, so by the
 bijection at (B+1, 0) their length-(B+1) words are distinct; they
 agree on the first B letters (same class mod 2^B), hence they differ
-at position B exactly. So a class mod 2^B pins letters 0..B-1 and
+at position B exactly. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) So a class mod 2^B pins letters 0..B-1 and
 provably cannot pin letter B: the parity word budget of a residue
 class is exactly its bit budget.
 

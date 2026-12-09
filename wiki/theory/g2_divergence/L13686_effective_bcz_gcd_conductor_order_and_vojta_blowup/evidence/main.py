@@ -21,18 +21,47 @@ import sys
 import time
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
+LN3 = arb(3).log()
 
-def log2_log2_single_bound(r_dim: int, r_forms: int, deg: int, n_eps: int) -> float:
-    """Compute log_2(log_2(L13653.singleBound(r, R, d, n)))."""
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def ceil_arb(val: arb) -> int:
+    """Return certified ceiling of ball val, raising if val straddles an integer."""
+    res = val.ceil().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer ceiling for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def floor_arb(val: arb) -> int:
+    """Return certified floor of ball val, raising if val straddles an integer."""
+    res = val.floor().unique_fmpz()
+    if res is None:
+        msg = f'ambiguous integer floor for {val}'
+        raise ValueError(msg)
+    return int(res)
+
+
+def log2_log2_single_bound(r_dim: int, r_forms: int, deg: int, n_eps: int) -> arb:
+    """Compute certified log_2(log_2(L13653.singleBound(r, R, d, n)))."""
     dn = (deg + 1) * (n_eps + 1)
     lg = dn.bit_length() - 1
     return (
-        (3 * r_dim + 70) * math.log2(16 * (r_dim + r_forms + 1))
-        + 7.0 * math.log2(deg + 1)
-        + 6.0 * math.log2(n_eps + 1)
-        + 7.0 * math.log2(lg + 1)
+        (3 * r_dim + 70) * log2_arb(arb(16 * (r_dim + r_forms + 1)))
+        + 7 * log2_arb(arb(deg + 1))
+        + 6 * log2_arb(arb(n_eps + 1))
+        + 7 * log2_arb(arb(lg + 1))
     )
 
 
@@ -178,18 +207,28 @@ def main(argv: list[str] | None = None) -> int:
 
     param_ok = True
     rhin_ok = True
-    for eps in [0.5, 0.2, 0.1, 0.05, 0.01]:
-        k_e = math.ceil(4.0 * math.log(3) / eps)
-        h_e = math.ceil((k_e + 3) * math.log(2) / eps)
+    for eps in (
+        Fraction(1, 2),
+        Fraction(1, 5),
+        Fraction(1, 10),
+        Fraction(1, 20),
+        Fraction(1, 100),
+    ):
+        eps_arb = arb(eps.numerator) / eps.denominator
+        k_e = ceil_arb(4 * LN3 / eps_arb)
+        h_e = ceil_arb((k_e + 3) * LN2 / eps_arb)
         r_e = (k_e + 1) * (h_e + 1) - 1
-        rhs_coeff = (
-            2.0 * h_e * math.log(3) + 0.5 * k_e * (k_e + 3) * math.log(2)
-        ) / r_e
-        if not (rhs_coeff <= eps + 1e-12):
+        rhs_coeff = (2 * h_e * LN3 + (arb(1) / 2) * k_e * (k_e + 3) * LN2) / r_e
+        if not bool(rhs_coeff <= eps_arb):
             param_ok = False
-        log2_rhin = 2.0 * r_e + 2.0 * math.log2(r_e + 1) + 13.3 * math.log2(h_e) + 10.0
+        log2_rhin = (
+            2 * r_e
+            + 2 * log2_arb(arb(r_e + 1))
+            + (arb(133) / 10) * log2_arb(arb(h_e))
+            + 10
+        )
         ll_b = log2_log2_single_bound(r_e, r_e + k_e, 1, 0)
-        if not (math.log2(log2_rhin) + 500.0 < ll_b):
+        if not bool(log2_arb(log2_rhin) + 500 < ll_b):
             rhin_ok = False
     chk.check(
         'Clause (a1) AM-GM parameter choice satisfies log(g)/m <= eps on [0.01, 0.5]',
@@ -200,29 +239,29 @@ def main(argv: list[str] | None = None) -> int:
         rhin_ok,
     )
 
-    for ll_m in [1e5, 1e6, 1e9]:
-        eps_opt = 5.0 * ((math.log2(ll_m) / ll_m) ** (1.0 / 3.0))
-        k_e = math.ceil(4.0 * math.log(3) / eps_opt)
-        h_e = math.ceil((k_e + 3) * math.log(2) / eps_opt)
+    for ll_m in (10**5, 10**6, 10**9):
+        ll_m_arb = arb(ll_m)
+        eps_opt = 5 * ((log2_arb(ll_m_arb) / ll_m_arb) ** (arb(1) / 3))
+        k_e = ceil_arb(4 * LN3 / eps_opt)
+        h_e = ceil_arb((k_e + 3) * LN2 / eps_opt)
         r_e = (k_e + 1) * (h_e + 1) - 1
         ll_b = log2_log2_single_bound(r_e, r_e + k_e, 1, 0)
         chk.check(
             f'Clause (a2) exponent -1/3 feasibility (eps = 5*(lg lg lg m / lg lg m)^(1/3)) at log_2 log_2 m = {ll_m:.0e}',
-            ll_b < ll_m,
+            bool(ll_b < ll_m_arb),
         )
 
-    max_r_eps3 = 0.0
+    r_eps3_ok = True
     for idx in range(1, 501):
-        eps_s = 0.5 * idx / 500.0
-        k_s = math.ceil(4.0 * math.log(3) / eps_s)
-        h_s = math.ceil((k_s + 3) * math.log(2) / eps_s)
+        eps_s = arb(idx) / 1000
+        k_s = ceil_arb(4 * LN3 / eps_s)
+        h_s = ceil_arb((k_s + 3) * LN2 / eps_s)
         r_s = (k_s + 1) * (h_s + 1) - 1
-        val = r_s * (eps_s**3)
-        if val > max_r_eps3:
-            max_r_eps3 = val
+        if not bool(r_s * (eps_s**3) < 27):
+            r_eps3_ok = False
     chk.check(
         'Clause (a2) uniform analytic bound r < 27/eps^3 on (0, 1/2] (81/125 < 1)',
-        max_r_eps3 < 27.0 and Fraction(81, 125) < 1,
+        r_eps3_ok and Fraction(81, 125) < 1,
     )
 
     dep_gcds_match = all(
@@ -302,16 +341,17 @@ def main(argv: list[str] | None = None) -> int:
         gen_prim_ok,
     )
 
-    c_val = 0.25
-    k_fix = math.ceil(6.0 * math.log(3) / c_val)
-    for ll_l in [1e5, 1e6, 1e9]:
-        h_opt = int(ll_l / (4.0 * (k_fix + 1) * math.log2(ll_l)))
+    c_val = Fraction(1, 4)
+    k_fix = ceil_arb(6 * LN3 / (arb(c_val.numerator) / c_val.denominator))
+    for ll_l in (10**5, 10**6, 10**9):
+        ll_l_arb = arb(ll_l)
+        h_opt = floor_arb(ll_l_arb / (4 * (k_fix + 1) * log2_arb(ll_l_arb)))
         r_e = (k_fix + 1) * (h_opt + 1) - 1
         ll_b_sub = log2_log2_single_bound(r_e, r_e + k_fix, 1, 0)
         ll_b_ev = log2_log2_single_bound(r_e, r_e + 1, 1, 1)
         chk.check(
             f'Clause (b) linear-r order scaling (1 - o(1)) at c = {c_val}, log_2 log_2 L = {ll_l:.0e}',
-            ll_b_sub < ll_l and ll_b_ev < ll_l and h_opt > 0,
+            bool(ll_b_sub < ll_l_arb) and bool(ll_b_ev < ll_l_arb) and h_opt > 0,
         )
 
     # 3. Clause (c): Silverman blowup via L13674, tower separation, and GF(2)[t] fence
@@ -342,9 +382,9 @@ def main(argv: list[str] | None = None) -> int:
         if not (v2_u == j_val + 2 and v2_v == j_val + 3):
             c1_escape_ok = False
     for e_val in (1, 2, 5, 10, 50, 100):
-        m_esc = math.ceil(360.0 * (e_val**14.3))
-        exp_rhs = m_esc / (360.0 * (e_val**13.3))
-        if not (exp_rhs >= float(e_val) and (1 << e_val) - 1 < (1 << e_val)):
+        m_esc = 360 if e_val == 1 else ceil_arb(360 * (arb(e_val) ** (arb(143) / 10)))
+        exp_rhs = arb(m_esc) / (360 * (arb(e_val) ** (arb(133) / 10)))
+        if not (bool(exp_rhs >= arb(e_val)) and (1 << e_val) - 1 < (1 << e_val)):
             c1_escape_ok = False
     chk.check(
         'Clause (c1) one-sided height witness v_2(3^(2^j)-1)=j+2 & Bounded-H L328 escape m >= 360 e^14.3',
@@ -353,10 +393,10 @@ def main(argv: list[str] | None = None) -> int:
 
     j_test = 10
     ll_b_sub = log2_log2_single_bound(14 * (j_test**3), 15 * (j_test**3), 1, 0)
-    log2_lll_t = 2e15 * (2**5) + math.log2(math.log2(j_test + 2))
+    log2_lll_t = arb(2 * 10**15) * (2**5) + log2_arb(log2_arb(arb(j_test + 2)))
     chk.check(
         'Clause (c2) L13653 beats L13674 on BCZ rate by one full exponential tower level',
-        math.log2(ll_b_sub) < 30.0 and log2_lll_t > 1e16,
+        bool(log2_arb(ll_b_sub) < 30) and bool(log2_lll_t > 10**16),
     )
 
     w_word = [6, 2, 1, 1, 1, 1, 2]

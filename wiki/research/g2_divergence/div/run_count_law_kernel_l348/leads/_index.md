@@ -9,30 +9,28 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:32:50Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/run_count_law_kernel_l348/leads
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/_index|..]]
 
-[[research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers/_index|one_calculus_three_consumers/]]: Open lead: one object -- the two-binade exit/entry letter
-calculus -- serves three mathematical consumers. Four recorded legs compose:
-the shared rotation engine (three doors, one missing extension), the
-L93/L329/L335 integer-grade design fence, the cut-backchain chain
-infrastructure (L413/L343), and the L536 bracket-engine weld
-(L494/L495 plus L348(c)), one financing leg L565 lists. Built once,
-it squeezes the spray residual, widens G0's multi-block front, and
-discharges L536's factor-enumeration obligation.
+[[research/g2_divergence/div/run_count_law_kernel_l348/leads/one_calculus_three_consumers/_index|one_calculus_three_consumers/]]: Open lead: one object -- two-binade exit/entry letter calculus -- serves
+three consumers. Four legs compose: shared rotation engine (three doors,
+one missing extension), L93/L329/L335 integer-grade design fence,
+cut-backchain infrastructure (L413/L343), and L536 bracket-engine weld
+(L494/L495 + L348(c), a financing leg listed by L565). Built once, it
+squeezes spray residual, widens G0's multi-block front, and discharges
+L536 factor enumeration.
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/leads/shared_rotation_engine/_index|shared_rotation_engine/]]: Open lead: L348 and L368 (g0_cycles) prove the same discrete-rotation
-engine on the same object -- odd Syracuse points confined to one
-window [P, 2P), the two-letter cut dichotomy, an exact integer image
-gap reading the +1 of 3x+1 -- and their open doors ask for the same
-extension under two names: cross_block_complexity here,
-multi_block_cycles there, with L329's multiblock_pinning a third
-face. Outside the leads, neither cluster cites the other. An
-observation on corpus structure; it asserts no tier.
+engine on one object -- odd Syracuse points in [P, 2P), two-letter cut
+dichotomy, exact integer image gap reading 3x+1's +1 -- and their open
+doors seek the same extension under two names: cross_block_complexity
+here, multi_block_cycles there, with L329's multiblock_pinning a third
+face. Outside leads, neither cluster cites the other. Corpus-structure
+observation; no tier asserted.
 
 ***
 

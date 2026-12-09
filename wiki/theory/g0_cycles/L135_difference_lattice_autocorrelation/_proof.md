@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L135_difference_lattice_autocorrelation/_proof
@@ -37,7 +37,7 @@ A_ij <= n - 1.
 
 *Proof.* (i) The cylinder bijection (L118, part A): the first N
 parities of the T-orbit of x depend on x through x mod 2^N only, and
-the assignment residue-to-word is a bijection at every depth N. So
+the assignment residue-to-word is a bijection at every depth N. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) So
 the parity words of x and x' agree to length N if and only if
 x = x' (mod 2^N); the largest such N is exactly v_2(x - x').
 

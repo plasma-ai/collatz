@@ -5,7 +5,7 @@ desc: "A native image repair with exact integral preimages, permanent odd indice
 tags: []
 sources: []
 created: 2026-10-29T07:40:00Z
-updated: 2026-10-29T11:24:46Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Evaluated polynomial images and the paid odd class
@@ -144,7 +144,7 @@ quantified supplier.
 GAP 1 alone would settle L528. On the alternative route, the extraction
 and complete schedule exclusions remain even if GAP 4 is proved.
 The negative baselines do not rule out stronger arithmetic certificates.
-No divergent positive witness, target refutation, or referee-confirmed
+No divergent positive witness, target refutation, or independently confirmed
 weaker keystone is supplied.
 
 ## The next arithmetic link

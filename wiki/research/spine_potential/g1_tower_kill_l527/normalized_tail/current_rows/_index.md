@@ -4,7 +4,7 @@ desc: "A full-source route to L527 with independent parity congruences, complete
 tags: []
 sources: []
 created: 2026-10-27T13:09:47Z
-updated: 2026-10-27T18:17:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/current_rows
@@ -44,7 +44,7 @@ The held interfaces are
 [[theory/g1_tower/L3348_primitive_character_quotient/_index|complete primitive image reconstruction]],
 [[theory/g1_tower/L3349_weighted_pade_h1_reduction/_index|the paid full-source integer reduction]], and
 [[theory/g1_tower/L3353_rectangular_odd_filters/_index|rectangular precision and real fibre geometry]].
-The supplier is sufficient for L527 and, on this class of hypothetical counterexamples, follows vacuously from L527. It is not a referee-confirmed weaker keystone.
+The supplier is sufficient for L527 and, on this class of hypothetical counterexamples, follows vacuously from L527. It is not an independently confirmed weaker keystone.
 
 ## Geometric rows and the finite repair
 

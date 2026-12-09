@@ -4,7 +4,7 @@ desc: "A closed uncountable set avoiding four nonidentity germ shapes, with iden
 tags: []
 sources: []
 created: "2026-10-29T12:08:54Z"
-updated: 2026-10-29T12:21:15Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10030_nonidentity_germ_avoidance/_proof
@@ -23,6 +23,7 @@ Write O for an odd step and E for an even step. Every infinite binary
 word is the native parity sequence of a unique 2-adic integer: a prefix
 of length t fixes one residue modulo 2^t, by reversing the affine maps
 and using the invertibility of 3 modulo powers of 2. These residues nest.
+(This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 The first four O letters give x=-1 mod16, hence Y=x+10=9 mod16.
 
 ## E-sum obstruction

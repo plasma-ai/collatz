@@ -5,7 +5,7 @@ desc: "Five arithmetic uses, their actual source dependencies, and the estimates
 tags: []
 sources: []
 created: 2026-10-27T17:40:07Z
-updated: 2026-10-29T03:14:36Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Consumer interfaces for quantitative Subspace bounds
@@ -16,7 +16,7 @@ The [[evertse_ferretti_2013_quantitative_subspace/quantitative_comparison|parame
 is a source-selection guide. This page records application interfaces; it
 does not prove the orbit estimates or upgrade the consuming arguments.
 The 2002 bounds refer to the selected author preprint, with only the journal
-edition's statement of Theorem 2.1 (printed p27) compared and the source
+edition's statement of Theorem 2.1 (printed p 27) compared and the source
 proofs not re-derived. The 2013 large-$Q$
 statements have been extracted from the journal; the small-$Q$ single-space
 quantifier is contradicted, and a union with the printed global count remains
@@ -154,7 +154,7 @@ assertion of
 [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2|Theorem 2.2]].
 It uses neither that theorem's printed count nor the separate conditional
 global union bound, and does not depend on the defective final count
-simplification on journal p530.
+simplification on journal p 530.
 The [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4|explicit full-rank small-point example]]
 records why that stronger quantifier cannot be used. The elementary cover
 still includes compatible orbit lines; it proves no same-source exclusion.

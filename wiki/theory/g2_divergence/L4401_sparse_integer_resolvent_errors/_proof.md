@@ -5,7 +5,7 @@ desc: A growing pd tape, a finite affine exclusion argument, and exact dyadic er
 tags: []
 sources: []
 created: 2026-10-26T12:24:10Z
-updated: 2026-10-26T12:24:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Exact segments with sparse errors inside prescribed parity cylinders
@@ -77,7 +77,7 @@ putative regular arc away from 1. The same exclusion follows.
 ## Positive integer lifts with long exact segments
 
 A word e_0,...,e_{m-1} has a unique starting residue modulo 2^m
-realizing those first m shortcut parities. With O_{i+1}=sum_(h<=i)e_h,
+realizing those first m shortcut parities. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) With O_{i+1}=sum_(h<=i)e_h,
 the residue is
 
 $$

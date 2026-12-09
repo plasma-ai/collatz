@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:33:32Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence
@@ -37,3 +37,7 @@ dependencies):
 No report is committed; all three drivers are deterministic (their
 reports are byte-reproducible across runs and environments), so re-run
 them with a scratch output path and require exit 0.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

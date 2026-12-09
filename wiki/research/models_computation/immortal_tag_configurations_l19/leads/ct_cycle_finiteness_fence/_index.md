@@ -13,7 +13,7 @@ sources: []
 research_state: closed
 review_status: unreviewed
 created: 2026-10-07T00:43:40Z
-updated: 2026-11-25T07:24:21Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/ct_cycle_finiteness_fence
@@ -383,8 +383,8 @@ did not reach, so the check is repeated before any write-up.
    affine pieces, slopes 1/2 and 2, on recursive sets partitioning N, with
    the same pointwise question undecidable]], the closest print to the
    target, again for a fixed permutation outside CT(Z). The Kourovka
-   Notebook's arXiv versions 48 to 50 (the last dated 2026-11-02, read
-   2026-11-25; the card holds v47): the 21.74 entry is unchanged and carries no
+   Notebook's arXiv versions 48 to 50 (the last dated 2026-11-02; the
+   card holds v47): the 21.74 entry is unchanged and carries no
    comment or solution.
    [[../library/kohl_2011_cycle_structure_products_two_class_transpositions/_index|Kohl's
    preprint on the cycle structure of products of two class transpositions (2009, revised 2011)]], which pins the two rows above and poses

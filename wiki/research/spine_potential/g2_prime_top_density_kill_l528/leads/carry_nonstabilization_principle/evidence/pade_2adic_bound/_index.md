@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T06:24:28Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/pade_2adic_bound
@@ -25,4 +25,4 @@ updated: 2026-09-17T10:05:17Z
 The successor pose to the lead's truncation failure: an unconditional
 certified height bar on any rational candidate for the 2-adic value
 T_pf(128/243), read through the corrected crossing criterion. Run
-`python3 main.py`; every inequality is exact integer/Fraction.
+`uv run --no-sync python wiki/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/pade_2adic_bound/main.py`; every inequality is exact integer/Fraction.

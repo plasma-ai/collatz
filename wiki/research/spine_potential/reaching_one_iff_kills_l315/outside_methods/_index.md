@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T11:47:35Z
-updated: 2026-10-27T10:28:19Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/outside_methods
@@ -113,14 +113,14 @@ A height allowance localizes every smaller join to an early forward
 prefix. Ternary-unit pd controls defeat every fixed extra-depth budget;
 whole-H1 selection of a smaller original seed remains open.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/_index|zero_tail_interpolation/]]: Primitive all-one completions and exact interpolation content for the
-natural H1 exclusion. Pair minors saturate on single zero steps;
-a scale/completion determinant reads changes in odd-run length.
-Zero-series companions and matrices aligned with increasing pd depths
-give nonzero integer values. Their whole-H1 real bounds remain open;
-joint-tail content, trace determinants and triangular inverse norms
-have precise limitations. A changed-carrier control preserves both
-rational values and identifies the missing literal units.
+[[research/spine_potential/reaching_one_iff_kills_l315/outside_methods/zero_tail_interpolation/_index|zero_tail_interpolation/]]: Primitive all-one completions and exact interpolation content for
+natural H1 exclusion. Pair minors saturate on single zero steps; a
+scale/completion determinant reads odd-run length changes. Zero-series
+companions and matrices aligned with growing pd depths give nonzero
+integers. Whole-H1 real bounds remain open; joint-tail content, trace
+determinants, and triangular inverse norms have sharp limits.
+Changed-carrier control keeps both rational values and flags missing
+units.
 
 ***
 

@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T10:00:00Z
-updated: 2026-10-27T10:12:17Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # An affordable fixed source bank can have arbitrarily late shallow exits
@@ -62,3 +62,7 @@ uv run --no-sync python wiki/theory/g2_divergence/L4528_fixed_bank_exit_delay_ob
 The evidence also retains two exact finite failures of a proposed
 factor-two height bound. They do not meet global divergent-minimum
 hypotheses.
+
+## Roadmap
+
+The stated local exit-delay obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Designing a descent supplier conditioned on global least-counterexample minimality or allowing arbitrarily late exits remains open.

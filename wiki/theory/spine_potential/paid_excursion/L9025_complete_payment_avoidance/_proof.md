@@ -4,7 +4,7 @@ desc: "Overlapping-factor avoidance pays both complete certificates and yields a
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T19:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L9025_complete_payment_avoidance/_proof
@@ -113,7 +113,7 @@ At u=4n the factor count is 2n, so
 
 Every finite parity word has a unique source class modulo 2^u: solve
 its affine congruence, or successively use the invertibility of three
-modulo powers of two. Its least positive representative is a genuine
+modulo powers of two. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Its least positive representative is a genuine
 positive integer realizer. The complete payments are word-only and
 valid at each such original. This proves failure of every uniform
 constant over finite positive paths without asserting that these

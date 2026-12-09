@@ -22,19 +22,20 @@ from flint import arb, ctx
 from tools import Checker, evidence_parser
 
 ctx.prec = 256
+LN2 = arb(2).log()
 
 
-def single_bound_log2_exponent(r: int, r_forms: int, deg: int, n_prec: int) -> float:
-    """Return float log2(log2(B(r, r_forms, deg, n_prec)))."""
+def single_bound_log2_exponent(r: int, r_forms: int, deg: int, n_prec: int) -> arb:
+    """Return certified arb log2(log2(B(r, r_forms, deg, n_prec)))."""
     base = 16 * (r + r_forms + 1)
     pwr = 3 * r + 70
     prod = (deg + 1) * (n_prec + 1)
     lg = (prod.bit_length() - 1) + 1
     return (
-        pwr * math.log2(base)
-        + 7.0 * math.log2(deg + 1)
-        + 6.0 * math.log2(n_prec + 1)
-        + 7.0 * math.log2(lg)
+        pwr * (arb(base).log() / LN2)
+        + 7 * (arb(deg + 1).log() / LN2)
+        + 6 * (arb(n_prec + 1).log() / LN2)
+        + 7 * (arb(lg).log() / LN2)
     )
 
 
@@ -116,8 +117,8 @@ def main(argv: list[str] | None = None) -> int:
         'Clause (a): exact E(3,4,1,0) == 2^567, r=2 descent absorbed, 3^(2^420) << 2^(2^567)',
         e_3410 == (1 << 567)
         and e_2311 + 20 < e_3410
-        and log2_e_2311 < 525.0
-        and 420.0 + math.log2(math.log2(3.0)) < 567.0,
+        and bool(log2_e_2311 < 525)
+        and bool(420 + (arb(3).log() / LN2).log() / LN2 < 567),
     )
 
     # 2. Clause (a): real-orbit 4-term hop identity, primitivity, radical, and gcd | (2^g - 1)
@@ -197,14 +198,14 @@ def main(argv: list[str] | None = None) -> int:
 
     test_j = (2**5 * 3**2 * 5, 2**1 * 3**7 * 5**3, 2**9 * 5**2)
     g_j = math.gcd(*test_j)
-    lhs_h = sum(
-        (max(v_p(x, p) for x in test_j) - min(v_p(x, p) for x in test_j)) * math.log(p)
+    lhs_h_int = math.prod(
+        p ** (max(v_p(x, p) for x in test_j) - min(v_p(x, p) for x in test_j))
         for p in (2, 3, 5)
     )
-    rhs_h = len(test_j) * math.log(max(test_j) / g_j)
+    rhs_h_int = (max(test_j) // g_j) ** len(test_j)
     chk.check(
         f'Clause (b): {bridges_checked} W-hop L580(b) bridges & hypergraph valuation bound',
-        bridge_ok and bridges_checked == 15 and lhs_h <= rhs_h + 1e-12,
+        bridge_ok and bridges_checked == 15 and lhs_h_int <= rhs_h_int,
     )
 
     # 4. Clause (c): change-of-depth n_* = 81, d >= 435, Steps 1-4 in 256-bit flint.arb
@@ -285,9 +286,9 @@ def main(argv: list[str] | None = None) -> int:
 
     guard_ok = True
     for log10_a in (-6, -2, 0, 1, 2, 5, 20, 100):
-        a_val = 10.0**log10_a
-        m_val = max(16.0, 4.0 * a_val * math.log2(8.0 * a_val + 4.0))
-        if not (m_val / math.log2(m_val) > a_val):
+        a_val = arb(10) ** log10_a
+        m_val = arb(16).max(4 * a_val * ((8 * a_val + 4).log() / LN2))
+        if not bool(m_val / (m_val.log() / LN2) > a_val):
             guard_ok = False
     chk.check(
         f'Clause (c): Steps 1-4 in arb (n_*=81, E/2^567={float(d0_ratio):.5f}, s(434)<0<s(435), (4)=>(5), M_0 guard)',

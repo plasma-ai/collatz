@@ -30,12 +30,15 @@ Evidence, not proof.  It checks, in exact integer arithmetic only:
 No floating point anywhere.  Stdlib only.
 """
 
+from __future__ import annotations
+
 import argparse
 from fractions import Fraction
 from pathlib import Path
 
 
 def t_plus(n: int) -> int:
+    """Return one shortcut Collatz step T(n)."""
     return (3 * n + 1) // 2 if n & 1 else n // 2
 
 
@@ -53,8 +56,10 @@ def pre_repeat_orbit(seed: int, max_steps: int) -> tuple[list[int], list[int]]:
         seen.add(nxt)
     if len(bits) >= len(states):
         bits.pop()
-    assert len(bits) + 1 == len(states)
-    assert len(states) == len(set(states)), "prefix values must be distinct"
+    if len(bits) + 1 != len(states):
+        raise AssertionError('bits/states length mismatch')
+    if len(states) != len(set(states)):
+        raise AssertionError('prefix values must be distinct')
     return states, bits
 
 
@@ -74,8 +79,9 @@ def kappa_floor(seed: int, n: int) -> int:
             # capped value (e.g. 4097 where the exact answer is 17093 at
             # (2, 10000)) must never be returned as if certified.
             raise AssertionError(
-                f"kappa_floor(seed={seed}, n={n}) exceeded the iteration cap; "
-                "result would be uncertified")
+                f'kappa_floor(seed={seed}, n={n}) exceeded the iteration cap; '
+                'result would be uncertified'
+            )
     return m + 1
 
 
@@ -89,6 +95,7 @@ def escape_time(states: list[int], n: int) -> int | None:
 
 
 def factor_leg(max_seed: int, max_steps: int, max_n: int) -> dict[str, int]:
+    """Run factor/residue identification, escape floor, dominance, and counting checks."""
     identification_checks = 0
     identification_failures = 0
     escape_windows = 0
@@ -136,7 +143,8 @@ def factor_leg(max_seed: int, max_steps: int, max_n: int) -> dict[str, int]:
                 continue
             escape_windows += 1
             prefix_factors = {factor_of[p] for p in range(tau)}
-            assert len(prefix_factors) == tau, (seed, n, tau)
+            if len(prefix_factors) != tau:
+                raise AssertionError((seed, n, tau))
             distinct_prefix_factors += tau
 
             # (3) dominance over the dossier's kappa floor.
@@ -163,12 +171,18 @@ def factor_leg(max_seed: int, max_steps: int, max_n: int) -> dict[str, int]:
             if distinct * cap < j_max + 1:
                 counting_failures += 1
 
-    assert identification_failures == 0
-    assert dominance_failures == 0
-    assert counting_failures == 0
-    assert escape_windows > 0
-    assert strict_dominance > 0
-    assert sharpness_witnesses > 0
+    if identification_failures != 0:
+        raise AssertionError(f'identification failures: {identification_failures}')
+    if dominance_failures != 0:
+        raise AssertionError(f'dominance failures: {dominance_failures}')
+    if counting_failures != 0:
+        raise AssertionError(f'counting failures: {counting_failures}')
+    if escape_windows <= 0:
+        raise AssertionError('no escape windows tested')
+    if strict_dominance <= 0:
+        raise AssertionError('no strict dominance witnesses')
+    if sharpness_witnesses <= 0:
+        raise AssertionError('no sharpness witnesses')
 
     # The ratio tau/kappa_floor, reported so that a trivial window (kappa
     # floor 1, i.e. N barely above C) cannot flatter the measurement: the
@@ -178,23 +192,24 @@ def factor_leg(max_seed: int, max_steps: int, max_n: int) -> dict[str, int]:
         return scaled[len(scaled) // 2] if scaled else 0
 
     deep = [(t, k) for t, k in ratios if k >= 8]
-    assert deep, "no window with a nontrivial kappa floor"
+    if not deep:
+        raise AssertionError('no window with a nontrivial kappa floor')
     return {
-        "factor_residue_identification_checks": identification_checks,
-        "factor_residue_identification_failures": identification_failures,
-        "escape_windows": escape_windows,
-        "distinct_prefix_factors_certified": distinct_prefix_factors,
-        "kappa_dominance_checks": dominance_checks,
-        "kappa_dominance_failures": dominance_failures,
-        "strictly_above_kappa_floor": strict_dominance,
-        "median_tau_over_kappa_floor_x1000": median_x1000(ratios),
-        "deep_windows_kappa_floor_ge_8": len(deep),
-        "median_deep_tau_over_kappa_floor_x1000": median_x1000(deep),
-        "max_kappa_floor_window_tau": max(deep, key=lambda p: p[1])[0],
-        "max_kappa_floor_window_floor": max(deep, key=lambda p: p[1])[1],
-        "cutoff_sharpness_witnesses": sharpness_witnesses,
-        "counting_form_checks": counting_checks,
-        "counting_form_failures": counting_failures,
+        'factor_residue_identification_checks': identification_checks,
+        'factor_residue_identification_failures': identification_failures,
+        'escape_windows': escape_windows,
+        'distinct_prefix_factors_certified': distinct_prefix_factors,
+        'kappa_dominance_checks': dominance_checks,
+        'kappa_dominance_failures': dominance_failures,
+        'strictly_above_kappa_floor': strict_dominance,
+        'median_tau_over_kappa_floor_x1000': median_x1000(ratios),
+        'deep_windows_kappa_floor_ge_8': len(deep),
+        'median_deep_tau_over_kappa_floor_x1000': median_x1000(deep),
+        'max_kappa_floor_window_tau': max(deep, key=lambda p: p[1])[0],
+        'max_kappa_floor_window_floor': max(deep, key=lambda p: p[1])[1],
+        'cutoff_sharpness_witnesses': sharpness_witnesses,
+        'counting_form_checks': counting_checks,
+        'counting_form_failures': counting_failures,
     }
 
 
@@ -214,13 +229,16 @@ def pole_identity_leg(max_seed: int, max_steps: int) -> dict[str, int]:
                 q *= 1 + Fraction(1, u)
             lhs = Fraction(states[j + 1] + 1) * 2 ** (j + 1)
             rhs = Fraction(seed + 1) * 3**odd * q
-            assert lhs == rhs, (seed, j)
+            if lhs != rhs:
+                raise AssertionError((seed, j))
             checks += 1
             if q < 1:
                 q_below_one += 1
-    assert checks > 0
-    assert q_below_one == 0
-    return {"pole_identity_checks": checks, "q_below_one": q_below_one}
+    if checks <= 0:
+        raise AssertionError('no pole identity checks executed')
+    if q_below_one != 0:
+        raise AssertionError(f'q_below_one={q_below_one}')
+    return {'pole_identity_checks': checks, 'q_below_one': q_below_one}
 
 
 def bounded_depth_leg() -> dict[str, str]:
@@ -242,16 +260,19 @@ def bounded_depth_leg() -> dict[str, str]:
                 lo = mid + 1
         # g < lo/q, and (for lo > 0) the slope 1/g > q/lo.
         if lo <= 0:
-            out[f"A{a}_growth_ceiling_lt"] = f"{lo}/{q} (nonpositive: no divergence)"
+            out[f'A{a}_growth_ceiling_lt'] = f'{lo}/{q} (nonpositive: no divergence)'
         else:
-            out[f"A{a}_growth_ceiling_lt"] = f"{lo}/{q}"
-            out[f"A{a}_complexity_slope_gt"] = f"{q}/{lo}"
-        assert 3 ** (a * q) < 2 ** ((a + 1) * (q + lo))
-        assert not (3 ** (a * q) < 2 ** ((a + 1) * (q + lo - 1)))
+            out[f'A{a}_growth_ceiling_lt'] = f'{lo}/{q}'
+            out[f'A{a}_complexity_slope_gt'] = f'{q}/{lo}'
+        if not (3 ** (a * q) < 2 ** ((a + 1) * (q + lo))):
+            raise AssertionError(f'upper bound failed for A={a}, lo={lo}')
+        if 3 ** (a * q) < 2 ** ((a + 1) * (q + lo - 1)):
+            raise AssertionError(f'minimality failed for A={a}, lo={lo}')
     return out
 
 
 def v2(n: int) -> int:
+    """Return the 2-adic valuation of positive integer ``n``."""
     v = 0
     while n % 2 == 0:
         n //= 2
@@ -260,6 +281,7 @@ def v2(n: int) -> int:
 
 
 def per_prefix_legs(seeds: list[int], max_steps: int) -> dict[str, int]:
+    """Verify Lemma Q, domination, two-sided exchange, budget, and A=1 extinction."""
     lemma_q_checks = 0
     q_equals_one_witnesses = 0
     q_gt_2_witnesses = 0
@@ -279,8 +301,8 @@ def per_prefix_legs(seeds: list[int], max_steps: int) -> dict[str, int]:
         odd = 0
         evens_seen: list[int] = []
         q = Fraction(1)
-        max_t = 0            # maximal t-value among odd states seen so far
-        depth1_len = None    # length of the maximal all-depth-1 prefix
+        max_t = 0  # maximal t-value among odd states seen so far
+        depth1_len = None  # length of the maximal all-depth-1 prefix
         for j, bit in enumerate(bits):
             x = states[j]
             if bit:
@@ -294,13 +316,15 @@ def per_prefix_legs(seeds: list[int], max_steps: int) -> dict[str, int]:
                 evens_seen.append(x)
                 q *= 1 + Fraction(1, x + 1)
 
-            jj = j + 1                      # letters consumed
+            jj = j + 1  # letters consumed
             e_count = len(evens_seen)
             uj = states[jj] + 1
 
             # LEMMA Q, Fraction form.
-            assert q >= 1, (seed, jj)
-            assert q * q <= 2 * e_count + 1, (seed, jj)
+            if q < 1:
+                raise AssertionError((seed, jj))
+            if q * q > 2 * e_count + 1:
+                raise AssertionError((seed, jj))
             lemma_q_checks += 1
             if q == 1:
                 q_equals_one_witnesses += 1
@@ -313,19 +337,22 @@ def per_prefix_legs(seeds: list[int], max_steps: int) -> dict[str, int]:
             # TWO-SIDED EXCHANGE, pure integers.
             lhs = (u0 * 3**odd) ** 2
             mid = (uj * 2**jj) ** 2
-            assert lhs <= mid <= lhs * (2 * e_count + 1), (seed, jj)
+            if not (lhs <= mid <= lhs * (2 * e_count + 1)):
+                raise AssertionError((seed, jj))
             exchange_checks += 1
 
             # BOUNDED-DEPTH BUDGET, sharp form.
             if max_t >= 1:
-                assert (max_t + 1) * odd <= max_t * (jj + 1), (seed, jj)
+                if (max_t + 1) * odd > max_t * (jj + 1):
+                    raise AssertionError((seed, jj))
                 budget_checks += 1
                 if (max_t + 1) * odd == max_t * (jj + 1):
                     budget_equality_witnesses += 1
 
         # DOMINATION: r-th smallest distinct even value >= 2r.
         for r, val in enumerate(sorted(evens_seen), start=1):
-            assert val >= 2 * r, (seed, r, val)
+            if val < 2 * r:
+                raise AssertionError((seed, r, val))
             domination_checks += 1
 
         # A = 1 EXTINCTION: the all-depth-1 prefix obeys the explicit bound.
@@ -333,27 +360,29 @@ def per_prefix_legs(seeds: list[int], max_steps: int) -> dict[str, int]:
             depth1_len = len(bits)
         if depth1_len > max_all_depth1_prefix:
             max_all_depth1_prefix = depth1_len
-        assert 4 * 4**depth1_len <= 3 * u0 * u0 * 3**depth1_len * (2 * depth1_len + 1), (
-            seed,
-            depth1_len,
-        )
+        if 4 * 4**depth1_len > 3 * u0 * u0 * 3**depth1_len * (2 * depth1_len + 1):
+            raise AssertionError((seed, depth1_len))
         extinction_checks += 1
 
-    assert lemma_q_checks > 0
-    assert q_equals_one_witnesses > 0, "lower constant never attained"
-    assert q_gt_2_witnesses > 0, "no witness against a constant bound"
-    assert budget_equality_witnesses > 0, "sharp budget never attained"
+    if lemma_q_checks <= 0:
+        raise AssertionError('no Lemma Q checks executed')
+    if q_equals_one_witnesses <= 0:
+        raise AssertionError('lower constant never attained')
+    if q_gt_2_witnesses <= 0:
+        raise AssertionError('no witness against a constant bound')
+    if budget_equality_witnesses <= 0:
+        raise AssertionError('sharp budget never attained')
     return {
-        "lemma_q_checks": lemma_q_checks,
-        "q_equals_one_witnesses": q_equals_one_witnesses,
-        "q_gt_2_witnesses": q_gt_2_witnesses,
-        "max_q_x1000": max_q_x1000,
-        "domination_checks": domination_checks,
-        "two_sided_exchange_checks": exchange_checks,
-        "bounded_depth_budget_checks": budget_checks,
-        "budget_equality_witnesses": budget_equality_witnesses,
-        "extinction_checks": extinction_checks,
-        "max_all_depth1_prefix": max_all_depth1_prefix,
+        'lemma_q_checks': lemma_q_checks,
+        'q_equals_one_witnesses': q_equals_one_witnesses,
+        'q_gt_2_witnesses': q_gt_2_witnesses,
+        'max_q_x1000': max_q_x1000,
+        'domination_checks': domination_checks,
+        'two_sided_exchange_checks': exchange_checks,
+        'bounded_depth_budget_checks': budget_checks,
+        'budget_equality_witnesses': budget_equality_witnesses,
+        'extinction_checks': extinction_checks,
+        'max_all_depth1_prefix': max_all_depth1_prefix,
     }
 
 
@@ -364,20 +393,30 @@ def worst_case_leg(max_e: int) -> dict[str, int]:
     for e in range(1, max_e + 1):
         w *= 1 + Fraction(1, 2 * e + 1)
         ww = w * w
-        assert ww <= 2 * e + 1, e
-        assert 3 * ww >= 2 * e + 3, e
+        if ww > 2 * e + 1:
+            raise AssertionError(e)
+        if 3 * ww < 2 * e + 3:
+            raise AssertionError(e)
         checks += 1
-    assert checks == max_e
-    return {"worst_case_sharpness_checks": checks}
+    if checks != max_e:
+        raise AssertionError(f'expected {max_e} checks, got {checks}')
+    return {'worst_case_sharpness_checks': checks}
 
 
-def finite_floor_leg(seeds: list[int], max_steps: int, max_n: int) -> dict[str, int]:
-    """Word-side criterion  (U_0 3^{O_i})^2 (2j+1) <= 4^{n+i}  for all i <= j
-    forces the value-side height  max_{i<=j} (x_i + 1) <= 2^n."""
+def finite_floor_leg(
+    seeds: list[int],
+    max_steps: int,
+    max_n: int,
+) -> dict[str, int]:
+    """Check the word-side finite floor criterion against value-side heights.
+
+    Verifies that ``(U_0 3^{O_i})^2 (2j+1) <= 4^{n+i}`` for all ``i <= j``
+    forces ``max_{i<=j} (x_i + 1) <= 2^n``.
+    """
     criteria_certified = 0
     floors_certified = 0
     escaped_ratios: list[tuple[int, int]] = []  # (tau, j*+1), escape observed
-    capped_windows = 0                          # no escape within the prefix
+    capped_windows = 0  # no escape within the prefix
 
     for seed in seeds:
         states, bits = pre_repeat_orbit(seed, max_steps)
@@ -407,7 +446,8 @@ def finite_floor_leg(seeds: list[int], max_steps: int, max_n: int) -> dict[str, 
                 continue
             criteria_certified += 1
             height_ok = max(states[i] + 1 for i in range(j_star + 1)) <= 2**n
-            assert height_ok, (seed, n, j_star)
+            if not height_ok:
+                raise AssertionError((seed, n, j_star))
             floors_certified += 1
             # Measured conservatism: actual escape time vs certified floor,
             # reported only where the escape is observed inside the prefix
@@ -419,23 +459,27 @@ def finite_floor_leg(seeds: list[int], max_steps: int, max_n: int) -> dict[str, 
             else:
                 escaped_ratios.append((tau, j_star + 1))
 
-    assert floors_certified == criteria_certified
-    assert floors_certified > 0
-    assert escaped_ratios, "no escape observed inside any certified window"
+    if floors_certified != criteria_certified:
+        raise AssertionError((floors_certified, criteria_certified))
+    if floors_certified <= 0:
+        raise AssertionError('no finite floors certified')
+    if not escaped_ratios:
+        raise AssertionError('no escape observed inside any certified window')
     scaled = sorted(1000 * t // f for t, f in escaped_ratios)
     median_ratio = scaled[len(scaled) // 2]
     return {
-        "finite_floor_criteria_certified": criteria_certified,
-        "finite_floor_heights_certified": floors_certified,
-        "escaped_windows": len(escaped_ratios),
-        "capped_windows": capped_windows,
-        "median_tau_over_certified_floor_x1000_escaped": median_ratio,
+        'finite_floor_criteria_certified': criteria_certified,
+        'finite_floor_heights_certified': floors_certified,
+        'escaped_windows': len(escaped_ratios),
+        'capped_windows': capped_windows,
+        'median_tau_over_certified_floor_x1000_escaped': median_ratio,
     }
 
 
-def render(name: str, values: dict) -> list[str]:
-    lines = [f"[{name}]"]
-    lines.extend(f"{k}={v}" for k, v in values.items())
+def render(name: str, values: dict[str, int | str]) -> list[str]:
+    """Render one named output section as key=value lines."""
+    lines = [f'[{name}]']
+    lines.extend(f'{k}={v}' for k, v in values.items())
     return lines
 
 
@@ -444,78 +488,87 @@ def repair_controls_leg() -> dict[str, int | str]:
     # Phi(n)=2^(1+n/4), p(K)=2^K at (gamma,h,K)=(1/4,1,1); fourth powers stay
     # in integers: Phi(p(1))^4 = 2^(4(1+p(1)/4)) against (2^1+2)^4.
     cap_exponent = 4 * (1 + Fraction(1, 4) * 2**1)
-    assert cap_exponent.denominator == 1
+    if cap_exponent.denominator != 1:
+        raise AssertionError(f'non-integer cap exponent: {cap_exponent}')
     cap_lhs = 2**cap_exponent.numerator
     cap_rhs = (2**1 + 2) ** 4
-    assert cap_lhs < cap_rhs  # the every-K claim fails at K=1
+    if cap_lhs >= cap_rhs:  # the every-K claim fails at K=1
+        raise AssertionError((cap_lhs, cap_rhs))
     boundary_lhs = 2 ** (2**1)  # Phi(n)=2^n at n=p(1)=2^1
     boundary_rhs = 2**1 + 2
-    assert boundary_lhs == boundary_rhs  # strict boundary mutation
-    period = "10" + "110" * 3
-    assert len(period) == 11 and period.count("1") == 7
-    assert 3 ** period.count("1") > 2 ** len(period)
+    if boundary_lhs != boundary_rhs:  # strict boundary mutation
+        raise AssertionError((boundary_lhs, boundary_rhs))
+    period = '10' + '110' * 3
+    if not (len(period) == 11 and period.count('1') == 7):
+        raise AssertionError(f'unexpected period: {period}')
+    if 3 ** period.count('1') <= 2 ** len(period):
+        raise AssertionError('period not supercritical')
     for k in range(1, 40):
         cyclic = period * (k // len(period) + 2)
-        assert len({cyclic[i:i + k] for i in range(len(period))}) <= 11
+        if len({cyclic[i : i + k] for i in range(len(period))}) > 11:
+            raise AssertionError(f'periodic complexity exceeded 11 at k={k}')
     return {
-        "cap_every_K_counterexample_fourth_power_lhs": cap_lhs,
-        "cap_every_K_counterexample_fourth_power_rhs": cap_rhs,
-        "cap_strict_boundary": f"{boundary_lhs}={boundary_rhs}",
-        "period_length": 11,
-        "period_ones": 7,
-        "period_complexity_upper_bound": 11,
-        "G_zero_convention": "1/0=+infinity",
-        "surviving_cap": "eventual finite localization only",
+        'cap_every_K_counterexample_fourth_power_lhs': cap_lhs,
+        'cap_every_K_counterexample_fourth_power_rhs': cap_rhs,
+        'cap_strict_boundary': f'{boundary_lhs}={boundary_rhs}',
+        'period_length': 11,
+        'period_ones': 7,
+        'period_complexity_upper_bound': 11,
+        'G_zero_convention': '1/0=+infinity',
+        'surviving_cap': 'eventual finite localization only',
     }
 
 
 def main() -> int:
+    """Run all escape-time complexity floor legs and write the summary output."""
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--output", type=Path, default=Path(__file__).parent / "output" / "main.out"
+        '--output',
+        type=Path,
+        default=Path(__file__).parent / 'output' / 'main.out',
     )
-    parser.add_argument("--max-seed", type=int, default=120)
-    parser.add_argument("--max-steps", type=int, default=200)
-    parser.add_argument("--max-n", type=int, default=14)
-    parser.add_argument("--finite-max-seed", type=int, default=300)
-    parser.add_argument("--finite-max-steps", type=int, default=400)
-    parser.add_argument("--max-worst-e", type=int, default=2000)
+    parser.add_argument('--max-seed', type=int, default=120)
+    parser.add_argument('--max-steps', type=int, default=200)
+    parser.add_argument('--max-n', type=int, default=14)
+    parser.add_argument('--finite-max-seed', type=int, default=300)
+    parser.add_argument('--finite-max-steps', type=int, default=400)
+    parser.add_argument('--max-worst-e', type=int, default=2000)
     parser.add_argument(
-        "--extra-seeds",
+        '--extra-seeds',
         type=str,
-        default="1048577,1073741851,847288609443",
-        help="comma-separated large seeds joined to the finite-form sweep",
+        default='1048577,1073741851,847288609443',
+        help='comma-separated large seeds joined to the finite-form sweep',
     )
     args = parser.parse_args()
 
     finite_seeds = list(range(2, args.finite_max_seed + 1))
-    finite_seeds += [int(s) for s in args.extra_seeds.split(",") if s]
+    finite_seeds += [int(s) for s in args.extra_seeds.split(',') if s]
 
-    sections = [
-        ("factor_and_escape", factor_leg(args.max_seed, args.max_steps, args.max_n)),
-        ("pole_identity", pole_identity_leg(args.max_seed, args.max_steps)),
-        ("bounded_depth", bounded_depth_leg()),
+    sections: list[tuple[str, dict[str, int | str]]] = [
+        ('factor_and_escape', factor_leg(args.max_seed, args.max_steps, args.max_n)),
+        ('pole_identity', pole_identity_leg(args.max_seed, args.max_steps)),
+        ('bounded_depth', bounded_depth_leg()),
         (
-            "finite_form_prefix_legs",
+            'finite_form_prefix_legs',
             per_prefix_legs(finite_seeds, args.finite_max_steps),
         ),
-        ("worst_case_sharpness", worst_case_leg(args.max_worst_e)),
+        ('worst_case_sharpness', worst_case_leg(args.max_worst_e)),
         (
-            "finite_floor",
+            'finite_floor',
             finite_floor_leg(finite_seeds, args.finite_max_steps, args.max_n),
         ),
-        ("repair_controls", repair_controls_leg()),
+        ('repair_controls', repair_controls_leg()),
     ]
-    lines = ["OVERALL=PASS"]
+    lines = ['OVERALL=PASS']
     for name, values in sections:
-        lines.append("")
+        lines.append('')
         lines.extend(render(name, values))
-    text = "\n".join(lines) + "\n"
+    text = '\n'.join(lines) + '\n'
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(text, encoding="utf-8")
-    print(text, end="")
+    args.output.write_text(text, encoding='utf-8')
+    print(text, end='')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

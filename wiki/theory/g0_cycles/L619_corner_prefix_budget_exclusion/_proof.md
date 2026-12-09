@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:41:06Z
-updated: 2026-10-07T21:09:03Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L619_corner_prefix_budget_exclusion/_proof
@@ -215,7 +215,7 @@ threshold is \(\rho/(2^k - 3^f)\). The residue classes
 \(x \equiv 3 \pmod 4\) modulo \(2^{25}\) exhaust all length-25 shortcut
 parity prefixes beginning with two odd steps (the parity prefix depends
 only on the residue mod \(2^{25}\); the low-bit recurrence is reversible
-one bit at a time). The route's evidence enumerated all
+one bit at a time). (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The route's evidence enumerated all
 \(2^{23} = 8{,}388{,}608\) such residues and all 25 prefix indices with
 exact integers: the largest threshold is
 

@@ -14,7 +14,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T22:54:28Z
-updated: 2026-10-28T22:54:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Fourfold binary filter separation
@@ -34,3 +34,8 @@ Lean proof is claimed. The finite checks are described in
 [[research/models_computation/source_sensitive_nonvanishing/evidence/_index|the deterministic evidence index]]. From the
 repository root run `uv run --no-sync python wiki/research/models_computation/source_sensitive_nonvanishing/evidence/main.py`. Finite checks do
 not replace a proof or construct an infinite ordinary source.
+
+## Roadmap
+
+- [ ] Prove the fourfold geometric separation inequality $\lambda^{B-h}|F(\lambda)| > \|F\|_1$ for minimum primitive recurrences at $B \ge 4h$ beyond the all-unit-root case, or construct a counterexample.
+- [ ] Pair a proof with the restricted source consumer in [[research/models_computation/source_sensitive_nonvanishing/selection_limits|the selection-limits analysis]] while separately addressing the high-complexity supplier.

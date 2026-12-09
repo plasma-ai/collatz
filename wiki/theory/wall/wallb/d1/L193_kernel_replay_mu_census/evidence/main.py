@@ -56,6 +56,8 @@ Runtime: --quick < 1 s (E <= 14 census); full < 5 s (E <= 20).
 Exit 0 = all checks pass.
 """
 
+import sys
+
 from tools import Checker, evidence_parser, v2
 
 arguments = evidence_parser(
@@ -277,8 +279,8 @@ def main():
     leg_family()
     leg_higher_kernels()
     leg_census()
-    checker.summary()
+    return checker.finish()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

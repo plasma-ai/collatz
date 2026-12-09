@@ -49,7 +49,7 @@ tier: 0
 lean: Collatz.L609.claim
 depends_on: [L529, L607, L608]
 created: 2026-08-01T06:40:00Z
-updated: 2026-11-05T19:32:15Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/spine_potential/L609_lifetime_occupancy_density
@@ -67,8 +67,8 @@ sparsity of class occupancy, an explicitly sublinear lifetime
 occupation of every low region, and — the first individual-orbit
 growth floor of its kind on this route — a superlinear running
 maximum for every divergent orbit, with explicit constants and an
-exact rational sharpness certificate. Against the published
-frontier as surveyed at filing (trivial injectivity's linear floor;
+exact rational sharpness certificate. Against the surveyed published
+frontier (trivial injectivity's linear floor;
 Rozier's Lower Bound Hypothesis, conjectural — carded as
 [[../library/rozier_2017_lower_bound_hypothesis/hypothesis_2_3|Hypothesis 2.3]],
 statement checked against the print, a hypothesis with nothing to

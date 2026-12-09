@@ -7,7 +7,7 @@ desc: >-
 tags: []
 sources: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-27T17:46:01Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/moment_closure
@@ -68,8 +68,8 @@ p_i u_(i+1). The construction and its standing are:
    diameter. This contradicts the minimum choice. A smaller maximum gives
    the analogous well-ordering contradiction if that is the chosen bound.
 
-The supplier is a target-equivalent sufficient condition, not a
-referee-confirmed weaker keystone: if L526 holds there is no source to which
+The supplier is a target-equivalent sufficient condition, not an
+independently confirmed weaker keystone: if L526 holds there is no source to which
 it applies, and the consumer proves L526 from it. The consumer needs no
 decrease in period. The existing
 [[research/g0_cycles/synchronous_mixing/_index|synchronous

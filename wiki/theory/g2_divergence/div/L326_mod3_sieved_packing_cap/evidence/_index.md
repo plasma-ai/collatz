@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:14:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap/evidence
@@ -30,5 +30,5 @@ real-orbit hunt -- 14,681 maximal all->=41 windows over odd seeds
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both modes
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/main.py` (or `--quick`); both modes
 cover every check.

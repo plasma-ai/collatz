@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/carry_four_gap_reduction_l417
 desc: |
-  Approaches to the CARRY face's four-gap target map as L417 stated it
-  (refuted as written; its four-gap core was refuted as stated in L566's
-  verification, and L566 carries only a conditional branch template).
-  Doors on the four gaps L417 named -- G1 Cesaro-to-positive-density,
-  the G2/SEAM seam, the deep-run spray rate price(DRS), and the
-  coset-coherence inequality it named as the DEEP residual -- and on a
-  complexity-theoretic equivalent of a Collatz fragment; leads on where
-  machine reformulations must place the +1; a route fixing which rung
-  quantifier the coset inequality needs.
+  Approaches to L417's four-gap CARRY map (refuted as written; four-gap
+  core refuted in L566 verification, L566 holds only a conditional
+  template). Doors cover L417's four gaps (G1 Cesaro-to-positive-density,
+  G2/SEAM seam, deep-run spray rate price(DRS), DEEP coset-coherence
+  inequality) plus a complexity-theoretic Collatz-fragment equivalent;
+  leads examine +1 placement in machine reformulations; a route fixes the
+  coset inequality's rung quantifier.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/carry_four_gap_reduction_l417

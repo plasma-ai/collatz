@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-07T09:24:43Z
+updated: 2026-12-09T08:56:14Z
 ---
 
 # The count of L13504 at width eight
@@ -127,7 +127,7 @@ bound obeys
 `(0.53761050, 0.53761051) > 1/2` (equivalent to the exact integer
 inequality `2^133 > 3^80`), with equality in the exponent uniquely at
 `c* = 2 / (2 - delta_8)`. Under H1,
-[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 0)]]
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]]
 extends `L13569 (a)` from width 8 to every fixed real width `W > 1`
 with `m = ceil(log_(3/2) W)`, giving logarithmic band residence for
 every fixed width.

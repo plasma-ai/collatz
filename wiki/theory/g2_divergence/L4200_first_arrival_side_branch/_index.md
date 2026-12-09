@@ -24,7 +24,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T05:40:00Z
-updated: 2026-10-26T05:40:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # First arrival through a side branch
@@ -48,5 +48,7 @@ application is also exercised on exact finite controls in the
 [[research/spine_potential/g2_prime_top_density_kill_l528/inverse_unit_descent/evidence/_index|shared forest checker]],
 which is a calibration of the lemma, not a finite proof of its universal part.
 
-**Roadmap.** The stated elementary decomposition is complete at author
+## Roadmap
+
+The stated elementary decomposition is complete at author
 standing. Endpoint existence remains outside this claim.

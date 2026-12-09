@@ -15,8 +15,9 @@ Deterministic, standard library only, single process, seconds.
 Exit 0 = green.
 """
 
-from hashlib import sha256
+from __future__ import annotations
 
+from hashlib import sha256
 
 LIMIT = 10_000
 
@@ -34,7 +35,8 @@ def double_ternary(digits: list[int]) -> None:
 
 def ternary_by_divmod(value: int) -> list[int]:
     """Return the little-endian base-3 digits of a positive integer."""
-    assert value > 0
+    if value <= 0:
+        raise AssertionError(f'expected positive integer, got {value}')
     digits: list[int] = []
     while value:
         value, digit = divmod(value, 3)
@@ -43,6 +45,7 @@ def ternary_by_divmod(value: int) -> list[int]:
 
 
 def main() -> None:
+    """Verify exact base-3 reconstructions of 2^n through LIMIT."""
     value = 1
     carried_digits = [1]
     digit_two_free: list[int] = []
@@ -52,23 +55,26 @@ def main() -> None:
         value *= 2
         double_ternary(carried_digits)
         reconstructed = ternary_by_divmod(value)
-        assert carried_digits == reconstructed
+        if carried_digits != reconstructed:
+            raise AssertionError(f'base-3 digit mismatch at exponent {exponent}')
 
         counts = tuple(reconstructed.count(digit) for digit in range(3))
-        assert sum(counts) == len(reconstructed)
-        table_hash.update(f"{exponent}:{counts[0]},{counts[1]},{counts[2]}\n".encode())
+        if sum(counts) != len(reconstructed):
+            raise AssertionError(f'digit count mismatch at exponent {exponent}')
+        table_hash.update(f'{exponent}:{counts[0]},{counts[1]},{counts[2]}\n'.encode())
         if counts[2] == 0:
             digit_two_free.append(exponent)
 
-    assert digit_two_free == [2, 8]
-    print(f"PASS: {LIMIT} exact base-3 reconstructions agree")
-    print(f"digit-2-free exponents: {digit_two_free}")
-    print(f"digit-count table sha256: {table_hash.hexdigest()}")
+    if digit_two_free != [2, 8]:
+        raise AssertionError(f'unexpected digit-2-free exponents: {digit_two_free}')
+    print(f'PASS: {LIMIT} exact base-3 reconstructions agree')
+    print(f'digit-2-free exponents: {digit_two_free}')
+    print(f'digit-count table sha256: {table_hash.hexdigest()}')
     print(
-        "SCOPE: n <= 10^4 only; the conjecture for all n > 8 is open; "
-        "this checks the calibration data, not the conjecture"
+        'SCOPE: n <= 10^4 only; the conjecture for all n > 8 is open; '
+        'this checks the calibration data, not the conjecture'
     )
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

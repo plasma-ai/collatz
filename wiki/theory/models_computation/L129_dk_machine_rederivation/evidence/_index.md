@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:33:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L129_dk_machine_rederivation/evidence
@@ -32,8 +32,7 @@ sabotage control. Exit 0 = green (~5 s).
 
 ***
 
-Run `python3 main.py --quick` (0.2 s measured) or `python3 main.py`
-(full, ~15 s measured niced under concurrent load). Exit 0 iff every
+From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L129_dk_machine_rederivation/evidence/main.py --quick` (0.2 s measured) or `uv run --no-sync python wiki/theory/models_computation/L129_dk_machine_rederivation/evidence/main.py` (full, ~15 s measured niced under concurrent load). Exit 0 iff every
 check passes. The
 constructions live in `util/descent.py`; everything is exact integer
 arithmetic, deterministic, with no sampling.

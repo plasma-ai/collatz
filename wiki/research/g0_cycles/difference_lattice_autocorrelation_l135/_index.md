@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T07:26:33Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g0_cycles/difference_lattice_autocorrelation_l135
@@ -24,17 +24,13 @@ are walled -- none supplies an object with m-independent heights --
 and ascent control is open, the exact missing inequality at which both
 ceiling mechanisms saturate.
 
-[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|leads/]]: Leads of L135: two printed-source hunts for Part B's provenance
-rider -- the Terras run-start source (the run-start law is the
-Terras 1976 parity-vector coding theorem at the all-ones word; the
-held article prints the coding as Theorem 1.2 and Corollary 1.3,
-but its searched pages locate no printed run-start specialization)
-and the Sinai structure source (the ergodic line prints the
-single-AP realizer as Sinai's Structure Theorem, restated as
-Theorems 5.1(iii) and 5.2 of the Kontorovich-Lagarias paper).
-Either lead's endpoint closes the rider: a printed specialization
-demotes Part B to a citation, and the Terras lead's fallback is a
-filed in-corpus specialization.
+[[research/g0_cycles/difference_lattice_autocorrelation_l135/leads/_index|leads/]]: Leads of L135: two printed-source hunts for Part B's provenance rider --
+Terras run-start source (Terras 1976 parity-vector coding Thm 1.2, Cor
+1.3; searched pages lack printed run-start specialization) and Sinai
+structure source (single-AP realizer as Sinai's Structure Theorem,
+Kontorovich-Lagarias Thms 5.1(iii), 5.2). Either closes the rider: a
+printed specialization demotes Part B to citation, and Terras's fallback
+files an in-corpus specialization.
 
 ***
 

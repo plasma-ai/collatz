@@ -11,22 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/strips
 
 [[research/wall/_index|..]]
 
-[[research/wall/strips/twin_strip_finiteness_l321/_index|twin_strip_finiteness_l321/]]: L321 proves every 3n-1 orbit exits every centered B-strip within
-k < 3 L3 2^B x_0 + B by ledger positivity; the cap has no +1
-counterpart. The doors are what +1 owes: the missing floor
-(prove r_min(L, B) >= 2^{eps L} for some B >= L3/2, or at least that
-for some width no positive integer's 3n+1 word rides the centered
-strip forever), which must read sign data at unbounded germ scales,
-since sign-blind floors transport to the capped twin;
-and the walled pinch pipeline, vacuous because periodic-core words
-drift off-critical at rate o L3 - m != 0.
+[[research/wall/strips/twin_strip_finiteness_l321/_index|twin_strip_finiteness_l321/]]: L321 proves every 3n-1 orbit exits every centered B-strip within k < 3
+L3 2^B x_0 + B via ledger positivity; no +1 counterpart exists. Doors
+track what +1 owes: missing floor (prove r_min(L, B) >= 2^{eps L} for
+some B >= L3/2, or that no positive 3n+1 word rides centered strip
+forever), needing sign data at unbounded germ scales (sign-blind floors
+transport to capped twin); and walled pinch pipeline (vacuous as
+periodic cores drift off-critical at o L3 - m != 0).
 
 ***
 

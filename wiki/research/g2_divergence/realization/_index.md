@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization
@@ -26,14 +26,13 @@ theta(W_h) stays boundedly below 1. The t >= 0 window variant is
 walled: complete pruned enumeration is equivalent to excluding the
 contracting branch, a documented verification trap.
 
-[[research/g2_divergence/realization/joint_involution_statement_l131/_index|joint_involution_statement_l131/]]: Research around L131's negation involution: extending the derived
-deviation-cell tables from m = 3 (the 12-cell table on l <= 22,
-j <= 8) and the two m = 5 facts at l = 1 (the (1,1) flip, no (1,2)
-cell) to general odd multipliers, matched across the three
-formalisms. The chain recursion, transport lemma, boundary law, and
-L106's trichotomy are already multiplier-generic, and L106's
-evidence records an unclaimed m = 5 table on l <= 12, j <= 5; the
-matched forward-formalism derivation of the tables is the open work.
+[[research/g2_divergence/realization/joint_involution_statement_l131/_index|joint_involution_statement_l131/]]: Research on L131's negation involution: extending derived deviation-cell
+tables from m = 3 (12-cell table, l <= 22, j <= 8) and two m = 5 facts
+at l = 1 ((1,1) flip, no (1,2) cell) to general odd multipliers across
+all three formalisms. Chain recursion, transport lemma, boundary law,
+and L106's trichotomy are multiplier-generic, and L106's evidence holds
+an unclaimed m = 5 table (l <= 12, j <= 5); matched forward-formalism
+derivation remains open.
 
 [[research/g2_divergence/realization/level2_density_barrier_l89/_index|level2_density_barrier_l89/]]: Research around L89's level-2 density barrier: whether the steered
 witness M* (schedule {1->4, 4->0, 7->2}, root size 907, Perron
@@ -43,15 +42,13 @@ enriched axiom list for free; if not, the collision demands a
 hardened witness. The value-equality question gamma-model_2 =
 gamma*_2 is tracked on L88's stationary-value-equality door.
 
-[[research/g2_divergence/realization/level3_density_barrier_l113/_index|level3_density_barrier_l113/]]: Research around L113's level-3 density barrier: two open questions.
-First, re-emit a +1-native level-3 witness at the corrected root
-size (>= 10748: the emitted root 10059 falls below the corrected
-sufficient bound, and its original cap argument is refuted), giving
-the +1 half its first modelhood proof, a second proof of the +1
-barrier independent of L16 transport. Second, separate levels 2 and
-3 strictly -- a level-3 floor above log2(191/125), or, for
-stationary witnesses only, per-schedule lower bounds on rho -- the
-strict-rise question Remark S leaves open.
+[[research/g2_divergence/realization/level3_density_barrier_l113/_index|level3_density_barrier_l113/]]: Two open questions on L113's level-3 density barrier. First, re-emit a
++1-native level-3 witness at corrected root size >= 10748 (emitted 10059
+falls short and its original cap argument is refuted), giving the first
++1 modelhood proof independent of L16 transport. Second, strictly
+separate levels 2 and 3 -- level-3 floor > log2(191/125), or
+per-schedule rho lower bounds for stationary witnesses -- addressing
+Remark S's strict-rise question.
 
 [[research/g2_divergence/realization/shunt_ray_realization_l88/_index|shunt_ray_realization_l88/]]: Approaches to the open halves of L88's realization gap ledger: whether a
 level-1 model of axioms (i)-(vii) plus the local per-class cap (viii)

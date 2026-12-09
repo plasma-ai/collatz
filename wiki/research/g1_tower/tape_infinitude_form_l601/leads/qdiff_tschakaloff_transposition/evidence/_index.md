@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/evidence
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (no arguments; under a second). Stdlib only; the
+Run `uv run --no-sync python wiki/research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/evidence/main.py` (no arguments; under a second). Stdlib only; the
 approximants are Zudilin's displays (3), (8), (9) at z = 1 with shift
 m = floor(beta*n), and the 2-adic value is computed by truncated series
 mod 2^K with K = P + 96 guard bits.

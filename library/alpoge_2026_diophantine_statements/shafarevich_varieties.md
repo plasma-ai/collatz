@@ -2,18 +2,17 @@
 name: alpoge_2026_diophantine_statements/shafarevich_varieties
 title: "shafarevich_varieties: effective Shafarevich for smooth hypersurfaces (d >= 3) and general-type / rigid projective varieties, a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (ShafarevichVarieties.lean, 245 lines, theorem statement : Statement :=
-  sorry; proofs unreleased). States effective Shafarevich height and count
-  bounds for smooth projective hypersurfaces of degree d >= 3
-  (Javanpeykar-Loughran) and higher-dimensional projective varieties of general type
-  (birational finiteness, plus isomorphism finiteness for canonically polarized
-  varieties and minimal surfaces of general type), with existential computable
-  exponent G.
+  Provisional statements-only premise from Alpöge's statements_only.tar.gz
+  (ShafarevichVarieties.lean, 245 lines; sorry, proofs unreleased). States
+  effective Shafarevich height and count bounds for smooth projective
+  hypersurfaces of degree d >= 3 (Javanpeykar-Loughran) and higher-dimensional
+  projective varieties of general type (birational finiteness; isomorphism
+  finiteness for canonically polarized varieties and minimal surfaces of
+  general type), with computable G.
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # shafarevich_varieties: effective Shafarevich for smooth hypersurfaces (d >= 3) and general-type / rigid projective varieties, a provisional premise

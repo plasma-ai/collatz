@@ -1,16 +1,13 @@
 ---
 name: theory/g0_cycles/L125_delta_lattice_hunt
 desc: |
-  L125 (the many-move delta-lattice hunt, honest negative): the rung
-  arithmetic of the 2^n - 3^k lattice at the three named rungs
-  (k = 971, 15601, 190537) -- the minimizing exponents n* and the
-  exact bit-lengths of D(k) -- is proved in-tree by exact big-integer
-  computation. Open, not proved in this tree (author-recorded): the
-  hunt verdict -- window optima tracking the information floor
-  D/3^|T|, no box-shaped rows, no feasible nodes, all 37 windows
-  reproduced on the recorded rerun -- and the LLL-embedding
-  diagnosis. The rung-lattice floor D(k) is this row's object, read
-  sign-blind by the wall's batteries. Map: cycle-equation side.
+  L125 (many-move delta-lattice hunt, honest negative): rung arithmetic of
+  2^n - 3^k at k = 971, 15601, 190537 (minimizing exponents n* and exact
+  bit-lengths of D(k)) is proved in-tree by exact big-integer computation.
+  Open, author-recorded (unproved in-tree): hunt verdict (window optima
+  tracking D/3^|T|, zero box-shaped rows/feasible nodes, all 37 windows
+  reproduced) and LLL-embedding diagnosis. D(k) is read sign-blind by the
+  wall's batteries. Map: cycle-equation side.
 tags: []
 sources: []
 id: L125
@@ -46,7 +43,7 @@ tier: 0
 depends_on:
   - L120
 created: 2026-07-24T12:40:00Z
-updated: 2026-10-08T03:14:28Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L125_delta_lattice_hunt

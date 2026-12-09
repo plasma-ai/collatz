@@ -4,7 +4,7 @@ desc: "Causal primitive selection, all-depth local-gain failures and the exact u
 tags: []
 sources: []
 created: 2026-10-27T23:30:00Z
-updated: 2026-10-28T01:37:10Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/normalized_tail/current_rows/ordered_blocks/block_values/causal_selection
@@ -67,7 +67,7 @@ theorems identifies them.
    open. No identification with this mixed window is made.
 
 All new claims remain author-recorded at tier 0. A whole-pillar proof
-and a referee-confirmed strictly weaker keystone are not asserted.
+and an independently confirmed strictly weaker keystone are not asserted.
 
 ## Exact failures that constrain the remaining estimate
 

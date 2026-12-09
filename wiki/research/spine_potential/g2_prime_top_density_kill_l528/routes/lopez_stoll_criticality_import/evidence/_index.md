@@ -1,19 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence
 desc: |
-  Exact grounding suite for the criticality-import route:
-  ground_checks.py (six exact-integer legs: the zero-run law against
-  literal iteration, the steering family, the criticality inequality,
-  the Terras bijection, the band-criticality identity, the Rozier
-  Lemma 2.4 replication), plus the Lemma-24
-  adjudication legs — diagonal_unit_gap.py (the brick's five-witness
-  2-adic unit gap), prescribed_accumulation.py (distinct bounded
-  suffix values) and lemma24_statement_refutation.py (the
-  cycle-grafted hybrid witness). Exit 0 each.
+  Exact grounding suite for criticality-import route: ground_checks.py
+  (six exact-integer legs: zero-run law vs literal iteration, steering
+  family, criticality inequality, Terras bijection, band-criticality
+  identity, Rozier Lemma 2.4 replication), plus Lemma-24 adjudication legs
+  -- diagonal_unit_gap.py (five-witness 2-adic unit gap),
+  prescribed_accumulation.py (distinct bounded suffixes), and
+  lemma24_statement_refutation.py (cycle-grafted hybrid witness). Exit 0
+  each.
 tags: []
 sources: []
 created: 2026-08-01T07:20:00Z
-updated: 2026-10-07T22:35:39Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/evidence
@@ -58,3 +57,7 @@ updated: 2026-10-07T22:35:39Z
   `w`-part denominator 2-valuations (only the engineered repeats
   exist), the genuine 8-cycle, and the parity-vector departure at
   index 16, all in exact rational arithmetic.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

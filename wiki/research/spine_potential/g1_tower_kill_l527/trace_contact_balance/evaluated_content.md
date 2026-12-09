@@ -4,7 +4,7 @@ desc: "Full evaluated content pays a confluent quotient; the cofinal weighted-he
 tags: []
 sources: []
 created: 2026-10-29T09:45:00Z
-updated: 2026-10-29T09:45:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/trace_contact_balance/evaluated_content
@@ -48,7 +48,7 @@ Writing P_U=E_h(U)/g_U and L_B(x,y,z)=max(|x|,B|y|,B|z|),
 Thus the missing input is a lower bound for one cheap anchor's primitive
 evaluated direction. Bounding every nonzero point of
 Omega={(x,y,z):x N_G=A^T y+B^T z} is sufficient and may be stronger.
-There is no converse or referee-confirmed weaker keystone assertion.
+There is no converse or independently confirmed weaker keystone assertion.
 
 ## Strict contraction and actual-root tests
 

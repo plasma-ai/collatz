@@ -4,7 +4,7 @@ desc: "The odd-count discrepancy is a predictably thinned biased walk; nonidenti
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T11:33:01Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L9341_biased_pair_merger_bound/_proof
@@ -14,7 +14,7 @@ updated: 2026-10-28T11:33:01Z
 For odd $q,c$, every parity word of length $r$ specifies exactly one
 residue modulo $2^r$. This follows inductively: lifting a residue by
 $2^r$ changes the next state by the odd number $q^{O_r}$ and hence
-toggles the next parity. The nested residues define a unique two-adic
+toggles the next parity. (In the (3, +1) shortcut case, this parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The nested residues define a unique two-adic
 source for every infinite parity sequence.
 
 Put $x_t=T^t(n)$ and $y_s=T^s(m)$. After the first input odd step,

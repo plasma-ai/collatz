@@ -1,20 +1,17 @@
 ---
 name: research/g2_divergence/cyc
 desc: |
-  The cyc family, the cycle face B_cyc of the bad-set split B = B_div
-  union B_cyc: the repaired best-approximation pin (Theorem BA) and its
-  exact firing map over the number m of cycle minima, the both-signs
-  block duty and the corner reduction theorem at the m = 92 corner
-  cell, and the one-bit window form, which conditionally cuts the
-  corner's analytic slack to a single bit. It complements g0_cycles,
-  which owns the cycle equation itself. Every recorded door is dormant
-  or walled; open is the cycle question itself from m = 92, the least
-  open minima count, on, since none of these results removes a wedge
-  cell.
+  The cyc family, cycle face B_cyc of B = B_div union B_cyc: repaired
+  best-approximation pin (Theorem BA) and exact firing map over
+  cycle-minima count m, both-signs block duty and corner reduction at the
+  m = 92 corner cell, and one-bit window form conditionally cutting corner
+  analytic slack to one bit. Complements g0_cycles (cycle equation). All
+  recorded doors are dormant or walled; cycles stay open from m = 92
+  onward, as no result removes a wedge cell.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:32:31Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/cyc
@@ -54,14 +51,13 @@ constant in evidence/main.py). X* is pinned by a 23-digit agreement
 between two independent computations, so no move is expected; the
 door is dormant.
 
-[[research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/_index|theorem_ba_repaired_pin_l235/]]: Two questions around L235's all-upper-block exclusion: whether the
-strong best-approximation step (Theorem BA) that repairs the
-per-block chaining can be refuted or weakened to q <= q_n (the gap is
-real, since the chaining applies the inequality at k_b anywhere in
-[q_n, q_{n+1}); dormant), and whether the chaining extends to
-sign-mixed block words (walled by prose judgment: blocks with
-Lambda_1 ~ -Lambda_2 can share the approximation depth while each
-k_b stays small, so no per-block bound follows from the sum).
+[[research/g2_divergence/cyc/theorem_ba_repaired_pin_l235/_index|theorem_ba_repaired_pin_l235/]]: Two questions on L235's all-upper-block exclusion: whether strong
+best-approximation step (Theorem BA) repairing per-block chaining can be
+refuted or weakened to q <= q_n (real gap, as chaining uses k_b in [q_n,
+q_{n+1}); dormant), and whether chaining extends to sign-mixed block
+words (walled by prose judgment: blocks with Lambda_1 ~ -Lambda_2 can
+share approximation depth while each k_b stays small, blocking per-block
+bounds from the sum).
 
 ***
 

@@ -5,7 +5,7 @@ desc: "Residue lifting, positive block forcing, and feedback estimates for forma
 tags: []
 sources: []
 created: 2026-10-28T05:50:00Z
-updated: 2026-10-28T05:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Finite control and its two infinite continuations
@@ -220,7 +220,7 @@ force a ternary-power completion ratio for positive real shadows.
 ## Finite ordinary realizations and exact scope
 
 Each finite input parity word determines a unique residue modulo its
-power of two. Choosing its positive representative, including n's
+power of two. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Choosing its positive representative, including n's
 initial odd step, gives an ordinary n and h=(n-1)/2. The carry
 recurrence forces the prescribed output parities. The checker includes
 one common initial odd letter, reconstructs such sources at horizons

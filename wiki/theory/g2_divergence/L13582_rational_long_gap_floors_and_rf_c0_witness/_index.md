@@ -33,8 +33,8 @@ statement: |
 status: proved
 tier: 0
 depends_on: [L13555]
-created: 2026-12-07T08:34:00Z
-updated: 2026-12-07T08:23:06Z
+created: 2026-12-07T08:23:06Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness

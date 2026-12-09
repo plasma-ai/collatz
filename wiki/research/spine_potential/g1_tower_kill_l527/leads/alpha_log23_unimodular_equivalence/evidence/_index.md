@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T22:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/alpha_log23_unimodular_equivalence/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` (`python3 main.py [output_dir]`, a few seconds, stdlib +
+`main.py` (`uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/alpha_log23_unimodular_equivalence/evidence/main.py [output_dir]`, a few seconds, stdlib +
 `fractions` only, deterministic; the full run is the default) prints
 one PASS/FAIL line per named check, a `CHECKS=/FAILURES=` count, and a
 final `RESULT` line, writes a courtesy `output/results.json` snapshot,

@@ -1,16 +1,13 @@
 ---
 name: theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets
 desc: |
-  Exact sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
-  0.6285604205100511081018240... and two-sided exceptional count
-  Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-Cantor/Collatz
-  measure; exact even-integer Fourier moments chi_p(2 m) and collapsed
-  physical critical-exponent brackets 1.668270112300 < theta_*(1/4) <
-  1.683993121 and 1.219047923783 < theta_*(1/3) < 1.294994024 via
-  claims-checked Shmerkin (2019) Theorem 1.11; exponential obstruction to
-  positive-Fourier minorants at s >= 331/200; and zero-import depth-34 joint
-  per-digit sequence (0.263, 0.0718), dyadic-neighbor defect law, and
-  zero-entropy saturation upper bound.
+  Sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
+  0.6285604205100511081018240... and two-sided count Q_X(gamma) = X^(theta_*
+  gamma + o(1)) for the 2/3-Cantor/Collatz measure; exact moments chi_p(2m)
+  and brackets 1.668270112300 < theta_*(1/4) < 1.683993121 and 1.219047923783
+  < theta_*(1/3) < 1.294994024 via Shmerkin (2019) Thm 1.11; positive-Fourier
+  minorant obstruction at s >= 331/200; zero-import depth-34 (0.263, 0.0718),
+  dyadic defect law, and saturation bound.
 tags: []
 sources: []
 id: L13720
@@ -81,7 +78,7 @@ status: proved
 tier: 0
 depends_on: [L13534]
 created: 2026-12-08T14:38:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets

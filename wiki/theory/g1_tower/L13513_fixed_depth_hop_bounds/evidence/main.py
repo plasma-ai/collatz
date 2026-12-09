@@ -12,12 +12,12 @@ Checks (section numbers are those of the proof page):
 1. Section 1, on actual followers. For depths 7 to 11 and sampled words of
    up to 12 letters, the least follower and two larger ones: the parity
    word, step by step; the rows (1.1); the growth (1.2); the residues of
-   the heads; and the unrolled row (10).
+   the heads; and the unrolled row (2.1).
 2. Section 2, the polynomial pair. On the same followers, for orders 1 to
    4 at every cut that leaves enough blocks: a kernel vector gives a pair
    (Q, P) with Q(0) not 0, joint degree p at most m and contact at least
    m + p + 1, not both vanishing at s; its norm is within the bound of
-   (11); |P(s)| < 2 |Q|_1; and D^(p+1) (X_i Q(s) + v P(s)) is an integer
+   (2.2); |P(s)| < 2 |Q|_1; and D^(p+1) (X_i Q(s) + v P(s)) is an integer
    divisible by 2^(a (m + p + 1)).
 3. Section 4, the grouped variable. For paired words at the same depths:
    Z_i = sigma Z_(i+1) - eps_i; B Z_i is the integer of the proof;
@@ -246,7 +246,7 @@ def check_setting(checker: Checker, quick: bool) -> None:
         'the rows (1.1)',
         'the growth (1.2), with each multiplier between 2 and 8',
         'every head is -1 modulo 2^d and -v modulo A',
-        'the unrolled row (10)',
+        'the unrolled row (2.1)',
     )
     for label, flag in zip(labels, flags, strict=True):
         checker.check(f'followers at depths 7 and above: {label}', flag)
@@ -480,7 +480,7 @@ def check_constants(checker: Checker, quick: bool) -> None:
         and Fraction(9, 4) > Fraction(256, 128)
     )
     checker.check(
-        'section 4: at d = 10^7 and k >= d^2/128 the two error terms of (15) are below '
+        'section 4: at d = 10^7 and k >= d^2/128 the two error terms of (4.1) are below '
         '1/400 < 1/260, and (3/2)^2 d^2/256 >= d^2/128',
         fourth,
     )

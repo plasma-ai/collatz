@@ -1,14 +1,13 @@
 ---
 name: theory/g2_divergence/L13506_paid_move_game_even_step_floor
 desc: |
-  A finite game on the positive integers, with a free move x -> 27x/8 and
-  a paid move within 44 of 3^b x / 8, reaches the shifted endpoint of
-  every orbit with at most as many paid moves as the orbit has even
-  steps, plus the number of decimal digits of the seed. So exponential
-  growth of the game's maximum gives a linear floor on even steps that
-  is uniform in the seed, the explicit form of L984; and that growth is
-  equivalent to power decay, at the integers, of one explicit Fourier
-  transform. Neither is proved. Exact maxima through seven paid moves.
+  A finite game on positive integers (free move x -> 27x/8; paid move within
+  44 of 3^b x / 8) reaches every orbit's shifted endpoint using at most its
+  even-step count plus the seed's decimal digit count. Exponential growth of
+  the game's maximum yields a seed-uniform linear floor on even steps
+  (explicit form of L984) and is equivalent to power decay at integers of an
+  explicit Fourier transform. Neither is proved; exact maxima through 7 paid
+  moves.
 tags: []
 sources: []
 id: L13506
@@ -52,7 +51,7 @@ status: proved
 tier: 0
 depends_on: [L982]
 created: 2026-11-30T16:57:06Z
-updated: 2026-12-04T02:20:51Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13506_paid_move_game_even_step_floor

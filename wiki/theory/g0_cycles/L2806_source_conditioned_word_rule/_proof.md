@@ -4,7 +4,7 @@ desc: "Exact control set, parity reconstruction, native cancellation and the ord
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L2806_source_conditioned_word_rule/_proof
@@ -28,7 +28,7 @@ point is C/(2^n-3^k). The literal parity and every shifted phase follow
 from the inverse branches R_0(z)=2z and R_1(z)=(2z-1)/3. A finite parity
 prefix determines a unique residue modulo its power of two; hence the
 eventual-tape reconstruction agrees with the ordinary orbit when that
-orbit is known.
+orbit is known. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 Read the exact table in
 `wiki/research/g0_cycles/nonaffine_words/literal_returns/word_inverse/evidence/assets/source_rule.json`.

@@ -1,15 +1,12 @@
 ---
 name: theory/wall/value_floors/L312_mean_lag_floor
 desc: |
-  L312 (mean-lag floor): the lag-value reader splits. Sup-lag
-  growth is NOT forced -- an engineered bounded-lag stream
-  threads every committed cap-2 clause (dead). THE MEAN-LAG
-  FLOOR SURVIVES: on a divergent shortcut orbit with cofinal
-  coasts and eventual depth cap 2, the exact ledger
-  R_J = (2c-3)L' - 3cJ' - 3C is forced to +infinity, so the
-  inter-chain lag mean is at least tau = 3c/(2c-3) in the
-  limsup; tau < 27 is one big-int compare, and every
-  re-certification tolls exactly c bits. Proved; map: T.
+  L312 (mean-lag floor): lag-value reader splits. Sup-lag growth fails
+  (engineered bounded-lag stream satisfies all cap-2 clauses). Mean-lag floor
+  survives: on any divergent shortcut orbit with cofinal coasts and eventual
+  depth cap 2, exact ledger R_J = (2c-3)L' - 3cJ' - 3C -> +infinity forces
+  limsup inter-chain lag mean >= tau = 3c/(2c-3), where tau < 27 is one
+  big-int comparison and each re-certification costs c bits. Proved; map: T.
 tags: []
 sources: []
 id: L312
@@ -87,7 +84,7 @@ status: proved
 tier: 0
 depends_on: [L296, L310]
 created: 2026-07-23T23:20:00Z
-updated: 2026-10-07T20:13:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall/value_floors/L312_mean_lag_floor

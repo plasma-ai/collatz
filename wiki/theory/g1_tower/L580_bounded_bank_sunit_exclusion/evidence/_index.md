@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence
@@ -34,6 +34,6 @@ while verify/ holds the independent harness whose pass adjudicated
 the pre-repair statement refuted-as-stated on the missing frozen
 Evertse-1984 carrier — findings the repaired card consumed.
 
-No run record is retained beside the driver: `python3 main.py` writes
+No run record is retained beside the driver: `uv run --no-sync python wiki/theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/main.py` writes
 its result summary to `output/results.json` (a positional output path
 overrides that destination), and the run is the evidence.

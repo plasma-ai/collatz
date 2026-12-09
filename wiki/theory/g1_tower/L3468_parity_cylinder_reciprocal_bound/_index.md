@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T20:00:00Z
-updated: 2026-10-27T20:19:35Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3468_parity_cylinder_reciprocal_bound
@@ -45,3 +45,7 @@ outside the all-deep hypothesis. [[theory/g1_tower/L3469_pd_reciprocal_mass/_ind
 The excluded formal slow schedules and the remaining source branches
 are described in
 [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/source_branch_bounds|the source-branch argument]].
+
+## Roadmap
+
+The stated all-deep reciprocal summability and parity-word recurrence theorems are closed at author standing (tier 0; no independent review or Lean formalization). Extending reciprocal control beyond all-deep and pd-run segments to arbitrary H1 shallow gaps in [[research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/source_branch_bounds|the source-branch argument]] remains open.

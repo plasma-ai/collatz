@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:55:48Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Adversarial audit of the doubled-pair candidate
@@ -174,7 +174,7 @@ self-contained so its validity does not depend on that unresolved question.
 
 ## Executed checks
 
-Run from this claim directory after filing:
+Run from this claim directory:
 
 ```sh
 python evidence/main.py evidence/output/report.json

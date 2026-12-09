@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:12:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/spine_potential/L37_vt_transition_structure/evidence
@@ -20,4 +20,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact-integer checks of all five parts of L37 on both signs (reading classes, spine and branch, forward and converse landing classes, partition counts and uniqueness with the exception set), the a - b = 2 spine-scope scan, and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/spine_potential/L37_vt_transition_structure/evidence/main.py` (or `--quick`); exit 0 = green.

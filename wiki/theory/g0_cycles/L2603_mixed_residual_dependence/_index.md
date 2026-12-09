@@ -27,7 +27,7 @@ tier: 0
 lean: Collatz.L2603.claim
 depends_on: []
 created: 2026-10-27T21:10:00Z
-updated: 2026-11-24T18:27:42Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2603_mixed_residual_dependence
@@ -64,3 +64,10 @@ remains open. The
 [[theory/g0_cycles/L2602_initial_mixed_residual_area/_index|initial strict-area lemma]]
 supplies positivity only at the initial scale. No implication propagating
 that positivity follows from the present classification.
+
+## Roadmap
+
+The stated dependence classification is closed at author standing (tier 0), with `Collatz.L2603.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Propagate strict initial area positivity and resolve [[theory/g0_cycles/L2611_primitive_prefix_central_exclusion/_index|the open total-residue-budget repair L2611]] in [[research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/mixed_residual_area/first_loss/_index|the first-loss analysis]].

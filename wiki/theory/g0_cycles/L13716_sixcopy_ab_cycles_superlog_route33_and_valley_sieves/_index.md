@@ -1,17 +1,13 @@
 ---
 name: theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves
 desc: |
-  Unconditional {110, 10} and Route 33 cycle bounds: zero-import single-congruence
-  Holder obstruction d/(2-d) = 0.446889479201..., six-piece ternary floor 3d/4,
-  and spread <= 4 valuation occupation q V^(213/500); six-copy {110, 10}
-  transfer certificate F_q^(AB)(V) << q V^(5461/25000) driving arbitrary-spread
-  cycles N^(AB)(H) <<_eps H^(224791421511/250000000000 + eps) (< H^(9/10)) via
-  Schlickewei (1977) + Wu-Wang (2014) (and H^(5461/6000) via segregated L13505(b));
-  superlogarithmic comparable-flank Route 33 log_2 q = n^(1-o(1)) via
-  Evertse-Ferretti (2013) Thm 3.1 + L328 and balanced O(n^eps)-run log_2 q = Omega(n);
-  exact 332-bit unrestricted & 347-bit restricted Route 33 valleys (99-digit K,
-  15,989 switches) and coprimality-free 138-bit {110, 10} minimum (29-digit K,
-  > 2,518 Hamming mismatches, > 247 trillion disjoint adjacent swaps).
+  Unconditional {110, 10} and Route 33 cycle bounds: zero-import Holder
+  obstruction d/(2-d) = 0.446889479201..., ternary floor 3d/4, and spread <= 4
+  occupation q V^(213/500); six-copy {110, 10} transfer F_q^(AB)(V) << q
+  V^(5461/25000) giving N^(AB)(H) <<_eps H^(224791421511/250000000000 + eps)
+  (< H^(9/10)) via Schlickewei + Wu-Wang (and H^(5461/6000) via L13505(b));
+  superlog Route 33 log_2 q = n^(1-o(1)) and O(n^eps)-run Omega(n);
+  332/347-bit Route 33 and 138-bit {110, 10} valleys.
 tags: []
 sources: []
 id: L13716
@@ -81,7 +77,7 @@ depends_on:
   - L328
   - L13505
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves
@@ -191,3 +187,8 @@ Proved, tier 0: author-recorded by Plasma AI. Zero-import in Clauses (a),
 only in Clauses (b1)–(b2) and (c1) part 1; `L328` in Clauses (c)–(e) upgrades;
 segregated `L13505(b)` in Clause (b3). No tier-granting review record is filed
 under the verification contract, and no Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (and reconciliation of the published Schlickewei 1977 import in Clause (b1)).
+- [ ] Break the single-congruence Hölder floor $d/(2 - d)$ without a spread cap and extend pointwise Route 33 denominator bounds to unrestricted $n^\varepsilon$-run words toward [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].

@@ -1,18 +1,16 @@
 ---
 name: theory/g0_cycles/L13550_deepest_half_crossing_ceiling/evidence
 desc: |
-  Exact checks of the steps in the proof of the count of fast crossings
-  from the deepest half of their runs: the constants, the retention
-  rule on lists of depths, the identities and inequalities on windows
-  of orbits with omitted runs between the retained ones, the
-  determinant step on families of windows, the count F(r) against
-  r^22 e^(A r + 81), the numbers behind the thresholds, and three
-  controls. No fast crossing occurs in the runs, so the checks test the
-  steps of the proof and not instances of the claim.
+  Exact checks of proof steps for the deepest-half fast-crossing count:
+  constants, depth-list retention rule, window identities and inequalities
+  across omitted intermediate runs, determinant step on window families, F(r)
+  against r^22 e^(A r + 81), threshold numerics, and three controls. Because
+  no fast crossing appears in the test orbits, checks verify proof steps
+  rather than claim instances.
 tags: []
 sources: []
 created: 2026-12-03T03:05:06Z
-updated: 2026-12-03T03:05:06Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13550_deepest_half_crossing_ceiling/evidence

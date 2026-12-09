@@ -4,7 +4,7 @@ desc: "Complete normalized profile search and native repeated returns leave the 
 tags: []
 sources: []
 created: 2026-10-30T12:02:00Z
-updated: 2026-10-30T14:27:06Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/source_context_carries/profile_selection
@@ -72,7 +72,7 @@ the chosen least minimum.
 
 **[GAP24-R]** Supply $n,H$ satisfying (1) on that ordinary source.
 This supplier is equivalent to L526: the consumer proves L526,
-and L526 empties the source class. There is no referee-confirmed
+and L526 empties the source class. There is no independently confirmed
 strict-strength comparison and no K claim. The acting tools are
 complete normalized min-plus transfer and the two-lap sum/difference
 congruences in [repeated returns](repeated_returns.md). Their

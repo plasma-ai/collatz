@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence
@@ -44,3 +44,7 @@ leg writes its verdict JSON to the output path it is given.
 Stage-(a) legs live at this level; the drafted-and-deepened
 stage-(b) legs live under stage_b/. The route page carries the
 summarized records for both stages.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

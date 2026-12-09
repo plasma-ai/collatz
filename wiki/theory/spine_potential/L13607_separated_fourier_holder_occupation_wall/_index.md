@@ -43,7 +43,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T10:07:22Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L13607_separated_fourier_holder_occupation_wall
@@ -132,3 +132,8 @@ directly checks the finite inequalities of clauses (a) and (c) across
 7 Hölder tuples (`p_i >= 2`, including `p = inf`) and `p in {1, 1.25,
 1.5, 1.75}` on interval, point-mass, sparse, and dense integer count
 vectors.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Develop non-separated phase-retaining bounds or non-Fourier occupation methods to bypass the separated Fourier–Hölder ceiling toward [[theory/g2_divergence/L980_divergent_occupation_exponent/_index|L980]].

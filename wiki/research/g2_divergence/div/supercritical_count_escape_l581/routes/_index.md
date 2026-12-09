@@ -6,22 +6,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:12:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/routes
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/_index|..]]
 
-[[research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/_index|band_form_escape/]]: Open route (lead): the band form of the count escape — on every
-divergent tail with T_W infinite, the increment set T_{W+1}\T_W is
-infinite and along it, in FULL LIMIT, nu(N) >= |J ∩ [0,N)| → ∞ and
-S(N) > nu(N)/3 for all sufficiently late band times, at the same
-single value consumption (L326(iii)
-once). One case, no case analysis; the width increment's role is
-the unjumpable one-halving landing band. An independent
-fresh-context pass found no refuting defect; posed sub-problem: the
-mint, checked against the current statement.
+[[research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/_index|band_form_escape/]]: Open route (lead): band form of count escape -- on every divergent tail
+with T_W infinite, increment set T_{W+1}\T_W is infinite and along it,
+in full limit, nu(N) >= |J ∩ [0,N)| -> ∞ and S(N) > nu(N)/3 for all
+sufficiently late band times, consuming L326(iii) once. One case, no
+case split; width increment supplies an unjumpable one-halving landing
+band. Fresh-context pass found no refuting defect; posed: mint checked
+against current statement.
 
 ***
 

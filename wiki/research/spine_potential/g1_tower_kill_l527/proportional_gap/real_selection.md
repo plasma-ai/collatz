@@ -4,7 +4,7 @@ desc: Real first-pair bounds and separate theta constraints lead to a flat-outpu
 tags: []
 sources: []
 created: '2026-10-29T00:00:00Z'
-updated: 2026-10-29T20:49:48Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/proportional_gap/real_selection
@@ -53,7 +53,7 @@ All auxiliary claims are author-recorded, tier 0.
 The hardest open link is step 3, specifically its integral coefficient
 price with nonzero constant. The constant must be paid; rational
 normalization to $C=1$ is not allowed. Its relation in logical strength
-to the tape exclusion is unknown, not referee-confirmed as a strict
+to the tape exclusion is unknown, not independently confirmed as a strict
 keystone. The real bank is used only to separate values, never to
 replace the dyadic bank or the fixed positive integer.
 

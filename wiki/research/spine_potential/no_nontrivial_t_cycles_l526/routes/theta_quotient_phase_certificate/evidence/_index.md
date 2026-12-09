@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-10-07T22:35:57Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/theta_quotient_phase_certificate/evidence
@@ -50,3 +50,7 @@ probing and its verdict recorded beside it: the exemplar certificate,
 the deepening reduction, and the scaling reduction that names what the
 certificate still imports. Committed logs are provenance only —
 re-run the probes; exit 0 is green.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

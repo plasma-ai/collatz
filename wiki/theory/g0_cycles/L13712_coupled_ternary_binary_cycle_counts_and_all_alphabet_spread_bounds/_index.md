@@ -1,16 +1,13 @@
 ---
 name: theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds
 desc: |
-  Unconditional cycle and periodic-point counts via paired two-path transfer
-  operators (zero L13533/L13632): all-alphabet subcubic odd-spread counting
-  through R = 78.9 (N_(78.9)(H) <<_eps H^(2.9999324434851 + eps)) and
-  subquadratic through R = 8.87 (N_(8.87)(H) <<_eps H^(1.9997971225371 + eps));
-  binary spread-256 dual-wall crossing at 0.446498; unrestricted binary cycle
-  count N_bin(H) <<_eps H^(1.89524771751495 + eps) (< H^(1.90)) and distinct
-  periods D_bin(H) <<_eps H^(37904954350299/67113444350299 + eps); sub-1/2 raw
-  canonical CRT S(k, k) << 3^(0.498447 k) and 3^(k/36)-spread crossing
-  3^(0.479162 k) < 3^(12 k / 25); direct forward ternary caps 3/4/5/infty;
-  four zero-import structural obstructions; plus segregated L13505(b) companions.
+  Unconditional cycle counts via paired two-path transfer operators (zero
+  L13533/L13632): all-alphabet subcubic odd-spread counting through R = 78.9
+  and subquadratic through R = 8.87; binary spread-256 dual-wall crossing at
+  0.446498; binary N_bin(H) <<_eps H^(1.89524771751495 + eps) and periods
+  D_bin(H) <<_eps H^(37904954350299/67113444350299 + eps); CRT S(k,k) <<
+  3^(0.498447 k) and spread 3^(k/36) < 3^(12k/25); ternary caps; four
+  obstructions; L13505(b) companions.
 tags: []
 sources: []
 id: L13712
@@ -82,7 +79,7 @@ tier: 0
 depends_on:
   - L13505
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds
@@ -185,3 +182,8 @@ Clauses (a)–(e) headline rows use only carded published Corvaja–Zannier (200
 and Wu–Wang (2014); segregated companion rows use `L13505(b)`. No
 tier-granting review record is filed under the verification contract, and no
 Lean declaration covers this claim.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (subject to the published Corvaja–Zannier 2005 and Wu–Wang 2014 imports in Clauses (a)–(e)).
+- [ ] Cross the unrestricted binary and raw-CRT occupation walls without a spread cap and extend cap-3 ternary cycle counting past the cubic threshold.

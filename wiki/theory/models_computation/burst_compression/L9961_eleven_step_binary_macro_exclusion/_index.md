@@ -10,7 +10,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-28T20:00:00Z
-updated: 2026-10-28T20:12:04Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Eleven-step binary macro exclusion
@@ -31,4 +31,4 @@ or another direct integer exclusion. The exact prefix and content prices
 are in L9959. Its nonzero source coefficient does not settle this gap.
 
 
-**Current standing.** Open, with no tier. No equivalence to L528 or referee-confirmed strict weakness is asserted.
+**Current standing.** Open, with no tier. No equivalence to L528 or independently confirmed strict weakness is asserted.

@@ -30,7 +30,7 @@ depends_on:
   - L11700
   - L11697
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T12:34:30Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11702_bounded_binary_basis_phase
@@ -63,3 +63,7 @@ specified affine phase could replace a whole-plane shape estimate.
 The [evidence](evidence/_index.md) replays exact finite pairs, full
 primitive contents and both original residuals on one fixed source.
 The result is author-recorded, tier 0; no independent review is asserted.
+
+## Roadmap
+
+The stated bounded-basis planar reduction is closed at author standing (tier 0; no independent review or Lean formalization). Proving the required ternary-phase or planar-shape bound for selected pairs (and the separate transfer to arbitrary H1 sources) remains open.

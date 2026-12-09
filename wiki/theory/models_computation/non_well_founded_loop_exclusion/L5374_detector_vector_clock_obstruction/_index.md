@@ -18,7 +18,7 @@ depends_on:
   - L5368
   - L5373
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T09:18:35Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5374_detector_vector_clock_obstruction
@@ -43,3 +43,7 @@ and the explicit integer construction of
 [[theory/models_computation/non_well_founded_loop_exclusion/L5373_contracting_inverse_periods/_index|L5373]].
 The conclusion excludes this certificate class; it does not settle
 the Collatz cycle question.
+
+## Roadmap
+
+The stated power-of-two detector obstruction for mean-contracting vector remainders is closed at author standing (tier 0; no independent review or Lean formalization). Classifying critical or expanding-mean vector-clock detectors remains open.

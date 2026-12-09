@@ -26,7 +26,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T11:50:00Z
-updated: 2026-10-26T12:04:10Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3382_fixed_auxiliary_shift_obstruction
@@ -82,3 +82,7 @@ and the certificate inequality is never applied at a zero evaluation.
 It excludes no cyclic control. The fixed original positive integer is
 essential for using an unbounded family of certificate bounds. The
 seed-seven affine root is retained in the evidence.
+
+## Roadmap
+
+The stated fixed-auxiliary shift obstruction along the three-reset staircase is closed at author standing (tier 0; no independent review or Lean formalization). Constructing a growing auxiliary family with a justified primitive height bound in [[research/spine_potential/g1_tower_kill_l527/adaptive_carry/dimension_loss|the dimension-loss argument]] remains open.

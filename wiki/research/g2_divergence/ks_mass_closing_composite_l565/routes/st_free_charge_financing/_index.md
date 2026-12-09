@@ -1,19 +1,18 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
 desc: |
-  Open route: finance the ST-free charge honestly. The
-  "chain factor ~0.66j" has no carrying clause in any filed row;
-  the repair is the ST-priority / low-chain / high-chain three-way
-  split forced by a gap-weighted census, which fails the 0.66j
-  display at j = 10 and every level 16-30; the corridor dip-filter
-  excludes nothing at any enumerable level (census-undecidable);
-  leg (i) is GRAVED by exact horizon/saturation checks at tested levels;
-  (DECAY) is the recorded sufficient target (sufficiency only).
+  Open route: finance the ST-free charge honestly. "Chain factor ~0.66j"
+  has no carrying clause in any filed row; repair is the ST-priority /
+  low-chain / high-chain three-way split forced by gap-weighted census,
+  failing 0.66j at j = 10 and every level 16-30; corridor dip-filter
+  excludes nothing at enumerable levels (census-undecidable); leg (i) is
+  graved by exact horizon/saturation checks at tested levels; (DECAY) is
+  the recorded sufficient target.
 tags: []
 sources: []
 status: open
 created: 2026-07-31T09:20:00Z
-updated: 2026-10-07T22:12:08Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/st_free_charge_financing
@@ -74,7 +73,7 @@ and `C_j=floor((66j+100)/100)`. The low class `c(W)<=C_j` is conditionally
 financed by the L343(a) per-run cap and a j^-4 count. The live missing object
 is the high class `c(W)>C_j`: mint
 `sum_W c(W)=O(2^j/j^3)` on that class, or prove a structural theorem that
-empties/confines it. Both candidates named here at filing are settled
+empties/confines it. Both candidates are settled
 below: L341(iii)'s gap-resolved census (leg (i)) is GRAVED by the
 horizon/saturation bricks, and L535's D3 weld does not empty the class (it
 constrains the excess, never the gap); the live replacement is the

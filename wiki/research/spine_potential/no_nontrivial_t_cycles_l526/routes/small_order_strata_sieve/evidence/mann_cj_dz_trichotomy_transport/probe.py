@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry
 """Exhaustive exact support-5/6 rational relation classifier at d=6,18,28."""
 from itertools import combinations
 import json, math

@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T00:00:00Z
-updated: 2026-10-29T18:56:03Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L11707_clean_index_source_barrier
@@ -41,3 +41,7 @@ image, then changes only its binary phase to source7. Its complete
 endpoint test is [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/source_arithmetic/evidence/_index|re-runnable]]. The comparison rows are explicitly
 nonnative and fail clearance. No H1 counterexample or independent
 verification is claimed.
+
+## Roadmap
+
+The stated clean-index obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Obtaining a native binary-phase bound beyond index and slope data in [[research/spine_potential/g1_tower_kill_l527/fixed_source_windows/source_arithmetic/coefficient_phase|the native phase comparison]] remains open.

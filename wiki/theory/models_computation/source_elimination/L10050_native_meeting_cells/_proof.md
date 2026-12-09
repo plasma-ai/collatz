@@ -4,7 +4,7 @@ desc: Exact affine classification, exponent-carry decoding, canonical rank and t
 tags: []
 sources: []
 created: 2026-10-28T17:30:31Z
-updated: 2026-10-28T17:30:31Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/source_elimination/L10050_native_meeting_cells/_proof
@@ -23,7 +23,7 @@ word specifies exactly one source residue modulo 2^t: its affine numerator
 is divisible by 2^t precisely on that residue, and integrality of the
 final numerator forces integrality at every preceding step. At an odd
 letter, integral (3x+1)/2 forces x odd; at an even letter, integral x/2
-forces x even. This also proves nativeness from the residue.
+forces x even. This also proves nativeness from the residue. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 Multiplying the proposed endpoint equality by 2^(t+q) gives exactly
 L*X+B=0 in the statement. Solving this linear equation gives the three

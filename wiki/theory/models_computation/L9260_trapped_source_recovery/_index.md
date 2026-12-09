@@ -1,7 +1,14 @@
 ---
 name: theory/models_computation/L9260_trapped_source_recovery
 title: "Exact source recovery from a trapped relation"
-desc: "Let p>q>=2 be coprime, R=p-q, rho=p/q, m>=2, d>=1, and let integers eps_0..eps_(d+m-1) and w_0..w_d satisfy q w_(i+1)-p w_i=q(eps_(i+1)-eps_i) for 0<=i<d. Let K be the rational kernel of M[j,i]=eps_(i+j)-eps_i (1<=j<m, 0<=i<=d), let g_i=p^i q^(d-i), and let S be a subset of K annihilating w that contains some gamma* with sum gamma*_i rho^i nonzero. Write (Dz)_i=q z_(i+1)-p z_i. Then the vectors z orthogonal to S for which Dz lies in the rational span of the D r_j, r_j the rows of M, and of Delta eps form exactly row(M)+Qw; if w is outside row(M), each such z outside row(M) determines a unique mu!=0 and row part r with q(z-r)/mu=w; the integer solutions of the difference equation are w+Zg, and w=w~-(gamma*.w~/gamma*.g)g for every rational solution w~. Replacing eps by c0-eps, for an integer c0, recovers -w. If S^perp=row(M)+Qw, a base p'/q' different from p/q recovers a vector outside row(M) only if eps satisfies a nonzero recurrence e(X)=(qX-p)a(X)-q(X-1) of degree at most m+1 with e(rho)=-R on positions 0..d-2. A kernel vector (qX-p)beta with beta in Z[X] and A||beta||_1<(rho^m-1)/R, A the alphabet width, annihilates every solution."
+desc: |
+  For coprime p > q >= 2 (R = p-q, rho = p/q), m >= 2, d >= 1, and q w_(i+1) -
+  p w_i = q(eps_(i+1) - eps_i), let K = ker_Q M (M[j,i] = eps_(i+j) - eps_i)
+  and S subset K annihilate w with gamma*(rho) != 0 for some gamma* in S.
+  Vectors z perp S with Dz in span(D rows(M), Delta eps) equal row(M) + Qw,
+  recovering w uniquely mod row(M) and fixing integer solutions to w + Zg (g_i
+  = p^i q^(d-i)); reversing eps gives -w; another base p'/q' escapes row(M)
+  only under a deg <= m+1 recurrence.
 tags: []
 sources: []
 id: "L9260"
@@ -10,7 +17,7 @@ status: "proved"
 tier: 0
 depends_on: []
 created: 2026-10-28T20:30:00Z
-updated: 2026-10-28T20:31:21Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Exact source recovery from a trapped relation

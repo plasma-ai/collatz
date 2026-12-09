@@ -21,7 +21,7 @@ depends_on:
   - L5368
   - L5373
 created: 2026-10-27T00:00:00Z
-updated: 2026-10-27T10:24:51Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L5376_negative_block_mean_clock_obstruction
@@ -50,3 +50,7 @@ The remaining clock regimes include those with no negative logarithmic
 block average and reducible critical aggregates with other couplings.
 This result excludes two suppliers of a strict certificate and proves
 no Collatz cycle theorem.
+
+## Roadmap
+
+The stated negative logarithmic clock-drift obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving clock regimes without negative logarithmic block average and reducible critical aggregates with other couplings remains open.

@@ -1,20 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill
 desc: |
-  One step before its dyadic summation, the L683 dossier (tier 0)
-  contains a strictly stronger per-window theorem — WINDOW-FLOOR:
-  N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
-  sharp in-tree exponent delta2 = 138/139. Composed with the
-  realized height law through MASTER it empties every growth
-  exponent in (1, 139/138) and every eventual envelope (little-o) —
-  a census instrument, not a kill; it
-  discharges L565's conclusion (filed as L651, tier 0, at the
-  conservative exponent 139/140).
+  One step before dyadic summation, L683 (tier 0) gives a strictly
+  stronger per-window theorem -- WINDOW-FLOOR: N_J <= 8(J+1)*2^{J*delta2}
+  points per dyadic block (J >= 29, sharp in-tree delta2 = 138/139).
+  Composed with realized height law via MASTER, it empties every growth
+  exponent in (1, 139/138) and every eventual little-o envelope -- a
+  census tool, not a kill; discharges L565's conclusion (filed as L651,
+  tier 0, conservative exponent 139/140).
 tags: []
 sources: []
 status: open
 created: 2026-07-31T17:35:00Z
-updated: 2026-10-07T20:55:39Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill

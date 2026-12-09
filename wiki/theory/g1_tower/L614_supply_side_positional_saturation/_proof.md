@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:04:09Z
-updated: 2026-10-07T21:52:51Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation/_proof
@@ -123,7 +123,7 @@ each block contributing its run and one even step. By
 one residue class mod `2^L` realizes the prefix; L600 THEOREM 2 (items 1
 and 3) exhibits realizing positive integers, and its Mersenne
 representatives have every windowed mantissa above any prescribed floor
-for large `t` — which already proves (e). The source-side form displays
+for large `t` — which already proves (e). (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The source-side form displays
 the class explicitly: a realization has anchor depths `d_i` and gap
 lengths `1` (the gap length is `g` by L577(D), so the word forces
 `g_i = 1` — it is not a separate constraint), and composing THEOREM U at

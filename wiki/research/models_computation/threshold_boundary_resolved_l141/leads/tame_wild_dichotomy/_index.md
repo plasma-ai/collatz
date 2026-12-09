@@ -1,23 +1,19 @@
 ---
 name: research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy
 desc: |
-  Open literature lead: the (GM) fence -- boundaries not eventually
-  per-residue polynomial for any fixed modulus -- proposed as matching
-  Kohl's published tame/wild dichotomy for residue-class-wise affine
-  mappings: tame iff the power-moduli stay bounded, and Kohl 2007
-  proves every surjective, non-injective rcwa mapping wild, the
-  Collatz mapping among them. If the divide transports from moduli
-  growing under iteration to moduli growing in a boundary's keying
-  (untested, the lead's cheap kill), a surviving MS boundary is a
-  wild object, and the tameness criteria of Kohl's dissertation and
-  the RCWA theory (the 2007 paper gives none) are candidate tools for
-  the regime the fixed-modulus kills leave open. Tier-0 context.
+  Open literature lead: matching (GM) fence (boundaries not eventually
+  per-residue polynomial at any fixed modulus) to Kohl's tame/wild
+  dichotomy for rcwa mappings (tame iff power-moduli stay bounded; Kohl
+  2007 proves every surjective non-injective rcwa map wild, including
+  Collatz). If the divide transports from iteration moduli to boundary
+  keying (untested cheap kill), surviving MS boundaries are wild, pointing
+  to Kohl's dissertation and RCWA tameness criteria. Tier-0 context.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-11-25T05:30:46Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-20T21:36:16Z
-updated: 2026-10-20T21:36:16Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g2_divergence/L801_residue_cover_height_separation/evidence
@@ -92,17 +92,14 @@ reconstruction and every large height claim, and explicitly reports
 that reduced coverage. Success in that mode does not warrant the full
 claim.
 
-**Author verification record.** The subject is
-`wiki/theory/g2_divergence/L801_residue_cover_height_separation/`,
-including its complete `evidence/main.py`, retained basis and the
-public dependencies named above. On 2026-10-20 UTC the full entry
-point ran under `python -O`, with one mathematical thread and a
-2 GiB process-tree ceiling. Its sequential small stage exited zero
-with 14 checks; the main stage exited zero with all 7 check groups.
-It freshly reconstructed the cofactors from the literal signs,
-completed all 24 integer convolution blocks, and reproduced the
-full-span bounds below 2^13483 and 2^13485. The r=613 content,
-cover obstruction and bound below 2^708 were freshly checked in
-the small stage. No private cached vector entered this run.
-The integral/full-span bridges remain the elementary author proofs
-of L800 and L802. This is author evidence, not independent review.
+**Author evidence scope.** The complete `evidence/main.py` entry
+point, retained basis and public dependencies named above run under
+`python -O`, with one mathematical thread and a 2 GiB process-tree
+ceiling (14 checks in the sequential small stage and 7 check groups
+in the main stage). The script freshly reconstructs the cofactors
+from the literal signs, completes all 24 integer convolution blocks,
+and reproduces the full-span bounds below 2^13483 and 2^13485, as
+well as the r=613 content, cover obstruction and bound below 2^708
+in the small stage, without any cached vector. The integral/full-span
+bridges remain the elementary author proofs of L800 and L802. This
+is author evidence, not independent review.

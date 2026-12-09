@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:46:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/deficit_correlation_closure/evidence
@@ -62,3 +62,7 @@ anchor/pd/clearance machinery; exit 0 is the only evidentiary state.
 The verify/ subdirectory carries the verdict of record of an
 independent adversarial pass over the pd-horizon package, whose
 adjudicated repairs live in the scripts here.
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -1,19 +1,17 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3
 desc: |
-  Third refutation-charge whole-claim review of L325, of the statement as
-  frozen at 2026-11-11T00:26:38Z with the base time of (e) fixed: the
-  reviewer's report (Claude Opus 5.5; verdict refutation-failed, five
-  findings, none a counterexample or an unproved load-bearing step) with
-  its 28 independent checks and its sealed rerun of the author evidence,
-  the separate grader's grade (Claude Opus 5.5; PASS, the tier-1
-  acceptance L325's tier 1 cites, x_{s_0} and x_k in (e) read as T-clock
-  values, the Scope paragraph's tame-face exclusion outside it) with its
-  checks, and an earlier VOID grade made before the report was filed.
+  Third refutation-charge whole-claim review of L325 frozen
+  2026-11-11T00:26:38Z (base time of (e) fixed): fresh-context reviewer's
+  report (verdict refutation-failed; five findings, none a counterexample or
+  unproved load-bearing step) with 28 checks and sealed rerun of author
+  evidence; separate fresh-context grader's grade (PASS; tier-1 acceptance
+  cited by L325, x_{s_0}, x_k in (e) as T-clock values, Scope tame-face
+  exclusion outside it) with checks; plus earlier VOID grade.
 tags: []
 sources: []
 created: 2026-11-11T02:56:00Z
-updated: 2026-11-11T03:54:09Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3
@@ -34,15 +32,13 @@ updated: 2026-11-11T03:54:09Z
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/check_filing.py|check_filing.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/grade|grade]]: Grade of the L325 refutation-charge review of the statement as
-frozen at 2026-11-11T00:26:38Z by a fresh-context session (Claude
-Opus 5.5): filing, extraction and assignment checked by program,
-the reviewer's programs rerun, seven mutations of the reviewer's
-legs each caught, own checks K1 to K6 and a re-derivation of (a),
-(b), (c) and (e); grade PASS, verdict refutation-failed confirmed,
-the tier-1 acceptance with x_{s_0} and x_k in (e) read as T-clock
-values, the Scope paragraph's tame-face exclusion outside it, and
-three integration conditions.
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/grade|grade]]: Grade of the L325 refutation-charge review of the 2026-11-11T00:26:38Z
+frozen statement by a fresh-context grader: programmatic
+filing/extraction/assignment checks, reruns of reviewer's programs, seven
+caught mutations of reviewer's legs, independent checks K1-K6, and
+re-derivation of (a), (b), (c), (e). Grade PASS, verdict refutation-failed
+confirmed, tier-1 acceptance (x_{s_0}, x_k in (e) as T-clock values; Scope
+tame-face exclusion outside it) with three integration conditions.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_3/grade_legs.output.txt|grade_legs.output.txt]]: ...
 

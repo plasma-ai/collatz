@@ -35,21 +35,19 @@ status: proved
 tier: 0
 depends_on: [L1202, L1205, L5354]
 created: 2026-12-01T01:54:00Z
-updated: 2026-12-01T02:14:21Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction
 
 [[theory/models_computation/non_well_founded_loop_exclusion/_index|..]]
 
-[[theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_proof|_proof]]: Proof that a weak signed affine assignment for the eleven rules has
-equal constants on the two sides of every rule, in every dimension: the
-setting and the value of a numeral, the passage to a natural weighted
-automaton at the price of the binary length, the two comparisons of
-L1202 and the estimates of L1205 with that price carried through, the
-integer segments with a tunable gain of length, and the contradiction.
-Then three direct proofs by finite orbit segments in dimensions two,
-three and four, the controls, and what the argument uses.
+[[theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/_proof|_proof]]: Proof that any weak signed affine assignment for the 11 rules has equal
+constants on both sides of every rule in every dimension: numeral values,
+passage to a natural weighted automaton costing binary length, carrying that
+cost through L1202 comparisons and L1205 estimates, tunable-length integer
+segments, and contradiction; followed by three direct finite-orbit-segment
+proofs in dimensions 2, 3, and 4, controls, and dependencies.
 
 [[theory/models_computation/non_well_founded_loop_exclusion/L13517_signed_loop_certificate_obstruction/evidence/_index|evidence/]]: Exact checks of the finite facts of the proof: the numeral system and
 its derivations, the orbit segments and rule counts of the three direct

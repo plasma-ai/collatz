@@ -15,7 +15,7 @@ sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-08-01T02:17:08Z
-updated: 2026-10-08T01:49:35Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
@@ -144,7 +144,7 @@ hold verbatim by `confinement_digit_ledger` §8's transfer clause),
   `ν = −1 − (2/3)^D·[ ((1+c)/2 + cx)/(1−α_{D,m}) + ((1−c)/2)·T_ξ(α_{D,m}) ]`,
   `x = 2^{D+1}/3^D`, `c = (2/3)^m`, `α_{D,m} = cx² = 2^{m+2D+2}/3^{m+2D}`,
 
-universally in `ξ` — the `(D,m)` Thue–Morse family previously recorded is the
+universally in `ξ` — the `(D,m)` Thue–Morse family is the
 `ξ = t` diagonal of this two-parameter × uncountable family. Only
 `(D,m) = (2,1)` lies in this shell's `d ∈ {2,3}` grammar.
 

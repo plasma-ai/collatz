@@ -2,18 +2,17 @@
 name: alpoge_2026_diophantine_statements/effective_mordell
 title: "effective_mordell: effective Mordell height bound for affine plane curves of genus >= 2 and genus equivalence, a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (EffectiveMordell.lean, 123 lines, theorem statement : Statement := sorry;
-  proofs unreleased). States the Effective Mordell Conjecture for arbitrary
-  (possibly singular) geometrically irreducible affine plane curves G(X, Y) = 0
-  of geometric genus >= 2 over number fields K of degree d, with explicit
-  coordinate height bound (15 delta d)^(2*10^9 d)(1 + H + log |Delta_K|) +
-  (15 delta d)^(4*10^16 d), together with equivalence of valuation-theoretic
-  and scheme-theoretic genus.
+  Provisional statements-only premise from Alpöge's statements_only.tar.gz
+  (EffectiveMordell.lean, 123 lines; sorry, proofs unreleased). States
+  Effective Mordell for arbitrary (possibly singular) geometrically
+  irreducible affine plane curves G(X, Y) = 0 of geometric genus >= 2 over
+  degree-d number fields K, with coordinate height bound (15 delta d)^(2*10^9
+  d)(1 + H + log |Delta_K|) + (15 delta d)^(4*10^16 d), plus valuation- and
+  scheme-theoretic genus equivalence.
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # effective_mordell: effective Mordell height bound for affine plane curves of genus >= 2 and genus equivalence, a provisional premise

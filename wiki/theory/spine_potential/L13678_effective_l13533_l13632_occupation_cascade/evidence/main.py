@@ -19,14 +19,27 @@ import math
 import sys
 from fractions import Fraction
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
 
+ctx.prec = 256
+LN2 = arb(2).log()
 
-def h2(prob: float) -> float:
-    """Return binary entropy H_2(prob)."""
-    if prob <= 0.0 or prob >= 1.0:
-        return 0.0
-    return -prob * math.log2(prob) - (1.0 - prob) * math.log2(1.0 - prob)
+
+def frac_arb(val: Fraction) -> arb:
+    """Convert an exact Fraction to a certified arb ball."""
+    return arb(val.numerator) / val.denominator
+
+
+def log2_arb(val: arb) -> arb:
+    """Return certified base-2 logarithm of positive ball val."""
+    return val.log() / LN2
+
+
+def h2_arb(prob: arb) -> arb:
+    """Return certified binary entropy H_2(prob) for prob in (0, 1)."""
+    return (-prob * prob.log() - (1 - prob) * (1 - prob).log()) / LN2
 
 
 def p_adic_val(num: int, prime: int) -> int:
@@ -78,8 +91,8 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 2. Explicit b_2, b_3, C*, Lambda'
-    alpha = math.log2(3.0)
-    rem2_num = (9 + 18 * alpha + math.log2(10**6) + 4.5) / 2.0
+    alpha = log2_arb(arb(3))
+    rem2_num = (9 + 18 * alpha + log2_arb(arb(10**6)) + arb(9) / 2) / 2
     b2 = 4 * (10**9)
     base3_pr = (
         58553455,
@@ -94,62 +107,71 @@ def main(argv: list[str] | None = None) -> int:
         44172269,
         44068086,
     )
-    lam_min = min(base3_pr) / (10**8)
+    lam_min = Fraction(min(base3_pr), 10**8)
     rem3_num = (
-        1.0 + 7 * math.log2(1.0 / 0.44) + math.log2(2 * (10**6)) + 3 * alpha
-    ) / 2.0
+        1 + 7 * log2_arb(arb(100) / 44) + log2_arb(arb(2 * (10**6))) + 3 * alpha
+    ) / 2
     b3 = 2 * (10**9)
     chk.check(
         'Explicit b_2 = 4e9, b_3 = 2e9, C* <= 2^(8e9), Lambda_prime <= 3',
-        rem2_num < 31.5
-        and rem2_num / b2 < 1e-8
-        and lam_min > 0.44
-        and rem3_num < 18.0
-        and rem3_num / b3 < 1e-8
+        bool(rem2_num < arb(63) / 2)
+        and bool(rem2_num / b2 < arb(1) / 10**8)
+        and lam_min > Fraction(44, 100)
+        and bool(rem3_num < 18)
+        and bool(rem3_num / b3 < arb(1) / 10**8)
         and Fraction(50, 29) < 2
         and b3 < 2 * b2
-        and math.log2(3.0) < 2.0
-        and math.log2(50.0 / 17.0) < 2.0,
+        and bool(alpha < 2)
+        and bool(log2_arb(arb(50) / 17) < 2),
     )
 
     # 3. L13533(4.1) regularity inequality across all 5 configs
-    t_par = 1e-8
-    delta = 1e-20
+    t_par = Fraction(1, 10**8)
+    delta = Fraction(1, 10**20)
+    t_par_arb = frac_arb(t_par)
+    delta_arb = frac_arb(delta)
+    sqrt_delta = arb(1) / 10**10
     p0_blk = 2 * (10**10)
     k_fin = (2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 48)
     k_sigma = 1 + sum(k_fin)
     configs = (
-        ('L13632', Fraction(44, 25), 1e-6, k_sigma, 3.0),
-        ('L13583', Fraction(87, 50), 1e-6, 143, 5.0),
-        ('L13533(5/3)', Fraction(5, 3), 15e-6, 91, 5.0),
-        ('L13533(133/100)', Fraction(133, 100), 15e-6, 91, 5.0),
-        ('L13533(181/100)', Fraction(181, 100), 15e-6, 91, 5.0),
+        ('L13632', Fraction(44, 25), Fraction(1, 10**6), k_sigma, 3),
+        ('L13583', Fraction(87, 50), Fraction(1, 10**6), 143, 5),
+        ('L13533(5/3)', Fraction(5, 3), Fraction(15, 10**6), 91, 5),
+        ('L13533(133/100)', Fraction(133, 100), Fraction(15, 10**6), 91, 5),
+        ('L13533(181/100)', Fraction(181, 100), Fraction(15, 10**6), 91, 5),
     )
     reg_ok = (
         k_sigma == 191
-        and 0 < delta <= min(t_par * t_par, t_par / 18.0)
-        and math.log2(16.0) == math.sqrt(16.0)
-        and (2.0 / math.log(2.0)) < math.sqrt(16.0)
-        and (1.0 / math.sqrt(8.0)) < 0.5
+        and 0 < delta <= min(t_par * t_par, t_par / 18)
+        and 16 == (1 << 4)
+        and bool(2 / LN2 < 4)
+        and bool(1 / arb(8).sqrt() < arb(1) / 2)
     )
-    lhs_map: dict[str, float] = {}
+    lhs_map: dict[str, arb] = {}
     for name, l_val, e_val, ks_val, lam_val in configs:
-        g_val = float(Fraction(2) * (1 - Fraction(1) / l_val))
+        g_val = frac_arb(Fraction(2) * (1 - Fraction(1) / l_val))
         lhs_val = (
-            (6 * delta + t_par) / (g_val - 6 * delta - t_par)
-            + 4 * t_par
-            + (10 + 2 * ks_val) / p0_blk
-            + 2 * h2(2 * math.sqrt(delta))
-            + (2 * lam_val + 1) * math.sqrt(delta)
+            (6 * delta_arb + t_par_arb) / (g_val - 6 * delta_arb - t_par_arb)
+            + 4 * t_par_arb
+            + arb(10 + 2 * ks_val) / p0_blk
+            + 2 * h2_arb(2 * sqrt_delta)
+            + (2 * lam_val + 1) * sqrt_delta
         )
         lhs_map[name] = lhs_val
-        if not (6 * delta + t_par < g_val and lhs_val <= e_val / 4.0):
+        if not (
+            bool(6 * delta_arb + t_par_arb < g_val)
+            and bool(lhs_val <= frac_arb(e_val / 4))
+        ):
             reg_ok = False
     chk.check(
-        f'L13533(4.1) holds across all 5 configs (L13632={lhs_map["L13632"]:.3e}, L13583={lhs_map["L13583"]:.3e})',
+        f'L13533(4.1) holds across all 5 configs (L13632={float(lhs_map["L13632"].mid()):.3e},'
+        f' L13583={float(lhs_map["L13583"].mid()):.3e})',
         reg_ok
-        and 8.53e-8 < lhs_map['L13632'] < 8.54e-8
-        and 8.11e-8 < lhs_map['L13583'] < 8.12e-8,
+        and bool(arb(853) / 10**10 < lhs_map['L13632'])
+        and bool(lhs_map['L13632'] < arb(854) / 10**10)
+        and bool(arb(811) / 10**10 < lhs_map['L13583'])
+        and bool(lhs_map['L13583'] < arb(812) / 10**10),
     )
 
     # 4. Smooth majorants M_9219(h) and M_cyc(h)
@@ -161,9 +183,9 @@ def main(argv: list[str] | None = None) -> int:
     r_bar = Fraction(523769205109, 10**12)
     nu = l_9219 * (r_bar + Fraction(1, 10**6))
     rho0 = 1 - l_9219 * (1 - alpha_up * p0_frac)
-    beta_f = float(beta)
-    nu_f = float(nu)
-    rho0_f = float(rho0)
+    beta_arb = frac_arb(beta)
+    nu_arb = frac_arb(nu)
+    rho0_arb = frac_arb(rho0)
 
     h_list = (
         (150_000, 1_000_000)
@@ -174,36 +196,43 @@ def main(argv: list[str] | None = None) -> int:
         nu == Fraction(5761472256199, 6250000000000)
         and nu < beta
         and Fraction(9, 10) < rho0 < 1
-        and 1.0 / (beta_f * 0.1 * math.log(2.0)) < 20.0
-        and 1.0 / (beta_f * (1.0 - rho0_f) * math.log(2.0)) < 60_000.0
+        and bool(1 / (beta_arb * (arb(1) / 10) * LN2) < 20)
+        and bool(1 / (beta_arb * (1 - rho0_arb) * LN2) < 60_000)
     )
     for h_val in h_list:
         q_val = (44 * h_val) // 25
-        c_rho = math.ceil(rho0_f * h_val + 2)
-        c_910 = math.ceil(0.9 * h_val)
+        c_rho = math.ceil(rho0 * h_val + 2)
+        c_910 = math.ceil(Fraction(9, 10) * h_val)
         lhs = (
-            2.0 ** (beta_f * (c_rho - h_val))
-            + q_val * (2.0 ** (beta_f * (c_910 - h_val)))
-            + q_val * (2.0 ** (-beta_f * h_val))
-            + 2.0 ** ((nu_f - beta_f) * h_val)
+            arb(2) ** (beta_arb * (c_rho - h_val))
+            + q_val * (arb(2) ** (beta_arb * (c_910 - h_val)))
+            + q_val * (arb(2) ** (-beta_arb * h_val))
+            + arb(2) ** ((nu_arb - beta_arb) * h_val)
         )
         m_smooth = (
-            2.0 ** (beta_f * (3.0 - (1.0 - rho0_f) * h_val))
-            + (44.0 / 25.0) * h_val * (2.0 ** (beta_f * (1.0 - 0.1 * h_val)))
-            + (44.0 / 25.0) * h_val * (2.0 ** (-beta_f * h_val))
-            + 2.0 ** ((nu_f - beta_f) * h_val)
+            arb(2) ** (beta_arb * (3 - (1 - rho0_arb) * h_val))
+            + (arb(44) / 25)
+            * h_val
+            * (arb(2) ** (beta_arb * (1 - (arb(1) / 10) * h_val)))
+            + (arb(44) / 25) * h_val * (arb(2) ** (-beta_arb * h_val))
+            + arb(2) ** ((nu_arb - beta_arb) * h_val)
         )
-        if not (c_rho < h_val and lhs <= m_smooth < 1.0):
+        if not (c_rho < h_val and bool(lhs <= m_smooth) and bool(m_smooth < 1)):
             maj_ok = False
     for h_val in (1_000_000, 10_000_000):
         q_val = (44 * h_val) // 25
-        hp = math.ceil(rho0_f * h_val) + 2
-        term_a = (q_val + 1) * (2.0 ** (beta_f * (hp - h_val)))
-        m_cyc = ((44.0 / 25.0) * h_val + 1.0) * (
-            2.0 ** (beta_f * (3.0 - (1.0 - rho0_f) * h_val))
+        hp = math.ceil(rho0 * h_val) + 2
+        term_a = (q_val + 1) * (arb(2) ** (beta_arb * (hp - h_val)))
+        m_cyc = ((arb(44) / 25) * h_val + 1) * (
+            arb(2) ** (beta_arb * (3 - (1 - rho0_arb) * h_val))
         )
-        term_b = 2.0 ** ((nu_f - beta_f) * h_val)
-        if not (hp < h_val and term_a <= m_cyc < 0.5 and term_b < 1e-19):
+        term_b = arb(2) ** ((nu_arb - beta_arb) * h_val)
+        if not (
+            hp < h_val
+            and bool(term_a <= m_cyc)
+            and bool(m_cyc < arb(1) / 2)
+            and bool(term_b < arb(1) / 10**19)
+        ):
             maj_ok = False
     chk.check(
         'Smooth majorants M_9219(h) < 1 (h >= 150k) and M_cyc(h) < 1/2 (h >= 1M)',
@@ -211,18 +240,18 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 5. Exact rational exponents, L13635 thresholds, and gain over L980
-    theta = math.log(2.0) / math.log(3.0)
-    gain_l980 = float(eta) - (1.0 - h2(theta))
+    theta = LN2 / arb(3).log()
+    gain_l980 = frac_arb(eta) - (1 - h2_arb(theta))
     omega = Fraction(1) / (1 + beta)
     tau = 1 - omega / 2
     chk.check(
-        f'Exact rational cascade exponents & gain over L980 (+{gain_l980:.6f})',
+        f'Exact rational cascade exponents & gain over L980 (+{float(gain_l980.mid()):.6f})',
         Fraction(1) / beta > Fraction(13, 12)
         and Fraction(12, 13) > beta
         and eta / beta > Fraction(1, 12)
         and (eta * eta) / beta == Fraction(609961, 92190000)
         and (eta * eta) / beta > Fraction(1, 152)
-        and gain_l980 > 0.028055
+        and bool(gain_l980 > arb(28055) / 10**6)
         and omega == Fraction(10000, 19219)
         and omega > Fraction(13, 25)
         and tau == Fraction(14219, 19219)
@@ -242,7 +271,7 @@ def main(argv: list[str] | None = None) -> int:
             ctrl_ok = False
         for v_val in seen:
             cnt = sum(1 for y_val in seen if y_val <= v_val)
-            if not (cnt <= 11 * (v_val ** (9219 / 10000))):
+            if not bool(arb(cnt) <= 11 * (arb(v_val) ** beta_arb)):
                 ctrl_ok = False
     chk.check(
         'Negative controls: 3x - 1 cycles {5, 7, 10} (P=3) and {17, ...} (P=11)',

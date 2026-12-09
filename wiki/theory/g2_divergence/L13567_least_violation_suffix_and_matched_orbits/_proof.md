@@ -1,20 +1,17 @@
 ---
 name: theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_proof
 desc: |
-  The proof of L13567. A least violation ends exactly one step past K
-  times its charge, with K odd terms last, because each of its
-  prefixes costs no more. Its first two blocks of odd terms are
-  shorter than three times the bits of the start, so the second block
-  of even terms ends early, and the long word after it fixes the term
-  there among the integers of that size. For two orbits, a weighted
-  difference is multiplied by 3/2 at each step where both terms are
-  odd and loses at most a bounded factor elsewhere; when the even
-  counts stay within one and the orbits do not meet, it vanishes in
-  one block of odd terms at most. Complete on the page.
+  Self-contained proof of L13567. By minimality of earlier prefixes, a least
+  violation ends exactly one step past K times its charge with K trailing odd
+  terms; its first two odd blocks have length < 3 b(n), so the second even
+  block ends early and the suffix fixes the term among integers of that size.
+  For two disjoint orbits with even counts within 1, a weighted difference
+  scales by 3/2 on joint odd steps and loses boundedly elsewhere, vanishing in
+  <= 1 odd block.
 tags: []
 sources: []
 created: 2026-12-03T20:16:44Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_proof

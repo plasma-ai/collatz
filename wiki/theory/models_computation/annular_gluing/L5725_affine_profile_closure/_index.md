@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T13:01:28Z
-updated: 2026-10-27T13:16:09Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # No affine local closure for exact integer run profiles
@@ -43,3 +43,7 @@ uv run --no-sync python wiki/theory/models_computation/annular_gluing/L5725_affi
 ```
 
 The [evidence specification](evidence/_index.md) distinguishes finite checks from the general argument.
+
+## Roadmap
+
+The stated obstruction to global affine height-and-valuation majorants with slope below nine is closed at author standing (tier 0; no independent review or Lean formalization). Developing nonlinear profiles, adaptive lookahead, or the [[research/models_computation/annular_gluing/finite_horizon/unit_carry/source_height/critical|critical inverse source construction]] remains open.

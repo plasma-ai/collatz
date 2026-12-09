@@ -8,7 +8,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T11:15:00Z
-updated: 2026-10-27T11:32:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # An unpaired positive source after every fixed forward horizon
@@ -54,3 +54,7 @@ tier 0, without independent verification or a boundedness conclusion. The
 [[research/models_computation/moving_scale_hubs/evidence/_index|evidence]]
 checks the explicit witnesses through horizon 12; the unbounded family is
 proved by the argument above.
+
+## Roadmap
+
+The stated fixed-horizon one-step spatial cancellation obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Developing variable-length forward cancellation and merger constructions in [[research/models_computation/moving_scale_hubs/signed_cancellation|the signed-cancellation construction]] remains open.

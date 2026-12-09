@@ -4,7 +4,7 @@ desc: A source reserve and binomial counting pay the extreme first-word region w
 tags: []
 sources: []
 created: 2026-10-28T22:50:00Z
-updated: 2026-10-28T22:50:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L9778_high_odd_count_tail/_proof
@@ -79,7 +79,7 @@ Indeed sqrt(3/2)<5/4, 3^(L/2)<3^(4/5)<5/2,
 
 ## Count the extreme words
 
-The initial parity bijection is native. The number of words with
+The initial parity bijection is native. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The number of words with
 k>=99h/100 is at most
 
 \[

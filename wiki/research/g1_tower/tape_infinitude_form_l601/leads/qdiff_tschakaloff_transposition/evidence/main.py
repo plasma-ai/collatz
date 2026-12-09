@@ -22,6 +22,7 @@ from fractions import Fraction
 
 
 def v2(x: int) -> int | None:
+    """Return the 2-adic valuation of x, or None if x == 0."""
     if x == 0:
         return None
     v = 0
@@ -31,28 +32,44 @@ def v2(x: int) -> int | None:
     return v
 
 
-def build_AB(n, bnum, bden, q1, q2, drop_q1_clear=False):
+def build_AB(
+    n: int,
+    bnum: int,
+    bden: int,
+    q1: int,
+    q2: int,
+    drop_q1_clear: bool = False,
+) -> tuple[int, int, Fraction, Fraction]:
+    """Construct the cleared Tschakaloff linear form coefficients (A, B)."""
     q = Fraction(q1, q2)
     m = (bnum * n) // bden
-    C = [Fraction(1)]                       # R(T;q) = prod (1 - q^j T)
+    C = [Fraction(1)]  # R(T;q) = prod (1 - q^j T)
     for j in range(1, n + 1):
-        qj = q ** j
-        new = C + [Fraction(0)]
+        qj = q**j
+        new = [*C, Fraction(0)]
         for k in range(len(C), 0, -1):
             new[k] = new[k] - qj * C[k - 1]
         C = new
     Bp = sum(C[k] * q ** (k * (k - 1) // 2 + k * m) for k in range(n + 1))
-    Ap = sum(C[k] * sum(q ** (k * (k - 1) // 2 + k * m - l * (l - 1) // 2)
-                        for l in range(0, k + m + 1)) for k in range(n + 1))
+    Ap = sum(
+        C[k]
+        * sum(
+            q ** (k * (k - 1) // 2 + k * m - idx * (idx - 1) // 2)
+            for idx in range(0, k + m + 1)
+        )
+        for k in range(n + 1)
+    )
     clear = Fraction(q2) ** (n * (n + 1) // 2 + n * (n - 1) // 2 + n * m)
     if not drop_q1_clear:
         clear *= Fraction(q1) ** (m * (m - 1) // 2)
     return n, m, Ap * clear, Bp * clear
 
 
-def t_2adic(q1, q2, K):
+def t_2adic(q1: int, q2: int, K: int) -> int:
+    """Return the 2-adic Tschakaloff value T(q1/q2) modulo 2^K."""
     e = v2(q2)
-    assert e is not None
+    if e is None:
+        raise AssertionError(f'q2={q2} must be nonzero')
     M = 1 << K
     T = 0
     nu = 0
@@ -65,55 +82,86 @@ def t_2adic(q1, q2, K):
     return T
 
 
-def run(tag, q1, q2, bnum, bden, ns):
+def run(
+    tag: str,
+    q1: int,
+    q2: int,
+    bnum: int,
+    bden: int,
+    ns: list[int],
+) -> list[tuple[int, int]]:
+    """Run one parameter slice, verify exact valuations, and return (v2, height) rows."""
     e = v2(q2)
-    margins = []
+    if e is None:
+        raise AssertionError(f'{tag}: q2={q2} must be nonzero')
+    margins: list[float] = []
+    exact_rows: list[tuple[int, int]] = []
     for n0 in ns:
         n, m, A, B = build_AB(n0, bnum, bden, q1, q2)
-        assert A.denominator == 1 and B.denominator == 1, (
-            f"{tag}: clearing must keep A, B integral")
-        A, B = A.numerator, B.numerator
+        if not (A.denominator == 1 and B.denominator == 1):
+            raise AssertionError(f'{tag}: clearing must keep A, B integral')
+        A_int, B_int = A.numerator, B.numerator
         P = e * (n * n + n * m) + e * ((n + m) * (n + m + 1) // 2)
         K = P + 96
-        r = (B * t_2adic(q1, q2, K) - A) % (1 << K)
+        r = (B_int * t_2adic(q1, q2, K) - A_int) % (1 << K)
         v = v2(r)
-        assert v is not None and v < K - 8, f"{tag}: form vanished mod 2^K"
-        assert v == P, (
-            f"{tag}: predicted valuation identity failed at n={n}: {v} != {P}")
-        margins.append(v - math.log2(max(abs(A), abs(B))))
+        if v is None or v >= K - 8:
+            raise AssertionError(f'{tag}: form vanished mod 2^K')
+        if v != P:
+            raise AssertionError(
+                f'{tag}: predicted valuation identity failed at n={n}: {v} != {P}'
+            )
+        height = max(abs(A_int), abs(B_int))
+        if height <= 0:
+            raise AssertionError(f'{tag}: zero height at n={n}')
+        exact_rows.append((v, height))
+        margins.append(v - math.log2(height))
     print(tag, [round(x, 1) for x in margins])
-    return margins
+    return exact_rows
 
 
 def main() -> int:
+    """Verify all corridor slices, mutation control, and window certificates."""
     ns = [8, 12, 16, 20, 24, 28]
-    s3a = run("S3a fence slice beta=0 at (3,2)", 3, 2, 0, 1, ns)
-    assert all(x < 0 for x in s3a), "beta=0 slice must FAIL at (3,2)"
-    s3b = run("S3b golden corridor beta=3/5 at (3,2)", 3, 2, 3, 5, ns)
-    assert all(x > 0 for x in s3b), "beta=3/5 must PASS at (3,2)"
-    s3c = run("S3c near-golden beta=55/89 at (3,2)", 3, 2, 55, 89, ns)
-    assert all(x > 0 for x in s3c), "beta=55/89 must PASS at (3,2)"
-    m1 = run("M1 out-of-window (7,2)", 7, 2, 3, 5, ns)
-    assert all(x < -n * n for x, n in zip(m1, ns)), (
-        "(7,2) must fail hugely (window is real, two-sided)")
-    s4 = run("S4 below-3/2 pair (5,4) beta=0", 5, 4, 0, 1, ns)
-    assert all(x > 0 for x in s4), "(5,4) must pass even at beta=0"
+    s3a = run('S3a fence slice beta=0 at (3,2)', 3, 2, 0, 1, ns)
+    if not all((1 << v) < height for v, height in s3a):
+        raise AssertionError('beta=0 slice must FAIL at (3,2)')
+    s3b = run('S3b golden corridor beta=3/5 at (3,2)', 3, 2, 3, 5, ns)
+    if not all((1 << v) > height for v, height in s3b):
+        raise AssertionError('beta=3/5 must PASS at (3,2)')
+    s3c = run('S3c near-golden beta=55/89 at (3,2)', 3, 2, 55, 89, ns)
+    if not all((1 << v) > height for v, height in s3c):
+        raise AssertionError('beta=55/89 must PASS at (3,2)')
+    m1 = run('M1 out-of-window (7,2)', 7, 2, 3, 5, ns)
+    if not all((1 << (v + n * n)) < height for (v, height), n in zip(m1, ns)):
+        raise AssertionError('(7,2) must fail hugely (window is real, two-sided)')
+    s4 = run('S4 below-3/2 pair (5,4) beta=0', 5, 4, 0, 1, ns)
+    if not all((1 << v) > height for v, height in s4):
+        raise AssertionError('(5,4) must pass even at beta=0')
 
     _, m, A, _ = build_AB(16, 3, 5, 3, 2, drop_q1_clear=True)
-    assert m == 9
-    assert A.denominator == 3**36, (
-        "mutation control: dropping the q1-clearing must leave "
-        f"denominator exactly 3^36, got {A.denominator}")
-    print("mutation fired: q1-clearing sharp (denominator 3^36 at m=9)")
+    if m != 9:
+        raise AssertionError(f'expected m == 9, got {m}')
+    if A.denominator != 3**36:
+        raise AssertionError(
+            'mutation control: dropping the q1-clearing must leave '
+            f'denominator exactly 3^36, got {A.denominator}'
+        )
+    print('mutation fired: q1-clearing sharp (denominator 3^36 at m=9)')
 
-    for base, exp2, name in ((3**5, 2**8, "3^5 < 2^8"),
-                             (3**89, 2**144, "3^89 < 2^144")):
-        assert base < exp2, f"window certificate {name} failed"
-    print("2-adic Tschakaloff transposition green: 30/30 valuation "
-          "identities exact, margin signs as predicted, mutation fired, "
-          "window certificates hold")
+    for base, exp2, name in (
+        (3**5, 2**8, '3^5 < 2^8'),
+        (3**89, 2**144, '3^89 < 2^144'),
+    ):
+        if not (base < exp2):
+            raise AssertionError(f'window certificate {name} failed')
+    print(
+        '2-adic Tschakaloff transposition green: 30/30 valuation '
+        'identities exact, margin signs as predicted, mutation fired, '
+        'window certificates hold'
+    )
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

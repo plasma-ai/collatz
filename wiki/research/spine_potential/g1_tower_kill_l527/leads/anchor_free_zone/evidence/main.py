@@ -53,33 +53,39 @@ import argparse
 import hashlib
 import json
 import platform
+from collections.abc import Callable
 from fractions import Fraction
 from pathlib import Path
+from typing import Any
 
 CONTROLS = (
-    "none",
-    "c_rows_count_plus_one",
-    "c_anchor_all_odd",
-    "c_ladder_window_plus_one",
-    "c_bracket_endpoint_plus_one",
-    "c_floor_hits_plus_one",
-    "c_census_all_odd",
-    "c_window_cap_3000",
-    "c_status_fail",
+    'none',
+    'c_rows_count_plus_one',
+    'c_anchor_all_odd',
+    'c_ladder_window_plus_one',
+    'c_bracket_endpoint_plus_one',
+    'c_floor_hits_plus_one',
+    'c_census_all_odd',
+    'c_window_cap_3000',
+    'c_status_fail',
 )
-CONTROL = "none"
+CONTROL = 'none'
 
 
 def T(x: int) -> int:
+    """Return one shortcut Collatz step T(x)."""
     return (3 * x + 1) // 2 if x % 2 else x // 2
 
 
 def v2(n: int) -> int:
-    assert n > 0
+    """Return the 2-adic valuation of positive integer n."""
+    if n <= 0:
+        raise AssertionError(f'v2 requires positive integer, got {n}')
     return (n & -n).bit_length() - 1
 
 
 # --------------------------------------------------------------- the two rows
+
 
 def ceiling_holds(M: int, x: int, odd: int) -> bool:
     """(F1) odd-clock form:  2^O (x+1) <= 3^O (M+1)."""
@@ -107,157 +113,165 @@ def verify_rows(seed_hi: int, steps: int) -> dict[str, int]:
     for M in range(1, seed_hi + 1):
         x, odd, prev_odd = M, 0, False
         for k in range(steps):
-            assert ceiling_holds(M, x, odd), (M, k)
-            assert elapsed_ceiling_holds(M, x, k, odd), (M, k)
+            if not ceiling_holds(M, x, odd):
+                raise AssertionError(f'ceiling_holds failed at {(M, k)}')
+            if not elapsed_ceiling_holds(M, x, k, odd):
+                raise AssertionError(f'elapsed_ceiling_holds failed at {(M, k)}')
             checks += 2
             if x % 2:
                 d = v2(x + 1)
-                assert (1 << d) <= x + 1
+                if (1 << d) > x + 1:
+                    raise AssertionError(f'LOCK inequality failed at {(M, k, x, d)}')
                 lock_checks += 1
-                if CONTROL == "c_anchor_all_odd" or not prev_odd:
+                if CONTROL == 'c_anchor_all_odd' or not prev_odd:
                     anchors += 1
                 odd += 1
                 prev_odd = True
             else:
                 prev_odd = False
             x = T(x)
-    if CONTROL == "c_rows_count_plus_one":
+    if CONTROL == 'c_rows_count_plus_one':
         checks += 1
-    return {"ceiling_checks": checks, "lock_checks_odd_points": lock_checks,
-            "anchors": anchors}
+    return {
+        'ceiling_checks': checks,
+        'lock_checks_odd_points': lock_checks,
+        'anchors': anchors,
+    }
 
 
 # ------------------------------------------------------- the decision routine
 
-def d_max_under_ceiling(M: int, O: int) -> int:
-    """Largest depth the ceiling permits at an anchor with O odd steps:
-    the largest d with 2^{d+O} <= 3^O (M+1)."""
-    cap = 3**O * (M + 1)
-    return max(0, cap.bit_length() - 1 - O)
+
+def d_max_under_ceiling(M: int, odd_cnt: int) -> int:
+    """Return the largest depth d with 2^{d + odd_cnt} <= 3^{odd_cnt} (M + 1)."""
+    cap = 3**odd_cnt * (M + 1)
+    return max(0, cap.bit_length() - 1 - odd_cnt)
 
 
-def free_zone_window(region, M: int, o_cap: int = 3000) -> int:
-    """Largest O for which `region` can hold at an anchor of a seed-M orbit.
+def free_zone_window(
+    region: Callable[[int, int], bool], M: int, o_cap: int = 3000
+) -> int:
+    """Return largest O < o_cap for which region can hold at an anchor of seed M.
 
-    `region(O, d) -> bool` is the candidate's demand region, an exact predicate,
-    assumed upward-closed in d (every region on this ladder is: a demand region
-    says the depth is LARGE).  Only d = d_max(O) needs testing.  The scan
-    inventory 1..o_cap is an explicit cap held by a hard assertion: if the
-    region still fires at O = o_cap, the true window may lie past the
-    inventory, and the run exits red instead of returning the cap as though it
-    were the window.  Returns the largest O < o_cap admitting a depth that
-    satisfies both region and ceiling, or 0 if none does.  A finite answer
-    means the candidate is empty at every anchor with a larger odd-step count
-    -- i.e. empty at late times on every orbit whose odd-step count grows,
-    which includes every divergent orbit.
+    ``region(O, d) -> bool`` is an upward-closed exact predicate in d, so only
+    ``d = d_max(O)`` needs testing. If the region still fires at ``O = o_cap``,
+    raises AssertionError instead of returning the cap as the window.
     """
     best = 0
-    for O in range(1, o_cap + 1):
-        d = d_max_under_ceiling(M, O)
-        if d >= 1 and region(O, d):
-            best = O
-    assert best < o_cap, (
-        f"window cap artifact: region still fires at the O = {o_cap} cap")
+    for odd_cnt in range(1, o_cap + 1):
+        d = d_max_under_ceiling(M, odd_cnt)
+        if d >= 1 and region(odd_cnt, d):
+            best = odd_cnt
+    if best >= o_cap:
+        raise AssertionError(
+            f'window cap artifact: region still fires at the O = {o_cap} cap'
+        )
     return best
 
 
 # ------------------------------------------------- the ladder's three regions
 
-def region_near_critical(O: int, d: int) -> bool:
-    """3.14's 14/41 strip:  3^{41 O} < 2^{55 d}   (i.e. 3^O < 2^{(55/41) d})."""
-    return 3 ** (41 * O) < 1 << (55 * d)
+
+def region_near_critical(odd_cnt: int, d: int) -> bool:
+    """Return whether 3^{41 O} < 2^{55 d} (the 14/41 strip)."""
+    return 3 ** (41 * odd_cnt) < 1 << (55 * d)
 
 
-def region_conductor_floor(O: int, d: int) -> bool:
-    """lift_bit_law_of_record (D)'s firing region:  2^d > 3^O."""
-    return (1 << d) > 3**O
+def region_conductor_floor(odd_cnt: int, d: int) -> bool:
+    """Return whether 2^d > 3^O (conductor-floor firing region)."""
+    return (1 << d) > 3**odd_cnt
 
 
-def region_l328_face(eps: Fraction):
-    """|log2 3 - d/O| < eps, exactly:  3^{q O} > 2^{q d + ...} handled by
-    comparing 3^{O * den} against 2^{(d + eps*O) * den} in integers."""
+def region_l328_face(eps: Fraction) -> Callable[[int, int], bool]:
+    """Return exact integer predicate for d/O > log2(3) - eps."""
     num, den = eps.numerator, eps.denominator
 
-    def region(O: int, d: int) -> bool:
+    def region(odd_cnt: int, d: int) -> bool:
         # d/O > log2 3 - eps  <=>  2^{den*d + num*O} > 3^{den*O}
-        return (1 << (den * d + num * O)) > 3 ** (den * O)
+        return (1 << (den * d + num * odd_cnt)) > 3 ** (den * odd_cnt)
 
     return region
 
 
-def region_depth_demand(O: int, d: int) -> bool:
-    """The natural depth-demand family  d >= O  (upward-closed in d)."""
-    return d >= O
+def region_depth_demand(odd_cnt: int, d: int) -> bool:
+    """Return whether d >= O (upward-closed depth-demand family)."""
+    return d >= odd_cnt
 
 
-def ladder_table(seeds: list[int]) -> dict[str, object]:
-    rows = []
+def ladder_table(seeds: list[int]) -> dict[str, Any]:
+    """Compute free-zone windows across the ladder regions for each seed."""
+    rows: list[dict[str, int]] = []
     for M in seeds:
-        rows.append({
-            "M": M,
-            "log2_M_plus_1_floor": (M + 1).bit_length() - 1,
-            "window_14_41_strip": free_zone_window(region_near_critical, M),
-            "window_conductor_floor": free_zone_window(region_conductor_floor, M),
-            "window_l328_face_eps_1_over_10":
-                free_zone_window(region_l328_face(Fraction(1, 10)), M),
-            "window_l328_face_eps_1_over_2":
-                free_zone_window(region_l328_face(Fraction(1, 2)), M),
-            "window_l328_face_eps_9_over_10":
-                free_zone_window(region_l328_face(Fraction(9, 10)), M),
-        })
-    if CONTROL == "c_ladder_window_plus_one":
-        rows[0]["window_14_41_strip"] += 1
-    return {"rows": rows}
+        rows.append(
+            {
+                'M': M,
+                'log2_M_plus_1_floor': (M + 1).bit_length() - 1,
+                'window_14_41_strip': free_zone_window(region_near_critical, M),
+                'window_conductor_floor': free_zone_window(region_conductor_floor, M),
+                'window_l328_face_eps_1_over_10': free_zone_window(
+                    region_l328_face(Fraction(1, 10)), M
+                ),
+                'window_l328_face_eps_1_over_2': free_zone_window(
+                    region_l328_face(Fraction(1, 2)), M
+                ),
+                'window_l328_face_eps_9_over_10': free_zone_window(
+                    region_l328_face(Fraction(9, 10)), M
+                ),
+            }
+        )
+    if CONTROL == 'c_ladder_window_plus_one':
+        rows[0]['window_14_41_strip'] += 1
+    return {'rows': rows}
 
 
 def demand_window() -> dict[str, object]:
-    """The executed subsumption instance whose window exceeds the default
-    inventory: the region d >= O at M = 2^2000 - 1 has window 4818 > 3000, so
-    the scan runs under a raised cap and the value is asserted in EXPECTED;
-    under c_window_cap_3000 the hard cap assertion must fire instead."""
-    o_cap = 3000 if CONTROL == "c_window_cap_3000" else 6000
+    """Compute the d >= O window at M = 2^2000 - 1 under the configured cap."""
+    o_cap = 3000 if CONTROL == 'c_window_cap_3000' else 6000
     window = free_zone_window(region_depth_demand, 2**2000 - 1, o_cap=o_cap)
-    return {"region": "d >= O", "M": "2^2000 - 1", "window": window}
+    return {'region': 'd >= O', 'M': '2^2000 - 1', 'window': window}
 
 
 def closed_form_checks() -> dict[str, object]:
-    """The closed-form windows, as exact integer certificates."""
-    out = {}
+    """Verify the closed-form windows as exact integer certificates."""
+    out: dict[str, object] = {}
     # Strip window:  NC + ceiling  =>  2^{55 O} < 3^{14 O} (M+1)^{55}.
     # Largest O for M = 2^b - 1 (so log2(M+1) = b), for a few b.
     strip_windows = {}
     for b in (10, 20, 40, 80):
         M = (1 << b) - 1
-        O = 1
-        while (1 << (55 * O)) < 3 ** (14 * O) * (M + 1) ** 55:
-            O += 1
-        strip_windows[f"log2(M+1)={b}"] = O - 1
-    out["strip_window_closed_form"] = strip_windows
+        odd_cnt = 1
+        while (1 << (55 * odd_cnt)) < 3 ** (14 * odd_cnt) * (M + 1) ** 55:
+            odd_cnt += 1
+        strip_windows[f'log2(M+1)={b}'] = odd_cnt - 1
+    out['strip_window_closed_form'] = strip_windows
     # slope certificate: 55 - 14 log2 3 > 0 and 55/(55 - 14 log2 3) < 1.6764
-    assert 2 ** 55 > 3 ** 14                     # 55 > 14 log2 3
-    assert 3 ** 14 == 4782969 and 2 ** 55 == 36028797018963968
+    if not (2**55 > 3**14):  # 55 > 14 log2 3
+        raise AssertionError('55 > 14 log2 3 certificate failed')
+    if 3**14 != 4782969 or 2**55 != 36028797018963968:
+        raise AssertionError('exact power constants failed')
     # 1.6763 < 55/(55 - 14 log2 3) < 1.6764  via rational bounds on log2 3
-    lo, hi = Fraction(15849, 10000), Fraction(158497, 100000)   # bracket log2 3
-    assert 2 ** 15849 < 3 ** 10000 and 2 ** 158497 > 3 ** 100000
+    lo, hi = Fraction(15849, 10000), Fraction(158497, 100000)  # bracket log2 3
+    if not (2**15849 < 3**10000 and 2**158497 > 3**100000):
+        raise AssertionError('rational log2(3) bracket failed')
     # larger log2 3 bound -> smaller denominator -> larger quotient
     w_lo = Fraction(55) / (55 - 14 * lo)
     w_hi = Fraction(55) / (55 - 14 * hi)
-    if CONTROL == "c_bracket_endpoint_plus_one":
+    if CONTROL == 'c_bracket_endpoint_plus_one':
         w_lo += 1
-    out["strip_window_slope_bracket"] = [str(w_lo), str(w_hi)]
-    assert Fraction(16762, 10000) < w_lo < w_hi < Fraction(16763, 10000), \
-        (str(w_lo), str(w_hi))
+    out['strip_window_slope_bracket'] = [str(w_lo), str(w_hi)]
+    if not (Fraction(16762, 10000) < w_lo < w_hi < Fraction(16763, 10000)):
+        raise AssertionError(f'strip slope bracket failed: {(str(w_lo), str(w_hi))}')
     # Conductor floor window: 2^d > 3^O with the ceiling forces 2^O < M+1.
-    out["conductor_floor_window_rule"] = "O < log2(M+1)"
+    out['conductor_floor_window_rule'] = 'O < log2(M+1)'
     # Clearance cap (L578(a) Q<=5d at a pd anchor, then the ceiling):
-    out["clearance_cap"] = "Q_r <= 5 d_r <= 5(log2 3 - 1) O_r + 5 log2(M+1)"
+    out['clearance_cap'] = 'Q_r <= 5 d_r <= 5(log2 3 - 1) O_r + 5 log2(M+1)'
     return out
 
 
 def attainability(seed_hi: int, steps: int) -> dict[str, object]:
-    """How close real orbits actually come to the free-zone boundary."""
-    best = None       # max over anchors of (2^{d+O}) / (3^O (M+1)) as a Fraction
-    best_at = None
+    """Measure how close real orbits come to the free-zone boundary."""
+    best = None  # max over anchors of (2^{d+O}) / (3^O (M+1)) as a Fraction
+    best_at: tuple[int, int, int, int] | None = None
     strip_hits = 0
     floor_hits = 0
     for M in range(1, seed_hi + 1):
@@ -265,7 +279,7 @@ def attainability(seed_hi: int, steps: int) -> dict[str, object]:
         for k in range(steps):
             d = v2(x + 1) if x % 2 else 0
             if d and (k == 0 or prior == 0):
-                ratio = Fraction((1 << (d + odd)), 3**odd * (M + 1))
+                ratio = Fraction(1 << (d + odd), 3**odd * (M + 1))
                 if best is None or ratio > best:
                     best, best_at = ratio, (M, k, odd, d)
                 if k >= M.bit_length():
@@ -275,35 +289,37 @@ def attainability(seed_hi: int, steps: int) -> dict[str, object]:
             if x % 2:
                 odd += 1
             x = T(x)
-    if CONTROL == "c_floor_hits_plus_one":
+    if CONTROL == 'c_floor_hits_plus_one':
         floor_hits += 1
+    if best_at is None:
+        raise AssertionError('no anchor recorded in attainability scan')
     return {
-        "max_2^(d+O)_over_3^O(M+1)": str(best),
-        "attained_at_(M,time,O,d)": list(best_at),
-        "late_strip_hits": strip_hits,
-        "late_conductor_floor_hits": floor_hits,
+        'max_2^(d+O)_over_3^O(M+1)': str(best),
+        'attained_at_(M,time,O,d)': list(best_at),
+        'late_strip_hits': strip_hits,
+        'late_conductor_floor_hits': floor_hits,
     }
 
 
 # ----------------------------------------------------------- the filed census
 
+
 def strip_window_bound(M: int) -> int:
-    """Largest O the combined strip/free-zone implication
-    2^{55 O} < 3^{14 O} (M+1)^{55} allows -- the exact stopping bound
-    for the census scan."""
+    """Return largest O allowed by 2^{55 O} < 3^{14 O} (M + 1)^{55}."""
     rhs = (M + 1) ** 55
-    O = 1
-    while (1 << (55 * O)) < 3 ** (14 * O) * rhs:
-        O += 1
-    return O - 1
+    odd_cnt = 1
+    while (1 << (55 * odd_cnt)) < 3 ** (14 * odd_cnt) * rhs:
+        odd_cnt += 1
+    return odd_cnt - 1
 
 
 def census(lo: int, hi: int) -> dict[str, int]:
-    """One filed finite-seed census: late (time >= bitlength(M)) depth-strip
-    and conductor-floor anchors over seeds lo..hi.  Anchors are maximal-odd-run
-    starts; c_census_all_odd deliberately reclassifies every odd point as an
-    anchor and must exit 1.  Each orbit is scanned until the exact combined
-    strip window excludes every later hit, so no step cap can truncate it."""
+    """Run one filed finite-seed census of late depth-strip and floor anchors.
+
+    Anchors are maximal-odd-run starts; ``c_census_all_odd`` deliberately
+    reclassifies every odd point as an anchor and must exit 1. Each orbit is
+    scanned until the exact combined strip window excludes every later hit.
+    """
     strip_hits = []
     floor_hits = 0
     per_seed: dict[int, int] = {}
@@ -313,7 +329,7 @@ def census(lo: int, hi: int) -> dict[str, int]:
         while odd <= bound:
             if x % 2:
                 d = v2(x + 1)
-                anchor = CONTROL == "c_census_all_odd" or not prev_odd
+                anchor = CONTROL == 'c_census_all_odd' or not prev_odd
                 if anchor and odd and k >= M.bit_length():
                     if region_near_critical(odd, d):
                         strip_hits.append((M, k, odd, d))
@@ -327,135 +343,176 @@ def census(lo: int, hi: int) -> dict[str, int]:
             x = T(x)
             k += 1
     return {
-        "strip_hits": len(strip_hits),
-        "seeds_hit": len(per_seed),
-        "max_O": max((h[2] for h in strip_hits), default=0),
-        "max_time": max((h[1] for h in strip_hits), default=0),
-        "max_hits_per_seed": max(per_seed.values(), default=0),
-        "conductor_floor_hits": floor_hits,
+        'strip_hits': len(strip_hits),
+        'seeds_hit': len(per_seed),
+        'max_O': max((h[2] for h in strip_hits), default=0),
+        'max_time': max((h[1] for h in strip_hits), default=0),
+        'max_hits_per_seed': max(per_seed.values(), default=0),
+        'conductor_floor_hits': floor_hits,
     }
 
 
 def census_checks() -> tuple[dict[str, int], dict[str, int]]:
-    """Both filed census clauses as red-capable assertions."""
+    """Verify both filed census clauses with explicit AssertionError checks."""
     small = census(1, 6000)
     # filed clause 1: every late depth-strip anchor over seeds 1..6000 has
     # O_r <= 8 and time r <= 14.
-    assert small["max_O"] <= 8 and small["max_time"] <= 14, small
+    if not (small['max_O'] <= 8 and small['max_time'] <= 14):
+        raise AssertionError(f'small census clause failed: {small}')
     large = census(200001, 240000)
     # filed clause 2: seeds 200001..240000 carry exactly 123 late strip
     # anchors, all with O_r <= 11, and no seed carries two.
-    assert large["strip_hits"] == 123, large
-    assert large["max_O"] <= 11 and large["max_hits_per_seed"] <= 1, large
+    if large['strip_hits'] != 123:
+        raise AssertionError(f'large census strip_hits mismatch: {large}')
+    if not (large['max_O'] <= 11 and large['max_hits_per_seed'] <= 1):
+        raise AssertionError(f'large census max_O/per_seed failed: {large}')
     # filed conductor census: zero hits in both ranges.
-    assert small["conductor_floor_hits"] == 0, small
-    assert large["conductor_floor_hits"] == 0, large
+    if small['conductor_floor_hits'] != 0:
+        raise AssertionError(f'small census conductor hits nonzero: {small}')
+    if large['conductor_floor_hits'] != 0:
+        raise AssertionError(f'large census conductor hits nonzero: {large}')
     return small, large
 
 
 # --------------------------------------------------- the exact result vector
 
 EXPECTED: dict[str, object] = {
-    "rows_regression": {
-        "ceiling_checks": 600000,
-        "lock_checks_odd_points": 149941,
-        "anchors": 134021,
+    'rows_regression': {
+        'ceiling_checks': 600000,
+        'lock_checks_odd_points': 149941,
+        'anchors': 134021,
     },
-    "ladder_windows": {"rows": [
-        {"M": 2**10 - 1, "log2_M_plus_1_floor": 10,
-         "window_14_41_strip": 16, "window_conductor_floor": 9,
-         "window_l328_face_eps_1_over_10": 10,
-         "window_l328_face_eps_1_over_2": 19,
-         "window_l328_face_eps_9_over_10": 96},
-        {"M": 2**20 - 1, "log2_M_plus_1_floor": 20,
-         "window_14_41_strip": 33, "window_conductor_floor": 19,
-         "window_l328_face_eps_1_over_10": 21,
-         "window_l328_face_eps_1_over_2": 38,
-         "window_l328_face_eps_9_over_10": 197},
-        {"M": 2**40 - 1, "log2_M_plus_1_floor": 40,
-         "window_14_41_strip": 66, "window_conductor_floor": 39,
-         "window_l328_face_eps_1_over_10": 43,
-         "window_l328_face_eps_1_over_2": 79,
-         "window_l328_face_eps_9_over_10": 397},
-        {"M": 2**100 - 1, "log2_M_plus_1_floor": 100,
-         "window_14_41_strip": 166, "window_conductor_floor": 99,
-         "window_l328_face_eps_1_over_10": 110,
-         "window_l328_face_eps_1_over_2": 199,
-         "window_l328_face_eps_9_over_10": 997},
-    ]},
-    "closed_form": {
-        "strip_window_closed_form": {
-            "log2(M+1)=10": 16, "log2(M+1)=20": 33,
-            "log2(M+1)=40": 67, "log2(M+1)=80": 134,
+    'ladder_windows': {
+        'rows': [
+            {
+                'M': 2**10 - 1,
+                'log2_M_plus_1_floor': 10,
+                'window_14_41_strip': 16,
+                'window_conductor_floor': 9,
+                'window_l328_face_eps_1_over_10': 10,
+                'window_l328_face_eps_1_over_2': 19,
+                'window_l328_face_eps_9_over_10': 96,
+            },
+            {
+                'M': 2**20 - 1,
+                'log2_M_plus_1_floor': 20,
+                'window_14_41_strip': 33,
+                'window_conductor_floor': 19,
+                'window_l328_face_eps_1_over_10': 21,
+                'window_l328_face_eps_1_over_2': 38,
+                'window_l328_face_eps_9_over_10': 197,
+            },
+            {
+                'M': 2**40 - 1,
+                'log2_M_plus_1_floor': 40,
+                'window_14_41_strip': 66,
+                'window_conductor_floor': 39,
+                'window_l328_face_eps_1_over_10': 43,
+                'window_l328_face_eps_1_over_2': 79,
+                'window_l328_face_eps_9_over_10': 397,
+            },
+            {
+                'M': 2**100 - 1,
+                'log2_M_plus_1_floor': 100,
+                'window_14_41_strip': 166,
+                'window_conductor_floor': 99,
+                'window_l328_face_eps_1_over_10': 110,
+                'window_l328_face_eps_1_over_2': 199,
+                'window_l328_face_eps_9_over_10': 997,
+            },
+        ]
+    },
+    'closed_form': {
+        'strip_window_closed_form': {
+            'log2(M+1)=10': 16,
+            'log2(M+1)=20': 33,
+            'log2(M+1)=40': 67,
+            'log2(M+1)=80': 134,
         },
-        "strip_window_slope_bracket": ["275000/164057", "2750000/1640521"],
-        "conductor_floor_window_rule": "O < log2(M+1)",
-        "clearance_cap": "Q_r <= 5 d_r <= 5(log2 3 - 1) O_r + 5 log2(M+1)",
+        'strip_window_slope_bracket': ['275000/164057', '2750000/1640521'],
+        'conductor_floor_window_rule': 'O < log2(M+1)',
+        'clearance_cap': 'Q_r <= 5 d_r <= 5(log2 3 - 1) O_r + 5 log2(M+1)',
     },
-    "attainability": {
-        "max_2^(d+O)_over_3^O(M+1)": "1",
-        "attained_at_(M,time,O,d)": [1, 0, 0, 1],
-        "late_strip_hits": 65,
-        "late_conductor_floor_hits": 0,
+    'attainability': {
+        'max_2^(d+O)_over_3^O(M+1)': '1',
+        'attained_at_(M,time,O,d)': [1, 0, 0, 1],
+        'late_strip_hits': 65,
+        'late_conductor_floor_hits': 0,
     },
-    "census_seeds_1_6000": {
-        "strip_hits": 73, "seeds_hit": 73, "max_O": 8, "max_time": 14,
-        "max_hits_per_seed": 1, "conductor_floor_hits": 0,
+    'census_seeds_1_6000': {
+        'strip_hits': 73,
+        'seeds_hit': 73,
+        'max_O': 8,
+        'max_time': 14,
+        'max_hits_per_seed': 1,
+        'conductor_floor_hits': 0,
     },
-    "census_seeds_200001_240000": {
-        "strip_hits": 123, "seeds_hit": 123, "max_O": 10, "max_time": 21,
-        "max_hits_per_seed": 1, "conductor_floor_hits": 0,
+    'census_seeds_200001_240000': {
+        'strip_hits': 123,
+        'seeds_hit': 123,
+        'max_O': 10,
+        'max_time': 21,
+        'max_hits_per_seed': 1,
+        'conductor_floor_hits': 0,
     },
-    "demand_window": {"region": "d >= O", "M": "2^2000 - 1", "window": 4818},
+    'demand_window': {'region': 'd >= O', 'M': '2^2000 - 1', 'window': 4818},
 }
 
 
 def main() -> int:
+    """Run all anchor free-zone subsumption checks and write JSON output."""
     global CONTROL
     parser = argparse.ArgumentParser()
-    parser.add_argument("output_dir", nargs="?", type=Path,
-                        default=Path(__file__).resolve().parent / "output")
-    parser.add_argument("--control", choices=CONTROLS, default="none",
-                        help="named firing control; every choice but 'none' "
-                             "must make the run exit 1")
+    parser.add_argument(
+        'output_dir',
+        nargs='?',
+        type=Path,
+        default=Path(__file__).resolve().parent / 'output',
+    )
+    parser.add_argument(
+        '--control',
+        choices=CONTROLS,
+        default='none',
+        help='named firing control; every choice but "none" must make the run exit 1',
+    )
     args = parser.parse_args()
     CONTROL = args.control
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     census_small, census_large = census_checks()
     result = {
-        "instrument": "anchor free zone / subsumption test",
-        "arithmetic": "exact integers and Fractions; no floating point",
-        "control": CONTROL,
-        "python": platform.python_version(),
-        "rows_regression": verify_rows(1500, 200),
-        "ladder_windows": ladder_table([2**10 - 1, 2**20 - 1, 2**40 - 1, 2**100 - 1]),
-        "closed_form": closed_form_checks(),
-        "attainability": attainability(4000, 200),
-        "census_seeds_1_6000": census_small,
-        "census_seeds_200001_240000": census_large,
-        "demand_window": demand_window(),
+        'instrument': 'anchor free zone / subsumption test',
+        'arithmetic': 'exact integers and Fractions; no floating point',
+        'control': CONTROL,
+        'python': platform.python_version(),
+        'rows_regression': verify_rows(1500, 200),
+        'ladder_windows': ladder_table([2**10 - 1, 2**20 - 1, 2**40 - 1, 2**100 - 1]),
+        'closed_form': closed_form_checks(),
+        'attainability': attainability(4000, 200),
+        'census_seeds_1_6000': census_small,
+        'census_seeds_200001_240000': census_large,
+        'demand_window': demand_window(),
     }
     # the exact-vector gate: every displayed count, window, bracket, census
-    # figure, and attainability result is asserted, never merely printed.
+    # figure, and attainability result is verified, never merely printed.
     for family, expected in EXPECTED.items():
-        assert result[family] == expected, (
-            f"{family}: expected {expected}, got {result[family]}")
-    result["status"] = "FAIL" if CONTROL == "c_status_fail" else "PASS"
+        if result[family] != expected:
+            raise AssertionError(f'{family}: expected {expected}, got {result[family]}')
+    result['status'] = 'FAIL' if CONTROL == 'c_status_fail' else 'PASS'
     # the closing status is itself gated: a FAIL status can never exit 0.
-    assert result["status"] == "PASS", "closing status is not PASS"
-    result["source_sha256"] = hashlib.sha256(
-        Path(__file__).read_bytes()).hexdigest()
-    dest = args.output_dir / "free_zone_test.json"
-    dest.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    if result['status'] != 'PASS':
+        raise AssertionError('closing status is not PASS')
+    result['source_sha256'] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    dest = args.output_dir / 'free_zone_test.json'
+    dest.write_text(json.dumps(result, indent=2, sort_keys=True) + '\n')
     print(json.dumps(result, indent=2, sort_keys=True))
-    print(f"WROTE {dest}")
+    print(f'WROTE {dest}')
     return 0
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     try:
         raise SystemExit(main())
     except AssertionError as exc:
-        print(f"FAIL {exc}")
-        raise SystemExit(1)
+        print(f'FAIL {exc}')
+        raise SystemExit(1) from exc

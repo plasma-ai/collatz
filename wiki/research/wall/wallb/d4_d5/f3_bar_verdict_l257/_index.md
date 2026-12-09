@@ -1,19 +1,17 @@
 ---
 name: research/wall/wallb/d4_d5/f3_bar_verdict_l257
 desc: |
-  The residual the f3 bar verdict leaves open: exact shift-reading
-  observables outside the eight named classes, and the beyond-fence
-  terrain -- r >= 7 at q = 3 (the C2'b program's own lane), the shifted
-  r = 6 cells (computed nowhere; the identity there is cited) and
-  q != 3. Any survivor must read c from data on which c is not
-  determined, since F3-P/M/T/W wall the membership-congruence,
-  location, empty-domain, and skeleton readers; the verdict is
-  consumption-testing only and inherits the reach of the C2'b theorem
-  of record.
+  Residual of f3 bar verdict: exact shift-reading observables outside the
+  eight named classes, plus beyond-fence terrain -- r >= 7 at q = 3 (C2'b
+  lane), shifted r = 6 cells (uncomputed; identity cited), and q != 3.
+  Survivors must read c from data not determining c, as F3-P/M/T/W wall
+  membership-congruence, location, empty-domain, and skeleton readers;
+  verdict tests consumption only and inherits the reach of the C2'b
+  theorem of record.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:36:28Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/d4_d5/f3_bar_verdict_l257

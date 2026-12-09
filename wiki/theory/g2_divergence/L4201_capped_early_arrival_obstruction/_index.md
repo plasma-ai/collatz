@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-26T05:40:00Z
-updated: 2026-10-26T05:40:20Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # A depth-two orbit with no smaller ancestor before descent
@@ -55,5 +55,7 @@ The checker uses the shared forest helper documented in its
 [[theory/g2_divergence/L4201_capped_early_arrival_obstruction/evidence/_index|evidence page]].
 An unfinished orbit raises an error; a search cutoff never proves absence.
 
-**Roadmap.** The stated finite obstruction is complete at author standing.
+## Roadmap
+
+The stated finite obstruction is complete at author standing.
 No whole bounded-depth divergent class is excluded.

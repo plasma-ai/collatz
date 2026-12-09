@@ -1,21 +1,17 @@
 ---
 name: research/wall/sign_datum
 desc: |
-  The sign_datum family: what the sign of the +1 is worth as an additive
-  datum -- the datum as the single coupled value delta_F = -c/q, the
-  consumption witnesses (the first schemas that read it), the
-  signed-term stress test refuting its universal reading, the
-  fragment-entailment theorem locating which fragments each instrument
-  gets for free, the tower identity making the affine-cut data and the
-  P3 channel one integer object, and the Blind_F ownership claim,
-  author-recorded, closing the fragment theorem's below-induction
-  model construction.
-  It fixes what consuming the sign means before any such claim carries
-  content.
+  The sign_datum family: what +1's sign is worth as an additive datum --
+  single coupled value delta_F = -c/q, consumption witnesses (first
+  reading schemas), signed-term stress test refuting universal reading,
+  fragment-entailment theorem locating free fragments per instrument,
+  tower identity fusing affine-cut data and P3 channel into one integer
+  object, and author-recorded Blind_F ownership closing below-induction
+  model construction. Fixes sign-consumption semantics.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/sign_datum
@@ -31,35 +27,30 @@ coordinate change on Z_2 absorbing c on the window, cycle-side, and
 class-label channels would reduce the datum to bookkeeping; L66
 excludes affine ones).
 
-[[research/wall/sign_datum/blind_f_ownership_l415/_index|blind_f_ownership_l415/]]: L415, an open claim, records closing L159's below-induction model
-construction at Port_inf strength and replacing the smuggling
-criterion by checkable syntactic criteria, both author-recorded and
-not held in this tree. The one record here is negative:
-six proposals claiming sign consumption on the mu-/V-table terrain
-(the mu compiler, the tropical/Perron amortizer, proof-rule
-escalation, the membership kernel, sign-split invariant objects,
-and the complex-conjugation anti-invariant) -- five killed against
-the certified record or a misquoted premise, one parked as an
-already-closed shape -- each with its reopening condition.
+[[research/wall/sign_datum/blind_f_ownership_l415/_index|blind_f_ownership_l415/]]: Open claim L415 records closing L159's below-induction model
+construction at Port_inf strength and replacing smuggling with syntactic
+criteria (author-recorded, not held in-tree). Sole record here is
+negative: six sign-consumption proposals on mu-/V-table terrain (mu
+compiler, tropical/Perron amortizer, proof-rule escalation, membership
+kernel, sign-split invariants, complex-conjugation anti-invariant) --
+five killed, one parked as already-closed -- each with reopening
+conditions.
 
-[[research/wall/sign_datum/sign_consumption_witnesses_l147/_index|sign_consumption_witnesses_l147/]]: L147 exhibits schemas consuming the additive sign datum: the
-backward-chain window 2^E v_0 > q^r holds at c = +1 and fails at
-c = -1 for every odd q, and the cycle side law sign(2^E - q^r) = c
-flips S_cyc at q in {3, 5}. Two doors sharpen the witnesses: whether
-the odd-root distinct-chain window holds on the fiber {q : q - 1 a
-2-power}, where the family witness degenerates (open; searches at q
-in {3, 5, 9, 17} find no violation), and whether M_{7,-1} has any
-cycle, witnessing S_cyc's flip at q = 7.
+[[research/wall/sign_datum/sign_consumption_witnesses_l147/_index|sign_consumption_witnesses_l147/]]: L147 exhibits schemas consuming additive sign datum: backward-chain
+window 2^E v_0 > q^r holds at c = +1 and fails at c = -1 for all odd q,
+and cycle side law sign(2^E - q^r) = c flips S_cyc at q in {3, 5}. Two
+doors sharpen witnesses: whether odd-root distinct-chain window holds on
+fiber {q : q - 1 a 2-power} where family witness degenerates (open; q in
+{3, 5, 9, 17} clean), and whether M_{7,-1} has a cycle witnessing
+S_cyc's flip at q = 7.
 
-[[research/wall/sign_datum/sign_datum_fragment_entailment_l159/_index|sign_datum_fragment_entailment_l159/]]: L159 shows the 2-adic sign datum is entailed by exponent arithmetic:
-S_att is provable with zero port instances given exponent-inventory
-induction (A1), while its universal verdict over A0 is conditional
-on an open model construction (Proposition 3). The approaches are
-that construction -- whether finite port depth can substitute for
-induction, a compactness sketch whose construction and named gap
-L415, an open row, records closing -- and the surviving
-inclusion of Conjecture 5.1: whether window-interior affine-cut
-transcripts determine c R(w) mod 2^K.
+[[research/wall/sign_datum/sign_datum_fragment_entailment_l159/_index|sign_datum_fragment_entailment_l159/]]: L159 shows 2-adic sign datum is entailed by exponent arithmetic: S_att
+is provable with zero port instances given exponent-inventory induction
+(A1), while universal A0 verdict depends on open model construction
+(Prop 3). Approaches cover that construction -- whether finite port
+depth substitutes for induction (compactness sketch, closed per open row
+L415) -- and Conjecture 5.1's surviving inclusion: whether
+window-interior affine-cut transcripts fix c R(w) mod 2^K.
 
 [[research/wall/sign_datum/signed_term_stress_test_l154/_index|signed_term_stress_test_l154/]]: L154 refutes, in the universal reading, the candidate that the signed
 additive term eps rho_j is the missing +1-consuming input: the

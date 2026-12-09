@@ -1,19 +1,17 @@
 ---
 name: research/models_computation/affine_annotation_kill_l127
 desc: |
-  Approaches around L127, which rules out fixed-modulus affine
-  representations of the class map s_p and threshold map N_p on dip
-  words. Open: whether the one-bit rebound indicator t = [N > s] is
-  representable per residue class of the word data, and whether the
-  defeat extends to finite-modulus-keyed limit representations of N_p
-  through the L108 denominator-realization engine, which treats the
-  m = 3 rigs only. Also kept: the executed refutation program and the
-  superseded Pillai-conditional route, after which Pillai bears only
-  on the global level-set form.
+  Approaches around L127 (ruling out fixed-modulus affine representations
+  of class map s_p and threshold map N_p on dip words). Open: whether
+  rebound indicator t = [N > s] is representable per word-data residue
+  class, and whether defeat extends to finite-modulus-keyed limit
+  representations of N_p via L108's denominator-realization engine (m = 3
+  rigs only). Keeps executed refutation program and superseded
+  Pillai-conditional route (now bearing only on global level sets).
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:24:58Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/affine_annotation_kill_l127

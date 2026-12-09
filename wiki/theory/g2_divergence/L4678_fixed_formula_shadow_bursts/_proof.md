@@ -5,7 +5,7 @@ desc: Exact guards, positive completions, finite floors, a bounded negative rese
 tags: []
 sources: []
 created: 2026-10-27T21:20:00Z
-updated: 2026-10-27T21:20:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # The two-tail preload and its binary contact cost
@@ -145,7 +145,7 @@ The word $v(1^80)^\infty$ has negative rational source
 $\xi=-2053975/489969$. Its primitive height is
 $2053975+489969=2543944<2^{22}$. Since $q>0$ and $\xi<0$,
 their difference is nonzero. Matching $K$ parity bits for odd-denominator
-rationals is equivalent to congruence modulo $2^K$. Thus
+rationals is equivalent to congruence modulo $2^K$. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Thus
 
 $$
 0<M=489969(513216\,3^j-301)+43\cdot2053975,

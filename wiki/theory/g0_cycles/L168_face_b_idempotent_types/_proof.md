@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:00:00Z
-updated: 2026-10-07T20:17:34Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L168_face_b_idempotent_types/_proof
@@ -67,7 +67,7 @@ realized on the class r' mod 2^{L2}, the continuation constraint
 mod 2^{L2}); the composite class is r1 + q\* 2^{L1} mod 2^{L1+L2},
 and substituting q = q\* + p\*2^{L2} gives the composite affine
 form with multiplier 3^{o1+o2} and offset the composite endpoint.
-Induction over the word. (b) is (a)'s composition of w with itself:
+Induction over the word. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) (b) is (a)'s composition of w with itself:
 the pinned continuation solution is q\* = q0, and e is the integer
 quotient appearing in the substitution. Integrality: the numerator
 3^o q0 + d - r is 0 mod 2^L by the choice of q0; nonnegativity:

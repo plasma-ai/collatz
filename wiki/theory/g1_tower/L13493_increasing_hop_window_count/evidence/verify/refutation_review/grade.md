@@ -2,19 +2,17 @@
 name: theory/g1_tower/L13493_increasing_hop_window_count/evidence/verify/refutation_review/grade
 title: "Grade of the refutation review of claim L13493"
 desc: |
-  Grade of the refutation-charge review of L13493, by a separately
-  started fresh-context grader (Claude Opus 5.5): assignment and contract
-  checks, a re-derivation of the proof, reruns of the frozen evidence and
-  the reviewer's programs, checks by primitives of its own, a ruling from
-  the library's card on the one sentence the reviewer could not check,
-  and five optional corrections word for word. Grade pass; accepted
-  verdict refutation-failed; tier 1 asserted as of 2026-11-29, as a
-  theorem conditional on the published theorem, on the conditions it
-  lists.
+  Grade of the refutation-charge review of L13493 by a separate fresh-context
+  grader: assignment/contract checks, proof re-derivation, reruns of frozen
+  evidence and reviewer's programs, independent primitive checks, a
+  library-card ruling on one sentence the reviewer could not check, and five
+  optional verbatim corrections. Grade pass; accepted verdict
+  refutation-failed; tier 1 asserted as of 2026-11-29 conditional on the
+  published theorem, on its listed conditions.
 tags: []
 sources: []
 created: 2026-11-29T11:44:02Z
-updated: 2026-11-29T11:44:02Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Grade of the refutation review of claim L13493

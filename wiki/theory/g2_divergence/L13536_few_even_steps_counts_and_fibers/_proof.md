@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-02T02:43:25Z
-updated: 2026-12-02T02:43:25Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L13536_few_even_steps_counts_and_fibers/_proof
@@ -68,7 +68,7 @@ $h\ge0$. By clause (A) of
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]],
 extended to all integers by the same proof, the first $h$ parities of
 an integer depend only on its residue modulo $2^h$, and the integers of
-$I$ have each word of $h$ parities once.
+$I$ have each word of $h$ parities once. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 - $C_I(N,s)$ is the number of $n\in I$ with $E_N(n)\le s$.
 - $M_s$ is the largest number of integers $n$ with $T^t(n)=u$ and

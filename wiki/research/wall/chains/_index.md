@@ -11,23 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/chains
 
 [[research/wall/_index|..]]
 
-[[research/wall/chains/c2b_theorem_r6_l224/_index|c2b_theorem_r6_l224/]]: Approaches to C2'b beyond L224's theorem at r <= 6. The one open
-door is the r >= 7 frontier: the finite per-r Direction-B procedure
-(V-table, very-high census, lattice and peel closure) stays cheap to
-run, but the missing piece is a uniform-in-r mechanism. First data:
-the trailing-one ladder rho -> 3 rho + 2^E is a realization
-injection (r, E, -1) -> (r+1, E+1, -1) proved at every r; its
-minima preservation mu_-(r+1, E+1) = 3 mu_-(r, E) + 2^E holds on
-the executed censuses but is unproved, and the very-high census
-grows by new top classes only (counts 2/4/5 at r = 4/5/6), its
-boundedness unproved.
+[[research/wall/chains/c2b_theorem_r6_l224/_index|c2b_theorem_r6_l224/]]: Approaches to C2'b past L224 (r <= 6). Sole open door is r >= 7: per-r
+Direction-B procedure (V-table, very-high census, lattice/peel closure)
+stays cheap, lacking a uniform-in-r mechanism. First data: trailing-one
+ladder rho -> 3 rho + 2^E is a proved realization injection (r, E, -1)
+-> (r+1, E+1, -1) for all r; minima preservation mu_-(r+1, E+1) = 3
+mu_-(r, E) + 2^E holds on censuses (unproved); very-high census adds
+only top classes (2/4/5 at r = 4/5/6), boundedness unproved.
 
 [[research/wall/chains/congruence_skeleton_corner_l233/_index|congruence_skeleton_corner_l233/]]: Open questions left by L233's congruence-skeleton closure of the
 blocked corner: whether the class-agnostic cascade closes all
@@ -63,15 +60,13 @@ t = 1, 2, 3) is forced by (r, E, k) data alone, through a level-up
 identity predicting the offset sign, or whether the 3-cell residue
 is irreducibly enumerative. Unpushed.
 
-[[research/wall/chains/wall_datum_point_l234/_index|wall_datum_point_l234/]]: Approaches to sign consumption at fixed integers, the residual L234
-leaves after minting the pole p_{q,c} = -c/q as a point of Z_2. A
-consuming mechanism must anchor on one of the two poles and draw an
-integral-orbit conclusion that changes under the anchor swap
-without regenerating the letter field. Nothing has passed this bar:
-both known exhibits are sigma-variant and adjudicated blind -- the
-shell order flip a faithful reader of the point's location, priced
-at port depth zero, and the anchor-product law reading only the
-product of map sign and anchor sign.
+[[research/wall/chains/wall_datum_point_l234/_index|wall_datum_point_l234/]]: Approaches to sign consumption at fixed integers after L234 mints pole
+p_{q,c} = -c/q in Z_2. A consuming mechanism must anchor on one pole and
+derive an integral-orbit conclusion that flips under anchor swap without
+regenerating the letter field. Nothing passes: both exhibits are
+sigma-variant and adjudicated blind -- shell order flip faithfully reads
+point location at port depth 0, and anchor-product law reads only map
+sign times anchor sign.
 
 ***
 

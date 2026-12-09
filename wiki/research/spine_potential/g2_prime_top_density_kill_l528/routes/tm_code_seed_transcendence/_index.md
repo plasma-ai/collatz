@@ -1,20 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence
 desc: |
-  Kill the Thue-Morse member of the immune family by 2-adic
-  irrationality of one Mahler value: n*(W_TM) = -287/115 +
-  (4/27)F(128/243) exactly, so F_2(128/243) not in Q forces no
-  realizer, hence Phi_j -> infinity on W_TM. Import resolved two ways
-  (Wang 2006 Theorem 1 match, statement read, proof audit owed;
-  in-corpus Liouville-quality collapse). Convention joint PINNED
-  (nu = n* at 2^700); corner F(256/243) FIRES k <= 10; a
-  same-function criterion 2^(2r) > 3^s is candidate-proved.
-  Non-promotable subclass ground.
+  Kill Thue-Morse member of immune family via 2-adic irrationality of one
+  Mahler value: n*(W_TM) = -287/115 + (4/27)F(128/243) exactly, so
+  F_2(128/243) not in Q forces no realizer and Phi_j -> infinity on W_TM.
+  Import resolved two ways (Wang 2006 Thm 1 match, proof audit owed;
+  in-corpus Liouville-quality collapse). Convention joint pinned (nu = n*
+  at 2^700); corner F(256/243) fires k <= 10; same-function criterion
+  2^(2r) > 3^s candidate-proved. Non-promotable subclass.
 tags: []
 sources: []
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-10-07T21:04:19Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence

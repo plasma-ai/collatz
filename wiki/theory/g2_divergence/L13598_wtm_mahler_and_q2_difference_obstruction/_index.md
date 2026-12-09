@@ -45,7 +45,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:15:13Z
-updated: 2026-12-07T09:33:28Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g2_divergence/L13598_wtm_mahler_and_q2_difference_obstruction
@@ -146,3 +146,8 @@ non-commutation and bijection of `{T_1, T_2}^h` for `h = 1..5`
 injectivity of `(r, j) -> 2^h j - r`, and non-periodicity of the
 Thue-Morse sequence for all periods `P = 1..200` (`P = 1..50` under
 `--quick`).
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (zero-import).
+- [ ] Resolve irrationality of the specialized value `Psi` of `w_tm` at `Q = 4/9` (and positive-integer non-realizability of `w_tm`) via methods beyond finite-rank Mahler or linear `Q^2`-difference systems.

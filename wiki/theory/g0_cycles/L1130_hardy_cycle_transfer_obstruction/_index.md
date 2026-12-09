@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T09:25:00Z
-updated: 2026-10-24T09:29:11Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1130_hardy_cycle_transfer_obstruction
@@ -71,3 +71,7 @@ explicit square-norm bounds. The diagnostic checks the four roots
 indexed by `k=2,4,5,7` through inverse depth eight, and the listed rational,
 negative and affine positive controls. There is no independent examination
 of the whole statement.
+
+## Roadmap
+
+The stated Fredholm-index and fixed-vector obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving positive finite-support fixed-vector rigidity for [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] via the summability and positivity repairs in [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/finite_support_cycle_rigidity/_index|the finite-support cycle sketch]] remains open.

@@ -166,7 +166,7 @@ def run_gate(
     changed = _changed_paths(root) if light else None
     # a link from any root can name a page deleted or renamed away, which only
     # that root's lint reads, so a path gone from a wiki root lints them all
-    every_root = changed is None or _removed_from_a_wiki_root(root, changed)
+    removed = changed is not None and _removed_from_a_wiki_root(root, changed)
 
     # check the library cards' license terms against the files they hold
     if light:
@@ -176,7 +176,7 @@ def run_gate(
 
     # check navigation and lint for each wiki root
     for wiki_root in WIKI_ROOTS:
-        if every_root or _touches(changed, wiki_root):
+        if changed is None or removed or _touches(changed, wiki_root):
             legs.append(_wiki_leg(root, wiki_root))
         else:
             legs.append(

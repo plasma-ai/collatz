@@ -1,45 +1,38 @@
 ---
 name: research/wall/value_floors
 desc: |
-  The value_floors family: exact lower bounds on the chain quantity rho
-  read from entry data (the 2-adic germ of the start) and from window or
-  band data, each with a blind bar 3^r - 2^r and an exact premium
-  formula, attained in every cell by the entry-germ law and at B = 1 by
-  the band floor. Sign split: the entry-germ law is sign-covariant, the
-  band floor one-sided (the 3n-1 diagonal rides the blind bar in-band).
-  The cone side collapses reader data to the lag sequence and leaves a
-  mean-lag floor; readers above that ledger collapse onto it (L471), and
-  the open questions are L312's integral upper wall and L317's anchored
-  transport.
+  The value_floors family: exact lower bounds on chain quantity rho from
+  entry germ and window/band data, each with blind bar 3^r - 2^r and exact
+  premium formula attained per cell by entry-germ law and at B = 1 by band
+  floor. Sign split: entry-germ law is sign-covariant, band floor
+  one-sided (3n-1 diagonal rides blind bar). Cone readers collapse onto
+  lag ledger (L471), leaving mean-lag floor; open are L312's integral
+  upper wall and L317's anchored transport.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/value_floors
 
 [[research/wall/_index|..]]
 
-[[research/wall/value_floors/band_window_floor_l317/_index|band_window_floor_l317/]]: L317 gives +1 INTO-1 chains in the band 2^E <= 2^B 3^r
-(r >= B + 1 >= 2) the floor rho >= bar_3(r) + 2^B bar_3(r - B), a
-premium above the blind bar that the 3n-1 diagonal chain violates
-at every r >= B + 1. The
-doors: transport to divergent orbits -- read the accumulated entry
-premium over inter-anchor windows: either premiums accumulate at
-positive rate or arrival depths dominate window lengths cofinally
-(twin pole, anchor proxy, and zero-premium split open) -- and
-dormant per-width sharpness above B = 1.
+[[research/wall/value_floors/band_window_floor_l317/_index|band_window_floor_l317/]]: L317 gives +1 INTO-1 chains in band 2^E <= 2^B 3^r (r >= B + 1 >= 2) the
+floor rho >= bar_3(r) + 2^B bar_3(r - B), a premium above the blind bar
+violated by the 3n-1 diagonal for all r >= B + 1. Doors: transport to
+divergent orbits -- accumulate entry premiums over inter-anchor windows
+so premiums accumulate at positive rate or arrival depths dominate
+cofinally (twin pole, anchor proxy, zero-premium split open) -- and
+dormant sharpness for B > 1.
 
-[[research/wall/value_floors/blindness_boundary_l310/_index|blindness_boundary_l310/]]: L310 names the reader classes, reduces coast-cone geometry to the
-lag sequence, localizes the coast test under depth cap M to a window
-of width ceil(3M/2) - 1, and names anchor-stream functionals as the
-residual hunt space.
-The doors: re-deriving the two consumed column-blindness verdicts
-(coast rows column-invisible in the committed table shape; the small-r
-column covers zero climb debt), which scope the class-C kill, and the
-walled residual hunt above the boundary, closed by L311, L312, and
-L471, the value question routed to L312.
+[[research/wall/value_floors/blindness_boundary_l310/_index|blindness_boundary_l310/]]: L310 names reader classes, reduces coast-cone geometry to lag sequence,
+localizes coast test under depth cap M to window width ceil(3M/2) - 1,
+and names anchor-stream functionals as residual hunt space. Doors:
+re-deriving two consumed column-blindness verdicts (coast rows
+column-invisible in table shape; small-r column covers zero climb debt)
+scoping class-C kill, and walled residual hunt above boundary (closed by
+L311, L312, L471; value question routed to L312).
 
 [[research/wall/value_floors/entry_germ_margin_law_l316/_index|entry_germ_margin_law_l316/]]: L316 gives the entry-germ margin law: with d = v_2(v_0 + c),
 rho = bar_3(r) iff d >= r, otherwise rho >= bar_3(r) + 2^d bar_3(r -
@@ -58,14 +51,13 @@ bounded-lag witness question (whether sup-lag growth is forced) is
 unworked, waiting on the cap-3 clause inventory beyond the ramp, and
 nothing downstream consumes either extension.
 
-[[research/wall/value_floors/mean_lag_floor_l312/_index|mean_lag_floor_l312/]]: The other jaw of the pincer around L312's mean-lag floor
-tau = 3c/(2c-3): an upper wall on the reader R_J on integral
-divergent cap-2 orbits, for instance forcing limsup inter-chain mean
-lag < tau against the floor. The bounded-lag certificate stream
-satisfies every word-level wall clause and the floor, so the wall must
-consume integrality, as an aggregate statement over the corridor
-cells an orbit occupies. A dormant door extends the floor to deeper
-depth caps through the per-cap ramps (cap 3 is L472).
+[[research/wall/value_floors/mean_lag_floor_l312/_index|mean_lag_floor_l312/]]: Other jaw of pincer around L312's mean-lag floor tau = 3c/(2c-3): upper
+wall on reader R_J for integral divergent cap-2 orbits, e.g. forcing
+limsup inter-chain mean lag < tau against floor. Bounded-lag certificate
+stream meets every word-level wall clause and floor, so the wall must
+consume integrality as an aggregate statement over occupied corridor
+cells. Dormant door extends floor to deeper depth caps via per-cap ramps
+(cap 3 is L472).
 
 [[research/wall/value_floors/segment_exchange_ledger_collapse_l471/_index|segment_exchange_ledger_collapse_l471/]]: The cap-3 analog of L471's segment exchange: a seam lemma and a
 closure theorem at depth cap 3 that would collapse the cap-3 reader

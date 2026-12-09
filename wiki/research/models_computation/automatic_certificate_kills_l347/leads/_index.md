@@ -1,35 +1,31 @@
 ---
 name: research/models_computation/automatic_certificate_kills_l347/leads
 desc: |
-  Leads of L347: the divisor-lattice transport -- Lemma C's
-  divisibility events at zero margins are L6's integrality
-  criterion at concatenated parity words, the same object under
-  two names, and q = |2^K - 3^A| does not depend on the margins
-  (the census itself requires (dalpha, dbeta) != (0, 0)), so the
-  g0_cycles divisor chapter (L73's rank-2 lattice, L74's forced
-  prime classes, L79's conditional ray structure) is proposed to
-  transport to the depth-unbounded fooling census as an
+  Leads of L347: divisor-lattice transport -- Lemma C's zero-margin
+  divisibility events are L6's integrality criterion on concatenated
+  parity words, and q = |2^K - 3^A| is margin-independent (census requires
+  (dalpha, dbeta) != (0, 0)), so g0_cycles's divisor chapter (L73 rank-2
+  lattice, L74 forced prime classes, L79 conditional ray structure) is
+  proposed to transport to the depth-unbounded fooling census as an
   arithmetic skeleton.
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/automatic_certificate_kills_l347/leads
 
 [[research/models_computation/automatic_certificate_kills_l347/_index|..]]
 
-[[research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport/_index|divisor_lattice_transport/]]: Open lead: same object under two names -- Lemma C's divisibility
-events q | RHS, q = |2^K - 3^A|, at zero margins are exactly L6's
-integrality criterion at concatenated parity words (cycles, which
-Corollary C.1's nonzero-margin check excludes from the fooling
-census); since q does not depend on the margins, the g0_cycles
-divisor chapter -- L73's rank-2 lattice, L74's forced prime
-classes, L79's conditional window-ray structure -- transports to
-the q side of the depth-unbounded fooling census: an arithmetic
-skeleton for the register-avoidance and modulo-base doors, and
-L73's dormant mod-p^2 door's first out-of-area consumer.
+[[research/models_computation/automatic_certificate_kills_l347/leads/divisor_lattice_transport/_index|divisor_lattice_transport/]]: Open lead: Lemma C's zero-margin divisibility events q | RHS (q = |2^K -
+3^A|) are exactly L6's integrality criterion on concatenated parity
+words (cycles excluded by Cor C.1). Since q is margin-independent,
+g0_cycles's divisor chapter (L73 rank-2 lattice, L74 forced prime
+classes, L79 conditional window rays) transports to the depth-unbounded
+fooling census -- an arithmetic skeleton for
+register-avoidance/modulo-base doors and L73 mod-p^2's first external
+consumer.
 
 ***
 

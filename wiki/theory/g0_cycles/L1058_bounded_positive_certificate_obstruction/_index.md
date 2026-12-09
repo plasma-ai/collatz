@@ -19,7 +19,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-24T12:57:39Z
-updated: 2026-10-24T12:57:39Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L1058_bounded_positive_certificate_obstruction
@@ -57,3 +57,7 @@ to L526 and does not refute a pair-or-positive-sum covering theorem.
 using a different word that does have a positive four-term certificate.
 The two counterfamilies cannot be combined into a refutation of their union.
 [[research/g0_cycles/uniform_gcd_cycle_exclusion/certificates|The cycle-certificate sketch records this remaining distinction]].
+
+## Roadmap
+
+The stated bounded-mass positive certificate obstruction is closed at author standing (tier 0; no independent review or Lean formalization). Resolving signed, growing-mass, or combined pair-or-positive-sum suppliers in [[research/g0_cycles/uniform_gcd_cycle_exclusion/certificates|the cycle-certificate sketch]] remains open.

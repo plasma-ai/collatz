@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: [L3710, L3752]
 created: 2026-10-28T22:58:58Z
-updated: 2026-10-28T22:58:58Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L3758_even_graph_projection
@@ -54,3 +54,7 @@ whose zero-row extension is justified in the proof.
 The projection preserves enough data to recover all subsequent depths.
 It therefore does not exclude the
 [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/even_corrections|source-conditioned paired construction]].
+
+## Roadmap
+
+The stated prime-stripping mass bound and even-row rationality consumer are closed at author standing (tier 0; no independent review or Lean formalization). Proving a cofinal H1 upper estimate for [[research/spine_potential/g1_tower_kill_l527/mixed_block_multipliers/multiplicative_returns/even_corrections|the source-conditioned paired construction]] remains open.

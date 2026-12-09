@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:28:07Z
-updated: 2026-10-07T22:37:25Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/evidence
@@ -43,3 +43,6 @@ floor compositions at declared illustrative constants show the excluded
 K-range collapsing as the constant shrinks, which is the ineffectivity fence
 in numbers. Rerunning probe.py prints the report; no run output is
 committed.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

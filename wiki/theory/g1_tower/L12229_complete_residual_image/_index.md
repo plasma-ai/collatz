@@ -15,7 +15,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T16:15:00Z
-updated: 2026-10-29T16:27:58Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g1_tower/L12229_complete_residual_image
@@ -34,3 +34,7 @@ The [proof](_proof.md) states the full argument and its limits.
 It reconstructs complete images and integral lifts. It does not establish
 the cofinal H1 input in the
 [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/adaptive_contacts/residual_price/_index|original-source proof sketch]].
+
+## Roadmap
+
+The stated residual-quotient action is closed at author standing (tier 0; no independent review or Lean formalization). Establishing the cofinal H1 input in [[research/spine_potential/g1_tower_kill_l527/original_source_reciprocals/graded_source/adaptive_contacts/residual_price/_index|the original-source residual-price sketch]] remains open.

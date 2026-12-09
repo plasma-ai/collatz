@@ -4,7 +4,7 @@ desc: "Author argument for L10866 at its stated scope."
 tags: []
 sources: []
 created: 2026-10-29T04:27:30Z
-updated: 2026-10-29T04:27:30Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L10866_exact_inherited_image_transfer/_proof
@@ -19,7 +19,7 @@ a+t2^H if it is retained explicitly. Thus original valuations and
 thresholds can also be carried without an endpoint reset.
 
 Each parity word has exactly one residue modulo 2^H, by this successive
-opposite-parity lifting. Hence sum_b f_(H,o)(b)=binom(H,o).
+opposite-parity lifting. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) Hence sum_b f_(H,o)(b)=binom(H,o).
 Nonnegative starting values remain nonnegative. Applying the same H-step
 word to the negative integer a-2^H gives b-3^o; every negative integer
 remains negative under the shortcut map. Thus 0<=b<3^o. The affine

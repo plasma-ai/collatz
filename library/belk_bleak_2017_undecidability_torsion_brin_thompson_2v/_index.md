@@ -3,18 +3,17 @@ name: belk_bleak_2017_undecidability_torsion_brin_thompson_2v
 title: "Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V"
 desc: |
   Belk–Bleak, Trans. Amer. Math. Soc. 369 (2017), read as arXiv:1405.0982v1:
-  the torsion problem in the Brin–Thompson group nV (n ≥ 2) is unsolvable
-  (Theorem 1.1): a complete reversible Turing machine is conjugated to an
-  element of 2V of finite order iff it is uniformly periodic, with
-  Kari–Ollinger's theorem restated as Theorem 2.4; transducer periodicity and
-  automata-group finiteness undecidable (Theorems 1.2, 1.3); Section 6
-  completes incomplete machines for reachability. Claims checked; proofs
-  unverified.
+  the torsion problem in Brin–Thompson groups nV (n ≥ 2) is unsolvable
+  (Theorem 1.1), conjugating a complete reversible Turing machine to an
+  element of 2V of finite order iff it is uniformly periodic (Kari–Ollinger
+  restated as Theorem 2.4); transducer periodicity and automata-group
+  finiteness are undecidable (Theorems 1.2–1.3); Section 6 completes
+  incomplete machines. Claims checked; proofs unverified.
 tags: []
 sources: []
 license: reserved
 created: 2026-10-07T00:43:40Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Belk–Bleak (2017): undecidability for asynchronous transducers and the Brin–Thompson group 2V

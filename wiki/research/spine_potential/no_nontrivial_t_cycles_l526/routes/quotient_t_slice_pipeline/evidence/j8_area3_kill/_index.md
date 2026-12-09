@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T17:33:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/quotient_t_slice_pipeline/evidence/j8_area3_kill
@@ -68,3 +68,7 @@ is not a main check). Lemma AC asserts divisibility equivalence only
 after a wrap-dependent unit/shift. The definition-first route does not
 consume the retracted step at any point; the retraction is part of the
 record.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

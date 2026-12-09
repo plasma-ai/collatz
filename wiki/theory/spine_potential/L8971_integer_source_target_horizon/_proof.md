@@ -4,7 +4,7 @@ desc: "Exact binary/ternary quotient matching and localization of size-window co
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L8971_integer_source_target_horizon/_proof
@@ -20,7 +20,7 @@ T^t(m)=q3^o+T^t(a). Nonnegative integers remain nonnegative.
 Strictly negative integers also remain strictly negative under the
 integer extension of T. Since a-2^t has the same parities,
 T^t(a-2^t)=T^t(a)-3^o<0. Hence 0<=T^t(a)<3^o, proving the quotient
-identity and its stated equivalence, including a=0 and t=0.
+identity and its stated equivalence, including a=0 and t=0. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 For x in B_K it follows that 3^o<=y<2*3^o. These intervals are disjoint
 as o varies, so all predecessors of y in the same B_K have the same o.

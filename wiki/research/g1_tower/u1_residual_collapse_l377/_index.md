@@ -1,18 +1,17 @@
 ---
 name: research/g1_tower/u1_residual_collapse_l377
 desc: |
-  What survives the u = 1 residual collapse below any census cutoff,
-  and how to kill each survivor: the 178 free census rows at the 2^71
-  floor below O = 10^12 (dwell rigidity at one exact quantized target
-  per row), the 307 depth-taxed rows (reachability of start anchors
-  of forced depth d_A > tax, so x_0 >= 2^{1+tax}), and returns with
-  O beyond the census cutoff, where only the measure envelopes speak
-  and the exponent-2 Dirichlet quality is the wall. A dormant door
-  records what the reopened collapse route demanded.
+  Survivors of u = 1 residual collapse below any census cutoff and their
+  kill paths: 178 free census rows at 2^71 floor below O = 10^12 (dwell
+  rigidity at one quantized target per row), 307 depth-taxed rows
+  (reachability of start anchors of forced depth d_A > tax, x_0 >=
+  2^{1+tax}), and returns with O past cutoff (only measure envelopes
+  speak; exponent-2 Dirichlet quality is the wall). A dormant door logs
+  reopened-collapse demands.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:22:49Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/u1_residual_collapse_l377

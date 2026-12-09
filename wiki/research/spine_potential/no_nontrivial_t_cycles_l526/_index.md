@@ -1,22 +1,17 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526
 desc: |
-  Approaches to excluding nontrivial T-cycles (L526, open). The main
-  line works the m = 92 corner cell that the cycle equation and the
-  Hercher ladder leave open, seeking an oriented comparison at the
-  full modulus Delta = 2^A - 3^K or a finite floor raise; other doors
-  ask for uniform-in-m arithmetic consuming Delta > 0 beyond the
-  proved barrier theorems, record the p >= 5 isometry wall, and hold
-  recorded walls and untested leads; the leads record the corner
-  checks' measured costs, full-modulus reformulations, residual-cell
-  statistics, and the group-theoretic reading in Kohl's
-  class-transposition group; the finite-support cycle route records the
-  Hardy-space transfer obstructions L1130 and L1131, and the body links
-  the cycle front's other attacks with recorded obstructions.
+  Approaches to L526 (no nontrivial T-cycles, open). Main line attacks m =
+  92 corner cell left by cycle equation and Hercher ladder via oriented
+  full-modulus Delta = 2^A - 3^K comparison or floor raise; other doors
+  seek uniform-in-m Delta > 0 arithmetic past barriers, log the p >= 5
+  isometry wall, and record walls/leads; leads cover corner costs,
+  full-modulus forms, residual stats, and Kohl's class-transposition
+  group; finite-support route holds Hardy-space walls L1130-L1131.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-25T21:37:33Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526
@@ -44,25 +39,22 @@ integrality residue or the floor raise to L230's closing price,
 and the remaining distance is the program-reliance leg plus a
 uniform-in-m Delta instrument.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_proof_map|whole_conductor_proof_map]]: Maps the full denominator-one extraction target through joint support,
-dual rounding, positive block cones, exact integer returns and original
-relations or traces. Binary coarsening preserves the original gcd but
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_proof_map|whole_conductor_proof_map]]: Maps denominator-one extraction target via joint support, dual rounding,
+positive block cones, exact integer returns, and original
+relations/traces. Binary coarsening preserves original gcd but
 terminates at zero on integral inputs. Integer-tail extraction gives a
-least-basin consumer; fixed periodic templates have an exact ternary
-boundary limit. Adaptive run joins have exact gain families, but their
-normalized permutation retains the original conductor. These consumers
-do not supply the uniform exclusion.
+least-basin consumer; fixed periodic templates have exact ternary
+boundary limits. Adaptive run joins have exact gain families, but
+normalized permutations retain original conductor. Does not supply
+uniform exclusion.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_sketch|whole_conductor_sketch]]: Combined cycle sketch with the exact surviving integral complement,
-qualified fixed-defect and parse inputs, unrestricted affine rank
-data and an exact algebra retaining every conductor component.
-Twelve sufficient structural classes include repeated factors,
-balanced block order and positive integral block cones. Subset-support
-and integer-return consumers retain the original gcd. Dual rounding,
-integral splitting, selected minors and trace estimates leave the
-uniform exact-integrality supplier open. A qualified integral height
-bound supplies a polynomial consumer; tested division operations
-still lack its arithmetic and nonvanishing inputs.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/whole_conductor_sketch|whole_conductor_sketch]]: Combined cycle sketch with surviving integral complement, qualified
+fixed-defect/parse inputs, unrestricted affine rank data, and exact
+algebra retaining all conductor components. Twelve sufficient classes
+include repeated factors, balanced block order, and positive integral
+block cones. Subset-support and integer-return consumers keep gcd; dual
+rounding, splitting, minors, and traces leave uniform integrality open.
+Division checks lack arithmetic/nonvanishing inputs.
 
 ***
 

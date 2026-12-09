@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence
@@ -33,3 +33,6 @@ exact finite tail-minimum bound together with the two-part obstruction to
 instantiating it asymptotically; the formulation note freezes the checked
 statement as it stood before execution. No output is committed:
 probe.py prints its transcript, so re-run it and require exit 0.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

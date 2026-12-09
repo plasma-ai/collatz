@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:56:59Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence
@@ -37,7 +37,7 @@ ran.
 
 ***
 
-Run `python3 main.py` (no arguments; a few minutes). It launches both
+Run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/main.py` (no arguments; a few minutes). It launches both
 checks with the running interpreter and exits 0 only if
 `independent_converge_check.py` prints
 `INDEPENDENT CONVERGE CHECK PASS` and `pd_block_chain.py` prints

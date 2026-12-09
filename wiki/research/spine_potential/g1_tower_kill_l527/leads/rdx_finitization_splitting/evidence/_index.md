@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T08:21:36Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/evidence
@@ -27,7 +27,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (no arguments; ~seconds). Deep mode
+Run `uv run --no-sync python wiki/research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/evidence/main.py` (no arguments; ~seconds). Deep mode
 (`wstar_probe.py --mode deep --cycles 6`) extends to the 8,909-letter,
 51-anchor word and the ν-digit census; its recorded outcomes are quoted
 on the lead page. The steering leg (`steering_probe.py`, run by main.py)

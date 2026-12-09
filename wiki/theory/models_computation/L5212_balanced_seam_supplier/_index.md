@@ -9,7 +9,7 @@ statement: "For every nonterminal positive integer shortcut 3x+1 cycle, the stri
 status: open
 depends_on: [L5208]
 created: 2026-10-27T11:10:00Z
-updated: 2026-10-27T13:43:36Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # L5212: unit cycles supply a descending balanced seam
@@ -27,8 +27,8 @@ component exists.
 [[theory/models_computation/L5208_balanced_integer_seam_graph/_index|L5208 converts an internal source-advancing edge into a smaller nonterminal integer cycle]].
 Applying the supplier to a hypothetical least-maximum cycle would
 contradict minimality. Conversely cycle exclusion makes the domain empty.
-Thus the universal statement is equivalent to the target, not a
-referee-confirmed weaker keystone. Restricting it to least-maximum
+Thus the universal statement is equivalent to the target, not an
+independently confirmed weaker keystone. Restricting it to least-maximum
 countercycles has the same logical status.
 
 ## Verification and hard instances

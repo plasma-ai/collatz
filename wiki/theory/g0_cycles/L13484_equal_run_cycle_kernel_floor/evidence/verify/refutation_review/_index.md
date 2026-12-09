@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-29T08:20:00Z
-updated: 2026-11-29T08:42:19Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/evidence/verify/refutation_review
@@ -26,14 +26,13 @@ folder of its own so that it shadows nothing: beside a copy of the
 reviewed evidence program it lets that program run outside the
 repository, to compare its output with the frozen checkout's.
 
-[[theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13484, by a separately started
-fresh-context grader (Claude Opus 5.5): assignment and contract checks, a
-re-derivation of every step with rigidity by a third route, reruns of the
-frozen evidence and the reviewer's programs, the grader's own checks,
-rulings on the seven findings and one of its own, with eight required
-corrections and one optional, word for word. Grade pass; accepted verdict
-refutation-failed; tier 1 asserted as of 2026-11-29 on the conditions it
-lists.
+[[theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13484 by a separately started
+fresh-context grader: assignment and contract checks, re-derivation of every
+step with rigidity by a third route, reruns of frozen evidence and the
+reviewer's programs, independent checks, and rulings on seven findings plus
+one new finding, with eight required and one optional corrections verbatim.
+Grade pass; accepted verdict refutation-failed; tier 1 asserted as of
+2026-11-29 on its listed conditions.
 
 [[theory/g0_cycles/L13484_equal_run_cycle_kernel_floor/evidence/verify/refutation_review/grader_checker_exit.py|grader_checker_exit.py]]: ...
 

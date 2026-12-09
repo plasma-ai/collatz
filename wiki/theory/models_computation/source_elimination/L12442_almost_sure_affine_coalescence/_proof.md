@@ -5,7 +5,7 @@ desc: "A uniform exponent-return tail and stopped-noise moment yield affine abso
 tags: []
 sources: []
 created: 2026-10-29T22:55:00Z
-updated: 2026-10-29T22:55:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Almost-sure affine coalescence of two Collatz tracks: argument
@@ -24,7 +24,7 @@ Every length-t parity word specifies one residue modulo 2^t: its affine
 map has odd numerator multiplier 3^a. Conditional on that residue, the
 current iterate is Haar. The two tracks' words are both determined by
 the same initial residue modulo 2^t, since the initial affine multiplier
-is odd. Thus their joint history reveals no additional future bits.
+is odd. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Thus their joint history reveals no additional future bits.
 Exchanging the tracks also preserves this conditional Haar property.
 
 At a state Y=3^d X+c the next bit of X is fresh and fair. If c is even,

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-07T19:42:34Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/zeta
@@ -59,14 +59,13 @@ within-stratum conductor is t*(A) = A - 1, linear -- proved, not
 fitted. Cross-stratum the valuation-agreement equality fails
 (witness at A = 2). Proved; map: shortcut T_d on Z_2.
 
-[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440_truncated_explicit_formula/]]: L440 (truncated explicit formula): per y, the depth-A word side
-is a blind geometric main term plus ONE defect monomial; window
-counts are 2^{A+L-j} in the blind range; under A <= L, deep range
-j >= j*(A, L) survivors are exactly the realized cycle elements of
-period dividing A (counts = census values when also 2^L >= 136). The
-only sign-consuming term is the atom positivity bit; the +1 deep
-reading is equivalent to the cycle half of Collatz. Middle range:
-measured only. Proved; map: shortcut T_d on Z_2.
+[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440_truncated_explicit_formula/]]: L440 (truncated explicit formula): per y, depth-A word side is a blind
+geometric main term plus one defect monomial; window counts are 2^(A+L-j) in
+the blind range; for A <= L, deep range j >= j*(A, L) survivors are exactly
+realized cycle elements of period dividing A (matching census counts when
+2^L >= 136). Only the atom positivity bit consumes sign; the +1 deep reading
+is equivalent to the Collatz cycle half. Middle range measured only. Proved;
+map: shortcut T_d on Z_2.
 
 ***
 

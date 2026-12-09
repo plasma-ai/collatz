@@ -10,7 +10,7 @@ status: "proved"
 tier: 0
 depends_on: []
 created: "2026-10-28T00:00:00Z"
-updated: 2026-10-28T08:30:00Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # L8194: The paid digit-series consumer
@@ -36,3 +36,7 @@ does so on native banks and checks the integer identity and divisibility.
 The displayed factor Q^(N+1) is divisibility of an evaluation on its
 guarded source. It is not free primitive content of an original affine
 row.
+
+## Roadmap
+
+The stated fully priced Padé-row zero and evaluation-bound consumer is closed at author standing (tier 0; no independent review or Lean formalization). Supplying a useful row below the required price at unbounded dimensions in [[research/models_computation/exact_invariants_and_burst_ranks/growing_burst_arithmetic/rectangular_images/signed_descent/native_kernels/digit_series/_index|the digit-series application]] remains open.

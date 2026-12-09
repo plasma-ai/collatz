@@ -1,23 +1,19 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
 desc: |
-  PF-H2-minus, post-FLOOR residual — no n, V with Div and H2_V
-  and NT and (F) — equivalent to L528 on L683 (tier 0) and L325(e). The
-  forced package stays OUT of the statement; the out-(i) domination
-  fence is one-way; the mantissa/clock bound ties bounded-depth
-  ratios to the tame clock, Archimedean stabilization the
-  distinguished (not proved sole) datum. NT does not separate the
-  L34 ghost; the twin duty is non-transport; the transfer
-  consumption leaves one firing statement, one named gap (G-W1).
-  Local storage and nonlocal real-completion attempts retain exact
-  certificate timing and a forced rounding event, but no payment.
-  The signed density pinch does not exclude the NT fence words.
+  PF-H2-minus, post-FLOOR residual -- no n, V with Div, H2_V, NT, (F) --
+  equivalent to L528 via L683 (tier 0) and L325(e). Forced package stays
+  outside statement; out-(i) domination is one-way; mantissa/clock links
+  bounded-depth ratios to tame clock (Archimedean stabilization
+  distinguished, not proved sole). NT misses L34 ghost; twin duty is
+  non-transport; transfer leaves gap G-W1. Local/nonlocal attempts keep
+  timing/rounding without payment; signed pinch misses NT words.
 tags: []
 sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T11:25:00Z
-updated: 2026-10-21T22:30:42Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
@@ -43,19 +39,13 @@ normalizing preserves it. The full cone controls even carry degree,
 but its majorant fails near two, and low-digit continuation loses
 the source. Exact terminating controls delimit these failures.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence/_index|evidence/]]: Corroborating leg for PF-H2-minus: the clock-identity + ghost-law
-harness. 15 convergent-fixture cells check door tame clock =
-L325(e) W-tame set elementwise, A = R at odd points via Syracuse
-cross-representation, and the tame-value bound; on the L34 ghost,
-the last-tame-time boundary at widths 0-8 (width 0 sentinel; law
-holds for W >= 1); plus the mantissa-clock two-sided bound on
-bounded-depth pairs, dropped-factor control.
-Alignment/separation only; proves nothing about divergent orbits.
-Carry-balance controls also check exact row identities and separate
-dynamic pd expiry from the delayed fixed horizon.
-Nonlocal controls check real-tail rounding on 235 periods, the
-quadratic-band remainder bounds and five actual rotated-prefix
-joins. No payment or source-availability theorem is certified.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/evidence/_index|evidence/]]: Corroborating leg for PF-H2-minus: clock-identity + ghost-law harness
+(15 convergent cells check tame clock = L325(e) W-tame set, A = R at odd
+points, tame-value bound; L34 ghost last-tame boundary at widths 0-8, W
+>= 1; mantissa-clock two-sided bound with dropped-factor control),
+carry-balance row/pd-expiry checks, and nonlocal controls (real-tail
+rounding on 235 periods, quadratic-band remainders, 5 rotated-prefix
+joins). Proves no payment or divergence result.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/fixed_endpoint_defect_transfer/_index|fixed_endpoint_defect_transfer/]]: Fixed-endpoint inverse transfer on one positive source. Exact source
 conditioning and a completion-normalized ancestor measure give one

@@ -44,9 +44,11 @@ Runtime: --quick ~0.1 s (q = 3 battery on 6 schedules, identity at
 persistence). Exit 0 = all checks pass.
 """
 
-import sys
+from __future__ import annotations
 
+import sys
 from fractions import Fraction
+from typing import Any
 
 from tools import Checker, evidence_parser
 
@@ -55,40 +57,54 @@ from tools import Checker, evidence_parser
 POW_BIT_CAP = 5_000_000
 
 
-def nu2(n):
-    assert n != 0
+def nu2(n: Any) -> Any:
+    """Compute nu2."""
+    if not (n != 0):
+        raise AssertionError('check failed: n != 0')
     n = abs(n)
     return (n & -n).bit_length() - 1
 
 
-def stepq(x, q=3):
+def stepq(x: Any, q: Any = 3) -> Any:
+    """Compute stepq."""
     return (q * x + 1) >> 1 if x & 1 else x >> 1
 
 
-def windowq(x0, K, q=3):
+def windowq(x0: Any, K: Any, q: Any = 3) -> Any:
+    """Compute windowq."""
     xs = [x0]
     for _ in range(K):
         xs.append(stepq(xs[-1], q))
     return xs
 
 
-def U_for(q):
+def U_for(q: Any) -> Any:
+    """Compute U for."""
     if q == 3:
         return [(1, 0), (1, 1), (1, -1), (1, 3), (3, 1)]
     return [(1, 0), (q - 2, 1), (1, -1), (1, 3), (q, 1)]
 
 
-def wvec(x0, K, U, m, q=3):
+def wvec(x0: Any, K: Any, U: Any, m: Any, q: Any = 3) -> Any:
+    """Compute wvec."""
     xs = windowq(x0, K, q)
     D = []
-    for (c, a) in U:
+    for c, a in U:
         v0, v1 = c * x0 + a, c * xs[K] + a
-        assert v0 != 0 and v1 != 0
+        if not (v0 != 0 and v1 != 0):
+            raise AssertionError('check failed: v0 != 0 and v1 != 0')
         D.append(nu2(v1) - nu2(v0))
     mask = (1 << m) - 1
     word = tuple(x & 1 for x in xs[:-1])
-    return {"word": word, "o": sum(word), "D": tuple(D),
-            "h0": x0 & mask, "h1": xs[K] & mask, "x0": x0, "xK": xs[K]}
+    return {
+        'word': word,
+        'o': sum(word),
+        'D': tuple(D),
+        'h0': x0 & mask,
+        'h1': xs[K] & mask,
+        'x0': x0,
+        'xK': xs[K],
+    }
 
 
 # Q[L_q] layer: values a + b*L_q as Fraction pairs; certified signs.
@@ -96,37 +112,45 @@ def wvec(x0, K, U, m, q=3):
 _ENCL = {}
 
 
-def lq_enclosure(q, s):
+def lq_enclosure(q: Any, s: Any) -> Any:
+    """Compute lq enclosure."""
     key = (q, s)
     if key not in _ENCL:
-        assert s * q.bit_length() + 8 <= POW_BIT_CAP
-        qs = q ** s
+        if not (s * q.bit_length() + 8 <= POW_BIT_CAP):
+            raise AssertionError('check failed: s * q.bit_length() + 8 <= POW_BIT_CAP')
+        qs = q**s
         p = qs.bit_length() - 1
-        assert (1 << p) < qs < (1 << (p + 1))  # strict: q^s odd
+        if not ((1 << p) < qs < (1 << (p + 1))):  # strict: q^s odd
+            raise AssertionError('check failed: (1 << p) < qs < (1 << (p + 1))')
         _ENCL[key] = p
     p = _ENCL[key]
     return Fraction(p, s), Fraction(p + 1, s)
 
 
-def ql(a, b=0):
+def ql(a: Any, b: Any = 0) -> Any:
+    """Compute ql."""
     return (Fraction(a), Fraction(b))
 
 
-def ql_add(u, v):
+def ql_add(u: Any, v: Any) -> Any:
+    """Compute ql add."""
     return (u[0] + v[0], u[1] + v[1])
 
 
-def ql_scale(c, u):
+def ql_scale(c: Any, u: Any) -> Any:
+    """Compute ql scale."""
     c = Fraction(c)
     return (c * u[0], c * u[1])
 
 
-def ql_mul(u, v):
-    assert u[1] == 0 or v[1] == 0, "L_q^2 term — outside representation"
+def ql_mul(u: Any, v: Any) -> Any:
+    """Compute ql mul."""
+    if not (u[1] == 0 or v[1] == 0):
+        raise AssertionError('L_q^2 term — outside representation')
     return (u[0] * v[0], u[0] * v[1] + u[1] * v[0])
 
 
-def ql_sign(u, q):
+def ql_sign(u: Any, q: Any) -> Any:
     """Exact sign of a + b*L_q via the enclosure ladder; fail-loud."""
     a, b = u
     if b == 0:
@@ -141,177 +165,224 @@ def ql_sign(u, q):
             return 1
         if val_hi < 0:
             return -1
-    raise OverflowError(f"ql_sign ladder exhausted: a={a} b={b} q={q}")
+    raise OverflowError(f'ql_sign ladder exhausted: a={a} b={b} q={q}')
 
 
 # Linear forms in (alpha, B0, B1) over Q[L_q] and their evaluation.
 
-def lf(alpha=(0, 0), B0=(0, 0), B1=(0, 0), const=(0, 0)):
-    return {"alpha": ql(*alpha), "B0": ql(*B0), "B1": ql(*B1),
-            "const": ql(*const)}
+
+def lf(
+    alpha: Any = (0, 0), B0: Any = (0, 0), B1: Any = (0, 0), const: Any = (0, 0)
+) -> Any:
+    """Compute lf."""
+    return {'alpha': ql(*alpha), 'B0': ql(*B0), 'B1': ql(*B1), 'const': ql(*const)}
 
 
-def lf_add(u, v):
+def lf_add(u: Any, v: Any) -> Any:
+    """Compute lf add."""
     return {k: ql_add(u[k], v[k]) for k in u}
 
 
-def lf_scale_ql(w, u):
+def lf_scale_ql(w: Any, u: Any) -> Any:
+    """Compute lf scale ql."""
     return {k: ql_mul(ql(*w), u[k]) for k in u}
 
 
-def lf_is_zero(u):
+def lf_is_zero(u: Any) -> Any:
+    """Compute lf is zero."""
     return all(c == (0, 0) for c in u.values())
 
 
-def lf_eval(form, al, B0, B1):
-    out = form["const"]
-    for key, val in (("alpha", al), ("B0", B0), ("B1", B1)):
+def lf_eval(form: Any, al: Any, B0: Any, B1: Any) -> Any:
+    """Compute lf eval."""
+    out = form['const']
+    for key, val in (('alpha', al), ('B0', B0), ('B1', B1)):
         out = ql_add(out, ql_mul(form[key], val))
     return out
 
 
-def E_C_form(K):
+def E_C_form(K: Any) -> Any:
+    """Compute E C form."""
     # E_C = alpha*K*(L_q - 1) - K*B1
     return lf(alpha=(-K, K), B1=(-K, 0))
 
 
-def E_D_form(K):
+def E_D_form(K: Any) -> Any:
+    """Compute E D form."""
     # E_D = -K*alpha - K*B0
     return lf(alpha=(-K, 0), B0=(-K, 0))
 
 
 # Family member constructors.
 
-def climb_member(t, w, q=3):
+
+def climb_member(t: Any, w: Any, q: Any = 3) -> Any:
+    """Compute climb member."""
     inv = pow(q - 2, -1, 1 << t)
     x0 = (-inv) % (1 << t) + ((1 << t) * w)
-    assert ((q - 2) * x0 + 1) % (1 << t) == 0 and x0 & 1
+    if not (((q - 2) * x0 + 1) % (1 << t) == 0 and x0 & 1):
+        raise AssertionError(
+            'check failed: ((q - 2) * x0 + 1) % (1 << t) == 0 and x0 & 1'
+        )
     return x0
 
 
-def desc_member(t, w):
+def desc_member(t: Any, w: Any) -> Any:
+    """Compute desc member."""
     return (1 << t) * (2 * w + 1)
 
 
-def jumpx1_member(t, w, K, q=3):
+def jumpx1_member(t: Any, w: Any, K: Any, q: Any = 3) -> Any:
+    """Compute jumpx1 member."""
     return (1 << K) * climb_member(t, w, q)
 
 
-def jumpx_member(t, j, K, q=3):
+def jumpx_member(t: Any, j: Any, K: Any, q: Any = 3) -> Any:
+    """Compute jumpx member."""
     vq = pow(2, -(t + 1), q)
     v = next(r for r in range(2 * q) if r % 2 == 1 and r % q == vq % q)
     v += 2 * q * j
     z, rem = divmod((1 << (t + 1)) * v - 1, q)
-    assert rem == 0 and z & 1
+    if not (rem == 0 and z & 1):
+        raise AssertionError('check failed: rem == 0 and z & 1')
     return (1 << (K - 1)) * z
 
 
-def cK_allones(K, q=3):
-    c, rem = divmod(q ** K - 2 ** K, q - 2)
-    assert rem == 0
+def cK_allones(K: Any, q: Any = 3) -> Any:
+    """Compute cK allones."""
+    c, rem = divmod(q**K - 2**K, q - 2)
+    if not (rem == 0):
+        raise AssertionError('check failed: rem == 0')
     return c
 
 
 # Correction bounds (Lemmas E1/E2, adverse sides) and schedules.
 
-def corr_y(x0, q, K):
-    return Fraction(cK_allones(K, q), (q ** K) * x0)
+
+def corr_y(x0: Any, q: Any, K: Any) -> Any:
+    """Compute corr y."""
+    return Fraction(cK_allones(K, q), (q**K) * x0)
 
 
-def tscale(x):
+def tscale(x: Any) -> Any:
+    """Compute tscale."""
     return x.bit_length() - 1
 
 
-def sched_poly(c, p):
+def sched_poly(c: Any, p: Any) -> Any:
+    """Compute sched poly."""
     cf = Fraction(c)
-    d = lambda x: cf / tscale(x) ** p  # noqa: E731
-    d.label = f"c/t^p (c={c}, p={p})"
+    d = lambda x: cf / tscale(x) ** p
+    d.label = f'c/t^p (c={c}, p={p})'
     return d
 
 
-def sched_exp(c):
+def sched_exp(c: Any) -> Any:
+    """Compute sched exp."""
     cf = Fraction(c)
-    d = lambda x: cf / (1 << tscale(x))  # noqa: E731
-    d.label = f"c*2^-t (c={c})"
+    d = lambda x: cf / (1 << tscale(x))
+    d.label = f'c*2^-t (c={c})'
     return d
 
 
-def sched_fixed(c):
+def sched_fixed(c: Any) -> Any:
+    """Compute sched fixed."""
     cf = Fraction(c)
-    d = lambda x: cf  # noqa: E731
-    d.label = f"fixed {c}"
+    d = lambda x: cf
+    d.label = f'fixed {c}'
     return d
 
 
-def sched_corr(alpha_abs, K, q=3):
+def sched_corr(alpha_abs: Any, K: Any, q: Any = 3) -> Any:
+    """Compute sched corr."""
     aa = Fraction(alpha_abs)
 
-    def d(x):
+    def d(x: Any) -> Any:
         y = corr_y(x, q, K)
         return aa * y / (1 + y)
-    d.label = "delta_C (survival exhibit)"
+
+    d.label = 'delta_C (survival exhibit)'
     return d
 
 
 # ------------------------------------------------------------- checks
 
-def h1_enclosure(ch):
+
+def h1_enclosure(ch: Any) -> None:
+    """Compute h1 enclosure."""
     lo53, _ = lq_enclosure(3, 53)
     _, hi306 = lq_enclosure(3, 306)
     ok = lo53 >= Fraction(84, 53) and hi306 <= Fraction(485, 306)
-    ok &= (1 << 84) < 3 ** 53 and 3 ** 306 < (1 << 485)
+    ok &= (1 << 84) < 3**53 and 3**306 < (1 << 485)
     for q in (3, 5, 9):
-        ok &= ql_sign(ql(-1, 1), q) > 0     # L_q > 1
-    ok &= ql_sign(ql(Fraction(4, 7), -1), 3) < 0   # L3 - 1 > 4/7
-    ch.check("H1 enclosure ladder selftest (84/53 < L3 < 485/306 "
-             "re-proved; L_q > 1; L3 - 1 > 4/7)", ok)
+        ok &= ql_sign(ql(-1, 1), q) > 0  # L_q > 1
+    ok &= ql_sign(ql(Fraction(4, 7), -1), 3) < 0  # L3 - 1 > 4/7
+    ch.check(
+        'H1 enclosure ladder selftest (84/53 < L3 < 485/306 '
+        're-proved; L_q > 1; L3 - 1 > 4/7)',
+        ok,
+    )
 
 
-def h2_identity(ch):
+def h2_identity(ch: Any) -> None:
+    """Compute h2 identity."""
     ok = True
-    for q in (3, 5, 9):
+    for _q in (3, 5, 9):
         for K in (2, 3, 4, 6, 8, 10, 12):
             comb = lf_add(E_C_form(K), lf_scale_ql((-1, 1), E_D_form(K)))
             comb = lf_add(comb, lf(B1=(K, 0)))
             comb = lf_add(comb, lf_scale_ql((-1, 1), lf(B0=(K, 0))))
             ok &= lf_is_zero(comb)
-    ch.check("H2 cancellation identity E_C + (L_q-1)E_D + K*B1 + "
-             "K(L_q-1)B0 == 0 (per-coordinate, q in {3,5,9}) — the "
-             "margin-transfer engine of step (3)", ok)
+    ch.check(
+        'H2 cancellation identity E_C + (L_q-1)E_D + K*B1 + '
+        'K(L_q-1)B0 == 0 (per-coordinate, q in {3,5,9}) — the '
+        'margin-transfer engine of step (3)',
+        ok,
+    )
 
 
-def _schedules(K, quick):
+def _schedules(K: Any, quick: bool) -> Any:
     scheds = [sched_fixed(1)]
-    grid = ((1, 0), (1, 1), (1, 2)) if quick else \
-        ((1, 0), (1, 1), (1, 2), (1, 5), (Fraction(1, 100), 1),
-         (Fraction(1, 100), 3), (100, 1), (Fraction(1, 2), 2))
+    grid = (
+        ((1, 0), (1, 1), (1, 2))
+        if quick
+        else (
+            (1, 0),
+            (1, 1),
+            (1, 2),
+            (1, 5),
+            (Fraction(1, 100), 1),
+            (Fraction(1, 100), 3),
+            (100, 1),
+            (Fraction(1, 2), 2),
+        )
+    )
     scheds += [sched_poly(c, p) for (c, p) in grid]
     scheds += [sched_exp(1)] if quick else [sched_exp(1), sched_exp(100)]
     scheds += [sched_corr(1, K, 3)]
     return scheds
 
 
-def h3_battery(ch, quick):
+def h3_battery(ch: Any, quick: bool) -> None:
+    """Compute h3 battery."""
     q, K, m = 3, 8, 0
     U = U_for(q)
     xi, pot_i = U.index((1, 0)), U.index((1, 1))
-    L1m = (Fraction(-1), Fraction(1))                    # L3 - 1
+    L1m = (Fraction(-1), Fraction(1))  # L3 - 1
     INSTANCES = [
-        ("alpha=1", ql(1), ql(0), ql(0)),
-        ("alpha=-1", ql(-1), ql(0), ql(0)),
-        ("zero (pure gamma)", ql(0), ql(0), ql(0)),
-        ("alpha=-1,B0=-1", ql(-1), ql(-1), ql(0)),
-        ("B0=1", ql(1), ql(1), ql(0)),
-        ("B1=1", ql(1), ql(0), ql(1)),
-        ("boundary alpha=-1,B1=-(L3-1)", ql(-1), ql(0),
-         ql_scale(-1, L1m)),
-        ("alpha=-1,B0=1/2,B1=-(L3-1)", ql(-1), ql(Fraction(1, 2)),
-         ql_scale(-1, L1m)),
+        ('alpha=1', ql(1), ql(0), ql(0)),
+        ('alpha=-1', ql(-1), ql(0), ql(0)),
+        ('zero (pure gamma)', ql(0), ql(0), ql(0)),
+        ('alpha=-1,B0=-1', ql(-1), ql(-1), ql(0)),
+        ('B0=1', ql(1), ql(1), ql(0)),
+        ('B1=1', ql(1), ql(0), ql(1)),
+        ('boundary alpha=-1,B1=-(L3-1)', ql(-1), ql(0), ql_scale(-1, L1m)),
+        ('alpha=-1,B0=1/2,B1=-(L3-1)', ql(-1), ql(Fraction(1, 2)), ql_scale(-1, L1m)),
     ]
     scheds = _schedules(K, quick)
     ok_all, details, kills = True, [], 0
     for dl in scheds:
-        for (label, al, B0, B1) in INSTANCES:
+        for label, al, B0, B1 in INSTANCES:
             EC = lf_eval(E_C_form(K), al, B0, B1)
             ED = lf_eval(E_D_form(K), al, B0, B1)
             killed = None
@@ -319,8 +390,9 @@ def h3_battery(ch, quick):
             # (zero correction, m = 0: the response IS E_D exactly)
             if ql_sign(ED, q) >= 0:
                 x0 = desc_member(K + 8, 0)
-                assert dl(x0) > 0
-                killed = "DESC"
+                if not (dl(x0) > 0):
+                    raise AssertionError('check failed: dl(x0) > 0')
+                killed = 'DESC'
             # named case JUMP_X1 (B1 > 0): word 0^K, zero log
             # correction; exact response -K*alpha + D_x*B0 + D_pot*B1
             # with D_pot >= t — divergence needs only delta > 0
@@ -328,12 +400,13 @@ def h3_battery(ch, quick):
                 for t in (60, 120, 186, 400):
                     x0 = jumpx1_member(t, 3, K, q)
                     v = wvec(x0, K, U, m, q)
-                    assert v["D"][pot_i] >= t
+                    if not (v['D'][pot_i] >= t):
+                        raise AssertionError('check failed: v["D"][pot_i] >= t')
                     tot = ql_scale(-K, al)
-                    tot = ql_add(tot, ql_scale(v["D"][xi], B0))
-                    tot = ql_add(tot, ql_scale(v["D"][pot_i], B1))
+                    tot = ql_add(tot, ql_scale(v['D'][xi], B0))
+                    tot = ql_add(tot, ql_scale(v['D'][pot_i], B1))
                     if ql_sign(tot, q) > 0:
-                        killed = f"JUMP_X1 t={t}"
+                        killed = f'JUMP_X1 t={t}'
                         break
             # named case JUMP_X (B0 > 0): one odd step, log part
             # alpha*(L_q - K) + alpha*eps_J; eps_J absorbed adversely
@@ -342,45 +415,52 @@ def h3_battery(ch, quick):
                 for t in (60, 120, 186, 400):
                     x0 = jumpx_member(t, 1, K, q)
                     v = wvec(x0, K, U, m, q)
-                    assert al[1] == 0
+                    if not (al[1] == 0):
+                        raise AssertionError('check failed: al[1] == 0')
                     tot = ql(-K * al[0], al[0])
-                    tot = ql_add(tot, ql_scale(v["D"][xi], B0))
+                    tot = ql_add(tot, ql_scale(v['D'][xi], B0))
                     yJ = Fraction(1 << (K - 1), q * x0)
                     tot = ql_add(tot, ql(-abs(al[0]) * 2 * yJ))
                     if ql_sign(tot, q) > 0:
-                        killed = f"JUMP_X t={t}"
+                        killed = f'JUMP_X t={t}'
                         break
             # named case far CLIMB: E_D < 0 and B0, B1 <= 0, so the
             # identity forces E_C > 0; member margin E_C - |alpha|*2y_C
             if killed is None:
-                assert ql_sign(ED, q) < 0
-                assert ql_sign(B0, q) <= 0 and ql_sign(B1, q) <= 0
+                if not (ql_sign(ED, q) < 0):
+                    raise AssertionError('check failed: ql_sign(ED, q) < 0')
+                if not (ql_sign(B0, q) <= 0 and ql_sign(B1, q) <= 0):
+                    raise AssertionError(
+                        'check failed: ql_sign(B0, q) <= 0 and ql_sign(B1, q) <= 0'
+                    )
                 if ql_sign(EC, q) > 0:
                     for t in (K + 6, 90, 186):
                         x0 = climb_member(t, 0, q)
                         yC = corr_y(x0, q, K)
-                        adv = ql(-abs(al[0]) * 2 * yC,
-                                 -abs(al[1]) * 2 * yC)
+                        adv = ql(-abs(al[0]) * 2 * yC, -abs(al[1]) * 2 * yC)
                         if ql_sign(ql_add(EC, adv), q) > 0:
-                            killed = f"CLIMB t={t}"
+                            killed = f'CLIMB t={t}'
                             break
             ok_all &= killed is not None
             kills += killed is not None
             if killed is None:
-                details.append(f"NOT KILLED: {label} under {dl.label}")
-    ch.check(f"H3 D3-UK battery: {len(INSTANCES)} instances x "
-             f"{len(scheds)} schedules = {kills} kills, every one via "
-             "the proof's named case with an exact member certificate",
-             ok_all, detail="; ".join(details) if details else None)
+                details.append(f'NOT KILLED: {label} under {dl.label}')
+    ch.check(
+        f'H3 D3-UK battery: {len(INSTANCES)} instances x '
+        f'{len(scheds)} schedules = {kills} kills, every one via '
+        "the proof's named case with an exact member certificate",
+        ok_all,
+        detail='; '.join(details) if details else None,
+    )
 
 
-def h4_qsweep(ch, quick):
+def h4_qsweep(ch: Any, quick: bool) -> None:
+    """Compute h4 qsweep."""
     ok = True
     for q in (5, 9):
         K = 4
-        cells = ((Fraction(1), 1),) if quick \
-            else ((Fraction(1), 1), (Fraction(1), 3))
-        for (c, p) in cells:
+        cells = ((Fraction(1), 1),) if quick else ((Fraction(1), 1), (Fraction(1), 3))
+        for c, p in cells:
             dl = sched_poly(c, p)
             wit = None
             for t in range(K + 6, 4000):
@@ -392,16 +472,18 @@ def h4_qsweep(ch, quick):
             if wit is not None:
                 x2 = climb_member(wit + 60, 0, q)
                 ok &= dl(x2) >= 2 * corr_y(x2, q, K)
-        ok &= ql_sign(ql(-1, 1), q) > 0        # gain K(L_q - 1) > 0
-    ch.check("H4 q-sweep: anchor witnesses at q in {5, 9} with "
-             "persistence at t + 60; climb gain K(L_q - 1) positive "
-             "(mechanism only — fence F5)", ok)
+        ok &= ql_sign(ql(-1, 1), q) > 0  # gain K(L_q - 1) > 0
+    ch.check(
+        'H4 q-sweep: anchor witnesses at q in {5, 9} with '
+        'persistence at t + 60; climb gain K(L_q - 1) positive '
+        '(mechanism only — fence F5)',
+        ok,
+    )
 
 
-def main():
-    args = evidence_parser(
-        description="L202 D3-UK schedule-uniform kill"
-    ).parse_args()
+def main() -> Any:
+    """Run the evidence verification suite."""
+    args = evidence_parser(description='L202 D3-UK schedule-uniform kill').parse_args()
     ch = Checker()
     quick = args.quick
     h1_enclosure(ch)
@@ -411,5 +493,5 @@ def main():
     return ch.finish()
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sys.exit(main())

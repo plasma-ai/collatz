@@ -5,7 +5,7 @@ desc: "The packet and joining identity remains an endpoint at every order; a coh
 tags: []
 sources: []
 created: 2026-10-28T02:51:41Z
-updated: 2026-10-28T04:55:17Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # The joint signed correction and its remaining bound
@@ -124,7 +124,7 @@ inequality in this representation is
     sum_(r>=r0) C_(N,r)>=sum_(r>=r0)L_(N,r)-C(n,V).       (C)
 
 This is another representation of a sufficient whole-source supplier,
-not a referee-confirmed weaker keystone. All scales are retained, and
+not an independently confirmed weaker keystone. All scales are retained, and
 finite truncations must charge the omitted tail explicitly.
 
 ## The weighted remainder still missing

@@ -1,25 +1,17 @@
 ---
 name: research/g1_tower/mixed_mass_past_bit_length
 desc: |
-  The sum of z to the number of odd terms among the first L h terms,
-  over 2^h consecutive starts, for horizons L past the bit length:
-  exact tables at two tilts up to 36 bits on [0, 2^h) and on the mirror
-  interval [-2^h, -1]; the lower bound that the start -1 gives on the
-  mirror interval, which stops an argument that treats every interval
-  alike at the horizon 1/log2(2z/(1+z)); the two limits of such
-  arguments for the starts that do not descend, 3.995 at the tilt 8/5
-  from the start -1 and 6.528 at every tilt from starts that merge;
-  where the interval [0, 2^h) differs, in the endpoint after h steps;
-  what a bound at the horizons 3 and 21 would give, and by L13538 at
-  any horizon past 4.82 with a loss that no bound on every interval
-  has; and the claims on
-  file about the same sum, of which one bounds it on every interval at
-  the horizons 133/100 and 181/100. No bound at the horizon 2 or
-  beyond is proved.
+  Sum of z^(odd count in L h steps) over 2^h consecutive starts past bit
+  length: exact tables to 36 bits on [0, 2^h) and [-2^h, -1]; the -1 lower
+  bound stopping interval-uniform arguments at L = 1/log2(2z/(1+z)), with
+  limits 3.995 (z = 8/5) and 6.528 (merging starts); endpoint contrast on
+  [0, 2^h); consequences at L = 3, 21, and past 4.82 via L13538; and
+  proved interval-uniform bounds at L = 133/100, 181/100. No bound at L >=
+  2 is proved.
 tags: []
 sources: []
 created: 2026-12-01T19:08:23Z
-updated: 2026-12-04T02:19:09Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g1_tower/mixed_mass_past_bit_length

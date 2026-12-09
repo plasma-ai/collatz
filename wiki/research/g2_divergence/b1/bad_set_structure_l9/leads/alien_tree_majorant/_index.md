@@ -1,21 +1,19 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant
 desc: |-
-  Open lead: the density-zero door's former premise that nothing
-  bounds alien predecessor trees from above was contradicted at
-  leaf-count grade by the Applegate-Lagarias 1995 tree-search
-  paper: the upper inequality in Theorem 2.1's proof bounds the
-  level counts of every pruned backward tree from above,
-  root-uniformly and effectively, and the
-  majorant-Chernoff bounds on heavy-weight leaves count the
-  small-value descendants the door's within-window re-aim piece
-  asks to bound. The S3 excursion wall is untouched.
+  Open lead: Applegate-Lagarias 1995 (tree-search) contradicts at
+  leaf-count grade the density-zero door's premise that alien predecessor
+  trees lack upper bounds: Theorem 2.1's upper inequality bounds level
+  counts of every pruned backward tree root-uniformly and effectively, and
+  majorant-Chernoff bounds on heavy-weight leaves count the small-value
+  descendants the door's within-window re-aim piece needs. The S3
+  excursion wall is untouched.
 tags: []
 sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-07T22:30:56Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads/alien_tree_majorant

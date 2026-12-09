@@ -1,18 +1,13 @@
 ---
 name: theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares
 desc: |
-  Sharp 4/3 subset-sum multiplicity phase transition in L13565
-  (crossing at tau_cross = 1/log_2(3/2) = 1.70951129..., sparse-layer
-  M_N = 2^(o(N)), and pointwise fixed-E minimax base < 4/3); cubic-log
-  (log b)^3 floor for >= b/16 individual squares (m + h)^2 in every
-  short block and exact scalar equivalence U(V) asymp F_(1/6)(V) and
-  U(m, H) asymp w(m^2) + D_(1/(24 H))(2 m) + log H (H >= 3); Fourier
-  equivalence between (T) and power decay of the Collatz observable
-  mu_(2/3) (with Frostman exponent 1 via Shmerkin 2019 Thm 1.11) and
-  exact Mahler continuation threshold c_* > theta; plus unrestricted
-  polynomial-doubling run floor B_N >> (ln N ln ln N)^(1/eta) (via
-  Evertse-Ferretti 2013 Thm 3.1) and zero-import sharp harmonic-height
-  and band-harmonic run floors.
+  Sharp 4/3 subset-sum transition in L13565 (tau_cross = 1/log_2(3/2) =
+  1.70951129..., sparse-layer M_N = 2^(o(N)), pointwise base < 4/3); (log b)^3
+  floor for >= b/16 squares (m+h)^2 per short block and equivalences U(V)
+  asymp F_(1/6)(V), U(m,H) asymp w(m^2) + D_(1/(24H))(2m) + log H; Fourier
+  equivalence of (T) with power decay of mu_(2/3) (Frostman exponent 1,
+  Shmerkin Thm 1.11) and Mahler threshold c_* > theta; polynomial-doubling run
+  floor (Evertse-Ferretti); harmonic run floors.
 tags: []
 sources: []
 id: L13721
@@ -90,21 +85,19 @@ status: proved
 tier: 0
 depends_on: [L118, L13500, L13516, L13523, L13534, L13543, L13545, L13565]
 created: 2026-12-08T14:42:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_proof|_proof]]: Complete proof of L13721: global binary separation and sharp 4/3
-phase transition in L13565, clustered L13543(a) phase thickening and
-(log b)^3 floor for individual squares, exact U(V) asymp F_(1/6)(V)
-and U(m, H) equivalence (H >= 3), Collatz observable H_(2/3) Fourier
-sandwich and Frostman exponent 1 via Shmerkin (2019) Thm 1.11, exact
-Mahler continuation threshold c_* > theta with full pole removal and
-Vivanti-Pringsheim proof, complete EF13 fixed-system proof of the
-unrestricted polynomial-doubling run floor, and zero-import sharp
+[[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_proof|_proof]]: Proof of L13721: global binary separation and sharp 4/3 phase transition in
+L13565; clustered L13543(a) phase thickening and (log b)^3 square floor;
+U(V) asymp F_(1/6)(V) and U(m, H) equivalence (H >= 3); H_(2/3) Fourier
+sandwich and Frostman exponent 1 via Shmerkin (2019) Thm 1.11; Mahler
+threshold c_* > theta via pole removal and Vivanti-Pringsheim;
+Evertse-Ferretti (2013) polynomial-doubling run floor; and zero-import
 harmonic-height and band-harmonic run floors.
 
 [[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/evidence/_index|evidence/]]: Exact rational and 110-dps mpmath interval verification for L13721:

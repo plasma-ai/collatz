@@ -4,7 +4,7 @@ desc: "Disjoint side basins, rare maximizing heads, and orbit-state compression 
 tags: []
 sources: []
 created: 2026-10-26T10:34:14Z
-updated: 2026-10-26T10:34:14Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/pair_trace/L6009_subcritical_fresh_side_budget/_proof
@@ -67,7 +67,7 @@ at least one. If \(k>0\) and that prefix has \(a\) odd inputs, then
 
 The parity bijection from positive integer residues modulo \(2^k\)
 and the binomial bound in L6000 give at most \(2^{39k/40}\)
-eligible residue classes. The relevant integer certificates are
+eligible residue classes. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) The relevant integer certificates are
 
 \[
  5^{40}<2^{55}3^{24},\qquad 3^{24}<2^{39}.

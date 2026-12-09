@@ -5,7 +5,7 @@ desc: "An exact zero-carry return, neutral bridges and a lower bound at every bo
 tags: []
 sources: []
 created: 2026-10-28T01:00:00Z
-updated: 2026-10-28T01:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Signed quiet mass separation: proof
@@ -109,7 +109,7 @@ bounded-depth subsequence follows.
 ## Finite ordinary realizations and limitations
 
 For any finite T-parity word w with s ones and ordinary carry C(w),
-its unique original residue is -C(w)3^(-s) modulo 2^|w|. Take
+its unique original residue is -C(w)3^(-s) modulo 2^|w|. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Take
 w to be an initial 1 followed by (2) through the desired last j.
 Choose a positive original in that residue, adjusting only bits above
 the full word to avoid residue two modulo three. The exact carry

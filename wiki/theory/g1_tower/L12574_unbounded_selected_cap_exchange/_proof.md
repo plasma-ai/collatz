@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-30T03:48:27Z
-updated: 2026-10-30T03:48:27Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Unbounded selected cost of one cap exchange — argument
@@ -33,7 +33,7 @@ minima below are finite.
 Such positive realizers exist for every t. Inductively a fixed parity prefix
 of length j is one residue class modulo 2^j. Its two lifts modulo 2^(j+1)
 have jth states differing by the odd integer 3^O, where O is the prefix odd
-count, so exactly one lift has either prescribed next parity. The resulting
+count, so exactly one lift has either prescribed next parity. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) The resulting
 finite residue class contains ordinary positive integers.
 
 At contact N=4 the old caps (3,1,0) contain

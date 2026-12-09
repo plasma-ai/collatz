@@ -1,17 +1,13 @@
 ---
 name: theory/g1_tower/L13560_word_follower_elementary_floors
 desc: |
-  Elementary floors on the rationals that follow a word of parities.
-  For each letter 0 of the word, one negative rational that ends at -1
-  forces every positive follower to be large; together they give
-  log2 max(p, s) >= delta_N L - N - 1 for a word of length L with N
-  letters 0, with delta_N = (log2 3 - 1)/((log2 3)^(N+1) - 1). Two
-  rationals of heights H, H' share at most log2(2 H H') first letters.
-  If the least positive pair of a word is not its least integer
-  follower, the product of the two exceeds 2^L. And one letter 0
-  changes the least positive height of 1^(2m) from 2^(2m-1) to below
-  2^m, and the least negative height from 2 to above 2^m. Complete on
-  the page; a floor of logarithmic order on the even steps, no more.
+  Elementary floors for parity-word followers. Negative rationals ending at -1
+  give log2 max(p, s) >= delta_N L - N - 1 on length-L words with N zeros,
+  delta_N = (log2 3 - 1)/((log2 3)^(N+1) - 1). Rationals of heights H, H'
+  share <= log2(2 H H') letters; if least positive pair != least integer
+  follower, their product > 2^L. One zero drops least positive height of
+  1^(2m) from 2^(2m-1) to < 2^m and lifts negative height from 2 to > 2^m.
+  Self-contained.
 tags: []
 sources: []
 id: L13560
@@ -49,22 +45,20 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T09:43:54Z
-updated: 2026-12-04T03:27:45Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13560_word_follower_elementary_floors
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L13560_word_follower_elementary_floors/_proof|_proof]]: The proof of L13560. The followers of a word are one class, given
-by a sum over its letters 0. A positive pair of the class and the
-negative rational that ends a prefix at -1 give a positive integer
-divisible by a power of 2, which is the floor; a recursion on the
-positions of the letters 0 turns it into a floor in their number
-alone. Two followers differ by a multiple of the power of 2, which
-gives the statements on two followers and on the integer follower.
-The word with one letter 0 is worked out by hand. Complete on the
-page.
+[[theory/g1_tower/L13560_word_follower_elementary_floors/_proof|_proof]]: Proof of L13560. Followers of a word form one congruence class parametrized
+by a sum over its 0 letters. Pairing a positive follower with the negative
+rational ending a prefix at -1 produces a positive integer divisible by a
+power of 2, and a recursion on zero positions converts this into a bound in
+N alone. Differences of two followers are multiples of 2^L, yielding the
+two-follower and integer-follower bounds; the one-zero word is computed
+directly. Self-contained.
 
 [[theory/g1_tower/L13560_word_follower_elementary_floors/evidence/_index|evidence/]]: Exact checks of the floors on the followers of a word: the class of
 every short word from its sum over the letters 0; the least positive

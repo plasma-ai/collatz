@@ -11,7 +11,7 @@ license:
   evertse_schlickewei_2002_quantitative_absolute_subspace.pdf: unstated
   evertse_schlickewei_2002_quantitative_absolute_subspace_journal.pdf: reserved
 created: 2026-10-27T17:08:44Z
-updated: 2026-10-29T03:18:03Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Evertse–Schlickewei (2002): quantitative absolute Subspace Theorem
@@ -74,13 +74,13 @@ below.
 
 | Canonical page | Source locations checked | Coverage |
 | --- | --- | --- |
-| [[evertse_schlickewei_2002_quantitative_absolute_subspace/definitions\|Definitions]] | p2 (1.7)–(1.8); pp5–7 (2.1)–(2.14); pp9–10 (3.1)–(3.2), (3.6)–(3.9) | Absolute values, extension weights, twisted and Euclidean heights, coefficient fields |
-| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_2_1\|Theorem 2.1]] | pp7–8 (2.14)–(2.18) | Count, strict parameter cutoff and one-space-per-parameter quantifier |
-| [[evertse_schlickewei_2002_quantitative_absolute_subspace/corollary_2_2\|Corollary 2.2]] | p8 (2.19)–(2.21) | Galois maximum and subfield of definition |
-| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_20_1\|Theorem 20.1]] | pp90–91 (20.1)–(20.11) | Simultaneous inequalities, normalized coefficients, all exponent conditions |
-| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_3_1\|Theorem 3.1]] | pp9–11 (3.1)–(3.2), (3.6)–(3.12) | Product inequality, place count and strict Euclidean-height cutoff |
+| [[evertse_schlickewei_2002_quantitative_absolute_subspace/definitions\|Definitions]] | p 2 (1.7)–(1.8); pp 5–7 (2.1)–(2.14); pp 9–10 (3.1)–(3.2), (3.6)–(3.9) | Absolute values, extension weights, twisted and Euclidean heights, coefficient fields |
+| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_2_1\|Theorem 2.1]] | pp 7–8 (2.14)–(2.18) | Count, strict parameter cutoff and one-space-per-parameter quantifier |
+| [[evertse_schlickewei_2002_quantitative_absolute_subspace/corollary_2_2\|Corollary 2.2]] | p 8 (2.19)–(2.21) | Galois maximum and subfield of definition |
+| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_20_1\|Theorem 20.1]] | pp 90–91 (20.1)–(20.11) | Simultaneous inequalities, normalized coefficients, all exponent conditions |
+| [[evertse_schlickewei_2002_quantitative_absolute_subspace/theorem_3_1\|Theorem 3.1]] | pp 9–11 (3.1)–(3.2), (3.6)–(3.12) | Product inequality, place count and strict Euclidean-height cutoff |
 
-The proof organization on p11 points to Section 4 for rationality of the
+The proof organization on p 11 points to Section 4 for rationality of the
 spaces, Sections 5–19 for Theorem 2.1 and Sections 20–21 for the absolute
 inequalities. These full proofs have not been re-derived. Other theorems
 and applications are not extracted. A checked preprint statement is not

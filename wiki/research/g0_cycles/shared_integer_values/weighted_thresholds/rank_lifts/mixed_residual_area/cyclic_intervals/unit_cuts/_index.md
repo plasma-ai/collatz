@@ -4,7 +4,7 @@ desc: Literal-unit graph costs and shared-vertex capacity cuts have exact finite
 tags: []
 sources: []
 created: 2026-10-28T02:23:43Z
-updated: 2026-10-28T04:46:39Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/shared_integer_values/weighted_thresholds/rank_lifts/mixed_residual_area/cyclic_intervals/unit_cuts
@@ -47,7 +47,7 @@ of a Gram determinant.
 [[theory/g0_cycles/L2614_literal_unit_profile_dual/_index|L2614 proves the capacity identity and the complete finite test through d=2048]].
 [[theory/g0_cycles/L2617_summable_unit_weight/_index|L2617 constructs the sharp weight and proves its source implication]].
 [[theory/g0_cycles/L2618_uniform_sharp_profile_dual/_index|L2618 states the exact open supplier]].
-This is a whole-target sufficient condition, not a referee-confirmed
+This is a whole-target sufficient condition, not an independently confirmed
 strictly weaker keystone. All closed results here have author standing.
 
 ## The obstruction and its tested repair

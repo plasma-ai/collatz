@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-29T03:40:00Z
-updated: 2026-10-29T03:40:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/moving_height_blocks/L11478_residue_reference_bound/_proof
@@ -96,7 +96,7 @@ first tail valuation 1, and second valuations (1,1,1,2,2), hence duration
 ## Complete parity averaging
 
 The P consecutive integers in [P,2P) occupy distinct residues modulo 2^L.
-The parity-word bijection on a complete residue system gives
+The parity-word bijection on a complete residue system (the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only) gives
 
     sum_(z=P)^(2P-1) sqrt(3^K_L(z)/2^L) <= 2^L lambda^L.
 

@@ -38,47 +38,56 @@ Runtime: ~0.3 s (--quick: census to 10^5, tables k <= 2),
 transport at k = 2 and 3).
 """
 
+from __future__ import annotations
+
 import sys
 from fractions import Fraction
 from math import gcd
+from typing import Any
 
 from tools import Checker, evidence_parser
 
 # ------------------------------------------------------------- system
 
-def avail(a, eps):
+
+def avail(a: Any, eps: Any) -> Any:
+    """Compute avail."""
     return a % 3 == (2 * eps) % 3
 
 
-def even_edge(a, mod):
+def even_edge(a: Any, mod: Any) -> Any:
+    """Compute even edge."""
     return (2 * a) % mod
 
 
-def odd_edges(a, k, eps):
+def odd_edges(a: Any, k: Any, eps: Any) -> Any:
     """The 3 lifts b with 3b == 2a - eps (mod 3^k), for available a."""
     if not avail(a, eps):
         return []
-    m = 3 ** k
+    m = 3**k
     c = (2 * a - eps) % m
-    assert c % 3 == 0
+    if not (c % 3 == 0):
+        raise AssertionError('check failed: c % 3 == 0')
     base = c // 3
     return [(base + j * 3 ** (k - 1)) % m for j in range(3)]
 
 
-def mixed_odd_edges(a, j, k, eps):
+def mixed_odd_edges(a: Any, j: Any, k: Any, eps: Any) -> Any:
     """The 3 solutions b of 3b == 2a - eps (mod 2^j 3^k)."""
     if not avail(a, eps):
         return []
-    mod = 2 ** j * 3 ** k
+    mod = 2**j * 3**k
     c = (2 * a - eps) % mod
     return [b for b in range(mod) if (3 * b - c) % mod == 0]
 
 
-def t_map(n, eps):
+def t_map(n: Any, eps: Any) -> Any:
+    """Compute t map."""
     return n // 2 if n % 2 == 0 else (3 * n + eps) // 2
 
 
-def preimages(m, eps):
+def preimages(m: Any, eps: Any) -> Any:
+    """Compute preimages."""
     out = [2 * m]
     if (2 * m - eps) % 3 == 0:
         u = (2 * m - eps) // 3
@@ -89,9 +98,10 @@ def preimages(m, eps):
 
 # ------------------------------------------- legs 1-2: the isomorphism
 
-def check_isomorphism(k):
+
+def check_isomorphism(k: Any) -> Any:
     """Theorem A (i)-(iv), exhaustive over Z/3^k."""
-    mod = 3 ** k
+    mod = 3**k
     for a in range(mod):
         na = (-a) % mod
         if avail(a, +1) != avail(na, -1):
@@ -106,9 +116,9 @@ def check_isomorphism(k):
     return True
 
 
-def check_mixed(j, k, integer_upto):
+def check_mixed(j: Any, k: Any, integer_upto: Any) -> Any:
     """Mixed-moduli isomorphism + integer-children agreement."""
-    mod = 2 ** j * 3 ** k
+    mod = 2**j * 3**k
     for a in range(mod):
         na = (-a) % mod
         if avail(a, +1) != avail(na, -1):
@@ -135,12 +145,12 @@ def check_mixed(j, k, integer_upto):
 
 # ------------------------------ leg 3: entrywise word-count transport
 
-def word_count_tables(k, eps, emax, omax):
+
+def word_count_tables(k: Any, eps: Any, emax: Any, omax: Any) -> Any:
     """tables[(e,o)][a][b] = per-target adversarial min word count."""
-    mod = 3 ** k
+    mod = 3**k
     lifts = {a: odd_edges(a, k, eps) for a in range(mod)}
-    tables = {(0, 0): [[1 if a == b else 0 for b in range(mod)]
-                       for a in range(mod)]}
+    tables = {(0, 0): [[1 if a == b else 0 for b in range(mod)] for a in range(mod)]}
     for d in range(1, emax + omax + 1):
         for e in range(max(0, d - omax), min(d, emax) + 1):
             o = d - e
@@ -159,9 +169,9 @@ def word_count_tables(k, eps, emax, omax):
     return tables
 
 
-def check_table_transport(k, emax=6, omax=4):
+def check_table_transport(k: Any, emax: Any = 6, omax: Any = 4) -> Any:
     """V_minus[(e,o)][a][b] == V_plus[(e,o)][-a][-b] exactly."""
-    mod = 3 ** k
+    mod = 3**k
     tp = word_count_tables(k, +1, emax, omax)
     tm = word_count_tables(k, -1, emax, omax)
     for key, m_minus in tm.items():
@@ -175,8 +185,10 @@ def check_table_transport(k, emax=6, omax=4):
 
 # --------------------------------- leg 4: certificate-level transport
 
-def game_value(k, eps, e_tot, o_tot, c):
-    mod = 3 ** k
+
+def game_value(k: Any, eps: Any, e_tot: Any, o_tot: Any, c: Any) -> Any:
+    """Compute game value."""
+    mod = 3**k
     lifts = {a: odd_edges(a, k, eps) for a in range(mod)}
     W = {(0, 0): list(c)}
     for d in range(1, e_tot + o_tot + 1):
@@ -194,8 +206,11 @@ def game_value(k, eps, e_tot, o_tot, c):
     return W[(e_tot, o_tot)]
 
 
-def bellman_certificate(k, eps, e_tot, o_tot, rounds=30):
-    mod = 3 ** k
+def bellman_certificate(
+    k: Any, eps: Any, e_tot: Any, o_tot: Any, rounds: Any = 30
+) -> Any:
+    """Compute bellman certificate."""
+    mod = 3**k
     c = [0 if a % 3 == 0 else 1 for a in range(mod)]
     for _ in range(rounds):
         w = game_value(k, eps, e_tot, o_tot, c)
@@ -211,10 +226,12 @@ def bellman_certificate(k, eps, e_tot, o_tot, rounds=30):
     return c, r
 
 
-def check_certificate_transport(k, e, o):
+def check_certificate_transport(k: Any, e: Any, o: Any) -> Any:
     """Identical r both signs; c transports by N; W transports by N.
-    Returns (ok_r, ok_c, ok_w)."""
-    mod = 3 ** k
+
+    Returns (ok_r, ok_c, ok_w).
+    """
+    mod = 3**k
     c_plus, r_plus = bellman_certificate(k, +1, e, o)
     c_minus, r_minus = bellman_certificate(k, -1, e, o)
     ok_r = r_plus == r_minus and r_plus > 1
@@ -231,7 +248,7 @@ def check_certificate_transport(k, e, o):
 CYCLES = ({1}, {5, 7, 10}, {17, 25, 37, 55, 82, 41, 61, 91, 136, 68, 34})
 
 
-def check_cycles():
+def check_cycles() -> Any:
     """Each set is a T_{-1} cycle; the three are pairwise disjoint."""
     for cyc in CYCLES:
         for n in cyc:
@@ -249,7 +266,7 @@ def check_cycles():
     return True
 
 
-def basin_census(upto):
+def basin_census(upto: Any) -> Any:
     """Resolve every n <= upto into a basin; returns (counts, ok)."""
     basin = {}
     for i, cyc in enumerate(CYCLES):
@@ -273,7 +290,9 @@ def basin_census(upto):
 
 # --------------------------------------------------------------- main
 
-def main():
+
+def main() -> Any:
+    """Run the evidence verification suite."""
     arguments = evidence_parser(
         'Verify L16: the negation isomorphism, transport of word '
         'counts and certificates, and the T_{-1} ground truth.'
@@ -283,44 +302,46 @@ def main():
 
     # leg 1: the isomorphism, exhaustive k <= 7
     for k in range(1, 8):
-        checker.check(f'Theorem A isomorphism, exhaustive at k={k}',
-                      check_isomorphism(k))
+        checker.check(
+            f'Theorem A isomorphism, exhaustive at k={k}', check_isomorphism(k)
+        )
 
     # leg 2: mixed moduli
     for j, k in ((1, 1), (2, 1), (3, 2), (2, 3), (4, 2)):
         checker.check(
             f'mixed-moduli isomorphism + integer children, (j,k)=({j},{k})',
-            check_mixed(j, k, 10_000 if quick else 30_000))
+            check_mixed(j, k, 10_000 if quick else 30_000),
+        )
 
     # leg 3: entrywise word-count transport
     for k in range(1, 3 if quick else 4):
         checker.check(
             f'entrywise word-count transport, k={k}, comps <= (6,4)',
-            check_table_transport(k))
+            check_table_transport(k),
+        )
 
     # leg 4: certificate transport at the witness compositions
     rows = [(2, 12, 3)] if quick else [(2, 12, 3), (3, 14, 5)]
     for k, e, o in rows:
         ok_r, ok_c, ok_w = check_certificate_transport(k, e, o)
         checker.check(f'k={k}: certified r bit-identical both signs', ok_r)
-        checker.check(f'k={k}: -1 weights are the N-relabeled +1 weights',
-                      ok_c)
-        checker.check(f'k={k}: full game-value transport identity at (e,o)='
-                      f'({e},{o})', ok_w)
+        checker.check(f'k={k}: -1 weights are the N-relabeled +1 weights', ok_c)
+        checker.check(
+            f'k={k}: full game-value transport identity at (e,o)=({e},{o})', ok_w
+        )
 
     # leg 5: cycles and disjointness
-    checker.check('Lemma C: three pairwise disjoint T_{-1} cycles',
-                  check_cycles())
+    checker.check('Lemma C: three pairwise disjoint T_{-1} cycles', check_cycles())
 
     # leg 6: basin census
     upto = 100_000 if quick else 1_000_000
     counts, resolved = basin_census(upto)
-    checker.check(f'census: every n <= {upto} resolves into a basin',
-                  resolved)
+    checker.check(f'census: every n <= {upto} resolves into a basin', resolved)
     checker.check(
         'census: each basin carries >= 25% of the range '
         f'(shares {counts[0]}/{counts[1]}/{counts[2]} of {upto})',
-        all(4 * c >= upto for c in counts))
+        all(4 * c >= upto for c in counts),
+    )
 
     return checker.finish()
 

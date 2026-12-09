@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L4873]
 created: 2026-10-28T05:50:00Z
-updated: 2026-10-28T05:59:44Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Bounded-lag formal controls with escaping integer carry
@@ -72,3 +72,7 @@ Run `uv run --no-sync python -O wiki/theory/g2_divergence/L4887_bounded_lag_form
 The checks use exact integers and fractions; displayed potential decimals
 are descriptive only. No finite replay is used to infer an ordinary
 infinite source or an infinite exclusion.
+
+## Roadmap
+
+The stated formal carry-system escape controls are closed at author standing (tier 0; no independent review or Lean formalization). Closing the cumulative ordinary-source budget, completion-defect cases, and unbounded-lag branches in [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/integer_orbit_operations/variable_gap_carry_locking|the carry-locking argument]] remains open.

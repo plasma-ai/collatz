@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap/evidence
@@ -35,3 +35,6 @@ Rational phase distances are exact; only gamma = log2 3 uses 120-digit
 decimal arithmetic, with sign margins far above the truncation except
 where the exact zero-phase control already decides the sign. The
 captured output is `assets/baker_davenport_cells.json`.
+
+`probe.py` is an archived research probe with no `main.py` or
+`# evidence: entry` declaration and is not run by `collatz evidence`.

@@ -1,21 +1,19 @@
 ---
 name: research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick
 desc: |
-  Open lead: the host theorem's blindness run three levels up the
-  amenable toolbox over G = Z[1/6] semidirect Z^2 -- Z is null
-  for EVERY invariant mean, the additive seam is
-  character-invisible commutator material, and the twisted spectra
-  are twin-identical. The law: sign is cone/positivity data (never
-  "order data": L273's term). The exemption: fatal for G0-facing
-  instruments, irrelevant for G2'; the toolbox's every-point endgame
-  is the three-distance timing lemma, L261's former (R-b), which L583
-  dissolves. Probe: the two-sign Krasikov-Lagarias LP.
+  Open lead: host theorem's blindness run three levels up the amenable
+  toolbox over G = Z[1/6] semidirect Z^2 -- Z is null for every invariant
+  mean, additive seam is character-invisible commutator material, twisted
+  spectra are twin-identical. Law: sign is cone/positivity data (never
+  "order data", L273's term). Exemption: fatal for G0 tools, irrelevant
+  for G2'; toolbox endgame is three-distance timing (L261's former (R-b),
+  dissolved by L583). Probe: two-sign KL LP.
 tags: []
 sources: []
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-07T22:34:37Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/b_blindness_theorem_l48/leads/mean_blindness_brick

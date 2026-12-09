@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-10-19T05:34:28Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation/evidence
@@ -43,3 +43,7 @@ uv run --no-sync python probe_relation_desert.py \
 uv run --no-sync python independent_verify.py \
   --input output/result.json --output output/audit.json
 ```
+
+The Python scripts in this folder are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

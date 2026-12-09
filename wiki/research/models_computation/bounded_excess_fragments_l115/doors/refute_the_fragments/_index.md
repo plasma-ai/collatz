@@ -1,21 +1,18 @@
 ---
 name: research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments
 desc: |
-  Walled door: the refutation program against the fragment family —
-  independent brute-force and state-DP recounts, semantic raw-orbit
-  sweeps in all four rigs, an actual-window attack on the block
-  superset behind the (ii) certificates, exactness of the crossing
-  J1, threshold extremality, and witness re-realization by
-  independent bit-lifting. Every prong terminated in a
-  re-derivation; the one delta found is the recorded j = 1
-  ledger-base convention, not a defect. The program missed the
-  clause (ii) defect over num/den > 2 that a later independent
-  review found, since repaired.
+  Walled door: refutation program against the fragment family --
+  independent brute-force and state-DP recounts, semantic raw-orbit sweeps
+  in all four rigs, actual-window attack on block superset behind (ii)
+  certificates, crossing J1 exactness, threshold extremality, and
+  independent bit-lifting witness re-realization. Every prong re-derived
+  the result (sole delta: recorded j = 1 ledger-base convention). Missed
+  the num/den > 2 clause (ii) defect later caught and repaired.
 tags: []
 sources: []
 status: walled
 created: 2026-07-23T19:40:00Z
-updated: 2026-10-07T21:08:44Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/bounded_excess_fragments_l115/doors/refute_the_fragments

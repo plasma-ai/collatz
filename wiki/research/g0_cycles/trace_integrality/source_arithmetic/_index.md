@@ -4,7 +4,7 @@ desc: "Integer-gap source bounds, state residuals and complete window extension,
 tags: []
 sources: []
 created: 2026-10-27T00:00:00Z
-updated: 2026-12-04T05:46:56Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/g0_cycles/trace_integrality/source_arithmetic
@@ -69,7 +69,7 @@ simultaneous target-selection gap.
 
 The assertion that every least ordinary countercycle admits a lower-rank
 nontrivial ordinary target is equivalent to L526. No strictly weaker,
-referee-confirmed keystone is asserted here.
+independently confirmed keystone is asserted here.
 
 **Reported beside item 2: noncoprime counts need `M > 9m`.** *Report.*
 Item 2 gives `gcd(K,A) = 1` when `M < 8m`, through the rank rotation.

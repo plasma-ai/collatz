@@ -113,8 +113,6 @@ def check_constants_and_monotonicity(chk: Checker) -> None:
 
 def check_trajectory_and_horizon(chk: Checker, quick: bool) -> None:
     """Verify Step 0 height-to-one-count bound and overlapping-segment cover."""
-    alpha_f = math.log2(3.0)
-    ln2_f = math.log(2.0)
     starts = (27, 31) if quick else (27, 31, 703, 9663)
     traj_ok = True
 
@@ -133,13 +131,14 @@ def check_trajectory_and_horizon(chk: Checker, quick: bool) -> None:
         pref_ones = [0]
         for val in orbit[:-1]:
             pref_ones.append(pref_ones[-1] + (val & 1))
-        err_cap = (1.0 + math.log(length + 1)) / (3.0 * ln2_f)
+        log2_orb = [arb(val).log() / LN2 for val in orbit]
+        err_cap = (ONE + arb(length + 1).log()) / (3 * LN2)
         for s1 in range(length):
             for s2 in range(s1 + 1, length + 1):
                 ones = pref_ones[s2] - pref_ones[s1]
-                lhs = abs(alpha_f * ones - (s2 - s1))
-                rhs = abs(math.log2(orbit[s2]) - math.log2(orbit[s1])) + err_cap
-                if lhs > rhs + 1e-12:
+                lhs = abs(ALPHA * ones - (s2 - s1))
+                rhs = abs(log2_orb[s2] - log2_orb[s1]) + err_cap
+                if not bool(lhs <= rhs):
                     traj_ok = False
                     break
             if not traj_ok:

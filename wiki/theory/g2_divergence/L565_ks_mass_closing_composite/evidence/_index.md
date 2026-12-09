@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-10-07T22:11:43Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence
@@ -32,7 +32,7 @@ replay of the j = 10 display-failure witness
 
 ***
 
-Run `python3 main.py --quick` (or full) from this folder; both
+From the repository root, run `uv run --no-sync python wiki/theory/g2_divergence/L565_ks_mass_closing_composite/evidence/main.py` (or `--quick`); both
 modes cover every check (~0.3 s). The caps themselves remain named hypotheses here. Their source rows
 now stand separately as L536--L539, all four open rows quoted with no
 proof in this tree, and this leg consumes none of them; nothing in this arithmetic leg re-certifies their mathematics or the

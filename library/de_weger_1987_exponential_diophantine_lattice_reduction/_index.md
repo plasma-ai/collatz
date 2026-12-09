@@ -2,18 +2,17 @@
 name: de_weger_1987_exponential_diophantine_lattice_reduction
 title: "de Weger (1987): solving exponential Diophantine equations using lattice basis reduction algorithms"
 desc: |
-  B. M. M. de Weger (1987), J. Number Theory 26, 325–367: algorithms
-  finding all solutions of 0 < x − y < y^δ (Section 4: Theorems 4.1, 4.3
-  and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
-  integers composed of fixed primes, from Gelfond–Baker bounds reduced by
-  the L³ lattice basis reduction algorithm; the paper in which the 1989 tract
-  says its Chapter 5 and Chapter 6 results were published. Publisher's PDF read;
-  claims checked for the six theorems and Lemmas 2.1–2.3, no proof read.
+  B. M. M. de Weger (1987), J. Number Theory 26, 325–367: algorithms finding
+  all S-unit solutions of 0 < x − y < y^δ (Theorems 4.1, 4.3, 4.6) and x + y =
+  z (Theorems 5.1, 5.3, 5.4) via Gelfond–Baker bounds reduced by L³ lattice
+  basis reduction; the journal paper underlying Chapters 5–6 of the 1989
+  tract. Publisher's PDF read; claims checked for the six theorems and Lemmas
+  2.1–2.3, no proof read.
 tags: []
 sources: []
 license: reserved
 created: 2026-09-22T09:30:58Z
-updated: 2026-10-13T05:32:04Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # de Weger (1987): solving exponential Diophantine equations using lattice basis reduction algorithms

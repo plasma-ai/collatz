@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:00:00Z
-updated: 2026-10-07T22:50:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/wall/wallb/d1/L261_cf_ladder/_proof
@@ -28,7 +28,7 @@ A_w(x) = (3^k x + c_w)/2^p with c_w = sum over one-positions j of
 bijectively to residues mod 2^l (an integer x realizes the first l
 letters of w^inf iff x lies in one fixed residue class mod 2^l); and
 the periodic core x_w = c_w/(2^p - 3^k) is the unique 2-adic
-realizer of w^inf.
+realizer of w^inf. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 ## Theorem B: sign law and the profile-uniform floor
 

@@ -5,7 +5,7 @@ desc: "Complete two-block admission, coordinated native transfers and an unrestr
 tags: []
 sources: []
 created: 2026-10-29T07:10:00Z
-updated: 2026-10-29T10:41:35Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Source-dependent carry lifting and its price gap
@@ -186,7 +186,7 @@ All 338 single transfers between gaps, including empty ones, have bias
 valuation at most 23, whereas transporting its divisor from j=25 to
 j* requires valuation 24. No available two-E transfer at gap 23 or
 single E at a later gap can supply it. This diagnoses that repair only;
-the previously held finite boundary exclusion already covers this O count.
+the finite boundary exclusion already covers this O count.
 
 A coordinated repair escapes the support-based obstruction. For r>=b>=1,
 the difference between the biases of EE O^r and

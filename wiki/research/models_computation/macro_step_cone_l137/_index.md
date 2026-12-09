@@ -2,17 +2,16 @@
 name: research/models_computation/macro_step_cone_l137
 desc: |
   Approaches around L137's emptiness of the keyed affine macro-step
-  certificate cone for De Mol's D and the 3n-1 rig D' across the modulus
-  grid. The live question is the j%16 pair, decided by theorem rather
-  than an author-pipeline Farkas dual: independent verifying duals exist
-  in this tree, and recounting the grid as 32 certificate-backed cells
-  would amend the statement of record. Also kept: the grid-count
-  honesty door, whose inventory check enforces the count, and the
-  walled attack brief against the cone.
+  certificate cone for De Mol's D and 3n-1 rig D' across the modulus grid.
+  Live question: the j%16 pair, decided by theorem rather than an
+  author-pipeline Farkas dual; independent verifying duals live in-tree,
+  and recounting the grid as 32 certificate-backed cells would amend the
+  statement of record. Keeps grid-count honesty door and walled attack
+  brief against the cone.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T21:16:40Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/macro_step_cone_l137

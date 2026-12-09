@@ -2,18 +2,17 @@
 name: alpoge_2026_diophantine_statements/serre_uniformity_question
 title: "serre_uniformity_question: explicit Serre uniformity for mod-p Galois images of non-CM elliptic curves, a provisional premise"
 desc: |
-  A provisional statements-only premise from Alpöge's statements_only.tar.gz
-  (SerreUniformityQuestion.lean, 113 lines, theorem statement : Statement :=
-  sorry; proofs unreleased). States four explicit uniformity bounds for the
-  mod-p Galois representation of non-CM elliptic curves over number fields F:
-  SL_2(F_p) containment (and GL_2(F_p) surjectivity when p does not divide D_F)
-  above 2^(2^(2^20)) * d^4, a doubly-exponential-in-d^2 strong uniformity
+  Provisional statements-only premise from Alpöge's archive
+  (SerreUniformityQuestion.lean, 113 lines; sorry, proofs unreleased). States
+  four explicit mod-p Galois uniformity bounds for non-CM elliptic curves over
+  number fields F: SL_2(F_p) containment (GL_2(F_p) surjectivity when p does
+  not divide D_F) above 2^(2^(2^20)) * d^4, a doubly-exponential-in-d^2 strong
   bound, a discriminant-dependent bound, and GL_2(F_p) surjectivity over Q for
-  all primes p > 2^(2^161).
+  p > 2^(2^161).
 tags: []
 sources: []
 created: 2026-12-08T04:18:14Z
-updated: 2026-12-08T04:18:14Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # serre_uniformity_question: explicit Serre uniformity for mod-p Galois images of non-CM elliptic curves, a provisional premise

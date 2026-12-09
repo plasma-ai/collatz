@@ -4,7 +4,7 @@ desc: A regular three-source archimedean frame leaves an integral dual separatio
 tags: []
 sources: []
 created: 2026-10-28T13:00:00Z
-updated: 2026-10-28T13:00:00Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/proportional_gap/archimedean_source_modes
@@ -174,7 +174,7 @@ W_delta=2^(X_delta-Xmin). Both B source components must remain. The
 residual bound controls local index, not the ordinary coefficients
 of an inverse basis or the proximity of this arithmetic lattice to the
 two-tail-mode space. No such coefficient or separation estimate is proved
-here. This is the Q55-strength supplier, not a referee-confirmed keystone.
+here. This is the Q55-strength supplier, not an independently confirmed keystone.
 
 The regular-frame first test supports this continuation. Its analytic
 part is explicit; the arithmetic separation estimate remains open.

@@ -11,7 +11,7 @@ tags: []
 sources: []
 license: unstated
 created: 2026-12-08T04:01:52Z
-updated: 2026-12-08T06:51:44Z
+updated: 2026-12-09T05:59:26Z
 ---
 
 # Alpöge: Forty-one Lean 4 statements in Diophantine geometry and analytic number theory
@@ -97,14 +97,13 @@ with height-bounded basepoints (CosetListWith, <= ack 18), and
 single-exponential coset-defining degree bounds (g + 2)^(2(g + 2)^2) for abelian
 and semi-abelian varieties (including tori G_m^d).
 
-[[alpoge_2026_diophantine_statements/effective_mordell|effective_mordell]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(EffectiveMordell.lean, 123 lines, theorem statement : Statement := sorry;
-proofs unreleased). States the Effective Mordell Conjecture for arbitrary
-(possibly singular) geometrically irreducible affine plane curves G(X, Y) = 0
-of geometric genus >= 2 over number fields K of degree d, with explicit
-coordinate height bound (15 delta d)^(2*10^9 d)(1 + H + log |Delta_K|) +
-(15 delta d)^(4*10^16 d), together with equivalence of valuation-theoretic
-and scheme-theoretic genus.
+[[alpoge_2026_diophantine_statements/effective_mordell|effective_mordell]]: Provisional statements-only premise from Alpöge's statements_only.tar.gz
+(EffectiveMordell.lean, 123 lines; sorry, proofs unreleased). States
+Effective Mordell for arbitrary (possibly singular) geometrically
+irreducible affine plane curves G(X, Y) = 0 of geometric genus >= 2 over
+degree-d number fields K, with coordinate height bound (15 delta d)^(2*10^9
+d)(1 + H + log |Delta_K|) + (15 delta d)^(4*10^16 d), plus valuation- and
+scheme-theoretic genus equivalence.
 
 [[alpoge_2026_diophantine_statements/effective_mordell_sharp|effective_mordell_sharp]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
 (EffectiveMordellSharp.lean, 126 lines, theorem statement : Statement :=
@@ -176,12 +175,11 @@ g/2 + 1/(n+1) and additive constant ack(28, g + n + d + 5), together with
 Néron-model stability, semiabelian stability, SlopeSharp, and
 AllVarietiesOccurInFamilies.
 
-[[alpoge_2026_diophantine_statements/lang_silverman_conjecture|lang_silverman_conjecture]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(LangSilvermanConjecture.lean, 381 lines, theorem statement : Statement :=
-sorry; proofs unreleased). States the uniform higher-dimensional
-Lang-Silverman Height Lower Bound Conjecture, unstable ground-field Néron
-height and regulator bounds (OverGround), and uniform non-torsion height gap
-and lattice-point count (HeightGap), with polynomial-in-degree constant
+[[alpoge_2026_diophantine_statements/lang_silverman_conjecture|lang_silverman_conjecture]]: Provisional statements-only premise from Alpöge's statements_only.tar.gz
+(LangSilvermanConjecture.lean, 381 lines; sorry, proofs unreleased). States
+the uniform higher-dimensional Lang-Silverman Height Lower Bound Conjecture,
+unstable ground-field Néron height and regulator bounds (OverGround), and
+uniform non-torsion height gap and lattice-point count (HeightGap), with
 B(g, d) = (2 d)^(ack(32, g)) uniform over all ample projective embeddings.
 
 [[alpoge_2026_diophantine_statements/mordell_plane_curves|mordell_plane_curves]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
@@ -197,23 +195,21 @@ theorems: O(N / sqrt(log N)) value density for polynomials bounded below on
 Z^2, degree-2 rigidity for bijections from any real lattice sector onto N,
 and rational-slope rigidity for sector packings y <= alpha x.
 
-[[alpoge_2026_diophantine_statements/serre_uniformity_question|serre_uniformity_question]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(SerreUniformityQuestion.lean, 113 lines, theorem statement : Statement :=
-sorry; proofs unreleased). States four explicit uniformity bounds for the
-mod-p Galois representation of non-CM elliptic curves over number fields F:
-SL_2(F_p) containment (and GL_2(F_p) surjectivity when p does not divide D_F)
-above 2^(2^(2^20)) * d^4, a doubly-exponential-in-d^2 strong uniformity
+[[alpoge_2026_diophantine_statements/serre_uniformity_question|serre_uniformity_question]]: Provisional statements-only premise from Alpöge's archive
+(SerreUniformityQuestion.lean, 113 lines; sorry, proofs unreleased). States
+four explicit mod-p Galois uniformity bounds for non-CM elliptic curves over
+number fields F: SL_2(F_p) containment (GL_2(F_p) surjectivity when p does
+not divide D_F) above 2^(2^(2^20)) * d^4, a doubly-exponential-in-d^2 strong
 bound, a discriminant-dependent bound, and GL_2(F_p) surjectivity over Q for
-all primes p > 2^(2^161).
+p > 2^(2^161).
 
-[[alpoge_2026_diophantine_statements/shafarevich_varieties|shafarevich_varieties]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(ShafarevichVarieties.lean, 245 lines, theorem statement : Statement :=
-sorry; proofs unreleased). States effective Shafarevich height and count
-bounds for smooth projective hypersurfaces of degree d >= 3
-(Javanpeykar-Loughran) and higher-dimensional projective varieties of general type
-(birational finiteness, plus isomorphism finiteness for canonically polarized
-varieties and minimal surfaces of general type), with existential computable
-exponent G.
+[[alpoge_2026_diophantine_statements/shafarevich_varieties|shafarevich_varieties]]: Provisional statements-only premise from Alpöge's statements_only.tar.gz
+(ShafarevichVarieties.lean, 245 lines; sorry, proofs unreleased). States
+effective Shafarevich height and count bounds for smooth projective
+hypersurfaces of degree d >= 3 (Javanpeykar-Loughran) and higher-dimensional
+projective varieties of general type (birational finiteness; isomorphism
+finiteness for canonically polarized varieties and minimal surfaces of
+general type), with computable G.
 
 [[alpoge_2026_diophantine_statements/sharp_mordell_conjecture|sharp_mordell_conjecture]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
 (SharpMordellConjecture.lean, 787 lines, theorem statement : Statement :=
@@ -223,14 +219,13 @@ with sharp leading slope 1 + eps and explicit Ackermann constants ack(16,
 s + 5) (genus 0, including sharp ABC over number fields via LineHeightWith 3)
 and ack(19, s + 5) (genus >= 1).
 
-[[alpoge_2026_diophantine_statements/skolem_positivity|skolem_positivity]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(SkolemPositivity.lean, 215 lines, theorem statement : Statement := sorry;
-proofs unreleased). States 10 results on integer linear recurrence sequences:
-class-form existence and multiplicity bound modulo skolemPeriod(k), an
-effective sign-dominance threshold for all integer LRS, decidability of
-positivity and ultimate positivity for all simple LRS (arbitrary order), all
-simple-dominant LRS, all order-<=5 LRS, and all tame LRS outside the exact
-Ouaknine-Worrell critical class (dominantCount = 6 and IsCriticalClass 7).
+[[alpoge_2026_diophantine_statements/skolem_positivity|skolem_positivity]]: Provisional statements-only premise from Alpöge's archive
+(SkolemPositivity.lean, 215 lines; sorry, proofs unreleased). States 10
+integer LRS results: class-form existence and multiplicity mod
+skolemPeriod(k), an effective sign-dominance threshold for all integer LRS,
+and decidability of (ultimate) positivity for simple, simple-dominant,
+order-<=5, and tame LRS outside the Ouaknine-Worrell critical class
+(dominantCount = 6, IsCriticalClass 7).
 
 [[alpoge_2026_diophantine_statements/skolem_problem|skolem_problem]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
 (SkolemProblem.lean, 183 lines, theorem statement : Statement := sorry;
@@ -271,13 +266,12 @@ every number field F and every smooth proper geometrically integral curve C/F
 of genus g >= 2, |C(F)| in N_infty is bounded by degreeBound(g + [F:Q]),
 where degreeBound = jump^[16] (fun b => ack (4*b + 21) (b + 5)).
 
-[[alpoge_2026_diophantine_statements/uniform_mordell_count_sharp|uniform_mordell_count_sharp]]: A provisional statements-only premise from Alpöge's statements_only.tar.gz
-(UniformMordellCountSharp.lean, 118 lines, theorem statement : Statement :=
-sorry; proofs unreleased). States both Sharp Uniform Mordell (|C(F)| <=
-ack(11, g + [F:Q] + 5) for every smooth curve C/F of genus g >= 2) and
-Effective Strong Uniformity / Caporaso-Harris-Mazur (if |C(F)| > ack(18,
-g + 5), then C admits an explicit bivariate model of bidegree <= ack(18,
-g + 5) and height <= ack(18, g + [F:Q] + 5) * (1 + log |Delta_F|)).
+[[alpoge_2026_diophantine_statements/uniform_mordell_count_sharp|uniform_mordell_count_sharp]]: Provisional statements-only premise from Alpöge's statements_only.tar.gz
+(UniformMordellCountSharp.lean, 118 lines; sorry, proofs unreleased). States
+Sharp Uniform Mordell (|C(F)| <= ack(11, g + [F:Q] + 5) for smooth genus g
+>= 2 curves C/F) and Effective Strong Uniformity / Caporaso-Harris-Mazur
+(|C(F)| > ack(18, g + 5) yields a bivariate model of bidegree <= ack(18, g +
+5) and height <= ack(18, g + [F:Q] + 5) * (1 + log |Delta_F|)).
 
 [[alpoge_2026_diophantine_statements/vojta_conjecture|vojta_conjecture]]: Provisional statements-only premise from Levent Alpöge's statements_only
 archive (VojtaConjecture.lean). Effective 1-truncated Vojta conjecture for

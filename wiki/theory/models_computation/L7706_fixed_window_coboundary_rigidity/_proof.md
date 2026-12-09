@@ -5,7 +5,7 @@ desc: "Literal integer cylinders force zero cycle sums, and a finite Fourier cal
 tags: []
 sources: []
 created: 2026-10-27T12:10:11Z
-updated: 2026-10-27T12:10:11Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # Proof of fixed-window coboundary rigidity
@@ -177,7 +177,7 @@ For arbitrarily large a choose j=floor(a*log_2(3)); then j>=a and
     a -> infinity,  j-a -> infinity.
 
 Choose any parity word with length j and a odd symbols. Its unique
-residue r in [0,2^j) has the literal affine formula
+residue r in [0,2^j) (by the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only) has the literal affine formula
 
     T^j(2^j*s+r) = 3^a*s+c, 0<=c<3^a.
 

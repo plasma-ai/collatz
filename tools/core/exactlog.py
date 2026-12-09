@@ -1,11 +1,11 @@
 """Functions for exact logarithm comparisons.
 
-The corpus invariant is exact arithmetic -- no floats anywhere -- and
-the quantity that keeps appearing in drift and cycle bounds is
-``log2(3)``. Both entry points here decide with integers only: the
-sign of ``a + b*log2(3)`` reduces to an integer power comparison, and
-``log2`` enclosures come from directed-rounding repeated squaring with
-a guard-bit escalation ladder.
+The package's mathematical primitives use exact integer and rational
+arithmetic, and the quantity that keeps appearing in drift and cycle
+bounds is ``log2(3)``. Both entry points here decide with integers only:
+the sign of ``a + b*log2(3)`` reduces to an integer power comparison,
+and ``log2`` enclosures come from directed-rounding repeated squaring
+with a guard-bit escalation ladder.
 """
 
 from __future__ import annotations

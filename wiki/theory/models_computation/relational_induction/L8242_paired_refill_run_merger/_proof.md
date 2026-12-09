@@ -2,7 +2,7 @@
 name: theory/models_computation/relational_induction/L8242_paired_refill_run_merger/_proof
 desc: "An exact seven-state word certificate preserves an original smaller head through arbitrary finite compound refill runs."
 created: 2026-10-28T01:11:29Z
-updated: 2026-10-28T01:11:29Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/models_computation/relational_induction/L8242_paired_refill_run_merger/_proof
@@ -13,7 +13,7 @@ All words act from left to right under E(x)=x/2 and O(x)=(3x+1)/2,
 using E only at even integers and O only at odd integers. If a word W has
 length d, k odd letters and carry c, its affine map is (3^k x+c)/2^d.
 There is one native input class modulo 2^d, obtained by successive parity
-conditions. A congruence below always refers to this whole native class.
+conditions. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) A congruence below always refers to this whole native class.
 
 Put
 

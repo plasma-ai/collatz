@@ -4,7 +4,7 @@ desc: "Proof of L9004."
 tags: []
 sources: []
 created: 2026-10-28T07:13:00Z
-updated: 2026-10-28T07:56:22Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L9004_primitive_predecessor_cylinder_mass/_proof
@@ -22,7 +22,7 @@ For a positive endpoint in this cylinder the reversed word has an
 integer predecessor. Reversal also preserves positivity: an admitted
 odd inverse (2z-1)/3 at a positive endpoint has z>=2, and even
 inversion doubles a positive integer. Literal parity follows from
-integer inversion, or the parity-word residue bijection.
+integer inversion, or the parity-word residue bijection. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 If such an endpoint z is an infinite coefficient survivor, its smaller
 positive predecessor is also a survivor: the live word pays every

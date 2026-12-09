@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-28T02:10:00Z
-updated: 2026-10-28T02:14:39Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # berthe_et_al_2015_acyclic_connected_tree_sets
@@ -28,8 +28,8 @@ The inspected copy is [arXiv:1308.4260v6](https://arxiv.org/pdf/1308.4260v6),
 posted 21 February 2015, with 32 internally numbered pages. Locations
 refer to that copy, without an assumed journal-page offset.
 
-Read status: **claims checked**, for Example3.2 on page12 and
-Theorems4.5 and4.7 on page20; Section4.2 supplies the proof pointer.
+Read status: **claims checked**, for Example 3.2 on page 12 and
+Theorems 4.5 and 4.7 on page 20; Section 4.2 supplies the proof pointer.
 No independent proof verification is recorded. The
 [[berthe_et_al_2015_acyclic_connected_tree_sets/theorem_4_7|return-word extraction]]
 supplies the published input to

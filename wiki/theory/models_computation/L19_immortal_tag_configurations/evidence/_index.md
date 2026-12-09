@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L19_immortal_tag_configurations/evidence
@@ -22,4 +22,4 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Run `python3 main.py` (or `--quick`); exit 0 = green.
+Deterministic exact string and integer checks of L19: both periodic traces and on-cycle length sets, R-avoidance and the 35/9 two-pattern split, first-hit pure-a grounding, exhaustive census with tripwires (length <= 11 full, <= 9 quick), and mutation controls. From the repository root, run `uv run --no-sync python wiki/theory/models_computation/L19_immortal_tag_configurations/evidence/main.py` (or `--quick`); exit 0 = green.

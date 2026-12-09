@@ -4,7 +4,7 @@ desc: Fully charged finite lattice, macroscopic-edge and joint-center tests reta
 tags: []
 sources: []
 created: 2026-10-28T11:10:47Z
-updated: 2026-10-28T11:10:47Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/adaptive_carry/joint_clock_loss/two_place/endpoint_directions/finite_tests
@@ -108,8 +108,8 @@ figures are therefore **not** evidence of an asymptotic obstruction to
 continued-fraction centers; the changing source itself pays the clock.
 The source-independent lower bounds can be well below one.
 
-That weakness of the test was repaired rather than declared a failure
-of the method. `fixed_source_macro.py` extends prefixes of the retained
+To avoid that test artifact, `fixed_source_macro.py` extends prefixes of
+the retained
 generalized source-one path by a searched edge obeying the strict floor,
 odd/unit tests and the same envelope constant 20. It then tests
 continued-fraction centers from the new future prefix. The original

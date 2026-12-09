@@ -4,7 +4,7 @@ desc: Uniform paid volumes and complete-plateau contacts isolate short-class pri
 tags: []
 sources: []
 created: 2026-10-28T01:30:00Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/short_coset_transfer/paid_class_geometry
@@ -314,4 +314,4 @@ All genuinely short forms on the constant-bank controls remain captured,
 even when the full family has gcd one. Delta(s)=9(s-7)/4096 is unchanged.
 Replacing the denominator multiplier by five makes both displayed
 sufficient volume surpluses negative. No claim of a whole-pillar proof,
-independent verification or referee-confirmed weaker keystone is made.
+independent verification or independently confirmed weaker keystone is made.

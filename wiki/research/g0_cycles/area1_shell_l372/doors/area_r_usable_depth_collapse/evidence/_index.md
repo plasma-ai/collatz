@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence
@@ -47,7 +47,7 @@ deterministic, exit 0 iff all checks pass.
 
 ***
 
-Run: `python3 main.py` (~2 min), `python3 r3_direct_j7.py` (~10 min),
+Run: `uv run --no-sync python wiki/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/main.py` (~2 min), `python3 r3_direct_j7.py` (~10 min),
 `python3 r4_wall_test.py` (~5 min), and
 `python3 depth_free/main.py --quick` (~5 min). Exit 0 on each is the
 pass condition; committed transcripts carry zero evidentiary weight.

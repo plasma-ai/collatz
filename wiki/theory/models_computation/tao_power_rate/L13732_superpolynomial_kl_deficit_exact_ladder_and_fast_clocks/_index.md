@@ -1,15 +1,13 @@
 ---
 name: theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks
 desc: |
-  Superpolynomial Krasikov-Lagarias deficit 1 - gamma_k << k^(-1) exp(-b (ln k)^2)
-  (b < 1/(4 ln K_*)) vs zero-import collective lower bound
-  k^(-7/2) e^(-I(sigma) k)/ln k (e^(-I(sigma)) = 0.946504576832...) and
-  exact stationary overlap identity, zero-float exact-integer KL ladder
-  k = 19, 21, 22 (0.909437631 < gamma_19 < 0.909437632,
-  0.92032 < gamma_21 < 0.92033, gamma_22 > 0.92465), all 5 uniform fast
-  clocks (0.79701..0.89468 zero-import; 0.90851..0.95878 via Vandehey-free
-  entropy route s08/s14.1-s14.3) plus clock-2 < 4/5 impossibility and
-  finite-level pressure obstruction f <= gamma_L.
+  Superpolynomial KL deficit 1 - gamma_k << k^(-1) exp(-b(ln k)^2) (b < 1/(4
+  ln K_*)) vs zero-import floor k^(-7/2) e^(-I(sigma) k)/ln k (e^(-I(sigma)) =
+  0.946504576832...) and stationary overlap identity; exact KL ladder k = 19,
+  21, 22 (gamma_19 in (0.909437631, 0.909437632), gamma_21 in (0.92032,
+  0.92033), gamma_22 > 0.92465); all 5 fast clocks (0.79701..0.89468
+  zero-import; 0.90851..0.95878 Vandehey-free entropy route); clock-2 < 4/5
+  impossibility; f <= gamma_L.
 tags: []
 sources: []
 id: L13732
@@ -74,7 +72,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T08:21:24Z
 ---
 
 # theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks
@@ -225,10 +223,63 @@ clocks (Clause (c)).
 ## Standing
 
 Proved, tier 0 (author-recorded). Clauses (a2), (b), (c1), and (c3) are
-**100% zero-import**; Clause (a1) uses only the Vandehey-free entropy-route
-sections `s02`, `s04`, `s07`, and Clause (c2) uses only `s02`, `s04`, `s07`,
-`s08`, and `s14.1`–`s14.3` (**zero Subspace Theorem, zero `s14.4`, zero
-`L13548`/`L13549`, zero Alpöge premises**).
+presented as zero-import; Clause (a1) uses the Vandehey-free entropy-route
+sections `s02`, `s04`, `s07`, and Clause (c2) uses `s02`, `s04`, `s07`,
+`s08`, and `s14.1`–`s14.3` (zero Subspace Theorem, zero `s14.4`, zero
+`L13548`/`L13549`, zero Alpöge premises).
+
+**Independent blind review (2026-12-09): `proof defective; statement unresolved`.**
+A fresh-context independent reviewer (`Gemini 4 Neon (XHigh)`), charged to
+refute the claim, did not disprove the top-level conclusions (not
+**refuted-as-stated**; core numerical constants, operator indexings, KL19 and
+band `71/26` C spot-replays, Doeblin mixing, and the quinary separation bound
+survived attack) but returned verdict **proof defective; statement unresolved**
+(not **refutation-failed**), leaving the claim at tier 0 with ten concrete open
+defects (`F1`–`F10`):
+
+- **F1 (`(a1)` Step 3 subsolution slip):** `_proof.md` asserts
+  $u = \sum_{i < p + t} K_\theta^i w$ is a subsolution of $F_\theta$, which
+  fails on forced rows $x \equiv 5 \pmod 9$ (explicit $k = 3$ witness gives
+  $(F_\theta u)[1] - u[1] = -19/2 < 0$; repairable by setting $v = K_\theta u$,
+  with irreducibility and $w \not\equiv 0$ proved explicitly).
+- **F2 (`(a2)` overlap prefactor):** `_proof.md` writes $3/2^{u - 1}$ instead
+  of $2/2^{u - 1}$ in $f_{k + 1}((1 + 3z) 2^{-u})$ (refuted for $k = 1, 2, 3$).
+- **F3 (`(c3)` KL inequality strictness):** `_proof.md` claims strict
+  inequality off uniformity for
+  $D(q \| U) \ge \frac{4\ln 2}{3}\cdot\frac{3\sum_{i=0}^2 q_i^2 - 1}{2}$,
+  which holds with exact equality at $q = (2/3, 1/6, 1/6)$.
+- **F4 (`(c3)` typical-target high-clock gap):** omits the biased geometric gap
+  law and $J_h = O(h^{-3/2})$ induction, omits verification of the unshortened
+  ordinary $[1, X]$ box constraint, and leaps from $L^1$ lifting error
+  $O((\ln\ln R)^{-1/4})$ to relative natural density (Haar measure) without a
+  lower-tail bound on $\rho_m^{(p)}$ (Markov against $\min \rho_m^{(p)} \ge c_p^m$
+  diverges).
+- **F5 (`(c2)` routing and leaf fertility):** routes $b \to t_0 \in y \bmod 3^q$
+  only once at the root rather than re-routing arbitrary internal tree nodes,
+  and never filters infertile terminal leaves $3 \mid x_m$ from `s14.3` Eq. (83).
+- **F6–F7 (`(a2)` and `(c1)` unproved quantitative bridges):** omits load-bearing
+  derivations in `(a2)`'s collective ballot-bridge (definition and bound for
+  $G_n$ with $K = 2^{17}$, $264 K^2$ expectation bound, explicit lower bound
+  closing $\gg k^{-3/2}$ minus $k^{-3/2}/720$, explicit exclusion formula,
+  $s > 8k$ tail, and suffix stopping) and in `(c1)`'s four bridges (low-clock
+  martingale and uniform bound $|t_*(x)| \le T_{\max}$, clock-2 `< 4/5` target
+  averaging, band `71/26` explicit constant $2^{-63}$, and high-clock
+  payoff-tracking tree).
+- **F8 (undeclared and misattributed dependencies):** `depends_on: []` omits
+  consumed non-tier-1 `entropy_route` sections (`s02`, `s04`, `s07`, `s08`,
+  `s14.1`–`s14.3`) and their transitive dependencies (`s03`, `s05`, `s06`, and
+  external certification executables); `(a1)` Step 2 misattributes `s04`/`s08`
+  results to `s07`.
+- **F9 (evidence default skip and unlisted digests):** default
+  `evidence/main.py` exits green without compiling or running `KL_C_SOURCE`
+  (`KL19/21/22`), `PRESSURE_C_SOURCE`, `_verify_pressure_gates`, or
+  `BAND_C_SOURCE` (checking five hardcoded band integers), hardcodes `12`
+  threads in replay mode, and embeds four SHA-256 digests unlisted in
+  `docs/verification.md`.
+- **F10 (omitted definitions and minor slips):** omits inline definitions of
+  $F_\theta$, $\gamma_k$, $\delta_k$, level-$L$ pressure certificate class, and
+  $\Delta\rho_k^{(5)}$; omits $k \ge 2$ in `(a2)`; and writes equality instead
+  of $v(x) \le 2^{-f} v(2x)$ in `(c3)`'s forced-row elimination.
 
 ## How to verify
 
@@ -243,7 +294,14 @@ uv run --no-sync python -O \
 
 ## Roadmap
 
-- [ ] Independent adversarial verification for tier-1 promotion.
+- [ ] Repair findings `F1`–`F10` from the 2026-12-09 blind review (fix false
+  steps `F1`–`F3`; supply complete proofs for the unbridged arguments `F4`–`F7`;
+  declare all consumed `entropy_route` and transitive dependencies `F8`; make
+  default `evidence/main.py` cover or honestly fence its C/gate replays and
+  resolve the four unlisted SHA-256 digests `F9`; add the missing formal
+  definitions and $k \ge 2$ qualifier `F10`), then commission a fresh blind
+  whole-statement refutation review and independent grade under
+  `docs/verification.md` for tier-1 promotion.
 - [ ] Establish a positive lower bound $T_k \ge c\ln k / k$ or $c k^{\beta - 1}$
   in Clause (a2)'s overlap identity to push $1 - \gamma_k$ to
   stretched-exponential decay.

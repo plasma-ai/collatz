@@ -2,22 +2,17 @@
 name: theory/g1_tower/L13487_bounded_spread_plateau_exclusion/evidence/verify/refutation_review/report
 title: "Refutation review of L13487: bounded-spread plateau exclusion"
 desc: |
-  Refutation-charge whole-claim review of L13487 (exclusion of plateaus
-  of bounded spread), examined 2026-11-29 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: a line-by-line
-  re-derivation from L13486's statement field, with each use of it
-  checked against its clause; every number of the Statement section
-  recomputed by rational enclosures and thresholds built from the
-  definitions; an exhaustive search for a counterexample over all plateau
-  words below a proved height cap, complete at depths 7 to 13; and the
-  claim read against six research pages. Findings: one observation on
-  heights above the table's, one loose sentence and one overstated
-  coverage sentence, none in the statement field or a step of the proof.
-  Verdict: refutation-failed.
+  Refutation-charge whole-claim review of L13487 (bounded-spread plateau
+  exclusion), examined 2026-11-29 by a fresh-context non-author reviewer.
+  Attacks: line-by-line re-derivation from L13486, rational-enclosure
+  recomputation of Statement numbers, exhaustive counterexample search below a
+  proved height cap (depths 7-13), and comparison with six research pages.
+  Findings: one height-above-table note and two prose issues, none in
+  statement or proof. Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:17:13Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of L13487: bounded-spread plateau exclusion

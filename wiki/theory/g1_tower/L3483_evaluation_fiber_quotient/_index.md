@@ -29,7 +29,7 @@ tier: 0
 lean: Collatz.L3483.claim
 depends_on: []
 created: 2026-10-26T00:00:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # Primitive cone bounds and the shared evaluation fiber
@@ -67,3 +67,10 @@ They use elementary integer lattice and quotient arguments, with no imported
 value theorem. The linked executable checks cover the stated finite image
 and fiber experiments; they do not independently review the proof or prove
 an asymptotic H1 estimate.
+
+## Roadmap
+
+The stated odd-saturation, evaluation-fiber, and fixed-direction ceiling propositions are closed at author standing (tier 0), with `Collatz.L3483.claim` landed in the Lean corpus.
+
+- [ ] Independent adversarial verification (tier 1) or whole-statement fidelity audit with a non-author clean Lean gate (tier 2).
+- [ ] Supply the cofinal primitive H1 estimate needed for [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] in [[research/spine_potential/g1_tower_kill_l527/nonlinear_values/evaluation_fibers/_index|the evaluation-fibers sketch]].

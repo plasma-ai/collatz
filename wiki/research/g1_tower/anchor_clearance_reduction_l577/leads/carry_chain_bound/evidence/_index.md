@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T06:00:00Z
-updated: 2026-10-07T22:29:36Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/g1_tower/anchor_clearance_reduction_l577/leads/carry_chain_bound/evidence
@@ -22,7 +22,7 @@ updated: 2026-10-07T22:29:36Z
 
 ***
 
-`main.py` (`python3 main.py`, under ten seconds) runs
+`main.py` (`uv run --no-sync python wiki/research/g1_tower/anchor_clearance_reduction_l577/leads/carry_chain_bound/evidence/main.py`, under ten seconds) runs
 `carry_chain_audit.py` at its default, all odd seeds `≤ 100,000`. The
 audit shares no code with the area's other probes; every verdict is an
 exact integer comparison (`2^a` against `3^b·(x+1)^3` forms — no floats

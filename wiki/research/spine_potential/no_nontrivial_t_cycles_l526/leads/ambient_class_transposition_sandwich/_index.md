@@ -18,7 +18,7 @@ sources:
 research_state: candidate
 review_status: unreviewed
 created: 2026-07-27T00:00:00Z
-updated: 2026-11-05T19:33:26Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich
@@ -214,8 +214,8 @@ The release's manuscript on Hilbert's tenth
 problem over Q, not held here, claims that rational solvability has the
 Turing degree of the halting problem through a Turing reduction from
 integer solvability and states that its argument does not establish
-many-one completeness (its Section 7, read in the release on
-2026-10-06), so it supplies no undecidable source problem for 21.74
+many-one completeness (its Section 7 in the release), so it supplies no
+undecidable source problem for 21.74
 beyond the halting problem itself; L977 takes its source problems from
 Kari-Ollinger's reversible counter machines instead.
 

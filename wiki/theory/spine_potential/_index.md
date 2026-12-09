@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T06:02:12Z
 ---
 
 # theory/spine_potential
@@ -293,14 +293,12 @@ h bits has upper exponent at least max((21/32)(1 - tau),
 1 - 25 tau/11): 21/64 at the half floor. With no hypothesis the
 exponent is at most 1 - I tau. The gap between the two is open.
 
-[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530_no_long_core_above_half_floor/]]: Open: no odd y has a core of at least 16 b(y) odd terms, with
-16 G <= 7 j, whose terms all stay above half the bit length of y. By
-L13529 this gives the slope 16/7 of L13523, hence L527; an exponent
-below 21/64 for the number of such y of h bits is already enough. The
-exponent proved is 0.96446, below the 0.96664 that separate fourth
-moments of chunks cannot pass; one block of free parities cannot give
-less than about 0.95, and the model of independent parities predicts
-no such y at large size. No such y exists below 2^40.
+[[theory/spine_potential/L13530_no_long_core_above_half_floor/_index|L13530_no_long_core_above_half_floor/]]: Open: no odd y has a core of >= 16 b(y) odd terms (16 G <= 7 j) all staying
+above half the bit length of y. By L13529 this yields L13523 slope 16/7 and
+L527 (exponent < 21/64 on h-bit counts already suffices). Proved exponent is
+0.96446, beating the 0.96664 barrier of separate chunk fourth moments; one
+free-parity block cannot pass ~0.95, while independent parities predict no
+large y. None exists below 2^40.
 
 [[theory/spine_potential/L13531_two_parity_windows_half_floor/_index|L13531_two_parity_windows_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
 their bit length number O(H^3 2^(0.97518 H)) by an elementary
@@ -318,15 +316,13 @@ window starts at the bit length and needs no separation, and the
 chunks are trimmed by their largest suffix drift. The constant is not
 effective.
 
-[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533_joint_projection_half_floor/]]: The odd starts of H bits whose first 16H odd terms stay above half
-their bit length number O(H^c 2^(0.9654 H)). Several pieces of a
-parity word are separated at once and charged together through
-projections, each piece by a moment of its pairs of the order with
-which it is projected; the result is an estimate, on every set of
-2^h consecutive integers, for the starts with many odd terms among
-the first L h, and for the sums of z to that number. At the tilt 8/5
-it bounds the sum on every such set at the horizons 133/100 and
-181/100. The constants are not effective.
+[[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533_joint_projection_half_floor/]]: Odd H-bit starts whose first 16H odd terms stay above half their bit length
+number O(H^c 2^(0.9654 H)). Separating several parity-word pieces
+simultaneously and charging them jointly through projections (each piece via
+a moment of matching order) yields uniform bounds over every 2^h consecutive
+integers for starts with many odd terms in L h steps and for exponential
+sums in z; at tilt 8/5 this bounds horizons 133/100 and 181/100. Constants
+are ineffective.
 
 [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537_guarded_count_horizon_171/]]: The odd starts of H bits whose first 16H odd terms stay above half
 their bit length number at most C H^3 2^(0.96446 H). This lowers the
@@ -419,14 +415,13 @@ floor at entrance C = 2 and first super-logarithmic all-orbit gap
 count breaking the Theta(log_2 t) barrier, and establishes sharp
 scaling obstructions against L13534, trivariate (MG_2), and (G2).
 
-[[theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_index|L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/]]: Conditional on provisional Alpoge statements L13675, L13676, and
-L13671, constructs an explicit MixedShimura.Datum realizing G_m^d(C),
-proves uniform word-length-independent bounds <= ack(26, d + 6) on
-algebraic seeds along post-gap Collatz curves C'_d admitting any two
-multiplicative relations modulo <mu_infty, 2, 3> with arbitrary wild
-primes p >= 5 (plus a 4-step L13676 height/degree bridge), and proves
-the L13671 k = 2 Kummer lift over arbitrary Q(t) alongside the sharp
-k >= 3 affine-line wall.
+[[theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_index|L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/]]: Conditional on provisional Alpoge statements L13675, L13676, L13671:
+constructs an explicit MixedShimura.Datum realizing G_m^d(C); proves uniform
+word-length-independent bounds <= ack(26, d+6) on algebraic seeds along
+post-gap Collatz curves C'_d admitting any two multiplicative relations mod
+<mu_infty, 2, 3> with arbitrary wild primes p >= 5 (plus a 4-step L13676
+height/degree bridge); and proves the L13671 k = 2 Kummer lift over Q(t)
+alongside the sharp k >= 3 affine-line wall.
 
 [[theory/spine_potential/L13695_perfect_power_collatz_transitions_and_four_term/_index|L13695_perfect_power_collatz_transitions_and_four_term/]]: Sharp classification of perfect N-th power odd-run-to-valley and 2-run
 mantissa Collatz transitions across all N >= 2 via L13656, L13649, L13637,
@@ -434,65 +429,53 @@ and L13665: N = 2 infinite Pell family, elementary L13649 for N = 3 and
 N >= 4, and uniform-in-(d_0, G_0, d_1, u, v, N) L13656 ceilings for N >= 7,
 N != 8.
 
-[[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_index|L13696_effective_l13524_polylog_floor_and_l12950_constants/]]: Conditional on provisional Alpoge statement L13653, slashes the L13524(d)
-polylogarithmic floor exponent c_A by more than 35.9% to
-(A + 2) / eta_nu = 12.793541...(A + 2) with zero +1 additive bit loss and
-a 100% effective constant, derives a > 2.80x sharper Stieltjes reciprocal
-tail and explicit N^(13/12) threshold for L13632, gives orbit-independent
-explicit constants for L12950 (both unconditional and conditional),
-parameterizes L13495 by its H1-modulus c_r, and completes a 15-card
-effective-upgrade sweep audit.
+[[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_index|L13696_effective_l13524_polylog_floor_and_l12950_constants/]]: Conditional on provisional Alpoge statement L13653: reduces L13524(d)'s
+polylog floor exponent c_A by > 35.9% to (A+2)/eta_nu = 12.793541...(A+2)
+with zero +1 bit loss and effective constant; gives a > 2.80x sharper
+Stieltjes tail and explicit N^(13/12) threshold for L13632; supplies
+orbit-independent explicit constants for L12950 (unconditional and
+conditional); parameterizes L13495 by H1-modulus c_r; and completes a
+15-card effective-upgrade audit.
 
-[[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/]]: Conditional on provisional Alpoge statement L13653, absorbs (P_0, q) into
-a single linear form L_sum at fixed n = 1 to prove effective bounded-gap
-and bounded-even-step (RF_(c_0)) for every positive rational x_0 = a_0 / q
-with arbitrary odd denominator q (no (V2) hypothesis, no denominator cap),
-the first non-(V2) all-rational growing gap floor
-(1/7) * log_2 log_2 R / log_2 log_2 log_2 R, an optimal linear-in-log_2 P_0
-non-(V2) rational cycle period ceiling, and a critical-density dichotomy
-upgrading L13582(1).
+[[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/]]: Conditional on provisional Alpoge statement L13653: absorbs (P_0, q) into
+one linear form L_sum at n = 1 to prove effective bounded-gap and
+bounded-even-step (RF_(c_0)) for every positive rational x_0 = a_0/q with
+arbitrary odd q (no (V2), no denominator cap), the first non-(V2)
+all-rational growing gap floor (1/7)*log_2 log_2 R / log_2 log_2 log_2 R, an
+optimal linear-in-log_2 P_0 non-(V2) rational cycle period ceiling, and a
+critical-density dichotomy upgrading L13582(1).
 
-[[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/]]: Conditional on provisional Alpoge statements L13668, L13669, L13637,
-L13653, L13644, L13663, L13670, L13660, and L13659, constructs globally
-minimal everywhere-semistable Collatz Frey-Hellegouarch curves W_min and
-universally non-CM 3-square Collatz elliptic curves, establishes the exact
-precision-dependent L13653 / L13637 / L13669 / L13668 dominance hierarchy
-and Dedekind base-change cancellation, proves uniform Serre surjectivity,
-CM-torsion, canonical and Faltings height, and class-group l-torsion bounds
-(beaten on Frey rank by elementary 2-descent), and proves a 4-part wild-prime
-obstruction on DEN(c, C).
+[[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/]]: Conditional on provisional Alpoge statements L13668, L13669, L13637, L13653,
+L13644, L13663, L13670, L13660, L13659: builds globally minimal semistable
+Collatz Frey-Hellegouarch curves W_min and universally non-CM 3-square
+elliptic curves; establishes the L13653/L13637/L13669/L13668 hierarchy and
+Dedekind cancellation; proves uniform Serre surjectivity, CM-torsion,
+height, and class-group l-torsion bounds (2-descent beats Frey rank); plus
+4-part wild-prime DEN(c,C) barrier.
 
-[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index|L13699_uniform_mordell_collatz_curves_and_syracuse_triples/]]: Conditional on provisional Alpoge statements L13673, L13672, L13649,
-L13648, L13661, L13665, L13646, and L13656, proves word-length- and
-shift-independent uniform Mordell point counts on smooth genus-5 4-square
-Collatz curves (with exact plateau-parity word-sum), genus-2 5-square-product
-curves, and superelliptic (r, s)-power Collatz transitions alongside
-linear-in-n effective height bounds, and proves simultaneous N-independent
-exponent-and-height ceilings on 2-step Syracuse N-th power triples for all
-N >= 7, N != 8 (including exact degree-D number-field scaling and
-ramification exclusions).
+[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index|L13699_uniform_mordell_collatz_curves_and_syracuse_triples/]]: Conditional on provisional Alpoge statements L13673, L13672, L13649, L13648,
+L13661, L13665, L13646, L13656: proves word-length- and shift-independent
+uniform Mordell point counts on smooth genus-5 4-square curves (exact
+plateau-parity sum), genus-2 5-square-product curves, and superelliptic
+(r,s)-power transitions with linear-in-n height bounds, plus N-independent
+exponent/height ceilings on 2-step Syracuse N-th power triples for N >= 7, N
+!= 8 (degree-D scaling, ramification).
 
-[[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/_index|L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/]]: Conditional on provisional Alpoge statements L13651, L13650, L13658,
-L13657, L13641-L13643, L13652, L13664, L13640, and L13662 (compared
-against L13653, L13637, L13649, L13656, and L13669), proves effective
-Archimedean lower bounds on |2^n - 3^K| via quadratic L13650 and
-prime-degree-p L13651 (yielding log_2 log_2 N_Roth(7) = 74.000..., the
-sharpest conditional constant in the archive on |2^n - 3^K|), proves
-shift-uniform odd-power uniqueness via L13658/L13657 across all d in Q,
-constructs general-type Collatz surfaces S_(a, b; N) filling N in {5, 6, 8}
-via L13641-L13643, and establishes Shafarevich moduli bounds (with exact
-4 r^(2|S|) even-r Kummer cosets and honest BMY stable-model scope) plus
-L13662 zero-density slices.
+[[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/_index|L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/]]: Conditional on provisional Alpoge statements L13651, L13650, L13658, L13657,
+L13641-L13643, L13652, L13664, L13640, L13662: proves effective |2^n - 3^K|
+floors via L13650 and prime-degree-p L13651 (log_2 log_2 N_Roth(7) =
+74.000..., sharpest archive constant), shift-uniform odd-power uniqueness
+over Q (L13658/L13657), general-type Collatz surfaces S_(a,b;N) for N in
+{5,6,8}, Shafarevich moduli bounds (4 r^(2|S|) even-r Kummer cosets; BMY
+scope), and L13662 zero-density slices.
 
-[[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index|L13701_positive_summand_and_adaptive_all_orbit_gap_floor/]]: Conditional on provisional Alpoge statement L13653 (via L13677), halves the
-Evertse dimension of L13685 from 2 rho + 1 to rho + 1 via strictly positive
-gap summands (zero vanishing subsums, zero small-gap cut), doubling the
-all-window gap floor to (1/3 - o(1)) (log_2 log_2 N) / (log_2 log_2 log_2 N)
-(3/10 at C = 3 and N_0 = 2^(2^(10^4)), sub-2 non-contracting entrance
-alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
-partition proving the all-orbit (zero H1) gap floor
-1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
-3.90x H1-only L13690 in matched log base).
+[[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index|L13701_positive_summand_and_adaptive_all_orbit_gap_floor/]]: Conditional on provisional Alpoge statement L13653 (via L13677): halves
+L13685's Evertse dimension from 2 rho + 1 to rho + 1 via strictly positive
+gap summands (no vanishing subsums or small-gap cut), doubling the
+all-window gap floor to (1/3 - o(1))(log_2 log_2 N)/(log_2 log_2 log_2 N)
+(3/10 at C = 3, N_0 = 2^(2^(10^4)), entrance alpha + 2 eps); and gives via
+adaptive stopping-time partition the all-orbit (zero H1) floor
+1/(3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20.
 
 [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708_multilevel_arch_occupation_density_and_guarded_counts/]]: Joint Group-1/2 fine-piece marginal retention lemma, translated-interval
 d in {-1, 1, 5} parity lift and tilted-head local-to-global transfer
@@ -503,20 +486,20 @@ bound (24/13) S_12(theta) + (697/2304) m, and zero-import single-peak
 obstruction.
 
 [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/]]: Unconditional negative resolution of corner (2, kappa) for L13523/L13527
-(lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa, plus right
-lower slope 1 - 3.4271503524...(L - kappa) via exact 11-arc ternary DP and
-Wu-Wang 2014 Thm 1), L1174 natural-density descent implying
-natural density 0 of the eventually periodic part of E_(A,L)^(d) and EXC,
-exact zero-import uniform small-tilt pressure derivative L - (1/2) min(L, 2 kappa)
-and unconditional mirror -1 (LF) wall, plus the EXC positive lower-density
-frequency criterion at s_c = 0.0101781585... .
+(lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa; right slope
+1 - 3.4271503524...(L - kappa) via 11-arc ternary DP and Wu-Wang 2014 Thm
+1); L1174 descent giving density 0 for eventually periodic parts of
+E_(A,L)^(d) and EXC; zero-import uniform small-tilt pressure derivative L -
+(1/2) min(L, 2 kappa) and mirror -1 (LF) wall; and EXC lower-density
+criterion at s_c = 0.0101781585...
 
-[[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/]]: Exact-interval mixed-mass excess-exponent cutoffs M(17/16, 3.6419, 0.003903321 < 1/256)
-and zero-import M(17/16, 2.9185, 0.003904732 < 1/256) with actual-interval horizon
-exclusion above 4.532794355834977968..., uniform mod-3^13 single-endpoint fiber bound
-poly(q) 2^(0.615 e), non-maximal p = 2, 3, 4 moments at a/b = 1/4 (1.2263226, 1.6413740,
-2.0564324), inside-shell visit cutoffs, anchored z = 8/5 (K = 3), critical shell z_*
-(K = 2), and zero-import anchored z = 17/16 (K = 6) cutoffs and obstructions.
+[[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/]]: Exact-interval mixed-mass excess-exponent cutoffs M(17/16, 3.6419,
+0.003903321 < 1/256) and zero-import M(17/16, 2.9185, 0.003904732 < 1/256)
+with actual-interval horizon exclusion above 4.532794355834977968...,
+uniform mod-3^13 single-endpoint fiber bound poly(q) 2^(0.615 e),
+non-maximal p = 2, 3, 4 moments at a/b = 1/4 (1.2263226, 1.6413740,
+2.0564324), inside-shell visit cutoffs, and anchored z = 8/5 (K = 3),
+critical z_* (K = 2), and zero-import z = 17/16 (K = 6) cutoffs.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings
@@ -527,15 +510,13 @@ rate (e >= 2p) descent is forced. On 5n+1 the line flips
 with the L112 episode budget it is the LP hook. Proved; map:
 Syr, 5n+1 mirror in-statement.
 
-[[theory/spine_potential/L143_negation_mirror_transfer/_index|L143_negation_mirror_transfer/]]: L143 (negation mirror transfer): no valid descent certificate
-for 3n+1 over the ingredient dialect has a check set invariant
-under the mirror substitution (cells r -> -r, valuation anchors
-c -> -c, step data b -> -b): a sign-invariant valid certificate
-would certify 3n-1 descent on Z_{>=1}, refuted by the realized
-3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates
-outright and forces every candidate to spend a mu-breaking
-check. Proved; map: shortcut T_{a,b}, 3n-1 falsifier
-in-statement.
+[[theory/spine_potential/L143_negation_mirror_transfer/_index|L143_negation_mirror_transfer/]]: L143 (negation mirror transfer): no valid 3n+1 descent certificate over the
+ingredient dialect has a check set invariant under the mirror substitution
+(cells r -> -r, valuation anchors c -> -c, step data b -> -b), since a
+sign-invariant certificate would certify 3n-1 descent on Z_{>=1}, refuted by
+the 3n-1 cycle {5, 7, 10}. Kills b-blind (word-only) certificates outright
+and forces a mu-breaking check. Proved; map: shortcut T_{a,b}, 3n-1
+falsifier in-statement.
 
 [[theory/spine_potential/L1540_strict_pole_green_classification/_index|L1540_strict_pole_green_classification/]]: An explicit strict pole potential has finite physical mass exactly when Collatz holds and its value at one is finite.
 

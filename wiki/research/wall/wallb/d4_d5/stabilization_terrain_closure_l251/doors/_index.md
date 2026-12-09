@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:17:48Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors
@@ -26,8 +26,4 @@ but the cell decisions are computed at w = 2.
 
 ***
 
-Two doors:
-[[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/composite_q_habitat/_index|composite_q_habitat]]
-(open) and
-[[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/super_wieferich_fence/_index|super_wieferich_fence]]
-(open).
+Two open doors for L251: [[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/composite_q_habitat/_index|composite_q_habitat]] tracks composite moduli q with several odd prime factors where (Z/q^r)* is non-cyclic, and [[research/wall/wallb/d4_d5/stabilization_terrain_closure_l251/doors/super_wieferich_fence/_index|super_wieferich_fence]] tracks Wieferich primes beyond 1093 and 3511 and super-Wieferich depth w >= 3.

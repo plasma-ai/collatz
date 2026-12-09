@@ -67,7 +67,7 @@ tier: 0
 lean: Collatz.L347.claim
 depends_on: []
 created: 2026-07-23T21:23:11Z
-updated: 2026-10-07T22:42:10Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/models_computation/L347_automatic_certificate_kills
@@ -173,12 +173,11 @@ uniform all-threshold kills over the P1 descent-certificate class
 at machine scale]].
 
 **How to verify.** `evidence/main.py` imports the shared `tools`
-package and `numpy`; the second is not in the repository's dependency
-groups, so supply it on the command line. From the repository root,
-run:
+package and `numpy` (from the repository's `evidence` dependency
+group). From the repository root, run:
 
 ```sh
-uv run --no-sync --with numpy python wiki/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
+uv run --no-sync python wiki/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
 ```
 
 Add `--quick` for the reduced sweep (about 5 s); the full run

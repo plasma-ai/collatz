@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T18:02:07Z
-updated: 2026-12-01T18:02:07Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L13531_two_parity_windows_half_floor/_proof
@@ -91,7 +91,7 @@ whose exponent is the number of later ones. $\blacksquare$
 **Lemma 1.2.** For $t\ge0$, the first $t$ letters of $n+2^t$ are those
 of $n$, and $T^t(n+2^t)=T^t(n)+3^{a_t}$. So the letter at position $t$
 changes, the word of length $r$ depends only on $n$ modulo $2^r$, and
-the map from residues to words is a bijection.
+the map from residues to words is a bijection. (This parity-vector residue bijection and affine iterate law along residue classes are [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], and [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.)
 
 *Proof.* By induction on $t$ the words agree before $t$, and then
 Lemma 1.1 gives $2^tT^t(n+2^t)=3^{a_t}(n+2^t)+C_t$. This is clause (A)

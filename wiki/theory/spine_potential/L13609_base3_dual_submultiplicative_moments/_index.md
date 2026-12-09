@@ -65,7 +65,7 @@ status: proved
 tier: 0
 depends_on: [L13533]
 created: 2026-12-07T09:42:30Z
-updated: 2026-12-07T13:20:25Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/spine_potential/L13609_base3_dual_submultiplicative_moments
@@ -184,3 +184,8 @@ shell telescoping and the `3`-lift identity (`a <= 7 / 6`), and executes
 the full zero-float `b = 12` exact integer recursion + `flint.nmod_poly`
 autocorrelation modulo `2^61 - 1` + 256-bit `flint.arb` separation
 certification with zero external files.
+
+## Roadmap
+
+- [ ] Independent adversarial verification under `docs/verification.md` for tier-1 promotion (consuming `L13533` in Clause (e)).
+- [ ] Prove subexponential shell growth `T_b^(k)(y) = 2^(o(b))` on `(y_k^*, 1)` for `k in {2, 3}` to surpass [[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]]'s global Base-2 ceiling across the full profile.

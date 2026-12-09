@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/wall
@@ -26,14 +26,12 @@ exact |W * {2^a 3^b}| >= (1/2)|W||C| vacuity theorem on every width-8
 odd band [L, 8L)).
 
 [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/]]: Master capstone cataloguing all 41 provisional Alpoge statements
-L13636-L13676 across the 29 downstream conditional cards L13677-L13705
-(partitioning the 41 catalogued IDs into 12 primary, 19 specialized/replaceable,
-8 dominated/target-slice, and 2 unverified/incomplete specializations),
-unconditional L13533(a) (0.2) boundary witnesses and local 1-hop H1 stretch
-realizations, the five-wall L526 obstruction synthesis with the g0_cycles
-inventory, and the six-wall almost-all / L528 / L529 / (LF) and
-four-invariant-wall synthesis showing that the displayed applications leave
-L526-L529 and (LF) unresolved.
+L13636-L13676 across the 29 conditional cards L13677-L13705 (12 primary, 19
+specialized/replaceable, 8 dominated/target-slice, 2 unverified/incomplete),
+unconditional L13533(a) (0.2) boundary witnesses and 1-hop H1 stretch
+realizations, five-wall L526 obstruction synthesis with g0_cycles inventory,
+and six-wall / L528 / L529 / (LF) and four-invariant-wall synthesis showing
+L526-L529 and (LF) stay unresolved.
 
 [[theory/wall/adelic/_index|adelic/]]: The adelic family: the rigidity substrate in adelic coordinates —
 the dichotomy theorem with its certified void, the halo law tying
@@ -109,14 +107,13 @@ stratum: the s5 bar verdict, the pre-payment ledger, the anchored
 depth-law chain (AW, DL, UC), and the AM-3 arrival-mantissa lock
 (L402).
 
-[[theory/wall/wallk/_index|wallk/]]: The wallk family: the skeptic program's engine and census terrain —
-level-k ancestry-rate engines with their exact-rational Perron
-brackets and gauge-transport sign-blindness theorem, the refuted
-frozen attribution guard and its repaired nu-equivariant form, the
-slack-frontier law with its threshold IFF at depths r <= 7, the
-OLA-3 termwise identification, the anchored-census transport
-theorem, the diagonal exact-mu closed form, and the distinct-chain
-window refinement with its consolidated open set.
+[[theory/wall/wallk/_index|wallk/]]: The wallk family: skeptic program engine and census terrain — level-k
+ancestry-rate engines with exact-rational Perron brackets and
+gauge-transport sign-blindness, the refuted frozen attribution guard and
+repaired nu-equivariant form, the slack-frontier law (threshold IFF for r <=
+7), OLA-3 termwise identification, anchored-census transport, diagonal
+exact-mu closed form, and distinct-chain window refinement with consolidated
+open set.
 
 ***
 

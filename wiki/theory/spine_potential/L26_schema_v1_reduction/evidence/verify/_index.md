@@ -1,33 +1,30 @@
 ---
 name: theory/spine_potential/L26_schema_v1_reduction/evidence/verify
 desc: |
-  Independent verification records for L26: refutation_review_2/
-  holds the fresh-context refutation-charge whole-claim review of the
-  statement repaired on 2026-10-07 (verdict refutation-failed; grade
-  PASS, tier 1 asserted, in force only while L24 and L25 stand at tier
-  at least 1 with no stale mark), the record L26's tier 1 cites;
-  refutation_review/ holds the review of the statement as it stood on
-  2026-09-18, which warrants no tier for the repaired statement; tier 2
-  declined by both for want of a fidelity audit of Collatz.L26.claim.
+  Independent verification records for L26: refutation_review_2/ holds the
+  fresh-context refutation-charge whole-claim review of the 2026-10-07
+  repaired statement (verdict refutation-failed; grade PASS, tier 1 asserted
+  while L24 and L25 stand at tier >= 1 with no stale mark), cited by L26's
+  tier 1; refutation_review/ covers the 2026-09-18 text and warrants no tier
+  for the repaired statement. Both decline tier 2 for want of a fidelity audit
+  of Collatz.L26.claim.
 tags: []
 sources: []
 created: 2026-09-18T13:40:00Z
-updated: 2026-10-07T22:08:35Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction/evidence/verify
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/_index|..]]
 
-[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L26 as of 2026-09-18: the
-reviewer's report (verdict refutation-failed; five findings, none
-load-bearing, the first that (C1)+(C2) are jointly unsatisfiable) with
-its leg and seven planted controls filed as diffs, and the separate
-grader's grade (PASS; tier 1 in force only while L24 and L25 stand at
-tier at least 1 with no stale mark; tier 2 declined) with its checks;
-both by fresh-context sessions named by role and model; it warrants
-the statement as it stood on 2026-09-18 and no tier for the statement
-repaired on 2026-10-07.
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L26 as of 2026-09-18, by separate
+fresh-context reviewer and grader sessions: reviewer's report (verdict
+refutation-failed; five non-load-bearing findings, noting (C1)+(C2) joint
+unsatisfiability) with leg and seven planted-control diffs, and grader's
+grade (PASS; tier 1 while L24, L25 stand at tier >= 1 with no stale mark;
+tier 2 declined) with checks. Warrants the 2026-09-18 text only, not the
+2026-10-07 repair.
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Refutation-charge whole-claim review of L26 as repaired on 2026-10-07:
 the reviewer's report (verdict refutation-failed; two findings, none

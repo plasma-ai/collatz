@@ -4,7 +4,7 @@ desc: "An original-source Fourier-Laplace coupling leads to exact harmonic resid
 tags: []
 sources: []
 created: 2026-10-27T21:48:57Z
-updated: 2026-10-28T00:02:59Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # research/spine_potential/fixed_source_phase_discrepancy/realizer_harmonic
@@ -16,8 +16,8 @@ The target remains
 The [[research/spine_potential/fixed_source_phase_discrepancy/ordered_sampling|fixed-block argument]]
 reduces it, subject to L6000, to the supplier L7777. The construction here
 pays two boundary terms and retains an exact signed residue feedback. Its
-remaining estimate is open; it is neither a proof of the supplier nor a
-referee-confirmed weaker keystone.
+remaining estimate is open; it is neither a proof of the supplier nor an
+independently confirmed weaker keystone.
 
 ## Complete argument and the link still missing
 

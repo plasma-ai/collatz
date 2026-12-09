@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T22:40:25Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -232,7 +232,7 @@ cycles; the (7,11) twin 17-cycle lives at a non-convergent cell.
 The proof consults no prime of D_j: regimes H, T, T' are pure
 size-plus-(mod 3) arguments, W is a 3-adic pin, W' a 2-adic pin,
 and the only global inputs are the Wronskian identity and the CF
-size facts (S), (V). The previously named obstruction for this
+size facts (S), (V). The per-prime obstruction for this
 stratum -- "exclusion needs one prime ell | D_j avoiding all sweep
 points; no known prime suffices" -- is therefore retired: the sweep
 points never needed prime-by-prime avoidance. What remains beyond

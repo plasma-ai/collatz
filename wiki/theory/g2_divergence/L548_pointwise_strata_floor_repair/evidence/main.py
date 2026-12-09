@@ -14,13 +14,12 @@ program independently exercises every finite-checkable seam:
   ``(2)^m`` tail at ``y = 1``;
 * the F1 representative formula and coset-segment identity.
 
-All discrete checks use exact integer/Fraction arithmetic through the shared
-``tools`` evidence harness.  Decimal logarithms are used only to check the
-already exact DIV inequality numerically at 70-digit precision; its integer
-premises are checked separately.  ``--quick`` reduces the exhaustive ranges.
-Expected runtime is under ten seconds in either mode on a laptop.  Exit 0
-means every stated finite check passed; it does not turn finite tests into a
-proof of the quantified theorems.
+All discrete and logarithmic checks use exact integer/Fraction arithmetic
+through the shared ``tools`` evidence harness; ``Decimal`` logarithms are used
+only to format the displayed tightest DIV log margin in the summary line.
+``--quick`` reduces the exhaustive ranges.  Expected runtime is under ten
+seconds in either mode on a laptop.  Exit 0 means every stated finite check
+passed; it does not turn finite tests into a proof of the quantified theorems.
 """
 
 from __future__ import annotations
@@ -42,6 +41,7 @@ class Requirements:
     """Count substantive assertions and raise (never ``assert``) on failure."""
 
     def __init__(self) -> None:
+        """Initialize the instance."""
         self.assertions = 0
 
     def require(self, condition: bool, message: object = '') -> None:
@@ -58,18 +58,21 @@ CHECKS = Requirements()
 def v2(n: int) -> int:
     """Return the 2-adic valuation of a positive integer."""
 
-    assert n > 0
+    if n <= 0:
+        raise ValueError(f'v2 expects a positive integer, got {n}')
     return (n & -n).bit_length() - 1
 
 
 def fold(word: Sequence[int], sign: int = 1) -> tuple[int, int]:
     """Return ``(A_w,c_w)`` for ``(3^len(w) x + c_w)/2^A_w``."""
 
-    assert sign in (-1, 1)
+    if sign not in (-1, 1):
+        raise ValueError(f'sign must be +-1, got {sign}')
     budget = 0
     carry = 0
     for exponent in word:
-        assert exponent >= 1
+        if exponent < 1:
+            raise ValueError(f'word exponent must be >= 1, got {exponent}')
         carry = 3 * carry + sign * (1 << budget)
         budget += exponent
     return budget, carry
@@ -85,9 +88,11 @@ def affine_value(word: Sequence[int], x: Fraction, sign: int = 1) -> Fraction:
 def odd_step(x: int, sign: int = 1) -> tuple[int, int]:
     """One exact signed odd-only Syracuse step, returning value and exponent."""
 
-    assert x > 0 and x % 2 == 1
+    if x <= 0 or x % 2 != 1:
+        raise ValueError(f'odd_step expects a positive odd integer, got {x}')
     numerator = 3 * x + sign
-    assert numerator > 0
+    if numerator <= 0:
+        raise ValueError(f'odd_step numerator must be positive, got {numerator}')
     exponent = v2(numerator)
     return numerator >> exponent, exponent
 
@@ -111,7 +116,8 @@ def orbit_values(x: int, word: Sequence[int], sign: int = 1) -> list[int]:
     values = [x]
     for exponent in word:
         numerator = 3 * x + sign
-        assert numerator > 0 and v2(numerator) == exponent
+        if numerator <= 0 or v2(numerator) != exponent:
+            raise AssertionError(('exact follower mismatch', x, exponent, sign))
         x = numerator >> exponent
         values.append(x)
     return values
@@ -122,7 +128,8 @@ def gamma(word: Sequence[int], sign: int = 1, depth: int | None = None) -> int:
 
     if depth is None:
         depth = len(word)
-    assert 1 <= depth <= len(word)
+    if not (1 <= depth <= len(word)):
+        raise ValueError(f'depth {depth} out of range for word length {len(word)}')
     budget, carry = fold(word, sign)
     modulus = 3**depth
     return carry * pow(1 << budget, -1, modulus) % modulus
@@ -205,7 +212,8 @@ def npt_case(period: Word, repetitions: int, prefix: Word, sign: int) -> int:
     residue = representative(word, sign, p * repetitions)
     actual_start = minimal_follower(word, sign)
     actual_end = follow(actual_start, word, sign)
-    assert actual_end is not None
+    if actual_end is None:
+        raise AssertionError(('minimal follower failed to realize word', word, sign))
     candidates = {residue, residue + modulus, residue + 2 * modulus, actual_end}
     x_star = Fraction(carry, denominator)
     if x_star.denominator == 1 and x_star > 0:
@@ -452,7 +460,10 @@ def check_btf(quick: bool) -> str:
         word = prefix + tail
         start = minimal_follower(word, sign)
         actual_end = follow(start, word, sign)
-        assert actual_end is not None
+        if actual_end is None:
+            raise AssertionError(
+                ('minimal follower failed to realize word', word, sign)
+            )
 
         for pivot in range(run_count):
             depth = sum(
@@ -590,7 +601,7 @@ def check_ktail_and_div(quick: bool) -> str:
         CHECKS.require(run_pin > 0 and run_pin % (3**run_depth) == 0)
 
         W = v * (1 << tail_budget) * x_end + 3**tail_length * c_period - v * c_tail
-        CHECKS.require(W == 3**tail_length * run_pin)
+        CHECKS.require(3**tail_length * run_pin == W)
         CHECKS.require(W > 0 and W % (3**total_depth) == 0)
         CHECKS.require(
             v * (1 << tail_budget) * x_end
@@ -607,30 +618,32 @@ def check_ktail_and_div(quick: bool) -> str:
         )
         if 3**run_depth > c_period:
             prefix_budget, _ = fold(prefix)
+            # Exact exponentiated DIV inequality:
+            # 2^(prefix_budget + alpha * repetitions)
+            #   <= start * 3^len(prefix) * v * 2^eps * 2^remainder.
+            eps_factor = Fraction(
+                3 ** len(word) * (start + 1) + shifted_carry,
+                3 ** len(word) * (start + 1),
+            ) * Fraction(start + 1, start)
+            remainder_factor = Fraction(3**run_depth, 3**run_depth - c_period)
+            rhs_pow2 = (
+                Fraction(start * 3 ** len(prefix) * v) * eps_factor * remainder_factor
+            )
+            lhs_pow2 = Fraction(1 << (prefix_budget + alpha * repetitions))
+            CHECKS.require(rhs_pow2 >= lhs_pow2, (rhs_pow2, lhs_pow2))
+            # Display-only log2 margin computed from the exact certified ratio.
+            ratio = rhs_pow2 / lhs_pow2
             with localcontext() as context:
                 context.prec = 80
-                eps = log2_decimal(
-                    Decimal(1)
-                    + Decimal(shifted_carry) / Decimal(3 ** len(word) * (start + 1))
-                ) + log2_decimal(Decimal(1) + Decimal(1) / Decimal(start))
-                remainder = -log2_decimal(
-                    Decimal(1) - Decimal(c_period) / Decimal(3**run_depth)
+                margin = log2_decimal(Decimal(ratio.numerator)) - log2_decimal(
+                    Decimal(ratio.denominator)
                 )
-                lhs = Decimal(prefix_budget + alpha * repetitions)
-                rhs = (
-                    log2_decimal(Decimal(start))
-                    + Decimal(len(prefix)) * log2_decimal(Decimal(3))
-                    + log2_decimal(Decimal(v))
-                    + eps
-                    + remainder
-                )
-                margin = rhs - lhs
-                CHECKS.require(margin >= Decimal('-1e-60'), margin)
                 if tightest_margin is None or margin < tightest_margin:
                     tightest_margin = margin
         tested += 1
 
-    assert tightest_margin is not None
+    if tightest_margin is None:
+        raise AssertionError('no DIV trial satisfied 3**run_depth > c_period')
     return (
         f'{tested} expanding-tail followers; minimum DIV log margin '
         f'{tightest_margin:.8E}'
@@ -659,15 +672,9 @@ def check_f1(quick: bool) -> str:
             CHECKS.require((gamma_value + 5 - 3**exponent * unit) % modulus == 0)
             CHECKS.require(gamma_value + 5 == 3**exponent * unit)
             CHECKS.require(unit >= 2)
-            with localcontext() as context:
-                context.prec = 80
-                deficiency_difference = (
-                    tau * log2_decimal(Decimal(3))
-                    - log2_decimal(Decimal(gamma_value + 5))
-                    - 2 * k1 * log2_decimal(Decimal(3))
-                    + log2_decimal(Decimal(unit))
-                )
-                CHECKS.require(abs(deficiency_difference) < Decimal('1e-70'))
+            # Exact exponentiated form of the logarithmic deficiency identity:
+            # tau * log2(3) - log2(gamma + 5) == 2*k1 * log2(3) - log2(unit).
+            CHECKS.require(3**tau * unit == (gamma_value + 5) * 3 ** (2 * k1))
 
             coset_exponent = (-1 - k2) % order8
             CHECKS.require(unit == 4 * pow(8, coset_exponent, conductor) % conductor)
@@ -715,7 +722,9 @@ def main() -> None:
         'K-TAIL transport and Corollary DIV',
         lambda: check_ktail_and_div(args.quick),
     )
-    record(checker, 'subcritical SI-window bounds', lambda: check_si_windows(args.quick))
+    record(
+        checker, 'subcritical SI-window bounds', lambda: check_si_windows(args.quick)
+    )
     record(checker, 'F1 coset-segment identity', lambda: check_f1(args.quick))
     elapsed = time.monotonic() - started
     print(

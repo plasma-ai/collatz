@@ -4,7 +4,7 @@ desc: "Opposite extensions of one long parity prefix force a canonical factor ab
 tags: []
 sources: []
 created: 2026-10-24T00:00:00Z
-updated: 2026-10-24T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g0_cycles/L1116_repeated_prefix_overflow/_proof
@@ -15,7 +15,7 @@ Let R be the canonical starting residue for u modulo \(2^{\ell}\).
 The two lifts R and \(R+2^{\ell}\) have the same first ell parities.
 If u has t odd bits, their endpoints after ell steps differ by \(3^t\),
 which is odd. Their next parities are therefore opposite. The canonical
-residues of u0 and u1 are exactly these two lifts. An actual positive
+residues of u0 and u1 are exactly these two lifts. (This parity-vector residue bijection is [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]], derived directly here; attribution only, nothing is consumed from either paper.) An actual positive
 integer start is its canonical residue plus a nonnegative multiple of
 \(2^{\ell+1}\); hence the larger lift cannot occur below B if
 \(2^{\ell}\ge B\).

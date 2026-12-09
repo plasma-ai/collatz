@@ -18,7 +18,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T15:25:00Z
-updated: 2026-10-29T15:31:11Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L10327_anchored_block_source_capacity
@@ -40,3 +40,7 @@ and the separate relative-slack diagnostics used to assess repairs.
 
 This is a restricted language exclusion. It does not prove the
 [[theory/g0_cycles/L10326_least_cycle_flat_record/_index|least ordinary cycle supplier]] or any whole-cycle exclusion.
+
+## Roadmap
+
+The stated restricted-language exclusion is closed at author standing (tier 0; no independent adversarial review or Lean formalization). Extending coverage beyond this adaptive-depth two-block range toward [[theory/g0_cycles/L10326_least_cycle_flat_record/_index|the unrestricted least-cycle flat-record supplier L10326]] remains open.

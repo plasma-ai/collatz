@@ -1,12 +1,13 @@
 ---
 name: theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs
 desc: |
-  Exact-interval mixed-mass excess-exponent cutoffs M(17/16, 3.6419, 0.003903321 < 1/256)
-  and zero-import M(17/16, 2.9185, 0.003904732 < 1/256) with actual-interval horizon
-  exclusion above 4.532794355834977968..., uniform mod-3^13 single-endpoint fiber bound
-  poly(q) 2^(0.615 e), non-maximal p = 2, 3, 4 moments at a/b = 1/4 (1.2263226, 1.6413740,
-  2.0564324), inside-shell visit cutoffs, anchored z = 8/5 (K = 3), critical shell z_*
-  (K = 2), and zero-import anchored z = 17/16 (K = 6) cutoffs and obstructions.
+  Exact-interval mixed-mass excess-exponent cutoffs M(17/16, 3.6419,
+  0.003903321 < 1/256) and zero-import M(17/16, 2.9185, 0.003904732 < 1/256)
+  with actual-interval horizon exclusion above 4.532794355834977968...,
+  uniform mod-3^13 single-endpoint fiber bound poly(q) 2^(0.615 e),
+  non-maximal p = 2, 3, 4 moments at a/b = 1/4 (1.2263226, 1.6413740,
+  2.0564324), inside-shell visit cutoffs, and anchored z = 8/5 (K = 3),
+  critical z_* (K = 2), and zero-import z = 17/16 (K = 6) cutoffs.
 tags: []
 sources: []
 id: L13735
@@ -121,7 +122,7 @@ depends_on:
   - L13631
   - L13632
 created: 2026-12-08T14:55:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-09T06:13:26Z
 ---
 
 # theory/g0_cycles/L576_uniform_area2_exclusion/evidence
@@ -28,7 +28,7 @@ disclosed); every leg carries a planted flipping control.
 
 ***
 
-Run `python3 main.py`; exit 0 = green (all four legs must pass).
+Run `uv run --no-sync python wiki/theory/g0_cycles/L576_uniform_area2_exclusion/evidence/main.py`; exit 0 = green (all four legs must pass).
 
 - **Leg 1** (`util/uniform_check.py`): the per-level census — for
   every two-defect configuration the staircase certificate (Lemma N

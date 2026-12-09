@@ -4,7 +4,7 @@ desc: "Sparse surviving parity classes force total variation near one at linear 
 tags: []
 sources: []
 created: 2026-10-29T00:04:10Z
-updated: 2026-10-29T00:04:10Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/L10858_survivor_residue_support_barrier/_proof
@@ -28,7 +28,7 @@ The threshold belongs to the original z. Every source keeps its complete
 actual future; an infinite head and its cycle tail are not removed.
 
 The parity-prefix bijection on B_H gives exactly binomial(H,2) sources
-with H-2 odd inputs. Their common homogeneous multiplier is
+with H-2 odd inputs. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.) Their common homogeneous multiplier is
 (3/2)^H/9>1/2 for H>=4. Positive carry gives R(z)>=lambda_H(z)z,
 so all survive. The image support of any nonempty subset has at most
 binomial(H,2) elements. If a probability measure is supported on M

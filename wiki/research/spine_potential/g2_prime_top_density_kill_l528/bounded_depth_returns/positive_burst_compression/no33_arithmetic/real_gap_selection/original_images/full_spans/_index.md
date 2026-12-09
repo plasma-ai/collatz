@@ -5,7 +5,7 @@ desc: "A conditional full-span consumer, paid Gaussian calibrations, exact dual 
 tags: []
 sources: []
 created: 2026-10-30T03:56:16Z
-updated: 2026-10-30T06:30:27Z
+updated: 2026-12-09T06:46:49Z
 ---
 
 # Full evaluated spans and primitive coordinate duals
@@ -57,7 +57,7 @@ expensive first-cutoff fixture remain in those owners. Native five is built
 with its own kernel and all denominator costs; its binary-ramp credit is negative.
 
 All proved results are author-recorded at tier zero. No independent review,
-referee-confirmed weaker keystone, whole-pillar proof or arbitrary-H2 coverage
+independently confirmed weaker keystone, whole-pillar proof or arbitrary-H2 coverage
 is claimed. [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/positive_burst_compression/no33_arithmetic/real_gap_selection/original_images/full_spans/evidence/_index|The executable evidence]] reconstructs
 the finite witnesses; it does not prove the open supplier.
 

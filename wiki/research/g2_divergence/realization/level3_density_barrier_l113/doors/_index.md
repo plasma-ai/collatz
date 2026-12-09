@@ -11,22 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:03:06Z
-updated: 2026-10-07T22:47:23Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/realization/level3_density_barrier_l113/doors
 
 [[research/g2_divergence/realization/level3_density_barrier_l113/_index|..]]
 
-[[research/g2_divergence/realization/level3_density_barrier_l113/doors/plus1_native_modelhood/_index|plus1_native_modelhood/]]: Open door: re-emit a +1-native level-3 witness whose cap has a
-valid derivation. The draft accounting (odd-shift slop <= 1) is
-refuted -- deficits double under even steps, exact counterexample
-paths on the emitted witness -- and the corrected run-grouped
-deficit lemma demands root size >= 10748, above the emitted
-10059. The theorem does not need this door (the +1 barrier rides
-L16 transport, and no +1 model is constructed); success would give
-the first +1 modelhood proof and a second, transport-free proof of
-the +1 barrier.
+[[research/g2_divergence/realization/level3_density_barrier_l113/doors/plus1_native_modelhood/_index|plus1_native_modelhood/]]: Open door: re-emit a +1-native level-3 witness with a valid cap
+derivation. Draft accounting (odd-shift slop <= 1) is refuted (deficits
+double under even steps, exact counterexamples on emitted witness);
+corrected run-grouped deficit lemma needs root size >= 10748, above
+emitted 10059. Theorem does not depend on this (+1 barrier rides L16
+transport without constructing a +1 model); success yields the first +1
+modelhood proof and a transport-free barrier proof.
 
 [[research/g2_divergence/realization/level3_density_barrier_l113/doors/strict_rise_2_to_3/_index|strict_rise_2_to_3/]]: Open door: does the barrier strictly rise from level 2 to level 3
 (gamma-model_2 < gamma-model_3)? The certified caps rise (0.6118

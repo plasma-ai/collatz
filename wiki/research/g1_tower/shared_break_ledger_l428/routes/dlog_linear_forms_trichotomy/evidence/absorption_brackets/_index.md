@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-12-09T06:58:27Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/evidence/absorption_brackets
@@ -37,3 +37,7 @@ certified enclosures, the two mutate_*.json files plant violations
 just past each decisive margin, and run_mutation_audit.sh runs the
 baseline plus both plants and audits the exit statuses — each plant
 must fail exactly its named check.
+
+The Python scripts in this subdirectory are archived research probes with no
+`main.py` or `# evidence: entry` declaration and are not run by
+`collatz evidence`.

@@ -2,21 +2,17 @@
 name: theory/g2_divergence/L13549_common_total_modular_bridge/evidence/verify/refutation_review/report
 title: "Refutation review of claim L13549: the common-total modular bridge"
 desc: |
-  Refutation-charge whole-claim review of L13549 (the common-total
-  modular bridge), examined 2026-12-03 by a fresh-context reviewer
-  (Claude Opus 5.5), not the author. Attacks: the Fourier cancellation,
-  the use of the imported bound hypothesis by hypothesis against the
-  library's page, the conductor certificate recomputed in interval
-  arithmetic with the true coefficients, the passage from a congruence to
-  a legal integer path, and the construction run end to end at small
-  parameters by two routes. Findings: an unstated condition b >= 1 that
-  the stated parameters meet, a theorem worded without its condition on
-  the proof page, a reading of "reaches", and overstated evidence notes.
-  Verdict: refutation-failed.
+  Refutation-charge whole-claim review of L13549 (common-total modular
+  bridge), examined 2026-12-03 by a fresh-context non-author reviewer.
+  Attacks: Fourier cancellation, hypothesis check of Vandehey's bound,
+  interval-arithmetic conductor certificate, congruence-to-legal-path lift,
+  and two-route small-parameter runs. Findings: unstated b >= 1 (met by stated
+  parameters), missing proof-page condition, reading of 'reaches', overstated
+  notes. Verdict: refutation-failed.
 tags: []
 sources: []
 created: 2026-12-03T03:33:14Z
-updated: 2026-12-03T03:33:14Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Refutation review of claim L13549: the common-total modular bridge

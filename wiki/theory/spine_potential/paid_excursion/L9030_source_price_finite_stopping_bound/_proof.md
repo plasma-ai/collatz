@@ -4,7 +4,7 @@ desc: "Author proof of L9030 with its precise domain and controls."
 tags: []
 sources: []
 created: 2026-10-28T00:00:00Z
-updated: 2026-10-28T00:00:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/spine_potential/paid_excursion/L9030_source_price_finite_stopping_bound/_proof
@@ -78,7 +78,7 @@ coding gives, for T=floor(log2 X) and0<=t<=T,
 For t>=1, a live word with h odd inputs has3^h>2^t. Multiplying
 each eligible binomial term by3^(h/2)/2^(t/2)>1 bounds the word
 count by((sqrt3+1)/sqrt2)^t<(2a)^t. There is one source residue
-modulo2^t for each word, containing at most X/2^t+1 originals.
+modulo2^t for each word, containing at most X/2^t+1 originals. (This is the classical parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 The rational comparison follows by squaring and using
 108289^2>3*62500^2. The t=0 case is immediate. This is an ordinary
 finite-interval count.

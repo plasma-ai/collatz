@@ -1,19 +1,17 @@
 ---
 name: theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L13494 as frozen on
-  2026-11-29: the reviewer's report (verdict refutation-failed; its
-  findings presentation and coverage notes; the fallback of section 7
-  ruled apart) with its two programs, and the separate grader's grade
-  (pass; tier 1 asserted as of 2026-11-29, as a theorem conditional on
-  L13493 and through it on a published theorem; ten corrections, word
-  for word, one a condition; the fallback outside the tier) with its
-  programs; both by fresh-context sessions named by role and model; the
-  record L13494's tier 1 cites.
+  Refutation-charge whole-claim review of L13494 as frozen on 2026-11-29, by
+  separate fresh-context reviewer and grader sessions: reviewer's report
+  (verdict refutation-failed; presentation/coverage notes only; section 7
+  fallback ruled apart) with two programs, and grader's grade (pass; tier 1
+  asserted as of 2026-11-29 conditional on L13493 and its published theorem;
+  ten verbatim corrections, one a condition; fallback outside tier) with its
+  programs. Record cited by L13494's tier 1.
 tags: []
 sources: []
 created: 2026-11-29T13:17:13Z
-updated: 2026-11-29T13:20:03Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review
@@ -24,33 +22,25 @@ updated: 2026-11-29T13:20:03Z
 
 [[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/exact_inequalities.py|exact_inequalities.py]]: ...
 
-[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13494, by a separately
-started fresh-context grader (Claude Opus 5.5): assignment and contract
-checks, a re-derivation of the proof and of the fallback with the
-library's definitions page that the reviewer did not have, reruns of
-the frozen evidence and the reviewer's programs, checks by a third
-route, and ten corrections word for word, one of them a condition of
-the grade. Grade pass; accepted verdict refutation-failed; tier 1
-asserted as of 2026-11-29, as a theorem conditional on L13493 and
-through it on a published theorem, on the conditions it lists. The tier
-does not cover the fallback.
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/grade|grade]]: Grade of the refutation-charge review of L13494 by a separately started
+fresh-context grader: assignment/contract checks, re-derivation of proof and
+section 7 fallback using the library definitions page, reruns of frozen
+evidence and reviewer's programs, third-route checks, and ten verbatim
+corrections (one a grade condition). Grade pass; accepted verdict
+refutation-failed; tier 1 asserted as of 2026-11-29 conditional on L13493
+and its published theorem (excluding the fallback).
 
 [[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
 
 [[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/pd_structure.py|pd_structure.py]]: ...
 
-[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13494 (rate of depth against
-height at present-dominated times), examined 2026-11-29 by a
-fresh-context reviewer (Claude Opus 5.5), not the author. Attacks: the
-windows against L13493's statement field clause by clause, with other
-runs between anchors and the order of the choices; the facts on
-present-dominated times on real orbits by a forward scan with a proved
-stopping rule; every numerical inequality in exact rationals; an
-abstract sequence that satisfies everything the proof derives; and the
-fallback of section 7 on its own, item by item against the library's
-page. Findings are presentation and coverage notes, none in a step of
-the proof. Verdict: refutation-failed; the fallback, ruled apart, also
-survives.
+[[theory/g1_tower/L13494_pd_depth_lnln_rate/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13494 (depth vs height rate at
+present-dominated times), examined 2026-11-29 by a fresh-context non-author
+reviewer. Attacks: L13493 window check with intervening runs, forward orbit
+scan with proved stopping rule, exact rational inequality checks, abstract
+sequence model, and item-by-item check of section 7's fallback. Findings are
+presentation/coverage notes only. Verdict: refutation-failed (fallback
+survives).
 
 ***
 

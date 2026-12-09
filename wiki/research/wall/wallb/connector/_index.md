@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/wall/wallb/connector
@@ -28,15 +28,13 @@ theory. The other asks which fixed shifts read deep constants
 (s == 7 mod 16 in a sweep to 10^4 at the (19, 30) ladder) and why no
 fixed family reads the residency index.
 
-[[research/wall/wallb/connector/s5_bar_verdict_l323/_index|s5_bar_verdict_l323/]]: What the admission of s5 = R_A1 + beta_7 D3_7 (L323) leaves to
-build. Admission settles only non-constancy and absorption, so
-descent, delta-validity, and whether the shift-7 channel reads the
-corridor's realized cells remain open (the first result is L331's
-pre-payment ledger). Between TQ7's two faces, for
-2(t-1-K)/3 < d < 2(t-1)/3 the classes
-m == -3^{-(t-2)} + 2^d mod 2^{d+1} have response lower bounds
-strictly inside (0, 2K): a graded staircase whose tail slots are
-unpinned, so no full-spectrum statement exists.
+[[research/wall/wallb/connector/s5_bar_verdict_l323/_index|s5_bar_verdict_l323/]]: What admission of s5 = R_A1 + beta_7 D3_7 (L323) leaves open. Admission
+proves only non-constancy and absorption, leaving descent,
+delta-validity, and whether shift-7 reads realized corridor cells open
+(first result: L331 pre-payment ledger). Between TQ7's faces, for
+2(t-1-K)/3 < d < 2(t-1)/3, classes m == -3^{-(t-2)} + 2^d mod 2^{d+1}
+have response lower bounds strictly in (0, 2K): a graded staircase with
+unpinned tail slots, so no full-spectrum statement exists.
 
 [[research/wall/wallb/connector/theorem_aw_anchored_depth_law_l332/_index|theorem_aw_anchored_depth_law_l332/]]: The two horns of L332's anchored dichotomy. Shallow horn: at anchors
 of depth d <= 1 the entry read carries no germ discount and probe

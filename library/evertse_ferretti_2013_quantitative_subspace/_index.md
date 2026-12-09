@@ -8,7 +8,7 @@ license:
   evertse_ferretti_2013_quantitative_subspace.pdf: reserved
   evertse_ferretti_2013_quantitative_subspace_author_preprint.pdf: unstated
 created: "2026-10-27T00:00:00Z"
-updated: 2026-10-29T03:15:33Z
+updated: 2026-12-09T06:13:11Z
 ---
 
 # Evertse–Ferretti (2013): A further improvement of the Quantitative Subspace Theorem
@@ -96,10 +96,10 @@ clause with journal page images. Printed page $p$ is file page $p-512$.
 | [[evertse_ferretti_2013_quantitative_subspace/corollary_3_2\|Corollary 3.2]] | 524 (12), with 533 (21) | Partial: printed product and count checked; numerical meaning of $H_0$ for the product reduction unresolved |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_3_3\|Theorem 3.3]] | 524–525 (12–13) | Absolute height intervals outside a computable space |
 
-The short gap arguments and deductions on pp525–530 and pp533–534 were
+The short gap arguments and deductions on pp 525–530 and pp 533–534 were
 read at the scopes recorded on the result pages. The coefficient-height
 bound for the distinguished space, with exponent $4^n$, was cross-checked
-at p579 (file67), with its height definitions on pp534–536. The long
+at p 579 (file 67), with its height definitions on pp 534–536. The long
 proof of Theorem 2.3 and its full dependencies were not verified. Other
 theorems, including the full filtration results, are not extracted.
 No whole-paper verification or independent acceptance is claimed.
@@ -128,7 +128,7 @@ proper spaces. The two independent rational points in L8173
 contradict that single-space wording. The printed proof divides points
 into finitely many archimedean classes and proves dependence within each
 class, which supports a finite union conditional on the stated Lemma 4.3.
-The final numerical simplification on p530 is separately false: at
+The final numerical simplification on p 530 is separately false: at
 $n=2$, $d=1$, $\delta=1$, its left-minus-right exceeds $18802$.
 This invalid calculation does not refute a union assertion with the
 printed count, which remains unresolved here. The
@@ -137,7 +137,7 @@ gives a separate bound obtained by counting the two families of parameter
 intervals and retaining their class costs, with the full hypotheses and
 endpoint conventions. That replacement is author-recorded and conditional
 on Lemma 4.3, whose external proof has not been re-derived. The supporting
-definitions and local gap/class calculations on pp518–520 and 525–530
+definitions and local gap/class calculations on pp 518–520 and 525–530
 were compared on images; no independent acceptance of the replacement is
 claimed. These are repository-derived qualifications, not a published
 erratum. The disputed wording agrees with the print; no OCR correction is
@@ -163,7 +163,7 @@ an author-issued correction.
 
 Corollary 3.2 is not a complete numerical premise here: its printed $H_0$
 is not defined at the statement. The same symbol equals the simultaneous
-system's cutoff in the proof on p533, but the product reduction's losses
+system's cutoff in the proof on p 533, but the product reduction's losses
 have not been reconstructed. The canonical page keeps that distinction
 explicit. No silent numerical correction is made.
 

@@ -1,7 +1,14 @@
 ---
 name: theory/models_computation/L7715_dense_word_readout_balances
 title: "Exact balances against dense word readouts"
-desc: "Let Phi(n) contain transition counts and the final-state indicator of the 20916-state reachable product of the two dense quotient tables in L7710, on canonical MSB-first ternary n>1, and set Phi(1)=0. No finite lexicographic tuple of signed real linear readouts of Phi strictly decreases on all ternary-unit shortcut edges. After adjoining v2(n), v2(n+1), v2(n+10) and binary length, with all features zero at one, the same exclusion holds whenever each coordinate coefficient on v2(n) is nonnegative; all other coefficients may be signed."
+desc: |
+  Let Phi(n) hold transition counts and final-state indicator of the
+  20916-state reachable product of L7710's two dense quotient tables on
+  canonical MSB-first ternary n > 1, with Phi(1) = 0. No finite lexicographic
+  tuple of signed real linear readouts of Phi strictly decreases on all
+  ternary-unit shortcut edges. Adjoining v2(n), v2(n+1), v2(n+10), and binary
+  length (all 0 at 1) keeps the same exclusion whenever each coordinate
+  coefficient on v2(n) is nonnegative.
 tags: []
 sources: []
 id: L7715
@@ -10,7 +17,7 @@ status: proved
 tier: 0
 depends_on: ["L7710"]
 created: 2026-10-27T17:43:54Z
-updated: 2026-12-04T02:12:50Z
+updated: 2026-12-09T05:59:14Z
 ---
 
 # Exact balances against dense word readouts

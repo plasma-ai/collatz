@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-10-26T00:00:00Z
-updated: 2026-10-26T19:32:14Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # theory/g0_cycles/L2913_guarded_integral_domino_bound
@@ -57,3 +57,7 @@ rational literal cycle violates it even while satisfying t>=1 and
 the ordinary size inequality as real inequalities. Larger return
 alphabets and general old suffixes remain open. This is not a proof
 of L526 or a claimed strictly weaker keystone.
+
+## Roadmap
+
+The stated guarded P/R/V context bound is closed at author standing (tier 0, inheriting L328's published-source qualification; no independent review or Lean formalization). Establishing the guard for all ordinary P/R/V cycles and extending to larger return alphabets and general old suffixes remain open.

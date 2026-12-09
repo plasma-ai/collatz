@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-09T02:30:00Z
-updated: 2026-12-09T02:30:00Z
+updated: 2026-12-09T08:21:53Z
 ---
 
 # theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_proof
@@ -45,7 +45,7 @@ $\mathbb{Z}/2^{20 L}\mathbb{Z}$ (valid for every odd carry $c$, including
 $c = -1$), the full-period average
 $2^{-20 L}\sum_{r = 0}^{2^{20 L} - 1} F_{20 L}^{(-1)}(r) = (p + (1 - p))^{20 L} = 1$
 identically, confirming that full-period averaging cannot control the
-physical shell $I_L$.
+physical shell $I_L$. (In the (3, +1) shortcut case, this is the parity-vector residue bijection of [[../library/terras_1976_stopping_time_problem/theorem_1_2|Terras (1976), Theorem 1.2 with Corollary 1.3]], also [[../library/everett_1977_iteration/_index|Everett (1977), Theorem 1]]; attribution only.)
 
 ### Part (a2): Cycle-basin physical-shell obstruction via Vandehey-free `s02`/`s04`/`s08`/`s14.1`–`14.3`
 

@@ -1,35 +1,30 @@
 ---
 name: research/g2_divergence/zeta
 desc: |
-  The zeta family, the realization zeta function: which words are
-  realized by positive cycles (chi-completeness through the rotation
-  identity), the realized-zeta atomicity and determinant identity
-  encoding the census, the truncated explicit formula whose only
-  sign-consuming term is the atom side's positivity bit, and the
-  explicit-formula reduction's window landing. Cycle and realization
-  questions as exact 2-adic bookkeeping; open are the quantitative
-  bounds the exact identities leave, and no recorded route turns the
-  positivity bit into an exclusion.
+  The zeta family, the realization zeta function: words realized by
+  positive cycles (chi-completeness via rotation identity), realized-zeta
+  atomicity and determinant identity encoding the census, truncated
+  explicit formula whose sole sign-consuming term is the atom side's
+  positivity bit, and explicit-formula window landing. Cycle/realization
+  questions as exact 2-adic bookkeeping; quantitative bounds remain open,
+  with no route turning the positivity bit into an exclusion.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-11-25T08:44:18Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/zeta
 
 [[research/g2_divergence/_index|..]]
 
-[[research/g2_divergence/zeta/ef_reduction_window_landing_l270/_index|ef_reduction_window_landing_l270/]]: Approaches to the two bounds L270's window-landing decomposition leaves
-unproved: the sharp collapse of the near term G -- measured to reach the
-atom count by j ~ A + L against the proved cutoff j ~ L + A log2 3, an
-equidistribution question with power savings for x_d(V) mod 2^j -- and
-any bound on the far term F once the near-critical cells
-|2^A - 3^k| < 3^k 2^{A-L-1} activate (A large relative to L). Where that
-condition binds (A - L - 1 negative enough) the cells are convergent
-territory of log2 3 and a Diophantine convergent-gap bound would enter
-through L270's interface; for A >= L + 1 it admits every k with
-3^k (1 + 2^{A-L-1}) > 2^A and no longer selects convergent cells.
+[[research/g2_divergence/zeta/ef_reduction_window_landing_l270/_index|ef_reduction_window_landing_l270/]]: Two unproved bounds in L270's window-landing decomposition: sharp
+near-term G collapse (measured to hit atom count by j ~ A + L vs proved
+j ~ L + A log2 3; power-saving equidistribution of x_d(V) mod 2^j), and
+any far-term F bound once near-critical cells |2^A - 3^k| < 3^k
+2^{A-L-1} activate. For sufficiently negative A - L - 1, cells are
+log2 3 convergents (accepting a Diophantine convergent-gap bound); for
+A >= L + 1, all k with 3^k(1 + 2^{A-L-1}) > 2^A enter.
 
 [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/_index|realized_zeta_atomicity_l269/]]: Approaches around L269's exact determinant packaging of the realization
 zeta: promoting the finite det(I - B_c) to a transfer operator whose

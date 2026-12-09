@@ -1,20 +1,17 @@
 ---
 name: research/models_computation/survival_spectral_gap_l492
 desc: |
-  Around the m = 3 vs m = 5 survival gap: the reopened spectral program
-  -- a backward-tree transfer-operator gap test on the units mod 3^j
-  (designed, no run recorded: certified k-step character-sum
-  contraction enclosures to 3^12), ordered kill-test first under
-  binding riders including the b-blindness value cap, resting on two
-  stacked unproved conjectures -- and the observation that its
-  operator reads as Tao's Lemma 1.12 recursion (arXiv:1909.03562)
-  restricted to the live tree (the identifying bridge note is
-  unfiled), with Proposition 1.17 a published partial shadow for the
-  kill test.
+  Around m = 3 vs m = 5 survival gap: reopened spectral program --
+  backward-tree transfer-operator gap test on units mod 3^j (designed,
+  unrun: certified k-step character-sum enclosures to 3^12), kill-test
+  first under binding riders including b-blindness value cap, on two
+  stacked conjectures -- plus lead reading its operator as Tao's Lemma
+  1.12 recursion (arXiv:1909.03562) on the live tree (unfiled bridge),
+  with Prop 1.17 a partial shadow.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-07T21:49:57Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/models_computation/survival_spectral_gap_l492

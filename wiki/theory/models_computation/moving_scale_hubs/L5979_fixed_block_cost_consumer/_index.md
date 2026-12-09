@@ -8,7 +8,7 @@ status: proved
 tier: 0
 depends_on: [L5449, L5977]
 created: 2026-10-27T11:15:00Z
-updated: 2026-10-27T11:32:01Z
+updated: 2026-12-09T08:08:24Z
 ---
 
 # The critical spatial-cost consumer for every fixed block length
@@ -36,3 +36,7 @@ Constants in this claim may depend on the fixed block length. No assertion
 for a length growing with the scale, strict weakening, or keystone standing
 is made. Verification is the complete author argument, not an independent
 review or a numerical inference.
+
+## Roadmap
+
+The stated fixed-block signed-pooling consumer is closed at author standing (tier 0; no independent review or Lean formalization). Supplying an arithmetic upper estimate (or extending to scale-growing block lengths) in [[research/models_computation/moving_scale_hubs/density_root|the density-root research sketch]] remains open.

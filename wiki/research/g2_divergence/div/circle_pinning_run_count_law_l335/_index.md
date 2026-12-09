@@ -1,19 +1,17 @@
 ---
 name: research/g2_divergence/div/circle_pinning_run_count_law_l335
 desc: |
-  Doors into L335's hover-kill criterion (f). The open
-  saturation/occupancy route seeks per-run dwell caps of the shape
-  2^{beta j}, beta < 1, from the depth dial, with two named gaps
-  (Cesaro-to-density and the seam-collapse pinch). Two dormant halves
-  of an integer-realizability attack -- the
-  effective-irrationality-measure hover cap, blocked on an
-  archimedean-2-adic coupling lemma, and the residue miss-rate probe
-  -- are sharpening routes only, since the tier-0 dwell-cap theorem
-  L343 closes the hover channel.
+  Doors into L335's hover-kill criterion (f). Open saturation/occupancy
+  route seeks per-run dwell caps 2^{beta j} (beta < 1) from depth dial,
+  with two gaps (Cesaro-to-density, seam-collapse pinch). Two dormant
+  halves of integer-realizability attack --
+  effective-irrationality-measure hover cap (blocked on archimedean-2-adic
+  coupling) and residue miss-rate probe -- are sharpening routes only,
+  since tier-0 dwell-cap theorem L343 closes the hover channel.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-10-13T18:09:42Z
+updated: 2026-12-09T05:58:09Z
 ---
 
 # research/g2_divergence/div/circle_pinning_run_count_law_l335
