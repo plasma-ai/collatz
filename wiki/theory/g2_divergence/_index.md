@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # theory/g2_divergence
@@ -1129,6 +1129,15 @@ p = 2, 3, 4 moments through L = 24, positive-density unrestricted-complement
 block merger under prefix strip flatness, zero-import k = 8186 3-block
 automaton, and off-diagonal Fourier / second-moment-via-fourth-moment saving
 on the canonical 24/25 five-cell family.
+
+[[theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index|L13741_uncut_physical_moment_and_post_handoff_obstructions/]]: Physical-shell obstructions to L13709(d)'s uncut 20-window moment
+(3x - 1 floor 4.937441899..., 3x + 5 cycle through 19 and hypothetical
+nontrivial 3x + 1 cycle floor 0.149576377... relative to Vandehey-free
+s02/s04/s08/s14.1-14.3,
+shifted 3x + 1 interval floor 4.847136556... via L13538(c), and k = 2
+interior wall >= 0.022280 > 0.0219245 via L13735(f)(2)) plus post-handoff
+singleton concentration witness v = 2^(h+1) - 1 asymp R^(1.892789...) for
+L13733(a)-(b).
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

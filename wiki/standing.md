@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # standing
@@ -6922,3 +6922,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13734 | [linear lag pair cancellation and postcritical survival](theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index.md) | models_computation | proved | 0 |  |
 | L13735 | [nonmaximal fiber renewal and anchored mixed mass cutoffs](theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index.md) | spine_potential | proved | 0 |  |
 | L13736 | [realizable multiblock threshold stratified t1 and edit merger rigidity](theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L13737 | [positive headroom clearance cycle and p1b ceiling](theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index.md) | g1_tower | proved | 0 |  |
+| L13738 | [quadratic refutation of binary contact inverse hankel](theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index.md) | g1_tower | proved | 0 |  |
+| L13739 | [unbounded period even support dual vector obstruction](theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index.md) | g0_cycles | proved | 0 |  |
+| L13740 | [kummer ideal collapse primitive parseval and den spine](theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index.md) | g0_cycles | proved | 0 |  |
+| L13741 | [uncut physical moment and post handoff obstructions](theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index.md) | g2_divergence | proved | 0 |  |

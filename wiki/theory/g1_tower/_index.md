@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # theory/g1_tower
@@ -980,6 +980,20 @@ certified order-9 cycles and > 2^497 36-bit slice at full H_0 > 1536,
 (E - O(q^(3/2) sqrt(M)) and E - O(M log q)), cyclotomic wrap obstruction
 (k >= 2, no half-turn period), and general-depth d >= 8 arbitrary-word
 feedback-polynomial exclusion on three structural classes.
+
+[[theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index|L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/]]: Explicit positive nonintegral rational (V2) cycle with positive headroom
+(4 < m_i < 256, m_i == 1 mod 256) and clearance 116 or 118 forever, plus
+verbatim L13622(b)(ii) O_q(X^(9769/10000)) extension to q^(-1) N for every
+odd q coprime to 3; exact 2-line P1-B negative-mass ceiling (<= 0.00016%
+at s = 5, R = 2), exact min C_1(64) = 34,098,946,047 (Z_1^(5)(64) < 2^(-154)
+through k <= 153), and exact V^15 (U - (x + 1) V) obstruction to L13718(b).
+
+[[theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index|L13738_quadratic_refutation_of_binary_contact_inverse_hankel/]]: Unconditional closed-form Theta(h^2) refutation of the binary-contact
+inverse-Hankel inequality (HS) via 4-run binary staircases (odd h = 2m + 1:
+det A = (-1)^(m+1) 2^(m^2 - 1), log_2 S_h = (1/4) h^2 - h + 3/4 + log_2 3 + o(1);
+even h = 2m: det A = (-1)^(m+1) 2^(m^2)), plus complete variable-depth
+wall/wallb x L13725(c) decoupling across gamma in (0, log_2 3 - 1) realized
+on an exact 20-anchor (floor log_2 x_0 = 1001) integer Collatz prefix.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # research/frontiers
@@ -991,7 +991,7 @@ kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
 [[research/kills_and_linear_floor/_index|The kills-and-linear-floor synthesis folder]]
 tracks the three kills alongside the linear floor for even steps,
-consolidating `L13575`–`L13736` across
+consolidating `L13575`–`L13741` across
 [[research/kills_and_linear_floor/barriers|barriers and structural ceilings]],
 [[research/kills_and_linear_floor/routes_tried|the 37 routes tried]],
 [[research/kills_and_linear_floor/open_statements|open statements]],

@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -829,6 +829,35 @@ pin exact architectural limits across all five pillars:
   to exact interval width `706187 / 10^15 = 7.06187 * 10^(-10)`
   (`0.113025578293813` lower obstruction versus `0.113025579` box
   certificate, obstructing `d <= 0.112`).
+- **Positive-headroom `L13622` rational cycle, `(HS)` refutation,
+  `L526` `DEN` mechanism obstructions, and physical-shell moment walls
+  (`L13737`–`L13741`).**
+  [[theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index|L13737 (tier 0)]]
+  constructs an explicit positive-headroom (`4 < m_i < 256`)
+  clearance-`116` rational `(V2)` cycle (`J = 2^70`) to whose lattice
+  `q^(-1) N` the depth-weighted `L13622(b)(ii)` bound transfers
+  verbatim, bounds `P1-B` negative-mass cancellation at `<= 0.00016%`
+  (`min C_1(64) = 34,098,946,047`), and places small starts inside
+  `L13718(b)`'s exceptional set via `V^15 (U - (x + 1) V)`.
+  [[theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index|L13738 (tier 0)]]
+  unconditionally refutes `(HS)` at `log_2 S_h = (1/4) h^2 + O(h)` and
+  decouples variable-depth `wall/wallb` (`L332`/`L334`/`L336`) from
+  `L13725(c)`.
+  [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 0)]]
+  constructs unbounded-period primitive `(V2)` words (`q >= sqrt(D)`)
+  for every `g >= 1` defeating all support-`<= 6` signed dual vectors
+  and proves that no upper convergent or semiconvergent coprime word
+  admits an `h >= 2` positive-conductor split.
+  [[theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index|L13740 (tier 0)]]
+  establishes inhomogeneous Kummer ideal collapse `I = (d, beta)`,
+  primitive `L13571` deep-cell vacuity with unsigned Parseval floor
+  `2^((0.05004... - o(1)) n)`, binomial germ rank-`1` collapse, and
+  the `29,318x` `DEN` spine upgrade (`semi(21+1)`).
+  [[theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index|L13741 (tier 0)]]
+  proves physical-shell obstructions `>= 0.149576...` against `L13709`'s
+  uncut `20`-window moment on the `3x + 5` cycle through `19` and any
+  nontrivial `3x + 1` cycle and exhibits the singleton concentration witness
+  `v = 2^(h+1) - 1` for `L13733`.
 
 ## The list of controls
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # theory/g0_cycles
@@ -1046,6 +1046,22 @@ Evertse-Ferretti (2013) Thm 3.1 + L328 and balanced O(n^eps)-run log_2 q = Omega
 exact 332-bit unrestricted & 347-bit restricted Route 33 valleys (99-digit K,
 15,989 switches) and coprimality-free 138-bit {110, 10} minimum (29-digit K,
 > 2,518 Hamming mismatches, > 247 trillion disjoint adjacent swaps).
+
+[[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739_unbounded_period_even_support_dual_vector_obstruction/]]: Unbounded-period obstruction to word-forced bounded-support dual vectors on
+primitive (V2) words for every fixed g = gcd(n, K) >= 1 (all nonempty signed
+sums of support <= 6 have v_2 = O(log n) while log_2 H >= 0.09 n and
+q >= sqrt(D)), plus the explicit (65, 41) 4-run witness (max v_2 = 24, 26,
+29 for r = 2, 4, 6), wrap-parity slab equivalence S(t) != 0 <=> q nmid t,
+and the best-approximation multi-cut obstruction on upper convergents and
+semiconvergents of log_2 3.
+
+[[theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index|L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/]]: Four cycle-denominator theorems: inhomogeneous Kummer ideal collapse
+I = (F, beta) = (d, beta) and |Nm(f*)| = d [I : fR] (with 187/5 witness
+pi = 1 + alpha^2); primitive deep-cell vacuity, Mobius primitive reduction,
+and unsigned Parseval floor >= 2^((0.05004... - o(1)) n); binomial germ
+denominator detector with Eisenstein degree q and rank-1 integer collapse;
+and the 29,318x reduced-cell DEN spine upgrade (C/c < 2.1828e8 under (H68),
+< 95.19 / < 465.1 unconditionally).
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

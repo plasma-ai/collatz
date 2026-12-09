@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-10-21T00:00:00Z
-updated: 2026-10-21T00:00:00Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/primitive_interval_approximation/whole_plateau_poles/proof_sketch
@@ -19,6 +19,11 @@ The other links below are explicitly conditional or failed attempts.
 All new arguments here are author-recorded by Plasma AI.
 
 ## A sufficient matrix inequality with the required constant
+
+*Status:* Unconditionally refuted by
+[[theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index|L13738 (tier 0)]]
+(`log_2 S_h = (1/4) h^2 - h + 3/4 + log_2 3 + O(h 2^(-h/2)) = Theta(h^2)` on
+`w_m = 1^(m-3) 0 1^m 0^(m+1) 1^(m+1)`, `h = 2m + 1`).
 
 For a binary prefix of length $2h-1$, write
 

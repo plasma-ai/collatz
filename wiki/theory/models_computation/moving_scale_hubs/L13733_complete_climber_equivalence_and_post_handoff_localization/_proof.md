@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_proof
@@ -166,19 +166,97 @@ $$
      Since $H^t = H^{t_*} / 8$, taking $Y = c_w R^{\alpha_*}$ with
      $\alpha_* = 3 t_* / \log_2(1 + 3^{t_*}) = 1.436116553606429884... > 43/30$
      and sufficiently small $c_w > 0$ makes small-start payments less than a
-     quarter of the mandatory exit moment $\gg_w R H^t$. Pre-handoff and
-     first-block payments cost $O(R^{1 + t}) = o(R H^t)$ by integrating the
-     $O(R^2 / Z)$ peak bound.
-   - *Time localization ($\tau_* = K_* + 3/(\sigma - 1)$):* On the positive-density
-     good cohort routed through $w$ by time $K_* \log_2 R + O_w(1)$, every
-     shortcut increases $\log_2$ by at most $\sigma - 1 + o(1)$ (achieved on
-     all-odd steps, while typical runs remain strictly slower), so reaching
-     height $H = R^3$ from scale $O_w(1)$ requires at least
-     $(3/(\sigma - 1) - o(1))\log_2 R$ additional shortcuts; thus through
-     $\tau \log_2 R$ for any fixed $\tau < \tau_* = K_* + 3/(\sigma - 1) = 9.947375553360...$,
-     the good labels stay below $R^{3 - \varepsilon}$, exceptional labels
-     number $o(R)$, and only $O_\tau(1)$ high residual blocks per label can
-     finish before $\tau \log_2 R$, contributing $o(R H^t)$.
+     quarter of the mandatory exit moment $\gg_w R H^t$. First-block
+     payments cost at most $(1 + 3^t)^k \le R^{1 + t} = o(R H^t)$ by
+     first-block parity coding and concavity, as in Step 2 of Part (a). A
+     pre-handoff block may end after handoff, so its endpoint is not bounded
+     by the inspected window; instead, pre-handoff blocks starting at
+     $v \le Y$ are already paid by the small-start bound, while a pre-handoff
+     start $v > Y$ forces an inspected head peak above $Y$. By the
+     $O(R^2 / Z)$ peak bound this occurs for $O(R^2 / Y) = o(R)$ labels
+     (as $\alpha_* > 1$), each with $O(1)$ such blocks costing at most $H^t$
+     apiece, so these blocks cost $o(R H^t)$.
+   - *Time localization ($\tau_* = K_* + 3/(\sigma - 1)$):* Fix $\tau < \tau_*$
+     and set $\eta := \tau_* - \tau > 0$. We show directly from the elementary
+     parity bijection on $\mathbb{Z}/2^m\mathbb{Z}$ (without using the arrival
+     upper bound of Step 3) that for every sufficiently small $\varepsilon > 0$
+     (depending only on $\eta$), all starts $1 \le n < R = 2^k$ outside an
+     exceptional set of size $o(R)$ obey
+     $\max_{0 \le j \le \tau k} T^j(n) \le R^{3 - \delta'}$ with
+     $\delta' := \min\{1, \frac{1}{2}(\sigma - 1)\eta\} > 0$, so that
+     $3 - \delta' \ge 2$ for every fixed $0 < \tau < \tau_*$. Discard the
+     $< R \cdot 2^{-\varepsilon k} = o(R)$ starts with $n < 2^{(1 - \varepsilon) k}$
+     and the $\le R \cdot 2^{-\varepsilon k} = o(R)$ starts with
+     $v_2(n) > \varepsilon k$; every remaining start writes $n = 2^e x$ with
+     $0 \le e \le \varepsilon k$ and $x$ odd of bit length
+     $B := \lfloor \log_2 x \rfloor + 1 \in [(1 - 2\varepsilon) k, k]$.
+     Along the odd Syracuse iterates $y_0 = x$,
+     $y_{i+1} = S(y_i) = (3 y_i + 1)/2^{e_i}$ ($e_i = v_2(3 y_i + 1) \ge 1$),
+     each step consumes $e_i$ shortcuts (one odd, $e_i - 1$ even), so
+     $y_m = T^{s_m}(x)$ at shortcut time $s_m = \sum_{i < m} e_i$ with exact
+     identity $y_m = x \cdot 3^m 2^{-s_m} \prod_{i < m}(1 + 1/(3 y_i))$.
+     Call an odd $h$-bit start $v$ ($2^{h-1} \le v < 2^h$) *good* if for
+     $r := \lfloor h/8 \rfloor$, every $1 \le l \le r$ obeys
+     $|\sum_{i < l} e_i - 2 l| \le \varepsilon h$. For $\varepsilon \le 1/100$
+     and large $h$, every good word uses
+     $1 + \sum_{i < r} e_i \le 0.26 h + 1 \le h - 1$ shortcut parity bits, so
+     by the parity bijection on the $2^{h-2}$ odd integers in $[2^{h-1}, 2^h)$
+     (since $T^m(u + 2^m) = T^m(u) + 3^{o_m(u)}$ preserves the first $m$
+     parities and maps $\mathbb{Z}/2^m\mathbb{Z}$ bijectively onto $\{0,1\}^m$),
+     the bad fraction equals the i.i.d. $\mathrm{Geom}(1/2)$ tail probability
+     $O_\varepsilon(2^{-c_\varepsilon h})$ ($c_\varepsilon > 0$ by Chernoff on
+     $\mathbb{E}[e^{u(e_1 - 2)}] = e^{-u}/(2 - e^u)$). On a good block from
+     $v$, $y_l \ge 2^{h - 1 - (2 - \sigma) r - \varepsilon h} \ge 2^{0.8 h}$
+     keeps $\prod_{i < l}(1 + 1/(3 y_i)) \le 2$, every intermediate shortcut
+     state stays $\le 4 v \cdot 2^{\varepsilon h}$, and stopping at
+     $v' = \min_{0 \le l \le r} y_l$ drops bit length to
+     $h' \le (1 - 1/40) h$ (using $(2 - \sigma)/8 > 0.0518$ and
+     $\varepsilon \le 1/100$ for large $h$). Iterating good blocks from
+     $v_0 = x$ until bit length $\le 2\varepsilon B$ gives
+     $\sum_q h_q \le 40 B$, hence at most $i \le 5 B$ odd steps and shortcut
+     time $s \le B + 2 i \le 11 B$ (as $3 y + 1 \le 4 y$) before any first
+     failed block at an $h$-bit running minimum $v$ ($h > 2\varepsilon B$).
+     Since every earlier odd iterate is $\ge v \ge 2^{h - 1}$, the exact
+     identity encloses $0 \le 2^s v / 3^i - x \le 2^B(e^{i/(3 v)} - 1) \le 10 B \cdot 2^{B - h}$,
+     leaving $O(B \cdot 2^{B - h})$ integers $x$ per triple $(i, s, v)$.
+     Multiplying by $O_\varepsilon(2^{(1 - c_\varepsilon) h})$ bad $v$'s and
+     summing over $i \le 5 B$, $s \le 11 B$, $h > 2\varepsilon B$, and
+     $e \le \varepsilon k$ bounds all exceptional starts in $[1, R)$ by
+     $O_\varepsilon(k^3 R \cdot 2^{-2\varepsilon c_\varepsilon (1 - 2\varepsilon) k}) = o(R)$.
+     On every surviving start $n = 2^e x$, summing the block deviations yields
+     $|s_{p_0} - 2 p_0| \le 40\varepsilon B$ at the stopping iterate
+     $y_{p_0} < 2^{2\varepsilon B}$ (shortcut time $t_0 := e + s_{p_0}$).
+     Using $x \ge 2^{B - 1}$, $y_{p_0} < 2^{2\varepsilon B}$, and
+     $p_0 \ge \frac{1}{2} s_{p_0} - 20\varepsilon B$ in
+     $2^{s_{p_0}} \ge x \cdot 3^{p_0} / y_{p_0}$ gives the **lower bound**
+     $s_{p_0} \ge (1 - 2\varepsilon) B - 1 + \frac{\sigma}{2} s_{p_0} - 20\sigma\varepsilon B$,
+     whence $t_0 \ge s_{p_0} \ge K_*(1 - (2 + 20\sigma)\varepsilon) B - K_*$.
+     Before $t_0$, every state satisfies $T^j(n) \le 4 R^{1 + \varepsilon} < R^2$.
+     After $t_0$, the universal one-step bound $T(z) + 1 \le \frac{3}{2}(z + 1)$
+     (exact at odd $z$ and strict at even $z \ge 2$) yields, for every
+     $t_0 \le j \le \tau k$,
+     $\log_2(T^j(n) + 1) \le (\sigma - 1)(\tau k - t_0) + 2\varepsilon k + 1 \le (3 - (\sigma - 1)\eta + C_0 \varepsilon) k + O(1)$
+     with an explicit absolute constant $C_0 > 0$ (using $B \ge (1 - 2\varepsilon) k$
+     and $\tau = K_* + 3/(\sigma - 1) - \eta$). Choosing $\varepsilon > 0$ so
+     that $C_0 \varepsilon < \frac{1}{2}(\sigma - 1)\eta$ bounds the post-stop
+     states by $R^{3 - \frac{1}{2}(\sigma - 1)\eta}$ for all large $k$, while the
+     pre-stop states obey $4 R^{1 + \varepsilon} < R^2 \le R^{3 - \delta'}$.
+     Together these ensure
+     $\max_{0 \le j \le \tau k} T^j(n) \le R^{3 - \delta'} < H$ for all large
+     $k$ on every non-exceptional start $n \in [1, R)$. Finally, realize
+     `L5444`'s integer mass splitting by tracking each original source
+     $n \in [1, R)$ along its own shortcut clock: every non-terminal high
+     residual block starting at $v > c_w R^{\alpha_*}$ advances its source's
+     clock by $\lfloor \log_2 v \rfloor \ge \alpha_* k - O_w(1)$ steps, and
+     each source has at most one terminal stop, so any source completes at most
+     $1 + \lfloor \tau k / (\alpha_* k - O_w(1)) \rfloor = O_\tau(1)$ high
+     residual blocks by its own shortcut time $\tau k$. Across the $o(R)$
+     exceptional starts these pay at most $o(R) \cdot O_\tau(1) \cdot H^t = o(R H^t)$;
+     across the $\le R$ non-exceptional starts every such block ends at
+     $F \le R^{3 - \delta'}$ and pays at most
+     $R \cdot O_\tau(1) \cdot R^{(3 - \delta') t} = O_\tau(R^{-\delta' t} R H^t) = o(R H^t)$.
+     Hence all high residual blocks finishing at or before shortcut time
+     $\tau \log_2 R$ contribute $o(R H^t)$.
    - Converting the remaining $\Omega_w(R H^t)$ positive $t$-payments to
      quarter-power charge via
      $F^t - v^t \le 4 t H^{t - 1/4} (F^{1/4} - v^{1/4})$ proves that an

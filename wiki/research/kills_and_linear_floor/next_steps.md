@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-09T03:15:45Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -382,8 +382,8 @@ bits have at least `26`, `34`, and `42` gaps.
   detector first on `L13578`–`L13579`'s `(V2)` rational cycles
   (including the genuine nonintegral `(V2)` control cycle
   `23/5 -> 37/5 -> 58/5 -> 29/5 -> 46/5`), the non-`(V2)` twist controls
-  `3811/29` (`m = 4`, `(n, K) = (65, 41)`, `3x + 29`, failing `(V2)` at
-  `3811/29 + 1 = 3840/29 < 2^8`) and `187/5` (`m = 3`, `(n, K) = (27, 17)`,
+  `3811/29` (`13` maximal odd runs, `(n, K) = (65, 41)`, `3x + 29`, failing `(V2)` at
+  `3811/29 + 1 = 3840/29 < 2^8`) and `187/5` (`6` maximal odd runs, `(n, K) = (27, 17)`,
   `3x + 5`, failing `(V2)` at `187/5 + 1 = 192/5 < 2^6`), `L13520`'s
   composite-`g` saturated words,
   [[theory/g0_cycles/L13572_cofactor_fence/_index|L13572 (tier 0)]]'s
@@ -760,6 +760,36 @@ Each rule is drawn from a filed page or proved claim.
     threshold `2^(2^(71.92...))`); closing any
     kill requires dimension-free signed carry-integrality or
     non-commuting `{2, 3}`-adic rigidity.
+16. **Do not rely on headroom-only `L13622` extensions, word-forced
+    short dual vectors, inhomogeneous Kummer ideals without a new
+    norm selector, binary-contact `(HS)`, or uncut physical-shell
+    moments.**
+    [[theory/g1_tower/L13737_positive_headroom_clearance_cycle_and_p1b_ceiling/_index|L13737 (tier 0)]]
+    constructs an explicit positive-headroom (`4 < m_i < 256`)
+    clearance-`116` rational `(V2)` cycle (`J = 2^70`) to whose lattice
+    `q^(-1) N` the depth-weighted `L13622(b)(ii)` bound extends
+    verbatim, bounds `P1-B` negative-mass cancellation below `0.00016%`
+    at `s = 5, R = 2` (with exact `min C_1(64) = 34,098,946,047`), and
+    shows `V^15 (U - (x + 1) V)` puts small starts inside `L13718(b)`'s
+    exceptional set;
+    [[theory/g1_tower/L13738_quadratic_refutation_of_binary_contact_inverse_hankel/_index|L13738 (tier 0)]]
+    unconditionally refutes `(HS)` at `log_2 S_h = (1/4) h^2 + O(h)`
+    and decouples variable-depth `wall/wallb` (`L332`/`L334`/`L336`)
+    from `L13725(c)`;
+    [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 0)]]
+    refutes word-forced support-`<= 6` dual-vector suppliers at
+    unbounded period for every `g >= 1` and rules out `h >= 2`
+    positive-conductor splits on upper convergents and semiconvergents;
+    [[theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index|L13740 (tier 0)]]
+    proves inhomogeneous Kummer ideal collapse `I = (d, beta)`,
+    primitive `L13571` deep-cell vacuity with unsigned Parseval floor
+    `2^((0.05004... - o(1)) n)`, and binomial germ rank-`1` collapse
+    while recording the `29,318x` `DEN` spine upgrade (`semi(21+1)`);
+    and
+    [[theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index|L13741 (tier 0)]]
+    obstructs the uncut `20`-window moment (`>= 0.149576...` on the
+    `3x + 5` cycle through `19` and any nontrivial `3x + 1` cycle) and exhibits the late-label
+    singleton concentration witness `v = 2^(h+1) - 1` for `L13733`.
 
 Closed on file, and not to be tried again in the same form: tests on
 one word at one cut; bounds of the shape `K^q lambda^t`; the
@@ -775,7 +805,13 @@ homogeneous signed dual-lattice `l_1` detectors for `DEN(c, C)`
 (`L13597`); occupation-exponent-only arguments for `L528` (`L13626`);
 sharper typical-descent or predecessor-clock constants across the
 Terras phase transitions of `L13523` and `L13524`; characteristic-0
-sum-product against `L13565(c)` or width-8 / `H1` bands (`L13689`); and
+sum-product against `L13565(c)` or width-8 / `H1` bands (`L13689`);
 fixed-dimension Diophantine, radical/Frey/Szpiro, or prime-averaged ERH
 routes against global `L526`–`L529`, `L1152`, or `DEN(c, C)` (`L13706`,
-`L13702`, `L13698`, `L13687`).
+`L13702`, `L13698`, `L13687`); and headroom-only `L13622` / `P1-B`
+cancellation / `L13718(b)` small-start fusion (`L13737`), binary-contact
+`(HS)` and `wall/wallb` vs. `L13725(c)` (`L13738`), word-forced
+support-`<= 6` dual vectors and convergent multi-cuts (`L13739`),
+generic inhomogeneous Kummer / primitive unsigned Parseval / binomial
+germs (`L13740`), and uncut `20`-window physical moments or raw
+`L13733` post-handoff localization (`L13741`).
