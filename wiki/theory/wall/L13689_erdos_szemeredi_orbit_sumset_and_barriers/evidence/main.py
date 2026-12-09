@@ -388,6 +388,11 @@ def main(argv: list[str] | None = None) -> int:
         band_ok and max_chain == 2,
     )
 
+    expected_sturmian = {
+        5: (66, 2056, 2211),
+        6: (117, 6528, 6903),
+        7: (285, 39305, 40755),
+    }
     chart_ok = True
     for n_st in (5, 6) if quick else (5, 6, 7):
         adv = sturmian_advances(n_st, phi=0.0)
@@ -398,10 +403,12 @@ def main(argv: list[str] | None = None) -> int:
             for j in range(i, len(c_vals))
         }
         max_pairs = len(c_vals) * (len(c_vals) + 1) // 2
-        if len(prods_c) / max_pairs <= 0.85:
+        if (len(c_vals), len(prods_c), max_pairs) != expected_sturmian[n_st]:
+            chart_ok = False
+        if len(prods_c) / max_pairs <= 0.9298:
             chart_ok = False
     chk.check(
-        'Clause (c3) legal width-8 Sturmian charts C have near-maximal |C * C| (> 0.85)',
+        'Clause (c3) exact width-8 Sturmian chart ratios (2056/2211, 6528/6903, 39305/40755)',
         chart_ok,
     )
 
@@ -411,8 +418,8 @@ def main(argv: list[str] | None = None) -> int:
     }
     saw_max = len(saw_c) * (len(saw_c) + 1) // 2
     chk.check(
-        'Clause (c3) L13610 sawtooth carry set has near-maximal |C * C| (> 0.90)',
-        len(saw_prods) / saw_max > 0.90,
+        'Clause (c3) exact L13610 sawtooth carry ratio (M=3, ell=5: 378/378 = 1)',
+        (len(saw_c), len(saw_prods), saw_max) == (27, 378, 378),
     )
 
     w_ap = [1001 + 2 * j for j in range(400)]

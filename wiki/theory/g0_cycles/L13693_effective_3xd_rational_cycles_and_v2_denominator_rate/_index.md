@@ -28,7 +28,8 @@ statement: |
   T_d(y) = y/2 (y even), (3*y + d)/2 (y odd), h_d(y) := log_2(y + d),
   S_d := {2, 3} union {p | d}, and
   eps_{r, lam} := (lam - 1) / (r + (1 + (r + 1)*b)*lam) for r >= 2, lam > 1.
-  Then the odd count D_r^(d)(y) of the first r maximal odd runs obeys
+  Then for every odd integer y >= 1, the odd count D_r^(d)(y) of the first r
+  maximal odd runs obeys
   D_r^(d)(y) < lam * h_d(y) + C_d(r, lam) with
   C_d(r, lam) := ((r + (1 + (r + 1)*b)*lam) / (r + 1 + (r + 1)*b)) * (2 / ln 2) *
   (1 + ln rad(6*d)) * singleBound(r, r + 1, 1, ceil(1/eps_{r, lam})).
@@ -50,9 +51,12 @@ statement: |
   (d) CONDITIONAL AUDIT OF L13505, L13496, AND L13628 (UNDER L13637, L13653,
   L13655): Neither L13637 nor L13653 improves L13505(a)-(b) (exponential
   2^(-eps*n) loses to polynomial 2^(-53)*K^(-25/6)), and L13655 (RH) affects
-  only Dusart's 1/36260 factor in Lemma 4.1 (weaker than Schoenfeld's
-  unconditional 1.000081 at h = 2^18), shifting 25/6 by < 10^(-3) without
-  moving the 5/2 spread barrier. For L13496/L13628, L13653 upgrades asymptotic
+  only the prime-counting factor in Lemma 4.1 (where Schoenfeld's RH error
+  bound (1/(8*pi))*sqrt(h)*(ln h)^2 ~= 0.0121*h is weaker at h = 2^18 than
+  both Dusart's unconditional 1 + 1/36260 and Schoenfeld's unconditional
+  1.000081, and even deleting the entire PNT error shifts 25/6 by < 10^(-3)),
+  without moving the 5/2 spread barrier. For L13496/L13628, L13653 upgrades
+  asymptotic
   exponents (1/20 -> 781/10000 on sum eta_C, 1/380 -> 609961/92190000 > 1/152
   on flat cycles via L13678), while L13496(b)'s finite (H68) ceiling remains
   strictly owned by elementary L13496(a). [map: shortcut T]
@@ -60,7 +64,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13637, L13655, L13677, L13678, L13680, L328, L13496, L13499, L13505, L13578, L13581, L13628]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13693_effective_3xd_rational_cycles_and_v2_denominator_rate
@@ -82,7 +86,7 @@ L13505 / L13496 / L13628 comparisons.
 
 ## Significance and scope
 
-`L13680` established effective few-circuit cycle ceilings for $3x + 1$ ($d = 1$). Extending the Effective Evertse induction of `L13677` from $T = \{2, 3\}$ to an arbitrary finite prime set $S_0 \supseteq \{2, 3\}$ keeps `L13653`'s hyperplane height ceiling completely independent of $S_0$ and cancels $1 + \ln\operatorname{rad}(S_0)$ identically in root dominance:
+`L13680` established effective few-circuit cycle ceilings for $3x + 1$ ($d = 1$). Specializing a self-contained Effective Evertse induction to the single distinguished place $T = \{2\}$ over an arbitrary finite prime set $S_0 \supseteq \{2, 3\}$ avoids the extra $(r - 1)(|S_0| + 1)$ factor of general-subset `L13677(b)`, keeping `L13653`'s hyperplane height ceiling completely independent of $S_0$ and canceling $1 + \ln\operatorname{rad}(S_0)$ identically in root dominance:
 
 - **Arbitrary $3x + d$ and bounded-$q$ rational cycles (no `(V2)` needed):** Setting $S_d = \{2, 3\} \cup \{p \mid d\}$ eliminates $d$ identically from every toll $[Z_{i+1}]_{S_d} \le 2^{G_i} - 1$, yielding explicit few-circuit cycle ceilings linear in $1 + \ln\operatorname{rad}(6 d)$ (and monotone in $Q_{\mathrm{den}}$ via $\overline{B}_0(Q_{\mathrm{den}}, r)$), sharp against the 1-circuit family $d = 2^{2K} - 3^K$.
 - **Exact `(V2)` double-exponential denominator rate (`0.4605607...`):** Pairing the $3x + q_m$ ceiling with `L13581(1)` pins $\lim_{m \to \infty} (\ln \log_2 q_m) / m = \ln \log_2 3 = 0.4605607\dots$ on every `L13578(b)` Simons–de Weger sharpness family.

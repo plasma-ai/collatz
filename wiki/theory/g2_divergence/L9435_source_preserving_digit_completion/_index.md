@@ -28,7 +28,7 @@ standing: stale
 tier: 0
 depends_on: ["L9434"]
 created: 2026-10-28T03:48:09Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Source-preserving digit completion
@@ -77,3 +77,8 @@ Finite checks do not replace the written all-order deductions.
 The specified correction is complete at author standing. Selection of unbounded primitive surplus from growing original-paid banks remains open.
 
 Lifting the stale mark needs an independent re-verification of the whole card, with L4358's clauses taken from [[theory/g2_divergence/L13250_divergent_adaptive_residue_normalization/_index|L13250, which states them with their divergence hypotheses]], once L9434 is re-verified.
+
+- [ ] The proof takes its deposit-free normalization data from L4358, which
+  is refuted as stated, and Standing says this claim rests on it, but
+  `depends_on` lists L9434 alone. Declaring the edge would close this: to
+  L4358, or to L13250 once the proof cites L13250 instead.

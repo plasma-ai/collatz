@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:10:00Z
-updated: 2026-12-08T05:10:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_proof
@@ -305,7 +305,7 @@ $K \ge \max(k_0 + m, m)$:
   \frac{(Q_{K+2} + L_1)\ln 2}{(G_{\min}(K, m) - 1)\ln 2 / A_m} \le M_2 + 1.
   $$
 
-Now let $x_0 \in \mathbb{Z}_{(2)}$ be arbitrary. If
+Now let $x_0 \in \mathbb{Z}_{(2)}$ be arbitrary. Notice that $x(c) \neq x_0$ (hence $v_2(x(c) - x_0) < +\infty$): if $x(c) = x_0$, then $x_0$ would agree with $W_{K+1}$ for every $K \ge K_1$, driving the right-hand side of Clause (a1) to $+\infty$ as $K \to \infty$ and contradicting finite $H_{\mathrm{rat}}(x_0)$. If
 $v_2(x(c) - x_0) \ge Q_{K_2 + 1} + L_1$, let $K \ge K_2$ be the unique
 index with $Q_{K+1} + L_1 \le v_2(x(c) - x_0) < Q_{K+2} + L_1$. Then
 $x_0$ agrees with $W_{K+1}$, so Clause (a1) (using $1 < 1 + \ln 6$ to
@@ -385,8 +385,12 @@ distinct and nonzero. Therefore
 $\chi_w(X) = \prod_{i=1}^{s+1}(X - \lambda_i) = X^{s+1} - \sum_{i=0}^s a_i X^i \in \mathbb{Z}[X]$
 is monic, automatically separable, of exact degree $N = s + 1$, with
 $\chi_w(0) = (-1)^{s+1}\prod_i \lambda_i \neq 0$, and initial values
-$u_{w, x_0}(0), \dots, u_{w, x_0}(s)$ are linear in $(A, B)$ with
-$|u_{w, x_0}(j)| \le C_w M$.
+$u_{w, x_0}(0), \dots, u_{w, x_0}(s)$ are linear in $(A, B)$. Choosing an
+integer $C_w \ge \max(1, \max_{0 \le i \le s} |a_i|)$ depending only on
+$w$ large enough that $|u_{w, x_0}(j)| \le C_w M$ for $0 \le j \le s$
+(for any integer $M \ge 1$) gives an integer height bound
+$H = C_w M \ge \max(\max_i |a_i|, \max_{j \le s} |u_{w, x_0}(j)|)$
+meeting `L13667`'s hypothesis.
 
 - Passing $c = \operatorname{reverse}(a)$ to `L13667` Group I
   (`skolemBound_explicit`, `skolemZerosPeriodic_explicit`) gives the

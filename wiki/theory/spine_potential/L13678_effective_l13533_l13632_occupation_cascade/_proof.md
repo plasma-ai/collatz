@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13678_effective_l13533_l13632_occupation_cascade/_proof
@@ -29,7 +29,7 @@ Induct on $d \ge 1$ (vacuous base $d = 0$). Fix $X \ge X_1(d, C, c)$. Following 
 $$\mathbf{x} := (D u,\; P v,\; K_1 R_1 w_1,\; \dots,\; K_{d-1} R_{d-1} w_{d-1}) \in \mathbb{Z}^{d+1}.$$
 If $\mathbf{x} = \mathbf{0}$, then $w_1 = \dots = w_{d-1} = 0$ and $R_d w_d = 0$, giving $w_d = 0$. Otherwise $\mathbf{x} \ne \mathbf{0}$; take $r = d + 1 \ge 2$, $R = d + 2$, $S_0 = \{2, 3\}$, forms $L_i = e_i$ ($0 \le i \le d$) and $L_{d+1} = (1, -1, \dots, -1)$ ($h(L) = 0$, $L_{d+1} \cdot \mathbf{x} = R_d w_d$), and frames $f_I(\infty) = \{L_0, L_2, \dots, L_{d+1}\}$, $f_F(2) = \{L_1, L_2, \dots, L_{d+1}\}$, $f_F(3) = \{L_0, \dots, L_d\}$ (all $|\det| = 1$). By `L13533` §1,
 $$\prod_{v \in \{\infty, 2, 3\}} \prod_{i=0}^d |L_{f(v, i)} \cdot \mathbf{x}|_v \;\le\; \frac{|u|}{P} \prod_{j=1}^d |w_j| \;\le\; \frac{2}{M} \prod_{j=1}^d Y_j \;\le\; 2 X^{-c},$$
-while $\|\mathbf{x}\|_\infty \le (d + 1) D P \le (d + 1) X^C$. Since $X \ge X_1(d, C, c)$, we have $X^{c/2} \ge \exp((1 + B_0)/2) > 2(d + 1)$, so $2 X^{-c} \le ((d + 1) X^C)^{-c/(2C)} \le \|\mathbf{x}\|_\infty^{-c/(2C)}$. Applying `L13677(a)` with $\delta = c / (2 C)$ (so $n_\delta = n$) returns a primitive integer vector $\boldsymbol{\beta} \in \mathbb{Z}^{d+1} \setminus \{0\}$ with $\boldsymbol{\beta} \cdot \mathbf{x} = 0$ and $\|\boldsymbol{\beta}\|_\infty \le \beta^*(d, C, c)$. Because $X^c \ge e \cdot \beta^* > \beta^*$, the three modular branches of `L13533` §1 ($\beta_1 \ne 0$, largest $\beta_{j+1} \ne 0$ with $\beta_1 = 0$, or only $\beta_0 \ne 0$) force some $w_j = 0$, reducing to $d - 1$ pieces with $X > X_1(d - 1, C, c)$ and closing the induction.
+while $\|\mathbf{x}\|_\infty \le (d + 1) D P \le (d + 1) X^C$. If $c > C$, then $X \ge X_1 > 1$ gives $1 \le Y_1 \le X^{-c} 2^{s_2 - s_1} \le X^{-c} 2^q \le X^{C - c} < 1$, so the hypothesis is vacuous; assume $c \le C$, whence $(d + 1)^{c/(2C)} \le d + 1$. Since $X \ge X_1(d, C, c)$, we have $X^{c/2} \ge \exp((1 + B_0)/2) > 2(d + 1)$, so $2 X^{-c} \le ((d + 1) X^C)^{-c/(2C)} \le \|\mathbf{x}\|_\infty^{-c/(2C)}$. Applying `L13677(a)` with $\delta = c / (2 C)$ (so $n_\delta = n$) returns a primitive integer vector $\boldsymbol{\beta} \in \mathbb{Z}^{d+1} \setminus \{0\}$ with $\boldsymbol{\beta} \cdot \mathbf{x} = 0$ and $\|\boldsymbol{\beta}\|_\infty \le \beta^*(d, C, c)$. Because $X^c \ge e \cdot \beta^* > \beta^*$, the three modular branches of `L13533` §1 ($\beta_1 \ne 0$, largest $\beta_{j+1} \ne 0$ with $\beta_1 = 0$, or only $\beta_0 \ne 0$) force some $w_j = 0$, reducing to $d - 1$ pieces with $X > X_1(d - 1, C, c)$ and closing the induction.
 
 ### 1.2 Explicit simultaneous finite block lengths $b_2, b_3$ and constants $C^*, \Lambda'$ (Clause (a2))
 
@@ -50,7 +50,7 @@ and $h_0 := \max(h_{\mathrm{sub}}, h_{\mathrm{elem}})$. For every $h \ge h_0$ ($
 1. $r_l = \lfloor \lfloor q / D^l \rfloor / P_0 \rfloor \ge \rho h \ge \max(4/\delta, P_0 + 1, 1/t)$ for all $0 \le l \le N$, discharging all block-length inequalities of `L13533` §§4–5.
 2. $\log_2(2 u) \le \log_2(2 r) \le \delta r$ for all $u \le r = r_l$ (since $\frac{\log_2(2 x)}{x} < \delta$ at $x = \frac{4}{\delta}\log_2(4/\delta)$ for $\delta \in (0, 1/4]$).
 3. In `L13533` Lemma 4.3, $d \le d_{\max}$, $2^q 3^q = 6^q \le 2^{3 L h} = X^{3 L}$, and $X = 2^h \ge X_1(d_{\max}, 3 L, t \rho / 2) \ge X_1(d, 3 L, t \rho / 2)$, so Clause (a1) certifies every $B^\nu$ admissible.
-4. In `L13533` Prop. 4.4, $\log_2(4 (C^*)^{d_{\max}}) \le (2 + \log_2 C^*) d_{\max} \le \frac{e L h}{16} \le \frac{e q}{8}$, and the class count $(N + 1) 2^{D^N} (q + 1)^{(2 P_0 + 1) D^N} \le q^{c_0}$ contributes $c_0 \log_2 q \le c_0 \sqrt{q} < \frac{e}{2} q$ (using $4 e < 64 \le q^2$ and $q \ge 8 c_0^2 / e^2$).
+4. In `L13533` Prop. 4.4, $\log_2(4 (C^*)^{d_{\max}}) \le (2 + \log_2 C^*) d_{\max} \le \frac{e L h}{16} \le \frac{e q}{8}$, and the class count $(N + 1) 2^{D^N} (q + 1)^{(2 P_0 + 1) D^N} \le q^{c_0}$ contributes $c_0 \log_2 q \le c_0 \sqrt{q} < \frac{e}{2} q$ (using $q \ge 16 \implies \log_2 q \le \sqrt{q}$ from $h \ge 200, L > 1$, together with $q \ge 8 c_0^2 / e^2$ giving $c_0 \sqrt{q} \le \frac{e}{\sqrt{8}} q < \frac{e}{2} q$).
 
 Instantiating $(t, \delta, P_0, D) = (10^{-8}, 10^{-20}, 2 \times 10^{10}, 8 \times 10^{30})$:
 

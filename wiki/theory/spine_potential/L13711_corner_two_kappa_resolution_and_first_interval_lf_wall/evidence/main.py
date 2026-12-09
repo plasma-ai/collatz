@@ -25,6 +25,7 @@ from tools import Checker, evidence_parser
 
 mp: Any = _mp
 
+
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
     dot = prefix_str.index('.')
@@ -32,6 +33,7 @@ def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     lo = mp.mpf(prefix_str)
     hi = lo + mp.mpf(10) ** (-digits)
     return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
+
 
 def run_11arc_ternary_dp() -> tuple[np.ndarray, np.ndarray]:
     """Run exact 11-arc ternary reverse DP over all 3^11 classes mod 3^12."""
@@ -62,9 +64,11 @@ def run_11arc_ternary_dp() -> tuple[np.ndarray, np.ndarray]:
         e_dp, g_dp = best_e, best_g
     return e_dp[2::3], g_dp[2::3]
 
+
 def shortcut_t(x: int, d_val: int) -> int:
     """Shortcut map T_d."""
     return x // 2 if (x & 1) == 0 else (3 * x + d_val) // 2
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13711 verification suite and return process exit code."""
@@ -115,9 +119,7 @@ def main(argv: list[str] | None = None) -> int:
     l_star = kappa / (1 - 1 / beta)
     bh_ratio = (1 + iv.sqrt(3)) / (2 * iv.sqrt(2))
     s_c = (kappa / 8) / (32 - kappa)
-    sm_step = (iv.mpf(2) ** ((beta + iv.mpf(1) / 32) / 2)) / (
-        2 * iv.sqrt(2) - 1
-    )
+    sm_step = (iv.mpf(2) ** ((beta + iv.mpf(1) / 32) / 2)) / (2 * iv.sqrt(2) - 1)
     jump_margin = 13 - (beta + iv.mpf(1) / 32) - 6
     exit_prob = (iv.mpf(1) / 4096) * (1 - iv.mpf(2) ** (-iv.mpf(5) / 2))
 
@@ -204,9 +206,13 @@ def main(argv: list[str] | None = None) -> int:
         lift_ok,
     )
 
-    # Sanity check: exact integer identity at A = 2
+    # Sanity check: exact integer identity at A = 2 and D(2^t) + g(2^t) == t
+    t_test = iv.mpf(1) / 3
+    z_test = iv.mpf(2) ** t_test
+    d_test = iv.log((1 + z_test) / 2) / ln2
+    g_test = iv.log(2 * z_test / (1 + z_test)) / ln2
     chk.check(
-        'Exact integer identity q - i - 2(G_(q-1) - G_i) == 1 + R_(q-1) - R_i',
+        'Exact integer identity q - i - 2(G_(q-1) - G_i) == 1 + R_(q-1) - R_i and D(2^t) + g(2^t) == t',
         all(
             (q - i - 2 * (gq - gi)) == (1 + (q - 1 - 2 * gq) - (i - 2 * gi))
             for q in range(2, 10)
@@ -214,11 +220,13 @@ def main(argv: list[str] | None = None) -> int:
             for gq in range(q)
             for gi in range(gq + 1)
         )
+        and bool(abs((d_test + g_test) - t_test) < iv.mpf('1e-80'))
         and math.isfinite(mgf),
     )
 
     print(f'Completed in {time.time() - t0:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     raise SystemExit(main())

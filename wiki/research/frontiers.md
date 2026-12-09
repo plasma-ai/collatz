@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-05T03:44:34Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # research/frontiers
@@ -989,7 +989,13 @@ no-divergence shell
 two horn kills conjoin to in the kernel assembly. These four
 kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
-[[research/kills_and_linear_floor/_index|A folder of research pages follows the three kills through one question, a linear floor for the number of even steps: what such a floor would give at each constant, what a proof must use, the routes tried with the reason each stopped, and what is open; it reports and derives nothing]].
+[[research/kills_and_linear_floor/_index|The kills-and-linear-floor synthesis folder]]
+tracks the three kills alongside the linear floor for even steps,
+consolidating `L13575`–`L13736` across
+[[research/kills_and_linear_floor/barriers|barriers and structural ceilings]],
+[[research/kills_and_linear_floor/routes_tried|the 37 routes tried]],
+[[research/kills_and_linear_floor/open_statements|open statements]],
+and [[research/kills_and_linear_floor/next_steps|ranked post-barrier next steps]].
 
 The kernel-declared structural results provide the following entry points.
 Each carries a `Collatz.L<n>.claim` declaration that passes the axiom audit;
@@ -3001,3 +3007,111 @@ cover. The [[research/moving_height_block_potential/native_phase|signed interval
 retains phases outside that obstruction's domain; its aggregate bound
 and the whole Collatz conclusion remain open. These results are
 author-recorded, without independent verification.
+
+## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13736`)
+
+The [[research/kills_and_linear_floor/_index|kills-and-linear-floor synthesis]]
+organizes `L13575`–`L13736` across all four open kills (`L526`–`L529`) and the
+linear floor `(LF)`, separating unconditional results from conditional
+applications of provisional statements:
+
+- **Unconditional structural advances and proved ceilings (`L13575`–`L13635`).**
+  On `L526`,
+  [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578]]
+  proves `(V2)` rational-cycle Simons–de Weger sharpness,
+  [[theory/g0_cycles/L13627_two_profile_conservation_crossing_ceiling/_index|L13627]]
+  lowers `L13550`'s circuit constant to `5.4032...`,
+  [[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628]]
+  establishes `K >= 12276` without `(H68)`, and
+  [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577]]
+  blocks homogeneous signed dual-lattice `l_1` detectors for `DEN(c, C)`.
+  On `L527` and band residence,
+  [[theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_index|L13632]]
+  reaches dual-spectral occupation `beta = 9219/10000` (`eta = 781/10000`),
+  [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633]]
+  achieves `5711/10000` unconditionally and `< 1/2` at `a_0 = 541/1250`,
+  [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]]
+  breaks `1/2` via coupled multi-block `L^2` cancellation (`0.412036...`),
+  [[theory/g1_tower/L13620_cubic_plateau_entry_and_doubling/_index|L13620]]–[[theory/g1_tower/L13621_log_depth_partial_tube_exclusion/_index|L13621]]
+  lift `log_depth_case` entry to `Omega(d^3)` and prove partial-tube
+  exclusions, and
+  [[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622]]
+  sharpens clearance-inequality density error to `9769/10000` (including the
+  depth-weighted `pi_(d_r(x))(u)` bound). Separated moment, grid/Padé,
+  Mahler, tame-depth, and occupation-only ceilings are recorded in
+  `L13590`, `L13597`, `L13598`, `L13607`, `L13608`, `L13610`, `L13616`,
+  `L13626`, and
+  [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634]]
+  (uniform finite-`b` Base-2 tilted lower bound `0.556732...`,
+  `a_tilt* = 0.432500...`).
+- **Provisional Diophantine statements archive (`L13636`–`L13676`, proofs
+  unreleased) and conditional sweep (`L13677`–`L13706`).**
+  Strictly segregated from unconditional claims,
+  [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706]]
+  catalogues all 41 provisional statements
+  ([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]])
+  across 29 downstream conditional cards (`L13677`–`L13705`: 12 Tier-1,
+  19 Tier-2, 8 Tier-3, and 2 Tier-4 unverified specializations, `L13640` via
+  `L13700(d1)` and `L13647` via `L13680(c2)`). Conditionally on those
+  unreleased premises, the sweep effectivizes occupation, `H1` residence,
+  and `L13524(d)` (`L13678`–`L13680`, `L13696`, `L13702`) and proves
+  sub-exponential `H1` growth (`L13690`) and adaptive gap floors (`L13701`).
+  Together with `L13687`,
+  [[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index|L13689]],
+  `L13698`, and `L13702`, `L13706` shows that the displayed applications
+  `L13677`–`L13705` leave `L526`–`L529`, `(LF_c)`, `L1152`, and `DEN(c, C)`
+  unresolved.
+- **Unconditional cross-pillar suite (`L13707`–`L13736`, zero provisional
+  premises).**
+  - *Density, occupation, and corner `(2, kappa)`:*
+    [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707]]
+    (Vandehey-free four-density equivalence with survivor-filtered tilted-head
+    mass and elementary effective `D(B) <<_d B^(-0.056032)`),
+    [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708]]
+    (unconditional `L13632`-backed `E_d(X, B) <<_d X B^(-781/10000)`,
+    freely-placed return-chord `< 0.908253`, and parametric multilevel-arch
+    transfers), `L13709`–`L13710`, and
+    [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711]]
+    (zero power saving at corner `(2, kappa)` and `3x + 1` excess-pressure
+    mirror-atom `(LF)` wall).
+  - *Cycles (`L526`):*
+    [[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712]]–[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716]]
+    (binary cycles `< H^(1.895248)`, all-alphabet spreads `S > 2.8464`,
+    `S > 2.68179`, and full-window `S > 3.83525` / `3.836307` through
+    `2^16777216`, binary eightfold on `<= 2^83` and sixfold on
+    `[2^7873878, 2^16777216]`, pointwise multi-cut and moving-modulus
+    denominator floors, and `{110, 10}` cycles `< H^(0.899166)`).
+  - *Floors, covering, Shmerkin, `L9960`, and substitutions:*
+    `L13717`–`L13724` (Minkowski-optimal rational prefix floors, zero-import
+    `> 0.21921 N` and degree-16 `> 0.30005 N` slopes, covering record
+    `c > 0.04824224714425` and exact `M_11` in
+    [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719]],
+    Shmerkin critical exponents and `4/3` transition, tapered `L9960`
+    `0.277809`, fixed-macro/joint-limit morphic and linear-complexity
+    exclusions, and two-state substitution slopes).
+  - *Tower horn (`L527`), `log_depth_case`, KL, hubs, and `L13587`:*
+    `L13725`–`L13736`, including wild-prime `W`-hop finiteness (`L13725`),
+    hypertranscendence and explicit first-order ODE exclusion (`L13726`),
+    two-sided `H1` occupation `O_orbit(X^(147/250))`, `< 186/125` critical
+    `10/7` crossing, and unbounded `k`-regular exclusion (`L13727`),
+    `42.03%` (`46.96%` stabilizing) prefix-truncated `log_depth_case`
+    exclusions breaching the `50%` wall
+    ([[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728]]),
+    full-entropy de Bruijn and depth-15 certificates (`L13729`–`L13730`),
+    sublinear-`K(B)` sawtooth start counts removing `L13613`'s
+    fixed-`K` height obstruction
+    ([[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]),
+    superpolynomial KL deficit and level-22 ladder (`L13732`), complete
+    climber equivalence `L5975 => L529 <=> [exists dyadic R_j -> infinity : A(R_j) = o(R_j^(7/4))]`
+    ([[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733]]),
+    Vandehey-free `pair_kernel` TV cancellation and sharp postcritical
+    high-component survival on `c = +-1` (`L13734`), nonmaximal fiber
+    renewal and `M(17/16)` cutoffs (`L13735`), and realizable `L13587`
+    threshold pinned to width `7.06187 * 10^(-10)` (`L13736`).
+
+These claims are author-recorded at tier 0; `L526`–`L529` and `(LF)` remain
+open. See
+[[research/kills_and_linear_floor/barriers|barriers]],
+[[research/kills_and_linear_floor/open_statements|open statements]], and
+[[research/kills_and_linear_floor/next_steps|ranked post-barrier routes]]
+for details and verification priorities.

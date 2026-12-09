@@ -3,14 +3,14 @@ name: theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased
 desc: |
   Exact sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
   0.6285604205100511081018240... and two-sided exceptional count
-  Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-cantor/Collatz
+  Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-Cantor/Collatz
   measure; exact even-integer Fourier moments chi_p(2 m) and collapsed
   physical critical-exponent brackets 1.668270112300 < theta_*(1/4) <
   1.683993121 and 1.219047923783 < theta_*(1/3) < 1.294994024 via
-  Shmerkin (2019) Theorem 1.11; exponential obstruction to
+  claims-checked Shmerkin (2019) Theorem 1.11; exponential obstruction to
   positive-Fourier minorants at s >= 331/200; and zero-import depth-34 joint
   per-digit sequence (0.263, 0.0718), dyadic-neighbor defect law, and
-  zero-entropy saturation law.
+  zero-entropy saturation upper bound.
 tags: []
 sources: []
 id: L13720
@@ -35,10 +35,9 @@ statement: |
   sup_(a in Z) sum_(|v - a| <= X) |hat(mu)(v)|^s <<_(s, eps) X^(chi(s) + eps).
   For Q_X(gamma) = #{1 <= v <= X : -ln|hat(mu)(v)| <= gamma ln X},
     Q_X(gamma) = X^(theta_* gamma + o(1))  for every 0 < gamma <= 29/20.
-  (The upper moment bound uses Shmerkin (2019, Ann. Math. 189, Thm 6.2),
-  published peer-reviewed journal-only and unextracted in the local
-  library card; the matching lower bound and 25-place certificate are
-  zero-import elementary.)
+  (The upper moment bound uses claims-checked Shmerkin (2019, Ann. Math.
+  189, Thm 1.11) at q = 2; the matching lower bound and 25-place
+  exact-integer Collatz-Wielandt certificate are wholly zero-import.)
   (b) EXACT EVEN MOMENTS AND STRONG-BIAS LAW FOR nu_p: using claims-checked
   Shmerkin (2019, Thm 1.11) for upper bounds and zero-import Fejer
   summation for lower bounds, for every integer m >= 1 and 0 < p < 1,
@@ -53,7 +52,8 @@ statement: |
   sigma_(1/3) = 1.220800354379518159701226...).
   (c) COLLAPSED BIASED BRACKETS, WIENER PRESSURE BOUND, AND MINORANT WALL:
   using claims-checked Shmerkin (2019, Thm 1.11) via normalized positive-
-  Fourier continuum majorants and perturbed-clipped digit laws,
+  Fourier continuum majorants (for upper bounds) and perturbed-clipped digit
+  laws (for fractional lower bounds at p = 1/4, 1/3),
     1.668270112300 < theta_*(1/4) < 1.683993121,
     1.219047923783 < theta_*(1/3) < 1.294994024,
     3/5 < theta_*(1/2) < 1.064995086,
@@ -64,23 +64,24 @@ statement: |
   limsup (int m_n)^(1/n) < 2/3 (exponential minorant obstruction).
   (d) ZERO-IMPORT JOINT PER-DIGIT SEQUENCE, DYADIC-NEIGHBOR LAW, AND
   ZERO-ENTROPY SATURATION: for S(v) = sum_(j >= 0) ||q^j v||^2,
-  L_(1/4)(v) = sum_(j >= 0) psi_(1/4)(q^j v), M(v) = #{j >= 0 : d_j != 0}
-  (d_j = 3 round(q^(j+1) v) - 2 round(q^j v)), R(v) = #{j : d_(j+1) != -d_j},
-  N_2(v) = #{j : |d_j| = 2}, and J_0(v) = R(v) + N_2(v):
+  L_(1/4)(v) = sum_(j >= 0) psi_(1/4)(q^j v), M_inf(v) = #{j >= 0 : d_j != 0}
+  (d_j = 3 round(q^(j+1) v) - 2 round(q^j v)), R(v) = #{j >= 0 : d_(j+1) != -d_j},
+  N_2(v) = #{j >= 0 : |d_j| = 2}, and J_0(v) = R(v) + N_2(v):
   (i) there exists a single unbounded integer sequence v -> infinity
-  with limsup L_(1/4)(v)/M(v) <= 263/1000 and limsup S(v)/M(v) <= 359/5000,
-  plus an explicit 1,753-digit witness (M = 7,119) with L_(1/4)/M < 0.20565020
-  and S/M < 0.05574900;
+  with limsup L_(1/4)(v)/M_inf(v) <= 263/1000 and limsup S(v)/M_inf(v) <= 359/5000,
+  plus an explicit 1,753-digit witness (M_inf = 7,119) with L_(1/4)/M_inf < 0.20565020
+  and S/M_inf < 0.05574900;
   (ii) for every integer v >= 1, J_0(v) + J_0(2 v) >= (M_inf(v) + M_inf(2 v))/2;
-  (iii) for any eps(X) -> 0, #{v <= X : S(v)/M_inf(v) <= 1/25 + eps(X)} = X^(o(1)).
-  Exact equality theta_*(1/4) = sigma_(1/4) and saturation liminf L_(1/4)/M =
+  (iii) for any eps(X) -> 0, #{v <= X : S(v)/M_inf(v) <= 1/25 + eps(X)} <= X^(o(1))
+  (equivalently, log(1 + #{...}) = o(log X)).
+  Exact equality theta_*(1/4) = sigma_(1/4) and saturation liminf L_(1/4)/M_inf =
   psi_(1/4)(1/5) = 0.14995737853394870625... remain open.
   [map: shortcut T]
 status: proved
 tier: 0
 depends_on: [L13534]
 created: 2026-12-08T14:38:00Z
-updated: 2026-12-08T15:15:16Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets
@@ -89,18 +90,19 @@ updated: 2026-12-08T15:15:16Z
 
 [[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_proof|_proof]]: Complete proof of L13720: exact critical Fourier moment exponent
 theta_*(mu_(2/3)) via truncated negative-binomial reference measures
-and Shmerkin (2019) Thm 6.2, exact even moments chi_p(2 m) and
-collapsed brackets for biased Bernoulli convolutions via
-claims-checked Shmerkin (2019) Thm 1.11, exponential minorant obstruction at
-s >= 331/200, depth-34 joint per-digit sequence, dyadic-neighbor
-defect law, and zero-entropy saturation law.
+and claims-checked Shmerkin (2019) Thm 1.11, exact even moments chi_p(2 m)
+and collapsed brackets for biased Bernoulli convolutions via Shmerkin (2019)
+Thm 1.11, exponential minorant obstruction at s >= 331/200, depth-34 joint
+per-digit sequence, dyadic-neighbor defect law, and zero-entropy saturation
+upper bound.
 
-[[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/evidence/_index|evidence/]]: Exact rational and 110-dps mpmath interval verification for L13720:
-critical exponent theta_*(mu_(2/3)) = 0.6285604205100511081018240...,
-exact even-moment roots a_1 and a_2, collapsed biased brackets
-1.668270112300 < theta_*(1/4) < 1.683993121 and 1.219047923783 <
-theta_*(1/3) < 1.294994024, second-derivative curvature bounds, and
-the exact dyadic-neighbor defect law across v = 1..500.
+[[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/evidence/_index|evidence/]]: Exact integer, rational, and 120-dps mpmath interval verification for L13720:
+384-bit exact-integer Collatz-Wielandt proof of theta_*(mu_(2/3)) and
+P(16/25) < 33109/50000, exact even-moment roots a_1 and a_2, 384-bit minorant
+obstruction at s = 331/200, 111-subinterval Wiener sweep, Z = 2^54 continuum
+majorants, zero-import lower bounds, 1,753-digit witness, depth-34 joint
+induction, Gram saturation identity, curvature bounds, and dyadic-neighbor
+law.
 
 ***
 
@@ -152,13 +154,13 @@ and `theta_*(p) = inf { s > 0 : chi_p(s) = 0 }`.
   `limsup (int m_n)^(1/n) < 2/3`.
 - **(d) Joint per-digit sequence, dyadic-neighbor defect law, and
   zero-entropy saturation.** There is a single unbounded integer
-  sequence with `limsup L_(1/4)(v)/M(v) <= 263/1000` and
-  `limsup S(v)/M(v) <= 359/5000`, plus an explicit 1,753-digit witness
-  (`M = 7,119`) with `L_(1/4)/M < 0.20565020` and `S/M < 0.05574900`.
-  For every integer `v >= 1`,
+  sequence with `limsup L_(1/4)(v)/M_inf(v) <= 263/1000` and
+  `limsup S(v)/M_inf(v) <= 359/5000`, plus an explicit 1,753-digit witness
+  (`M_inf = 7,119`) with `L_(1/4)/M_inf < 0.20565020` and
+  `S/M_inf < 0.05574900`. For every integer `v >= 1`,
   `J_0(v) + J_0(2 v) >= (M_inf(v) + M_inf(2 v)) / 2`, and the count of
   integers `v <= X` with `S(v)/M_inf(v) <= 1/25 + eps(X)` (`eps(X) -> 0`)
-  is `X^(o(1))`.
+  is `<= X^(o(1))` (i.e. `log(1 + #{...}) = o(log X)`).
 
 The complete proof is on [the proof page](_proof.md).
 
@@ -167,8 +169,9 @@ The complete proof is on [the proof page](_proof.md).
 Clause (a) resolves the uniform Fourier moment problem for `mu_(2/3)`
 completely: the positive triadic transfer operator `T_s` governs both
 upper and lower moment exponents, pinning `theta_*(mu_(2/3))` to 25
-decimal places and ruling out every `s < theta_*` (including `s = 1/2`)
-already on centered intervals `[-X, X]`.
+decimal places via a 384-bit exact-integer Collatz–Wielandt proof and
+ruling out every `s < theta_*` (including `s = 1/2`) already on centered
+intervals `[-X, X]`.
 
 Clauses (b) and (c) extend the transfer-operator analysis to biased
 `q = 2/3` Bernoulli convolutions `nu_p` using only claims-checked
@@ -176,12 +179,13 @@ Theorem 1.11 of Shmerkin (2019). Deleting `d` initial factors in each
 `k`-block makes the integer digit support narrower than `3^k`, yielding
 automatic exponential separation and exact even moments `chi_p(2 m)`.
 At fractional `s`, using normalized positive-Fourier majorants directly
-as digit laws (with `q -> infinity` in Theorem 1.11) and pairing them
-with perturbed-and-clipped digit-law lower bounds collapses
-`theta_*(1/4)` to `(1.668270112300, 1.683993121)`, within `0.000197`
-of the transfer-operator root `sigma_(1/4) = 1.668466335019566065728097...`.
-Meanwhile, the 384-bit minorant obstruction at `s >= 331/200` proves
-that nonnegative-Fourier block minorants cannot reach `theta_*(1/4)`.
+as digit laws (with rational block dilution and `q -> infinity` in
+Theorem 1.11) and pairing them with perturbed-and-clipped digit-law lower
+bounds (also using Theorem 1.11 on the auxiliary squared-mask laws)
+collapses `theta_*(1/4)` to `(1.668270112300, 1.683993121)`, within
+`0.000197` of `sigma_(1/4) = 1.668466335019566065728097...`. Meanwhile,
+the 384-bit minorant obstruction at `s >= 331/200` proves that
+nonnegative-Fourier block minorants cannot reach `theta_*(1/4)`.
 
 Clause (d) records the sharpest zero-import per-digit bounds on integer
 frequencies `v`, together with the structural dyadic-neighbor law
@@ -194,7 +198,7 @@ showing that `v` and `2 v` cannot both saturate the fifths minimum
   remaining upper gap of `0.0155` between `sigma_(1/4)` and
   `1.683993121` stays open.
 - **Single-frequency saturation at `1/5`.** Whether
-  `liminf L_(1/4)(v)/M(v) = psi_(1/4)(1/5)` or is strictly larger
+  `liminf L_(1/4)(v)/M_inf(v) = psi_(1/4)(1/5)` or is strictly larger
   remains open.
 
 ## What was on file and what is new
@@ -219,18 +223,17 @@ the claim.
 
 - [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]]
   provides the base `2/3`-scale orbit setting.
-- Clauses (b) and (c) invoke published **Shmerkin (2019, *Ann. of Math.*
-  189, Theorem 1.11)**, which is recorded at read status *claims checked*
-  in
+- **Published peer-reviewed theorem (*claims checked*):** Clause (a)
+  upper moment bound, Clause (b) upper moment bounds, and Clause (c)
+  upper majorant bounds, Wiener pressure bound, and clipped-law
+  fractional lower bounds (`1.668270112300` and `1.219047923783`) all
+  invoke **Shmerkin (2019, *Ann. of Math.* 189, Theorem 1.11)**, which
+  is recorded at read status *claims checked* in
   [[../library/shmerkin_2019_furstenberg_intersection_lq_norms/_index|the local Shmerkin (2019) library card]].
-- **Explicit journal-only disclosure (Clause (a)):** The upper moment
-  bound in Clause (a) invokes published **Shmerkin (2019, *Ann. of Math.*
-  189, Theorem 6.2)**; while the paper has a local library card covering
-  Theorems 1.2, 1.11, 2.1, 5.1, and 7.2, Section 6 (Theorem 6.2) is not
-  extracted in that card and is cited directly from the peer-reviewed
-  journal publication.
-- All lower bounds in Clauses (a)–(c), the `s >= 331/200` minorant
-  obstruction, and all of Clause (d) are wholly zero-import elementary.
+- **Wholly zero-import elementary:** Clause (a) lower bound and 25-place
+  Collatz–Wielandt certificate, Clause (b) lower bounds, Clause (c)
+  elementary lowers (`204/125`, `11/10`, `3/5`) and `s >= 331/200`
+  minorant obstruction, and all of Clause (d).
 
 ## How to verify
 
@@ -241,12 +244,15 @@ the repository root:
 uv run --no-sync python wiki/theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/evidence/main.py
 ```
 
-Both default and `--quick` runs complete in under three seconds.
+Default mode replays the 384-bit Collatz–Wielandt certificates, 384-bit
+minorant ceiling, 111-subinterval Wiener sweep, zero-import lower bounds,
+1,753-digit witness, Gram saturation identity, curvature bounds, and
+dyadic-neighbor law in under 20 seconds (`--quick` runs in under two
+seconds; `--all-heavy` also replays the three $Z = 2^{54}$ FFT continuum
+majorants and the full depth-34 joint interval induction live).
 
 ## Roadmap
 
 - [ ] Independent fresh-context adversarial verification (tier 1)
-- [ ] Extract Section 6 (Theorem 6.2) into the local Shmerkin (2019)
-      library card
 - [ ] Close the remaining `0.0155` upper gap between `sigma_(1/4)` and
       `1.683993121`

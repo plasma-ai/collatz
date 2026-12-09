@@ -38,10 +38,12 @@ statement: |
   0.221940133037... > 11/50; at fixed gaps g_0, g_1 >= 8 with limiting
   mean gap g_bar <= 15, slope >= 1/4 + 249920/(12000 * 15 * 1800) =
   0.250771358024... > 1/4.
-  (ii) Regular paperfolding: liminf (log_2 H)/N > 1/6 for every fixed
-  gap difference r_1 - r_0 (both odd and even).
-  (iii) Leech: > 1/10 (mixed-parity offsets) and > 3/50 (arbitrary
-  offsets); Fibonacci: >= 0.287156163619... > 7/25; Tribonacci:
+  (ii) Regular paperfolding: liminf_(d, e -> infinity) (log_2 H)/N > 1/6
+  for every fixed gap difference r_1 - r_0 (odd, even, and zero, where
+  r_1 = r_0 yields slope 1).
+  (iii) In the joint limit d, e -> infinity: Leech obeys > 1/10
+  (mixed-parity offsets) and > 3/50 (arbitrary offsets); Fibonacci
+  obeys >= 0.287156163619... > 7/25; Tribonacci obeys
   >= 0.172223903080... > 1/6.
   (c) STRETCHED EXPONENTIALS AND KNIFE-EDGE theta = 1/2 IRRATIONALITY:
   for p_j(theta) = floor(exp(j^theta)) and x_2(theta) = -1 - sum_(j >= 0)
@@ -73,7 +75,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L13555]
 created: 2026-12-08T14:55:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors
@@ -90,10 +92,12 @@ irrationality, adaptive cube-filter obstruction, and 2^20-depth
 lattice certificates.
 
 [[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/evidence/_index|evidence/]]: Exact rational and 110-dps mpmath interval verification for L13724:
-two-state 1/(2 log_2 3), Rudin-Shapiro and Baum-Sweet slopes,
-Fibonacci and Tribonacci slopes, Paperfolding Hadamard bound,
-knife-edge floor(exp(4 sqrt(j))) gates, and exact 2-adic lattice
-reduction for ordinary cubes j^3 through N = 2048.
+two-state 1/(2 log_2 3) and telescoping controls, Rudin-Shapiro,
+Baum-Sweet, Paperfolding, Leech, Fibonacci, and Tribonacci slopes and
+finite-field rank certificates, knife-edge floor(exp(4 sqrt(j))) gates,
+and exact 2-adic lattice reduction through N = 2048 (default) and
+full 2^20 depth (--full-certificates) for j^3, floor(exp(sqrt(j))),
+and floor(exp(j^(1/3))).
 
 ***
 
@@ -125,11 +129,11 @@ rational followers `a_0 / q` (`H = max(|a_0|, q)`):
 - **(b) Explicit named substitution slopes.** Rudin–Shapiro and
   Baum–Sweet obey `>= 20019/90200 = 0.221940133037... > 11/50` in the
   joint limit and `>= 0.250771358024... > 1/4` at fixed gaps `>= 8`
-  with mean gap `<= 15`. Regular paperfolding obeys `> 1/6` for every
-  fixed gap difference (odd and even). Leech obeys `> 1/10`
-  (mixed-parity) and `> 3/50` (arbitrary); Fibonacci obeys
-  `>= 0.287156163619... > 7/25`; Tribonacci obeys
-  `>= 0.172223903080... > 1/6`.
+  with mean gap `<= 15`. In the joint limit `d, e -> infinity`,
+  regular paperfolding obeys `> 1/6` for every fixed gap difference
+  (odd, even, and zero); Leech obeys `> 1/10` (mixed-parity) and
+  `> 3/50` (arbitrary); Fibonacci obeys `>= 0.287156163619... > 7/25`;
+  Tribonacci obeys `>= 0.172223903080... > 1/6`.
 - **(c) Stretched exponentials and knife-edge `theta = 1/2`.** For
   `p_j(theta) = floor(exp(j^theta))`, `x_2(theta)` is transcendental
   for all but countably many `theta in (0, 1)`, almost every `theta`
@@ -217,7 +221,9 @@ the repository root:
 uv run --no-sync python wiki/theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/evidence/main.py
 ```
 
-Both default and `--quick` runs complete in under three seconds.
+Default and `--quick` runs complete in under three seconds; pass
+`--full-certificates` to replay the full finite-field polynomial-kernel
+sweeps and all three `2^20`-depth lattice certificates (~65 seconds).
 
 ## Roadmap
 

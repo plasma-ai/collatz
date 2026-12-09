@@ -201,14 +201,13 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     for ll_m in [1e5, 1e6, 1e9]:
-        r_opt = int(ll_m / (4.0 * math.log2(ll_m)))
-        eps_opt = (16.0 / r_opt) ** (1.0 / 3.0)
+        eps_opt = 5.0 * ((math.log2(ll_m) / ll_m) ** (1.0 / 3.0))
         k_e = math.ceil(4.0 * math.log(3) / eps_opt)
         h_e = math.ceil((k_e + 3) * math.log(2) / eps_opt)
         r_e = (k_e + 1) * (h_e + 1) - 1
         ll_b = log2_log2_single_bound(r_e, r_e + k_e, 1, 0)
         chk.check(
-            f'Clause (a2) exponent -1/3 feasibility at log_2 log_2 m = {ll_m:.0e}',
+            f'Clause (a2) exponent -1/3 feasibility (eps = 5*(lg lg lg m / lg lg m)^(1/3)) at log_2 log_2 m = {ll_m:.0e}',
             ll_b < ll_m,
         )
 
@@ -309,7 +308,7 @@ def main(argv: list[str] | None = None) -> int:
         h_opt = int(ll_l / (4.0 * (k_fix + 1) * math.log2(ll_l)))
         r_e = (k_fix + 1) * (h_opt + 1) - 1
         ll_b_sub = log2_log2_single_bound(r_e, r_e + k_fix, 1, 0)
-        ll_b_ev = log2_log2_single_bound(r_e + 1, r_e + 2, 1, 1)
+        ll_b_ev = log2_log2_single_bound(r_e, r_e + 1, 1, 1)
         chk.check(
             f'Clause (b) linear-r order scaling (1 - o(1)) at c = {c_val}, log_2 log_2 L = {ll_l:.0e}',
             ll_b_sub < ll_l and ll_b_ev < ll_l and h_opt > 0,
@@ -330,6 +329,26 @@ def main(argv: list[str] | None = None) -> int:
         and inter(a_div, a_div) == 2
         and inter(e_div, e_div) == -1
         and inter(d_div, e_div) == 0,
+    )
+
+    # Check 5-chart blowup cover, one-sided height counterexample (3^(2^j), 3^(2^(j+1))),
+    # and Bounded e H L328 escape inequality 2^e - 1 < 2^(m / (360 e^13.3)) for m >= 360 e^14.3.
+    c1_escape_ok = True
+    for j_val in range(1, 8):
+        u_cex = 3 ** (1 << j_val)
+        v_cex = 3 ** (1 << (j_val + 1))
+        v2_u = ((u_cex - 1) & -(u_cex - 1)).bit_length() - 1
+        v2_v = ((v_cex - 1) & -(v_cex - 1)).bit_length() - 1
+        if not (v2_u == j_val + 2 and v2_v == j_val + 3):
+            c1_escape_ok = False
+    for e_val in (1, 2, 5, 10, 50, 100):
+        m_esc = math.ceil(360.0 * (e_val**14.3))
+        exp_rhs = m_esc / (360.0 * (e_val**13.3))
+        if not (exp_rhs >= float(e_val) and (1 << e_val) - 1 < (1 << e_val)):
+            c1_escape_ok = False
+    chk.check(
+        'Clause (c1) one-sided height witness v_2(3^(2^j)-1)=j+2 & Bounded-H L328 escape m >= 360 e^14.3',
+        c1_escape_ok,
     )
 
     j_test = 10

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_proof
@@ -63,8 +63,14 @@ denominator $v \mid g_* q(w)$ with $0 < n_i < W v$.
 Combining with $v \le g_* q(w)$ yields
 $q(w)\, g_*\, W > Q^{\max\{L,\, \lfloor \log_b(h - 1) \rfloor\}}$.
 
-For **(a1)**, if two blocks differ by a single adjacent swap `01 <-> 10`, then
-$|\rho(B_1) - \rho(B_2)| = 2^u 3^v$, so $g_* = W = 1$ and $q(w) > Q = 2^l$.
+For **(a1)**, if the tape uses **exactly two distinct blocks** ($b = 2$)
+differing by a single adjacent swap `01 <-> 10`, then
+$|\rho(B_1) - \rho(B_2)| = 2^u 3^v$, so $g = 2^u 3^v$, $g_* = 1$, and
+$W = (\max \rho - \min \rho) / g = 1$, forcing $q(w) > Q = 2^l$. (With
+$b \ge 3$ distinct blocks, an adjacent swap between two blocks forces only
+$g_* = 1$ while $W > 1$ must be retained; e.g. the period-$24$ tape
+`10001100 | 10001010 | 00011001` has $l = 8$, numerators $89, 121, 248$,
+$g_* = 1, W = 159$, and $q(w) = 169 < 256$, while $q(w) W = 26871 > 256$.)
 For **(a2)**, if every block has the form $A V B$ with $|V| = s \ge 2$ and
 weight $k \in [1, s - 1]$, then $2^{|A|} 3^{\mathrm{wt}(B)}$ divides $g$, so
 $g_* W \le \max \rho(V) - \min \rho(V) \le (2^{s - k} - 1)(3^k - 2^k)$.
@@ -148,9 +154,15 @@ $J(d, R)$ exceptional coprime cells $(n, K)$ with $n > N_*$.
   $f \mid h$ would force $q \mid D_0$ (already excluded above $N_*$); hence
   $\gcd(f, h) = 1$ in $\mathbb{Q}[X_1, \dots, X_d]$.
 
-  With $S(i) := \binom{m - i + d}{d}$, the UFD syzygy for coprime $(f, h)$
-  gives a basis of $\langle f, h \rangle_{\le m}$ (taking all $f$-multiples
-  first) of dimension $M = S(a) + S(b') - S(a + b') \ge k / 2$, codimension
+  With $P_{\le r}$ denoting polynomials in $\mathbb{Q}[X_1, \dots, X_d]$ of
+  total degree $\le r$ and $S(i) := \binom{m - i + d}{d}$, consider the
+  bounded-degree span $V_m := f P_{\le m - a} + h P_{\le m - b'} \subset P_{\le m}$.
+  Because $f, h$ are coprime in the UFD $\mathbb{Q}[X_1, \dots, X_d]$, the
+  kernel of $(p_1, p_2) \mapsto f p_1 + h p_2$ on
+  $P_{\le m - a} \times P_{\le m - b'}$ is precisely
+  $\{(-h q, f q) : q \in P_{\le m - a - b'}\}$. Taking all $f$-multiples first
+  therefore gives a basis of $V_m$ of exact dimension
+  $M = S(a) + S(b') - S(a + b') \ge k / 2$, codimension
   $u = k - M \le k d^2 B^2 / [m(m - 1)]$, and $v = M - S(a) \le k d B / m$
   $h$-columns.
 
@@ -173,9 +185,17 @@ $J(d, R)$ exceptional coprime cells $(n, K)$ with $n > N_*$.
      rational frame $A_{0, I_v}^{-1}$ (entry/determinant heights $\le 2^{W n_0}$,
      row heights $\le 2^{2 W n_0}$). Scaling the evaluation vector to primitive
      $Z \in \mathbb{Z}^M$ gives
-     $\log_2 H(Z) \in [n/a - 3 B, 10(B + 1)(m + 1) n]$, hence
-     $H(Z) > \max(M^{4 M / \delta}, 2^{2 W n_0})$, and normalized three-place
-     log product $\le -M e n + 3 u m B n + 6 M W n_0 < -\delta \log_2 H(Z)$.
+     $\log_2 H_2(Z) \in [n/a - 3 B, 10(B + 1)(m + 1) n]$, hence
+     $H_2(Z) > \max(M^{4 M / \delta}, 2^{2 W n_0})$, and the determinant-divided
+     form product satisfies
+     $\log_2 \prod_{v \in S} \bigl(\prod_{i = 1}^M |L_i^{(v)}(Z)|_v / |\det(L_1^{(v)}, \dots, L_M^{(v)})|_v\bigr) \le -M e n + 3 u m B n + 6 M W n_0 < -\delta \log_2 H_2(Z)$.
+     Dividing by the product of local vector norms
+     $\prod_{v \in S} N_{\mathbb{Q}, v}(Z)^M = H_2(Z)^M$ (since $Z \in \mathbb{Z}^M$
+     is primitive, $N_{\mathbb{Q}, \infty}(Z) = \|Z\|_2 = H_2(Z)$ and
+     $N_{\mathbb{Q}, 2}(Z) = N_{\mathbb{Q}, 3}(Z) = 1$) yields the exact
+     normalized product inequality
+     $\prod_{v \in S} \prod_{i = 1}^M (|L_i^{(v)}(Z)|_v / N_{\mathbb{Q}, v}(Z)) \le \Delta H_2(Z)^{-M - \delta}$
+     with $\Delta = \prod_{v \in S} |\det(L_1^{(v)}, \dots, L_M^{(v)})|_v$.
      Applying
      [[../library/evertse_schlickewei_2002_quantitative_absolute_subspace/_index|Evertse–Schlickewei (2002) Theorem 3.1]]
      places all remaining solutions in at most $G$ proper $\mathbb{Q}$-subspaces,

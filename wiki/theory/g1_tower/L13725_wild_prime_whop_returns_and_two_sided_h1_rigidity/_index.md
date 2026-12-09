@@ -24,8 +24,10 @@ statement: |
   exact W-hop chain with affine-linear banks
   m_i(t) = m_i^min + 3^(d_0 + ... + d_(i-1)) 2^(A_W + 1 - A_i) t (0 <= i <= W).
   Consequently any algebraic morphism from the moduli of unconstrained
-  fixed-W anchor chains into a curve of genus >= 2, variety of general type,
-  abelian variety, or Shimura variety collapses the rational curve A^1_t.
+  fixed-W anchor chains into a target admitting no nonconstant algebraic
+  morphism from A^1 (in particular, any smooth proper curve of genus >= 1,
+  abelian variety, Brody-hyperbolic variety, or neat/torsion-free Shimura
+  variety) collapses the rational curve A^1_t.
   (b) WILD-PRIME W-HOP RETURN FINITENESS: Fix an integer W >= 1 and any real
   c_0 in [0, 2 - alpha) = [0, 0.4150374992...). There are only finitely many
   positive integer W-hop consecutive-anchor chains
@@ -56,11 +58,12 @@ status: proved
 tier: 0
 depends_on:
   - L328
+  - L577
   - L580
   - L1452
   - L13499
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T14:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity
@@ -102,8 +105,10 @@ $2^{g + d'} m' = 3^d m + 2^g - 1$ with $g = v_2(3^d m - 1) \ge 1$.
   realizes the exact $W$-hop anchor chain with affine-linear banks
   $m_i(t) = m_i^{\min} + 3^{d_0 + \dots + d_{i-1}} 2^{A_W + 1 - A_i} t$
   ($0 \le i \le W$). Any algebraic morphism from unconstrained fixed-$W$
-  anchor realizations into a curve of genus $\ge 2$, a variety of general
-  type, an abelian variety, or a Shimura variety must contract $\mathbb{A}^1_t$.
+  anchor realizations into a target admitting no nonconstant morphism from
+  $\mathbb{A}^1$ (in particular, any smooth proper curve of genus $\ge 1$,
+  abelian variety, Brody-hyperbolic variety, or neat/torsion-free Shimura
+  variety) must contract $\mathbb{A}^1_t$.
 
 - **(b) Complete wild-prime $W$-hop return finiteness.** Fix $W \ge 1$ and
   any real $c_0 \in [0, 2 - \alpha) = [0, 0.4150374992...)$. There are only
@@ -200,6 +205,9 @@ Proved, tier 0 (author-recorded). Zero provisional premises.
   in Clause (b).
 - [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]: supplies an
   effective $2^{A_W} - 3^{D_0}$ lower bound in the equal-bank case $u = v = 1$.
+- [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]: Parts (B)
+  and (E) supply $3 d_{r+1} - 2 G_r = Q_{c_r} \to \infty$, proving
+  $G_r / K_r < 3/5$ ($a_0 = 2/5$) unconditionally on every `H1` orbit.
 - [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]]: supplies
   the exact $W$-hop bridge identity (2.1).
 - [[theory/g0_cycles/L13499_few_circuit_cycle_finiteness/_index|L13499]]:

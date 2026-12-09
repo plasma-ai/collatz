@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T08:23:06Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_proof
@@ -23,8 +23,10 @@ The proof has two parts corresponding to clauses (1) and (2) of
 
 ### 1.1 Determinant and coset representatives of $\Lambda/\mathbb Z^K$
 
-The $K\times K$ matrix $L$ has entries $-3$ on the main diagonal,
-$2^{e_i}$ at $(i,i+1\bmod K)$, and $0$ elsewhere. Expanding along the
+For $K=1$, $L=[2^{e_0}-3]=[\Delta]$, so
+$\det(L^{\mathsf T})=\det(L)=\Delta=(-1)^{1-1}\Delta$. For $K\ge2$, the
+$K\times K$ matrix $L$ has entries $-3$ on the main diagonal,
+$2^{e_i}$ at $(i,i+1\bmod K)$, and $0$ elsewhere; expanding along the
 first row (or summing over the two permutations with nonzero product: the
 identity and the $K$-cycle $(0,1,\dots,K-1)$ of sign $(-1)^{K-1}$) gives
 
@@ -80,9 +82,12 @@ $$
 
 Therefore every coordinate of $h_{\mathrm{sig}}(t)+m$ has absolute value
 at least $|h_{\mathrm{sig},i}(t)|$, with strict inequality on every
-coordinate where $m_i\ne0$. It follows immediately that $h_{\mathrm{sig}}(t)$
-is the unique vector minimizing $\|\lambda\|_p$ over
-$h_{\mathrm{sig}}(t)+\mathbb Z^K$ for every $1\le p\le\infty$.
+coordinate where $m_i\ne0$. For $1\le p<\infty$ this gives
+$\|h_{\mathrm{sig}}(t)+m\|_p>\|h_{\mathrm{sig}}(t)\|_p$ whenever $m\ne0$,
+and for $p=\infty$ any $m\ne0$ has a coordinate $m_i\ne0$ with
+$\|h_{\mathrm{sig}}(t)+m\|_\infty\ge|h_{\mathrm{sig},i}(t)+m_i|>1/2>\|h_{\mathrm{sig}}(t)\|_\infty$.
+Hence $h_{\mathrm{sig}}(t)$ is the unique vector minimizing $\|\lambda\|_p$
+over $h_{\mathrm{sig}}(t)+\mathbb Z^K$ for every $1\le p\le\infty$.
 
 ### 1.3 Exhaustive verification on $w=(1,1,2,1,2,2,1,2,2,2)$
 

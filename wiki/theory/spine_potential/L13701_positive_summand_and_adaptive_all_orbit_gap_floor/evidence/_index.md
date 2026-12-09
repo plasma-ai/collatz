@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:30:00Z
-updated: 2026-12-08T06:30:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/evidence
 
 [[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index|..]]
 
-[[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/evidence/main.py|main.py]]: Executable verification suite (4 checks) for `L13701`.
 
 ***
 

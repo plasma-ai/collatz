@@ -78,22 +78,22 @@ def main(argv: list[str] | None = None) -> int:
         + 7.0 * math.log2((2 * (n_prec + 1)).bit_length())
     )
     for r_val in [1, 5, 10, 50, 100, 500]:
-        ll_b = log2_log2_single_bound(r_val + 2, r_val + 3, 1, n_prec)
-        rhs = (3 * r_val + 76) * math.log2(32 * r_val + 96) + exact_extra
+        ll_b = log2_log2_single_bound(r_val + 1, r_val + 2, 1, n_prec)
+        rhs = (3 * r_val + 73) * math.log2(32 * r_val + 64) + exact_extra
         if abs(ll_b - rhs) > 1e-9:
             ok_exp = False
     chk.check(
-        'Clause (a3) exact log_2 E(R+2, R+3, 1, n_prec) identity for R in {1..500}',
+        'Clause (a3) exact log_2 E(R+1, R+2, 1, n_prec) identity for R in {1..500}',
         ok_exp,
     )
 
     for ln_k in [1e5, 1e6, 1e9, 1e12]:
         r_opt = int(ln_k / (4.0 * math.log(ln_k)))
-        log2_ln_br = log2_log2_single_bound(r_opt + 2, r_opt + 3, 1, n_prec)
-        log2_k_over_r = (ln_k - math.log(r_opt)) / math.log(2)
+        lhs_dom = (3 * r_opt + 73) * math.log2(32 * r_opt + 64) + 40.0
+        rhs_dom = (7.0 / 8.0) * (ln_k / math.log(2))
         chk.check(
-            f'Clause (a3) optimal R(k) domination at ln(k)={ln_k:.0e}',
-            log2_ln_br < log2_k_over_r,
+            f'Clause (a3) optimal R(k) domination ((3R+73)log2(32R+64)+40 < 7/8 log2 k) at ln(k)={ln_k:.0e}',
+            lhs_dom < rhs_dom,
         )
 
     bad_blocks = 0
@@ -170,6 +170,89 @@ def main(argv: list[str] | None = None) -> int:
         mult_ok,
     )
 
+    # Clause (b2): (k + 1)-group k-block removal identity, |c_i| product bound, and eps/10 tail closure
+    b2_ok = True
+    for a_seed in (27, 703, 6171):
+        n_len = 90
+        xs = [a_seed]
+        for _ in range(n_len):
+            xs.append(shortcut_t(xs[-1]))
+        odd_cnts = [0]
+        for t_i in range(n_len):
+            odd_cnts.append(odd_cnts[-1] + (1 if xs[t_i] % 2 == 1 else 0))
+        blocks: list[tuple[int, int, int]] = []  # (start, end, parity)
+        t_i = 0
+        while t_i < n_len:
+            p_bit = xs[t_i] % 2
+            s_idx = t_i
+            while t_i < n_len and xs[t_i] % 2 == p_bit:
+                t_i += 1
+            blocks.append((s_idx, t_i, p_bit))
+        gaps_b2 = [(s_b, e_b - s_b) for s_b, e_b, p_b in blocks if p_b == 0]
+        rho_b2 = len(gaps_b2)
+        for k_rem in (1, 2, 3):
+            if len(blocks) <= k_rem + 2:
+                continue
+            # Remove the k_rem longest blocks
+            removed_idx = set(
+                sorted(
+                    range(len(blocks)),
+                    key=lambda idx: blocks[idx][1] - blocks[idx][0],
+                    reverse=True,
+                )[:k_rem]
+            )
+            removed_ends = sorted(blocks[idx][1] for idx in removed_idx)
+            o_star = sum(
+                e_b - s_b
+                for idx, (s_b, e_b, p_b) in enumerate(blocks)
+                if idx not in removed_idx and p_b == 1
+            )
+            e_star = sum(
+                e_b - s_b
+                for idx, (s_b, e_b, p_b) in enumerate(blocks)
+                if idx not in removed_idx and p_b == 0
+            )
+            # Assign each gap summand to group i = #{removed blocks ending <= t}
+            groups: dict[int, list[tuple[int, int]]] = {}
+            for s_idx, g_len in gaps_b2:
+                for t_pos, sign in ((s_idx + g_len, 1), (s_idx, -1)):
+                    grp = sum(1 for r_end in removed_ends if r_end <= t_pos)
+                    val = (
+                        sign * (1 << t_pos) * (3 ** (odd_cnts[n_len] - odd_cnts[s_idx]))
+                    )
+                    groups.setdefault(grp, []).append((t_pos, val))
+            x0_val = (3 ** odd_cnts[n_len]) * (a_seed + 1)
+            grp_sum_total = sum(v for entries in groups.values() for _, v in entries)
+            if x0_val + grp_sum_total != (1 << n_len) * (xs[n_len] + 1):
+                b2_ok = False
+            prod_c = 1
+            for entries in groups.values():
+                t0_g = min(tp for tp, _ in entries)
+                t1_g = max(tp for tp, _ in entries)
+                g_sum = sum(v for _, v in entries)
+                scale = (1 << t0_g) * (3 ** (odd_cnts[n_len] - odd_cnts[t1_g]))
+                if g_sum % scale != 0:
+                    b2_ok = False
+                c_i = abs(g_sum // scale)
+                if c_i != 0:
+                    prod_c *= c_i
+            rhs_c = (max(1, 2 * rho_b2) ** (k_rem + 1)) * (3**o_star) * (2**e_star)
+            if prod_c > rhs_c:
+                b2_ok = False
+    for k_rem, eps_b2 in ((0, 0.5), (2, 0.1), (5, 0.01)):
+        n_floor = max(1 << 100, math.ceil(36 * ((k_rem + 1) ** 2) / (eps_b2**2)))
+        # Verify 5*(eps/10) == eps/2 and tail N^(1/8) + (k+1)*log2(log2 N) <= (eps/3)*N
+        if not (
+            abs(5.0 * (eps_b2 / 10.0) - eps_b2 / 2.0) < 1e-15
+            and (n_floor ** (1.0 / 8.0)) <= (eps_b2 / 6.0) * n_floor
+            and (k_rem + 1) * math.log2(math.log2(n_floor)) <= (eps_b2 / 6.0) * n_floor
+        ):
+            b2_ok = False
+    chk.check(
+        'Clause (b2) (k+1)-group k-block removal identity, |c_i| product bound, and eps/10 closure',
+        b2_ok,
+    )
+
     gm_4_7 = Fraction(1) + Fraction(3, Fraction(4, 7) + 1)
     chk.check(
         'Clause (b1) rational control 4/7 breaks Step-1 gap multiplier < 2 (32/11 > 2)',
@@ -209,6 +292,29 @@ def main(argv: list[str] | None = None) -> int:
         and delta_65 > 1
         and delta_65 % 2 == 1
         and delta_65 % 3 != 0,
+    )
+
+    # Clause (c3): infinite non-integer periodic family x_h with 4/3 < 2^p / 3^h < 7/5
+    inf_fam_ok = True
+    for h_f, p_f in ((18, 29), (30, 48), (42, 67), (71, 113)):
+        ratio_hp = Fraction(1 << p_f, 3**h_f)
+        delta_hp = (1 << p_f) - (3**h_f)
+        xh = Fraction((3**h_f) - (1 << h_f), delta_hp)
+        hh = max(xh.numerator, xh.denominator)
+        ceil_log2_h = (hh - 1).bit_length()
+        xh_after = xh * Fraction(1 << (p_f - h_f))
+        gm_hp = Fraction(1) + Fraction((1 << (p_f - h_f)) - 1, xh_after + 1)
+        if not (
+            Fraction(4, 3) < ratio_hp < Fraction(7, 5)
+            and 2 < xh < 3
+            and xh.denominator >= 2
+            and gm_hp < 2
+            and 11 * p_f >= 10 * (1 + ceil_log2_h)
+        ):
+            inf_fam_ok = False
+    chk.check(
+        'Clause (c3) infinite non-integer family x_h (4/3 < 2^p/3^h < 7/5) blocks rational-blind (G2)',
+        inf_fam_ok,
     )
 
     exact_rho_check = True
@@ -259,6 +365,13 @@ def main(argv: list[str] | None = None) -> int:
             f'Clause (c1) L13512(L13653) < L13534 at ln(t)={ln_t:.0e}',
             l13512_rate < l13534_rate,
         )
+
+    c_crit = 100.0 * (math.log(2) ** 2) / math.log(rho)
+    c40_coeff = (math.log(2) ** 2) / (4.0 * 40.0 * math.log(rho))
+    chk.check(
+        f'Clause (c1) linear c = 40 < {c_crit:.4f} beats L13534 constant 1/400 ({c40_coeff:.6f} > 0.0025)',
+        41.014 < c_crit < 41.015 and c40_coeff > 1.0 / 400.0,
+    )
 
     ll_15_base = log2_log2_single_bound(15, 16, 1, 0)
     chk.check(

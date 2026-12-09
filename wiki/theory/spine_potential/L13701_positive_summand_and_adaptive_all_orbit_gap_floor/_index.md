@@ -9,7 +9,7 @@ desc: |
   alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
   partition proving the all-orbit (zero H1) gap floor
   1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
-  2.7x H1-only L13690).
+  3.90x H1-only L13690 in matched log base).
 tags: []
 sources: []
 id: L13701
@@ -45,7 +45,7 @@ statement: |
   (2 - alpha)/3 - (alpha^2 + alpha/3)/40 = 0.0623351... > 1/17), every
   a >= 1 and every N >= max(2^(2^(10^4)), 3 b(a)) satisfy
   rho_N(a) >= (3/10) (log_2 log_2 N) / (log_2 log_2 log_2 N)
-  (> 2.1x L13685's 1/7 at the same N_0).
+  (2.1x L13685's 1/7 at the same N_0).
   (b2) At sub-2 non-contracting entrance C = alpha + 2 eps = 1.5849625... + 2 eps,
   whenever N >= max(N_0(eps, eta), (alpha + 2 eps) b(a)) and
   b(T^N(a)) >= (1 - eps) b(a), the height-coupled hypothesis holds
@@ -57,7 +57,8 @@ statement: |
   (with zero H1 assumption),
   liminf_(t -> inf) rho_t(n) / ((log_2 t) (log_2 log_2 t) / (log_2 log_2 log_2 t))
   >= 1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20
-  (6.7x L13685's 1/19 and 2.7x L13690's H1-only 0.130221...).
+  (6.7x L13685's 1/19 and 3.90x L13690's H1-only 0.090262... in base-2 logs,
+  equivalently 0.508100... vs 0.130221... in natural logs).
   Explicitly, at eps_0 = delta_0 = eta_0 = 10^(-4), for every n >= 1 and every
   t >= T_0(n) := max(b(n)^(10^4), 2^(2^(10^7))),
   rho_t(n) >= (7/20) (log_2 t) (log_2 log_2 t) / (log_2 log_2 log_2 t).
@@ -79,7 +80,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13677, L13685, L13690, L13697]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor
@@ -102,7 +103,7 @@ negative controls.
 
 ***
 
-**Conditional on provisional Alpöge statement `L13653` (via `L13677`), this card halves the Evertse dimension of `L13685` from $2\rho + 1$ to $\rho + 1$ via strictly positive gap summands, doubling the all-window gap floor to $(\frac{1}{3} - o(1))\frac{\log_2\log_2 N}{\log_2\log_2\log_2 N}$ ($3/10$ at $C = 3$ and $N_0 = 2^{2^{10^4}}$, and sub-$2$ non-contracting entrance $\alpha + 2\varepsilon$), and introduces an adaptive contracting-height stopping-time partition yielding an all-orbit (zero `H1`!) gap floor of $\frac{1}{3\log_2(1 + \alpha^2 - \alpha)} = 0.3521880375... > 7/20$ ($6.7\times$ `L13685`, $2.7\times$ `L13690`).**
+**Conditional on provisional Alpöge statement `L13653` (via `L13677`), this card halves the Evertse dimension of `L13685` from $2\rho + 1$ to $\rho + 1$ via strictly positive gap summands, doubling the all-window gap floor to $(\frac{1}{3} - o(1))\frac{\log_2\log_2 N}{\log_2\log_2\log_2 N}$ ($3/10$ at $C = 3$ and $N_0 = 2^{2^{10^4}}$, and sub-$2$ non-contracting entrance $\alpha + 2\varepsilon$), and introduces an adaptive contracting-height stopping-time partition yielding an all-orbit (zero `H1`!) gap floor of $\frac{1}{3\log_2(1 + \alpha^2 - \alpha)} = 0.3521880375... > 7/20$ ($6.7\times$ `L13685`, $3.90\times$ `L13690` in matched log base).**
 
 ## Significance and scope
 
@@ -122,7 +123,7 @@ bit-length $b(T^N(a))$ via $N + b(T^N(a)) \ge (1 + \alpha + \varepsilon) b(a)$,
 and doubles the asymptotic all-window rate to $1/3$.
 
 Clause (b) gives two concrete specializations: `3/10` at `L13685`'s exact
-threshold $N_0 = 2^{2^{10^4}}$ and $C = 3$ (more than $2.1\times$ `L13685`'s
+threshold $N_0 = 2^{2^{10^4}}$ and $C = 3$ (exact $2.1\times$ `L13685`'s
 `1/7`), and sub-$2$ entrance $C = \alpha + 2\varepsilon = 1.5849625... + 2\varepsilon$
 on every non-contracting window $b(T^N(a)) \ge (1 - \varepsilon) b(a)$.
 Clause (c) exploits that sub-$2$ entrance inside an adaptive
@@ -132,7 +133,8 @@ firing windows grow height by at most
 $\gamma_\alpha = 1 + \alpha^2 - \alpha = 1.9271436279... < 2$, yielding
 $\liminf \ge 0.3521880375... > 7/20$ for every positive integer orbit with
 zero `H1` hypothesis (beating `L13685` by $6.7\times$ and `L13690`'s
-`H1`-conditional `0.130221...` by $2.7\times$). Linear `(LF)` and `L529`
+`H1`-conditional `0.090262...` in base-2 logs — `0.130221...` in natural
+logs — by $3.90\times$). Linear `(LF)` and `L529`
 remain open behind `L13653`'s double-exponential $(16(\rho + 1))^{3\rho}$
 dimension cap.
 
@@ -154,8 +156,9 @@ card cleanly from the complementary all-rational theorem `L13697`.
   $N_0 = 2^{2^{10^4}}$) and all-orbit (`1/19`) benchmarks strictly upgraded by
   Clauses (a)–(c).
 - [[theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich/_index|L13690]]:
-  supplies the `H1`-conditional `0.130221...` pd-anchor gap-rate benchmark
-  surpassed unconditionally-on-`H1` by $2.7\times$ in Clause (c).
+  supplies the `H1`-conditional `0.130221...` natural-log (`0.090262...`
+  base-2) pd-anchor gap-rate benchmark surpassed unconditionally-on-`H1` by
+  $3.90\times$ in Clause (c).
 - [[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697]]:
   supplies the complementary all-rational $(2\rho + 1)$-term gap floor
   contrasted against Clause (d)'s positive-integrality controls.

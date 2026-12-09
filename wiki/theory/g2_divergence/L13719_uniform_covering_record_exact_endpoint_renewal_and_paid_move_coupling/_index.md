@@ -1,47 +1,56 @@
 ---
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
 desc: |
-  All-time zero-import uniform covering record c > 0.048242247144
-  (19.297x L13534), L13506 paid-move game bound A < 3.155816165081,
-  cubic-log transform decay B > 0.004179872198 and pinned-bridge decay
-  B_pin > 0.005573123291 retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k
-  coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
-  exact b = 1/2 endpoint local renewal with linear horizon,
-  quadratic-band dual obstruction c < 4933/100000, exceptional-moment bracket
-  sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact
-  22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
+  Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
+  L13506 paid-move game bound A < 3.155816165081, cubic-log transform decay
+  B > 0.004179872198 and pinned-bridge decay B_pin > 0.005573162931
+  retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k coupling
+  -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k), exact b = 1/2
+  endpoint local renewal with linear horizon, shifted/shortened
+  quadratic-band dual obstruction c < 4933/100000, exceptional-moment
+  bracket sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and
+  exact 22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
 tags: []
 sources: []
 id: L13719
 statement: |
   For the paid-move game of L13506 (maxima M_k, A = limsup_k (ln ln M_k)/sqrt(k))
   and random transform phi(xi) = E prod_(i >= 0) g(z_i) (g(z) = (3 + cos(2 pi z))/4,
-  z_(i+1) = 8 z_i / 3^(b_i), b_i in {2, 3, 4} with weights 1/4, 1/2, 1/4,
-  B = liminf_(|xi| -> infinity) (-ln phi(xi))/(log_2 ln |xi|)^3):
+  z_0 = xi, z_(i+1) = 8 z_i / 3^(b_(i+1)), i.i.d. b_i in {2, 3, 4} with weights
+  1/4, 1/2, 1/4, B = liminf_(|xi| -> infinity) (-ln phi(xi))/(log_2 ln |xi|)^3):
   (a) UNIFORM COVERING RECORD, L13506 BOUND, AND QUADRATIC-BAND WALL:
-  wholly zero-import, uniformly over all v >= 2 (K = floor(log_(3/2) v),
-  A(v) = {j < K : 2 round(v (2/3)^(K - j - 1)) != 3 round(v (2/3)^(K - j))},
-  and identically for positive integers and odd-denominator rationals),
+  wholly zero-import, for v >= 2 let K = floor(log_(3/2) v),
+  a_j = round(v (2/3)^(K - j)), A(v) = {0 <= j < K : 2 a_(j+1) != 3 a_j},
+  and let C_Delta(A(v)) be the minimum number of intervals of diameter Delta
+  covering A(v) (and identically for positive integers and odd-denominator
+  rationals). As K / (1 + Delta) -> infinity, uniformly over v >= 2 and Delta >= 0,
     C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2,
-    c > 48242247144 / 10^12 = 0.048242247144,
-  yielding A < 3155816165081 / 10^12 = 3.155816165081 and
-  B > 4179872198 / 10^12 = 0.004179872198. Conversely, every positive
-  profile in the saturated full-quadratic-band family obeys
-  c < 4933/100000 < 1/20, and positive-definite box capacities factor
-  as T(E x D) = T(E) T(D).
+    c > 4824224714425 / 10^14 = 0.04824224714425,
+  yielding A <= (ln 2)/sqrt(c) < 3155816165081 / 10^12 = 3.155816165081 and
+  B >= c ln 2 / 8 > 4179872198 / 10^12 = 0.004179872198. Conversely, in the
+  continuum termwise budget model every admissible shifted or shortened
+  quadratic band obeys c < 4933/100000 < 1/20, and positive-definite box
+  capacities T(E) = sup { int f / f(0) : f >= 0 pos. def., supp f subset E }
+  factor as T(E x D) = T(E) T(D).
   (b) EXACT ENDPOINT LOCAL RENEWAL (b = 1/2, LINEAR HORIZON) AND
   GAME-TRANSFORM COUPLING: wholly zero-import,
   (i) for Phi_n(x) = E prod_(j=0)^(n-1) g(z_j), uniformly over 3 nmid a,
   1 <= d <= 4, n >= 1, and intervals I subset Z_(>= 0),
     sum_(j in I) Phi_n(8^j a / 3^d) << 1 + |I| / n
-  with an absolute implied constant (linear horizon ceil(sqrt(1 + s)));
+  with an absolute implied constant (giving crossing cost O((1 + s)^(-1/2))
+  on linear horizon ceil(sqrt(1 + s)));
   (ii) for all k >= 1, -ln phi(M_k) <= (1/2) sum_(i=1)^k ln ln M_i -
   (1/4) k ln k + O(k), recovering A^2 B <= (ln 2)^3 / 3;
-  (iii) on pinned central bridges P (|S_l - 3 l| <= L^3 on completed
-  free runs), B_pin >= c_0 ln 2 / 6 > 0.005573123291 while retaining
+  (iii) setting H_1 = ceil(1 + ln |xi| / ln(9/8)), L = log_2 H_1, and
+  phi_pin(xi) = E[1_P prod_(i >= 0) g(z_i)] where P requires |S_l - 3 l| <= L^3
+  on every completed free run l = J - 1 prior to the first crossing below phase 16,
+  B_pin := liminf_(|xi| -> infinity) (-ln phi_pin(xi)) / L^3 satisfies
+  B_pin >= c ln 2 / 6 > 0.005573162931 (with c from (a)) while retaining
   A^2 B_pin <= (ln 2)^3 / 3 (so B_pin > (ln 2)^3 / 27 = 0.012334246369...
-  implies A < 3), and the sharp gap-log infimum over c-covered sets is
-  (c ln 2 / 3) (log_2 H)^3 + O_c((log H)^2 log log H).
+  suffices for A < 3), and the sharp gap-log infimum over (c - o(1))-covered
+  sets in [0, H] (0 < c < (ln 2)^2 / 2) is (c ln 2 / 3) (log_2 H)^3 +
+  o((log_2 H)^3) (sharpening to - O_c((log H)^2 log log H) when the covering
+  lower bound holds with exact constant c without - o(1)).
   (c) EXCEPTIONAL-MOMENT BRACKET WIDTH < 0.064: let sigma_*(phi) =
   inf { sigma > 0 : sup_(b in Z) sum_(|m - b| <= X) phi(m)^sigma <<_eps X^eps }.
   Then
@@ -61,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L13506, L13534, L13555]
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-08T15:15:16Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
@@ -69,49 +78,54 @@ updated: 2026-12-08T15:15:16Z
 [[theory/g2_divergence/_index|..]]
 
 [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof|_proof]]: Complete proof of L13719: jointly retuned Padé + degree-79
-positive-Fourier covering c > 0.048242247144 and quadratic-band dual wall
-c < 4933/100000, exact b = 1/2 endpoint local renewal with linear
-horizon, finite-k coupling (-1/4 k ln k) and pinned-bridge B_pin,
-exceptional-moment bracket (281723/62212, 225/49] of width < 0.064,
-and exhaustive exact M_11 = 3,118,956,667,413,107,126,283.
+positive-Fourier covering c > 0.04824224714425 and shifted/shortened
+quadratic-band dual wall c < 4933/100000, exact b = 1/2 endpoint local
+renewal with linear horizon, finite-k coupling (-1/4 k ln k) and
+pinned-bridge B_pin, exceptional-moment bracket (281723/62212, 225/49]
+of width < 0.064, and exhaustive exact M_11 = 3,118,956,667,413,107,126,283.
 
-[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/_index|evidence/]]: Exact rational and 140-dps mpmath interval verification for L13719:
-covering record conversions (c, A, B, B_pin), exact b = 1/2 endpoint
-renewal arithmetic, Shmerkin bracket (281723/62212, 225/49] width
-< 0.064 and period-49 integer gate, and exact 11-move M_11 and
-2-move cutoff witnesses.
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/_index|evidence/]]: Exact rational, 192-bit flint.arb, 140-dps mpmath.iv, and standalone
+zero-float C verification for L13719: live 33,405-kernel degree-79
+covering certificate (c > 0.04824224714425, A < 3.155816165081,
+B > 0.004179872198, B_pin > 0.005573162931), live exact-integer box
+certificate for c < 4933/100000, exact b = 1/2 renewal & CRT checks,
+live 284,842-state Perron + 10,240-cell Frostman + 4-place ternary C
+decoder certificates for (281723/62212, 225/49], and live 438,710,165-node
+exact M_11 search.
 
 ***
 
-**Delivers the all-time zero-import uniform covering record
-`c > 0.048242247144` (`19.297x` `L13534`), slashing `L13506` to
-`A < 3.155816165081` and lifting transform decay to `B > 0.004179872198`
-and pinned-bridge decay to `B_pin > 0.005573123291`, proves exact
-`b = 1/2` endpoint local renewal with linear horizon and the finite-`k` coupling
-`-ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k)`,
-collapses the exceptional-moment bracket `sigma_*(phi)` below width
-`0.064` to `(281723/62212, 225/49]`, and certifies the exact 22-digit
-11-move maximum `M_11 = 3,118,956,667,413,107,126,283`.**
+**Delivers the zero-import uniform covering record `c > 0.04824224714425`
+(`19.297x` `L13534`), slashing `L13506` to `A < 3.155816165081` and lifting
+transform decay to `B > 0.004179872198` and pinned-bridge decay to
+`B_pin > 0.005573162931`, proves exact `b = 1/2` endpoint local renewal
+with linear horizon and the finite-`k` coupling
+`-ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k)`, collapses the
+exceptional-moment bracket `sigma_*(phi)` below width `0.064` to
+`(281723/62212, 225/49]`, and certifies the exact 22-digit 11-move maximum
+`M_11 = 3,118,956,667,413,107,126,283`.**
 
 ## Statement
 
 - **(a) Uniform covering record, `L13506` bound, and quadratic-band
-  wall.** Wholly zero-import, uniform covering across positive integers,
-  odd-denominator rationals, and real signed digits holds with
-  `c > 0.048242247144`, giving `L13506` bound `A < 3.155816165081` and
-  cubic-log transform decay `B > 0.004179872198`. Conversely, every
-  profile in the saturated full-quadratic-band family obeys
-  `c < 4933/100000 < 1/20`, and positive-definite box capacities
-  factor as `T(E x D) = T(E) T(D)`.
+  wall.** Wholly zero-import, uniformly over `v >= 2` and `Delta >= 0` as
+  `K / (1 + Delta) -> infinity` (and identically for positive integers and
+  odd-denominator rationals), `C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2`
+  holds with `c > 0.04824224714425`, giving `L13506` bound
+  `A < 3.155816165081` and cubic-log transform decay `B > 0.004179872198`.
+  Conversely, every admissible shifted or shortened quadratic band in the
+  continuum termwise budget model obeys `c < 4933/100000 < 1/20`, and
+  positive-definite box capacities factor as `T(E x D) = T(E) T(D)`.
 - **(b) Exact endpoint local renewal (`b = 1/2`, linear horizon) and
   game–transform coupling.** Wholly zero-import:
   `sum_(j in I) Phi_n(8^j a / 3^d) << 1 + |I| / n` with an absolute
   implied constant (linear horizon `ceil(sqrt(1 + s))`);
   `-ln phi(M_k) <= (1/2) sum_(i=1)^k ln ln M_i - (1/4) k ln k + O(k)`
-  for all `k >= 1`; on pinned central bridges `P`,
-  `B_pin >= c_0 ln 2 / 6 > 0.005573123291` while preserving
-  `A^2 B_pin <= (ln 2)^3 / 3`; and the sharp gap-log infimum over
-  `c`-covered sets is `(c ln 2 / 3) (log_2 H)^3 + O_c((log H)^2 log log H)`.
+  for all `k >= 1`; on pinned central bridges `P` (`|S_l - 3 l| <= L^3`
+  on completed free runs), `B_pin >= c ln 2 / 6 > 0.005573162931` while
+  preserving `A^2 B_pin <= (ln 2)^3 / 3`; and the sharp gap-log infimum
+  over `(c - o(1))`-covered sets is `(c ln 2 / 3) (log_2 H)^3 + o((log_2 H)^3)`
+  (or `- O_c((log H)^2 log log H)` under an exact `c` covering floor).
 - **(c) Exceptional-moment bracket `(281723/62212, 225/49]` (width
   `< 0.064`).** `281723/62212 = 4.528435028611... < sigma_*(phi) <= 225/49 = 4.591836734693...`,
   width `193273/3048388 = 0.063401706082... < 0.064`.
@@ -125,31 +139,35 @@ The complete proof is on [the proof page](_proof.md).
 
 Clause (a) jointly retunes the column-shortened derivative-contact
 quadratic Padé profile with degree-79 positive-Fourier grid kernels to
-reach `c > 0.048242247144` (`19.297x` `L13534`'s `1/400`), while
-proving via Jensen variational duality that the saturated
-full-quadratic-band architecture is strictly capped below `4933/100000`
-and cannot cross `1/20 = 0.05`.
+reach `c > 0.04824224714425` (`19.297x` `L13534`'s `1/400`), while
+proving via Jensen variational duality that the shifted/shortened
+quadratic-band architecture is strictly capped below `4933/100000` and
+cannot cross `1/20 = 0.05`.
 
 Clause (b) upgrades local renewal to the exact sharp endpoint `b = 1/2`
-with linear horizon and zero `M^eps` loss, sharpens the finite-`k` game–transform
-coupling by `-(1/4) k ln k`, and introduces pinned
+with linear horizon and zero `M^eps` loss, sharpens the
+finite-`k` game–transform coupling by `-(1/4) k ln k`, and introduces pinned
 central bridges `P` that eliminate drift blur (`1/8 -> 1/6`, giving
-`B_pin > 0.005573123291`) while keeping `A^2 B_pin <= (ln 2)^3 / 3`.
+`B_pin > 0.005573162931`) while keeping `A^2 B_pin <= (ln 2)^3 / 3`.
 
 Clause (c) collapses the exceptional-moment bracket for `phi` to width
 `< 0.064` by combining a zero-import 284,842-state nonzero-carry Perron
 lower bound and Frostman first-moment bound (`beta = 28/125`) with a
-4-place ternary backward decoder and period-49 mixing (`225/49`).
+4-place ternary backward decoder (strict contraction factors `r_4, r_5`
+over `s >= 2 n` places) and period-49 mixing (`225/49`).
 
 Clause (d) certifies the exact 22-digit 11-move `L13506` maximum `M_11`
-via exact two-move backward pruning (`326,629,611,646`).
+via exact two-move backward pruning (`326,629,611,646`) and an
+exhaustive `438,710,165`-node zero-float branch-and-bound search.
 
 ## What it does not give
 
-- **`L13506` `A < 3` or `c > 1/20`.** Breaking `A < 3` requires either
-  beating the leading coupling constant `(ln 2)^3 / 3` or pushing
-  `B_pin > (ln 2)^3 / 27 = 0.012334246369...`; pushing `c > 1/20`
-  requires leaving the saturated full-quadratic-band family.
+- **`L13506` `A < 3` or `c > 1/20`.** Pushing
+  `B_pin > (ln 2)^3 / 27 = 0.012334246369...` suffices to prove `A < 3`
+  via `A^2 B_pin <= (ln 2)^3 / 3` (though breaking the leading coupling
+  constant `(ln 2)^3 / 3` itself could also reach `A < 3` at smaller
+  `B_pin`); pushing `c > 1/20` requires leaving the shifted/shortened
+  quadratic-band family.
 
 ## What was on file and what is new
 
@@ -159,8 +177,8 @@ and
 established the `1/400 = 0.0025` squared-log floor, and
 [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
 formulated the paid-move game. This card lifts uniform covering
-`19.297x` to `c > 0.048242247144`, proves `A < 3.155816165081`,
-establishes exact `b = 1/2` renewal and `B_pin > 0.005573123291`,
+`19.297x` to `c > 0.04824224714425`, proves `A < 3.155816165081`,
+establishes exact `b = 1/2` renewal and `B_pin > 0.005573162931`,
 collapses `sigma_*(phi)` to `(281723/62212, 225/49]`, and certifies
 exact `M_11`.
 
@@ -201,7 +219,12 @@ the repository root:
 uv run --no-sync python wiki/theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/main.py
 ```
 
-Both default and `--quick` runs complete in under two seconds.
+The default run compiles and replays every finite certificate live
+(including the 33,405 degree-79 positive-Fourier kernels, 65,536-cell
+192-bit `flint.arb` quadrature, exact-integer `c < 4933/100000` box
+search, 284,842-state Perron expansion, 10,240-cell Frostman contraction,
+4-place ternary C decoder, and 438,710,165-node `M_11` exhaustion) in
+under 35 seconds; `--quick` completes in under three seconds.
 
 ## Roadmap
 

@@ -3,15 +3,15 @@ name: theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased
 desc: |
   Complete proof of L13720: exact critical Fourier moment exponent
   theta_*(mu_(2/3)) via truncated negative-binomial reference measures
-  and Shmerkin (2019) Thm 6.2, exact even moments chi_p(2 m) and
-  collapsed brackets for biased Bernoulli convolutions via
-  claims-checked Shmerkin (2019) Thm 1.11, exponential minorant obstruction at
+  and claims-checked Shmerkin (2019) Thm 1.11, exact even moments
+  chi_p(2 m) and collapsed brackets for biased Bernoulli convolutions
+  via Shmerkin (2019) Thm 1.11, exponential minorant obstruction at
   s >= 331/200, depth-34 joint per-digit sequence, dyadic-neighbor
-  defect law, and zero-entropy saturation law.
+  defect law, and zero-entropy saturation upper bound.
 tags: []
 sources: []
 created: 2026-12-08T14:38:00Z
-updated: 2026-12-08T14:38:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_proof
@@ -32,11 +32,11 @@ $\nu_p$, put $W_{p, s}(t) := (1 - a\sin^2(\pi t))^{s/2}$,
 $F_{k, s}^{(p)}(t) := \prod_{j=0}^{k-1} W_{p, s}(2^j 3^{k-1-j} t)$,
 and $(T_{p, s} h)(x) := \frac{1}{3}\sum_{r=0}^2 W_{p, s}(\frac{2 x + r}{3}) h(\frac{2 x + r}{3})$
 with spectral radius $P_p(s)$. For $v \in \mathbb{Z}_{\ge 1}$, set
-$n_j := \operatorname{round}(q^j v)$, $d_j := 3 n_{j+1} - 2 n_j$,
-$M_\infty(v) := \#\{j \ge 0 : d_j \ne 0\}$,
+$n_j := \operatorname{round}(q^j v)$, $\varepsilon_j := q^j v - n_j$,
+$d_j := 3 n_{j+1} - 2 n_j$, $M_\infty(v) := \#\{j \ge 0 : d_j \ne 0\}$,
 $R(v) := \#\{j \ge 0 : d_{j+1} \ne -d_j\}$,
 $N_2(v) := \#\{j \ge 0 : |d_j| = 2\}$, $J_0(v) := R(v) + N_2(v)$,
-$S(v) := \sum_{j \ge 0} \|q^j v\|^2$, and
+$S(v) := \sum_{j \ge 0} \|q^j v\|^2 = \sum_{j \ge 0} \varepsilon_j^2$, and
 $L_{1/4}(v) := \sum_{j \ge 0} \psi_{1/4}(q^j v)$ where
 $\psi_{1/4}(t) := -\frac{1}{2}\ln(1 - \frac{3}{4}\sin^2(\pi t))$.
 
@@ -64,7 +64,8 @@ $X := \lfloor q^{-k} \rfloor$, the first $k$ factors of
 $|\widehat{\mu}(v)|^s$ equal $F_{k, s}(2 v / 3^k)$ while the tail is
 uniformly bounded below on $|v| \le X$; summing with triangular Fejér
 weights gives $\sum_{|v| \le X} |\widehat{\mu}(v)|^s \gg X U_k$,
-proving the lower bound $\liminf (\ln \sum_{|v| \le X} |\widehat{\mu}(v)|^s)/\ln X \ge \chi(s)$.
+proving the lower bound
+$\liminf (\ln \sum_{|v| \le X} |\widehat{\mu}(v)|^s)/\ln X \ge \chi(s)$.
 
 ### Step 2: upper bound via truncated negative-binomial reference measures
 
@@ -78,36 +79,55 @@ triangle inequality on $|z| = 1$,
 
 $$\left|\frac{B_d(z)}{B_d(1)}\right| \;\ge\; \left|\frac{B(z)}{B(1)}\right| \qquad (|z| = 1).$$
 
-On a $k$-block, use $B_{\lfloor i / 4 \rfloor}$ at frequency
+On a $k$-block ($k \ge 5$), use $B_{\lfloor i / 4 \rfloor}$ at frequency
 $2^i 3^{k - 1 - i}$. The normalized product is the characteristic
-polynomial of a nonnegative integer digit law of degree at most
+polynomial of a finite non-atomic nonnegative integer digit law $\Delta_k$
+of degree at most
 $\frac{3^{k - 1}}{4} \sum_{i \ge 0} i (2/3)^i = \frac{3^k}{2} < 3^k$,
-so all digits occupy distinct residues modulo $3^k$, giving immediate
-exponential separation at contraction $q^k = 2^k / 3^k$. Because the
-negative-binomial tails decay exponentially while truncation degrees
-grow linearly in $i$, conditioning on all truncations has probability
-bounded below independently of $k$, so the block collision probability
-is $O_s(C_k)$ while its squared Fourier transform majorizes $F_{k, s}$
-pointwise. Grouping phases into $k$-blocks produces a homogeneous
-exponentially separated self-similar measure $\nu_k$ whose $L^2$-dimension
-by **Shmerkin (2019, *Ann. of Math.* 189, Theorem 6.2)** (cited directly
-from the peer-reviewed journal publication; Section 6 is unextracted in
-the local library card) equals
-$d_k = \min(1, -\ln(\mathrm{coll}_k) / (k g))$. Periodization and
-Fejér summation yield
-$\sup_{a \in \mathbb{Z}} \sum_{|v - a| \le X} |\widehat{\nu}_k(v)|^2 \ll_\varepsilon X^{1 - d_k + \varepsilon}$;
-letting $k \to \infty$ proves the matching upper bound for all $s > 0$.
+so all digits occupy distinct residues modulo $3^k$. Reducing any
+$n$-step word equality modulo $3^k$ recovers the last digit uniquely,
+giving immediate exponential separation for the one-point pleasant
+homogeneous self-similar measure $\nu_k$ with contraction
+$\lambda = q^k$. Because the negative-binomial tails decay exponentially
+while truncation degrees grow linearly in $i$, conditioning on all
+truncations has probability bounded below independently of $k$, so the
+block collision probability $\|\Delta_k\|_2^2 = \mathrm{coll}_k$ obeys
+$\mathrm{coll}_k = O_s(C_k)$ while $|\widehat{\Delta}_k|^2$ majorizes
+$F_{k, s}$ pointwise. Applying claims-checked
+**Shmerkin (2019, *Ann. of Math.* 189, Theorem 1.11)**
+([[../library/shmerkin_2019_furstenberg_intersection_lq_norms/_index|library card]])
+at $q = 2$ yields $D_2(\nu_k) = \min(1, -\ln(\mathrm{coll}_k) / (k g))$.
+Periodization and Fejér summation yield
+$\sup_{a \in \mathbb{Z}} \sum_{|v - a| \le X} |\widehat{\nu}_k(v)|^2 \ll_\varepsilon X^{1 - D_2(\nu_k) + \varepsilon}$;
+letting $k \to \infty$ proves the matching upper bound for all $s \in (0, 2)$,
+and monotonicity handles $s \ge 2$ since $\chi(s) = 0$ already for
+$s \ge \theta_* < 2$.
 
-### Step 3: 25-place bracket and two-sided exceptional count
+### Step 3: 384-bit Collatz–Wielandt bracket and two-sided exceptional count
 
 By Hölder convexity of $\ln P(s)$ and $P(s) \le U_1 = (1 + 2 \cdot 7^{-s/2})/3$,
-$\theta_*$ is unique. Because $W_s$ has nonnegative Fourier
-coefficients summing to $1$, an explicit positive trigonometric
-polynomial $h$ satisfying $(T_s / r) h > h$ (resp. $< h$) pointwise
-certifies $P(s) > r$ (resp. $< r$). Direct cosine-Galerkin / Collatz–Wielandt
-certification (verified at 110 dps in [evidence/main.py](evidence/main.py))
-pins $p_* / 10^{25} < \theta_* < (p_* + 1) / 10^{25}$ with
-$p_* = 6285604205100511081018240$ and $P(16/25) < 33109/50000$.
+$\theta_*$ is unique. Because $W_s(t) = 2^{-s}|1 - e(t)/2|^{-s}$ has
+strictly nonnegative Fourier coefficients summing to $W_s(0) = 1$,
+rounding the exact negative-binomial coefficients and $2^{-s}$ downward
+at scale $Q = 2^{384}$ through degree $N = 120$ gives integer cosine
+coefficients $0 \le w_i \le Q \widehat{W}_s(i)$ whose omitted Fourier
+tail (including rounding) is at most $(Q - W_{\mathrm{sum}})/Q$ with
+$W_{\mathrm{sum}} := w_0 + 2\sum_{i=1}^N w_i \le Q$. For any cosine
+polynomial $h(t) = h_0 + 2\sum_{j \ge 1} h_j \cos(2\pi j t)$ with
+$H_{\mathrm{sum}} := h_0 + 2\sum_{j \ge 1} |h_j| < 2 h_0$, we have
+$h(t) \ge 2 h_0 - H_{\mathrm{sum}} > 0$ everywhere on $\mathbb{T}$.
+Applying the truncated operator $v = \lfloor (\mathrm{num}/\mathrm{den}) T_s^{\mathrm{trunc}} h \rfloor$
+bounds the uniform circle error of $(\mathrm{num}/\mathrm{den})(T_s h)(t) - h(t)$
+around $v_0 - h_0$ by
+$\mathrm{err} := \operatorname{len}(v) + 1 + \lceil \frac{\mathrm{num}(Q - W_{\mathrm{sum}}) H_{\mathrm{sum}}}{\mathrm{den}\,Q} \rceil + 2\sum_{i \ge 1} |v_i - h_i|$.
+Thus $|v_0 - h_0| > \mathrm{err}$ certifies pointwise
+$(\mathrm{num}/\mathrm{den}) T_s h > h$ (hence $P(s) > \mathrm{den}/\mathrm{num}$
+by Collatz–Wielandt) when $v_0 > h_0$, and $P(s) < \mathrm{den}/\mathrm{num}$
+when $v_0 < h_0$. Live zero-float execution in
+[evidence/main.py](evidence/main.py) certifies
+$P(p_* / 10^{25}) > 2/3 > P((p_* + 1) / 10^{25})$
+($p_* = 6285604205100511081018240$) and $P(16/25) < 33109/50000$.
+
 For $Q_X(\gamma)$, the upper bound $Q_X(\gamma) \le X^{\theta_* \gamma + o(1)}$
 follows from Markov's inequality on the $\theta_*$-moment. For the
 lower bound, weighting $1 \le v \le X$ by $\exp(-s L(v))$ at a
@@ -115,8 +135,9 @@ differentiability point $s < \theta_*$ with $g_s := -\chi'(s)$
 concentrates mass inside $|L(v) / \ln X - g_s| < \delta$, giving
 $Q_X(g_s + \delta) \ge X^{\chi(s) + s(g_s - \delta) - o(1)}$. The
 secant between $\theta_* > 7857/12500$ and $P(16/25) < 33109/50000$
-gives $g_s > 29/20$; scaling $X \mapsto X^{\gamma / (g_s + \delta)}$ as
-$\delta \downarrow 0$ and $s \uparrow \theta_*$ yields
+gives $g_s > 29/20$ (checked in exact rationals in
+[evidence/main.py](evidence/main.py)); scaling $X \mapsto X^{\gamma / (g_s + \delta)}$
+as $\delta \downarrow 0$ and $s \uparrow \theta_*$ yields
 $Q_X(\gamma) = X^{\theta_* \gamma + o(1)}$ for all $0 < \gamma \le 29/20$.
 
 ---
@@ -164,86 +185,188 @@ theorem applies and yielding $|\theta_*(p) - \sigma_p| \le \exp(-c p^{-1} \ln(1/
 
 ## Proof of (c): collapsed brackets, Wiener bound, and minorant wall
 
-### Normalized positive-Fourier majorants (upper brackets)
+### Normalized positive-Fourier majorants and block dilution (upper brackets)
 
 Suppose a trigonometric polynomial $M$ satisfies $M \ge F_{k, s_0}^{(p)}$
 pointwise, $M(0) = 1$, $\widehat{M} \ge 0$, $\deg M < 3^k$, and
 $c := \int_0^1 M$. Use the Fourier coefficients $\widehat{M}(r) \ge 0$
 directly as digit probabilities. Put $A := 2^k, B := 3^k$. Reduction
 modulo $B$ shows that an $n$-fold product of $M$ at frequencies
-$A^j B^{n - 1 - j}$ has constant coefficient $c^n$, and pointwise
-nonnegativity gives $\max_r p_r \le c^n$. Deleting the first $d$ copies
-with $2 \deg(M)(A / B)^d / (B - A) < 1$ places the digit support inside
-an interval of width $< B^n$, giving immediate exponential separation
-for this homogeneous self-similar measure $\mu$ of contraction
-$\lambda = (A / B)^n$ and max digit weight $\le c^{n - d}$. By
-claims-checked **Shmerkin (2019, Theorem 1.11)**, for every $q > 1$,
+$A^j B^{n - 1 - j}$ has constant coefficient $c^n$, and the same
+reduction gives constant coefficient $c^h$ whenever only $h \le n$
+blocks are active. Pointwise nonnegativity gives $\max_r p_r \le c^h$
+and $0 \le M \le 1$.
+
+For any rational dilution proportion $t = h / m \in (0, 1]$, keep
+$h$ active copies of $M$ per $m$-block superblock (filling the remaining
+$m - h$ slots with $1 \ge M$) and apply the deletion argument across
+superblocks: deleting the first $d$ blocks with
+$2 \deg(M)(A / B)^d / (B - A) < 1$ places the digit support inside an
+interval of width $< B^n$, giving immediate exponential separation for
+the homogeneous self-similar measure $\mu$ of contraction
+$\lambda = (A / B)^n$ and maximum digit weight $\le c^{(1 - o(1)) t n}$.
+By claims-checked **Shmerkin (2019, Theorem 1.11)**, for every $q > 1$,
 $\sum p_r^q \le (\max p_r)^{q - 1}$ gives
-$\tau_\mu(q) = \min(\log \sum p_r^q / \log \lambda, q - 1) \ge (q - 1)\min(1, -(n - d)\ln c / (n k g))$.
-Sending $q \to \infty$ gives every Frostman exponent strictly below
-$\min(1, -(n - d)\ln c / (n k g))$; Fejér summation, $n \to \infty$,
-and cyclic-shift Hölder for $t \in [0, 1]$ prove
-$\chi_p(t s_0) \le \max(0, 1 + t \ln c / (k g))$. Fixed-point
-$Z = 2^{54}$ continuum majorants at $(p, k, s_0, 2^{42} c)$ equal to
+$D_\mu(q) = \min\bigl(\frac{\ln \sum p_r^q}{(q - 1)\ln \lambda},\; 1\bigr) \ge \min\bigl(1,\; -\frac{(1 - o(1)) t \ln c}{k g}\bigr)$.
+Sending $q \to \infty$ yields every Frostman exponent strictly below
+$\min(1, -t \ln c / (k g))$. Integrating the Fejér kernel at scale $2 X$
+in dyadic annuli around the finitely many integers meeting the support,
+taking $n \to \infty$, applying Hölder across the $m$ cyclic shifts of
+the active pattern (where the geometric mean of the $m$ shifts equals
+the $t$-th power of the full product), and passing to arbitrary
+$t \in [0, 1]$ by continuity proves
+
+$$\chi_p(t s_0) \;\le\; \max\!\left(0,\; 1 + \frac{t \ln c}{k g}\right) \qquad (0 \le t \le 1).$$
+
+When $-\ln c / (k g) > 1$, setting $t := k g / \ln(1/c) \in (0, 1)$
+yields $\chi_p(t s_0) = 0$ and $\theta_*(p) \le t s_0 = \frac{s_0 k g}{\ln(1/c)}$.
+Fixed-point $Z = 2^{54}$ continuum majorants (exact-int64 FFT + fourth-derivative
+curvature bounds, archived in [evidence/main.py](evidence/main.py) under
+`--all-heavy`) at $(p, k, s_0, 2^{42} c)$ equal to
 $(1/4, 9, 421/250, 114401577338)$, $(1/3, 8, 259/200, 171602355362)$,
-and $(1/2, 8, 213/200, 171602355514)$ yield the three upper bounds
+and $(1/2, 8, 213/200, 171602355514)$ (the balanced row majorizes
+$a = 399/400$, hence majorizes $a = 1$ including its zeros) yield
 $\theta_*(1/4) < 1.683993121$, $\theta_*(1/3) < 1.294994024$, and
 $\theta_*(1/2) < 1.064995086$.
 
-### Perturbed and clipped digit-law lower bounds
+### Perturbed and clipped digit-law lower bounds (via Shmerkin Theorem 1.11)
 
-For $a_j := 2^j 3^{k - 1 - j}$ and a probability polynomial $Q$
-supported on binary subset sums of $\{a_j\}$ with $G := |Q|^2$,
-$c := \int G > q^k$, $d\pi := G\,dt / c$, the block transfer operator
-$T_G h(x) := B^{-1} \sum_{B y = A x} G(y) h(y)$ has stationary measure
-$\pi$ (since binary digits are distinct mod $A$, so $\widehat{G}(m A) = 0$
-for $m \ne 0$, and frequencies contract strictly). Approximating
-$\ln(F_{k, s}^{(p)} / G)$ uniformly to $\varepsilon$ by $2 \Re U$
-($U(1) = 0$) and forming nonnegative perturbations $Q_0 = Q + t K$ and
-$Q_1 = Q + t(K + Q U)$ ($K(1) = 0$) gives
+Fix $0 < p < 1/2$, put $r := s p / (2(1 - p)) < 1$,
+$z := r^2 / (1 + r^2)$, and assume $H(z) := -z\ln z - (1 - z)\ln(1 - z) < g$.
+Put $a_j := 2^j 3^{k - 1 - j}$, $A := 2^k$, $B := 3^k$, and let $Q$ be
+any probability polynomial supported on binary subset sums
+$\sum_{j=0}^{k-1} \varepsilon_j a_j$ ($\varepsilon_j \in \{0, 1\}$),
+with $G := |Q|^2$, $c := \int_0^1 G > q^k$, and probability measure
+$d\pi := G\,dt / c$.
+
+**Step 1 (Normalized block transfer operator and derivative formula).**
+First assume $Q$ has no zeros on the unit circle. Because
+$\deg Q \le \sum_{j=0}^{k-1} a_j = B - A < B$, the only multiple of $B$
+in $\operatorname{supp}\widehat{G}$ is $0$, so the block transfer
+operator $(T_G h)(x) := B^{-1} \sum_{B y = A x \pmod 1} G(y) h(y)$
+satisfies $T_G \mathbf{1} = \widehat{G}(0) = c$. Moreover, any difference
+of two binary subset sums is $\sum \delta_j a_j$ ($\delta_j \in \{-1, 0, 1\}$);
+if this is a multiple of $A = 2^k$, iteratively reducing modulo $2$
+forces every $\delta_j = 0$, so $\widehat{G}(m A) = 0$ for all $m \ne 0$.
+Since $(T_G e(n\cdot))(x)$ is supported solely on frequencies that are
+multiples of $A$, multiplying by $G(x)$ and integrating leaves only the
+zero frequency $\ell = -n$, giving
+$\int_0^1 (c^{-1} T_G h)\,d\pi = \int_0^1 h\,d\pi$: the **normalized**
+operator $c^{-1} T_G$ has stationary probability measure $\pi$. On
+frequency $n$, output frequencies $A(n + j)/B$ ($|j| \le B - A$)
+strictly decrease in magnitude for $|n| > A$, and the remaining
+nonconstant frequencies $\pm A$ contract by $|\widehat{G}(B - A)| / c < 1$;
+thus $(c^{-1} T_G)^l f \to \int f\,d\pi$ uniformly for every continuous
+$f$, and the directional derivative of log spectral radius $\ln P(T_G)$
+in continuous log-mask direction $f$ equals $\int f\,d\pi$.
+
+Approximate $\ln(F_{k, s}^{(p)} / G)$ uniformly to error $\varepsilon$
+by $2 \Re U$ ($U$ a real-coefficient polynomial with $U(1) = 0$). Choose
+a polynomial $K$ with $K(1) = 0$ so that $Q_0 := Q + t K$ and
+$Q_1 := Q + t(K + Q U)$ both have nonnegative coefficients for small
+$t > 0$, giving $G_i := |Q_i|^2$ satisfying
 $\ln G_1 \le (1 - t)\ln G_0 + t\ln F_{k, s}^{(p)} + t\varepsilon + O(t^2)$.
-Applying Hölder and Clause (b)'s exact squared-mask exponent
-(Shmerkin 2019, Theorem 1.11) on $Q_0, Q_1$ and sending $t, \varepsilon \to 0$
+Multiplying over $(\ln X)/(k g) + O(1)$ blocks and applying Hölder to
+the integer sum yields $\chi_{G_1} \le (1 - t)\chi_{G_0} + t\chi_p(s) + (t\varepsilon + O(t^2))/(k g)$.
+Both finite nonnegative-digit laws $Q_0, Q_1$ satisfy the exact
+squared-mask physical exponent formula of Clause (b) (via
+claims-checked **Shmerkin 2019, Theorem 1.11** after fixed initial block
+deletion at contraction $A / B$); since $c > q^k$, the positive branch
+$\chi_{G_i} = 1 + \ln P(T_{G_i}) / (k g)$ applies near $t = 0$.
+Dividing by $t$ and sending $t \downarrow 0$ then $\varepsilon \downarrow 0$
 cancels the $K$-derivative and yields
-$k g \chi_p(s) \ge k g + \ln c + \int \ln(F_{k, s}^{(p)} / G)\,d\pi$.
-Choosing $Q_*(w) := \prod_{j < k} \frac{1 + r w^{a_j}}{1 + r}$ with
-$r := s p / (2(1 - p)) < 1$ and clipping to words with ones-proportion
-near $z := r^2 / (1 + r^2)$ (requiring $H(z) < g$) retains $1 - o(1)$
-of squared mass on $< q^{-k}$ words, forcing $c > q^k$ by
-Cauchy–Schwarz. Mod-3/mod-2 reduction gives exact marginal density
-$1 + 2 u \cos(2\pi t)$ ($u = r / (1 + r^2)$) for $a_j t$, cancelling
-the $u$-terms in $\int \ln(F_{k, s}^{(p)} / G)\,d\pi$ and proving
-$g \chi_p(s) \ge g + s \ln(1 - p) + \ln(1 + r^2)$. Evaluating the
-roots at $p = 1/4$ and $p = 1/3$ gives $\theta_*(1/4) > 1.668270112300$
-and $\theta_*(1/3) > 1.219047923783$.
+
+$$k g \chi_p(s) \;\ge\; k g + \ln c + \int_0^1 \ln\!\left(\frac{F_{k, s}^{(p)}}{G}\right) d\pi.$$
+
+A small generic positive perturbation of the constant term removes
+unit-circle zeros, and continuity of $G \ln G$ extends this inequality
+to all such $Q$ with $c > q^k$.
+
+**Step 2 (Clipping error bound and exact unclipped marginal).**
+Start from the unclipped product polynomial
+$Q_*(w) := \prod_{j < k} \frac{1 + r w^{a_j}}{1 + r}$ with
+$c_* := \int |Q_*|^2 = ((1 + r^2)/(1 + r)^2)^k$ and
+$\pi_* := |Q_*|^2 / c_*$. Form the clipped polynomial $\widetilde{Q}$
+retaining only binary words $\varepsilon \in \{0, 1\}^k$ with
+$||\varepsilon|/k - z| \le k^{-1/3}$, and normalize
+$Q := \widetilde{Q} / \widetilde{Q}(1)$ (note $\pi = |Q|^2 / c = |\widetilde{Q}|^2 / \widetilde{c}$
+is invariant under positive scaling). Under the squared weights
+$p_\varepsilon^2 / c_*$, $|\varepsilon| \sim \operatorname{Bin}(k, z)$,
+so the discarded squared mass is $\delta_k^2 c_*$ with
+$\delta_k = e^{-\Omega(k^{1/3})}$, while the retained word count is
+$\le e^{(H(z) + o(1)) k} < q^{-k}$ for large $k$ (since $H(z) < g$).
+Cauchy–Schwarz on $Q(1) = 1$ therefore gives $c > q^k$.
+
+Writing $u := Q_* / \sqrt{c_*}$ and $\widetilde{u} := \widetilde{Q} / \sqrt{c_*}$,
+Parseval gives $\|u - \widetilde{u}\|_2 = \delta_k$ and Cauchy–Schwarz
+gives $\||\widetilde{u}|^2 - |u|^2\|_1 \le 2\delta_k$, whence
+$\|\pi - \pi_*\|_1 \le (2\delta_k + \delta_k^2)/(1 - \delta_k^2) = O(\delta_k)$.
+For any trigonometric polynomial supported on $\le 2^k$ frequencies,
+Cauchy–Schwarz gives $\pi, \pi_* \le 2^k$ everywhere. On $[0, 2^k]$,
+$|x\ln x - y\ln y| \le |x - y|(1 + k\ln 2) + |x - y|\ln(1/|x - y|)$
+(for $|x - y| \le 1$), so Jensen's inequality gives
+$|\int \pi\ln\pi - \int \pi_*\ln\pi_*| \le O(\delta_k(1 + k\ln 2 + \ln(1/\delta_k))) = o(1)$.
+Because $0 < p < 1/2$, every factor of $F_{k, s}^{(p)}$ is bounded below
+by $(1 - 2 p)^s > 0$ (no zeros!), so
+$|\ln F_{k, s}^{(p)}| \le k s |\ln(1 - 2 p)|$ uniformly, giving
+$|\int (\pi - \pi_*)\ln F_{k, s}^{(p)}| \le k s |\ln(1 - 2 p)| \|\pi - \pi_*\|_1 = o(1)$.
+Thus replacing $\pi$ by the **unclipped** density $\pi_*$ in Step 1
+changes the right-hand side by $o(1) = o(k)$:
+
+$$k g \chi_p(s) \;\ge\; k g + \int_0^1 \pi_* \ln F_{k, s}^{(p)} - \int_0^1 \pi_* \ln \pi_* - o(k)$$
+
+(using $\ln c + \int \pi \ln(1 / G) = -\int \pi \ln \pi$). Under the
+unclipped product density $\pi_*$, any difference of two binary words
+equal to $m a_j$ has all digits right of $j$ zero mod $3$ and left of
+$j$ zero mod $2$, so only $m \in \{0, \pm 1\}$ occur and the single-phase
+marginal of $a_j t$ is exactly $1 + 2 u \cos(2\pi t)$ with
+$u := r / (1 + r^2)$. Expanding $\ln(1 + r e(t))$ ($r < 1$) gives per site
+$\frac{1}{k}\int \pi_* \ln \pi_* = -\ln(1 + r^2) + 2 r u$ and
+$\frac{1}{k}\int \pi_* \ln F_{k, s}^{(p)} = s\bigl(\ln(1 - p) + \frac{p}{1 - p} u\bigr)$.
+Because $2 r = s p / (1 - p)$, the $u$-terms cancel identically; dividing
+by $k$ and sending $k \to \infty$ proves
+
+$$g \chi_p(s) \;\ge\; g + s \ln(1 - p) + \ln(1 + r^2).$$
+
+Evaluating the roots in 110-dps interval arithmetic
+([evidence/main.py](evidence/main.py)) gives
+$\theta_*(1/4) > 1.668270112300$ and $\theta_*(1/3) > 1.219047923783$.
 
 ### Wiener pressure bound on $0 < s \le 8/5$
 
 Replacing a signed digit measure by its total variation in the Fejér
-integral and normalizing by the $\ell^1$ weight sum $R$ yields a
-separated probability law with max digit weight $\le C / R$, to which
-Shmerkin (2019, Theorem 1.11, $q \to \infty$) applies. Taking Wiener
-truncations gives
+integral and normalizing by its $\ell^1$ weight sum $R$ yields a
+separated probability law with maximum digit weight $\le C / R$, to
+which Shmerkin (2019, Theorem 1.11, $q \to \infty$) applies. Taking
+Wiener truncations gives
 $\chi_{1/4}(s) \le \max(\ln \|F_{k, s}^{(1/4)}\|_{\mathcal{A}} / (k g), 1 + \ln P_{1/4}(s) / g)$.
-At $k = 6$, exact autocorrelation bounds across $0 < s \le 8/5$ show
+At $k = 6$, live exact-integer autocorrelation bounds across all 111
+subintervals of $(0, 8/5]$ in [evidence/main.py](evidence/main.py) prove
 $\|F_{6, s}^{(1/4)}\|_{\mathcal{A}}^{1/6} < \frac{3}{2}(3/4)^s(1 + (s/6)^2)$,
-strictly below the clipped-entropy lower bound, forcing
+strictly below the clipped-entropy lower bound above, forcing
 $\chi_{1/4}(s) \le 1 + \ln P_{1/4}(s) / g$ throughout $(0, 8/5]$.
 
 ### Zero-import lowers and exponential minorant obstruction
 
-Telescoping nonnegative-Fourier transfer comparisons certify
-$\theta_*(1/4) > 204/125$ ($k = 3$), $\theta_*(1/3) > 11/10$ ($k = 1$),
-and $\theta_*(1/2) > 3/5$ (via 14-step interval transfer and the
-odd-grid cosine product identity). For the minorant obstruction, put
+Telescoping nonnegative-Fourier transfer comparisons
+$J(3^k u)\prod_{i < k} W_{p, s}(3^{k-i} 2^i u / (2\pi)) \ge G(3 u) J(2^k u)$
+with $c_0 > q^k$ (live 105-dps interval verification in
+[evidence/main.py](evidence/main.py)) certify wholly zero-import
+$\theta_*(1/4) > 204/125$ ($k = 3$) and $\theta_*(1/3) > 11/10$ ($k = 1$),
+while the 14-step interval transfer $\min T_{1/2, 3/5}^{14} \mathbf{1} > (714/1000)^{14}$
+combined with the odd-grid cosine product identity proves zero-import
+$\theta_*(1/2) > 3/5$.
+
+For the minorant obstruction, put
 $Z(t) := \frac{1}{5} |\sum_{j=0}^4 e(2 j t)|^2$ ($\widehat{Z} \ge 0$,
 $\widehat{Z}(0) = 1$) and insert $Z$ at every 6th site ($Z_{\mathrm{per}}$).
 Since $\widehat{Z_{\mathrm{per}} - 1} \ge 0$ and $\widehat{m}_n \ge 0$,
 we have $\int m_n \le \int m_n Z_{\mathrm{per}} \le e^{o(n)} \int F_{n, s}^{(1/4)} Z_{\mathrm{per}}$
 on both the circle and the mod-$3^n$ triadic grid. At $s = 331/200$,
-a 384-bit exact integer supersolution certifies that the 6-step
-$Z$-weighted transfer operator has spectral radius strictly $< q^6$,
-and monotonicity extends this to all $s \ge 331/200$.
+live 384-bit exact-integer supersolution certification in
+[evidence/main.py](evidence/main.py) proves that the 6-step $Z$-weighted
+transfer operator has spectral radius strictly $< q^6$, and monotonicity
+extends this to all $s \ge 331/200$.
 
 ---
 
@@ -255,16 +378,36 @@ On $I_u := [u - 3/10, u + 3/10]$ with energy endpoint weight $31/20$
 and Fourier endpoint weight $24/5$, even $u$ lifts to $3 u / 2$ with
 $e_1 = q y \in [-1/5, 1/5]$, $D = 0$,
 $e_1^2 + \frac{31}{20}(e_1^2 - y^2) \le 0$, and
-$\psi_{1/4}(e_1) + \frac{24}{5}(e_1^2 - y^2) \le 0$. Exact
-second-derivative bounds ($\psi_{1/4}''(e) = \frac{3\pi^2}{4}\frac{1 - (5/4)\sin^2(\pi e)}{(1 - (3/4)\sin^2(\pi e))^2} \le 6.19 < 168/5$
-and $K_E = 31/10$) allow exact rational interval induction clearing
-every odd residue class modulo $2^b$ by depth $b \le 34$ with both
+$\psi_{1/4}(e_1) + \frac{24}{5}(e_1^2 - y^2) \le 0$. For the
+second-derivative interpolation remainder on each linear piece of
+$\Phi(y) := \sum_{j=1}^b \psi_{1/4}(e_j(y)) + \frac{24}{5}(e_b(y)^2 - y^2)$
+($e_j'(y) = q^j$), differentiating $\psi_{1/4}(e) = -\frac{1}{2}\ln(1 - \frac{3}{4}\sin^2(\pi e))$
+twice gives
+
+$$\psi_{1/4}''(e) \;=\; \frac{3\pi^2}{4}\cdot\frac{1 - \frac{5}{4}\sin^2(\pi e)}{\bigl(1 - \frac{3}{4}\sin^2(\pi e)\bigr)^2} \;=\; \frac{\pi^2}{4}\!\left(\frac{25}{8} - 2\!\left(\frac{1}{y} - \frac{5}{4}\right)^2\right),$$
+
+where $y := 1 - \frac{3}{4}\sin^2(\pi e) \in [1/4, 1]$ ($1/y \in [1, 4]$).
+Thus $\psi_{1/4}''(e)$ attains its exact maximum $25\pi^2 / 32 = 7.7106...$
+at $1/y = 5/4$ ($\sin^2(\pi e) = 4/15$) and its exact minimum
+$-3\pi^2 = -29.6088...$ at $1/y = 4$ ($e = 1/2$), so
+$|\psi_{1/4}''(e)| \le 3\pi^2$ on $\mathbb{R}$. Since
+$\sum_{j=1}^b q^{2 j} < \sum_{j \ge 1} (4/9)^j = 4/5$, the downward
+curvature of $\Phi$ satisfies
+
+$$-\Phi''(y) \;\le\; \frac{4}{5}\cdot 3\pi^2 + \frac{48}{5} \;=\; \frac{12\pi^2 + 48}{5} \;=\; 33.28705... \;<\; \frac{168}{5},$$
+
+while the energy objective $E(y) := \sum_{j=1}^b e_j(y)^2 + \frac{31}{20}(e_b(y)^2 - y^2)$
+obeys $-E''(y) \le K_E = 31/10$. Exact rational interval induction
+(archived under `--all-heavy` in [evidence/main.py](evidence/main.py))
+clears every odd residue class modulo $2^b$ by depth $b \le 34$
+(pending counts at depths $29..34$: `1598, 722, 300, 70, 8, 0`) with both
 $\sum_{j=1}^b e_j^2 + \frac{31}{20}(e_b^2 - y^2) < \frac{359}{5000} D$
 and $\sum_{j=1}^b \psi_{1/4}(e_j) + \frac{24}{5}(e_b^2 - y^2) < \frac{263}{1000} D$.
 Telescoping endpoint potentials produces a single unbounded integer
-sequence achieving both limits simultaneously; direct 120-dps
-evaluation verifies the 1,753-digit witness ($M = 7,119$,
-$L_{1/4}/M < 0.20565020$, $S/M < 0.05574900$).
+sequence achieving both limits simultaneously; live 120-dps evaluation in
+[evidence/main.py](evidence/main.py) verifies the explicit 1,753-digit
+witness ($M_\infty = 7,119$, $L_{1/4}/M_\infty < 0.20565020$,
+$S/M_\infty < 0.05574900$).
 
 ### Part (ii): exact linear dyadic-neighbor defect law
 
@@ -287,15 +430,27 @@ $M_\infty(v) + M_\infty(2 v)$) contributes at least $1$ to
 $J_0(v) + J_0(2 v)$, proving
 $J_0(v) + J_0(2 v) \ge \frac{1}{2}(M_\infty(v) + M_\infty(2 v))$.
 
-### Part (iii): zero-entropy saturation law
+### Part (iii): zero-entropy saturation upper bound
 
-Solving $\varepsilon_{j+1} - q\varepsilon_j = -d_j / 3$ and applying
-the Gram Fourier multiplier $(1 - q^2)/|1 - q e(t)|^2$ (whose minimum
-is $1/5$) gives the exact discrete saturation identity
-$S(v) - M_\infty(v)/25 = \frac{3 N_2(v)}{25} + \frac{6 G(w)}{125}$
-where $w_j := d_j + d_{j-1}$, hence
-$R(v) \le \frac{625}{6}(S(v) - M_\infty(v)/25) + O(1) = o(K)$ for
-$K := \lceil \log_{3/2}(2 X) \rceil + 1$. Padding to $K$ sites
-recovers $v$ uniquely from its digit word; at most
-$5 \binom{K}{r} 4^r$ words have $r = o(K)$ failed alternations, giving
-$X^{o(1)}$ integers $v \le X$. $\blacksquare$
+From $\varepsilon_{j+1} - q\varepsilon_j = -d_j / 3$ with $\varepsilon_0 = 0$,
+Parseval gives $S(v) = \int_0^1 \frac{|\widehat{d}(t)|^2}{9|1 - q e(t)|^2}\,dt$.
+Using $\sum_{j \ge 0} d_j^2 = M_\infty(v) + 3 N_2(v)$ and
+$\frac{1}{9|1 - q e(t)|^2} - \frac{1}{25} = \frac{6}{125}\cdot\frac{1 - q^2}{|1 - q e(t)|^2}|1 + e(t)|^2$,
+setting $w_j := d_j + d_{j-1}$ ($d_{-1} := 0$) and
+$G(w) := \int_0^1 \frac{1 - q^2}{|1 - q e(t)|^2} |\widehat{w}(t)|^2\,dt = \sum_{j, k \ge 0} q^{|j - k|} w_j w_k$
+yields the exact discrete saturation identity
+
+$$S(v) - \frac{M_\infty(v)}{25} \;=\; \frac{3 N_2(v)}{25} + \frac{6 G(w)}{125}.$$
+
+Since the Gram multiplier $(1 - q^2)/|1 - q e(t)|^2$ has minimum $1/5$
+(at $e(t) = -1$) and every failed alternation $d_{j+1} \ne -d_j$ gives
+$w_{j+1}^2 \ge 1$, we have
+$R(v) \le \sum_{j \ge 0} w_j^2 \le 5 G(w) \le \frac{625}{6}(S(v) - M_\infty(v)/25)$.
+For $v \le X$ with $S(v)/M_\infty(v) \le 1/25 + \varepsilon(X)$, putting
+$K := \lceil \log_{3/2}(2 X) \rceil + 1$ gives $M_\infty(v) \le K$ and
+$R(v) = o(K)$. Padding the digit word $(d_0, \dots, d_{K-1})$ to length
+$K$ reaches terminal center $n_K = 0$ and recovers $v$ uniquely; at most
+$5 \binom{K}{r} 4^r$ words have $r$ failed alternations, giving at most
+$X^{o(1)}$ integers $v \le X$ (equivalently $\log(1 + \#\{\cdots\}) = o(\log X)$;
+the counted set may be empty if $\varepsilon(X) \to 0$ rapidly).
+$\blacksquare$

@@ -157,7 +157,7 @@ def main(argv: list[str] | None = None) -> int:
         Fraction(4, 7),
         Fraction(1, 5),
         Fraction(3**41 - 2**41, 2**65 - 3**41),
-        Fraction(2**10, 2**10 + 1),
+        Fraction(2**10, 2**30 + 1),
         Fraction(27, 1),
         Fraction(31, 1),
         Fraction(5, 3),
@@ -254,22 +254,28 @@ def main(argv: list[str] | None = None) -> int:
         witness_ok,
     )
 
-    # 5. 1-circuit rational cycle optimality
+    # 5. 1-circuit rational cycle optimality (including reduced gcd > 1 case u=2, g=4)
     cyc_ok = True
-    for u_v, g_v in [(1, 2), (1, 10), (3, 2), (5, 4), (41, 24)]:
+    for u_v, g_v in [(1, 2), (1, 10), (2, 4), (3, 2), (5, 4), (41, 24)]:
         n_per = u_v + g_v
+        num_unred = 3**u_v - 2**u_v
         den = 2**n_per - 3**u_v
         if den <= 0:
             continue
-        x_cyc = Fraction(3**u_v - 2**u_v, den)
+        g_red = math.gcd(num_unred, den)
+        x_cyc = Fraction(num_unred, den)
         p0_cyc = x_cyc.numerator + x_cyc.denominator
+        if p0_cyc != (2**u_v) * (2**g_v - 1) // g_red:
+            cyc_ok = False
         cur = x_cyc
         for _ in range(n_per):
             cur = shortcut_t_rational(cur)
-        if cur != x_cyc or n_per > (1.0 + alpha) * math.log2(p0_cyc) + 1.0:
+        if cur != x_cyc or not (
+            math.log2(p0_cyc) < n_per < (1.0 + alpha) * math.log2(p0_cyc) + 1.0
+        ):
             cyc_ok = False
     chk.check(
-        'Clause (c) 1-circuit non-(V2) rational cycles verify n <= (1 + alpha) log_2 P_0 + 1 optimality',
+        'Clause (c) 1-circuit non-(V2) rational cycles verify reduced P_0 and log_2 P_0 < n < (1 + alpha) log_2 P_0 + 1',
         cyc_ok,
     )
 

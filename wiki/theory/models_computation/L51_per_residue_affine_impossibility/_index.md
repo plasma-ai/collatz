@@ -47,9 +47,8 @@ tier: 0
 depends_on:
   - L17
   - L18
-  - L41
 created: 2026-07-23T17:30:00Z
-updated: 2026-10-07T22:43:04Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/L51_per_residue_affine_impossibility
@@ -136,10 +135,12 @@ Proved; author-recorded at tier 0. The proof is self-contained given
 segment inventories -- its only proof-level dependency]];
 [[theory/models_computation/L18_regular_over_approximation/_index|L18
 supplies the canonical states the corollary (K1) cone is keyed
-on]], and
+on]];
 [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41
 supplies the termination-measure setting and the Lemma N normal
-form that (K2) composes with]]. This card
+form that (K2) cross-references (the combined arctic/tropical kill
+is owned as (C4)/(C5) on L41, which depends on L51, so L41 is not
+listed in L51's `depends_on` to keep the dependency graph acyclic)]]. This card
 describes an independent fresh-context verification pass -- its
 exact-rational simplex and Farkas machinery frozen before author
 contact and its UNSAT verdicts certified by a standalone checker --

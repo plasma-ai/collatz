@@ -51,13 +51,15 @@ statement: |
   (b) EFFECTIVE SKOLEM-POSITIVITY CEILINGS, L269(d) TRACE DECIDABILITY,
   AND BOUNDARIES (from L13667, L13666, L269):
   (b1) For any 1-parameter exponential Collatz word family
-  w(k) = u_0 v_1^k u_1 ... v_s^k u_s (s >= 1, |v_j| >= 1) and any fixed
-  rational candidate x_0 = A/B of height <= M, the cleared cycle
-  realization defect u_(w,x_0)(k) = D_w(B rho(w(k)) - A Delta(k)) in Z
+  w(k) = u_0 v_1^k u_1 ... v_s^k u_s (s >= 1, |v_j| >= 1), any integer
+  M >= 1, and any fixed rational candidate x_0 = A/B of height <= M, the
+  cleared cycle realization defect u_(w,x_0)(k) = D_w(B rho(w(k)) - A Delta(k)) in Z
   satisfies an automatically separable integer linear recurrence of
   exact order N = s + 1 with distinct positive integer roots
-  lambda_i = 2^(sum_(j<i) |v_j|) 3^(sum_(j>=i) O(v_j)) and height
-  <= C_w M. Respecting L13667's reversed Group I vs. forward Group II
+  lambda_i = 2^(sum_(j<i) |v_j|) 3^(sum_(j>=i) O(v_j)) and integer height
+  bound H = C_w M (covering both recurrence coefficients |a_i| <= C_w <= C_w M
+  and initial values |u_(w,x_0)(j)| <= C_w M for an integer C_w >= 1 depending
+  only on w). Respecting L13667's reversed Group I vs. forward Group II
   indexing, whenever u_(w,x_0) is not identically zero, every cycle
   realization with Delta(k) != 0 obeys the polynomial-in-M ceiling
   k <= B_Sk(s + 1, C_w M) = O_(s,w)(M^(P(s+1) + (s+1)^2)); positivity
@@ -81,7 +83,7 @@ status: proved
 tier: 0
 depends_on: [L269, L13593, L13624, L13653, L13666, L13667, L13677]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem

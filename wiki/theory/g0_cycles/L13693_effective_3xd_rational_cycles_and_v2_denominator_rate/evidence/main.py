@@ -8,7 +8,7 @@ Verifies:
      cycle-resolution inequalities, and monotone rad(6q) <= 6*Q_den majorant.
   3. Clause (c): sqrt(Q) < alpha and exact rate ln(log_2 3) = 0.4605607...
   4. Clause (d): L13505 polynomial vs exponential abc/Subspace gap and
-     L13496 -> L13632 flat-cycle exponent jump 609961/92190000 > 1/152.
+     L13496/L13628 via L13678 flat-cycle exponent jump 609961/92190000 > 1/152.
 """
 
 from __future__ import annotations
@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
         and Decimal('0.4605607') < ln_alpha < Decimal('0.4605608'),
     )
 
-    # 6. Clause (d): L13505 polynomial vs abc/Subspace and L13496 -> L13632 exponent jump
+    # 6. Clause (d): L13505 polynomial vs abc/Subspace and L13496/L13628 via L13678 exponent jump
     k_cmp = 10**6
     n_cmp = math.ceil(k_cmp * math.log2(3.0))
     log2_l13505 = -53.0 - (25.0 / 6.0) * math.log2(k_cmp)
@@ -234,7 +234,7 @@ def main(argv: list[str] | None = None) -> int:
     flat_old = Fraction(1, 380)
     flat_new = Fraction(781 * 781, 10000 * 9219)
     chk.check(
-        'Clause (d): L13505 polynomial beats ideal abc by >1000 bits; L13496->L13632 flat exp > 1/152',
+        'Clause (d): L13505 polynomial beats ideal abc by >1000 bits; L13496/L13628 via L13678 flat exp > 1/152',
         log2_l13505 > log2_abc_ideal + 1000.0
         and eta_new > eta_old
         and flat_new > Fraction(1, 152)

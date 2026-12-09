@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:25:00Z
-updated: 2026-12-08T05:25:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/evidence
 
 [[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_index|..]]
 
-[[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/evidence/main.py|main.py]]: ...
+[[theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/evidence/main.py|main.py]]: Executable verification suite for `L13687`.
 
 ***
 
@@ -41,10 +41,12 @@ external files and writes no files.
    agreement with `A`, `3A/4 = A/2 + A/4`, and Hasse's exact partition
    `7/24, 7/24, 1/3, 1/24, 1/48`.
 2. **Family III conjugacy class, inclusion-exclusion, and prime densities (Clause (b3)).**
-   Verifies by direct group action that `C = {(a, 0; 1) : ell nmid a}`
-   is a single conjugacy class of size `ell^(e-1)(ell - 1)`, checks the
-   exact `Fraction` inclusion-exclusion identity
-   `1/(ell^(2e-1)(ell - 1)) - 1/(ell^(2e)(ell - 1)) = 1/ell^(2e)`,
+   Computes explicit semidirect-product conjugation
+   `(x, y; u) * (1, 0; 1) * (x, y; u)^(-1)` across all elements
+   `(x, y; u) in (Z/ell^e Z)^2 rtimes (Z/ell^e Z)^x` verifying that
+   `C = {(a, 0; 1) : ell nmid a}` is a single conjugacy class of size
+   `ell^(e-1)(ell - 1)`, checks the exact `Fraction` inclusion-exclusion
+   identity `1/(ell^(2e-1)(ell - 1)) - 1/(ell^(2e)(ell - 1)) = 1/ell^(2e)`,
    checks empirical densities of `P_(ell,e)^(3)` and `P_(ell,e)^(3, not 2)`,
    and verifies the witness `p = 1871 | (3^35 - 2^55)` at `ell = 11`.
 3. **`L73(vi)` unimodular parity fence (Clause (c1)).**

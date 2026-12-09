@@ -8,14 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T14:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/evidence
 
 [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|..]]
 
-[[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/evidence/main.py|main.py]]: ...
+[[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/evidence/main.py|main.py]]: Verification driver for L13725.
 
 ***
 

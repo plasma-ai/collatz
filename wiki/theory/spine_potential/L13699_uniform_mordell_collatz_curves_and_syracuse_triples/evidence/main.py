@@ -323,9 +323,17 @@ def main(argv: list[str] | None = None) -> int:
         )
         for n_v, m_v in [(2, 5), (2, 6), (3, 5), (3, 6), (4, 3), (4, 4)]
     )
+    # Non-Special pair (5, 7) over Q (D=1, delta=7): L13648.Plane/L13661 beat L13649.AllDegrees
+    non_spec_57 = not any(
+        (m_v in (a_v * n_v, a_v * n_v - 1))
+        for n_v, m_v in [(5, 7), (7, 5)]
+        for a_v in range(1, 10)
+    )
+    log10_plane_57 = 4e16 * math.log10(15.0 * 7.0)
+    log10_alldeg_57 = (2.0**420) * math.log10(7.0)
     chk.check(
-        'Clauses (a2)/(b) L13649 SuperellipticCondition holds for (2, 5), (2, 6), (3, 5), (3, 6), (4, 3), (4, 4)',
-        cond_ok,
+        'Clauses (a2)/(b) L13649 SuperellipticCondition on Special pairs & (5, 7) non-Special fallback',
+        cond_ok and non_spec_57 and log10_plane_57 < log10_alldeg_57,
     )
 
     # 4. Clause (c): L13656 2-step Syracuse 4-term identities, OffLines, heights, number fields
@@ -402,15 +410,30 @@ def main(argv: list[str] | None = None) -> int:
         ht_ok and h0_sols == [(1, 1, -1, -1, -1), (2, 2, 1, 1, 1)],
     )
 
-    nf_ok = all(
-        abs(
-            sum(f_v * math.log(2) for f_v in f2)
-            + sum(f_v * math.log(3) for f_v in f3)
-            - 2 * math.log(6)
-        )
-        < 1e-12
-        for f2, f3 in [([2], [2]), ([1, 1], [1, 1])]
-    )
+    def quad_inertia_degrees(disc_f: int, p_v: int) -> list[int]:
+        """Compute inertia degrees [f_P : P | p] in quadratic field of discriminant disc_f."""
+        if disc_f % p_v == 0:
+            return [1]  # ramified: e=2, f=1
+        if p_v == 2:
+            return [1, 1] if (disc_f % 8) == 1 else [2]
+        leg = pow(disc_f % p_v, (p_v - 1) // 2, p_v)
+        return [1, 1] if leg == 1 else [2]
+
+    nf_ok = True
+    for disc_f, exp_f2, exp_f3 in [(5, [2], [2]), (73, [1, 1], [1, 1])]:
+        f2 = quad_inertia_degrees(disc_f, 2)
+        f3 = quad_inertia_degrees(disc_f, 3)
+        if (
+            f2 != exp_f2
+            or f3 != exp_f3
+            or abs(
+                sum(f_v * math.log(2) for f_v in f2)
+                + sum(f_v * math.log(3) for f_v in f3)
+                - 2 * math.log(6)
+            )
+            >= 1e-12
+        ):
+            nf_ok = False
     x0_r, x1_r, x2_r = Fraction(1, 3), Fraction(1), Fraction(1)
     ram_ok = (
         2 * x1_r == 3 * x0_r + 1

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13704_effective_finiteness_small_radical_3xd_cycles/_proof
@@ -64,4 +64,4 @@ Bounding $d$ immediately bounds $n$, $K$, $y_{\min} < \frac{120}{\ln 2} d K^{143
 
 ## 4. Proof of Clause (c) (Exact Sharpness at $\theta = 1$)
 
-For every integer $n \ge 3$, $d := 2^n - 3 \ge 5$ is odd and satisfies $d \equiv 2^n \not\equiv 0 \pmod 3$, so $\gcd(d, 6) = 1$. Starting at $y_0 = 1$, $T_d(1) = (3 + d)/2 = 2^{n - 1}$, and the next $n - 1$ halvings return $2^{n - 1} \to 2^{n - 2} \to \dots \to 1$. This is a primitive ($\gcd(1, d) = 1$) positive $1$-circuit $T_d$-cycle with $K = 1$ and period $n$. Since infinitely many $n \ge 3$ produce distinct shifts $d = 2^n - 3$, Clause (a) implies that for every fixed $\theta \in [0, 1)$, $\operatorname{rad}(2^n - 3) \le (2^n - 3)^\theta$ can hold for only finitely many $n$. $\square$
+For every integer $n \ge 3$, $d := 2^n - 3 \ge 5$ is odd and satisfies $d \equiv 2^n \not\equiv 0 \pmod 3$, so $\gcd(d, 6) = 1$. Starting at $y_0 = 1$, $T_d(1) = (3 + d)/2 = 2^{n - 1}$, and the next $n - 1$ halvings return $2^{n - 1} \to 2^{n - 2} \to \dots \to 1$. This unconditionally gives a primitive ($\gcd(1, d) = 1$) positive $1$-circuit $T_d$-cycle with $K = 1$ and period $n$. Assuming `L13637`, since infinitely many $n \ge 3$ produce distinct shifts $d = 2^n - 3$, Clause (a) implies that for every fixed $\theta \in [0, 1)$, $\operatorname{rad}(2^n - 3) \le (2^n - 3)^\theta$ can hold for only finitely many $n$. $\square$

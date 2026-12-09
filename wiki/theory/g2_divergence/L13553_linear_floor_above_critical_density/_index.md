@@ -41,7 +41,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-04T05:46:56Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13553_linear_floor_above_critical_density
@@ -132,7 +132,7 @@ $\tfrac12$.
 
 **The rational floor stops at $c_0$.** By (b) the rationals with odd
 denominator have positive periodic points whose even steps have any
-density above $c_0$, as near to it as wanted. So a floor that holds
+rational density in $(c_0,1)$, as near to $c_0$ as wanted. So a floor that holds
 for all positive rationals with odd denominator, with the height in
 place of the bit length, has constant at most $c_0$, and cannot give
 (a). An argument that is to reach a constant above $c_0$ has to use

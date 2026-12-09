@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence
 
 [[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index|..]]
 
-[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/evidence/main.py|main.py]]: Executable verification suite (10 checks) for `L13699`.
 
 ***
 
@@ -44,7 +44,9 @@ arithmetic. The program reads no external files and writes no files.
    plateau-parity word-sum (`16`) and `x = 2` odd-offset `(1, 3, 5, 7)` hit.
 3. **Clause (b) superelliptic genus classification (2 checks).** Verifies
    `g(r, s) >= 2` outside the 6 exceptional pairs across `[2, 19]^2` and
-   `L13649` `SuperellipticCondition(N, m)`.
+   `L13649` `SuperellipticCondition(N, m)` plus the
+   non-`Special` `(5, 7)` fallback comparison where `L13648.Plane`/`L13661` beat `L13649.AllDegrees.Mordell`
+   over `Q`.
 4. **Clause (c) `L13656` 2-step Syracuse triples (4 checks).** Verifies the
    exact 4-term identities for `a = 1` and `a >= 2`, all 6 `OffLines`
    `v_2`/`v_3` kills, exact projective `logHeight(c^-1)`, exact height-0

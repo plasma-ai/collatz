@@ -110,6 +110,34 @@ def main(argv: list[str] | None = None) -> int:
         b3_ok,
     )
 
+    b2_mod_ok = q_par < 0.5
+    for m_cell, delta_b in ((2, 1e-2), (5, 1e-3), (12, 1e-4)):
+        eps_m = min(1.0 / (100.0 * m_cell), delta_b / 60.0)
+        b_test = max(
+            math.ceil(60.0 * m_cell / eps_m), math.ceil((8.0 + 4.0 * m_cell) / delta_b)
+        )
+        l_test = (10 * b_test) // 7
+        r_lo = math.ceil(16.0 / eps_m)
+        r_hi = (eps_m / (16.0 * m_cell)) * b_test
+        drift = alpha * r_hi + alpha * (l_test / r_lo + m_cell)
+        # Sawtooth internal rise, drift vs linear margins, and total exponent <= (5/7)s* + delta
+        extra_exp = (
+            4.0 + (160.0 / 7.0) * eps_m * b_test + 2.0 * m_cell + 0.5 * m_cell * r_hi
+        ) / b_test
+        if not (
+            eps_m < (1.0 - 0.4) / 32.0
+            and alpha * r_hi < eps_m * b_test / (2.0 * m_cell)
+            and drift < 0.4 * eps_m * b_test
+            and extra_exp <= delta_b
+            and 3.0 / math.ceil(18.0 / delta_b) + delta_b / 3.0 + delta_b / 4.0
+            <= delta_b
+        ):
+            b2_mod_ok = False
+    chk.check(
+        'Clause (b2): L13588(b)-(c) onset moduli (B_sub, B_low, B_fam, B_word) close drift & tolerance',
+        b2_mod_ok,
+    )
+
     # 3. Clause (c): L13591 exponent margins, C(eta), and gamma_shift(9/1000) < 1/2
     l13591_ok = True
     for eta_val in (1.0, 0.1, 0.01, 0.001):

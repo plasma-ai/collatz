@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-12-08T07:06:28Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/wall
@@ -25,14 +25,15 @@ and four on width-8 Statement 6 and L13590-L13634, including the
 exact |W * {2^a 3^b}| >= (1/2)|W||C| vacuity theorem on every width-8
 odd band [L, 8L)).
 
-[[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/]]: Master capstone consolidating the 41-of-41 (100%) non-vacuous coverage
-matrix of provisional Alpoge statements L13636-L13676 across the 29
-downstream conditional cards L13677-L13705 (partitioning the 41 statements
-into 13 primary, 19 specialized, 9 dominated/target-slice, and 0 vacuous),
-unconditional sharpness of L13533(a) (0.2) and L13690's 7.679237... H1 ceiling, the five-wall arbitrary-circuit L526 obstruction
-with the 1,374-card g0_cycles census, and the six-wall almost-all / L528 /
-L529 / (LF) and four-invariant-wall global multi-pillar obstruction
-synthesis.
+[[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/]]: Master capstone cataloguing all 41 provisional Alpoge statements
+L13636-L13676 across the 29 downstream conditional cards L13677-L13705
+(partitioning the 41 catalogued IDs into 12 primary, 19 specialized/replaceable,
+8 dominated/target-slice, and 2 unverified/incomplete specializations),
+unconditional L13533(a) (0.2) boundary witnesses and local 1-hop H1 stretch
+realizations, the five-wall L526 obstruction synthesis with the g0_cycles
+inventory, and the six-wall almost-all / L528 / L529 / (LF) and
+four-invariant-wall synthesis showing that the displayed applications leave
+L526-L529 and (LF) unresolved.
 
 [[theory/wall/adelic/_index|adelic/]]: The adelic family: the rigidity substrate in adelic coordinates —
 the dichotomy theorem with its certified void, the halo law tying

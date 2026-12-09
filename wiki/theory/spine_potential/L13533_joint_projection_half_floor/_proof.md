@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-01T21:51:45Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor/_proof
@@ -76,8 +76,8 @@ $$
 
 $$
 S_1=H_2,\qquad S_\infty=\tfrac12H_2,\qquad
-S_k(p)=\min\Bigl(\frac{k+1}{2k}H_2(p),\
-\min_{z\in\mathcal Z}\bigl[F_{k,b}(z)-p\log_2z\bigr]\Bigr),
+S_k(p)=\min\Bigl(\Bigl\{\frac{k+1}{2k}H_2(p)\Bigr\}\cup
+\bigl\{F_{k,b}(z)-p\log_2z:\ z\in\mathcal Z\bigr\}\Bigr),
 $$
 
 $$
@@ -86,7 +86,10 @@ W_k(p)=c(p)\,\omega(p)\,(1-1/k),
 $$
 
 with $1/\infty=0$. By (0.1), $0\le S_k\le H_2\le1$, so $0\le V_k\le1$;
-and $W_1=0$. Note $c(p)\omega(p)\le\min(\alpha,2\alpha p)$.
+and $W_1=0$. Note $c(p)\omega(p)\le\min(\alpha,2\alpha p)$. Since
+$A_{k,b}(1)=2^{b(k+1)}$ gives $F_{k,b}(1)-p\log_2 1=(k+1)/(2k)\ge\frac{k+1}{2k}H_2(p)$,
+adjoining the harmless tilt $1$ to $\mathcal Z$ leaves $S_k(p)$ unchanged
+(including when $\mathcal Z$ is empty).
 
 **Profiles.** A *profile* $\pi$ is a finite list of pairs $(m_i,p_i)$
 with $m_i>0$, $\sum m_i=1$ and $0\le p_i\le1$; its *mean* is
@@ -379,7 +382,7 @@ $$
 $$
 
 So $\|c\|_k^{1/2}\le(1+z^*)^b\,2^{\,uS_k(a/u)}$ for every order of
-$\mathcal K$, with $z^*=\max(1,\max\mathcal Z)$.
+$\mathcal K$, with $z^*=\max(\{1\}\cup\mathcal Z)$.
 
 *Proof.* With one number of ones, $n(w)\equiv-3^{-a}C(w)$ modulo $2^u$
 is injective on the words. So $c(x)\le|\mathcal W|$, and
@@ -398,7 +401,7 @@ $\blacksquare$
 ## 4. Regular blocks and the local estimate
 
 Fix $b$, $\mathcal Z$, $\mathcal K$, real $L>1$ and $0<e<1$; write
-$g=g_L$. Let $\Lambda=1+\max_{z\in\mathcal Z}|\log_2z|$ and
+$g=g_L$. Let $\Lambda=1+\max_{z\in\mathcal Z\cup\{1\}}|\log_2z|$ and
 $K_\Sigma=1+\sum_{k\in\mathcal K,\,k<\infty}k$, and let
 $\eta(x)=H_2(\min(x,\tfrac12))$, so that
 $|H_2(p)-H_2(p')|\le\eta(|p-p'|)$. Every $S_k$ is a minimum of

@@ -56,25 +56,27 @@ status: proved
 tier: 0
 depends_on: [L13534, L13555]
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_proof|_proof]]: Complete elementary proof of L13718: dual-use quadratic Pade recursion
-giving unrestricted log_2 H > 0.21921 N, degree-16 ten-contact
-Hasse-derivative Pade construction and Hensel discriminant density
-bound giving log_2 H > 0.30005 N outside < 2^(-0.0003 h) projective
-classes, and exact 3-adic odd-step halving giving log_2 H > 0.3025 N
-for v_3(q) >= floor(3 N / 25).
+[[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_proof|_proof]]: Complete elementary proof of L13718: self-contained linear all-odd-q
+seed bound (> 0.2074 N for even m' >= 88, N' >= 2^999), dual-use
+quadratic Pade recursion giving unrestricted log_2 H > 0.21921 N,
+degree-16 ten-contact Hasse-derivative Pade construction and Hensel
+discriminant density bound giving log_2 H > 0.30005 N outside
+< 2^(-0.0003 h) projective classes, and exact 3-adic odd-step halving
+giving log_2 H > 0.3025 N for v_3(q) >= floor(3 N / 25).
 
 [[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/evidence/_index|evidence/]]: Exact rational and 140-dps mpmath interval verification for L13718:
-finite-m quadratic dual-use cascade (> 0.21921), fine-grid fixed
-points, degree-16 Hasse-derivative pigeonhole/specialization/Hensel
-density bounds (> 0.30005, density < 2^(-0.0003 h)), and exact 3-adic
-odd-step halving (> 0.3025).
+unrestricted linear seed bound (> 0.2074 for even m' >= 88), finite-m
+quadratic dual-use cascade (> 0.21921), fine-grid fixed points,
+degree-16 Hasse-derivative pigeonhole/specialization/Hensel density
+bounds (> 0.30005, density < 2^(-0.0003 h)), and exact 3-adic odd-step
+halving (> 0.3025).
 
 ***
 
@@ -125,12 +127,18 @@ few even steps aligned to a coarse grid of step `h = N / m`, the
 `W_j = (2 / 3)^(floor(h j))`. Linear Pade approximants cap the
 unrestricted rational slope near `1 - alpha / 2 = 0.20751874...`.
 
-In clause (a), a quadratic approximant `F(X, Y) = P_2(X) Y^2 + L(X) Y + P_0(X)`
-uses the first nonzero `X`-index of `P_2` twice: once via the
-`3`-adic valuation gap `h delta` to prevent cancellation, and once by
-truncating the free support of `L` above an incumbent slope `X`. That
-feedback loop lifts the unrestricted all-odd-`q` slope strictly past
-`0.21921 N`, approaching the fixed point `alpha (2 - alpha) / 3`.
+In clause (a), after proving a self-contained linear Padé seed floor
+`log_2 H > 0.2074 N` for all odd denominators `q >= 1` (valid down to
+even `m' >= 88`, `N' >= 2^999`), a quadratic approximant
+`F(X, Y) = P_2(X) Y^2 + P_1(X) Y + P_0(X)` of uniform `X`-degree `<= D`
+(with `P_1 = L - (2 P_2 S)_{< t}` and `P_0 = -(P_1 S + P_2 S^2)_{<= D}`)
+uses the smallest nonzero `X`-index `j_0` of `P_2` twice: real
+first-digit dominance bounds `x = N^(-1) log_2 Z` upward in `j_0 - t`,
+while odd reduced-denominator divisibility of `3^(floor(h D)) P_2(1) / 2^(floor(h j_0))`
+bounds `y = N^(-1) log_2 q` upward in `D - j_0`. The weighted sum
+`(alpha / delta) x + y` eliminates `j_0` identically even when `3 | q`,
+lifting the unrestricted all-odd-`q` slope strictly past `0.21921 N`
+and approaching the fixed point `alpha (2 - alpha) / 3`.
 
 In clause (b), passing to degree `d = 16` with `T = 10` Hasse
 derivatives produces a nonzero polynomial vanishing at `(1, -Z)` once
@@ -141,10 +149,10 @@ bounds, and Hensel lifting show that such classes occupy density less
 than `2^(-0.0003 h)`.
 
 In clause (c), when `3 | q`, every odd shortcut step strictly halves
-`a + q` while dropping `v_3(q)` by exactly `1` (whenever `v_3(q) >= 2`),
-so `v_3(q) >= floor(3 N / 25)` contracts the entrance height before
-applying the shifted linear grid bound, clearing `0.3025 N` with zero
-residue exceptions.
+`a + q` while dropping `v_3(q)` by `1`, so `v_3(q) >= floor(3 N / 25)`
+contracts the entrance height before applying the self-contained
+linear grid bound (`m' = 0.88 m >= 88`, `N' >= 2^999`), clearing
+`0.3025 N` with zero residue exceptions.
 
 ## What it does not give
 

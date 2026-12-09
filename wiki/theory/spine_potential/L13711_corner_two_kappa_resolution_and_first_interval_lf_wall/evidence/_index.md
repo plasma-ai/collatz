@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:00:00Z
 ---
 
 # theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/evidence
 
 [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|..]]
 
-[[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/evidence/main.py|main.py]]: Verification driver for L13711.
 
 ***
 

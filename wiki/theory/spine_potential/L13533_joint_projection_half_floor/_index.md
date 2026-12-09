@@ -28,8 +28,8 @@ statement: |
   integers k >= 2; the orders are the elements of K, 1 and infinity.
   For 0 <= p <= 1: c(p) = max(1, alpha p); omega(p) = min(1, 2 alpha p);
   S_1 = H_2, S_infinity = H_2/2, and for k in K,
-  S_k(p) = min((k + 1) H_2(p)/(2k), min over z in Z of
-  F_(k,b)(z) - p log2 z); V_k(p) = (1 - omega(p)) H_2(p) +
+  S_k(p) = min({(k + 1) H_2(p)/(2k)} union {F_(k,b)(z) - p log2 z : z in Z});
+  V_k(p) = (1 - omega(p)) H_2(p) +
   omega(p) S_k(p); W_k(p) = c(p) omega(p) (1 - 1/k), with 1/infinity = 0.
   A profile is a finite list of pairs (m_i, p_i) with m_i > 0 of sum 1
   and 0 <= p_i <= 1; its mean is sum m_i p_i; its value V_g at a budget
@@ -77,7 +77,7 @@ status: proved
 tier: 0
 depends_on: [L118, L13528, L13531]
 created: 2026-12-01T21:51:45Z
-updated: 2026-12-02T04:45:23Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13533_joint_projection_half_floor
@@ -122,7 +122,7 @@ tilts and a finite set K of integers `k >= 2`; the *orders* are these,
 1 and infinity. For a density `0 <= p <= 1`:
 
     c(p) = max(1, alpha p),        omega(p) = min(1, 2 alpha p),
-    S_1 = H_2,   S_infinity = H_2/2,   S_k(p) = min((k + 1) H_2(p)/(2k), min over z in Z of F_(k,b)(z) - p log2 z),
+    S_1 = H_2,   S_infinity = H_2/2,   S_k(p) = min({(k + 1) H_2(p)/(2k)} union {F_(k,b)(z) - p log2 z : z in Z}),
     V_k(p) = (1 - omega(p)) H_2(p) + omega(p) S_k(p),        W_k(p) = c(p) omega(p) (1 - 1/k).
 
 `V_k` is a cost per letter and `W_k` a width per letter. A *profile* is

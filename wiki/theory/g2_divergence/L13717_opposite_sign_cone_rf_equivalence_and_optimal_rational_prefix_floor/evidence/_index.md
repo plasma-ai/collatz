@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/evidence
 
 [[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_index|..]]
 
-[[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/evidence/main.py|main.py]]: ...
+[[theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/evidence/main.py|main.py]]: Exact-integer and 110-dps mpmath.iv verification driver for L13717.
 
 ***
 
@@ -52,8 +52,9 @@ in under two seconds using pure Python `int`, `Fraction`, and 100-dps
 4. **Clause (e) 3-row column-sum-1 positive-cone certificates.** Constructs
    $20$ random tapes in the $3^{D/2}$-branching nonperiodic `{110, 101}^\infty`
    family through stage $D = 8$ ($n = 45$ macros, $135$ bits) and checks the
-   exact modular congruence $b + r(w) d \equiv 0 \pmod{8^n}$ and
-   $8^n / (b + d) > 2^{n/6}/24$ on every prefix.
+   exact modular congruence $b + r(w) d \equiv 0 \pmod{8^n}$ and the exact
+   integer inequality $(24 \cdot 8^n)^6 > 2^n (b + d)^6$ (equivalent to
+   $8^n / (b + d) > 2^{n/6}/24$) on every prefix $3 \le n \le 45$.
 
 **What the run cannot show.** The script verifies exact finite-scale witnesses,
 constants, and algebraic inequalities; Clause (b)'s qualitative threshold

@@ -9,7 +9,7 @@ desc: |
   floor > 1.04596725... m and sharp 2-run cap d_2 + 1 < 0.92714362... m (m >= 3,
   h = 1); effective growing-(m, D) tube floor via L13555(a); and zero-import
   positive-cone certificate S(w) >= 2^(n/6)/24 on a 3^(D/2)-branching nonperiodic
-  {110, 101}^infty macro family strictly beyond L9971.
+  {110, 101}^infty macro family.
 tags: []
 sources: []
 id: L13717
@@ -70,11 +70,10 @@ statement: |
 status: proved
 tier: 0
 depends_on:
-  - L9971
   - L13555
   - L13582
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor
@@ -100,7 +99,7 @@ Minkowski-optimal slope `(1 - eps) N` rational prefix floor for arbitrary
 bounded even-step counts (zero `(V2)`), proves a zero-import golden-ratio
 third-run floor `> 1.04596725... m`, extends `L13555(a)` to growing `(m, D)`
 tube words, and constructs an explicit `3^(D/2)`-branching nonperiodic
-`{110, 101}^infty` positive-cone certificate strictly beyond `L9971`.**
+`{110, 101}^infty` positive-cone certificate.**
 
 ## Statement
 
@@ -138,7 +137,7 @@ and $S(w) = 2^t / L(w)$:
   (zero-import).** The 3-row column-sum-1 stage construction ($3^{D/2}$ free
   nonperiodic choices per stage $D = 2^k$) satisfies
   $H(a/q) \ge S(w) \ge 2^{n/6}/24$ for every prefix of $n \ge 1$ complete
-  macros, with no repeated or complementary row pairs.
+  macros.
 
 The complete proof is on [the proof page](_proof.md).
 
@@ -149,9 +148,6 @@ The complete proof is on [the proof page](_proof.md).
   against Clause (a3)'s exact random-entropy peak $2/\alpha$.
 - [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]]:
   Clause (a) drives Clause (d)'s effective growing-$(m, D)$ tube floor.
-- [[theory/models_computation/burst_compression/L9971_repeated_complementary_macro_exclusion/_index|L9971]]:
-  supplies the repeated/complementary `{110, 101}` baseline strictly
-  generalized by Clause (e)'s 3-row column-sum-1 construction.
 - Published peer-reviewed journal-only citation (no local `library/` card yet):
   Schlickewei (1977, *Arch. Math.* 29, 267–270, *The $p$-adic
   Thue–Siegel–Roth–Schmidt theorem*, subsumed by carded
@@ -163,6 +159,12 @@ The complete proof is on [the proof page](_proof.md).
 - **No proof of uniform `(RF_{c_0})` or `L529`.** Clause (a) reformulates
   `(RF_c)` as a lattice-cone inequality; Clause (b) fixes the even-step count
   $e$ (ineffective $N_0(e, \varepsilon)$); Clause (d) requires $D \ge 65536 m$.
+- **Clause (e) does not separate fixed-source exclusion from `L9971`.** Fixing
+  the first $D/2$ columns of stage $D$ to $(1, 0, 0)$ places $D/2$ consecutive
+  ones at the start of row 1 (split into adjacent equal blocks of length $D/4$
+  at $j = 3 D - 3$, which satisfies `L9971`'s exclusion criterion); Clause (e)
+  supplies the quantitative positive-cone lower bound $S(w) \ge 2^{n/6}/24$
+  directly without invoking `L9971`.
 
 ## Standing
 

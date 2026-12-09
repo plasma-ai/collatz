@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:35:00Z
-updated: 2026-12-08T05:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_proof
@@ -52,7 +52,8 @@ proving the unconditional cap
 $|\mathrm{prods}_k(A_N)| \le \binom{E + k}{k}(k(N - 1) + 1) \le (E + 1)^k k N$.
 
 Applying `L13654` (`ManyTerms`) to $A_N \subset \mathbb{Q}$ ($d = 1$)
-with $c_{k, m} := \operatorname{tower}(9, 10^9 k^4 (m + 1)^2 + 2)$ gives
+for any integer $m \ge 0$ with
+$c_{k, m} := \operatorname{tower}(9, 10^9 k^4 (m + 1)^2 + 2)$ gives
 $N^{k - 1/(m + 1)} \le c_{k, m} \max(|\mathrm{sums}_k(A_N)|, |\mathrm{prods}_k(A_N)|)$.
 Whenever $(E + 1)^k k c_{k, m} < N^{k - 1 - 1/(m + 1)}$, we have
 $c_{k, m} |\mathrm{prods}_k(A_N)| < N^{k - 1/(m + 1)}$, forcing
@@ -97,8 +98,10 @@ Dividing by $\log 2$ gives Clause (a2).
    capped near `L13608`/`L13632`.
 2. **Clause (b2) (ambient-room and multiplication-table obstruction):**
    Put $\alpha = \log_2 3$, $\theta = \log_3 2$, $p = a/u \in [0, 1]$,
-   and $c(p) = \max(1, \alpha p)$. Every piece word $C(w) \in W_{u, a}$
-   satisfies $1 \le C(w) \le a 2^{u - a} 3^{a - 1} \le u 2^{(1 + (\alpha - 1)p)u}$
+   and $c(p) = \max(1, \alpha p)$. For $a = 0$, $W_{u, 0} = \{0\}$ has
+   $C(0^u) = 0$ and $|W_{u, 0}| = 1$. For every $1 \le a \le u$
+   ($p > 0$), every piece word $C(w) \in W_{u, a}$ satisfies
+   $1 \le C(w) \le a 2^{u - a} 3^{a - 1} \le u 2^{(1 + (\alpha - 1)p)u}$
    while $|W_{u, a}| = \binom{u}{a} \le 2^{H_2(p) u}$. For every
    $p \in [0, 1]$, $H_2(p) \le 1 \le c(p) \le 1 + (\alpha - 1)p$
    (with strict gap $1 - h = 0.05004447... > 0$ at $p = \theta$), so
@@ -153,14 +156,21 @@ Dividing by $\log 2$ gives Clause (a2).
    $|W \cdot C| \ge \frac{1}{2}|W||C|$. Hence `L13654` `ThreeSets` on
    $(W, W, C)$ is satisfied vacuously by the second disjunct for every
    $W$ regardless of $|W|$.
-3. **Clause (c3) (multiplicative saturation and exact fixed-block moments):**
-   Direct enumeration (`evidence/main.py`) shows that legal width-8
-   Sturmian charts ($n = 5, 6, 7$: $|\mathcal{C} \cdot \mathcal{C}|/\text{pairs} = 0.930..., 0.946..., 0.964...$)
-   and `L13610` sawtooth carries ($M = 3, \ell = 5$: $1.000$) are
-   multiplicatively saturated in $\mathbb{Q}$, satisfying `L13654`
-   vacuously. Statement 4 and Statement 5 families already saturate
-   $P^{133/(120\alpha) - o(1)} = P^{0.69928...}$ and
-   $P^{130/(120\alpha) - o(1)} = P^{0.68350...}$, `ManyTerms`'s
+3. **Clause (c3) (finite multiplication-table measurements and exact fixed-block moments):**
+   Direct enumeration (`evidence/main.py`) measures the exact
+   multiplication-table densities $|\mathcal{C} \cdot \mathcal{C}| / \binom{|\mathcal{C}| + 1}{2}$
+   for legal width-8 Sturmian charts ($\phi = 0$) at $n = 5, 6, 7$:
+   $2056/2211 = 0.9298...$ ($|\mathcal{C}| = 66$),
+   $6528/6903 = 2176/2301 = 0.9456...$ ($|\mathcal{C}| = 117$), and
+   $39305/40755 = 7861/8151 = 0.9644...$ ($|\mathcal{C}| = 285$), and
+   full pair distinctness $378/378 = 1$ ($|\mathcal{C}| = 27$) for the
+   `L13610` sawtooth carry set at $(M, \ell) = (3, 5)$. These four exact
+   values are finite empirical measurements showing no observed
+   small-product structure at those sizes (not a proof of an asymptotic
+   limit $|\mathcal{C} \cdot \mathcal{C}|/\text{pairs} \to 1$).
+   Asymptotically, Statement 4 and Statement 5 families already saturate
+   $P^{133/(120\alpha) - o(1)} = P^{0.69928\dots}$ and
+   $P^{130/(120\alpha) - o(1)} = P^{0.68350\dots}$, `ManyTerms`'s
    `tower 9` constant caps $h = O((\log^{(9)} P)^{1/4}) \ll n$, and
    fixed-block moments in `L13504`, `L13590`, `L13611`, `L13633`, and
    `L13634` are already exact.

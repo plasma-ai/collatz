@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:35:00Z
-updated: 2026-12-08T05:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/evidence
 
 [[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/_index|..]]
 
-[[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/evidence/main.py|main.py]]: ...
+[[theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers/evidence/main.py|main.py]]: Executable verification suite for L13689.
 
 ***
 

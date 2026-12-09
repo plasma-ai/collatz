@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact integer, Fraction, and 150-dps mpmath.iv verification suite for L13716.
+"""Exact integer, Fraction, and 400-dps mpmath.iv verification suite for L13716.
 
 Verifies:
   1. Clause (a) single-congruence Holder floor d/(2-d), six-piece floor 3d/4,
@@ -27,6 +27,7 @@ from tools import Checker, evidence_parser
 
 mp: Any = _mp
 
+
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
     dot = prefix_str.index('.')
@@ -35,51 +36,24 @@ def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     hi = lo + mp.mpf(10) ** (-digits)
     return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
 
+
 def farey_min_denom(target_iv: Any, eta_bound: Fraction) -> int:
     """Certified lower bound on q for any positive p/q with 0 < p - q*target < eta_bound."""
-    # Expand continued fraction of target_iv until upper convergent p/d has p - d*target < eta_bound
     lo = mp.mpf(target_iv.a)
     hi = mp.mpf(target_iv.b)
-    # Use high-precision CF convergents p_k / q_k of midpoint, verified with interval [lo, hi]
-    mid = (lo + hi) / 2
-    p_prev, p_cur = 0, 1
-    q_prev, q_cur = 1, 0
-    rem = mid
-    a_num, b_den = 0, 1  # lower neighbor a/b < target
-    c_num, d_den = 1, 0  # upper neighbor c/d > target
     eta_mp = mp.mpf(eta_bound.numerator) / mp.mpf(eta_bound.denominator)
-    for _ in range(400):
-        a_k = int(mp.floor(rem))
-        p_next = a_k * p_cur + p_prev
-        q_next = a_k * q_cur + q_prev
-        if mp.mpf(p_next) > mp.mpf(q_next) * hi:
-            # upper convergent
-            c_num, d_den = p_next, q_next
-            if mp.mpf(c_num) - mp.mpf(d_den) * lo < eta_mp:
-                break
-        elif mp.mpf(p_next) < mp.mpf(q_next) * lo:
-            a_num, b_den = p_next, q_next
-        p_prev, p_cur = p_cur, p_next
-        q_prev, q_cur = q_cur, q_next
-        rem = mp.mpf(1) / (rem - a_k)
-    # Walk semiconvergents between a/b and c/d: while (a+c) - (b+d)*hi > 0 and (a+c) - (b+d)*lo >= eta_mp,
-    # tighten upper neighbor c/d <- (a+c)/(b+d); else if (a+c) < (b+d)*lo, tighten lower neighbor.
-    # Actually we want the last pair (a/b, c/d) with det = 1 where c - d*lo >= eta_mp!
-    # Re-do via direct Stern-Brocot / CF mediant walk starting from floor(target)/1 and (floor+1)/1.
     fl = int(mp.floor(lo))
     a_num, b_den = fl, 1
     c_num, d_den = fl + 1, 1
     while True:
-        # Advance lower or upper neighbor via integer steps while keeping det = 1
-        # Check if upper neighbor c/d already violates c - d*lo < eta_mp
         if mp.mpf(c_num) - mp.mpf(d_den) * lo < eta_mp:
-            # Backtrack is not needed if we stop BEFORE crossing eta_mp
             break
-        # Find step on mediant (a + k c) / (b + k d) vs target
-        # If (a + c) / (b + d) < lo: step lower neighbor by k = floor((b*lo - a) / (c - d*lo))
         if mp.mpf(a_num + c_num) < mp.mpf(b_den + d_den) * lo:
             k_step = int(
-                mp.floor((mp.mpf(b_den) * lo - mp.mpf(a_num)) / (mp.mpf(c_num) - mp.mpf(d_den) * lo))
+                mp.floor(
+                    (mp.mpf(b_den) * lo - mp.mpf(a_num))
+                    / (mp.mpf(c_num) - mp.mpf(d_den) * lo)
+                )
             )
             k_step = max(1, k_step)
             while mp.mpf(a_num + k_step * c_num) >= mp.mpf(b_den + k_step * d_den) * lo:
@@ -87,19 +61,16 @@ def farey_min_denom(target_iv: Any, eta_bound: Fraction) -> int:
             a_num += k_step * c_num
             b_den += k_step * d_den
         else:
-            # (a + c)/(b + d) > hi: check if it still has error >= eta_mp
             if mp.mpf(a_num + c_num) - mp.mpf(b_den + d_den) * hi < eta_mp:
-                # Next mediant drops below eta_mp; every fraction strictly between a/b and c/d
-                # has denominator >= b + d!
                 return b_den + d_den
-            # Step upper neighbor by k while keeping (c + k a) - (d + k b)*hi >= eta_mp
             denom_step = mp.mpf(b_den) * hi - mp.mpf(a_num)
             num_step = mp.mpf(c_num) - mp.mpf(d_den) * hi - eta_mp
             k_step = int(mp.floor(num_step / denom_step)) if num_step > 0 else 0
             k_step = max(1, k_step)
             while (
                 k_step > 0
-                and mp.mpf(c_num + k_step * a_num) - mp.mpf(d_den + k_step * b_den) * hi < eta_mp
+                and mp.mpf(c_num + k_step * a_num) - mp.mpf(d_den + k_step * b_den) * hi
+                < eta_mp
             ):
                 k_step -= 1
             if k_step == 0:
@@ -107,6 +78,7 @@ def farey_min_denom(target_iv: Any, eta_bound: Fraction) -> int:
             c_num += k_step * a_num
             d_den += k_step * b_den
     return b_den + d_den
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13716 verification suite and return process exit code."""
@@ -205,17 +177,58 @@ def main(argv: list[str] | None = None) -> int:
         math.comb(12 * d * d + 6 * d - 1, 3 * d - 1) <= (20 * d) ** (3 * d)
         for d in range(2, 41)
     )
+    # Clause (c2) balanced Sturmian rational cycle control (s = 30, t = 60)
+    s_st, t_st = 30, 60
+    sw_st = [((i + 1) * 11) // s_st - (i * 11) // s_st for i in range(s_st)]
+    balanced_ok = all(
+        abs(sum(sw_st[i : i + l_w]) - sum(sw_st[j : j + l_w])) <= 1
+        for l_w in range(1, s_st)
+        for i in range(s_st - l_w + 1)
+        for j in range(s_st - l_w + 1)
+    )
+    f_pair = (7395, 7907)
+    cur_f = 0
+    climbs_st: list[int] = []
+    for b_sw in sw_st:
+        if b_sw:
+            cur_f ^= 1
+        climbs_st.append(f_pair[cur_f])
+    descents_st = [3 if i % 2 == 0 else 4 for i in range(t_st)]
+    sl_st, ic_st = Fraction(1, 1), Fraction(0, 1)
+    for f_c in climbs_st:
+        sl_st = sl_st * Fraction(19683, 16384)
+        ic_st = ic_st * Fraction(19683, 16384) + Fraction(f_c, 16384)
+    for d_c in descents_st:
+        sl_st = sl_st * Fraction(27, 32)
+        ic_st = ic_st * Fraction(27, 32) + Fraction(d_c, 32)
+    h0_st = ic_st / (1 - sl_st)
+    h_walk = h0_st
+    for f_c in climbs_st:
+        h_walk = (19683 * h_walk + f_c) / 16384
+    for d_c in descents_st:
+        h_walk = (27 * h_walk + d_c) / 32
+    q_st = h0_st.denominator
+    q0_st = Fraction(q_st, 1) / (1 - sl_st)
+    log2_q0_st = iv.log(iv.mpf(q0_st.numerator) / iv.mpf(q0_st.denominator)) / ln2
+    c2_rhs = (14 - 2 * iv.log(iv.mpf(19683) / 16384) / ln2) * (s_st // 3) - 2
+    sturmian_ok = (
+        balanced_ok
+        and h0_st > 0
+        and h_walk == h0_st
+        and math.gcd(q_st, 6) == 1
+        and mp.mpf(log2_q0_st.a) >= mp.mpf(c2_rhs.b)
+    )
     chk.check(
-        f'Clause (c) Route 33 digits {climb_digits} / {desc_digits}, max v_3 = {max_v3} <= 6, simplex cover d=2..40',
+        f'Clause (c) Route 33 digits {climb_digits} / {desc_digits}, max v_3 = {max_v3} <= 6, simplex d=2..40, s=30/t=60 Sturmian cycle',
         climb_digits == [7395, 7907, 8483, 9131, 9860]
         and desc_digits == [3, 4]
         and max_v3 <= 6
-        and simplex_ok,
+        and simplex_ok
+        and sturmian_ok,
     )
 
-    # 4. Clause (d): exact rational valley h = 51/13 and live Farey 99-digit period floor
+    # 4. Clause (d): exact rational valley h = 51/13 (with factor q) and direct Farey walk on alpha
     h_rat = Fraction(51, 13)
-    # 1 climb (BAAAA -> 9860/16384? Let's test all 5 climbs + 2 descents for h = 51/13)
     found_51_13 = False
     for f_c in climb_digits:
         h1 = (19683 * h_rat + f_c) / 16384
@@ -225,15 +238,16 @@ def main(argv: list[str] | None = None) -> int:
                 h3 = (27 * h2 + d2) / 32
                 if h3 == h_rat:
                     found_51_13 = True
+    q_cong_ok = (19683 * 51 + 13 * 8483) % 16384 == 0
     chk.check(
-        'Clause (d1) exact Route 33 rational valley h = 51/13 (x = 319/13, s = 1, t = 2)',
-        found_51_13,
+        'Clause (d1) exact Route 33 rational valley h = 51/13 (x = 319/13, s = 1, t = 2) and factor-q congruence',
+        found_51_13 and q_cong_ok,
     )
 
-    k_r33_live = 3 * farey_min_denom(3 * alpha, Fraction(6, 1 << 332))
+    k_r33_live = farey_min_denom(alpha, Fraction(6, 1 << 332))
     k_r33_expected = 911103872450681792581904018794276516086007868645731660155183922765510884785143299405304437390578757
     chk.check(
-        f'Clause (d1) live Farey 99-digit Route 33 period floor == {k_r33_expected}',
+        f'Clause (d1) direct Farey walk on alpha certifying 99-digit Route 33 least odd period floor == {k_r33_expected}',
         k_r33_live == k_r33_expected,
     )
 
@@ -254,6 +268,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f'Completed in {time.time() - t0:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     raise SystemExit(main())

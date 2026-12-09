@@ -15,7 +15,11 @@ from __future__ import annotations
 import math
 import sys
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def single_bound_log2_exponent(r: int, r_forms: int, deg: int, n_prec: int) -> float:
@@ -68,14 +72,16 @@ def main(argv: list[str] | None = None) -> int:
     chk = Checker()
     print(f'L13683 checks [{"quick" if quick else "full"}]')
 
-    # 1. Sharp constants lambda_* and height ratio
-    alpha = math.log2(3.0)
-    lambda_star = 1.0 / (1.0 - 3.0 * alpha / 5.0)
-    height_ratio_star = alpha + (alpha - 1.0) * lambda_star
+    # 1. Sharp constants lambda_* and height ratio in 256-bit flint.arb
+    alpha_arb = arb(3).log() / arb(2).log()
+    lambda_star = arb(1) / (1 - (3 * alpha_arb) / 5)
+    height_ratio_star = alpha_arb + (alpha_arb - 1) * lambda_star
     chk.check(
-        f'Sharp constants lambda_*={lambda_star:.6f}, height_ratio*={height_ratio_star:.6f} < 14',
-        20.398796 < lambda_star < 20.398797
-        and 13.517493 < height_ratio_star < 13.517494,
+        f'Sharp constants (256-bit arb) lambda_*={float(lambda_star):.6f}, height_ratio*={float(height_ratio_star):.6f} < 14',
+        bool(arb('20.398796') < lambda_star)
+        and bool(lambda_star < arb('20.398797'))
+        and bool(arb('13.517493') < height_ratio_star)
+        and bool(height_ratio_star < arb('13.517494')),
     )
 
     # 2. Real-orbit L13493 prefix sums, summation by parts, and 2-adic collapse
@@ -126,28 +132,36 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 if dot != sbp:
                     sbp_ok = False
-            y_orth = [z_vec[1], -z_vec[0]] + [0] * (k_val - 1)
-            g_y = math.gcd(*y_orth)
-            y_orth = [val // g_y for val in y_orth]
-            if sum(y_orth[j] * z_vec[j] for j in range(k_val + 1)) != 0:
-                sbp_ok = False
-            i_star = min(i for i in range(k_val) if y_orth[i] != y_orth[i + 1])
-            if v2(y_orth[i_star] - y_orth[i_star + 1]) < k_arr[i_star]:
-                sbp_ok = False
+            for y_raw, want_istar in (
+                ([z_vec[1], -z_vec[0]] + [0] * (k_val - 1), 0),
+                ([z_vec[2], z_vec[2], -(z_vec[0] + z_vec[1])] + [0] * (k_val - 2), 1),
+            ):
+                g_y = math.gcd(*y_raw)
+                y_orth = [val // g_y for val in y_raw]
+                if sum(y_orth[j] * z_vec[j] for j in range(k_val + 1)) != 0:
+                    sbp_ok = False
+                i_star = min(i for i in range(k_val) if y_orth[i] != y_orth[i + 1])
+                if (
+                    i_star != want_istar
+                    or v2(y_orth[i_star] - y_orth[i_star + 1]) < k_arr[i_star]
+                ):
+                    sbp_ok = False
             windows_checked += 1
     chk.check(
-        f'Exact L13493 prefix sums, summation by parts, and K_{{i*}} <= v_2(y_{{i*}} - y_{{i*+1}}) ({windows_checked} windows)',
+        f'Exact L13493 prefix sums, summation by parts, and K_{{i*}} <= v_2(y_{{i*}} - y_{{i*+1}}) at i*=0,1 ({windows_checked} windows)',
         sbp_ok and windows_checked >= 6,
     )
 
-    # 3. Margins at lambda = 100 and lambda = 21
-    eta_100 = 0.5 * (1.0 - 3.0 * alpha / 5.0 - 1.0 / 100.0)
-    eta_21 = 0.5 * (1.0 - 3.0 * alpha / 5.0 - 1.0 / 21.0)
+    # 3. Margins at lambda = 100 and lambda = 21 in 256-bit flint.arb
+    eta_100 = (1 - (3 * alpha_arb) / 5 - arb(1) / 100) / 2
+    eta_21 = (1 - (3 * alpha_arb) / 5 - arb(1) / 21) / 2
+    inv_eta_21 = arb(1) / eta_21
     chk.check(
-        f'Margins eta(100)={eta_100:.6f} > 1/100 and eta(21)={eta_21:.7f} > 1/1500 (ceil={math.ceil(1.0 / eta_21)})',
-        eta_100 > 1.0 / 100.0
-        and eta_21 > 1.0 / 1500.0
-        and math.ceil(1.0 / eta_21) == 1426,
+        f'Margins (256-bit arb) eta(100)={float(eta_100):.6f} > 1/100 and eta(21)={float(eta_21):.7f} > 1/1500 (ceil=1426)',
+        bool(eta_100 > arb(1) / 100)
+        and bool(eta_21 > arb(1) / 1500)
+        and bool(arb(1425) < inv_eta_21)
+        and bool(inv_eta_21 < arb(1426)),
     )
 
     # 4. 3x - 1 negative control & k = 10 double-exponential dimension barrier

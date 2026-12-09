@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:40:55Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # A strict saving for the exponent of L13495 under H1
@@ -600,11 +600,12 @@ windows, is not limited by this.
   (`1249/2500 = 0.4996 < 1/2` at `a = 433/1000`), and `4773/10000` at
   `a = 89/200`. Simultaneously,
   [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634 (tier 0)]]
-  proves the exact universal infinite-`b` Base-2 tilted obstruction
+  proves the uniform Base-2 tilted lower bound across all finite `b >= 1`
+  and horizons `L > 1`:
   `Floor_2^(tilt)(2/5) in (0.55673219, 0.55673220)` and unique
   sub-`1/2` root `a_tilt* in (0.43250004, 0.43250005)`, showing `L13633`
-  captures `98.66%` of the Base-2 ceiling at `a = 2/5` and lies within
-  `0.0003` of the exact Base-2 sub-`1/2` boundary.
+  captures `98.66%` of the gap to `Floor_2^(tilt)(2/5)` at `a = 2/5` and
+  lies within `0.0003` of the Base-2 tilted sub-`1/2` lower boundary.
 - **Macroscopic fixed-run families and height-flat macroscopic-run orbits
   break both clause (d) and `1/2`.**
   [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587 (tier 0)]]
@@ -612,7 +613,8 @@ windows, is not limited by this.
   [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588 (tier 0)]]
   replace separate-moment Hölder with joint `(K + 1)`-variable Subspace
   separation on two balanced halves and weighted Fejér `L^2` Parseval
-  (conditional on the published Corvaja–Zannier 2005 Subspace Theorem in
+  (conditional on Schlickewei's finite-place version of Schmidt's Subspace
+  Theorem as stated by Corvaja–Zannier (2005) in
   dimension at most `K + 1`). On the sawtooth cell family of clause (d)
   at any fixed macroscopic cell count `M >= 2` (`ell = floor(L/M)`,
   `L = floor(10B/7)`), `L13588 (b)` bounds the starts in `[1, 2^B)` by
@@ -629,9 +631,12 @@ windows, is not limited by this.
   height-flatness, so `L13613` holds only vacuously under its stated
   flatness hypothesis.
   [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
-  supplies the non-vacuous sublinear-run (`K(B) -> infinity`,
-  `ell = o(B)`) sawtooth Fejér replacement preserving `(5/7) s*` in
-  `(0.4120361985, 0.4120361986)` strictly below `1/2`, while also
+  supplies a non-vacuous sublinear-run (`K(B) -> infinity`,
+  `ell = o(B)`) sawtooth Fejér start count preserving `(5/7) s*` in
+  `(0.4120361985, 0.4120361986)` strictly below `1/2`, removing the
+  fixed-`K` height obstruction for this structured start count (while
+  orbit-level residence requires a separate positive-share theorem),
+  while also
   tightening the separated `L13633`/`L13634` sub-`1/2` bracket to
   `(0.4325111055, 0.4327130023)` and proving the universal exact-integer
   fixed-pattern floor `0.5554213003...` at `a_0 = 2/5`. Combined with

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_proof
@@ -58,15 +58,16 @@ forces $M \ge 3^{(k - 1)\ell - o(\ell)}$ inside total modulus $3^{2 k \ell}$,
 giving $R \ge 2 k/(k + 1) - o(1)$ and diagonal exponent
 $\ge k d / (k + 1) = 3 d / 4 = 0.463293311920...$ at $k = 3$.
 
-### Part (a2): Spread-$\le 4$ valuation occupation $V^{213/500}$
+### Part (a2): Spread-$\le 4$ binary-valuation occupation $V^{213/500}$
 
 Fix a dyadic shell $y \in [X, 2 X]$ and take $m = \lceil \log_3(2 X) \rceil + 1$
-reverse valuation steps $x' = (2^v x - 1)/3$ ($v \in \{1, 2\}$). Let $J_i$ be
-the cumulative count of $v = 2$ steps after $i$ steps. Since every phase along
-the window satisfies $x \ge X/4$, taking base-2 logarithms confines $J_i - t i$
-to a strip $[c, c + 2 + O(m/X)]$, leaving two ordinary integer states
-$\lceil t i + c \rceil$ and $\lceil t i + c \rceil + 1$ on all but $o(m)$ rows
-(by irrationality of $t$) and $O(m)$ combinatorial strip patterns as $c$ varies.
+reverse valuation steps $x' = (2^v x - 1)/3$, which by hypothesis all satisfy
+$v \in \{1, 2\}$. Let $J_i$ be the cumulative count of $v = 2$ steps after $i$
+steps. Since every phase along the window satisfies $x \ge X/4$, taking base-2
+logarithms confines $J_i - t i$ to a strip $[c, c + 2 + O(m/X)]$, leaving two
+ordinary integer states $\lceil t i + c \rceil$ and $\lceil t i + c \rceil + 1$
+on all but $o(m)$ rows (by irrationality of $t$) and $O(m)$ combinatorial strip
+patterns as $c$ varies.
 
 On ordinary rows, the $2 \times 2$ transition matrix is
 $\bigl(\begin{smallmatrix} 1 & 1 \\ 0 & 1 \end{smallmatrix}\bigr)$ or
@@ -78,10 +79,12 @@ increment sequence of $\lceil t i + c \rceil$ avoids `111` and thus contains
 at least $(2 t - 1) m - O(1)$ disjoint adjacent `11` pairs ($2 t > 1$ from
 $3^{12} > 2^{19}$). Hence the total number of reverse words is at most
 $\exp(o(m))\, \phi^m ((1 + \sqrt{2})/\phi^2)^{(2 t - 1) m}$. Each reverse word
-fixes $y \pmod{3^m}$ and thus at most one phase in $[X, 2 X]$ per residue mod
-$q$. Using $\phi < 16181/10000$, $1 + \sqrt{2} < 24143/10000$, $2 t - 1 > 1/6$,
-and the exact integer inequality $(16181^4 \cdot 24143)^{250} < 3^{639} \cdot 10000^{1250}$
-certifies
+fixes the $3$-adic residue of $y$ modulo $3^m$: writing $y = j + r/q$ with
+$0 \le r < q$, for each fixed residue class $r \bmod q$ the integer part $j$ is
+uniquely determined modulo $3^m$, leaving at most one phase in $[X, 2 X]$ per
+residue $r \bmod q$ (since $X < 3^m$). Using $\phi < 16181/10000$,
+$1 + \sqrt{2} < 24143/10000$, $2 t - 1 > 1/6$, and the exact integer inequality
+$(16181^4 \cdot 24143)^{250} < 3^{639} \cdot 10000^{1250}$ certifies
 
 $$
 \frac{\ln \phi + (2 t - 1)\ln((1 + \sqrt{2})/\phi^2)}{\ln 3}
@@ -94,10 +97,12 @@ Summing over dyadic shells $X = 2^j \le V$ proves $F_{q, \mathrm{spread}\le 4}^{
 
 ### Part (b1): $F_q^{AB}(V) \ll q V^{5461/25000}$
 
-Set $m = 6 \ell$, $X = 2^{5 \ell}$, $M = 2^\ell$, and $\delta = 10^{-6}$ on
-$[X, 2 X]$. Starts visiting $< X^{1 - \delta}$ in $m$ steps contribute at most
-$(m + 1) F_q^{AB}(X^{1 - \delta})$. On remaining starts, every cumulative
-prefix $(b, e)$ obeys $3^e \ge 2^b / (2 X^\delta)$ and
+Set $m = 6 \ell$, $X = 2^{5 \ell}$, $M = 2^\ell$, and $\delta = 10^{-6}$, and
+bound **all** starts $y \in [1, X]$ simultaneously (rather than a single dyadic
+shell). Starts visiting $< X^{1 - \delta}$ in $m$ steps contribute at most
+$(m + 1) F_q^{AB}(X^{1 - \delta})$. On remaining starts $y \in [X^{1 - \delta}, X]$,
+the integer part still lies in an interval of length $\le X < 2^m$ and every
+cumulative prefix $(b, e)$ obeys $3^e \ge 2^b / (2 X^\delta)$ and
 $e_{\mathrm{tot}} \ge m(1/\alpha - \delta)$.
 
 Splitting $m$ into six equal pieces of length $\ell$ and fixing each piece's
@@ -106,14 +111,16 @@ parameters $(b', a')$ realizing $S_+ := \max_{\mathrm{suffix}} 3^{a'}/2^{b'}$
 (polynomially many profiles), Fourier inversion plus six-fold Hölder bounds
 each profile by $O(\prod_{i = 1}^6 E_{3, 3}(i)^{1/6})$ where $E_{3, 3}(i)$ is
 the rounded three-against-three additive energy of piece $i$'s circle phases
-$-(3^e)^{-1} C(w) / P_s \pmod 1$ ($P_s = 2^{m - s}$).
+$-(3^e)^{-1} C(w) / P_s \pmod 1$ ($P_s = 2^{m - s}$, with $e$ the **cumulative**
+odd count at the end of piece $i$).
 
-For a single piece, let $U = \sum_{t = 1}^3 C(w_t) - \sum_{t = 4}^6 C(w_t)$
-($|U| \ll \ell M S_+$). If two collisions yield $0 < |v| = |U_1 - U_2| < M X^{-2\delta}$,
-rounding gives $w \equiv (3^e)^{-1} v \pmod{P_s}$ with $|w| \ll P_s / M$.
-Applying Schlickewei (1977, *Arch. Math.* 29, 267–270) to
-$(z_0, z_1) = (3^e w, v)$ over $S = \{\infty, 2, 3\}$ with coordinate forms at
-$\infty, 3$ and $(z_0 - z_1, z_1)$ at $2$ gives unnormalized product
+For a single piece with cumulative end odd count $e$, let
+$U = \sum_{t = 1}^3 C(w_t) - \sum_{t = 4}^6 C(w_t)$ ($|U| \ll \ell M S_+$). If
+two collisions yield $0 < |v| = |U_1 - U_2| < M X^{-2\delta}$, rounding gives
+$w \equiv (3^e)^{-1} v \pmod{P_s}$ with $|w| \ll P_s / M$. Applying
+Schlickewei (1977, *Arch. Math.* 29, 267–270) to $(z_0, z_1) = (3^e w, v)$ over
+$S = \{\infty, 2, 3\}$ with coordinate forms at $\infty, 3$ and
+$(z_0 - z_1, z_1)$ at $2$ gives unnormalized product
 $\le |w v| / P_s \ll X^{-2\delta}$, confining $(3^e w, v)$ to finitely many
 rational lines $\lambda_0 z_0 + \lambda_1 z_1 = 0$, each impossible for large
 $X$ (since $v \ne 0$, $P_s \nmid v$, and $3^e \ge M/(2 X^\delta) \gg |\lambda_1 v|$).
@@ -135,7 +142,9 @@ $$
 < \frac{5461}{25000},
 $$
 
-closing dyadic induction and proving (b1).
+closing induction over $X = 2^{5 \ell}$ (and monotonicity of $F_q^{AB}(V)$
+covers all intermediate cutoffs $V \in [X/32, X]$ up to a constant factor
+$32^{5461/25000}$), proving (b1).
 
 ### Parts (b2) and (b3): Arbitrary-spread cycle counts
 
@@ -167,18 +176,33 @@ obey $32 y' = 27 y + q d$ ($d \in \{3, 4\}$), with $y_j + q a < 4 Q_0 u^j$.
 
 Partition the $r$ climb runs into $\lceil r/k \rceil$ groups of at most $k$
 runs. Telescoping a group of length $B$ starting at slot $j$ with switches
-$0 < T_1 < \dots < T_{m - 1} < B$ gives $\sum_{i = 0}^{m - 1} Z_i = D^B((P - D) y_{j + B} + q f_m)$,
-where $v_3(f_{i + 1} - f_i) \le 6$ forces $v_3(Z_0) > v_3(Z_1) > \dots > v_3(Z_{m - 1})$
+$0 < T_1 < \dots < T_{m - 1} < B$ ($m \le k$) and climb digits
+$f_1, \dots, f_m \in \mathcal{D}$, set $Z_0 := P^B((P - D) y_j + q f_1)$ and
+$Z_i := q(f_{i + 1} - f_i) P^{B - T_i} D^{T_i}$ ($1 \le i \le m - 1$), giving
+$\sum_{i = 0}^{m - 1} Z_i = D^B((P - D) y_{j + B} + q f_m)$, where
+$v_3(f_{i + 1} - f_i) \le 6$ forces
+$v_3(Z_0) \ge 9 B > 9(B - T_1) + 6 \ge v_3(Z_1) > \dots > v_3(Z_{m - 1})$
 strictly decreasing.
 
 Put $K_0 := 10^7 k^4(1 + \log_2 Q_0)$ and $J := j + K_0$. On any large group
 ($B \ge J$), merge consecutive terms across switch gaps $< L := B/(1000 k^2)$
-to form $d$ cluster sums $z_{\mathrm{raw}} = (z_1, \dots, z_d) \in (\mathbb{Z}\setminus\{0\})^d$.
-The product formula rules out $d = 1$, so $2 \le d \le k$. Passing to the
-primitive vector $z = z_{\mathrm{raw}}/\gcd(z_1, \dots, z_d) \in \mathbb{Z}^d$
-with coordinate forms at $\infty, 3$ and $(\sum x_i, x_2, \dots, x_d)$ at $2$,
-homogeneity yields $\prod_{v \in S} \prod_{i = 1}^d r_{i v} \le H(z)^{-d - 1/2}$
-with $H(z) \ge 3^L > d^{4 d}$.
+to form $d$ cluster sums $z_{\mathrm{raw}} = (z_1, \dots, z_d) \in (\mathbb{Z}\setminus\{0\})^d$
+of combined internal width $< k L$. The product formula rules out $d = 1$, so
+$2 \le d \le k$. Passing to the primitive vector
+$z = z_{\mathrm{raw}}/\gcd(z_1, \dots, z_d) \in \mathbb{Z}^d$ with projective
+sup height $H(z) = \|z\|_\infty$ and coordinate forms at $\infty, 3$ and
+$(\sum x_i, x_2, \dots, x_d)$ at $2$, cluster-by-cluster bounds give raw
+product
+$\prod_{v \in S} \prod_{i = 1}^d |L_i^{(v)}(z_{\mathrm{raw}})|_v \le (k + 1) 2^{16} Q_0 u^j (k 2^{16} q)^{d - 1} P^{k L} D^{-B} \le 2^{-12 B}$
+and height upper bound
+$H(z) \le \|z_{\mathrm{raw}}\|_\infty \le (k + 1) 2^{16} Q_0 u^j P^B \le 2^{17 B}$.
+Because $\prod_{v \in S} |g|_v \ge 1$ ($g = \gcd(z_1, \dots, z_d)$) and
+$\prod_{v \in S} \|z\|_v \ge H(z)$, homogeneity gives
+$\prod_{v \in S} \prod_{i = 1}^d r_{i v} \le 2^{-12 B} H(z)^{-d} \le H(z)^{-d - 12/17} < H(z)^{-d - 1/2}$.
+Moreover, $3$-adic valuations drop by at least $9 L - 6 \ge L$ between
+distinct clusters, so removing $g$ leaves two nonzero integer coordinates whose
+$3$-adic valuations differ by at least $L$, forcing
+$H(z) \ge 3^L \ge 3^{10^4 k^2} > d^{4 d}$.
 
 Discretizing the $3 d$ local exponents on a mesh $\Delta = 1/(12 d)$ covers
 the simplex by at most $\binom{12 d^2 + 6 d - 1}{3 d - 1} \le (20 d)^{3 d} = \exp(O(d \log d))$
@@ -215,19 +239,24 @@ gives $\log_2 q = \Omega(s)$.
 
 1. **Clause (d1) (332-bit valley, 99-digit $K$, rational windows, run bounds):**
    Short flanks $s < 26$ satisfy $h < 4000$ and are exhausted directly (empty
-   at $q = 1$; unique `h = 51/13` for $q \le 2500$). For $s \ge 26$, splitting
-   $y \equiv -\sum_{i = 0}^{25} f_i D^i P^{-i - 1} \pmod{D^{26}}$ ($D^{26} = 2^{364}$)
-   into two 13-row halves projected mod $2^{44}$ across $1024$ shards with
-   exact mod-$27^3$ reverse-descent tagging eliminates all $347{,}218{,}033$
-   coarse pairs (`141,155` exact `< 2^{332}`, `0` surviving 12 reverse
-   descents), proving $h \ge 2^{332}$ and $\eta < 6 / 2^{332}$. A determinant-$1$
-   Farey walk on $3\alpha$ certifies the 99-digit floor on $K = 9 s + 3 t$.
-   Exact geometric run-length recurrences ($14 B \le A + (9\alpha - 14) j$,
-   $3\alpha B \le A' + (5 - 3\alpha) j$) combined with a second Farey guard
-   below $2^{333}$ and `L328` above $2^{333}$ certify $r \ge 11{,}650$ climb
-   runs and $r' \ge 4{,}342$ descent runs ($\ge 15{,}990$ switches). Analogous
-   14- and 18-step rational meet-in-the-middle sieves leave `h = 51/13` unique
-   in both stated rational windows.
+   at $q = 1$; unique `h = 51/13` for $q \le 2500$). For $s \ge 26$, the
+   $m$-step climb congruence is
+   $y \equiv -q \sum_{i = 0}^{m - 1} f_i D^i P^{-i - 1} \pmod{D^m}$ and each
+   reverse descent tests $32 y \equiv q d \pmod{27}$ ($d \in \{3, 4\}$). At
+   $q = 1, m = 26$ ($D^{26} = 2^{364}$), splitting into two 13-row halves
+   projected mod $2^{44}$ across $1024$ shards with exact mod-$27^3$
+   reverse-descent tagging eliminates all $347{,}218{,}033$ coarse pairs
+   (`141,155` exact `< 2^{332}`, `0` surviving 12 reverse descents), proving
+   $h \ge 2^{332}$ and $\eta < 6 / 2^{332}$. Applying a determinant-$1$ Farey
+   walk **directly on $\alpha = \log_2 3$** with error $6 / 2^{332}$ certifies
+   the 99-digit floor on the least odd period $K$ (without assuming $3 \mid K$,
+   live-verified in `evidence/main.py`). Exact geometric run-length recurrences
+   ($14 B \le A + (9\alpha - 14) j$, $3\alpha B \le A' + (5 - 3\alpha) j$)
+   combined with a second Farey guard below $2^{333}$ and `L328` above
+   $2^{333}$ certify $r \ge 11{,}650$ climb runs and $r' \ge 4{,}342$ descent
+   runs ($\ge 15{,}990$ switches). Analogous 14- and 18-step rational
+   meet-in-the-middle sieves (with the factor $q$ included) leave `h = 51/13`
+   unique in both stated rational windows.
 2. **Clause (d2) (347-bit restricted valley):** Telescoping 28-step climb
    words with $\le 8$ switches around a shared middle digit $f \in \mathcal{D}$
    and sorting coarse gaps modulo $D^{28} = 2^{392}$ in units of $G = 2^{335}$
@@ -242,12 +271,28 @@ gives $\log_2 q = \Omega(s)$.
    $[3 \cdot 2^j, 6 \cdot 2^j)$ ($136 \le j \le 199$) plus tail bound gives
    $\eta < 41 / 10^{30}$, and a determinant-$1$ Farey walk on $\alpha$
    certifies $K \ge 11{,}322{,}003{,}431{,}549{,}588{,}082{,}278{,}945{,}047$.
-4. **Clause (e2) (Hamming $> 2{,}518$ and $> 247\text{T}$ swaps):** For $r$
-   disjoint adjacent swaps, sign preservation across matched bits and swapped
-   tiles plus $2^\ell \mid \Delta$ on matched gaps yields
-   $n/r \le 4 + 2\eta + \log_2 x_{\min} + c(r + 1)/2$ ($c = \alpha(n - K)/n$),
-   which with `L328` ($x_{\min} < 360 K^{143/10}$) forces $r > 247 \times 10^{12}$.
-   For Hamming distance $H$ with $J \le H/2$ clusters and $d = H/2 - J$,
+4. **Clause (e2) (Hamming $> 2{,}518$ and $> 247\text{T}$ swaps in `{110, 10}*`):**
+   For $r$ disjoint adjacent swaps of a `{110, 10}*` cycle, sign preservation
+   across matched bits and swapped tiles maps nonzero difference $\Delta$ to
+   $(3\Delta \pm 1)/4$. Labeling the $m = n - K$ cyclic zeros by lifted
+   positions $z_i$ (where `00`- and `111`-avoidance give zero gaps $\in \{2, 3\}$,
+   $n/m \ge 5/2$, and some zero phase $\le 4 x_{\min}$), corresponding zeros
+   obey $z_{i + u} = z_i + k + e_i$ ($e_i \in \{-1, 0, 1\}$, $r$ nonzero).
+   Setting $D_i := z_i - i n / m$, choosing consecutive $+u$-orbit
+   representatives from a global minimum $D_{\min}$ (using zero gaps $\le 3$
+   and $n/m \ge 5/2$) bounds the average of $D_i$ at swap origins by
+   $D_{\min} + (r - 1)/2$. Together with
+   $|\log_2(x_{z_j}/x_{z_i}) - c(D_j - D_i)| \le \eta$ ($c = \alpha m / n$)
+   and $2^\ell \mid \Delta$ on matched gaps, summing the $r$ gaps gives
+   $n/r \le 4 + 2\eta + \log_2 x_{\min} + c(r + 1)/2$, which with `L328`
+   ($x_{\min} < 360 K^{143/10}$) forces $r > 247 \times 10^{12}$.
+   For Hamming distance $H$ in `{110, 10}*` with $J \le H/2$ clusters and
+   $d = H/2 - J$, setting $C := \log_2(3(x_{\min} + 9)) + 2(d + 2)$ and
    forward/backward expansion constants $F = 105665/10^5$ and
-   $G = 126187/10^5$ give $n \le F^i(18(C + 2) + H - 2 J + 4) + G^{J + 1 - i}(4(\lceil 1.27 C \rceil + 3) + H - 2 J + 4)$,
-   which with `L328` (and a Farey guard below $2^{96}$) forces $H > 2{,}518$.
+   $G = 126187/10^5$ gives
+   $n \le F^i(18(C + 2) + H - 2 J + 4) + G^{J + 1 - i}(4(\lceil 1.27 C \rceil + 3) + H - 2 J + 4)$
+   ($i = \lfloor 81(J + 1)/100 \rfloor$). For $K_{\min} \le K < 2^{96}$, the
+   certified rational approximant $p/Q$ ($2^{97} < Q < 2^{98}$,
+   $|\alpha - p/Q| < 1/Q^2$) forces $\eta \ge 1/(2 Q)$ and $x_{\min} < 2^{195}$;
+   for $K \ge 2^{96}$, `L328` gives $x_{\min} < 360 K^{143/10}$; combining both
+   regimes forces $H > 2{,}518$.

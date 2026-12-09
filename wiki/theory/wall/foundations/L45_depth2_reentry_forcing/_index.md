@@ -60,9 +60,9 @@ statement: |
   growth) [map: C; shortcut T named in the drop identity]
 status: proved
 tier: 0
-depends_on: [L30, L31, L44]
+depends_on: [L30, L31]
 created: 2026-07-23T22:00:00Z
-updated: 2026-10-07T21:09:14Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/wall/foundations/L45_depth2_reentry_forcing
@@ -135,11 +135,11 @@ positivity, growth), never density alone]].
 **Standing.** Proved (see
 [[theory/wall/foundations/L45_depth2_reentry_forcing/_proof|_proof]]); depends on
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]] (conjugacy and
-cylinders, used for the witness's uniqueness and inhabitation),
+cylinders, used for the witness's uniqueness and inhabitation) and
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]] (density
-window, the (iii) input), and
-[[theory/wall/foundations/L44_obstruction_stratification/_index|L44]] (the sharpness
-stratum). One door is walled:
+window, the (iii) input); the sharpness stratum is proved on
+[[theory/wall/foundations/L44_obstruction_stratification/_index|L44]], which
+this proof does not consume. One door is walled:
 [[research/wall/foundations/depth2_reentry_forcing_l45/doors/depth3_forcing_cost/_index|depth3_forcing_cost]]
 — what a depth >= 3 forcing must consume — bricked by this claim's own witness.
 Machine evidence green in quick and full modes: the drop identity exhaustively

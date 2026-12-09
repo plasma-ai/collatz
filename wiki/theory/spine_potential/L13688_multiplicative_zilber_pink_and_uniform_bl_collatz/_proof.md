@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:30:00Z
-updated: 2026-12-08T05:30:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_proof
@@ -39,15 +39,22 @@ triple $(e_i, e_j, e_k)$:
 - if at least two are $e_0$, $[e_0, [e_0, e_k]] + [e_0, [e_k, e_0]] + [e_k, [e_0, e_0]] = 4 e_k - 4 e_k + 0 = 0$;
 - if exactly one is $e_0$ (say $i = 0, j, k \ge 1$), $[e_0, [e_j, e_k]] + [e_j, [e_k, e_0]] + [e_k, [e_0, e_j]] = 0 + [e_j, -2 e_k] + [e_k, 2 e_j] = 0$.
 
-Thus `LieLattice (d + 1)` holds, with `Small D (d + 1)` (since
-$d + 1 \ge 2 = \max |c_{ijk}|$). Taking $w = e_0$,
+Thus `LieLattice (d + 1)` holds, and all four conjuncts of
+`MixedShimuraBounds.Small D (d + 1)` hold at $n = s = d + 1 \ge 2$:
+(i) $n = d + 1 \le s$; (ii) $\max |c_{ijk}| = 2 \le d + 1 = s$;
+(iii) `HeightAtMost s D.w` holds for $D.w = e_0$ (entries in $\{0, 1\}$,
+denominators $1 \le s$); and (iv) $D.u = 0 \le \operatorname{span}_{\mathbb{Q}}\{0\}$
+trivially. Taking $w = e_0$,
 $\operatorname{ad}(w) = \operatorname{diag}(0, 2, \dots, 2)$ satisfies
 $\operatorname{ad}(w)(\operatorname{ad}(w) - 1)(\operatorname{ad}(w) - 2) = 0$
 with $\mathfrak{g}_0 = \mathbb{Q} e_0$, $\mathfrak{g}_1 = 0$, and
-$\mathfrak{g}_2 = \bigoplus_{j=1}^d \mathbb{Q} e_j$. Because
-$\mathfrak{g}_0$ is 1-dimensional abelian, its Killing-orthogonal
-complement is $\mathfrak{g}_0^{\perp_B} = 0$, so centrality on
-$\mathfrak{g}_0^{\perp_B}$ and `Pure D 0` hold vacuously. With
+$\mathfrak{g}_2 = \bigoplus_{j=1}^d \mathbb{Q} e_j$. Under the
+**ambient** Killing form $B_{\mathfrak{g}}(X, Y) = \operatorname{tr}(\operatorname{ad}(X)\operatorname{ad}(Y))$,
+we have $B_{\mathfrak{g}}(e_0, e_0) = \sum_{j=1}^d 2^2 = 4 d > 0$, so
+the Killing-orthogonal complement *inside grade zero*,
+$(\mathbb{Q} e_0)^{\perp_{B_{\mathfrak{g}}}} \cap \mathfrak{g}_0$,
+vanishes; hence centrality on $\mathfrak{g}_0^{\perp_{B_{\mathfrak{g}}}} \cap \mathfrak{g}_0$
+and `Pure D 0` hold vacuously. With
 $D.u = 0$, $J_0 = 0$, $\mu_0 = -e_0 / 2$, and any
 $s = \sum_{j=1}^d s_j e_j \in \mathfrak{g}_{2, \mathbb{C}}$, we have
 $[s, e_0] = -2 s$ and $\operatorname{ad}(s)^2 = 0$, whence
@@ -56,18 +63,26 @@ $$
 \mu(s) = \bigl(1 + \operatorname{ad}(s)\bigr)\!\left(-\frac{e_0}{2}\right) = -\frac{e_0}{2} - \frac{1}{2}[s, e_0] = -\frac{e_0}{2} + s.
 $$
 
-### 1.2 Step 2: Arithmetic group, level-$2$ congruence, and torsion cosets
+### 1.2 Step 2: Arithmetic group via `IsAut`, level-$2$ congruence, and torsion cosets
 
-The inner automorphism group $\operatorname{Int}(\mathfrak{g}_{\mathbb{R}})^+$
-consists of $\exp(\operatorname{ad}(t e_0)) \circ (I + \operatorname{ad}(u))$
-($t \in \mathbb{R}, u \in \mathbb{R}^d$), with matrix
-$\begin{pmatrix} 1 & 0 \\ -2 e^{2t} u & e^{2t} I_d \end{pmatrix}$.
-Intersecting with $\mathrm{GL}_{d+1}(\mathbb{Z})$ forces $e^{2t} = 1$
-($t = 0$) and $-2 u \in \mathbb{Z}^d$, i.e., $u \in (\frac{1}{2}\mathbb{Z})^d$,
-giving $\Gamma_{\mathrm{full}} = \{I + \operatorname{ad}(u) : u \in (\frac{1}{2}\mathbb{Z})^d\}$.
-The level-$2$ congruence $\gamma \equiv I_{d+1} \pmod 2$ forces
-$-2 u \equiv 0 \pmod 2$, i.e., $u \in \mathbb{Z}^d$, which is precisely
-$\Gamma_{\mathbb{G}_m^d}$. Since
+By `MixedShimura.IsAut`, an invertible real matrix
+$a \in \mathrm{GL}_{d+1}(\mathbb{R})$ satisfies `IsAut D mu_0 a` iff
+$a$ preserves the Lie bracket ($a \operatorname{ad}(x) = \operatorname{ad}(a x) a$),
+fixes $\mathfrak{g}_2 = \bigoplus_{j=1}^d \mathbb{R} e_j$ pointwise
+($a e_j = e_j$ for $1 \le j \le d$), and preserves $X$. Writing
+$a e_0 = c e_0 + v$ ($c \in \mathbb{R}, v \in \mathfrak{g}_{2, \mathbb{R}}$),
+bracket preservation on $[e_0, e_j] = 2 e_j$ gives
+$2 e_j = a([e_0, e_j]) = [c e_0 + v, e_j] = 2 c e_j$ (since $[v, e_j] = 0$),
+forcing $c = 1$ identically. Thus every $a$ satisfying `IsAut` has the
+exact block form $a = \begin{pmatrix} 1 & 0 \\ v & I_d \end{pmatrix} = I + \operatorname{ad}(-v/2)$
+($v \in \mathbb{R}^d$), which automatically preserves $X$ via
+$a(-e_0/2 + s) = -e_0/2 + (s - v/2)$. Intersecting with
+$\mathrm{GL}_{d+1}(\mathbb{Z})$ forces $v \in \mathbb{Z}^d$, i.e.,
+$u := -v/2 \in (\frac{1}{2}\mathbb{Z})^d$, giving
+$\Gamma_{\mathrm{full}} = \{I + \operatorname{ad}(u) : u \in (\frac{1}{2}\mathbb{Z})^d\}$
+with `Index = 1` (single coset representative $I$). The level-$2$
+congruence $\gamma \equiv I_{d+1} \pmod 2$ forces $v \in (2\mathbb{Z})^d$,
+i.e., $u \in \mathbb{Z}^d$, which is precisely $\Gamma_{\mathbb{G}_m^d}$. Since
 $(I + \operatorname{ad}(u))(\mu(s)) = \mu(s + u)$, the exponential map
 $s \mapsto (e^{2\pi i s_1}, \dots, e^{2\pi i s_d})$ identifies
 $\Gamma_{\mathbb{G}_m^d} \backslash X \xrightarrow{\sim} \mathbb{G}_m^d(\mathbb{C})$
@@ -138,24 +153,75 @@ Conversely, every torsion coset arises in this way.
      z_m = e^{2\pi i s_m} = \prod_a \left(\frac{\theta_{j_a}(\mu(s)) / c_{j_a}}{\theta_{i_a}(\mu(s)) / c_{i_a}}\right)^{n_{m, a}} \qquad (1 \le m \le D).
      $$
 
-  3. *Algebraizing $c_i / c_j$ via `Eqns` at $U_0 = \mathbb{Q} e_0$:*
-     The 1-dimensional $\mathbb{Q}$-Lie subalgebra
-     $U_0 := \mathbb{Q} e_0$ has generator height $\omega = 1$ and
-     meets $X$ at the single point $\{\mu_0\}$ ($s = 0$). Applying
-     `Eqns` at $\omega = 1$ cuts out $\theta(\mu_0) = [c_0 : \dots : c_{r-1}]$
-     via `CutOutOverIntegers (ack 26 (D + 4))`. Effective
-     0-dimensional elimination bounds the algebraic degree and Weil
-     height of every ratio $c_i / c_j$ ($c_j \neq 0$) by an explicit
-     function of $D$. Substituting Step 2's Laurent monomials into the
-     affine-linear equations of $C'_d$ and clearing denominators gives
-     an explicit `CutOutOverIntegers b_w C'_d` representation in
-     $\theta$.
-  4. *Extracting seed heights from `HeightsAtMost`:* Since
-     $\Gamma_{\mathbb{G}_m^D} \ge \Lambda$, `HeightsAtMost` cuts out
-     every 0-dimensional optimal point $W = \{P(x)\} \subset C'_d$ via
-     `CutOutOverIntegers (ack 26 (b_w + D + 3))` in $\theta$.
-     Effective 0-dimensional elimination bounds the algebraic degree and
-     Weil height of every ratio $\theta_j(P(x))/\theta_i(P(x))$, hence
+  3. *Algebraizing $c_i / c_j$ via `Eqns` at $U_0 = \mathbb{Q} e_0$, cone
+     Rabinowitsch, and primitive element $\eta$:* The 1-dimensional
+     $\mathbb{Q}$-Lie subalgebra $U_0 := \mathbb{Q} e_0$ has generator
+     height $\omega = 1$ and meets $X$ at the single point $\{\mu_0\}$
+     ($s = 0$). Applying `Eqns` at $\omega = 1$ yields
+     `CutOutOverIntegers (ack 26 (D + 4))` for the orbit
+     $\Lambda \cdot \mu_0$ (whose image in $\Lambda \backslash X$ is
+     the single projective point $\theta(\mu_0) = [c_0 : \dots : c_{r-1}]$),
+     providing an algebraic parameter $\eta_0$ (`AlgebraicOfSize B_0`)
+     and integer polynomials $\mathcal{E}_0 \subset \mathbb{Z}[T, X_0, \dots, X_{r-1}]$
+     cutting out $\theta(\mu_0)$ *inside* $\operatorname{cone}(\theta, X)$
+     (requiring every $P \in \mathcal{E}_0$ to vanish on all scalar multiples
+     $s \cdot x$, $s \in \mathbb{C}^\times$, i.e., every homogeneous component
+     $P_d(\eta_0, x) = 0$ in the $X$-variables for $0 \le d \le B_0$).
+     By `Model.eqn`, $\operatorname{cone}(\theta, X)$ is defined by
+     $\forall P \in \mathcal{E}_{\mathrm{cone}},\, P(\zeta, x) = 0$ together
+     with the existential nonvanishing condition
+     $\exists Q \in \mathcal{X}_{\mathrm{cone}},\, Q(\zeta, x) \neq 0$
+     (with finitely many $Q \in \mathcal{X}_{\mathrm{cone}}$ by `SizeAtMost R`).
+     On each chart $Q \in \mathcal{X}_{\mathrm{cone}}$ separately in the affine
+     slice $x_{i_0} = 1$ ($c_{i_0} \neq 0$), impose
+     $P(\zeta, x) = 0$ ($\forall P \in \mathcal{E}_{\mathrm{cone}}$),
+     $y Q(\zeta, x) - 1 = 0$ (single Rabinowitsch variable $y$), and the
+     homogeneous components $P_d(\eta_0, x) = 0$ ($\forall P \in \mathcal{E}_0,
+     0 \le d \le B_0$, imposing the relative cone equations on all scalar
+     representatives). Because $y = 1/Q(\zeta, x)$ is uniquely determined by
+     $x$, each chart system has solution set equal to the restriction of the
+     singleton $\{x : x_i = c_i/c_{i_0}\}$ to $\{Q(\zeta, x) \neq 0\}$ (hence
+     either empty or $0$-dimensional), and the finite union over
+     $Q \in \mathcal{X}_{\mathrm{cone}}$ recovers the unique point
+     $x_i = c_i / c_{i_0}$; effective 0-dimensional elimination over
+     $\mathbb{Q}(\zeta, \eta_0)$ on each chart separately (taking the maximum
+     bound across nonempty charts) bounds
+     the algebraic degree and Weil height of every ratio $c_i / c_{i_0}$
+     (and hence every $\kappa_m := \prod_a (c_{i_a} / c_{j_a})^{n_{m, a}}$)
+     by an explicit function of $D$. By the effective Primitive Element
+     Theorem, the number field $F := \mathbb{Q}(\{c_i / c_{i_0}\})$ is
+     generated by a single primitive element $\eta \in F$ satisfying
+     `AlgebraicOfSize b_1 eta` with each $\kappa_m \in \mathbb{Q}[\eta]$
+     of bounded degree and rational height. Substituting Step 2's
+     Laurent monomials
+     $z_m = \kappa_m(\eta)\prod_a (\theta_{j_a}/\theta_{i_a})^{n_{m, a}}$
+     into the rational affine-linear equations of $C'_d$ and clearing
+     rational denominators and monomial denominators $\theta_{i_a}$
+     (none of which vanishes on $\operatorname{cone}(\theta, X)$ since
+     $c_{i_a} \neq 0$ in Step 1) yields homogeneous integer polynomials
+     in $\mathbb{Z}[T, X_0, \dots, X_{r-1}]$ evaluated at $T = \eta$,
+     which is literally `CutOutOverIntegers D mu_0 theta b_w C'_d`
+     (respecting `L13676`'s `AlgebraicOfSize b_w eta` parameter).
+  4. *Extracting seed heights from `HeightsAtMost` over the finite fiber:*
+     Since $\Lambda \le \Gamma_{\mathbb{G}_m^D}$ (`Index <= R`),
+     `HeightsAtMost` cuts out every 0-dimensional optimal orbit
+     $W = \Gamma_{\mathbb{G}_m^D} \cdot \mu_x \subset C'_d$ (representing
+     $P(x) \in \Gamma_{\mathbb{G}_m^D} \backslash X \cong \mathbb{G}_m^D(\mathbb{C})$)
+     via `CutOutOverIntegers (ack 26 (b_w + D + 3))` in $\theta$
+     (with algebraic parameter $\eta_W$ and polynomial set $\mathcal{E}_W$).
+     In $\Lambda \backslash X$, the image $\theta(W)$ is a finite fiber
+     of cardinality $\le [\Gamma_{\mathbb{G}_m^D} : \Lambda] \le R$.
+     As in Step 3, for each $Q \in \mathcal{X}_{\mathrm{cone}}$ separately in
+     the affine slice $x_{i_0} = 1$, impose $P(\zeta, x) = 0$
+     ($\forall P \in \mathcal{E}_{\mathrm{cone}}$), $y Q(\zeta, x) - 1 = 0$,
+     and every homogeneous component $P_d(\eta_W, x) = 0$ in the $X$-variables
+     ($\forall P \in \mathcal{E}_W$, enforcing the relative cone equations on
+     all scalar representatives). Each chart yields an empty or $0$-dimensional
+     system over $\mathbb{Q}(\zeta, \eta_W)$ whose finite union over
+     $Q \in \mathcal{X}_{\mathrm{cone}}$ is precisely the finite fiber
+     $\theta(W)$ (in $x_{i_0} = 1$). Effective 0-dimensional elimination on
+     each chart separately bounds the algebraic degree and Weil
+     height of every ratio $\theta_j(\mu_x)/\theta_{i_0}(\mu_x)$, hence
      via Steps 2–3 of $z_3(P(x)) = y_{t_0}(x) = x + 1$, hence of
      $x \in \overline{\mathbb{Q}}$.
 
@@ -185,10 +251,31 @@ independent relations modulo $\langle \mu_\infty, 2, 3 \rangle$ puts
 $P(x) = (2, 3, y_{t_0}(x), \dots, y_{t_{d-1}}(x))$ into a torsion coset
 $S$ of dimension $\le d$, making $\{P(x)\}$ a 0-dimensional optimal
 (atypical) subvariety ($\delta(\{P(x)\}) \le d < d + 1 = \delta(C'_d)$).
-Step 3 yields Clause (a2). Clause (a3) follows identically on a 2D
-surface $V \subset \mathbb{G}_m^d$ ($d \ge 5$) via the divisor
-criterion on $\mathbb{P}^2$ for pairwise distinct zero lines, with
-codimension-$\ge 3$ subtori giving $2 + (d - 3) - d = -1 < 0$.
+Step 3 yields Clause (a2). For Clause (a3), let
+$V \subset \mathbb{G}_m^d$ ($d \ge 5$) be parameterized by $d$
+**non-constant** affine-linear forms $\ell_1, \dots, \ell_d$ on
+$\mathbb{A}^2_{u, v}$ with pairwise distinct affine zero lines (hence
+all distinct from the line at infinity $W = 0$ in $\mathbb{P}^2$;
+requiring non-constancy is essential since $(1, u, v, u + 1, v + 1)$ has
+$5$ distinct lines in $\mathbb{P}^2$ yet lies in the proper torsion
+coset $\{z_1 = 1\}$). The divisor criterion on $\mathbb{P}^2$ forces
+every multiplicative relation $\prod_{j=1}^d \ell_j^{e_j} \equiv \zeta$
+to have $e_1 = \dots = e_d = 0$, so $V$ lies in no proper torsion coset
+($\delta(V) = d - 2$). Because $V$ is a 2-dimensional affine-linear
+subspace in $(z_1, \dots, z_d)$, eliminating $(u, v)$ cuts $V$ out in
+$\mathbb{G}_m^d$ by $d - 2$ affine-linear equations (Fourier index
+$\chi \in \{0, -2\}^d$, uniform weight $\delta = 2$), so `L13675` at
+$s = d + 1$ bounds the number of optimal subvarieties of $V$ by
+$\operatorname{ack}(26, 2 + (d + 1) + 1) = \operatorname{ack}(26, d + 4)$.
+Every intersection with a codimension-$\ge 3$ torsion coset is atypical
+($2 + (d - 3) - d = -1 < 0$), and while *0-dimensional* codimension-2
+intersections are typical, any *excess (1-dimensional)* intersection
+with a codimension-2 torsion coset is also atypical
+($1 > 2 + (d - 2) - d = 0$; e.g., $(u, u + v - 1, u + 2(v - 1), v, v + 1)$
+has pairwise distinct affine zero lines yet meets the codimension-2
+subtorus $\{z_1 = z_2 = z_3\}$ along the curve $\{v = 1\}$) and is
+likewise covered by the at most $\operatorname{ack}(26, d + 4)$ optimal
+subvarieties.
 
 ## 2. Proof of Clause (b) (`L13671` Kummer lift at $k = 2$ and sharp $k \ge 3$ wall)
 
@@ -226,17 +313,26 @@ bound identically.
 
 For any $k \ge 3$, $d \ge 1$, and $\alpha_1, \dots, \alpha_k \in K^\times$,
 restrict $S_d : \sum_{i=1}^k \alpha_i X_i^d = Z^d \subset \mathbb{P}^k_{\overline{K}}$
-to $\{X_4 = \dots = X_k = 0\}$:
+(with homogeneous coordinates $[X_1 : X_2 : \dots : X_k : Z]$) to
+$\{X_4 = \dots = X_k = 0\}$:
 $\alpha_1 X_1^d + \alpha_2 X_2^d + \alpha_3 X_3^d - Z^d = 0$. Choosing
-any $d$-th roots $\omega_1^d = -\alpha_1 / \alpha_2$ and
-$\omega_2^d = \alpha_3$ over $\overline{K}$, the $d^2$ projective lines
-$\{[\lambda : \omega_1 \lambda : \mu : \omega_2 \mu : 0 : \dots : 0]\}$
-lie identically on $S_d$. The three disjoint pairings
-$\{(1, 2), (3, 0)\}$, $\{(1, 3), (2, 0)\}$, and $\{(2, 3), (1, 0)\}$
-yield $3 d^2$ distinct projective lines $\mathbb{P}^1_{\overline{K}} \subset S_d$
-(including $\mathbb{Q}$-rational lines $(t, -t, 1, 1)$ when signs
-cancel), each of genus $0$, violating `GeneralType` in `L13671.Count`.
-Under `L13671.Lang`, residual genus-$0$ or positive-rank genus-$1$
-special subvarieties $Z \subset S_d$ can still carry infinitely many
-$K$-points, so ruling out infinitely many $\{2, 3\}$-unit lifts on $Z$
-requires a multiplicative-torus theorem. $\square$
+any $d$-th roots $\omega_1, \omega_2 \in \overline{K}$ with
+$\omega_1^d = -\alpha_1 / \alpha_2$ and $\omega_2^d = \alpha_3$ (working
+strictly over $\overline{K}$; note that over $K$ itself, $S_d$ may have
+no $K$-points at all, e.g., $K = \mathbb{Q}, k = 3, d = 2, \alpha_i = -1$),
+the $d^2$ projective lines
+$$\{[\lambda : \omega_1 \lambda : \mu : 0 : \dots : 0 : \omega_2 \mu] : [\lambda : \mu] \in \mathbb{P}^1_{\overline{K}}\}$$
+(with $k - 3$ zeros in $X_4, \dots, X_k$ and $\omega_2 \mu$ in the final
+$Z$ coordinate) lie identically on $S_d$. The three disjoint coordinate
+pairings $\{(X_1, X_2), (X_3, Z)\}$, $\{(X_1, X_3), (X_2, Z)\}$, and
+$\{(X_2, X_3), (X_1, Z)\}$ yield $3 d^2$ distinct projective lines
+$\mathbb{P}^1_{\overline{K}} \subset S_d$ over $\overline{K}$ (giving
+$\mathbb{Q}$-rational lines such as $[t : -t : 1 : 0 : \dots : 0 : 1]$
+only for special coefficients satisfying $\alpha_1 + (-1)^d \alpha_2 = 0, \alpha_3 = 1$).
+Each line has genus $0$, so the `GeneralType` hypothesis of
+`L13671.Count` fails identically on $S_d$ (while the lines themselves
+have cancelling proper subsums). Under `L13671.Lang`, residual
+genus-$0$ or positive-rank genus-$1$ special subvarieties
+$Z \subset S_d$ can still carry infinitely many $K$-points, so ruling
+out infinitely many nondegenerate $\{2, 3\}$-unit lifts on $Z$ requires
+a multiplicative-torus theorem. $\square$

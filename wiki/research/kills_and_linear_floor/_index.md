@@ -17,7 +17,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # research/kills_and_linear_floor
@@ -215,11 +215,12 @@ arguments for `L528` (`L13626`), small-`B_0` shortcuts in `L13495`
 section 8 (`L13589`), sharper typical-descent constants across the
 Terras phase transitions of `L13523` and `L13524`, characteristic-0
 sum-product bounds on `L13565(c)` and width-8/`H1` bands (`L13689`),
-`L13533(a)` `(0.2)` and `L13690` `7.679237...` sharpness plus the
-`L1152` linear-dimension chasm (`L13706`, `L13702`), and global closure
-of `L526`–`L529`, `(LF_c)`, or `DEN(c, C)` from the provisional
-41-statement Alpöge archive `L13636`–`L13676` (`L13706`, `L13698`,
-`L13687`).
+`L13533(a)` `(0.2)` boundary witnesses and local 1-hop `H1` stretch
+realizations plus the `L1152` linear-dimension chasm (`L13706`,
+`L13702`), and method-specific walls leaving `L526`–`L529`, `(LF_c)`,
+and `DEN(c, C)` open under the displayed conditional applications
+`L13677`–`L13705` of the provisional 41-statement Alpöge archive
+`L13636`–`L13676` (`L13706`, `L13698`, `L13687`).
 [[research/kills_and_linear_floor/barriers|The page of barriers has each with its source and its standing]].
 
 ## 3. The routes tried
@@ -292,8 +293,10 @@ closing words, which
   nor a stronger condition that would give it is proved.
 - Conditional on the provisional statements-only Alpöge archive
   ([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]],
-  proofs unreleased), thirty tier-0 cards (`L13677`–`L13706`) engage
-  all 41 statements non-vacuously (`L13706`), yielding conditional
+  proofs unreleased), thirty tier-0 cards (`L13677`–`L13706`) catalogue
+  all 41 statements (39 verified across Tiers 1–3 and 2 Tier-4
+  unverified specializations, `L13640` and `L13647`, recorded in
+  `L13706`), yielding conditional
   effective constants for `L13632`/`L13633`/`L13499`/`L1151`/`L13524(d)`
   (`L13678`–`L13680`, `L13696`, `L13702`), sub-exponential `H1` growth
   `< 7.68` (`L13690`), an all-orbit gap floor `> 7/20` of
@@ -302,9 +305,10 @@ closing words, which
   (`L13697`), effective arbitrary-circuit cycle radical floors and
   small-radical `3x + d` finiteness (`L13703`–`L13704`), and rank-2
   hit-lattice densities (`L13705`), alongside unconditional
-  `omega(C) >= 3` and `omega(C) = 3` finiteness (`L13703`). Every open
-  target (`L526`–`L529`, `(LF_c)`, `L1152`, `DEN(c, C)`, Theorem A)
-  remains open (`L13706`).
+  `omega(C) >= 3` and `omega(C) = 3` finiteness (`L13703`). The
+  displayed applications `L13677`–`L13705` leave every open target
+  (`L526`–`L529`, `(LF_c)`, `L1152`, `DEN(c, C)`, Theorem A) unresolved
+  (`L13706`).
 - **Unconditional cross-pillar advances (`L13707`–`L13736`, zero Alpöge
   premises, strictly separated from `L13636`–`L13706`).** Thirty tier-0
   unconditional claims advance all five fronts without provisional
@@ -316,11 +320,13 @@ closing words, which
     [[theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_index|L13710]],
     and
     [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711]]
-    establish uniform four-density equivalence, effective elementary
-    natural density `B^(-0.056032)` and all-shell escape `< 9/2`,
-    multilevel-arch occupation `O_d(V^(0.917494))`, log-free natural
-    density `B^(-0.082506)`, guarded count `0.958748`, protected
-    `E_(2,3) <= 0.978975`, barrier-predecessor duality to `L529`,
+    establish uniform four-density equivalence (with survivor-filtered
+    tilted-head mass), effective elementary natural density
+    `B^(-0.056032)` and all-shell escape `< 9/2`, unconditional
+    `L13632`-backed log-free natural density `B^(-781/10000)` via
+    Vandehey-free `L13707(a)`, unconditional freely-placed return-chord
+    bound `< 0.908253` (pullback `< 0.955`) and conditional/parametric
+    multilevel-arch transfers, barrier-predecessor duality to `L529`,
     zero-import post-horizon parity-bias cancellation, and exact
     resolution of corner `(2, kappa)`.
   - *Cycles (`L526`):*
@@ -334,8 +340,10 @@ closing words, which
     `< 3^(k/2)`, all-alphabet subcubic spread through `R = 78.9` and
     subquadratic through `R = 8.87`, large-period spread `S > 2.8464`,
     all-period `S > 2.68179`, full-window `S > 3.83525` and
-    ceiling-breaking `S > 3.836307` through `2^16777216`, zero-gap
-    binary sixfold through `2^16777216`, pointwise multi-cut and
+    ceiling-breaking `S > 3.836307` through `2^16777216`, binary
+    eightfold `X > 8 z` on `2 <= K <= 2^83` and sixfold `S > 6.38722`
+    on `2^7873878 <= K <= 2^16777216` (`> 6.38727` from `2^14746735`),
+    pointwise multi-cut and
     moving-modulus denominator floors, six-copy `{110, 10}` cycles below
     `H^(0.899166)`, superlogarithmic Route 33, and 332-bit valley CRT.
   - *Global floors, covering, `L13506`, Shmerkin, `L9960`, and
@@ -351,12 +359,14 @@ closing words, which
     [[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724]]
     prove Følner-box Minkowski-optimal rational prefix floors, zero-import
     slopes `> 0.21921 N` and degree-16 `> 0.30005 N`, covering record
-    `c > 0.048242247144`, `L13506` `A < 3.155816` and exact `M_11`,
+    `c > 0.04824224714425`, `L13506` `A < 3.155816` and exact `M_11`,
     exact `b = 1/2` renewal, `theta_*(mu_(2/3)) = 0.628560...`, biased
     Bernoulli `theta_*(1/4)` in `(1.668270..., 1.683993...)`, cubic-log
     squares, unrestricted `(ln N ln ln N)^(1/eta)` runs, zero-import
-    `L9960` `0.31984` and tapered `0.277809`, linear-complexity and
-    `J = 100` morphic exclusions, and universal two-state substitution
+    `L9960` `0.31984` and tapered `0.277809`, joint-limit
+    `d, e -> infinity` linear-complexity, fixed-macro
+    `8 h_(i+1) = 9 h_i + s_i` morphic, and `J = 100` block-Toeplitz
+    exclusions, and universal two-state substitution
     slopes `>= 1/(2 log_2 3)`.
   - *Tower horn (`L527`), `log_depth_case`, ODE/hypertranscendence, and
     de Bruijn:*
@@ -369,14 +379,17 @@ closing words, which
     and
     [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
     prove wild-prime `W`-hop return finiteness, differential
-    transcendence, all-orbit dilate independence and explicit first-order
-    ODE exclusion, two-sided `H1` occupation `O_orbit(X^(147/250))`,
-    `k`-regular exclusion at slope `10/7`, `42.02%` prefix-truncated
-    `log_depth_case` exclusion (breaching the `50%` barrier), Blaschke–Hankel
-    rigidity, sharp `1/120` 10-cut threshold, `M/2`-entropy de Bruijn
-    families and Ford order-29 certificates, depth-15 unrestricted `1350`
-    and 43-bit uniqueness, and the non-vacuous sublinear-`K(B)` replacement
-    for `L13613`.
+    transcendence, dilate independence on not eventually periodic orbits
+    with `R < 1` and all-orbit explicit first-order ODE exclusion,
+    two-sided `H1` occupation `O_orbit(X^(147/250))`, unbounded
+    `k`-regular exclusion at slope `10/7`, `42.03%` prefix-truncated
+    `log_depth_case` exclusion (`46.96%` stabilizing, breaching the `50%`
+    barrier), Blaschke–Hankel rigidity, sharp `1/120` 10-cut threshold,
+    `M/2`-entropy de Bruijn families and Ford order-29 certificates,
+    depth-15 unrestricted `1350` and continuation-qualified 43-bit
+    uniqueness, and sublinear-`K(B)` sawtooth start counts removing
+    `L13613`'s fixed-`K` height obstruction for this structured start
+    count.
   - *Krasikov–Lagarias, fast clocks, `pair_kernel`, `M(17/16)`, and
     `L13587`:*
     [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732]],
@@ -388,8 +401,10 @@ closing words, which
     prove superpolynomial KL deficit `1 - gamma_k << k^(-1) exp(-b (ln k)^2)`,
     zero-import KL ladder through level 22 (`gamma_21 in (0.92032, 0.92033)`,
     `gamma_22 > 0.92465`), five uniform fast-clock floors, exact
-    `L5975 <=> L529` equivalence, full-range shift-RMS cancellation
-    through `K_* - 1` and sharp postcritical survival, all-interval
+    `A(R) = o(R^(7/4)) <=> L529` equivalence (with literal `L5975`'s
+    `o(R^(45/32))` implying `L529`, strictly stronger by `11/32`),
+    full-range shift-RMS cancellation through `K_* - 1` and sharp
+    postcritical high-component survival on `c = +-1`, all-interval
     `M(17/16, 3.6419, < 1/256)`, and the exact realizable `L13587`
     threshold `0.113025579` versus `0.113025578293813`.
 

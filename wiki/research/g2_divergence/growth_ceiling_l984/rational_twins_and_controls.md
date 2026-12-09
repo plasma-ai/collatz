@@ -14,7 +14,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T02:06:29Z
-updated: 2026-12-07T08:40:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Rational and p-adic controls for proofs of the linear floor
@@ -220,7 +220,7 @@ is (RF_c).
 
 ### Cycles with one run
 
-[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|Clause (b) of L13553 (tier 0) has the cycles of the words `O^K E^(n-K)`, through `x = (3^K - 2^K)/(2^n - 3^K)`, whose even steps have any density above `c_0`]].
+[[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|Clause (b) of L13553 (tier 0) has the cycles of the words `O^K E^(n-K)`, through `x = (3^K - 2^K)/(2^n - 3^K)`, whose even steps have any rational density in `(c_0, 1)`]].
 So (RF_c) fails for every `c > c_0`. Two facts are added here.
 
 - **The denominator can avoid any finite set of primes.** For a

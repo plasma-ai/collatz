@@ -12,7 +12,7 @@ id: L13692
 statement: |
   CONDITIONAL ON PROVISIONAL ALPOGE STATEMENTS (L13675, L13676, L13653, L13649).
   Let T be the shortcut Collatz map, alpha := log_2 3 = 1.5849625007..., and
-  E(7, 1) the Effective Evertse constant of L13677(c).
+  E_wt(7, 1) the weighted Effective Evertse constant of L13677(c1).
   (a) FIXED-GAP WILD-PRIME 2-HOP L580 FINITENESS (L13675-L13676; NO H1 NEEDED):
   Fix any positive integer gaps g_0, g_1 >= 1 and put C_i := 2^(g_i) - 1.
   Consider all positive integer 2-hop consecutive-anchor chains
@@ -40,8 +40,8 @@ statement: |
   gaps and arbitrary rad(m)) solving m*3^(d_0) + 2^(g_0) - m*2^(g_0 + d_1) = 1
   and m*3^(d_1) + 2^(g_1) - m*2^(g_1 + d_2) = 1, either
   (d_0, d_1, d_2, g_0, g_1, m) = (1, 1, 1, 1, 1, 1) (the unique 1-circuit cycle)
-  or max(g_0, g_1, d_0, d_1, d_2) <= 4*E(7, 1)*(1 + ln 6)/ln 2
-  (< 5*E(7, 1)*(1 + ln 6)/ln 2) and 1 <= m < 2^(g_0). Hence no divergent
+  or max(g_0, g_1, d_0, d_1, d_2) <= 4*E_wt(7, 1)*(1 + ln 6)/ln 2
+  (< 5*E_wt(7, 1)*(1 + ln 6)/ln 2) and 1 <= m < 2^(g_0). Hence no divergent
   positive integer T-orbit contains any late consecutive-anchor triple with
   m_r = m_{r+1} = m_{r+2}.
   (c) FIXED-WORD W-HOP LOW-RANK RECYCLING (L13675-L13676): For any parity word
@@ -63,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L13675, L13676, L13653, L13649, L13677, L13682, L13688, L328, L580]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13692_wild_prime_zp_l580_funnel_and_constant_bank
@@ -94,7 +94,7 @@ Linear $S$-unit methods (`L580`, `L13682`, `L13637`, `L13653`) become vacuous wh
 ## Dependency roles
 
 - [[theory/spine_potential/alpoge_2026_diophantine_statements/L13675_zilber_pink_conjecture/_index|L13675]] and [[theory/spine_potential/alpoge_2026_diophantine_statements/L13676_zilber_pink_heights/_index|L13676]] supply the uniform `ack(26, 10)` and `ack(26, W + 7)` optimal-subvariety counts and effective height bounds via [[theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/_index|L13688]]'s `MixedShimura.Datum` construction.
-- [[theory/spine_potential/alpoge_2026_diophantine_statements/L13653_effective_subspace/_index|L13653]], [[theory/spine_potential/alpoge_2026_diophantine_statements/L13649_effective_mordell_sharp/_index|L13649]], [[theory/spine_potential/L13677_effective_subspace_evertse_engine/_index|L13677]], and [[theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index|L13682]] supply the pure-$\{2, 3\}$-fiber height cutoff `h_crit(g_0, g_1)` in Clause (a2) and the Effective Evertse bound `E(7, 1)` in Clause (b).
+- [[theory/spine_potential/alpoge_2026_diophantine_statements/L13653_effective_subspace/_index|L13653]], [[theory/spine_potential/alpoge_2026_diophantine_statements/L13649_effective_mordell_sharp/_index|L13649]], [[theory/spine_potential/L13677_effective_subspace_evertse_engine/_index|L13677]], and [[theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index|L13682]] supply the pure-$\{2, 3\}$-fiber height cutoff `h_crit(g_0, g_1)` in Clause (a2) and the weighted Effective Evertse bound `E_wt(7, 1)` of `L13677(c1)` in Clause (b).
 - [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]] supplies the consecutive-anchor hop identity, and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] resolves the 1-circuit cycle $m(2^{g_0 + d_0} - 3^{d_0}) = 2^{g_0} - 1$ to $d_0 \le 97$.
 
 ## How to verify

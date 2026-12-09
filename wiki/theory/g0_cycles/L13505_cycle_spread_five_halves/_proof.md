@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-30T02:37:00Z
-updated: 2026-11-30T03:17:22Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13505_cycle_spread_five_halves/_proof
@@ -674,7 +674,7 @@ that no cycle other than `{1, 2}` has all its odd points at most
 
 These remarks are not part of the claim.
 
-**No wider band.** For a band `[z, R z]` with `R < 4`, sections 7 and 8
+**No wider band.** For a band `[z, R z]` with `5/2 <= R < 4`, sections 7 and 8
 go through with `log2(R/2)` in place of w, and the second count has the
 exponent `c log3(R/2)`. The end of the proof needs that exponent times
 `31/6` to be below 1, which holds only for R below about 2.5056. At

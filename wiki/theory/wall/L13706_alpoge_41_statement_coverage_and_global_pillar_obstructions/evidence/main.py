@@ -2,20 +2,24 @@
 """Exact Fraction, annihilator, H1 stretch, and barrier suite for L13706.
 
 Verifies:
-  1. Clause (a): exact disjoint 41-of-41 tier partition (13 + 19 + 9 + 0 = 41)
-     of L13636-L13676.
-  2. Clause (b1): exact L13533(a) modular annihilators and Dirichlet
-     pigeonhole witness.
-  3. Clause (b2): H1-compatible sharpness word for L13690 (7.679237...) and
-     exact integer orbit realization at d_(s+1) = 16.
+  1. Clause (a): exact disjoint 41-of-41 catalogued tier partition
+     (12 + 19 + 8 + 2 = 41) of L13636-L13676 (L13640, L13647 unverified).
+  2. Clause (b1): exact L13533(a) modular annihilators (with M <= 2^(q - s_1 + 1)
+     boundary witness) and Dirichlet pigeonhole witness.
+  3. Clause (b2): local 1-hop H1 stretch realization on [e_s, c_(s+1)),
+     internal c_s + 1 counterexample, and exact integer orbit realization.
   4. Clause (c): five-wall L526 witnesses (L328 vs L13637 > 1200 bits,
-     3x - 1 cycles, L13572 cofactor fence, carry entropy, 2^(2^54) floor).
-  5. Clause (d): six-wall almost-all/L528/L529 witnesses (3x - 1 > 50%,
-     L102 m = 3 bracket, L13607 ceiling, L13624 switch threshold 0.053605...).
+     L13572 cofactor fence by exact word enumeration at r = 1, 2, carry
+     entropy, SmoothPlane output constant 60^(4e15) ~= 2^(2^(54.39...)), and
+     EffectiveRoth input threshold 2^(2^(71.92...)) vs output ceiling 144).
+  5. Clause (d): six-wall witnesses (3x - 1 finite census 6756/10000, L102
+     m = 3 bracket, L13607 ceiling, ratio test 0.053605... with floor-error
+     witness).
 """
 
 from __future__ import annotations
 
+import itertools
 import math
 import sys
 import time
@@ -50,11 +54,10 @@ def main(argv: list[str] | None = None) -> int:
     t0 = time.time()
     print(f'L13706 checks [{"quick" if quick else "full"}]')
 
-    # 1. Clause (a): Exact disjoint 41-of-41 tier partition of L13636-L13676
+    # 1. Clause (a): Exact disjoint 41-of-41 catalogued tier partition of L13636-L13676
     tier1 = {
         13637,
         13639,
-        13645,
         13649,
         13653,
         13655,
@@ -71,8 +74,8 @@ def main(argv: list[str] | None = None) -> int:
         13642,
         13643,
         13644,
+        13645,
         13646,
-        13647,
         13648,
         13650,
         13651,
@@ -87,19 +90,20 @@ def main(argv: list[str] | None = None) -> int:
         13670,
         13674,
     }
-    tier3 = {13636, 13638, 13640, 13652, 13661, 13662, 13664, 13668, 13672}
+    tier3 = {13636, 13638, 13652, 13661, 13662, 13664, 13668, 13672}
+    tier4_unverified = {13640, 13647}
     all_41 = set(range(13636, 13677))
+    tiers = (tier1, tier2, tier3, tier4_unverified)
     partition_ok = (
-        len(tier1) == 13
+        len(tier1) == 12
         and len(tier2) == 19
-        and len(tier3) == 9
-        and (tier1 | tier2 | tier3) == all_41
-        and not (tier1 & tier2)
-        and not (tier1 & tier3)
-        and not (tier2 & tier3)
+        and len(tier3) == 8
+        and len(tier4_unverified) == 2
+        and set().union(*tiers) == all_41
+        and sum(len(t) for t in tiers) == 41
     )
     chk.check(
-        'Clause (a) exact 41-of-41 disjoint tier partition (13 + 19 + 9 + 0 = 41)',
+        'Clause (a) exact 41-of-41 catalogued disjoint tier partition (12 + 19 + 8 + 2 unverified = 41)',
         partition_ok,
     )
 
@@ -122,7 +126,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         if d_left != Fraction(1, 1 << (q_val - s_list[0])):
             ann_ok = False
-        if s_list[0] == 0 and not (d_left <= Fraction(2, m_val)):
+        if (m_val <= (1 << (q_val - s_list[0] + 1))) != (d_left <= Fraction(2, m_val)):
             ann_ok = False
         d_right = dist_to_int(
             Fraction(
@@ -178,19 +182,21 @@ def main(argv: list[str] | None = None) -> int:
                 break
         if found_pigeon:
             break
+    # Boundary sharpness witness: d=1, q=4, s_1=0, e_1=1, D'_1=11, M=64 > 2^5 fails <= 2/M
+    left_cex_ok = (3 * 11) % 16 == 1 and dist_to_int(Fraction(33, 16)) == Fraction(
+        1, 16
+    ) > Fraction(2, 64)
     chk.check(
-        'Clause (b1) L13533(a) exact modular annihilators (9 interior pairs) & pigeonhole witness',
-        ann_ok and found_pigeon and tested_pairs == 9,
+        'Clause (b1) L13533(a) exact modular annihilators (with M <= 2^(q - s_1 + 1) witness) & pigeonhole',
+        ann_ok and left_cex_ok and found_pigeon and tested_pairs == 9,
     )
 
-    # 3. Clause (b2): H1-compatible sharpness word for L13690 (3 ln Lambda_* = 7.679237...)
-    lam_star = 1.0 / (1.0 - 0.6 * ALPHA)
-    cap_lam_star = 1.0 + (ALPHA - 1.0) * lam_star
-    three_ln_lam = 3.0 * math.log(cap_lam_star)
-    h1_ok = 7.679237 < three_ln_lam < 7.679238
+    # 3. Clause (b2): Local 1-hop H1 stretch realization on [e_s, c_(s+1)) & c_s + 1 counterexample
+    h1_ok = True
     d_grid = [25, 100, 400, 1600] if quick else [25, 100, 400, 1600, 6400]
     g_last = 0.0
     a_last = 0.0
+    h_slope_last = 0.0
     for d_next in d_grid:
         l_run = math.isqrt(d_next)
         d_prev = l_run + 1
@@ -216,7 +222,7 @@ def main(argv: list[str] | None = None) -> int:
             if not (3 * a_t + 2 * (g_s - u_idx) < 3 * d_next):
                 h1_ok = False
                 break
-        if not (5 * d_prev + 2 * g_s >= 3 * d_next):
+        if not (5 * d_prev + 2 * g_s > 3 * d_next):
             h1_ok = False
         r_frac = Fraction(1 << (l_run + 1), 3**l_run)
         geom_frac = (Fraction(1) - r_frac ** (m_cnt + 1)) / (Fraction(1) - r_frac)
@@ -224,6 +230,14 @@ def main(argv: list[str] | None = None) -> int:
             h1_ok = False
         g_last = g_s / k_s
         a_last = (m_cnt * l_run * ALPHA + math.log2(float(geom_frac))) / g_s
+        h_slope_last = ((d_prev + m_cnt * l_run) * ALPHA - (d_prev + g_s)) / (
+            d_prev + g_s
+        )
+
+    # Internal odd-run counterexample at d_s = d_(s+1) = 16, t = c_s + 1: B_t - B_(c_(s+1)) = 59 > 0
+    cex_b_diff = 3 * 15 + 2 * (15 + 16) - 3 * 16
+    if cex_b_diff != 59:
+        h1_ok = False
 
     word = [1] * 5 + ([0] + [1] * 4) * 3 + [0] + [1] * 16 + [0]
     x_mod = 0
@@ -255,8 +269,11 @@ def main(argv: list[str] | None = None) -> int:
     if realized != word:
         h1_ok = False
     chk.check(
-        'Clause (b2) L13690 H1 sharpness word (3 ln Lambda_* = 7.679237...) & integer realization',
-        h1_ok and g_last > 0.59 and a_last > ALPHA - 0.05,
+        'Clause (b2) local 1-hop H1 stretch on [e_s, c_(s+1)), 3 local limits, c_s+1 witness (59 > 0), & realization',
+        h1_ok
+        and g_last > 0.59
+        and a_last > ALPHA - 0.05
+        and abs(h_slope_last - (ALPHA - 1.0)) < 0.05,
     )
 
     # 4. Clause (c): Five-wall L526 witnesses
@@ -267,37 +284,43 @@ def main(argv: list[str] | None = None) -> int:
     abc_bits = (1.0 - eps_abc) * n_test
     bit_gap = l328_bits - abc_bits
 
-    # L13572 cofactor fence: c((32^r - 27^r)/5) = 10 at r = 1, 2 via T_5 cycles through 19 and 23
-    def t5_cycle_check(start: int, expected_odd: int, expected_even: int) -> bool:
-        cur_x = start
-        odd_c = 0
-        even_c = 0
-        for _ in range(expected_odd + expected_even):
-            if cur_x % 2 == 1:
-                cur_x = 3 * cur_x + 5
-                odd_c += 1
-            else:
-                cur_x //= 2
-                even_c += 1
-        return cur_x == start and odd_c == expected_odd and even_c == expected_even
+    # L13572 cofactor fence: exact word enumeration of W(5r, 3r) at r = 1, 2
+    def count_carry_div(a_len: int, k_ones: int, mod_m: int) -> int:
+        cnt_div = 0
+        for ones_pos in itertools.combinations(range(a_len), k_ones):
+            s_w = 0
+            for idx, pos in enumerate(ones_pos):
+                s_w += (1 << pos) * (3 ** (k_ones - 1 - idx))
+            if s_w % mod_m == 0:
+                cnt_div += 1
+        return cnt_div
 
-    cofactor_ok = t5_cycle_check(19, 3, 5) and t5_cycle_check(23, 3, 5)
+    cofactor_ok = all(
+        count_carry_div(5 * r_v, 3 * r_v, (32**r_v - 27**r_v) // 5) == 10
+        and count_carry_div(5 * r_v, 3 * r_v, 32**r_v - 27**r_v) == 0
+        for r_v in (1, 2)
+    )
     theta_inv = 1.0 / ALPHA
     h_carry = -theta_inv * math.log2(theta_inv) - (1.0 - theta_inv) * math.log2(
         1.0 - theta_inv
     )
-    ll_smooth_plane = math.log2(4e15 * math.log2(60.0))
+    ll_smooth_plane_out = math.log2(4e15 * math.log2(60.0))
+    ll_roth_in = 64.0 + math.log2(3**5)  # EffectiveRoth(d=2, n=0) input threshold
+    l13653_out_ceiling = (4**2) * (3**2)
     chk.check(
-        'Clause (c) five-wall L526 witnesses (L328 > L13637 by > 1200 bits, L13572 fence, 2^(2^54) floor)',
+        'Clause (c) five-wall L526 witnesses (L328 > L13637 > 1200 bits, L13572 r=1,2 fence, SmoothPlane out 2^(2^54.39), Roth in 2^(2^71.92) vs out 144)',
         bit_gap > 1200.0
         and cofactor_ok
         and 0.949955 < h_carry < 0.949956
-        and 54.39 < ll_smooth_plane < 54.40,
+        and 54.39 < ll_smooth_plane_out < 54.40
+        and 71.92 < ll_roth_in < 71.93
+        and l13653_out_ceiling == 144,
     )
 
     # 5. Clause (d): Six-wall almost-all / L528 / L529 witnesses
     x_cap = 2_000 if quick else 10_000
     non_one = 0
+    all_closed = True
     for n_val in range(1, x_cap + 1):
         cur_n = n_val
         seen: set[int] = set()
@@ -305,18 +328,32 @@ def main(argv: list[str] | None = None) -> int:
             seen.add(cur_n)
             cur_n = cur_n // 2 if (cur_n % 2 == 0) else (3 * cur_n - 1)
         if cur_n != 1:
+            if cur_n not in seen:
+                all_closed = False
             non_one += 1
-    frac_non_one = non_one / x_cap
+    census_ok = all_closed and (
+        (non_one == 6756) if x_cap == 10_000 else (non_one > x_cap // 2)
+    )
     c_star = Fraction(8095023335726428583502783, 2166063406385685928716795904)
     g_track_m3 = float(c_star) * (6.0 ** (-27.0 / 64.0))
     beta_fh = h_carry / (2.0 - h_carry)
     switch_density = 1.0 - 3.0 / (2.0 * ALPHA)
+    # Finite floor-error witness for I_k = floor(k/theta) at theta = 1/sqrt(2), K = 100, m = 5
+    i_101 = math.floor(101.0 * math.sqrt(2.0))
+    i_95 = math.floor(95.0 * math.sqrt(2.0))
+    floor_err_ok = (
+        i_101 == 142
+        and i_95 == 134
+        and (i_101 / i_95) > (2.0 * ALPHA / 3.0)
+        and switch_density * 100 > 5
+    )
     chk.check(
-        'Clause (d) six-wall witnesses (3x - 1 > 50%, L102 bracket, L13607 ceiling, L13624 switch 0.0536...)',
-        frac_non_one > 0.50
+        f'Clause (d) six-wall witnesses (3x - 1 census {non_one}/{x_cap}, L102, L13607, ratio 0.0536... & floor witness)',
+        census_ok
         and (17.0 / 10000.0) < g_track_m3 < (18.0 / 10000.0)
         and 0.90468123 < beta_fh < 0.90468124
-        and 0.05360 < switch_density < 0.05361,
+        and 0.05360 < switch_density < 0.05361
+        and floor_err_ok,
     )
 
     elapsed = time.time() - t0

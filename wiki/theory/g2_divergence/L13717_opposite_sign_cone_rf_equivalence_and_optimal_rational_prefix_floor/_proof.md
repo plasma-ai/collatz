@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13717_opposite_sign_cone_rf_equivalence_and_optimal_rational_prefix_floor/_proof
@@ -134,8 +134,13 @@ $u_*$ with $\log_2 |D_0| = -(\alpha - 1) u_* + O(1)$ and
 $v_2(D_0) = u_* + O(1)$. Applying this to $A U - B$ (nonzero since $F > 1$)
 and $A$ in $F = (A U - B)/A$ cancels $u_1 - u_2$ identically:
 $\log_2 |F| + (\alpha - 1) v_2(F) = O(1)$, contradicting $\log_2 |F| > 0$ and
-$v_2(F) \ge N \to \infty$. The multi-run corollary follows from
-$P q \le 2 H(a/q)^2$ applied to the first $k$ runs.
+$v_2(F) \ge N \to \infty$. For the multi-run corollary at fixed $G \ge 1$, fix
+any integer $r \ge 1$ and apply the fixed-$e$ bound (with $e = (r - 1) G$) to
+the prefix covering the first $r \le k$ odd runs (length $\ge r m$): since
+$P q \le 2 H(a/q)^2$, this gives
+$\log_2 H(a/q) \ge \frac{1 - \varepsilon}{2} r m - O_{r, G, \varepsilon}(1)$,
+hence $\liminf_{k, m \to \infty} (\log_2 H(a/q))/m \ge \frac{1 - \varepsilon}{2} r$;
+sending $r \to \infty$ yields $+\infty$.
 
 ## Proof of Clause (c): Golden-ratio third-run prohibition and sharp 2-run cap
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-05T10:30:06Z
-updated: 2026-12-05T10:30:06Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13572_cofactor_fence/_proof
@@ -23,13 +23,13 @@ updated: 2026-12-05T10:30:06Z
 
 This page proves
 [[theory/g0_cycles/L13572_cofactor_fence/_index|L13572]]. It is
-author-recorded and uses no claim of the corpus and no published
-theorem. It cites five items of the foundations on the
-[[theory/g0_cycles/L13571_phase_bound_equivalences/_proof|proof page of L13571]]:
-F1 (composition), F2 (the carry of a product, and that the carry is
-injective on a cell), F5 (powers), F7 (the size of a cell) and F8
-(orthogonality), and the remark of its section 2 (the least element
-of a cycle is odd). It does not use the statement of L13571.
+author-recorded, self-contained, and uses no claim of the corpus and no
+published theorem. The elementary foundations F1, F2 (with carry
+injectivity), F5, F7, F8 and the odd-least-element observation (shared
+with the
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_proof|proof page of L13571]])
+are proved inline in section 0 below; this page does not use the
+statement of L13571.
 
 **Where the argument comes from.** Clauses (a) and (b) are item J13
 of the closing text of working notes of October 2026, with its item
@@ -61,6 +61,41 @@ A=ra,\qquad K=rk,\qquad\Delta_r=2^A-3^K,\qquad
 q_r=\frac{\Delta_r}{\Delta_0}=\sum_{i=0}^{r-1}2^{ia}\,3^{(r-1-i)k}.
 $$
 
+Write $F_0(x)=x/2$, $F_1(x)=(3x+1)/2$, $F_w=F^{(1)}_w$, $|w|$ for the
+length of a word $w$, $|w|_1$ for its number of letters 1,
+$\Delta(w)=2^{|w|}-3^{|w|_1}$, $e(t)=\exp(2\pi i t)$, and
+$h(p)=-p\log_2p-(1-p)\log_2(1-p)$ for $0<p<1$ with $h(0)=h(1)=0$. We
+collect the five elementary foundations used below.
+
+- **F1 (composition).** For $w\in W(A,K)$,
+  $F_w(x)=\bigl(3^Kx+S(w)\bigr)/2^A$. *Proof.* Induction on $A$: appending
+  0 divides by 2 and leaves $S$ unchanged; appending 1 maps
+  $(3^Kx+S)/2^A$ to $(3^{K+1}x+3S+2^A)/2^{A+1}$, matching
+  $S(w1)=3S(w)+2^A$. ∎
+- **F2 (product carry and injectivity on a cell).** For words $u,v$ and a
+  letter $b$, $S(uv)=3^{|v|_1}S(u)+2^{|u|}S(v)$,
+  $\Delta(uv)=3^{|v|_1}\Delta(u)+2^{|u|}\Delta(v)$, and
+  $S(bv)=b\,3^{|v|_1}+2S(v)$ (letters 1 of $u$ gain $|v|_1$ later 1s and
+  those of $v$ shift by $|u|$). Consequently $S$ is injective on $W(A,K)$:
+  for $w=b_0v$, $b_0\equiv S(w)\pmod2$ and
+  $S(v)=\bigl(S(w)-b_03^{K-b_0}\bigr)/2$, so induction on $A$ recovers $w$. ∎
+- **F5 (powers).** For $v\in W(a,k)$ with $Q=2^a$, $B=3^k$, and $r\ge1$,
+  $S(v^r)=S(v)\Phi_r$ and $\Delta(v^r)=\Delta(v)\Phi_r$, where
+  $\Phi_r=\sum_{i=0}^{r-1}Q^iB^{r-1-i}=(Q^r-B^r)/(Q-B)$ (induction on $r$
+  via F2: $S(v^r)=B\,S(v^{r-1})+Q^{r-1}S(v)$). ∎
+- **F7 (cell size).** With $p=K/A$, $2^{A\,h(p)}/(A+1)\le N\le 2^{A\,h(p)}$.
+  *Proof.* Trivial for $K\in\{0,A\}$. For $0<K<A$,
+  $\beta_j=\binom Ajp^j(1-p)^{A-j}$ ($0\le j\le A$) sum to 1 and peak at
+  $j=K$ (since $\beta_{j+1}/\beta_j=(A-j)p/((j+1)(1-p))$ exceeds 1 for
+  $j=K-1$ and is below 1 for $j=K$), so $1/(A+1)\le\beta_K=N\,2^{-A\,h(p)}\le1$. ∎
+- **F8 (orthogonality).** For any positive integer $q$ dividing $D=|\Delta|$,
+  $\sum_{j=0}^{q-1}e(js/q)$ is $q$ when $q\mid s$ and 0 otherwise; summing
+  over $w\in W(A,K)$ and dividing by $N$ gives
+  $q\,c(q)/N=\sum_{j=0}^{q-1}\widehat\mu\bigl(j(D/q)/D\bigr)$. ∎
+- **Odd least element.** The least element $m$ of any cycle of $T_e$ in
+  the positive integers is odd: if $m$ were even, $T_e(m)=m/2<m$ would
+  lie in the cycle. ∎
+
 ## 1. Words as cycles of the maps with 3y + e
 
 **Lemma 1.1 (composition).** For $w\in W(A,K)$,
@@ -69,16 +104,16 @@ $F^{(e)}_w(y)=\bigl(3^Ky+e\,S(w)\bigr)/2^A$.
 *Proof.* $F^{(e)}_b(y)=e\,F_b(y/e)$ for each letter $b$, so
 $F^{(e)}_w(y)=e\,F_w(y/e)$, and F1 gives the formula. ∎
 
-**Lemma 1.2 (an integer fixed point is a cycle point).** Let $e\ge1$
-be odd, $w=b_0\cdots b_{A-1}$ and $y$ an integer with
+**Lemma 1.2 (a positive integer fixed point is a cycle point).** Let
+$e\ge1$ be odd, $w=b_0\cdots b_{A-1}$ and $y$ a positive integer with
 $F^{(e)}_w(y)=y$. Then $T_e^A(y)=y$, and $w$ is the word of the
 parities of $y,T_e(y),\dots,T_e^{A-1}(y)$.
 
-*Proof (P 279-282).* Write $w=bv$ and $z=F^{(e)}_b(y)=(3^by+be)/2$,
+*Proof (P 279-282).* Write $w=bv$ and $z=F^{(e)}_b(y)=(3^by+be)/2>0$,
 which lies in $\mathbb Z[1/2]$. The rest of the composition gives
 $F^{(e)}_v(z)=y$, so by Lemma 1.1
 $z=\bigl(2^{A-1}y-e\,S(v)\bigr)/3^{|v|_1}$, which lies in
-$\mathbb Z[1/3]$. So $z$ is an integer. Then $3^by+be$ is even, and
+$\mathbb Z[1/3]$. So $z$ is a positive integer. Then $3^by+be$ is even, and
 as $e$ is odd, $y\equiv b\pmod 2$: the branch $b$ is the branch that
 $T_e$ takes at $y$, and $z=T_e(y)$. Also
 $F^{(e)}_{vb}(z)=F^{(e)}_b\bigl(F^{(e)}_v(z)\bigr)=F^{(e)}_b(y)=z$,
@@ -189,8 +224,8 @@ $2^A\,m^K\le(3m+e)^K$.
 $(3/2)\bigl(1+e/(3y)\bigr)$ at an odd $y$ and $1/2$ at an even one,
 and the product of the $A$ ratios is 1. So the product of
 $1+e/(3y)$ over the $K$ odd values is $2^A/3^K$, and each factor is
-at most $1+e/(3m)$. The least element is odd by the remark of
-section 2 of the proof page of L13571. ∎
+at most $1+e/(3m)$. The least element is odd by the odd-least-element
+foundation in section 0. ∎
 
 At a cell $(5r,3r)$ the inequality reads $32\,m^3\le(3m+e)^3$, by
 taking $r$-th roots.

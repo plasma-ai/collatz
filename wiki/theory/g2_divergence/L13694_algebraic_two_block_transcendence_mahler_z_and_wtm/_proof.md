@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/_proof
@@ -43,7 +43,7 @@ If $\liminf I_{k+1}/I_k > 1$, choosing $m$ with $(1 + \eta)^{m + 1} > d (O_0 \lo
 
 ### Clause (b1) (`L13650` vs `L13653` dichotomy)
 
-If $x_n = 0$, Cauchy's lower root bound $|\xi| > \|f\|_1^{-1}$ gives $\|f\|_1^{-1} (p/q)^n < \eta^n$, i.e., $n < \ln \|f\|_1 / \ln(p/(q \eta))$. For $x_n \ne 0$, put $g_n := \gcd(x_n, p^n)$, $X_n := q^n x_n / g_n$, $Y_n := p^n / g_n$. Since $|x_n| < (|\xi| + 1)(p/q)^n$, unconditionally $Y_n = p^n / g_n > q^n / (|\xi| + 1)$ (and $Y_n = p^n$ if $\gcd(x_n, p) = 1$). Since $q^n \mid X_n$ and $Y_n \mid p^n$, $|\xi - X_n / Y_n| \prod_{\ell \in S} |X_n|_\ell |Y_n|_\ell \le \eta^n / (g_n Y_n^2) \le Y_n^{-2 - 1/(t + 1)}$ for $t = \lceil \ln p / \ln(1/\eta) \rceil - 1$. `L13650` bounds $\ln Y_n$, giving the full-range bound with $\ln q$ denominator.
+If $x_n = 0$, Cauchy's lower root bound $|\xi| > \|f\|_1^{-1}$ gives $\|f\|_1^{-1} (p/q)^n < \eta^n$, i.e., $n < \ln \|f\|_1 / \ln(p/(q \eta))$. For $x_n \ne 0$, put $g_n := \gcd(x_n, p^n)$, $X_n := q^n x_n / g_n$, $Y_n := p^n / g_n$. Since $|x_n| < (|\xi| + 1)(p/q)^n$, for every $x_n \ne 0$ (without assuming $\gcd(x_n, p) = 1$) we have $Y_n = p^n / g_n > q^n / (|\xi| + 1)$ (and $Y_n = p^n$ if $\gcd(x_n, p) = 1$). Since $q^n \mid X_n$ and $Y_n \mid p^n$, $|\xi - X_n / Y_n| \prod_{\ell \in S} |X_n|_\ell |Y_n|_\ell \le \eta^n / (g_n Y_n^2) \le Y_n^{-2 - 1/(t + 1)}$ for $t = \lceil \ln p / \ln(1/\eta) \rceil - 1$. `L13650` bounds $\ln Y_n$, giving the full-range bound with $\ln q$ denominator.
 
 When $\eta < (q/p)^{d - 1}$, apply `L13653` over $K = \mathbb{Q}(\xi)$ at $r = 2, R = 3, T = \{v \mid p q\}$ to primitive $\mathbf{w} = (X_n, Y_n) \in \mathbb{Z}^2$ with $L_{\mathrm{extra}}(z_0, z_1) = z_0 - \xi z_1$ at the real embedding $w_0$ only. The $(d - 1)$ conjugate Archimedean places give
 $$\Lambda(\mathbf{w}) H_K(\mathbf{w})^2 < (|\xi| + 1)^{d - 1} g_n^{-d} (p/q)^{(d - 1) n} \eta^n \le (|\xi| + 1)^{d - 1} e^{-\delta_\eta n}.$$

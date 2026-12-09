@@ -43,11 +43,17 @@ statement: |
   U_0 = Q e_0, and 0-dimensional elimination bridge), every such seed x
   has effectively computable algebraic degree and Weil-height bounds.
   (a3) For any 2-dimensional parametric surface V subset G_m^d (d >= 5)
-  defined by d affine-linear forms with pairwise distinct zero lines in
-  P^2, V lies in no proper torsion coset and its atypical intersections
-  with codimension-(>=3) subtori lie in at most ack(26, delta + d + 2)
-  optimal subvarieties (while codimension-2 intersections are typical
-  and unbounded-length Collatz targets remain outside fixed d).
+  defined by d non-constant affine-linear forms l_1, ..., l_d on A^2
+  whose affine zero lines in A^2 are pairwise distinct (hence all
+  distinct from the line at infinity W = 0 in P^2), V lies in no proper
+  torsion coset and is cut out in G_m^d by d - 2 affine-linear equations
+  of uniform Fourier weight delta = 2. Hence by L13675 all atypical
+  intersections of V — including every intersection with a
+  codimension-(>= 3) torsion coset AND every excess (1-dimensional)
+  intersection with a codimension-2 torsion coset — lie in at most
+  ack(26, d + 4) optimal subvarieties (while 0-dimensional codimension-2
+  intersections are typical and unbounded-length Collatz targets remain
+  outside fixed d).
   (b) UNIFORM BOMBIERI-LANG KUMMER LIFT (k = 2) AND SHARP k >= 3 WALL
   (from L13671):
   (b1) For any algebraically independent subset t subset C (finite or
@@ -56,18 +62,23 @@ statement: |
   #{(u, v) in Gamma_({2,3})^2 : a u + b v = c} <= 256 * ack(23, sigma + 1)
   (and for any rank-r subgroup Gamma <= K^x with w roots of unity,
   <= w^2 4^(2 r) ack(23, sigma + 1), divided by 4 if -1 in Gamma).
-  (b2) For every k >= 3 and every Kummer exponent d >= 1, the Fermat
-  hypersurface sum_(i=1)^k alpha_i X_i^d = Z^d subset P^k_(Kbar)
-  contains at least 3 d^2 projective lines over Kbar (including
-  Q-rational lines such as (t, -t, 1, 1)), refuting L13671.Count
-  identically and leaving L13671.Lang unable to close nondegenerate
-  (k + 1)-term {2, 3}-unit finiteness without a multiplicative-torus
+  (b2) For every k >= 3, every Kummer exponent d >= 1, and every
+  alpha_1, ..., alpha_k in K^x, the Fermat hypersurface
+  S_d : sum_(i=1)^k alpha_i X_i^d = Z^d subset P^k_(Kbar) contains at
+  least 3 d^2 distinct projective lines over Kbar (which are Q-rational
+  only for special coefficients such as alpha_1 + (-1)^d alpha_2 = 0,
+  alpha_3 = 1; in general S_d need not even have K-rational points, e.g.
+  K = Q, k = 3, d = 2, alpha_i = -1). Because each line P^1_(Kbar) has
+  genus 0, the GeneralType hypothesis of L13671.Count fails identically
+  on S_d (while the lines themselves have cancelling proper subsums),
+  leaving L13671.Lang unable to close nondegenerate (k + 1)-term
+  {2, 3}-unit finiteness without a separate multiplicative-torus
   theorem.
 status: proved
 tier: 0
 depends_on: [L580, L13499, L13503, L13671, L13675, L13676]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz
@@ -82,10 +93,10 @@ refuting L13671.Count for all k >= 3.
 
 [[theory/spine_potential/L13688_multiplicative_zilber_pink_and_uniform_bl_collatz/evidence/_index|evidence/]]: Exact integer, Fraction, matrix, and complex coordinate-inversion
 verification suite (9 checks) for L13688: MixedShimura.Datum Lie
-lattice, grading, and period map for d = 2..5, post-gap Collatz root
-chain, Gamma_full chi = -2 e uniform weight delta_w = 2, 4-step
-L13676 dual-lattice inversion sign, k = 2 Kummer lift, and k >= 3
-75-line Fermat obstruction.
+lattice, grading, Killing form, IsAut, and period map for d = 1..5,
+post-gap Collatz root chain, Gamma_full chi = -2 e uniform weight
+delta_w = 2, 4-step L13676 dual-lattice inversion sign, k = 2 Kummer
+lift, and k >= 3 generic 75-line Fermat GeneralType obstruction.
 
 ***
 

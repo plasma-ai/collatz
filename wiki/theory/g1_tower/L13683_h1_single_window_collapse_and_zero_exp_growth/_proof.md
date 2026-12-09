@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13683_h1_single_window_collapse_and_zero_exp_growth/_proof
@@ -17,7 +17,7 @@ updated: 2026-12-08T06:51:05Z
 
 ***
 
-This page proves [[theory/g1_tower/L13683_h1_single_window_collapse_and_zero_exp_growth/_index|L13683]] conditionally on `L13653`, using `L13677`, `L577`, `L593`, `L599`, `L1453`, `L13493`, `L13494`, and `L13622`. Throughout, $\alpha = \log_2 3$ and $\lambda_* := (1 - 3\alpha/5)^{-1} = 20.398796...$.
+This page proves [[theory/g1_tower/L13683_h1_single_window_collapse_and_zero_exp_growth/_index|L13683]] conditionally on `L13653`, using `L577`, `L593`, `L599`, `L1453`, `L13493`, `L13494`, and `L13622`. Throughout, $\alpha = \log_2 3$ and $\lambda_* := (1 - 3\alpha/5)^{-1} = 20.398796...$.
 
 ## 1. Proof of Clause (a) (Single-Window Min-Hop Collapse)
 
@@ -47,6 +47,6 @@ On any divergent positive `H1` orbit, `L13494` `(P3)–(P4)` (together with `L57
   Letting $\lambda \downarrow \lambda_*$ gives $\limsup_{r \to \infty} h_{c_{r+k}} / h_{c_r} \le \alpha + (\alpha - 1)\lambda_* = 13.517493... < 14$. Taking $\log$ and telescoping along residue classes modulo $k$ yields $\limsup_{r \to \infty} (\log h_{c_r})/r \le (\ln 14)/k$ for every $k \ge 2$, hence $\lim_{r \to \infty} (\log h_{c_r})/r = 0$.
 - **Clause (c2):** Take $\lambda = 21$, where $\eta(21) = \frac{1}{2}(1 - 3\alpha/5 - 1/21) = 0.0007017... > 1/1500$, so $n = 1500 \ge \lceil 1/\eta(21) \rceil = 1426$ is strictly valid. For $k = k_r = \lfloor \frac{\ln\ln h_{c_r}}{10 \ln\ln\ln h_{c_r}} \rfloor$, we have $\log_2\log_2 B(k + 1, k + 2, 1, 1500) = (3 k + 73)\log_2(32 k + 64) + O(1) \sim \frac{3}{10\ln 2}\ln\ln h_{c_r} = 0.4328...\ln\ln h_{c_r} < \frac{1}{2}\ln\ln h_{c_r}$, so $N_0(k_r, 21) \ll 21 h_{c_r}$ while $1 + 4^{k_r + 1}(k_r + 2)^2 / \ln 2 \ll \ln h_{c_r} \ll 21 h_{c_r} / k_r$. Assuming $\min_{1 \le j \le k_r} d_{r+j} \ge 21 h_{c_r} / k_r$ forces $N = \sum_{j=0}^{k_r - 1} K_{r+j} \ge 21 h_{c_r} > N_0(k_r, 21)$ and $\min_{0 \le j < k_r} K_{r+j} > 1 + 4^{k_r + 1}(k_r + 2)^2 / \ln 2$, contradicting Clause (a).
 
-## 4. Proof of Clause (d) (Exact Conditional Scaling Barrier for Full `L527`)
+## 4. Proof of Clause (d) (Exact `L13653` Scaling Barrier on the Log-Depth Family)
 
-On the log-depth family ($d_j = \lfloor \log_2(j + 1) \rfloor + 6$, plateau length $M_d = 2^{d - 6}$), $h_{c_r} = \Theta(r)$ satisfies $\lim (\log h_{c_r})/r = 0$ and $d_r \approx \log_2 r \ll h_{c_r} / \ln\ln h_{c_r}$ with exponential slack, while generic odd banks $m_r \approx 2^{\Theta(r)}$ can have $\ln\operatorname{rad}(m_r) = \Theta(r) \gg d_r$. Every direct $k$-hop $S$-unit elimination on `L527` has rank $r = \Omega(k)$ and threshold $B(r, R, 1, n) \ge 2^{(16(2 r + 1))^{3 r + 70}}$, capping usable hop rank at $k \lesssim \frac{\ln\ln N}{\ln\ln\ln N}$ (already at $k = 10, r = 11$, $\log_2\log_2 B(11, 12, 1, 99) > 952$), far short of $M_d = 2^{d - 6}$. Neither `L13622(c)` nor `L593`/`L599` nor any of the remaining 40 statements compresses unbounded-rank Collatz carry equations. $\square$
+On the log-depth family ($d_j = \lfloor \log_2(j + 1) \rfloor + 6$, plateau length $M_d = 2^{d - 6}$), $h_{c_r} = \Theta(r)$ satisfies $\lim (\log h_{c_r})/r = 0$ and $d_r \approx \log_2 r \ll h_{c_r} / \ln\ln h_{c_r}$ with exponential slack, while generic odd banks $m_r \approx 2^{\Theta(r)}$ can have $\ln\operatorname{rad}(m_r) = \Theta(r) \gg d_r$. Every direct $k$-hop $S$-unit elimination using `L13653` has rank $r = \Omega(k)$ and threshold $B(r, R, 1, n) \ge 2^{(16(2 r + 1))^{3 r + 70}}$, capping usable hop rank at $k \lesssim \frac{\ln\ln N}{\ln\ln\ln N}$ (already at $k = 10, r = 11, n = 99$, $\log_2\log_2 B(11, 12, 1, 99) > 952$), far short of $M_d = 2^{d - 6}$. $\square$

@@ -26,20 +26,21 @@ statement: |
   integer periodic points <= Y and primitive integral cycles of odd length
   K <= H with odd spread max x_i / min x_i <= R:
   (a1) Subcubic through R = 78.9: F_(78.9)(Y) << Y^(0.781801) (Corvaja-Zannier
-  2005) and N_(78.9)(H) <<_eps H^(2.9999324434851 + eps) = o(H^3) (adding
-  Wu-Wang 2014). Segregated L13505(b) companion: F_67(Y) << Y^(0.774047) and
-  N_67(H) = o(H^3).
+  2005) and N_(78.9)(H) <<_eps H^(2.9999324434851 + eps) (Wu-Wang 2014; choosing
+  eps < 0.0000675565149 gives o(H^3)). Segregated L13505(b) companion:
+  F_67(Y) << Y^(0.774047) and N_67(H) = o(H^3).
   (a2) Subquadratic through R = 8.87: F_(8.87)(Y) << Y^(0.586321) (Corvaja-Zannier
-  2005) and N_(8.87)(H) <<_eps H^(1.9997971225371 + eps) = o(H^2) (adding
-  Wu-Wang 2014). Segregated L13505(b) companion: F_(8.5)(Y) << Y^(0.580044) and
-  N_(8.5)(H) = o(H^2).
+  2005) and N_(8.87)(H) <<_eps H^(1.9997971225371 + eps) (Wu-Wang 2014; choosing
+  eps < 0.0002028774629 gives o(H^2)). Segregated L13505(b) companion:
+  F_(8.5)(Y) << Y^(0.580044) and N_(8.5)(H) = o(H^2).
   (b) BINARY SPREAD-256 DUAL-WALL CROSSING (Corvaja-Zannier 2005):
   (b1) Uniformly over all odd reduced denominators q >= 1, positive rational
   binary ({1, 2}) periodic points with odd spread <= 256 satisfy
   F_(q, 256)^bin(Y) << q Y^(0.446498) (crossing 0.446889479201...).
   (b2) Raw canonical CRT binary survivors x in [1, 2 * 3^k) whose 2 k + 1 odd
   states (k backward through k forward) stay in one odd-spread-256 interval
-  satisfy S_256(k, k) << 3^(0.446498 k) (crossing 0.483190385843... and 12/25).
+  satisfy S_256(k, k) << 3^(0.446498 k) (crossing both 0.483190385843... and
+  12/25 = 0.48).
   (c) UNRESTRICTED BINARY CYCLES BELOW H^(1.90): Set s := 920849 / 2000000
   = 0.4604245. Uniformly over all odd reduced q >= 1, F_q^bin(Y) << q Y^s
   (Corvaja-Zannier 2005). Primitive binary cycles of odd period K <= H and
@@ -81,24 +82,27 @@ tier: 0
 depends_on:
   - L13505
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_proof|_proof]]: Proof of L13712: paired two-path dyadic and ternary fractional transfer
-operators with Corvaja-Zannier (2005) pinning and Wu-Wang (2014) / L13505(b)
-cycle conversion, return-tile Kac frequencies for binary spread-256, depth-8
-unrestricted binary and raw CRT spectral rows, direct forward ternary caps,
-and four zero-import structural obstructions.
+[[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_proof|_proof]]: Proof of L13712: fixed-dimensional Corvaja-Zannier (2005) separation,
+fractional-order pinned subspace inequality via two-list Cauchy-Schwarz and
+weighted geometric-mean Holder, paired two-path dyadic and ternary transfer
+operators, Wu-Wang (2014) / L13505(b) cycle conversion, return-tile Kac
+frequencies for binary spread-256, depth-8 unrestricted binary and raw CRT
+spectral rows, direct forward ternary caps, and four zero-import structural
+obstructions.
 
 [[theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/evidence/_index|evidence/]]: Exact integer, Fraction, and 150-dps mpmath.iv verification suite for L13712:
-exponent conversions (R = 78.9 subcubic, R = 8.87 subquadratic, unrestricted
-binary < H^(1.90), raw CRT < 1/2 and 3^(k/36) < 12/25), paired two-path
-transfer sanity checks, Kac return-tile identity, and all four zero-import
-Clause (f) obstructions.
+exponent conversions, Kac return-tile identity, dyadic and ternary paired
+recurrences, all four Clause (f) obstructions, live depth-4 and depth-6 exact
+integer Collatz-Wielandt spectral certificates (Clauses (d1) and (e)), plus
+full replay mode (--all-heavy) covering all depth-8, Q = 3^9, and D = 14..17
+certificates in Clauses (a)-(d).
 
 ***
 
@@ -117,15 +121,17 @@ $A = 41163051/10^7$, and $\mu = 1 + A$:
 - **(a) All-alphabet subcubic & subquadratic spread bounds.** Uniformly over
   all valuation alphabets, arbitrary runs, and arbitrary $\gcd(n, K)$:
   1. $F_{78.9}(Y) \ll Y^{0.781801}$ and
-     $N_{78.9}(H) \ll_\varepsilon H^{2.9999324434851 + \varepsilon} = o(H^3)$
-     (segregated `L13505(b)` companion: $R = 67$, $F_{67} \ll Y^{0.774047}$).
+     $N_{78.9}(H) \ll_\varepsilon H^{2.9999324434851 + \varepsilon}$
+     (choosing $\varepsilon < 0.0000675565149$ gives $o(H^3)$; segregated
+     `L13505(b)` companion: $R = 67$, $F_{67} \ll Y^{0.774047}$).
   2. $F_{8.87}(Y) \ll Y^{0.586321}$ and
-     $N_{8.87}(H) \ll_\varepsilon H^{1.9997971225371 + \varepsilon} = o(H^2)$
-     (segregated `L13505(b)` companion: $R = 8.5$, $F_{8.5} \ll Y^{0.580044}$).
+     $N_{8.87}(H) \ll_\varepsilon H^{1.9997971225371 + \varepsilon}$
+     (choosing $\varepsilon < 0.0002028774629$ gives $o(H^2)$; segregated
+     `L13505(b)` companion: $R = 8.5$, $F_{8.5} \ll Y^{0.580044}$).
 - **(b) Binary spread-256 dual-wall crossing.** Uniformly in odd reduced $q$,
   $F_{q, 256}^{\mathrm{bin}}(Y) \ll q Y^{0.446498}$ and
-  $S_{256}(k, k) \ll 3^{0.446498 k}$, crossing both `0.446889479201...` and
-  `0.483190385843...` (`12/25`).
+  $S_{256}(k, k) \ll 3^{0.446498 k}$, crossing `0.446889479201...`,
+  `0.483190385843...`, and `12/25 = 0.48`.
 - **(c) Unrestricted binary cycles below $H^{1.90}$.** With
   $s = 920849/2000000 = 0.4604245$: $F_q^{\mathrm{bin}}(Y) \ll q Y^s$,
   $\sum_{K \le H} N_{K, Q}^{\mathrm{bin}} \ll_\varepsilon Q^2 H^{1.89524771751495 + \varepsilon}$
@@ -168,8 +174,8 @@ The complete proof is on [the proof page](_proof.md).
 - **Ineffective implied constants.** Because Corvaja–Zannier (2005) is
   ineffective, the implied constants in Clauses (a)–(e) are ineffective.
 - **Unrestricted wall crossings remain open.** Crossing `0.44688947...`
-  without a spread cap, crossing `0.48319038...` (`12/25`) without a spread
-  cap, and unrestricted cap-3 subcubic counting remain open, with exact
+  without a spread cap, crossing `0.48319038...` or `12/25 = 0.48` without a
+  spread cap, and unrestricted cap-3 subcubic counting remain open, with exact
   structural reasons isolated in Clause (f).
 
 ## Standing

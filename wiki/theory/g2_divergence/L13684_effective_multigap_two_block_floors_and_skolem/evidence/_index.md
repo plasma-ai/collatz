@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:10:00Z
-updated: 2026-12-08T05:10:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/evidence
 
 [[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_index|..]]
 
-[[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/evidence/main.py|main.py]]: ...
+[[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/evidence/main.py|main.py]]: Executable verification suite for `L13684`.
 
 ***
 

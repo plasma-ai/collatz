@@ -14,16 +14,23 @@ id: L13622
 statement: |
   Let T(x) = x/2 for even x and T(x) = (3x + 1)/2 for odd x on Z_(>=1),
   and put alpha = log_2 3, p_0 = 1/alpha = log_3 2, a_t = v_2(x_t + 1),
-  and B_t = 3 a_t - 2 t. A chain c_0 < c_1 < ... < c_k (k >= 1) consists
-  of successive present-dominated (pd) anchors on an orbit, with exits
-  e_i = c_i + d_i, stretches G_i = c_(i+1) - e_i, clearances
-  Q_i = 3 d_(i+1) - 2 G_i, and least clearance q = min_(i < k) Q_i. Let
-  C_r(u) be the set of odd x beginning a chain of r hops with q >= u,
-  and p_v = P(max_(t >= 1)(3 a_t - 2 t) >= v) for i.i.d. fair parity
-  bits after an even bit at t = 0.
+  and B_t = 3 a_t - 2 t. A present-dominated (pd) anchor is a maximal-odd-run
+  start c (a_c >= 1, with c = 0 or a_(c-1) = 0) satisfying
+  B_c = max_(s >= c) B_s, with depth d = a_c and even exit e = c + d. A chain
+  c_0 < c_1 < ... < c_k (k >= 1) consists of successive pd anchors on an orbit
+  (from an odd start x = x_0, c_0 = 0 has B_0 = max_(s >= 0) B_s, and each
+  c_(i+1) is the first maximizer of B_s over s > e_i with B_(c_(i+1)) > B_(e_i)),
+  with depths d_i = a_(c_i), exits e_i = c_i + d_i, stretches
+  G_i = c_(i+1) - e_i, clearances Q_i = 3 d_(i+1) - 2 G_i, and least
+  clearance q = min_(i < k) Q_i. Let C_r(u) be the set of odd x beginning a
+  chain of r hops with q >= u, with r-th anchor depth d_r(x) = a_(c_r), and
+  p_v = P(max_(t >= 1)(3 a_t - 2 t) >= v) for i.i.d. fair parity bits after an
+  even bit at t = 0; put pi_d(u) = (p_u - p_(5d+1))/(1 - p_(5d+1)) and
+  B_(k,u)(Y) = sum_(1 <= x <= Y, x in C_(k-1)(u)) (x + 1)^(-101/100) *
+  (1_(C_k(u))(x) - pi_(d_(k-1)(x))(u)) for k >= 2.
   (a) CERTIFIED MOD-81 INVERSE-TREE LYAPUNOV BOUND: let W_t(z) =
-  sum_gamma 3^(o(gamma)) sum 3^(o(gamma)) over all inverse T-paths gamma
-  of length t ending at z >= 1. An explicit 81-entry integer Lyapunov
+  sum_gamma 3^(o(gamma)) over all inverse T-paths gamma of length t ending at
+  z >= 1. An explicit 81-entry integer Lyapunov
   vector f_81 in [1, 3000]^81 certifies W_t(z) <= 3000 (3001/1000)^t for
   all z >= 1 and t >= 0. Consequently, for all X >= 1, real u >= 0, and
   integers t >= 0,
@@ -38,7 +45,12 @@ statement: |
   k log_2(1 + q) > 1.01 log_2(x + 1);
   (ii) uniformly for all integers u >= 64, r >= 1, and all X >= 2,
   |#{x <= X : x in C_r(u)} - X f_r(u)| <= K X^(9769/10000) <= K X^(43/44),
-  where f_r(u) is the fair-letter density of C_r(u).
+  where f_r(u) is the fair-letter density of C_r(u); more generally, for any
+  weight W(x) in [0, 1] determined by the parity word through exit e_r,
+  |sum_(x <= X, x in C_r(u)) W(x) - X E[1_(C_r(u)) W]| <= K X^(9769/10000),
+  and in particular for W(x) = pi_(d_r(x))(u) (whose fair-letter mean on
+  C_r(u) is f_(r+1)(u)),
+  |sum_(x <= X, x in C_r(u)) pi_(d_r(x))(u) - X f_(r+1)(u)| <= K X^(9769/10000).
   (c) FINITE-SEGMENT OCCUPATION AND SINGLE-ORBIT DRIFT BOUND: on every
   repeat-free segment x_(t_0), ..., x_(t_1 - 1) of any T-orbit,
   A(U) = #{t in [t_0, t_1) : x_t <= U} satisfies
@@ -54,15 +66,15 @@ statement: |
   3 hops at u = 13; exact integer replay confirms the (p = 3, r = 2,
   a = 535) least-start witness has N = 2672, 2663-bit least bank, and
   exact next exit clearance 12 attained 3 steps after the deep exit
-  (verified to 1 in 8044 steps); and certified literal signed sums at
-  Y = 2^17, u = 7 give 10^9 B_(2,7) = 20287158.93... > 0 and
-  10^9 B_(3,7) = -6917603.25... < 0.
+  (verified to 1 in 8044 steps); and certified literal signed sums B_(k,u)(Y)
+  at Y = 2^17, u = 7 give 10^9 B_(2,7)(2^17) = 20287158.93... > 0 and
+  10^9 B_(3,7)(2^17) = -6917603.25... < 0.
   [map: shortcut T]
 status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T10:43:42Z
-updated: 2026-12-07T10:43:42Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13622_lyapunov_clearance_density_and_drift
@@ -93,8 +105,11 @@ bound, and audits all un-rerun finite computations.**
 ## Statement
 
 With the chain and clearance notation of the frontmatter (`a_t = v_2(x_t + 1)`,
-`B_t = 3 a_t - 2 t`, `Q_i = 3 d_(i+1) - 2 G_i`, `q = min Q_i`,
-`C_r(u)`, and fair-letter exit law `p_v`):
+`B_t = 3 a_t - 2 t`, pd anchors `c_0 < ... < c_k` with depths `d_i = a_(c_i)`,
+exits `e_i = c_i + d_i`, `Q_i = 3 d_(i+1) - 2 G_i`, `q = min Q_i`, `C_r(u)`,
+fair-letter exit law `p_v`, conditional exit weight
+`pi_d(u) = (p_u - p_(5d+1))/(1 - p_(5d+1))`, and signed discrepancy
+`B_(k,u)(Y) = sum_(1 <= x <= Y, x in C_(k-1)(u)) (x + 1)^(-101/100) (1_(C_k(u))(x) - pi_(d_(k-1)(x))(u))`):
 
 - **(a) Certified mod-81 inverse-tree Lyapunov bound.** Summing
   `3^(o(gamma))` over all length-`t` inverse `T`-paths ending at `z >= 1`
@@ -110,7 +125,11 @@ With the chain and clearance notation of the frontmatter (`a_t = v_2(x_t + 1)`,
      (sharpening `95/96`);
   2. uniformly in `u >= 64`, `r >= 1`, and `X >= 2`,
      `|#{x <= X : x in C_r(u)} - X f_r(u)| <= K X^(9769/10000) <= K X^(43/44)`
-     (sharpening `96/97`).
+     (sharpening `96/97`); more generally, for any `[0, 1]`-valued weight `W`
+     determined by the parity prefix through exit `e_r`,
+     `|sum_(x <= X, x in C_r(u)) W(x) - X E[1_(C_r(u)) W]| <= K X^(9769/10000)`,
+     and in particular
+     `|sum_(x <= X, x in C_r(u)) pi_(d_r(x))(u) - X f_(r+1)(u)| <= K X^(9769/10000)`.
 - **(c) Finite-segment occupation and explicit single-orbit drift.** On
   every repeat-free segment `x_(t_0), ..., x_(t_1 - 1)` of any
   `T`-orbit, `A(U) <= 12 U^(H_2(p_0)) <= 12 U^(19/20)` for all `U >= 1`

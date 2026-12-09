@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13632_dual_spectral_occupation_exponent_9219/_proof
@@ -147,29 +147,37 @@ $\mathcal{Y}_3$, $\mathcal{K}$ into
 [[theory/spine_potential/L13533_joint_projection_half_floor/_index|L13533]]
 Clause (c) augmented by
 [[theory/spine_potential/L13609_base3_dual_submultiplicative_moments/_index|L13609]]
-Clause (e). For every $k \in \mathcal{K}_{\mathrm{fin}}$ and
-$p \in [0, 1]$, the dual profile function $S_k^{\mathrm{dual}}(p)$
-satisfies
+Clause (e). For each $k \in \mathcal{K}_{\mathrm{fin}}$, let
+$\mathcal{Y}_3(k) := \{y : \exists d,\; (k, y, d) \in \mathcal{Y}_3\}$
+(empty for $k \ge 5$). For every $k \in \mathcal{K}_{\mathrm{fin}}$ and
+$p \in [0, 1]$, taking the minimum over the entropy branch and all
+available Base-2 and Base-3 tilt branches gives
 
 $$
 S_k^{\mathrm{dual}}(p) \le \min\!\Bigl(
-\frac{k + 1}{2 k} H_2(p),\;
-\min_{z \in \mathcal{Z}_2} \bigl[\overline{F}_2(k, z) - p \log_2 z\bigr],\;
-\min_{(k, y) \in \mathcal{Y}_3} \bigl[p \overline{F}_3(k, y) - \log_2 y\bigr]
+\Bigl\{\frac{k + 1}{2 k} H_2(p)\Bigr\}
+\cup \bigl\{\overline{F}_2(k, z) - p \log_2 z : z \in \mathcal{Z}_2\bigr\}
+\cup \bigl\{p \overline{F}_3(k, y) - \log_2 y : y \in \mathcal{Y}_3(k)\bigr\}
 \Bigr).
 $$
 
 By Corollary 5.2 of `L13533` (and `L13609` clause (e)),
+$R_L^{\mathrm{dual}}(p_0) = \sup_{0 \le \ell \le 1/g_L} [\Psi_\ell^{\mathrm{dual}}(p_0) - \ell g_L]$
+(since $0 \le \psi_\ell^{\mathrm{dual}}(p) \le H_2(p) \le 1$, prices
+$\ell > 1/g_L$ give at most $0$ and may be left out). Because every
+profile $\pi = \{(m_i, p_i)\}$ of mean $\sum m_i p_i \ge p_0$ and every
+$\mu \ge 0$ satisfy
+$\sum m_i \psi_\ell^{\mathrm{dual}}(p_i) \le \sup_{p \in [0, 1]} [\psi_\ell^{\mathrm{dual}}(p) + \mu p] - \mu p_0$,
+weak duality yields
 
 $$
-R_L^{\mathrm{dual}}(p_0) = \inf_{\substack{\ell \ge 0 \\ \mu \ge 0}}
+R_L^{\mathrm{dual}}(p_0) \le \sup_{0 \le \ell \le 1/g_L} \inf_{\mu \ge 0}
 \left(\sup_{p \in [0, 1]} \bigl[\psi_\ell^{\mathrm{dual}}(p) + \mu p\bigr] - \mu p_0 - \ell g_L\right),
 $$
 
 where $\psi_\ell^{\mathrm{dual}}(p) = \min_{k \in \mathcal{K}} \bigl[(1 - \omega(p)) H_2(p) + \omega(p) S_k^{\mathrm{dual}}(p) + \ell c(p)\omega(p)(1 - 1/k)\bigr]$,
-$c(p) = \max(1, \alpha p)$, and $\omega(p) = \min(1, 2\alpha p)$. Because
-$p = 0$ has $H_2(0) = 0$ and $\psi_\ell^{\mathrm{dual}}(p) \le H_2(p) \le 1$,
-restricting $\ell$ to $[0, 1/g_L] \subset [0, 6/5]$ is exact.
+$c(p) = \max(1, \alpha p)$, and $\omega(p) = \min(1, 2\alpha p)$, with
+$[0, 1/g_L] \subset [0, 6/5]$.
 
 ### Proposition 2.1 (Certified dual rate at $L = 44/25$)
 

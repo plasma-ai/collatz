@@ -4,14 +4,14 @@
 Verifies:
   1. Clause (a): exact +-1 determinant of L1151 3-adic unitriangular frames
      (r = 2..12), synthetic primitive 3^(N_j) height floor, C_0(2) = 208, and
-     r = 2 L13653 vs L13637 comparison.
+     r = 2 L13653 vs L13637 derived crossing-threshold crossover.
   2. Clause (b): worked B_0 = 20 growing-R(n) feasibility, L1153 §2 (O)
      supermartingale ratio 0.3970 < 1/2, and quantitative fixed-R excess.
-  3. Clause (c): bounded-gap stopping-time slope alpha / ln 2 = 2.286617...
-     (> 18.2x below Lagarias-Weiss) and concrete stopping orbit sigma(3) = 4.
-  4. Clause (d): mod-p affine commutators (+ and -), Matthews Euler product
-     0.6975013584... vs empirical prime density, and 3x - 1 non-1 capture
-     0.6756... > 0.50 at X = 10000.
+  3. Clause (c): bounded-gap first-descent stopping-time slope
+     alpha / ln 2 = 2.286617... and concrete stopping orbit sigma(3) = 4.
+  4. Clause (d): mod-p affine commutators (+ and -), rank-2 Artin Euler
+     product 0.6975013584... vs empirical prime density, and verified 3x - 1
+     finite cycle census (6756/10000 at X = 10000).
 """
 
 from __future__ import annotations
@@ -146,10 +146,36 @@ def main(argv: list[str] | None = None) -> int:
     c0_tight = all(
         (4**r) * (r + 1) ** 2 < (4 ** (r + 1)) * (r**2) for r in range(2, 11)
     )
-    ll_sub_r2 = log2_log2_b(2, 3, t_p_2)
+    # Compare derived r = 2 crossing thresholds log_2 log_2 n_0^Sub vs log_2 log_2 n_0^abc
+    u_modest = (1.0 * LN2 + LN3) / 1.0
+    t_modest = math.ceil(u_modest)
+    n_abc_modest = max(0, math.ceil(2.0 * u_modest) - 2)
+    ll_sub_modest = log2_log2_b(2, 3, t_modest)
+    ll_abc_modest = 12 * n_abc_modest + 90
+
+    u_worked = (b_worked * LN2 + LN3) / eta_worked
+    t_worked = math.ceil(u_worked)
+    n_abc_worked = max(0, math.ceil(2.0 * u_worked) - 2)
+    ll_sub_worked = log2_log2_b(2, 3, t_worked)
+    ll_abc_worked = 12 * n_abc_worked + 90
+
+    # Crossover at u = 20 (L13637 wins) vs u = 21 (L13653 wins)
+    ll_sub_u20 = log2_log2_b(2, 3, 20)
+    ll_abc_u20 = 12 * (2 * 20 - 2) + 90
+    ll_sub_u21 = log2_log2_b(2, 3, 21)
+    ll_abc_u21 = 12 * (2 * 21 - 2) + 90
     chk.check(
-        'Clause (a) C_0(2) = 208, tightened 4^r(r + 1)^2 bound, and r = 2 L13653 << L13637',
-        c0_r2 == 208 and c0_tight and ll_sub_r2 < 1000.0,
+        'Clause (a) C_0(2) = 208 and r = 2 derived threshold crossover (L13637 wins u <= 20, L13653 wins u > 20)',
+        c0_r2 == 208
+        and c0_tight
+        and ll_abc_modest == 114
+        and 528.0 < ll_sub_modest < 529.0
+        and ll_abc_modest < ll_sub_modest
+        and ll_abc_u20 < ll_sub_u20
+        and ll_sub_u21 < ll_abc_u21
+        and 621.8 < ll_sub_worked < 621.9
+        and ll_abc_worked == 518106
+        and ll_sub_worked < ll_abc_worked,
     )
 
     grow_ok = True
@@ -173,9 +199,8 @@ def main(argv: list[str] | None = None) -> int:
         grow_ok and 0.396 < sm_ratio < 0.398 and quant_ok,
     )
 
-    # 3. Clause (c): Bounded-gap stopping-time slope & concrete witness
+    # 3. Clause (c): Bounded-gap first-descent stopping-time slope & concrete witness
     slope_ln = ALPHA / LN2
-    lw_ratio = 41.6776 / slope_ln
     x_cur = 3
     steps = 0
     while True:
@@ -184,8 +209,8 @@ def main(argv: list[str] | None = None) -> int:
         if x_cur < 3:
             break
     chk.check(
-        'Clause (c) linear stopping slope 2.286617... (> 18.2x < LW) & sigma(3) = 4',
-        steps == 4 and 2.286617 < slope_ln < 2.286618 and lw_ratio > 18.2,
+        'Clause (c) linear first-descent stopping slope alpha / ln 2 = 2.286617... & sigma(3) = 4',
+        steps == 4 and 2.286617 < slope_ln < 2.286618,
     )
 
     # 4. Clause (d): Mod-p affine commutators (+ and -)
@@ -211,7 +236,7 @@ def main(argv: list[str] | None = None) -> int:
         comm_ok,
     )
 
-    # 5. Clause (d): Matthews density 0.6975013584... & 3x - 1 non-1 capture witness
+    # 5. Clause (d): Rank-2 Artin density 0.6975013584... & verified 3x - 1 finite census
     n_sieve = 50_000 if quick else 300_000
     spf = list(range(n_sieve + 1))
     for i in range(2, math.isqrt(n_sieve) + 1):
@@ -244,6 +269,7 @@ def main(argv: list[str] | None = None) -> int:
 
     x_cap = 2_000 if quick else 10_000
     non_one = 0
+    all_closed = True
     for n_val in range(1, x_cap + 1):
         cur = n_val
         seen: set[int] = set()
@@ -251,13 +277,17 @@ def main(argv: list[str] | None = None) -> int:
             seen.add(cur)
             cur = cur // 2 if (cur % 2 == 0) else (3 * cur - 1)
         if cur != 1:
+            if cur not in seen:
+                all_closed = False
             non_one += 1
-    frac_non_one = non_one / x_cap
+    census_ok = all_closed and (
+        (non_one == 6756) if x_cap == 10_000 else (non_one > x_cap // 2)
+    )
     chk.check(
-        f'Clause (d) Matthews density 0.6975013584... (sieve {n_sieve}) & 3x - 1 capture > 0.50 (X = {x_cap})',
+        f'Clause (d) rank-2 Artin density 0.6975013584... (sieve {n_sieve}) & verified 3x - 1 non-1 cycle census ({non_one}/{x_cap})',
         0.697501358 < delta_aff < 0.697501359
         and abs(emp - delta_aff) < 0.008
-        and frac_non_one > 0.50,
+        and census_ok,
     )
 
     elapsed = time.time() - t0

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T10:43:42Z
-updated: 2026-12-07T11:08:10Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_proof
@@ -149,9 +149,31 @@ $$s_1 = (1 - \lambda) c_1 = 0.02370814, \qquad s_2 = 1 - c_1 - c_2 = 0.0238, \qq
   $O(2^{-\min(s_1, s_2) B} + 2^{(\lambda c_1 - \frac{2}{3} c_2) B}) = O(X^{-s_1 \theta})$;
   and the integer disagreement is
   $O(2^B + X B \cdot 2^{-\min(s_1, s_2, s_3) B})$. Because
-  $1 - s_1 \theta = 1 - 0.02370814 \times 0.9769 = 0.9768395\dots < 0.9769 = \theta$,
+  $1 - s_1 \theta = 1 - 0.02370814 \times 0.9769 = 0.976839518034 < 0.9769 = \theta$,
   the $\log X$ factor is strictly absorbed, proving the uniform bound
   $K X^{9769/10000} \le K X^{43/44}$.
+
+  More generally, let $W(x) \in [0, 1]$ be any weight determined by the
+  parity prefix through exit $e_r$. Outside the same three error events,
+  the finite rule recovers every first maximizing time $c_0, \dots, c_r$,
+  including the last anchor $c_r$, its depth $d_r$, and its exit
+  $e_r < c_1 B < B$, so $W(x)$ is determined exactly by $x \bmod 2^B$ on
+  acceptance. Returning $W(x)$ when the rule accepts and $0$ otherwise
+  defines a $2^B$-periodic observable in $[0, 1]$, whose trailing-block
+  counting error is at most $2^B$ and whose fair-letter and integer
+  disagreements with $\mathbf{1}_{C_r(u)}(x) W(x)$ are bounded by the exact
+  same three error events, giving
+  $\bigl|\sum_{x \le X,\, x \in C_r(u)} W(x) - X\,\mathbb{E}[\mathbf{1}_{C_r(u)} W]\bigr| \le K X^{9769/10000}$.
+  For $W(x) = \pi_{d_r(x)}(u) = (p_u - p_{5 d_r(x) + 1})/(1 - p_{5 d_r(x) + 1})$
+  (noting $3 d_r \ge Q_{r-1} + 2 G_{r-1} \ge u + 2$ forces $5 d_r + 1 > u$,
+  so $\pi_{d_r}(u) \in [0, 1]$), conditioning a genuine fair-letter chain
+  on its prefix through the even exit $e_r$ and the pd event
+  $\{\max_{t \ge 1}(3 a_{e_r + t} - 2t) \le 5 d_r\}$ yields
+  $\mathbb{P}(x \in C_{r+1}(u) \mid \text{prefix through } e_r,\, x \in C_r(u)) = \pi_{d_r}(u)$,
+  hence $\mathbb{E}[\mathbf{1}_{C_r(u)} \pi_{d_r}(u)] = f_{r+1}(u)$.
+  Applying the weighted bound gives
+  $\bigl|\sum_{x \le X,\, x \in C_r(u)} \pi_{d_r(x)}(u) - X f_{r+1}(u)\bigr| \le K X^{9769/10000}$
+  uniformly in $u \ge 64$, $r \ge 1$, and $X \ge 2$.
 
 ---
 

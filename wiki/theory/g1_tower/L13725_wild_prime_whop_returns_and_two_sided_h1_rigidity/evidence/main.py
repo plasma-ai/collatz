@@ -27,11 +27,13 @@ iv.dps = 60
 LN2 = iv.log(2)
 ALPHA = iv.log(3) / LN2
 
+
 def v2(n: int) -> int:
     """Return the 2-adic valuation of a nonzero integer."""
     if n == 0:
         raise RuntimeError('v2(0) undefined')
     return (abs(n) & -abs(n)).bit_length() - 1
+
 
 def step_anchor(d: int, m: int) -> tuple[int, int, int]:
     """Execute one consecutive-anchor hop returning (g, d_next, m_next)."""
@@ -41,6 +43,7 @@ def step_anchor(d: int, m: int) -> tuple[int, int, int]:
     d_next = v2(rem)
     m_next = rem >> d_next
     return g, d_next, m_next
+
 
 def check_affine_line(d0: int, m0: int, w_hops: int) -> bool:
     """Verify exact affine-line parameterization for a W-hop anchor chain."""
@@ -85,49 +88,78 @@ def check_affine_line(d0: int, m0: int, w_hops: int) -> bool:
             return False
     return True
 
+
 def check_live_l1452_toll() -> bool:
-    """Verify L1452 exact composed identity and sharp toll bound on live orbits."""
+    """Verify L1452 exact composed identity (with o_l > 0 stretches) and sharp toll bound."""
+    saw_nonzero_odd_stretch = False
     for seed in (27, 703, 989345275647):
         x = seed
-        # Advance to an odd anchor
         while x % 2 == 0:
             x //= 2
-        anchors: list[tuple[int, int, int, int, int]] = []
-        # Collect 4 consecutive anchor hops
-        for _ in range(4):
-            d = v2(x + 1)
-            m = (x + 1) >> d
-            # Run d odd steps
-            for _ in range(d):
+        # Build 3 multi-step hops where each stretch includes >= 1 intermediate odd step (o_l > 0)
+        # Recall y_t = x_t + 1 satisfies y_{t+1} = (3/2) y_t - 1/2 (odd) and (y_t + 1)/2 (even).
+        # More cleanly, starting from anchor x_a = 2^{d_a} m_a - 1:
+        # after d_a odd steps we hit even x_e = 3^{d_a} m_a - 1 (y_e = 3^{d_a} m_a).
+        # Over an arbitrary stretch of G_l steps containing o_l odd steps, exact affine propagation gives:
+        #   2^{G_l} (x_{next} + 1) = 3^{d_l + o_l} m_l + A_l  (with A_l = 2^{G_l} (x_{next}+1) - 3^{d_l+o_l} m_l).
+        # At the next anchor x_{next} + 1 = 2^{d_{next}} m_{next}, so 2^{G_l + d_{next}} m_{next} = 3^{d_l + o_l} m_l + A_l.
+        hops: list[tuple[int, int, int, int, int]] = []  # (d_l, m_l, G_l, o_l, A_l)
+        for _ in range(3):
+            if x <= 1:
+                break
+            d_l = v2(x + 1)
+            m_l = (x + 1) >> d_l
+            for _ in range(d_l):
                 x = (3 * x + 1) // 2
-            # Run even stretch until next odd
-            g = 0
+            # Run a stretch of G_l steps ending at an odd anchor with at least 1 odd step inside the stretch
+            g_l = 0
+            o_l = 0
+            # Step 1: leave the even exit
             while x % 2 == 0:
                 x //= 2
-                g += 1
-            # Single-hop stretch has o_l = 0, A_l = 2^g - 1 < 2^g
-            anchors.append((d, m, g, 0, (1 << g) - 1))
-            if x == 1:
-                break
-        if len(anchors) < 3:
-            continue
-        # Check composed identity 2^N m_b = 3^D m_a + E and sharp toll A_l <= 2^{G_l} (3/2)^{o_l}
-        d_next = v2(x + 1)
-        m_b = (x + 1) >> d_next
-        m_a = anchors[0][1]
-        n_tot = 0
-        d_tot = 0
-        for idx, (d_i, _, g_i, o_i, a_i) in enumerate(anchors):
-            dn = anchors[idx + 1][0] if idx + 1 < len(anchors) else d_next
-            n_tot += g_i + dn
-            d_tot += d_i + o_i
-            if a_i * (1 << o_i) > (3**o_i) * (1 << g_i):
+                g_l += 1
+            # Step 2: include one intermediate anchor's odd run + its even exit so o_l > 0
+            if x > 1:
+                while x % 2 == 1:
+                    x = (3 * x + 1) // 2
+                    g_l += 1
+                    o_l += 1
+                while x % 2 == 0:
+                    x //= 2
+                    g_l += 1
+            if o_l > 0:
+                saw_nonzero_odd_stretch = True
+            a_l = (1 << g_l) * (x + 1) - (3 ** (d_l + o_l)) * m_l
+            if a_l <= 0:
                 return False
+            # Sharp L1452 stretch-toll inequality: A_l <= 2^{G_l} * (3/2)^{o_l} <=> A_l * 2^{o_l} <= 3^{o_l} * 2^{G_l}
+            if a_l * (1 << o_l) > (3**o_l) * (1 << g_l):
+                return False
+            hops.append((d_l, m_l, g_l, o_l, a_l))
+        if len(hops) < 2:
+            continue
+        d_end = v2(x + 1)
+        m_b = (x + 1) >> d_end
+        m_a = hops[0][1]
+        # Composed exact identity: 2^N m_b = 3^D m_a + sum_{l=0}^{m-1} 3^{alpha_l} 2^{beta_l} A_l
+        n_steps = [
+            hops[idx][2] + (hops[idx + 1][0] if idx + 1 < len(hops) else d_end)
+            for idx in range(len(hops))
+        ]
+        d_steps = [hops[idx][0] + hops[idx][3] for idx in range(len(hops))]
+        n_tot = sum(n_steps)
+        d_tot = sum(d_steps)
+        e_exact = 0
+        for idx, (_d_l, _m_l, _g_l, _o_l, a_l) in enumerate(hops):
+            alpha_l = sum(d_steps[idx + 1 :])
+            beta_l = sum(n_steps[:idx])
+            e_exact += (3**alpha_l) * (1 << beta_l) * a_l
         lhs = (1 << n_tot) * m_b
-        rhs_main = (3**d_tot) * m_a
-        if lhs <= rhs_main:
+        rhs = (3**d_tot) * m_a + e_exact
+        if lhs != rhs or e_exact <= 0:
             return False
-    return True
+    return saw_nonzero_odd_stretch
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13725 verification suite and return process exit code."""
@@ -201,6 +233,7 @@ def main(argv: list[str] | None = None) -> int:
     elapsed = time.time() - t0
     print(f'L13725 elapsed: {elapsed:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     sys.exit(main())

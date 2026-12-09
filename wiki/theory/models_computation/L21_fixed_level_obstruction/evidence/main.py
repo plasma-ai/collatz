@@ -107,7 +107,8 @@ def first_dip_classes(jmax):
             res2 = None
             for r in (residue, residue + 2 ** j):
                 value = 3 ** a * r + rho
-                assert value % (2 ** j) == 0
+                if value % (2 ** j) != 0:
+                    raise AssertionError(f'non-divisible affine value at j={j}, r={r}')
                 if (value // 2 ** j) % 2 == bit:
                     res2 = r
                     break
@@ -123,7 +124,8 @@ def orbit_value(n, j):
     """Exact T^j(n) via the affine identity, with divisibility check."""
     _, a, rho = prefix_affine(n, j)
     value = 3 ** a * n + rho
-    assert value % 2 ** j == 0
+    if value % 2 ** j != 0:
+        raise AssertionError(f'non-divisible affine value at n={n}, j={j}')
     return value // 2 ** j
 
 

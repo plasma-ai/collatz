@@ -3,17 +3,17 @@ name: theory/g2_divergence/L13587_multiblock_subspace_separation
 desc: |
   Multi-block (K + 1)-variable Subspace Separation Lemma for {2, 3}-scaled
   sums d = sum_(m=1)^k c_m d_m (1 <= k <= K) with zero minimum separation
-  between blocks, conditional on Corvaja-Zannier (2005) at S = {inf, 2, 3}.
-  Non-effective.
+  between blocks, conditional on Schlickewei's finite-place Subspace Theorem
+  (as stated by Corvaja-Zannier 2005) at S = {inf, 2, 3}. Non-effective.
 tags: []
 sources: []
 id: L13587
 statement: |
   Fix an integer K >= 1 and positive reals C > 0, eps > 0. Write
   ||x|| = min_(n in Z) |x - n| for distance to the nearest integer and
-  |z|_p = p^(-v_p(z)) for p in {2, 3}. Assume the published finite-place
-  rational Subspace Theorem of Corvaja and Zannier (2005) in dimension at
-  most K + 1 at S = {inf, 2, 3}. Then there exists a threshold
+  |z|_p = p^(-v_p(z)) for p in {2, 3}. Assume Schlickewei's finite-place
+  version of Schmidt's Subspace Theorem, as stated by Corvaja and Zannier
+  (2005), in dimension at most K + 1 at S = {inf, 2, 3}. Then there exists a threshold
   B_0 = B_0(K, C, eps) (not effective) such that for every real B >= B_0 the
   following holds.
   Let Q = 2^(e_2) > 1 and P_3 = 3^(e_3) > 1 (e_2, e_3 >= 1 integers) satisfy
@@ -32,7 +32,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T09:02:00Z
-updated: 2026-12-07T09:24:43Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13587_multiblock_subspace_separation
@@ -61,9 +61,9 @@ Fix an integer $K\ge1$ and positive reals $C>0$, $\varepsilon>0$. Write
 $\|x\|:=\min_{n\in\mathbb Z}|x-n|$ for the distance to the nearest
 integer and $|z|_p:=p^{-v_p(z)}$ for $p\in\{2,3\}$.
 
-**Claim.** Assuming the published finite-place rational Subspace Theorem
-of
-[[../library/corvaja_zannier_2005_continued_fractions_power_sums/subspace_theorem|Corvaja and Zannier (2005)]]
+**Claim.** Assuming Schlickewei's finite-place version of Schmidt's
+Subspace Theorem, as stated by
+[[../library/corvaja_zannier_2005_continued_fractions_power_sums/subspace_theorem|Corvaja and Zannier (2005)]],
 in dimension at most $K+1$ at $S=\{\infty,2,3\}$, there exists
 $B_0=B_0(K,C,\varepsilon)$ (not effective) such that for every real
 $B\ge B_0$ the following holds.
@@ -141,8 +141,8 @@ filed in the corpus, and no Lean proof covers this claim. An independent
 second reader audited the induction and subspace elimination line by
 line on 2026-12-07 (`refutation-failed`).
 
-**Dependency roles.** Imports the published finite-place rational
-Subspace Theorem of
+**Dependency roles.** Imports Schlickewei's finite-place version of
+Schmidt's Subspace Theorem, as stated by
 [[../library/corvaja_zannier_2005_continued_fractions_power_sums/subspace_theorem|Corvaja and Zannier (2005)]]
 (printed p. 741; library status: claims checked, proof not verified) in
 dimension at most $K+1$ at $S=\{\infty,2,3\}$. No corpus claim cards

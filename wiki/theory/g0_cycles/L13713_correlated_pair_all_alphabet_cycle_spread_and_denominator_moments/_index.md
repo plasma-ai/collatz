@@ -50,23 +50,26 @@ statement: |
   (d1) Zero-import CF cylinder: all 9,797,952 partial quotients of log_2 3 up
   to denominator bit length 16,777,276 have maximum partial quotient
   11,043,979, forcing z < 2^23 u^2 for all 2 <= u <= 2^16777216.
-  (d2) Relative to L13505(b) (zero decoupling, zero external literature):
-  every primitive positive rational Collatz cycle at EVERY odd period K >= 2
-  with S <= 268179 / 100000 = 2.68179 satisfies q > K^(1 / 65536); in
-  particular, every nontrivial positive integer cycle at all K >= 2 satisfies
+  (d2) Relative to L13505(b) and L13714(c1) (zero decoupling, zero external
+  literature): every primitive positive rational Collatz cycle at EVERY odd
+  period K >= 2 with S <= 268179 / 100000 = 2.68179 satisfies q > K^(1 / 65536);
+  in particular, every nontrivial positive integer cycle at all K >= 2 satisfies
   S > 2.68179 (and S > 2.68170 already at the H_0 = 2^23 window with seed
   109/68).
-  (d3) Zero-import S = 2.70 benchmark: at S_0 = 2.70, an explicit twelfth-moment
-  seed d_6^fin >= 29381/10000 = 2.9381 (at H_0 = 2^24, allowance 2^1000 (1+H)^15)
-  suffices for all-period S > 2.70, whereas an explicit 8-unit trial law rules
-  out closing S = 2.70 from scalar marks alone on the 109/68 recurrence.
+  (d3) Conditional S = 2.70 benchmark (relative to L13505(b) and L13714(c1);
+  scalar barrier zero-import): at S_0 = 2.70, an explicit twelfth-moment seed
+  d_6^fin >= 29381/10000 = 2.9381 (at H_0 = 2^24, allowance 2^1000 (1+H)^15)
+  suffices for all-period S > 2.70 (and 29389/10000 at H_0 = 2^23), whereas a
+  zero-import explicit 8-unit trial law rules out closing S = 2.70 from scalar
+  marks alone on the 109/68 recurrence.
   [map: shortcut T and Syracuse S]
 status: proved
 tier: 0
 depends_on:
   - L13505
+  - L13714
 created: 2026-12-08T14:54:12Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments
@@ -74,17 +77,20 @@ updated: 2026-12-08T15:11:51Z
 [[theory/g0_cycles/_index|..]]
 
 [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_proof|_proof]]: Proof of L13713: elementary block Holder inequality for signed
-autocorrelations, correlated {0, 3, 4, 7} integer-projection spread bounds
-(2.8464 / 2.8419), Gaussian PSD arbitrary-kernel obstruction (> 0.806516),
-explicit 311/194 fourth-moment saddle-Weyl bound, Robert-Sargos Lemma 4 +
-Bourgain (2017) asymptotic d_2/d_3 bounds, and all-period 2.68179 bootstrap.
+autocorrelations, arbitrary-gcd first-count lower bound y_0, scalar
+restriction from Carbery-Li-Pang-Yung (2026) Thm 6.1, correlated {0, 3, 4, 7}
+integer-projection spread bounds (2.8464 / 2.8419), Gaussian PSD
+arbitrary-kernel obstruction (> 0.806516), explicit 311/194 fourth-moment
+saddle-Weyl bound, Robert-Sargos + Huxley-Vandehey + Bourgain asymptotic
+d_2/d_3 bounds, and all-period 2.68179 bootstrap.
 
-[[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/evidence/_index|evidence/]]: Exact integer, Fraction, and 150-dps mpmath.iv verification suite for L13713:
-exact rational moment fractions (3503/2159, 237804/118745, 311/194 and
-propagated d_3^fin..d_6^fin), Lemma 1.1 signed-autocorrelation block Holder
-checks, Wu-Wang / L13505(b) spread gates, 4-witness Gaussian arbitrary-kernel
-obstruction > 806516/10^6, Robert-Sargos 8-vertex affine box check, and
-all-period 2.68179 bootstrap and lag-separation checks.
+[[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/evidence/_index|evidence/]]: Exact integer, Fraction, 150-dps mpmath.iv, and Arb verification suite for
+L13713: Lemma 1 signed-autocorrelation block Holder test on {0, 3, 4, 7} at
+h = 6, independent y_0 Wu-Wang / L13505(b) spread gates, 4-witness Gaussian
+PSD obstruction > 806516/10^6, exact d_2..d_6 rational recurrences and
+8-vertex Robert-Sargos box, live Fourier/polynomial supporting-plane gains,
+lag separations, all-period 2.68179/2.68170/2.70 bootstraps, and 8-unit
+scalar barrier; plus --all-heavy replay of B=2048 transfer and 2^24 CF cylinder.
 
 ***
 
@@ -112,8 +118,8 @@ $P(t) = u^{-1}\sum_{j = 0}^{u - 1} e(t 2^{j/u})$:
   $S_0 = 2.83$, every even $h \ge 12$, every real Subspace order $r \ge 1$,
   and every arbitrarily correlated kernel on uncompressed digit vectors with a
   universal row-law mass guarantee, $c_{h, r} > 806516/10^6 > 25/31$ (and
-  above the Wu–Wang gate `0.8045...`), proving that integer-projection merging
-  on $\{0, 3, 4, 7\}$ in Clause (a) is structurally necessary.
+  above the Wu–Wang gate `0.8045...`), ruling out closing $S = 2.83$ via
+  uncompressed universal digit-vector kernels at even $h \ge 12$.
 - **(c) Explicit and asymptotic individual-denominator moments.**
   1. Zero-import explicit fourth-moment radius: for $H = \log_2 u \ge 2^{23}$,
      $3\int_{-u^{311/194}}^{u^{311/194}} |P(t)|^4\, dt \le 2^{1000}(1 + H)^{15}$
@@ -126,14 +132,15 @@ $P(t) = u^{-1}\sum_{j = 0}^{u - 1} e(t 2^{j/u})$:
   1. Zero-import CF cylinder: all `9,797,952` partial quotients of $\log_2 3$
      up to denominator bit length `16,777,276` have max partial quotient
      `11,043,979`, forcing $z < 2^{23} u^2$ for $2 \le u \le 2^{16,777,216}$.
-  2. Relative to `L13505(b)` (zero decoupling, zero external literature):
-     every primitive rational cycle at **every** $K \ge 2$ with $S \le 2.68179$
-     satisfies $q > K^{1/65536}$ (hence $S > 2.68179$ for all nontrivial
-     integer cycles; `2.68170` at $H_0 = 2^{23}$ with seed `109/68`).
-  3. Zero-import $S = 2.70$ benchmark: $d_6^{\mathrm{fin}} \ge 29381/10000$
-     at $H_0 = 2^{24}$ suffices for all-period $S > 2.70$, while an explicit
-     8-unit trial law blocks closing $S = 2.70$ from scalar marks alone on the
-     `109/68` recurrence.
+  2. Relative to `L13505(b)` and `L13714(c1)` (zero decoupling, zero external
+     literature): every primitive rational cycle at **every** $K \ge 2$ with
+     $S \le 2.68179$ satisfies $q > K^{1/65536}$ (hence $S > 2.68179$ for all
+     nontrivial integer cycles; `2.68170` at $H_0 = 2^{23}$ with seed `109/68`).
+  3. Conditional $S = 2.70$ benchmark (relative to `L13505(b)` and `L13714(c1)`,
+     with zero-import scalar barrier): $d_6^{\mathrm{fin}} \ge 29381/10000$ at
+     $H_0 = 2^{24}$ (`29389/10000` at $H_0 = 2^{23}$) suffices for all-period
+     $S > 2.70$, while a zero-import explicit 8-unit trial law blocks closing
+     $S = 2.70$ from scalar marks alone on the `109/68` recurrence.
 
 The complete proof is on [the proof page](_proof.md).
 
@@ -147,7 +154,8 @@ The complete proof is on [the proof page](_proof.md).
 - **Published peer-reviewed journal-only citations (no local `library/` card
   yet; verified directly from published journal articles):**
   - Carbery–Li–Pang–Yung (2026, *J. Geom. Anal.* 36, art. 48, Thm 6.1,
-    eq. (33); $d_6 = 3, d_{10} = 4$): Clause (a).
+    eq. (33); well-curved $\ell^2$ decoupling restricted to $\Gamma(x) = (x, \dots, x^{k-1}, 2^x)$,
+    yielding admissible radii $d_6 \ge 3, d_{10} \ge 4$): Clause (a).
   - Robert–Sargos (2003, *Acta Arith.* 106.1, 27–39, Thm 1 & Lemma 4,
     eqs. (1.9), (2.5), (2.7), (2.11), (2.12)): Clause (c2).
   - Bourgain (2017, *JAMS* 30, 205–224, Thms 4 & 6, eq. (3.19)): Clause (c2).
@@ -155,7 +163,11 @@ The complete proof is on [the proof page](_proof.md).
     Thm 1.1; published stationary-phase bound, distinct from Vandehey 2012):
     Clause (c2).
 - [[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505]]: used
-  strictly in the segregated Clauses (a2) (`2.8419`) and (d2) (`2.68179`).
+  strictly in Clauses (a2) (`2.8419`), (d2) (`2.68179`), and the conditional
+  `2.70` seed sufficiency in (d3).
+- [[theory/g0_cycles/L13714_full_window_all_alphabet_spread_and_binary_sixfold_eightfold_exclusions/_index|L13714]]:
+  zero-import Clause (c1) closes the finite-period spread window
+  $2 \le u \le 2^{16,777,216}$ for (d2) and (d3).
 
 ## What it does not give
 
@@ -165,8 +177,10 @@ The complete proof is on [the proof page](_proof.md).
 
 ## Standing
 
-Proved, tier 0: author-recorded by Plasma AI. Clauses (b), (c1), (d1), and
-(d3) are 100% zero-import; Clauses (a1) and (c2) use published peer-reviewed
-literature only (journal-only citations disclosed above); Clauses (a2) and
-(d2) are relative to `L13505(b)`. No tier-granting review record is filed
-under the verification contract, and no Lean declaration covers this claim.
+Proved, tier 0: author-recorded by Plasma AI. Clauses (b), (c1), (d1), and the
+8-unit scalar barrier in (d3) are 100% zero-import; Clauses (a1) and (c2) use
+published peer-reviewed literature only (journal-only citations disclosed above);
+Clause (a2) is relative to `L13505(b)`, and Clauses (d2) and the conditional
+`2.70` benchmark in (d3) are relative to `L13505(b)` and `L13714(c1)`. No
+tier-granting review record is filed under the verification contract, and no
+Lean declaration covers this claim.

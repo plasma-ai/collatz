@@ -123,9 +123,26 @@ def main(argv: list[str] | None = None) -> int:
         exp_req = max(l_run, pigeon)
         if not (q_w * g_star * w_span > q_blk**exp_req):
             clause_a_ok = False
+    # 3-block boundary check: 10001100 | 10001010 | 00011001 has q = 169 < 256, g_* = 1, W = 159
+    b3_blocks = ['10001100', '10001010', '00011001']
+    b3_rhos = [rho_word(b) for b in b3_blocks]
+    b3_g = math.gcd(b3_rhos[1] - b3_rhos[0], b3_rhos[2] - b3_rhos[0])
+    b3_w_span = (max(b3_rhos) - min(b3_rhos)) // b3_g
+    b3_tape = ''.join(b3_blocks)
+    b3_delta = (1 << 24) - (3**9)
+    b3_rho = rho_word(b3_tape)
+    b3_q = b3_delta // math.gcd(b3_delta, b3_rho)
+    b3_ok = (
+        b3_rhos == [89, 121, 248]
+        and strip_23(b3_g) == 1
+        and b3_w_span == 159
+        and Fraction(b3_rho, b3_delta) == Fraction(173, 169)
+        and b3_q == 169 < 256
+        and b3_q * strip_23(b3_g) * b3_w_span > 256
+    )
     chk.check(
-        'Clause (a) multi-cut inequality verified on adjacent-swap and b = 3 block tapes',
-        clause_a_ok,
+        'Clause (a) multi-cut inequality verified on adjacent-swap, b = 3 tapes, and 173/169 boundary case',
+        clause_a_ok and b3_ok,
     )
 
     avb_ok = True
@@ -170,9 +187,39 @@ def main(argv: list[str] | None = None) -> int:
                 exp_bound = Fraction(ell + 1, 1) * (Fraction(16, 21) ** ell)
                 if not (max_prob <= binom_bound <= exp_bound):
                     mm_ok = False
+    # Non-tautological Clause (b) checks: (16, 8, 58975) with ell = 2 (binom = 11/15 < 1)
+    # and (72, 36, 2^72 - 3^36) with ell = 9 (exp bound < 1)
+    d16 = (1 << 16) - (3**8)
+    ell16 = min(math.floor(math.log(d16, 3)), 16 // 8)
+    tot16 = math.comb(16, 8)
+    cnt16: Counter[int] = Counter()
+    for ones_pos in itertools.combinations(range(16), 8):
+        acc = 0
+        for idx, pos in enumerate(ones_pos):
+            acc += (3 ** (7 - idx)) * (1 << pos)
+        cnt16[acc % d16] += 1
+    max_p16 = Fraction(max(cnt16.values()), tot16)
+    bin16 = Fraction(sum(math.comb(16 - ell16, 8 - j) for j in range(ell16 + 1)), tot16)
+    exp16 = Fraction(ell16 + 1, 1) * (Fraction(16, 21) ** ell16)
+
+    d72 = (1 << 72) - (3**36)
+    ell72 = min(math.floor(math.log(d72, 3)), 72 // 8)
+    bin72 = Fraction(
+        sum(math.comb(72 - ell72, 36 - j) for j in range(ell72 + 1)),
+        math.comb(72, 36),
+    )
+    exp72 = Fraction(ell72 + 1, 1) * (Fraction(16, 21) ** ell72)
+    nontriv_mm_ok = (
+        d16 == 58975
+        and ell16 == 2
+        and bin16 == Fraction(11, 15) < 1
+        and max_p16 <= bin16 <= exp16
+        and ell72 == 9
+        and bin72 <= exp72 < 1
+    )
     chk.check(
-        f'Clause (b) exact moving-modulus bound across {cells_checked} cells (n = 8..13)',
-        mm_ok and cells_checked > 0,
+        f'Clause (b) exact moving-modulus bound across {cells_checked} cells (n = 8..13) plus ell = 2 (11/15) & ell = 9 (< 1)',
+        mm_ok and cells_checked > 0 and nontriv_mm_ok,
     )
 
     # 3. Clause (c): 3-run motif obstruction 0^4 (10)^3 (110)^2

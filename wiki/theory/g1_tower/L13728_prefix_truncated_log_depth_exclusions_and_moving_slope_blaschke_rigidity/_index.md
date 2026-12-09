@@ -2,7 +2,7 @@
 name: theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity
 desc: |
   Zero-import prefix-truncated log_depth_case exclusions breaching the 50%
-  wild-corruption wall (42.02% high phase, 46.95% stabilizing, all
+  wild-corruption wall (42.03% high phase, 46.96% stabilizing, all
   arbitrary-cut 2-piece tubes, plus random-halves no-go), Blaschke-Hankel
   stationary rigidity (power-of-two endpoints, Piece-1 Mahler < 5/2,
   unique positive Piece-2 mate +8/27, Piece-3 |Q(0)| = 32), moving-slope
@@ -23,14 +23,16 @@ statement: |
   and W <= (3/alpha) M = 1.8927892607... M that is an o(d)-tube of slope
   rho_d in [0, 1] at radius R_d, every positive integer follower obeys
   H_0 >= mu W - L(u) - o(M).
-  (a2) Consequently, a prefix o(d)-tube of length f M with completely
-  arbitrary (1 - f) M suffix excludes cheap entry at all phases for
-  p_1 = 1/4 whenever f > 2/(2 mu - (mu - 1)/4) = 0.494148204003...;
+  (a2) Consequently (applying (a1) to a shortened prefix [0, f' M) with
+  f_* < f' < min(f, 1/alpha) so W' <= 3 f' M < (3/alpha) M), a prefix
+  o(d)-tube of length f M with completely arbitrary (1 - f) M suffix
+  excludes cheap entry at all phases for p_1 = 1/4 whenever
+  f > 2/(2 mu - (mu - 1)/4) = 0.494148204003... (sufficient: 49.42%);
   excludes all positive realizers at high phase {alpha d_m} -> 1^- for
-  p_1 = 1/4 whenever f > C_chain / (2.75 mu) = 0.420204967168... (< 42.03%,
-  tolerating 57.97% wild suffix); and excludes all realizers for arbitrary
-  stabilizing prefix density p_1 in [0, 1] whenever
-  f > C_chain / (2 mu + 1) = 0.469579945993... (< 46.96%).
+  p_1 = 1/4 whenever f > C_chain / (2.75 mu) = 0.420204967168... (sufficient:
+  42.03%, tolerating 57.97% wild suffix); and excludes all realizers for
+  arbitrary stabilizing prefix density p_1 in [0, 1] whenever
+  f > C_chain / (2 mu + 1) = 0.469579945993... (sufficient: 46.96%).
   (a3) Every word with stabilizing global density b_bar in [0, 1] that
   partitions along infinitely many high-phase depths at any cut v_m in [0, M]
   into two o(d)-tubes [0, v_m) and [v_m, M) has no positive integer realizer
@@ -85,30 +87,29 @@ depends_on:
   - L13619
   - L13621
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:00:00Z
 ---
 
 # theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_proof|_proof]]: Complete zero-import proof of L13728: prefix-truncated Hoeffding two-sided divisibility, arbitrary-cut two-piece exclusion, Fourier-inversion random-halves no-go, Blaschke-Hankel stationary rigidity and Piece-2 positive mate +8/27, interpolated chart minima for moving-slope exclusions, and exact sharp 1/120 ten-cut threshold.
+[[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_proof|_proof]]: Complete zero-import proof of L13728: prefix-truncated Hoeffding two-sided divisibility, arbitrary-cut two-piece exclusion, Fourier-inversion random-halves no-go, follower-column mixed-pencil and Blaschke-Hankel stationary rigidity (with uniform Bezoutian denominator bound and Piece-2 positive mate +8/27), interpolated chart minima for moving-slope exclusions, and exact sharp 1/120 ten-cut threshold.
 
-[[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/evidence/_index|evidence/]]: Pure-Python 60-digit mpmath.iv and exact rational Fraction verification
-suite for L13728 checking the 42.02%/46.95%/49.41% thresholds,
-q^2 - 1 < 3/C_chain, Piece-1 Mahler < 5/2 and Piece-2/3 constants,
-moving-slope rational bounds, and sharp 1/120 ten-cut witness inequalities.
+[[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/evidence/_index|evidence/]]: Pure-Python 60-digit mpmath.iv and complete outward-directed exact Fraction verification suite for L13728 checking all Clause (a) thresholds and DP, the 1,024-interval global enclosure and jump table for Clause (b), and all live moving-slope enumerations (53/52, 25/23, 74/73, 321/320, 9-cut LP/DP, and the full 10-cut < 1/120 exclusion + 500-inequality sharp 1/120 equality witness).
 
 ***
 
 **Breaches the 50% `log_depth_case` wild-corruption barrier unconditionally
-(`42.02%` high phase, `46.95%` arbitrary stabilizing slope, all arbitrary-cut
-two-piece tubes, paired with a rigorous random-halves no-go), establishes
-Blaschke–Hankel stationary rigidity on `(3/4, 1/2, 1/4)` (Piece-1 Mahler
-measure `< 5/2`, unique positive Piece-2 mate `+8/27`, Piece-3 nonmonic
-`|Q(0)| = 32`), and proves exact moving-slope exclusions (`53/52`, `25/23`,
-`74/73`, `321/320`, widened 9-cut chains) culminating in the exact sharp
-`1/120` oscillation threshold for 10 equal fixed-seed moving cuts.**
+(controlled prefix $> 42.0204967168...\%$, sufficient two-decimal `42.03%`,
+at high phase; $> 46.9579945993...\%$, sufficient `46.96%`, for arbitrary
+stabilizing slope; all arbitrary-cut two-piece tubes; paired with a rigorous
+random-halves no-go), establishes Blaschke–Hankel stationary rigidity on
+`(3/4, 1/2, 1/4)` (Piece-1 Mahler measure `< 5/2`, unique positive Piece-2
+mate `+8/27`, Piece-3 nonmonic `|Q(0)| = 32`), and proves exact moving-slope
+exclusions (`53/52`, `25/23`, `74/73`, `321/320`, widened 9-cut chains)
+culminating in the exact sharp `1/120` oscillation threshold for 10 equal
+fixed-seed moving cuts.**
 
 ## Statement
 
@@ -127,15 +128,19 @@ $H_0 = \log_2(X_0^{(d)} + 2)$, $R_d = \lceil 3 M / (\alpha d) \rceil$):
     $W \le \frac{3}{\alpha} M = 1.8927892607...\, M$ and is an $o(d)$-tube
     of slope $\rho_d \in [0, 1]$ at radius $R_d$, then every positive integer
     follower satisfies $H_0 \ge \mu W - L(u) - o(M)$.
-  - *(a2)* A prefix $o(d)$-tube of length $f M$ with completely arbitrary
+  - *(a2)* Applying (a1) to a shortened prefix $[0, f' M)$ with
+    $f_* < f' < \min(f, 1/\alpha)$ (so $W' \le 3 f' M < \frac{3}{\alpha} M$),
+    a prefix $o(d)$-tube of length $f M$ with completely arbitrary
     $(1 - f) M$ suffix excludes cheap entry at all phases for $p_1 = 1/4$
-    whenever $f > \frac{2}{2\mu - (\mu - 1)/4} = 0.494148204003...$; excludes
-    all positive realizers at high phase ($\{\alpha d_m\} \to 1^-$) for
-    $p_1 = 1/4$ whenever
-    $f > \frac{C_{\mathrm{chain}}}{2.75\mu} = 0.420204967168...$ (tolerating
-    $57.97\%$ wild suffix); and excludes all realizers for any stabilizing
-    prefix density $p_1 \in [0, 1]$ whenever
-    $f > \frac{C_{\mathrm{chain}}}{2\mu + 1} = 0.469579945993...$.
+    whenever $f > \frac{2}{2\mu - (\mu - 1)/4} = 0.494148204003...$
+    (sufficient: `49.42%`); excludes all positive realizers at high phase
+    ($\{\alpha d_m\} \to 1^-$) for $p_1 = 1/4$ whenever
+    $f > \frac{C_{\mathrm{chain}}}{2.75\mu} = 0.420204967168...$
+    (sufficient: `42.03%`, tolerating `< 57.9795...%`, safe `57.97%` wild
+    suffix); and excludes all realizers for any stabilizing prefix density
+    $p_1 \in [0, 1]$ whenever
+    $f > \frac{C_{\mathrm{chain}}}{2\mu + 1} = 0.469579945993...$
+    (sufficient: `46.96%`).
   - *(a3)* Every word with stabilizing global density $\bar b \in [0, 1]$
     that partitions at any cut $v_m \in [0, M]$ along infinitely many
     high-phase depths into two $o(d)$-tubes $[0, v_m)$ and $[v_m, M)$ has no
@@ -200,14 +205,13 @@ The complete proof is on [the proof page](_proof.md).
 
 Pricing the two-sided divisibility kernel $Z = \sum w_\nu X_{t_\nu}$ at the
 sub-interval endpoint $v$ rather than the plateau end $M$ breaches the
-long-standing 50% wild-corruption barrier on `log_depth_case` down to
-`42.02%` (and eliminates every arbitrary-cut two-piece tube), while Clause
-(a4) proves that lag-by-lag discrepancy cannot reach i.i.d. random halves.
-Clauses (b) and (c) push the complementary stationary-polynomial and
-moving-slope fronts to exact structural walls — pinning the unique positive
-Piece-2 mate $+8/27$, bounding Piece-1 fourth-power Mahler measures strictly
-below $5/2$, and locating the exact sharp $1/120$ oscillation threshold for
-10 equal moving cuts.
+50% wild-corruption barrier on `log_depth_case` down to `42.03%` (and
+eliminates every arbitrary-cut two-piece tube), while Clause (a4) proves
+that lag-by-lag discrepancy cannot reach i.i.d. random halves. Clauses (b)
+and (c) establish Blaschke–Hankel stationary rigidity (pinning the unique
+positive Piece-2 mate $+8/27$ and bounding Piece-1 fourth-power Mahler
+measures strictly below $5/2$) and exact moving-slope exclusions culminating
+in the exact sharp $1/120$ oscillation threshold for 10 equal moving cuts.
 
 ## What it does not give
 
@@ -225,7 +229,7 @@ below $5/2$, and locating the exact sharp $1/120$ oscillation threshold for
   required $> 63.75\%$ (or $> 58.31\%$ at density $1/2$) plateau coverage for
   partial-tube exclusions.
 - **New here:** prefix-truncated sub-interval pricing breaching 50% down to
-  `42.02%` / `46.95%` and killing all arbitrary-cut two-piece tubes;
+  `42.03%` / `46.96%` and killing all arbitrary-cut two-piece tubes;
   random-halves no-go; Blaschke–Hankel stationary rigidity (power-of-two
   endpoints, Piece-1 Mahler `< 5/2`, positive Piece-2 mate `+8/27`, Piece-3
   `|Q(0)| = 32`); interpolated-chart moving-slope exclusions (`53/52`,

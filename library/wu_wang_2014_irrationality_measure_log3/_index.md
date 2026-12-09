@@ -9,7 +9,7 @@ tags: []
 sources: []
 license: reserved
 created: 2026-10-27T04:03:35Z
-updated: 2026-11-30T02:57:01Z
+updated: 2026-12-08T22:58:25Z
 ---
 
 # Wu–Wang (2014): On the irrationality measure of log 3
@@ -65,7 +65,14 @@ introduction (p. 265) report it.
 
 ## Bears on
 
-**Bears on.** A bench entry, not a consumed result.
+**Bears on.** Consumed (via Theorem 1) by
+[[../wiki/theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707]],
+[[../wiki/theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711]],
+[[../wiki/theory/g0_cycles/L13712_coupled_ternary_binary_cycle_counts_and_all_alphabet_spread_bounds/_index|L13712]],
+[[../wiki/theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713]],
+and
+[[../wiki/theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/_index|L13716]],
+and listed as a bench entry for L328.
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] reads Theorem 1 as a joint measure for 1, log 2 and log 3,
 deduces from it in one line, with p = 0, that log2(3) has irrationality
@@ -74,8 +81,9 @@ sharpening bench as the smallest, among the sources it read, whose
 threshold its source calls effectively computable. The same
 ledger lists the paper among the non-sources of
 [[../wiki/theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-since H_0(ε) is not printed and L328 needs every constant in print. No
-claim consumes the paper.
+since H_0(ε) is not printed and L328 needs every constant in print;
+L13707, L13711, L13712, L13713, and L13716 consume Theorem 1 where an
+unprinted effective threshold suffices.
 [[../wiki/theory/g0_cycles/L13505_cycle_spread_five_halves/_index|L13505's one-sided bound]]
 starts from the two integrals of Salikhov that the introduction
 reproduces, and derives its own constants; it does not use Theorem 1.

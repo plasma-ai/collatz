@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:00:00Z
 ---
 
 # theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_proof
@@ -159,9 +159,13 @@ $\ge (1 - L c)/(1 - \kappa c) = 1 - 3.4271503524...(L - \kappa)$.
    `L1174` one-stage smoothing at ternary level $v$ on $0 \le i < 2^b$ stitch
    all $J$ translated copies without gaps or overlaps into a single uniform
    progression of stride $3^v$ and length $N' := J 3^{a + u - v}$. Discarding
-   blocks with $|a - b/2| > 2\sqrt{b\ln b}$ (cost $\le 2 b^{-7}$) keeps the
-   affine offset $|B_b(i)| \le C_d 2^{4\beta\sqrt{b\ln b}} \ll 3^{a + u}$, so
-   boundary spillover is $O_d(2^{-\Omega(b)})$ for all $d \in \{1, -1, 5\}$.
+   words whose prefix odd count deviates at **any prefix** $1 \le r \le b$ by
+   $|a_r(i) - r/2| > 2\sqrt{b\ln b}$ (cost $\le 2 b \cdot e^{-8\ln b} = 2 b^{-7}$
+   by Hoeffding's inequality and a union bound over $1 \le r \le b$) guarantees
+   that every suffix of length $k = b - r - 1$ has
+   $a_b - a_{r + 1} \le k/2 + 4\sqrt{b\ln b}$, so the affine offset satisfies
+   $|B_b(i)| \le \frac{|d|}{2}\sum_{k = 0}^{b - 1} (\sqrt{3}/2)^k 2^{4\beta\sqrt{b\ln b}} \le 4 |d|\, 2^{4\beta\sqrt{b\ln b}} \ll 3^{a + u}$,
+   making boundary spillover $O_d(2^{-\Omega(b)})$ for all $d \in \{1, -1, 5\}$.
    Thus $0.8 x \le \log_2 N' \le 0.97 x$ with one-stage TV error
    $O_D((\ln b)^{-D})$ for every fixed $D$. Stopping at
    $x \le R := \min(h^{1/3}, \frac{1}{2}\log_2 f(h))$ gives cumulative TV error
@@ -175,15 +179,22 @@ $\ge (1 - L c)/(1 - \kappa c) = 1 - 3.4271503524...(L - \kappa)$.
    discard $n < 2^h / h^2$. By (b1), $1 - o(1)$ of starts land $\le f(h)$ after
    $\kappa h + o(h)$ odd terms, so every eventually periodic start among them
    repeats after $\kappa h + o(h) < L b(n)$ odd terms whenever $L > \kappa$.
-3. **(b3) `L13538(a)` symmetric difference:** Run (b1) to landing $\le Y$.
-   Every landed start $y \le Y$ reaching $1$ enters $1 \leftrightarrow 2$ (odd
-   frequency $1/2$), giving $a_{\lfloor L h \rfloor}(n) = \frac{L}{2} h + o(h) < \tau h$.
-   Every landed start $y \le Y$ never reaching $1$ stays $\ge m$ forever, so
-   $T(x) \le \frac{3 + 1/m}{2} x$ on odd steps forces
-   $a_r(y) \ge (r - \log_2 Y)/\log_2(3 + 1/m)$ over the remaining
-   $r = (L - 2\kappa) h + o(h)$ steps, giving
-   $a_{\lfloor L h \rfloor}(n) > \tau h$. Letting $h \to \infty$ and then
-   $Y \to \infty$ gives symmetric difference $o(2^h)$.
+3. **(b3) `L13538(a)` symmetric difference:** Choose $Y = f(h) \uparrow \infty$
+   slowly enough that $\log_2 f(h) = o(h)$ and the maximum shortcut time to
+   reach $1$ among all converging integers $y \le f(h)$ is $o(h)$, and apply
+   (b1) to this $f(h)$. For $1 - o(1)$ of starts $n \in [1, 2^h)$, the orbit
+   lands at some $y = T^t(n) \le f(h)$ at time $t = 2\kappa h + O(\sqrt{h\ln h})$
+   with $a_t(n) = \kappa h + O(\sqrt{h\ln h})$.
+   - If $y$ reaches $1$, it enters $1 \leftrightarrow 2$ (odd frequency $1/2$)
+     within $o(h)$ additional steps, giving
+     $a_{\lfloor L h \rfloor}(n) = \frac{L}{2} h + o(h) < \tau h$ for large $h$.
+   - If $y$ never reaches $1$, every subsequent iterate stays $\ge m$, so
+     $T(x) \le \frac{3 + 1/m}{2} x$ on odd steps forces
+     $a_r(y) \ge (r - \log_2 f(h))/\log_2(3 + 1/m)$ over the remaining
+     $r = (L - 2\kappa) h + O(\sqrt{h\ln h})$ steps, giving
+     $a_{\lfloor L h \rfloor}(n) \ge \bigl(\kappa + \frac{L - 2\kappa}{\log_2(3 + 1/m)}\bigr) h - o(h) > \tau h$
+     for large $h$.
+   Hence the two sets differ on $o(2^h)$ integers.
 
 ## Proof of Clause (c): Uniform pressure derivative and mirror `-1` wall
 
@@ -229,7 +240,8 @@ $\ge (1 - L c)/(1 - \kappa c) = 1 - 3.4271503524...(L - \kappa)$.
    $v_j \in [1, 2^{h_j})$, so the single atom $n = v_j$ contributes
    $2^{-h_j} 2^{t a_{\lfloor L h_j \rfloor}(v_j)} = 2^{(L t - 1 - o(1)) h_j}$
    to the normalized first-interval mixed mass, proving
-   $P_L^+(t) - L D(2^t) \ge L g(2^t) - 1$ unconditionally whenever `(LF)` fails.
+   $P_L^+(t) \ge L t - 1$, equivalently (since $D(2^t) + g(2^t) = t$)
+   $P_L^+(t) - L D(2^t) \ge L g(2^t) - 1$, unconditionally whenever `(LF)` fails.
 
 ## Proof of Clause (d): `EXC` positive lower-density frequency criterion
 

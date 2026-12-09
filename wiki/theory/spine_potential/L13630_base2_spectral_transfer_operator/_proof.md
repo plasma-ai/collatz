@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13630_base2_spectral_transfer_operator/_proof
@@ -133,7 +133,8 @@ $3^\Delta \bmod 2^{d+1}$ and $3^{\Delta - 1} \bmod 2^{d+1}$, and therefore
 both $s_e(\Delta) \bmod 2^d$ and $s_o(\Delta) \bmod 2^d$, depend only on
 $r := \Delta \bmod P_d \in \mathbb{Z}/P_d\mathbb{Z}$. Moreover, for every
 $b \ge d$, $3^\Delta \bmod 2^b$ is periodic in $\Delta$ with period
-$\mathrm{ord}_{2^b}(3) = 2^{\max(b-2, 0)}$, so the maximum defining
+$\mathrm{ord}_{2^b}(3)$ (equal to $2$ for $b = 2$ and $2^{b - 2}$ for
+$b \ge 3$), so the maximum defining
 $\overline{W}_b^{(d)}(r, w)$ is over a finite set and is attained.
 
 ### Step 1: exact contraction for $b \ge d + 1$

@@ -6,8 +6,8 @@ desc: |
   H_0 > 3 M at every cut for every m >= 1; unbounded g_m improvement on
   canonical and all-cut Ford de Bruijn sequences plus almost-all-cut light
   split (d m sqrt(M)) and heavy 2^(2 m / 7); exact killed-Laplacian
-  birthday-scale TV law O((n^2 + n ell)/U); and live Ford 29 / Split 26
-  all-cut H_0 > 3 M certificates.
+  birthday-scale TV law O((n^2 + n ell)/U); and Ford 29 / Split 26
+  all-cut H_0 > 3 M certificates with replayable product-tree code.
 tags: []
 sources: []
 id: L13729
@@ -19,21 +19,24 @@ statement: |
   (a) OPTIMAL-ENTROPY LOW-DISCREPANCY DE BRUIJN FAMILIES AND ALL-ORDER
   LOCAL RULE:
   (a1) Terminal-drift recovery: three disjoint equal-length s-bit factors
-  F_1, F_2, F_3 with aligned equal-weight blocks and carries A_j + B_j k_i
+  F_1, F_2, F_3 (in traversal order, with F_3 starting at index t from the
+  cut) with aligned equal-weight blocks and carries A_j + B_j k_i
   (distinct integers k_1, k_2, k_3, primitive annihilator c, B = sum |c_i|,
   2^s > B) force H_0 > s log_2 D - Lambda - log_2 B and H_0 > a s - 3 t - log_2 B.
   (a2) For every m >= 1, there is an explicit arithmetic-independent
   poly(m)-time local successor rule generating a circular order-m binary
-  de Bruijn cycle obeying H_0 > 3 M at every circular cut (all cycles for
-  1 <= m <= 7; residue-certified two-tag family for 8 <= m <= 21; four-tag
-  full-entropy family of size 2^(M/2 - O(M/m)) for all m >= 22).
-  (a3) There exists a deterministic poly(M)-generable family F_m of
-  circular order-m binary de Bruijn cycles with
+  de Bruijn cycle obeying H_0 > 3 M at every circular cut (every circular
+  cycle and unrestricted length-M word for 1 <= m <= 7; residue-certified
+  two-tag family for 8 <= m <= 21; four-tag full-entropy family of size
+  2^(M/2 - O(M/m)) for all m >= 22).
+  (a3) There exists a family F_m of circular order-m binary de Bruijn
+  cycles produced by a deterministic poly(M)-time seeded generator (taking
+  an O(m log m)-bit template/translation prefix plus routing bits) with
       log_2 |F_m| >= M/2 - O((M log m) / m^(1/4))
   such that every cycle in F_m has an (M - O(M / m^30))-arc of centered
-  oscillation O(sqrt(m log m)) and obeys H_0 > (3.254887... - o(1)) M at
-  every cut; a separate table-free poly(m)-time local successor rule
-  generates one such cycle.
+  oscillation O(sqrt(m log m)) and obeys H_0 > (3 alpha - 3/2 - o(1)) M
+  = (3.254887502163... - o(1)) M at every cut (alpha = log_2 3); a separate
+  table-free poly(m)-time local successor rule generates one such cycle.
   (b) UNBOUNDED FORD g_m IMPROVEMENT AND CANONICAL SPLIT BOUNDS:
   (b1) Put g_m = sqrt(m / (log_2 m log_2 log_2 m)). For all sufficiently
   large m, every positive integral follower of Ford's order-m de Bruijn
@@ -58,20 +61,22 @@ statement: |
   A_(ij) = 2 delta_(ij) + g(x_(i+1), x_j) - g(x_i, x_j) - g(x_(i+1), r) + g(x_i, r)
   (1 <= i, j < n). For n = o(sqrt(U)), total variation distance from iid
   fair bits is O((n^2 + n ell)/U) (sharp at n asymp sqrt(M)), and hiding
-  any N = o(sqrt(M)) contiguous output bits allows unique poly-time
-  reconstruction on 1 - o(1) of cuts of 1 - o(1) of cycles.
-  (d) LIVE EXACT ALL-CUT CERTIFICATES: Every circular cut obeys
+  any N = o(sqrt(M)) contiguous output bits allows unique reconstruction in
+  poly(M) total time (poly(M) visible-prefix scan to determine the full
+  register mask, then O(m) per recovered output bit) on 1 - o(1) of cuts of
+  1 - o(1) of cycles.
+  (d) EXACT ALL-CUT CERTIFICATES: Every circular cut obeys
   H_0 > 1,871,989,110 > 1,610,612,736 = 3 M for Ford order 29 (d = 35), and
   H_0 > 220,197,665 (light) / H_0 > 220,197,660 (heavy) > 201,326,592 = 3 M
   for Canonical Split order 26 (d = 32, independent of bridge and opposite
-  tour).
+  tour), with self-contained C/gmpy2 product-tree replay archived in evidence/main.py.
   [map: shortcut T]
 status: proved
 tier: 0
 depends_on:
   - L13619
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T14:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law
@@ -80,7 +85,14 @@ updated: 2026-12-08T14:35:00Z
 
 [[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/_proof|_proof]]: Complete proof of L13729: terminal-drift recovery, all-order m >= 1 poly(m) local successor rule, Gaussian Voronoi-translation framing for M/2 - O(M log m / m^(1/4)) low-discrepancy entropy, overlapping-factor pigeonhole carry cancellation for Ford g_m, unbordered core almost-all-cut light split and 6-tag heavy split, killed-Laplacian birthday-scale TV law, and Ford 29 / Split 26 certificates.
 
-[[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/evidence/_index|evidence/]]: Pure-Python exact integer/rational verification suite for L13729 checking the poly(m) two-tag/four-tag nonoverlap and cap floors, all 184/184 killed-Laplacian det A rooted-path identities for m = 2, 3, 4, Ford Lyndon checks for m = 5..10, and exact arithmetic of the Ford 29 and Split 26 drift margins.
+[[theory/g1_tower/L13729_full_entropy_debruijn_exclusions_ford_gm_and_birthday_tv_law/evidence/_index|evidence/]]: Exact integer, Fraction, gmpy2, and 60-digit mpmath.iv verification suite
+for L13729 checking all-word H_0 > 3 M for m = 1..7, exact two-tag cap
+residues for m = 8..21, exact four-tag margins for m = 22..255, lossless
+all-cut Ford checks for m = 1..8, table-free local rule single cycles for
+m = 6..9, all 240/240 killed-Laplacian det A simple-path identities across
+all roots for m = 2, 3, 4, structural Clause (b) checks, and exact drift
+margins plus optional full C/gmpy2 product-tree replay for Ford 29 and
+Split 26.
 
 ***
 
@@ -115,9 +127,11 @@ binary de Bruijn cycle ($\Lambda = M\log_2 D - a M - M/2$).
     $1 \le m \le 7$; residue-certified two-tag family for $8 \le m \le 21$;
     four-tag full-entropy family of size $2^{M/2 - O(M/m)}$ for all
     $m \ge 22$).
-  - *(a3) Polynomial saving in low-discrepancy entropy:* A deterministic
-    $\operatorname{poly}(M)$-generable family $\mathcal{F}_m$ of circular
-    order-$m$ binary de Bruijn cycles obeys
+  - *(a3) Polynomial saving in low-discrepancy entropy:* A family
+    $\mathcal{F}_m$ of circular order-$m$ binary de Bruijn cycles produced
+    by a deterministic $\operatorname{poly}(M)$-time seeded generator
+    (taking an $O(m\log m)$-bit template/translation prefix plus routing
+    bits) obeys
 
     $$
     \log_2 |\mathcal{F}_m| \ge \frac{M}{2} - O\!\left(\frac{M\log m}{m^{1/4}}\right),
@@ -125,7 +139,8 @@ binary de Bruijn cycle ($\Lambda = M\log_2 D - a M - M/2$).
 
     with every cycle having an $(M - O(M/m^{30}))$-arc of centered
     oscillation $O(\sqrt{m\log m})$ and all-cut height
-    $H_0 > (3.254887... - o(1)) M$; a separate table-free $\operatorname{poly}(m)$-time
+    $H_0 > (3\alpha - 3/2 - o(1)) M = (3.254887502163... - o(1)) M$
+    ($\alpha = \log_2 3$); a separate table-free $\operatorname{poly}(m)$-time
     local successor rule generates one such cycle.
 
 - **(b) Unbounded Ford $g_m$ improvement and canonical split bounds.**
@@ -155,15 +170,18 @@ binary de Bruijn cycle ($\Lambda = M\log_2 D - a M - M/2$).
   ($1 \le i, j < n$). For $n = o(\sqrt{U})$, total variation distance from
   i.i.d. fair bits is $O((n^2 + n\ell)/U)$ (sharp at $n \asymp \sqrt{M}$),
   and hiding any $N = o(\sqrt{M})$ contiguous output bits allows unique
-  $\operatorname{poly}(m)$-time reconstruction on $1 - o(1)$ of cuts of
-  $1 - o(1)$ of cycles.
+  reconstruction in $\operatorname{poly}(M)$ total time ($\operatorname{poly}(M)$
+  visible-prefix scan to determine the full register mask, then $O(m)$ per
+  recovered output bit) on $1 - o(1)$ of cuts of $1 - o(1)$ of cycles.
 
-- **(d) Live exact all-cut $H_0 > 3 M$ certificates.**
+- **(d) Exact all-cut $H_0 > 3 M$ certificates.**
   Every circular cut obeys $H_0 > 1{,}871{,}989{,}110 > 1{,}610{,}612{,}736 = 3 M$
   for Ford order 29 ($d = 35, a = 53$), and
   $H_0 > 220{,}197{,}665$ (light) / $H_0 > 220{,}197{,}660$ (heavy), both
   $> 201{,}326{,}592 = 3 M$, for Canonical Split order 26 ($d = 32, a = 48$,
-  independent of bridge and opposite tour).
+  independent of bridge and opposite tour). Full self-contained C/`gmpy2`
+  product-tree replay is archived in [evidence/main.py](evidence/main.py)
+  (`--split26` and `--ford29`).
 
 The complete proof is on [the proof page](_proof.md).
 

@@ -3,12 +3,12 @@ name: theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_proof
 desc: |
   Complete proof of L13681: n = 5 L13637 discharge of L10347 with 4-way
   optimality hierarchy, sharpened minimal-n = 5 zero-O(1) discharge of
-  L10321 yielding an explicit 7-variable bounding box, and ABC-RAD discharge
-  plus four concrete DEN(c, C) obstructions.
+  L10321 yielding an explicit 8-variable (7-inequality) bounding box, and
+  ABC-RAD discharge plus four concrete DEN(c, C) obstructions.
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_proof
@@ -17,7 +17,7 @@ updated: 2026-12-08T06:51:05Z
 
 ***
 
-This page proves [[theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_index|L13681]] conditionally on `L13637` (and compares `L13636`, `L13638`, `L13668`, `L13669`, `L13653`, `L13674`, `L13655`, `L13639`, `L13645`), using `L10347`, `L10321`, `L73`, `L328`, `L13572`, and `L13628`.
+This page proves [[theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_index|L13681]] conditionally on `L13637` (and compares `L13636`, `L13638`, `L13668`, `L13669`, `L13653`, `L13674`, `L13655`, `L13639`, `L13645`), using `L10347`, `L10321`, `L73`, `L13572`, and `L13628`.
 
 ## 1. Proof of Clause (a) (Exact Discharge of `L10347` and 4-Way Optimality)
 
@@ -65,7 +65,7 @@ From $b + c \le S_{\max}$: $2 a \le S_{\max} - 1 \implies a \le 40 T_2 + 59$; $\
 
 - **Clause (c1):** Applying `L13637` at $n_0 \ge 0$ ($\varepsilon = 1/(n_0 + 1)$) to the coprime positive triple $3^K + \Delta = 2^n$ ($\Delta = 2^n - 3^K > 0$) gives $2^n \le K_{n_0} (6 \operatorname{rad}(\Delta))^{1 + \varepsilon}$, hence $\operatorname{rad}(\Delta) \ge (6 K_{n_0}^{1/(1+\varepsilon)})^{-1} 2^{n/(1+\varepsilon)}$ and $\Delta / \operatorname{rad}(\Delta) \le 6 K_{n_0}^{1/(1+\varepsilon)} 2^{\varepsilon n / (1+\varepsilon)}$ (using $\Delta < 2^n$).
 - **Clause (c2):**
-  1. *Prime conductor does not force $q(w) > 1$:* On the `3x - 1` cycle through $17$ with $(n, K) = (11, 7)$ and exponent gaps $(1, 1, 1, 2, 1, 1, 4)$, $|\Delta| = |2^{11} - 3^7| = 139$ is prime ($\operatorname{rad}(|\Delta|) = |\Delta|$), yet $\rho(w_{17}) = 2363 = 17 \cdot 139$, so $q(w_{17}) = 1$. On shallow $r_j = 1$ circuits $3 y_j - 1 = 2^s z_{j+1}$, taking $z_{j+1} = 1$ and odd $s = 101$ gives odd $y_j = (2^{101} + 1)/3$ with $3 y_j < 6 y_j$, making `abc` trivially vacuous.
-  2. *Growing circuit count:* For generic words $w \in W(n, K)$, $\rho(w) = x_0 \Delta$ has $m = \Theta(K)$ odd-run blocks, exceeding `L13653`'s $m \lesssim \frac{\ln n}{3 \ln\ln n}$ and `L13674`'s $m \lesssim (\log^{(4)} n)^{1/5}$ limits.
-  3. *ERH/Artin/Dedekind walls:* Even with `L13655 + L13639 + L13645`, `L73(vi)` bars every prime $p \in \mathcal{A}_2$ from dividing $2^n - 3^K$ whenever $n$ is odd and $K$ is even; ERH gives densities over all primes $p \le X$, not prime divisors of the sparse sequence $2^n - 3^K$; and `L13572` blocks cofactor-5-blind ensemble bounds.
-  4. *Tower-constant chasm:* Every explicit constant in `L13637` ($\operatorname{tower}(3, 90)$), `L13653` ($2^{10^{162}}$), `L13669`, and `L13674` ($\operatorname{tower}(5, 10^{16})$) exceeds `(H68)`/`L13628(1b)` thresholds by multiple exponentiation levels. $\square$
+  1. *Prime conductor does not force $q(w) > 1$:* On the `3x - 1` cycle through $17$ with $(n, K) = (11, 7)$ and exponent gaps $(1, 1, 1, 2, 1, 1, 4)$, $|\Delta| = |2^{11} - 3^7| = 139$ is prime ($\operatorname{rad}(|\Delta|) = |\Delta|$), yet $\rho(w_{17}) = 2363 = 17 \cdot 139$, so $q(w_{17}) = 1$. On shallow $r_j = 1$ circuits $3 y_j - 1 = 2^s z_{j+1}$, taking $s = 5, y_j = 11, z_{j+1} = 1$ gives $32 + 1 = 33$ with exact radical $\operatorname{rad}(32 \cdot 1 \cdot 33) = \operatorname{rad}(2^5 \cdot 3 \cdot 11) = 66 > 33 = C$ (and similarly for any odd $s$ where the Wagstaff number $y_j = (2^s + 1)/3$ is prime/squarefree, e.g. $s = 5$ or $s = 101$, $\operatorname{rad}(2^s \cdot 1 \cdot 3 y_j) = 6 y_j > 3 y_j = C$), making `abc` trivially vacuous.
+  2. *Growing circuit count:* For generic words $w \in W(n, K)$, $\rho(w) = x_0 \Delta$ has $m = \Theta(K)$ odd-run blocks and logarithmic height $h = \Theta(n)$, exceeding `L13653`'s ceiling $m \lesssim \frac{\ln\ln n}{3 \ln\ln\ln n}$ (from $B(r, R, 1, t) = 2^{(16(r + R + 1))^{3r + 70}\cdots} < \Theta(n)$) and `L13674`'s ceiling $m \lesssim (\log^{(5)} n)^{1/5}$ (from $\operatorname{tower}(5, 10^{16}(b + 1)^5) < \Theta(n)$).
+  3. *ERH/Artin/Dedekind walls:* Even with `L13655 + L13639 + L13645`, `L73(vi)` bars every prime $p \in \mathcal{A}_2 := \{p \text{ prime} : \operatorname{ord}_p(2) = p - 1\}$ from dividing $2^n - 3^K$ whenever $n$ is odd and $K$ is even; ERH gives densities over all primes $p \le X$, not prime divisors of the sparse sequence $2^n - 3^K$; and `L13572` blocks cofactor-5-blind ensemble bounds.
+  4. *Tower-constant chasm:* Every explicit constant in `L13637` ($\operatorname{tower}(3, 90)$), `L13653` ($B(2, 2, 1, 0) > 2^{7 \cdot 10^{148}}$, $B(2, 3, 1, 0) > 2^{7 \cdot 10^{154}}$), `L13669`, and `L13674` ($\operatorname{tower}(5, 10^{16})$) exceeds `(H68)`/`L13628(1b)` thresholds by multiple exponentiation levels. $\square$

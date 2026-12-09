@@ -27,7 +27,7 @@ statement: |
   0 < c < c_*, there exists delta = delta(c) > 0 such that
     sup_(j in Z) max_(0 <= m <= c log_2 L) |pi_(L + m)^(j) - 1/2| = O_c((1 + log L) L^(-delta)) -> 0,
     sup_(j in Z) max_(0 <= m <= c log_2 L) |Z_(L + m)^(j) - 1| = O_c((1 + log L)^2 L^(-delta)) -> 0.
-  (b) EFFECTIVE ZERO-FLOAT h = 12 ONE-STEP CERTIFICATE (d = +1): For every
+  (b) EFFECTIVE DIRECTED-ENCLOSURE h = 12 ONE-STEP CERTIFICATE (d = +1): For every
   j in Z and every L >= 2^25,
     |pi_L^(j) - 1/2| < 0.021668064,
   and in particular pi_L^(j) < 0.521668064 < 0.5292389043... (strictly below
@@ -62,7 +62,7 @@ tier: 0
 depends_on:
   - L13709
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T14:34:51Z
+updated: 2026-12-08T21:55:00Z
 ---
 
 # theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation
@@ -102,7 +102,7 @@ $\lambda = \log_3(p/(1-p)) = 0.4880771320938716...$:
   $\sup_{j \in \mathbb{Z}} \max_{0 \le m \le c \log_2 L} |\pi_{L+m}^{(j)} - \frac{1}{2}| = O_c((1 + \log L) L^{-\delta}) \to 0$
   and
   $\sup_{j \in \mathbb{Z}} \max_{0 \le m \le c \log_2 L} |Z_{L+m}^{(j)} - 1| = O_c((1 + \log L)^2 L^{-\delta}) \to 0$.
-- **(b) Effective zero-float $h = 12$ one-step certificate ($3x + 1$).** For
+- **(b) Effective directed-enclosure $h = 12$ one-step certificate ($3x + 1$).** For
   every $j \in \mathbb{Z}$ and every $L \ge 2^{25}$,
   $|\pi_L^{(j)} - \frac{1}{2}| < 0.021668064$, so
   $\pi_L^{(j)} < 0.521668064 < 0.5292389043...$.

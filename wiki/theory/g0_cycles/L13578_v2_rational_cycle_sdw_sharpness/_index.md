@@ -35,7 +35,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-12-07T08:18:00Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness
@@ -101,7 +101,7 @@ $K\le S_m\log_2(x_{\min}+1)$.
 
   $$
   \lim_{m\to\infty}
-  \max_{\substack{m\text{-run primitive (V2)}\\ \text{rational cycles}}}
+  \sup_{\substack{m\text{-run primitive (V2)}\\ \text{rational cycles}}}
   \frac{K}{S_m\log_2(x_{\min}+1)}=1.
   $$
 

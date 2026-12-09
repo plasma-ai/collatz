@@ -7,8 +7,9 @@ Verifies:
   2. Clause (b): L10321 minimal n = 5 positive slack (n = 4 fails), explicit box
      coefficients (3/4)/s_{b,5} < 80 and -(C_tot + 1/2)/s_{b,5} < 121, and concrete
      tuple (a, b, c, e, f) = (1, 2, 2, 2, 2).
-  3. Clause (c): prime conductor |Delta| = 139 with q = 1 on 3x - 1 (x = 17) and
-     shallow r_j = 1 circuit abc vacuity at s = 101.
+  3. Clause (c): prime conductor |Delta| = 139 with q = 1 on 3x - 1 (x = 17),
+     shallow r_j = 1 circuit radical witness (s = 5, y = 11, z = 1; rad(32*1*33)=66>33),
+     and exact L13653 thresholds E(2, 2, 1, 0) > 7e148, E(2, 3, 1, 0) > 7e154.
 """
 
 from __future__ import annotations
@@ -131,11 +132,33 @@ def main(argv: list[str] | None = None) -> int:
         delta_17 == -139 and is_139_prime and rho_17 == 17 * 139,
     )
 
-    # 6. Clause (c): Shallow r_j = 1 circuit abc vacuity at s = 101
-    y_j = ((1 << 101) + 1) // 3
+    # 6. Clause (c): Shallow r_j = 1 circuit radical witness (s = 5, y = 11, z = 1)
+    # plus exact L13653 B(2, 2, 1, 0) and B(2, 3, 1, 0) threshold checks.
+    def exact_radical(num: int) -> int:
+        val = abs(num)
+        rad = 1
+        d_fac = 2
+        while d_fac * d_fac <= val:
+            if val % d_fac == 0:
+                rad *= d_fac
+                while val % d_fac == 0:
+                    val //= d_fac
+            d_fac += 1
+        if val > 1:
+            rad *= val
+        return rad
+
+    s_sh, y_sh, z_sh = 5, 11, 1
+    rad_sh = exact_radical((1 << s_sh) * z_sh * (3 * y_sh))
+    e_2210 = ((16 * 5) ** 76) * (2**7) * (1**6) * (2**7)
+    e_2310 = ((16 * 6) ** 76) * (2**7) * (1**6) * (2**7)
     chk.check(
-        'Clause (c): shallow r_j = 1 circuit 3*y_j = 2^101 + 1 is abc-vacuous',
-        3 * y_j == (1 << 101) + 1 and y_j % 2 == 1 and 3 * y_j < 6 * y_j,
+        'Clause (c): shallow r_j=1 witness (s=5,y=11,z=1 -> rad=66>33) & exact E(2,2,1,0), E(2,3,1,0)',
+        3 * y_sh == (1 << s_sh) * z_sh + 1
+        and rad_sh == 66
+        and rad_sh > 3 * y_sh
+        and e_2210 > 7 * (10**148)
+        and e_2310 > 7 * (10**154),
     )
 
     return chk.finish()

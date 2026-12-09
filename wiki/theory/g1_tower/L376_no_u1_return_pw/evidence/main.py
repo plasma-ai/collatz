@@ -194,7 +194,8 @@ def ceil_l3(o):
     """ceil(o L3), certified (both bracket ends agree on the floor)."""
     flo = (o * Llo) >> S
     fhi = (o * Lhi) >> S
-    assert flo == fhi, f'L3 bracket too wide at O = {o}'
+    if flo != fhi:
+        raise AssertionError(f'L3 bracket too wide at O = {o}')
     return flo + 1
 
 

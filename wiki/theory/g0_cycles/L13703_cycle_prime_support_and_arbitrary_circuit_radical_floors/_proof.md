@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_proof
@@ -56,7 +56,7 @@ discharging Condition (1) of `L13653` at $n = 0$ with exact equality.
 Write $B_{2,3,1,0} := \operatorname{singleBound}(2, 3, 1, 0) = 2^{96^{76}\cdot 2^{14}}$ ($\log_2\log_2 B_{2,3,1,0} = 514.457...$). If $h_{\mathrm{proj}}(\mathbf{x}) > B_{2,3,1,0}(1 + \ln(6 R_C))$, then Condition (2) of `L13653` returns a nonzero hyperplane $\mathbf{y} = (y_0, y_1) \in \mathbb{Q}^2 \setminus \{0\}$ with $\mathbf{y} \cdot \mathbf{x} = 0$ and $h_{\mathrm{proj}}(\mathbf{y}) \le 4^2 \cdot 3^2 = 144$. For $r = 2$, $\mathbf{y} \cdot \mathbf{x} = 0$ forces $\mathbf{x}$ to be a scalar multiple of $(-y_1, y_0)$, so $h_{\mathrm{proj}}(\mathbf{x}) = h_{\mathrm{proj}}(\mathbf{y}) \le 144 < B_{2,3,1,0}$, contradiction. Thus
 $$\ln(3 y_{\max} + 1) \;\le\; B_{2,3,1,0}\cdot\bigl(1 + \ln(6 R_C)\bigr).$$
 
-By Schoenfeld (1976, Theorem 10), $\theta(x) = \sum_{p \le x} \ln p < 1.000081 x$ for all $x > 0$. Since $\ln R_C \le \theta(P^+(C)) < 1.000081 P^+(C)$, rearranging yields
+By Schoenfeld (1976, Addendum p. 360, improving (5.1*); cf. Dusart 2010, Proposition 5.1), $\theta(x) = \sum_{p \le x} \ln p < 1.000081 x$ unconditionally for all $x > 0$. Since $\ln R_C \le \theta(P^+(C)) < 1.000081 P^+(C)$, rearranging yields
 $$P^+(C) \;>\; \frac{1}{1.000081}\left(\frac{\ln(3 y_{\max} + 1)}{B_{2,3,1,0}} - 1 - \ln 6\right).$$
 If $P^+(C) \le Y$, then $\ln(3 y_{\max} + 1) \le B_{2,3,1,0}(1 + \ln 6 + 1.000081 Y)$. For $\omega(C) = 3$, Part (a) gives $R_C \le 215{,}104{,}750$, so $1 + \ln(6 R_C) = 21.978... < 22$, yielding $\ln(3 y_{\max} + 1) < 22 B_{2,3,1,0}$; moreover $c_p + c_q + c_r \ge K/2$ forces $\max(c_p, c_q, c_r) \ge K/6$, hence $5^{K/6} \le y_{\max}$ and $K < \frac{6}{\ln 5} \cdot 22 B_{2,3,1,0} < 83 B_{2,3,1,0}$.
 

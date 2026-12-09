@@ -128,7 +128,9 @@ def main(argv: list[str] | None = None) -> int:
     reg_ok = (
         k_sigma == 191
         and 0 < delta <= min(t_par * t_par, t_par / 18.0)
-        and 4.0 * math.e < 64.0
+        and math.log2(16.0) == math.sqrt(16.0)
+        and (2.0 / math.log(2.0)) < math.sqrt(16.0)
+        and (1.0 / math.sqrt(8.0)) < 0.5
     )
     lhs_map: dict[str, float] = {}
     for name, l_val, e_val, ks_val, lam_val in configs:

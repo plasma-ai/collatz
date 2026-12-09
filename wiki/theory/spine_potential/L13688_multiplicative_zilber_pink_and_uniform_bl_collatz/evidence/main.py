@@ -51,11 +51,11 @@ def main(argv: list[str] | None = None) -> int:
     t0 = time.time()
     print(f'L13688 checks [{"quick" if quick else "full"}]')
 
-    # 1. Clause (a1): MixedShimura.Datum (d + 1) axioms for d = 2, 3, 4, 5
+    # 1. Clause (a1): MixedShimura.Datum (d + 1) axioms for d = 1, 2, 3, 4, 5
     all_lie_ok = True
     all_grade_ok = True
     all_period_ok = True
-    for d_dim in [2, 3, 4, 5]:
+    for d_dim in [1, 2, 3, 4, 5]:
         n_dim = d_dim + 1
         c_arr = [[[0] * n_dim for _ in range(n_dim)] for _ in range(n_dim)]
         for j_idx in range(1, n_dim):
@@ -103,6 +103,37 @@ def main(argv: list[str] | None = None) -> int:
             all_grade_ok = False
         if [ad_w[i_i][i_i] for i_i in range(n_dim)] != [0] + [2] * d_dim:
             all_grade_ok = False
+        # Ambient Killing form B_g(e_0, e_0) = tr(ad(e_0)^2) = 4 * d
+        ad_w_sq = mat_mul(ad_w, ad_w)
+        if sum(ad_w_sq[i_i][i_i] for i_i in range(n_dim)) != 4 * d_dim:
+            all_grade_ok = False
+
+        # IsAut translation matrix a = [[1, 0], [v, I_d]] preserves brackets & fixes g_2
+        v_tr = [j_i + 1 for j_i in range(1, n_dim)]
+        a_mat = [
+            [
+                1 if i_i == j_i else (v_tr[i_i - 1] if j_i == 0 and i_i >= 1 else 0)
+                for j_i in range(n_dim)
+            ]
+            for i_i in range(n_dim)
+        ]
+        for b_i in range(n_dim):
+            ad_b = [
+                [c_arr[b_i][col][row] for col in range(n_dim)] for row in range(n_dim)
+            ]
+            ab_vec = [
+                sum(a_mat[r_i][c_i] * basis[b_i][c_i] for c_i in range(n_dim))
+                for r_i in range(n_dim)
+            ]
+            ad_ab = [
+                [
+                    sum(ab_vec[t_i] * c_arr[t_i][col][row] for t_i in range(n_dim))
+                    for col in range(n_dim)
+                ]
+                for row in range(n_dim)
+            ]
+            if mat_mul(a_mat, ad_b) != mat_mul(ad_ab, a_mat):
+                all_period_ok = False
 
         s_vec = [0] + [j_i + 1 for j_i in range(1, n_dim)]
         br_sw = bracket(s_vec, basis[0])
@@ -114,15 +145,15 @@ def main(argv: list[str] | None = None) -> int:
             all_period_ok = False
 
     chk.check(
-        'Clause (a1) integral LieLattice (d+1) antisymmetry and Jacobi for d = 2..5 (|c| <= 2)',
+        'Clause (a1) integral LieLattice (d+1) antisymmetry and Jacobi for d = 1..5 (|c| <= 2 <= d+1)',
         all_lie_ok,
     )
     chk.check(
-        'Clause (a1) grading ad(w)(ad(w)-1)(ad(w)-2) = 0 with dim(g0, g1, g2) = (1, 0, d)',
+        'Clause (a1) grading ad(w)(ad(w)-1)(ad(w)-2) = 0, dim=(1,0,d), ambient Killing B_g(e_0,e_0)=4d',
         all_grade_ok,
     )
     chk.check(
-        'Clause (a1) exact period map (1 + ad(s))(-w/2) = -w/2 + s and ad(s)^2 = 0',
+        'Clause (a1) IsAut bracket preservation and period map (1 + ad(s))(-w/2) = -w/2 + s',
         all_period_ok,
     )
 
@@ -220,11 +251,58 @@ def main(argv: list[str] | None = None) -> int:
         a_c * u_sol + b_c * v_sol == c_c and alpha * (2**4) + beta * (3**4) == 1,
     )
 
-    line_ok = all((t_v**5) - (t_v**5) + 1 == 1 for t_v in range(-20, 21))
-    line2_ok = all((t_v**5) + ((-t_v) ** 5) + 1 == 1 for t_v in range(-20, 21))
+    # Enumerate all 3 * d^2 = 75 distinct complex projective lines on the generic k = 4, d = 5
+    # Fermat hypersurface 2 X_1^5 + 3 X_2^5 + 5 X_3^5 + 7 X_4^5 = Z^5 in P^4(C),
+    # placing omega_2 * mu in the final Z coordinate (index 4) and X_4 = 0 (index 3).
+    alphas_gen = (2.0, 3.0, 5.0, 7.0)
+    d_fermat = 5
+    zeta_d = [cmath.exp(2j * cmath.pi * r_i / d_fermat) for r_i in range(d_fermat)]
+    pairings = (
+        (0, 1, 2),  # (X_1, X_2) paired, (X_3, Z) paired
+        (0, 2, 1),  # (X_1, X_3) paired, (X_2, Z) paired
+        (1, 2, 0),  # (X_2, X_3) paired, (X_1, Z) paired
+    )
+    line_sigs: set[tuple[tuple[int, int], ...]] = set()
+    all_lines_vanish = True
+    for i1, i2, i3 in pairings:
+        base_w1 = (-alphas_gen[i1] / alphas_gen[i2]) ** (1.0 / d_fermat)
+        base_w2 = (alphas_gen[i3]) ** (1.0 / d_fermat)
+        for r1 in range(d_fermat):
+            w1 = base_w1 * zeta_d[r1]
+            for r2 in range(d_fermat):
+                w2 = base_w2 * zeta_d[r2]
+                # Two spanning points p_a (lam=1, mu=0) and p_b (lam=0, mu=1) in C^5
+                p_a = [0j] * 5
+                p_b = [0j] * 5
+                p_a[i1] = 1.0 + 0j
+                p_a[i2] = w1
+                p_b[i3] = 1.0 + 0j
+                p_b[4] = w2
+                # Canonical Plucker signature (10 coordinates normalized by largest entry)
+                plucker = [
+                    p_a[a_i] * p_b[b_i] - p_a[b_i] * p_b[a_i]
+                    for a_i in range(5)
+                    for b_i in range(a_i + 1, 5)
+                ]
+                lead = max(plucker, key=abs)
+                sig = tuple(
+                    (round((val / lead).real * 1e6), round((val / lead).imag * 1e6))
+                    for val in plucker
+                )
+                line_sigs.add(sig)
+                for lam_v, mu_v in (
+                    (1.0 + 0.3j, -0.7 + 0.5j),
+                    (-0.4 + 1.1j, 0.8 - 0.2j),
+                ):
+                    pt = [lam_v * p_a[idx] + mu_v * p_b[idx] for idx in range(5)]
+                    resid = sum(
+                        alphas_gen[idx] * (pt[idx] ** d_fermat) for idx in range(4)
+                    ) - (pt[4] ** d_fermat)
+                    if abs(resid) > 1e-10:
+                        all_lines_vanish = False
     chk.check(
-        'Clause (b2) k >= 3 obstruction: S_5 contains 75 lines over Qbar and Q-rational lines (t, -t, 1, 1)',
-        line_ok and line2_ok and 3 * (5**2) == 75,
+        'Clause (b2) generic k=4, d=5 Fermat (2,3,5,7): 75 distinct C-lines (Z-slot) violate GeneralType',
+        all_lines_vanish and len(line_sigs) == 3 * (d_fermat**2) == 75,
     )
 
     print(f'Completed L13688 checks in {time.time() - t0:.2f}s.')

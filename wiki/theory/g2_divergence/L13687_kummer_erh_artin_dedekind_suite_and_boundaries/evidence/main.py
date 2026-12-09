@@ -145,13 +145,40 @@ def main(argv: list[str] | None = None) -> int:
         and 0.64 < thin_share < 0.642,
     )
 
-    # 2. Family III single conjugacy class, inclusion-exclusion, and densities
+    # 2. Family III single conjugacy class (via explicit semidirect-product conjugation),
+    # inclusion-exclusion, and empirical densities
     conj_ok = True
     for ell, exp_e in ((3, 1), (3, 2), (5, 1)):
         mod_le = ell**exp_e
         units_le = [u_v for u_v in range(1, mod_le) if math.gcd(u_v, ell) == 1]
+
+        def g_mul(
+            g1: tuple[int, int, int],
+            g2: tuple[int, int, int],
+            m_mod: int = mod_le,
+        ) -> tuple[int, int, int]:
+            x1, y1, u1 = g1
+            x2, y2, u2 = g2
+            return ((x1 + u1 * x2) % m_mod, (y1 + u1 * y2) % m_mod, (u1 * u2) % m_mod)
+
+        def g_inv(
+            g1: tuple[int, int, int],
+            m_mod: int = mod_le,
+        ) -> tuple[int, int, int]:
+            x1, y1, u1 = g1
+            u_inv = pow(u1, -1, m_mod)
+            return ((-u_inv * x1) % m_mod, (-u_inv * y1) % m_mod, u_inv)
+
         c_set = {(a_v, 0, 1) for a_v in range(mod_le) if a_v % ell != 0}
-        orbit_of_1 = {(u_v % mod_le, 0, 1) for u_v in units_le}
+        orbit_of_1: set[tuple[int, int, int]] = set()
+        for x_g in range(mod_le):
+            for y_g in range(mod_le):
+                for u_g in units_le:
+                    elem = (x_g, y_g, u_g)
+                    inv_e = g_inv(elem)
+                    if g_mul(elem, inv_e) != (0, 0, 1):
+                        conj_ok = False
+                    orbit_of_1.add(g_mul(g_mul(elem, (1, 0, 1)), inv_e))
         diff_d = Fraction(1, (ell ** (2 * exp_e - 1)) * (ell - 1)) - Fraction(
             1, (ell ** (2 * exp_e)) * (ell - 1)
         )
@@ -162,7 +189,7 @@ def main(argv: list[str] | None = None) -> int:
         ):
             conj_ok = False
     chk.check(
-        'Clause (b3) single conjugacy class C and exact Fraction inclusion-exclusion identity',
+        'Clause (b3) single conjugacy class C (explicit semidirect conjugation) & inclusion-exclusion',
         conj_ok,
     )
 

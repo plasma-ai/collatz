@@ -1,15 +1,18 @@
 ---
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence
 desc: |
-  Exact rational and 140-dps mpmath interval verification for L13719:
-  covering record conversions (c, A, B, B_pin), exact b = 1/2 endpoint
-  renewal arithmetic, Shmerkin bracket (281723/62212, 225/49] width
-  < 0.064 and period-49 integer gate, and exact 11-move M_11 and
-  2-move cutoff witnesses.
+  Exact rational, 192-bit flint.arb, 140-dps mpmath.iv, and standalone
+  zero-float C verification for L13719: live 33,405-kernel degree-79
+  covering certificate (c > 0.04824224714425, A < 3.155816165081,
+  B > 0.004179872198, B_pin > 0.005573162931), live exact-integer box
+  certificate for c < 4933/100000, exact b = 1/2 renewal & CRT checks,
+  live 284,842-state Perron + 10,240-cell Frostman + 4-place ternary C
+  decoder certificates for (281723/62212, 225/49], and live 438,710,165-node
+  exact M_11 search.
 tags: []
 sources: []
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-08T15:10:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence
@@ -21,36 +24,50 @@ updated: 2026-12-08T15:10:00Z
 ***
 
 The verification driver [main.py](main.py) uses exact `int`/`Fraction`
-arithmetic and 140-dps `mpmath.iv` interval arithmetic to verify:
+arithmetic, 192-bit `flint.arb` ball arithmetic, 140-dps `mpmath.iv`
+interval arithmetic, and three archived standalone zero-float C11
+certifiers under `util/` (`perron_carry_cert.c`, `ternary_decoder_cert.c`,
+`m11_exact_cert.c`) to verify every finite certificate in L13719 live:
 
-1. **Clause (a):** 140-dps conversions from `c > 0.048242247144` to
-   `A = (ln 2)/sqrt(c) < 3.155816165081`, `B = c ln 2 / 8 > 0.004179872198`,
-   `B_pin = c_0 ln 2 / 6 > 0.005573123291`, and `(ln 2)^3 / 27 = 0.012334246369...`.
+1. **Clause (a):** 192-bit `flint.arb` check of all 17 Padé positivity
+   gates, zero-slack surplus check, live 33,405 degree-79 positive-Fourier
+   kernel certification and 65,536-cell outward-rounded quadrature proving
+   `c > 4824224714425 / 10^14`, `A < 3155816165081 / 10^12`,
+   `B > 4179872198 / 10^12`, and `B_pin > 0.005573162931`, plus exact
+   integer branch-and-bound box enclosure (`616,885 + 43` boxes) proving
+   `c < 4933/100000` across all shifted/shortened quadratic bands.
 2. **Clause (b):** Exact `b = 1/2` endpoint renewal arithmetic
    (`4^25 > 3^30`, `3^19 > 8^10`, `q(1 + 1/50) - 1 = 49/5000 > 0`,
    exact $\operatorname{ord}_{3^m}(8) = 2 \cdot 3^{m - 2}$ for
-   $m = 3..15$), plus central binomial bounds for $\ell = 1..60$.
-3. **Clause (c):** Exact rational Hölder lower bound
-   `4 + 3*(1 - 4*500/2263)/(4*500/2263 - 28/125) == 281723/62212`,
-   exact bracket width `225/49 - 281723/62212 == 193273/3048388 < 64/1000`,
-   and exact period-49 integer gate
-   `8^49 * 57049^80 * 67500^145 > 100000^225`.
-4. **Clause (d):** Exact integer replay of the 11-move witness
-   attaining `M_11 = 3,118,956,667,413,107,126,283` and the 2-move
-   cutoff witness `326,629,611,646 -> 3,163,040,831,695,898,967,237 > M_11`.
+   $m = 3..25$, exact $1/8$ shell integral), central binomial floors
+   for $\ell = 0..60$, displaced-binomial ratios $\ge 15/16$, and exact
+   reverse-CRT displaced-crossing integrality.
+3. **Clause (c):** Live `10,240`-cell Frostman contraction (`beta = 28/125`,
+   `11` sweeps, margin `5139249574 > 0`), exact 2263rd-root tilts and live
+   `perron_carry_cert.c` (`284,842` states, `731` sweeps, min ratio
+   `1000000318 / 10^9`), live `ternary_decoder_cert.c` (`d = 4` ->
+   `999663128907`, `d = 5` -> `998692279404`), exact contraction-to-effective
+   gates `57049^4 * 999664^2 <= 57040^4 * 10^12` and
+   `67500^5 * 998693^2 <= 67465^5 * 10^12`, exact period-49 gate
+   `8^49 * 57049^80 * 67500^145 > 100000^225`, and exact Hölder bracket
+   `(281723/62212, 225/49]` of width `193273/3048388 < 0.064`.
+4. **Clause (d):** Exact integer replay of the 11-move witness reaching
+   `M_11 = 3,118,956,667,413,107,126,283`, the 2-move cutoff witness
+   `326,629,611,646 -> 3,163,040,831,695,898,967,237 > M_11`, and live
+   execution of `m11_exact_cert.c` certifying the exact two-move cutoff
+   and all `438,710,165` branch-and-bound nodes with zero exceedances.
 
 ## What the run cannot show
 
-To keep default evidence replay under five seconds, this driver does
-not re-run the 33,405 degree-79 positive-Fourier kernels and
-65,536-cell quadrature certifying `c > 0.048242247144`, the
-284,842-state nonzero-carry Perron iteration (`731` sweeps), the
-10,240-cell Frostman contraction, the 4-place ternary C decoder
-(`9,139` and `73,112` states), or the exhaustive `438,710,165`-node
-zero-float C search proving `M_11`. Those finite certificates were
-independently replayed live (including 160-bit GNU MPFR outward
-intervals and fresh-source C compilation with `0` warnings) during
-development.
+The default run replays every finite numerical and combinatorial
+certificate live from scratch; `--quick` skips the four multi-second
+replays (full 33,405-kernel sweep and the three compiled C certifiers)
+while keeping the 17-gate Padé check, Fourier nonnegativity spot checks,
+the `c < 4933/100000` box search, Frostman contraction, and all algebraic
+and witness checks under three seconds. The analytic transfer proofs
+(shell averaging, renewal stopping induction, pinned-bridge lifting, and
+Shmerkin 2019 Proposition 6.8 deduction) are verified by reading
+[the proof page](../_proof.md).
 
 Run from the repository root:
 

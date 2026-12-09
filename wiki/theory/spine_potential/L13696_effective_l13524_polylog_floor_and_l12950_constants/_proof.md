@@ -4,11 +4,11 @@ desc: |
   Proof of L13696: Regime I and Regime II effective L13524(d) sharpening,
   Tonelli/Stieltjes reciprocal tail and N^(13/12) threshold for L13632,
   unconditional and conditional explicit L12950 constants, L13495
-  H1-modulus parameterization, and 13-card effective-upgrade sweep audit.
+  H1-modulus parameterization, and 15-card effective-upgrade sweep audit.
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_proof
@@ -202,14 +202,14 @@ Clause (c2) with slope $\frac{1}{\beta} - 1 = \frac{781}{9219} > \frac{1}{12}$.
 
 Let $p = 1/\log_2 3$, $q = (p - 2/5)/(3/5)$, $l_1 = -\log_2 q$,
 $l_0 = -\log_2(1 - q)$, $s^* = \frac{3}{5} H_2(q) = 0.5768506779\dots$, and
-$K_1 = p(l_1 - l_0) + \frac{3}{5} l_1$. For any $\varepsilon \in (0, 1]$,
+$K_{\mathrm{H1}} = p(l_1 - l_0) + \frac{3}{5} l_1$. For every real $\varepsilon > 0$,
 $r = \lceil 2/\varepsilon \rceil$, and $X \ge X_0(\varepsilon, c_r) = 2^{L_X(\varepsilon, c_r)}$,
 suppose $R_n(X) \ge X^{s^* + \varepsilon}$. Since $L < \log_2 X + 2 + r$ and
-$L_X(\varepsilon, c_r) \ge \max(200, \frac{4(A_\varepsilon + 1)}{\varepsilon}, \frac{4}{s^*}\log_2\max(2, 32(K_1 + l_1 c_r + r + 2)))$:
+$L_X(\varepsilon, c_r) \ge \max(200, \frac{4(A_\varepsilon + 1)}{\varepsilon}, \frac{4}{s^*}\log_2\max(2, 32(K_{\mathrm{H1}} + l_1 c_r + r + 2)))$:
 
-1. $X^{s^* + \varepsilon} \ge 2(\log_2 X + 2 + r)$, so
+1. $X^{s^* + \varepsilon} \ge X^{s^*} \ge 2(\log_2 X + 2 + r)$, so
    $M = R_n(X) - L + 1 > R_n(X)/2$;
-2. $2(\log_2 X + 2 + r)(K_1 \log_2(3X) + l_1 c_r) X^{-(s^* + \varepsilon)} < 1$;
+2. $2(\log_2 X + 2 + r)(K_{\mathrm{H1}} \log_2(3X) + l_1 c_r) X^{-(s^* + \varepsilon)} < 1$;
 3. $(\varepsilon/2) \log_2 X \ge 2(A_\varepsilon + 1) > A_\varepsilon + 1$.
 
 These three inequalities contradict Proposition 6 of `L13495`, proving
@@ -217,13 +217,16 @@ $R_n(X) < X^{s^* + \varepsilon}$ for all $X \ge X_0(\varepsilon, c_r)$, and
 hence the dual escape-time clause at
 $L_0(\varepsilon, c_r) = \lfloor X_0(\varepsilon, c_r)^{s^* + \varepsilon} \rfloor$.
 
-## 4. Proof of Clause (d) (13-card effective-upgrade sweep audit)
+## 4. Proof of Clause (d) (15-card effective-upgrade sweep audit)
 
 1. **Upgraded conditionally by `L13653`:** `L13524(d)` (Clause (a)), `L13632`
-   (Clause (b)), `L12950` (Clause (c2)), and `L13580`–`L13582` (via `L13697`).
+   (Clause (b)), and `L12950` (Clause (c2)); in addition, `L13697`
+   conditionally removes the `(V2)` and denominator-cap hypotheses of
+   `L13580`–`L13582`.
 2. **Upgraded unconditionally:** `L12950` (Clause (c1)) and `L13495`
    modulus-parameterized thresholds (Clause (c3)).
-3. **Already 100% effective with no further upgrade from `L13636`–`L13676`:**
+3. **Already 100% effective unconditionally:** `L13580` (elementary),
+   `L13581` (via effective `L328`), `L13582` (via effective `L13555`),
    `L13567` (elementary, explicit $2^{N/4}$), `L13553` (elementary, explicit
    $1/(3(2^\gamma - 1))$), `L13555` (elementary, explicit $N \ge 2^{1000}$;
    `L13653` growing-$r$ caps at $\frac{\log t \log\log t}{\log\log\log t} \ll (\log_2 t)^2$),
@@ -232,7 +235,8 @@ $L_0(\varepsilon, c_r) = \lfloor X_0(\varepsilon, c_r)^{s^* + \varepsilon} \rflo
 4. **Sharp walls:**
    - `L13524(c)` is blocked at $d = 3/\log(4/3) = 10.4281\dots$ because
      $3x - 1$ admits finite positive cycles ($\{5, 7, 10\}$ of length $3$ and
-     the $11$-cycle from $17$) capturing positive density of starts;
+     the $11$-cycle from $17$), obstructing any universal fixed-horizon
+     $m$-descent step that does not distinguish the $+1$ and $-1$ signs;
    - `L13495` cannot lose its $c_r$ dependence while `H1` (`L527`) remains open;
    - `L13506` ($M_k \le A^{k+1}$), `L13516` (digit hypothesis `(T)`), and
      `L13535` (the five equivalences of `(LF)`) all require $O(r)$

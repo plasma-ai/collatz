@@ -267,7 +267,7 @@ def main(argv: list[str] | None = None) -> int:
         return val
 
     a_l269 = [32768, -16384, -4096, 2048, 0, 0, 0, -16, 8, 2]
-    tr_vals = [tr_twin(n_idx) for n_idx in range(1, 26)]
+    tr_vals = [tr_twin(n_idx) for n_idx in range(0, 26)]
     l269_ok = all(
         tr_vals[n_idx + 10] == sum(a_l269[i] * tr_vals[n_idx + i] for i in range(10))
         for n_idx in range(len(tr_vals) - 10)

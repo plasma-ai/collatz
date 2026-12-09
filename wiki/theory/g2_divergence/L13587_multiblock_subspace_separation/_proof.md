@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T09:24:43Z
-updated: 2026-12-07T09:24:43Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13587_multiblock_subspace_separation/_proof
@@ -16,7 +16,8 @@ updated: 2026-12-07T09:24:43Z
 
 ***
 
-We import the finite-place rational Subspace Theorem of
+We import Schlickewei's finite-place version of Schmidt's Subspace
+Theorem, as stated by
 [[../library/corvaja_zannier_2005_continued_fractions_power_sums/subspace_theorem|Corvaja and Zannier (2005)]]
 (printed p. 741): for a fixed finite set of places $S$ containing
 $\infty$, fixed dimension $r\ge2$, fixed linearly independent rational

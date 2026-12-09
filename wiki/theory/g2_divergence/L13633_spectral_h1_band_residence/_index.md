@@ -18,8 +18,8 @@ statement: |
   Z subset Q_(>0) be finite menus, and for each (k, z) in K_fin x Z let
   L13630 clause (c) at coarse level d(k, z) >= 2 certify an upper bound
   F_bar_k(z) >= (1/2) log_2(p_R/(v^2 q_R)) + eps (eps > 0). Then there
-  exists a single finite block length b_* >= max_(k,z) d(k, z) such that
-  F_(k,b)(z) < F_bar_k(z) simultaneously for all (k, z) in K_fin x Z and
+  exists a single finite block length b_* >= max({1} union {d(k, z) : (k, z) in K_fin x Z})
+  such that F_(k,b)(z) < F_bar_k(z) simultaneously for all (k, z) in K_fin x Z and
   all finite b >= b_*; hence replacing F_(k,b)(z) by F_bar_k(z) preserves
   L13611 clauses (a)-(b) and L13612 clause (b) verbatim.
   (b) UNCONDITIONAL SPECTRAL H1 RESIDENCE AND WINDOW MAXIMA: via the
@@ -58,7 +58,7 @@ depends_on:
   - L13612
   - L13630
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:19:40Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13633_spectral_h1_band_residence
@@ -66,7 +66,7 @@ updated: 2026-12-07T12:19:40Z
 [[theory/g2_divergence/_index|..]]
 
 [[theory/g2_divergence/L13633_spectral_h1_band_residence/_proof|_proof]]: Proof of L13633: finite-block plug-in lemma from L13630 into L13611/L13612
-for all finite b >= b_* >= max d(k, z), zero-float 420-pair Base-2 spectral
+for all finite b >= b_*, zero-float 420-pair Base-2 spectral
 menu (d in {7, 8, 9, 10}), continuous 256-bit flint.arb 2D certification of
 5711/10000 (window max > 7/4), and continuous 1D certifications of 557/1000,
 4999/10000 at 541/1250, 1249/2500 at 433/1000, and 4773/10000 at 89/200.
@@ -82,10 +82,10 @@ continuous arb proofs in default mode.
 `L13611`/`L13612` joint-projection engine lowers unconditional `H1`
 residence to `5711/10000` (raising window-maximum growth above `7/4`),
 pushes height-conditioned `a_0 = 2/5` residence on arbitrary sublinear
-runs down to `557/1000` (capturing `98.66%` of `L13634`'s exact
-infinite-`b` Base-2 tilted floor), and slashes the sub-`1/2` depth
-threshold to `541/1250 = 0.4328` (`4999/10000 < 1/2`), within `0.0003` of
-`L13634`'s exact root `0.43250004...`.**
+runs down to `557/1000` (within `0.00027` of `L13634`'s uniform Base-2
+tilted lower bound), and slashes the sub-`1/2` depth threshold to
+`541/1250 = 0.4328` (`4999/10000 < 1/2`), within `0.0003` of
+`L13634`'s root `0.43250004...`.**
 
 ## Statement
 
@@ -105,7 +105,8 @@ $s^* = \frac{3}{5} H_2\bigl((p_0 - 2/5)/(3/5)\bigr)$.
   clause (c) at coarse level $d(k, z) \ge 2$ certify an upper bound
   $\overline{F}_k(z) \ge \frac{1}{2}\log_2\bigl(p_R/(v^2 q_R)\bigr) + \varepsilon$
   ($\varepsilon > 0$). Then there exists a single finite block length
-  $b_* \ge \max_{(k,z)} d(k, z)$ such that $F_{k,b}(z) < \overline{F}_k(z)$
+  $b_* \ge \max\bigl(\{1\} \cup \{d(k, z) : (k, z) \in \mathcal{K}_{\mathrm{fin}} \times \mathcal{Z}\}\bigr)$
+  such that $F_{k,b}(z) < \overline{F}_k(z)$
   holds simultaneously for all $(k, z) \in \mathcal{K}_{\mathrm{fin}} \times \mathcal{Z}$
   and every finite block length $b \ge b_*$ (in particular $b \ge d(k, z)$).
   Replacing $F_{k,b}(z)$ by $\overline{F}_k(z)$ in `L13611` clauses (a)–(b)
@@ -153,7 +154,7 @@ The complete proof is on [the proof page](_proof.md).
 
 ## What it says
 
-| Regime | `L13611` / `L13612` ($b = 16$) | This claim (spectral `L13630`) | `L13634` infinite-$b$ floor |
+| Regime | `L13611` / `L13612` ($b = 16$) | This claim (spectral `L13630`) | `L13634` uniform lower bound |
 | --- | --- | --- | --- |
 | Unconditional `H1` (clause (b)) | `5719/10000` (max `1.748557...`) | `5711/10000` (max `> 7/4`) | — |
 | Height hyp., `a_0 = 2/5` (clause (c.1)) | `5603/10000` | `557/1000` | `0.55673219...` |
@@ -161,10 +162,11 @@ The complete proof is on [the proof page](_proof.md).
 | Height hyp., `a_0 = 89/200` (clause (c.3)) | `4835/10000` | `4773/10000` | `0.47666934...` |
 
 Substituting `L13630`'s finite-rank spectral operator for direct $b = 16$
-moment tables captures $98.66\%$ of the theoretically achievable Base-2
-saving at $a_0 = 2/5$ (closing the gap to `L13634`'s exact infinite-$b$
-tilted floor to `0.000268`) and pushes the sub-`1/2` depth threshold to
-`0.4328`, within `0.0003` of `L13634`'s absolute Base-2 root
+moment tables covers $98.67\%$ of the gap from $s^*$ to `L13634`'s
+continuous Base-2 tilted lower bound at $a_0 = 2/5$ (and hence at least
+$98.66\%$ of the achievable Base-2 saving, closing the gap to `L13634`'s
+uniform Base-2 tilted lower bound to `0.000268`) and pushes the sub-`1/2` depth threshold to
+`0.4328`, within `0.0003` of `L13634`'s uniform Base-2 root
 $a_{\mathrm{tilt}}^* \in (0.43250004, 0.43250005)$. Combined with
 [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]],
 the sole remaining height-flat obstruction to $R_n(X) = o(X^{1/2})$ under

@@ -39,32 +39,40 @@ statement: |
   Lambda_*(a_0) := 1 + (alpha - 1)*lambda_*(a_0)
   (at a_0 = 2/5: lambda_* = 20.398796..., Lambda_* = 12.932531... < 13). Then:
   (b1) For every fixed integer k >= 2, limsup_{r -> infinity} h_{r+k} / h_r
-  <= Lambda_*(a_0) (unconditionally <= 12.932531... < 13).
+  <= Lambda_*(a_0) (at the unconditional H1 baseline a_0 = 2/5,
+  conditionally on L13653: <= 12.932531... < 13).
   (b2) Both anchor height and anchor time obey the sub-exponential ceiling
   limsup_{r -> infinity} (ln h_r) / (r * ln ln r / ln r) <= 3*ln Lambda_*(a_0)
   and limsup_{r -> infinity} (ln c_r) / (r * ln ln r / ln r) <= 3*ln Lambda_*(a_0)
-  (unconditionally 3*ln Lambda_* = 7.679237... < 7.68).
+  (at a_0 = 2/5, conditionally on L13653: 3*ln Lambda_* = 7.679237... < 7.68).
   (b3) The pd-anchor counting function P(T) := #{r >= 0 : c_r <= T} obeys
   liminf_{T -> infinity} P(T) / ((ln T)*(ln ln T) / ln ln ln T)
-  >= 1 / (3*ln Lambda_*(a_0)) (unconditionally 0.130221... > 1/8).
+  >= 1 / (3*ln Lambda_*(a_0)) (at a_0 = 2/5, conditionally on L13653:
+  0.130221... > 1/8).
   (b4) For every epsilon in (0, 1), with delta := epsilon / (3*lambda_*(a_0))
   and k_r := floor((ln ln h_r) / ((3 + delta)*ln ln ln h_r)), every
   sufficiently late pd anchor c_r satisfies
   min_{1 <= j <= k_r} d_{r+j} < (3*lambda_*(a_0) + epsilon) * h_r * (ln ln ln h_r) / (ln ln h_r)
-  (unconditionally 3*lambda_* = 61.196389... < 61.2).
+  (at a_0 = 2/5, conditionally on L13653: 3*lambda_* = 61.196389... < 61.2).
   (c) TWO-SIDED L13633 RUNNING-ORBIT RESIDENCE SANDWICH: Put
   H_r^orb := max_{0 <= t <= c_r} h_t.
-  (c1) Unconditionally on every divergent positive H1 orbit, for every
-  epsilon > 0 and all sufficiently large r,
+  (c1) On every divergent positive H1 orbit (conditionally on L13653 at the
+  unconditional L13494 (P4) baseline a_0 = 2/5, with the lower bound from
+  L13633(b)/L13679), for every epsilon in (0, 10000/5711) and all
+  sufficiently large r,
   (10000/5711 - epsilon)*log_2 r <= (10000/5711 - epsilon)*log_2 c_r
   <= H_r^orb <= exp((3*ln Lambda_* + epsilon) * r * (ln ln r) / ln r),
   where 10000/5711 = 1.751006... > 7/4 and 3*ln Lambda_* = 7.679237... < 7.68.
   (c2) If in addition limsup_{r -> infinity} G_r / d_{r+1} <= 709/541 = 1.310536...
-  (corresponding to a_0 = 541/1250 = 0.4328, clearance Q_r >= (0.378927... + o(1))*d_{r+1})
-  and either sigma := limsup_{X -> infinity} (log_2 R_n(X))/log_2 X = 0 or the
-  maximizing residence rows (B_i, N_i) satisfy L13612's height hypothesis, then
-  L13611 holds at a_0 = 541/1250, R_n(X) <= X^(4999/10000 + o(1)), and the
-  sandwich tightens simultaneously on both ends to
+  (corresponding to a_0 = 541/1250 = 0.4328, clearance Q_r >= (0.378927... + o(1))*d_{r+1}),
+  then on any sequence of orbit rows (B_i, N_i) satisfying B_i = o(N_i) (in
+  particular along maximizing residence rows whenever
+  sigma := limsup_{X -> infinity} (log_2 R_n(X))/log_2 X > 0), the depth
+  condition of L13611 holds at a_0 = 541/1250. Consequently, if either
+  sigma = 0 or the maximizing residence rows (B_i, N_i) satisfy L13612's
+  height hypothesis, then R_n(X) <= X^(4999/10000 + o(1)), and (conditionally
+  on L13653) for every epsilon in (0, 10000/4999) and all sufficiently large
+  r, the sandwich tightens simultaneously on both ends to
   (10000/4999 - epsilon)*log_2 r <= (10000/4999 - epsilon)*log_2 c_r
   <= H_r^orb <= exp((3*ln Lambda_*(541/1250) + epsilon) * r * (ln ln r) / ln r),
   where 10000/4999 = 2.000400... > 2 and 3*ln Lambda_*(541/1250) = 5.746872... < 5.75
@@ -73,7 +81,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13677, L13679, L13683, L577, L1453, L13493, L13494, L13495, L13611, L13612, L13622, L13633]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13690_subexp_h1_tower_growth_and_residence_sandwich
@@ -97,7 +105,7 @@ dual pd-anchor inversion, delta = eps/(3*lambda_*) closure, and seed=47 control.
 `L13683` established fixed-$k$ ratio $\alpha + (\alpha - 1)\lambda_* = 13.517493\dots$ and qualitative zero exponential growth $\lim_{r \to \infty} (\ln h_{c_r})/r = 0$ on divergent `H1` orbits. Introducing coarse-skip anchor merging and the horizon-capped convex stopping-time potential $\Phi(y) = y \ln y / \ln\ln y$ yields four strictly stronger quantitative ceilings with zero depth-rate assumption on $d_r \to \infty$:
 
 - **Sharpened fixed-$k$ ratio (`12.932531... < 13`):** Separates $\log_2 m_0 = h_0 - d_0$ from $d_0$, cutting `L13683`'s `13.517493...` down to $\Lambda_* = 1 + (\alpha - 1)\lambda_*$.
-- **Unconditional-in-`H1` sub-exponential height and time ceiling (`7.679237... < 7.68`):** Rules out every `H1` tower with $h_{c_r} \ge \exp(r / (\ln r)^\gamma)$ ($\gamma \in [0, 1)$), and inverts to a super-logarithmic pd-anchor count $P(T) \ge (0.130221\dots - o(1))\frac{(\ln T)(\ln\ln T)}{\ln\ln\ln T} > 1/8$.
+- **Zero-extra-depth-rate sub-exponential height and time ceiling on `H1` (`7.679237... < 7.68`, conditional on `L13653` at the unconditional `a_0 = 2/5` baseline):** Rules out every `H1` tower with $h_{c_r} \ge \exp(r / (\ln r)^\gamma)$ ($\gamma \in [0, 1)$), and inverts to a super-logarithmic pd-anchor count $P(T) \ge (0.130221\dots - o(1))\frac{(\ln T)(\ln\ln T)}{\ln\ln\ln T} > 1/8$.
 - **Sharp all-windows depth rate (`61.196389... < 61.2`) and two-sided `L13633` sandwich:** Cuts the all-windows constant from `210` down to $3\lambda_*$ and pairs the upper ceiling with the effective `L13679`/`L13633` lower bound on $H_r^{\mathrm{orb}} = \max_{0 \le t \le c_r} h_t$, tightening both ends simultaneously at $a_0 = 541/1250 = 0.4328$.
 - **Honest scope on `L527` and `log_depth_case`:** Linear-height log-depth towers ($H_r^{\mathrm{orb}} = \Theta(r)$) still sit strictly inside $[2.0004\log_2 r,\; \exp(5.75\, r\ln\ln r / \ln r)]$ with residence $R_n(X) \approx (\log X)^2 \ll X^{4999/10000}$ and exponentially decaying `L13622(c)` even-step drift; closing `L527` on polynomial-growth towers requires a dimension-free mechanism beyond `L13653`.
 

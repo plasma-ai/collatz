@@ -34,12 +34,13 @@ statement: |
   chunks with unequal weights (35, 33, 32, 30)/130,
     N(X) << X^(277809/10^6).
   (ii) Wholly zero-import: in a terminal block of length n covered
-  uniformly with kept weight 1/q by projections obeying ell u + v <= k,
-  n/k <= (ell^q - 1)/(ell^q - ell). Across any number of ordinary
-  middle blocks, one tapered terminal block with arbitrary chunks and
-  weights, any finite superdigit length L >= 1, and any finite
-  nonnegative trigonometric majorants, the disjoint folded-majorant /
-  Holder counting exponent is strictly greater than 2775/10000.
+  uniformly with kept weight 1/q (q > 1) by projections obeying
+  ell u + v <= k (k > 0), n/k <= (ell^q - 1)/(ell^q - ell). Across any
+  number of ordinary middle blocks, one tapered terminal block with
+  arbitrary chunks and weights, any finite superdigit length L >= 1,
+  and any finite nonnegative trigonometric majorants, the disjoint
+  folded-majorant / Holder counting exponent is strictly greater than
+  2775/10000.
   (c) EXACT PHYSICAL ADDITIVE ENERGY AND PROJECTION FLOOR: wholly
   zero-import, for every length l >= 1 and real k >= 1, both modular
   (mod 8^l) and integer k-th additive energies of {U(s) : s in {0, 1}^l}
@@ -55,11 +56,12 @@ statement: |
   (i) For every real theta > 0,
     ||theta (9/8)^n|| > B_D + eps n^(-C_*)
   (and in particular > B_D + n^(-1/11)) for infinitely many n.
-  (ii) There exists an explicit computable symbolic tape obeying the
-  full arithmetic repeat bound l <= j/20 + 2 K (K = 4096) with
-  exponential centered excess O((8/9)^(n/8192)), paired with the
-  converse that no tape obeying (log 8 / f) l <= j + O(1) can sustain
-  excess O(r^(beta n)) for any beta > 6 / (log 8 / f - 2).
+  (ii) There exists an explicit computable symbolic tape (built from the
+  explicit 4,096-bit word W of the proof) obeying the full arithmetic
+  repeat bound l <= j/20 + 2 K (K = 4096) with exponential centered
+  excess O((8/9)^(n/8192)), paired with the converse that no tape
+  obeying (log 8 / f) l <= j + O(1) can sustain excess O(r^(beta n))
+  for any beta > 6 / (log 8 / f - 2).
   (iii) The uncountability radius of E(c) = {theta > 0 : sup_n ||theta (9/8)^n|| <= c}
   lies in [36/145, 496309/10^6], with closed-set Hausdorff dimension
   dim_H >= 0.837483894236... > 5/6 at 496309/10^6 (and strict-supremum
@@ -71,7 +73,7 @@ status: proved
 tier: 0
 depends_on: [L9971]
 created: 2026-12-08T14:46:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance
@@ -87,11 +89,14 @@ architecture barrier; exact physical additive energy E_k(l) =
 determinant power-law centered exceedance > B_D + eps n^(-C_*); and
 six-step grouped uncountability bracket [36/145, 496309/10^6].
 
-[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence/_index|evidence/]]: Exact rational and 110-dps mpmath interval verification for L13722:
-beta-integral Pade forms and Hermite majorant (< 0.31984), taper
-ceiling and barrier constants, exact physical additive energy
-E_k(l) = (2^k + 2)^l and sigma(1) > 11/40, Hankel divisibility and
-C_* < 1/11 exceedance constants, and Hausdorff dimension > 5/6.
+[[theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence/_index|evidence/]]: Exact rational, int64-exact, and 110-dps mpmath interval verification
+for L13722: full 38-box / 4096-cell Pade cover and Hermite majorant
+(< 0.31984), full L = 6 degree-48 folded-superdigit convolution and
+five folded norm bounds (< 0.277809), full dyadic subdivision for the
+> 2775/10000 architecture barrier, exact additive energy E_k(l) =
+(2^k + 2)^l and sigma(1) > 11/40, certified tail-bounded P(8/9),
+Hankel divisibility, 4096-bit word W, 36/145 split check, and full
+2-period 8^5-step band discrepancy scan for dim_H > 5/6.
 
 ***
 
@@ -117,11 +122,11 @@ and `B_D = (9 - P(r)) / 144 = 0.062469253571...`.
   barrier.** Using published Schlickewei (1977) with `L = 6` folded
   superdigits and four tapered terminal chunks,
   `N(X) << X^(277809/10^6)`. Wholly zero-import, the uniform-`q` taper
-  ceiling is `n/k <= (ell^q - 1)/(ell^q - ell)` (`ell = log_8 9`),
-  and across any number of ordinary middle blocks, one tapered terminal
-  block, any finite `L >= 1`, and any finite nonnegative trigonometric
-  majorants, the disjoint folded-majorant/Holder exponent is strictly
-  greater than `2775/10000`.
+  ceiling for `q > 1` and `k > 0` is `n/k <= (ell^q - 1)/(ell^q - ell)`
+  (`ell = log_8 9`), and across any number of ordinary middle blocks,
+  one tapered terminal block, any finite `L >= 1`, and any finite
+  nonnegative trigonometric majorants, the disjoint
+  folded-majorant/Holder exponent is strictly greater than `2775/10000`.
 - **(c) Exact physical additive energy and projection floor.** Wholly
   zero-import, both modular (`mod 8^l`) and integer `k`-th additive
   energies of `{U(s) : s in {0, 1}^l}` equal `E_k(l) = (2^k + 2)^l`
@@ -224,7 +229,8 @@ the repository root:
 uv run --no-sync python wiki/theory/models_computation/burst_compression/L13722_folded_tapered_three_step_counts_and_centered_power_exceedance/evidence/main.py
 ```
 
-Both default and `--quick` runs complete in under three seconds.
+Both default (full certificate replay, ~6 seconds) and `--quick` runs
+complete under ten seconds.
 
 ## Roadmap
 

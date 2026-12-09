@@ -26,7 +26,7 @@ standing: stale
 tier: 0
 depends_on: ["L4358"]
 created: 2026-10-26T19:00:00Z
-updated: 2026-10-31T20:26:15Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Exact inverse admissibility of adaptive residues
@@ -45,7 +45,7 @@ only an independent re-verification of the whole card lifts the mark.
 
 The [proof](_proof.md) establishes the stated scope.
 
-**Dependency roles.** [[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358 supplies the canonical quotients, integral transport and parity aperiodicity under divergence]], which its refutation as stated leaves standing.
+**Dependency roles.** [[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358 supplies the canonical normalization and quotient recurrences]], which its refutation as stated leaves standing.
 
 
 The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/weighted_completion/return_images|return-image analysis explains the application and the remaining primitive-height gap]].

@@ -50,7 +50,7 @@ depends_on:
   - L17
   - L51
 created: 2026-07-23T17:05:00Z
-updated: 2026-10-07T22:42:10Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/L41_trajectory_forcing_kill
@@ -180,9 +180,9 @@ hand-checker: a single-rate reduction does NOT suffice for the
 and Lemma N's per-residue form is what the proof actually uses. The
 direction of the L51 dependency is load-bearing here: L41's
 (C4)/(C5) consume L51, not conversely. L51's main claim depends
-only on L17 segment facts and step-closure (its page-level row adds
-L18 and L41 via the corollaries K1 and K2), so the composition is
-acyclic at lemma granularity.
+only on L17 segment facts and step-closure (its `depends_on` lists
+L17 and L18, while its (K2) remark cross-references the (C4)/(C5)
+composition owned here), so the dependency graph is strictly acyclic.
 
 ## Roadmap
 

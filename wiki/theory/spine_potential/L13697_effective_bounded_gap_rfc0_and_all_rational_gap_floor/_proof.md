@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_proof
@@ -216,8 +216,11 @@ yields $N \le 5\,\Pi(\rho)(1 + \log_2 P_0)$.
 
 Suppose $R = N/(1 + \log_2 P_0) \ge R_0 = 2^{2^{10^4}}$ (or
 $R_\Delta = \Delta/(1 + \log_2 P_0) \ge R_0$) and
-$\rho < \frac{1}{7} \frac{\log_2 \log_2 R}{\log_2 \log_2 \log_2 R}$. From
-the `L13653` formula
+$\rho < \frac{1}{7} \frac{\log_2 \log_2 R}{\log_2 \log_2 \log_2 R}$.
+If $\rho = 0$, then $5\,\Pi(0) = 5 < 7\,\Pi(0) = 7 < R_0$, immediately
+contradicting $R \le 5\,\Pi(0)$ (Clause (c)) and $R_\Delta \le 7\,\Pi(0)$
+(Clause (d)). For $\rho \ge 1$, $2\rho + 1 \ge 3$ lies inside the $r \ge 2$
+domain of `L13653`; from
 $\log_2 \log_2 B(r, r + 1, 1, 1) = (3r + 70)\log_2(16(2r + 2)) + 13 + 7\log_2 3$,
 both $5\,\Pi(\rho)$ and $7\,\Pi(\rho)$ satisfy
 
@@ -227,19 +230,28 @@ $$
 
 contradicting $R \le 5\,\Pi(\rho)$ (Clause (c)) and
 $R_\Delta \le 7\,\Pi(\rho)$ when $E_N(x_0) < c_0 N - \Delta$ (Clause (d)).
-Applying Clause (b) to one period of a non-`(V2)` rational cycle gives
-$n \le 5\,\Pi(m)(1 + \log_2 P_0)$; on 1-circuit cycles
-$x = (3^u - 2^u)/(2^{u + g} - 3^u)$, $P_0 = 2^{u + g} - 2^u$, so
-$n = u + g \le (1 + \alpha)\log_2 P_0 + 1$, confirming linear optimality in
-$\log_2 P_0$.
+For any positive rational cycle of period $n$ with $m$ cyclic gaps, its
+least element $x_{\min}$ must be odd (an even element $a/q$ satisfies
+$T(a/q) = a/(2q) < a/q$), so rotating the starting phase to $x_{\min}$
+keeps all $m$ cyclic gaps unsplit inside $[0, n)$ and satisfies
+$P_{\min} \le P_0$ for every cycle element; applying Clause (b) at
+$x_{\min}$ gives $n \le 5\,\Pi(m)(1 + \log_2 P_{\min}) \le 5\,\Pi(m)(1 + \log_2 P_0)$.
+On 1-circuit cycles $x = (3^u - 2^u)/(2^{u + g} - 3^u)$ ($u, g \ge 1$,
+$2^{u + g} > 3^u$), putting $d := \gcd(3^u - 2^u, 2^{u + g} - 3^u)$ gives
+the reduced numerator $P_0 = 2^u(2^g - 1)/d$ (e.g., at $u = 2, g = 4$,
+$d = 5$ and $x = 1/11, P_0 = 12$). Because $d$ is odd and $1 \le d < 3^u$,
+we have $2^u \mid P_0 \implies u \le \log_2 P_0$ and
+$2^{u + g - 1}/3^u < P_0 < 2^{u + g}$, yielding
+$\log_2 P_0 < n = u + g < (1 + \alpha)\log_2 P_0 + 1$ and confirming
+linear-in-$\log_2 P_0$ optimality from both sides.
 
 ## 4. Controls and sign-twin boundary
 
 - **`L13582(3)` witness $y_0 = 32768/5921$ ($x_0 = 26847/5921$, non-`(V2)`):**
   $E_{98} = 20$ and $(98 c_0 - 20)/(1 + \log_2 P_0) = 1.0105\dots \ll 7\,\Pi(\rho_{98})$.
-- **Non-`(V2)` small-$y_0$ controls ($x_0 = 2^{10}/(2^{10} + 1)$):**
-  Violate `L13580` because $\log_2(P_0/q) \approx 0$, yet obey Clauses (a)–(d)
-  via arithmetic height $1 + \log_2 P_0$.
+- **Non-`(V2)` small-$y_0$ controls ($x_0 = 2^{10}/(2^j + 1)$, $j \to \infty$, e.g. $j = 30$):**
+  Violate `L13580` because $\log_2(P_0/q) = \log_2(1 + 2^{10}/(2^j + 1)) \to 0$
+  as $j \to \infty$, yet obey Clauses (a)–(d) via arithmetic height $1 + \log_2 P_0$.
 - **Rational cycle $1^{41} 0^{24}$ ($11$ periods, $N = 715$, $1 + \log_2 P_0 = 66$):**
   $R = 715/66 = 10.83... \ll R_0$, consistent with Clause (c).
 - **$3x - 1$ sign-twin:** Clause (a)'s $2^N P_N \ge 3^{N - e} P_0$ uses the

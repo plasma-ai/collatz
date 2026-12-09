@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles
@@ -955,8 +955,8 @@ Theta(ln ln m) to unconditional L13627, with comparisons against L13674,
 L13647, L13638, and L13649.
 
 [[theory/g0_cycles/L13681_abc_three_ascent_discharges_and_den_audit/_index|L13681_abc_three_ascent_discharges_and_den_audit/]]: Exact effective discharges of L10347 (a >= 88 + 40*2^(2^150) for L10343
-tail) and sharpened minimal-n = 5 discharge of L10321 (explicit 7-variable
-bounding box b + c <= 80*2^(2^150) + 120 for L10318) from L13637 (provably
+tail) and sharpened minimal-n = 5 discharge of L10321 (explicit 8-variable,
+7-inequality bounding box b + c <= 80*2^(2^150) + 120 for L10318) from L13637 (provably
 sharpest across L13636, L13637, L13638, and L13669), plus ABC-RAD
 discharge and four concrete obstructions blocking DEN(c, C) against (H68).
 
@@ -1022,9 +1022,9 @@ and 28-digit binary crossing 6.3873322829228203795060653220...; certified
 uniform constant C = 21 (z < 2^21 u^2) and terminal super-exponential spread
 S > 2^248764; full doubled-window all-alphabet S > 3.83525 (57,079 cases,
 zero survivors) and ceiling-breaking final dyadic interval S > 3.836307;
-all-alphabet z > 2^72 at S_* = 268435456/63701235; zero-gap binary sixfold
-X > 6 z through 2^16777216 (and S > 6.38727 on top range) and binary
-eightfold X > 8 z through 2^83.
+all-alphabet z > 2^72 at S_* = 268435456/63701235; binary eightfold X > 8 z
+through 2^83; and binary upper-range S > 6.38722 (log_2 K >= 7,873,878) and
+S > 6.38727 (log_2 K >= 14,746,735) through 2^16777216.
 
 [[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/_index|L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/]]: Unconditional cycle-denominator floors: zero-import pointwise multi-cut
 equal-weight block denominator floor q(w) g_* W > Q^(max(L, floor(log_b(h-1))))

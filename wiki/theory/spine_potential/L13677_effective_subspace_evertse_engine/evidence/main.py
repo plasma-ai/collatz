@@ -9,7 +9,8 @@ Verifies:
      Subcases 2a & 2b inductive closure, and concrete dual-prime (K, J') test.
   3. Clause (c): Weighted Effective Evertse E_wt(r, A) monotonicity and
      {2, 3}-unit height bound U(M) recursion checks.
-  4. Clause (d): L13653 strictly beats L13637 on L4770 for all n_eps >= 0,
+  4. Clause (d): exact L13653 vs L13637 crossover on L4770 at n_eps = 40
+     (C_abc < C_Sub for 0 <= n_eps <= 39; C_Sub < C_abc for n_eps >= 40),
      exact E(2, 3, 1, 0) and E(2, 3, 1, 1), L4771 (Z) slack <= 11 for eps <= 1/10,
      and Z_a = 7*(3^(3a+2)-1)/22 integral Dset non-vacuity.
 """
@@ -19,7 +20,55 @@ from __future__ import annotations
 import math
 import sys
 
+import mpmath as mp
+
 from tools import Checker, evidence_parser
+
+
+def log2_add(lx: mp.mpf, ly: mp.mpf) -> mp.mpf:
+    """Return log2(2^lx + 2^ly) accurately in high-precision arithmetic."""
+    hi = lx if lx >= ly else ly
+    lo = ly if lx >= ly else lx
+    diff = hi - lo
+    if diff > 1000:
+        return hi
+    return hi + mp.log(1 + mp.power(2, -diff), 2)
+
+
+def log2_e_wt(r: int, ln_a: mp.mpf) -> mp.mpf:
+    """Return log2(E_wt(r, A)) given r >= 2 and ln(A) >= 0."""
+    b_log2 = mp.mpf(log2_single_bound(r, r + 1, 1, 1))
+    ln2 = mp.log(2)
+    if r == 2:
+        branch1 = mp.log(3 * (ln2 + ln_a), 2)
+        term_b = b_log2 + mp.log(1 + ln_a, 2)
+        term_extra = mp.log(ln2 + 2 * ln_a, 2)
+        branch2 = log2_add(term_b, term_extra)
+        return branch1 if branch1 >= branch2 else branch2
+    ln_ap = ln2 + ln_a + mp.mpf((4**r) * ((r + 1) ** 2)) * (1 + ln_a)
+    term_b = b_log2 + mp.log(1 + ln_a, 2)
+    term_extra = mp.log(mp.log(r) + 4 * ln_a, 2)
+    branch1 = log2_add(term_b, term_extra)
+    branch2 = mp.log(2 * r, 2) + log2_e_wt(r - 1, ln_ap)
+    return branch1 if branch1 >= branch2 else branch2
+
+
+def log2_u_bound(m_val: int) -> mp.mpf:
+    """Return log2(U(M)) recursively for M >= 2."""
+    if m_val == 2:
+        return mp.mpf(0)
+    b_log2 = mp.mpf(log2_single_bound(m_val - 1, m_val, 1, 1))
+    branch1 = log2_add(
+        mp.log(2 * m_val + 3 + mp.log(m_val), 2),
+        b_log2 + mp.log(1 + mp.log(6), 2),
+    )
+    prev = log2_u_bound(m_val - 1)
+    inner = log2_add(
+        mp.log(1 + mp.log(m_val), 2),
+        mp.log(2 * (m_val**2) * (2 + (4 ** (m_val - 1)) * (m_val**2)), 2) + prev,
+    )
+    branch2 = prev + inner
+    return branch1 if branch1 >= branch2 else branch2
 
 
 def log2_single_bound(r: int, r_forms: int, deg: int, n_prec: int) -> int:
@@ -166,43 +215,95 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     # 6. Clause (c): Weighted Effective Evertse E_wt(r, A) & {2, 3}-unit U(M) checks
-    # Check base r = 2 dominance 144*(1 + ln A) << B(2, 3, 1, 1)*(1 + ln A) and
-    # log2(log2(A'(r, A))) << log2(log2(B(r, r+1, 1, 1))) for A in {1.0, 2.5, 100.0}.
+    # Evaluate log2(E_wt(r, A)) and log2(U(M)) recursively in 250-digit arithmetic,
+    # verifying strict monotonicity and exact base/step inequalities for r = 2..4, M = 2..5.
     c_ok = True
     ll_b231 = log2_log2_single_bound(2, 3, 1, 1)
     if not (524.55 < ll_b231 < 524.56):
         c_ok = False
-    for r_val in (2, 3, 4, 5):
-        ll_br = log2_log2_single_bound(r_val, r_val + 1, 1, 1)
-        for a_val in (1.0, 2.5, 100.0):
-            ln_ap = math.log(2.0 * a_val) + (4**r_val) * ((r_val + 1) ** 2) * (
-                1.0 + math.log(a_val)
-            )
-            if not (math.log2(ln_ap) + 400.0 < ll_br):
-                c_ok = False
-    # Check U(M) induction slack: 2 + 4^(M-1) M^2 << B(M-1, M, 1, 1)
-    for m_val in (3, 4, 5, 6):
-        ll_bm = log2_log2_single_bound(m_val - 1, m_val, 1, 1)
-        if not (math.log2(2.0 + (4 ** (m_val - 1)) * (m_val**2)) + 400.0 < ll_bm):
+    with mp.workdps(250):
+        a_grid = (mp.mpf(1), mp.mpf('2.5'), mp.mpf(100))
+        e_wt_vals: dict[tuple[int, int], mp.mpf] = {}
+        for r_val in (2, 3, 4):
+            for idx, a_val in enumerate(a_grid):
+                ln_a = mp.log(a_val)
+                val = log2_e_wt(r_val, ln_a)
+                e_wt_vals[(r_val, idx)] = val
+                # Base/step inequality: E_wt(r, A) >= B(r, r+1, 1, 1)*(1 + ln A) + ln(r A^2)
+                b_log2 = mp.mpf(log2_single_bound(r_val, r_val + 1, 1, 1))
+                lhs_min = log2_add(
+                    b_log2 + mp.log(1 + ln_a, 2),
+                    mp.log(mp.log(r_val) + 2 * ln_a, 2),
+                )
+                if not (val >= lhs_min):
+                    c_ok = False
+                if r_val == 2:
+                    # r = 2 base: 144*(1 + ln A) < B(2, 3, 1, 1)*(1 + ln A) < E_wt(2, A)
+                    if not (mp.log(144 * (1 + ln_a), 2) < val):
+                        c_ok = False
+                else:
+                    # r >= 3 step: E_wt(r, A) >= 2 r E_wt(r - 1, A'(r, A))
+                    ln_ap = (
+                        mp.log(2)
+                        + ln_a
+                        + mp.mpf((4**r_val) * ((r_val + 1) ** 2)) * (1 + ln_a)
+                    )
+                    step_rhs = mp.log(2 * r_val, 2) + log2_e_wt(r_val - 1, ln_ap)
+                    if not (val >= step_rhs and val > e_wt_vals[(r_val - 1, idx)]):
+                        c_ok = False
+                if idx > 0 and not (val > e_wt_vals[(r_val, idx - 1)]):
+                    c_ok = False
+
+        u_vals = {m_val: log2_u_bound(m_val) for m_val in (2, 3, 4, 5)}
+        if u_vals[2] != 0:
             c_ok = False
+        for m_val in (3, 4, 5):
+            # Strict monotonicity U(M) > U(M - 1) and both recursive branches satisfied
+            b_log2 = mp.mpf(log2_single_bound(m_val - 1, m_val, 1, 1))
+            br1 = log2_add(
+                mp.log(2 * m_val + 3 + mp.log(m_val), 2),
+                b_log2 + mp.log(1 + mp.log(6), 2),
+            )
+            prev = u_vals[m_val - 1]
+            br2 = prev + log2_add(
+                mp.log(1 + mp.log(m_val), 2),
+                mp.log(2 * (m_val**2) * (2 + (4 ** (m_val - 1)) * (m_val**2)), 2)
+                + prev,
+            )
+            if not (
+                u_vals[m_val] > prev and u_vals[m_val] >= br1 and u_vals[m_val] >= br2
+            ):
+                c_ok = False
     chk.check(
-        'Clause (c): weighted E_wt(r, A) and {2, 3}-unit U(M) recursion & base bounds',
+        'Clause (c): weighted E_wt(r, A) and {2, 3}-unit U(M) monotonicity & base/step bounds',
         c_ok,
     )
 
-    # 7. Clause (d): L13653 strictly beats L13637 on L4770 for all n_eps >= 0
+    # 7. Clause (d): exact L13653 vs L13637 crossover on L4770 at n_eps = 40
     ll_sub_0 = log2_log2_single_bound(2, 3, 1, 0)
-    sub_always_wins = True
-    for n_eps in range(0, 20 if quick else 60):
+    ll_sub_9 = log2_log2_single_bound(2, 3, 1, 9)
+    ll_sub_39 = log2_log2_single_bound(2, 3, 1, 39)
+    ll_sub_40 = log2_log2_single_bound(2, 3, 1, 40)
+    crossover_ok = True
+    n_max = 46 if quick else 80
+    for n_eps in range(0, n_max):
         ll_sub = log2_log2_single_bound(2, 3, 1, n_eps)
-        if not (math.log2(ll_sub) < 12 * n_eps + 90):
-            sub_always_wins = False
+        ll_abc = float(12 * n_eps + 90)
+        if n_eps <= 39:
+            if not (ll_abc + 0.5 < ll_sub):
+                crossover_ok = False
+        else:
+            if not (ll_sub + 0.5 < ll_abc):
+                crossover_ok = False
     e0 = log2_single_bound(2, 3, 1, 0)
     e1 = log2_single_bound(2, 3, 1, 1)
     chk.check(
-        'Clause (d): L13653 beats L13637 for all n_eps >= 0 (n=0: 514.457 vs 2^90; exact E0, E1)',
-        sub_always_wins
+        'Clause (d): L13637 < L13653 for 0 <= n_eps <= 39 and L13653 < L13637 for n_eps >= 40 (exact E0, E1)',
+        crossover_ok
         and 514.457 < ll_sub_0 < 514.458
+        and 543.642 < ll_sub_9 < 543.643
+        and 559.040 < ll_sub_39 < 559.041
+        and 559.253 < ll_sub_40 < 559.254
         and e0 == (96**76) * (2**7) * (1**6) * (2**7)
         and e1 == (96**76) * (2**7) * (2**6) * (3**7),
     )

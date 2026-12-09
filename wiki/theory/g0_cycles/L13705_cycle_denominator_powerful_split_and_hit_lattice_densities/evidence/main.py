@@ -245,7 +245,9 @@ def main(argv: list[str] | None = None) -> int:
             mod24_ok = False
         if r24 in (11, 13) and not (v2_3 < v2_2 and o3 % o2 != 0):
             mod24_ok = False
-        if r24 in (5, 19, 23) and v2_2 != v2_3:
+        if r24 in (5, 19) and not (v2_2 == v2_3 and v2_2 >= 1):
+            mod24_ok = False
+        if r24 == 23 and not (v2_2 == 0 and v2_3 == 0):
             mod24_ok = False
 
     n_primes = len(emp_primes)

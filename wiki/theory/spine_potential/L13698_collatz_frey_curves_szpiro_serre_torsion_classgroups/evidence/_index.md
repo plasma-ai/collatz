@@ -4,21 +4,21 @@ desc: |
   Exact integer and Fraction verification suite (12 checks) for L13698:
   globally minimal semistable Collatz Frey invariants, split/non-split
   Tamagawa laws (including p = 3 split iff E == k mod 2), 3-square curve
-  j-invariant and universal non-CM, L13653 >> L13637 > L13669 > L13668
-  dominance, Dedekind cancellation on Q(sqrt(-3)), elementary divisor and
-  2-descent bounds, quadratic-twist collapse, prime-conductor controls,
-  and modular curve genera g_0(N).
+  j-invariant and universal non-CM, precision-dependent L13653 / L13637 /
+  L13669 / L13668 dominance, Dedekind cancellation on Q(sqrt(-3)), elementary
+  divisor and 2-descent bounds, quadratic-twist collapse, prime-conductor
+  controls, and modular curve genera g_0(N).
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/evidence
 
 [[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|..]]
 
-[[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/evidence/main.py|main.py]]: Executable verification suite (12 checks) for `L13698`.
 
 ***
 
@@ -37,16 +37,20 @@ arithmetic. The program reads no external files and writes no files.
    Verifies exact Weierstrass invariants, `gcd(c_4, Delta_min) = 1`,
    `c_4 = (A_0^2 + B_0^2 + C_0^2)/2 in [(3/4) M^2, M^2]`, `N_E = rad(Delta_min)`,
    exact split/non-split Tamagawa numbers (including `p = 3` split iff
-   `E == k (mod 2)`), `v_3(j) = -2k`, and `4 * 2^omega(D) <= Tam <= prod m_p`
+   `E == k (mod 2)`), `|Delta_min| >= 225` (hence `j not in Z` on all
+   admissible triples, including `(-5, 16, 11)` where `v_3(j) = 3`),
+   `v_3(j) = -2k` on F1 (`k >= 1`), and `4 * 2^omega(D) <= Tam <= prod m_p`
    across Family F1 and Family F2 curves.
 2. **Clause (a2) 3-square Collatz elliptic curves (1 check).** Verifies
    `U + V = W`, `3 nmid rho(w')`, exact `d`-independent `j`-invariant, and
    `v_3(j) = -2(o_(t_2) - o_(t_1)) < 0` across words, triples, and shifts.
 3. **Clause (b) Szpiro dominance, divisor bound, and Dedekind cancellation (4 checks).**
    Verifies `L13637` vs. `L13669.OverRationals` (`72m + 210` vs. `12m + 90`),
-   `(64/27)^(1/6) = 2/sqrt(3)`, `L13669.OverField` `10^(224.08...)`, `L13653`
-   `514.457...` vs. `2^90`, exact Dedekind cancellation on `Q(sqrt(-3))`,
-   and the elementary divisor bound `prod v_p(Delta) <= k^(2^k) |Delta|^(1/k)`.
+   `(64/27)^(1/6) = 2/sqrt(3)`, `L13669.OverField` `10^(224.08...)`, exact
+   `L13653` vs. `L13637`/`L13669.OverRationals` crossovers (`m = 5` and
+   `m = 40` on `log_2 log_2 log_2 C` for `M <= C |D|^(1 + 1/(m+1))`), direct `(e, f)` Dedekind cancellation on
+   `Q(sqrt(-3))`, and the elementary divisor bound
+   `prod v_p(Delta) <= j^(2^j) |Delta|^(1/j)`.
 4. **Clause (c)-(d) class groups, 2-descent, twist collapse, and prime controls (4 checks).**
    Verifies `|D_(K_D)| <= 4 D` (including square-collapse `d_sf = 1` cases),
    Robin's 2-descent bound on primorials, quadratic-twist identity

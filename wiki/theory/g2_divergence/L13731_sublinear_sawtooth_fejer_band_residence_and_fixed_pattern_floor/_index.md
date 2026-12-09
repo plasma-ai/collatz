@@ -2,11 +2,12 @@
 name: theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor
 desc: |
   Unconditional sublinear growing-K(B) sawtooth Fejer-Parseval sub-1/2
-  residence bound ((5/7) s* = 0.4120361985... < 1/2, non-vacuous replacement
-  for fixed-K height-flat orbits), exact-integer fixed-pattern and
-  unconditioned hard-slice H1 moment floors (0.5554213003... at a_0 = 2/5,
-  root 0.43091091...), aligned-cell tilted limit via Minkowski Q_k, and
-  tightened Base-2 spectral bracket (0.4325111055, 0.4327130023).
+  start-count bound ((5/7) s* = 0.4120361985... < 1/2, removing the fixed-K
+  height obstruction for this structured start count), exact-integer
+  fixed-pattern and unconditioned hard-slice H1 moment floors
+  (0.5554213003... at a_0 = 2/5, root 0.43091091...), aligned-cell tilted
+  limit via Minkowski Q_k, and tightened Base-2 spectral bracket
+  (0.4325111055, 0.4327130023).
 tags: []
 sources: []
 id: L13731
@@ -50,14 +51,16 @@ statement: |
   (c) ALIGNED-CELL TILTED OPERATOR LIMIT: For nonnegative f on Z/2^u Z set
   Q_k(f) = (sum_(d mod 2^u) c_f(d)^k)^(1/(2k)), P_k(z) = lim_(u -> infinity)
   (1/u) log_2 Q_k(z^(a_u)), and P_(k,r)(z, lambda) = limsup_(M -> infinity)
-  (1/(M r)) log_2 Q_k(z^(a_(M r)) lambda^(R_r)) for aligned r-cell 1^r counts
-  R_r. Then Q_k(f + t delta_(-1)) <= Q_k(f) + t for all t >= 0, k >= 1, and
+  (1/(M r)) log_2 Q_k(z^(a_(M r)) lambda^(r R_r)) for aligned r-cell 1^r counts
+  R_r (weighting each bit inside an aligned 1^r-cell by lambda). Then
+  Q_k(f + t delta_(-1)) <= Q_k(f) + t for all t >= 0, k >= 1, and
       lim_(r -> infinity) P_(k,r)(z, lambda) = max(P_k(z), log_2(z lambda))
   for all z > 0, lambda >= 1, k >= 1. Minimizing over lambda >= 1 recovers
   L13634's Base-2 tilted floor Floor_2^tilt(2/5) in (0.55673219, 0.55673220).
   (d) BASE-3 DROP-OUT AND TIGHTENED BASE-2 SPECTRAL BRACKET:
-  (d1) Both separated Base-3 branches (whole piece d = p_0 and free letters
-  d = q_0 <= q_0(2/5)) are strictly dominated by L13611's combinatorial bound.
+  (d1) Both separated Base-3 branches (whole piece d = p_0 for all k >= 1,
+  and free letters d = q_0 <= q_0(2/5) for all k > 1, with equality at k = 1)
+  are strictly dominated by L13611's combinatorial bound.
   (d2) Optimizing the horizon L = 2k/(k + 1) across integer orders k tightens
   the L13633/L13634 Base-2 sub-1/2 threshold bracket to
   (a_int*, a_menu*) subset (0.4325111055, 0.4327130023), where
@@ -76,7 +79,7 @@ depends_on:
   - L13633
   - L13634
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T14:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor
@@ -85,17 +88,21 @@ updated: 2026-12-08T14:35:00Z
 
 [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_proof|_proof]]: Complete proof of L13731: diagonalization of L13588(b) to sublinear K(B) -> infinity, exact-integer fixed-pattern Hoeffding/Holder floor, Raney cyclic-rotation sharpening for unconditioned hard slices, Minkowski Q_k inequality for aligned-cell tilted operators, Base-3 drop-out, and 1D+ell minimax collapse tightening the Base-2 spectral bracket.
 
-[[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/evidence/_index|evidence/]]: Pure-Python 60-digit mpmath.iv and exact integer/rational verification suite for L13731 checking (5/7) s*, Floor_Z(2/5), a_Z*, tightened L13633/L13634 roots, Raney rotation, and Minkowski Q_k.
+[[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/evidence/_index|evidence/]]: Pure-Python 60-digit mpmath.iv and exact integer/rational verification
+suite for L13731 checking (5/7) s*, Floor_Z(2/5), a_Z*, arbitrary-u tail
+padding, Raney rotation, 60-digit interval Minkowski Q_k under lambda^(r R_r),
+infinite-k universal integer-order a_int* with analytic k >= 40 tail bound,
+and exhaustive comparison across all 420 records in L13633's spectral menu.
 
 ***
 
-**Extends `L13588(b)`'s sub-$1/2$ Fejér–Parseval residence exponent
+**Extends `L13588(b)`'s sub-$1/2$ Fejér–Parseval start-count exponent
 $\frac{5}{7} s^* = 0.4120361985... < 1/2$ unconditionally to genuinely
-sublinear sawtooth cells ($K(B) \to \infty$, replacing fixed-$K$ height-flat
-orbits non-vacuously), and closes the entire separated fixed-pattern and
-aligned-cell autocorrelation architecture at $a_0 = 2/5$ (universal
-exact-integer floor $0.5554213003... > 1/2$, Base-2 spectral bracket
-tightened to $(0.4325111055, 0.4327130023)$).**
+sublinear sawtooth cells ($K(B) \to \infty$, removing the fixed-$K$ height
+obstruction for this structured start count), and closes the entire separated
+fixed-pattern and aligned-cell autocorrelation architecture at $a_0 = 2/5$
+(universal exact-integer floor $0.5554213003... > 1/2$, Base-2 spectral
+bracket tightened to $(0.4325111055, 0.4327130023)$).**
 
 ## Statement
 
@@ -158,8 +165,9 @@ $s^* = H(2/5) = \frac{3}{5} H_2(q_0(2/5)) = 0.5768506779...$.
   $\mathbb{Z}/2^u\mathbb{Z}$, set
   $Q_k(f) := (\sum_{d \bmod 2^u} c_f(d)^k)^{1/(2k)}$,
   $P_k(z) := \lim_{u \to \infty} u^{-1}\log_2 Q_k(z^{a_u})$, and
-  $P_{k, r}(z, \lambda) := \limsup_{M \to \infty} (M r)^{-1}\log_2 Q_k(z^{a_{M r}} \lambda^{R_r})$
-  where $R_r$ counts aligned all-one $r$-cells. Then
+  $P_{k, r}(z, \lambda) := \limsup_{M \to \infty} (M r)^{-1}\log_2 Q_k(z^{a_{M r}} \lambda^{r R_r})$
+  where $R_r$ counts aligned all-one $r$-cells (weighting each bit inside an
+  aligned $1^r$-cell by $\lambda$). Then
   $Q_k(f + t\delta_{-1}) \le Q_k(f) + t$ for all $t \ge 0$, $k \ge 1$, and
 
   $$
@@ -173,8 +181,9 @@ $s^* = H(2/5) = \frac{3}{5} H_2(q_0(2/5)) = 0.5768506779...$.
   $\mathrm{Floor}_2^{\mathrm{tilt}}(2/5) \in (0.55673219, 0.55673220)$.
 
 - **(d) Base-3 drop-out and tightened Base-2 spectral bracket.**
-  - *(d1)* Both separated Base-3 branches (whole piece $d = p_0$ and free
-    letters $d = q_0 \le q_0(2/5)$) are strictly dominated by
+  - *(d1)* Both separated Base-3 branches (whole piece $d = p_0$ for all
+    $k \ge 1$, and free letters $d = q_0 \le q_0(2/5)$ for all $k > 1$,
+    with equality at $k = 1$) are strictly dominated by
     [[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611]]'s
     combinatorial bound.
   - *(d2)* Optimizing the horizon $L = 2k/(k + 1)$ over integer orders $k$
@@ -194,18 +203,22 @@ The complete proof is on [the proof page](_proof.md).
 
 ## What it says
 
-**Replaces `L13613` non-vacuously on sublinear runs and closes the separated
-fixed-pattern `H1` architecture.**
+**Removes the fixed-$K$ height obstruction for this structured start count
+and closes the separated fixed-pattern `H1` architecture.**
 In [[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]],
 combining a fixed run count $K$ with
 [[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612]]'s
 $\forall\varepsilon > 0$ height-flatness makes the orbit hypothesis vacuously
-empty, because a macroscopic run of length $\ge \beta L_i / K$ forces a
-height excursion $\ge \frac{\beta \log_2(3/2)}{K(1+\beta)} B_i - O(1)$.
-Clause (a) eliminates that vacuousness completely: diagonalizing `L13588 (b)`
-yields an unbounded $K(B) \to \infty$ whose cell run lengths
-$\lfloor 2\ell/5 \rfloor = o(B)$ are genuinely sublinear while preserving the
-exact sub-$1/2$ exponent $\frac{5}{7} s^* = 0.4120361985...$.
+empty, because a macroscopic run of length $\ell \ge \beta L_i / K$
+($L_i = \lfloor 2 B_i / (1 + \beta) \rfloor$) forces a climb
+$\ge \frac{2\beta \log_2(3/2)}{K(1+\beta)} B_i - O(1)$, hence a deviation
+$\max_{0 \le k \le L_i} |\log_2 x_{u+k} - \log_2 x_u| \ge \frac{\beta \log_2(3/2)}{K(1+\beta)} B_i - O(1)$
+from the start. Clause (a) removes the fixed-$K$ height obstruction for this
+structured start count: diagonalizing `L13588 (b)` yields an unbounded
+$K(B) \to \infty$ whose cell run lengths $\lfloor 2\ell/5 \rfloor = o(B)$
+are genuinely sublinear while preserving the exact sub-$1/2$ upper-bound
+exponent $\frac{5}{7} s^* = 0.4120361985...$ on starts in $[1, 2^B)$
+matching $\mathcal{S}_{B, K(B)}$.
 
 On the obstruction side, clauses (b)–(d) prove that the `0.0328` gap between
 `L13633` ($a_0 = 541/1250$) and the `H1` target $a_0 = 2/5$ cannot be closed
@@ -218,6 +231,12 @@ whole-word variance at cell size $r \ge 14$).
 
 ## What it does not give
 
+- **Orbit residence without a positive-share hypothesis.** Clause (a)
+  diagonalizes an *upper bound* on the number of starts below $2^B$ matching
+  $\mathcal{S}_{B, K(B)}$; that bound permits zero starts and by itself
+  supplies no positive share along a common orbit. Converting it into an
+  orbit-residence conclusion requires a separate positive-share hypothesis
+  or theorem.
 - **Arbitrary `H1` rows.** Clause (a) covers the structured growing-$K(B)$
   sawtooth family $\mathcal{S}_{B, K(B)}$, not arbitrary height-flat `H1`
   rows.
@@ -230,11 +249,12 @@ whole-word variance at cell size $r \ge 14$).
   attempted an orbit upgrade under fixed $K$ (vacuous under `L13612`);
   `L13633` and `L13634` bracketed the Base-2 spectral sub-$1/2$ threshold in
   $(0.43250004, 0.4328)$.
-- **New here:** non-vacuous sublinear $K(B) \to \infty$ sawtooth Fejér–Parseval
-  sub-$1/2$ bound; universal exact-integer fixed-pattern and unconditioned
-  hard-slice floors at $0.5554213003...$; exact aligned-cell tilted limit via
-  Minkowski's inequality for $Q_k$; Base-3 drop-out; and tightened Base-2
-  spectral bracket $(0.4325111055, 0.4327130023)$.
+- **New here:** sublinear $K(B) \to \infty$ sawtooth Fejér–Parseval
+  sub-$1/2$ start-count bound (removing the fixed-$K$ height obstruction);
+  universal exact-integer fixed-pattern and unconditioned hard-slice floors
+  at $0.5554213003...$; exact aligned-cell tilted limit via Minkowski's
+  inequality for $Q_k$; Base-3 drop-out; and tightened Base-2 spectral
+  bracket $(0.4325111055, 0.4327130023)$.
 
 ## Standing
 

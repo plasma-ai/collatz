@@ -54,7 +54,7 @@ depends_on:
   - L13588
   - L13495
 created: 2026-12-07T10:30:00Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence
@@ -199,10 +199,12 @@ depth density in $[2/5, 109/250)$.
   $\varepsilon = \frac{\beta \log_2(3/2)}{2 K (1+\beta)} > 0$. The
   underlying profile-level theorem
   [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588]]
-  remains non-vacuous, and the non-vacuous sublinear-run replacement
+  remains non-vacuous, and
+  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
   ($K(B) \to \infty$, achieving the same exponent
-  $\frac{5}{7} s^* = 0.4120361985... < 1/2$) is established in
-  [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]].
+  $\frac{5}{7} s^* = 0.4120361985... < 1/2$) removes the fixed-$K$ height
+  obstruction for this structured start count (an orbit-residence
+  conclusion requires a separate positive-share hypothesis or theorem).
 - **Fixed run count $K$.** Both `L13588 (a)` and this theorem require $K$ to
   stay fixed as $B_i \to \infty$. Purely sublinear runs ($\ell = o(B)$) need
   $K \asymp B / \ell \to \infty$, which outgrows any fixed-dimension Subspace
@@ -254,8 +256,9 @@ Read [_proof.md](_proof.md), then run the evidence from the repository root:
 ## Roadmap
 
 - [ ] File an independent verification record under `docs/verification.md`.
-- [ ] Replace the vacuous fixed-$K$ height-flat hypothesis either by the
-  non-vacuous sublinear growing-$K(B) \to \infty$ sawtooth framework of
+- [ ] Replace the vacuous fixed-$K$ height-flat hypothesis either by
+  pairing the sublinear growing-$K(B) \to \infty$ structured start count of
   [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
-  or by an endpoint / sub-interval average-slope condition permitting
-  sawtooth excursions of amplitude $\Theta(B_i / K)$.
+  with an orbit-level positive-share theorem, or by an endpoint /
+  sub-interval average-slope condition permitting sawtooth excursions of
+  amplitude $\Theta(B_i / K)$.

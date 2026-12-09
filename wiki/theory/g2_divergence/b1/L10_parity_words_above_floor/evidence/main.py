@@ -234,7 +234,8 @@ def main():
 
     # -- leg 5: caps in product form + the real-W falsifier
     values = c_orbit_to_one(27)
-    assert values is not None            # 27 reaches 1
+    if values is None:
+        raise AssertionError('27 did not reach 1 within max_steps')
     odd_values = [v for v in values[:-1] if v % 2 == 1]
     a = len(odd_values)
     W = min(odd_values) - 1               # integer floor below all

@@ -298,7 +298,8 @@ def check_battery(checker, L3_lo, L3_hi, full):
     npts, ok = 0, True
     for q in range(1, qmax + 1):
         c = q * floor_num // floor_den
-        assert c == q * L3_hi.numerator // L3_hi.denominator
+        if c != q * L3_hi.numerator // L3_hi.denominator:
+            raise AssertionError(f'L3 bracket straddles an integer multiple at q={q}')
         ps = set(range(c - 3, c + 5))
         ps |= {79 * q // 50, 79 * q // 50 + 1, 8 * q // 5, 8 * q // 5 + 1}
         ps |= {0, 1, -1, 2 * q}

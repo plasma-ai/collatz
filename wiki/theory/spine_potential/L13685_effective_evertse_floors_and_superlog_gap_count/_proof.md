@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:15:00Z
-updated: 2026-12-08T05:15:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/_proof
@@ -116,15 +116,22 @@ $$
 
 Substituting into `L13512/_proof.md` §4 (with $s = 3\lfloor t/3 \rfloor$
 and $k = E_s(n) + \lceil \log_{10}(n + 1) \rceil$) gives
-$t \le 2 + (\ln M_k + k \ln 3)/\ln(3/2)$, hence
+$t \le 2 + (\ln M_k + k \ln 3)/\ln(3/2)$. Because the paid move
+$x \mapsto \lceil 81 x / 8 \rceil \ge 10 x$ satisfies
+$|8 \lceil 81 x / 8 \rceil - 81 x| \le 7 \le 44$, iterating $k$ paid
+moves from $1$ gives $M_k \ge 10^k$, so $k \ln 3 < \ln M_k$ and
 $\ln t \le \ln\ln(M_k + 2) + O(1) \le (5.5 \ln \rho)\frac{k \ln\ln k}{\ln k}$
-for $k \ge k_1$. Inverting yields
+for $k \ge k_1$. Moreover, since $M_k$ is finite and non-decreasing in
+$k$, choosing $t_0 > 2 + (\ln M_{k_1} + k_1 \ln 3)/\ln(3/2)$ forces
+$k > k_1$ whenever $t \ge t_0$. Inverting yields
 $k \ge \frac{1}{6 \ln \rho}\frac{(\ln t)(\ln\ln t)}{\ln\ln\ln t}$ for
 $t \ge t_0$, proving the quantitative `L13512(b)` floor. The same
 choice $R = \lfloor \frac{\ln(\mathrm{DC})}{4 \ln\ln(\mathrm{DC})} \rfloor$
-in `L13511` Theorems 4.1 and 5.1 yields the corresponding quantitative
-digit-change and Fourier-decay rates for rational-ratio Bernoulli
-convolutions.
+in `L13511` Theorems 4.1 (`L13511(c)`) and 5.1 (`L13511(d)`) yields
+$\mathrm{DC}_\varepsilon(x; p/q) \ge c_{p, q} \frac{(\ln\ln x)(\ln\ln\ln x)}{\ln\ln\ln\ln x}$
+for $x \ge x_0(p, q)$ (where $c_{p, q} = (12 \ln(1 + 2\ln(p/q)/\ln q))^{-1}$)
+and $|\widehat{\nu}(\xi)| \le C \exp\!\bigl(-c' \frac{(\ln\ln|\xi|)(\ln\ln\ln|\xi|)}{\ln\ln\ln\ln|\xi|}\bigr)$
+for $|\xi| \ge 3$.
 
 ## 2. Proof of Clause (b) (first all-window gap floor at $C = 2$ and super-logarithmic all-orbit gap count)
 
@@ -199,7 +206,11 @@ a maximal vanishing subsum among the gap terms leaves $m \le 2\rho + 1$
 nonzero integers $X_0, \dots, X_{m-1}$ with no nonempty vanishing
 subsum and sum $2^n (x_n + 1)$.
 
-Apply `L13677` Clause (b) (Effective Evertse Theorem 2) with
+If $\rho = 0$, then every term in $[0, N)$ is odd, so (1) reads
+$2^N(x_N + 1) = 3^N(a + 1)$, forcing $2^N \mid (a + 1)$ and hence
+$N \le \log_2(a + 1) \le b(a) \le N / 2$, a contradiction. Assume now
+$\rho \ge 1$ (so $2\rho + 1 \ge 3$ lies in the $r \ge 2$ domain of
+`L13653`). Apply `L13677` Clause (b) (Effective Evertse Theorem 2) with
 $S_0 = \{2, 3\}$, $T = \{2\}$, and $\varepsilon = 1/16$ ($t' = 15$):
 
 - $[X_0]_{\{2,3\}} \le (a + 1) 2^{-v_2(a + 1)} = (a + 1)|X_0|_2 \le (a + 1)\|X\|_2$;
@@ -223,9 +234,58 @@ $(6\rho + 73)\log_2(64\rho + 64) + 50 < \frac{6.5}{7}\log_2\log_2 N$,
 making the last two terms of (3) strictly less than $\frac{5}{16} N$.
 Thus $N < (\frac{1}{2} + \frac{3}{16} + \frac{5}{16}) N = N$,
 contradiction. This proves Clause (b1) (and asymptotically
-$\frac{1}{6} - o(1)$ from the leading factor $6\rho$). Clause (b2)
-follows identically by applying `L13677` Clause (b) to the $k$-block
-removal equation with precision $\varepsilon$.
+$\frac{1}{6} - o(1)$ from the leading factor $6\rho$).
+
+### 2.3b Proof of Clause (b2) (effective $k$-block removal at precision $\varepsilon / 10$)
+
+Fix integers $a \ge 1$, $k \ge 0$, real $\varepsilon \in (0, 1/2]$, and
+$N \ge N_*(k, \varepsilon)$ with $\rho := \rho_N(a) \le (\log_2 N)/100$.
+If $b(a) \ge N$, then $N \le b(a) \le b(a) + \alpha O_* + E_* + \varepsilon N$
+holds trivially. Assume $b(a) < N$ (so $a + 1 < 2^N$). Let $n \le N$ be
+the Step-2 cutoff (with $n \ge 1$ and $N - n \le 4(2\rho + 1) 2^{\rho + 1} \le N^{1/8}$
+since $N \ge 2^{100}$ and $\rho \le (\log_2 N)/100$).
+
+Assign each of the at most $2\rho$ gap summands
+$\pm 2^t 3^{o(n) - o(s)}$ in (1) its time index $t \in \{s, s + g\}$, and
+place it in group $i \in \{0, \dots, k\}$ if exactly $i$ of the $k$
+removed blocks end at or before $t$. The two summands of a removed gap
+land in distinct groups, and the summands before and after a removed odd
+run land in distinct groups; hence each nonempty group $i$ spans a
+contiguous stretch $[t_{i, 0}, t_{i, 1}]$ meeting no removed block, and
+distinct groups span disjoint stretches. Writing $o_{i, 0} := o(t_{i, 0})$
+and $o_{i, 1} := o(t_{i, 1})$, the sum of group $i$ factors as
+$G_i = 2^{t_{i, 0}} 3^{o(n) - o_{i, 1}} c_i$, where $c_i \in \mathbb{Z}$
+is a sum of at most $2\rho$ terms $\pm 2^{t - t_{i, 0}} 3^{o_{i, 1} - o(t)}$.
+Because $t - t_{i, 0} = (o(t) - o_{i, 0}) + (e(t) - e_{i, 0})$ and
+$2 < 3$, every term has absolute value at most
+$3^{o_{i, 1} - o_{i, 0}} 2^{(t_{i, 1} - o_{i, 1}) - (t_{i, 0} - o_{i, 0})}$,
+so $|c_i| \le \max(1, 2\rho) \cdot 3^{O_i} 2^{E_i}$ where $O_i, E_i$ count
+the odd and even terms in $[t_{i, 0}, t_{i, 1})$. Multiplying over all
+nonempty groups with $c_i \ne 0$ (whose stretches are disjoint and lie
+outside the $k$ removed blocks) yields
+$$\prod_{c_i \ne 0} |c_i| \;\le\; \max(1, 2\rho)^{k + 1}\, 3^{O_*} 2^{E_*}.$$
+
+Form the tuple consisting of $X_0 := 3^{o(n)}(a + 1)$ and all nonzero
+group sums $G_i$, and delete a maximal vanishing subsum among the $G_i$.
+By Step 3, every subsum containing $X_0$ is strictly positive, so $X_0$
+survives, leaving $1 \le r \le k + 2$ nonzero integers
+$X_0, \dots, X_{r - 1}$ with no nonempty vanishing subsum and sum
+$2^n(x_n + 1)$. Each $X_j$ sums at most $2\rho$ gap summands of
+magnitude $\le 3^N 2^\rho (a + 1)$, so
+$$\|X\|_\infty \;\le\; \max(1, 2\rho) \cdot 3^N 2^\rho \cdot 2^N \;\le\; 2^{5 N}$$
+for $N \ge 2^{100}$. Applying `L13677(b1)` with $S_0 = \{2, 3\}$,
+$T = \{2\}$, $n' = r - 1 \le k + 1$ (note $n' = 0$ gives
+$L_{\mathrm{eff}}(0) = 0 \le L_{\mathrm{eff}}(k + 1)$ directly), and
+precision $\delta' := \varepsilon / 10$ (so $\|X\|_\infty^{-\delta'} \ge 2^{-5 N \cdot \varepsilon/10} = 2^{-(\varepsilon/2) N}$),
+using $[X_0]_{\{2, 3\}} \le (a + 1)\|X\|_2$ and
+$[G_i]_{\{2, 3\}} \le |c_i|$, cancelling $\|X\|_2 > 0$, taking $\log_2$,
+and adding $N - n \le N^{1/8}$ gives
+$$N \;\le\; b(a) + \alpha O_* + E_* + \frac{\varepsilon}{2} N + N^{1/8} + (k + 1)\log_2\max\!\left(1, \frac{\log_2 N}{50}\right) + \frac{L_{\mathrm{eff}}(k + 1, \{2, 3\}, \varepsilon/10)}{\ln 2}.$$
+Because $N \ge N_*(k, \varepsilon) := \max\bigl(2^{100},\, \lceil 36(k + 1)^2/\varepsilon^2 \rceil,\, \lceil \frac{6}{\varepsilon\ln 2} L_{\mathrm{eff}}(k + 1, \{2, 3\}, \varepsilon/10) \rceil\bigr)$,
+each of the final three terms is at most $(\varepsilon/6) N$ (using
+$N^{7/8} \ge \sqrt{N} \ge 6/\varepsilon$ and
+$\log_2\log_2 N \le \sqrt{N}$ for $N \ge 16$), establishing
+$N \le b(a) + \alpha O_* + E_* + \varepsilon N$.
 
 ### 2.4 Step 4: Disjoint-starts octave cascade (Clause (b3))
 
@@ -275,12 +335,20 @@ Since $\frac{1}{19} < \frac{3}{8}\cdot\frac{106}{749}\cdot\frac{9998}{10000} = 0
 1. **Clause (c1) (`L13512` vs. `L13534`):** In `L13511` Proposition 3.1,
    any chain bound with $\ln\ln C_{\mathrm{chain}}(R) \ge c R \ln R$
    (forced by `L13653` at $c = 3$) optimizes at
-   $R(k) = \Theta((\ln k)/(\ln\ln k))$, capping
-   $E_t(n) = \Theta((\ln t)(\ln\ln t)/(\ln\ln\ln t)) \ll (\log_2 t)^2 / 400$
-   (`L13534`). Even $\ln\ln C_{\mathrm{chain}}(R) = \sqrt{R}$ caps
-   $E_t(n)$ at $\Theta((\ln t)(\ln\ln t)^2) \ll (\ln t)^2$; surpassing
-   `L13534` via `L13512` requires $\ln C_{\mathrm{chain}}(R) = o(R)$
-   (even farther beyond `L13674`'s `tower 5` and `L13637`'s `tower 3`).
+   $R(k) = O((\ln k)/(\ln\ln k))$, capping
+   $E_t(n) = O((\ln t)(\ln\ln t)/(\ln\ln\ln t)) \ll (\log_2 t)^2 / 400$
+   (`L13534`, with $\Theta$ when $\ln\ln C_{\mathrm{chain}}(R) \sim c R \ln R$).
+   Even $\ln\ln C_{\mathrm{chain}}(R) = \sqrt{R}$ caps
+   $E_t(n)$ at $O((\ln t)(\ln\ln t)^2) \ll (\ln t)^2$. If instead
+   $\ln C_{\mathrm{chain}}(R) = c R$ (linear), optimizing
+   $\frac{\ln \rho}{R} k + c R$ at $R = \lfloor \sqrt{((\ln \rho)/c) k} \rfloor$
+   yields $E_t(n) \ge \frac{(\ln 2)^2}{4 c \ln \rho} (\log_2 t)^2 - o((\log_2 t)^2)$,
+   which beats `L13534`'s constant $1/400$ whenever
+   $c < 100 (\ln 2)^2 / \ln \rho = 41.0146...$ (e.g., $c = 40$ gives
+   $0.002563... (\log_2 t)^2 > 0.0025 (\log_2 t)^2$). Thus surpassing
+   `L13534`'s *asymptotic order* $\Theta((\log_2 t)^2)$ via `L13512`
+   requires $\liminf_{R \to \infty} (\ln C_{\mathrm{chain}}(R))/R = 0$
+   (far beyond `L13653`, `L13674`'s `tower 5`, and `L13637`'s `tower 3`).
 2. **Clause (c2) (trivariate Padé `(MG_2)`):** On the kept band
    ($r \le 15$) of `L13601(c)`, lower-bounding $|p(\theta_1, \theta_2)|$
    above the unkept tail $2^{-N/(\Lambda m)}$ requires precision
@@ -294,13 +362,31 @@ Since $\frac{1}{19} < \frac{3}{8}\cdot\frac{106}{749}\cdot\frac{9998}{10000} = 0
    are weaker at `tower 3` in $1/\varepsilon$). Moreover, `L13601(c)(3)`'s
    15-dimensional algebraic Kronecker defect ($A_{(0,0,0)} \equiv 0$)
    is unaffected by Diophantine lower bounds.
-3. **Clause (c3) (`(G2)` at entrance 10):** Direct exact `Fraction`
-   verification (`evidence/main.py`) shows that
-   $x_{\mathrm{rat}} = (3^{41} - 2^{41})/(2^{65} - 3^{41})$ is periodic
-   of period $65$ with parity word $1^{41} 0^{24}$ and height
-   $\lceil \log_2 H \rceil = 65$, so 11 periods give
-   $N = 715 \ge 10(1 + 65) = 660$ with only $\rho = 11$ gaps. Every
-   rational-blind proof of `(G2)` at entrance 10 fails on this witness;
-   Clause (b) clears it via denominator integrality $Q = 1$, while
+3. **Clause (c3) (`(G2)` at entrance 10):** Because $\alpha = \log_2 3$
+   is irrational, $\{\alpha h\}$ is dense in $(0, 1)$, so infinitely many
+   integers $h \ge 7$ with $p := \lceil \alpha h \rceil \ge 12$ satisfy
+   $\frac{4}{3} < \frac{2^p}{3^h} < \frac{7}{5}$ (equivalently
+   $\log_2(4/3) < p - \alpha h < \log_2(7/5)$). For every such $(h, p)$,
+   put $x_h := (3^h - 2^h)/(2^p - 3^h) \in \mathbb{Z}_{(2)} \cap \mathbb{Q}$.
+   Then $\Delta_h := 2^p - 3^h$ satisfies
+   $\frac{1}{3} 3^h < \Delta_h < \frac{2}{5} 3^h$, while
+   $3^h - 2^h > (1 - (2/3)^7) 3^h > \frac{9}{10} 3^h$, so
+   $2 < 2.25 < x_h < 3$; in particular, $x_h \notin \mathbb{Z}$ (denominator
+   $\ge 2$). Moreover $x_h + 1 = 2^h (2^{p - h} - 1)/\Delta_h$ has
+   $v_2(x_h + 1) = h$, so $T^h(x_h) = 2^{p - h} x_h > 2^{p - h}$ and
+   $T^p(x_h) = x_h$: the orbit is periodic of period $p$ with parity word
+   $1^h 0^{p - h}$, Step-1 gap multiplier
+   $1 + (2^{p - h} - 1)/(T^h(x_h) + 1) < 2$, and height
+   $H_h \le \max(3^h - 2^h, \Delta_h) < 3^h < 2^p$ (so
+   $\lceil \log_2 H_h \rceil \le p$). Over $11$ periods,
+   $N_h := 11 p \ge 10(1 + p) \ge 10(1 + \lceil \log_2 H_h \rceil) \to \infty$
+   while $\rho_{N_h}(x_h) = 11$ remains constant, violating
+   $\rho_N > c \log_2 N$ for any $c > 0$ and any cutoff $N_0$ once $h$ is
+   sufficiently large. Thus every rational-blind proof of asymptotic
+   `(G2)` at entrance 10 is blocked by this infinite family (and in the
+   broader $1 < 2^p / 3^h < 3/2$ family, $(h, p) = (41, 65)$ gives the
+   explicit finite member $x_{41} = (3^{41} - 2^{41})/(2^{65} - 3^{41})$
+   with $10(1 + \lceil \log_2 H_{41} \rceil) = 660 \le 715 = N$, $\rho = 11$).
+   Clause (b) clears $x_h$ via denominator integrality $Q = 1$, while
    `L13653`'s $(16 r)^{3 r}$ scaling caps the resulting rate at
    $(\log_2\log_2 N)/(\log_2\log_2\log_2 N)$. $\square$

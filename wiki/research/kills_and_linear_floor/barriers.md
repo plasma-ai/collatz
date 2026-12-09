@@ -16,7 +16,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -73,9 +73,9 @@ in the repository. Neither is a review, and no report has a tier.
 | an even-step or gap floor past `Theta((log_2 t)^2)` | non-simultaneous or `d >= 2` ultrametric methods | all-good-octaves vanishing, simultaneous Dirichlet grid volume, gridless `d = 1` Padé `(3X - 2)` kernel flooding and `q_0 = 2` twins | proved, L13616, tier 0 |
 | `w_tm` exclusion, `B >= 2` tame trapping, or `L528` from occupation bounds | global carry structure beyond finite-rank Mahler, `B = 1` trapping, or occupation decay | infinite-rank `{T_1, T_2}`-orbit of `w_tm`, `B = 2` word `w*`, and adaptive word `w^(beta)` for every `beta in (0, 1)` | proved, L13598, L13597, L13626, tier 0 |
 | `L13495` section 8 small-`B_0` shortcut, or crossing `L13523`/`L13524` horizons | `B_0 > 1433`, and more than Terras typical-descent drift | disjoint-CRT counterexamples (`B_0 > 1433`) and `3x - 1` `> 67%` cycle hitting at `d = 3/ln(4/3)` / pole `L = kappa A / 2` | proved (L13589, tier 0); reported (terras_horizon_phase_transition) |
-| exponent gain past `L13533(a)` `(0.2)` or sharpening `L13690`'s `7.679237...` `H1` ceiling | non-separated cancellation beyond `(0.2)` or a mechanism outside `L13493`/`(P4)` | exact modular annihilators (`3^(e_1) e_1`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`) and `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` | proved, L13706, tier 0 (unconditional) |
-| `L13565(c)` `(LF)`, `L13607`, or width-8 / `H1` residence via `L13654` sum-product | modular bilinear cancellation in `Z/3^K Z` or `Z/K Z` | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on width-8 `[L, 8L)`, Sturmian/sawtooth multiplicative saturation, and `tower 9` cap | proved, L13689, tier 0 |
-| `L526`–`L529`, `(LF_c)`, `L1152`, or `DEN(c, C)` from provisional Alpöge statements `L13636`–`L13676` | dimension-free signed carry-integrality or non-commuting `{2, 3}`-adic rigidity | growing dimension `(16r)^(3r)` (`L13653` loses to `L13627` and misses `L1152` `O(R)`), prime-conductor/twist blindness, `3x - 1` mod-`p` affine identity, `THIN-ARTIN`/orthogonality, tower chasm `>= 2^(2^54)` | proved, L13706, L13702, L13698, L13687, tier 0 |
+| `L13533(a)` `(0.2)` boundary witnesses and local 1-hop `H1` stretch realizations | non-separated cancellation beyond `(0.2)` or a mechanism outside `L13493`/`(P4)` | exact modular annihilators (`3^(e_1) e_1` under `M <= 2^(q - s_1 + 1)`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`) and local 1-hop `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` on `[e_s, c_(s+1))` (no global optimality/sharpness claimed) | proved, L13706, tier 0 (unconditional) |
+| `L13565(c)` `(LF)`, `L13607`, or width-8 / `H1` residence via `L13654` sum-product | modular bilinear cancellation in `Z/3^K Z` or `Z/K Z` | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on width-8 `[L, 8L)`, near-maximal finite Sturmian/sawtooth multiplication tables (`2056/2211`, `6528/6903`, `39305/40755`, `378/378 = 1`), and `tower 9` cap | proved, L13689, tier 0 |
+| `L526`–`L529`, `(LF_c)`, `L1152`, or `DEN(c, C)` via displayed applications `L13677`–`L13705` of `L13636`–`L13676` | dimension-free signed carry-integrality or non-commuting `{2, 3}`-adic rigidity | growing dimension `(16r)^(3r)` (`L13653` block-split `r_opt(m)` loses to `L13627`, 1-shot `r = m` excludes only `m << (ln ln K)/ln ln ln K`, and `L13653` misses `L1152` `O(R)`), prime-conductor/twist blindness, `3x - 1` mod-`p` affine identity (nontrivial positive cycles), `THIN-ARTIN`/orthogonality, astronomical archive output constants and input thresholds (e.g. `SmoothPlane` output constant `60^(4 * 10^15)`, `EffectiveRoth` input threshold `2^(2^(71.92...))`) | proved, L13706, L13702, L13698, L13687, tier 0 |
 
 ## One word at one cut has one invariant
 
@@ -676,20 +676,26 @@ positive coverage audit refers to the provisional conditional suite
   proves unconditionally that on every width-8 odd band `[L, 8L)`,
   every nonempty odd subset `W` and finite `C subset {2^a 3^b}` satisfy
   `|W * C| >= (1/2) |W| |C|` (rendering `L13654` `ThreeSets` vacuous),
-  that `L13533` piece sets and Sturmian/sawtooth carries are
-  multiplicatively saturated, and that `L13654` operates in
-  characteristic 0 (`tower 9` cap) with zero traction on modular
-  collisions in `Z/3^K Z` or `Z/K Z`.
-- **Unconditional sharpness of `L13533(a)` `(0.2)` and `L13690`'s
-  `7.679237...` `H1` ceiling, plus the `L1152` linear-dimension chasm.**
+  that `L13533` piece sets and tested Sturmian/sawtooth carry sets
+  exhibit near-maximal finite multiplication tables (`2056/2211`,
+  `6528/6903`, `39305/40755`, and `378/378 = 1`), and that `L13654`
+  operates in characteristic 0 (`tower 9` cap) with zero traction on
+  modular collisions in `Z/3^K Z` or `Z/K Z`.
+- **Unconditional `L13533(a)` `(0.2)` boundary witnesses, local 1-hop
+  `H1` stretch realizations, and the `L1152` linear-dimension chasm.**
   [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]
-  proves unconditionally (via Dirichlet pigeonhole and exact modular
-  annihilators) that both boundary inequalities of `L13533(a)` `(0.2)`
-  are strictly optimal, locking `L13632`'s `9219/10000`, `L13524(d)`'s
-  `12.793541...`, and `L13633` at zero exponent gain across all 41
-  statements, and constructs an explicit `H1`-compatible stretch family
-  `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` saturating `L13690`'s
-  `7.679237...`. On the Tao power-rate lane,
+  exhibits unconditional boundary witnesses for `L13533(a)` `(0.2)` via
+  Dirichlet pigeonhole and exact modular annihilators (`3^(e_1) e_1`
+  under `M <= 2^(q - s_1 + 1)`, `2^(q - s_d) e_d`, and
+  `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`), showing that
+  merely substituting `L13653` inside `L13533(a)` yields effectivity
+  without changing `L13632`'s `9219/10000`, `L13524(d)`'s
+  `12.793541...`, or `L13633` (without certifying global optimality
+  outside `L13533(a)`), and constructs a 2-adically realizable finite
+  stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` satisfying
+  `B_t < B_(c_(s+1))` on `[e_s, c_(s+1))` and attaining the three local
+  1-hop limits (without proving sharpness of `lambda_*`, `Lambda_*`, or
+  `L13690`'s `7.679237...`). On the Tao power-rate lane,
   [[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_index|L13702 (tier 0)]]
   shows that beating Tao's `O_A(n^(-A))` requires `n_0(R) = e^(o(R))`
   and closing `L1152` requires linear `n_0(R) = O(R)`, whereas `L13653`
@@ -708,15 +714,23 @@ positive coverage audit refers to the provisional conditional suite
   `L13645`) cannot cross the `L73(vi)` unimodular parity fence,
   exponentially sparse `THIN-ARTIN` sequences `2^n - 3^K`, or the
   universal short-window orthogonality wall `U(y) >= 1`.
-- **Global multi-pillar synthesis across all 41 statements.**
+- **Displayed-application multi-pillar synthesis across all 41 statements.**
   [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706 (tier 0)]]
-  consolidates the 41-of-41 non-vacuous coverage matrix across
+  consolidates the 41-of-41 catalogued coverage matrix (39 verified
+  across Tiers 1–3 and 2 Tier-4 unverified specializations: `L13640`
+  via `L13700(d1)` and `L13647` via `L13680(c2)`) across
   `L13677`–`L13705` with the five-wall arbitrary-circuit `L526`
-  obstruction (including `L13653` losing to unconditional `L13627` by
-  `Theta(ln ln m)` and every explicit archive constant sitting at
-  `>= 2^(2^54)`) and the six-wall almost-all / `L528` / `L529` / `(LF)`
-  synthesis, showing that all four global kills remain open even under
-  all 41 provisional statements simultaneously.
+  obstruction (including `L13653` block-splitting `r_opt(m) ~ (ln m)/(3 ln ln m)`
+  giving `ln K <= (6 ln Q + o(1)) m (ln ln m)/ln m`, losing by
+  `Theta(ln ln m)` to unconditional `L13627`'s `5.4033 m / ln m`, while
+  direct 1-shot `r = m` excludes only `m << (ln ln K)/ln ln ln K`, and
+  explicit archive output constants and input activation thresholds such as
+  `SmoothPlane`'s additive output constant `60^(4 * 10^15)` and
+  `EffectiveRoth`'s input threshold `2^(2^(71.92...))` far exceed `2^71` as
+  distinct from small hyperplane output ceilings) and the six-wall almost-all /
+  `L528` / `L529` / `(LF)` synthesis, showing that the displayed
+  applications `L13677`–`L13705` leave all four global kills unresolved
+  (no impossibility theorem over arbitrary combinations is claimed).
 
 ## Unconditional structural ceilings and barriers (`L13707`–`L13736`)
 
@@ -727,8 +741,10 @@ pin exact architectural limits across all five pillars:
   [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711 (tier 0)]]
   proves unconditionally that `lim H^(-1) log_2 E_(A, L)^((d))(H) = 1`
   for `A <= 2`, `0 < L <= kappa`, and `d in {1, -1, 5}` (zero power
-  saving at the corner `(2, kappa)`), and proves that any strict
-  first-interval beat of `L g(z) - 1` on `3x - 1` implies `(LF)`.
+  saving at the corner `(2, kappa)`), and proves that on `3x + 1`,
+  excess pressure `P_L^+(t) - L D(2^t) < L g(2^t) - 1` (equivalently
+  `P_L^+(t) < L t - 1`) for some `L >= 1` and `t > 0` implies `(LF)`
+  unconditionally.
 - **Exact-integer fixed-pattern `H1` floor and variable-placement
   closure.**
   [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731 (tier 0)]]
@@ -738,8 +754,10 @@ pin exact architectural limits across all five pillars:
   closes unconditioned hard-slice and aligned-cell tilted transfer
   operators at the same floor, and proves that `L13613`'s fixed-`K` macroscopic-run
   orbit hypothesis is vacuous under `L13612`'s
-  `forall eps > 0` height-flatness (replacing it with non-vacuous
-  sublinear `K(B) -> infinity` sawtooth cells).
+  `forall eps > 0` height-flatness (while `L13731` removes the
+  fixed-`K` height obstruction for the sublinear `K(B) -> infinity` sawtooth start
+  count; orbit-level residence requires a separate positive-share
+  theorem).
 - **Saturated quadratic-band covering ceiling (`< 1/20`) and
   exponential minorant obstruction.**
   [[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719 (tier 0)]]
@@ -764,33 +782,43 @@ pin exact architectural limits across all five pillars:
   first-piece height cutoffs), while
   [[theory/g0_cycles/L13713_correlated_pair_all_alphabet_cycle_spread_and_denominator_moments/_index|L13713 (tier 0)]]
   proves the arbitrary-kernel obstruction `c_(h, r) > 0.806516 > 25/31`
-  and the `S = 2.70` scalar-mark barrier.
+  and the `S = 2.70` scalar-mark barrier (where the `S = 2.70` benchmark
+  is conditional on `L13505(b)`'s `3.55` ceiling).
 - **Affine-line `W`-hop obstruction and random-halves `L13619` no-go.**
   [[theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_index|L13725 (tier 0)]]
   proves that unconstrained fixed-`W` chains contain an affine line
-  `A^1_t` (obstructing unconstrained Shimura/Mordell/Bombieri–Lang
-  morphisms), and
+  `A^1_t` (collapsing any algebraic morphism into a target admitting no
+  nonconstant algebraic map from `A^1`, such as smooth proper curves of
+  genus `g >= 1`, abelian varieties, Brody-hyperbolic varieties, or
+  neat/torsion-free Shimura varieties), and
   [[theory/g1_tower/L13728_prefix_truncated_log_depth_exclusions_and_moving_slope_blaschke_rigidity/_index|L13728 (tier 0)]]
   proves both the random-halves no-go for lag-by-lag `L13619` and the
   exact sharp `1/120` oscillation threshold for 10 equal moving cuts.
-- **Exact clock-2 `< 4/5` impossibility and universal Haar lower
-  bound.**
+- **Exact clock-2 `< 4/5` impossibility and collective stationary KL
+  lower bound.**
   [[theory/models_computation/tao_power_rate/L13732_superpolynomial_kl_deficit_exact_ladder_and_fast_clocks/_index|L13732 (tier 0)]]
   proves `theta_max(2) = 0.798762652857... < 4/5` (ruling out uniform
-  `R^(4/5)` at clock `2`), `||Delta rho_m||_(2, Haar) > 1/32`, and
-  KL lower base `e^(-I(log_2 3)) = 0.946504576832...`.
-- **Exact `L5975 <=> L529` equivalence.**
+  `R^(4/5)` at clock `2`), the collective stationary lower bounds
+  `||Delta V_k||_1 >> k^(-5/2) e^(-I(sigma) k) / ln k` and
+  `1 - gamma_k >> k^(-7/2) e^(-I(sigma) k) / ln k` with base
+  `e^(-I(sigma)) = 0.946504576832...`, and Vandehey-free (`s14.1`–`14.3`)
+  high-clock floors.
+- **Complete climber equivalence `A(R) = o(R^(7/4)) <=> L529`.**
   [[theory/models_computation/moving_scale_hubs/L13733_complete_climber_equivalence_and_post_handoff_localization/_index|L13733 (tier 0)]]
-  proves `A(R) = R^(3/4) u(R) + o(R^(7/4))`, showing that closing
-  `L5975` (`A(R) = o(R^(7/4))`) is unconditionally equivalent to full
-  `L529` (no divergent orbits).
-- **Postcritical `pair_kernel` nonsummability through `C_*` and
-  synchronous survival divergence.**
+  proves `A(R) = R^(3/4) u(R) + o(R^(7/4))`, establishing
+  `L5975 => L529 <=> [exists dyadic R_j -> infinity : A(R_j) = o(R_j^(7/4))]`
+  (whereas literal `L5975`'s cofinal `o(R_j^(45/32))` rate implies
+  `L529` and is strictly stronger by `11/32` in the exponent).
+- **Postcritical `pair_kernel` high-component survival through `C_*` and
+  local `TV = 1` wall.**
   [[theory/models_computation/tao_power_rate/L13734_linear_lag_pair_cancellation_and_postcritical_survival/_index|L13734 (tier 0)]]
-  proves `U^high_(k, H)(k^D)/2^k ~ k^(-1/2 - C^2/(2 C_*^2))`
-  (nonsummable through `K_* k + C_* sqrt(k (ln k + 2 ln ln k))`,
-  `C_* = 8.383067881709...`) and zero-import divergence
-  `sum 2^(-k) V_k = infinity` of synchronous-only survival.
+  proves on `c = +-1` that
+  `2^(-k) U^high_(k, H(C))(k^D) asymp_C k^(-1/2 - C^2/(2 C_*^2))`
+  at `H(C) = floor(K_* k + C sqrt(k ln k))` (`C_* = 8.383067881709...`,
+  so full survival inherits the lower bound and is nonsummable through
+  `C = C_*`; for `3x + 5`, full survival is `>= 2/5 - O(2^(-k))`), and
+  zero-import `TV = 1` between `(j - 1)`-step conditional state laws for
+  `d >= 2 j` (`j >= 1`).
 - **`M(17/16)` horizon ceiling and exact realizable `L13587` freezing
   wall.**
   [[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735 (tier 0)]]
@@ -798,8 +826,9 @@ pin exact architectural limits across all five pillars:
   `K > 4.532794355834...`, while
   [[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736 (tier 0)]]
   pins the realizable whole-interval freezing threshold of `L13587`
-  within `7.07 * 10^(-10)` (`0.113025578293813` lower obstruction
-  versus `0.113025579` box certificate, obstructing `d <= 0.112`).
+  to exact interval width `706187 / 10^15 = 7.06187 * 10^(-10)`
+  (`0.113025578293813` lower obstruction versus `0.113025579` box
+  certificate, obstructing `d <= 0.112`).
 
 ## The list of controls
 

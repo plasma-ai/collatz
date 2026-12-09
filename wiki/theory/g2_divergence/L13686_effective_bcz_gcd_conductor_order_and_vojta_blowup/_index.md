@@ -36,18 +36,41 @@ statement: |
   (c) EFFECTIVE SILVERMAN BLOWUP VIA L13674, TOWER COMPARISON, AND
   UNBROKEN WALLS (from L13674, L13653, L328):
   (c1) On the blowup V_tilde = Bl_((1,1))(P^1_Q x P^1_Q) with
-  exceptional divisor E, toric boundary pullback D, and big divisor
-  A = pi*(H_1 + H_2) (fixed atlas complexity g_0, K_(V_tilde) + D = E),
-  L13674 yields for every {2, 3}-unit point P = (u, v) in
-  (Z[1/6]^x)^2 \ {(1, 1)} outside Delta.exceptional(max(G(g_0), B))
-  (B = threeFold(g_0 + 1, floor(1/eps))) that N_S^(1)(D, P) = 0 and
-  log gcd_({2,3}-free)(u - 1, v - 1) <= eps(h(u) + h(v)) + B +
-  weilTerm(S, eps, N) + O(log N), with all-degree extension over all
-  number fields F. For P = (2^m, 3^m), choosing standard blowup charts
-  with intersection {u, v not in {0, 1, infinity}} and sigma_0 = 1
-  keeps P (m >= 1) out of chart-complement and support loci, and L328
-  forces escape from Delta.exceptional(max(G(g_0), B)) once
-  m > 360 max(G(g_0), B)^(14.3).
+  exceptional divisor E, toric boundary pullback D = pi*({u in {0, inf}}
+  cup {v in {0, inf}}), canonical divisor
+  K_(V_tilde) = div(pi*((du/u) /\ (dv/v))) = -D + E
+  (so K_(V_tilde) + D = E identically as divisors), big divisor
+  A = pi*({u=inf} + {v=inf}) with sections (sigma_0, sigma_1, sigma_2) = (1, u, v),
+  transcendence basis tau = (u, v), and explicit 5-chart affine blowup atlas
+  U_1..U_5 (fixed atlas complexity g_0, cap_{i=1}^5 U_i = {u, v not in {1, inf}}):
+  for every real eps > 0, admissible Weil functions (l_K, l_D, l_A), and finite
+  place set S = {inf, 2, 3} of Q, L13674 (VojtaExplicitWith fiveExponentials
+  threeFold) asserts the existence of a positive integer modulus N in N^+
+  with Delta.IsModulus(G(g_0), eps, l_K, l_D, l_A, N) (supplying an explicit
+  N controls the O(1) Weil normalization errors as O(log N)). For every number
+  field F/Q and every S-unit point P = (u, v) in (O_(F,S)^x)^2 \ {(1, 1)}
+  outside Delta.exceptional(max(G(g_0), B)), the standard integral-model
+  normalization l_D^std(F, P, w) = |log |u|_w| + |log |v|_w| (at finite w)
+  gives the exact zero count N_S^(1)(D, P) = 0, while any admissible l_D of
+  modulus N obeys the uniform bounded normalization error
+  N_S^(1)(D, P) <= sum_(p | N, p not in S) log p <= log N (absorbed into the
+  O_N(1) normalization error below). The normalized S-free intersection sum
+  h_E^(fin, not in S)(P) obeys the one-sided bound
+  h_E^(fin, not in S)(P) <= h_E(P) + O_N(1) (for F = Q,
+  log gcd_({2,3}-free)(u - 1, v - 1) <= h_E(P) + O_N(1), strictly one-sided
+  in general since local contributions at S are bounded below by -O_N(1)
+  but unbounded above), yielding both field branches of L13674:
+  (i) Bounded-degree branch ([F : Q] <= r, taking B = threeFold(g_0 + r, floor(1/eps))):
+  h_E^(fin, not in S)(P) <= eps*(h(u) + h(v)) + log rd(F) + B + weilTerm(S, eps, N) + O_N(1)
+  (specializing at F = Q, r = 1 to B = threeFold(g_0 + 1, floor(1/eps)) and log rd(Q) = 0);
+  (ii) Unrestricted all-degree branch (all F/Q, taking B = threeFold(g_0, floor(1/eps))):
+  h_E^(fin, not in S)(P) <= eps*(h(u) + h(v)) +
+  2^B*(B + weilTerm(S, eps, N))*(log(2*[F : Q]))^B*(1 + log rd(F)) + O_N(1),
+  where log rd(F) = (1/[F : Q])*log |discr F|.
+  For P = (2^m, 3^m) (m >= 1), P lies in cap_{i=1}^5 U_i and misses
+  (K cup D cup A).support with sigma_0(P) = 1 != 0, and L328 together with
+  L13674's Bounded e H predicate (deg H <= e, sum |c_a| <= 2^e) forces escape
+  from Delta.exceptional(e) (e = max(G(g_0), B)) once m >= 360*e^(14.3).
   (c2) Because L13674's threeFold constant is triple-exponential in
   (1/eps)^(C_0), its optimal moving-GCD rate is
   eps_Vojta(m) = Theta((log log log m)^(-1/C_0)), strictly beaten by
@@ -59,7 +82,7 @@ status: proved
 tier: 0
 depends_on: [L328, L13653, L13674, L13677]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup
@@ -73,11 +96,12 @@ frame and L13677(b), and L13674 Silverman blowup comparison with
 GF(2)[t] Frobenius fence.
 
 [[theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/evidence/_index|evidence/]]: Exact int, Fraction Gaussian elimination, GF(2)[t] polynomial GCD,
-and asymptotic verification suite (20 checks) for L13686: BCZ
+and asymptotic verification suite (21 checks) for L13686: BCZ
 telescoping and primitivity, full-rank hyperplane polynomial map,
 uniform r < 27/eps^3 and -1/3 feasibility, generalized conductor
 telescoping and linear-r order scaling, Bl_((1,1))(P^1 x P^1)
-intersection ring, tower comparison, and GF(2)[t] Frobenius fence.
+intersection ring, 5-chart blowup atlas and Bounded-H L328 escape,
+tower comparison, and GF(2)[t] Frobenius fence.
 
 ***
 
@@ -142,7 +166,7 @@ the repository root:
 uv run --no-sync python -O wiki/theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/evidence/main.py
 ```
 
-Both the default run and `--quick` execute all 20 checks in under one
+Both the default run and `--quick` execute all 21 checks in under one
 second.
 
 ## Current standing

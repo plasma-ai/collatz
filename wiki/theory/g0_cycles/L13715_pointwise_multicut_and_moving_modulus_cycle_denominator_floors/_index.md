@@ -26,9 +26,9 @@ statement: |
   be the greatest cyclic run length of the minimum block or maximum block. Then
     q(w) * g_* * W > Q^(max(L, floor(log_b(h - 1)))).
   In particular:
-  (a1) If two blocks differ by a single adjacent swap 01 <-> 10, then
-  g_* = W = 1, forcing q(w) > 2^l for every mixed cyclic tape of arbitrary
-  block period h >= 2.
+  (a1) If the tape uses exactly two distinct blocks (b = 2) differing by a
+  single adjacent swap 01 <-> 10, then g_* = W = 1, forcing q(w) > 2^l for
+  every mixed cyclic tape of arbitrary block period h >= 2.
   (a2) If every block has the form A V B with fixed A, B and V varying over
   words of common length s >= 2 and weight k in [1, s - 1], then
   g_* W <= (2^(s - k) - 1)(3^k - 2^k) < 3^(s - 1), forcing q(w) > 2^l / 3^(s - 1)
@@ -72,7 +72,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors
@@ -85,10 +85,11 @@ divisors of Delta, and inductive torus-translate elimination via Cauchy-Binet
 box elimination, Evertse-Schlickewei (2002) Thm 3.1, ESS (2002) Thm 1.1, and L328.
 
 [[theory/g0_cycles/L13715_pointwise_multicut_and_moving_modulus_cycle_denominator_floors/evidence/_index|evidence/]]: Exact integer and Fraction verification suite for L13715: tightest binary ratio
-73/64 (001/100 on 0011), mixed 01 <-> 10 and A V B window-substitution tests
-(g_* W < 3^(s-1) for s = 2..10), exact moving-modulus distributions vs
-(ell + 1)(16/21)^ell across cells n = 8..14, and the 3-run motif obstruction
-0^4 (10)^3 (110)^2 (Delta = 63349, S_w = 134992, g = 143).
+73/64 (001/100 on 0011), mixed 01 <-> 10 (plus 3-block 173/169 boundary check)
+and A V B window-substitution tests (g_* W < 3^(s-1) for s = 2..12), exact
+moving-modulus distributions across cells n = 8..13 plus non-tautological
+ell = 2 (16, 8, 58975) and ell = 9 (72, 36) checks, and the 3-run motif
+obstruction 0^4 (10)^3 (110)^2 (Delta = 63349, rho(w) = 134992, g = 143).
 
 ***
 
@@ -113,10 +114,11 @@ $q(w) := \Delta / \gcd(\Delta, \rho(w))$ its reduced cycle denominator.
   $c = \min_B \rho(B)$, $g = \gcd_B(\rho(B) - c)$,
   $W = (\max_B \rho(B) - c)/g$, $g_* = g / (2^{v_2(g)} 3^{v_3(g)})$, and $L$
   is the greatest cyclic run length of the min or max block. In particular,
-  any two blocks differing by a single adjacent swap `01 <-> 10` satisfy
-  $g_* = W = 1$ and $q(w) > 2^l$ for arbitrary $h \ge 2$, and any window
-  substitution $A V B$ ($|V| = s \ge 2$, weight $k \in [1, s - 1]$) satisfies
-  $g_* W < 3^{s - 1}$ and $q(w) > 2^l / 3^{s - 1}$.
+  any tape using **exactly two distinct blocks** differing by a single adjacent
+  swap `01 <-> 10` satisfies $g_* = W = 1$ and $q(w) > 2^l$ for arbitrary
+  $h \ge 2$ (with $b \ge 3$ blocks, a swap gives only $g_* = 1$ and the bound
+  retains $W$), and any window substitution $A V B$ ($|V| = s \ge 2$, weight
+  $k \in [1, s - 1]$) satisfies $g_* W < 3^{s - 1}$ and $q(w) > 2^l / 3^{s - 1}$.
 - **(b) Moving-modulus almost-all denominator floor (zero-import).** For
   uniform length-$n$, weight-$K$ words with $n/3 \le K \le 2n/3$,
   $\Delta = 2^n - 3^K > 0$, every divisor $d > 1$ of $\Delta$, and

@@ -7,7 +7,7 @@ desc: |
   a 100% effective constant, derives a > 2.80x sharper Stieltjes reciprocal
   tail and explicit N^(13/12) threshold for L13632, gives orbit-independent
   explicit constants for L12950 (both unconditional and conditional),
-  parameterizes L13495 by its H1-modulus c_r, and completes a 13-card
+  parameterizes L13495 by its H1-modulus c_r, and completes a 15-card
   effective-upgrade sweep audit.
 tags: []
 sources: []
@@ -40,12 +40,13 @@ statement: |
   L13653, L13678, L13632):
   With beta = 9219/10000, eta = 781/10000, and
   C_eff = 2^(h_0^(9219) + 9219/10000) from L13678, every pairwise-distinct
-  positive shortcut T-orbit segment (or divergent orbit) (x_t)_(t >= 0)
-  satisfies, for every real s > beta and V >= 1,
+  positive shortcut T-orbit segment (x_0, ..., x_M) (or infinite divergent
+  orbit (x_t)_(t >= 0)) satisfies, for every real s > beta and V >= 1,
   sum_(t >= 0) x_t^(-s) <= (s / (s - beta)) * C_eff and
   sum_(t >= 0, x_t > V) x_t^(-s) <= (s / (s - beta)) * C_eff * V^(-(s - beta))
   (giving 10000/781 * C_eff at s = 1, > 2.80x sharper than dyadic summation),
-  and for every s >= 0 and N >= N_(13/12) := ceil(C_eff^(40000/51)),
+  and for every s >= 0 and N >= N_(13/12) := ceil(C_eff^(40000/51)) (with
+  s + N <= M on a finite segment of length M),
   max_(s <= t <= s + N) x_t >= ((N + 1) / C_eff)^(10000/9219) >= N^(13/12).
   (c) EXPLICIT ORBIT-INDEPENDENT CONSTANTS FOR L12950 AND L13495
   H1-MODULUS PARAMETERIZATION (from L13653, L13678, L6000, L12950, L13495):
@@ -58,28 +59,32 @@ statement: |
   B_m <= m * exp((10000/2343) * C_eff) and
   Pi_m(H) >= (781/9219) log(H + 1) - c_m^eff for all H >= 0 with
   c_m^eff := log((27/8) * m * C_eff^(10000/9219)) + (10000/2343) * C_eff.
-  (c3) Unconditionally for any divergent positive shortcut orbit satisfying
-  H1 with explicit modulus c_r = #{t >= 0 : t is pd and d_t < r} (r =
-  ceil(2 / eps)), both clauses of L13495 hold at s^* = (3/5) H_2(q) =
-  0.5768506779... with explicit thresholds X_0(eps, c_r) := 2^(L_X(eps, c_r))
-  and L_0(eps, c_r) := floor(X_0(eps, c_r)^(s^* + eps)), where
+  (c3) Unconditionally, set p := 1 / log_2 3, q := (p - 2/5) / (3/5),
+  l_1 := -log_2 q, l_0 := -log_2(1 - q), s^* := (3/5) H_2(q) =
+  0.5768506779..., and K_H1 := p (l_1 - l_0) + (3/5) l_1. For any divergent
+  positive shortcut orbit satisfying H1 and every real eps > 0 with r :=
+  ceil(2 / eps) and explicit modulus c_r := #{t >= 0 : t is pd and d_t < r},
+  both clauses of L13495 hold at s^* with explicit thresholds
+  X_0(eps, c_r) := 2^(L_X(eps, c_r)) and
+  L_0(eps, c_r) := floor(X_0(eps, c_r)^(s^* + eps)), where
   L_X(eps, c_r) := max(200, 4 (A_eps + 1) / eps,
-  (4 / s^*) log_2 max(2, 32 (K_1 + l_1 c_r + r + 2))) and
+  (4 / s^*) log_2 max(2, 32 (K_H1 + l_1 c_r + r + 2))) and
   A_eps := 1 + (2 + r)(s^* + eps/2).
-  (d) 13-CARD EFFECTIVE-UPGRADE SWEEP AUDIT (covering L13524, L12950,
+  (d) 15-CARD EFFECTIVE-UPGRADE SWEEP AUDIT (covering L13524, L12950,
   L13632, L13495, L13580, L13581, L13582, L13567, L13553, L13555, L13564,
   L13522, L13506, L13516, L13535):
   Classifies which effective upgrades succeed under L13653 (Clauses (a)-(c)
-  and L13697), which cards are already 100% effective (L13580-L13582,
-  L13567, L13553, L13555, L13564, L13522), and the exact walls (3x - 1
+  and hypothesis removal for L13580-L13582 via L13697), which cards are
+  already 100% effective unconditionally (L13580-L13582, L13567, L13553,
+  L13555, L13564, L13522), and the exact walls (3x - 1 finite positive
   cycles at d = 3 / log(4/3) = 10.4281... on L13524(c), open H1 modulus
   c_r on L13495, and the growing-dimension double-exponential wall of
   L13653 on L13506, L13516, L13535).
 status: proved
 tier: 0
-depends_on: [L118, L328, L6000, L12950, L13495, L13506, L13516, L13522, L13524, L13528, L13533, L13535, L13553, L13555, L13557, L13564, L13567, L13609, L13632, L13653, L13677, L13678]
+depends_on: [L118, L328, L6000, L12950, L13495, L13506, L13516, L13522, L13524, L13528, L13533, L13535, L13553, L13555, L13564, L13567, L13580, L13581, L13582, L13609, L13632, L13653, L13677, L13678, L13697]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants
@@ -89,7 +94,7 @@ updated: 2026-12-08T06:51:05Z
 [[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_proof|_proof]]: Proof of L13696: Regime I and Regime II effective L13524(d) sharpening,
 Tonelli/Stieltjes reciprocal tail and N^(13/12) threshold for L13632,
 unconditional and conditional explicit L12950 constants, L13495
-H1-modulus parameterization, and 13-card effective-upgrade sweep audit.
+H1-modulus parameterization, and 15-card effective-upgrade sweep audit.
 
 [[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/evidence/_index|evidence/]]: Exact Fraction and floating-point verification suite (12 checks) for
 L13696: exact eta_nu = 488527743801/6250000000000, > 35.9% c_A reduction,
@@ -99,7 +104,7 @@ k_0 = 1481 induction, L13495 H1-modulus grid, and 3x - 1 wall checks.
 
 ***
 
-**Conditional on provisional Alpöge statement `L13653`, this card slashes the `L13524(d)` polylogarithmic floor exponent $c_A$ by $35.97\dots\%$ with a 100% effective constant, sharpens `L13632` reciprocal tails by $> 2.80\times$ with an explicit $N^{13/12}$ threshold, eliminates all orbit-dependent constants in `L12950` (both unconditionally and conditionally), parameterizes `L13495` by its `H1` modulus $c_r$, and audits 13 downstream cards for effective-upgrade reach and sharp walls.**
+**Conditional on provisional Alpöge statement `L13653`, this card slashes the `L13524(d)` polylogarithmic floor exponent $c_A$ by $35.97\dots\%$ with a 100% effective constant, sharpens `L13632` reciprocal tails by $> 2.80\times$ with an explicit $N^{13/12}$ threshold, eliminates all orbit-dependent constants in `L12950` (both unconditionally and conditionally), parameterizes `L13495` by its `H1` modulus $c_r$, and audits 15 downstream cards for effective-upgrade reach and sharp walls.**
 
 ## Significance and scope
 
@@ -155,10 +160,13 @@ purely from the open `H1` horn (`L527`), not from Diophantine ineffectivity.
   [[theory/g2_divergence/L13535_linear_even_floor_equivalent_forms/_index|L13535]],
   [[theory/g2_divergence/L13553_linear_floor_above_critical_density/_index|L13553]],
   [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]],
-  [[theory/g0_cycles/L13557_cycle_even_steps_outside_longest_gap/_index|L13557]],
   [[theory/g2_divergence/L13564_terminal_gap_even_step_floor/_index|L13564]],
-  and [[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567]]:
-  audited in Clause (d) alongside `L13580`–`L13582` (upgraded in `L13697`).
+  [[theory/g2_divergence/L13567_least_violation_suffix_and_matched_orbits/_index|L13567]],
+  [[theory/g2_divergence/L13580_v2_subexponential_gap_floor/_index|L13580]],
+  [[theory/g2_divergence/L13581_v2_cycle_full_period_gap_floor/_index|L13581]],
+  [[theory/g2_divergence/L13582_rational_long_gap_floors_and_rf_c0_witness/_index|L13582]],
+  and [[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697]]:
+  audited in Clause (d) (with `L13697` conditionally removing the `(V2)` and denominator-cap hypotheses of `L13580`–`L13582`).
 
 ## How to verify
 

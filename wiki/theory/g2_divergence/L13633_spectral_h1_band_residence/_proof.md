@@ -2,14 +2,14 @@
 name: theory/g2_divergence/L13633_spectral_h1_band_residence/_proof
 desc: |
   Proof of L13633: finite-block plug-in lemma from L13630 into L13611/L13612
-  for all finite b >= b_* >= max d(k, z), zero-float 420-pair Base-2 spectral
+  for all finite b >= b_*, zero-float 420-pair Base-2 spectral
   menu (d in {7, 8, 9, 10}), continuous 256-bit flint.arb 2D certification of
   5711/10000 (window max > 7/4), and continuous 1D certifications of 557/1000,
   4999/10000 at 541/1250, 1249/2500 at 433/1000, and 4773/10000 at 89/200.
 tags: []
 sources: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:46:38Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13633_spectral_h1_band_residence/_proof
@@ -39,8 +39,8 @@ $b \ge b_0(k, z)$ (and in particular every $b \ge d(k, z)$ once
 $b \ge b_0(k, z)$). Setting
 
 $$
-b_* := \max_{(k, z) \in \mathcal{K}_{\mathrm{fin}} \times \mathcal{Z}} b_0(k, z)
-\ge \max_{(k, z)} d(k, z)
+b_* := \max\bigl(\{1\} \cup \{b_0(k, z) : (k, z) \in \mathcal{K}_{\mathrm{fin}} \times \mathcal{Z}\}\bigr)
+\ge \max\bigl(\{1\} \cup \{d(k, z) : (k, z) \in \mathcal{K}_{\mathrm{fin}} \times \mathcal{Z}\}\bigr)
 $$
 
 yields a single finite block length $b_* \ge 1$ such that
@@ -57,8 +57,8 @@ $F_{k, b_*}(z) < \overline{F}_k(z)$ for every $(k, z)$, the spectral
 profile function
 
 $$
-\overline{S}_k(a, p) := \min\!\left(\frac{k + 1}{2 k} H(a, p),\;
-\min_{z \in \mathcal{Z}} \bigl[(1 - a)\overline{F}_k(z) - (p - a)\log_2 z\bigr]\right)
+\overline{S}_k(a, p) := \min\!\Bigl(\Bigl\{\frac{k + 1}{2 k} H(a, p)\Bigr\}
+\cup \bigl\{(1 - a)\overline{F}_k(z) - (p - a)\log_2 z : z \in \mathcal{Z}\bigr\}\Bigr)
 $$
 
 dominates $S_k(a, p)$ pointwise on $\Delta = \{(a, p) : 0 \le a \le p \le 1\}$,
@@ -98,16 +98,16 @@ slack $+10^{-8}$ produces $420$ certified rational bounds
 $\overline{F}_k(z) \in 10^{-12}\mathbb{Z}$ stored in
 `evidence/assets/spectral_h1_certificate_summary.json` and recomputed from
 scratch in the full run of `evidence/main.py`. Representative rates
-compared against `L13634`'s theoretical infinite-$b$ lower bound
-$F_k^{\mathrm{lb}}(z)$ are:
+compared against `L13634`'s uniform lower bound
+$F_k^{\mathrm{lb}}(z) := F^{\mathrm{lb}}(z; 1 - 1/k)$ are:
 
 | $(k, z)$ | $d$ | $p_R$ ($q_R = 10^6$) | $\overline{F}_k(z)$ | $\overline{F}_k(z) - F_k^{\mathrm{lb}}(z)$ |
 | --- | ---: | ---: | ---: | ---: |
-| $(8, 3/5)$ | $10$ | $74650794$ | $0.242127594695$ | $+0.001711$ |
-| $(12, 33/50)$ | $10$ | $8558970155$ | $0.273866996662$ | $+0.001583$ |
-| $(16, 17/25)$ | $10$ | $2266810483$ | $0.285579416283$ | $+0.001540$ |
-| $(20, 7/10)$ | $10$ | $386592493$ | $0.295232693982$ | $+0.001362$ |
-| $(32, 19/25)$ | $9$ | $2458482927$ | $0.330363010620$ | $+0.001564$ |
+| $(8, 3/5)$ | $10$ | $34898127$ | $0.240610766730$ | $+0.000039$ |
+| $(12, 33/50)$ | $10$ | $3649422459$ | $0.272870046407$ | $+0.000020$ |
+| $(16, 17/25)$ | $10$ | $921075826$ | $0.279731879423$ | $+0.000021$ |
+| $(20, 7/10)$ | $10$ | $149599899$ | $0.290554610607$ | $+0.000020$ |
+| $(32, 19/25)$ | $9$ | $989216961$ | $0.331215403225$ | $+0.000015$ |
 
 By clause (a), all $420$ strict inequalities $F_{k, b_*}(z) < \overline{F}_k(z)$
 hold simultaneously at a single finite block length $b_* \ge 10$.
@@ -135,14 +135,18 @@ where $\overline{\psi}_\ell(a, p) = \min_{k \in \mathcal{K}} \bigl[\overline{V}_
 Changing variables from $(a, p) \in \Delta$ to $(a, q) \in [0, 1]^2$ via
 $p = a + (1 - a) q$, `evidence/main.py` covers $[0, 1/g_L]$ by $566$
 exact rational intervals $[\ell_-, \ell_+]$ and on each interval picks a
-rational multiplier $\gamma \in \frac{1}{2000}\mathbb{Z}_{\ge 0}$
+rational multiplier $\gamma \in \mathbb{Q}_{\ge 0}$
 ($\max \gamma = 1809/1000$) and covers $[0, 1]^2$ by adaptive dyadic
 2D boxes ($1{,}637{,}917$ boxes total) in 256-bit `flint.arb` ball
 arithmetic. On every box $[a_-, a_+] \times [q_-, q_+]$:
 
-- For $k = 1$, $\overline{V}_1(a, p) = (1 - a) H_2(q)$ is maximized
-  analytically in $q \in [q_-, q_+]$ at $q_* = 2^{\gamma s_p}/(1 + 2^{\gamma s_p})$
-  and at endpoints $a \in \{a_-, a_+\}$ (linearity in $a$).
+- For $k = 1$, writing $p = a + (1 - a)q$ gives
+  $\overline{V}_1(a, p) + \gamma Z(a, p) - \ell_- g_L = (1 - a)\bigl(H_2(q) + \gamma s_p q\bigr) + \gamma\bigl((a - 2/5) + s_p(a - p_0)\bigr) - \ell_- g_L$;
+  the concave function $H_2(q) + \gamma s_p q$ has unconstrained maximizer
+  $q_* = 2^{\gamma s_p}/(1 + 2^{\gamma s_p})$ and is therefore maximized
+  over $q \in [q_-, q_+]$ at the box-clamped point
+  $\min(\max(q_*, q_-), q_+)$, after which the affine expression in $a$
+  is maximized at the endpoints $a \in \{a_-, a_+\}$.
 - On boxes where $2\alpha p_- \ge 1$ ($\omega \equiv 1$), each tilted
   branch $(1 - a)(\overline{F}_k(z) - q\log_2 z) + \gamma Z(a, p) + \ell_+ c(p)(1 - 1/k)$
   is convex in $a$ and $q$ separately (maximum of two bilinear functions

@@ -15,7 +15,8 @@ statement: |
   (a) ARITHMETIC OF CYCLE DENOMINATORS D = 2^n - 3^K > 0 (n, K >= 1, FROM
   L13653, L13637, L328): Factor D = D_sf * D_pow uniquely with
   gcd(D_sf, D_pow) = 1, D_sf := prod_{p || D} p, and
-  D_pow := prod_{p^2 | D} p^(v_p(D)).
+  D_pow := prod_{p^2 | D} p^(v_p(D)), with the convention P^+(1) := 1 for
+  the degenerate case (n, K) = (2, 1), D = 1.
   (a1) On L13653 (r = 2, R = 3, d = 1, n = 0; B_{2,3,1,0} :=
   singleBound(2, 3, 1, 0) = 2^(96^76 * 2^14)),
   n*ln 2 <= ln 2 + B_{2,3,1,0} * (1 + ln(6*rad(D))) and
@@ -62,7 +63,7 @@ status: proved
 tier: 0
 depends_on: [L13637, L13653, L13655, L13639, L13645, L13687, L73, L328]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13705_cycle_denominator_powerful_split_and_hit_lattice_densities

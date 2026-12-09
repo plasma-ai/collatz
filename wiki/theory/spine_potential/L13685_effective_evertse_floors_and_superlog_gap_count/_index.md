@@ -41,8 +41,10 @@ statement: |
   such that ln ln(M_k + 2) <= (5 ln rho) (k ln ln k) / ln k for all
   k >= k_0 and
   E_t(n) >= (1 / (6 ln rho)) ((ln t)(ln ln t) / ln ln ln t) -
-  ceil(log_10(n + 1)) - C_0 for all n >= 1, t >= t_0, with the
-  corresponding quantitative rate for L13511 Theorems 4.1 and 5.1.
+  ceil(log_10(n + 1)) - C_0 for all n >= 1, t >= t_0, together with the
+  corresponding quantitative rates for L13511(c) (DC_eps(x; p/q) >=
+  c_{p,q} (ln ln x)(ln ln ln x)/(ln ln ln ln x) for x >= x_0(p, q)) and
+  L13511(d) (|hat nu(xi)| <= C exp(-c' (ln ln |xi|)(ln ln ln |xi|)/(ln ln ln ln |xi|))).
   (b) FIRST ALL-WINDOW GAP FLOOR AT ENTRANCE C = 2 AND SUPER-LOGARITHMIC
   ALL-ORBIT GAP COUNT (from L13677(b)):
   (b1) Put N_0 = 2^(2^(10^4)). For every integer a >= 1 and every
@@ -50,10 +52,14 @@ statement: |
   or length of long gaps),
   rho_N(a) >= (1/7) (log_2 log_2 N) / (log_2 log_2 log_2 N),
   and asymptotically >= (1/6 - o(1)) (log_2 log_2 N)/(log_2 log_2 log_2 N).
-  (b2) Effective k-block removal: for every k >= 0, eps in (0, 1/2],
-  and N >= N_*(k, eps) (explicit via L13677(b)), removing any k blocks
-  from a window with rho <= (log_2 N)/100 leaves
-  N <= b(a) + (log_2 3) O_* + E_* + eps N.
+  (b2) Effective k-block removal: partition [0, N) into maximal odd runs
+  and maximal even gaps ("blocks"). For every integer a >= 1, every
+  integer k >= 0, every real eps in (0, 1/2], and every integer
+  N >= N_*(k, eps) := max(2^100, ceil(36*(k + 1)^2 / eps^2),
+  ceil((6 / (eps * ln 2)) * L_eff(k + 1, {2, 3}, eps/10))), if
+  rho_N(a) <= (log_2 N)/100, then removing any k blocks from [0, N) leaves
+  N <= b(a) + (log_2 3) O_* + E_* + eps N, where O_* (resp. E_*) counts
+  the odd (resp. even) terms of [0, N) outside the removed k blocks.
   (b3) Put U(n) = max(N_0, 4(2 + b(n))). For every integer n >= 1 and
   every t >= 16 U(n),
   rho_t(n) >= (1/19) ((log_2 t)(log_2 log_2 t)) / (log_2 log_2 log_2 t) -
@@ -62,25 +68,34 @@ statement: |
   (c) SHARP SCALING OBSTRUCTIONS (from L13653, L13637, L13674, L13534,
   L13601):
   (c1) Any chain bound with ln ln C_chain(R) >= c R ln R caps L13512 at
-  E_t(n) = Theta((ln t)(ln ln t) / ln ln ln t) << (log_2 t)^2 / 400
-  (L13534); beating L13534 via L13512 requires ln C_chain(R) = o(R).
+  E_t(n) = O((ln t)(ln ln t) / ln ln ln t) << (log_2 t)^2 / 400
+  (L13534) (with Theta when ln ln C_chain(R) ~ c R ln R). Surpassing
+  L13534's asymptotic order Theta((log_2 t)^2) via L13512 requires
+  liminf_{R -> inf} (ln C_chain(R))/R = 0 (while beating the constant
+  1/400 at linear growth ln C_chain(R) = c R requires
+  c < 100 (ln 2)^2 / ln rho = 41.0146...).
   (c2) On trivariate Pade (MG_2) (L13601(c), r <= 15), beating the
   unkept tail 2^(-N/(Lambda m)) requires precision t' >= 10 Lambda m,
   which under L13653's t'^6 (log t')^7 scaling caps m = O((log_2 N)^(1/6))
   and Dirichlet-grid alignment at rho = O(log_2 log_2 N) (strictly below
   Omega(log_2 N / log_2 log_2 N); L13637 and L13674 are weaker at
   tower 3 in 1/eps).
-  (c3) The 11-period rational orbit x_rat = (3^41 - 2^41)/(2^65 - 3^41)
-  of 1^41 0^24 satisfies N = 715 >= 10(1 + log_2 H) = 660 with rho = 11,
-  blocking every rational-blind proof of (G2) at entrance 10; Clause (b)
-  clears both 4/7 (Step 1 gap multiplier < 2) and 1^41 0^24 (Step 3
-  denominator integrality Q = 1), but L13653's (16 r)^(3 r) scaling
-  caps the rate at (log_2 log_2 N)/(log_2 log_2 log_2 N). [map: shortcut T]
+  (c3) The infinite family of non-integer periodic rational orbits
+  x_h = (3^h - 2^h)/(2^p - 3^h) (p = ceil(alpha*h), 4/3 < 2^p / 3^h < 7/5,
+  h >= 7, h -> inf, obeying 2 < x_h < 3 and Step-1 gap multiplier < 2)
+  satisfies over 11 periods N_h = 11*p >= 10*(1 + ceil(log_2 H_h)) -> inf
+  with fixed rho_(N_h)(x_h) = 11 < c*log_2 N_h for any c > 0 once h is
+  large (explicit member in the broader 1 < 2^p/3^h < 3/2 family:
+  (h, p) = (41, 65) on 1^41 0^24 with N = 715 >= 10*(1 + ceil(log_2 H)) = 660
+  and rho = 11), blocking every rational-blind proof of asymptotic (G2)
+  at entrance 10; Clause (b) clears both 4/7 (Step 1 gap multiplier < 2)
+  and the x_h family (Step 3 denominator integrality Q = 1), but L13653's
+  (16 r)^(3 r) scaling caps the rate at (log_2 log_2 N)/(log_2 log_2 log_2 N). [map: shortcut T]
 status: proved
 tier: 0
 depends_on: [L13511, L13512, L13521, L13534, L13601, L13637, L13653, L13674, L13677]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count
@@ -93,11 +108,12 @@ L13677(b) Effective Evertse Theorem 2, disjoint-starts octave cascade
 for super-logarithmic all-orbit gap counts, and sharp L13534/(MG_2)/(G2)
 scaling obstructions.
 
-[[theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/evidence/_index|evidence/]]: Exact int, Fraction, and asymptotic verification suite (21 checks)
+[[theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/evidence/_index|evidence/]]: Exact int, Fraction, and asymptotic verification suite (24 checks)
 for L13685: L13512 parameters and optimal R(k) domination, L13521
 block transitions, small-start (b/q)^s recursion, (2*rho + 1)-term
-gap identity, dual integrality controls (4/7 and 1^41 0^24),
-disjoint-starts octave cascade (> 1/19), and L13534/(MG_2) ceilings.
+gap identity, (k + 1)-group k-block removal, dual integrality controls
+(4/7 and infinite x_h family), disjoint-starts octave cascade (> 1/19),
+and L13534/(MG_2) ceilings.
 
 ***
 
@@ -168,7 +184,7 @@ the repository root:
 uv run --no-sync python -O wiki/theory/spine_potential/L13685_effective_evertse_floors_and_superlog_gap_count/evidence/main.py
 ```
 
-Both the default run and `--quick` execute all 21 checks in under one
+Both the default run and `--quick` execute all 24 checks in under one
 second.
 
 ## Current standing

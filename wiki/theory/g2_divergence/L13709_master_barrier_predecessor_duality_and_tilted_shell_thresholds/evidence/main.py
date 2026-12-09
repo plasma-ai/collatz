@@ -23,11 +23,13 @@ from tools import Checker, evidence_parser
 
 mp: Any = _mp
 
+
 def shortcut_step(x: int, c_val: int) -> int:
     """Shortcut map (3x + c_val)/2 for odd x and x/2 for even x."""
     if x % 2 == 0:
         return x // 2
     return (3 * x + c_val) // 2
+
 
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
@@ -36,6 +38,7 @@ def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     lo = mp.mpf(prefix_str)
     hi = lo + mp.mpf(10) ** (-digits)
     return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13709 verification suite and return process exit code."""
@@ -78,13 +81,17 @@ def main(argv: list[str] | None = None) -> int:
         and check_truncated(bar_pi_crit, '0.5292389043'),
     )
     chk.check(
-        '100-dps p_c = 0.5662380382... and 3x-1 20-window floor = 4.93744189...',
+        '100-dps p_c = 0.5662380382..., 1/log_2(10/3) > p_c, Zone-4 21/11 > (alpha-1)/(2-alpha), and 3x-1 floor',
         check_truncated(p_c, '0.5662380382')
+        and check_truncated(ln2 / iv.log(iv.mpf(10) / 3), '0.5757166')
+        and bool((ln2 / iv.log(iv.mpf(10) / 3)) > p_c)
+        and bool(iv.mpf(21) / 11 > (alpha - 1) / (2 - alpha))
         and check_truncated(floor_3xm1, '4.93744189'),
     )
     chk.check(
         'Exact Cramer-Lundberg martingale identity at theta_* = 1',
-        Fraction(1, 2) * Fraction(3, 2) + Fraction(1, 2) * Fraction(1, 2) == Fraction(1, 1)
+        Fraction(1, 2) * Fraction(3, 2) + Fraction(1, 2) * Fraction(1, 2)
+        == Fraction(1, 1)
         and Fraction(3, 2**2 - 1) == Fraction(1, 1),
     )
 
@@ -114,17 +121,24 @@ def main(argv: list[str] | None = None) -> int:
     for a_val in range(1, 501):
         if a_val % 3 == 0:
             continue
-        fertile_parents = []
+        fp7 = []
         for e_val in range(2, 8):
             num = (1 << e_val) * a_val - 1
             if num % 3 == 0:
                 par = num // 3
-                if par >= a_val and par % 2 == 1 and par % 3 != 0:
-                    fertile_parents.append(par)
-        if len(fertile_parents) < 2:
+                if a_val <= par < 43 * a_val and par % 2 == 1 and par % 3 != 0:
+                    fp7.append(par)
+        fp13 = []
+        for e_val in range(2, 14):
+            num = (1 << e_val) * a_val - 1
+            if num % 3 == 0:
+                par = num // 3
+                if a_val <= par < 2731 * a_val and par % 2 == 1 and par % 3 != 0:
+                    fp13.append(par)
+        if len(fp7) < 2 or len(fp13) < 4:
             parents_ok = False
     chk.check(
-        'At least 2 fertile odd parents >= a with e in [2, 7] for all fertile a <= 500',
+        'Fertile odd parents >= a: >= 2 in e in [2, 7] (< 43 a) and >= 4 in e in [2, 13] (< 2731 a) for all fertile a <= 500',
         parents_ok,
     )
 
@@ -196,9 +210,10 @@ def main(argv: list[str] | None = None) -> int:
         z_t = [v / b_shell for v in z_t]
         delta_2 = math.log2(z_t[2 * l_shell]) / l_shell
         delta_20 = math.log2(sum_f20 / b_shell) / l_shell
-        bar_pi = sum(
-            odd_t[t] / (b_shell * z_t[t]) for t in range(l_shell, 2 * l_shell)
-        ) / l_shell
+        bar_pi = (
+            sum(odd_t[t] / (b_shell * z_t[t]) for t in range(l_shell, 2 * l_shell))
+            / l_shell
+        )
         jensen_rhs = math.log2(2.0 * q_f + (4.0 * p_f - 2.0) * bar_pi)
         c21_rhs = (
             (p_f / q_f)
@@ -220,6 +235,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f'Completed in {time.time() - t0:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     raise SystemExit(main())

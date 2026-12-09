@@ -25,16 +25,27 @@ statement: |
   be an explicit onset modulus for the user-supplied sub-block sequence
   r_B = o(B) such that r_B <= eps*B for all B >= B_sub. Then L13588(a) holds
   for every B >= B_min(K, beta, eps, B_sub) := max(B_0(K, 6, eps/4), ceil(16/eps), B_sub).
-  (b2) For every fixed cell count M >= 2, delta > 0, and user-supplied
-  r_B = o(B) with explicit modulus B_sub, L13588(b)-(c) hold for all
-  B >= B_*(M, delta, B_sub) explicitly computable from
-  B_min(M + 1, 2/5, eps(M, delta), B_sub), with (5/7)*s* = 0.412036... < 1/2.
+  (b2) For every fixed cell count M >= 2, tolerance delta > 0, and
+  user-supplied sequence r_B -> inf with r_B = o(B) equipped with an explicit
+  upper modulus B_sub(eta) (r_B <= eta*B for B >= B_sub(eta)) and lower-growth
+  modulus B_low(R_0) (r_B >= R_0 for B >= B_low(R_0)), L13588(b) holds with
+  start count <= 2^(((5/7)*s* + delta)*B) for all
+  B >= B_*(M, delta, B_sub, B_low) explicitly computable from
+  B_min(M, 2/5, eps(M, delta), B_sub(eps(M, delta))), B_sub(eps(M, delta)/(16*M)),
+  and B_low(ceil(16/eps(M, delta))), where (5/7)*s* = 0.412036... < 1/2.
+  Similarly, for any K-block profile family satisfying L13588(c) equipped with
+  explicit onset bounds B_sub(eps), B_fam(delta) (log_2 |F_B| <= (delta/3)*B),
+  and B_word(delta) (log_2 W_max <= h*L + (delta/2)*B), L13588(c) holds with
+  start count <= 2^((h/(1 + beta) + delta)*B) for all
+  B >= B_*(K, beta, delta, B_sub, B_fam, B_word) :=
+  max(B_min(K, beta, eps, B_sub(eps)), B_fam(delta), B_word(delta), ceil(18/delta)).
   (b3) For any sequence of orbit rows (B_i, N_i) supplied with explicit finite
   onset moduli (i_ht, i_run, i_dep) for its height, macroscopic-run, and H1-depth
   hypotheses, L13613(a)-(b) hold for all i >= i_eff(K, beta, c_0, delta, i_ht, i_run, i_dep)
-  with 100% explicit threshold.
+  with 100% explicit threshold (vacuous under L13612 height-flatness; see Significance).
   (c) EFFECTIVE L13591 (WIDTH-8 SHIFTED-AGREEMENT PASS COUNT): For every
-  eta in (0, 1], put eps = eta/4, Lambda_eta = Lambda(3, 5, eta/20),
+  eta in (0, 1], put eps = eta/4, eps_0 = eps/100 = eta/400,
+  Lambda_eta = Lambda(3, 5, eta/20),
   C(eta) = 45*(2*Lambda_eta + 1)^2*(1 + 4*Lambda_eta) + 90, and
   n_0(eta) = max(ceil(log_3(C(eta) + 4*Lambda_eta + 1)/(48*eta/100)),
   ceil(log_3(4*Lambda_eta + 1)/(97*eps/100)), ceil(log_3(8)/(36*eps/100))).
@@ -47,21 +58,30 @@ statement: |
   explicit X_1(d, C, c) into L13611(b) and L13633(a) makes the finite-interval
   threshold h_0(b, Z, K_fin, L, e) (including L13633(a)'s 420-pair Base-2
   spectral menu from L13630) 100% explicit.
-  (d2) Orbit-modulus effectivity: for any sequence of orbit rows (B_i, N_i)
-  equipped with explicit finite onset moduli for the H1-depth condition
-  (i >= i_dep(d)) and, where used, the height hypothesis (i >= i_ht(eps)),
-  every threshold B_0, M_0 in L13611(c)-(d) (5728/10000 and 5719/10000,
-  window-max exponent > 10000/5719 = 1.748557...), L13612(b) (5603/10000 at
-  a_0 = 2/5, 4996/10000 < 1/2 at a_0 = 109/250, 4835/10000 at a_0 = 89/200),
-  and L13633(b)-(c) (5711/10000 unconditional with window-max exponent
-  > 10000/5711 = 1.751006... > 7/4, 557/1000 at a_0 = 2/5,
-  4999/10000 < 1/2 at a_0 = 541/1250, 4773/10000 at a_0 = 89/200) is 100%
-  explicit. [map: shortcut T]
+  (d2) Row-sequence and orbit-modulus effectivity:
+  (i) For any supplied sequence of rows (B_i, N_i) equipped with explicit
+  finite onset moduli for B_i -> inf, B_i = o(N_i), the H1-depth condition
+  (i >= i_dep(d, eta)), and (where used) the height hypothesis (i >= i_ht(eps)),
+  the effective row-level thresholds in L13611(c) (5728/10000 and 5719/10000),
+  L13612(b) (5603/10000 at a_0 = 2/5, 4996/10000 < 1/2 at a_0 = 109/250,
+  4835/10000 at a_0 = 89/200), and L13633(b)-(c) (row bounds 5711/10000
+  unconditional, 557/1000 at a_0 = 2/5, 4999/10000 < 1/2 at a_0 = 541/1250,
+  4773/10000 at a_0 = 89/200) are 100% explicit on the supplied rows.
+  (ii) For any divergent H1 orbit equipped with an explicit orbit-wide upper
+  bound C_pd(d) on the finite number of present-dominated times of depth < d
+  (uniformly controlling every maximizing residence window at every
+  sufficiently large height X), the orbit-wide residence threshold X_0(eps)
+  for R_n(X) <= X^(sigma* + eps) in L13611(d) (sigma* = 5719/10000) and
+  L13633(b) (sigma* = 5711/10000) is 100% explicit in Clause (d1)'s h_0 and
+  C_pd(d); supplying in addition an explicit upper bound on R_n(X_0(eps))
+  makes the window-maximum threshold M_0(eps) := R_n(X_0(eps)) (with exponent
+  > 10000/5719 = 1.748557... in L13611(d) and > 10000/5711 = 1.751006... > 7/4
+  in L13633(b)) 100% explicit for all M >= M_0(eps) and s >= 0. [map: shortcut T]
 status: proved
 tier: 0
 depends_on: [L13653, L13677, L13678, L13495, L13569, L13587, L13588, L13590, L13591, L13611, L13612, L13613, L13630, L13633]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13679_effective_h1_multiblock_band_residence
@@ -84,8 +104,8 @@ explicit B_sub, L13591 plane-count constant C(eta) and gamma_shift(9/1000)
 While `L13678` effectivizes the Route 4(a) occupation and fixed-lag return cascade, `L13679` eliminates every remaining Subspace-theorem ineffectivity across the multi-block `H1` and width-8 band-residence suite (`L13587`, `L13588`, `L13613`, `L13591`, `L13611`, `L13612`, `L13633`):
 
 - **Unconditional finite-interval effectivity:** `L13587`, `L13591(a)-(c)`, `L13611(b)`, and `L13633(a)` become 100% explicit with zero external hypotheses beyond provisional `L13653`.
-- **User/orbit-modulus effectivity:** In `L13588`, `L13613`, `L13611(c)-(d)`, `L13612(b)`, and `L13633(b)-(c)`, all Diophantine ineffectivity is eliminated; the only remaining onset inputs are the user-supplied moduli (`B_sub`, `i_dep`, `i_ht`, `i_run`) for the qualitative `r_B = o(B)`, `H1`-depth, or height-flatness hypotheses of the input sequence.
-- **Vacuousness scope note on Clause (b3):** Clause (b1)–(b2)'s effective `L13588` sawtooth bounds remain completely non-vacuous, whereas Clause (b3)'s fixed-$K$ orbit specialization inherits `L13613`'s vacuousness under `L13612`'s $\forall\varepsilon > 0$ height-flatness hypothesis. At the orbit/sublinear-run level it is superseded by the non-vacuous growing-$K(B) \to \infty$ sawtooth Fejér theorem [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]] (which attains the same $(5/7) s^* = 0.4120361985... < 1/2$ exponent unconditionally, though with an ineffective diagonalized growth rate $K(B) \to \infty$).
+- **User/orbit-modulus effectivity:** In `L13588`, `L13613`, `L13611(c)-(d)`, `L13612(b)`, and `L13633(b)-(c)`, all Diophantine ineffectivity is eliminated; the only remaining onset inputs are the user-supplied moduli (`B_sub`, `B_low`, `B_fam`, `B_word`, `i_dep`, `i_ht`, `i_run` on supplied row sequences, and for orbit-wide residence and window maxima in `L13611(d)` and `L13633(b)` an orbit-wide bound `C_pd(d)` on the finite count of shallow pd times together with a bound on `R_n(X_0)`).
+- **Vacuousness scope note on Clause (b3):** Clause (b1)–(b2)'s effective `L13588` sawtooth bounds remain completely non-vacuous, whereas Clause (b3)'s fixed-$K$ orbit specialization inherits `L13613`'s vacuousness under `L13612`'s $\forall\varepsilon > 0$ height-flatness hypothesis. The diagonalized growing-$K(B) \to \infty$ sawtooth Fejér theorem [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]] removes the fixed-$K$ height obstruction for this structured start count (attaining the same $(5/7) s^* = 0.4120361985... < 1/2$ upper-bound exponent unconditionally with an ineffective diagonalized growth rate $K(B) \to \infty$); an orbit-residence conclusion would require a separate positive-share hypothesis or theorem.
 
 ## Dependency roles
 

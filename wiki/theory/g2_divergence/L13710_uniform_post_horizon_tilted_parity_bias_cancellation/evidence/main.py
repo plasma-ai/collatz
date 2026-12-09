@@ -25,6 +25,7 @@ from tools import Checker, evidence_parser
 
 mp: Any = _mp
 
+
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
     dot = prefix_str.index('.')
@@ -33,18 +34,32 @@ def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     hi = lo + mp.mpf(10) ** (-digits)
     return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
 
-def compute_h12_certificate() -> tuple[int, int]:
-    """Compute exact integer sum over <3> mod 8192 for h = 12."""
+
+def compute_h12_certificate() -> tuple[int, int, bool]:
+    """Compute exact integer sum over <3> mod 8192 for h = 12 with directed-enclosure floors."""
     h_val = 12
     h_size = 1 << h_val  # 4096
     p_mod = 1 << (h_val + 1)  # 8192
     s_ord = 1 << (h_val - 1)  # 2048
 
     mp.mp.dps = 100
-    p_mp = mp.mpf(1) / (mp.log(3) / mp.log(2))
-    z_mp = p_mp / (1 - p_mp)
+    iv_loc: Any = mp.iv
+    iv_loc.dps = 100
+    p_iv = iv_loc.log(2) / iv_loc.log(3)
+    z_iv = p_iv / (1 - p_iv)
     scale = 1 << 40
-    z_pow = [int(mp.floor(scale * (z_mp ** (k - h_val)))) for k in range(h_val + 1)]
+    z_pow: list[int] = []
+    floors_certified = True
+    for k in range(h_val + 1):
+        if k == h_val:
+            z_pow.append(scale)
+        else:
+            term_iv = iv_loc.mpf(scale) * (z_iv ** (k - h_val))
+            fl_lo = int(mp.floor(mp.mpf(term_iv.a)))
+            fl_hi = int(mp.floor(mp.mpf(term_iv.b)))
+            if fl_lo != fl_hi:
+                floors_certified = False
+            z_pow.append(fl_lo)
 
     w_arr = np.empty(p_mod, dtype=np.int64)
     for x in range(h_size):
@@ -81,7 +96,8 @@ def compute_h12_certificate() -> tuple[int, int]:
             max_single = m_s
         stride = (stride * 3) & (p_mod - 1)
 
-    return total_sum, max_single
+    return total_sum, max_single, floors_certified
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13710 verification suite and return process exit code."""
@@ -122,8 +138,8 @@ def main(argv: list[str] | None = None) -> int:
         and check_truncated(theta_star, '0.8398522818046581'),
     )
 
-    # 2. Live h = 12 zero-float integer certificate
-    cert_sum, max_single = compute_h12_certificate()
+    # 2. Live h = 12 directed-enclosure integer certificate
+    cert_sum, max_single, floors_certified = compute_h12_certificate()
     expected_sum = 24134219581312724
     h_size = 4096
     s_ord = 2048
@@ -141,8 +157,10 @@ def main(argv: list[str] | None = None) -> int:
     max_m_s = ((2 * p) ** 12) * iv.mpf(max_single) / (iv.mpf(h_size) * iv.mpf(scale))
 
     chk.check(
-        f'Live h = 12 exact integer sum == {expected_sum} (max M(s) = {float(mp.mpf(max_m_s.a)):.6f} <= 1)',
-        cert_sum == expected_sum and mp.mpf(max_m_s.b) <= mp.mpf('0.326'),
+        f'Live h = 12 exact integer sum == {expected_sum} with directed-enclosure floors (max M(s) = {float(mp.mpf(max_m_s.a)):.6f} <= 1)',
+        floors_certified
+        and cert_sum == expected_sum
+        and mp.mpf(max_m_s.b) <= mp.mpf('0.326'),
     )
     chk.check(
         f'100-dps bound |pi_L^(j) - 1/2| <= {float(mp.mpf(total_bound.b)):.12f} < 0.021668064 for L >= 2^25',
@@ -268,6 +286,61 @@ def main(argv: list[str] | None = None) -> int:
         band_err < 1e-12,
     )
 
+    # 5b. Clause (d2) exact hat_F_(t, d)(xi) recursion for d in {1, -1, 5} at t = 6
+    t_rec = 6
+    n_t = 1 << t_rec
+    n_tm1 = 1 << (t_rec - 1)
+    rec_err = 0.0
+    for d_odd in (1, -1, 5):
+        f_t = [0.0] * n_t
+        f_tm1 = [0.0] * n_tm1
+        for x0 in range(n_t):
+            x = x0
+            odds = 0
+            for _ in range(t_rec):
+                if x & 1:
+                    odds += 1
+                    x = (3 * x + d_odd) >> 1
+                else:
+                    x >>= 1
+            f_t[x0] = ((2.0 * p_f) ** odds) * ((2.0 * q_f) ** (t_rec - odds))
+        for x0 in range(n_tm1):
+            x = x0
+            odds = 0
+            for _ in range(t_rec - 1):
+                if x & 1:
+                    odds += 1
+                    x = (3 * x + d_odd) >> 1
+                else:
+                    x >>= 1
+            f_tm1[x0] = ((2.0 * p_f) ** odds) * ((2.0 * q_f) ** (t_rec - 1 - odds))
+        hat_t = [
+            sum(f_t[x] * cmath.exp(-2j * math.pi * xi * x / n_t) for x in range(n_t))
+            / n_t
+            for xi in range(n_t)
+        ]
+        hat_tm1 = [
+            sum(
+                f_tm1[x] * cmath.exp(-2j * math.pi * xi * x / n_tm1)
+                for x in range(n_tm1)
+            )
+            / n_tm1
+            for xi in range(n_tm1)
+        ]
+        inv3_t = pow(3, -1, n_t)
+        inv3_tm1 = pow(3, -1, n_tm1)
+        for xi in range(n_t):
+            rhs_rec = (1.0 - p_f) * hat_tm1[xi % n_tm1] + p_f * cmath.exp(
+                2j * math.pi * (d_odd * inv3_t * xi) / n_t
+            ) * hat_tm1[(inv3_tm1 * xi) % n_tm1]
+            err = abs(hat_t[xi] - rhs_rec)
+            if err > rec_err:
+                rec_err = err
+    chk.check(
+        f'Clause (d2) hat_F_(t, d)(xi) recursion exact for d in (1, -1, 5) at t = {t_rec} (max err {rec_err:.2e})',
+        rec_err < 1e-12,
+    )
+
     # 6. Shift-flip symmetry (d3) at L = 8
     l_sf = 8
     b_sf = 1 << l_sf
@@ -302,6 +375,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f'Completed in {time.time() - t0:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     raise SystemExit(main())

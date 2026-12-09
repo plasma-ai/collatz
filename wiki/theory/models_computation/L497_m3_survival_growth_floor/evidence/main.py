@@ -107,7 +107,8 @@ def cmp_points(m, d, e, cache):
         rhs <<= -a
     if n < 0:
         lhs *= m ** (-n)
-    assert lhs != rhs
+    if lhs == rhs:
+        raise AssertionError(f'unexpected equality at m={m}, d={d}, e={e}')
     return -1 if lhs < rhs else 1
 
 

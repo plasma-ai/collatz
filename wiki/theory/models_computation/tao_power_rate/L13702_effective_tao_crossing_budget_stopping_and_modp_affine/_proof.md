@@ -6,11 +6,12 @@ desc: |
   quantitative fixed-R sublinear excess, growing-R(n) uniform exponential
   decay via L1153 §2 (O), sharp L1152/Tao dimension chasm, linear-slope
   bounded-gap stopping ceiling and witness gap floors, and zero-entanglement
-  mod-p affine expansion density 0.6975013584... with 3x - 1 twin wall.
+  mod-p affine expansion density 0.6975013584... with 3x - 1 sign-twin group
+  identity and finite cycle census.
 tags: []
 sources: []
 created: 2026-12-08T06:30:00Z
-updated: 2026-12-08T06:30:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/_proof
@@ -129,12 +130,62 @@ attains $N_p = \max_i N_i \le n$.
    setting $B = B_0$ and $\eta = (\ln 2)/1000$ yields explicit threshold
    $n_0(R, B_0, (\ln 2)/2000)$.
 6. *$r = 2$ comparison (`L13653` vs. `L13637`, Clause (a3)):* On
-   $2^D q - r = 3^N h$ ($D \le B n$, $|r|, |q| \le 3^n$), `L13637` applies via
-   $\operatorname{rad}(2^D q r \cdot 3^N h) \le 6|r q h|$ and
-   $|h| \le 2^{B n + 1} 3^{n - N}$ with threshold
-   $\log_2\log_2(\operatorname{tower}(3, 12 n_{\mathrm{abc}} + 90)) \ge 2^{90}$,
-   whereas `L13653` at $r = 2, R = 3$ has $\log_2\log_2 B < 10^3$, winning by
-   $> 10^{114}$ in $\log_2\log_2$.
+   $2^D q - r = 3^N h$ ($D \le B n$, $|r|, |q| \le 3^n$, $|q r| < 3^N e^{-\eta n}$),
+   dividing through by $g := \gcd(2^D q, r, 3^N h)$ (coprime to $6$) and
+   applying `L13637` at $\varepsilon = 1/(n_{\mathrm{abc}} + 1)$ to the
+   coprime triple $(2^D q', -r', 3^N h')$ with $M := \max(2^D |q'|, |r'|, 3^N |h'|) \le 2^{B n + 1} 3^n$
+   gives $M \le K_{\mathrm{abc}}(n_{\mathrm{abc}})(6 |q' r' h'|)^{1 + \varepsilon}$.
+   Taking $(1 + \varepsilon)$-th roots and canceling $|h'|$ against
+   $M^{1/(1+\varepsilon)} \ge (3^N |h'|) M^{-\varepsilon/(1+\varepsilon)}$ yields
+   $3^N \le K_{\mathrm{abc}}(n_{\mathrm{abc}})^{1/(1+\varepsilon)} \cdot 6 |q' r'| \cdot M^{\varepsilon/(1+\varepsilon)}$.
+   Substituting $|q' r'| < 3^N e^{-\eta n}$ and taking logarithms gives
+   $\eta n < \ln 6 + \frac{1}{1+\varepsilon}\ln K_{\mathrm{abc}}(n_{\mathrm{abc}}) + \frac{\varepsilon}{1+\varepsilon}((B\ln 2 + \ln 3) n + \ln 2)$.
+   Setting $u := (B\ln 2 + \ln 3)/\eta$, $t' := \lceil u \rceil$, and
+   $n_{\mathrm{abc}} := \max(0, \lceil 2 u \rceil - 2)$ ensures
+   $\frac{\varepsilon}{1+\varepsilon}(B\ln 2 + \ln 3) = \frac{B\ln 2 + \ln 3}{n_{\mathrm{abc}} + 2} \le \frac{\eta}{2}$,
+   giving the derived crossing threshold
+   $n_0^{\mathrm{abc}}(2, B, \eta) := \lceil C_{\mathrm{abc}}(n_{\mathrm{abc}})/\eta \rceil$
+   with
+   $C_{\mathrm{abc}}(n_{\mathrm{abc}}) := 2\bigl(\frac{n_{\mathrm{abc}} + 1}{n_{\mathrm{abc}} + 2}(\ln 2) 2^{2^{12 n_{\mathrm{abc}} + 90}} + \ln 12\bigr)$,
+   compared against $n_0(2, B, \eta) = \lceil C_{\mathrm{sub}}(t')/\eta \rceil$
+   with $C_{\mathrm{sub}}(t') := B(2, 3, 1, t')(1 + \ln 6) + \ln 2$.
+   For the unscaled constants, taking double logarithms drops one tower level
+   from $K_{\mathrm{abc}}$:
+   $\log_2\log_2 C_{\mathrm{abc}}(n_{\mathrm{abc}}) = 12 n_{\mathrm{abc}} + 90 + O(2^{-90})$,
+   whereas `L13653` at $r = 2, R = 3$ gives
+   $\log_2\log_2 C_{\mathrm{sub}}(t') = 514.457\dots + 6\log_2(t' + 1) + 7\log_2\bigl(\frac{\lfloor\log_2(2(t' + 1))\rfloor + 1}{2}\bigr) + O(2^{-500})$,
+   which grows unboundedly as $u \to \infty$ (there is no precision-independent
+   ceiling such as $10^3$; e.g., $B = 1, \eta = 2^{-100}$ exceeds $1100$).
+   For every $u \le 20$, $n_{\mathrm{abc}} \le 38$ gives
+   $12 n_{\mathrm{abc}} + 90 \le 546$, whereas
+   $\log_2\log_2 C_{\mathrm{sub}}(t') \ge 524.55\dots$ (and at $u \in (19, 20]$,
+   $t' = 20$ gives $551.90\dots > 546$, while $u \le 19$ gives
+   $12 n_{\mathrm{abc}} + 90 \le 522 < 524.55\dots$), so
+   $C_{\mathrm{abc}}(n_{\mathrm{abc}}) < C_{\mathrm{sub}}(t')$. For every
+   $u > 20$, $n_{\mathrm{abc}} \ge 39$ gives $12 n_{\mathrm{abc}} + 90 \ge 558$
+   while $\log_2\log_2 C_{\mathrm{sub}}(21) = 552.30\dots$ and
+   $12(2 t' - 3) + 90$ grows linearly in $t'$ against logarithmic growth in
+   $\log_2\log_2 C_{\mathrm{sub}}(t')$, so
+   $C_{\mathrm{sub}}(t') < C_{\mathrm{abc}}(n_{\mathrm{abc}})$. Dividing by
+   $\eta > 0$ and applying $\lceil \cdot \rceil$ therefore gives
+   $n_0^{\mathrm{abc}}(2, B, \eta) \le n_0(2, B, \eta)$ for all $u \le 20$ and
+   $n_0(2, B, \eta) \le n_0^{\mathrm{abc}}(2, B, \eta)$ for all $u > 20$,
+   allowing ties after rounding (for example, when
+   $\eta \ge \max(C_{\mathrm{abc}}(n_{\mathrm{abc}}), C_{\mathrm{sub}}(t'))$,
+   both thresholds round up to $1$ and their double logarithms are undefined).
+   Because the ratio between the larger and smaller unscaled constant always
+   exceeds $2^{2^{550}}$, strict inequality holds whenever the larger
+   threshold exceeds $1$. On the domain where both thresholds exceed $2$ with
+   $\eta \le 1$, we have $1/\eta < (B\ln 2 + \ln 3)/\eta = u$, so
+   $0 \le \log_2(1/\eta) < \log_2 u$ is negligible compared to both
+   $\log_2 C_{\mathrm{abc}}(n_{\mathrm{abc}})$ and $\log_2 C_{\mathrm{sub}}(t')$;
+   hence the same double-logarithmic formulas hold for
+   $\log_2\log_2 n_0^{\mathrm{abc}}(2, B, \eta)$ and
+   $\log_2\log_2 n_0(2, B, \eta)$ with strict separation (e.g., at $B = 1, \eta = 1$,
+   $t' = 2, n_{\mathrm{abc}} = 2$: $114.0$ vs. $528.06\dots$; at worked
+   $B = 20, \eta = (\ln 2)/1000$, $t' = 21585, n_{\mathrm{abc}} = 43168$:
+   $621.84\dots$ vs. $518{,}106$; and at $B = 20, \eta/2 = (\ln 2)/2000$:
+   $628.46\dots$ vs. $1{,}036{,}146$).
 
 ## 2. Proof of Clause (b) (quantitative excess, growing $R(n)$, and `L1152`/Tao chasm)
 
@@ -233,7 +284,10 @@ $$
   $N < \sigma(a)$ gives
   $\sigma(a) \le 1 + \max((\alpha + \varepsilon) b(a), C_{\mathrm{stop}}(\rho, \varepsilon))$,
   with natural-log slope $(\alpha + \varepsilon)/\ln 2 = 2.286617... + O(\varepsilon)$
-  ($18.2\times$ below $\gamma_{\mathrm{LW}} \approx 41.6776$ in `L934`/`L939`).
+  independent of $\rho$ (note that $\sigma(a) = \inf\{N \ge 1 : T^N(a) < a\}$
+  is the first-descent stopping time, distinct from the total stopping time
+  $\sigma_\infty(a)$ until reaching $1$ in `L934`/`L939`, so no ratio against
+  $\gamma_{\mathrm{LW}}$ is taken).
 
 For the three witness corollaries: (i) any $N < \sigma(a)$ satisfies
 $b(T^N(a)) \ge b(a)$, triggering `L13701(a)` at $N \ge (\alpha + \varepsilon) b(a)$;
@@ -245,7 +299,7 @@ $1 \le m \le N_T := \lfloor \frac{\kappa}{2}\ln n \rfloor$, triggering
 steps has shortcut length $N_{\mathrm{core}} \ge 32 b(y) > 3 b(y)$,
 triggering `L13701(b1)` directly when $32 b(y) \ge 2^{2^{10^4}}$.
 
-## 4. Proof of Clause (d) (mod-$p$ affine expansion and `3x - 1` twin wall)
+## 4. Proof of Clause (d) (mod-$p$ affine expansion and `3x - 1` sign-twin group identity)
 
 1. *Exact affine group $G_p = \mathbb{F}_p \rtimes \langle 2, 3 \rangle$:*
    For every prime $p \ge 5$, let $f_0(x) = 2^{-1} x$ and
@@ -283,13 +337,23 @@ triggering `L13701(b1)` directly when $32 b(y) \ge 2^{2^{10^4}}$.
      $3 = \delta^q$ in $\mathbb{Q}(\zeta_m)^\times$, embedding the non-Galois
      field $\mathbb{Q}(3^{1/q})$ inside abelian $\mathbb{Q}(\zeta_m)$ —
      contradiction. Thus $[F_n : \mathbb{Q}] = 4^e \varphi(n) m^2 = n^2 \varphi(n)$.
-3. *Matthews density and `3x - 1` twin wall:* A prime $p \ge 5$ fails
+3. *Rank-$2$ Artin density and `3x - 1` sign-twin group identity:* A prime $p \ge 5$ fails
    $G_p = \operatorname{Aff}(\mathbb{F}_p)$ iff $\langle 2, 3 \rangle \ne \mathbb{F}_p^\times$,
    iff $p$ splits completely in $F_q$ for some prime $q \mid (p - 1)$. Under
-   `L13655` + `L13639` + `L13645` (via `L13687`), Matthews (1976, Thm. 1)
-   gives density
-   $\sum_{n=1}^\infty \mu(n)/[F_n : \mathbb{Q}] = \prod_q (1 - \frac{1}{q^2(q - 1)}) = 0.6975013584...$
-   (also established via commutator-subgroup disjointness in `L13705`). Since
-   $G_p^- = G_p$ for all $p \ge 5$ while `3x - 1` traps $> 50\%$ of positive
-   integers in non-$1$ cycles (`0.6756...` up to $X = 10000$), mod-$p$ affine
-   expansion cannot lift to $\mathbb{Z}$-valued `L529`. $\square$
+   `L13655` + `L13639` + `L13645` (supplying GRH for Artin $L$-functions via
+   `L13687`), the higher-rank Artin density theorem of Cangelmi–Pappalardi
+   (1999) and Moree–Stevenhagen (2000, Theorem 4.6) — distinct from Matthews
+   (1976), which requires each generator individually to be a primitive root
+   (e.g. $p = 7$ has $\langle 2, 3 \rangle = \mathbb{F}_7^\times$ while
+   $\operatorname{ord}_7(2) = 3$) — together with Hooley's four-range sieve
+   and Serre's (1981) effective Chebotarev error under GRH gives
+   $\#\{5 \le p \le x : G_p = \operatorname{Aff}(\mathbb{F}_p)\} = \delta_{\mathrm{Aff}}\operatorname{li}(x) + O(x\log\log x / (\log x)^2)$
+   with $\delta_{\mathrm{Aff}} = \sum_{n=1}^\infty \mu(n)/[F_n : \mathbb{Q}] = \prod_q (1 - \frac{1}{q^2(q - 1)}) = 0.6975013584\dots$
+   (also established via commutator-subgroup disjointness in `L13705`).
+   Unconditionally, $G_p^- = G_p = \mathbb{F}_p \rtimes \langle 2, 3 \rangle$
+   for every prime $p \ge 5$ (hence the full-expansion prime sets are
+   identical and share the same conditional density $\delta_{\mathrm{Aff}}$),
+   whereas `3x - 1` admits nontrivial positive cycles $\{5, 7, 10\}$ and
+   $\{17, 25, \dots\}$ (verified on the finite range $1 \le n \le 10{,}000$
+   to capture $6{,}756 / 10{,}000 = 0.6756$ of positive integers in non-$1$
+   cycles, without claiming an asymptotic density bound). $\square$

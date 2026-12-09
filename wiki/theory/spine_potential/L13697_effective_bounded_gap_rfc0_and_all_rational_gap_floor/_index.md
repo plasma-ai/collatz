@@ -45,9 +45,10 @@ statement: |
   rational x_0 = a_0 / q > 0 and every N with R >= R_0,
   rho_N(x_0) >= (1 / 7) * (log_2 log_2 R) / (log_2 log_2 log_2 R).
   Consequently, every non-(V2) positive rational cycle of period n and m
-  gaps per period satisfies n <= 5 * Pi(m) * (1 + log_2 P_0), matching the
-  linear-in-log_2 P_0 scaling of 1-circuit cycles
-  x = (3^u - 2^u) / (2^(u + g) - 3^u) where n <= (1 + alpha) log_2 P_0 + 1.
+  gaps per period (started at its least element x_0 = x_min, which is odd)
+  satisfies n <= 5 * Pi(m) * (1 + log_2 P_0), matching the linear-in-log_2 P_0
+  scaling of 1-circuit cycles x = (3^u - 2^u) / (2^(u + g) - 3^u) where
+  log_2 P_0 < n < (1 + alpha) log_2 P_0 + 1.
   (d) ALL-RATIONAL CRITICAL-DENSITY DICHOTOMY (upgrading L13582(1)):
   For every positive rational x_0 = a_0 / q > 0 and every real Delta > 0
   with R_Delta := Delta / (1 + log_2 P_0) >= R_0, either
@@ -57,7 +58,7 @@ status: proved
 tier: 0
 depends_on: [L13580, L13581, L13582, L13653, L13677, L13685]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor

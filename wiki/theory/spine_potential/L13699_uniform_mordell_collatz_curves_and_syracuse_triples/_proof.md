@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_proof
@@ -123,11 +123,29 @@ and $u = \infty$ has $h = \gcd(r, s)$ points of ramification index $s/h$
 $2g - 2 = -2s + r(s - 1) + (s - h)$, so
 $g(r, s) = \frac{(r - 1)(s - 1) - (h - 1)}{2} \ge 2$ iff
 $(r, s) \notin \{(2, 2), (2, 3), (3, 2), (2, 4), (4, 2), (3, 3)\}$. Applying
-`L13673.Count`, `L13649` (`AllDegrees.Mordell`, `Special.SmoothPlane` for
-$r = s \ge 4$, `Special.Superelliptic`), `L13665.ExplicitInequalities`, and
-`L13646` (as a genus-$\ge 2$ curve contains no translate of a positive-dimensional
-abelian subvariety of its Jacobian) yields every bound and domination
-comparison in Clause (b).
+`L13673.Count`, `L13649` (`Special.SmoothPlane` for $r = s \ge 4$,
+`Special.Superelliptic` when $r \in \{a s, a s - 1\}$ or
+$s \in \{a r, a r - 1\}$, and `AllDegrees.Mordell` for all remaining pairs),
+`L13648.Plane`, `L13661`, `L13665.ExplicitInequalities`, and `L13646` (as a
+genus-$\ge 2$ curve contains no translate of a positive-dimensional abelian
+subvariety of its Jacobian) yields every bound in Clause (b). For the affine-coordinate height comparison, `L13649.Special` strictly beats
+`L13648.Plane`/`L13661` on the `SmoothPlane` and `SuperellipticCondition`
+subfamilies, and `L13649.AllDegrees.Mordell` beats `L13648.Plane`/`L13661`
+asymptotically as field degree $D \to \infty$ (polylogarithmic vs. exponential
+in $D$); by contrast, `L13646` bounds Jacobian/Abel–Jacobi heights rather than
+affine coordinate heights $h(u), h(v)$ directly (for instance, at $w = (1)$,
+$(r, s) = (5, 7)$, and $d = -T^{35}$, scaling $(u, v) = (T^7 U, T^5 V)$ maps
+$(T^7, T^5)$ to $(1, 1)$ on the fixed curve $2 V^7 - 3 U^5 = -1$, keeping the
+Abel–Jacobi point fixed while $h(u) = 7 \log T$ grows arbitrarily), so
+`L13649` and `L13646` are not ranked against each other without a separate
+chart-to-affine height comparison. On non-`Special` pairs at fixed small $D$ —
+for instance $(r, s) = (5, 7)$ over $\mathbb{Q}$
+($D = 1, \delta = 7, H = 100$) — `L13648.Plane` and `L13661` give
+$h \le (15 \cdot 7)^{2 \cdot 10^9}(1 + H) + (15 \cdot 7)^{4 \cdot 10^{16}}$
+($\log_{10} \approx 8.085 \times 10^{16}$), beating
+`L13649.AllDegrees.Mordell`'s $7^{2^{420}}(H + 1)$
+($\log_{10} \approx 2.288 \times 10^{126}$) by $\sim 110$ orders of magnitude
+in the exponent.
 
 ## 4. Proof of Clause (c) (2-step Syracuse $N$-th power triples via `L13656`)
 

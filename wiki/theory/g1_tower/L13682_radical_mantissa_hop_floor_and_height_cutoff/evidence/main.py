@@ -17,7 +17,11 @@ from __future__ import annotations
 import math
 import sys
 
+from flint import arb, ctx
+
 from tools import Checker, evidence_parser
+
+ctx.prec = 256
 
 
 def single_bound_log2_exponent(r: int, r_forms: int, deg: int, n_prec: int) -> float:
@@ -203,14 +207,57 @@ def main(argv: list[str] | None = None) -> int:
         bridge_ok and bridges_checked == 15 and lhs_h <= rhs_h + 1e-12,
     )
 
-    # 4. Clause (c): change-of-depth n_* = 81, d >= 435, and universal M_0 guard
-    alpha = math.log2(3.0)
+    # 4. Clause (c): change-of-depth n_* = 81, d >= 435, Steps 1-4 in 256-bit flint.arb
+    alpha_arb = arb(3).log() / arb(2).log()
+    log2_6_arb = arb(6).log() / arb(2).log()
+
+    # Step 1 & Step 3: exact v_2(K) = d, K != 0, 0 < C_f < 2 F_f, |K| < 2 b < 2^(4d+1),
+    # and direct (4) => (5) residue inequality on d = 6, 7, 8.
+    step13_ok = True
+    for d_val in (6, 7, 8, 10, 31, 64):
+        e_val = d_val + 1
+        a_d = (3**d_val).bit_length() - 3
+        a_e = (3**e_val).bit_length() - 3
+        c_d_int = (3**d_val) - (1 << d_val)
+        c_e_int = (3**e_val) - (1 << e_val)
+        for cd_bit in (0, 1):
+            for ce_bit in (0, 1):
+                q_d = a_d + cd_bit
+                q_e = a_e + ce_bit
+                f_d = (3**d_val) - (1 << q_d)
+                f_e = (3**e_val) - (1 << q_e)
+                b_int = f_d * f_e
+                k_int = f_e * c_d_int - f_d * c_e_int
+                if not (
+                    f_d > 0
+                    and f_e > 0
+                    and math.gcd(f_d, 6) == 1
+                    and math.gcd(f_e, 6) == 1
+                    and 0 < c_d_int < 2 * f_d
+                    and 0 < c_e_int < 2 * f_e
+                    and k_int != 0
+                    and v2(k_int) == d_val
+                    and abs(k_int) < 2 * b_int < (1 << (4 * d_val + 1))
+                ):
+                    step13_ok = False
+                if d_val <= 8:
+                    m_cur = 1 << (d_val - 6)
+                    l_cur = (2 * m_cur + d_val - 1) // d_val
+                    t_cur = 3 ** (d_val * l_cur)
+                    s_cur = 1 << (q_e * l_cur)
+                    w4 = (k_int * pow(t_cur, -1, s_cur)) % s_cur
+                    s_red = s_cur >> d_val
+                    w5 = ((k_int >> d_val) * pow(f_e * t_cur, -1, s_red)) % s_red
+                    w4_prime = (1 << d_val) * f_e * w5
+                    if not (w4_prime >= w4 and (w4_prime - w4) % s_cur == 0):
+                        step13_ok = False
+
     ratios_ok = True
-    for d_test in (64, 128, 256, 1024):
+    for d_test in (31, 64, 128, 256, 435, 1024):
         m_test_val = 1 << (d_test - 6)
         l_test = (2 * m_test_val + d_test - 1) // d_test
         m_param = d_test * l_test
-        a_e = math.floor(alpha * (d_test + 1)) - 2
+        a_e = (3 ** (d_test + 1)).bit_length() - 3
         for c_e in (0, 1):
             v_param = (a_e + c_e) * l_test
             if not (
@@ -219,12 +266,23 @@ def main(argv: list[str] | None = None) -> int:
                 and 4 * d_test + 1 <= 5 * (d_test - 6)
             ):
                 ratios_ok = False
-    gap_coeff = 4.0 * alpha - 6.0
-    slope_434 = (gap_coeff - 1.0 / 3.0) - 2.0 * (3.0 - alpha) / 434.0
-    slope_435 = (gap_coeff - 1.0 / 3.0) - 2.0 * (3.0 - alpha) / 435.0
-    n_iii = math.ceil((2.0 * 5.0 * math.log2(6.0) + 1.0) / (1.0 / 3.0))
-    exact_ratio_81 = (5.0 * math.log2(6.0) + 0.5) / (n_iii + 1)
-    log2_e_iii = single_bound_log2_exponent(2, 3, 1, n_iii)
+
+    gap_coeff_arb = 4 * alpha_arb - 6
+    slope_434 = (gap_coeff_arb - arb(1) / arb(3)) - 2 * (3 - alpha_arb) / arb(434)
+    slope_435 = (gap_coeff_arb - arb(1) / arb(3)) - 2 * (3 - alpha_arb) / arb(435)
+    absorb_435 = slope_435 * arb(1 << 429) > arb(5 * 435)
+
+    n_iii = 81
+    exact_ratio_81 = (5 * log2_6_arb + arb(1) / arb(2)) / arb(n_iii + 1)
+    e_231_81 = single_bound_inner_exp_exact(2, 3, 1, n_iii)
+    log2_e_iii = arb(e_231_81).log() / arb(2).log()
+    d0_ratio = arb(e_231_81) / arb(1 << 567)
+    d0_bound_ok = bool(
+        (1 + arb(6).log()) / arb(3).log() < arb(4)
+        and d0_ratio < arb('0.76')
+        and e_231_81 + 9 < (1 << 567)
+    )
+
     guard_ok = True
     for log10_a in (-6, -2, 0, 1, 2, 5, 20, 100):
         a_val = 10.0**log10_a
@@ -232,12 +290,15 @@ def main(argv: list[str] | None = None) -> int:
         if not (m_val / math.log2(m_val) > a_val):
             guard_ok = False
     chk.check(
-        f'Clause (c): n_*=81 (lgB={log2_e_iii:.4f} < 567), slope(434)<0<slope(435), universal M_0 guard',
-        ratios_ok
-        and slope_434 < 0.0 < slope_435
-        and n_iii == 81
-        and exact_ratio_81 <= 1.0 / 6.0
-        and log2_e_iii < 567.0
+        f'Clause (c): Steps 1-4 in arb (n_*=81, E/2^567={float(d0_ratio):.5f}, s(434)<0<s(435), (4)=>(5), M_0 guard)',
+        step13_ok
+        and ratios_ok
+        and bool(slope_434 < 0)
+        and bool(slope_435 > 0)
+        and bool(absorb_435)
+        and bool(exact_ratio_81 <= arb(1) / arb(6))
+        and bool(log2_e_iii < arb(567))
+        and d0_bound_ok
         and guard_ok,
     )
 

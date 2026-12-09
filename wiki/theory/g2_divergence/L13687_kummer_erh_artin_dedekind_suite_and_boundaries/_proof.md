@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:25:00Z
-updated: 2026-12-08T05:25:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries/_proof
@@ -54,8 +54,9 @@ satisfies $Z_L(s_0) = 0$, whence $\operatorname{Re}(s_0) = 1/2$ by
 ### 1.2 Clause (a2): Exact Kummer degrees, `L13645` compositum, and discriminants
 
 - **Family I ($K_n = \mathbb{Q}(\zeta_n, 2^{1/n})$, $n \ge 1$ squarefree):**
-  Write $n = m$ ($n$ odd) or $n = 2 m$ ($m$ odd). Since
-  $\zeta_{2m} = -\zeta_m$, $\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_m)$
+  Write $n = m$ ($n$ odd) or $n = 2 m$ ($m$ odd). For standard roots
+  of unity $\zeta_k = e^{2\pi i / k}$, odd $m$ obeys
+  $\zeta_{2m} = -\zeta_m^{(m + 1)/2}$, so $\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_m)$
   has degree $\varphi(m) = \varphi(n)$ and is unramified at $2$. If
   $2$ were a $q$-th power in $\mathbb{Q}(\zeta_m)$ for a prime
   $q \mid n$, then $\mathbb{Q}(2^{1/q}) \subset \mathbb{Q}(\zeta_m)$
@@ -69,8 +70,9 @@ satisfies $Z_L(s_0) = 0$, whence $\operatorname{Re}(s_0) = 1/2$ by
   $\zeta_{K_\ell}(s) = \zeta_{\mathbb{Q}(\zeta_\ell)}(s) L(s, \rho_\ell)^{\ell - 1}$.
 - **Family II ($K_{2, n} = \mathbb{Q}(\zeta_{2n}, (-2)^{1/n})$ and $\widetilde{K}_{4m} = \mathbb{Q}(\zeta_{8m}, 2^{1/(4m)})$):**
   Since $\sqrt{2} = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$
-  while $2^{1/4}$ generates a non-abelian $D_4$-extension over
-  $\mathbb{Q}$, $2^{1/4} \notin \mathbb{Q}(\zeta_8)$, so
+  while the Galois closure $\mathbb{Q}(i, 2^{1/4})$ of
+  $\mathbb{Q}(2^{1/4})$ over $\mathbb{Q}$ is non-abelian with Galois
+  group $D_4$, $2^{1/4} \notin \mathbb{Q}(\zeta_8)$, so
   $[\mathbb{Q}(\zeta_8, 2^{1/4}) : \mathbb{Q}(\zeta_8)] = 2$. For odd
   squarefree $m$, $\mathbb{Q}(\zeta_m)$ is unramified at $2$, so $2$
   and $-2$ generate maximal Kummer degrees $m$ over
@@ -93,7 +95,9 @@ satisfies $Z_L(s_0) = 0$, whence $\operatorname{Re}(s_0) = 1/2$ by
   Linear disjointness over $\mathbb{Q}(\zeta_{\ell^e})$ directly
   triggers `L13645` (`Compositum`), making
   $\zeta_{M_{\ell, e}}(s)\zeta_{\mathbb{Q}(\zeta_{\ell^e})}(s)/(\zeta_{\mathbb{Q}(\zeta_{\ell^e}, 2^{1/\ell^e})}(s)\zeta_{L_{\ell, e}}(s))$
-  entire. Because $M_{\ell, e}/\mathbb{Q}$ ramifies only at primes
+  entire (note that because $\operatorname{Gal}(M_{\ell, e}/\mathbb{Q}(\zeta_{\ell^e})) \cong (\mathbb{Z}/\ell^e\mathbb{Z})^2$
+  is abelian, this quotient is also the product of characters nontrivial
+  on both factors and thus follows from `L13639` as well). Because $M_{\ell, e}/\mathbb{Q}$ ramifies only at primes
   dividing $6\ell$, Hensel's bound for a degree-$N$ extension gives
   $\frac{1}{N}\log |D_{M_{\ell, e}}| \le \sum_{p \mid 6\ell}\log p + \log N \le \log(6\ell) + 3 e \log \ell = (3e + 1)\log\ell + \log 6$.
 
@@ -177,9 +181,11 @@ satisfies $Z_L(s_0) = 0$, whence $\operatorname{Re}(s_0) = 1/2$ by
    $|p_n q_{n+1} - p_{n+1} q_n| = 1$. Hence $(p_n, q_n)$,
    $(p_{n+1}, q_{n+1})$, and $(p_n + p_{n+1}, q_n + q_{n+1})$ hit all
    three nonzero classes of $(\mathbb{Z}/2\mathbb{Z})^2$, producing
-   infinitely many upper-ladder rungs $(E, k)$ with $E$ odd and $k$
-   even (including $(19, 12)$ with $|2^{19} - 3^{12}| = 7153 = 23\cdot 311$
-   and $(149, 94)$). For every prime $p \mid (2^E - 3^k)$ on such a
+   infinitely many convergent/mediant rungs $(E, k)$ with $E$ odd and $k$
+   even (including the lower convergent $(19, 12)$ with
+   $|2^{19} - 3^{12}| = 7153 = 23\cdot 311$ and the upper convergent
+   $(149, 94)$; note that the parity argument itself yields no fixed
+   side of approximation). For every prime $p \mid (2^E - 3^k)$ on such a
    rung, $(2|p) = (2|p)^E = (3|p)^k = +1$, forcing
    $\operatorname{ord}_p(2) \mid (p - 1)/2$ and $p \notin \mathcal{A}_2$.
 2. **Clause (c2) (exponential thin-sequence sparsity):** Because

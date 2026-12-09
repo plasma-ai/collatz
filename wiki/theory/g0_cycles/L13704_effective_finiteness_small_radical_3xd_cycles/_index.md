@@ -38,16 +38,17 @@ statement: |
   yielding effective finiteness of all primitive m-circuit pairs (d, C) with
   rad(d) <= d^theta (including all prime powers d = p^e with e >= 2, all
   powerful shifts at theta = 1/2, and all S-smooth shifts with rad(d) <= R_0).
-  (c) EXACT SHARPNESS AT theta = 1 (UNCONDITIONAL): For every integer n >= 3,
-  d = 2^n - 3 is odd, coprime to 6, and admits the primitive 1-circuit
+  (c) EXACT SHARPNESS AT theta = 1 (CONSTRUCTION UNCONDITIONAL; RADICAL
+  FINITENESS CONDITIONAL ON L13637): For every integer n >= 3, d = 2^n - 3 is
+  odd, coprime to 6, and unconditionally admits the primitive 1-circuit
   T_d-cycle 1 -> 2^(n - 1) -> 2^(n - 2) -> ... -> 1 (K = 1, period n,
-  gcd(1, d) = 1). Consequently, for every theta in [0, 1), rad(2^n - 3) <=
-  (2^n - 3)^theta holds for only finitely many n. [map: shortcut T_d]
+  gcd(1, d) = 1). Assuming L13637 (via Clause (a)), for every theta in [0, 1),
+  rad(2^n - 3) <= (2^n - 3)^theta holds for only finitely many n. [map: shortcut T_d]
 status: proved
 tier: 0
 depends_on: [L13637, L13653, L13693, L328]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13704_effective_finiteness_small_radical_3xd_cycles

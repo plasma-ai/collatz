@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/evidence
 
 [[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|..]]
 
-[[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/evidence/main.py|main.py]]: Executable verification suite (10 checks) for `L13697`.
 
 ***
 
@@ -47,11 +47,12 @@ arithmetic. The program reads no external files and writes no files.
    identity and rescue constant `< 4.03`.
 4. **Exact gap, individual-even-step, and terminal-gap identities across 9 rational families (3 checks).**
    Tests `26847/5921` (`L13582(3)` witness `y_0 = 32768/5921`, `E_98 = 20`,
-   ratio `1.0105...`), `4/7`, `1/5`, `1^41 0^24`, `2^10/(2^10 + 1)`, `27`,
+   ratio `1.0105...`), `4/7`, `1/5`, `1^41 0^24`, `2^10/(2^30 + 1)`, `27`,
    `31`, `5/3`, and `16/15` across multiple horizons `N`.
 5. **1-circuit non-`(V2)` rational cycle optimality (1 check).** Verifies
-   exact periodicity and `n <= (1 + alpha) log_2 P_0 + 1` across 5 1-circuit
-   cycles.
+   exact periodicity, reduced numerator `P_0 = 2^u (2^g - 1) / gcd(...)`,
+   and `log_2 P_0 < n < (1 + alpha) log_2 P_0 + 1` across 6 1-circuit
+   cycles (including `u = 2, g = 4` where `gcd = 5, P_0 = 12`).
 
 **What the run cannot show.** The provisional statements-only import `L13653`
 is assumed as a hypothesis for Lemma 1; this script verifies all algebraic

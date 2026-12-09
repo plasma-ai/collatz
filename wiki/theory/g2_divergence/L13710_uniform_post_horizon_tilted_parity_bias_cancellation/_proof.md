@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T14:34:51Z
+updated: 2026-12-08T21:55:00Z
 ---
 
 # theory/g2_divergence/L13710_uniform_post_horizon_tilted_parity_bias_cancellation/_proof
@@ -141,9 +141,11 @@ $$
 \qquad \text{for all } L \ge 2^{25}.
 $$
 
-Quantizing the signed weights as integers
+Quantizing the signed weights as exact integers
 $w_x := (2\mathbf{1}_{T^{12}(x)\text{ odd}} - 1)\lfloor 2^{40} z^{s_{12}(x) - 12} \rfloor$
-(satisfying $w_{x + 4096} = -w_x$), exact integer prefix-sum evaluation across
+(with exponent $0$ handled exactly as $2^{40}$ and the twelve nontrivial floors
+certified by matching 100-dps directed interval endpoints in `mpmath.iv`,
+satisfying $w_{x + 4096} = -w_x$), exact integer prefix-sum evaluation across
 all $2048$ strides $s \in \langle 3 \rangle \bmod 8192$ (`evidence/main.py`)
 certifies
 
@@ -218,7 +220,9 @@ $$
 \chi(a) \le \mathbf{1}_{\mathcal{S}_{L + m}}(n) \le \chi(a) + \phi(a).
 $$
 
-For any $f = M_W^r g$ with $\|\Delta g\|_{\ell^1} \le 2$, $r$-fold discrete
+For any $f = M_W^r g$ with $\|g\|_{\ell^\infty} \le 1$ and
+$\|\Delta g\|_{\ell^1} \le 2$ (both cutoffs $\chi, \phi$ have $g$ indicator-valued,
+so $\|g\|_{\ell^\infty} \le 1$ and $\|\Delta g\|_{\ell^1} \le 2$), $r$-fold discrete
 summation by parts with $P(a) := \mathbb{P}(\mathrm{Bin}(\ell, p) = a)$ gives,
 for $1 \le k < S$,
 
@@ -260,22 +264,29 @@ equivalent to $\theta < 1 - 0.07816443900816 / \lambda = 0.8398522818046581...$.
 ## Proof of Clause (d): Exact structural identities
 
 1. **(d1) Syracuse canonical representative:** Iterating $T$ on $0 \le r < 2^L$
-   gives $2^L T^L(r) = 3^a r + \sum_{i = 1}^a 3^{i - 1} 2^{d_{a + 1 - i}}$.
-   Since $0 \le r < 2^L$ and the sum is strictly less than $3^a \cdot 2^L - 3^a r$
-   (indeed $\sum_{i=1}^a 3^{i-1} 2^{d_{a+1-i}} \le 2^{L-1}(3^a - 1)/2 < 3^a(2^L - r)$
-   for $r < 2^L$, and $T^L(r) \ge 0$), we have $0 \le T^L(r) < 3^a$. Reducing
-   modulo $3^a$ removes $3^a r$ and gives
+   gives $2^L T^L(r) = 3^a r + \sum_{i = 1}^a 3^{i - 1} 2^{d_{a + 1 - i}}$, so
+   $T^L(r) \ge 0$. For the upper bound, the affine lift gives
+   $T^L(r) - 3^a = T^L(r - 2^L)$. Because $r - 2^L \le -1$ and the $+1$
+   shortcut map $T$ preserves $\mathbb{Z}_{\le -1}$ (for even $x \le -2$,
+   $x/2 \le -1$; for odd $x \le -1$, $(3x + 1)/2 \le -1$), we immediately get
+   $T^L(r) - 3^a \le -1$, i.e., $0 \le T^L(r) \le 3^a - 1 < 3^a$. Reducing the
+   affine identity modulo $3^a$ removes $3^a r$ and gives
    $T^L(r) \equiv \sum_{i=1}^a 3^{i-1} 2^{-(L - d_{a+1-i})} \pmod{3^a}$,
    identifying $T^L(r)$ as the unique canonical representative in $[0, 3^a - 1]$.
 2. **(d2) Fourier-band increment identity and recursion:** Splitting $x \bmod 2^t$
    into even $x = 2 y$ and odd $x = 2 y + 1$ in the definition of
    $\widehat{F}_{t, d}(\xi)$ gives
    $\widehat{F}_{t, d}(\xi) = (1 - p)\widehat{F}_{t - 1, d}(\xi) + p e_{2^t}(d \cdot 3^{-1} \xi)\widehat{F}_{t - 1, d}(3^{-1}\xi)$.
-   By Parseval on $\mathbb{Z}/2^L\mathbb{Z}$,
-   $Z_{L + b}^{(j)} = \sum_{\operatorname{ord}(\xi) \mid 2^b} \widehat{F}_b(\xi) \Phi_L(\xi) = \sum_{\operatorname{ord}(\xi) \mid 2^b} \widehat{F}_L(\xi) \Phi_L(\xi)$
-   (since $F_b$ is $2^b$-periodic, $\widehat{F}_L(\xi) = \widehat{F}_b(\xi)$ on
-   frequencies of order dividing $2^b$). Taking the difference between $b$ and
-   $b - 1$ isolates the exact additive-order band $\operatorname{ord}(\xi) = 2^b$.
+   For any frequency $\xi = 2^{L - b}\eta$ of order dividing $2^b$ ($1 \le b \le L$),
+   averaging $F_L(x)$ over the $2^{L - b}$ lifts $x \bmod 2^L$ of a fixed
+   residue $x_0 \bmod 2^b$ averages the remaining $L - b$ independent uniform
+   Terras parity bits (each contributing $p + (1 - p) = 1$), so
+   $\mathbb{E}[F_L(x) \mid x \equiv x_0 \bmod 2^b] = F_b(x_0)$ and therefore
+   $\widehat{F}_L(2^{L - b}\eta) = \widehat{F}_b(\eta)$. By Parseval on
+   $\mathbb{Z}/2^L\mathbb{Z}$,
+   $Z_{L + b}^{(j)} = \sum_{\eta \bmod 2^b} \widehat{F}_b(\eta)\Phi_L(2^{L - b}\eta) = \sum_{\operatorname{ord}(\xi) \mid 2^b} \widehat{F}_L(\xi)\Phi_L(\xi)$.
+   Taking the difference between $b$ and $b - 1$ isolates the exact
+   additive-order band $\operatorname{ord}(\xi) = 2^b$.
 3. **(d3) Shift-flip symmetry:** Shifting $j \mapsto j + 2^m$ shifts
    $n \mapsto n + 2^{L + m}$, which preserves the first $L + m$ parities (hence
    preserves $F_{L + m}(n)$ and $Z_{L + m}^{(j)}$) while shifting

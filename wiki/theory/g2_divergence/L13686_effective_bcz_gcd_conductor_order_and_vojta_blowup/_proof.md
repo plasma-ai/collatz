@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T05:20:00Z
-updated: 2026-12-08T05:20:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13686_effective_bcz_gcd_conductor_order_and_vojta_blowup/_proof
@@ -226,23 +226,31 @@ $V_j := 2^{(j - 1)S} 3^{(h - j)\Delta} x'$ ($1 \le j \le h$).
 
 ## 3. Proof of Clause (c) (effective Silverman blowup via `L13674` and unbroken walls)
 
-In $\operatorname{Pic}(\widetilde{V}) = \mathbb{Z} H_1 \oplus \mathbb{Z} H_2 \oplus \mathbb{Z} E$
-($H_1^2 = H_2^2 = 0$, $H_1 \cdot H_2 = 1$, $H_i \cdot E = 0$,
-$E^2 = -1$): $K_{\widetilde{V}} = -2 H_1 - 2 H_2 + E$,
-$D = 2 H_1 + 2 H_2$, so $K_{\widetilde{V}} + D = E$; $(1, 1) \notin D_0$
-gives reduced normal crossings; and $A = H_1 + H_2$ has $A^2 = 2 > 0$
-(big). For $\{2, 3\}$-units $u, v$, $P = (u, v)$ misses $D$ at every
-prime $p \notin \{2, 3\}$, so $N_S^{(1)}(D, P) = 0$, while
-$h_E(P) = \sum_{p \notin \{2,3\}} \min(v_p(u - 1), v_p(v - 1))\log p + O(\log N) = \log\gcd_{\{2,3\}\text{-free}}(u - 1, v - 1) + O(\log N)$.
+On $\widetilde{V} = \operatorname{Bl}_{(1, 1)}(\mathbb{P}^1_{\mathbb{Q}} \times \mathbb{P}^1_{\mathbb{Q}})$ with affine coordinates $(u, v)$ on $\mathbb{A}^2 \subset \mathbb{P}^1 \times \mathbb{P}^1$, take the canonical divisor $K_{\widetilde{V}} = \operatorname{div}\bigl(\pi^*(\frac{du}{u} \wedge \frac{dv}{v})\bigr) = -\pi^*(\{u = 0\} + \{u = \infty\} + \{v = 0\} + \{v = \infty\}) + E = -D + E$, toric boundary pullback $D = \pi^*(\{u \in \{0, \infty\}\} \cup \{v \in \{0, \infty\}\})$, and big divisor $A = \pi^*(\{u = \infty\} + \{v = \infty\})$. Because $\frac{du}{u} \wedge \frac{dv}{v}$ has simple poles along all four boundary components and $(1, 1) \notin D_0$ (while in chart $U_1$, $u = 1 + t_1, v = 1 + t_1 s_1$ gives $\pi^*(\frac{du}{u}\wedge\frac{dv}{v}) = \frac{t_1}{(1 + t_1)(1 + t_1 s_1)}\, dt_1 \wedge ds_1$ with exact order $+1$ along $E = \{t_1 = 0\}$), we have $K_{\widetilde{V}} + D = E$ **identically as divisors** (with class $-2 H_1 - 2 H_2 + E$ in $\operatorname{Pic}(\widetilde{V}) = \mathbb{Z} H_1 \oplus \mathbb{Z} H_2 \oplus \mathbb{Z} E$, where $H_1^2 = H_2^2 = 0$, $H_1 \cdot H_2 = 1$, $H_i \cdot E = 0$, $E^2 = -1$). Moreover $D$ has reduced normal crossings since $(1, 1) \notin D_0$, and $A^2 = 2 > 0$ with global sections $(\sigma_0, \sigma_1, \sigma_2) = (1, u, v) \in H^0(\widetilde{V}, \mathcal{O}(A))$ defining a birational map $\widetilde{V} \dashrightarrow \mathbb{P}^2$.
 
-Applying `L13674` (`vojtaExplicit` and `vojtaBothDegrees`) with
-standard blowup charts whose intersection is
-$\bigcap_i U_i = \{u, v \notin \{0, 1, \infty\}\}$, transcendence basis
-$\tau = (u, v)$, and $\sigma_0 = 1$ keeps $P = (2^m, 3^m)$ ($m \ge 1$)
-out of every chart-complement and support locus in `Delta.exceptional`,
-while `L328` forces escape from the bounded-height hypersurface locus
-of `Delta.exceptional(max(G(g_0), B))` once
-$m > 360\max(G(g_0), B)^{14.3}$, proving Clause (c1).
+- **Explicit 5-chart affine blowup atlas:** Cover $\widetilde{V}$ by five $\mathbb{A}^2$-charts:
+  1. $U_1$: coordinates $(t_1, s_1) = \bigl(u - 1,\; \frac{v - 1}{u - 1}\bigr)$ on $\pi^{-1}(\{u, v \neq \infty\}) \setminus \widetilde{\{u = 1\}}$;
+  2. $U_2$: coordinates $(t_2, s_2) = \bigl(\frac{u - 1}{v - 1},\; v - 1\bigr)$ on $\pi^{-1}(\{u, v \neq \infty\}) \setminus \widetilde{\{v = 1\}}$;
+  3. $U_3$: coordinates $\bigl(\frac{1}{u - 1},\; v\bigr)$ on $\{u \neq 1,\, v \neq \infty\}$ (missing $(1, 1)$, covering $\{u = \infty,\, v \neq \infty\}$);
+  4. $U_4$: coordinates $\bigl(u,\; \frac{1}{v - 1}\bigr)$ on $\{u \neq \infty,\, v \neq 1\}$ (missing $(1, 1)$, covering $\{u \neq \infty,\, v = \infty\}$);
+  5. $U_5$: coordinates $\bigl(\frac{1}{u - 1},\; \frac{1}{v - 1}\bigr)$ on $\{u \neq 1,\, v \neq 1\}$ (missing $(1, 1)$, covering $(\infty, \infty)$).
+
+  Then $U_1 \cup U_2 = \pi^{-1}(\mathbb{A}^2)$ covers $E$ and all finite points, $U_3 \cup U_4 \cup U_5$ covers all strata at infinity, so $\bigcup_{i=1}^5 U_i = \widetilde{V}$, while $\bigcap_{i=1}^5 U_i = \{u \neq 1, \infty,\; v \neq 1, \infty\}$ (disjoint from $E$). With transcendence basis $\tau = (u, v)$ and $\sigma_0 = 1$, this defines a valid `Data K D A g_0` of fixed complexity $g_0$.
+
+- **One-sided height estimate and both Vojta field branches:** Fix $\varepsilon > 0$, $S = \{\infty, 2, 3\}$ over $k = \mathbb{Q}$, and admissible Weil functions $(l_K, l_D, l_A)$ for $(K_{\widetilde{V}}, D, A)$. `L13674` (`VojtaExplicitWith fiveExponentials threeFold`) asserts the existence of a modulus $N \in \mathbb{N}^+$ satisfying $\Delta.\mathrm{IsModulus}(G(g_0), \varepsilon, l_K, l_D, l_A, N)$ (any numerical bound requires supplying an explicit $N$, which controls the $O_N(1)$ Weil normalization constants as $O(\log N)$). For any number field $F / \mathbb{Q}$ and any $S$-unit point $P = (u, v) \in (\mathcal{O}_{F, S}^\times)^2 \setminus \{(1, 1)\}$, at every finite place $w \nmid S$ we have $|u|_w = |v|_w = 1$, so $P$ lies in the unit-bounded locus of either chart $U_1$ (if $|v - 1|_w \le |u - 1|_w$) or $U_2$ (if $|u - 1|_w \le |v - 1|_w$), where the local equation $h_i = uv$ of $D$ satisfies $|h_i(P)|_w = 1$. If we fix the standard integral-model Weil function $l_D^{\mathrm{std}}(F, P, w) = |\log |u|_w| + |\log |v|_w|$ at finite places $w$, then $l_D^{\mathrm{std}}(F, P, w) = 0$ at every $w \nmid S$, giving the exact zero count $N_S^{(1)}(D, P) = 0$. For an arbitrary admissible Weil function $l_D$ of modulus $N$, `HasModulus` forces $l_D(F, P, w) = 0$ at every finite $w \nmid S$ with $w \nmid N$ (since $\mathrm{bound}_w(N) = 1$), while at places $w \mid N$ ($w \nmid S$) each summand in `truncatedCount` is bounded by $\log N(w)$; summing over $w \mid p$ for each $p \mid N$ yields the uniform bounded normalization error
+  $$N_S^{(1)}(D, P) \;\le\; \frac{1}{[F : \mathbb{Q}]} \sum_{\substack{w \mid N \\ w \nmid S}} \log N(w) \;\le\; \sum_{\substack{p \mid N \\ p \notin S}} \log p \;\le\; \log N \;=\; O_N(1),$$
+  which is absorbed into the $O_N(1)$ error below. Because $E = K_{\widetilde{V}} + D$ is effective, its local Weil function $\lambda_E(P, w)$ is bounded below by $-O_N(1)$ uniformly at every place $w \mid S$ (note that $\lambda_E(P, w)$ is NOT bounded above at $w \mid S$: e.g., over $\mathbb{Q}$, $P = (3^{2^j}, 3^{2^{j+1}})$ or $u = v = 3^{2^j}$ has $v_2(u - 1) = j + 2$, giving $\lambda_E(P, 2) = (j + 2)\log 2 \to +\infty$ for fixed $N$). Summing over all places therefore yields the **one-sided** estimate
+  $$h_E^{\mathrm{fin}, \notin S}(P) := \frac{1}{[F : \mathbb{Q}]} \sum_{w \nmid S} \min\bigl(v_w(u - 1), v_w(v - 1)\bigr)\log N(w) \;\le\; h_E(P) + O_N(1) = h_{K_{\widetilde{V}}}(P) + h_D(P) + O_N(1),$$
+  specializing over $F = \mathbb{Q}$ to $\log\gcd_{\{2, 3\}\text{-free}}(u - 1, v - 1) \le h_E(P) + O_N(1)$. Substituting $h_A(P) = h(u) + h(v) + O_N(1)$ and $N_S^{(1)}(D, P) \le \log N$ (or $= 0$ for $l_D^{\mathrm{std}}$) into `L13674` yields, for every $P \notin \Delta.\mathrm{exceptional}(\max(G(g_0), B))$:
+  1. *Bounded-degree branch ($[F : \mathbb{Q}] \le r$, $B = \mathrm{threeFold}(g_0 + r, \lfloor \varepsilon^{-1} \rfloor)$):*
+     $$h_E^{\mathrm{fin}, \notin S}(P) \;\le\; \varepsilon\bigl(h(u) + h(v)\bigr) + \log\operatorname{rd}(F) + B + \mathrm{weilTerm}(S, \varepsilon, N) + O_N(1),$$
+     which at $F = \mathbb{Q}$ ($r = 1$, $\log\operatorname{rd}(\mathbb{Q}) = 0$) uses $B = \mathrm{threeFold}(g_0 + 1, \lfloor \varepsilon^{-1} \rfloor)$.
+  2. *Unrestricted all-degree branch (all $F / \mathbb{Q}$, $B = \mathrm{threeFold}(g_0, \lfloor \varepsilon^{-1} \rfloor)$):*
+     $$h_E^{\mathrm{fin}, \notin S}(P) \;\le\; \varepsilon\bigl(h(u) + h(v)\bigr) + 2^B\bigl(B + \mathrm{weilTerm}(S, \varepsilon, N)\bigr)\bigl(\log(2[F : \mathbb{Q}])\bigr)^B\bigl(1 + \log\operatorname{rd}(F)\bigr) + O_N(1).$$
+
+- **Escape from `Delta.exceptional(e)` for $P = (2^m, 3^m)$ ($m \ge 1$):** Every $P = (2^m, 3^m)$ ($m \ge 1$) has $u = 2^m, v = 3^m \notin \{0, 1, \infty\}$, so $P \in \bigcap_{i=1}^5 U_i$, $P \notin (K_{\widetilde{V}} \cup D \cup A).\mathrm{support}$, and $\sigma_0(P) = 1 \neq 0$. Thus $P \in \Delta.\mathrm{exceptional}(e)$ ($e := \max(G(g_0), B) \ge 1$) implies the existence of a nonzero $H \in \mathbb{Z}[u, v]$ satisfying `L13674`'s predicate `Bounded e H` ($\deg H \le e$ and $\ell^1$-norm $\sum_a |c_a| \le 2^e$) with $H(2^m, 3^m) = 0$. Choosing $(i^*, j^*) \in \operatorname{supp}(H)$ maximizing $i\log 2 + j\log 3$, positivity of $2^m, 3^m$ forces $|\operatorname{supp}(H)| \ge 2$, while $|c_{i^*, j^*}| \ge 1$ and $\sum_{(i, j) \ne (i^*, j^*)} |c_{i, j}| \le 2^e - 1$. For every other $(i, j) \in \operatorname{supp}(H)$, we have $|i^* - i|, |j^* - j| \le \deg H \le e$, so `L328` ($|\log_2 3 - p/q| > 1/(360 q^{14.3})$ for all $p \in \mathbb{Z}, q \ge 1$) gives $(i^* - i)\log 2 + (j^* - j)\log 3 \ge (\log 2)/(360 e^{13.3})$. Hence
+  $$\sum_{(i, j) \ne (i^*, j^*)} |c_{i, j}|\, 2^{m i} 3^{m j} \;\le\; (2^e - 1)\, 2^{-m/(360 e^{13.3})}\, 2^{m i^*} 3^{m j^*} \;<\; |c_{i^*, j^*}|\, 2^{m i^*} 3^{m j^*}$$
+  whenever $2^e - 1 < 2^{m/(360 e^{13.3})}$, which holds identically for every $m \ge 360 e^{14.3}$ (as $2^{m/(360 e^{13.3})} \ge 2^e > 2^e - 1$), contradicting $H(2^m, 3^m) = 0$ and proving Clause (c1).
 
 For Clause (c2), putting $C_0 := 2^{2 \cdot 10^{15}(g_0 + 2)^5}$,
 `L13674` has $B = \operatorname{tower}(3, (\lfloor \varepsilon^{-1} \rfloor + 2)^{C_0})$,

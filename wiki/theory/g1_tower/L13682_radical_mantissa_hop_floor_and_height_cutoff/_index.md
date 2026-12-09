@@ -12,8 +12,9 @@ sources: []
 id: L13682
 statement: |
   CONDITIONAL ON PROVISIONAL ALPOGE STATEMENTS (L13653, L13649).
-  Let T be the shortcut Collatz map, B(r, R, d, n) the threshold function of
-  L13653, and E_wt(r, A) the weighted Effective Evertse function of L13677(c1).
+  Let T be the shortcut Collatz map, alpha := log_2 3, h(x) := log_2(x + 1),
+  B(r, R, d, n) the threshold function of L13653, and E_wt(r, A) the weighted
+  Effective Evertse function of L13677(c1).
   (a) EXPLICIT L580(a) RADICAL-MANTISSA HOP FLOOR: Let c_r < c_{r+1} be any
   two consecutive odd-run anchors on any positive integer T-orbit with
   x_{c_r} + 1 = 2^d * m, x_{c_{r+1}} + 1 = 2^(d') * m', gap g = c_{r+1} - (c_r + d) >= 1,
@@ -42,21 +43,29 @@ statement: |
   (c1) From L13653, for any reals 0 < c < c' and eta > 0, put
   n_* := ceil((2*c'*log_2 6 + 1)/eta), A_0 := max(4*c'/eta, 2*c', 2*c'/(c*log_2 3)),
   and M_0(c, c', eta) := max(16, 4*A_0*log_2(8*A_0 + 4), (2/(c*ln 3))*B(2, 3, 1, n_*)*(1 + ln 6) + 1).
-  Then for every M >= M_0(c, c', eta), every m, v in [c*M, c'*M], every
+  Then for every M >= M_0(c, c', eta), every integers m, v in [c*M, c'*M], every
   integer a with 0 < |a| <= M^(c'), every odd g with 1 <= g <= M^(c'), and
   every integer w with g*3^m*w = a (mod 2^v), one has |w| > 2^(v - eta*M).
-  (c2) At (c, c', eta) = (2, 5, 1/3), n_* = 81 satisfies
+  (c2) For every integer depth d >= 6, set e := d + 1, M := 2^(d - 6),
+  L := ceil(2*M/d), H := M*2^(6*M), and for f in {d, e} and constant-window
+  letter c_f in {0, 1} put a_f := floor(alpha*f) - 2, q_f := a_f + c_f,
+  D_f := 3^f, C_f := 3^f - 2^f, F_f := D_f - 2^(q_f), b := F_d*F_e,
+  K := F_e*C_d - F_d*C_e, T := 3^(d*L), and S := 2^(q_e*L). Then v_2(K) = d
+  (so K != 0 and K/2^d is an odd integer) and 0 < C_f < 2*F_f. At
+  (c, c', eta) = (2, 5, 1/3), n_* = 81 satisfies
   (5*log_2 6 + 1/2)/82 = 0.163717... <= 1/6 and
-  log_2 log_2 B(2, 3, 1, 81) = 566.602462... < 567, while the exact
-  Display (4) rounding slope (4*log_2 3 - 6 - 1/3) - 2*(3 - log_2 3)/d is
-  strictly positive for all d >= 435. Hence Displays (4)-(5) hold for all
-  four constant-window letter pairs (c_d, c_e) in {0, 1}^2 at every depth
-  d >= d_0 := max(435, 6 + ceil(log_2 M_0(2, 5, 1/3))) <= 2^567. [map: shortcut T]
+  log_2 log_2 B(2, 3, 1, 81) = 566.602462... < 567, while the rounding slope
+  (4*alpha - 6 - 1/3) - 2*(3 - alpha)/d is strictly positive for all d >= 435.
+  Hence for every depth d >= d_0 := max(435, 6 + ceil(log_2 M_0(2, 5, 1/3))) <= 2^567
+  and all four constant-window letter pairs (c_d, c_e) in {0, 1}^2, both
+  Display (4) (the least non-negative residue w_4 of K*T^(-1) mod S obeys
+  w_4 > b*(H + 2)/T) and Display (5) (the least non-negative residue w_5 of
+  (K/2^d)*(F_e*T)^(-1) mod (S/2^d) obeys w_5 > (F_d*H + C_d)/(2^d*T)) hold. [map: shortcut T]
 status: proved
 tier: 0
 depends_on: [L13653, L13649, L13677, L580, L611, L612, L613]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff
@@ -79,7 +88,7 @@ bridges (W = 1..5), and change-of-depth n_* = 81, d >= 435, and M_0 guard.
 Unconditionally, `L580` proved only qualitative finiteness of bounded-bank anchor hops (`L580(a)` and `L580(b)`), leaving `ESS-EFFECTIVE` Bridge 1 (`HEIGHT-CUTOFF`) on `L580`/`L612` and the change-of-depth congruence threshold `d_0` ineffective. Conditionally on `L13653` (and `L13649` for fixed-gap slices):
 
 - **Polynomial-radical upgrade of `L580(a)` and `L580(b)`:** Replaces bounded-bank finiteness by explicit inequalities linear in `ln rad(6 m m')` (with zero intermediate-mantissa dependence on `W`-hop bridges via `L13677(c1)`), completely discharging `HEIGHT-CUTOFF`.
-- **Explicit change-of-depth threshold `d_0 <= 2^567`:** Discharges Displays (4)–(5) of change-of-depth Statement (iii) with exact `n_* = 81` and rounding cutoff `d >= 435`.
+- **Explicit change-of-depth threshold `d_0 <= 2^567`:** Self-contained discharge of Displays (4)–(5) of [[research/spine_potential/g1_tower_kill_l527/log_depth_case/change_of_depth|change_of_depth]] Statement (iii) with exact `n_* = 81` and rounding cutoff `d >= 435`.
 - **Honest scope:** Bridges 2 and 3 of `ESS-EFFECTIVE` (`MOVING-BANK` and `PD-TRANSFER`) remain open because `E_wt(2W + 1, 1)` grows double-exponentially in `W`, and an effective Spacing Lemma (deferred in Roadmap) is NOT claimed here.
 
 ## Dependency roles

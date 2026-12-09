@@ -10,7 +10,7 @@ desc: |
   dimension chasm, establishes the linear-slope alpha / ln 2 = 2.286617...
   bounded-gap stopping-time ceiling and witness gap floors, and proves
   zero-entanglement mod-p Collatz affine expansion density 0.6975013584...
-  alongside the 3x - 1 twin wall.
+  alongside the 3x - 1 sign-twin group identity and finite cycle census.
 tags: []
 sources: []
 id: L13702
@@ -38,8 +38,27 @@ statement: |
   ratio 1.588 / 4 = 0.3970 < 1/2), L1153 §1's fixed-R exponential
   twisted-mixing bound (F) holds with explicit threshold
   n_0(R, B_0, (ln 2)/2000).
-  (a3) At r = 2 (L1151 §1 (A)), both L13653 and L13637 yield explicit
-  n_0(2, B, eta), with L13653 beating L13637 by > 10^114 in log_2 log_2.
+  (a3) At r = 2 (L1151 §1 (A)), setting u := (B ln 2 + ln 3) / eta,
+  t' := ceil(u), and n_abc := max(0, ceil(2 u) - 2), L13637 gives the derived
+  crossing threshold n_0^abc(2, B, eta) := ceil(C_abc(n_abc) / eta) with
+  C_abc(n_abc) := 2 (((n_abc + 1) / (n_abc + 2)) (ln 2) 2^(2^(12 n_abc + 90))
+  + ln 12), whereas L13653 gives n_0(2, B, eta) = ceil(C_sub(t') / eta) with
+  C_sub(t') := B(2, 3, 1, t') (1 + ln 6) + ln 2. For the unscaled constants,
+  log_2 log_2 C_abc(n_abc) = 12 n_abc + 90 + O(2^(-90)) and
+  log_2 log_2 C_sub(t') = 514.457... + 6 log_2(t' + 1) +
+  7 log_2((floor(log_2(2 (t' + 1))) + 1) / 2) + O(2^(-500)), with
+  C_abc(n_abc) < C_sub(t') for all u <= 20 and C_sub(t') < C_abc(n_abc) for
+  all u > 20. Consequently, for all B > 0 and eta > 0,
+  n_0^abc(2, B, eta) <= n_0(2, B, eta) when u <= 20 and
+  n_0(2, B, eta) <= n_0^abc(2, B, eta) when u > 20 (ties occur after ceiling
+  rounding when eta >= max(C_abc(n_abc), C_sub(t')), where both thresholds
+  equal 1; strict inequality holds whenever the larger threshold exceeds 1).
+  On the domain where both thresholds exceed 2 with eta <= 1 (where
+  0 <= log_2(1/eta) < log_2 u is negligible), the same double-logarithmic
+  asymptotics hold for log_2 log_2 n_0^abc(2, B, eta) and
+  log_2 log_2 n_0(2, B, eta), with strict inequalities (e.g., 114 vs
+  528.06... at B = 1, eta = 1, and 621.84... vs 518106 at B = 20,
+  eta = (ln 2)/1000).
   (b) QUANTITATIVE FIXED-R EXCESS, GROWING R(n) UNIFORM EXPONENTIAL DECAY,
   AND SHARP L1152/TAO CHASM (from L13653, L1151, L1153, L1155):
   (b1) For fixed R >= 2 and B > 0, setting M_R := 2^8 (48 R)^(3 R + 70) and
@@ -72,30 +91,35 @@ statement: |
   prefix [0, sigma(a)) has at most rho gaps satisfies sigma(a) < inf and
   sigma(a) <= 1 + max((alpha + eps) b(a), C_stop(rho, eps)), with natural-log
   slope (alpha + eps) / ln 2 = 2.286617... + O(eps) independent of rho
-  (18.2x below gamma_LW = 41.6776...). Moreover, every stopping-time witness
-  N < sigma(a) and every L13524 finite-horizon witness shortcut horizon N_T
-  above max(N_0(eps, eta), (alpha + eps) b(y)) has at least
-  (1/3 - eta) (log_2 log_2 N) / (log_2 log_2 log_2 N) gaps, and every L13527
-  EXC core of length j >= 32 b(y) with b(y) >= 2^(2^(10^4)) / 32 contains at
-  least (3/10) (log_2 log_2(32 b(y))) / (log_2 log_2 log_2(32 b(y))) gaps.
-  (d) MOD-p COLLATZ BACKWARD-TREE AFFINE EXPANSION AND 3x - 1 TWIN WALL (from
-  L13655, L13639, L13645, L13687):
+  (bounding the first-descent stopping time sigma(a) = inf{N >= 1 : T^N(a) < a},
+  distinct from the total stopping time sigma_inf to 1 in L934/L939). Moreover,
+  every stopping-time witness N < sigma(a) and every L13524 finite-horizon
+  witness shortcut horizon N_T above max(N_0(eps, eta), (alpha + eps) b(y))
+  has at least (1/3 - eta) (log_2 log_2 N) / (log_2 log_2 log_2 N) gaps, and
+  every L13527 EXC core of length j >= 32 b(y) with b(y) >= 2^(2^(10^4)) / 32
+  contains at least (3/10) (log_2 log_2(32 b(y))) / (log_2 log_2 log_2(32 b(y)))
+  gaps.
+  (d) MOD-p COLLATZ BACKWARD-TREE AFFINE EXPANSION AND 3x - 1 SIGN-TWIN
+  GROUP IDENTITY (from L13655, L13639, L13645, L13687):
   Unconditionally, for every prime p >= 5, the mod-p Collatz affine group
   G_p = <f_0, f_1> <= Aff(F_p) equals F_p rtimes <2, 3>, and for every
   squarefree n >= 1 the Kummer field F_n = Q(zeta_n, 2^(1/n), 3^(1/n)) has
   zero quadratic entanglement: [F_n : Q] = n^2 phi(n). Conditionally on
-  L13655 + L13639 + L13645, #{5 <= p <= x : G_p = Aff(F_p)} =
-  delta_Aff li(x) + O(x log log x / (log x)^2) with
-  delta_Aff = prod_q (1 - 1 / (q^2 (q - 1))) = 0.6975013584... .
+  L13655 + L13639 + L13645 (via Cangelmi-Pappalardi / Moree-Stevenhagen
+  Thm 4.6 with Hooley/Serre four-range GRH error via L13687),
+  #{5 <= p <= x : G_p = Aff(F_p)} = delta_Aff li(x) + O(x log log x / (log x)^2)
+  with delta_Aff = prod_q (1 - 1 / (q^2 (q - 1))) = 0.6975013584... .
   Unconditionally, the 3x - 1 sign-twin generates the identical group
-  G_p^- = F_p rtimes <2, 3> for all p >= 5 (same 69.75...% expansion density)
-  while capturing > 50% of positive integers (0.6756... at X = 10000) in
-  non-1 cycles, blocking any lift to Z-valued L529.
+  G_p^- = G_p = F_p rtimes <2, 3> for all p >= 5 (hence shares the identical
+  full-expansion prime set and conditional density 0.6975013584...) while
+  admitting nontrivial positive cycles {5, 7, 10} and {17, 25, ...} (verified
+  to capture 6756 of the first 10000 positive integers, 0.6756, in non-1
+  cycles; no asymptotic density claim is made).
 status: proved
 tier: 0
 depends_on: [L13653, L13637, L13655, L13639, L13645, L13677, L13687, L13701, L1151, L1153, L1155, L934, L939, L13524, L13527]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine
@@ -107,19 +131,20 @@ parameterized top-height constant B_0 (worked example B_0 = 20),
 quantitative fixed-R sublinear excess, growing-R(n) uniform exponential
 decay via L1153 §2 (O), sharp L1152/Tao dimension chasm, linear-slope
 bounded-gap stopping ceiling and witness gap floors, and zero-entanglement
-mod-p affine expansion density 0.6975013584... with 3x - 1 twin wall.
+mod-p affine expansion density 0.6975013584... with 3x - 1 sign-twin group
+identity and finite cycle census.
 
 [[theory/models_computation/tao_power_rate/L13702_effective_tao_crossing_budget_stopping_and_modp_affine/evidence/_index|evidence/]]: Exact Fraction, matrix-determinant, sieve, and orbit verification suite for
 L13702: unitriangular 3-adic frame determinants (r = 2..12), primitive
 3^(N_j) height floor, C_0(2) = 208, worked B_0 = 20 growing R(n) + L1153
 §2 (O) supermartingale ratio 0.3970 < 1/2, quantitative fixed-R excess,
-r = 2 L13653 vs L13637 comparison, stopping-time slope 2.286617..., mod-p
-affine commutators (+ and -), Matthews density 0.6975013584..., and 3x - 1
-horizon witness (0.6756... > 0.50 at X = 10000).
+r = 2 L13653 vs L13637 crossover comparison, stopping-time slope 2.286617...,
+mod-p affine commutators (+ and -), rank-2 Artin density 0.6975013584...,
+and verified 3x - 1 finite census (6756/10000 at X = 10000).
 
 ***
 
-**Conditional on provisional Alpöge statements `L13653`, `L13637`, `L13655`, `L13639`, and `L13645`, this card makes the Tao black-triangle crossing budget (`L1151` and `L1153` §1) 100% effective, proves the first quantitative fixed-$R$ sublinear excess $O_{R,B}(n(\ln\ln n)^{7/6}/(\ln n)^{1/6})$ and growing-$R(n)$ uniform exponential decay via `L1153` §2 `(O)`, isolates the sharp dimension chasm separating `L13653` from `L1152` and Tao's $O_A(n^{-A})$, proves a linear-slope $\alpha/\ln 2 = 2.286617...$ bounded-gap stopping-time ceiling with witness gap floors, and establishes the exact zero-entanglement mod-$p$ Collatz backward-tree affine expansion density `0.6975013584...` alongside the `3x - 1` twin wall.**
+**Conditional on provisional Alpöge statements `L13653`, `L13637`, `L13655`, `L13639`, and `L13645`, this card makes the Tao black-triangle crossing budget (`L1151` and `L1153` §1) 100% effective, proves the first quantitative fixed-$R$ sublinear excess $O_{R,B}(n(\ln\ln n)^{7/6}/(\ln n)^{1/6})$ and growing-$R(n)$ uniform exponential decay via `L1153` §2 `(O)`, isolates the sharp dimension chasm separating `L13653` from `L1152` and Tao's $O_A(n^{-A})$, proves a linear-slope $\alpha/\ln 2 = 2.286617...$ bounded-gap stopping-time ceiling with witness gap floors, and establishes the exact zero-entanglement mod-$p$ Collatz backward-tree affine expansion density `0.6975013584...` alongside the `3x - 1` sign-twin group identity and finite cycle census.**
 
 ## Significance and scope
 
@@ -150,16 +175,19 @@ linear $n_0(R) = O(R)$, far below `L13653`'s $2^{(48 R)^{3R + 70}}$.
 
 Clause (c) couples `L13701` with stopping-time witnesses (`L934`, `L939`),
 `L13524` finite-horizon witnesses, and `L13527` `EXC` cores, proving a
-$\rho$-independent linear slope $\alpha/\ln 2 = 2.286617...$ ($18.2\times$
-below the heuristic Lagarias–Weiss constant $\gamma_{\mathrm{LW}} \approx 41.6776$)
-on bounded-gap stopping times. Clause (d) proves unconditionally that the
-mod-$p$ Collatz backward-tree affine group is $G_p = \mathbb{F}_p \rtimes \langle 2, 3 \rangle$
-for all $p \ge 5$ with zero-entanglement Kummer degree $[F_n : \mathbb{Q}] = n^2 \varphi(n)$,
+$\rho$-independent linear slope $\alpha/\ln 2 = 2.286617...$ on bounded-gap
+first-descent stopping times $\sigma(a) = \inf\{N \ge 1 : T^N(a) < a\}$
+(distinct from total stopping times $\sigma_\infty(a)$ in `L934`/`L939`).
+Clause (d) proves unconditionally that the mod-$p$ Collatz backward-tree
+affine group is $G_p = \mathbb{F}_p \rtimes \langle 2, 3 \rangle$ for all
+$p \ge 5$ with zero-entanglement Kummer degree $[F_n : \mathbb{Q}] = n^2 \varphi(n)$,
 deducing exact full $2$-transitive expansion density
-$\delta_{\mathrm{Aff}} = 0.6975013584...$ (the same Matthews density proved
-in `L13705` for the rank-2 hit-lattice covolume $\mathcal{M}_{2,3}$) while
-exhibiting the exact `3x - 1` twin wall ($G_p^- = G_p$ with `0.6756... > 0.50`
-non-$1$ capture at $X = 10000$) blocking any lift to $\mathbb{Z}$-valued `L529`.
+$\delta_{\mathrm{Aff}} = 0.6975013584...$ (via Cangelmi–Pappalardi /
+Moree–Stevenhagen Theorem 4.6, matching `L13705`'s rank-2 hit-lattice
+covolume density $\mathcal{M}_{2,3}$) while recording the unconditional `3x - 1`
+sign-twin group identity ($G_p^- = G_p$ for all $p \ge 5$, while `3x - 1`
+admits nontrivial positive cycles $\{5, 7, 10\}$ and $\{17, 25, \dots\}$
+capturing `6,756` of the first `10,000` positive integers in non-$1$ cycles).
 
 ## Dependency roles
 
@@ -202,7 +230,7 @@ The default run completes in under 2 seconds and `--quick` in under 1 second.
 
 Proved conditionally, tier 0. Clauses (a)–(c) carry **provisional conditional
 standing** on `L13653` (and `L13637` for the $r = 2$ comparison), and the
-Matthews density in Clause (d) carries **provisional conditional standing** on
+rank-$2$ Artin density in Clause (d) carries **provisional conditional standing** on
 `L13655` + `L13639` + `L13645` (all from `https://alpo.ge/statements_only.tar.gz`,
 SHA-256 `8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796`,
 proofs unreleased). The unconditional small-height floor, unitriangular

@@ -319,18 +319,52 @@ def main(argv: list[str] | None = None) -> int:
     while xs47[-1] != 1 and len(xs47) < 200:
         xs47.append(shortcut_t(xs47[-1]))
     anc47 = [
-        t_idx
+        (t_idx, v2(xv + 1))
         for t_idx, xv in enumerate(xs47[:-1])
         if xv % 2 == 1 and (t_idx == 0 or xs47[t_idx - 1] % 2 == 0)
     ]
-    c3 = anc47[3]
-    h_orb_3 = max(math.log2(x + 1) for x in xs47[: c3 + 1])
-    b2_ok = all(math.log2(x + 1) <= h_orb_3 + 1e-12 for x in xs47[: c3 + 1]) and (
-        c3 + 1 >= 4
+    r_test = 8
+    c_end = anc47[r_test][0]
+    h_anc_max = max(math.log2(xs47[c_s] + 1) for c_s, _ in anc47[: r_test + 1])
+    h_orb_end = max(math.log2(x + 1) for x in xs47[: c_end + 1])
+    hop_bound_ok = True
+    for s_idx in range(r_test):
+        c_s, d_s = anc47[s_idx]
+        c_next, d_next = anc47[s_idx + 1]
+        g_s = c_next - (c_s + d_s)
+        h_cs = math.log2(xs47[c_s] + 1)
+        hop_ub = h_cs + (alpha - 1.0) * (d_s + g_s)
+        if not (
+            2 * g_s < 3 * d_next
+            and all(
+                math.log2(xs47[t] + 1) <= hop_ub + 1e-12 for t in range(c_s, c_next + 1)
+            )
+        ):
+            hop_bound_ok = False
+    # Verify Clause (c) envelope h_t < ((5*alpha - 3)/2) * max_{s <= r} h_{c_s} and
+    # sign guard 0 < eps < beta^(-1) (reversing for eps > beta^(-1) when c_r > r).
+    env_factor = (5.0 * alpha - 3.0) / 2.0
+    sign_guard_ok = True
+    for inv_beta in (10000.0 / 5711.0, 10000.0 / 4999.0):
+        eps_good = inv_beta - 0.1
+        eps_bad = inv_beta + 0.1
+        if not (
+            (inv_beta - eps_good) * math.log2(r_test)
+            < (inv_beta - eps_good) * math.log2(c_end)
+            and (inv_beta - eps_bad) * math.log2(r_test)
+            > (inv_beta - eps_bad) * math.log2(c_end)
+        ):
+            sign_guard_ok = False
+    c_env_ok = (
+        hop_bound_ok
+        and sign_guard_ok
+        and c_end > r_test
+        and env_factor < 2.5
+        and h_orb_end < env_factor * h_anc_max
     )
     chk.check(
-        f'Clause (b4) & (c): delta=eps/(3*lam*) closure & seed=47 H_r^orb containment (c3={c3})',
-        b4_ok and b2_ok,
+        f'Clause (b4) & (c): delta=eps/(3*lam*) closure, seed=47 Clause (c) envelope (c_{r_test}={c_end}), & eps<1/beta sign guard',
+        b4_ok and c_env_ok,
     )
 
     # 9. Controls: 5x+1 negative control and log_depth_case inside two-sided sandwich

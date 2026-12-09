@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-03T06:29:02Z
-updated: 2026-12-03T06:29:02Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13553_linear_floor_above_critical_density/_proof
@@ -85,14 +85,13 @@ from the time $t^*+P\le(C_1+P)(1+b(n))$ on.
 **(a2).** Let a positive cycle have $N$ elements, $K$ of them odd, and
 let $x$ be one of them. At the times $t=jN$, $E_t(x)=j\,(N-K)$, so
 (LF$_c$) gives $j(N-K)\ge cjN-B(1+b(x))$ for every $j\ge1$, hence
-$N-K\ge cN$:
+$N-K\ge cN$. This step does not use $c>c_0$. Applying $N-K\ge cN$ to
+the cycle $\{1,2\}$ ($N=2$, $K=1$) gives $1\ge2c$, so (LF$_c$) forces
+$c\le\tfrac12<1$. Dividing $N-K\ge cN$ by $1-c>0$ now yields
 
 $$
 N\ge\frac K{1-c}.\tag{2}
 $$
-
-This step does not use $c>c_0$. On the cycle $\{1,2\}$ it reads
-$2\ge\tfrac1{1-c}$, so (LF$_c$) forces $c\le\tfrac12$.
 
 The product of $T(z)/z$ over the cycle is 1, with factor $\tfrac12$ at
 an even element and $\tfrac12(3+1/z)$ at an odd one. So
@@ -137,9 +136,10 @@ valuation is exactly $N-K$; so the next $N-K$ steps are even and lead
 back to $x$. Hence $T^N(x)=x$ and $E_{jN}(x)=j\,(N-K)$ for every
 $j\ge0$.
 
-Now let $c>c_0$ and $B\ge0$. Since $1/(1-c)>\alpha$, there are $K$ and
-$N$ with $\alpha<N/K<1/(1-c)$; then $2^N>3^K$ and
-$(N-K)/N<c$. For the $x$ of this pair,
+Now let $c>c_0$ and $B\ge0$. For integers $K\ge1$, put
+$N=\lceil K\alpha\rceil$; since $\alpha=\log_23>1$ is irrational,
+$N>K$ and $2^N>3^K$, while $(N-K)/N=1-K/N\to1-1/\alpha=c_0<c$ as
+$K\to\infty$. Choose $K\ge1$ large enough that $(N-K)/N<c$. For the $x$ of this pair,
 $E_{jN}(x)-c\,jN=-j\,(cN-(N-K))$ tends to $-\infty$ with $j$, while
 $B(1+\log_2H(x))$ is fixed. So
 $E_t(x)<ct-B\,(1+\log_2H(x))$ at $t=jN$ for every large $j$.

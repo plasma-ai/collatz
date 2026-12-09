@@ -35,9 +35,9 @@ statement: |
   (sum_(0 <= j_0 < j_1 < j_2 < j_3 <= K) prod_(r=0)^3 min(2, m_(j_r))) *
   floor(ack(11, 11) / 16) <= min(binom(n + 1, 4), 16 binom(K + 1, 4)) *
   floor(ack(11, 11) / 16) <= binom(K + 1, 4) * ack(11, 11) rational seeds
-  hitting 4 odd-step-separated nonzero squares along w. Over Q, an explicit
-  Qbar-irreducible degree-8 plane model G_tilde(y_0, u) in Z[y_0, u] with
-  L^1 norm <= 9921 (e^(h(d)) 3^(t_3 - t_0))^4 yields via L13649 + L13648
+  hitting 4 odd-step-separated nonzero squares along w. Over Q (for d in Q^x),
+  an explicit Qbar-irreducible degree-8 plane model G_tilde(y_0, u) in Z[y_0, u]
+  with L^1 norm <= 9921 (e^(h(d)) 3^(t_3 - t_0))^4 yields via L13649 + L13648
   the linear-in-(n + h(d)) bound
   h(y_0) <= 8^(2^420) (log 9921 + 4 h(d) + 4 (t_3 - t_0) log 3 + fieldTerm(F)).
   (a2) For any 0 <= t_0 < ... < t_4 <= n with o_(t_0) < ... < o_(t_4), the
@@ -54,9 +54,15 @@ statement: |
   2^n v^s - 3^(o_n) u^r = d * rho(w) is geometrically integral of genus
   g(r, s) >= 2 with at most ack(11, g(r, s) + D + 5) F-rational seeds
   x = u^r (independent of n, w, d), linear-in-(n + h(d)) heights via
-  L13649 (strictly beating L13648.Plane, L13661, and L13646),
-  (1 + 1/(s_0 + 1))-conductor discriminant heights via L13665, and Jacobian
-  bounds via L13646; L13673 strictly dominates L13672.
+  L13649 (where L13649.Special strictly beats L13648.Plane and L13661 on the
+  SmoothPlane r = s >= 4 and SuperellipticCondition subfamilies, while on
+  non-Special pairs such as (3, 7), (4, 6), (5, 7) L13649.AllDegrees.Mordell
+  beats L13648.Plane/L13661 asymptotically as D -> infinity whereas
+  L13648.Plane/L13661 are sharper at fixed small D), (1 + 1/(s_0 + 1))-conductor
+  discriminant heights via L13665, and Jacobian/Abel-Jacobi height bounds via
+  L13646 (operating on Jacobian heights rather than affine coordinate heights
+  h(u), h(v) directly, so not ranked against L13649 without a chart-to-affine
+  height comparison); L13673 strictly dominates L13672.
   (c) SIMULTANEOUS EXPONENT-AND-HEIGHT CEILING ON 2-STEP SYRACUSE N-TH
   POWER TRIPLES (from L13656, complementing L13695):
   For arbitrary integers a, b >= 1 and ALL N >= 7, N != 8 simultaneously,
@@ -70,15 +76,16 @@ statement: |
   ack(13, 28)(log 6 + log rad(2^a - 3)) + ack(13, 30), and apart from
   (1, 1, 1) at (2, 2), N <= M_2(a, b) / log 2. Over any degree-D number
   field F avoiding the rational pair-cancellation lines (guaranteed whenever
-  N does not divide e(p | 2), e(p | 3), or 2 e(p | 2)), both logHeight_F(c^-1)
-  and count_F(c) scale by D, yielding the absolute-height bound
+  N does not divide e(p | 2), e(p | 3), or 2 e(p | 2)), logHeight_F(c^-1)
+  scales by D and count_F(c) scales by at most D (with equality when
+  unramified), yielding the absolute-height bound
   max_j h_abs(x_j) <= logHeight_Q(c^-1) + ack(13, 28) count_Q(c) +
   (ack(13, D + 29) / D)(1 + log |discr(F)|).
 status: proved
 tier: 0
 depends_on: [L13646, L13648, L13649, L13656, L13661, L13665, L13672, L13673, L13695]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples

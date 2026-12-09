@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:30:00Z
-updated: 2026-12-08T06:30:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_proof
@@ -202,10 +202,22 @@ $\varepsilon \in (0, 1)$ and $\eta \in (0, 1/3)$.
 
    with exact downward-truncated coefficient
    $\frac{2 - \alpha}{3} - \frac{\alpha^2 + \alpha/3}{40} = 0.0623351... > \frac{1}{17}$.
-   At $\log_2\log_2 N = 10^4$ and
-   $\rho < \frac{3}{10}\frac{\log_2\log_2 N}{\log_2\log_2\log_2 N}$ (so $\rho \le 225$),
-   $\log_2\log_2(\text{RHS}) \le 9652.85 < 9999.99 < \log_2\log_2(N/17)$, and
-   the gap grows strictly for all $N \ge 2^{2^{10^4}}$.
+   Put $s := \log_2 \log_2 N \ge 10^4$, and suppose
+   $\rho < \frac{3}{10} \frac{s}{\log_2 s}$. Replacing the integer $\rho$ by
+   its continuous upper envelope $\rho_*(s) := \frac{3}{10} \frac{s}{\log_2 s}$
+   avoids floor-jump discontinuities: for every real $s \ge 10^4$,
+   $32\rho + 64 \le 32\rho_*(s) + 64 = (\frac{9.6}{\log_2 s} + \frac{64}{s}) s \le (\frac{9.6}{\log_2 10^4} + \frac{64}{10^4}) s = 0.72887\dots s < 0.73 s$,
+   so $\log_2(32\rho + 64) < \log_2 s + \log_2(0.73) < \log_2 s - 0.454$.
+   Using $K_{39} := 7 + 6\log_2(40) + 7\log_2 7 = 58.583\dots < 59$ and
+   $\operatorname{RHS} < 41\rho\, 2^E < 2^{2E}$ (so $\log_2\log_2(\operatorname{RHS}) < \log_2 E + 1$),
+   we obtain uniformly for all $s \ge 10^4$:
+   $\log_2\log_2(\operatorname{RHS}) < (0.9 \frac{s}{\log_2 s} + 73)(\log_2 s - 0.454) + 60 < 0.9 s + 73\log_2 s + 27$,
+   whereas $\log_2\log_2(N/17) = \log_2(2^s - \log_2 17) > s - 1$. The smooth
+   margin $h(s) := (s - 1) - (0.9 s + 73\log_2 s + 27) = 0.1 s - 73\log_2 s - 28$
+   satisfies $h(10^4) = 1.996\dots > 0$ and
+   $h'(s) = 0.1 - \frac{73}{s\ln 2} > 0.089 > 0$ for all $s \ge 10^4$, proving
+   $\log_2\log_2(\operatorname{RHS}) < \log_2\log_2(N/17)$ across the entire
+   half-line $N \ge 2^{2^{10^4}}$.
 4. *Clause (b2) (sub-$2$ non-contracting entrance):* Whenever
    $N \ge (\alpha + 2\varepsilon) b(a)$ and $b(x_N) \ge (1 - \varepsilon) b(a)$,
    $N + b(x_N) \ge (\alpha + 2\varepsilon + 1 - \varepsilon) b(a) = (1 + \alpha + \varepsilon) b(a)$,
@@ -307,11 +319,29 @@ Let $M \ge 0$ be the largest index with $t_M \le t$ (so $t_M \le t < t_M + N_M$)
    $\gamma'_c \to \gamma_\alpha = 1 + \alpha^2 - \alpha = 1.9271436279...$,
    giving
    $\frac{1}{3\log_2 \gamma_\alpha} = 0.3521880375... > \frac{7}{20}$.
-   At $\varepsilon_0 = \delta_0 = \eta_0 = 10^{-4}$ and
-   $t \ge T_0(n) = \max(b(n)^{10^4}, 2^{2^{10^7}})$, we have
-   $L_{\min} \ge b(n)$, $L_{\min}/2 \ge N_0(10^{-4}, 10^{-4})$, and all
-   finite-$t$ losses leave an effective constant strictly above $0.35 = 7/20$
-   (certified numerically in `evidence/main.py`).
+   At $\varepsilon_0 = \delta_0 = \eta_0 = 10^{-4}$ and every
+   $t \ge T_0(n) = \max(b(n)^{10^4}, 2^{2^{10^7}})$, put
+   $s_t := \log_2\log_2 t \ge 10^7$. Because $t^{\delta_0} \ge b(n)$ is at
+   least an integer, $L_{\min} = \lfloor t^{\delta_0} \rfloor \ge b(n)$ and
+   $L_{\min} \gg \max(\frac{\alpha(1 + \alpha + \varepsilon_0)}{\varepsilon_0}, 40)$.
+   Every firing window $W_{f_r}$ has $N_{f_r} > \frac{1}{2} L_{\min} > \frac{1}{4} t^{\delta_0}$,
+   so $s_{\mathrm{win}} := \log_2\log_2 N_{f_r} > s_t - 13.29 \ge 9{,}999{,}986.71$.
+   With $t'_{\varepsilon_0} = 211{,}823$ and $K_{t'_{\varepsilon_0}} = 142.89\dots < 143$,
+   the continuous upper envelope $\rho \le (\frac{1}{3} - \eta_0)\frac{s_{\mathrm{win}}}{\log_2 s_{\mathrm{win}}}$
+   gives $32\rho + 64 < 0.46\, s_{\mathrm{win}} < \frac{1}{2} s_{\mathrm{win}}$,
+   hence $\log_2\log_2(\operatorname{RHS}(\mathrm{W3.8})) < (1 - 3\eta_0) s_{\mathrm{win}} + 73\log_2 s_{\mathrm{win}} + 71$,
+   while $\log_2\log_2(\operatorname{LHS}(\mathrm{W3.8})) > s_{\mathrm{win}} - 1$.
+   The smooth margin $h_c(s_{\mathrm{win}}) := 3\eta_0 s_{\mathrm{win}} - 73\log_2 s_{\mathrm{win}} - 72$
+   satisfies $h_c(9{,}999{,}986) > 1230 > 0$ and
+   $h'_c(s_{\mathrm{win}}) = 3 \times 10^{-4} - \frac{73}{s_{\mathrm{win}}\ln 2} > 2.8 \times 10^{-4} > 0$,
+   so Clause (a) holds uniformly across all $s_t \ge 10^7$. Finally,
+   $C(\varepsilon_0) = 53{,}731.12\dots < 2^{16}$ gives
+   $K > \frac{1 - \delta_0 - 16/\log_2 t}{\log_2 \gamma'_c}\log_2 t > \frac{1 - \delta_0 - 10^{-10}}{\log_2 \gamma'_c}\log_2 t$,
+   and since $\log_2 s_{\mathrm{win}} \le \log_2 s_t$,
+   $\rho(W_{f_r}) - 1 \ge \bigl[(\frac{1}{3} - \eta_0)(1 - \frac{13.29}{s_t}) - \frac{\log_2 s_t}{s_t}\bigr]\frac{s_t}{\log_2 s_t}$.
+   Both factors are strictly increasing on $s_t \ge 10^7$, taking their minimum
+   at $s_t = 10^7$ with product $> 0.35195 > 0.35 = 7/20$ uniformly for every
+   $t \ge T_0(n)$.
 
 ## 3. Proof of Clause (d) (optimality and negative controls)
 

@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-12-04T01:49:07Z
-updated: 2026-12-07T10:43:42Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # The clearance inequality on chains of pd anchors
@@ -731,10 +731,14 @@ that x begins.
 `B_(k,u) <= (A / (1 + u))^k` for every large u and every `k >= 2`.
 
 **It would give the clearance inequality.** Over fair letters
-`G_(r,u)` has mean zero on every genuine prefix of r hops, so the rule
-of the density statement gives
-`| sum_(x <= X) G_(r,u)(x) | = O(X^(96/97))`. By partial summation the
-part of the weighted sum with `x + 1 > Y` is `O((1 + u)^(-k))`. With
+`G_(r,u)` has mean zero on every genuine prefix of r hops, so
+[[theory/g1_tower/L13622_lyapunov_clearance_density_and_drift/_index|L13622 (b)(ii) (tier 0)]]
+now supplies the depth-weighted bound directly:
+`| sum_(x <= X) G_(r,u)(x) | = O(X^(9769/10000))` uniformly for `u >= 64`
+and `r >= 1` (sharpening the reported `96/97` exponent via the `[0, 1]`
+prefix-measurable weight `pi_(d_r(x))(u)`). By partial summation the
+part of the weighted sum with `x + 1 > Y` is `O((1 + u)^(-k))` (taking
+`theta = 9769/10000` or `96/97`). With
 `pi_d(u) <= p_u` this gives
 `Z_k <= p_u Z_(k-1) + (A' / (1 + u))^k`. Since `(1 + u) p_u` is
 bounded and `Z_1(u) <= zeta(s) 2^(-s ceil(u/5))`, induction gives

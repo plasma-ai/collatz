@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -646,23 +646,26 @@ and
 [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731]]
 break `1/2` down to `(5/7) s* = 0.412036...` on genuinely sublinear
 `K(B) -> infinity` sawtooth rows via coupled multi-block `L^2`
-cancellation (replacing
-[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]],
-whose fixed-`K` macroscopic-run orbit hypothesis is vacuous under
-`L13612`'s `forall eps > 0` height-flatness, while tightening the
-separated sub-`1/2` bracket to `(0.432511..., 0.432713...)` and proving
-the exact-integer fixed-pattern floor `0.555421...`);
+cancellation (removing the fixed-`K` height obstruction of
+[[theory/g2_divergence/L13613_orbit_macroscopic_run_subhalf_residence/_index|L13613]]
+for this structured start count — `L13613`'s fixed-`K` macroscopic-run
+orbit hypothesis is vacuous under `L13612`'s `forall eps > 0`
+height-flatness, while orbit-level residence requires a separate
+positive-share theorem — and tightening the separated sub-`1/2` bracket
+to `(0.432511..., 0.432713...)` alongside the exact-integer
+fixed-pattern floor `0.555421...`);
 [[theory/g1_tower/L13589_shallow_record_threshold_and_l13495_s8_bounds/_index|L13589]]
 raises the shallow-record drop threshold by `20.8%` and proves
 disjoint-CRT counterexamples forcing `B_0 > 1433` in `L13495`
 section 8; and
 [[theory/spine_potential/L13610_g_group_joint_projection_floor/_index|L13610]]
-and
+proves exact separated ceilings (`Floor_4(2/5) = 0.569134...`,
+`Floor_2(2/5) = 0.555421...`), and
 [[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634]]
-prove exact separated ceilings (`Floor_4(2/5) = 0.569134...`,
-`Floor_2(2/5) = 0.555421...`, and Base-2 tilted
-`Floor_2^(tilt)(2/5) = 0.556732...` with unique sub-`1/2` depth root
-`a_tilt* = 0.432500...`).
+proves the uniform finite-`b` Base-2 tilted lower bound
+`Floor_2^(tilt)(2/5) = 0.556732...` (not claimed as an exact
+infinite-`b` limit) with unique sub-`1/2` depth root
+`a_tilt* = 0.432500...`.
 [[research/g2_divergence/band_residence/_index|The folder on residence in bands holds the remaining reports]].
 Route 25 has what is proved under the same hypothesis for bands of
 width eight.
@@ -1030,8 +1033,9 @@ them; the barriers of the page of barriers recur in the same way.
   a plateau of `2^(d-6)` blocks.
 - **Separate moments stop above one half (and below `1/10` on occupation).**
   Routes 23, 25 (and occupation bounds): `L13590`, `L13607`, `L13608`,
-  `L13610`, and `L13634` prove exact universal ceilings for every
-  separated single-group moment or Fourier–Hölder architecture.
+  and `L13610` prove exact universal ceilings, and `L13634` proves a
+  uniform finite-`b` Base-2 tilted lower bound, for separated
+  single-group moment or Fourier–Hölder architectures.
 - **Simultaneous grids and degree-1 Padé stall at `Theta((log_2 t)^2)`.**
   Route 1: `L13616` proves that all-good-octaves counting,
   simultaneous Dirichlet grids, and gridless `d = 1` Padé all break

@@ -10,7 +10,7 @@ tags: []
 sources: []
 id: L13631
 statement: |
-  For integer a >= 1, real y in (0, 1), and g = (g_1, ..., g_a) in Z_(>=1)^a,
+  For integers a >= 1, k >= 1, real y in (0, 1), and g = (g_1, ..., g_a) in Z_(>=1)^a,
   set X_a(g) = sum_(j=1)^a 3^(j-1) 2^(-(g_1 + ... + g_j)) mod 3^a,
   G_(a,y)(r) = sum_(X_a(g) == r mod 3^a) y^(g_1 + ... + g_a),
   P_(a,y)(r) = ((1 - y)/y)^a G_(a,y)(r),
@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:19:40Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13631_base3_spectral_transfer_operator

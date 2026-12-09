@@ -18,7 +18,7 @@ statement: |
   v_i = 2^(E_i) 3^(-i) mod Delta, and for 0 <= t < Delta let
   h_sig(t) in (-1/2, 1/2)^K have coordinates
   h_(sig,i)(t) = smod(t v_i, Delta) / Delta, where smod(a, Delta) is the
-  unique residue of a modulo Delta in (-(Delta - 1)/2, (Delta - 1)/2].
+  unique residue of a modulo Delta in [-(Delta - 1)/2, (Delta - 1)/2].
   (1) Signed coset minimizer and K = 10 cross-polytope barrier: the vectors
   h_sig(t) (0 <= t < Delta) form a complete system of coset representatives
   for Lambda / Z^K, and each h_sig(t) is the unique simultaneous minimizer of
@@ -47,7 +47,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T08:15:00Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier
@@ -170,8 +170,8 @@ $q(w)\ge 2^M/(\|c\|_2\|x\|_2)$. Clause (2) shows that the $(K-1)$-dimensional
 vanishing hyperplane $H_X$ (which contains the explicit cycle-relation
 sublattice $\mathcal L_0$) already has covolume $q(w)\|x\|_2$, forcing
 $\lambda_K(\mathcal L_M,\|\cdot\|_2)$ itself to sit within a $K$-dependent
-factor of $2^M/(q(w)\|x\|_2)$ as soon as $2^M$ exceeds the $(K-1)$-st
-minimum of $H_X$. Bounding $\lambda_K(\mathcal L_M)$ from above by
+factor of $2^M/(q(w)\|x\|_2)$ as soon as $2^M$ exceeds
+$\|X\|_2\,\lambda_{K-1}(H_X,\|\cdot\|_2)=q(w)\|x\|_2\,\lambda_{K-1}(H_X,\|\cdot\|_2)$. Bounding $\lambda_K(\mathcal L_M)$ from above by
 Minkowski's theorem and determinant/minimum estimates on $H_X$ therefore
 requires knowing $q(w)$ from below already; an external word-structure
 input (such as the repeat-separation vector outside $H_X$ used in

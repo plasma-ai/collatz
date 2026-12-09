@@ -38,7 +38,8 @@ statement: |
   (b1) Let xi in R be an algebraic irrational of degree d >= 2 with primitive
   minimal polynomial f in Z[X], p > q >= 2 coprime (S = {ell | p*q}), and
   eta in (0, 1). Put t := ceil(ln p / ln(1/eta)) - 1 >= 0. Then every n >= 1
-  with ||xi*(p/q)^n|| < eta^n satisfies unconditionally via L13650:
+  with ||xi*(p/q)^n|| < eta^n satisfies for every eta in (0, 1) (without
+  requiring gcd(x_n, p) = 1) via L13650:
   n < max(ln||f||_1 / ln(p/(q*eta)),
   (ridoutExplicit(d, t)*(1 + ln||f||_1 + sum_{ell in S} ln ell) + ln(|xi| + 1)) / ln q)
   (sharpening ln q to ln p when gcd(x_n, p) = 1, x_n != 0). In the deeper
@@ -69,7 +70,7 @@ status: proved
 tier: 0
 depends_on: [L13653, L13650, L13651, L13674, L13666, L13667, L13677, L13684, L13593, L13598, L13624]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm
@@ -94,7 +95,7 @@ at both z = 1 and z = 4*(4/9)^(d + 1).
 `L13684` lifted `L13624` from qualitative irrationality to effective rational height floors and $2$-adic irrationality measures. Lifting `L13653` to arbitrary number fields $K_{\mathrm{f}} = \mathbb{Q}(x_0)$ of degree $d \ge 1$ upgrades those results to **all algebraic seeds** and settles the conditional landscape for algebraic Mahler $Z_{p/q}$ orbits and `L13598` (`w_tm`):
 
 - **Effective transcendence and $2$-adic transcendence measures on `L1206`/`L9960`/`L9400`:** Placing the pure rational integer vector $\mathbf{x}_K \in \mathbb{Z}^{m+2}$ directly into `L13653` over $K_{\mathrm{f}}$ at the unique embedding place $v_0 \mid 2$ ($e_{v_0} f_{v_0} = 1$) with a 3-line Hadamard bound $|\Delta_{K_{\mathrm{f}}}| \le d^d e^{d^2(d - 1) h(x_0)}$ proves $x(c) \notin \overline{\mathbb{Q}}$ for every $\liminf I_{k+1}/I_k > 1$ and gives an explicit finite-degree $2$-adic transcendence measure $\mu_{\mathrm{tr}}(D)$.
-- **Sharp `L13650` vs `L13653` algebraic Mahler $Z_{p/q}$ dichotomy & close-repetition ceiling:** `L13650` covers all $\eta \in (0, 1)$ unconditionally (with $Y_n > q^n / (|\xi| + 1)$ and Cauchy's $|\xi| > \|f\|_1^{-1}$), while `L13653` beats `L13650` by two exponential levels on $\eta < (q/p)^{d-1}$ and yields an effective close-repetition ceiling via $r = 3 \to r = 2$ descent + Galois conjugation. Constant-window algebraic $Z_{3/2}$-numbers saturate at exact exponent $-2$.
+- **Sharp `L13650` vs `L13653` algebraic Mahler $Z_{p/q}$ dichotomy & close-repetition ceiling:** `L13650` covers all $\eta \in (0, 1)$ without requiring $\gcd(x_n, p) = 1$ (using $Y_n > q^n / (|\xi| + 1)$ and Cauchy's $|\xi| > \|f\|_1^{-1}$), while `L13653` beats `L13650` by two exponential levels on $\eta < (q/p)^{d-1}$ and yields an effective close-repetition ceiling via $r = 3 \to r = 2$ descent + Galois conjugation. Constant-window algebraic $Z_{3/2}$-numbers saturate at exact exponent $-2$.
 - **4-way quantitative `L13598` (`w_tm`) obstruction:** Quantifies why none of the provisional imports resolves irrationality of the Thue–Morse ramp series $S(4/9, z)$ at $z = 4(4/9)^{d+1}$.
 
 ## Dependency roles

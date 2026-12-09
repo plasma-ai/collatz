@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-07T20:20:37Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Proof
@@ -71,8 +71,10 @@ attains both: `d = 4, g = 1, d' = 1, Q_r = 1, Q_{r'} = 5`,
 reset = carry = 1), so any argument splitting on cases gives reset tie
 priority. *Argument.* Split the anchors `rho > r`
 in (B) into `rho = r'`, contributing `3d' − 2g`, and `rho > r'`, whose terms
-shift by exactly `−2(d'+g)` when re-based at `e(r')`; the `max(0, ·)` commutes
-with that shift because the shift is by a positive amount.
+shift by `−h` with `h = 2(d'+g) > 0` when re-based at `e(r')`. Writing
+`A = max_{anchors rho>r'}[3a_rho − 2(rho − e(r'))]` so `Q_{r'} = (A)_+`, the
+positive-part identity `(A − h)_+ = ((A)_+ − h)_+` for `h >= 0` gives
+`Q_r = max(0, 3d' − 2g, Q_{r'} − 2(d' + g))`.
 
 **(D) The stream is THEOREM U's stream.** Write `x_r + 1 = 2^{a_r} m_r` with
 `m_r` odd — L428's anchor coordinates. Iterating the run law over the run

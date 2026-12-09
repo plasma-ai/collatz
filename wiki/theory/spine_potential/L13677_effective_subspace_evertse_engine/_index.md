@@ -6,7 +6,7 @@ desc: |
   general Effective Evertse (1984) Theorem 2 and Corollary 1 over Q,
   strictly-linear-in-log-rad weighted Effective Evertse Theorem 1 and
   {2, 3}-unit specialization U(M), and 1-call effective L4770 and L4771
-  strictly beating L13637 for every precision index.
+  with exact L13653 vs L13637 crossover at n_eps = 40.
 tags: []
 sources: []
 id: L13677
@@ -63,25 +63,34 @@ statement: |
   real H_0 >= 1, and nondegenerate {2, 3}-unit equation sum_{s=1}^M A_s u_s = 0
   with u_1 = 1, u_s in <2, 3>_{Q^x}, A_s in Z \ {0}, max_s |A_s| <= H_0,
   h_proj(u_1, ..., u_M) <= U(M) * (1 + ln H_0).
-  (d) EFFECTIVE L4770 AND L4771 WITH L13653 DOMINANCE OVER L13637:
-  For every eps > 0, put n_eps = max(0, ceil(1/eps) - 1) and
-  C_eps^Sub = 1 + (log_2 e)*(1 + ln 6)*B(2, 3, 1, n_eps). Then for all nonzero
-  integers X, Y with X + Y != 0 and kappa(h) = [h]_{{2, 3}},
-  v_2(X + Y) - v_2(X) <= log_2 kappa(X) + log_2 kappa(Y) +
-  eps log_2 max(|X|, |Y|) + C_eps^Sub. Moreover, C_eps^Sub strictly beats the
-  L13637 abc alternative
+  (d) EFFECTIVE L4770 AND L4771 WITH EXACT L13653 VS L13637 CROSSOVER:
+  For every eps > 0, put n_eps = max(0, ceil(1/eps) - 1),
+  C_eps^Sub = 1 + (log_2 e)*(1 + ln 6)*B(2, 3, 1, n_eps) (from L13653),
   C_eps^abc = 1 + log_2 6 + ((n_eps + 1)/(n_eps + 2)) * 2^(2^(12*n_eps + 90))
-  for every integer n_eps >= 0 (at n_eps = 0,
-  log_2 log_2 C_eps^Sub = 514.457... vs log_2 log_2 C_eps^abc = 2^90).
-  Substituting C_eps^Sub into L4771 makes (P2) effective with 0 extra slack,
-  makes (Z) effective with slack -1 + log_2(1281) + eps log_2 183 (at most 11
-  for eps <= 1/10), and gives an explicit bound on a + T_W + T_U for the
-  finite accepted class of L4771.
+  (from L13637), and C_eps^min = min(C_eps^Sub, C_eps^abc). Then for all
+  nonzero integers X, Y with X + Y != 0 and kappa(h) = [h]_{{2, 3}},
+  v_2(X + Y) - v_2(X) <= log_2 kappa(X) + log_2 kappa(Y) +
+  eps log_2 max(|X|, |Y|) + C_eps, holding with C_eps = C_eps^Sub under
+  L13653 alone, with C_eps = C_eps^abc under L13637 alone, and with
+  C_eps = C_eps^min under both. Comparing log_2 log_2 C_eps^Sub =
+  log_2 E(2, 3, 1, n_eps) + o(1) (514.457... at n_eps = 0, growing
+  logarithmically in n_eps) against log_2 log_2 C_eps^abc =
+  12*n_eps + 90 + o(1) (90 at n_eps = 0, growing linearly in n_eps) gives
+  the exact crossover at n_eps = 40: C_eps^abc < C_eps^Sub for all
+  0 <= n_eps <= 39 (eps >= 1/40, including n_eps = 0 with 90 vs 514.457...,
+  L4771's eps = 1/10 at n_eps = 9 with 198 vs 543.642..., and n_eps = 39
+  with 558 vs 559.040...), whereas C_eps^Sub < C_eps^abc for all n_eps >= 40
+  (eps < 1/40, starting at 559.253... < 570 for n_eps = 40).
+  Substituting C_eps^Sub (from L13653 alone) or C_eps^min (from both) into
+  L4771 makes (P2) effective with 0 extra slack, makes (Z) effective with
+  slack -1 + log_2(1281) + eps log_2 183 (at most 11 for eps <= 1/10), and
+  gives an explicit bound on a + T_W + T_U for the finite accepted class of
+  L4771.
 status: proved
 tier: 0
 depends_on: [L13653, L13637, L4770, L4771]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13677_effective_subspace_evertse_engine
@@ -96,7 +105,7 @@ height bound U(M), and 1-call effective L4770 and L4771.
 [[theory/spine_potential/L13677_effective_subspace_evertse_engine/evidence/_index|evidence/]]: Verification suite for L13677 checking L13653 top-node monotonicity,
 inductive closure of Effective Evertse L_eff across |S_0| in {0, 1, 2, 5, 20},
 dual-prime (K, J') partition, weighted Evertse recursion E_wt and U(M),
-L13653 vs L13637 dominance on L4770, and L4771 Z_a non-vacuity.
+L13653 vs L13637 crossover at n_eps = 40 on L4770, and L4771 Z_a non-vacuity.
 
 ***
 
@@ -107,7 +116,7 @@ This card is the shared effective Diophantine foundation engine consumed by all 
 - **Clause (a) (Master primitive-scaling drop-in lemma):** Bridges the exact `L13653` statement (respecting its naming quirks: `affineHeight` is projective `h_proj(x)` and `relativeLogHeight` is multiplicative `H_K(x)`) to non-primitive integer vectors `x in Z^r \ {0}` in a single unified hyperplane bound `||beta||_inf <= exp(B_0)`, with automatic large-height exclusion at `r = 2`.
 - **Clause (b) (General Effective Evertse Theorem 2 and Corollary 1 over `Q`):** Uses a disjoint index partition `K union J'` and place partition `T = T_keep union T_drop` with zero `g_S`-loss and zero `S_0`-free squaring, closing in closed form with `L_eff(n, S_0, eps) = 2 n |S| B_0(n + 1, n + 2, S_0, t')`.
 - **Clause (c) (Weighted Effective Evertse Theorem 1 strictly linear in `ln rad_T` and `{2, 3}`-unit bound `U(M)`):** Uses a connected-hypergraph path-sum bound to eliminate any extraneous `|T|` factor in the `ln rad_T` dependence, plus the fixed-`{2, 3}` rational-unit specialization `U(M)` for sparse subset-sum collisions.
-- **Clause (d) (Effective `L4770` and `L4771`):** Proves `L13653` at `(r, R) = (2, 3)` beats `L13637` (`AbcInequalityRationals`, `tower 3`) at every precision index `n_eps >= 0` and immediately effectivizes `L4771`.
+- **Clause (d) (Effective `L4770` and `L4771`):** Derives both the pure-`L13653` constant `C_eps^Sub` and the `L13637` constant `C_eps^abc`, pins down their exact crossover at `n_eps = 40` (`C_eps^abc < C_eps^Sub` for `0 <= n_eps <= 39`, `C_eps^Sub < C_eps^abc` for `n_eps >= 40`), combines them via `C_eps^min = min(C_eps^Sub, C_eps^abc)`, and immediately effectivizes `L4771`.
 
 ## Dependency roles
 

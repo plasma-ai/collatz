@@ -28,8 +28,9 @@ statement: |
   mass-only bounds). Six-piece ternary separation forces exponent >= 3 d / 4
   = 0.463293311920... .
   (a2) Counting positive periodic valuation phases of reduced denominator q
-  ((q, 6) = 1) in [1, V] whose odd phases along the reverse window of length
-  ceil(log_3(2 X)) + 1 have max/min <= 4 gives uniformly
+  ((q, 6) = 1) in [1, V] whose reverse-window valuations (along the reverse
+  window of length ceil(log_3(2 V)) + 1) all lie in {1, 2} and whose odd phases
+  along that window have max/min <= 4 gives uniformly
     F_(q, spread <= 4)^val(V) << q V^(213 / 500)
   (213/500 = 0.426 < 0.446889479201...).
   (b) SIX-COPY {110, 10} OCCUPATION AND ARBITRARY-SPREAD CYCLE COUNTS:
@@ -80,7 +81,7 @@ depends_on:
   - L328
   - L13505
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves
@@ -94,11 +95,12 @@ simplex covering via Evertse-Ferretti (2013) Thm 3.1, balanced two-orientation
 climbs, exact 332/347-bit valley CRT, and 138-bit {110, 10} minimum/swap/Hamming
 exclusions.
 
-[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/evidence/_index|evidence/]]: Exact integer, Fraction, and 100-dps mpmath.iv verification suite for L13716:
+[[theory/g0_cycles/L13716_sixcopy_ab_cycles_superlog_route33_and_valley_sieves/evidence/_index|evidence/]]: Exact integer, Fraction, and 400-dps mpmath.iv verification suite for L13716:
 single-congruence Holder and six-piece floors, exact spread <= 4 integer gate,
 six-copy exponent arithmetic (< 5461/25000 and 0.899165686044 < 9/10), Route 33
-digits, v_3 <= 6, simplex-covering bound, exact h = 51/13 rational valley, and
-live Farey certifications of the 99-digit and 29-digit period floors.
+digits, v_3 <= 6, simplex-covering bound, s = 30, t = 60 balanced Sturmian
+rational cycle, exact h = 51/13 rational valley, and live Farey certifications
+of the 99-digit and 29-digit period floors.
 
 ***
 
@@ -119,7 +121,8 @@ $d = H_2(t)/\alpha = 0.617724415894...$:
   (zero-import).** Every single-congruence $p_i \ge 2$ Hölder scheme on
   critical valuation words has exponent $\ge d/(2 - d) = 0.446889479201...$
   (sharp for mass-only bounds), and six-piece ternary separation has floor
-  $\ge 3 d / 4 = 0.463293311920...$. At spread $\le 4$,
+  $\ge 3 d / 4 = 0.463293311920\dots$. At spread $\le 4$ among phases whose
+  reverse-window valuations all lie in $\{1, 2\}$,
   $F_{q, \mathrm{spread}\le 4}^{\mathrm{val}}(V) \ll q V^{213/500}$ (`0.426`).
 - **(b) Six-copy `{110, 10}` occupation & arbitrary-spread cycle counts.**
   1. Via published Schlickewei (1977): $F_q^{AB}(V) \ll q V^{5461/25000}$
@@ -147,8 +150,9 @@ $d = H_2(t)/\alpha = 0.617724415894...$:
 - **(e) Coprimality-free `{110, 10}` minimum, period, Hamming, and swaps.**
   Every nontrivial primitive integral `{110, 10}` cycle obeys $x_{\min} \ge 2^{138}$,
   $\eta < 41/10^{30}$, and $K \ge 11{,}322{,}003{,}431{,}549{,}588{,}082{,}278{,}945{,}047$;
-  with `L328`, every nonidentity rotation has Hamming distance $> 2{,}518$ and
-  $> 247 \times 10^{12}$ disjoint adjacent swaps.
+  with `L328`, every nonidentity rotation has Hamming distance $> 2{,}518$, and
+  if it differs by disjoint adjacent `01`/`10` swaps, strictly more than
+  $247 \times 10^{12}$ swaps.
 
 The complete proof is on [the proof page](_proof.md).
 

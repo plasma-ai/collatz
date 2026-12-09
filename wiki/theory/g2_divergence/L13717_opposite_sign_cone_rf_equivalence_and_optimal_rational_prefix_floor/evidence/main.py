@@ -26,6 +26,7 @@ from tools import Checker, evidence_parser
 
 mp: Any = _mp
 
+
 def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     """Return True iff iv_val lies strictly inside [prefix, prefix + 1 ULP]."""
     dot = prefix_str.index('.')
@@ -34,11 +35,13 @@ def check_truncated(iv_val: Any, prefix_str: str) -> bool:
     hi = lo + mp.mpf(10) ** (-digits)
     return bool(mp.mpf(iv_val.a) >= lo and mp.mpf(iv_val.b) <= hi)
 
+
 def shortcut_t_rat(x: Fraction) -> Fraction:
     """Shortcut Collatz map on odd-denominator rationals."""
     if x.numerator % 2 == 0:
         return Fraction(x.numerator // 2, x.denominator)
     return Fraction(3 * x.numerator + x.denominator, 2 * x.denominator)
+
 
 def parity_prefix(x: Fraction, steps: int) -> str:
     """Return length-steps binary parity word (1=odd, 0=even) of x."""
@@ -52,6 +55,7 @@ def parity_prefix(x: Fraction, steps: int) -> str:
             out.append('0')
             cur = Fraction(cur.numerator // 2, cur.denominator)
     return ''.join(out)
+
 
 def run_lengths_and_gaps(x: Fraction) -> tuple[int, int, int, int, int]:
     """Return (d0, g, d1, h, d2) for an odd-starting rational x."""
@@ -67,6 +71,7 @@ def run_lengths_and_gaps(x: Fraction) -> tuple[int, int, int, int, int]:
         seq.append(cnt)
         want_odd = not want_odd
     return seq[0], seq[1], seq[2], seq[3], seq[4]
+
 
 def main(argv: list[str] | None = None) -> int:
     """Run the L13717 verification suite and return process exit code."""
@@ -107,11 +112,29 @@ def main(argv: list[str] | None = None) -> int:
         and check_truncated(cap_slope, '0.92714362'),
     )
 
-    # Verify L13582(3) witness 26847/5921 has E_98 = 20
+    # Verify L13582(3) witness 26847/5921 has E_98 = 20, plus S(w) <= H(a/q) checks
     w_13582 = parity_prefix(Fraction(26847, 5921), 98)
+    s_le_h_ok = True
+    for x_rat in (
+        Fraction(3, 5),
+        Fraction(7, 5),
+        Fraction(11, 3),
+        Fraction(27, 1),
+        Fraction(26847, 5921),
+    ):
+        for t_len in (6, 9, 12):
+            mod_m = 1 << t_len
+            r_w = (x_rat.numerator * pow(x_rat.denominator, -1, mod_m)) % mod_m
+            l_min = mod_m
+            for d_c in range(mod_m):
+                b_c = (-r_w * d_c) % mod_m
+                if b_c + d_c > 0 and b_c + d_c < l_min:
+                    l_min = b_c + d_c
+            if Fraction(mod_m, l_min) > max(x_rat.numerator, x_rat.denominator):
+                s_le_h_ok = False
     chk.check(
-        'L13582(3) witness 26847/5921 realizes E_98 == 20',
-        w_13582.count('0') == 20,
+        'Clause (a1) opposite-sign-cone S(w) <= H(a/q) on sample rationals & L13582(3) witness E_98 == 20',
+        w_13582.count('0') == 20 and s_le_h_ok,
     )
 
     # 2. Clause (a2): concatenation refutation witness for m = 3..20
@@ -175,7 +198,9 @@ def main(argv: list[str] | None = None) -> int:
         lhs_k = k_val + 5 * m_val + math.log2(4 * (m_val + 1)) + 2
         if not (lhs_k <= 6 * m_val * m_val < 1e-4 * m_val * d_val):
             tube_ok = False
-        if not (0.00334 * m_val * d_val + m_val * math.log2(6.0) < 0.1984 * m_val * d_val):
+        if not (
+            0.00334 * m_val * d_val + m_val * math.log2(6.0) < 0.1984 * m_val * d_val
+        ):
             tube_ok = False
         if not (0.2 * m_val * d_val + m_val * math.log2(6.0) < 0.2001 * m_val * d_val):
             tube_ok = False
@@ -208,9 +233,9 @@ def main(argv: list[str] | None = None) -> int:
         for s_bit in macros:
             r_seq.append(9 * r_seq[-1] + (5 + 2 * s_bit) * (8 ** (len(r_seq) - 1)))
 
-        # Test at completed stages D = 1, 2, 4, 8 (n = 3, 9, 21, 45)
-        for d_stage in (1, 2, 4, 8):
-            n_mac = 6 * d_stage - 3
+        # Test every prefix 3 <= n <= 45 using its last completed stage D in {1, 2, 4, 8}
+        for n_mac in range(3, 46):
+            d_stage = max(d_s for d_s in (1, 2, 4, 8) if 6 * d_s - 3 <= n_mac)
             i1, i2, i3 = 3 * d_stage - 3, 4 * d_stage - 3, 5 * d_stage - 3
             j_idx = i3
             a_coef = sum((8 ** (j_idx - ir)) * (9**ir) for ir in (i1, i2, i3))
@@ -220,7 +245,6 @@ def main(argv: list[str] | None = None) -> int:
             mod_n = 8**n_mac
             inv_9n = pow(9**n_mac, -1, mod_n)
             r_w = (-r_seq[n_mac] * inv_9n) % mod_n
-            # Check b_coef + r_w * a_coef == 0 mod 8^(j_idx + d_stage)
             if (b_coef + r_w * a_coef) % (8 ** (j_idx + d_stage)) != 0:
                 cone_ok = False
                 break
@@ -230,16 +254,17 @@ def main(argv: list[str] | None = None) -> int:
             if (b_full + r_w * d_full) % mod_n != 0:
                 cone_ok = False
                 break
-            if not (Fraction(mod_n, b_full + d_full) > Fraction(1 << (n_mac // 6), 24)):
+            if not ((24 * mod_n) ** 6 > (1 << n_mac) * ((b_full + d_full) ** 6)):
                 cone_ok = False
                 break
     chk.check(
-        'Clause (e) exact 3-row column-sum-1 positive-cone certificates on 20 random tapes (through 135 bits)',
+        'Clause (e) exact 3-row column-sum-1 positive-cone certificates on 20 random tapes (every prefix n = 3..45)',
         cone_ok,
     )
 
     print(f'Completed in {time.time() - t0:.2f}s')
     return chk.finish()
+
 
 if __name__ == '__main__':
     raise SystemExit(main())

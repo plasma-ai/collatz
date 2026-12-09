@@ -4,16 +4,17 @@
 Verifies:
   1. Clause (a): L13650 dyadic factorization & 3 parity subcases, prime-p
      L13651 base-p cyclotomic factorization & Capelli irreducibility, and
-     4-way constant hierarchy (74.000... < 514.457... < 2^90 < 7.8125 * 2^90).
+     4-way constant hierarchy (74.000... < 90/102 < 514.457.../524.552... < 7.8125 * 2^90).
   2. Clause (b): L13658/L13657 odd-power sign reduction and fixed-point controls.
   3. Clause (c): zero Q-rational Fermat lines on S_(a, b; N) via v_3 = 1.
   4. Clause (d1): Shafarevich discriminant factors, Ptolemy cross-ratios,
-     2-twist F_5 point-count distinction (5 != 7), and 4 r^(2|S|) even-r cosets.
+     2-twist smooth F_13 point-count distinction (10 != 18), and 4 r^(2|S|) even-r cosets.
   5. Clause (d2): T^k(n) + 1 <= (3/2)^k (n + 1) and |T^(-k)(m)| <= 2^k.
 """
 
 from __future__ import annotations
 
+import itertools
 import math
 import sys
 import time
@@ -149,15 +150,31 @@ def main(argv: list[str] | None = None) -> int:
         roth_ok,
     )
 
+    def ll_sub_23(t_idx: int) -> float:
+        fl_v = math.floor(math.log2(2 * (t_idx + 1))) + 1
+        return (
+            76.0 * math.log2(96.0)
+            + 7.0
+            + 6.0 * math.log2(t_idx + 1)
+            + 7.0 * math.log2(fl_v)
+        )
+
     nat_log2_7 = (7).bit_length() - 1
     roth_7_exp = 64 + round(math.log2((nat_log2_7 + 2) ** 5))
-    ll_sub = 76.0 * math.log2(96.0) + 14.0
-    ratio_rid_abc = 2.0 ** ((math.log2(32000.0) + 78.0) - 90.0)
+    ll_abc_0 = 90.0
+    ll_abc_1 = 102.0
+    ll_sub_0 = ll_sub_23(0)
+    ll_sub_1 = ll_sub_23(1)
+    ratio_rid_2p90 = 2.0 ** ((math.log2(32000.0) + 78.0) - 90.0)
     chk.check(
-        'Clause (a2) 4-way hierarchy: 74.000... < 514.457... < 2^90 < 7.8125 * 2^90',
+        'Clause (a2) 4-way hierarchy: 74 < 90/102 (L13637) < 514.46/524.55 (L13653) < 7.8125*2^90 (L13650) & n_abc=40 crossover',
         roth_7_exp == 74
-        and 514.45 < ll_sub < 514.46
-        and abs(ratio_rid_abc - 7.8125) < 1e-9,
+        and roth_7_exp < ll_abc_0 < ll_abc_1 < ll_sub_0 < ll_sub_1
+        and 514.45 < ll_sub_0 < 514.46
+        and 524.55 < ll_sub_1 < 524.56
+        and ll_sub_23(40) > 12 * 39 + 90
+        and ll_sub_23(41) < 12 * 40 + 90
+        and abs(ratio_rid_2p90 - 7.8125) < 1e-9,
     )
 
     # 2. Clause (b): Fueter-Polya odd-power reduction & fixed-point controls
@@ -262,28 +279,44 @@ def main(argv: list[str] | None = None) -> int:
         o_tw.append(o_tw[-1] + bit)
         rh_tw.append(3 * rh_tw[-1] + (1 << t_i) if bit == 1 else rh_tw[-1])
     ts_tw = [0, 1, 3, 4, 7]
-    inv_2p15 = pow(1 << 15, -1, 5)
+    p_good = 13
+    roots_13 = [(-rh_tw[ti] * pow(3 ** o_tw[ti], -1, p_good)) % p_good for ti in ts_tw]
+    inv_2p15 = pow(1 << 15, -1, p_good)
     pts_tilde = 1
     pts_orig = 1
-    for x_m in range(5):
+    for x_m in range(p_good):
         val = 1
         for ti in ts_tw:
-            val = (val * ((3 ** o_tw[ti]) * x_m + rh_tw[ti])) % 5
-        pts_tilde += sum(1 for y_m in range(5) if (y_m * y_m) % 5 == val)
-        val_o = (val * inv_2p15) % 5
-        pts_orig += sum(1 for y_m in range(5) if (y_m * y_m) % 5 == val_o)
+            val = (val * ((3 ** o_tw[ti]) * x_m + rh_tw[ti])) % p_good
+        pts_tilde += sum(1 for y_m in range(p_good) if (y_m * y_m) % p_good == val)
+        val_o = (val * inv_2p15) % p_good
+        pts_orig += sum(1 for y_m in range(p_good) if (y_m * y_m) % p_good == val_o)
     chk.check(
-        'Clause (d1) 2^(sum t_i mod 2) quadratic twist witness over F_5 (sum t_i = 15: 5 != 7 points)',
-        sum(ts_tw) == 15 and pts_tilde != pts_orig and {pts_tilde, pts_orig} == {5, 7},
+        'Clause (d1) 2^(sum t_i mod 2) quadratic twist witness at smooth prime p = 13 (sum t_i = 15: 10 != 18)',
+        sum(ts_tw) == 15
+        and len(set(roots_13)) == 5
+        and pts_tilde == 10
+        and pts_orig == 18,
     )
 
-    coset_ok = all(
-        (2 * (r_v**s_sz)) ** 2 == 4 * (r_v ** (2 * s_sz))
-        for r_v in [4, 6, 8]
-        for s_sz in [2, 3, 4]
-    )
+    coset_ok = True
+    for r_v in [4, 6]:
+        for s_sz in [2, 3]:
+            # Explicitly enumerate (Q_S^x / (Q_S^x)^r)^2 = ({-1, 1} x (Z/rZ)^|S|)^2 for even r
+            signs = (-1, 1) if (r_v % 2 == 0) else (1,)
+            single_cosets = list(
+                itertools.product(signs, *[range(r_v) for _ in range(s_sz)])
+            )
+            pair_cosets = list(itertools.product(single_cosets, single_cosets))
+            pos_cosets = [
+                (c1, c2) for (c1, c2) in pair_cosets if c1[0] == 1 and c2[0] == 1
+            ]
+            if len(pair_cosets) != 4 * (r_v ** (2 * s_sz)) or len(
+                pos_cosets
+            ) != r_v ** (2 * s_sz):
+                coset_ok = False
     chk.check(
-        'Clause (d1) exact 4 r^(2|S|) Kummer coset count for even r (vs r^(2|S|) on positive cone)',
+        'Clause (d1) explicit enumeration of (Q_S^x / (Q_S^x)^r)^2 gives 4 r^(2|S|) for even r (r^(2|S|) positive)',
         coset_ok,
     )
 

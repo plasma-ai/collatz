@@ -7,8 +7,9 @@ Verifies:
      iff E == k mod 2), and non-CM v_3(j) = -2 k across Families F1 and F2.
   2. Clause (a2): 3-square Collatz curve U + V = W, d-independent j-invariant,
      and universal non-CM v_3(j) = -2(o_2 - o_1) < 0.
-  3. Clause (b): L13653 >> L13637 > L13669 > L13668 dominance, (64/27)^(1/6),
-     Dedekind cancellation on Q(sqrt(-3)), and elementary divisor bound.
+  3. Clause (b): precision-dependent L13653 / L13637 / L13669 / L13668
+     dominance, (64/27)^(1/6), direct (e, f) Dedekind cancellation on
+     Q(sqrt(-3)), and elementary divisor bound.
   4. Clauses (c)-(d): L13644 discriminant bounds (with d_sf = 1), Robin
      2-descent bound, quadratic-twist collapse, prime-conductor controls, and
      modular curve genera g_0(N).
@@ -146,7 +147,9 @@ def verify_frey_triple(a0: int, b0: int) -> tuple[bool, int, int]:
         and 2 * c4 == a0 * a0 + b0 * b0 + c0 * c0
         and 3 * m_max * m_max <= 4 * c4 <= 4 * m_max * m_max
         and delta == ((a0 * b0 * c0) ** 2) // 256
+        and abs(delta) >= 225
         and math.gcd(abs(c4), abs(delta)) == 1
+        and Fraction(c4**3, delta).denominator >= 225
     )
     v2_b = v_p(b0, 2)
     rad_abc = radical(a0 * b0 * c0)
@@ -163,14 +166,13 @@ def verify_frey_triple(a0: int, b0: int) -> tuple[bool, int, int]:
                 ok = False
             c_p = n_val if (a0 + 1) % 8 == 0 else 2
         else:
-            leg_cc = legendre(-c6 * c4, p_v)
             if a0 % p_v == 0:
                 leg_f = legendre(b0, p_v)
             elif b0 % p_v == 0:
                 leg_f = legendre(-a0, p_v)
             else:
                 leg_f = legendre(a0, p_v)
-            if leg_cc != leg_f:
+            if p_v >= 5 and legendre(-c6 * c4, p_v) != leg_f:
                 ok = False
             c_p = n_val if leg_f == 1 else 2
         tam_prod *= c_p
@@ -223,6 +225,8 @@ def main(argv: list[str] | None = None) -> int:
         if v_p_frac(Fraction(c4_v**3, delta_v), 3) != -2 * k_v:
             non_cm_ok = False
     f2_cases = [
+        (-1, 16),
+        (-5, 16),
         (3**3 * 5, 2**5 * 7),
         (-(3**4 * 5), 2**6 * 11),
         (3**5, 2**8),
@@ -233,8 +237,15 @@ def main(argv: list[str] | None = None) -> int:
         ok, _, _ = verify_frey_triple(a0, b0)
         if not ok:
             f1_ok = False
+    c4_gen = (-5) ** 2 + (-5) * 16 + 16**2
+    delta_gen = ((-5) * 16 * 11) ** 2 // 256
+    if (
+        v_p_frac(Fraction(c4_gen**3, delta_gen), 3) != 3
+        or Fraction(c4_gen**3, delta_gen).denominator != delta_gen
+    ):
+        non_cm_ok = False
     chk.check(
-        'Clause (a1) W_min exact invariants, gcd(c_4, Delta) = 1, conductor, and Tamagawa floor on F1/F2',
+        'Clause (a1) W_min exact invariants, |Delta_min| >= 225, gcd(c_4, Delta) = 1, conductor, and Tamagawa floor on F1/F2',
         f1_ok,
     )
     chk.check(
@@ -242,7 +253,7 @@ def main(argv: list[str] | None = None) -> int:
         split3_ok,
     )
     chk.check(
-        'Clause (a1) unconditional non-CM on Family F1 via v_3(j) = -2 k <= -2',
+        'Clause (a1) universal non-CM (j not in Z via |Delta_min| >= 225) and v_3(j) = -2k on F1 (vs v_3(j) = 3 on (-5,16,11))',
         non_cm_ok,
     )
 
@@ -314,36 +325,70 @@ def main(argv: list[str] | None = None) -> int:
         dom_ok,
     )
 
+    def ll_sub_23(m_sub: int) -> float:
+        fl_v = math.floor(math.log2(2 * (m_sub + 1))) + 1
+        return (
+            76.0 * math.log2(96.0)
+            + 7.0
+            + 6.0 * math.log2(m_sub + 1)
+            + 7.0 * math.log2(fl_v)
+        )
+
     log10_of = 160.0 * math.log10(24.0) + math.log10(1764.0)
-    ll_sub = 76.0 * math.log2(96.0) + 14.0
+    ll_sub_m0 = ll_sub_23(1)  # m_sub = m + 1 for exponent 1 + 1/(m + 1)
     chk.check(
-        'Clause (b) hierarchy: L13653 (514.457...) << L13637 (2^90) < L13669 Rat (2^570) < OverField (10^224.08...)',
-        514.45 < ll_sub < 514.46
-        and ll_sub < 2.0**90
+        'Clause (b) exact constant crossovers on M <= C|D|^(1+1/(m+1)): L13637 < L13653 (m<=39), L13653 < L13669_Rat (m>=5) & < L13637 (m>=40)',
+        524.55 < ll_sub_m0 < 524.56
+        and 90.0 < 210.0 < ll_sub_m0
+        and ll_sub_23(5) > 72 * 4 + 210
+        and ll_sub_23(6) < 72 * 5 + 210
+        and ll_sub_23(40) > 12 * 39 + 90
+        and ll_sub_23(41) < 12 * 40 + 90
         and 570.0 * math.log10(2.0) < log10_of
         and 224.08 < log10_of < 224.09,
     )
 
+    # Direct (e, f) splitting in F = Q(sqrt(-3)) (D_F = -3, d = 2) at primes p | N_E = 174
     n_ex = radical(3 * 32 * 29)
-    log_tame_f = math.log(n_ex) - 0.5 * math.log(3.0)
+    d_field = -3
+    deg_f = 2
+    log_tame_f = 0.0
+    for p_v in factorize(n_ex):
+        if p_v == 3:
+            # Ramified: e = 2, f = 1, g = 1
+            e_p, f_p, g_p = 2, 1, 1
+        elif p_v == 2:
+            # D_F = -3 == 5 (mod 8): inert (e = 1, f = 2, g = 1)
+            e_p, f_p, g_p = 1, 2, 1
+        elif legendre(d_field, p_v) == 1:
+            # Split: e = 1, f = 1, g = 2
+            e_p, f_p, g_p = 1, 1, 2
+        else:
+            # Inert: e = 1, f = 2, g = 1
+            e_p, f_p, g_p = 1, 2, 1
+        if e_p * f_p * g_p != deg_f:
+            log_tame_f = -1.0
+        log_tame_f += (g_p * f_p / deg_f) * math.log(p_v)
+    # Each prime P | p above p | N_E contributes (f_p / deg_f) * log p (sum f_p = g_p * f_p = deg_f / e_p).
     chk.check(
-        'Clause (b) Dedekind base-change cancellation exact equality on Q(sqrt(-3)) (N_E = 174)',
+        'Clause (b) Dedekind base-change cancellation from direct (e, f) splitting on Q(sqrt(-3)) (N_E = 174)',
         n_ex == 174
+        and log_tame_f > 0.0
         and log_tame_f < math.log(n_ex)
-        and abs((log_tame_f + 0.5 * math.log(3.0)) - math.log(n_ex)) < 1e-12,
+        and abs((log_tame_f + math.log(abs(d_field)) / deg_f) - math.log(n_ex)) < 1e-12,
     )
 
     div_ok = True
-    for k_v in range(1, 10):
-        p_t = 2**k_v
+    for j_v in range(1, 10):
+        p_t = 2**j_v
         for n_v in range(1, 40):
-            if p_t ** (n_v / k_v) < n_v:
+            if p_t ** (n_v / j_v) < n_v:
                 div_ok = False
-        max_r = max(n_v / (2.0 ** (n_v / k_v)) for n_v in range(1, 40 * k_v + 10))
-        if max_r >= k_v:
+        max_r = max(n_v / (2.0 ** (n_v / j_v)) for n_v in range(1, 40 * j_v + 10))
+        if max_r >= j_v:
             div_ok = False
     chk.check(
-        'Clause (b) elementary divisor bound prod v_p(Delta) <= k^(2^k) |Delta|^(1/k) < (2k)^(2^k) B^(12/k)',
+        'Clause (b) elementary divisor bound prod v_p(Delta) <= j^(2^j) |Delta|^(1/j) < (2j)^(2^j) B^(12/j)',
         div_ok,
     )
 

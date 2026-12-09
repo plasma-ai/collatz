@@ -41,12 +41,15 @@ statement: |
   with error O(x log log x / (log x)^2), and exact index-2 reservoir
   density delta(I_2) = (1/2) A (p = 7 mod 8, odd ord_p(2)) + (1/4) A
   (p = 1 mod 8, even ord_p(2)) = (3/4) A = 0.2804668602...
-  (b2) Erdos-Murty (ord_p(2) > p / f(p) on density-1 primes), Kurlberg
-  (ord_N(2) >> N^(1 - eps) on density-1 odd moduli), and
-  Kurlberg-Pomerance average order asymptotics.
+  (b2) Erdos-Murty (for every function f(p) -> inf as p -> inf,
+  ord_p(2) > p / f(p) on density-1 primes), Kurlberg (for every eps > 0,
+  ord_N(2) >> N^(1 - eps) on density-1 odd moduli), and Kurlberg-Pomerance
+  average order asymptotics.
   (b3) Inclusion-exclusion effective Chebotarev at |C| = 1 via the
   intermediate field M'_(ell,e) = Q(zeta_(ell^e), 3^(1/ell^e), 2^(1/ell))
-  of degree ell^(2e)(ell - 1):
+  of degree ell^(2e)(ell - 1): putting
+  P_(ell,e)^(3) := {p prime : p = 1 mod ell^e and 3 in (F_p^x)^(ell^e)} and
+  P_(ell,e)^(3, not 2) := {p in P_(ell,e)^(3) : 2 not in (F_p^x)^ell},
   pi_(P_(ell,e)^(3))(x) = (1 / (ell^(2e - 1)(ell - 1))) li(x) + O(x^(1/2) log(3 ell^e x))
   and
   pi_(P_(ell,e)^(3, not 2))(x) = (1 / ell^(2e)) li(x) + O(x^(1/2) log(6 ell^e x)).
@@ -55,7 +58,7 @@ statement: |
   Chebotarev error O(x^(1/2) log(2^r x)) per finite (r, k) layer, and
   summed ERH error O_k(x^(1/2) (log x)^2) over all r (and
   O(x^(1/2) (log x)^2) for the full 17/24 vs. 7/24 split).
-  (c) FOUR SHARP STRUCTURAL BOUNDARIES (from L73, L568, L273, L378, L315):
+  (c) FOUR SHARP STRUCTURAL BOUNDARIES (from L73):
   (c1) L73(vi) unimodular parity fence: every consecutive convergent
   pair of log_2 3 and its mediant hits (E odd, k even), where every
   prime p | (2^E - 3^k) has (2|p) = +1 and p not in A_2.
@@ -64,9 +67,13 @@ statement: |
   Kurlberg density-1 theorems.
   (c3) Universal short-window character-sum orthogonality wall: for
   every odd D >= 3, a in (Z/DZ)^x, 1 <= W <= ord_D(2), and
-  1 <= y <= (D - 1)/2 with 1 <= c(y) <= phi(D) - 1, any uniform
-  nonprincipal character-sum bound |S_chi(y)| <= B satisfies B >= 1
-  and triangle-inequality upper bound
+  1 <= y <= (D - 1)/2, put W_set := {a*2^j mod D : 0 <= j < W},
+  c(y) := #{1 <= n <= y : gcd(n, D) = 1},
+  S_chi(y) := sum_(1 <= n <= y, gcd(n, D) = 1) chi(n), and
+  c_chi := (1/phi(D))*sum_(n in W_set) conj(chi(n)) (the Dirichlet-character
+  Fourier coefficients of 1_(W_set) on (Z/DZ)^x). Whenever
+  1 <= c(y) <= phi(D) - 1, any uniform nonprincipal character-sum bound
+  |S_chi(y)| <= B satisfies B >= 1 and triangle-inequality upper bound
   U(y) = W c(y) / phi(D) + B sum_(chi != chi_0) |c_chi| >= 1 ALWAYS
   (with error >= main term whenever W^2(phi(D) - 1) <= (phi(D) - W)^2
   and c(y) <= phi(D)/2).
@@ -74,9 +81,9 @@ statement: |
   never distinguish 3x + 1 from 3x - 1.
 status: proved
 tier: 0
-depends_on: [L73, L273, L315, L378, L568, L13639, L13645, L13655]
+depends_on: [L73, L13639, L13645, L13655]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence/L13687_kummer_erh_artin_dedekind_suite_and_boundaries
@@ -144,14 +151,13 @@ $3x + 1$ and $3x - 1$.
 - [[theory/spine_potential/alpoge_2026_diophantine_statements/L13645_dedekind_conjecture/_index|L13645]]
   and [[../library/alpoge_2026_diophantine_statements/dedekind_conjecture|dedekind_conjecture]]:
   supplies `Compositum` zeta-quotient holomorphy for Family III
-  $M_{\ell, e}$ in Clause (a2).
-- [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]],
-  [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]],
-  [[theory/wall/wallk/L273_anchored_census_transport/_index|L273]],
-  [[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]],
-  and [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]:
-  supply the corpus conductor, coset-minimum, Hasse-transport, and
-  consecutive-germ contexts audited in Clauses (b)–(c).
+  $M_{\ell, e}$ in Clause (a2) (note this abelian relative quotient also
+  follows from `L13639`).
+- [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]]:
+  supplies the `(vi)` quadratic-character parity criterion driving
+  Clause (c1). (Corpus context cards `L568`, `L273`, and `L378` are
+  discussed in Significance as targets left open by Clauses (a)–(c),
+  not premises of the proof.)
 
 ## How to verify
 

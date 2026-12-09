@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-08T15:15:16Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g2_divergence
@@ -771,8 +771,8 @@ band system. Unconditional and effective.
 
 [[theory/g2_divergence/L13587_multiblock_subspace_separation/_index|L13587_multiblock_subspace_separation/]]: Multi-block (K + 1)-variable Subspace Separation Lemma for {2, 3}-scaled
 sums d = sum_(m=1)^k c_m d_m (1 <= k <= K) with zero minimum separation
-between blocks, conditional on Corvaja-Zannier (2005) at S = {inf, 2, 3}.
-Non-effective.
+between blocks, conditional on Schlickewei's finite-place Subspace Theorem
+(as stated by Corvaja-Zannier 2005) at S = {inf, 2, 3}. Non-effective.
 
 [[theory/g2_divergence/L13588_multiblock_l2_h1_start_count/_index|L13588_multiblock_l2_h1_start_count/]]: Multi-block L^2 Fejer-Parseval start count <= 8 |F_B| sqrt(W_max) for
 K-block parity-word profile families using L13587 and Terras injectivity.
@@ -1021,20 +1021,20 @@ transcendence measures for L1206/L9960/L9400 across all degrees d >= 1 from
 L13653 over number fields, sharp L13650 vs L13653 algebraic Mahler Z_{p/q}
 and close-repetition ceilings, and 4-way quantitative L13598 (w_tm) obstruction.
 
-[[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707_tilted_head_four_density_equivalence_and_elementary_power_law/]]: Log-free four-density equivalence between tilted-head mass and uniform
-all-X natural density D(B), zero-Subspace-Theorem zero-external-paper
-effective elementary power law D(B) <<_d B^(-0.056032) (> 15,980x
-Nashida's recorded exponent), and all-shell permanent-root escape in
-O_(d,C)(sqrt(z)) steps for every C < 9/2 (3x+1, 3x-1, 3x+5) and every
+[[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707_tilted_head_four_density_equivalence_and_elementary_power_law/]]: Log-free four-density equivalence between survivor-filtered tilted-head mass
+S_c(B) and uniform all-X natural density D(B), zero-Subspace-Theorem
+zero-external-paper effective elementary power law D(B) <<_d B^(-0.056032)
+(> 15,980x Nashida's recorded exponent), and all-shell permanent-root escape
+in O_(d,C)(sqrt(z)) steps for every C < 9/2 (3x+1, 3x-1, 3x+5) and every
 C < 5^31 / 2^69 (5x+1, including C = 63/8).
 
 [[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/]]: Master barrier-predecessor duality converting fixed-barrier survival bounds
 E(X, B) or e_log(B) directly into no divergence and finitely many positive
 cycles: endpoint-uniform gamma > 1 (zero-import), single-barrier L5432
 equivalence at exponent 21/32, annular boxed floor [a, X] with liminf
-B e_log(B) = 0 => no divergence (relative to author-recorded entropy_route
-sections s02/s04/s08/s14), and multi-window critically-tilted dyadic-shell
-inequalities with thresholds Delta_(2,L) < 0.0219245066151...,
+B e_log(B) = 0 => no divergence (relative to Vandehey-free entropy_route
+sections s02/s04/s08/s14.1-14.3), and multi-window critically-tilted
+dyadic-shell inequalities with thresholds Delta_(2,L) < 0.0219245066151...,
 Delta_(20,L) < 0.0008894562333..., bar_pi_L < 0.5292389043..., and cycle
 threshold p_c = 0.5662380382... .
 
@@ -1055,7 +1055,7 @@ rational prefix floor log_2(P q) > (1 - eps) N for fixed even-step count e >= 0
 floor > 1.04596725... m and sharp 2-run cap d_2 + 1 < 0.92714362... m (m >= 3,
 h = 1); effective growing-(m, D) tube floor via L13555(a); and zero-import
 positive-cone certificate S(w) >= 2^(n/6)/24 on a 3^(D/2)-branching nonperiodic
-{110, 101}^infty macro family strictly beyond L9971.
+{110, 101}^infty macro family.
 
 [[theory/g2_divergence/L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/_index|L13718_dual_use_rational_slope_and_degree_sixteen_projective_floors/]]: Zero-import rational-slope floors for sparse-even shortcut orbits of
 reduced positive odd-denominator rationals a/q under uniform finite
@@ -1066,38 +1066,39 @@ outside an explicit ternary projective set of density < 2^(-0.0003 h)
 (generic degree-d limit 1/(2 alpha) = 0.31546487678572871854...), and
 zero-exception floor log_2 H > 0.3025 N whenever v_3(q) >= floor(3 N / 25).
 
-[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/]]: All-time zero-import uniform covering record c > 0.048242247144
-(19.297x L13534), L13506 paid-move game bound A < 3.155816165081,
-cubic-log transform decay B > 0.004179872198 and pinned-bridge decay
-B_pin > 0.005573123291 retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k
-coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
-exact b = 1/2 endpoint local renewal with linear horizon,
-quadratic-band dual obstruction c < 4933/100000, exceptional-moment bracket
-sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact
-22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/]]: Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
+L13506 paid-move game bound A < 3.155816165081, cubic-log transform decay
+B > 0.004179872198 and pinned-bridge decay B_pin > 0.005573162931
+retaining A^2 B_pin <= (ln 2)^3 / 3, finite-k coupling
+-ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k), exact b = 1/2
+endpoint local renewal with linear horizon, shifted/shortened
+quadratic-band dual obstruction c < 4933/100000, exceptional-moment
+bracket sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and
+exact 22-digit 11-move maximum M_11 = 3,118,956,667,413,107,126,283.
 
 [[theory/g2_divergence/L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/_index|L13720_shmerkin_critical_fourier_exponents_and_biased_bernoulli_brackets/]]: Exact sharp critical Fourier moment exponent theta_*(mu_(2/3)) =
 0.6285604205100511081018240... and two-sided exceptional count
-Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-cantor/Collatz
+Q_X(gamma) = X^(theta_* gamma + o(1)) for the 2/3-Cantor/Collatz
 measure; exact even-integer Fourier moments chi_p(2 m) and collapsed
 physical critical-exponent brackets 1.668270112300 < theta_*(1/4) <
 1.683993121 and 1.219047923783 < theta_*(1/3) < 1.294994024 via
-Shmerkin (2019) Theorem 1.11; exponential obstruction to
+claims-checked Shmerkin (2019) Theorem 1.11; exponential obstruction to
 positive-Fourier minorants at s >= 331/200; and zero-import depth-34 joint
 per-digit sequence (0.263, 0.0718), dyadic-neighbor defect law, and
-zero-entropy saturation law.
+zero-entropy saturation upper bound.
 
 [[theory/g2_divergence/L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/_index|L13721_shmerkin_four_thirds_transition_fourier_equivalence_and_cubic_log_squares/]]: Sharp 4/3 subset-sum multiplicity phase transition in L13565
 (crossing at tau_cross = 1/log_2(3/2) = 1.70951129..., sparse-layer
 M_N = 2^(o(N)), and pointwise fixed-E minimax base < 4/3); cubic-log
 (log b)^3 floor for >= b/16 individual squares (m + h)^2 in every
-short block and exact scalar equivalence U(V) asymp F_(1/6)(V);
-Fourier equivalence between (T) and power decay of the Collatz
-observable mu_(2/3) (with Frostman exponent 1 via Shmerkin 2019
-Thm 1.11) and exact Mahler continuation threshold c_* > theta; plus
-unrestricted polynomial-doubling run floor B_N >> (ln N ln ln N)^(1/eta)
-(via Evertse-Ferretti 2013 Thm 3.1) and zero-import sharp
-harmonic-height and band-harmonic run floors.
+short block and exact scalar equivalence U(V) asymp F_(1/6)(V) and
+U(m, H) asymp w(m^2) + D_(1/(24 H))(2 m) + log H (H >= 3); Fourier
+equivalence between (T) and power decay of the Collatz observable
+mu_(2/3) (with Frostman exponent 1 via Shmerkin 2019 Thm 1.11) and
+exact Mahler continuation threshold c_* > theta; plus unrestricted
+polynomial-doubling run floor B_N >> (ln N ln ln N)^(1/eta) (via
+Evertse-Ferretti 2013 Thm 3.1) and zero-import sharp harmonic-height
+and band-harmonic run floors.
 
 [[theory/g2_divergence/L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/_index|L13724_explicit_substitution_height_slopes_and_stretched_exponential_floors/]]: Wholly zero-import height slopes for substitution and
 stretched-exponential Collatz gap itineraries: computable effective slope
@@ -1113,18 +1114,20 @@ polynomial-filter obstruction and exact 2^20-depth lattice certificates for j^3
 and unscaled theta = 1/2, 1/3.
 
 [[theory/g2_divergence/L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/_index|L13731_sublinear_sawtooth_fejer_band_residence_and_fixed_pattern_floor/]]: Unconditional sublinear growing-K(B) sawtooth Fejer-Parseval sub-1/2
-residence bound ((5/7) s* = 0.4120361985... < 1/2, non-vacuous replacement
-for fixed-K height-flat orbits), exact-integer fixed-pattern and
-unconditioned hard-slice H1 moment floors (0.5554213003... at a_0 = 2/5,
-root 0.43091091...), aligned-cell tilted limit via Minkowski Q_k, and
-tightened Base-2 spectral bracket (0.4325111055, 0.4327130023).
+start-count bound ((5/7) s* = 0.4120361985... < 1/2, removing the fixed-K
+height obstruction for this structured start count), exact-integer
+fixed-pattern and unconditioned hard-slice H1 moment floors
+(0.5554213003... at a_0 = 2/5, root 0.43091091...), aligned-cell tilted
+limit via Minkowski Q_k, and tightened Base-2 spectral bracket
+(0.4325111055, 0.4327130023).
 
-[[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/]]: Whole-interval hybrid L13587 threshold pinned within 706187 / 10^15
+[[theory/g2_divergence/L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/_index|L13736_realizable_multiblock_threshold_stratified_t1_and_edit_merger_rigidity/]]: Whole-interval hybrid L13587 threshold pinned to interval width 706187 / 10^15
 (0.113025579 pass vs 0.113025578293813 realizable obstruction), stratified
-physical-shell T1 Parseval, cubic passage, 9-level inverse Perron through
-M = 3^10 = 59049, exact physical p = 2, 3, 4 moments through L = 24,
-positive-density unrestricted-complement block merger, zero-import k = 8186
-3-block merger automaton, and off-diagonal Fourier / fourth-moment saving
+physical-shell T1 Parseval, cubic passage, balanced-stratum ternary suffix
+filtering, 9-level inverse Perron through M = 3^10 = 59049, exact physical
+p = 2, 3, 4 moments through L = 24, positive-density unrestricted-complement
+block merger under prefix strip flatness, zero-import k = 8186 3-block
+automaton, and off-diagonal Fourier / second-moment-via-fourth-moment saving
 on the canonical 24/25 five-cell family.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND

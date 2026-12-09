@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential
@@ -391,10 +391,10 @@ operator on Z/(2*3^d)Z x Z/3^d Z contracting block-L^k norms for all
 a >= d + 2, asymptotic rate bound for F_(k,a)^(3)(y), and zero-FFT
 factored exact integer certification for k in {2, 3, 4}.
 
-[[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634_base2_tilted_h1_floor/]]: Exact universal Base-2 exponentially tilted b -> infinity H1 obstruction:
-closed-form Legendre transform Phi(q_0; w) of F^(lb)(z; w), strict lower
-bound Floor_2^(tilt)(a_0) > Floor_2(a_0) across all finite b >= 1 and
-horizons L > 1, and certified 256-bit arb enclosures at 2/5
+[[theory/spine_potential/L13634_base2_tilted_h1_floor/_index|L13634_base2_tilted_h1_floor/]]: Uniform Base-2 exponentially tilted H1 lower bound across all finite b >= 1
+and horizons L > 1: closed-form Legendre transform Phi(q; w) of
+F^(lb)(z; w), lower bound Floor_2^(tilt)(a_0) >= Floor_2(a_0) (strict except
+at a_0 = 2p_0 - 1), and certified 256-bit arb enclosures at 2/5
 (0.55673219..20), 173/400 (0.50000007..08 > 1/2), unique sub-1/2 root
 a_tilt* in (0.43250004, 0.43250005), and 89/200 (0.47666934..35).
 
@@ -403,7 +403,7 @@ L13637 comparison: universal primitive-scaling hyperplane drop-in lemma,
 general Effective Evertse (1984) Theorem 2 and Corollary 1 over Q,
 strictly-linear-in-log-rad weighted Effective Evertse Theorem 1 and
 {2, 3}-unit specialization U(M), and 1-call effective L4770 and L4771
-strictly beating L13637 for every precision index.
+with exact L13653 vs L13637 crossover at n_eps = 40.
 
 [[theory/spine_potential/L13678_effective_l13533_l13632_occupation_cascade/_index|L13678_effective_l13533_l13632_occupation_cascade/]]: Flagship effective Route 4(a) occupation cascade from L13653 via L13677(a):
 100% effective L13533(a),(c)-(e), L13583 (beta = 9273/10000), flagship
@@ -440,7 +440,7 @@ polylogarithmic floor exponent c_A by more than 35.9% to
 a 100% effective constant, derives a > 2.80x sharper Stieltjes reciprocal
 tail and explicit N^(13/12) threshold for L13632, gives orbit-independent
 explicit constants for L12950 (both unconditional and conditional),
-parameterizes L13495 by its H1-modulus c_r, and completes a 13-card
+parameterizes L13495 by its H1-modulus c_r, and completes a 15-card
 effective-upgrade sweep audit.
 
 [[theory/spine_potential/L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/_index|L13697_effective_bounded_gap_rfc0_and_all_rational_gap_floor/]]: Conditional on provisional Alpoge statement L13653, absorbs (P_0, q) into
@@ -455,11 +455,11 @@ upgrading L13582(1).
 [[theory/spine_potential/L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/_index|L13698_collatz_frey_curves_szpiro_serre_torsion_classgroups/]]: Conditional on provisional Alpoge statements L13668, L13669, L13637,
 L13653, L13644, L13663, L13670, L13660, and L13659, constructs globally
 minimal everywhere-semistable Collatz Frey-Hellegouarch curves W_min and
-universally non-CM 3-square Collatz elliptic curves, establishes the sharp
-L13653 >> L13637 > L13669 > L13668 dominance hierarchy and Dedekind
-base-change cancellation, proves uniform Serre surjectivity, CM-torsion,
-canonical and Faltings height, and class-group l-torsion bounds (beaten
-on Frey rank by elementary 2-descent), and proves a 4-part wild-prime
+universally non-CM 3-square Collatz elliptic curves, establishes the exact
+precision-dependent L13653 / L13637 / L13669 / L13668 dominance hierarchy
+and Dedekind base-change cancellation, proves uniform Serre surjectivity,
+CM-torsion, canonical and Faltings height, and class-group l-torsion bounds
+(beaten on Frey rank by elementary 2-descent), and proves a 4-part wild-prime
 obstruction on DEN(c, C).
 
 [[theory/spine_potential/L13699_uniform_mordell_collatz_curves_and_syracuse_triples/_index|L13699_uniform_mordell_collatz_curves_and_syracuse_triples/]]: Conditional on provisional Alpoge statements L13673, L13672, L13649,
@@ -475,13 +475,14 @@ ramification exclusions).
 [[theory/spine_potential/L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/_index|L13700_prime_roth_fueter_polya_bombieri_lang_shafarevich_collatz/]]: Conditional on provisional Alpoge statements L13651, L13650, L13658,
 L13657, L13641-L13643, L13652, L13664, L13640, and L13662 (compared
 against L13653, L13637, L13649, L13656, and L13669), proves effective
-L4770/L4771 via quadratic L13650 and prime-degree-p L13651 (yielding
-log_2 log_2 N_Roth(7) = 74.000..., the sharpest conditional constant in
-the archive on |2^n - 3^K|), proves shift-uniform odd-power uniqueness
-via L13658/L13657 across all d in Q, constructs general-type Collatz
-surfaces S_(a, b; N) filling N in {5, 6, 8} via L13641-L13643, and
-establishes Shafarevich/BMY moduli bounds (with exact 4 r^(2|S|) even-r
-Kummer cosets) and L13662 zero-density slices.
+Archimedean lower bounds on |2^n - 3^K| via quadratic L13650 and
+prime-degree-p L13651 (yielding log_2 log_2 N_Roth(7) = 74.000..., the
+sharpest conditional constant in the archive on |2^n - 3^K|), proves
+shift-uniform odd-power uniqueness via L13658/L13657 across all d in Q,
+constructs general-type Collatz surfaces S_(a, b; N) filling N in {5, 6, 8}
+via L13641-L13643, and establishes Shafarevich moduli bounds (with exact
+4 r^(2|S|) even-r Kummer cosets and honest BMY stable-model scope) plus
+L13662 zero-density slices.
 
 [[theory/spine_potential/L13701_positive_summand_and_adaptive_all_orbit_gap_floor/_index|L13701_positive_summand_and_adaptive_all_orbit_gap_floor/]]: Conditional on provisional Alpoge statement L13653 (via L13677), halves the
 Evertse dimension of L13685 from 2 rho + 1 to rho + 1 via strictly positive
@@ -491,34 +492,31 @@ all-window gap floor to (1/3 - o(1)) (log_2 log_2 N) / (log_2 log_2 log_2 N)
 alpha + 2 eps), and introduces an adaptive contracting-height stopping-time
 partition proving the all-orbit (zero H1) gap floor
 1 / (3 log_2(1 + alpha^2 - alpha)) = 0.3521880375... > 7/20 (6.7x L13685,
-2.7x H1-only L13690).
+3.90x H1-only L13690 in matched log base).
 
-[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708_multilevel_arch_occupation_density_and_guarded_counts/]]: Joint two-group fine-piece spectral allocation and depth-14 Base-2
-order-12 row shattering distinct-segment occupation below 0.9175 to
-O_d(V^0.917494), lifting log-free all-X natural density past 0.0825
-to E_d(X, B) <<_d X B^(-0.082506) (> 23,531x Nashida's recorded c'),
-establishing unified fixed-floor d_tau <= 1 - 0.082506 tau and
-unrestricted guarded count N(H) <= C H^3 2^(0.958748 H), shattering
-protected E_(2, 3) <= 0.978975, lowering ordered first-exit < 0.955
-to 0.072 h, and establishing two-window negative-variation thresholds
-(K = 42, 224) and freely-placed return bounds (b_0 + 697/2304 m).
+[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708_multilevel_arch_occupation_density_and_guarded_counts/]]: Joint Group-1/2 fine-piece marginal retention lemma, translated-interval
+d in {-1, 1, 5} parity lift and tilted-head local-to-global transfer
+giving unconditional log-free all-X natural density E_d(X, B) <<_d
+X B^(-0.0781) via L13632 + L13707(a), parametric 14-state guarded-clock
+and two-window negative-variation transfers, freely-placed return chord
+bound (24/13) S_12(theta) + (697/2304) m, and zero-import single-peak
+obstruction.
 
 [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/]]: Unconditional negative resolution of corner (2, kappa) for L13523/L13527
 (lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa, plus right
 lower slope 1 - 3.4271503524...(L - kappa) via exact 11-arc ternary DP and
-Wu-Wang 2014 Thm 1), self-contained L1174 natural-density descent implying
+Wu-Wang 2014 Thm 1), L1174 natural-density descent implying
 natural density 0 of the eventually periodic part of E_(A,L)^(d) and EXC,
 exact zero-import uniform small-tilt pressure derivative L - (1/2) min(L, 2 kappa)
 and unconditional mirror -1 (LF) wall, plus the EXC positive lower-density
 frequency criterion at s_c = 0.0101781585... .
 
-[[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/]]: Exact-interval mixed-mass cutoff M(17/16, 3.6419, 0.003903321 < 1/256),
-zero-import record-fiber renewal M(17/16, 2.9185, 0.003904732 < 1/256) with
-horizon ceiling 4.532794355834977968..., uniform mod-3^13 single-endpoint
-fiber bound poly(q) 2^(0.615 e), non-maximal p = 2, 3, 4 fiber moments at
-a/b = 1/4, prescribed inside-shell visit cutoffs, anchored z = 8/5 (K = 3),
-critical shell z_* (K = 2), and anchored z = 17/16 (K = 6) cutoffs and
-obstructions.
+[[theory/spine_potential/L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/_index|L13735_nonmaximal_fiber_renewal_and_anchored_mixed_mass_cutoffs/]]: Exact-interval mixed-mass excess-exponent cutoffs M(17/16, 3.6419, 0.003903321 < 1/256)
+and zero-import M(17/16, 2.9185, 0.003904732 < 1/256) with actual-interval horizon
+exclusion above 4.532794355834977968..., uniform mod-3^13 single-endpoint fiber bound
+poly(q) 2^(0.615 e), non-maximal p = 2, 3, 4 moments at a/b = 1/4 (1.2263226, 1.6413740,
+2.0564324), inside-shell visit cutoffs, anchored z = 8/5 (K = 3), critical shell z_*
+(K = 2), and zero-import anchored z = 17/16 (K = 6) cutoffs and obstructions.
 
 [[theory/spine_potential/L142_syracuse_wedge_price/_index|L142_syracuse_wedge_price/]]: L142 (Syracuse wedge price): on 3n+1, every off-base
 non-descending span of p odd steps has total halvings

@@ -29,7 +29,7 @@ tier: 0
 lean: Collatz.L4361.claim
 depends_on: ["L4358"]
 created: 2026-10-26T19:00:00Z
-updated: 2026-11-06T20:43:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # Finite-deposit shadow and uniform late alignment
@@ -53,7 +53,7 @@ only an independent re-verification of the whole card lifts the mark.
 
 The [proof](_proof.md) establishes the stated scope.
 
-**Dependency roles.** [[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358 supplies the canonical quotients, integral transport and parity aperiodicity under divergence]], which its refutation as stated leaves standing.
+**Dependency roles.** [[theory/g2_divergence/L4358_adaptive_residue_normalization/_index|L4358 supplies the canonical quotients and integral transport]], which its refutation as stated leaves standing.
 
 The application to hypothetical divergent positive Collatz orbits is
 conditional on [[theory/spine_potential/L683_garcia_tal_floor/_index|L683's retained full reciprocal-sum assertion]].

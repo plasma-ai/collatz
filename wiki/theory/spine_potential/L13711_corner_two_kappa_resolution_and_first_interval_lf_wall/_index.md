@@ -4,7 +4,7 @@ desc: |
   Unconditional negative resolution of corner (2, kappa) for L13523/L13527
   (lim H^(-1) log_2 E_(A,L)^(d)(H) = 1 for A <= 2, 0 < L <= kappa, plus right
   lower slope 1 - 3.4271503524...(L - kappa) via exact 11-arc ternary DP and
-  Wu-Wang 2014 Thm 1), self-contained L1174 natural-density descent implying
+  Wu-Wang 2014 Thm 1), L1174 natural-density descent implying
   natural density 0 of the eventually periodic part of E_(A,L)^(d) and EXC,
   exact zero-import uniform small-tilt pressure derivative L - (1/2) min(L, 2 kappa)
   and unconditional mirror -1 (LF) wall, plus the EXC positive lower-density
@@ -56,11 +56,13 @@ statement: |
   (c1) For every d in {1, -1, 5} and every fixed L >= 1,
     lim_(t -> 0+) P_L^unif(t) / t = L - (1/2) min(L, 2 kappa).
   Hence for every 1 <= L < L^* := kappa / (1 - 1/beta) = 6.5283529706...,
-  small fixed tilts t > 0 beat the critical saving L (t / beta - D(2^t)).
+  small fixed tilts t > 0 satisfy P_L^unif(t) < L t / beta, equivalently
+  excess pressure P_L^unif(t) - L D(2^t) < L (t / beta - D(2^t)).
   (c2) For 3x + 1 and every fixed L > 2 kappa, (P_L^+)'(0+) <= kappa + (L - 2 kappa) theta_*
   unconditionally, where theta_* < 1 <=> (LF).
-  (c3) Unconditional mirror-atom wall: if P_L^+(t) strictly beats L g(2^t) - 1
-  for some L >= 1 and t > 0, then (LF) holds unconditionally.
+  (c3) Unconditional mirror-atom wall: if P_L^+(t) - L D(2^t) < L g(2^t) - 1
+  (equivalently, P_L^+(t) < L t - 1) for some L >= 1 and t > 0, then (LF)
+  holds unconditionally.
   (d) EXC POSITIVE LOWER-DENSITY FREQUENCY CRITERION (via L1174 and L13527):
   Put s_c := (kappa / 8) / (32 - kappa) = 0.0101781585... . For Y < infinity,
   let R_Y be the set of positive integers j for which some odd 1 <= y <= Y
@@ -77,7 +79,7 @@ depends_on:
   - L13527
   - L13538
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-08T15:11:51Z
+updated: 2026-12-08T22:00:00Z
 ---
 
 # theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall
@@ -133,13 +135,17 @@ $\kappa = (2 - \beta)^{-1} = 2.409420839653...$, and $d \in \{1, -1, 5\}$:
      difference $o(2^h)$.
 - **(c) Uniform small-tilt pressure derivative and mirror `-1` `(LF)` wall.**
   1. Zero-import: $\lim_{t \downarrow 0} P_L^{\mathrm{unif}}(t)/t = L - \frac{1}{2}\min(L, 2\kappa)$
-     for all $L \ge 1$ and $d \in \{1, -1, 5\}$, giving a small-tilt uniform
-     mixed-mass beat below $L^* = \kappa/(1 - 1/\beta) = 6.5283529706...$.
+     for all $L \ge 1$ and $d \in \{1, -1, 5\}$, so for every
+     $1 \le L < L^* = \kappa/(1 - 1/\beta) = 6.5283529706\dots$, small fixed
+     tilts $t > 0$ satisfy $P_L^{\mathrm{unif}}(t) < L t/\beta$ (equivalently,
+     excess pressure $P_L^{\mathrm{unif}}(t) - L D(2^t) < L(t/\beta - D(2^t))$).
   2. Unconditionally on $3x + 1$ for $L > 2\kappa$,
      $(P_L^+)'(0+) \le \kappa + (L - 2\kappa)\theta_*$, where
      $\theta_* < 1 \iff (\mathrm{LF})$.
-  3. Unconditionally (zero `L13522`), any strict first-interval beat of the
-     mirror `-1` floor $L g(2^t) - 1$ implies `(LF)`.
+  3. Unconditionally (zero `L13522`), if the first-interval excess pressure on
+     $3x + 1$ beats the mirror `-1` floor,
+     $P_L^+(t) - L D(2^t) < L g(2^t) - 1$ (equivalently $P_L^+(t) < L t - 1$),
+     for some $L \ge 1$ and $t > 0$, then `(LF)` holds unconditionally.
 - **(d) `EXC` positive lower-density frequency criterion.** With
   $s_c = \frac{\kappa/8}{32 - \kappa} = 0.0101781585...$,
   $\liminf_H M_H(\mathrm{EXC})/H > 0$ implies the existence of a finite head
@@ -158,7 +164,8 @@ finite-stage block marginals and Azuma–Hoeffding) with an exact `177,147`-clas
 11-arc ternary inverse certificate whose mean gap frequency $g < 1/2$ yields
 strictly positive reverse score drift `13961/177147 > 0`. Clauses (b)–(d)
 isolate what remains past the corner: periodic starts carry natural density
-zero, beating the mirror `-1` floor $L g(2^t) - 1$ on $[0, 2^h)$ forces `(LF)`
+zero, beating the mirror `-1` excess floor $P_L^+(t) - L D(2^t) < L g(2^t) - 1$
+(i.e. $P_L^+(t) < L t - 1$) on $[0, 2^h)$ for $3x + 1$ forces `(LF)`
 unconditionally, and positive lower density of `EXC` forces a finite bank of
 heads to generate a positive lower density of near-critical core lengths.
 
@@ -175,7 +182,8 @@ are intentionally excluded from this unconditional card.
   induction.
 - [[theory/models_computation/tao_power_rate/L1174_exact_size_entropy/_index|L1174]]:
   supplies the ternary smoothing bound $\sum_{r > k} J_{r, r} \to 0$ driving
-  Clauses (a), (b), and (d).
+  Clauses (a), (b), and (d) (note that `L1174`'s smoothing rate imports Tao's
+  Proposition 7.3).
 - [[theory/spine_potential/L13523_power_saving_run_slope_reduction/_index|L13523]],
   [[theory/spine_potential/L13527_exceptional_starts_logarithmic_density/_index|L13527]],
   and

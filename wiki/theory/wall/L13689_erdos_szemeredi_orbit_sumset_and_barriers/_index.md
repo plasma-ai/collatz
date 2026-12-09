@@ -20,8 +20,8 @@ statement: |
   and put A_N = {T^i(n) + 1 : 0 <= i < N} subset Z_(>=2). Unconditionally,
   A_N partitions into at most E + 1 geometric progressions of ratio 3/2,
   so |prods_k(A_N)| <= comb(E + k, k)(k(N - 1) + 1) <= (E + 1)^k k N for
-  every k >= 2. Conditionally on L13654 (ManyTerms), putting
-  c_(k,m) = tower(9, 10^9 k^4 (m + 1)^2 + 2), whenever
+  every k >= 2. Conditionally on L13654 (ManyTerms), for every integer
+  m >= 0, putting c_(k,m) = tower(9, 10^9 k^4 (m + 1)^2 + 2), whenever
   (E + 1)^k k c_(k,m) < N^(k - 1 - 1/(m + 1)), we have
   |sums_k(A_N)| >= c_(k,m)^(-1) N^(k - 1/(m + 1)).
   (a2) Conditionally on L13653 via L13677(c), if two masks
@@ -63,18 +63,23 @@ statement: |
   {2^a 3^b : a, b in Z} satisfy |W * C| >= (1/2) |W| |C| (since
   3^2 = 9 > 8 bars three-term 3-power chains), rendering L13654
   ThreeSets vacuous regardless of |W|.
-  (c3) Width-8 Sturmian chart sets and L13610 sawtooth carry sets are
-  multiplicatively saturated in Q (|C * C|/pairs -> 1), Statement 4/5
-  families already saturate P^(0.69928...) and P^(0.68350...), and
-  ManyTerms caps h = O((log^(9) P)^(1/4)) << n while fixed-block
-  moments in L13504/L13590/L13611/L13633/L13634 are already exact.
+  (c3) Exact enumeration at tested sizes shows near-maximal
+  multiplication tables in Q on legal width-8 Sturmian chart sets
+  (phi = 0, n = 5, 6, 7: |C * C|/(|C|(|C| + 1)/2) = 2056/2211 =
+  0.9298..., 6528/6903 = 0.9456..., 39305/40755 = 0.9644...) and full
+  pair distinctness on the L13610 sawtooth carry set (M = 3, ell = 5:
+  378/378 = 1) (finite empirical measurements rather than an asymptotic
+  limit theorem); Statement 4/5 families already saturate
+  P^(0.69928...) and P^(0.68350...), and ManyTerms caps
+  h = O((log^(9) P)^(1/4)) << n while fixed-block moments in
+  L13504/L13590/L13611/L13633/L13634 are already exact.
   (c4) Characteristic-0 L13654 destroys the coupled modular dilation
   P D_+^(-1) mod K inside Z/KZ that governs K | (P x + m C^-).
 status: proved
 tier: 0
 depends_on: [L13504, L13533, L13565, L13585, L13590, L13607, L13608, L13610, L13611, L13632, L13633, L13634, L13653, L13654, L13677]
 created: 2026-12-08T06:51:05Z
-updated: 2026-12-08T06:51:05Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/wall/L13689_erdos_szemeredi_orbit_sumset_and_barriers
@@ -115,8 +120,9 @@ and the width-8 Statement 6 / `H1` band-residence channel (`L13590`,
 `L13610`, `L13634`). Highlights include the exact 3-line proof that
 $|W \cdot C| \ge \frac{1}{2}|W||C|$ on every width-8 odd band
 $[L, 8L)$ for every $C \subset \{2^a 3^b\}$ (rendering `L13654`
-`ThreeSets` vacuous), universal ambient-room and multiplication-table
-saturation on both `L13533` piece sets and Sturmian / sawtooth carries,
+`ThreeSets` vacuous), universal ambient-room bounds on `L13533` piece
+sets together with near-maximal finite multiplication tables on
+`L13533` piece sets and tested Sturmian / sawtooth carries,
 the $(\log^{(9)} N)^{1/4}$ `tower 9` cap, and the characteristic-0 vs.
 modular ring ($\mathbb{Z}/3^K\mathbb{Z}$, $\mathbb{Z}/K\mathbb{Z}$)
 mismatch.

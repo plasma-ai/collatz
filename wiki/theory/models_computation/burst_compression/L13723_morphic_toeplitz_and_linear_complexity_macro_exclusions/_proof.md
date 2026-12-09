@@ -1,18 +1,19 @@
 ---
 name: theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_proof
 desc: |
-  Complete proof of L13723: Rauzy short-cycle power decomposition and
-  countable-weight Hilbert polynomial contradiction for linear-complexity
-  and exponentially growing morphic words, Schlickewei product-slope
-  upgrade, Devyatov (2018) morphic complexity dichotomy, growing-hole
-  Toeplitz floor >= log_9 8, Cauchy-Binet Hankel exclusion of
-  0^1 1^2 0^3 1^4..., phase-rank block-Toeplitz exclusion through
-  J = 100 / J = 50, and cyclotomic Phi_b(9, 8) exclusion of 19 distinct
-  slopes plus Theta(L^(1 + 1/j)) morphic families.
+  Complete proof of L13723: joint-limit Rauzy short-cycle power
+  decomposition and countable-weight Hilbert polynomial contradiction with
+  Schlickewei K-span upgrade, fixed-macro {110, 101}^infty superlinear
+  complexity and exponentially growing morphic exclusion via 8 h_(i+1) =
+  9 h_i + s_i and Schlickewei (1977), growing-hole Toeplitz floor >=
+  log_9 8, Cauchy-Binet Hankel exclusion of 0^1 1^2 0^3 1^4..., phase-rank
+  block-Toeplitz exclusion through J = 100 / J = 50, and cyclotomic
+  Phi_b(9, 8) exclusion of 19 distinct slopes plus Theta(L^(1 + 1/j))
+  morphic families.
 tags: []
 sources: []
 created: 2026-12-08T14:50:00Z
-updated: 2026-12-08T14:50:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/models_computation/burst_compression/L13723_morphic_toeplitz_and_linear_complexity_macro_exclusions/_proof
@@ -21,13 +22,16 @@ updated: 2026-12-08T14:50:00Z
 
 ***
 
-## Proof of (a): linear complexity and exponentially growing morphisms
+## Proof of (a): joint-limit linear complexity and exponentially growing morphisms
 
 Put $z := 2/3$, $\alpha := \log_2 3$, $\delta := \alpha - 1$,
 $P := a + q$, and $H := \max(a, q)$. For any tile $v$ of $m$ true gaps
 with physical length $D_v$, tile sum $U_v$, and multiplier
 $g_v := 3^m z^{D_v}$, we have $U_{a b} = U_a + g_a U_b$ and
-$g_{a b} = g_a g_b$.
+$g_{a b} = g_a g_b$. Throughout Clause (a), we work in the joint limit
+$d, e \to \infty$ (where each true gap has length $d + r_i$ with
+bounded offset $r_i = O(1)$, so the odd-step count satisfies
+$\ell = O(N/d) = o(N)$).
 
 ### Step 1: short-cycle power decomposition
 
@@ -45,7 +49,8 @@ between crossings, decomposing the prefix into $O_{C, T}(1)$ powers
 $v^a$ from a dictionary of $O_C(1)$ words of length $O_C(m)$. Putting
 $u_v := U_v / (1 - g_v)$ gives $U_{v^a} = (1 - g_v^a) u_v$, where
 each $u_v$ has real size $\Theta(1)$, $v_2(u_v) = 0$, and
-$3$-denominator log size $O_C(D)$ ($D := d m$).
+$3$-denominator log size $O_C(D)$ ($D := d m$), since $d \to \infty$
+forces $g_v \to 0$.
 
 Under exponential coded growth $\liminf M_j^{1/j} > 1$ for a
 prolongable morphism $\sigma$ and coding $\psi$, Jordan decomposition
@@ -57,14 +62,16 @@ representation.
 
 ### Step 2: zero-import positive height slope
 
-Suppose $\log H = o(N)$. Choose $m$ with $\log H = o(D)$, $D = o(N)$,
-$m \to \infty$, and pass to a diagonal subsequence stabilizing
-polynomial identities, normalized endpoint positions, and the two
-normalized valuations $\nu_2 = \lim v_2 / D$ and
-$\nu_\infty = \lim -\log_2 |\cdot| / (\delta D)$. Form $K_0$ from
-$P / q$, $3^\ell$, and ratios of equal-weight monomials (all of height
-$o(D)$), and $K$ from finite $K_0$-sums of lifted endpoint monomials;
-least surviving weight dominates at both places, giving one common
+Suppose $\log H = o(N)$ along a sequence with $d, e \to \infty$.
+Choose $m$ with $\log H = o(D)$, $D = o(N)$, $m \to \infty$, and pass
+to a diagonal subsequence stabilizing polynomial identities,
+normalized endpoint positions, and the two normalized valuations
+$\nu_2 = \lim v_2 / D$ and $\nu_\infty = \lim -\log_2 |\cdot| / (\delta D)$.
+Form the subfield $K_0$ from $P / q$, $3^\ell$, and ratios of
+equal-weight endpoint monomials (every nonzero element of $K_0$ has
+logarithmic height $o(D)$ because $\ell = O_T(m) = o(D)$), and form
+$K$ from finite $K_0$-sums of lifted endpoint monomials; least
+surviving weight dominates at both places, giving one common
 completion $\widehat{K}$. The parsed prefix defines
 $\mathcal{F} = P / q + \sum_v f_v u_v$ over $\widehat{K}$ with
 $\mathcal{F}_2 = 0$ and $\nu_\infty(\mathcal{F}_\infty) = 0$, so the
@@ -87,55 +94,192 @@ $\alpha \notin \mathbb{Q}$.
 
 ### Step 3: Schlickewei product-slope upgrade
 
-If $\log_2(P q) < (1 - \varepsilon) N$, choose $m \asymp e / B$ ($B$
-large), retaining length $n = N - O_C(N / B)$ and dictionary
-denominator log size $D_0 = O_C(n / B)$. For any nonzero $W$ in the
-degree-$h$ tile span (dimension $r$), applying published **Schlickewei
-(1977, *Arch. Math.* 29, 267–270)** (journal-only) on a large
-lattice-cube vector $t^a g u_i$ bounds
-$|\log_2 |W| + \delta v_2(W)| \le 4 r h D_0 + o(n)$. Choosing $h$
-(independent of $B$) with $s = r(h + 1) \le (1 + \eta) r(h)$
-($\eta = \varepsilon / 30$) forces $P V_h$ and $q V_{h + 1}$ to be
-independent (otherwise the imbalance bound fails for large $B$).
-Replacing interior first-block pivots at $v = 2$ by multiples of
-$P + q U$ yields per-pivot three-place log product
+Suppose $\log_2(P q) < (1 - \varepsilon) N$. Choose $m \asymp e / B$
+($B$ large fixed), stopping at the last compressed endpoint before the
+end, retaining length $n = N - O_C(N / B)$ and dictionary denominator
+log size $D_0 = O_C(n / B)$. Construct the sequence field $K$ as in
+Step 2, normalized by $n$ and **omitting $P/q$ from $K_0$**. Because
+each endpoint monomial $3^\ell z^p$ satisfies
+$\log_2 |3^\ell z^p| + \delta v_2(3^\ell z^p) = \ell \log_2 3 = o(n)$
+(as $d \to \infty$) and every nonzero element of $K_0$ has log height
+$o(n)$, every nonzero scalar in $K^\times$ satisfies
+$\log_2 |\cdot| + \delta v_2(\cdot) = o(n)$.
+
+Let $V_h$ be the **$K$-span** of degree-$\le h$ tile monomials
+(dimension $r = r(h)$ over $K$). We claim every nonzero $W \in V_h$
+obeys
+
+$$\bigl|\log_2 |W| + \delta v_2(W)\bigr| \;\le\; 4 r h D_0 + o(n).$$
+
+Indeed, multiply $W$ by a scalar in $K^\times$ (shifting the left-hand
+side by $o(n)$) to clear $K$-denominators, shift the least normalized
+exponent to $0$, and set one coefficient at exponent $0$ equal to $1$;
+then every term has $v_2 \ge -o(n)$ and real magnitude $\le 2^{o(n)}$
+(so all coefficient heights over $K_0$ are $2^{o(n)}$, ruling out
+unbounded $2$-power rescalings outside $K$). Take coordinates
+$t^a g u_i$ where $u_i$ is a $K$-monomial basis of $V_h$, $t^a$ ranges
+over a large lattice cube of endpoint $S$-units, and $g$ ranges over a
+monomial basis of a degree layer in the finitely many small-height
+$K_0$-coefficients of $W$. Multiplying by $W$ enlarges cube and layer
+by fixed amounts (ratio $\le 2$). Replacing $M$ interior cube-layer
+pivots in the designated $u_i$-block by $t^a g W$ at the tested place
+gives independent forms (coefficient $1$ on the least-exponent pivot).
+Clearing the common tile denominator to power $h$ costs at most
+$4 r M h D_0 + o(n)$ bits across the product ($t^a$ are $S$-units and
+$K_0$-denominators cost $o(n)$); any excess cancellation $> 4 r h D_0 + o(n)$
+at either place triggers published **Schlickewei (1977, *Arch. Math.*
+29, 267–270)** (journal-only), contradicting $\mathbb{Q}$-independence
+of the coordinates.
+
+Choose $h$ (independent of $B$, since $r(h) \le \binom{h + k}{k}$)
+with $s = r(h + 1) \le (1 + \eta) r(h)$ ($\eta = \varepsilon / 30$).
+If $(P / q) V_h \cap V_{h + 1} \ne 0$, write $P / q = E / A$ with
+$E \in V_{h + 1}$ and $A \in V_h \setminus \{0\}$. Since the retained
+prefix sum $U$ is $K$-linear in degree-$1$ tiles, both $A$ and
+$E + U A$ are nonzero elements of the $K$-span $V_{h + 1}$, yet their
+quotient $(E + U A) / A = P / q + U \ge 1$ has $v_2 \ge n$, giving
+imbalance $\ge \delta n$, contradicting $8 s (h + 1) D_0 + o(n)$ for
+large $B$. Hence $P V_h$ and $q V_{h + 1}$ are linearly independent
+over $\mathbb{Q}$. Enlarging cube and layer with ratio $\le 1 + \eta$
+and replacing interior first-block pivots at $v = 2$ by multiples of
+$P + q U$ (dropping old pivot $2$-adic factors to handle $2 \mid P$)
+yields per-pivot three-place log product
 $\le (1 + \eta)^3 \log_2(P q) - n + O_C((h + 1) D_0) + o(n) < 0$,
 contradicting Schlickewei. Since $P q \le 2 H^2$,
 $\liminf \log_2 H / N \ge 1 / 2$.
 
 ---
 
-## Proof of (b): morphic complexity dichotomy and growing-hole Toeplitz floor
+## Proof of (b): fixed-macro `{110, 101}^infty` complexity, morphic, and Toeplitz exclusions
 
-### Part (1): morphic complexity dichotomy
+Throughout Clause (b), set $\lambda := 9/8$, $r := 8/9$,
+$h_n := (x_n + 5)/2$, and $V(u) := \frac{1}{9}\sum_{j < |u|} u_j r^j$.
+For any positive odd-denominator rational follower $x_0 = a / q > 0$
+of $\{110, 101\}^\infty$ ($q$ odd, first bit $1 \implies a$ odd),
+$q h_n \in \mathbb{Z}_{> 0}$ for all $n \ge 0$ and the exact macro
+recurrence $8 h_{n + 1} = 9 h_n + s_n$ ($s_n \in \{0, 1\}$) iterates
+along any length-$J$ prefix $w$ to
 
-Any morphic word admits a nonerasing presentation $(\sigma, \psi)$
-(letter-to-letter coding $\psi$ of a pure morphic fixed point
-$\sigma^\infty(a)$). By published **Devyatov (2018, *Moscow Math. J.*
-18, no. 2, pp. 211–303, Theorem 1.1)** (journal-only), if $a$ has
-infinite growth order then $|\psi \sigma^n(a)| = |\sigma^n(a)|$ grows
-exponentially, which Clause (a)(1) excludes; if $a$ has finite
-(polynomial) growth order, then the complexity is $O(1)$ (eventual
-periodicity, excluded by positivity), $O(L)$ (excluded by Clause
-(a)(1)), or $\Theta(L^{1 + 1/j})$ for a fixed positive integer $j$.
+$$R_w := h_0 + V(w) = r^J h_J, \qquad R_w \ge h_0 > 0, \qquad |R_w|_2 \le 8^{-J}. \tag{1}$$
+
+### Part (1): fixed-macro superlinear complexity and exponentially growing morphic exclusion
+
+**Prefix obstruction.** Suppose along infinitely many scales $n$, a
+prefix $w$ of length $J \ge 10(d + 2) M$ ($J = O(n)$) is a bounded
+concatenation of powers $u_i^e$ (unbounded $e$ allowed) of at most $d$
+nonempty dictionary words $u_i$ of length $\le M = C n$. Pass to a
+diagonal subsequence fixing the ordered concatenation type list so
+that every $\mathbb{Z}$-combination of exponent sequences (word
+lengths, chunk lengths, and starting positions, all $O(n)$) is
+eventually constant or tends to $\pm\infty$, and every rational
+polynomial in the associated powers of $r$ and $g_i := V(u_i)$ is
+eventually zero or nonzero. Modulo eventually constant sequences, lift
+a $\mathbb{Z}$-basis of the torsion-free exponent group to Laurent
+variables $z_1, \dots, z_k$ ($k \ge 1$ since $J \to \infty$). Because
+$|r^e|_\infty = (8/9)^e$ and $|r^e|_2 = 8^{-e}$ **both** decrease as
+$e \to +\infty$, every nonzero Laurent polynomial has the **same**
+unique least-exponent dominant monomial at both $\infty$ and $2$.
+
+Put $F := \mathbb{Q}(z_1, \dots, z_k)$ and pick an $F$-basis
+$b_1, \dots, b_s$ of $\operatorname{span}_F\{1, g_1, \dots, g_d\}$
+with $1 \in \{b_j\}$ ($s \le d + 1$). Since $h_0 \in \mathbb{Q} \subseteq F$
+and $V(u v) = V(u) + r^{|u|} V(v)$,
+$V(u^e) = V(u)(1 - r^{e |u|}) / (1 - r^{|u|})$, clearing denominators
+gives fixed-coefficient Laurent polynomials $D \ne 0$ and $A_j$ with
+
+$$D(z) R_w = \sum_{j = 1}^s A_j(z) b_j. \tag{2}$$
+
+Choose a least-exponent monomial $z^v$ across all $A_j$, occurring in
+slot $j_0$. Since $|b_j|_\infty \le 1$ and $R_w \ge h_0 > 0$, the real
+comparison $|D(z)|_\infty h_0 \le |D(z) R_w|_\infty \ll (8/9)^{e(v)}$
+forces $e(v) - e_{\mathrm{dom}}(D)$ to be bounded above, hence
+
+$$|D|_2 / |z^v|_2 = O(1). \tag{3}$$
+
+Fix a large box $B = [-b, b]^k \cap \mathbb{Z}^k$ and form the vector
+with coordinates $z^t b_j$ ($t \in B, 1 \le j \le s$), which are
+$\mathbb{Q}$-linearly independent as sequences (dimension $s |B| \ge 2$).
+At $\infty$ and $3$, take coordinate forms; at $2$, for every $t$
+whose shifted supports in (2) stay inside $B$ (at least $|B|/2$
+indices for large $b$), replace coordinate $(t + v, j_0)$ by the
+fixed-coefficient linear form $z^t D R_w$. Ordering replaced slots by
+the exponent order makes the replaced block upper-triangular with
+nonzero constant diagonal $[z^v] A_{j_0}$, hence independent. Each
+unmodified coordinate has $3$-place product
+$|b_j|_\infty |b_j|_2 |b_j|_3 \le 9^M$ (as $b_j \in \mathbb{Z}_2$ has
+denominator dividing $9^M$). Each replaced coordinate uses
+$|z^{t + v}|_\infty |z^{t + v}|_3 |z^t|_2 = |z^v|_2^{-1}$, so by (1)
+and (3) its $3$-place product is at most
+$(|D|_2 / |z^v|_2) |R_w|_2 |b_{j_0}|_\infty |b_{j_0}|_3 = O(8^{-J} 9^M)$.
+Multiplying across all coordinates gives total $3$-place product at
+most $(9^{s M} O(8^{-J/2}))^{|B|} \le \exp(-c n)$ (since
+$J \ge 10(d + 2) M$ and $s \le d + 1$), with rational height
+$\exp(O_B(n))$ after clearing $S$-unit denominators. Published
+**Schlickewei (1977)** forces an infinite subsequence into a fixed
+proper rational hyperplane, contradicting diagonal extraction.
+
+**Superlinear complexity.** An eventually periodic macro tail of
+period $p$ forces its initial state to equal
+$-U(w)/(9^p - 8^p) \in [-1, 0]$, contradicting positivity $h_t > 0$. If
+$p_s(N) \le C N$ for unbounded $N$, averaging on $[\lfloor N/2 \rfloor, N]$
+yields unbounded $n$ with $p_s(n) = O_C(n)$ and
+$p_s(n + 1) - p_s(n) = O_C(1)$. Marking the initial vertex and all
+right-branching vertices in the length-$n$ Rauzy graph ($D_0 = O_C(1)$
+marks) and compressing forced paths ($\le 2 D_0$ edges, each length
+$\le p_s(n) + 1$), every strongly connected component of short edges
+(length $< n / (3 D_0)$) is a simple cycle or acyclic singleton (two
+distinct simple return cycles of lengths $p, q < n / 3$ at an $n$-word
+$v$ contradict $v[n - p] = v[n - p - q] = v[n - q]$). Fixing large $T$
+and tracing to the first compressed endpoint past $T n$ bits expresses
+the prefix as a bounded concatenation of powers from a dictionary of
+$\le 3 D_0 + 1$ words of length $O_C(n)$ (both independent of $T$),
+triggering the prefix obstruction and proving
+$\lim_{L \to \infty} p_s(L)/L = \infty$.
+
+**Exponentially growing morphic exclusion.** Suppose $s = \psi(\sigma^\infty(a))$
+for a prolongable morphism $\sigma$ on a finite alphabet $\Sigma$ and
+coding $\psi$ (possibly erasing) whose coded prefix lengths
+$M_t := |\psi(\sigma^t(a))|$ satisfy $\liminf M_t^{1/t} > \beta > 1$.
+Fix an integer $k \ge 1$ with $\beta^k \ge 10(|\Sigma| + 2)$.
+Minimizing $M_r / \beta^r$ over tails yields arbitrarily large
+$r = n + |\Sigma|$ with $M_{r + k} \ge \beta^k M_r$. Every letter $b$
+accessible from $a$ occurs in $\sigma^{|\Sigma|}(a)$, so each coded
+level-$n$ tile $\psi(\sigma^n(b))$ is a subword of $\psi(\sigma^r(a))$
+and has length $\le M := M_r$. Meanwhile
+$\psi(\sigma^{r + k}(a)) = \psi(\sigma^n(\sigma^{|\Sigma| + k}(a)))$
+is a concatenation of at most $|\sigma^{|\Sigma| + k}(a)| = O_k(1)$
+nonempty level-$n$ tiles from a dictionary of size $\le |\Sigma|$,
+with total length $J = M_{r + k}$ obeying
+$10(|\Sigma| + 2) M \le J \le |\sigma^{|\Sigma| + k}(a)| M = O_k(M)$,
+triggering the prefix obstruction and yielding a contradiction.
 
 ### Part (2): growing-hole Toeplitz floor $\ge \log_9 8$
 
-Fix $t \ge 1$ and put $J := t P$, $\lambda := 9/8$, $r := 8/9$.
-Comparing macro blocks at $0$ and $P$ through length $J$, mismatches
-lie in a fixed number of intervals of total width $\le t W_P + O(1)$.
-Writing each nonempty interval contribution as $Y_i = r^{e_i} G_i(r)$
-(merging intervals at bounded gap so remaining starts diverge) and
-putting $\Delta := q(h_P - h_0) \asymp \lambda^P$ gives the exact
-identity $9 \Delta + q \sum_i Y_i = 9 q r^J (h_{P + J} - h_J)$.
-Using coordinate forms at $\infty, 3$ and the left-hand side at $2$,
-each $Y_i$ has $|r^{e_i}|_\infty |r^{e_i}|_2 |r^{e_i}|_3 = 1$, giving
-three-place product $O_{q, t}(\lambda^P 8^{-t P} 9^{t W_P})$. If this
-decays exponentially, published **Schlickewei (1977)** forces a fixed
-rational hyperplane; real growth kills the $\Delta$-coefficient and
-diverging $e_i$ kills the first surviving $Y_i$ at $v = 2$. Hence
+Fix $t \ge 1$ and put $J := t P$. Comparing macro blocks at $0$ and
+$P$ through length $J$, mismatches lie in a fixed number of intervals
+of total width $\le t W_P + O(1)$. Trim every nonempty mismatch
+interval to its **first and last actual mismatch**, so its leading
+difference coefficient is $\pm 1$, giving $Y_i = r^{e_i} G_i(r)$ with
+$v_2(Y_i) = 3 e_i$, $|G_i(r)|_\infty \le 9$, $|G_i(r)|_2 = 1$, and
+$|G_i(r)|_3 \le 9^{\mathrm{width}_i}$. Passing to a subsequence, merge
+any neighboring intervals whose starts stay at bounded distance
+(adding $O(1)$ total width) and re-trim, so remaining starts $e_i$
+diverge pairwise. Putting $\Delta := q(h_P - h_0) \asymp \lambda^P$
+gives the exact identity
+
+$$9 \Delta + q \sum_i Y_i = 9 q r^J (h_{P + J} - h_J).$$
+
+If the mismatch set is empty, then $8^J \mid 9 \Delta \asymp \lambda^P$,
+impossible for large $P$. Otherwise use coordinate forms at $\infty, 3$
+and the left-hand side at $2$; each $Y_i$ has
+$|r^{e_i}|_\infty |r^{e_i}|_2 |r^{e_i}|_3 = 1$, giving $3$-place
+product $O_{q, t}(\lambda^P 8^{-t P} 9^{t W_P})$ and height
+$\exp(O_{q, t}(P))$. If this decays exponentially, published
+**Schlickewei (1977)** forces a fixed rational hyperplane; real growth
+kills the $\Delta$-coefficient, and pairwise diverging valuations
+$v_2(Y_i) = 3 e_i$ kill the first surviving $Y_i$ at $v = 2$. Hence
 $W_P / P \ge \log_9 8 - t^{-1}\log_9 \lambda - o(1)$; sending
-$t \to \infty$ gives $\liminf W_P / P \ge \log_9 8 = 0.946394...$.
+$t \to \infty$ gives $\liminf W_P / P \ge \log_9 8 = 0.946394\dots$.
 
 ### Part (3): zero-import exclusion of $0^1 1^2 0^3 1^4 \cdots$
 

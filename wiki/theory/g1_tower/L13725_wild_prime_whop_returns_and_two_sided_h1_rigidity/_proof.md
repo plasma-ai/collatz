@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T14:35:00Z
-updated: 2026-12-08T14:35:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g1_tower/L13725_wild_prime_whop_returns_and_two_sided_h1_rigidity/_proof
@@ -50,11 +50,12 @@ odd; for each $0 \le i < W$,
 $A_W + 1 - A_i = g_i + d_{i+1} + \dots + 1 \ge g_i + 1$, so
 $3^{d_i} m_i(t) - 1 \equiv 3^{d_i} m_i^{\min} - 1 \pmod{2^{g_i + 1}}$,
 preserving $v_2(3^{d_i} m_i(t) - 1) = g_i$ and
-$v_2(x_{c_{i+1}}(t) + 1) = d_{i+1}$ identically for all $t \ge 0$. Because
-these realizations form a rational curve $\mathbb{A}^1_t$, any algebraic
-morphism from the moduli of unconstrained fixed-$W$ chains into a curve of
-genus $\ge 2$, variety of general type, abelian variety, or Shimura variety
-contracts $\mathbb{A}^1_t$ to a point.
+$v_2(x_{c_{i+1}}(t) + 1) = d_{i+1}$ identically for all $t \ge 0$. Because these realizations form a rational curve $\mathbb{A}^1_t$, any
+algebraic morphism from the moduli of unconstrained fixed-$W$ chains into
+a target admitting no nonconstant algebraic morphism from $\mathbb{A}^1$
+(in particular, any smooth proper curve of genus $\ge 1$, abelian variety,
+Brody-hyperbolic variety, or neat/torsion-free Shimura variety) contracts
+$\mathbb{A}^1_t$ to a point.
 
 ---
 
@@ -99,9 +100,11 @@ Split on the gap $v\cdot 2^{A_W} - u\cdot 3^{D_0} > 0$:
   $\log_2(v\cdot 2^{A_W}) < \alpha D_0 + U + 1$. For any fixed
   $\varepsilon_1 \in (0, 1/10)$,
   [[../library/evertse_1984_sums_of_s_units/_index|Evertse (1984), Theorem 2]]
-  applied to the $2$-term $\{2, 3\}$-unit sum $(v\cdot 2^{A_W}, -u\cdot 3^{D_0})$
-  at $S = \{2, 3\}$ gives
-  $v\cdot 2^{A_W} - u\cdot 3^{D_0} \ge \frac{C_1(\varepsilon_1)}{u v}\cdot 2^{A_W} (v\cdot 2^{A_W})^{-\varepsilon_1}$
+  applied to the nondegenerate integer pair $(v\cdot 2^{A_W}, -u\cdot 3^{D_0})$
+  with place set $S = \{\infty, 2, 3\}$ and target subset $T = \{\infty\}$
+  (where the coordinate $S$-product is
+  $\prod_{w \in S} |v 2^{A_W}|_w |-u 3^{D_0}|_w \le u v$) gives
+  $v\cdot 2^{A_W} - u\cdot 3^{D_0} \ge \frac{C_1(\varepsilon_1)}{u v}\cdot (v\cdot 2^{A_W}) (v\cdot 2^{A_W})^{-\varepsilon_1} \ge \frac{C_1(\varepsilon_1)}{u v}\cdot 2^{A_W} (v\cdot 2^{A_W})^{-\varepsilon_1}$
   (and when $u = v = 1$,
   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] gives an
   effective lower bound with zero $\varepsilon_1 D_0$ loss).
@@ -233,6 +236,13 @@ $u v \le 2^{c_0 d_0}$, and Step 3 bound all $(d_0, g_0, \dots, d_W, m_0, \dots, 
 
 ## Proof of (c): two-sided `H1` absolute-variation rigidity
 
+First note that $a_0 = 2/5$ holds unconditionally on every `H1` orbit:
+by [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] Parts
+(B) and (E), between consecutive pd anchors $c_r < c_{r+1}$ the clearance
+at $e_r = c_r + d_r$ obeys $Q_{c_r} = 3 d_{r+1} - 2 G_r \to \infty$ as
+$r \to \infty$, so eventually $3 d_{r+1} > 2 G_r$, i.e.
+$G_r / K_r = G_r / (G_r + d_{r+1}) < 3/5 = 1 - 2/5$.
+
 Fix $\varepsilon \in (0, \min(q_0(a_0), f_0(a_0)/\alpha))$ and an arbitrarily
 small $\delta_0 > 0$; choose $r_0$ so that $G_i \le (1 - a_0 + \delta_0) K_i$
 for all $i \ge r_0$ (below we write $a_0$ and send $\delta_0 \downarrow 0$ at
@@ -244,8 +254,9 @@ $G \le (1 - a_0) N$, and $F \ge a_0 N$.
 
 By [[theory/g1_tower/L1452_fixed_term_run_concentration/_index|L1452]], the
 composed identity is $2^N m_b = 3^D m_a + E$ where
-$E = \sum_{l=0}^{m-1} 3^{\alpha_l} 2^{\beta_l} A_l > 0$ has $m + 1$ positive
-summands (zero vanishing subsums), and the stretch $y$-map yields the sharp
+$E = \sum_{l=0}^{m-1} 3^{\alpha_l} 2^{\beta_l} A_l > 0$ has $m$ positive
+summands (giving $m + 1$ total positive summands in $3^D m_a + E$, with
+zero vanishing subsums), and the stretch $y$-map yields the sharp
 toll bound
 
 $$
@@ -253,7 +264,9 @@ $$
 $$
 
 Applying [[../library/evertse_1984_sums_of_s_units/_index|Evertse (1984), Theorem 2]]
-at $S = \{2, 3\}$ and $T = \{2\}$ gives
+to the $(m + 1)$-term nondegenerate integer vector
+$(3^D m_a, 3^{\alpha_0} 2^{\beta_0} A_0, \dots, 3^{\alpha_{m-1}} 2^{\beta_{m-1}} A_{m-1})$
+with $S = \{\infty, 2, 3\}$ and $T = \{2\}$ gives
 
 $$
 N \le \log_2 m_a + \sum_{l=0}^{m-1} \log_2 A_l + \varepsilon\log_2(2^N m_b) + c(m, \varepsilon). \tag{9}

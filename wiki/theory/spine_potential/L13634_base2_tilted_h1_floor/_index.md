@@ -1,10 +1,10 @@
 ---
 name: theory/spine_potential/L13634_base2_tilted_h1_floor
 desc: |
-  Exact universal Base-2 exponentially tilted b -> infinity H1 obstruction:
-  closed-form Legendre transform Phi(q_0; w) of F^(lb)(z; w), strict lower
-  bound Floor_2^(tilt)(a_0) > Floor_2(a_0) across all finite b >= 1 and
-  horizons L > 1, and certified 256-bit arb enclosures at 2/5
+  Uniform Base-2 exponentially tilted H1 lower bound across all finite b >= 1
+  and horizons L > 1: closed-form Legendre transform Phi(q; w) of
+  F^(lb)(z; w), lower bound Floor_2^(tilt)(a_0) >= Floor_2(a_0) (strict except
+  at a_0 = 2p_0 - 1), and certified 256-bit arb enclosures at 2/5
   (0.55673219..20), 173/400 (0.50000007..08 > 1/2), unique sub-1/2 root
   a_tilt* in (0.43250004, 0.43250005), and 89/200 (0.47666934..35).
 tags: []
@@ -12,7 +12,7 @@ sources: []
 id: L13634
 statement: |
   Put alpha = log_2 3, p_0 = 1/alpha, H_2(x) = -x log_2 x - (1 - x) log_2(1 - x),
-  and for a_0 in (0, p_0) set q_0 = (p_0 - a_0)/(1 - a_0) in (0, 1/2) and
+  and for a_0 in (0, p_0) set q_0 = (p_0 - a_0)/(1 - a_0) in (0, p_0) and
   Floor_2(a_0) = (1 - a_0) H_2(q_0) / (2 - H_2(q_0)). For integer b >= 1,
   k >= 1, and z > 0, let A_(k,b)(z) = sum_(d mod 2^b) (sum_(y mod 2^b)
   z^(a_b(y) + a_b(y + d)))^k and F_(k,b)(z) = (log_2 A_(k,b)(z))/(2 k b),
@@ -20,20 +20,26 @@ statement: |
   (a) UNIVERSAL BASE-2 MOMENT LOWER BOUND AND EXACT LEGENDRE TRANSFORM:
   for every b >= 1, k >= 1 (putting w = 1 - 1/k in [0, 1]), and z > 0,
   F_(k,b)(z) >= F^(lb)(z; w) := max(log_2(1 + z) - w/2, (1/2) log_2(1 + z^2)).
-  For every q_0 in (0, 1/2) and w in [0, 1], with z_1 = q_0/(1 - q_0),
-  z_2 = sqrt(z_1), and (for w in (0, 1)) c_w = 2^w - 1 and
-  z_c(w) = c_w / (1 + sqrt(1 - c_w^2)), the Legendre transform
-  Phi(q_0; w) := inf_(z > 0) [F^(lb)(z; w) - q_0 log_2 z] equals:
-  H_2(q_0) - w/2 if w = 0 or z_c(w) <= z_1;
-  (1/2) log_2(1 + z_c(w)^2) - q_0 log_2 z_c(w) if w in (0, 1) and
-  z_1 < z_c(w) < z_2; and (1/2) H_2(q_0) if w = 1 or z_c(w) >= z_2.
+  For every q in (0, 1) and w in [0, 1], the Legendre transform
+  Phi(q; w) := inf_(z > 0) [F^(lb)(z; w) - q log_2 z] satisfies the reflection
+  symmetry Phi(q; w) = Phi(1 - q; w) and Phi(1/2; w) = 1 - w/2; for
+  q in (0, 1/2), with z_1 = q/(1 - q), z_2 = sqrt(z_1), and (for w in (0, 1))
+  c_w = 2^w - 1 and z_c(w) = c_w / (1 + sqrt(1 - c_w^2)), Phi(q; w) equals:
+  H_2(q) - w/2 if w = 0 or z_c(w) <= z_1;
+  (1/2) log_2(1 + z_c(w)^2) - q log_2 z_c(w) if w in (0, 1) and
+  z_1 < z_c(w) < z_2; and (1/2) H_2(q) if w = 1 or z_c(w) >= z_2.
   (b) UNIVERSAL BASE-2 EXPONENTIALLY TILTED H1 FLOOR: for every a_0 in
   (0, p_0), every horizon L > 1 (g_L = 2(1 - 1/L)), every block length
-  b >= 1, every finite tilt menu Z subset (0, infinity), and every order
-  menu K subset Z_(>=1) union {infinity}, the height-conditioned Base-2
-  single-point dual rate V_(g_L)(a_0, p_0) satisfies
+  b >= 1, every finite tilt menu Z subset (0, infinity), and every nonempty
+  order menu K subset Z_(>=1) union {infinity}, the height-conditioned Base-2
+  single-point dual rate V_(g_L)(a_0, p_0) (using the minimum over the entropy
+  branch and all available z in Z, and inf_(k in K) over K) satisfies
   L V_(g_L)(a_0, p_0) >= Floor_2^(tilt)(a_0) :=
-  inf_(w in [0, 1]) (2 (1 - a_0) Phi(q_0; w) / (2 - w)) > Floor_2(a_0).
+  inf_(w in [0, 1]) (2 (1 - a_0) Phi(q_0; w) / (2 - w)) >= Floor_2(a_0),
+  with equality at a_* = 2 p_0 - 1 (where q_0 = 1/2 and
+  Floor_2^(tilt)(a_*) = Floor_2(a_*) = 1 - a_* = 2(1 - p_0)) and strict
+  inequality Floor_2^(tilt)(a_0) > Floor_2(a_0) for every
+  a_0 in (0, p_0) \ {2 p_0 - 1}.
   Moreover, Floor_2^(tilt)(a_0) is continuous and strictly decreasing on
   (0, p_0).
   (c) CERTIFIED 256-BIT ARB ENCLOSURES AND UNIQUE SUB-1/2 ROOT:
@@ -50,7 +56,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-07T12:19:40Z
-updated: 2026-12-07T12:19:40Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13634_base2_tilted_h1_floor
@@ -58,10 +64,10 @@ updated: 2026-12-07T12:19:40Z
 [[theory/spine_potential/_index|..]]
 
 [[theory/spine_potential/L13634_base2_tilted_h1_floor/_proof|_proof]]: Proof of L13634: Terras bijection lower bounds on F_(k,b)(z), exact
-three-branch Legendre transform Phi(q_0; w), universal b -> infinity
-Lagrangian lower bound Floor_2^(tilt)(a_0) > Floor_2(a_0), strict
-monotonicity in a_0, and continuous 256-bit flint.arb dyadic certifications
-across all w in [0, 1].
+three-branch Legendre transform Phi(q; w) with reflection symmetry, uniform
+Lagrangian lower bound Floor_2^(tilt)(a_0) >= Floor_2(a_0) (strict except at
+a_0 = 2p_0 - 1), global strict monotonicity in a_0, and continuous 256-bit
+flint.arb dyadic certifications across all w in [0, 1].
 
 [[theory/spine_potential/L13634_base2_tilted_h1_floor/evidence/_index|evidence/]]: Exact Python and continuous 256-bit flint.arb verification for L13634:
 direct checks of F_(k,b)(z) >= F^(lb)(z; w) for b <= 4, numerical
@@ -81,7 +87,8 @@ $a_0 \le 43250004/10^8$ (unique root $a_{\mathrm{tilt}}^* \in (0.43250004, 0.432
 
 Put $\alpha = \log_2 3$, $p_0 = 1/\alpha$,
 $H_2(x) = -x\log_2 x - (1 - x)\log_2(1 - x)$, and for $a_0 \in (0, p_0)$
-put $q_0 = (p_0 - a_0)/(1 - a_0) \in (0, 1/2)$ and
+put $q_0 = (p_0 - a_0)/(1 - a_0) \in (0, p_0)$ (note $q_0 \in (0, 1/2)$
+iff $a_0 \in (2 p_0 - 1, p_0)$) and
 $\mathrm{Floor}_2(a_0) := \frac{(1 - a_0) H_2(q_0)}{2 - H_2(q_0)}$. For
 integers $b \ge 1$, $k \ge 1$, and real $z > 0$, let
 $A_{k,b}(z) = \sum_{d \bmod 2^b} \bigl(\sum_{y \bmod 2^b} z^{a_b(y) + a_b(y+d)}\bigr)^k$
@@ -97,45 +104,50 @@ odd steps in $b$ iterations of the shortcut map $T$.
   := \max\!\left(\log_2(1 + z) - \frac{w}{2},\; \frac{1}{2}\log_2(1 + z^2)\right).
   $$
 
-  For every $q_0 \in (0, 1/2)$ and $w \in [0, 1]$, put
-  $z_1 := q_0/(1 - q_0)$, $z_2 := \sqrt{z_1}$, and (for $w \in (0, 1)$)
-  $c_w := 2^w - 1$ and $z_c(w) := c_w / (1 + \sqrt{1 - c_w^2})$. Then the
-  Legendre transform
-  $\Phi(q_0; w) := \inf_{z > 0} \bigl[F^{\mathrm{lb}}(z; w) - q_0 \log_2 z\bigr]$
-  has the exact closed form
+  For every $q \in (0, 1)$ and $w \in [0, 1]$, the Legendre transform
+  $\Phi(q; w) := \inf_{z > 0} \bigl[F^{\mathrm{lb}}(z; w) - q \log_2 z\bigr]$
+  satisfies the reflection symmetry $\Phi(q; w) = \Phi(1 - q; w)$ and
+  $\Phi(1/2; w) = 1 - w/2$. For $q \in (0, 1/2)$, putting
+  $z_1 := q/(1 - q)$, $z_2 := \sqrt{z_1}$, and (for $w \in (0, 1)$)
+  $c_w := 2^w - 1$ and $z_c(w) := c_w / (1 + \sqrt{1 - c_w^2})$, it has
+  the exact closed form
 
   $$
-  \Phi(q_0; w) = \begin{cases}
-  H_2(q_0) - \dfrac{w}{2}, & w = 0 \text{ or } z_c(w) \le z_1, \\[8pt]
-  \dfrac{1}{2}\log_2\bigl(1 + z_c(w)^2\bigr) - q_0 \log_2 z_c(w),
+  \Phi(q; w) = \begin{cases}
+  H_2(q) - \dfrac{w}{2}, & w = 0 \text{ or } z_c(w) \le z_1, \\[8pt]
+  \dfrac{1}{2}\log_2\bigl(1 + z_c(w)^2\bigr) - q \log_2 z_c(w),
     & w \in (0, 1) \text{ and } z_1 < z_c(w) < z_2, \\[8pt]
-  \dfrac{1}{2} H_2(q_0), & w = 1 \text{ or } z_c(w) \ge z_2.
+  \dfrac{1}{2} H_2(q), & w = 1 \text{ or } z_c(w) \ge z_2.
   \end{cases}
   $$
 
 - **(b) Universal Base-2 exponentially tilted `H1` floor.** For any
   $a_0 \in (0, p_0)$, any horizon $L > 1$ ($g_L = 2(1 - 1/L)$), any
   integer $b \ge 1$, any finite tilt menu $\mathcal{Z} \subset (0, \infty)$,
-  and any order menu $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$,
+  and any nonempty order menu $\mathcal{K} \subset \mathbb{Z}_{\ge 1} \cup \{\infty\}$,
   put
-  $S_k(a_0, p_0) := \min\bigl(\frac{k+1}{2k}(1 - a_0) H_2(q_0), \min_{z \in \mathcal{Z}} [(1 - a_0) F_{k,b}(z) - (p_0 - a_0)\log_2 z]\bigr)$
+  $S_k(a_0, p_0) := \min\bigl(\bigl\{\frac{k+1}{2k}(1 - a_0) H_2(q_0)\bigr\} \cup \bigl\{(1 - a_0) F_{k,b}(z) - (p_0 - a_0)\log_2 z : z \in \mathcal{Z}\bigr\}\bigr)$
   ($S_1 = (1 - a_0) H_2(q_0)$, $S_\infty = \frac{1}{2}(1 - a_0) H_2(q_0)$)
   and
-  $V_{g_L}(a_0, p_0) := \sup_{\ell \ge 0}\bigl[\min_{k \in \mathcal{K}} (S_k(a_0, p_0) + \ell(1 - 1/k)) - \ell g_L\bigr]$.
+  $V_{g_L}(a_0, p_0) := \sup_{\ell \ge 0}\bigl[\inf_{k \in \mathcal{K}} (S_k(a_0, p_0) + \ell(1 - 1/k)) - \ell g_L\bigr]$.
   Then
 
   $$
   L\, V_{g_L}(a_0, p_0) \ge \mathrm{Floor}_2^{\mathrm{tilt}}(a_0)
   := \inf_{w \in [0, 1]} \frac{2(1 - a_0)\Phi(q_0; w)}{2 - w}
-  > \mathrm{Floor}_2(a_0).
+  \ge \mathrm{Floor}_2(a_0),
   $$
 
+  with equality at $a_* = 2 p_0 - 1 = 2\log_3 2 - 1$ (where $q_0 = 1/2$
+  and $\mathrm{Floor}_2^{\mathrm{tilt}}(a_*) = \mathrm{Floor}_2(a_*) = 1 - a_* = 2(1 - p_0)$)
+  and strict inequality $\mathrm{Floor}_2^{\mathrm{tilt}}(a_0) > \mathrm{Floor}_2(a_0)$
+  for every $a_0 \in (0, p_0) \setminus \{2 p_0 - 1\}$.
   Moreover, $\mathrm{Floor}_2^{\mathrm{tilt}}(a_0)$ is continuous and
   strictly decreasing on $(0, p_0)$.
 
 - **(c) Certified 256-bit `flint.arb` enclosures and unique sub-$1/2$ root.**
   1. $\mathrm{Floor}_2^{\mathrm{tilt}}(2/5) \in (0.55673219, 0.55673220)$
-     (strictly above the untitled floor $\mathrm{Floor}_2(2/5) \in (0.55542130, 0.55542131)$).
+     (strictly above the untilted floor $\mathrm{Floor}_2(2/5) \in (0.55542130, 0.55542131)$).
   2. $\mathrm{Floor}_2^{\mathrm{tilt}}(173/400) \in (0.50000007, 0.50000008) > 1/2$
      ($173/400 = 0.4325$).
   3. The unique root $a_{\mathrm{tilt}}^* \in (0, p_0)$ of
@@ -149,20 +161,28 @@ The complete proof is on [the proof page](_proof.md).
 
 ## What it says
 
-This claim pins down the exact infinite-$b$ limit of the Base-2
-`L13533`-`H1` joint-projection architecture (parallel to
+This claim establishes a uniform lower bound across all finite block
+lengths $b \ge 1$ and horizons $L > 1$ for the Base-2 `L13533`-`H1`
+joint-projection architecture (parallel to
 [[theory/spine_potential/L13608_global_l13533_base2_moment_ceiling/_index|L13608]]
-for unconditional occupation). Exponential tilting by $z > 0$ cannot
-match the naive untitled flat-difference floor $\mathrm{Floor}_2(a_0)$
-because the diagonal ($d = 0$) and mean-shift ($L^1 \to L^k$) branches of
-$A_{k,b}(z)$ cross at $z_c(w) \in (z_1, z_2)$, creating a strict Legendre
-penalty $\Phi(q_0; w) > \max(H_2(q_0) - w/2, \frac{1}{2} H_2(q_0))$ on
-the active middle interval. Comparing with
+for unconditional occupation). Because the continuous-$w$ infimum over
+$w \in [0, 1]$ relaxes the discrete order grid $w = 1 - 1/k$
+($k \in \mathbb{Z}_{\ge 1} \cup \{\infty\}$), $\mathrm{Floor}_2^{\mathrm{tilt}}(a_0)$
+is a uniform lower bound rather than an exact infinite-$b$ limit (for
+instance, at $a_0 = 2/5$ restricting the same bound to integer orders
+$w = 1 - 1/k$ and $w = 1$ attains its minimum at $k = 15$ near
+$0.5567340\dots$, strictly above $\mathrm{Floor}_2^{\mathrm{tilt}}(2/5) < 0.55673220$).
+Exponential tilting by $z > 0$ cannot match the naive untilted
+flat-difference floor $\mathrm{Floor}_2(a_0)$ (except at the symmetric
+point $a_* = 2 p_0 - 1$, where $q_0 = 1/2$) because the diagonal ($d = 0$)
+and mean-shift ($L^1 \to L^k$) branches of $A_{k,b}(z)$ cross at
+$z_c(w) \in (z_1, z_2)$, creating a strict Legendre penalty
+$\Phi(q_0; w) > \max(H_2(q_0) - w/2, \frac{1}{2} H_2(q_0))$ on the active
+middle interval. Comparing with
 [[theory/g2_divergence/L13633_spectral_h1_band_residence/_index|L13633]]
 shows that `L13633`'s spectral bounds (`0.557` at $a_0 = 2/5$, `0.4328`
 sub-$1/2$ threshold, `0.4773` at $a_0 = 89/200$) already sit within
-`0.00027`, `0.00030`, and `0.00064` of this immovable infinite-$b$ Base-2
-boundary.
+`0.00027`, `0.00030`, and `0.00064` of this uniform Base-2 lower bound.
 
 ## What it does not give
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-07T08:23:06Z
-updated: 2026-12-07T08:23:06Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_proof
@@ -156,7 +156,7 @@ $\square$
 
 ## 4. Target-interval bound
 
-For any $b\ge6$ and $\eta\in(0,1/2)$, define
+For any $b\ge6$ and $\eta\in(2^{-b-2},1/2)$, define
 
 $$
 I(b,\eta):=\left(\frac{1-\eta}{2^b\ln 2},\;
@@ -192,11 +192,11 @@ $p_8/q_8=1054/665$ of $\alpha=\log_2 3$. High-precision verification
    is strictly increasing ($k_{j+1}>k_j$ for $j\ge1$), so the block
    $[K_{\max}(m,6)-q_8+1,\,K_{\max}(m,6)]$ lies inside
    $[K_{\max}(m,6)-k_m+1,\,K_{\max}(m,6)]$ for every $m\ge14$.
-3. Every $K$ in this block satisfies $K\ge\sum_{j=1}^{13}k_j+1=1979$,
+3. Every $K$ in this block satisfies $K\ge\sum_{j=1}^{13}k_j+1=2371$,
    and for $m\ge14$,
    $K_{\max}(m,6)-q_8+1>(6-c_*)S_m+m c_*-664>2 S_m+3 m-664$; since
    $S_m\ge S_{14}>1034.33$ and $S_m>m$, we obtain
-   $G>(\alpha-1)K-m>0.584\cdot 1979-13>1140>8=b+2$ at $m=14$ (and
+   $G>(\alpha-1)K-m>0.584(2371)-14>1140>8=b+2$ at $m=14$ (and
    $(\alpha-1)K-m>(\alpha-1)(2S_m-664)>m+8$ for all $m\ge14$).
 4. By Sections 3 and 4, some $K$ in the block has
    $\{-K\alpha\}\in I(6,1/3)$, giving a primitive $m$-run `(V2)` cycle

@@ -22,7 +22,8 @@ statement: |
   2^i 3^(number of letters 1 after position i); for a positive
   integer M, c(M) is the number of w in W(A, K) with M dividing
   S(w); mu^(t) = (1/N) sum over w in W(A, K) of exp(2 pi i t S(w));
-  h(p) = -p log2 p - (1 - p) log2(1 - p) and kappa = log_3 2. A cell
+  h(p) = -p log2 p - (1 - p) log2(1 - p) for 0 < p < 1 (with h(0) = h(1) = 0)
+  and kappa = log_3 2. A cell
   (A, K) is a strip cell when 4/7 < K/A < kappa, even when A is even,
   and deep when 2^A - 3^K >= 2^(A-1).
   (a) Let a >= 1, 0 <= k <= a and r >= 1 be integers with
@@ -52,7 +53,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-05T10:30:06Z
-updated: 2026-12-05T11:15:10Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/g0_cycles/L13572_cofactor_fence
@@ -96,7 +97,8 @@ $$
 For a positive integer $M$, $c(M)$ is the number of $w\in W(A,K)$
 with $M\mid S(w)$, and
 $\widehat\mu(t)=N^{-1}\sum_{w\in W(A,K)}\exp\bigl(2\pi i\,t\,S(w)\bigr)$.
-Put $h(p)=-p\log_2p-(1-p)\log_2(1-p)$ and $\kappa=\log_32$. A cell
+Put $h(p)=-p\log_2p-(1-p)\log_2(1-p)$ for $0<p<1$ with $h(0)=h(1)=0$,
+and $\kappa=\log_32$. A cell
 is a **strip cell** when $4/7<K/A<\kappa$, **even** when $A$ is
 even, and **deep** when $2^A-3^K\ge2^{A-1}$.
 
@@ -249,16 +251,17 @@ both are focused reports under the verification rules of
   the same fence and gives the count 10 for every $r$ beside it. The
   statement field writes out what a word of a cycle of $T_e$ is.
 
-**Dependency roles.** No claim of the corpus is used. The proof
-cites the foundations F1, F2, F5, F7 and F8 and one remark on the
-[[theory/g0_cycles/L13571_phase_bound_equivalences/_proof|proof page of L13571]];
-it does not use the statement of L13571.
+**Dependency roles.** No claim of the corpus is used. The proof page is
+self-contained: it states and proves inline the elementary foundations F1,
+F2, F5, F7, F8 and the odd-least-element observation shared with the
+[[theory/g0_cycles/L13571_phase_bound_equivalences/_proof|proof page of L13571]],
+and it does not use the statement of L13571.
 
 ## How to verify
 
-Read the [proof page](_proof.md), with the items it cites on the
-proof page of L13571. Lemma 4.2 can be checked by hand from its
-table. Then run the evidence of L13571 from the repository root:
+Read the [proof page](_proof.md), which is self-contained. Lemma 4.2 can be
+checked by hand from its table. Then run the evidence of L13571 from the
+repository root:
 
     uv run --no-sync python \
         wiki/theory/g0_cycles/L13571_phase_bound_equivalences/evidence/main.py

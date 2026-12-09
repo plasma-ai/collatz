@@ -9,14 +9,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T06:00:00Z
-updated: 2026-12-08T06:00:00Z
+updated: 2026-12-08T22:53:40Z
 ---
 
 # theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/evidence
 
 [[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/_index|..]]
 
-[[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/evidence/main.py|main.py]]: ...
+[[theory/spine_potential/L13696_effective_l13524_polylog_floor_and_l12950_constants/evidence/main.py|main.py]]: Executable verification suite (12 checks) for `L13696`.
 
 ***
 

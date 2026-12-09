@@ -275,7 +275,8 @@ def threshold_grid(full):
         cls = {"r": 9, "d": 4, "L": 1}
         gamma = {1: Fraction(3), 3: g3}
         good, why, threshold = check_class(cls, 2, gamma, Fraction(9, 10))
-        assert good, why
+        if not good:
+            raise AssertionError(f'inflated-threshold combo rejected: {why}')
         combos.append((cls, 2, gamma, Fraction(9, 10), threshold))
     return combos
 
