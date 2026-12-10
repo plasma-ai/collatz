@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # research/frontiers
@@ -3011,9 +3011,9 @@ author-recorded, without independent verification.
 ## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13771`)
 
 The [[research/kills_and_linear_floor/_index|kills-and-linear-floor synthesis]]
-organizes `L13575`–`L13771` across all four open kills (`L526`–`L529`) and the
-linear floor `(LF)`, separating unconditional results from conditional
-applications of provisional statements:
+organizes `L13575`–`L13771` across the three open kills (`L526`–`L528`), no
+divergence (`L529`), and the linear floor `(LF)`, separating unconditional
+results from conditional applications of provisional statements:
 
 - **Unconditional structural advances and proved ceilings (`L13575`–`L13635`).**
   On `L526`,
@@ -3050,9 +3050,9 @@ applications of provisional statements:
   [[theory/wall/L13706_alpoge_41_statement_coverage_and_global_pillar_obstructions/_index|L13706]]
   catalogues all 41 provisional statements
   ([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]])
-  across 29 downstream conditional cards (`L13677`–`L13705`: 12 Tier-1,
-  19 Tier-2, 8 Tier-3, and 2 Tier-4 unverified specializations, `L13640` via
-  `L13700(d1)` and `L13647` via `L13680(c2)`). Conditionally on those
+  across 29 downstream conditional cards (`L13677`–`L13705`), sorting the 41
+  into 12 Tier-1, 19 Tier-2, 8 Tier-3, and 2 Tier-4 unverified specializations
+  (`L13640` via `L13700(d1)` and `L13647` via `L13680(c2)`). Conditionally on those
   unreleased premises, the sweep effectivizes occupation, `H1` residence,
   and `L13524(d)` (`L13678`–`L13680`, `L13696`, `L13702`) and proves
   sub-exponential `H1` growth (`L13690`) and adaptive gap floors (`L13701`).
@@ -3066,7 +3066,8 @@ applications of provisional statements:
   - *Density, occupation, and corner `(2, kappa)`:*
     [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707]]
     (Vandehey-free four-density equivalence with survivor-filtered tilted-head
-    mass and elementary effective `D(B) <<_d B^(-0.056032)`),
+    mass, relative to `s02`/`s04`/`s08`/`s14.1`–`14.3`, and through it
+    `D(B) <<_d B^(-0.056032)` from an effective shell count),
     [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708]]
     (unconditional `L13632`-backed `E_d(X, B) <<_d X B^(-781/10000)`,
     freely-placed return-chord `< 0.908253`, and parametric multilevel-arch
@@ -3127,16 +3128,16 @@ applications of provisional statements:
     (effective `m > (21/10) ln K` for `m >= 92` / all cycles under Hercher
     Thm 23, `< 26.4%` bounded-descent, `F_1 > (2n)^802`, nonbase stratum maxima
     through `(260, 164)`, `g < 1250` at `(22619, 14271)`, unconditional linear
-    `DEN > 850` via `L328`, cost-optimal hole `H_*`),
+    `DEN > 850` via `L13745`, `L13628(1a)` and `L328`, cost-optimal hole `H_*`),
     [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (tier 0)]]
     (LTE single-profile collapse, `F_(12/5)(2) <= 1.96 * 10^13`, cycle
     dominance threshold `ln m >= 23` / `m >= 9,547,073,247`, sharp double-spike
     valley rigidity `alpha + beta > 1`), and
     [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
     (non-circular `L8138` `J_y(D)` and `O_D(y^1.9273)`, density-1 `c < 1.0784`,
-    bounded-head `O(M^0.081704...)`, all-cycle `O(M^(25 nu / 6))`, two-total
-    `y >= 2^319` equivalence, and first ordinary floor violations `(61, 34, 63)`
-    and `(5, 582, 3743559068799)`).
+    bounded-head `O(M^0.081704...)` for `y <= M^(5/3)`, all-cycle
+    `O(M^(25 nu / 6))`, two-total `y >= 2^319` equivalence, first ordinary
+    floor violation `(61, 34, 63)`, and deep witness `(5, 582, 3743559068799)`).
   - *Tower horn (`L527`):*
     [[theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index|L13743 (tier 0)]]
     (effective weighted Matveev linear headroom `> 2^(-48) Z`, Bugeaud–Laurent
@@ -3193,7 +3194,7 @@ applications of provisional statements:
     (`P_sink = o(X^1.68)` / `max W = o(X^0.84)` implies `L529` without Lau,
     fixed-anchor equivalence `(5)`, zero-import small-boundary localization &
     shallow loads `< 5.897423... k`, internal Cheeger `Theta(1/X)` via
-    `13 -> 5`), and
+    `13 -> 5`, relative to `L13709(c1)`'s `entropy_route` sections), and
     [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759 (tier 0)]]
     (zero-import exponential decay `(2/3)^(r/2)` / `(8/9)^(r/2)` of quadratic
     and multiplicative Syracuse phases closing `L1166`, Gauss counterexample,
@@ -3219,7 +3220,7 @@ applications of provisional statements:
     `ln K < m ln(log_2 3)` for every nontrivial cycle, and asymptotic
     `m > 2.82 ln K - O(1)`),
     [[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762 (tier 0)]]
-    (certified `m >= 138` under Barina `F_71` and Rhin `L328` alone via
+    (certified `m >= 138` under Barina `F_71`, `L3`, and Rhin `L328` alone via
     `L13760` and `L13761`'s 40 rise rows, excluding all 45 dyadic cell/pair
     combinations for `1 <= m <= 137` and pinning the exact `m = 138` open
     relaxation at `(73, 74]` / `p41`),
@@ -3232,15 +3233,15 @@ applications of provisional statements:
     [[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764 (tier 0)]]
     (upper-relaxation cycle barrier and 278-phase unrestricted frozen-height
     optimality kill-gate: fixed-length tolerance impossibility, cyclic
-    difference-inequality projection and sharp ramp thresholds `125/138` and
-    `188/196`, flat height-`143/2` family separating from `L13578`'s lower
+    difference-inequality projection and sharp ramp lengths `m = 125, 138` and
+    `m = 188, 196`, flat height-`143/2` family separating from `L13578`'s lower
     product cut, and determinant-1 optimality of the 278-phase countermodel
     `Lambda < 2^(-100)` over the entire unrestricted frozen height sum), and
     [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (tier 0)]]
     (sharp `y >= 2^53` two-total equivalence threshold and elementary ballot
     clearance `E_y(D) <<_y 2^(h D)/sqrt(1 + D)` upgrading `L13751`, growing
     signed support `floor(sqrt(n / (256 ell)))` (`3,426` at `n = 114208327604`)
-    and zero-import `log_2 q = n - (7/6 + o(1)) n^(2/3)` under `1.46`/`L13760`
+    and zero-import `log_2 q = n - (7/6 + o(1)) n^(2/3)` obeying `1.46`/`L13760`
     upgrading `L13739`, and `L13505`-free unit-valuation `DEN > 756.1656` at
     `(20511, 12941)` plus `(27, 17)` Padé controls upgrading `L13740`).
   - *Tower horn (`L527`):*
@@ -3259,7 +3260,8 @@ applications of provisional statements:
     zero-height counterfamilies; Chebyshev Triple B 77-cell `sigma > 0.32866`,
     one-sided headroom `0.019208 L` / `0.22589 L` / `0.03406 theta M`
     (`> 10^12`–`10^13x` over `L13743`), and `0.891 < 1` vanishing-cofactor
-    divergence kill; Chebyshev Triple A `mu = 1.4409` arbitrary-orbit growth,
+    limit at `v_i = 1` (divergence there already excluded zero-import by
+    `L13766(b1)`); Chebyshev Triple A `mu = 1.4409` arbitrary-orbit growth,
     restricted `1.372 / 1.385 / 1.43`, and simultaneous `W1`–`W4` source/target
     headroom `0.065 d`–`0.668 d` at `d >= 2 * 10^9`), and
     [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
@@ -3274,7 +3276,7 @@ applications of provisional statements:
     `1,344` period-6/7/8 positive-cone certificates forcing `max(u, q) >= 2^777`,
     lifted degree-1 Farkas negative certificate `K_v <= -0.5559496957... < 0`
     plus stage-intercept Padé and scalar growth-envelope obstructions, sharp
-    `[1/4, 1)` true-trough correction, exact global depth-7 separation floor
+    `[1/4, 1)` true-trough correction, global depth-7 separation floor
     `(3/2)^6 < 16`, and three-carry zero-determinant controls).
   - *No-divergence (`L529`), full Collatz (`L315`), and all-moduli transfer:*
     [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769 (tier 0)]]

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -42,7 +42,9 @@ an argument is built on it.
 Six concrete, unblocked fronts carry the highest leverage across the four open
 kills (`L526`–`L529`) and full Collatz
 ([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315 (tier 2)]]),
-each backed by an unconditional reduction or a sharp narrowed gap on file:
+each backed by a reduction or a sharp narrowed gap on file (a reduction that
+passes through `L13707(a)` or `L13709(c1)` holds relative to the entropy-route
+sections they rest on):
 
 1. **All-moduli single-class, half-annulus, sink-pair, and one-edge
    full-Collatz / `L529` doors (`L13744`, `L13756`–`L13758`, `L13769`, `L13770`).**
@@ -52,10 +54,12 @@ each backed by an unconditional reduction or a sharp narrowed gap on file:
      [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769 (tier 0)]]
      and
      [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770 (tier 0)]]
-     (corpus-only, zero Mazur/Lau/Vandehey imports), upper relative density `1`
-     of `B(1)` in **any** single eligible AP `A mod B` (no `2^a 3^b`
-     restriction, even under odd clock `floor(c log_2 X)` for
-     `c > (2 - log_2 3)^(-1)`) is equivalent to full Collatz.
+     (corpus-only, zero Mazur/Lau/Vandehey imports), relative to `L13707(a)`'s
+     entropy-route sections (`s02`, `s04`, `s08`, `s14.1`–`14.3`), upper
+     relative density `1` of `B(1)` in **any** single eligible AP `A mod B` (no
+     `2^a 3^b` restriction, and, also under `L13757(a3)`'s per-head premise,
+     even under odd clock `floor(c log_2 X)` for `c > (2 - log_2 3)^(-1)`) is
+     equivalent to full Collatz.
    - *Unweighted half-annulus density via ballot-saved UAC:*
      [[theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index|L13756 (tier 0)]]
      and `L13770(b)` prove zero-import Uniform Absolute Continuity of untimed
@@ -63,26 +67,28 @@ each backed by an unconditional reduction or a sharp narrowed gap on file:
      `3x - 1`, `3x + 5`, all `D > 0`) and quantitative ballot-saved
      bidirectional single-AP UAC transfer at identical `(R, M, H, S)`, reducing
      the entrance-pool gate to unweighted cofinal half-annulus density
-     `|S_(k_i)|/|I_(M_(k_i))| -> 0` (equivalent to full Collatz via
-     `L13709(c1)`).
+     `|S_(k_i)|/|I_(M_(k_i))| -> 0` (which implies full Collatz via
+     `L13709(c1)`; the converse uses Tao 2019 Proposition 1.11, `L13756(c3)`).
    - *One-edge runner-up mass and AP sink-pair gates (`P_A >> X^1.726`):*
      [[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744 (tier 0)]]
      proves cofinal `s_2(2^k, 1) = o(2^k)` on the one-edge run graph implies
      full Collatz;
      [[theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index|L13758 (tier 0)]]
      and `L13770(c)` prove cofinal `P_A = o(X^1.726)` (`P_sink = o(X^1.68)` /
-     `max W = o(X^0.84)`, deep arrival `c < 3.0315417658...`, same-box
-     `P_A = o(X^2) <=> P_sink = o(X^2)`, or fixed-anchor
-     `liminf 2^(-beta k) G_(A, 2^k)(y) = 0`) implies (resp. is equivalent to)
-     `L529` without Lau, while clocked `(log X)^(-3/2)` ballot saving closes
+     `max W = o(X^0.84)`, deep arrival `c < 3.0315417658...`, or fixed-anchor
+     `liminf 2^(-beta k) G_(A, 2^k)(y) = 0` at `beta < 1`) implies (resp. is
+     equivalent to) `L529` without Lau; same-box `P_A = o(X^2)` (equivalently
+     `P_sink = o(X^2)`) and the fixed-anchor statement at `beta = 1` do so only
+     relative to `L13709(c1)`'s entropy-route sections, while clocked
+     `(log X)^(-3/2)` ballot saving closes
      the `o(X^1.04)` endpoints and zero-import shallow loads clear through
      `5.897423... k` shortcuts.
 2. **Unconditional `DEN > 3,611` / `2^p - 3^k > (2N)^3610`, universal
    `m > 2.77 ln K`, `m >= 138` (`F_71`), and sharp `y >= 2^53` `L8138` gaps
    (`L526`: `L13745`, `L13749`–`L13751`, `L13760`–`L13765`).**
    [[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760 (tier 0)]]
-   (elementary four-trough `57/40` / exact spectral `1.424623323407...`
-   arbitrary-orbit transport) and
+   (elementary four-trough `57/40` arbitrary-orbit transport, exact
+   certified-graph spectral rate `1.424623323407...`) and
    [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
    raise the unconditional floors (using only `L3`, `L328`, `L13760`) to
    `x > 1,450,000,000`, `k >= 79,335` (`p >= 125,743`, `g <= 120,686`), base
@@ -111,7 +117,7 @@ each backed by an unconditional reduction or a sharp narrowed gap on file:
    [[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767 (tier 0)]]
    adds `z = -8, 9` defect-2 Kummer Padé (`1.55478`/`1.4409` arbitrary-orbit
    growth, simultaneous `W1`–`W4` headroom `0.065 d`–`0.668 d`, and `0.891 < 1`
-   vanishing-cofactor kill); and
+   vanishing-cofactor limit at `v_i = 1`); and
    [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
    bridges the `[0.46, 0.60]` clearance wall through `L13743(a1)` on
    consecutive ordinary hops (`0.56` div / `0.58` prime-free / `0.60` BKLNW+Sch76).
@@ -507,16 +513,17 @@ bits have at least `26`, `34`, and `42` gaps.
   (effective `m > (21/10) ln K` for `m >= 92` / all cycles under Hercher
   Thm 23, `< 26.4%` bounded-descent ceiling, `F_1 > (2n)^802`, nonbase stratum
   maxima through `(260, 164)`, `g < 1250` at `(22619, 14271)`, unconditional
-  linear `DEN > 850` via `L328`, and cost-optimal two-band hole `H_*`),
+  linear `DEN > 850` via `L13745`, `L13628(1a)` and `L328`, and cost-optimal
+  two-band hole `H_*`),
   [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (tier 0)]]
   (LTE single-profile collapse, `F_(12/5)(2) <= 1.96 * 10^13`, cycle dominance
   threshold `ln m >= 23` / `m >= 9,547,073,247`, and double-spike valley
   rigidity `alpha + beta > 1`),
   [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
   (non-circular `J_y(D) <= y(3y + 1) 2^D`, `O_D(y^1.9273)`, density-1
-  clearance `c < 1.0784`, bounded-head `O(M^0.081704...)`, all-cycle
-  `O(M^(25 nu / 6))`, two-total `y >= 2^319` equivalence, and first ordinary
-  floor violations `(61, 34, 63)` and `(5, 582, 3743559068799)`),
+  clearance `c < 1.0784`, bounded-head `O(M^0.081704...)` for `y <= M^(5/3)`,
+  all-cycle `O(M^(25 nu / 6))`, two-total `y >= 2^319` equivalence, and first
+  ordinary floor violations `(61, 34, 63)` and `(5, 582, 3743559068799)`),
   [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]],
   [[theory/g0_cycles/L13579_v2_rational_cycle_classification_m4/_index|L13579 (tier 0)]],
   [[theory/g0_cycles/L13496_collective_cycle_margin/_index|L13496 (tier 1)]],
@@ -735,7 +742,8 @@ bits have at least `26`, `34`, and `42` gaps.
 - **Target.** (a) Establish full Collatz
   ([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315 (tier 2)]])
   via upper relative density `1` of `B(1)` in **any** single eligible AP
-  `A mod B` (`L13757`, `L13769`, `L13770`), unweighted cofinal half-annulus
+  `A mod B` (`L13757`, `L13769`, `L13770`; relative to `L13707(a)`), unweighted
+  cofinal half-annulus
   density `|S_(k_i)|/|I_(M_(k_i))| -> 0` (`L13756`, `L13770(b)`), or one-edge
   runner-up mass `s_2(2^k, 1) = o(2^k)` (`L13744`); (b) establish `L529` via
   cofinal `P_A = o(X^1.726)` (`L13770(c)` / `P_sink = o(X^1.68)` /
@@ -767,7 +775,8 @@ bits have at least `26`, `34`, and `42` gaps.
   fixed-anchor equivalence `(5)`, zero-import small-boundary localization
   `O_eta(X^(1 - d_eta))` and shallow loads `< 5.897423... k`, clocked `0.087 k`
   / strict `0.14 k` `o(X^1.04)` square sums, Haar rate `0.633971...`, and
-  internal Cheeger wall `Theta(1/X)` via `13 -> 5`), and
+  internal Cheeger wall `Theta(1/X)` via `13 -> 5`, relative to `L13709(c1)`'s
+  `entropy_route` sections), and
   [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759 (tier 0)]]
   (zero-import exponential decay `(2/3)^(m/4)` / `(8/9)^(m/4)` of quadratic
   and multiplicative Syracuse phases closing `L1166`, single-row deficit
@@ -799,7 +808,8 @@ bits have at least `26`, `34`, and `42` gaps.
 - **Fast falsification checks.** Test every global reduction or operator bound
   immediately against the coupled TV/Mellin essential-spectrum wall (essential
   spectrum = closed unit disk), `L13758(c2)`'s internal Cheeger wall
-  `h(C_1(X)) = Theta(1/X)` at `13 -> 5`, `L13744(b3)`'s
+  `h(C_1(X)) = Theta(1/X)` at `13 -> 5` (relative to `L13709(c1)`'s
+  `entropy_route` sections), `L13744(b3)`'s
   omitted-branch-`13` obstruction on `s14`, `L13759(b1)`'s full-row-rank `Q - P_N(s)` barrier, and
   the competing linear-mass basins of `3x - 1` (`1, 5, 17`) and `3x + 5`
   (`19, 23`).
@@ -878,13 +888,14 @@ Several narrower exploratory targets are settled on file (all tier 0):
   applications in `L13677`–`L13705` leave `L526`, `L527`, `L528`,
   `L529`, `(LF_c)`, `L1152`, and `DEN(c, C)` open behind five/six
   concrete structural walls, leaving the pillar priority order (`L527`
-  first, `L526` second, `L528`/`(LF_c)` third) and Routes 1–5 intact.
+  first, `L526` second, `L528`/`(LF_c)` third) and Routes 1–6 intact.
 - **Unconditional cross-pillar breakthrough suite (`L13707`–`L13736`,
   zero Alpöge premises).** Thirty unconditional tier-0 cards advance
   every pillar cleanly outside `L13636`–`L13706`: density and occupation
-  (`L13707`–`L13711`, reaching elementary effective `B^(-0.056032)`,
-  unconditional `L13632`-backed log-free natural density `B^(-781/10000)`
-  via Vandehey-free `L13707(a)`, unconditional freely-placed return-chord
+  (`L13707`–`L13711`, reaching elementary `B^(-0.056032)` relative to
+  `s02`/`s04`/`s08`/`s14.1`–`14.3` (through `L13707(a)`), `L13632`-backed
+  log-free natural density `B^(-781/10000)` via Vandehey-free `L13707(a)`
+  under the same premise, unconditional freely-placed return-chord
   `< 0.908253`, and conditional/parametric multilevel-arch transfers,
   plus resolving corner `(2, kappa)`), cycles
   (`L13712`–`L13716`, binary `< H^(1.895248)`, all-alphabet subcubic
@@ -913,7 +924,8 @@ Several narrower exploratory targets are settled on file (all tier 0):
   `F_1 > (2n)^802`, `g < 1250`, effective `m > (21/10) ln K`, `< 26.4%`
   bounded-descent, `ln m >= 23` / `F_(12/5)(2) <= 1.96 * 10^13`, double-spike
   `alpha + beta > 1`, non-circular `L8138` `O_D(y^1.9273)` / `c < 1.0784` /
-  `O(M^0.081704...)` and first two-total floor violations); `L527` (`L13743`,
+  `O(M^0.081704...)` (`y <= M^(5/3)`) and first two-total floor violations);
+  `L527` (`L13743`,
   `L13747`, `L13748`, `L13754`, `L13755`: effective weighted Matveev linear
   headroom `> 2^(-48) Z` and source-only `ln max(2, m) > 2^(-48) d` on
   `d' >= d/2`, sharp `c < log_2 3` fixed-`W` returns and `W1`–`W4`, uniform
@@ -938,8 +950,9 @@ Several narrower exploratory targets are settled on file (all tier 0):
 - **Elementary transport, universal cycle dominance, hypergeometric Padé,
   all-moduli `L529` lifting, and bounded-depth plateau suite (`L13760`–`L13771`,
   zero Alpöge premises).** Twelve tier-0 cards advance all four open kills:
-  `L526` (`L13760`–`L13765`: elementary four-trough `57/40` / exact spectral
-  `1.424623323407...` arbitrary-orbit transport & scoped `62 -> 138 -> 62` cut
+  `L526` (`L13760`–`L13765`: elementary four-trough `57/40` arbitrary-orbit
+  transport (exact certified-graph spectral rate `1.424623323407...`) & scoped
+  `62 -> 138 -> 62` cut
   `< 1.39958`; unconditional `x > 1.45 * 10^9`, `k >= 79,335`, `p >= 125,743`,
   `DEN > 3,611`, `2^p - 3^k > (2N)^3610`, 40 rise rows, `m >= 60`, universal
   `m > 2.77 ln K` giving `ln K < m ln(log_2 3)` for all cycles; `m >= 138`
@@ -954,7 +967,8 @@ Several narrower exploratory targets are settled on file (all tier 0):
   `B < 1.6622868846...`; hypergeometric Padé at `z = -8, 9` + defect-2 Kummer
   divisor `D_N`, `1.55478` prime-free / `1.4409` Chebyshev A arbitrary-orbit
   growth, simultaneous `W1`–`W4` headroom `0.065 d`–`0.668 d`, `0.891 < 1`
-  vanishing-cofactor kill; two-hop differencing bridging `[0.46, 0.60]` through
+  vanishing-cofactor limit at `v_i = 1`; two-hop differencing bridging
+  `[0.46, 0.60]` through
   `L13743(a1)` at `0.56` div / `0.58` PF / `0.60` BKLNW+Sch76); `L528`
   (`L13771`: `log_2 H >> d^2/(w + 1)` plateau beating `d^(3/2)`, exhaustive
   `1,344` period-6/7/8 `2^777` cone certificates, lifted deg-1 Farkas
@@ -1002,7 +1016,7 @@ architecture:
 | `s14` omitted-branch-`13`, rank-only `H1` escape, period-`6` / `H^(-2)` / quinary / Syracuse / Dirichlet barriers | `s14` omits `A(13)` (`L13744`); `S_(e_k+1) < f(k)` i.o. (`L13748`); `K_v(6,1,0) < 0` & mod-`11` half-rung (`L13752`); `89/1377` radius & `H^(-2)` wall (`L13753`); quinary `beta = 0.650918...` & retarded `< 3/4, < 1/2` (`L13757`); Gauss counterexample, `kappa_2..4`, `p = 139` 17-cycle, full-rank `Q - P_N(s)` (`L13759`) | [[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744]], [[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748]], [[theory/g2_divergence/L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/_index|L13752]], [[theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index|L13753]], [[theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index|L13757]], [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759]] (all tier 0) | Cofinal `s14` coverage, rank-only `H1` lower rates, period-`>= 6` single-phase determinants, direct 6-place `H^(-2)` Subspace bounds, quinary LP `> 0.650918...`, linear `L1150` from curved decay alone, or finite-level Dirichlet positive duals. |
 | Eight additional dead-end kill-gates (recorded obstructions) | `L568` Korobov (`36,788` ambiguous fibers, half-period sign swap); Inequality A packing/multiplier, shifted-collision (`-3^21/29`), & all-anchor shell gate (`q > 1` / seam rigidity); blind Kummer LLL (`q > 1` Bézout, `23,601`-bit norm vs `19,445`-bit conductor); coupled TV / Mellin essential spectrum = closed unit disk; moving-source `gcd` on `L527` (`gcd = 1` or `2^(d+1) - 1` arbitrarily long); repeated `h = +-1` returns (`415`-step `(V2)` cycle agrees forever); real-height crossing dip (`(H68)` witness at `(114208327604, 72057431991)`); pure 1-window local `H1` entropy cap `0.4231` (`0.576850...` integer counterfamily) | Recorded obstructions (no separate claim cards; details on [[research/kills_and_linear_floor/barriers|barriers]] and [[research/kills_and_linear_floor/routes_tried|routes_tried]]) | Repeating `L568` Korobov, Inequality A packing/shifted-collision/shell-gate, blind Kummer LLL, TV/Mellin spectral-gap, moving-source `gcd`, repeated `h = +-1`, real-height crossing dip, or 1-window local `H1` entropy-cap architectures. |
 | Upper-relaxation 278-phase frozen-height kill-gate, `e >= 3` cofactor obstructions, and growing-support dual-vector / Padé controls (`L526`) | 278-phase countermodel `Lambda < 2^(-100)` determinant-1 optimal over unrestricted frozen height sum & flat `143/2` family (`L13764`); primitive `e >= 3` gaps up to `12` (`L13763`); support `floor(sqrt(n/(256 ell)))` (`3,426`) under `L13760` and `(27, 17)` Padé negative controls (`L13765`) | [[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763]], [[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764]], [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765]] (all tier 0) | Closing `x_min in (2^71, 2^72)` by upper-only profile relaxations without lower product cuts, reducing arbitrary-cofactor two-run maxima to `e = 1`, proving `DEN` via support-`<= sqrt(n/(256 ell))` dual vectors, or deriving `DEN` from cell-level Padé prime divisors. |
-| Single-hop Padé `[0.46, 0.60]` wall, AP Cheeger / auxiliary-modulus barriers, and lifted deg-1 Farkas / depth-7 `L528` walls | Place-3 single-hop cap `0.4591` (`L13767`); AP Cheeger `13 -> 5`, mod-`5` `3x + 5` invariant, trace `13/15`, Gauss `1/sqrt(5)`, AP CRT escapes (`L13770`); lifted deg-1 Farkas `K_v <= -0.55594969...`, quadratic vs linear stage Padé, linear growth countermodel `H_i = H_0 + i`, sharp depth-`7` floor `(3/2)^6 < 16` (`L13771`) | [[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767]], [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770]], [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771]] (all tier 0) | Crossing `[0.46, 0.60]` on a single Padé hop without two-hop differencing (`L13768`), escaping Cheeger/Gauss walls by AP restriction without a growing `3^n` conductor, certifying `K_v > 0` via bilinear/Farkas LP lifting, substituting periodic `W_e` ramps directly into Padé, or firing the `16`-fold separation guard at depth `<= 7`. |
+| Single-hop Padé `[0.46, 0.60]` wall, AP Cheeger / auxiliary-modulus barriers, and lifted deg-1 Farkas / depth-7 `L528` walls | Place-3 single-hop cap `0.4591` (`L13767`); AP Cheeger `13 -> 5`, mod-`5` `3x + 5` invariant, trace `13/15`, Gauss `1/sqrt(5)`, AP CRT escapes (`L13770`); lifted deg-1 Farkas `K_v <= -0.55594969...`, quadratic vs linear stage Padé, linear growth countermodel `H_i = H_0 + i`, depth-`7` floor `(3/2)^6 < 16` (`L13771`) | [[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767]], [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770]], [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771]] (all tier 0) | Crossing `[0.46, 0.60]` on a single Padé hop without two-hop differencing (`L13768`), escaping Cheeger/Gauss walls by AP restriction without a growing `3^n` conductor, certifying `K_v > 0` via bilinear/Farkas LP lifting, substituting periodic `W_e` ramps directly into Padé, or firing the `16`-fold separation guard at depth `<= 7`. |
 
 ## Rules for an argument
 

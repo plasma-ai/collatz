@@ -1,10 +1,10 @@
 ---
 name: theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law
 desc: |
-  Log-free four-density equivalence between survivor-filtered tilted-head mass
-  S_c(B) and uniform all-X natural density D(B), zero-Subspace-Theorem
-  zero-external-paper effective elementary power law D(B) <<_d B^(-0.056032)
-  (> 15,980x Nashida's recorded exponent), and all-shell permanent-root escape
+  Four-density equivalence between survivor-filtered tilted-head mass S_c(B)
+  and uniform natural density D(B), relative to entropy-route sections s02,
+  s04, s08, s14.1-14.3; via it, D(B) <<_d B^(-0.056032) from an effective
+  shell count (> 15,980x Nashida's exponent); all-shell permanent-root escape
   in O_(d,C)(sqrt(z)) steps for every C < 9/2 (3x+1, 3x-1, 3x+5) and every
   C < 5^31 / 2^69 (5x+1, including C = 63/8).
 tags: []
@@ -40,7 +40,7 @@ statement: |
   completely effective constants and zero external Diophantine or analytic
   papers,
       #{x in I_h : x is a c-tilted head} <<_d 2^((1 - 0.056032) h),
-  and hence by (a)
+  and hence by (a), relative to the sections named there,
       D(B) <<_d B^(-0.056032).
   (c) ALL-SHELL PERMANENT-ROOT ESCAPE IN O_(d, C)(sqrt(z)) STEPS:
   (c1) For (m, d) in {(3, 1), (3, -1), (3, 5)} and every fixed C < 9/2,
@@ -56,7 +56,7 @@ depends_on:
   - L30
   - L118
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law
@@ -75,11 +75,13 @@ control counts.
 
 ***
 
-**Proves the log-free four-density equivalence
+**Proves, relative to the entropy-route sections `s02`, `s04`, `s08` and `s14`
+Sections 14.1–14.3, the log-free four-density equivalence
 $\underline{d}(B) \asymp \underline{e}_{\log}(B) \asymp \overline{e}_{\log}(B) \asymp \overline{d}(B) \asymp D(B) \asymp S_c(B)$
-with survivor-filtered tilted-head mass $S_c(B)$, delivers an effective
-zero-Subspace-Theorem, zero-external-paper elementary power-law natural-density
-bound $D(B) \ll_d B^{-0.056032}$ (boosting the recorded power-law
+with survivor-filtered tilted-head mass $S_c(B)$, delivers through it a
+zero-Subspace-Theorem elementary power-law natural-density bound
+$D(B) \ll_d B^{-0.056032}$ from an effective zero-external-paper shell count
+(boosting the recorded power-law
 natural-density exponent by $> 15{,}980\times$ over Nashida's recorded
 $c' = 3.5061397667\dots \times 10^{-6}$), and proves all-shell permanent-root
 escape in $O_{d, C}(\sqrt{z})$ steps for every $C < 9/2$ (`3x+1, 3x-1, 3x+5`)
@@ -141,8 +143,10 @@ for its lower and upper logarithmic densities.
 
   $$
   \#\{x \in I_h : x \text{ is a } c\text{-tilted head}\} \ll_d 2^{(1 - 0.056032) h},
-  \qquad D(B) \ll_d B^{-0.056032}.
   $$
+
+  and hence by (a), relative to the sections named there,
+  $D(B) \ll_d B^{-0.056032}$.
 
 - **(c) All-shell permanent-root escape in $O_{d, C}(\sqrt{z})$ steps.**
   - *(c1)* For $(m, d) \in \{(3, 1), (3, -1), (3, 5)\}$ and every fixed
@@ -165,9 +169,10 @@ catalogued in `wiki/problems/collatz/collatz_conjecture/claims/` (Allikvere
 2026-09-27 with $c' = 3.5061397667\dots \times 10^{-6}$ and ineffective
 constant $K$) also address natural density $1$. This card does not claim
 priority for natural density $1$; its contribution is a self-contained
-corpus-only inverse-packing equivalence (Clause (a)) paired with an effective,
-zero-Subspace-Theorem, zero-external-paper elementary power law
-$D(B) \ll_d B^{-0.056032}$ (Clause (b), boosting the power-law natural-density
+corpus-only inverse-packing equivalence (Clause (a)) paired with a
+zero-Subspace-Theorem elementary power law $D(B) \ll_d B^{-0.056032}$
+(Clause (b), an effective zero-external-paper shell count transferred through
+Clause (a), boosting the power-law natural-density
 exponent by $> 15{,}980\times$ over Nashida's recorded $c'$), plus all-shell
 permanent-root escape up to $9/2$ (`3x+d`) and $5^{31}/2^{69}$ (`5x+1`) via
 $k_*$-fold Eisenstein multiset uniqueness and occupied-sum binomial entropy
@@ -201,9 +206,10 @@ whose predecessors enter $E_B$.
   cylinder, and joint local lower bound.
 - **New here:** log-free four-density equivalence with survivor-filtered
   tilted-head mass via elementary two-parent routing (avoiding `s14.4` and
-  Vandehey entirely); effective zero-external-paper elementary power law
-  $B^{-0.056032}$ via in-card Selberg PNT + odd-prime Padé divisor + exact 4-D
-  cell certificate + binary/ternary cubic pair-correlation energy $H_3(f)$;
+  Vandehey entirely); elementary power law $B^{-0.056032}$ through Clause (a)
+  from an effective zero-external-paper shell count via in-card Selberg PNT +
+  odd-prime Padé divisor + exact 4-D cell certificate + binary/ternary cubic
+  pair-correlation energy $H_3(f)$;
   and all-shell permanent-root escape $< 9/2$ (`3x+d`) and $< 5^{31}/2^{69}$
   (`5x+1`).
 

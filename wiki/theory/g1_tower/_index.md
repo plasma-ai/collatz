@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g1_tower
@@ -1006,7 +1006,7 @@ prime-cell divisor D_N (at both p and p+1): (a) zero-import engine,
 mu=1.55478 growth (H>=20,000), single-hop 0.23304/0.003136 (L>=6000),
 vanishing-cofactor 1.49096/1.216, counterfamilies; (b) Chebyshev Triple B
 77-cell sigma>0.32866, single-hop 0.019208/0.22589/0.03406, and 0.891<1
-divergence kill; (c) Triple A mu=1.4409 growth, restricted 1.372/1.385/1.43,
+kill if v_i=1; (c) Triple A mu=1.4409 growth, restricted 1.372/1.385/1.43,
 and simultaneous W1-W4 floors (d>=2e9).
 
 [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768_two_hop_differencing_wall_bridge_through_three_fifths/]]: Two-hop differencing crosses the single-hop [0.46, 0.60] Pade clearance wall

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-08T15:00:00Z
-updated: 2026-12-08T21:30:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_proof
@@ -211,7 +211,7 @@ into $S_c(B) \ll_d B^{-\eta}$, hence $D(B) \ll_d B^{-\eta}$.
 
 ---
 
-## Proof of (b): effective zero-external-paper elementary power law
+## Proof of (b): elementary power law from an effective zero-external-paper shell count
 
 Set $c := 2^{-50}$, $K := 37/8$, $t := \lfloor h/K \rfloor$, $q := h + t$,
 $s := t - 2$, and $\epsilon := 10^{-5}$. Discard heads with

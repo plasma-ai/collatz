@@ -3,13 +3,13 @@ name: theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternat
 desc: |
   Proof of L13760: four-trough a_1-canceling elimination and nonvanishing,
   exact disjunctive certificate reconstruction over 3,920 nodes and 3,187
-  leaves yielding uniform 57/40 transport and exact spectral rate
+  leaves yielding uniform 57/40 transport and graph spectral rate
   D_*^(1/16) = 1.424623323407... on arbitrary positive integer orbits, and
   the scoped 62->138->62 alternating pair cut.
 tags: []
 sources: []
 created: 2026-12-10T07:18:42Z
-updated: 2026-12-10T07:18:42Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_proof

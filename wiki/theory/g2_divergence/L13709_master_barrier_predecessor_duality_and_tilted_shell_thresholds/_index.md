@@ -104,7 +104,7 @@ depends_on:
   - L5432
   - L13632
 created: 2026-12-08T14:34:51Z
-updated: 2026-12-09T08:08:24Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds
@@ -128,7 +128,7 @@ and Cramer-Lundberg martingale exponent 1.
 
 **This card establishes exact quantitative barrier-predecessor dualities
 turning fixed-barrier survival decay into full exclusion of divergent orbits
-and finiteness of positive cycles — unconditionally for endpoint-uniform
+and finiteness of positive cycles — with no imports for endpoint-uniform
 exponents `gamma > 1`, via `L5432` at a single fixed barrier `B`, via a
 Vandehey-free four-zone annular boxed floor down to `liminf B e_log(B) = 0`,
 and via critically-tilted multi-window dyadic-shell moments.**
@@ -233,8 +233,12 @@ to the optimal scale $\liminf_{B \to \infty} B e_{\log}(B) = 0$ by keeping
 predecessor paths inside the annulus $[a, X]$ via a four-zone upper ceiling
 and two-parent routing (free of Vandehey). Clause (d) turns multi-window
 dyadic-shell descent into explicit analytic targets on $\Delta_{k, L}$ and
-$\bar\pi_L$ for $N_{k, L}$, while proving via $p_c = 0.5662380382\dots$ that
-uncut $k = 20$ moments separate $3x + 1$ from $3x - 1$ and $3x + 5$.
+$\bar\pi_L$ for $N_{k, L}$, and shows that the $3x - 1$ fixed point violates
+the $k = 20$ target ($\Delta_{20, L} \ge 4.93744189\dots$ for every $L$). The
+value $p_c = 0.5662380382\dots$ only marks where $F_{kL}$ starts to grow along
+a cycle: Clause (d4) proves no lower bound on $\Delta_{20, L}$ for $3x + 5$,
+and any nontrivial positive $3x + 1$ cycle would also have odd density above
+$p_c$.
 
 *Remark on cycle counts.* The cycle bound counts distinct **basin minima**
 $m_Z := \min(\mathrm{Basin}(Z))$, not cycle minima $\min(Z)$: on the twin map

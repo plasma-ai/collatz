@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence
@@ -953,10 +953,10 @@ transcendence measures for L1206/L9960/L9400 across all degrees d >= 1 from
 L13653 over number fields, sharp L13650 vs L13653 algebraic Mahler Z_{p/q}
 and close-repetition ceilings, and 4-way quantitative L13598 (w_tm) obstruction.
 
-[[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707_tilted_head_four_density_equivalence_and_elementary_power_law/]]: Log-free four-density equivalence between survivor-filtered tilted-head mass
-S_c(B) and uniform all-X natural density D(B), zero-Subspace-Theorem
-zero-external-paper effective elementary power law D(B) <<_d B^(-0.056032)
-(> 15,980x Nashida's recorded exponent), and all-shell permanent-root escape
+[[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707_tilted_head_four_density_equivalence_and_elementary_power_law/]]: Four-density equivalence between survivor-filtered tilted-head mass S_c(B)
+and uniform natural density D(B), relative to entropy-route sections s02,
+s04, s08, s14.1-14.3; via it, D(B) <<_d B^(-0.056032) from an effective
+shell count (> 15,980x Nashida's exponent); all-shell permanent-root escape
 in O_(d,C)(sqrt(z)) steps for every C < 9/2 (3x+1, 3x-1, 3x+5) and every
 C < 5^31 / 2^69 (5x+1, including C = 63/8).
 

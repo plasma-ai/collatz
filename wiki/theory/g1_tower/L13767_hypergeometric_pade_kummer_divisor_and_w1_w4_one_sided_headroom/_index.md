@@ -6,7 +6,7 @@ desc: |
   mu=1.55478 growth (H>=20,000), single-hop 0.23304/0.003136 (L>=6000),
   vanishing-cofactor 1.49096/1.216, counterfamilies; (b) Chebyshev Triple B
   77-cell sigma>0.32866, single-hop 0.019208/0.22589/0.03406, and 0.891<1
-  divergence kill; (c) Triple A mu=1.4409 growth, restricted 1.372/1.385/1.43,
+  kill if v_i=1; (c) Triple A mu=1.4409 growth, restricted 1.372/1.385/1.43,
   and simultaneous W1-W4 floors (d>=2e9).
 tags: []
 sources:
@@ -82,7 +82,8 @@ statement: |
   (b3) Vanishing-cofactor Chebyshev B limits: Along a divergent sequence of
   true troughs with alpha_i -> 0, limsup h_(i+1)/h_i <= 1.36405 (unbounded
   v_i), while on consecutive ordinary deep starts limsup h_(i+1)/h_i <=
-  0.891 < 1, excluding positive integer divergence altogether.
+  0.891 < 1, so no divergent positive integer orbit has alpha_i -> 0 with
+  v_i = 1 eventually.
   (c) ARBITRARY-ORBIT mu = 1.4409 GROWTH, RESTRICTED COFACTOR BASES, AND
   SIMULTANEOUS W1-W4 LINEAR HEADROOM (conditional strictly on Chebyshev
   Triple A: BKLNW 2021 Corollary 2.1, Schoenfeld 1976 Theorem 6*, and BKLNW
@@ -115,7 +116,7 @@ depends_on:
   - L577
   - L13743
 created: 2026-12-10T07:15:48Z
-updated: 2026-12-10T07:15:48Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom
@@ -139,7 +140,7 @@ roots, 5,053 witnesses), restricted graphs, and W1-W4 simultaneous floors.
 
 ***
 
-**Establishes the effective hypergeometric $p$-adic Padé method at $z = -8, 9$ with defect-$2$ Kummer prime-cell divisor $D_N$ (certified at both adjacent degrees $p$ and $p + 1$), strictly fenced into three dependency tiers: (a) 100% zero-import prime-free engine, arbitrary-orbit growth $\mu = 1.55478$ ($H \ge 20{,}000$), single-hop floor `0.23304 / 0.003136` ($L \ge 6000$), vanishing-cofactor limits `1.49096 / 1.216`, and both zero-height counterfamilies; (b) Chebyshev Triple B $77$-cell analytic divisor $\sigma_{\mathrm{new}} = 0.328664391... > 0.32866$, one-sided linear headroom up to `0.22589 L` and `0.019208 L` / `0.03406 Z` ($> 5.40 \times 10^{12}\times$ to $6.35 \times 10^{13}\times$ sharper than `L13743`'s $2^{-48}$), and ordinary vanishing-cofactor divergence kill (`0.891 < 1`); and (c) Chebyshev Triple A arbitrary-orbit growth $\mu = 1.4409$ ($H \ge 5 \times 10^{10}$), restricted cofactor-cap bases `1.372 / 1.385 / 1.43`, and simultaneous source/target linear headroom on `W1`–`W4` ($d \ge 2 \times 10^9$).**
+**Establishes the effective hypergeometric $p$-adic Padé method at $z = -8, 9$ with defect-$2$ Kummer prime-cell divisor $D_N$ (certified at both adjacent degrees $p$ and $p + 1$), strictly fenced into three dependency tiers: (a) 100% zero-import prime-free engine, arbitrary-orbit growth $\mu = 1.55478$ ($H \ge 20{,}000$), single-hop floor `0.23304 / 0.003136` ($L \ge 6000$), vanishing-cofactor limits `1.49096 / 1.216`, and both zero-height counterfamilies; (b) Chebyshev Triple B $77$-cell analytic divisor $\sigma_{\mathrm{new}} = 0.328664391... > 0.32866$, one-sided linear headroom up to `0.22589 L` and `0.019208 L` / `0.03406 Z` ($> 5.40 \times 10^{12}\times$ to $6.35 \times 10^{13}\times$ sharper than `L13743`'s $2^{-48}$), and the vanishing-cofactor limit `0.891 < 1` at $v_i = 1$; and (c) Chebyshev Triple A arbitrary-orbit growth $\mu = 1.4409$ ($H \ge 5 \times 10^{10}$), restricted cofactor-cap bases `1.372 / 1.385 / 1.43`, and simultaneous source/target linear headroom on `W1`–`W4` ($d \ge 2 \times 10^9$).**
 
 ## Statement
 
@@ -234,8 +235,8 @@ hypothesis is used in any clause.
   3. *(Vanishing-cofactor Chebyshev B limits)* Along a divergent sequence of
      true troughs with $\alpha_i \to 0$, $\limsup h_{i+1}/h_i \le 1.36405$
      (unbounded $v_i$), whereas on consecutive ordinary deep starts
-     $\limsup h_{i+1}/h_i \le 0.891 < 1$, excluding positive integer
-     divergence outright.
+     $\limsup h_{i+1}/h_i \le 0.891 < 1$, so no divergent positive integer
+     orbit has $\alpha_i \to 0$ with $v_i = 1$ eventually.
 
 - **(c) Arbitrary-orbit $\mu = 1.4409$ growth, restricted cofactor bases, and
   simultaneous `W1`–`W4` linear headroom** *(conditional strictly on
@@ -328,9 +329,10 @@ simultaneous source and target floors on all four schedules `W1`–`W4`.
   `1.372 / 1.385 / 1.43`; the exact $77$-cell analytic divisor
   $\sigma_{\mathrm{new}} > 0.32866$; safe-rounded one-sided single-hop
   headroom floors ($> 10^{12}$–$10^{13}\times$ sharper than `L13743`),
-  vanishing-cofactor limits including the `0.891 < 1` ordinary divergence
-  kill, both zero-height counterfamilies, and simultaneous source/target
-  linear floors on `W1`–`W4` (fixing unbalanced `W4` via custom rows).
+  vanishing-cofactor limits including `0.891 < 1` at $v_i = 1$ (whose
+  divergence exclusion `L13766(b1)` already gives zero-import), both
+  zero-height counterfamilies, and simultaneous source/target linear floors
+  on `W1`–`W4` (fixing unbalanced `W4` via custom rows).
 
 ## Standing
 

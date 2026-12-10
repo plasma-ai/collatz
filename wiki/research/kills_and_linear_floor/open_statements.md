@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # Open statements near the kills that are not the linear floor
@@ -103,10 +103,10 @@ effectively `A < 20/19`) and `C(n)` with
   proves uniform four-density equivalence
   (`d_under(B) asymp e_log_under(B) asymp e_log_over(B) asymp d_over(B) asymp D(B) asymp S_c(B)`,
   where `S_c(B)` is the survivor-filtered tilted-head mass over
-  `F(z) > B`, Vandehey-free via `s02`/`s04`/`s08`/`s14.1`–`14.3`), an
-  effective zero-Subspace-Theorem elementary power-law natural-density
-  bound `D(B) <<_d B^(-0.056032)` (strictly above `L980`'s
-  `0.050044...`), and all-shell permanent-root escape `C < 9/2`;
+  `F(z) > B`, Vandehey-free via `s02`/`s04`/`s08`/`s14.1`–`14.3`), through
+  it a zero-Subspace-Theorem elementary bound `D(B) <<_d B^(-0.056032)` from
+  an effective shell count (strictly above `L980`'s `0.050044...`), and
+  all-shell permanent-root escape `C < 9/2`;
   [[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708 (tier 0)]]
   combines `L13632` with Vandehey-free `L13707(a)` to prove
   unconditional log-free all-`X` natural density
@@ -171,7 +171,7 @@ and
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1), which bound the residence of an orbit with distinct values in bands of width 4 and 5]];
 and the block families of
 [[theory/g2_divergence/L10297_bounded_run_block_z_reductions/_index|L10297 (tier 0)]].
-Four further unconditional tier-0 claims sharpen the structured `PF-H2-minus`
+Five further unconditional tier-0 claims sharpen the structured `PF-H2-minus`
 and depth-2 boundary:
 [[theory/g2_divergence/L13742_twosided_2adic_3adic_determinant_exclusions/_index|L13742 (tier 0)]]
 (two-sided `2`-adic/`3`-adic exclusions of `T_*` with quadratic gain
@@ -202,7 +202,7 @@ beating `L13752(b1)`'s `d^(3/2)` for `w = o(sqrt(d))`, exhaustive `1,344`
 period-6/7/8 positive-cone certificates forcing `max(u, q) >= 2^777`, lifted
 degree-1 Farkas negative certificate `K_v <= -0.5559496957... < 0` plus
 stage-intercept Padé and scalar growth-envelope obstructions, sharp `[1/4, 1)`
-true-trough correction, exact global depth-7 separation floor `(3/2)^6 < 16`,
+true-trough correction, global depth-7 separation floor `(3/2)^6 < 16`,
 and three-carry zero-determinant controls).
 
 ## 2. The floor for positive rationals, at and below the constant
@@ -518,7 +518,8 @@ give (LF).
   `ln m >= 45` down to `ln m >= 23` (`m >= 9,547,073,247`);
   [[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760 (tier 0)]]
   proves zero-import elementary four-trough `a_1`-canceling transport at rate
-  `57/40 = 1.425` (exact spectral rate `1.424623323407...`, restart `< 20018.78`)
+  `57/40 = 1.425` (exact certified-graph spectral rate `1.424623323407...`,
+  restart `< 20018.78`)
   on every positive integer orbit down to `x_0 = 1` plus the scoped
   `62 -> 138 -> 62` alternating cut `< 1.39958`;
   [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (c), (d), (e) (tier 0)]]
@@ -530,7 +531,7 @@ give (LF).
   certifies `m >= 138` conditional only on Barina `F_71` and Rhin `L328`
   (pinning the `m = 138` open relaxation at `(73, 74]` / `p41`);
   [[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763 (tier 0)]]
-  resolves arbitrary-cofactor two-run competition (`e = 2` lossless, `e >= 3`
+  treats arbitrary-cofactor two-run competition (`e = 2` lossless, `e >= 3`
   gaps up to `12`, density-1 `M_1(N) >= N + d`, fixed `t = 5` competitor,
   `t = 1, e >= 3` Hensel family); and
   [[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764 (tier 0)]]
@@ -559,14 +560,15 @@ give (LF).
   `DEN` thresholds to `109.00` / `535.20`; and
   [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (b4), (d) (tier 0)]]
   proves `F_1 > (2n)^802`, caps multiplicity at `g < 1250` on `(22619, 14271)`,
-  lifts the unconditional linear `DEN` acceptance threshold to `> 850` from
-  `L328 (tier 1)` alone, and identifies the cost-optimal two-band hole
+  lifts the unconditional linear `DEN` acceptance threshold to `> 850` (from
+  `(d1)` and `L13628(1a)`, with `L328 (tier 1)` on the tail `k >= 190,537`),
+  and identifies the cost-optimal two-band hole
   `H_* = [4Z/3, 53Z/36] U [3Z/2, 2Z]`; and
   [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (a), (b) (tier 0)]]
   certifies self-contained mod-`2^15` descent through `1,450,000,000`, lifting
   the unconditional reduced-cell floor to `k >= 79,335` (`p >= 125,743`,
-  `g <= 120,686`), linear `DEN > 3,611` (tail `> 9,408`), and base conductor
-  `2^p - 3^k > (2N)^3610`.
+  `g <= 120,686` at that cell), linear `DEN > 3,611` (tail `> 9,408`), and
+  base conductor `2^p - 3^k > (2N)^3610`.
   [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms reports the margin as a number of even elements beyond the share `c_0`, and says that a lower bound for it that is uniform over the cycles is the finiteness of the set of cycles again, with no proof on file]];
   a second reader confirmed that the formula stands.
 - **Circular factor complexity, denominators, and `L8138` excess clearance.**
@@ -595,19 +597,20 @@ give (LF).
   proves non-circular `L8138` floor-word bounds `J_y(D) <= y(3y + 1) 2^D` and
   `O_D(y^1.9273)` (`L13583`; `1.949956` elementary), density-1 clearance
   through `c log_2 k` (`c < 1.0784`), uniform intermediate-window clearance
-  (`C < 0.23527`), restricted-head pair count `O(M^0.081704...)`, all-cycle
-  pair count `O(M^(25 nu / 6))`, unconditional two-total equivalence
+  (`C < 0.23527`), restricted-head pair count `O(M^0.081704...)` for
+  `y <= M^(5/3)`, all-cycle pair count `O(M^(25 nu / 6))`, unconditional
+  two-total equivalence
   (`y >= 2^319`), six `2^32` empty-strip horizons, and the first ordinary
-  floor violations `(61, 34, 63)` and `(5, 582, 3743559068799)` (`14.1062...`
-  bits); and
+  floor violation `(61, 34, 63)` and the deep witness `(5, 582, 3743559068799)`
+  (`14.1062...` bits); and
   [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (tier 0)]]
   upgrades `L13751` to sharp `y >= 2^53` two-total equivalence and elementary
   ballot clearance `E_y(D) <<_y 2^(h D)/sqrt(1 + D)`, extends `L13739` to
   growing signed support `floor(sqrt(n / (256 ell)))` (`3,426` at
   `n = 114208327604`) with zero-import `log_2 q = n - (7/6 + o(1)) n^(2/3)`
-  under `1.46`/`L13760`, and upgrades `L13740` to `L13505`-free unit-valuation
-  `DEN > 756.1656` at `(20511, 12941)` with matched-cell `(27, 17)` Padé
-  negative controls.
+  on cycles that obey the `1.46`/`L13760` envelopes, and upgrades `L13740`
+  to `L13505`-free unit-valuation `DEN > 756.1656` at `(20511, 12941)` with
+  matched-cell `(27, 17)` Padé negative controls.
 - **Unconditional prime support.**
   [[theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_index|L13703 (a) (tier 0)]]
   proves unconditionally (from `L3`, `L77`, `L328`, and `L13628`) that
@@ -720,11 +723,12 @@ give (LF).
   [[theory/g0_cycles/L13509_no_cycle_with_92_circuits/_index|L13509]]
   and
   [[theory/g0_cycles/L13510_no_cycle_with_at_most_98_circuits/_index|L13510 (tier 0) treat 92 to 98 circuits, conditionally on two published statements]],
-  now superseded by
+  beside
   [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
   (`m >= 60` unconditionally from `L3`, `L328`, `L13760`) and
   [[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762 (tier 0)]]
-  (`m >= 138` conditional only on Barina `F_71` and Rhin `L328`).
+  (`m >= 138` conditional only on Barina `F_71` and Rhin `L328`), the second
+  covering 92 to 98 circuits under another hypothesis.
 - **Primes of the denominator (reported).** The page of rational
   controls reports that the denominator of a cycle with one run can
   be taken prime to any finite set of primes above 3, and has a
@@ -866,7 +870,7 @@ sum of surpluses was judged correct as written.
   (hypergeometric Padé at `z = -8, 9` with defect-2 Kummer divisor `D_N`,
   `1.55478` prime-free / `1.4409` Chebyshev A arbitrary-orbit growth,
   simultaneous `W1`–`W4` headroom `0.065 d`–`0.668 d`, and `0.891 < 1`
-  vanishing-cofactor divergence kill), and
+  vanishing-cofactor limit at `v_i = 1`), and
   [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
   (two-hop differencing bridging `[0.46, 0.60]` through `L13743(a1)`: `0.56`
   divisibility / `0.58` prime-free Padé / `0.60` BKLNW Cor 2.1 + Sch 76 Thm 6*).
@@ -1175,8 +1179,9 @@ reach 1, and b its indicator. A start n is a boundary when `b(n)` and
   fixed-anchor equivalence `(5)`, zero-import small-boundary localization
   `O_eta(X^(1 - d_eta))` and shallow loads `< 5.897423... k`, clocked
   `0.087 k` / strict `0.14 k` `o(X^1.04)` square sums, Haar rate
-  `0.633971...`, and the sharp internal Cheeger wall `h(C_1(X)) = Theta(1/X)`
-  via `13 -> 5`; and
+  `0.633971...`, and the internal Cheeger wall via `13 -> 5`, sharp
+  `h(C_1(X)) = Theta(1/X)` relative to `L13709(c1)`'s `entropy_route`
+  sections; and
   [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759 (tier 0)]]
   proves zero-import elementary exponential decay `(2/3)^(r/2)` (`p = 3`) and
   `(8/9)^(r/2)` (`p = 5`) for quadratic and multiplicative Syracuse phases

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-10T01:22:00Z
-updated: 2026-12-10T01:22:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_proof
@@ -36,7 +36,8 @@ Clause (a3) consumes the per-head upper bound $O_{d, c}(2^h/z)$ in
 `entropy_route`
 [[research/g2_divergence/positive_density_constant/entropy_route/s02_offset_law_information|s02]],
 [[research/g2_divergence/positive_density_constant/entropy_route/s04_adaptive_entropy_tail|s04]],
-and `s14.1`–`s14.2` `(74)`–`(76)`); Clause (c1) consumes `s14.3` `(83)`.
+and `s14.1`–`s14.2` `(74)`–`(76)`), and its clocked equivalence also uses
+Clause (a1); Clause (c1) consumes `s14.3` `(83)`.
 
 ## Proof of (a): Universal odd-residue-class reduction and quinary transfer
 

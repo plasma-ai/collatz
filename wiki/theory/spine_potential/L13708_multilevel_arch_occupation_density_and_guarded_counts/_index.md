@@ -90,7 +90,7 @@ status: proved
 tier: 0
 depends_on: [L13528, L13531, L13533, L13537, L13609, L13630, L13631, L13632, L13707]
 created: 2026-12-08T15:05:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts
@@ -233,8 +233,9 @@ the archived corpus-backed log-free all-$X$ saving to `0.0781`, more than
   [[theory/spine_potential/L13537_guarded_count_horizon_171/_index|L13537]]
   proved `N(H) <= C H^c 2^(0.96446 H)`, and
   [[theory/g2_divergence/L13707_tilted_head_four_density_equivalence_and_elementary_power_law/_index|L13707]]
-  proved the log-free four-density equivalence and elementary `0.056032`
-  power law.
+  proved, relative to the entropy-route sections `s02`, `s04`, `s08` and
+  `s14.1`–`14.3`, the log-free four-density equivalence and elementary
+  `0.056032` power law.
 - **New here:** Joint Group-1/2 marginal retention lemma, `d in {-1, 1, 5}`
   translated-interval parity lift and direct tilted-head local-to-global
   transfer yielding unconditional `E_d(X, B) <<_d X B^(-0.0781)` from

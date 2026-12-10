@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # research/kills_and_linear_floor
@@ -184,7 +184,7 @@ and circuits, sizes give four gaps at entrance ten, the height alone
 allows eleven, and
 [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
 proves that `(V2)` positive rational cycles attain Simons–de Weger's
-ceiling up to `1 - 100/m -> 1`. Fifteen proved structural ceilings and
+ceiling up to `1 - 100/m -> 1`. Proved structural ceilings and
 obstructions further close separated Fourier–Hölder and Base-2 moment
 bounds (`L13607`, `L13608`), separated width-8 and `H1` moment bounds
 (`L13590`, `L13610`, `L13634`), simultaneous Dirichlet grids and
@@ -206,7 +206,8 @@ and `DEN(c, C)` open under the displayed conditional applications
 [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]]),
 and twelve dead-end kill-gates plus carded obstructions in `L13744`–`L13759`:
 internal Cheeger conductance `h(C_1(X)) = Theta(1/X)` via `13 -> 5`
-(`L13758`), pure finite-prime CRT panels (`L13753`), unqualified fixed-degree
+(`L13758`, relative to `L13709(c1)`'s `entropy_route` sections), pure
+finite-prime CRT panels (`L13753`), unqualified fixed-degree
 2-adic Padé and multi-row combinations on Thue–Morse (`L13755`, `L13754`),
 nonbase cyclotomic absorption (`L13749` and `739` cycles in `(108, 68)`),
 `s14` branch-`13` omission (`L13744`), rank-only `H1` slow-escape plateaus
@@ -221,11 +222,11 @@ local `H1` entropy caps; plus proved barriers and kill-gates across
 upper-relaxation barrier and 278-phase unrestricted frozen-height optimality
 kill-gate (`L13764`), growing signed dual-vector support `sqrt(n / (256 ell))`
 under `L13760` and matched-cell `(27, 17)` Padé negative controls (`L13765`),
-the single-hop `[0.46, 0.60]` hypergeometric Padé clearance wall (`L13767`),
+the zero-height counterfamilies `H = 0` and `H' = 0` (`L13767`),
 persistent AP Cheeger / sterile-exit / auxiliary-modulus barriers (`L13770`),
 and the lifted degree-1 Farkas negative certificate `K_v <= -0.55594969...`,
 stage-intercept Padé wall, scalar growth-envelope linear countermodel, and
-sharp global depth-7 separation floor (`L13771`).
+global depth-7 separation floor (`L13771`).
 [[research/kills_and_linear_floor/barriers|The page of barriers has each with its source and its standing]].
 
 ## 3. The routes tried
@@ -254,7 +255,8 @@ kill-gates; extended by `L13766` zero-import `A <= 1/50` and monotone `A <= 1/4`
 divergence kills, `L13755(a3)` `> 23%` floor, and Evertse-free `L13748(a)`
 `B < 1.6622868846...`, `L13767` hypergeometric Padé `1.55478`/`1.4409` growth,
 simultaneous `W1`–`W4` headroom `0.065 d`–`0.668 d`, and `0.891 < 1`
-vanishing-cofactor kill, and `L13768` two-hop differencing bridging
+vanishing-cofactor limit at `v_i = 1`, and `L13768` two-hop differencing
+bridging
 `[0.46, 0.60]` through `L13743(a1)`); a slope between odd steps and runs; and `H1` residence
 (`L13633`, `L13588`, `L13731`, separated schemes capped by `L13610` and
 `L13634`, and local 1-window `H1` entropy cap closed). On L528: bands
@@ -312,16 +314,23 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
   up to `1/(1 + alpha)` (overlap `r >= 3`, automatic, Sturmian,
   `k`-bonacci, and Baum–Sweet words are proved in `L13602`–`L13606`
   and `L13614`–`L13615`).
-- On cycles: universal global circuit dominance `m > 2.77 ln K` (giving
-  `ln K < m ln(log_2 3)` for **every** nontrivial cycle, plus `m >= 60`
-  unconditionally from `L3`, `L328`, `L13760` in `L13761`, and `m >= 138`
-  conditional only on Barina `F_71` + Rhin `L328` in `L13762`, alongside
-  `L13750`'s `ln m >= 23` sub-exponential crossing threshold), coprime
-  `DEN(c, C)` on general primitive window words (unconditionally sufficient at
-  `C/c <= 3,611` by `L13761`, alongside `2^p - 3^k > (2N)^3610`,
-  `k >= 79,335`, `p >= 125,743`, `x > 1,450,000,000`, and `L13765`'s
-  unit-valuation `DEN > 756.1656`), and unbounded two-total floor gaps for
-  `y >= 2^53` (`L13765(a1)`, dropping `L13751`'s `2^319` sharply). `(V2)`
+- On cycles: the coprime denominator floor `DEN(c, C)` on general primitive
+  window words, and unbounded two-total floor gaps for `y >= 2^53`. On file
+  beside them:
+  [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
+  proves, from `L3`, `L328` and `L13760` alone, universal global circuit
+  dominance `m > 2.77 ln K` (giving `ln K < m ln(log_2 3)` for **every**
+  nontrivial cycle), `m >= 60`, `2^p - 3^k > (2N)^3610`, `k >= 79,335`,
+  `p >= 125,743` and `x > 1,450,000,000`, so that a proved `DEN(c, C)` with
+  `C/c <= 3,611` would suffice unconditionally;
+  [[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762 (tier 0)]]
+  proves `m >= 138` conditional only on Barina `F_71` and Rhin `L328`;
+  [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (tier 0)]]
+  proves the sub-exponential crossing threshold `ln m >= 23` (via
+  Evertse–Ferretti Theorem 8.1); and
+  [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (tier 0)]]
+  proves unit-valuation `DEN > 756.1656` and, in `L13765(a1)`, the sharp
+  two-total threshold `y >= 2^53` (down from `L13751`'s `2^319`). `(V2)`
   rational cycles for `m <= 4` and asymptotic sharpness are settled by
   `L13578`–`L13579`, while `L13764` separates pure upper-relaxation profiles
   from `L13578`'s lower product cut.
@@ -366,10 +375,11 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
     and
     [[theory/spine_potential/L13711_corner_two_kappa_resolution_and_first_interval_lf_wall/_index|L13711]]
     establish uniform four-density equivalence (with survivor-filtered
-    tilted-head mass), effective elementary natural density
-    `B^(-0.056032)` and all-shell escape `< 9/2`, unconditional
-    `L13632`-backed log-free natural density `B^(-781/10000)` via
-    Vandehey-free `L13707(a)`, unconditional freely-placed return-chord
+    tilted-head mass) and elementary natural density `B^(-0.056032)`, both
+    relative to the entropy-route sections `s02`/`s04`/`s08`/`s14.1`–`14.3`,
+    all-shell escape `< 9/2`, `L13632`-backed log-free natural density
+    `B^(-781/10000)` via Vandehey-free `L13707(a)` (relative to the same
+    sections), unconditional freely-placed return-chord
     bound `< 0.908253` (pullback `< 0.955`) and conditional/parametric
     multilevel-arch transfers, barrier-predecessor duality to `L529`,
     zero-import post-horizon parity-bias cancellation, and exact
@@ -463,13 +473,15 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
     [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (tier 0)]]
     (effective `m > (21/10) ln K`, `< 26.4%` bounded-descent,
     `F_1 > (2n)^802`, nonbase stratum maxima through `(260, 164)`,
-    `g < 1250`, linear `DEN > 850` via `L328`, cost-optimal hole `H_*`),
+    `g < 1250` at `(22619, 14271)`, linear `DEN > 850` via `L13745`,
+    `L13628(1a)` and `L328`, cost-optimal hole `H_*`),
     [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (tier 0)]]
     (`ln m >= 23` / `m >= 9,547,073,247`, `F_(12/5)(2) <= 1.96 * 10^13`,
     sharp double-spike valley rigidity `alpha + beta > 1`), and
     [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
     (non-circular `J_y(D)`, `O_D(y^1.9273)`, density-1 `c < 1.0784`,
-    bounded-head `O(M^0.081704...)`, two-total `y >= 2^319` equivalence, and
+    bounded-head `O(M^0.081704...)` for `y <= M^(5/3)`, two-total
+    `y >= 2^319` equivalence, and
     first floor violations `(61, 34, 63)` and `(5, 582, 3743559068799)`).
   - *`L527` (`G1` tower):*
     [[theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index|L13743 (tier 0)]]
@@ -529,8 +541,9 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
   four open kills:
   - *`L526` cycles:*
     [[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760 (tier 0)]]
-    (elementary four-trough `57/40` / exact spectral `1.424623323407...`
-    arbitrary-orbit transport + scoped `62 -> 138 -> 62` cut `< 1.39958`),
+    (elementary four-trough `57/40` arbitrary-orbit transport, exact
+    certified-graph spectral rate `1.424623323407...` + scoped
+    `62 -> 138 -> 62` cut `< 1.39958`),
     [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
     (unconditional `x > 1.45 * 10^9`, `k >= 79,335`, `p >= 125,743`,
     `DEN > 3,611`, `2^p - 3^k > (2N)^3610`, 40 rise rows, `m >= 60`, universal
@@ -555,14 +568,14 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
     (hypergeometric Padé at `z = -8, 9` + defect-2 Kummer divisor `D_N`,
     `1.55478` prime-free / `1.4409` Chebyshev A arbitrary-orbit growth,
     simultaneous `W1`–`W4` headroom `0.065 d`–`0.668 d`, `0.891 < 1`
-    vanishing-cofactor kill), and
+    vanishing-cofactor limit at `v_i = 1`), and
     [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
     (two-hop differencing bridging `[0.46, 0.60]` through `L13743(a1)`: `0.56`
     divisibility / `0.58` prime-free Padé / `0.60` BKLNW Cor 2.1 + Sch 76 Thm 6*).
   - *`L528` (`PF-H2-minus` / bounded depth):*
     [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771 (tier 0)]]
-    (`log_2 H >> d^2/(w + 1)` plateau beating `d^(3/2)`, exhaustive `1,344`
-    period-6/7/8 `2^777` cone certificates, lifted deg-1 Farkas
+    (`log_2 H >> d^2/(w + 1)` plateau beating `d^(3/2)` for `w = o(sqrt(d))`,
+    exhaustive `1,344` period-6/7/8 `2^777` cone certificates, lifted deg-1 Farkas
     `K_v <= -0.55594969...`, sharp `[1/4, 1)` trough correction & depth-7 floor).
   - *`L529`, full Collatz, and all-moduli transfer:*
     [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769 (tier 0)]]
@@ -585,7 +598,7 @@ six highest-leverage live open doors across all four kills (`L526`–`L529` and
 ranks the open kills (`L527` first, `L526` second, `L528` / global `L529`
 reductions and `(LF_c)` third), proposes six concrete post-barrier routes
 with verifiable milestones and fast falsification checks, tabulates proved
-structural ceilings and all twelve dead-end kill-gates not to re-tune, and
+structural ceilings and the dead-end kill-gates not to re-tune, and
 records seventeen rules for an argument. Negative scans of two outside
 formalized Lean libraries on Roth lemmas, toric zero estimates, and S-unit
 counts, together with the complete 41-statement provisional Alpöge archive

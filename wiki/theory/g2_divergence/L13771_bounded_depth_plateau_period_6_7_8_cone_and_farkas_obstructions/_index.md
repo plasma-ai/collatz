@@ -68,16 +68,17 @@ statement: |
   27^25 < 2^19 * 16^25), and every lifted variable (x^2, x u, u^2) and slack is
   nonnegative on r >= 6, s >= 1, x >= 0. Hence
     K_v(r, s, x) <= K_v(6, 1, 0) = (399 - 586 alpha_0)/78 = -0.5559496957409303... < 0
-  globally on the period->=6 domain, certifying (beyond L13752(a2)'s calculus
-  negativity) that no bilinear lifting or sequential degree-1 Farkas LP
-  compression can prove positivity of K_v.
+  globally on the period->=6 domain; as L13752(a2)'s negativity already
+  implies, no bilinear lifting or sequential degree-1 Farkas LP compression
+  can prove positivity of K_v.
   (c2) Stage-intercept & Pade substitution obstruction: for every integer
   e >= 2 (in particular all e >= 4), I_e > 3^(3 e + 1) > 2^(4 e + 3). Along any
   hypothetical divergent periodic ramp e_t = t + O(1) with fixed odd q,
   log_2 X_t = (alpha_0/2) t^2 + O(t) while gcd(X_t, X_(t+1)) | |c| q I_e = 2^(O(t)),
   so even after primitive reduction both cofactor log-heights stay quadratic
-  while the native Pade exponents (4 e + 3, 3 e + 1) are linear, defeating
-  direct substitution into both prime-free and Chebyshev-Kummer Pade families.
+  while the native Pade exponents (4 e + 3, 3 e + 1) are linear; hence direct
+  substitution fails any Pade bound that requires cofactor log-heights linear
+  in its exponents.
   (c3) Growth-envelope & Hankel obstructions: any scalar upper envelope
   H_(i+j) <= C mu^j H_i with mu > 1 (including 1.46 and 1.4409) admits the
   unbounded linear countermodel H_i = H_0 + i for large H_0 (consistent with
@@ -96,13 +97,14 @@ statement: |
   arbitrarily large positive starts on all three maps via shortcut bits
   (1,) + (1, 0)^v + (1, 1, 0, 1), attaining K = 1 - (3/4)^v (1/4 at v = 1,
   -> 1 as v -> infinity).
-  (d2) Exact global depth-7 separation floor & zero-determinant controls:
+  (d2) Global depth-7 separation floor & zero-determinant controls:
   because r_b = v_2(x_b + d) equals the shortcut odd-run length starting at
   x_b and contracting steps do not increase odd states > 5 on all three maps,
   x_j + d <= (3/2)^(r_b - 1) (x_b + d). At r_b <= 7, (3/2)^6 = 729/64 =
-  11.390625 < 16 (whereas r_b = 8 gives (3/2)^7 = 2187/128 = 17.0859375 > 16),
-  proving depth 7 is the exact sharp global floor below which the 16-fold
-  fast-endpoint separation guard cannot fire on the tail of a divergent orbit.
+  11.390625 < 16 (r_b = 8 gives (3/2)^7 = 2187/128 = 17.0859375 > 16, so this
+  bound alone does not decide depth 8), proving that the 16-fold fast-endpoint
+  separation guard cannot fire at depth r_b <= 7 on the tail of a divergent
+  orbit.
   Actual zero-determinant consecutive-run controls occur at 195 -> 55 -> 47 on
   3x + 1 (both ratios 64/63), 975 -> 275 -> 235 on 3x + 5, and 5 -> 5 -> 5 on
   3x - 1.
@@ -114,7 +116,7 @@ depends_on:
   - L13752
   - L13753
 created: 2026-12-10T07:18:00Z
-updated: 2026-12-10T07:18:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions
@@ -136,7 +138,7 @@ $4..27$), while sealing four proposed period-$6$/bounded-depth routes: a lifted
 degree-$1$ Farkas negative certificate showing $K_v \le -0.5559496957... < 0$
 throughout $r \ge 6, s \ge 1, x \ge 0$, quadratic-vs-linear stage-intercept
 obstructions to Padé substitution, linear countermodels to scalar growth
-envelopes, and the sharp $[1/4, 1)$ true-trough correction with its exact
+envelopes, and the sharp $[1/4, 1)$ true-trough correction with its
 global depth-$7$ separation floor $(3/2)^6 = 729/64 < 16$ and three-carry
 zero-determinant controls.**
 
@@ -228,9 +230,9 @@ Every clause below is wholly zero-import.
     ($x^2, x u, u^2$) and slack is nonnegative throughout
     $r \ge 6, s \ge 1, x \ge 0$. Hence
     $K_v(r, s, x) \le K_v(6, 1, 0) = (399 - 586\alpha_0)/78 = -0.5559496957409303... < 0$
-    globally on the period-$\ge 6$ domain, establishing (beyond `L13752(a2)`'s
-    calculus negativity) an explicit opposite-sign Farkas certificate showing
-    that neither bilinear lifting nor sequential degree-$1$ Farkas LP
+    globally on the period-$\ge 6$ domain, an explicit opposite-sign Farkas
+    certificate for the negativity of `L13752(a2)`; as that negativity already
+    implies, neither bilinear lifting nor sequential degree-$1$ Farkas LP
     compression can certify positivity of $K_v$.
 
   - *(c2) Stage-intercept & Padé substitution obstruction:* For every integer
@@ -239,8 +241,8 @@ Every clause below is wholly zero-import.
     odd $q$, $\log_2 X_t = \frac{\alpha_0}{2} t^2 + O(t)$ while
     $\gcd(X_t, X_{t + 1}) \mid |c| q I_e = 2^{O(t)}$, leaving quadratic
     cofactor log-heights even after primitive reduction against linear native
-    Padé exponents $(4 e + 3, 3 e + 1)$ and defeating direct substitution into
-    both prime-free and Chebyshev–Kummer Padé families.
+    Padé exponents $(4 e + 3, 3 e + 1)$, so direct substitution fails any Padé
+    bound that requires cofactor log-heights linear in its exponents.
   - *(c3) Growth-envelope & Hankel obstructions:* Any scalar upper envelope
     $H_{i + j} \le C \mu^j H_i$ with $\mu > 1$ (including $1.46$ and $1.4409$)
     admits the unbounded linear countermodel $H_i = H_0 + i$ for sufficiently
@@ -268,17 +270,17 @@ Every clause below is wholly zero-import.
     bits `(1,) + (1, 0)*v + (1, 1, 0, 1)`, attaining $K = 1 - (3/4)^v$ ($1/4$
     at $v = 1$, $\to 1$ as $v \to \infty$).
 
-  - *(d2) Exact global depth-$7$ separation floor & zero-determinant controls:*
+  - *(d2) Global depth-$7$ separation floor & zero-determinant controls:*
     Since $r_b = v_2(x_b + d)$ equals the shortcut odd-run length starting at
     $x_b$ and contracting steps do not increase odd states $> 5$ on all three
     maps, $x_j + d \le (3/2)^{r_b - 1}(x_b + d)$. At $r_b \le 7$,
-    $(3/2)^6 = 729/64 = 11.390625 < 16$ (whereas $r_b = 8$ gives
-    $(3/2)^7 = 2187/128 = 17.0859375 > 16$), proving depth $7$ is the exact
-    sharp global floor below which the $16$-fold fast-endpoint separation guard
-    cannot fire on the tail of a divergent orbit. Actual zero-determinant
-    consecutive-run controls occur at $195 \to 55 \to 47$ on $3x + 1$ (both
-    ratios $64/63$), $975 \to 275 \to 235$ on $3x + 5$, and $5 \to 5 \to 5$ on
-    $3x - 1$.
+    $(3/2)^6 = 729/64 = 11.390625 < 16$ ($r_b = 8$ gives
+    $(3/2)^7 = 2187/128 = 17.0859375 > 16$, so this bound alone does not
+    decide depth $8$), proving that the $16$-fold fast-endpoint separation
+    guard cannot fire at depth $r_b \le 7$ on the tail of a divergent orbit.
+    Actual zero-determinant consecutive-run controls occur at
+    $195 \to 55 \to 47$ on $3x + 1$ (both ratios $64/63$),
+    $975 \to 275 \to 235$ on $3x + 5$, and $5 \to 5 \to 5$ on $3x - 1$.
 
 The complete proof is on [the proof page](_proof.md).
 
@@ -306,11 +308,10 @@ exclusion:
   upper growth envelopes ($\mu > 1$) alone cannot exclude bounded-depth
   divergence or move `L13753`'s $89.27\%...$ Hankel wall.
 - Clause (d) pins down the sharp $[1/4, 1)$ range of the normalized
-  true-trough correction across all three carries and proves that depth $7$ is
-  the exact threshold ($(3/2)^6 = 729/64 < 16 < 2187/128 = (3/2)^7$) below
-  which the $16$-fold consecutive-run determinant guard cannot trigger on a
-  divergent tail, paired with explicit zero-determinant controls on all three
-  maps.
+  true-trough correction across all three carries and proves that the
+  $16$-fold consecutive-run determinant guard cannot trigger at depth $\le 7$
+  on a divergent tail ($(3/2)^6 = 729/64 < 16$), paired with explicit
+  zero-determinant controls on all three maps.
 
 ## What it does not give
 
@@ -346,8 +347,8 @@ exclusion:
   certificates ($\max(u, q) \ge 2^{777}$); explicit opposite-sign lifted
   degree-$1$ Farkas certificate for $K_v(r, s, x) \le -0.5559496957... < 0$
   together with stage-intercept/Padé and linear growth-envelope obstructions;
-  and the sharp $[1/4, 1)$ true-trough correction, exact depth-$7$ separation
-  floor, and three-carry zero-determinant controls.
+  and the sharp $[1/4, 1)$ true-trough correction, depth-$7$ separation floor,
+  and three-carry zero-determinant controls.
 
 ## Standing
 

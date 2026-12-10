@@ -78,14 +78,18 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-10T07:18:42Z
-updated: 2026-12-10T07:18:42Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_proof|_proof]]: Proof of L13760: four-trough a_1-canceling elimination and nonvanishing, exact disjunctive certificate reconstruction over 3,920 nodes and 3,187 leaves yielding uniform 57/40 transport and exact spectral rate D_*^(1/16) = 1.424623323407... on arbitrary positive integer orbits, and the scoped 62->138->62 alternating pair cut.
+[[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_proof|_proof]]: Proof of L13760: four-trough a_1-canceling elimination and nonvanishing,
+exact disjunctive certificate reconstruction over 3,920 nodes and 3,187
+leaves yielding uniform 57/40 transport and graph spectral rate
+D_*^(1/16) = 1.424623323407... on arbitrary positive integer orbits, and
+the scoped 62->138->62 alternating pair cut.
 
 [[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/evidence/_index|evidence/]]: Zero-assert exact Fraction and 2500-bit flint.arb verification suite for L13760 reconstructing all 64 decision trees in transport1425.json (3,920 nodes, 3,187 leaves), spectral rate D_*^(1/16) and all eight rational fourth-power Lyapunov weights, the scoped 62->138->62 cut, and empirical non-cyclic and true-trough 4-tuple checks.
 
@@ -185,9 +189,12 @@ The complete proof is on [the proof page](_proof.md).
    [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761]]
    and
    [[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762]])
-   and divergent-orbit height ceilings toward
-   [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
-   [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]].
+   and height ceilings on hypothetical divergent orbits. These ceilings do not
+   bear on
+   [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] or
+   [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]: a
+   bound on how fast heights grow neither excludes divergence nor keeps the
+   checkpoint depths at present-dominated times bounded.
 3. **Shared middle height closes the `62 -> 138 -> 62` alternating pair.**
    Clause `(c)` shows that keeping the exact shared middle height $H_1$ in the
    two-run determinant removes the $[0.495, 0.500)$ slack on the `62 -> 138 -> 62`
@@ -267,6 +274,4 @@ true-trough $4$-tuples.
   bound in Lean to promote to tier 2.
 - [ ] Extend multi-run elimination or higher-order cuts past the $1 \to 5 \to 6 \to 7 \to 1$
   spectral bottleneck toward stronger orbit ceilings for
-  [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]],
-  [[theory/spine_potential/L527_g1_tower_kill/_index|L527]], and
-  [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]].
+  [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]].

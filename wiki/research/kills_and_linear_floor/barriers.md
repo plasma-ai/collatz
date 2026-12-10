@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -72,13 +72,13 @@ in the repository. Neither is a review, and no report has a tier.
 | `L13533(a)` `(0.2)` boundary witnesses and local 1-hop `H1` stretch realizations | non-separated cancellation beyond `(0.2)` or a mechanism outside `L13493`/`(P4)` | exact modular annihilators (`3^(e_1) e_1` under `M <= 2^(q - s_1 + 1)`, `2^(q - s_d) e_d`, `2^(s_(j+1) - s_j) e_j - 3^(e_(j+1) - e_j) e_(j+1)`) and local 1-hop `H1` stretch `1^(d_s)(0 1^L)^M 0 1^(d_(s+1)) 0` on `[e_s, c_(s+1))` (no global optimality/sharpness claimed) | proved, L13706, tier 0 (unconditional) |
 | `L13565(c)` `(LF)`, `L13607`, or width-8 / `H1` residence via `L13654` sum-product | modular bilinear cancellation in `Z/3^K Z` or `Z/K Z` | `\|W * {2^a 3^b}\| >= (1/2) \|W\| \|C\|` on width-8 `[L, 8L)`, near-maximal finite Sturmian/sawtooth multiplication tables (`2056/2211`, `6528/6903`, `39305/40755`, `378/378 = 1`), and `tower 9` cap | proved, L13689, tier 0 |
 | `L526`–`L529`, `(LF_c)`, `L1152`, or `DEN(c, C)` via displayed applications `L13677`–`L13705` of `L13636`–`L13676` | dimension-free signed carry-integrality or non-commuting `{2, 3}`-adic rigidity | growing dimension `(16r)^(3r)` (`L13653` block-split `r_opt(m)` loses to `L13627`, 1-shot `r = m` excludes only `m << (ln ln K)/ln ln ln K`, and `L13653` misses `L1152` `O(R)`), prime-conductor/twist blindness, `3x - 1` mod-`p` affine identity (nontrivial positive cycles), `THIN-ARTIN`/orthogonality, astronomical archive output constants and input thresholds (e.g. `SmoothPlane` output constant `60^(4 * 10^15)`, `EffectiveRoth` input threshold `2^(2^(71.92...))`) | proved, L13706, L13702, L13698, L13687, tier 0 |
-| connectedness of `C_1(X)` via Cheeger conductance, or `L529` via TV/Mellin spectral gap | global arithmetic beyond graph expansion or linear operator spectrum | fixed bridge `13 -> 5` forcing `h(C_1(X)) = Theta(1/X)` plus `(11/2592) X` isolated vertices; Fredholm essential spectrum = entire closed unit disk on TV and identical Mellin essential norms across `3x + 1, 3x - 1, 3x + 5` | proved, L13758 (c2), tier 0; recorded obstruction (TV/Mellin) |
-| finite-prime CRT panels, fixed-degree Thue–Morse Padé, or `G_Q` functional equations | global integrality beyond finite prime sets and low-ratio Padé | depth-`64` rational cycles (`m_i in (10, 256)`) avoiding any finite prime panel `m_*` (`q > 2^98` on `L13737`); forced `v_3(X/G) = J` defeating fixed-`m` and `m/R < 0.11737...` Padé and `K_l(w + 1) = o(i)` multi-rows; no scalar Mahler/`Q`-difference equation for `G_Q` | proved, L13753 (a4), L13755 (b2), (b4), L13754 (a4), tier 0 |
-| `L526` via `q > 1` / Bézout / nonbase / repeated-`h = +-1` / real-height crossing detectors | true `q = 1` integrality breaking on `3x - 1`, `3x + 5`, and `(V2)` rational cycles | nonbase stratum maxima up to `44,835,377,399` at `(260, 164)` (`L13749(c)`) and `739` cycles in `(108, 68)`; `190.8B` degree-5/6 pairs; Inequality A packing/shifted-collision/shell-gate; blind Kummer LLL (`23,601`-bit norm vs `19,445`-bit conductor); `415`-step `(V2)` `h = +-1` cycle; `(H68)` crossing witness at `(114208327604, 72057431991)` | proved, L13749 (c), tier 0; recorded obstructions (kill-gates) |
+| connectedness of `C_1(X)` via Cheeger conductance, or `L529` via TV/Mellin spectral gap | global arithmetic beyond graph expansion or linear operator spectrum | fixed bridge `13 -> 5` forcing `h(C_1(X)) = O(X^(-0.84))`, and `Theta(1/X)` relative to `L13709(c1)`'s `entropy_route` sections, plus `(11/2592) X` isolated vertices; Fredholm essential spectrum = entire closed unit disk on TV and identical Mellin essential norms across `3x + 1, 3x - 1, 3x + 5` | proved, L13758 (c2), tier 0; recorded obstruction (TV/Mellin) |
+| finite-prime CRT panels, fixed-degree Thue–Morse Padé, or `G_Q` functional equations | global integrality beyond finite prime sets and low-ratio Padé | depth-`64` rational cycles (`m_i in (10, 256)`) avoiding any finite prime panel `m_*` (`q > 2^98` on `L13737`); forced `v_3(X/G) = J` defeating fixed-`m` and `m/R < 0.11737...` Padé and `K_l(w + 1) = o(i)` multi-rows; no scalar Mahler (`A_0 != 0`) or `Q`-difference equation for `G_Q` | proved, L13753 (a4), L13755 (b2), (b4), L13754 (a4), tier 0 |
+| `L526` via `q > 1` / Bézout / nonbase / repeated-`h = +-1` / real-height crossing detectors | true `q = 1` integrality breaking on `3x - 1`, `3x + 5`, and `(V2)` rational cycles | nonbase stratum maxima (`44,835,377,399` on saturated `(V2)` at `(260, 164)`; `L13749(c)`) and `739` cycles in `(108, 68)`; `190.8B` degree-5/6 pairs; Inequality A packing/shifted-collision/shell-gate; blind Kummer LLL (`23,601`-bit norm vs `19,445`-bit conductor); `415`-step `(V2)` `h = +-1` cycle; `(H68)` crossing witness at `(114208327604, 72057431991)` | proved, L13749 (c), tier 0; recorded obstructions (kill-gates) |
 | `L527`/`L528` via `L568` Korobov, moving-source `gcd`, 1-window `H1` entropy cap, or rank-only rates | all-rung lift selection, multi-window coupling, and non-rank progress scales | `36,788` ambiguous `L568` fibers + half-period sign swap; `gcd = 1` or `2^(d+1) - 1` arbitrarily long; `0.576850...` local `H1` integer counterfamily; `S_(e_k + 1) < f(k)` i.o. (`L13748(c)`); `s14` branch-`13` omission (`L13744(b3)`) | proved, L13748 (c), L13744 (b3), tier 0; recorded obstructions (kill-gates) |
 | `L528`/`L529`/`L1150` via period-`6` determinants, 6-place `H^(-2)` Subspace, quinary LP, curved Syracuse decay, or finite Dirichlet duals | irregular/higher-period structure, linear-phase cancellation, and infinite-tower positivity | `K_v(6, 1, 0) < 0` & mod-`11` half-rung (`L13752`); `89/1377` symbolic radius & `H^(-2)` wall (`L13753`); quinary Haar `beta = 0.650918...` & retarded `< 3/4, < 1/2` (`L13757`); Gauss counterexample, `kappa_2..4`, `p = 139` 17-cycle, full-rank `Q - P_N(s)` (`L13759`) | proved, L13752, L13753, L13757, L13759, tier 0 |
 | `L526` via upper-only profile relaxations, `e = 1` double-block reductions, growing-support dual vectors, or cell-level Padé divisors | lower product cut `Lambda >= 1/(3 x_min + 1)`, `e >= 3` cofactors, and word-dependent integrality | 278-phase countermodel `Lambda < 2^(-100)` optimal over unrestricted frozen height sum & flat `143/2` family (`L13764`); primitive `e >= 3` gaps up to `12` (`L13763`); support `sqrt(n/(256 ell))` (`3,426`) under `L13760` and `(27, 17)` Padé negative controls (`L13765`) | proved, L13763, L13764, L13765, tier 0 |
-| single-hop `[0.46, 0.60]` Padé clearance, AP Cheeger/mod-`5`/auxiliary-Gauss `L529` shortcuts, or lifted deg-`1` Farkas / stage-Padé / scalar-envelope `L528` attacks | two-hop differencing, native growing `3^n` conductors, and non-single-phase or superlinear `L528` detectors | single-hop Place-3 Padé cap `0.4591` & zero-height counterfamilies (`L13767`, bridged two-hop in `L13768`); AP Cheeger `13 -> 5`, mod-`5` `3x + 5` invariant, trace `13/15`, Gauss `1/sqrt(5)`, AP CRT escapes (`L13770`); lifted deg-1 Farkas `K_v <= -0.55594969...`, quadratic vs linear stage Padé, linear growth countermodel `H_i = H_0 + i`, sharp depth-`7` floor `(3/2)^6 < 16` (`L13771`) | proved, L13767, L13770, L13771, tier 0 |
+| single-hop `[0.46, 0.60]` Padé clearance, AP Cheeger/mod-`5`/auxiliary-Gauss `L529` shortcuts, or lifted deg-`1` Farkas / stage-Padé / scalar-envelope `L528` attacks | two-hop differencing, native growing `3^n` conductors, and non-single-phase or superlinear `L528` detectors | single-hop Place-3 Padé cap `0.4591` (a remark on `L13767`, bridged two-hop in `L13768`) & zero-height counterfamilies (`L13767`); AP Cheeger `13 -> 5`, mod-`5` `3x + 5` invariant, trace `13/15`, Gauss `1/sqrt(5)`, AP CRT escapes (`L13770`); lifted deg-1 Farkas `K_v <= -0.55594969...`, quadratic vs linear stage Padé, linear growth countermodel `H_i = H_0 + i`, sharp depth-`7` floor `(3/2)^6 < 16` (`L13771`) | proved, L13767, L13770, L13771, tier 0 |
 
 ## One word at one cut has one invariant
 
@@ -398,7 +398,7 @@ with such a bound these cycles are finitely many for each m. With the
 bound of L328 (tier 1) it leaves `K <= 96, 310, 693, 1356` for
 `m = 1, 2, 3, 4`. It excludes no cycle and is not uniform in m.
 Another second reader judged that it stands, as a conditional
-statement. Two proved claims now establish this barrier sharply:
+statement. Two proved claims establish this barrier sharply:
 [[theory/g0_cycles/L13578_v2_rational_cycle_sdw_sharpness/_index|L13578 (tier 0)]]
 proves unconditionally that primitive `(V2)` positive rational cycles
 exist for every `m >= 1` with `K/(S_m log_2(x_min + 1)) > 0.28`, and
@@ -578,7 +578,7 @@ word-structure input.
 
 ## Separated moment, Fourier, and Terras-horizon ceilings
 
-Five proved claims and one phase-transition analysis establish exact
+Six proved claims and one phase-transition analysis establish exact
 ceilings on separated single-group norm and typical-descent methods:
 
 - **Universal separated Fourier–Hölder occupation barrier.**
@@ -664,7 +664,7 @@ ramps, and `L528`:
 
 ## Provisional 41-statement Alpöge archive obstructions
 
-Four proved tier-0 claims delimit what the provisional statements-only
+Five proved tier-0 claims delimit what the provisional statements-only
 Alpöge archive
 ([[../library/alpoge_2026_diophantine_statements/_index|L13636–L13676]],
 proofs unreleased) can and cannot move across the global kills. The
@@ -737,7 +737,7 @@ positive coverage audit refers to the provisional conditional suite
 
 ## Unconditional structural ceilings and barriers (`L13707`–`L13741`)
 
-Ten additional proved unconditional barriers (zero Alpöge premises)
+Eleven additional proved unconditional barriers (zero Alpöge premises)
 pin exact architectural limits across all five pillars:
 
 - **Exact corner `(2, kappa)` resolution and mirror `-1` `(LF)` wall.**
@@ -865,7 +865,7 @@ pin exact architectural limits across all five pillars:
 ## Dead-end kill-gates and proved barriers (`L13742`–`L13759`)
 
 Twelve concrete dead-end kill-gates — four backed directly by proved tier-0
-claims (`L13749`, `L13753`, `L13755`, `L13758`) and eight recorded as
+claims (`L13749`, `L13753`, `L13754`, `L13755`, `L13758`) and eight recorded as
 obstruction controls without separate claim cards — together with further
 proved barriers across `L13742`–`L13759`, close specific candidate mechanisms
 across all four open kills (`L526`–`L529`):
@@ -920,7 +920,7 @@ across all four open kills (`L526`–`L529`):
    fixed bridge `13 -> 5` separates directed boxed predecessors of `13` from
    those of `85`, giving `h(C_1(X)) = O(X^(-21/32))` (`L5432`),
    `O(X^(-0.84))` (`L83`/`L13757(b2)`), and sharp `h(C_1(X)) = Theta(1/X)`
-   (`L13709(c1)`).
+   (`L13709(c1)`, relative to its author-recorded `entropy_route` sections).
 6. **Fixed-degree boundary products and nonbase cyclotomic absorption on
    `L526` (proved in
    [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (c) (tier 0)]];
@@ -932,9 +932,9 @@ across all four open kills (`L526`–`L529`):
    across all degrees is `2423/125`). Meanwhile primitive saturated `(V2)`
    words absorb all nonbase cyclotomic factors: `739` saturated primitive
    cycles in `(108, 68)` absorb `Phi_2 Phi_4`, and `L13749(c)` proves exact
-   nonbase-cancellation stratum maxima of `d = F_1 gcd(q, g)/q` through
-   `(260, 164)` (reaching `44,835,377,399` on saturated `(V2)` at
-   `952033685/9378571`).
+   nonbase-cancellation stratum maxima of `d = F_1 gcd(q, g)/q` on five
+   cells through `(260, 164)` (`44,835,377,399` on saturated `(V2)` at
+   `(260, 164)`, at `952033685/9378571`).
 7. **Moving-source `gcd` on `L527` (recorded obstruction; beside
    `L13743 (a3) (tier 0)`).**
    Arbitrarily long windows on positive integer trajectories with high
@@ -972,7 +972,7 @@ across all four open kills (`L526`–`L529`):
     banks `m_i in (10, 256)` (`3^64 m_i = 1 mod 2^37`), clearances
     `{116, 118}`, every `p^a || m_*` dividing `2^n - 3^K`, and every
     `p | m_*` regular (absent from `q`), while `q > 2^37 (J_prim - 1)/246`
-    (`q > 2^98` on `L13737`, whose exact primitive period is `2^69`).
+    (`q > 2^98` on `L13737`, whose primitive anchor count is exactly `2^69`).
 12. **Unqualified fixed-degree 2-adic Padé and bounded-span multi-row
     combinations on Thue–Morse (proved,
     [[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755 (b2), (b4) (tier 0)]]
@@ -986,8 +986,8 @@ across all four open kills (`L526`–`L529`):
     bound `(2/3) alpha m^3 - O(R^2)` whenever `m > R/10` and `t_R = 1` or
     `t_(R+1) = 1`; multi-row combinations with `K_l(w + 1) = o(i)` have
     primitive surplus `<= -(alpha - 1) i^2/2 + o(i^2)`; and `G_Q` satisfies no
-    nontrivial scalar binary Mahler or linear `Q`-difference equation over
-    `Q(z)`.
+    nontrivial scalar binary Mahler equation with `A_0 != 0` or linear
+    `Q`-difference equation over `Q(z)`.
 
 ### Further proved barriers in `L13742`–`L13759`
 
@@ -999,8 +999,9 @@ across all four open kills (`L526`–`L529`):
   deficient blocks (`d_k` cannot tend to `0` cofinally).
 - **Adversarial slow-escape `H1` plateaus (`L13748 (c)`).**
   [[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748 (tier 0)]]
-  constructs, for any unbounded `f`, a formal `H1` tape with `S_N -> +infinity`
-  yet `S_(e_k + 1) < f(k)` infinitely often in selected-anchor rank `k`,
+  constructs, for any nondecreasing unbounded `f`, a formal `H1` tape with
+  `S_N -> +infinity` yet `S_(e_k + 1) < f(k)` infinitely often in
+  selected-anchor rank `k`,
   obstructing universal eventual rank-only lower rates on `H1`.
 - **Double-spike critical line and `L8138` multiplicity / ordinary floor
   violations (`L13750 (c3)–(c4)`, `L13751 (c1), (d), (e4)`).**
@@ -1073,7 +1074,8 @@ across all four open kills (`L526`–`L529`):
   [[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763 (tier 0)]]
   proves that while `e = 2` reduces losslessly to `e' = 1` (`M_2(N) <= M_1(N)`),
   primitive coprime non-gap-divisible `e >= 3` blocks beat `M_1(N)` across
-  `30/93` cutoffs in `[2, 94]` and `>= 855/4095` in `[2, 4096]`, reaching exact
+  `30/93` cutoffs in `[2, 94]` (and `e >= 3` blocks at `>= 855/4095` in
+  `[2, 4096]`), reaching exact
   all-`e` separation `11` at `N = 2795` and `12` at `N = 5055` and `N = 7567`
   (`e = 3`), blocking any reduction of two-run rise-row maximization to `e = 1`.
 - **Growing-support dual-vector obstruction under `L13760` and matched-cell
@@ -1099,14 +1101,16 @@ across all four open kills (`L526`–`L529`):
   [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770 (tier 0)]]
   shows that sterile exit labels stay load `<= 1`, the strict graph retains
   `Theta(X)` active exits (blocking the clocked `k^(-3/2)` ballot saving),
-  the internal Cheeger bridge persists in every eligible AP (`13 -> 5` vs
+  the internal Cheeger bridge persists in every eligible AP, with `>>_A X`
+  sources on each side relative to `L13709(c1)`'s entropy-route sections
+  (`13 -> 5` vs
   `85 -> 1` on `3x + 1`; mirrors on `3x - 1`, `3x + 5`), mod-`5` balance fails
   on `3x + 5` via `M = 5(2 N - 1)`, the auxiliary mod-`5` kernel has trace
   `13/15 != 1` and Gauss floor `1/sqrt(5)` without a growing native `3^n`
   conductor, and every AP admits an unconditional CRT own-length escaping
   singleton carrying quarter-power residual charge in `L13741(b)`.
 - **Lifted degree-1 Farkas negative certificate, stage-intercept Padé wall,
-  scalar growth-envelope obstruction, and sharp depth-7 separation floor
+  scalar growth-envelope obstruction, and depth-7 separation floor
   (`L13771 (c), (d)`).**
   [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771 (tier 0)]]
   proves an exact opposite-sign lifted degree-`1` Farkas identity showing
@@ -1118,8 +1122,8 @@ across all four open kills (`L526`–`L529`):
   scalar upper envelope `H_(i+j) <= C mu^j H_i` (`mu > 1`) admits the linear
   countermodel `H_i = H_0 + i` and leaves `L13753`'s `89.27%...` Hankel gate
   unchanged, and proves exact `[1/4, 1)` sharpness of the normalized
-  true-trough correction plus the sharp global depth-`7` separation floor
-  `(3/2)^6 = 729/64 < 16 < 2187/128 = (3/2)^7` with three-carry
+  true-trough correction plus the global depth-`7` separation floor
+  `(3/2)^6 = 729/64 < 16` with three-carry
   zero-determinant controls (`195 -> 55 -> 47`, `975 -> 275 -> 235`,
   `5 -> 5 -> 5`).
 

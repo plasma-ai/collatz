@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles
@@ -1033,8 +1033,8 @@ L13505(b)).
 m > (21/10) ln K unconditionally for m >= 92 (and all nontrivial cycles
 conditional on Hercher Thm 23); subset concentration, bounded-descent < 26.4%,
 entropy/variance bounds, and F_1 > (2n)^802; nonbase stratum maxima through
-(260, 164) and global q = 5 scan <= 2^24; and unconditional linear DEN > 850
-(L328 alone), g < 1250 at (22619, 14271), and homogeneous phase-block integrals.
+(260, 164) and global q = 5 scan <= 2^24; and unconditional linear DEN > 850,
+g < 1250 at (22619, 14271), and homogeneous phase-block integrals.
 
 [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/]]: Single-profile one-circuit ceilings (F_(9/4)(1) <= 1,730,067,152 and
 F_(12/5)(1) <= 563,360,458 via Evertse-Ferretti Thm 8.1), two-circuit
@@ -1047,8 +1047,8 @@ sharpness, and alpha > 1 for unrestricted b).
 [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751_l8138_noncircular_excess_clearance_and_twototal_violations/]]: Non-circular fixed-endpoint floor word bounds J_y(D) <= y(3y+1) 2^D and
 O((3y+1) y^beta 2^D (1 + log_2(y 2^D))^6) (beta = h < 0.949956 elementary,
 nu < 0.9273 via L13583); density-1 clearance through c log_2 k (c < 1.0784)
-and uniform C < 0.23527; congruence collapse, restricted-head pair count
-O(M^0.081704...) / O(M^0.09636), all-cycle pair count << M^(25 nu / 6); and
+and uniform C < 0.23527; congruence collapse, restricted-head (y <= M^(5/3))
+pairs O(M^0.081705) / O(M^0.09636), all-cycle pairs << M^(25nu/6); and
 unconditional two-total equivalence (y >= 2^319), 2^32 empty strips, and
 first floor violation (61, 34, 63).
 

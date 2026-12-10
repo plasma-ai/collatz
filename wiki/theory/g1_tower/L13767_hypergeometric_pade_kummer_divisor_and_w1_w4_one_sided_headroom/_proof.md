@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-10T07:15:48Z
-updated: 2026-12-10T07:15:48Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_proof
@@ -217,7 +217,8 @@ $$
   (prime-free) and $1.364047834... < 1.36405$ (Chebyshev B). For consecutive
   ordinary deep starts, $v = 1$ eventually (so $w \to 0$), giving $y \le K + o(1)$:
   $1.215602839... < 1.216$ (prime-free) and $0.890210038... < 0.891 < 1$
-  (Chebyshev B, excluding divergence).
+  (Chebyshev B, so no divergent orbit has $\alpha_i \to 0$ with $v_i = 1$
+  eventually).
 - **Clause (a5) (zero-height counterfamilies):** Because
   $v_2(9^{2^t} - 1) = 3 + t$, the powers of $9$ generate every residue
   $\equiv 1 \pmod 8$ modulo $2^{n + 1}$ ($n \ge 4$), so

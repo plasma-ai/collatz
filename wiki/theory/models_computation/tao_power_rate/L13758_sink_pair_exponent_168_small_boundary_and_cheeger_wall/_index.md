@@ -38,7 +38,7 @@ statement: |
   = 0.4418932795... (Applegate-Lagarias 1995 Table 2.2 pruned depth-30 max
   width).
   (a) FLOOR-TIERED SINK-PAIR AND SMALL-HIT NO-DIVERGENCE GATES AND EQUIVALENCE (5):
-  For 3x + 1, in both strict and clocked graphs:
+  For 3x + 1, in the strict graph:
   (a1) Floor-tiered sufficiency gates: if any positive T-orbit diverges, then
   for every sufficiently large dyadic X = 2^k (with Y >= y for a fixed fertile
   odd run boundary y on that orbit),
@@ -52,9 +52,11 @@ statement: |
          giving 0.863 > 0.84): beta = 0.84, so cofinal max W = o(X^0.84),
          M_X = o(X^0.84), or P_sink = o(X^1.68) implies no divergent positive
          T-orbit;
-    (iii) Linear tier (via L13709(c1)): beta = 1, so cofinal max W = o(X),
-          M_X = o(X), or P_sink = o(X^2) (with M_X = o(X) <=> P_sink = o(X^2))
-          implies no divergent positive T-orbit.
+    (iii) Linear tier (via L13709(c1), relative to the author-recorded
+          entropy_route sections on which L13709(c1) rests): beta = 1, so
+          cofinal max W = o(X), M_X = o(X), or P_sink = o(X^2) (with
+          M_X = o(X) <=> P_sink = o(X^2)) implies no divergent positive
+          T-orbit.
   (a2) Deep published-input arrival test: using Applegate-Lagarias (1995)
   Table 2.2 (gamma_30 = log_2(9788)/30) and the 0.84 tier (KL 2003 / L83 or
   L13757(b2)), for every fixed
@@ -122,7 +124,7 @@ statement: |
   component C_1(X) of 1, the fixed bridge 13 -> 5 separates directed boxed
   predecessors of 13 from those of 85, giving h(C_1(X)) = O(X^(-21/32)) via
   L5432, O(X^(-0.84)) via KL/L83 or L13757(b2), and sharp h(C_1(X)) =
-  Theta(1/X) via L13709(c1).
+  Theta(1/X) via L13709(c1) (relative to the same entropy_route sections).
   [map: shortcut T and compressed run map F]
 status: proved
 tier: 0
@@ -132,7 +134,7 @@ depends_on:
   - L13709
   - L13757
 created: 2026-12-10T01:28:00Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall
@@ -179,7 +181,7 @@ $\gamma_{30} = \log_2(9788)/30 = 0.4418932795...$ (from Applegate–Lagarias 199
 Table 2.2).
 
 - **(a) Floor-tiered sink-pair and small-hit no-divergence gates and fixed-anchor equivalence.**
-  For $3x + 1$, in both strict and clocked graphs:
+  For $3x + 1$, in the strict graph:
   - *(a1) Floor-tiered sufficiency gates:* If any positive $T$-orbit diverges,
     then for all sufficiently large dyadic $X = 2^k$ (once $Y \ge y$ for a
     fixed fertile odd run boundary $y$ on that orbit),
@@ -199,10 +201,11 @@ Table 2.2).
        $\max W = o(X^{0.84})$, $M_X = o(X^{0.84})$, or
        $P_{\mathrm{sink}} = o(X^{1.68})$ implies no divergent positive
        $T$-orbit).
-    3. *Linear tier (`L13709(c1)`):* $\beta = 1$ (cofinal $\max W = o(X)$,
-       $M_X = o(X)$, or $P_{\mathrm{sink}} = o(X^2)$ implies no divergent
-       positive $T$-orbit; at exponent $1$, $M^2 \le P \le (X/2) M$ makes
-       $M_X = o(X) \iff P_{\mathrm{sink}} = o(X^2)$).
+    3. *Linear tier (`L13709(c1)`, relative to the author-recorded
+       `entropy_route` sections on which `L13709(c1)` rests):* $\beta = 1$
+       (cofinal $\max W = o(X)$, $M_X = o(X)$, or $P_{\mathrm{sink}} = o(X^2)$
+       implies no divergent positive $T$-orbit; at exponent $1$,
+       $M^2 \le P \le (X/2) M$ makes $M_X = o(X) \iff P_{\mathrm{sink}} = o(X^2)$).
 
   - *(a2) Deep published-input arrival test:* Using Applegate–Lagarias (1995)
     Table 2.2 ($\gamma_{30} = \log_2(9788)/30$) and the $0.84$ tier (`L83` /
@@ -314,7 +317,8 @@ Table 2.2).
     predecessors of $13$ from those of $85$ (via $13 \to 5 \to 1$ and
     $85 \to 1$), proving $h(C_1(X)) = O(X^{-21/32})$ via `L5432`,
     $O(X^{-0.84})$ via `L83` / `L13757(b2)`, and sharp
-    $h(C_1(X)) = \Theta(1/X)$ via `L13709(c1)`.
+    $h(C_1(X)) = \Theta(1/X)$ via `L13709(c1)` (relative to the same
+    `entropy_route` sections).
 
 The complete proof is on [the proof page](_proof.md).
 
@@ -325,10 +329,11 @@ $T$-orbits (the target of
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]]) using only
 cofinal sub-$X^{1.68}$ sink-pair moments or sub-$X^{0.84}$ small-hit maxima
 (and even lower exponents $21/32$ via `L5432`, or linear $1$ via `L13709(c1)`),
-along with the deep arrival cutoff $c < 2.979492999...$ and the unconditional
-two-way fixed-anchor equivalence `(5)` that requires no external short-clock
-converse. Clause (b) replaces external near-critical path imports with a
-completely self-contained short-block parity estimate that upgrades
+along with the deep arrival cutoff $c < 2.979492999...$ and the two-way
+fixed-anchor equivalence `(5)`, which restates `L529` anchor by anchor: its
+right side holds at $y$ exactly when the orbit of $y$ is bounded, for every
+exponent from $0$ to $0.84$. Clause (b) replaces external near-critical path
+imports with a completely self-contained short-block parity estimate that upgrades
 small-boundary localization from $o(X)$ to a power saving $O_\eta(X^{1 - d_\eta})$,
 proves uniform shallow loads through $c < 5.8974232...$, and separates the
 clocked ($0.087 k$) and strict ($0.14 k$) $o(X^{1.04})$ square-sum horizons.
@@ -354,8 +359,8 @@ $8{,}024{,}901$ (while asymptotically strict $\max_e J_X(e) = O(X^{1 - d'})$).
   cycles (`L526`): neither cofinal $\max W = o(X^{0.84})$ nor the late-arrival
   common-suffix mass at a single last small vertex in `(4)` is established.
 - Does not establish a converse `L529 => M_X = o(X)` for moving exits (which
-  would require an external short-clock natural-density-one input; Clause (a3)
-  `(5)` instead provides a clean two-way equivalence for fixed anchors).
+  would require an external short-clock natural-density-one input). Clause
+  (a3) `(5)` does not replace it: `(5)` is `L529` restated anchor by anchor.
 
 ## What was on file and what is new
 
@@ -403,7 +408,8 @@ Inselmann, Lau, Vandehey, or Allikvere inputs are consumed anywhere.
   Clauses (a1)(ii), (a2), (a3) `(5)`, and (c2) ($O(X^{-0.84})$), with
   `L13757(b2)` eliminating KL's numeric-LP / printed `(L4)` caveat.
 - [[theory/g2_divergence/L13709_master_barrier_predecessor_duality_and_tilted_shell_thresholds/_index|L13709(c1)]]
-  (proved, tier 0, Vandehey-free `entropy_route`): supplies the linear
+  (proved, tier 0, relative to author-recorded Vandehey-free `entropy_route`
+  sections s02, s04, s08 and s14.1-14.3): supplies the linear
   $\beta = 1$ boxed predecessor floor for Clause (a1)(iii) and the sharp
   internal Cheeger constant $h(C_1(X)) = \Theta(1/X)$ in Clause (c2).
 - [[../library/applegate_lagarias_1995_density_bounds_1/_index|Applegate–Lagarias (1995), Theorem 2.1 & Table 2.2]]:

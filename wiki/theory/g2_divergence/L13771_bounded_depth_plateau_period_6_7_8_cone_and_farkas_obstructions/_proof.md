@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-10T07:18:00Z
-updated: 2026-12-10T07:18:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_proof
@@ -193,7 +193,7 @@ $27^{25} < 2^{19} \cdot 16^{25}$ certifies $\alpha_0 < 19/25$ alongside
 $\alpha_0 > 3/4$:
 
 - $\frac{7\alpha_0}{2} - C_0 = \frac{13}{4}\alpha_0 - 2 > \frac{39}{16} - 2 = \frac{7}{16} > 0$,
-- $\frac{7\alpha_0}{3} - \frac{C_0}{3} - \frac{\beta}{54} = \frac{120\alpha_0 - 40}{54} = \frac{20(3\alpha_0 - 1)}{27} > \frac{25}{27} > 0$.
+- $\frac{7\alpha_0}{3} - \frac{C_0}{3} - \frac{\beta}{54} = \frac{241\alpha_0 - 80}{108} > \frac{403}{432} > 0$.
 
 All other coefficients ($\alpha_0/2, \beta/54, \alpha_0/6, \beta$) are
 manifestly positive. On $r \ge 6, s \ge 1, x \ge 0$, every variable
@@ -219,8 +219,8 @@ from proving $K_v > 0$.
    $g = \gcd(X_t, X_{t + 1})$ divides $2^{4 e + 3} X_{t + 1} - 3^{3 e + 1} X_t = c q I_e = 2^{O(t)}$,
    so even the reduced cofactors $X_t/g, X_{t + 1}/g$ retain quadratic
    log-height $\frac{\alpha_0}{2} t^2 + O(t)$ while the native Padé exponents
-   $4 e + 3, 3 e + 1$ are linear, violating the linear-headroom hypotheses of
-   both prime-free and Chebyshev–Kummer Padé families.
+   $4 e + 3, 3 e + 1$ are linear, so they fail any Padé hypothesis that
+   requires cofactor log-heights linear in the exponents.
 2. *Growth-envelope & Hankel obstructions:* For any $\mu > 1$ and $C \ge 1$,
    pick $H_0 \ge 1/(\mu - 1)$; then $1 + j / H_0 \le (1 + 1/H_0)^j \le \mu^j \le C \mu^j$
    for all $j \ge 0$, so the unbounded linear sequence $H_i = H_0 + i$ obeys
@@ -281,7 +281,7 @@ the cylinder modulus produces arbitrarily large positive integers on each map
 $d \in \{1, -1, 5\}$ having $r_b = r_j = 2$ and exact gap
 $c_* = d(4^v - 3^v)$, proving both endpoints $1/4$ and $1$ are sharp.
 
-### Part (d2): Exact global depth-$7$ separation floor and zero-determinant controls
+### Part (d2): Global depth-$7$ separation floor and zero-determinant controls
 
 For $x_b + d = 2^{r_b} a_b$ ($r_b \ge 2$), the initial shortcut odd-run length
 starting at $x_b$ consists of $r_b - 1$ gap-$1$ odd steps ending at the peak
@@ -291,9 +291,10 @@ maps $z \mapsto (3 z + d)/2^e \le (3 z + 5)/4 \le z$ whenever $z \ge 5$, so
 once every state exceeds $5$ on a divergent tail,
 $x_j + d = z_v + d \le z_0 + d = 2 \cdot 3^{r_b - 1} a_b = (3/2)^{r_b - 1}(x_b + d)$.
 For $r_b \le 7$, $(3/2)^{r_b - 1} \le (3/2)^6 = 729/64 = 11.390625 < 16$
-(whereas $r_b = 8$ gives $(3/2)^7 = 2187/128 = 17.0859375 > 16$), proving that
-depth $7$ is the exact global floor below which the $16$-fold fast-endpoint
-guard $x_j + d \ge 16(x_b + d)$ cannot fire on the tail of a divergent orbit.
+($r_b = 8$ gives $(3/2)^7 = 2187/128 = 17.0859375 > 16$, so this bound alone
+does not decide depth $8$), proving that the $16$-fold fast-endpoint guard
+$x_j + d \ge 16(x_b + d)$ cannot fire at depth $r_b \le 7$ on the tail of a
+divergent orbit.
 
 Finally, direct evaluation verifies the three consecutive-run zero-determinant
 controls (where consecutive ratios $2^S(y + d)/(3^v(\text{peak} + d))$ are

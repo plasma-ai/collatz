@@ -5,8 +5,8 @@ desc: |
   m > (21/10) ln K unconditionally for m >= 92 (and all nontrivial cycles
   conditional on Hercher Thm 23); subset concentration, bounded-descent < 26.4%,
   entropy/variance bounds, and F_1 > (2n)^802; nonbase stratum maxima through
-  (260, 164) and global q = 5 scan <= 2^24; and unconditional linear DEN > 850
-  (L328 alone), g < 1250 at (22619, 14271), and homogeneous phase-block integrals.
+  (260, 164) and global q = 5 scan <= 2^24; and unconditional linear DEN > 850,
+  g < 1250 at (22619, 14271), and homogeneous phase-block integrals.
 tags: []
 sources:
   - Christian Hercher, There are no Collatz m-cycles with m <= 91,
@@ -96,12 +96,12 @@ statement: |
   unconditionally: g < 1250 for 14271 <= k < 14936 (in particular at
   (22619, 14271)), g < 5000 for 14936 <= k < 15601, and g < 11000 (g < 24000
   by unit packing alone) for 15601 <= k < 47468.
-  (d2) Unconditionally, from L328 alone on the tail k >= 190,537 (where
-  p >= 301,994 gives > 1157.227 > 850 without L13505(b)), every nontrivial
-  positive integer T-cycle satisfies p / log_2(2 g p) > 850. Hence any proved
-  denominator floor log_2 q(w) >= c (n/g) - C log_2(2 n) on primitive
-  positive-window words with C/c <= 850 unconditionally excludes all nontrivial
-  positive integer T-cycles.
+  (d2) Unconditionally, from (d1) for k < 47,468, L13628(1a) (eta < 1) for
+  k >= 47,468, and L328 on the tail k >= 190,537 (where p >= 301,994
+  gives > 1157.227 > 850 without L13505(b)), every nontrivial positive integer
+  T-cycle satisfies p / log_2(2 g p) > 850. Hence any proved denominator floor
+  log_2 q(w) >= c (n/g) - C log_2(2 n) on primitive positive-window words with
+  C/c <= 850 unconditionally excludes all nontrivial positive integer T-cycles.
   (d3) In the homogeneous real-phase relaxation with integer e_i >= 1 and any
   measurable hole set H subset [1, 2), the m-step optimal block integral is
     L int_0^1 F_m^0(t) dt = 1/2 - (1/2) int_H du/u^2
@@ -133,20 +133,28 @@ depends_on:
   - L13740
   - L13745
 created: 2026-12-10T01:14:03Z
-updated: 2026-12-10T01:14:03Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum
 
 [[theory/g0_cycles/_index|..]]
 
-[[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_proof|_proof]]: Proof of L13749: effective circuit-count floor m > (21/10) ln K for m >= 92 (and conditional full-cycle clause), arbitrary-subset concentration and bounded-descent < 26.4% bound, conductor floor F_1 > (2n)^802, nonbase-cancellation stratum identity and exact maxima up to (260, 164), unconditional DEN > 850 via L328 alone, and exact homogeneous phase-block integrals.
+[[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_proof|_proof]]: Proof of L13749: effective circuit-count floor m > (21/10) ln K for m >= 92
+(and conditional full-cycle clause), arbitrary-subset concentration and
+bounded-descent < 26.4% bound, conductor floor F_1 > (2n)^802, nonbase-cancellation
+stratum identity and exact maxima up to (260, 164), unconditional DEN > 850,
+and exact homogeneous phase-block integrals.
 
-[[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/evidence/_index|evidence/]]: Zero-assert exact integer, Fraction, 256-bit/1000-bit flint.arb, and C11 verification suite for L13749 covering the 11 two-run cutoffs (409,346,813 pairs), bounded-descent < 26.4% and F_1 > (2n)^802 / (2n)^726 scans, nonbase stratum maxima up to (260, 164) and global q = 5 scan (22,369,622 seeds), DEN > 850 (L328 alone), and homogeneous phase-block integrals.
+[[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/evidence/_index|evidence/]]: Zero-assert exact integer, Fraction, 256-bit/1000-bit flint.arb, and C11
+verification suite for L13749 covering the 11 two-run cutoffs (409,346,813
+pairs), bounded-descent < 26.4% and F_1 > (2n)^802 / (2n)^726 scans,
+nonbase stratum maxima up to (260, 164) and global q = 5 scan (22,369,622
+seeds), DEN > 850 (L328 tail), and homogeneous phase-block integrals.
 
 ***
 
-**Every nontrivial positive integer $T$-cycle with $m \ge 92$ circuits satisfies $m > (21/10)\ln K$ unconditionally (and all nontrivial positive cycles satisfy it conditional on Hercher's Theorem 23); arbitrary subsets of $r$ circuits satisfy sharp concentration bounds forcing $\max_i a_i < 0.264 K$ under bounded descents $b_i \in \{1, 2\}$ and $F_1 > (2n)^{802}$ for the base conductor factor; on the full nonbase-cancellation stratum $d = F_1 \gcd(q, g)/q$ attains exact saturated-`(V2)` maximum $44{,}835{,}377{,}399$ at composite cell $(260, 164)$ while no primitive $q = 5$ cycle with $x_{\min} \le 2^{24}$ has $g > 1$; and unit packing plus a $16$-step parity count force $g < 1250$ at $(22619, 14271)$ and lift the unconditional linear `DEN` threshold to $> 850$ from `L328` alone alongside exact homogeneous phase-block integrals.**
+**Every nontrivial positive integer $T$-cycle with $m \ge 92$ circuits satisfies $m > (21/10)\ln K$ unconditionally (and all nontrivial positive cycles satisfy it conditional on Hercher's Theorem 23); arbitrary subsets of $r$ circuits satisfy sharp concentration bounds forcing $\max_i a_i < 0.264 K$ under bounded descents $b_i \in \{1, 2\}$ and $F_1 > (2n)^{802}$ for the base conductor factor; on the full nonbase-cancellation stratum $d = F_1 \gcd(q, g)/q$ attains exact saturated-`(V2)` maximum $44{,}835{,}377{,}399$ at composite cell $(260, 164)$ while no primitive $q = 5$ cycle with $x_{\min} \le 2^{24}$ has $g > 1$; and unit packing plus a $16$-step parity count force $g < 1250$ at $(22619, 14271)$ and lift the unconditional linear `DEN` threshold to $> 850$ alongside exact homogeneous phase-block integrals.**
 
 ## Statement
 
@@ -244,10 +252,11 @@ distinct.
     $14936 \le k < 15601$, and $g < 11000$ ($g < 24000$ by unit packing alone)
     for $15601 \le k < 47468$.
   - **(d2) Unconditional linear `DEN > 850`:** Combining `(d1)` with
-    $(301994, 190537)$ on $47468 \le k < 190537$ and `L328` alone on
-    $k \ge 190537$ ($p \ge 301994$ gives $1157.227... > 850$, needing no
-    `L13505(b)`) proves $p / \log_2(2 g p) > 850$ unconditionally for every
-    nontrivial positive integer $T$-cycle.
+    `L13628(1a)` ($\eta < 1$), using $(301994, 190537)$ on
+    $47468 \le k < 190537$ and `L328` on $k \ge 190537$ ($p \ge 301994$
+    gives $1157.227... > 850$, needing no `L13505(b)`) proves
+    $p / \log_2(2 g p) > 850$ unconditionally for every nontrivial positive
+    integer $T$-cycle.
   - **(d3) Homogeneous phase-block integrals, finite-$Z$ drift, optimal two-band design, and $r$-edge progression count:**
     For any measurable hole set $H \subseteq [1, 2)$ in the homogeneous
     real-phase relaxation,
@@ -291,8 +300,8 @@ The complete proof is on [the proof page](_proof.md).
    (full prime cancellation alongside both nonbase factors), while Clause `(b4)`
    certifies $F_1 > (2n)^{802}$ directly for the base conductor factor and
    Clause `(d)` pushes the unconditional linear `DEN` threshold from `535.20`
-   (`L13745(c)`) to `> 850` using `L328` alone (and without any fresh descent
-   computation beyond `L13745`).
+   (`L13745(c)`) to `> 850` from `(d1)`, `L13628(1a)` and `L328` (without
+   `L13505(b)` and without any fresh descent computation beyond `L13745`).
 
 ## What it does not give
 
@@ -326,7 +335,7 @@ The complete proof is on [the proof page](_proof.md).
   cap $g < X(p + k + 2)$, exact exhaustive stratum maxima through $(260, 164)$
   ($d = 44{,}835{,}377{,}399$), and the global $q = 5$ scan $\le 2^{24}$; and
   unit-packing + $16$-step parity multiplicity exclusions ($g < 1250$ at
-  $(22619, 14271)$), unconditional `DEN > 850` via `L328` alone, exact
+  $(22619, 14271)$), unconditional `DEN > 850` without `L13505(b)`, exact
   homogeneous phase-block integrals `(1)`, finite-$Z$ drift bounds, optimal
   two-band design $H_*$, and $r$-edge progression counts `(3)`.
 

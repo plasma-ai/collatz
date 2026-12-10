@@ -5,11 +5,11 @@ desc: |
   verification suite for L13749 covering the 11 two-run cutoffs (409,346,813
   pairs), bounded-descent < 26.4% and F_1 > (2n)^802 / (2n)^726 scans,
   nonbase stratum maxima up to (260, 164) and global q = 5 scan (22,369,622
-  seeds), DEN > 850 (L328 alone), and homogeneous phase-block integrals.
+  seeds), DEN > 850 (L328 tail), and homogeneous phase-block integrals.
 tags: []
 sources: []
 created: 2026-12-10T01:14:03Z
-updated: 2026-12-10T01:14:03Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/evidence
@@ -67,7 +67,7 @@ the three C11 assets in `assets/` compiled in a temporary directory.
    Verifies donor-fill inequalities for $W = 24{,}117{,}248$, unit-packing
    $U(k_0 G) < R(p_0, k_0)$ and unimodular neighbor identities for rows 1–3,
    the $16$-step parity word count sharpening row 3 to $g < 11000$, all five
-   ranges of `DEN > 850` including the `L328`-only tail $1157.227... > 850$ at
+   ranges of `DEN > 850` including the `L328` tail $1157.227... > 850$ at
    $p \ge 301{,}994$, exact rational homogeneous integrals `(1)` for
    $m \in \{1, 2, 3, 4, 6, 8, 12, 16\}$ across five hole sets, finite-$Z$ drift
    bounds, $H_*$ optimality and cyclic cap $< 0.371525 < 0.372092$, and exact

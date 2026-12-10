@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # Routes tried on the linear floor and on the three kills, and where each stopped
@@ -634,13 +634,15 @@ source-only floor `ln max(2, m) > 2^(-48) d` on ordinary hops with
 upgrading `L13725(b)`, and `W1`–`W4` exclusions;
 [[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748 (a), (c), (d) (tier 0)]]
 establishes fixed-denominator symbolic drift exclusion of a
-dimension-`0.576850...` guarded `H1` family, constructs adversarial plateaus with `S_N -> infinity`
+dimension-`0.576850...` guarded `H1` family, conditional on Evertse's
+Theorem 2, constructs adversarial plateaus with `S_N -> infinity`
 yet `S_(e_k + 1) < f(k)` infinitely often in anchor rank `k`, and excludes
 every signed rational entrance on a geometric irregular `H1` family;
 [[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755 (a), (b1), (b5), (b6) (tier 0)]]
 excludes every fixed odd-denominator rational entrance across all
 exponential-growth irregular `H1` tapes (`d_(i+1)/d_i >= r > 1`, attaining
-full Hausdorff dimension `3/5` with forced-`0` guards), proves the
+full Hausdorff dimension `3/5` with forced-`0` guards), conditional on the
+Subspace theorem, proves the
 zero-import raw-row threshold core, constructive Gauss 2-cut next-bit
 witnesses, and slow-growth linear/polynomial long-gap `H1` exclusion
 (`G_i = d_i, o_i <= d_i/4`);
@@ -673,7 +675,8 @@ prime-free `mu = 1.55478` growth, `0.23304 / 0.003136` single-hop floor, and
 zero-height counterfamilies, Chebyshev Triple B 77-cell `sigma > 0.32866`,
 one-sided headroom up to `0.22589 L` and `0.019208 L` / `0.03406 theta M`
 (`> 10^12`–`10^13x` sharper than `L13743`), and `0.891 < 1` vanishing-cofactor
-divergence kill, plus Chebyshev Triple A `mu = 1.4409` arbitrary-orbit growth,
+limit at `v_i = 1` (divergence there already excluded zero-import by
+`L13766(b1)`), plus Chebyshev Triple A `mu = 1.4409` arbitrary-orbit growth,
 restricted `1.372 / 1.385 / 1.43`, and simultaneous `W1`–`W4` source/target
 floors `0.065 d`–`0.668 d` at `d >= 2 * 10^9`; and
 [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
@@ -868,7 +871,7 @@ bound for any degree.
 **On file.** L13508 of route 7,
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/infinite_affine_transport/ge_bin|the research page of the second class, with its reports]],
 and the rational followers of both classes on the page of route 27.
-Ten proved tier-0 claims exclude every structured aperiodic two-block
+Eleven proved tier-0 claims exclude every structured aperiodic two-block
 subfamily and clarify the `L528` residual:
 [[theory/g2_divergence/L13592_golden_ratio_rectangular_tschakaloff_pade/_index|L13592]],
 [[theory/g2_divergence/L13593_unified_quadratic_two_block_exclusions/_index|L13593]],
@@ -1092,18 +1095,21 @@ reduced-cell floor to `k >= 14,271` (`p >= 22,619`), and upgrading linear
 `DEN` thresholds to `109.00` / `535.20`;
 [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (b4), (d) (tier 0)]]
 proves `F_1 > (2n)^802`, caps multiplicity at `g < 1250` on `(22619, 14271)`,
-lifts unconditional linear `DEN` to `> 850` from `L328 (tier 1)` alone, and
+lifts unconditional linear `DEN` to `> 850` from `(d1)` and `L13628(1a)`,
+with `L328 (tier 1)` on the tail, and
 designs the cost-optimal two-band hole `H_* = [4Z/3, 53Z/36] U [3Z/2, 2Z]`;
 and
 [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
 proves non-circular `J_y(D) <= y(3y + 1) 2^D` and `O_D(y^1.9273)` (`L13583`;
 `1.949956` elementary), density-1 clearance through `c log_2 k` for
 `c < 1.0784` (`1.0526...` elementary), restricted-head pair count
-`O(M^0.081704...)`, all-cycle pair count `O(M^(25 nu / 6))` with a formal
+`O(M^0.081704...)` for `y <= M^(5/3)`, all-cycle pair count
+`O(M^(25 nu / 6))` with a formal
 multiplicity obstruction, unconditional two-total equivalence (`y >= 2^319`),
-six `2^32` empty-strip horizons, and the first ordinary floor violations
-`(61, 34, 63)`, `(23, 35, 31)`, and `(5, 582, 3743559068799)` (`14.1062...`
-bits). Two further tier-0 claims lift these floors substantially:
+six `2^32` empty-strip horizons, the first ordinary floor violation
+`(61, 34, 63)`, and the further violations `(23, 35, 31)` and
+`(5, 582, 3743559068799)` (`14.1062...` bits). Two further tier-0 claims lift
+these floors substantially:
 [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (a), (b) (tier 0)]]
 runs a self-contained mod-`2^15` affine descent through `W = 1,450,000,000`
 (`1,296` surviving residues, `57,348,629` seeds) paired with distinct-odd
@@ -1286,14 +1292,15 @@ and shallow-load clearing through `5.897423... k` shortcuts, separates clocked
 internal Cheeger kill-gate: arithmetic progressions yield `(11/2592) X`
 isolated vertices and `(11/7776) X` zero-conductance sink components, and
 deleting the fixed bridge `13 -> 5` inside `C_1(X)` forces
-`h(C_1(X)) = Theta(1/X)` (`O(X^(-21/32))` zero-import, `O(X^(-0.84))` on
+`h(C_1(X)) = Theta(1/X)` relative to the `entropy_route` sections on which
+`L13709(c1)` rests (`O(X^(-21/32))` zero-import, `O(X^(-0.84))` on
 KL/`L13757`). Consuming
 [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769 (tier 0)]]'s
 elementary full-horizon ballot counting (`W_m asymp 2^(alpha m) m^(-3/2)`) and
 quantitative all-moduli physical transport (`T_*, log_2 D = O_(a,b)(ord_m(2) log(2 m))`),
 [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770 (c) (tier 0)]]
-upgrades `L13758` to arbitrary eligible odd APs: `P_A >> X^1.726` directly from
-`L13757(b1)`–`(b2)` without `log X` loss, deep-arrival cutoff
+upgrades `L13758` to arbitrary eligible odd APs: `P_A >> X^1.726` on a divergent
+orbit directly from `L13757(b1)`–`(b2)` without `log X` loss, deep-arrival cutoff
 `c < 3.0315417658...` (AL Table 2.2), same-box linear equivalences
 `P_A = o(X^2) <=> P_sink = o(X^2)`, clocked `(log X)^(-3/2)` ballot endpoint
 closure (`0.08731...` depth-14, `0.10188...` AL depth-30), and persistent AP
@@ -1410,4 +1417,5 @@ them; the barriers of the page of barriers recur in the same way.
   fixed-degree boundary products, repeated `h = +-1` returns, real-height
   crossing dips, and finite-prime CRT panels — collapse alongside linear
   spectral/conductance degeneracy (TV essential spectrum = closed unit disk,
-  internal Cheeger `h(C_1(X)) = Theta(1/X)`, and full-row-rank `Q - P_N(s)`).
+  internal Cheeger `h(C_1(X)) = Theta(1/X)` relative to `L13709(c1)`'s
+  `entropy_route` sections, and full-row-rank `Q - P_N(s)`).

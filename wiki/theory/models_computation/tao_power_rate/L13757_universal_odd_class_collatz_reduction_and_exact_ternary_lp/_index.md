@@ -43,7 +43,8 @@ statement: |
   d in {1, -1, 5}, and every fixed c > kappa,
     #{x <= X odd : c log_2 X < tau_1(x) < infinity} = o(X),
   so D_A(X, floor(c log_2 X)) = D_A(X, infinity) + o(X) for every eligible A.
-  Hence on 3x + 1, universal 1-hitting is equivalent to
+  Hence on 3x + 1, with (a1) (so also conditional on L13707(a)), universal
+  1-hitting is equivalent to
     liminf_(X -> infinity) D_A(X, floor(c log_2 X)) / N_A(X) = 0
   (and implies that the limit is 0).
   (a4) Quinary transfer control (zero-import): for 5x + 1, every fertile odd
@@ -112,7 +113,7 @@ depends_on:
   - L118
   - L13707
 created: 2026-12-10T01:22:00Z
-updated: 2026-12-10T01:22:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp
@@ -183,7 +184,8 @@ $D_A(X, h) := \#\{x \in A \cap [1, X] : \tau_1(x) > h\}$.
     $$
 
     hence $D_A(X, \lfloor c \log_2 X \rfloor) = D_A(X, \infty) + o(X)$ for
-    every eligible $A$. On $3x+1$, universal $1$-hitting is equivalent to
+    every eligible $A$. On $3x+1$, with (a1) (so also conditional on
+    `L13707(a)`), universal $1$-hitting is equivalent to
     $\liminf_{X \to \infty} D_A(X, \lfloor c \log_2 X \rfloor) / N_A(X) = 0$
     (and implies that the limit is $0$).
 
@@ -272,7 +274,8 @@ The complete proof is on [the proof page](_proof.md).
 ## What it says
 
 Clause (a) isolates a completely Lau-free and Vandehey-free corpus reduction
-showing that verifying density $1$ of $1$-hitting (even under the finite odd
+showing that, relative to `L13707(a)` (and, for the clock, the per-head bound
+of its proof), verifying density $1$ of $1$-hitting (even under the finite odd
 clock $\lfloor c\log_2 X \rfloor$ for any $c > \kappa = 2.40942083...$) in any
 single eligible odd residue class modulo $2^a 3^b$ (such as $3 \bmod 6$,
 $1 \bmod 162$, or $21 \bmod 864$) is equivalent to full Collatz.

@@ -18,7 +18,7 @@ sources:
     6.1 (library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2,
     library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1).
 created: 2026-12-10T01:28:00Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_proof
@@ -92,13 +92,13 @@ dyadic $X$) at each of the three floor tiers:
    reach $w$ inside $[w, X/2]$. Taking $L$ fixed with $2^{-L} < c_{\mathrm{ann}}/(4 w)$,
    discarding multiples of $2^L$, and stripping powers of $2$ (multiplicity
    $\le L$) yields $\gg_y X$ distinct odd starts reaching $w$ (and hence $y$)
-   on paid run edges entirely inside $V_X$. (In the clocked graph, each paid
-   run edge in $V_X$ is automatically paid because every odd vertex in $V_X$
-   pays at least its first run edge.)
+   on paid run edges entirely inside $V_X$. (These counts are claimed on the
+   strict graph only: the clocked graph pays only the first $B$ runs from each
+   source, and no tier bounds the runs from a source through $y$ to its exit.)
 
 Now suppose a positive $3x + 1$ orbit diverges, and fix a fertile odd run
 boundary $y$ on it. Because the orbit never repeats, its forward path in the
-finite observed graph (strict or clocked) terminates at a unique sink with last
+finite strict graph terminates at a unique sink with last
 in-box odd vertex $e = \ell_X(y)$. Every counted boxed odd predecessor of $y$
 reaches $y$ on paid edges and follows the identical suffix to $e$, so all
 $\ge c_y X^\beta$ of them have $\ell_X(u) = e$. Once $Y = \lfloor X^\eta \rfloor \ge y$,

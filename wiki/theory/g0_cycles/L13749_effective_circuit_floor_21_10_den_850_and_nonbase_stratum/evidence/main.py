@@ -26,7 +26,7 @@ Verifies:
   5. Clause (d): Donor-fill state floor x_i > 24,117,248, unit-packing bounds
      (g < 1250 at (22619, 14271), g < 5000 at (23673, 14936), g < 24000 then
      g < 11000 via 16-step parity word count at (24727, 15601)), unconditional
-     linear DEN > 850 from L328 alone (tail 1157.227... > 850), exact rational
+     linear DEN > 850 with L328 on the tail (1157.227... > 850), exact rational
      homogeneous phase-block integrals (1) for m in {1, 2, 3, 4, 6, 8, 12, 16},
      finite-Z drift bounds (< 1.9e-7 and < 5e-7), cost-optimal two-band design
      H_* = [4/3, 53/36] U [3/2, 2], and r-edge progression counts (3).
@@ -776,7 +776,7 @@ def homogeneous_integral(m: int, bands: list[tuple[Fraction, Fraction]]) -> Frac
 
 
 def check_clause_d_den_850_and_phase_blocks(chk: Checker) -> None:
-    """Verify Clause (d): donor fill, unit packing, 16-step parity count, DEN > 850 (L328 alone), and phase-block integrals."""
+    """Verify Clause (d): donor fill, unit packing, 16-step parity count, DEN > 850 (L328 tail), and phase-block integrals."""
     ok = True
     ctx.dps = 120
     ln2 = arb(2).log()
@@ -859,7 +859,7 @@ def check_clause_d_den_850_and_phase_blocks(chk: Checker) -> None:
     ):
         ok = False
 
-    # 4. DEN > 850 across ALL ranges using L328 ALONE on the tail p >= 301994.
+    # 4. DEN > 850 across ALL ranges, with L328 on the tail p >= 301994.
     for p_v, g_v in ((22619, 1250), (23673, 5000), (24727, 11000), (75235, 190537)):
         if not bool(arb(p_v) / (arb(2 * p_v * g_v).log() / ln2) > arb(850)):
             ok = False
@@ -867,7 +867,7 @@ def check_clause_d_den_850_and_phase_blocks(chk: Checker) -> None:
     mid_gap = arb(301994) - arb(190537) * theta
     if not (bool(mid_gap > arb(0)) and bool(arb(190537) * mid_gap < arb(1))):
         ok = False
-    # Tail p >= 301994 via L328 alone (eta < 0.99254): 1157.227... > 850.
+    # Tail p >= 301994 via L328 and L13628(1a) (eta < 0.99254): 1157.227... > 850.
     eta_unc = arb('0.99254')
     p_tail = arb(301994)
     b_l328_tail = (
@@ -990,7 +990,7 @@ def check_clause_d_den_850_and_phase_blocks(chk: Checker) -> None:
                     ok = False
 
     chk.check(
-        'Clause (d) donor fill > 24,117,248, unit packing & 16-step parity count, DEN > 850 (L328 alone), exact homogeneous integrals (1), drift bounds, H_* optimality, and r-edge counts (3)',
+        'Clause (d) donor fill > 24,117,248, unit packing & 16-step parity count, DEN > 850 (L328 tail), exact homogeneous integrals (1), drift bounds, H_* optimality, and r-edge counts (3)',
         ok,
     )
 

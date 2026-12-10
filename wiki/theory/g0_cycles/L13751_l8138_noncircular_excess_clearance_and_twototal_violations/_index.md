@@ -4,8 +4,8 @@ desc: |
   Non-circular fixed-endpoint floor word bounds J_y(D) <= y(3y+1) 2^D and
   O((3y+1) y^beta 2^D (1 + log_2(y 2^D))^6) (beta = h < 0.949956 elementary,
   nu < 0.9273 via L13583); density-1 clearance through c log_2 k (c < 1.0784)
-  and uniform C < 0.23527; congruence collapse, restricted-head pair count
-  O(M^0.081704...) / O(M^0.09636), all-cycle pair count << M^(25 nu / 6); and
+  and uniform C < 0.23527; congruence collapse, restricted-head (y <= M^(5/3))
+  pairs O(M^0.081705) / O(M^0.09636), all-cycle pairs << M^(25nu/6); and
   unconditional two-total equivalence (y >= 2^319), 2^32 empty strips, and
   first floor violation (61, 34, 63).
 tags: []
@@ -114,7 +114,7 @@ depends_on:
   - L13583
   - L13628
 created: 2026-12-10T01:26:00Z
-updated: 2026-12-10T01:26:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations
@@ -127,7 +127,7 @@ updated: 2026-12-10T01:26:00Z
 
 ***
 
-**Period-independent floor word bounds $J_y(D) \le y(3y + 1) 2^D$ and $O((3y + 1) y^\beta 2^D (1 + \log_2(y 2^D))^6)$ ($\beta = h < 0.949956$ elementary; $\beta = \nu < 0.9273$ via `L13583`) yield density-1 clearance through $c \log_2 k$ for $c < 1/\nu = 1.0784...$ ($c < 1.0526...$ elementary) and uniform intermediate-window clearance for $C < 0.23527$; suffix congruences collapse to a single equation while restricted-head cycle pairs number $O(M^{5/3 - s})$ / $O(M^{0.09636})$ and all cycle pairs number $O(M^{25\nu/6})$; and the unconditional two-total core certifies the $y \ge 2^{319}$ equivalence threshold, six $2^{32}$ empty-strip horizons, the unique global first ordinary floor violation `(61, 34, 63)`, `(23, 35, 31)`, and existence of the `14.106`-bit violation `(5, 582, 3743559068799)`.**
+**Period-independent floor word bounds $J_y(D) \le y(3y + 1) 2^D$ and $O((3y + 1) y^\beta 2^D (1 + \log_2(y 2^D))^6)$ ($\beta = h < 0.949956$ elementary; $\beta = \nu < 0.9273$ via `L13583`) yield density-1 clearance through $c \log_2 k$ for $c < 1/\nu = 1.0784...$ ($c < 1.0526...$ elementary) and uniform intermediate-window clearance for $C < 0.23527$; suffix congruences collapse to a single equation while restricted-head cycle pairs with $y \le M^{5/3}$ number $O(M^{5/3 - s})$ / $O(M^{0.09636})$ and all cycle pairs number $O(M^{25\nu/6})$; and the unconditional two-total core certifies the $y \ge 2^{319}$ equivalence threshold, six $2^{32}$ empty-strip horizons, the unique global first ordinary floor violation `(61, 34, 63)`, `(23, 35, 31)`, and existence of the `14.106`-bit violation `(5, 582, 3743559068799)`.**
 
 ## Statement
 
@@ -249,9 +249,10 @@ and
    Suffix congruences collapse to a single residual ($R_r = 2^{a_r} R_{r+1}$),
    and balanced prime-$P$ rational cycles obstruct uniform $O(1/y)$ pinning.
    Restricting excursions above $2 y$ in the first $\lfloor \log_2 M \rfloor$
-   steps drops the pair count below $M^{0.09636}$, whereas unrestricted
-   all-cycle pair counting via `L13628` + `L13505(b)` sits at $M^{25 \nu / 6}$
-   and faces a formal multiplicity obstruction at sparse upper convergents.
+   steps drops the count of pairs with $y \le M^{5/3}$ to $O(M^{0.09636})$,
+   whereas unrestricted all-cycle pair counting via `L13628` + `L13505(b)`
+   sits at $M^{25 \nu / 6}$ and faces a formal multiplicity obstruction at
+   sparse upper convergents.
 3. **Concrete ordinary floor violations sharpen the two-total target.**
    While six endpoints have empty linear strips through $2^{32}$-covered
    horizons (up to $k = 187{,}456$ at $y = 4541$), ordinary terminating

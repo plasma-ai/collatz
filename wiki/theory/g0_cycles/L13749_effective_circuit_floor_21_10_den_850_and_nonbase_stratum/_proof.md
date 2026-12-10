@@ -4,12 +4,12 @@ desc: |
   Proof of L13749: effective circuit-count floor m > (21/10) ln K for m >= 92
   (and conditional full-cycle clause), arbitrary-subset concentration and
   bounded-descent < 26.4% bound, conductor floor F_1 > (2n)^802, nonbase-cancellation
-  stratum identity and exact maxima up to (260, 164), unconditional DEN > 850
-  via L328 alone, and exact homogeneous phase-block integrals.
+  stratum identity and exact maxima up to (260, 164), unconditional DEN > 850,
+  and exact homogeneous phase-block integrals.
 tags: []
 sources: []
 created: 2026-12-10T01:14:03Z
-updated: 2026-12-10T01:14:03Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_proof
@@ -446,7 +446,7 @@ Every nontrivial positive integer $T$-cycle falls into one of five ranges of $k$
    and $p / B_{\mathrm{L328}}(p; 0.99254)$ is strictly increasing for
    $p \ge 301994$ (where $B_{\mathrm{L328}} > 260 > 143/(10 \ln 2)$), giving
    $p / \log_2(2 g p) > 301994 / B_{\mathrm{L328}}(301994; 0.99254) = 1157.227... > 850$
-   from `L328` alone (without `L13505(b)`).
+   from `L328` and `L13628(1a)` (without `L13505(b)`).
 
 Thus $p / \log_2(2 g p) > 850$ holds unconditionally, giving the `DEN`
 acceptance consequence as in `L13740(d)`.

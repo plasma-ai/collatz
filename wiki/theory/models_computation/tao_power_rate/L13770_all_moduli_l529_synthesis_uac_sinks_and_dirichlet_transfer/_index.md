@@ -24,7 +24,8 @@ statement: |
   (Applegate-Lagarias 1995 Table 2.2 p. 417). All results consume L13769's
   quantitative all-moduli transport and ballot bounds with zero Mazur imports.
   (a) UNIVERSAL ALL-MODULI L13707 AND L13757 DENSITY, CLOCK, LP, AND BAND TRANSFER:
-  (a1) Uniform-in-V four-density transfer (via L13707(a), L13769(b)): for
+  (a1) Uniform-in-V four-density transfer (via L13707(a), L13769(b); relative to
+  L13707(a)'s entropy-route sections s02, s04, s08, s14.1-14.3): for
   E_V = {x >= 1 : min_(j >= 0) T_d^j(x) > V} and N_A(X) = #{1 <= x <= X : x = A mod B},
   all four relative densities (lower/upper natural and lower/upper logarithmic)
   and the all-cutoff supremum D_A(V) = sup_(X >= R) #(E_V cap A cap [1, X])/N_A(X)
@@ -33,15 +34,17 @@ statement: |
   V >= 1. In particular, L13707(b)'s O_(A,B,d)(V^(-0.056032)) barrier mass
   bound transfers uniformly to every eligible AP.
   (a2) All-moduli upgrades of L13757(a1)-(a3), (b1) and band equivalence:
-    (i) On 3x + 1 (and structurally for boundedness / L529 via a fertile
-        divergent anchor), universal 1-hitting is equivalent to upper relative
-        natural density 1 (or upper relative logarithmic density 1) of B(1) in
-        any single AP A mod B (no 2^a 3^b restriction).
+    (i) Conditional on L13707(a) (as is L13757(a1)): on 3x + 1 (and
+        structurally for boundedness / L529 via a fertile divergent anchor),
+        universal 1-hitting is equivalent to upper relative natural density 1
+        (or upper relative logarithmic density 1) of B(1) in any single AP
+        A mod B (no 2^a 3^b restriction).
     (ii) Under L13757(a2)'s selected-density premise, every fertile odd y has
          >>_(A,B,y) X ancestors in A mod B within c_0 log_2(X/y) odd steps for
          every c_0 > kappa = (2 - sigma)^(-1) (explicit constant
-         2^(-22)/[18 D (T_* + 1) B_ent y]). Under L13757(a3)'s per-head premise,
-         universal 1-hitting is equivalent to liminf D_A(X, floor(c log_2 X))/N_A(X) = 0
+         2^(-22)/[18 D (T_* + 1) B_ent y]). Under L13757(a3)'s per-head premise
+         and L13707(a) (through L13757(a1)), universal 1-hitting is equivalent to
+         liminf D_A(X, floor(c log_2 X))/N_A(X) = 0
          for any c > kappa (all integers starting their odd clock at their odd
          part; limit 0 in the universal case). Under a strict positive L13757(b1)
          LP subsolution at s_0, every fertile odd y has >>_(A,B,y,s_0) X^(s_0)
@@ -86,6 +89,8 @@ statement: |
     c < 0.863 / gamma_30 + 1 / [sigma (sigma - 1)] = 3.0315417658....
   The 0.863 tier transfers to 3x - 1 and 3x + 5 (5 nmid B) by carry conjugacy,
   and the linear tier transfers via the four-zone word estimate inside L13709(c1).
+  The linear tier (beta = 1) is relative to L13709(c1)'s entropy-route sections
+  s02, s04, s08, s14.1-14.3 (equations (74), (79)-(83)).
   (c2) Same-box linear equivalences & all-carry localization: along every
   cofinal dyadic sequence,
     P_A = o(X^2) <=> P_sink = o(X^2),   max W_A = o(X) <=> max W = o(X),
@@ -101,10 +106,11 @@ statement: |
   depth-14) and (1.04 - alpha)/(2 gamma_30) = 0.10188486336... (AL Table 2.2
   depth-30).
   (c4) Obstructions: sterile exit labels have load <= 1; the strict graph has
-  Theta(X) active exits (blocking the clocked ballot saving); and the internal
-  Cheeger wall persists with >>_A X AP sources on each side of 13 -> 5 vs 85 -> 1
-  (3x + 1), 11 -> 1 vs 43 -> 1 (3x - 1), and 65 -> 25 -> 5 vs 425 -> 5 (3x + 5,
-  5 nmid B, inside C_5(X)).
+  Theta(X) active exits (blocking the clocked ballot saving); and, relative to
+  L13709(c1) as in the linear tier of (c1), the internal Cheeger wall persists
+  with >>_A X AP sources on each side of 13 -> 5 vs 85 -> 1 (3x + 1),
+  11 -> 1 vs 43 -> 1 (3x - 1), and 65 -> 25 -> 5 vs 425 -> 5 (3x + 5, 5 nmid B,
+  inside C_5(X)).
   (d) ODD-MODULI L13759 DIRICHLET TRANSFER, COMPONENT BALANCE, & MIXED PHASE DECAY:
   (d1) Exact transfer, full row rank, coherent lifting, & no-positive-dual: for
   every fully invariant odd set M and every odd N >= 1 (including 3 nmid N),
@@ -161,7 +167,7 @@ depends_on:
   - L13759
   - L13769
 created: 2026-12-10T07:17:00Z
-updated: 2026-12-10T07:17:00Z
+updated: 2026-12-10T20:15:39Z
 ---
 
 # theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer
@@ -201,7 +207,9 @@ $\gamma_{30} := \log_2(9788)/30 = 0.4418932795359796...$ (from
 [[../library/applegate_lagarias_1995_density_bounds_1/_index|Applegate–Lagarias (1995), Table 2.2, p. 417]]).
 
 - **(a) Universal all-moduli `L13707` and `L13757` density, clock, LP, and band transfer.**
-  - *(a1) Uniform-in-$V$ four-density transfer (`L13707(a)`, `L13769(b)`):* For
+  - *(a1) Uniform-in-$V$ four-density transfer (`L13707(a)`, `L13769(b)`;
+    relative to `L13707(a)`'s entropy-route sections
+    `s02`/`s04`/`s08`/`s14.1`–`14.3`):* For
     $E_V = \{x \ge 1 : \min_{j \ge 0} T_d^j(x) > V\}$ and
     $N_A(X) = \#\{1 \le x \le X : x \equiv A \pmod B\}$, all four relative
     densities ($\underline{d}_A, \underline{e}_{\log, A}, \overline{e}_{\log, A}, \overline{d}_A$)
@@ -213,15 +221,17 @@ $\gamma_{30} := \log_2(9788)/30 = 0.4418932795359796...$ (from
     $O_{A, B, d}(V^{-0.056032})$ barrier mass transfers uniformly to every
     eligible AP.
   - *(a2) All-moduli upgrades of `L13757(a1)`–`(a3)`, `(b1)` and band equivalence:*
-    1. On $3x + 1$ (and structurally for boundedness / `L529` via a fertile
-       divergent anchor), universal $1$-hitting is equivalent to upper relative
-       natural density $1$ (or upper relative logarithmic density $1$) of $B(1)$
-       in any single AP $A \bmod B$ (removing `L13757(a)`'s $2^a 3^b$ restriction).
+    1. Conditional on `L13707(a)` (as is `L13757(a1)`): on $3x + 1$ (and
+       structurally for boundedness / `L529` via a fertile divergent anchor),
+       universal $1$-hitting is equivalent to upper relative natural density $1$
+       (or upper relative logarithmic density $1$) of $B(1)$ in any single AP
+       $A \bmod B$ (removing `L13757(a)`'s $2^a 3^b$ restriction).
     2. Under `L13757(a2)`'s selected-density premise, every fertile odd $y$ has
        $\gg_{A, B, y} X$ ancestors in $A \bmod B$ within $c_0\log_2(X/y)$ odd
        steps for every $c_0 > \kappa = (2 - \sigma)^{-1}$ (explicit constant
        $2^{-22}/[18 D(T_* + 1) B_{\mathrm{ent}} y]$). Under `L13757(a3)`'s
-       per-head premise, universal $1$-hitting is equivalent to
+       per-head premise and `L13707(a)` (through `L13757(a1)`), universal
+       $1$-hitting is equivalent to
        $\liminf D_A(X, \lfloor c\log_2 X \rfloor)/N_A(X) = 0$ for every
        $c > \kappa$ (all integers starting their odd clock at their odd part;
        limit $0$ in the universal case). Under a strict positive `L13757(b1)` LP
@@ -284,7 +294,9 @@ $\gamma_{30} := \log_2(9788)/30 = 0.4418932795359796...$ (from
     $c < 0.863/\gamma_{30} + 1/[\sigma(\sigma - 1)] = 3.0315417658...$. The
     $0.863$ tier transfers to $3x - 1$ and $3x + 5$ ($5 \nmid B$) by carry
     conjugacy, and the linear tier transfers via the four-zone word estimate
-    inside `L13709(c1)` (consumed through `L13758`).
+    inside `L13709(c1)` (consumed through `L13758`). The linear tier
+    ($\beta = 1$) is relative to `L13709(c1)`'s entropy-route sections
+    `s02`/`s04`/`s08`/`s14.1`–`14.3` (equations (74), (79)–(83)).
   - *(c2) Same-box linear equivalences & all-carry localization:* Along every
     cofinal dyadic sequence,
     $P_A = o(X^2) \iff P_{\mathrm{sink}} = o(X^2)$,
@@ -310,10 +322,11 @@ $\gamma_{30} := \log_2(9788)/30 = 0.4418932795359796...$ (from
 
   - *(c4) Obstructions:* Sterile exit labels have load $\le 1$; the strict
     graph has $\Theta(X)$ active exits (so the clocked ballot bound does not
-    apply); and the internal Cheeger bottleneck persists with $\gg_A X$ AP
-    sources on each side of $13 \to 5$ vs $85 \to 1$ ($3x + 1$), $11 \to 1$ vs
-    $43 \to 1$ ($3x - 1$), and $65 \to 25 \to 5$ vs $425 \to 5$ ($3x + 5$,
-    $5 \nmid B$, inside $C_5(X)$).
+    apply); and, relative to `L13709(c1)` as in the linear tier of (c1), the
+    internal Cheeger bottleneck persists with $\gg_A X$ AP sources on each side
+    of $13 \to 5$ vs $85 \to 1$ ($3x + 1$), $11 \to 1$ vs $43 \to 1$
+    ($3x - 1$), and $65 \to 25 \to 5$ vs $425 \to 5$ ($3x + 5$, $5 \nmid B$,
+    inside $C_5(X)$).
 
 - **(d) Odd-moduli `L13759` Dirichlet transfer, component balance, and mixed-conductor phase decay.**
   - *(d1) Exact transfer, full row rank, coherent lifting, & no-positive-dual:*
