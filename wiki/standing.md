@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-09T08:56:14Z
+updated: 2026-12-10T01:51:59Z
 ---
 
 # standing
@@ -6927,3 +6927,21 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13739 | [unbounded period even support dual vector obstruction](theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index.md) | g0_cycles | proved | 1 |  |
 | L13740 | [kummer ideal collapse primitive parseval and den spine](theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index.md) | g0_cycles | proved | 0 |  |
 | L13741 | [uncut physical moment and post handoff obstructions](theory/g2_divergence/L13741_uncut_physical_moment_and_post_handoff_obstructions/_index.md) | g2_divergence | proved | 0 |  |
+| L13742 | [twosided 2adic 3adic determinant exclusions](theory/g2_divergence/L13742_twosided_2adic_3adic_determinant_exclusions/_index.md) | g2_divergence | proved | 0 |  |
+| L13743 | [effective linear headroom and sharp return finiteness](theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index.md) | g1_tower | proved | 0 |  |
+| L13744 | [one edge component mass and pair fusion equivalence](theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index.md) | models_computation | proved | 0 |  |
+| L13745 | [nonlocal phase cycle floor 14271 and den upgrade](theory/g0_cycles/L13745_nonlocal_phase_cycle_floor_14271_and_den_upgrade/_index.md) | g0_cycles | proved | 0 |  |
+| L13746 | [finite signed recurrence dubickas and two word exclusion](theory/g2_divergence/L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/_index.md) | g2_divergence | proved | 0 |  |
+| L13747 | [uniform complementary pair height floor satz](theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz/_index.md) | g1_tower | proved | 0 |  |
+| L13748 | [symbolic drift cone certificates slow escape and irregular h1](theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index.md) | g1_tower | proved | 0 |  |
+| L13749 | [effective circuit floor 21 10 den 850 and nonbase stratum](theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index.md) | g0_cycles | proved | 0 |  |
+| L13750 | [two circuit crossing threshold 23 and valley rigidity](theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index.md) | g0_cycles | proved | 0 |  |
+| L13751 | [l8138 noncircular excess clearance and twototal violations](theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index.md) | g0_cycles | proved | 0 |  |
+| L13752 | [period 5 determinant arbitrary jitter and positive cone](theory/g2_divergence/L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/_index.md) | g2_divergence | proved | 0 |  |
+| L13753 | [near linear dubickas 89pct hankel and depth2 periodic ceiling](theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index.md) | g2_divergence | proved | 0 |  |
+| L13754 | [period 8 bank irrationality 5k flips and period 17 perturbed ramp](theory/g1_tower/L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/_index.md) | g1_tower | proved | 0 |  |
+| L13755 | [full dim three fifths exponential h1 and pade v3 exclusions](theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index.md) | g1_tower | proved | 0 |  |
+| L13756 | [uniform absolute continuity physical entrance laws](theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index.md) | models_computation | proved | 0 |  |
+| L13757 | [universal odd class collatz reduction and exact ternary lp](theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index.md) | models_computation | proved | 0 |  |
+| L13758 | [sink pair exponent 168 small boundary and cheeger wall](theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index.md) | models_computation | proved | 0 |  |
+| L13759 | [quadratic multiplicative syracuse decay and dirichlet balance](theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index.md) | models_computation | proved | 0 |  |

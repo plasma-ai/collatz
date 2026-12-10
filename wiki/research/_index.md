@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-10T02:17:03Z
 ---
 
 # research
@@ -59,13 +59,13 @@ kill.
 
 [[research/g2_original_source_carry/_index|g2_original_source_carry/]]: A fixed-J9 route to L528: conditional carry consumers, completed coordinates, exact finite failures, and an open charge for changing rational centers.
 
-[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: Map of open kills L526-L528 and the even-step linear floor (reports,
-derives nothing): targets at 1 - log_3 2; proved ceilings on separated
-norm, multi-octave, dual-lattice, difference, and Terras-horizon
-methods; routes tried; open statements; pillar ranking with five
-post-barrier routes; provisional Alpoge sweep (L13677-L13706 on
-L13636-L13676) with global obstructions (L13689, L13706); and 30-card
-unconditional cross-pillar suite L13707-L13736.
+[[research/kills_and_linear_floor/_index|kills_and_linear_floor/]]: Map of open kills L526-L529 and the even-step linear floor (reports,
+derives nothing): targets at 1 - log_3 2; proved ceilings and twelve
+dead-end kill-gates across norm, multi-octave, dual-lattice, Padé, Cheeger,
+CRT, Syracuse, and Dirichlet methods; forty routes tried; open statements;
+highest-leverage live open doors and six post-barrier routes; provisional
+Alpoge sweep (L13677-L13706); unconditional suites L13707-L13759 (tier 0);
+L13586 (tier 1) and L13739 (tier 1).
 
 [[research/leads|leads]]: A hand-kept index of every leads/ shelf under the research
 collections, grouped by research area, by collection, and by the

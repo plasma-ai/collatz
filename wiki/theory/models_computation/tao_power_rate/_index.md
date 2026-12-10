@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-10T01:51:59Z
 ---
 
 # Power rates in the density frame
@@ -112,6 +112,43 @@ entropy asymp_K sqrt(k)); pointwise linear-lag cancellation for lambda <
 survival k^(-1/2 - C^2/(2 C_*^2)) (nonsummable through C_* = 8.383067...);
 log-free O((1+ell)^(-1/4)) gradient and TV = 1 wall; fertile-head arrival
 kernel and moment criteria.
+
+[[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744_one_edge_component_mass_and_pair_fusion_equivalence/]]: One-edge run-graph linear component mass (>= a_y 2^k sources for every fixed
+fertile odd y already at budget B(k) = 1, via Lau Thm 1.3 + Inselmann Thm
+1.9/3.7 or L13709(c1)), so cofinal s_2(2^k, B(k)) = o(2^k) implies full
+Collatz; exact simultaneous-time pair-fusion bound O(sqrt((1 + ln(1+h))/k))
+on c = +-1 from L1000, equivalence of block/global/pool-entrance full-family
+gates (via L13734(c1)), and s14 omitted-branch-13 obstruction.
+
+[[theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index|L13756_uniform_absolute_continuity_physical_entrance_laws/]]: Zero-import uniform absolute continuity of physical first-entrance laws for
+untimed 3x+1, 3x-1, 3x+5 (all D > 0) and timed 5x+1 via self-contained joint
+digit mixing (E1)-(E8); pointwise ceilings k^2/M and timed k^2/[M(log k)^B],
+good-set and collision bounds, ternary O_A(k^(-A)) descent, quinary e^(-c_0 k)
+nonentry, 96-row 4-map census; cofinal band equivalence via L13709 and timed
+converse via Tao Prop. 1.11.
+
+[[theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index|L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/]]: Corpus-only universal odd-class full-Collatz reduction (untimed via
+L13707(a), fixed-target via s14.3 (79)-(82), clocked c > kappa via L13707
+per-head bound) and quinary transfer; zero-import exact rational LP frontier:
+1-step 3^13 in (0.863, 0.864) (all 3 carries), 2-step 3^11 in (0.845, 0.846)
+> alpha_3(11, 1), 5^9 in (0.464, 0.465); ternary limit 1 via (83), quinary
+ceiling beta = 0.650918..., retarded < 3/4, < 1/2, and anchored
+O_k((1 + log X)^k).
+
+[[theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index|L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/]]: Sink-pair and small-hit no-divergence gates across L5432 (21/32),
+KL/L13757 (0.84/1.68; deep test c < 2.979492999... < 2.98), and L13709
+(linear) tiers plus fixed-anchor equivalence (5); zero-import power-saving
+small-boundary localization and shallow-load c < 5.8974232...; clocked
+0.087k and strict 0.14k o(X^1.04) square-sum bounds (AL Table 2.2); Haar
+beta = 0.633971..., zero-cut witnesses, and internal Cheeger wall
+Theta(1/X) via 13 -> 5.
+
+[[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/]]: Zero-import exponential decay << m^2 (2/3)^(m/4) (p=3) and (8/9)^(m/4) (p=5)
+for quadratic and multiplicative Syracuse phases closing L1166, Gauss
+counterexample, sharp single-row deficit (4)-(5), exact-int kernel ceilings
+kappa_2..4 (< 0.046522..0.054488), quinary m^(-1/2) barrier, and p=139
+full-group 17-cycle; exact Dirichlet transfer, dual/full-rank barrier, and
+Component Balance (9)-(11) via L13756 (E3) or Tao Prop. 1.14.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

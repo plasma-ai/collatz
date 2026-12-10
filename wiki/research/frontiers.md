@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-10T02:08:20Z
 ---
 
 # research/frontiers
@@ -3008,10 +3008,10 @@ retains phases outside that obstruction's domain; its aggregate bound
 and the whole Collatz conclusion remain open. These results are
 author-recorded, without independent verification.
 
-## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13736`)
+## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13759`)
 
 The [[research/kills_and_linear_floor/_index|kills-and-linear-floor synthesis]]
-organizes `L13575`–`L13736` across all four open kills (`L526`–`L529`) and the
+organizes `L13575`–`L13759` across all four open kills (`L526`–`L529`) and the
 linear floor `(LF)`, separating unconditional results from conditional
 applications of provisional statements:
 
@@ -3108,10 +3108,107 @@ applications of provisional statements:
     high-component survival on `c = +-1` (`L13734`), nonmaximal fiber
     renewal and `M(17/16)` cutoffs (`L13735`), and realizable `L13587`
     threshold pinned to width `7.06187 * 10^(-10)` (`L13736`).
+- **Obstruction controls and cross-pillar expansion suite (`L13737`–`L13759`,
+  zero provisional premises).**
+  - *Obstructions (`L13737`–`L13741`):* headroom-only `L13622` rational cycle
+    and `P1-B` ceiling (`L13737`), quadratic refutation of binary-contact `(HS)`
+    (`L13738`), unbounded-period support-`<= 6` dual-vector obstruction and
+    convergent split impossibility
+    ([[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]]),
+    inhomogeneous Kummer ideal collapse and primitive Parseval floor (`L13740`),
+    and uncut `20`-window physical-moment and late-label singleton walls
+    (`L13741`).
+  - *Cycles (`L526`):*
+    [[theory/g0_cycles/L13745_nonlocal_phase_cycle_floor_14271_and_den_upgrade/_index|L13745 (tier 0)]]
+    (non-local circle-phase coupling with `[1, 23 * 2^20]` descent giving
+    `x > 24,117,248`, `k >= 14,271`, `p >= 22,619`, linear `DEN` `109.00` /
+    `535.20`),
+    [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (tier 0)]]
+    (effective `m > (21/10) ln K` for `m >= 92` / all cycles under Hercher
+    Thm 23, `< 26.4%` bounded-descent, `F_1 > (2n)^802`, nonbase stratum maxima
+    through `(260, 164)`, `g < 1250` at `(22619, 14271)`, unconditional linear
+    `DEN > 850` via `L328`, cost-optimal hole `H_*`),
+    [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (tier 0)]]
+    (LTE single-profile collapse, `F_(12/5)(2) <= 1.96 * 10^13`, cycle
+    dominance threshold `ln m >= 23` / `m >= 9,547,073,247`, sharp double-spike
+    valley rigidity `alpha + beta > 1`), and
+    [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
+    (non-circular `L8138` `J_y(D)` and `O_D(y^1.9273)`, density-1 `c < 1.0784`,
+    bounded-head `O(M^0.081704...)`, all-cycle `O(M^(25 nu / 6))`, two-total
+    `y >= 2^319` equivalence, and first ordinary floor violations `(61, 34, 63)`
+    and `(5, 582, 3743559068799)`).
+  - *Tower horn (`L527`):*
+    [[theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index|L13743 (tier 0)]]
+    (effective weighted Matveev linear headroom `> 2^(-48) Z`, Bugeaud–Laurent
+    Theorem 3 source-only `ln max(2, m) > 2^(-48) d` on ordinary hops with
+    `d' >= d/2`, sharp `c < log_2 3` fixed-`W` returns, `W1`–`W4`),
+    [[theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz/_index|L13747 (tier 0)]]
+    (uniform complementary-pair height floor for every binary orientation via
+    Väänänen–Wallisser Satz),
+    [[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748 (tier 0)]]
+    (dim-`0.576850...` symbolic drift exclusion, `1,880`/`5,522`-bit expanding
+    positive-cone certificates, adversarial slow-escape rank plateaus, and
+    irregular geometric `H1`),
+    [[theory/g1_tower/L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/_index|L13754 (tier 0)]]
+    (zero-import pair periods `1..8`, `5^k`-flips, affine-block iff balance,
+    and period-`<= 17` perturbed expanding ramp), and
+    [[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755 (tier 0)]]
+    (full Hausdorff dimension `3/5` exponential-growth irregular `H1`
+    exclusion, raw-row core, adapted Padé `v_3(X/G) = J` / diagonal-dominance /
+    multi-row obstructions, Gauss 2-cut witnesses, and slow-growth long-gap
+    `H1`).
+  - *Bounded-depth horn (`L528` / `PF-H2-minus`):*
+    [[theory/g2_divergence/L13742_twosided_2adic_3adic_determinant_exclusions/_index|L13742 (tier 0)]]
+    (two-sided `2`-adic/`3`-adic `T_*` gain `3.809018...`, periods `2, 3, 4`,
+    `2^j`/`2^(2^j)`, a.e./computable golden Sturmian, closed-cone optimum),
+    [[theory/g2_divergence/L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/_index|L13746 (tier 0)]]
+    (Finite Signed Recurrence, effective Dubickas `[N, O(N(log N)^0.223)]`,
+    maximal-complexity `2^ell` two-word tiling exclusion evading `L9971`,
+    centered `3/2` radius `1/5`),
+    [[theory/g2_divergence/L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/_index|L13752 (tier 0)]]
+    (zero-import period `5` `kappa_5 > 1/5` via `C_(n, r)`, period-`6` /
+    half-rung / 6-col Padé barriers, arbitrary-jitter `c_B d^(3/2)`, global
+    aperiodic pd family, periodic affine theorem, HNF positive-cone threshold),
+    and
+    [[theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index|L13753 (tier 0)]]
+    (near-linear `[N, N exp(O(log* log N))]` Dubickas window, `89.27%...`
+    free-digit fixed-suffix Hankel exclusion, depth-2 `10.72%...`
+    periodic-stretch ceiling, `70.95%...` macro floor, `H^(-2)` Subspace wall,
+    and finite-prime CRT counterexamples).
+  - *No-divergence (`L529`), full Collatz (`L315`, tier 2), and Syracuse
+    phases:*
+    [[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744 (tier 0)]]
+    (one-edge `s_2 = o(2^k)` full-Collatz reduction, simultaneous pair fusion
+    `O(sqrt((1 + ln(1 + h))/k))`, full-family gate equivalence, `s14`
+    omitted-branch-`13`),
+    [[theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index|L13756 (tier 0)]]
+    (zero-import Uniform Absolute Continuity of untimed physical first-entrance
+    laws on `3x + 1, 3x - 1, 3x + 5`, pointwise ceilings, ternary `O_A(k^(-A))`
+    / quinary `e^(-c_0 k)`, 96-row census, cofinal band equivalence),
+    [[theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index|L13757 (tier 0)]]
+    (corpus-only universal odd-residue-class full-Collatz reduction, exact
+    rational LP `X^0.863` at `3^13` and 2-step `X^0.845` at `3^11`, quinary
+    Haar ceiling `beta = 0.650918...`, retarded `< 3/4, < 1/2`),
+    [[theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index|L13758 (tier 0)]]
+    (`P_sink = o(X^1.68)` / `max W = o(X^0.84)` implies `L529` without Lau,
+    fixed-anchor equivalence `(5)`, zero-import small-boundary localization &
+    shallow loads `< 5.897423... k`, internal Cheeger `Theta(1/X)` via
+    `13 -> 5`), and
+    [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759 (tier 0)]]
+    (zero-import exponential decay `(2/3)^(r/2)` / `(8/9)^(r/2)` of quadratic
+    and multiplicative Syracuse phases closing `L1166`, Gauss counterexample,
+    positive-kernel ceilings `kappa_2..4`, `p = 139` full-group 17-cycle,
+    exact Dirichlet transfer / full-rank barrier, and unconditional Component
+    Balance `(9)`–`(11)`).
 
-These claims are author-recorded at tier 0; `L526`–`L529` and `(LF)` remain
-open. See
-[[research/kills_and_linear_floor/barriers|barriers]],
+These claims are author-recorded at tier 0 (with
+[[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]]
+and
+[[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]]
+independently verified); `L526`–`L529` and `(LF)` remain open. See
+[[research/kills_and_linear_floor/barriers|barriers]] (including the twelve
+dead-end kill-gates),
+[[research/kills_and_linear_floor/routes_tried|routes tried]],
 [[research/kills_and_linear_floor/open_statements|open statements]], and
-[[research/kills_and_linear_floor/next_steps|ranked post-barrier routes]]
+[[research/kills_and_linear_floor/next_steps|highest-leverage open doors and ranked post-barrier routes]]
 for details and verification priorities.

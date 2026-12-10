@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-10T01:51:59Z
 ---
 
 # theory/g0_cycles
@@ -1020,6 +1020,37 @@ and unsigned Parseval floor >= 2^((0.05004... - o(1)) n); binomial germ
 denominator detector with Eisenstein degree q and rank-1 integer collapse;
 and the 29,318x reduced-cell DEN spine upgrade (C/c < 2.1828e8 under (H68),
 < 95.19 / < 465.1 unconditionally).
+
+[[theory/g0_cycles/L13745_nonlocal_phase_cycle_floor_14271_and_den_upgrade/_index|L13745_nonlocal_phase_cycle_floor_14271_and_den_upgrade/]]: Deterministic non-local logarithmic-phase circle coupling with exhaustive
+shortcut descent on [1, 23*2^20] (band [17*2^20, 23*2^20]: 3,145,728 odd
+seeds, max first descent 292 steps), proving every nontrivial positive cycle
+state exceeds 24,117,248, raising the unconditional reduced-cell floor from
+12,276 to k >= 14,271 (p >= 22,619, K >= 14,271), and upgrading the
+unconditional linear DEN thresholds to 109.00 (L328) and 535.20 (CF-8228 +
+L13505(b)).
+
+[[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/]]: Four cycle-structure and denominator-spine theorems: effective circuit floor
+m > (21/10) ln K unconditionally for m >= 92 (and all nontrivial cycles
+conditional on Hercher Thm 23); subset concentration, bounded-descent < 26.4%,
+entropy/variance bounds, and F_1 > (2n)^802; nonbase stratum maxima through
+(260, 164) and global q = 5 scan <= 2^24; and unconditional linear DEN > 850
+(L328 alone), g < 1250 at (22619, 14271), and homogeneous phase-block integrals.
+
+[[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/]]: Single-profile one-circuit ceilings (F_(9/4)(1) <= 1,730,067,152 and
+F_(12/5)(1) <= 563,360,458 via Evertse-Ferretti Thm 8.1), two-circuit
+crossing ceiling F_(12/5)(2) <= 19,571,569,585,630 (< 1.96 * 10^13)
+surviving arbitrary ternary carry cancellation, cycle dominance threshold
+slashed from ln m >= 45 to ln m >= 23 (m >= 9,547,073,247), and sharp
+double-spike valley rigidity (alpha + beta > 1 for 2^b <= z^eta, critical-line
+sharpness, and alpha > 1 for unrestricted b).
+
+[[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751_l8138_noncircular_excess_clearance_and_twototal_violations/]]: Non-circular fixed-endpoint floor word bounds J_y(D) <= y(3y+1) 2^D and
+O((3y+1) y^beta 2^D (1 + log_2(y 2^D))^6) (beta = h < 0.949956 elementary,
+nu < 0.9273 via L13583); density-1 clearance through c log_2 k (c < 1.0784)
+and uniform C < 0.23527; congruence collapse, restricted-head pair count
+O(M^0.081704...) / O(M^0.09636), all-cycle pair count << M^(25 nu / 6); and
+unconditional two-total equivalence (y >= 2^319), 2^32 empty strips, and
+first floor violation (61, 34, 63).
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

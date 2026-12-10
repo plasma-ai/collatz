@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-10T01:51:59Z
 ---
 
 # theory/g2_divergence
@@ -1048,6 +1048,36 @@ shifted 3x + 1 interval floor 4.847136556... via L13538(c), and k = 2
 interior wall >= 0.022280 > 0.0219245 via L13735(f)(2)) plus post-handoff
 singleton concentration witness v = 2^(h+1) - 1 asymp R^(1.892789...) for
 L13733(a)-(b).
+
+[[theory/g2_divergence/L13742_twosided_2adic_3adic_determinant_exclusions/_index|L13742_twosided_2adic_3adic_determinant_exclusions/]]: Two-sided 2-adic/3-adic exclusions on positive rational followers of
+W_e = 10(110)^e 1^e 0 (e >= 4): regular T_* three-cut exclusion (gain
+14 - (27/2) log_2(27/16) = 3.809018720793...); stride determinants for
+periods p = 2, 3, 4 (kappa_p = 1.703883..., 1.175311..., 0.395110...) with
+full-support linear forms; two-cut (2^j, 2^(2^j)) and a.e./computable
+Sturmian exclusions (phase 0 open); exact cone optimum and converse.
+
+[[theory/g2_divergence/L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/_index|L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/]]: Three base-(9/8) and (3/2) finite-window theorems: (a) finite signed
+recurrence lemma via Hankel rank extension and primitive factor division;
+(b) effective Dubickas gap above B_D = (9 - P(8/9))/144 on
+[N, O(N (log N)^0.223)] (N = 65,536 -> U = 36,338,688) with dense-G_delta
+waiting-time limit; (c) two-word macro tiling exclusion on {110, 101} with
+2^ell-complexity tapes evading L9971, plus the centered 3/2 radius-1/5 bound.
+
+[[theory/g2_divergence/L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/_index|L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/]]: Zero-import period-5 exclusion (kappa_5 = (2599 - 3236 log_2(27/16))/594 >
+3491/14850 > 1/5) via coprime-to-6 cyclotomic divisor C_(n,r), formal
+ternary history, and period-6 barrier; 15,963-bit floor 49, X_6 - X_5,
+4-cut quadratic forms, rung invariance, mod-11 half-rung counterexample,
+6-col Pade obstruction; arbitrary-jitter c_B d^(3/2) bound, aperiodic pd
+exclusion, periodic affine law, positive-cone threshold, and golden
+phase-0 bounds.
+
+[[theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index|L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/]]: Master Hankel certificate, 89.27%... free-digit fixed-suffix exclusion
+(9/8 and 3^k/2^ell), near-linear 9/8 window [N, N exp(O(log* log N))]
+with improved margin, bounded-bank regular cycles with
+q > 2^37(J_prim - 1)/246 (L13737: q > 2^98) and L611 ESS bound; depth-2
+periodic-stretch ceiling (2 - 3 log_3 2 + o(1)) N via Evertse Thm 2,
+70.95%... macro floor, Subspace H^(-2) wall, aligned L10265 exhaustion,
+and VW moving-window quadratic defect exclusion.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

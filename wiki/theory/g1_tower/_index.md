@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-10T01:51:59Z
 ---
 
 # theory/g1_tower
@@ -957,6 +957,42 @@ det A = (-1)^(m+1) 2^(m^2 - 1), log_2 S_h = (1/4) h^2 - h + 3/4 + log_2 3 + o(1)
 even h = 2m: det A = (-1)^(m+1) 2^(m^2)), plus complete variable-depth
 wall/wallb x L13725(c) decoupling across gamma in (0, log_2 3 - 1) realized
 on an exact 20-anchor (floor log_2 x_0 = 1001) integer Collatz prefix.
+
+[[theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index|L13743_effective_linear_headroom_and_sharp_return_finiteness/]]: Effective weighted Matveev linear headroom max(1, H, H') >= L > 2^(-48) Z
+on positive-clearance stretches (2 G <= 3 d') and all ordinary hops (with
+L > 2^(-104) Z), plus the Bugeaud-Laurent Thm 3 bound g + d' <= 90000 lam P^4
+giving source-only ln max(2, m) > 2^(-48) d on ordinary hops with d' >= d/2;
+sharp fixed-W ordinary-hop return finiteness upgrading L13725(b) to c < log_2 3
+(sharp at W = 1) via Evertse Thm 2; and exclusions of W1-W4 via VW Satz / plateaus.
+
+[[theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz/_index|L13747_uniform_complementary_pair_height_floor_satz/]]: Uniform complementary-pair height floor for every binary orientation
+b in {0, 1}^N: on paired all-even-gap anchor tapes with depths d_i = 20 + i
+and reversed gap pairs (a + b_j, a + 1 - b_j), the 2-adic bank sum
+Phi = -xi_b - xi_(bar b) collapses to a b-independent four-point Tschakaloff
+combination at Q = 81/64, and Vaananen-Wallisser (1989) Satz (exponent < 16)
+forces max(log_2 M, log_2 M_tilde) >= (3 n^2 + 61 n)/16 - C_* uniformly in b.
+
+[[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/]]: Four G1-tower H1 theorems: (a) fixed-denominator symbolic drift exclusion
+(Evertse 1984 Theorem 2) and dim-0.5768506779... excluded H1 family;
+(b) expanding positive-cone certificates sharpened to 1,880 bits (m=16) and
+5,522 bits (m=32), plus one-site N/2 - O(sqrt(N)) dim-3/5 corollary;
+(c) adversarial plateau giving S_N -> inf yet S_(e_k+1) < f(k) infinitely
+often in rank; (d) irregular geometric H1 family excluding signed rationals.
+
+[[theory/g1_tower/L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/_index|L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/]]: Zero-import two-prime determinant irrationality for paired increasing-depth
+orientations of periods 1..8 (F_8(1/4) > 1/40, F_9 < 0) and periodic depth
+perturbations on the expanding ramp through period 17 (binary p <= 8, x = 1/2);
+direct VW periods 1-2, 5^k-flipped nonperiodic exclusions, and affine-block
+iff balance; G_Q obstructions and Hankels, 512-word 9-pair gcd, 4-hop 129-130
+bit filter, metric/Sturmian bounds, and plateaus.
+
+[[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/]]: Full Hausdorff dimension 3/5 exponential-growth irregular H1 exclusion
+(d_(i+1)/d_i >= r > 1, Subspace Theorem, attained-maxima fence, forced-0
+guard for all-pd-run-starts corollary) and whole-box H1 iff/dimension;
+zero-import raw-row threshold core, Pade forced v_3(X/G) = J and real
+diagonal-dominance bound (t_R = 1 or t_(R+1) = 1), multi-row K_l(w+1) = o(i)
+obstruction + 18-bit gain, Gauss 2-cut witnesses, slow-growth H1, and
+exact TM valuations.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

@@ -2,17 +2,17 @@
 name: research/kills_and_linear_floor/open_statements
 title: Open statements near the kills that are not the linear floor
 desc: |
-  Open statements near L526-L528 (outside linear floor) with filed
-  standing: orbit growth exponent (10000/9219 > 13/12, L13632); rational
-  floor <= 1 - log_3 2 (L13580-L13582); gap/cone floors ((MG_1),
-  (MG_k(C_k)), L13599-L13616); cycles (L13578-L13579, L13627-L13629);
-  log-depth entry (L13619-L13621); width-8/two-block/ramp entries;
-  conditional Alpoge items (L13677-L13706 on L13636-L13676; omega(C) >= 3,
-  L13703); and a summable boundary. Proved parts cite claims.
+  Open statements near L526-L529 (outside linear floor) with standing:
+  orbit growth (L13632) and L528 determinant/Hankel/depth-2 bounds
+  (L13742, L13746, L13752, L13753); rational floor <= 1 - log_3 2; gap/cone
+  floors; cycles (L13739 tier 1, L13745, L13749-L13751); L527/log-depth
+  (L13743, L13747-L13748, L13754-L13755); width-8 (L13586 tier 1), two-block,
+  and ramp entries; Alpoge items; and L529/Syracuse gates (L13744,
+  L13756-L13759). Proved parts cite claims.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-10T02:08:20Z
 ---
 
 # Open statements near the kills that are not the linear floor
@@ -166,6 +166,31 @@ and
 [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504 (tier 1), which bound the residence of an orbit with distinct values in bands of width 4 and 5]];
 and the block families of
 [[theory/g2_divergence/L10297_bounded_run_block_z_reductions/_index|L10297 (tier 0)]].
+Four further unconditional tier-0 claims sharpen the structured `PF-H2-minus`
+and depth-2 boundary:
+[[theory/g2_divergence/L13742_twosided_2adic_3adic_determinant_exclusions/_index|L13742 (tier 0)]]
+(two-sided `2`-adic/`3`-adic exclusions of `T_*` with quadratic gain
+`3.809018...`, stride determinants for periods `2, 3, 4` with full-support
+positive linear forms, fast-growth `2^j`/`2^(2^j)`, a.e. and one computable
+golden-rotation Sturmian phase, and exact closed-cone lattice optimum);
+[[theory/g2_divergence/L13752_period_5_determinant_arbitrary_jitter_and_positive_cone/_index|L13752 (tier 0)]]
+(zero-import period-`5` exclusion `kappa_5 = (2599 - 3236 log_2(27/16))/594 > 1/5`
+via coprime-to-6 cyclotomic divisor `C_(n, r)` and formal ternary history,
+period-`6` pricing wall, arbitrary-jitter `c_B d^(3/2)` local bound and global
+aperiodic depth-1 pd exclusion, general periodic affine theorem, and exact HNF
+positive-cone threshold);
+[[theory/g2_divergence/L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/_index|L13746 (tier 0)]]
+(Finite Signed Recurrence Lemma, effective Dubickas gap above
+`B_D = (9 - P(8/9))/144` on `[N, O(N (log N)^0.223)]`, maximal-complexity
+`2^ell` two-word tiling exclusions evading `L9971`, and centered `3/2`
+radius-`1/5` bound); and
+[[theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index|L13753 (tier 0)]]
+(master finite Hankel certificate, `89.27%...`-free-digit fixed-suffix `9/8`
+exclusions, near-linear `[N, N exp(O(log* log N))]` Dubickas window, depth-2
+global periodic-stretch ceiling `(2 - 3 log_3 2 + o(1)) N` (`10.72%...`) via
+Evertse Theorem 2, sharp `70.95%...` perfect-macro floor, Väänänen–Wallisser
+moving-window quadratic defect exclusions, aligned `L10265` depth-2
+exhaustion, and direct 6-place Subspace `H^(-2)` wall).
 
 ## 2. The floor for positive rationals, at and below the constant
 
@@ -466,12 +491,23 @@ give (LF).
   for large `K`, forcing `ln K < m ln(log_2 3)` for all `ln m >= 45`
   (versus `ln m >= 159` in `L13550`), and yielding the universal orbit
   even-step floor `liminf E_t / (ln t ln ln t) >= 1/C > 0.18507`;
+  [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (a), (b) (tier 0)]]
+  proves the effective circuit floor `m > (21/10) ln K` unconditionally for
+  `m >= 92` (and for all nontrivial positive cycles conditional on Hercher
+  Theorem 23), sharp arbitrary-subset concentration forcing
+  `max_i a_i < 0.264 K` under bounded descents `b_i in {1, 2}`, entropy and
+  variance floors, and `F_1 > (2n)^802`; and
+  [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (a), (b) (tier 0)]]
+  collapses `L13627`'s one-circuit profiles via exact LTE, survives arbitrary
+  ternary carry cancellation to prove `F_(12/5)(2) <= 19,571,569,585,630`
+  (`< 1.96 * 10^13`) via Evertse–Ferretti Theorem 8.1, and slashes the
+  sub-exponential dominance threshold for `ln K < m ln(log_2 3)` from
+  `ln m >= 45` down to `ln m >= 23` (`m >= 9,547,073,247`);
   conditionally on the shape of the gaps, Entry 3 has the squared
   logarithm.
-- **The margin.**
+- **The margin and non-local phase floor.**
   [[theory/g0_cycles/L13505_cycle_spread_five_halves/_index|`n ln 2 - K ln 3 > 2^(-53) K^(-25/6)`, and so a least element below `(2^53/3) K^(31/6)` (L13505 (b), tier 0)]];
   [[theory/g0_cycles/L13496_collective_cycle_margin/_index|under the verification below `2^68`, the margins `n - K log2 3` of all nontrivial cycles sum to less than `1/4` (L13496, tier 1)]];
-  and
   [[theory/g0_cycles/L13628_unconditional_cycle_margin_and_union_upgrade/_index|L13628 (tier 0)]]
   removes the `2^68` verification hypothesis from `n = ceil(K log_2 3)`
   via a self-contained mod-`2^16` descent sieve (`1 <= x < 2^24`) and
@@ -480,10 +516,21 @@ give (LF).
   and `(H71)` to `< 1/7`, and lifts `L13583` (`beta = 9273/10000`,
   further upgraded to `9219/10000` by `L13632`) to the union of all
   nontrivial cycles (flat-cycle decay exponent `> 1/176`, and
-  `> 1/152` under `L13632`).
+  `> 1/152` under `L13632`);
+  [[theory/g0_cycles/L13745_nonlocal_phase_cycle_floor_14271_and_den_upgrade/_index|L13745 (tier 0)]]
+  couples uniform circle phase to rotated regular `k`-grids with exhaustive
+  descent on `[1, 23 * 2^20]` (`3,145,728` odd seeds in `[17 * 2^20, 23 * 2^20]`),
+  proving every odd cycle state exceeds `24,117,248`, raising the unconditional
+  reduced-cell floor to `k >= 14,271` (`p >= 22,619`), and lifting linear
+  `DEN` thresholds to `109.00` / `535.20`; and
+  [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (b4), (d) (tier 0)]]
+  proves `F_1 > (2n)^802`, caps multiplicity at `g < 1250` on `(22619, 14271)`,
+  lifts the unconditional linear `DEN` acceptance threshold to `> 850` from
+  `L328 (tier 1)` alone, and identifies the cost-optimal two-band hole
+  `H_* = [4Z/3, 53Z/36] U [3Z/2, 2Z]`.
   [[research/g2_divergence/growth_ceiling_l984/equivalent_forms|The page of equivalent forms reports the margin as a number of even elements beyond the share `c_0`, and says that a lower bound for it that is uniform over the cycles is the finiteness of the set of cycles again, with no proof on file]];
   a second reader confirmed that the formula stands.
-- **Circular factor complexity and denominators.**
+- **Circular factor complexity, denominators, and `L8138` excess clearance.**
   [[theory/g0_cycles/L13629_circular_factor_complexity_cycle_ceilings/_index|L13629 (tier 0)]]
   pairs circular factor-complexity ceilings with `L13628`'s
   unconditional `K >= 12276` floor to exclude Sturmian/Christoffel
@@ -495,10 +542,25 @@ give (LF).
   and Hamming-`2r` balanced words;
   [[theory/g0_cycles/L13576_christoffel_letter_valid_unit_seam_closure/_index|L13576 (tier 0)]]
   closes all-levels (`j >= 3`) Christoffel unit-seam perturbations
-  (`r in {1, 2, 3}`); and
-  [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]]
-  establishes the signed dual-lattice `l_1` and hyperplane-covolume
-  barrier on `DEN(c, C)`.
+  (`r in {1, 2, 3}`);
+  [[theory/g0_cycles/L13577_signed_dual_lattice_l1_barrier/_index|L13577 (tier 0)]],
+  [[theory/g0_cycles/L13739_unbounded_period_even_support_dual_vector_obstruction/_index|L13739 (tier 1)]],
+  [[theory/g0_cycles/L13740_kummer_ideal_collapse_primitive_parseval_and_den_spine/_index|L13740 (tier 0)]],
+  and
+  [[theory/g0_cycles/L13749_effective_circuit_floor_21_10_den_850_and_nonbase_stratum/_index|L13749 (c) (tier 0)]]
+  establish the signed dual-lattice `l_1`, support-`<= 6`, inhomogeneous
+  Kummer ideal, primitive Parseval, and nonbase-cancellation stratum maxima
+  (through `d = 44,835,377,399` at `(260, 164)`) obstructions on `DEN(c, C)`;
+  and
+  [[theory/g0_cycles/L13751_l8138_noncircular_excess_clearance_and_twototal_violations/_index|L13751 (tier 0)]]
+  proves non-circular `L8138` floor-word bounds `J_y(D) <= y(3y + 1) 2^D` and
+  `O_D(y^1.9273)` (`L13583`; `1.949956` elementary), density-1 clearance
+  through `c log_2 k` (`c < 1.0784`), uniform intermediate-window clearance
+  (`C < 0.23527`), restricted-head pair count `O(M^0.081704...)`, all-cycle
+  pair count `O(M^(25 nu / 6))`, unconditional two-total equivalence
+  (`y >= 2^319`), six `2^32` empty-strip horizons, and the first ordinary
+  floor violations `(61, 34, 63)` and `(5, 582, 3743559068799)` (`14.1062...`
+  bits).
 - **Unconditional prime support.**
   [[theory/g0_cycles/L13703_cycle_prime_support_and_arbitrary_circuit_radical_floors/_index|L13703 (a) (tier 0)]]
   proves unconditionally (from `L3`, `L77`, `L328`, and `L13628`) that
@@ -709,6 +771,41 @@ sum of surpluses was judged correct as written.
   onset on `3 <= q <= 9`), complexity-free poly-time additivity encoders,
   and general-depth `d >= 8` cyclotomic (`k >= 2`, no `M/2` half-turn
   period) and three-class feedback exclusion.
+- *Unconditional `L527` headroom, complementary-pair, and irregular `H1`
+  advances (`L13743`, `L13747`, `L13748`, `L13750(c)`, `L13754`, `L13755`,
+  zero Alpöge premises):*
+  [[theory/g1_tower/L13743_effective_linear_headroom_and_sharp_return_finiteness/_index|L13743 (tier 0)]]
+  proves effective weighted Matveev linear headroom `max(1, H, H') >= L > 2^(-48) Z`
+  on positive-clearance stretches (`2 G <= 3 d'`) and all ordinary hops
+  (`L > 2^(-104) Z`), Bugeaud–Laurent Theorem 3 source-only
+  `ln max(2, m) > 2^(-48) d` on ordinary hops with `d' >= d/2`, the sharp
+  `c < log_2 3` fixed-`W` ordinary-hop return finiteness threshold upgrading
+  `L13725(b)`, and `W1`–`W4` exclusions;
+  [[theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz/_index|L13747 (tier 0)]]
+  proves the uniform complementary-pair height floor
+  `max(log_2 M, log_2 M_tilde) >= (3 n^2 + 61 n)/16 - C_*` for every binary
+  sequence `b in {0, 1}^N` via Väänänen–Wallisser Satz;
+  [[theory/g1_tower/L13748_symbolic_drift_cone_certificates_slow_escape_and_irregular_h1/_index|L13748 (tier 0)]]
+  establishes fixed-denominator symbolic drift exclusion of a
+  dimension-`0.576850...` `H1` family, expanding positive-cone certificates sharpened to `1,880` /
+  `5,522` bits, adversarial slow-escape rank plateaus (`S_N -> infinity` yet
+  `S_(e_k + 1) < f(k)` i.o.), and geometric irregular `H1` exclusion of every
+  signed rational;
+  [[theory/g0_cycles/L13750_two_circuit_crossing_threshold_23_and_valley_rigidity/_index|L13750 (c) (tier 0)]]
+  pins sharp double-spike valley rigidity (`alpha + beta > 1` for
+  `2^b <= z^eta`, critical line `alpha + beta = 1` populated, `alpha > 1` for
+  unrestricted `b`);
+  [[theory/g1_tower/L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/_index|L13754 (tier 0)]]
+  proves zero-import two-prime determinant irrationality for pair periods
+  `1..8` and perturbed-ramp periods `<= 17`, `5^k`-flipped nonperiodic
+  exclusions, affine-block iff balance, and near-critical plateau exclusions;
+  and
+  [[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755 (tier 0)]]
+  proves full Hausdorff dimension `3/5` exponential-growth irregular `H1`
+  exclusion (`d_(i+1)/d_i >= r > 1`), the zero-import raw-row threshold core,
+  adapted Padé forced `v_3(X/G) = J` and diagonal-dominance real bounds,
+  constructive Gauss 2-cut next-bit witnesses, and slow-growth linear/polynomial
+  long-gap `H1` exclusion (`G_i = d_i, o_i <= d_i/4`).
 - *Conditional on provisional `L13653`, `L13675`, `L13676`, and `L13649`
   (proofs unreleased):*
   [[theory/g1_tower/L13682_radical_mantissa_hop_floor_and_height_cutoff/_index|L13682]],
@@ -781,9 +878,8 @@ implication from Theorem A to L527 is known.
   ([[theory/g2_divergence/L13503_fourfold_band_endpoint_count/_index|L13503]],
   [[theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504]],
   tier 1); at width 8 and arbitrary fixed width `W > 1` under `H1`
-  ([[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569]],
-  [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586]],
-  tier 0). On `H1` residence without width restriction,
+  ([[theory/g2_divergence/L13569_eightfold_band_pd_and_midpoint_counts/_index|L13569 (tier 0)]],
+  [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]]). On `H1` residence without width restriction,
   [[theory/g2_divergence/L13611_explicit_h1_joint_projection_exponent/_index|L13611]],
   [[theory/g2_divergence/L13612_height_horizon_sublinear_h1_residence/_index|L13612]],
   and
@@ -873,7 +969,14 @@ implication from Theorem A to L527 is known.
   exclude fixed-macro `8 h_(i+1) = 9 h_i + s_i` linear-complexity and
   exponentially growing morphic tapes via Schlickewei (`(b)(1)`),
   exclude `J = 100` block-Toeplitz morphic slopes, and tighten the
-  uncountability bracket to `[36/145, 496309/10^6]`. Conditionally on
+  uncountability bracket to `[36/145, 496309/10^6]`, while
+  [[theory/g2_divergence/L13746_finite_signed_recurrence_dubickas_and_two_word_exclusion/_index|L13746 (tier 0)]]
+  and
+  [[theory/g2_divergence/L13753_near_linear_dubickas_89pct_hankel_and_depth2_periodic_ceiling/_index|L13753 (tier 0)]]
+  exclude maximal-complexity `2^ell` two-word tilings evading `L9971`,
+  `89.27%...`-free-digit fixed-suffix `9/8` macro blocks, and aligned `L10265`
+  depth-2 words, while tightening the effective `9/8` Dubickas exceedance
+  window to `[N, N exp(O(log* log N))]`. Conditionally on
   provisional `L13653`, `L13650`, `L13651`, `L13666`, and `L13667`
   (proofs unreleased),
   [[theory/g2_divergence/L13684_effective_multigap_two_block_floors_and_skolem/_index|L13684]]
@@ -899,7 +1002,17 @@ implication from Theorem A to L527 is known.
   `Q^2`-difference equation, extended to a four-way quantitative
   obstruction across `L13650`, `L13651`, `L13653`, `L13674`, and
   `L13666`–`L13667` in
-  [[theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/_index|L13694 (tier 0)]].
+  [[theory/g2_divergence/L13694_algebraic_two_block_transcendence_mahler_z_and_wtm/_index|L13694 (tier 0)]];
+  unconditionally,
+  [[theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz/_index|L13747]],
+  [[theory/g1_tower/L13754_period_8_bank_irrationality_5k_flips_and_period_17_perturbed_ramp/_index|L13754]],
+  and
+  [[theory/g1_tower/L13755_full_dim_three_fifths_exponential_h1_and_pade_v3_exclusions/_index|L13755 (all tier 0)]]
+  prove the uniform complementary-pair height floor, zero-import pair periods
+  `1..8` and perturbed-ramp periods `<= 17`, `5^k`-flips, nonexistence of
+  scalar binary Mahler / linear `Q`-difference equations for `G_Q`, and the
+  forced `v_3(X/G) = J` Padé and `K_l(w + 1) = o(i)` multi-row obstructions on
+  Thue–Morse (leaving individual Thue–Morse irrationality open).
 - **Floors between the logarithm and the linear floor.** Clause (g)
   of L13535 has the budget `h/100` of (EC) only at the clock
   `2^(ceil(3 sqrt(h)))`, far past a multiple of h.
@@ -969,6 +1082,46 @@ reach 1, and b its indicator. A start n is a boundary when `b(n)` and
   proves all-interval `M(17/16, 3.6419, < 1/256)` and zero-import
   `M(17/16, 2.9185, < 1/256)` alongside anchored `8/5` and critical-shell
   cutoffs.
+- *Unconditional global `L529`, full-Collatz reductions, UAC, odd-class LP,
+  sink-pair gates, and Syracuse/Dirichlet balance (`L13744`, `L13756`–`L13759`,
+  zero Alpöge premises):*
+  [[theory/models_computation/tao_power_rate/L13744_one_edge_component_mass_and_pair_fusion_equivalence/_index|L13744 (tier 0)]]
+  proves linear one-edge component mass per fertile root (`s_2(2^k, B(k)) = o(2^k) =>`
+  full Collatz), simultaneous-time pair fusion `O(sqrt((1 + ln(1 + h))/k))` on
+  `c = +-1`, full-family equivalence of block-coverage, `6 k`-hit, and
+  pool-entrance gates, and the `s14` omitted-branch-`13` obstruction;
+  [[theory/models_computation/tao_power_rate/L13756_uniform_absolute_continuity_physical_entrance_laws/_index|L13756 (tier 0)]]
+  proves zero-import Uniform Absolute Continuity of untimed physical
+  first-entrance laws on `3x + 1`, `3x - 1`, `3x + 5` (all `D > 0`) and timed
+  `5x + 1`, pointwise ceilings `k^2/M` and `k^2/[M(log k)^B]`, ternary
+  `O_A(k^(-A))` descent, quinary `e^(-c_0 k)` nonentry, a 96-row four-map
+  census, cofinal half-annulus equivalence via `L13709(c1)`, and timed converse
+  via Tao Proposition 1.11;
+  [[theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index|L13757 (tier 0)]]
+  proves the corpus-only universal odd-residue-class full-Collatz reduction
+  (untimed and clocked `c > (2 - log_2 3)^(-1)`), zero-import exact rational
+  LP brackets `X^0.863` at 1-step `3^13` (all three ternary carries),
+  `X^0.845` at 2-step `3^11`, and `(0.464, 0.465)` at `5^9`, ternary limit `1`
+  via `(83)`, the quinary Haar ceiling `beta = 0.650918...`, and retarded
+  `< 3/4, < 1/2` / anchored `O_k((1 + log X)^k)` barriers;
+  [[theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index|L13758 (tier 0)]]
+  proves floor-tiered no-divergence gates (`P_sink = o(X^1.68)` /
+  `max W = o(X^0.84)` via KL or `L13757(b2)` without Lau, deep arrival
+  `c < 2.979492...`, `21/32` via `L5432`, linear via `L13709(c1)`) and
+  fixed-anchor equivalence `(5)`, zero-import small-boundary localization
+  `O_eta(X^(1 - d_eta))` and shallow loads `< 5.897423... k`, clocked
+  `0.087 k` / strict `0.14 k` `o(X^1.04)` square sums, Haar rate
+  `0.633971...`, and the sharp internal Cheeger wall `h(C_1(X)) = Theta(1/X)`
+  via `13 -> 5`; and
+  [[theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index|L13759 (tier 0)]]
+  proves zero-import elementary exponential decay `(2/3)^(r/2)` (`p = 3`) and
+  `(8/9)^(r/2)` (`p = 5`) for quadratic and multiplicative Syracuse phases
+  closing `L1166`, the Gauss counterexample, sharp single-row deficit
+  `(4)`–`(5)`, positive ternary kernel ceilings `kappa_2 < 0.046522`,
+  `kappa_3 < 0.051016`, `kappa_4 < 0.054488`, quinary `m^(-1/2)` barrier,
+  `p = 139` full-group 17-cycle, exact Dirichlet transfer with finite
+  positive-dual / full-rank `Q - P_N(s)` barriers, and unconditional
+  zero-import Component Balance `(9)`–`(11)`.
 
 **Standing.** Neither SB nor LC is proved.
 [[research/spine_potential/adjacent_pair_trace/pair_kernel|The page's own attempt at LC fails at two inferences, and the page states both with exact counterexamples]].
