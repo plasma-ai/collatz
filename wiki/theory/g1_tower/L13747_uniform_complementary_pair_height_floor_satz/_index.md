@@ -13,7 +13,7 @@ sources:
 id: L13747
 statement: |
   Use the shortcut map T(x) = x/2 (x even), (3x + 1)/2 (x odd) and the ordinary
-  all-even-gap anchor-bank hop identity 2^(g + d' + 1) m' = 3^d m + (2^g - 1)
+  all-even-gap anchor-bank hop identity 2^(g + d') m' = 3^d m + (2^g - 1)
   (equivalently L577(D) written for odd banks m = (x + 1) / 2^d with shift
   exponent g + d', where d' is the next anchor depth). Fix any infinite binary
   sequence b = (b_j)_(j >= 0) in {0, 1}^(N_0) and its bitwise complement
@@ -58,7 +58,7 @@ tier: 0
 depends_on:
   - L577
 created: 2026-12-10T00:53:44Z
-updated: 2026-12-10T00:53:44Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/g1_tower/L13747_uniform_complementary_pair_height_floor_satz

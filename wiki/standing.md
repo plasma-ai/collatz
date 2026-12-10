@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-10T01:51:59Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # standing
@@ -6945,3 +6945,15 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13757 | [universal odd class collatz reduction and exact ternary lp](theory/models_computation/tao_power_rate/L13757_universal_odd_class_collatz_reduction_and_exact_ternary_lp/_index.md) | models_computation | proved | 0 |  |
 | L13758 | [sink pair exponent 168 small boundary and cheeger wall](theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_index.md) | models_computation | proved | 0 |  |
 | L13759 | [quadratic multiplicative syracuse decay and dirichlet balance](theory/models_computation/tao_power_rate/L13759_quadratic_multiplicative_syracuse_decay_and_dirichlet_balance/_index.md) | models_computation | proved | 0 |  |
+| L13760 | [four trough elementary transport 1425 and alternating cut](theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index.md) | g0_cycles | proved | 0 |  |
+| L13761 | [unconditional global circuit dominance 277 and den 3611](theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index.md) | g0_cycles | proved | 0 |  |
+| L13762 | [certified cycle circuit floor 138 under barina f71](theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index.md) | g0_cycles | proved | 0 |  |
+| L13763 | [arbitrary cofactor competition density one and e2 lossless](theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index.md) | g0_cycles | proved | 0 |  |
+| L13764 | [upper relaxation barrier and c8 frozen height optimality](theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index.md) | g0_cycles | proved | 0 |  |
+| L13765 | [cycle frontier upgrades l8138 2pow53 dual vector and unit den](theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index.md) | g0_cycles | proved | 0 |  |
+| L13766 | [zero import small cofactor divergence kill and h1 bank floors](theory/g1_tower/L13766_zero_import_small_cofactor_divergence_kill_and_h1_bank_floors/_index.md) | g1_tower | proved | 0 |  |
+| L13767 | [hypergeometric pade kummer divisor and w1 w4 one sided headroom](theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index.md) | g1_tower | proved | 0 |  |
+| L13768 | [two hop differencing wall bridge through three fifths](theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index.md) | g1_tower | proved | 0 |  |
+| L13769 | [full horizon ballot counting and all moduli physical transport](theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index.md) | g2_divergence | proved | 0 |  |
+| L13770 | [all moduli l529 synthesis uac sinks and dirichlet transfer](theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index.md) | models_computation | proved | 0 |  |
+| L13771 | [bounded depth plateau period 6 7 8 cone and farkas obstructions](theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index.md) | g2_divergence | proved | 0 |  |

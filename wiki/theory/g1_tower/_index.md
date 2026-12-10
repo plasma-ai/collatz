@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-10T01:51:59Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/g1_tower
@@ -993,6 +993,29 @@ zero-import raw-row threshold core, Pade forced v_3(X/G) = J and real
 diagonal-dominance bound (t_R = 1 or t_(R+1) = 1), multi-row K_l(w+1) = o(i)
 obstruction + 18-bit gain, Gauss 2-cut witnesses, slow-growth H1, and
 exact TM valuations.
+
+[[theory/g1_tower/L13766_zero_import_small_cofactor_divergence_kill_and_h1_bank_floors/_index|L13766_zero_import_small_cofactor_divergence_kill_and_h1_bank_floors/]]: Zero-import, prime-free, Pade-free two-hop determinant theorems on arbitrary
+orbits and H1 towers: (a) 1.46 ordinary-clock transport (tightened to 1.425
+in L13760); (b) small-cofactor ceilings 1.18386 (A=1/4), 1.05247 (A=1/10),
+and 1 (A<=1/50), killing divergence under eventual alpha<=1/50 or alpha<=1/4
+with nondecreasing depths; (c) mixed H1 clock bands, L13755(a3) >23% floor,
+ramp floors, and Evertse-free L13748(a) for B<1.6622868846... .
+
+[[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/]]: Effective hypergeometric Pade approximants at z=-8,9 with defect-2 Kummer
+prime-cell divisor D_N (at both p and p+1): (a) zero-import engine,
+mu=1.55478 growth (H>=20,000), single-hop 0.23304/0.003136 (L>=6000),
+vanishing-cofactor 1.49096/1.216, counterfamilies; (b) Chebyshev Triple B
+77-cell sigma>0.32866, single-hop 0.019208/0.22589/0.03406, and 0.891<1
+divergence kill; (c) Triple A mu=1.4409 growth, restricted 1.372/1.385/1.43,
+and simultaneous W1-W4 floors (d>=2e9).
+
+[[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768_two_hop_differencing_wall_bridge_through_three_fifths/]]: Two-hop differencing crosses the single-hop [0.46, 0.60] Pade clearance wall
+through L13743(a1)'s 2 g_i = 3 d_(i+1) boundary: two consecutive ordinary
+hops with d_0 >= 10^12, H_j <= 10^(-4) d_j, and clearance in [0.46, c_*]
+(in any of four normalizations) are impossible up to (a) c_* = 0.56 by
+divisibility alone (zero-import), (b) c_* = 0.58 by prime-free Pade
+(zero-import), and (c) c_* = 0.60 using only BKLNW Cor 2.1 + Sch 76 Thm 6*
+(no RS 75). No single-hop conclusion follows.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

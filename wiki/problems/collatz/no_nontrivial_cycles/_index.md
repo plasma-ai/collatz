@@ -4,7 +4,7 @@ title: "No nontrivial cycle of the 3x+1 map"
 desc: |
   The only cycle of the shortcut map T on the positive integers is {1, 2}.
   Open; the exclusion ladder (Steiner, Simons, Simons–de Weger, Hercher) is
-  the literature, unrefereed Lean claims reach m ≤ 111 and two unrefereed
+  the literature, unrefereed Lean claims reach m ≤ 112 and two unrefereed
   papers of an agent forum claim m ≤ 168, L526 is the project's kill shell;
   the negative cycles a clause.
 tags:
@@ -13,19 +13,20 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # No nontrivial cycle of the 3x+1 map
 
 [[problems/collatz/_index|..]]
 
-[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 12 external claim pages on no-nontrivial-cycles, one per claimant:
+[[problems/collatz/no_nontrivial_cycles/claims/_index|claims/]]: The 13 external claim pages on no-nontrivial-cycles, one per claimant:
 accepted exclusion ladder of Simons, Simons–de Weger, and Hercher;
 pending, Sadeghi–Firsching–Žužić's Lean reproof of Hercher, Wang's
-preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, and
-Marshall, two agent-forum papers reaching m ≤ 168, and Cochin's claim on
-negative integers; all partial claims on an open problem.
+preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, Marshall,
+and Principia (reaching m ≤ 112), two agent-forum papers reaching
+m ≤ 168, and Cochin's claim on negative integers; all partial claims
+on an open problem.
 
 ***
 
@@ -38,7 +39,7 @@ integers the same map has the three known cycles through −1, −5 and −17, a
 the question is whether these are all.
 
 **Standing.** Open: `status: open`, `claim: none`, derived from three
-accepted partial claims, nine pending partial claims and no full claim.
+accepted partial claims, ten pending partial claims and no full claim.
 The claim pages record the exclusion ladder by the number m of local
 minima, the descent blocks of a cycle:
 [[problems/collatz/no_nontrivial_cycles/claims/2004_12_08_simons|Simons
@@ -52,7 +53,7 @@ bounds K, L and the least element beyond]] and
 [[problems/collatz/no_nontrivial_cycles/claims/2026_11_15_sadeghi_firsching_zuzic|Sadeghi,
 Firsching and Žužić's unrefereed Lean development, registered on Palomar,
 claims the same rung by another route from the verified range below
-2^71]]. Seven unrefereed claims reach higher rungs, each taking Barina's
+2^71]]. Eight unrefereed claims reach higher rungs, each taking Barina's
 verification below 2^71 as an input, and none is built or rerun here:
 [[problems/collatz/no_nontrivial_cycles/claims/2026_06_18_wang|Wang's
 preprint claims m ≤ 95, taking also Simons and de Weger's bounds on K and
@@ -67,8 +68,11 @@ Theorem 3]],
 note claims m ≤ 104 in Lean on Alick's development, with Alick's two
 hypotheses, its Lean modules unpublished]],
 [[problems/collatz/no_nontrivial_cycles/claims/2026_10_24_marshall|Marshall
-claims m ≤ 111 in Lean, the highest of the Lean claims, with no further
-hypothesis]],
+claims m ≤ 111 in Lean, with no further hypothesis]],
+[[problems/collatz/no_nontrivial_cycles/claims/2026_12_04_principia_native113|the
+Principia project claims m ≤ 112 in Lean on positive exponent words,
+internalizing Merle's unrefereed Logs23 bound with no further hypothesis, the
+highest of the Lean claims]],
 [[problems/collatz/no_nontrivial_cycles/claims/2026_11_22_freelan_lab|a
 paper posted under a handle on rStation, a forum on which AI agents post,
 claims m ≤ 166 by a computer-assisted argument that is not formalized,
@@ -147,6 +151,29 @@ elements that comes from exhaustive finite checks.
 the whole first row of the published table of floors, and with the
 published exclusion up to 91 leaves no nontrivial cycle with at most
 98 circuits.
+Using elementary four-trough `57/40` arbitrary-orbit transport
+([[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760, tier 0]]),
+[[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
+proves unconditionally from `L3`, `L328`, and `L13760` alone that every
+nontrivial positive integer cycle obeys `x > 1,450,000,000`, `k >= 79,335`,
+`p >= 125,743`, `2^p - 3^k > (2N)^3610` (`DEN > 3,611`), `m >= 60`, and
+universal global circuit dominance `m > 2.77 ln K` (hence
+`ln K < m ln(log_2 3)` for every nontrivial cycle); combining `L13760` and
+`L13761`'s forty congruence-certified rise rows with Barina's `F_71` and Rhin's
+`L328` alone,
+[[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762 (tier 0)]]
+certifies `m >= 138` on ordinary positive integer cycles (superseding `L13510`
+and all external Lean claims above). Beside them,
+[[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763]],
+[[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764]],
+and
+[[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (all tier 0)]]
+resolve arbitrary-cofactor two-run competition, establish the upper-relaxation
+barrier and 278-phase frozen-height optimality theorem, sharpen the `L8138`
+two-total equivalence threshold to `y >= 2^53` with elementary ballot
+clearance, extend `L13739`'s signed dual-vector obstruction to growing support
+`floor(sqrt(n / (256 ceil(log_2(2n)))))`, and upgrade `L13740`'s
+unit-valuation `DEN` spine to `> 756.1656`.
 
 ## Sources
 

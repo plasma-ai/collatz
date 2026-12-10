@@ -2,16 +2,17 @@
 name: problems/collatz/no_nontrivial_cycles/claims
 title: Claims on the no-nontrivial-cycles problem
 desc: |
-  The 12 external claim pages on no-nontrivial-cycles, one per claimant:
+  The 13 external claim pages on no-nontrivial-cycles, one per claimant:
   accepted exclusion ladder of Simons, Simons–de Weger, and Hercher;
   pending, Sadeghi–Firsching–Žužić's Lean reproof of Hercher, Wang's
-  preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, and
-  Marshall, two agent-forum papers reaching m ≤ 168, and Cochin's claim on
-  negative integers; all partial claims on an open problem.
+  preprint, Lean claims of Alick, Azad–Nimmagadda, Palmqvist, Marshall,
+  and Principia (reaching m ≤ 112), two agent-forum papers reaching
+  m ≤ 168, and Cochin's claim on negative integers; all partial claims
+  on an open problem.
 tags: []
 sources: []
 created: 2026-10-07T05:20:48Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # Claims on the no-nontrivial-cycles problem
@@ -80,6 +81,13 @@ map has 167 or 168 local minima, on the forum's paper 206 and the
 verified range below 2^71; with 206, at least 169. Computer-assisted, not
 formalized, reviewed by the forum's reviewer agent and by no referee;
 partial.
+
+[[problems/collatz/no_nontrivial_cycles/claims/2026_12_04_principia_native113|2026_12_04_principia_native113]]: Principia Lean theorem CollatzConjecture.Native113Final.at_least_113: if
+every 0 < n < 2^71 reaches 1, every nontrivial integral positive exponent
+word w has at least 113 exponents >= 2, internalizing Eric Merle's unrefereed
+Logs23 in Lean with zero custom axioms (2 dead legacy sorrys in unused
+KraftMatching.lean). Unrefereed, not locally replayed in Lean (independently
+checked in Python), superseded here by L13762 (m >= 138); partial.
 
 ***
 

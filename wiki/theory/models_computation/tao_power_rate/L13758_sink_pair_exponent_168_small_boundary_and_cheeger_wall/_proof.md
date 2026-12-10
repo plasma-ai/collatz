@@ -18,7 +18,7 @@ sources:
     6.1 (library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2,
     library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1).
 created: 2026-12-10T01:28:00Z
-updated: 2026-12-10T01:28:00Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall/_proof
@@ -120,7 +120,7 @@ depth-$30$ width $9788$ over all roots. Any unpruned inverse path that first
 hits a multiple of $3$ can subsequently only double; splitting into 30-step
 pruned blocks and summing the geometric series of sterile entry times gives
 $$
-\sum_{i \le j} b_i(v) \ll 2^{\gamma_{30} j}, \qquad \gamma_{30} := \frac{\log_2 9788}{30} = 0.44202298...
+\sum_{i \le j} b_i(v) \ll 2^{\gamma_{30} j}, \qquad \gamma_{30} := \frac{\log_2 9788}{30} = 0.4418932795...
 $$
 uniformly in $v$. Now fix $c < 0.84/\gamma_{30} + b_*/a_0 = 2.979492999...$ and
 pick $\epsilon > 0$ so that $h := \lfloor (0.84/\gamma_{30} - \epsilon) k \rfloor$

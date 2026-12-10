@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-09T05:59:26Z
+updated: 2026-12-10T07:47:02Z
 ---
 
 # library
@@ -789,6 +789,12 @@ spectral gap uniform in the level.
 is bounded by an effective absolute constant (Theorem 2), and the exponent
 in x^2 + D = p^k is bounded (Theorem 3). Context only: a Ramanujan-Nagell
 companion to the held Beukers (1981) source.
+
+[[broadbent_kadiri_lumley_ng_wilk_2021_explicit_bounds_theta/_index|broadbent_kadiri_lumley_ng_wilk_2021_explicit_bounds_theta/]]: Explicit upper and lower bounds for Chebyshev's prime-counting function
+theta(x) across all ranges of x, including Corollary 2.1
+(theta(x) <= (1 + 1.93378e-8) x for all x >= 0) and Theorem 1 / Table 14
+(theta(x) >= (1 - 9.1639e-5) x for all x > e^20). Citation-only record;
+no file of this source is held.
 
 [[browning_2013_incomplete_kloosterman_sums/_index|browning_2013_incomplete_kloosterman_sums/]]: Among J pairs of intervals of lengths H and K in (0, p), the first ones
 disjoint, one holds an inverse pair xy = 1 mod p once
@@ -4566,6 +4572,10 @@ Refereed; unread.
 
 [[roosendaal_2026_delay_records/_index|roosendaal_2026_delay_records/]]: Web tables of a distributed exhaustive search on the 3x + 1 problem: 149 confirmed delay records of the ordinary map, the last near 4.66 x 10^19, the class records, and the records of completeness and gamma. No paper and no verification record; no file held.
 
+[[rosser_schoenfeld_1975_sharper_bounds_chebyshev/_index|rosser_schoenfeld_1975_sharper_bounds_chebyshev/]]: Explicit bounds for Chebyshev's functions theta(x) and psi(x), including
+Theorem 6 / eq. (5.2): theta(x) >= 0.998 x for all x >= 487,381.
+Citation-only record; no file of this source is held.
+
 [[roth_1964_remark_concerning_integer_sequences/_index|roth_1964_remark_concerning_integer_sequences/]]: Shows every set of integers up to N of density eta has, at some m <= N and
 some modulus q <= N^{1/2}, mean squared discrepancy over the residue
 classes >> eta(1-eta)N^{1/2}; context for how a positive-density bad set
@@ -4686,6 +4696,10 @@ rational-approximation shelf; not consumed.
 at which the discrepancy of [0, alpha) stays bounded is at most countable.
 Context for the bounded-remainder machinery of Kesten and Dupain-Sos that
 the corpus has played against the rotation by log2 3.
+
+[[schoenfeld_1976_sharper_bounds_chebyshev/_index|schoenfeld_1976_sharper_bounds_chebyshev/]]: Explicit sharpened bounds for Chebyshev's functions theta(x) and psi(x),
+including Theorem 6* / eq. (5.2*) (p. 356): theta(x) >= 0.998697 x for all
+x >= 1,155,901. Citation-only record; no file of this source is held.
 
 [[schur_1916_uber_die_kongruenz/_index|schur_1916_uber_die_kongruenz/]]: Any partition of 1 to N into m classes with N > m!e has a class holding two
 numbers and their difference; hence Dickson's theorem that x^m + y^m = z^m

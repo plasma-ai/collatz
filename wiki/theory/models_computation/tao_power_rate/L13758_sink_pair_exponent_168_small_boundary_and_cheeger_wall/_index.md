@@ -35,7 +35,7 @@ statement: |
   paid ancestor count A_X(v) := #{u in V_X : u reaches v on paid edges}. Set
   sigma = log_2 3, a_0 = sigma - 1, b_* = 1/sigma, lambda = 1 - sigma/2,
   K_* = 1/lambda = 4.818841679306..., and gamma_30 = log_2(9788)/30
-  = 0.44202298... (Applegate-Lagarias 1995 Table 2.2 pruned depth-30 max
+  = 0.4418932795... (Applegate-Lagarias 1995 Table 2.2 pruned depth-30 max
   width).
   (a) FLOOR-TIERED SINK-PAIR AND SMALL-HIT NO-DIVERGENCE GATES AND EQUIVALENCE (5):
   For 3x + 1, in both strict and clocked graphs:
@@ -132,7 +132,7 @@ depends_on:
   - L13709
   - L13757
 created: 2026-12-10T01:28:00Z
-updated: 2026-12-10T01:28:00Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall
@@ -175,7 +175,7 @@ $W_X(e) = J_{\mathrm{hit}}(e) := \sum_{t \in I : \ell_X(t) = e} q_X(t)$, and
 paid ancestor count $A_X(v) := \#\{u \in V_X : u \text{ reaches } v \text{ on paid edges}\}$.
 Set $\sigma = \log_2 3$, $a_0 = \sigma - 1$, $b_* = 1/\sigma$,
 $\lambda = 1 - \sigma/2$, $K_* = 1/\lambda = 4.818841679306...$, and
-$\gamma_{30} = \log_2(9788)/30 = 0.44202298...$ (from Applegate–Lagarias 1995
+$\gamma_{30} = \log_2(9788)/30 = 0.4418932795...$ (from Applegate–Lagarias 1995
 Table 2.2).
 
 - **(a) Floor-tiered sink-pair and small-hit no-divergence gates and fixed-anchor equivalence.**

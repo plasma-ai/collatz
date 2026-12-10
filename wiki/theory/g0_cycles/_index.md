@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-10T01:51:59Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/g0_cycles
@@ -1051,6 +1051,51 @@ and uniform C < 0.23527; congruence collapse, restricted-head pair count
 O(M^0.081704...) / O(M^0.09636), all-cycle pair count << M^(25 nu / 6); and
 unconditional two-total equivalence (y >= 2^319), 2^32 empty strips, and
 first floor violation (61, 34, 63).
+
+[[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760_four_trough_elementary_transport_1425_and_alternating_cut/]]: Unconditional elementary four-circuit orbit transport at rate 57/40 (exact
+graph spectral rate 1.424623323407... on 1->5->6->7->1, restart < 20018.78)
+via four-trough a_1-canceling elimination surviving alpha_1 = 1/2 and a
+3,920-node / 3,187-leaf rational certificate, holding on ALL positive
+integer orbits down to x_0 = 1 without cyclicity, Pade, primes, Subspace,
+or F_71; plus the scoped 62->138->62 alternating cut H_2/H_0 < (1.39958)^2.
+
+[[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761_unconditional_global_circuit_dominance_277_and_den_3611/]]: Unconditional global cycle floors using only L3, L328, and L13760 (zero F_71,
+F_68, Hercher, or Subspace): mod-2^15 descent certifies x > 1.45*10^9,
+reduced cell k >= 79,335 (p >= 125,743), linear DEN > 3,611 (tail > 9,408),
+base conductor 2^p - 3^k > (2N)^3610, and bounded-even-gap max d_i/K <
+0.261395; 40 rise rows yield m >= 60, universal m > 2.77 ln K (hence
+ln K < m ln(log_2 3)), and asymptotic m > 2.82 ln K - O(1).
+
+[[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762_certified_cycle_circuit_floor_138_under_barina_f71/]]: Certified circuit floor m >= 138 for every nontrivial positive integer
+T-cycle conditional only on Barina (2025) F_71 and Rhin L328 (via Pade-free,
+prime-free L13760 transport and L13761's 40 rise rows; zero Hercher or
+unrefereed preprints): cascades H_min -> 91 -> 81, excludes all 45 cell/pair
+combinations for 1 <= m <= 137, and pins the exact m = 138 first open
+relaxation at (73, 74] / p41.
+
+[[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/]]: Arbitrary-cofactor double-block competition: lossless e = 2 reduction to
+e' = 1 (obstructions require e >= 3); primitive coprime obstructions at
+N = 87 (95 vs 91), 30/93 in [2, 94], >= 855/4095 in [2, 4096], and exact
+unrestricted all-e gaps 11 (N = 2795) and 12 (N = 5055, 7567 at e = 3);
+density-1 excess M_1(N) >= N + d and fixed t = 5 bound M_1(N) - N >
+log_2(N - 3) - 2 i.o.; plus infinite t = 1 Hensel family and e = 1 exclusion
+strip.
+
+[[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/]]: Upper-relaxation cycle barrier and 278-phase frozen-height optimality:
+fixed-length impossibility of arbitrary positive gap; cyclic
+difference-inequality projection and sharp ramp thresholds (125/138,
+188/196); flat height-143/2 arbitrary-tolerance family and exact
+lower-product separation from L13578; plus the 278-phase countermodel
+(Lambda < 2^(-100), literal projected rise interval, and determinant-1
+optimality over the unrestricted frozen height sum).
+
+[[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/]]: Cycle-frontier upgrades: L13751 stopped-martingale ballot bound E_y(D) <<_y
+2^(h D)/sqrt(1 + D), log-log clearance, and sharp y >= 2^53 two-total
+threshold (down from 2^319); L13739 growing signed support sqrt(n / (256
+ell)) (3,426 at n = 114208327604) and zero-import log_2 q = n - (7/6 + o(1))
+n^(2/3) under the 1.46 and L13760 envelopes; plus L13740 unit-valuation DEN
+spine (first cell (20511, 12941), unconditional floor 756.1656) and (27, 17)
+Pade controls.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

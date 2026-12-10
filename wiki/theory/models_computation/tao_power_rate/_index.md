@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-10T01:51:59Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # Power rates in the density frame
@@ -149,6 +149,14 @@ counterexample, sharp single-row deficit (4)-(5), exact-int kernel ceilings
 kappa_2..4 (< 0.046522..0.054488), quinary m^(-1/2) barrier, and p=139
 full-group 17-cycle; exact Dirichlet transfer, dual/full-rank barrier, and
 Component Balance (9)-(11) via L13756 (E3) or Tao Prop. 1.14.
+
+[[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/]]: All-moduli L529 synthesis: universal L13707/L13757 density and
+O(V^(-0.056032)) transfer; ballot-saved single-AP L13756 entrance UAC
+(0.08846478... depth-14; 0.10172927..., 1.34740608... AL depth-30);
+L13758 AP sink loads (P_A >> X^1.726, c < 3.0315417658..., same-box
+P_A = o(X^2) <=> P_sink = o(X^2), clocked endpoints); L13759 odd-level
+Dirichlet rank, balance, and 3^n phase decay; and L13741 AP moments plus
+unconditional CRT escaping singletons.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

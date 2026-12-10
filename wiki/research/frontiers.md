@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-10T02:08:20Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # research/frontiers
@@ -3008,10 +3008,10 @@ retains phases outside that obstruction's domain; its aggregate bound
 and the whole Collatz conclusion remain open. These results are
 author-recorded, without independent verification.
 
-## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13759`)
+## Kills, linear floor, and cross-pillar synthesis (`L13575`–`L13771`)
 
 The [[research/kills_and_linear_floor/_index|kills-and-linear-floor synthesis]]
-organizes `L13575`–`L13759` across all four open kills (`L526`–`L529`) and the
+organizes `L13575`–`L13771` across all four open kills (`L526`–`L529`) and the
 linear floor `(LF)`, separating unconditional results from conditional
 applications of provisional statements:
 
@@ -3200,6 +3200,99 @@ applications of provisional statements:
     positive-kernel ceilings `kappa_2..4`, `p = 139` full-group 17-cycle,
     exact Dirichlet transfer / full-rank barrier, and unconditional Component
     Balance `(9)`–`(11)`).
+- **Elementary transport, universal cycle dominance, hypergeometric Padé,
+  all-moduli `L529` lifting, and bounded-depth plateau suite
+  (`L13760`–`L13771`, zero provisional premises).**
+  - *Cycles (`L526`):*
+    [[theory/g0_cycles/L13760_four_trough_elementary_transport_1425_and_alternating_cut/_index|L13760 (tier 0)]]
+    (zero-import elementary four-trough `a_1`-canceling transport at rate
+    `57/40 = 1.425`, exact 8-state spectral rate `1.424623323407...` on
+    `1 -> 5 -> 6 -> 7 -> 1`, restart `< 20018.78`, holding on every arbitrary
+    or hypothetical divergent positive integer orbit down to `x_0 = 1`, plus
+    scoped `62 -> 138 -> 62` alternating cut `H_2/H_0 < (1.39958)^2`),
+    [[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761 (tier 0)]]
+    (unconditional on `L3`, `L328`, and `L13760` alone, zero `F_71`/Hercher/Subspace:
+    mod-`2^15` descent `x > 1,450,000,000`, reduced cell `k >= 79,335` and
+    `p >= 125,743`, linear `DEN > 3,611` with tail `> 9,408`, conductor
+    `2^p - 3^k > (2N)^3610`, bounded-even-gap `< 0.261395`, 40 rise rows,
+    `m >= 60`, universal global dominance `m > 2.77 ln K` giving
+    `ln K < m ln(log_2 3)` for every nontrivial cycle, and asymptotic
+    `m > 2.82 ln K - O(1)`),
+    [[theory/g0_cycles/L13762_certified_cycle_circuit_floor_138_under_barina_f71/_index|L13762 (tier 0)]]
+    (certified `m >= 138` under Barina `F_71` and Rhin `L328` alone via
+    `L13760` and `L13761`'s 40 rise rows, excluding all 45 dyadic cell/pair
+    combinations for `1 <= m <= 137` and pinning the exact `m = 138` open
+    relaxation at `(73, 74]` / `p41`),
+    [[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763 (tier 0)]]
+    (arbitrary-cofactor two-run competition: lossless `e = 2` reduction
+    `M_2(N) <= M_1(N)`, primitive coprime `e >= 3` obstructions up to gap `12`
+    at `N = 5055, 7567`, natural density-1 excess `M_1(N) >= N + d`, fixed
+    `t = 5` logarithmic i.o. bound, and `t = 1, e >= 3` Hensel family with
+    `e = 1` endpoint exclusion strip),
+    [[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764 (tier 0)]]
+    (upper-relaxation cycle barrier and 278-phase unrestricted frozen-height
+    optimality kill-gate: fixed-length tolerance impossibility, cyclic
+    difference-inequality projection and sharp ramp thresholds `125/138` and
+    `188/196`, flat height-`143/2` family separating from `L13578`'s lower
+    product cut, and determinant-1 optimality of the 278-phase countermodel
+    `Lambda < 2^(-100)` over the entire unrestricted frozen height sum), and
+    [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (tier 0)]]
+    (sharp `y >= 2^53` two-total equivalence threshold and elementary ballot
+    clearance `E_y(D) <<_y 2^(h D)/sqrt(1 + D)` upgrading `L13751`, growing
+    signed support `floor(sqrt(n / (256 ell)))` (`3,426` at `n = 114208327604`)
+    and zero-import `log_2 q = n - (7/6 + o(1)) n^(2/3)` under `1.46`/`L13760`
+    upgrading `L13739`, and `L13505`-free unit-valuation `DEN > 756.1656` at
+    `(20511, 12941)` plus `(27, 17)` Padé controls upgrading `L13740`).
+  - *Tower horn (`L527`):*
+    [[theory/g1_tower/L13766_zero_import_small_cofactor_divergence_kill_and_h1_bank_floors/_index|L13766 (tier 0)]]
+    (zero-import, prime-free, Padé-free two-hop determinant suite: `1.46`
+    ordinary-clock transport, small-cofactor ceilings `1.18386` (`A = 1/4`),
+    `1.05247` (`A = 1/10`), and `1` (`A <= 1/50`) ruling out positive integer
+    divergence outright under eventual `alpha <= 1/50` or `alpha <= 1/4` with
+    nondecreasing depths, mixed `H1` clock-variation bands, `> 23%` cofactor
+    floor on `L13755(a3)` followers, local ramp floors on `W1`–`W4`/paired/jitter
+    tapes, and Evertse-free `L13748(a)` exclusion for `B < 1.6622868846...`),
+    [[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767 (tier 0)]]
+    (effective hypergeometric Padé approximants at `z = -8, 9` with defect-2
+    Kummer divisor `D_N` at both `p` and `p + 1`: zero-import prime-free
+    `mu = 1.55478` growth, `0.23304 / 0.003136` single-hop floor, and
+    zero-height counterfamilies; Chebyshev Triple B 77-cell `sigma > 0.32866`,
+    one-sided headroom `0.019208 L` / `0.22589 L` / `0.03406 theta M`
+    (`> 10^12`–`10^13x` over `L13743`), and `0.891 < 1` vanishing-cofactor
+    divergence kill; Chebyshev Triple A `mu = 1.4409` arbitrary-orbit growth,
+    restricted `1.372 / 1.385 / 1.43`, and simultaneous `W1`–`W4` source/target
+    headroom `0.065 d`–`0.668 d` at `d >= 2 * 10^9`), and
+    [[theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_index|L13768 (tier 0)]]
+    (two-hop exponent differencing crossing the single-hop `[0.46, 0.60]` Padé
+    wall through `L13743(a1)`'s `2 g_i = 3 d_(i+1)` boundary across all four
+    normalizations up to `0.56` by divisibility alone, `0.58` by prime-free
+    Padé, and `0.60` via BKLNW Corollary 2.1 + Schoenfeld 1976 Theorem 6* alone).
+  - *Bounded-depth horn (`L528` / `PF-H2-minus`):*
+    [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771 (tier 0)]]
+    (zero-import width-dependent plateau theorem `log_2 H >> d^2/(w + 1)`
+    beating `L13752(b1)`'s `d^(3/2)` whenever `w = o(sqrt(d))`, exhaustive
+    `1,344` period-6/7/8 positive-cone certificates forcing `max(u, q) >= 2^777`,
+    lifted degree-1 Farkas negative certificate `K_v <= -0.5559496957... < 0`
+    plus stage-intercept Padé and scalar growth-envelope obstructions, sharp
+    `[1/4, 1)` true-trough correction, exact global depth-7 separation floor
+    `(3/2)^6 < 16`, and three-carry zero-determinant controls).
+  - *No-divergence (`L529`), full Collatz (`L315`), and all-moduli transfer:*
+    [[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769 (tier 0)]]
+    (zero-import elementary full-horizon ballot counting
+    `W_m asymp 2^(alpha m) m^(-3/2)` with explicit constants `0.37895`,
+    `5448.31`, `18627.87`, non-existence of a single limiting constant, and
+    exact AP dichotomy; plus quantitative all-moduli physical transport
+    `T_*, log_2 D = O_(a,b)(ord_m(2) log(2 m))`, proportional-band padding,
+    `3x - 1`/`3x + 5` mirrors, and independent all-moduli `5x + 1` transport)
+    and
+    [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770 (tier 0)]]
+    (universal all-moduli `L13707`/`L13757` density and `O(V^(-0.056032))`
+    transfer without Mazur, ballot-saved bidirectional single-AP `L13756`
+    entrance UAC at identical `(R, M, H, S)`, all-moduli `L13758` AP sink gates
+    `P_A >> X^1.726` and `c < 3.0315417658...`, same-box `P_A = o(X^2) <=> P_sink = o(X^2)`
+    and clocked `(log X)^(-3/2)` endpoint closure, odd-moduli `L13759`
+    Dirichlet transfer/rank/balance and uniform mixed `3^n` phase decay, and
+    `L13741` AP tilted moments plus unconditional CRT own-length escapes).
 
 These claims are author-recorded at tier 0 (with
 [[theory/g2_divergence/L13586_arbitrary_width_band_residence/_index|L13586 (tier 1)]]

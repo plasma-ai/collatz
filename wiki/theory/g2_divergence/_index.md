@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-10T01:51:59Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # theory/g2_divergence
@@ -1078,6 +1078,21 @@ q > 2^37(J_prim - 1)/246 (L13737: q > 2^98) and L611 ESS bound; depth-2
 periodic-stretch ceiling (2 - 3 log_3 2 + o(1)) N via Evertse Thm 2,
 70.95%... macro floor, Subspace H^(-2) wall, aligned L10265 exhaustion,
 and VW moving-window quadratic defect exclusion.
+
+[[theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index|L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/]]: Elementary full-horizon ballot counting proving W_m asymp 2^(alpha m) m^(-3/2)
+(alpha = H_2(log_3 2) = 0.9499555271883306348...) with explicit constants
+c_W^lo = 0.37895, C_W^up = 5448.31, C_V^up = 18627.87, non-existence of a
+single limit constant, and exact AP dichotomy; plus quantitative all-moduli
+bounded-dilation physical transport (T_*, log_2 D = O_(a,b)(ord_m(2) log(2 m))),
+annular padding, 3x-1/3x+5 mirrors, and all-moduli 5x+1 transport.
+
+[[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/]]: Bounded-depth L528 plateau theorem (log_2 H >> d^2/(w + 1) on 4 k
+W_e-stages in [d, d + w], beating d^(3/2) for w = o(sqrt(d)), X_0 >= 8 q
+on c = -1); exhaustive 1,344 period-6/7/8 positive-cone certificates
+forcing max(u, q) >= 2^777 (min 777 at N = 1560, max 827); lifted
+degree-1 Farkas negative certificate for K_v <= -0.55594969... plus
+Pade/envelope obstructions; sharp [1/4, 1) true-trough correction,
+depth-7 separation floor (3/2)^6 < 16, and 3-carry zero-det controls.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

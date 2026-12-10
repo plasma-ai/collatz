@@ -6,13 +6,13 @@ desc: |
   plus proved ceilings and dead-end kill-gates: negative and Z[1/p] controls,
   (V2) sharpness (L13578), norm/grid/Pade/w_tm/adaptive ceilings
   (L13590-L13634), Alpoge obstructions (L13689, L13706), unconditional walls
-  (L13711-L13741; L13739 tier 1), L13744-L13759 barriers (Cheeger, CRT,
-  Thue-Morse Pade, s14 branch-13, period-6, H^(-2), Syracuse, Dirichlet), and
-  twelve dead-end kill-gates. Derives nothing.
+  (L13711-L13741; L13739 tier 1), L13744-L13759 and L13763-L13771 barriers
+  (Cheeger, CRT, upper-relaxation, Pade, Farkas, Syracuse, Dirichlet), and
+  kill-gates. Derives nothing.
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T02:08:20Z
+updated: 2026-12-10T07:47:07Z
 ---
 
 # What a proof of the linear floor or of a floor for gaps must use
@@ -77,6 +77,8 @@ in the repository. Neither is a review, and no report has a tier.
 | `L526` via `q > 1` / Bézout / nonbase / repeated-`h = +-1` / real-height crossing detectors | true `q = 1` integrality breaking on `3x - 1`, `3x + 5`, and `(V2)` rational cycles | nonbase stratum maxima up to `44,835,377,399` at `(260, 164)` (`L13749(c)`) and `739` cycles in `(108, 68)`; `190.8B` degree-5/6 pairs; Inequality A packing/shifted-collision/shell-gate; blind Kummer LLL (`23,601`-bit norm vs `19,445`-bit conductor); `415`-step `(V2)` `h = +-1` cycle; `(H68)` crossing witness at `(114208327604, 72057431991)` | proved, L13749 (c), tier 0; recorded obstructions (kill-gates) |
 | `L527`/`L528` via `L568` Korobov, moving-source `gcd`, 1-window `H1` entropy cap, or rank-only rates | all-rung lift selection, multi-window coupling, and non-rank progress scales | `36,788` ambiguous `L568` fibers + half-period sign swap; `gcd = 1` or `2^(d+1) - 1` arbitrarily long; `0.576850...` local `H1` integer counterfamily; `S_(e_k + 1) < f(k)` i.o. (`L13748(c)`); `s14` branch-`13` omission (`L13744(b3)`) | proved, L13748 (c), L13744 (b3), tier 0; recorded obstructions (kill-gates) |
 | `L528`/`L529`/`L1150` via period-`6` determinants, 6-place `H^(-2)` Subspace, quinary LP, curved Syracuse decay, or finite Dirichlet duals | irregular/higher-period structure, linear-phase cancellation, and infinite-tower positivity | `K_v(6, 1, 0) < 0` & mod-`11` half-rung (`L13752`); `89/1377` symbolic radius & `H^(-2)` wall (`L13753`); quinary Haar `beta = 0.650918...` & retarded `< 3/4, < 1/2` (`L13757`); Gauss counterexample, `kappa_2..4`, `p = 139` 17-cycle, full-rank `Q - P_N(s)` (`L13759`) | proved, L13752, L13753, L13757, L13759, tier 0 |
+| `L526` via upper-only profile relaxations, `e = 1` double-block reductions, growing-support dual vectors, or cell-level Padé divisors | lower product cut `Lambda >= 1/(3 x_min + 1)`, `e >= 3` cofactors, and word-dependent integrality | 278-phase countermodel `Lambda < 2^(-100)` optimal over unrestricted frozen height sum & flat `143/2` family (`L13764`); primitive `e >= 3` gaps up to `12` (`L13763`); support `sqrt(n/(256 ell))` (`3,426`) under `L13760` and `(27, 17)` Padé negative controls (`L13765`) | proved, L13763, L13764, L13765, tier 0 |
+| single-hop `[0.46, 0.60]` Padé clearance, AP Cheeger/mod-`5`/auxiliary-Gauss `L529` shortcuts, or lifted deg-`1` Farkas / stage-Padé / scalar-envelope `L528` attacks | two-hop differencing, native growing `3^n` conductors, and non-single-phase or superlinear `L528` detectors | single-hop Place-3 Padé cap `0.4591` & zero-height counterfamilies (`L13767`, bridged two-hop in `L13768`); AP Cheeger `13 -> 5`, mod-`5` `3x + 5` invariant, trace `13/15`, Gauss `1/sqrt(5)`, AP CRT escapes (`L13770`); lifted deg-1 Farkas `K_v <= -0.55594969...`, quadratic vs linear stage Padé, linear growth countermodel `H_i = H_0 + i`, sharp depth-`7` floor `(3/2)^6 < 16` (`L13771`) | proved, L13767, L13770, L13771, tier 0 |
 
 ## One word at one cut has one invariant
 
@@ -1048,6 +1050,78 @@ across all four open kills (`L526`–`L529`):
   closing in the full multiplicative group, and proves both nonexistence of
   finite positive duals `Q^T w >= P_N(s)^T w` and full row rank of
   `Q - P_N(s)` (lifting every coherent signed forcing across the tower).
+
+### Further proved barriers and kill-gates in `L13763`–`L13771`
+
+- **Upper-relaxation cycle barrier and 278-phase unrestricted frozen-height
+  optimality kill-gate (`L13764`).**
+  [[theory/g0_cycles/L13764_upper_relaxation_barrier_and_c8_frozen_height_optimality/_index|L13764 (tier 0)]]
+  proves that no fixed-length integer-period upper-relaxation profile can
+  realize arbitrarily small positive gap `Lambda = P ln 2 - K ln 3 > 0`,
+  establishes sharp geometric-ramp thresholds (`125 / 138` and `188 / 196`),
+  constructs a flat height-`143/2` family achieving arbitrary tolerance as
+  `m -> infinity` in exact contrast to the lower product cut
+  `Lambda >= 1/(3 x_min + 1)` obeyed by every genuine rational cycle of
+  `L13578`, and certifies the 278-phase countermodel (`Lambda < 2^(-100)`,
+  violating `1/(3 x_0 + 1)` by `> 5.531 * 10^12 x` while passing all `17,330`
+  clock, `1,284` matrix, and `525` pair checks) as determinant-1 uniquely
+  optimal over the **entire** unrestricted frozen height capacity
+  `sum_(j=0)^(277) floor(H_j)`. Upper-only numerical envelopes cannot exclude
+  `x_min in (2^71, 2^72)` without retaining lower product cuts or valuation
+  coupling.
+- **Arbitrary-cofactor `e >= 3` two-run obstructions (`L13763`).**
+  [[theory/g0_cycles/L13763_arbitrary_cofactor_competition_density_one_and_e2_lossless/_index|L13763 (tier 0)]]
+  proves that while `e = 2` reduces losslessly to `e' = 1` (`M_2(N) <= M_1(N)`),
+  primitive coprime non-gap-divisible `e >= 3` blocks beat `M_1(N)` across
+  `30/93` cutoffs in `[2, 94]` and `>= 855/4095` in `[2, 4096]`, reaching exact
+  all-`e` separation `11` at `N = 2795` and `12` at `N = 5055` and `N = 7567`
+  (`e = 3`), blocking any reduction of two-run rise-row maximization to `e = 1`.
+- **Growing-support dual-vector obstruction under `L13760` and matched-cell
+  `(27, 17)` Padé negative controls (`L13765 (b), (c3)`).**
+  [[theory/g0_cycles/L13765_cycle_frontier_upgrades_l8138_2pow53_dual_vector_and_unit_den/_index|L13765 (tier 0)]]
+  lifts `L13739 (tier 1)`'s signed dual-vector obstruction from support `6` to
+  growing support `s = floor(sqrt(n / (256 ell)))` (`3,426` at
+  `n = 114208327604`) with zero-import `log_2 q(w) = n - (7/6 + o(1)) n^(2/3)`
+  while obeying both the `1.46` and `L13760` (`57/40`) height envelopes, and
+  certifies matched-cell `(27, 17)` Padé negative controls showing that
+  cell-level Padé prime divisors and single-degree Kummer defect-`2` do not
+  yield a word-dependent `DEN` floor (and that unnormalized full floor words
+  obey `(log_2 C)/n >= theta/3 = 0.528320... > 1/2 > 0.4591`).
+- **Single-hop hypergeometric Padé `[0.46, 0.60]` clearance wall and zero-height
+  counterfamilies (`L13767`).**
+  [[theory/g1_tower/L13767_hypergeometric_pade_kummer_divisor_and_w1_w4_one_sided_headroom/_index|L13767 (tier 0)]]
+  records both zero-height single-hop counterfamilies (`H = 0` and `H' = 0`)
+  and notes that single-hop defect-`2` Kummer Padé at `z = -8, 9` stalls near
+  `g/L <= 0.4591` (Place 3) and `0.4352` (Place 2), requiring two-hop
+  differencing (`L13768`) to cross `[0.46, 0.60]` on consecutive hops.
+- **Persistent AP Cheeger, sterile-exit, strict-graph, auxiliary-modulus, and
+  CRT own-length escape obstructions (`L13770 (c4), (d3), (e2)`).**
+  [[theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index|L13770 (tier 0)]]
+  shows that sterile exit labels stay load `<= 1`, the strict graph retains
+  `Theta(X)` active exits (blocking the clocked `k^(-3/2)` ballot saving),
+  the internal Cheeger bridge persists in every eligible AP (`13 -> 5` vs
+  `85 -> 1` on `3x + 1`; mirrors on `3x - 1`, `3x + 5`), mod-`5` balance fails
+  on `3x + 5` via `M = 5(2 N - 1)`, the auxiliary mod-`5` kernel has trace
+  `13/15 != 1` and Gauss floor `1/sqrt(5)` without a growing native `3^n`
+  conductor, and every AP admits an unconditional CRT own-length escaping
+  singleton carrying quarter-power residual charge in `L13741(b)`.
+- **Lifted degree-1 Farkas negative certificate, stage-intercept Padé wall,
+  scalar growth-envelope obstruction, and sharp depth-7 separation floor
+  (`L13771 (c), (d)`).**
+  [[theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index|L13771 (tier 0)]]
+  proves an exact opposite-sign lifted degree-`1` Farkas identity showing
+  `K_v(r, s, x) <= K_v(6, 1, 0) = (399 - 586 alpha_0)/78 = -0.5559496957409303... < 0`
+  throughout `r >= 6, s >= 1, x >= 0` (ruling out bilinear lifting and
+  sequential degree-1 Farkas LP compression of `L13752(a2)`'s objective),
+  proves `I_e > 3^(3 e + 1) > 2^(4 e + 3)` leaving quadratic cofactor
+  log-heights against linear Padé exponents on periodic ramps, notes that any
+  scalar upper envelope `H_(i+j) <= C mu^j H_i` (`mu > 1`) admits the linear
+  countermodel `H_i = H_0 + i` and leaves `L13753`'s `89.27%...` Hankel gate
+  unchanged, and proves exact `[1/4, 1)` sharpness of the normalized
+  true-trough correction plus the sharp global depth-`7` separation floor
+  `(3/2)^6 = 729/64 < 16 < 2187/128 = (3/2)^7` with three-carry
+  zero-determinant controls (`195 -> 55 -> 47`, `975 -> 275 -> 235`,
+  `5 -> 5 -> 5`).
 
 ## The list of controls
 

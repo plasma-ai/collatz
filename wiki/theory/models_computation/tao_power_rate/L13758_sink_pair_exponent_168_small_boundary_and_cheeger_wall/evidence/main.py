@@ -106,6 +106,13 @@ def check_analytic_thresholds(chk: Checker) -> None:
     gamma_30 = flint.arb(9788).log() / (flint.arb(30) * ln2)
 
     chk.check(
+        'gamma_30 = log_2(9788)/30 in (0.4418932795, 0.4418932796)',
+        bool(flint.arb('0.4418932795') < gamma_30)
+        and bool(gamma_30 < flint.arb('0.4418932796')),
+        f'gamma_30={gamma_30}',
+    )
+
+    chk.check(
         'K_* in (4.818841679306, 4.818841679307)',
         bool(flint.arb('4.818841679306') < k_star)
         and bool(k_star < flint.arb('4.818841679307')),
