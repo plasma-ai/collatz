@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z
-updated: 2026-12-04T03:30:00Z
+updated: 2026-12-11T05:10:55Z
 ---
 
 # research
@@ -48,12 +48,16 @@ of their targets, and shared research pages where they support useful navigation
 in either direction. The wiki tool continues to own index link rows.
 
 Priority may be recorded in prose with its current reasons. Weigh how far a
-route would move its target if it succeeded, as well as how likely it is to
-succeed; a safe route to a result that moves no link toward the target ranks
-low. Do not turn a priority ranking into a mathematical confidence score.
-Mathematical status lives on the target's canonical page; a lead's research
-state never changes that status by itself. A blocked lead may have a reviewed
-and useful explanation of its gap.
+route would move its target if it succeeded and what is known about the route:
+whether its first step has been carried out, what its hardest step can use, and
+what the next test costs. A safe route to a result that moves no link toward the
+target ranks low. Do not state odds, a probability or a score that a route will
+succeed: forecasts of that kind for open problems have a poor record, and
+judging a route's chance is a different task from raising it. Do not turn a
+priority ranking into a mathematical confidence score. Mathematical status lives
+on the target's canonical page; a lead's research state never changes that
+status by itself. A blocked lead may have a reviewed and useful explanation of
+its gap.
 
 ## Develop the argument
 

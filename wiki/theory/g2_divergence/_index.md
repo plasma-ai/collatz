@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-11T17:13:09Z
 ---
 
 # theory/g2_divergence
@@ -1101,6 +1101,27 @@ two-block statement; F_k fails for k = 1, 2 and holds for 3 <= k <= 6 by
 exhaustive computation. F_k implies an exponential lower bound for the
 least integer that follows n binary digits, so it is no easier than that
 bound. Proves no F_k beyond k = 6 and moves no open kill.
+
+[[theory/g2_divergence/L13775_packing_of_sums_of_states_of_a_low_follower/_index|L13775_packing_of_sums_of_states_of_a_low_follower/]]: A finite follower of the 9/8 recurrence has distinct multiset sums below
+the first carry. For binary digits the first possible carry is at mass
+eight. At masses eight and nine the multiplicities are at most 18 and
+342, and the losses are O(1) and O(d). A wider digit interval changes the
+threshold. At linear mass the pairwise geometric and bounded-mass tests
+have exponential rate at most log2(9/8). The two-block problem stays open.
+
+[[theory/g2_divergence/L13776_descent_for_words_with_a_copied_stretch/_index|L13776_descent_for_words_with_a_copied_stretch/]]: Bounds the time at which an integer can follow blocks u v v v with 13k
+free digits before a fresh k-digit word repeated three times. Subtracting
+a periodic rational orbit and counting sums gives the copied-fraction
+threshold log_9(81/64). A square or a border with one ninth of the block
+copied suffices. The argument also applies to octal digits and to odd
+multiples of the deposit. The unrestricted two-block problem stays open.
+
+[[theory/g2_divergence/L13777_compact_certificates_and_least_rational_followers/_index|L13777_compact_certificates_and_least_rational_followers/]]: For the last octal digits of M + floor(M/8), the center of each window
+bounds an integer follower from below. The best certificate with entrance
+in [-2,1] measures the least exterior rational follower within a factor of
+three. A dichotomy between few large Fourier coefficients and a compact
+certificate of exponential gain is equivalent to exponential growth of
+that least height. The growth bound and the two-block exclusion remain open.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

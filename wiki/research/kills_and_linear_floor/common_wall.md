@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T00:54:19Z
-updated: 2026-12-11T00:54:19Z
+updated: 2026-12-11T17:13:09Z
 ---
 
 # The common wall: the least positive start of a word
@@ -717,12 +717,25 @@ whether it was rerun.
 
 ## What is open at the wall
 
-- **The quantitative form of W0.** There are `c > 0` and `a > 1` with
-  `E(n) >= c a^n` for every n, where `E(n)` is the least integer `M >= 2` that
-  follows a binary word for n steps of `S_8`. The values reported for `n <= 50`
-  suggest `a = 4`. *Smallest case not on file:* any lower bound for `E(n)` that
-  tends to infinity is L9960 (entry 14), so the bound has no smaller case; of
-  the finite property of L13773 the smallest case not on the card is `F_7`.
+- **The quantitative form of W0.** Do there exist `c > 0` and `a > 1`
+  with `E(n) >= c a^n` for every n, where `E(n)` is the least integer
+  `M >= 2` that follows a binary word for n steps of `S_8`? The integer
+  range of sums of states gives the critical rate `log2(9/8)`. Binary
+  digits give injectivity through mass seven and bound the losses at
+  masses eight and nine. Allowing all eight digits shifts the first
+  possible carry to mass two. A copied stretch gives a height bound for
+  words with those repetitions. The alternative of few large Fourier
+  coefficients or a compact certificate is equivalent to exponential
+  growth of the least rational follower outside `[-2,1]`. For the integer
+  question the missing estimate is exponential thinning of reference ties
+  from 8 at the prescribed start. Entry 14 reports how close the finite
+  values are to `4^n`. Any lower bound tending to infinity would already
+  give L9960. For the finite property in L13773
+  the smallest case beyond the card is `F_7`.
+  [[research/kills_and_linear_floor/critical_rate_tie|The critical-rate page gives the fixed sampler, the thinning equivalence and the statistic on a tape]].
+  [[theory/g2_divergence/L13775_packing_of_sums_of_states_of_a_low_follower/_index|L13775 (tier 0) proves the packing and alphabet thresholds]].
+  [[theory/g2_divergence/L13776_descent_for_words_with_a_copied_stretch/_index|L13776 (tier 0) gives descent on copied stretches]].
+  [[theory/g2_divergence/L13777_compact_certificates_and_least_rational_followers/_index|L13777 (tier 0) proves the equivalence for rational followers]].
 - **Followers below the trivial scale.** Let `O_L` be the `2^L` least residues
   modulo `8^L` of the integers that follow L binary digits. Is there
   `delta > 0` such that an interval of length X holds `(1 + o(1)) X/4^L`

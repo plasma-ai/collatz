@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-11T17:13:09Z
 ---
 
 # research/kills_and_linear_floor
@@ -33,6 +33,11 @@ with the length. Its forms, smallest first: the two-block problem
 floor, cycles. Twenty-six mechanisms, each with the statement that
 stopped it and its argument, their standing, what is open and what
 would reopen each. Reports; proves nothing about an orbit.
+
+[[research/kills_and_linear_floor/critical_rate_tie|critical_rate_tie]]: An integer interval gives the rate log2(9/8). Packing attains it.
+The first carry changes with the digit alphabet. Thinning ties from
+the orbit of 8 at the prescribed integer start is equivalent to an
+exponential bound for the least binary follower. That bound is open.
 
 [[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Highest-leverage live open doors across
 L526-L529, pillar priority ranking, six prioritized post-barrier routes
@@ -115,6 +120,16 @@ and, for twenty-six mechanisms, the statement at which each stopped,
 with the argument and with what would reopen it. It is a page of
 reports that holds its arguments, and each entry says what stands
 behind it.
+
+[[research/kills_and_linear_floor/critical_rate_tie|The critical rate for sums of states at 9/8]]
+continues the two-block case of the common wall. It explains why packing
+reaches `log2(9/8)` per site on the orbit from 8, where the binary digit
+bound first changes a carry, and which comparisons still stop at that
+rate. It gives an exact count of the ties from 8 that survive on a binary
+word at its prescribed integer start. Exponential thinning of those ties
+is equivalent to exponential growth of the least integer follower. The
+Fourier and compact-certificate dichotomy measures the least rational
+follower outside a fixed interval.
 
 **Standing.** Every statement in the folder has one of four
 standings.

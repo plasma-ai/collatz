@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-11T17:13:09Z
 ---
 
 # standing
@@ -6960,3 +6960,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13772 | [weighted deep run bound and tower share](theory/g1_tower/L13772_weighted_deep_run_bound_and_tower_share/_index.md) | g1_tower | proved | 0 |  |
 | L13773 | [block collision reduction of the two block problem](theory/g2_divergence/L13773_block_collision_reduction_of_the_two_block_problem/_index.md) | g2_divergence | proved | 0 |  |
 | L13774 | [mantissa rank structure of a cycle](theory/g0_cycles/L13774_mantissa_rank_structure_of_a_cycle/_index.md) | g0_cycles | proved | 0 |  |
+| L13775 | [packing of sums of states of a low follower](theory/g2_divergence/L13775_packing_of_sums_of_states_of_a_low_follower/_index.md) | g2_divergence | proved | 0 |  |
+| L13776 | [descent for words with a copied stretch](theory/g2_divergence/L13776_descent_for_words_with_a_copied_stretch/_index.md) | g2_divergence | proved | 0 |  |
+| L13777 | [compact certificates and least rational followers](theory/g2_divergence/L13777_compact_certificates_and_least_rational_followers/_index.md) | g2_divergence | proved | 0 |  |
