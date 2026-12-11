@@ -2,7 +2,7 @@
 name: research/kills_and_linear_floor/open_leads
 title: "Open leads at the common wall"
 desc: |
-  The leads on file for the three smallest forms of the common wall, each
+  The leads on file at the common wall and for the set of all orbits, each
   with its statement, its standing, its first step and the test that stops
   it, ranked by what is known about each.
 tags: []
@@ -17,9 +17,9 @@ updated: 2026-12-11T21:00:00Z
 
 ***
 
-**Eight leads are on file for the three smallest forms of the common wall:
-the two-block problem at 9/8, no second cycle, and no pure tower. Lead 1
-holds three tests, so there are ten statements. Each has a statement to
+**Ten leads are on file. Nine concern three forms of the common wall:
+the two-block problem at 9/8, no second cycle, and no pure tower. One concerns the set of all orbits. Lead 1 holds three tests, so
+there are twelve statements. Each has a statement to
 prove, a first step, and a test that stops it. None has been attacked by a
 second reader, and none is proved.
 This page proves nothing about an orbit and moves no kill.**
@@ -33,7 +33,9 @@ for the least integer `M >= 2` whose first L values `M_i mod 8` lie in
 `{0, 1}`. W0 says `E(L) -> infinity`, and W0 with a rate says
 `E(L) >= 2^(cL)` for some `c > 0`. W0 is not one of the three open kills:
 it excludes one family of orbits among those L528 excludes, and no kill
-follows from it. Of the leads below only lead 5 would give a kill, L526.
+follows from it. Of the leads below, lead 5 would give L526 and lead 9
+would give L529, the absence of divergent orbits, which is L527 and L528
+together. The corpus obtains the conjecture from L526 and L529.
 [[theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index|L9960 (open) states the exclusion of an infinite positive two-block orbit]].
 
 **Standing words.** Every statement on this page is *Reported*: it is
@@ -43,10 +45,12 @@ family; the page was assembled by a model of the Claude family, which
 checked the transcription and recomputed a few small figures. "Not yet
 examined by a second reader" means that no one but the author of the
 working text has checked the statement, its proof or its computations.
-Two exceptions are stated where they occur: the count under lead 1 was
-derived in one working text and checked in a second, and lead 8 comes from
-two working texts that checked each other's computations. The leads have
-no verification tier.
+Three partial checks are stated where they occur: the count under lead 1
+was derived in one working text and checked in a second; the computed
+counts of lead 2 were reproduced by a later reader, who also found one
+statement under lead 1 false as transcribed; and lead 8 comes from two
+working texts that checked each other's computations. The leads have no
+verification tier.
 
 ## How to use this page
 
@@ -62,7 +66,9 @@ the maps `3x - 1` and `3x + d`. These are the nearest controls, not the
 whole battery: starts in `Z[1/5]`, base 9/2, macro cycles of `3x + 17`,
 the mirror map and `5x + 1` have each stopped an argument on the pages of
 this folder. An argument that proves its statement for a control, where
-the statement is false, is wrong. A control can also reject wrongly:
+the statement is false, is wrong. The requirement is on an argument's
+final exclusion: an intermediate statement may hold on a control, as
+the span test of lead 1 does by design. A control can also reject wrongly:
 before an argument is rejected on a control, each quantity it uses is
 computed both on the control and on the native case. A statement that
 turns out to be equivalent to the exponential growth of the least follower
@@ -101,7 +107,14 @@ a proved limit already bears on it. It is not a forecast.
 8. The positivity test on faces. A sufficient finite test that needs
    horizons exponential in the depth.
 
-The sections below are grouped by form, so lead 8 follows lead 4.
+9. No divergent orbit: a density test over all components. A statement
+   about the set of all orbits, not about one least start; one side of the
+   estimate it needs is proved.
+10. A base-9 phase estimate at the small integers. A decay estimate is
+    proved; the estimate at the actual small integers is not.
+
+Leads 9 and 10 are not ranked against leads 1 to 8. The sections below
+are grouped by form, so leads 8 and 10 follow lead 4.
 
 ## The two-block problem at 9/8
 
@@ -201,7 +214,7 @@ is whether the real weights that a convex-hull argument supplies can
 still be replaced by integer weights on few words once those equations
 are imposed. The text says no earlier text examined this.
 
-**Stop test.** The working text names none. On this fragment's reading, a
+**Stop test.** The working text names none. On this page's reading, a
 proof of the bound ends the lead, since it adds every exact homogeneous
 linear equation to the closed count below. So does a codimension above
 the bound that appears equally at the c of the translated tree, since
@@ -234,8 +247,7 @@ paragraph: the text replaces the bound `Q/G` by the strict bound `< Q`
 on a strip that starts at 2 and has its own length and height, with
 degree at most `d + 1`, and says that this gives up the exponential
 margin. It proved the rank formula and the
-implication above; that `P(k, 1) = 0` for `k <= e` when only one of the
-two divisibilities is imposed; and that with `b = floor(e/(8d))` the
+implication above, and that with `b = floor(e/(8d))` the
 first j blocks of K have rank `j b` for `j <= c log d`, some absolute
 `c > 0` and all large d. It states that this last proof cannot reach
 `8d` blocks. It computed `e = 1, 1, 6, 14, 26, 51, 136, 218, 461` for
@@ -243,8 +255,17 @@ first j blocks of K have rank `j b` for `j <= c log d`, some absolute
 the ranks 80, 176, 384 of K with `(k, b) = (80, 1), (88, 2), (96, 4)`,
 taken modulo the prime `2^31 - 1`. That is full column rank over the
 rationals, hence `dim P(8d, b) = 0` at those three widths. The edge
-counts were recomputed for this fragment; the ranks were not. The
+counts were recomputed for this page; the ranks were not. The
 conjecture is not proved at any unbounded set of widths.
+
+The working text also states that `P(k, 1) = 0` for `k <= e` when only
+one of the two divisibilities is imposed. As transcribed, that statement
+is false: at `d = 6` two of the six edge sources, 7232 and 21896, lie on
+the grid `c = 0`, and a polynomial independent of z with the roots 7232,
+8136, 21896 and 24633 has degree 4, below `e + 1 = 7`, and satisfies the
+`c = 0` divisibility (a later reader's enumeration). The working text may
+use another count and degree limit for one grid; this page does not hold
+that definition. The two-grid conjecture is not affected.
 
 **What it must tell apart.** With all eight digits the orbit of 8 has the
 whole path of `17d` edges (the text checked `d = 64`), so the zero rows
@@ -363,6 +384,53 @@ rows. Stop enlarging the small models if the only gain is one more
 digit for each additional degree. A proposed proof that does not fail on
 the translated tree is wrong.
 
+#### What a computation shows
+
+*Reported* from one working text; not yet examined by a second reader.
+At the parameters of the small sections (`Q = 8^n`, `D = n/16`,
+`H = (9/8)^n`, `G = 2^(n/128)`), for every n that is a multiple of 16
+from 32 through 304, the common zeros of all small affine sections were
+computed to be exactly the two fixed points, entrance 0 on the word `0^n`
+and entrance 1 on the word `1^n`, and at all 18 sizes a section with odd
+slope at the zero word was found. The verifier rounds H up to an integer
+and G up to a sixteenth. At `n = 304` the elimination kept 277419
+prefixes at length 19, 368 at 24, 6 at 29 and 2 at 30, and one block form
+of length 39 with multiplier 1433 and 18 pairs of digits covers the first
+change and the zero word. The same text proves that the list of two zeros
+cannot persist once `G > 8`: on the word `0^(n-1) 1` every constant term
+`B(w)` is then divisible by `Q/8` and smaller than it, hence zero.
+Separately, the least follower `E(n)` is exact through `n = 85`:
+`E(85) = 390969783458548687577724344541100016875774565447801`, exactly one
+start `2 <= M < 2^170` lasts 85 digits, and none lasts 86, so
+`E(86) >= 2^170`. A descent by small denominators fails on these records.
+The test asks, at `X = E(n)`, for a smaller start `2 <= Y < X` lasting
+`n - 4` or `n - 8` digits and coprime `0 < p < q <= 2^floor(n/2)` with
+`-p <= q Y_i - p X_i <= q` at every step. The least q has 80 to 90 bits
+for `n = 79, ..., 85` when four digits are dropped and 82 to 85 bits for
+`n = 82, ..., 85` when eight are dropped, above the cap and above the
+looser cap `2^floor(3n/4)`; at `n = 85` with eight digits dropped it is
+`q = 30196332263583557237330431`.
+
+The working text proposes paired-digit sections with exact prefix
+elimination as the next computation. A block form partitions its
+positions into fixed bits, disjoint pairs of equal bits and free bits;
+the factor `1 - u_i - u_j` enforces the equality of two flipped bits
+`u_i`, `u_j` and has absolute value one on both allowed settings, so one
+degree cancels two coefficients. With single fixed bits only, the search
+found nothing at 192, 208 and 224; with pairs it reached 304. A sorted
+pair heuristic returned no witness at 320 through 416, which says nothing
+about whether a section exists. The proposal is to reproduce 304, cross
+`G = 8` on `n = 320, 336, ..., 512`, and there ask for an odd slope at
+the zero word, listing the forced near-misses separately; then to look for
+a recurrence in the winning multipliers and matched index sets on lengths
+held out, or, if only isolated matches survive, to derive a lower bound
+for this restricted class. It asks for an odd-slope construction or a
+checked obstruction for a specified class, and says that a longer table
+alone earns no extension. What is missing, by its own account: how a
+family of sections could exclude one ordinary low orbit. Neither an odd
+slope at the zero word nor a bound on the number of words with a common
+zero would do that.
+
 **Closed in this family.** Counting the zeros that one low orbit forces
 against the surplus of coefficients cannot give a contradiction.
 *Reported* from one working text, which proved the following at the
@@ -438,7 +506,10 @@ conjectured and has no proof. Computed in exact arithmetic: for all
 (A) passed (105 is the number of pairs with `n + m <= 14`). At `n = 10`,
 `m = 3` the largest order of a single column is `5,545,022`, and
 `G_11 + G_12` reaches `a_3(10) = 7,017,919`. The rows `5,545,022`,
-`6,238,150`, `7,017,919` read `001, 010, 100` on the three columns, and
+`6,238,150`, `7,017,919` read `001, 010, 100` in the basis `G_11 + G_12`,
+`G_10 + G_11 + G_12`, `G_10 + G_11`; on the columns `G_10`, `G_11`, `G_12`
+themselves they read `011, 111, 110` (a later reader's direct iteration,
+which also reproduced the six failure counts and the 105 passes), and
 the working text proves from this shape that multiplying the old
 cancelling combination alone cannot raise the order; this does not refute
 (A). Identity checks ran through `n = 5` and modulo `u^1024`.
@@ -700,7 +771,7 @@ word of F by Fourier inversion. Positivity on all mixed words is exactly
 through `n-1` are all 0 or 1. Since `E` is nondecreasing, the statement
 gives `E(n) -> infinity`. If it held for every sufficiently large k, then
 for `2^(k-1) <= n < 2^k` it would give `E(n) >= 8^k > n^3`; this
-polynomial rate is a one-line consequence drawn for this fragment. An
+polynomial rate is a one-line consequence drawn for this page. An
 exponential rate would need positivity at horizons `n <= C k`, which the
 computations below do not show for this inequality.
 
@@ -731,10 +802,10 @@ inequality holds on every face: at `n = 2^(k-2)` for every
 (18,65536)`. The largest value over faces of
 `(|F| - 1) Var_F C / (E_F C)^2` was at most `5/8` at `n = 2^(k-1)` for
 every tested `10 <= k <= 16`, and exceeded 1 at `n = 2^(k-2)` for each of
-those k. The working texts read for this fragment do not state the
+those k. The working texts read for this page do not state the
 comparison with independent digits, and they do not define the faces in
 the sections read; the definition above is the one their tables fit. The
-following arithmetic was done for this fragment and describes a model,
+following arithmetic was done for this page and describes a model,
 not the map: if the digits after step k were independent and uniform on
 `0, ..., 7`, the term `d(d-1)` would have mean 14 and variance 210, and
 the variance form would read `n - k > (15/14)(|F| - 1)`. On the largest
@@ -770,6 +841,110 @@ face with `(|F| - 1) Var_F C >= (E_F C)^2` at each new k tried above 16,
 or if the only available bound on the covariances uses first-exit times
 alone, which the two completions above show cannot decide the
 inequality.
+
+### 10. A base-9 phase estimate at the small integers
+
+**Statement.** A residue x modulo `8^n` is legal for n steps if the
+digits `e_0, ..., e_(n-1)` of `8 M_(i+1) = 9 M_i - e_i` from `M_0 = x` are
+all 0 or 1. Let `S_n` be the set of odd legal residues; they are 1 modulo
+8. Put `N = 8^(n-1)`. The powers `9^a`, a modulo N, run once through the
+residues 1 modulo 8 modulo `8^n`; write `L_n = log_9 S_n` and
+`e(x) = exp(2 pi i x)`. Let A be `L_n` with every word that is constant
+from position `floor(n/2)` onward removed (positions start at zero), and
+let B be the discrete logarithms of the integers x with
+`|x| <= 2^floor(sqrt n)`, `x = 1 mod 8`, `x != 1`. Put
+`hat A(t) = sum_(a in A) e(t a/N)` and likewise `hat B`,
+`R = 2^floor((2 + 1/200) n)`, `J = N/R`, and
+`b_j = N^(-1) sum_(jR <= t < (j+1)R) hat A(t) conj(hat B(t))` for
+`0 <= j < J`. The statement to prove: `J sum_j |b_j|^2 < 1` for
+arbitrarily large n. With `C_d = #{(a, b) in A x B : a - b = d mod N}`
+and `D_R(d) = R^(-1) sum_(t<R) e(t d/N)`, the left side equals
+`sum_(c mod J) |sum_(d = c mod J) C_d D_R(d)|^2`. The working text proves
+that the terms with centered `|d| >= 2^(1.49 n)` contribute `o(1)`, so
+what is owed is a bound below one, with a fixed margin, on the norm of
+the part with `|d| < 2^(1.49 n)`, the zero shift included.
+
+**What it would give.** The sum `sum_j b_j` is the number of common
+elements of A and B, so the inequality forces A and B to be disjoint, by
+the Cauchy-Schwarz inequality. The working text proves that every
+positive start M other than 1 that is legal for n steps, with M or
+`1 - M` among the integers defining B, puts the logarithm of M or of
+`1 - M` in both A and B, for large n. So for arbitrarily large n no such
+start exists up to `2^floor(sqrt n)`, and since `E(n)` does not decrease,
+`E(n) -> infinity`: W0, without exponential growth of the least follower.
+
+**Standing.** *Reported* from one working text; not yet examined by a
+second reader. The text gives a proof of the decay (1): for
+`t != 0 mod N`,
+`|2^(1-n) sum_(a in L_n) e(t a/N)| << (N/gcd(t, N))^(-1/336)`. The proof
+splits the logarithm at half the length and bounds a moment of order `2r`
+of the high half, `1 <= r <= 7`; the moment ratio it reports is 2 at
+`r = 1`, where the second moment fails, 63/64 at `r = 5` and 429/512 at
+`r = 7`, and the fourteenth moment gives `O(2^(-n/112))` when 8 does not
+divide t, by `2 (429/512)^4 < 1`. What the decay saves: in any interval
+of `K >= 2` exponents, at most `O(K^((249/250)/3))` powers of 9 survive
+`n = 1 + ceil((501/500) log_8 K)` steps. The text also proves that every
+packet `b_j` is `O(2^(-(1/112 - 1/200) n + O(sqrt n)))`; the displayed
+identity for `J sum_j |b_j|^2`; the reduction to `|d| < 2^(1.49 n)`; and
+that before the constant tails are removed the test fails, because the
+rational 1/9, which writes `1 0 0 0 ...`, lies at gaps -2 and -3 from 9
+and 81 in the logarithmic chart and contributes at least `2 - o(1)`.
+Computed: the moment ratios `2, 3/2, 5/4, 35/32, 63/64, 231/256, 429/512`
+at `r = 1, ..., 7`, and a check at `n = 16, ..., 20` in which a
+triangle-inequality upper bound for the square root of the test quantity
+was 1000895, 1001404, 1000152, 1000113 and 1000112 millionths before the
+constant tails were removed and 894, 1404, 152, 113 and 112 millionths
+after; the text says this check diagnoses the pole at 1/9 and supports
+no extrapolation. The inequality itself is conjectured, and the text
+states that it has no bound on the remaining range.
+
+**What it must tell apart.** The working text names the translated
+alphabet as the control: pair the octal digits and take the even part of
+each digit of the orbit of 9 as offset, the first offset being zero. The
+decay (1) survives there, because the offsets cancel in the moment proof.
+The inequality is false there: the growing start 9 forces
+`sum_j b_j >= 1`, also after the constant tails are removed. That is the
+line that fails. With all eight digits the orbit of 8 grows, and the
+recovery of digit totals in the moment proof fails already for two
+summands (the words 70, 10 and 01, 00 have summed deposits differing by
+64). On denominator 17 the pair 8/17, 9/17 follows 0, 1 for ever; its
+logarithmic target is shifted by `-log_9 17`, and the set B of marked
+integers omits it. 2-adic followers exist and need no small ordinary
+representative. The text states that a successful estimate must use
+exactly the restriction to the actual small integers.
+
+**First step.** Expand the square with the exact slopes of the high half
+of the logarithm, which the working text gives in a formula whose symbols
+are defined there and not on this page, keeping the two low prefixes and
+the small signed integers together. Test congruences with the native zero
+offsets before taking absolute values.
+
+**Stop test.** Stop if the bound is unchanged under every rescaling of
+the logarithm by an odd unit, or uses only absolute values of the digit
+transforms. The working text proves that the average over such rescalings
+of the part with `d != 0` is at most `2 |A|^2 |B|^2/R = o(1)` in mean
+square, while the zero shift contributes exactly `C_0^2`, so choosing the
+generator to pass the test is equivalent for large n to having no small
+follower; and it states that absolute additive transforms miss a planted
+point. Reject as well any proof that still works on the translated
+schedule through 9. The text allows two attempts,
+one deriving a bound and one trying to break it, and no extension of a
+census.
+
+**Closed nearby.** The same working text reports, with a proof it marks
+as pending independent review: no natural matrix interpretation in any
+finite dimension can remove even one of the eleven direct 9/8 rules. A
+natural matrix interpretation is a value `V(x) = u N_(bin'(x)) c`, with
+matrices and vectors of nonnegative integers read along the binary
+numeral of x after its leading 1, that never increases on a legal step
+and drops by at least one at every use of the rule to be removed; affine
+interpretations and reverse reading reduce to it. The eleven rules are
+the direct rewriting rules of the 9/8 system: the two rules at the right
+end, the swaps, and the three rules at the left marker. The text proves
+that for any two distinct binary blocks of equal length there are
+arbitrarily long legal paths using each block linearly often with bounded
+total drop, and for blocks of length one these paths use every rule
+linearly often.
 
 ## Cycles
 
@@ -856,77 +1031,84 @@ exponent in the count `E_t` of retained words.
 
 ### 6. Cycles: a diagonal family of rows with a prescribed label
 
-**Statement.** The statement concerns integers `m>=10^8` only. Put
-`h=floor(m/2)`, `l=floor(499m/1000)`, `B=2^ceil(8m/5)`, and call a
-coprime pair `(N,K)` a row of scale m if `2^m<=K<(64m+1)2^(m+1)` and
-`w=2^N/3^K-1` lies in `[2^-h, 2^(1-h))`; its label is the l-bit
-integer `Z=floor(2^l(2^h w-1))`. For a binary word v in chronological
-order, `S(v)` is the sum of `2^i 3^(number of ones after i)` over the
-positions i with `v_i=1`. The decoder of the working text has
-parameters `b>=0` and `Q=2^b`. It reads an integer `0<=z<2^(16m)` and
-takes `n=z mod (3m+1)` and `j=n+1+2b`. The low j base-27 digits of
-`floor(z/(3m+1))`, least significant first, give a j-bit word v: a
-digit below 17 is the bit 1 and any other digit the bit 0. It
-recovers a rational `0<u/d<=2^(n+1)` with d odd, `d<=Q` and
-`u=-d S(v) 3^(-|v|_1) mod 2^j`, and forms its parity stream `e_i` by
-sending the numerator u to `u/2` if it is even and to `(3u+d)/2` if
-it is odd. One averaging replaces each `e_i` by the mean of the B
-entries `e_i, ..., e_(i+B-1)`; the decoder applies it `4m` times and
-reads the value F at index 0. It then takes the first reduced
-fraction of denominator at most B within `2^(-4m)` of F, reads it as
-`K/N`, and outputs the label Z of the pair `(N,K)`. To prove, with
-`b=0`, `Q=1` and the label zero: the fraction of inputs z on which
-this decoder outputs zero is below `2^(-0.475m)/(256m)`, counting the
-inputs whose recovered integer is not periodic. The working text does
-not say what the decoder outputs when the pair it finds is not a row
-of scale m.
+**Statement.** Let T be the shortcut map and fix a row `(P,K)` with
+`3^K<2^P<4^K`; the working text prescribes the upper approximants,
+which it tests as `P=ceil(K log2 3)`. Put `X=1/(2^(P/K)-3)`, which is
+irrational, and `f=1/(3(2^P/3^K-1))`. On a positive integer cycle of
+period P with K odd steps, the factors `3+1/x` over the odd states x
+have geometric mean `2^(P/K)`, so some odd state lies below X and
+some above, and one factor of the product gives every state at least
+f (the product floor). A crossing is an odd integer `x<X` with image
+`y=(3x+1)/2>X`. With G bits omitted, the crossing image y passes the
+test if for some `0<=a<=G` the state `z=T^(P-G)(y)` has
+`floor(4y/3^a)-floor(z/2^(G-2))` equal to 0 or 1 and the orbit from y
+to z has `K-a` odd steps. The working text does not define "marked";
+it is read here as passing this test. To prove, with `G=4`: for every
+crossing image y that passes, within the first `ceil(4 log2 P)` steps
+from y either some state is below f, or some later crossing has an
+image that fails the test. The working text states this target in one
+sentence and does not fix the set of rows or say whether a multiple
+`(gP,gK)` is tested at period `gP`.
 
-**What it would give.** A part of L526, not the pillar. Take a row
-`(N,K)` of scale m with label Z, an integer `a>=1`, a word v of
-length `aN` with `aK` ones, and `D=2^(aN)-3^(aK)`. By the chain of
-inequalities that the working text numbers (3) through (8), if the
-reduced denominator `D/gcd(D,S(v))` is at most Q, then the decoder
-outputs Z on more than `2^(-(19/20)(h+2b))/(256m)` of its inputs.
-With `b=0` and `Q=1` the bound to prove would contradict this and
-exclude every positive integer cycle whose step and odd counts are
-`(aN,aK)` for a row of label zero at that scale. The rows closest to
-`2^N/3^K=1`, where w is of the order of `1/K`, would remain open.
+**What it would give.** A part of L526: exclusion at a specified
+length. A cycle of period P with K odd steps has a crossing, all its
+states are at least f, and the working text proves that each of its
+states passes the test for every `G>=2` (its inequality (7):
+`2^G y=3^a z+S_*` with `0<=4y/3^a-z/2^(G-2)<1`, where `S_*` is the
+sum `S` of the last G bits). The statement would therefore leave no
+such cycle on that row. The list theorem under Standing bounds only
+the number of exceptional lengths and leaves any given length free.
 
 **Standing.** *Reported* from one working text; not yet examined by a
-second reader. With `b=floor(m/100)` and `Q=2^b`, the text proves
-that on every row of scale m whose label is the first l bits of one
-computable binary sequence, and for every `a>=1`, every word v of
-length `aN` with `aK` ones has `D/gcd(D,S(v)) > Q`; that at most
-`256m·2^(494m/1000)` rows of scale m fail this; and that more than
-`2^(m/1000)` rows are selected at each of infinitely many scales. The
-selection is a computational diagonalization: the sequence is chosen
-bit by bit to avoid every label that some program of at most
-`floor(m/1000)` bits, on a 256-register machine limited to `2^(2m)`
-steps, outputs on a fraction `2^(-floor(496m/1000))` of its inputs,
-and the decoder is one such program. The text did not compute any
-prefix of the sequence at these scales. It computed a 137-instruction
-listing of the decoder, checks at small m, and a calibration on the
-multiples of `(27,17)`. Its claim of a mechanism on a family of rows
-has not been checked. The bound stated above was not attempted there;
-the text says that its method cannot cover the label zero, because a
-program that prints zero bans it. The text does not write out its
-inequalities at `b=0`, `Q=1`, and they were not derived again here.
+second reader. Its claim of a result on a family of rows has not been
+checked. It claims to prove the following. At each integer scale
+`m>=100000`, with `h=floor(m/2)`, there is a list `E_m` of fewer than
+`2^(0.496m)` lengths such that every coprime row `(N,K)` with
+`2^m<=N<512m·2^m`, N outside `E_m` and `w=2^N/3^K-1>=2^(-h)`
+satisfies, for every integer `c>=1` and every binary word v of length
+`cN` with `cK` ones in any order,
+`D/gcd(D,S(v)) > 2^(floor(m/100))`, where `D=2^(cN)-3^(cK)` and
+`S(v)` is the sum of `2^i 3^(number of ones after i)` over the
+positions i with `v_i=1`. The list is built from visits of finitely
+many rational trajectories to two adjacent intervals; its definition
+is in the working text and not on this page. The text further claims
+whole intervals of such rows with w of order `2^(-m/2)`, and one
+computable binary sequence that selects intervals holding more than
+`2^(m/1000)` coprime rows at each of infinitely many scales; the
+labels of those intervals are defined in the working text. No
+verified range of starts is used. It did not compute a list at these
+scales. It computed three things. On the multiples of `(27,17)`, the
+test with `G=2` on the 24 crossing images, through time 4094, leaves
+only `y=182` at period 54 with `a=2`, and `182 -> 91 -> 137 -> 206`
+then requires a crossing at 206 that is absent; the text presents
+this as a proof, with that finite step, that no multiple of `(27,17)`
+carries a cycle. At `3x+5`, after division by five, twelve crossing
+images pass at period 27, among them the crossings 967, 883 of the
+cycle through 187 and 787, 1003, 814, 922 of the cycle through 347,
+so both 27-cycles are retained. On ten record rows with
+`2<=K<=306`, the test followed by the `ceil(4 log2 P)` steps of the
+Statement leaves no candidate at `G=2` and `G=4`; at `G=8` it leaves
+the false survivor 155 on `(27,17)`, which has `T^19(155)=479` and
+passes with `a=4` although `T^27(155)=1367`. The statement above is
+not proved.
 
-**What it must tell apart.** At `3x-1` the positive cycles through 1,
-5 and 17 have factors `3-1/x`, which reverses the sign of the product
-sum that the text bounds below. At `3x+5` and `3x+25` the roots
-`19/5`, `187/5` and `7/25` have reduced denominators 5, 5 and 25; with
-`Q=1` the lift recovers integers only, so the hypothesis of a
-denominator at most Q fails. In the calibration on `(27,17)`, the 82
-eligible eight-bit words give no hit with `d=1` and four with `d=5`,
-at 123, 171, 187 and 251.
+**What it must tell apart.** The working text gives one line for
+`3x+5`: on the cycle through 19, the two-step suffix
+`38 -> 19 -> 31` has one odd step, the native test with `G=2`,
+`a=1` requires `floor(4·31/3)-38` to be 0 or 1, and the value is 3.
+At offset d the error in the inequality is multiplied by d, and the
+text reports the same failure at `+5` for every `G>=2`. Dividing by
+d restores the inequality at the cost of a denominator d. At `3x+25`
+the suffix `14 -> 7 -> 23` gives 16, and at `3x-1` the suffix
+`10 -> 5 -> 7` gives -1.
 
-**First step.** Estimate the fraction of inputs whose recovered
-integer has a long nonperiodic parity segment and on which the
-decoder still outputs zero.
+**First step.** The working text gives the target and no first step.
+A computation that its stop test calls for: run the test at `G=4`
+with the `ceil(4 log2 P)` steps on record rows beyond `K=306`, and
+keep as controls the crossings at `+5` after division by five, which
+must pass, and the survivor 155 at `G=8`.
 
-**Stop test.** If those nonperiodic segments already give at least
-`2^(-0.475m)/(256m)`, the bound is false and the lead is closed.
+**Stop test.** A single survivor at `G=4` ends that estimate.
 
 ## Towers
 
@@ -997,10 +1179,91 @@ survives and the orders at two and three.
 **Stop test.** Stop a construction if its extra rows reduce to the
 plateau entrances multiplied by known scalar factors.
 
+## No divergent orbit
+
+### 9. No divergent orbit: a density test over all components
+
+**Statement.** Let `S x = (3x + 1)/2^(a(x))` with `a(x) = v_2(3x + 1)` on
+the positive odd integers; every sum over x or y below runs over positive
+odd integers. Take independent gaps `g_1, g_2, ...`, each equal to
+`g >= 1` with probability `2^(-g)`, and put `H_j = g_1 + ... + g_j`,
+`Y_j = sum_(1<=i<=j) 3^(i-1) 2^(-H_i)` read modulo `3^j`,
+`R_j(y) = 3^j Pr(Y_j = y mod 3^j)` with `R_0 = 1`, and
+`u_j(y) = R_j(y)/y`. Put `Q_m = sum_(y <= 3^m) (R_m(y) - 1)/y`, a finite
+rational sum. The statement to prove is conjecture (2) of a working text:
+there is a finite C with `Q_m <= C` for arbitrarily large m. Put also
+`lambda = log(4/3)`, `b(x) = 3x/(3x + 1)`, `d = 1 - b` and
+`D_j = sum_y d(y) u_j(y)`. The working text proves
+`Q_m = sum_(j<m) (lambda/2 - D_j) + O(1)`, so the statement is its
+inequality (8): `sum_(j<m) D_j >= m lambda/2 - O(1)` along a cofinal
+sequence of m.
+
+**What it would give.** L529 (no orbit diverges); a bound linear in the
+starting value for the time to the first repeat (the working text states
+it as `m = O(x)` for a segment of m distinct odd states from x, with total
+shortcut time `O(m + log(2x))`); and finitely many periodic points. The
+working text proves that a bounded upper subsequence is equivalent to
+bounded `Q_m` and to the existence of c in `l^1` with `(I - A) c = A r`,
+its equation (7), where `(A f)(y) = sum_(S x = y) b(x) f(x)` and `r` is
+defined under Standing.
+
+**Standing.** *Reported* from one working text; not yet examined by a
+second reader. Write `J(y) = ceil(log_3 y)`, `w(y) = u_(J(y))(y)`,
+`I_n = (3^(n-1), 3^n]`, `K(x) = max(0, J(S x) - 1)`, `v(x) = u_(K(x))(x)`
+and `r = w - v`. The text gives proofs of four things. (a) The one-sided
+estimate (1): for every `B > 0`,
+`sup_(m>=n) sum_(y in I_n) (w(y) - u_m(y))_+ <<_B n^(-B)`. (b) The density
+formula (6): for every real f with `|f| <= 1` and `f = f o S`,
+`lim_(X -> infinity) (2/X) sum_(x <= X) f(x) = 2 C_f/lambda` with
+`C_f = sum_x (w(x) - b(x) v(x)) f(x)`, uniformly in f, the weight
+`w - b v` being absolutely summable; the indicator of any union of orbit
+components is such an f, so every such union has a natural density given
+by this one signed weight. (c) `Q_m/m -> E = sum_x r(x) b_inf(x) =
+lambda/2 - lim_j D_j`, where `b_inf(x) = prod_(i>=0) b(S^i x)` is the mass
+surviving the discounted walk from x, and `2E/lambda` is the natural mean
+of `b_inf`. (d) `E = 0` exactly when L529 holds; if the orbit of an odd x prime to 3
+diverges, then `Q_m >= c_1 m/x - C_1` for all large m, with absolute
+constants `c_1 > 0` and `C_1`. It also proves that vanishing slope alone cannot give (7) by
+transport that ignores the Collatz source, by an explicit chain example.
+Computed: enclosures of `10^6 Q_m` for `m = 1, ..., 13`, each of width
+one, with lower endpoints falling from -333334 at `m = 1` to -1292457 at
+`m = 13`; `r(5) = -3/35` and `r(13) = 13576/126217`, so r takes both
+signs and a sign argument fails; and `D_13 < lambda/2` (`D_13` lies in
+`[0.143172, 0.143173]`, and `lambda/2 > 36263/252105`), so the bound
+`D_j >= lambda/2` at each depth separately fails at depth 13. Neither
+(2) nor (8) is proved.
+
+**What it must tell apart.** The working text names these controls and
+lines. For `3x - 1` the discount becomes `3x/(3x - 1) > 1` and the loss
+argument fails already at 1. For `3x + d` with odd `d >= 5` the inverse
+from `y = oddpart(d - 3)` with gap `v_2(d - 3)` is -1, so the transport
+identity `u_(j+1) = A u_j` on positive integers loses a term; for `d = 3`
+the routing of units fails. For `5x + 1` the entropy step fails, since
+`2 log 2 < log 5`, and the logarithmic drift changes sign. For the odd map
+with `2^k + 1` redirected to `2^(k+1) + 1` for `k >= 1`, where escape is
+certain, the transport identity fails at `y = 1` because 5 is removed. An
+argument for (8) must keep the inverse identity on positive integers, the
+strict discount `b < 1` and the ternary entropy margin; the text states
+that nothing in it converts local mixing alone into the upper estimate.
+
+**First step.** Attack inequality (8) summed over depths: group the terms
+by complete periods of the inverse law before estimating errors, and keep
+the signed difference between successive depths. The working text gives
+`D_j = integral_0^1 (1 - t^(1/3)) sum_(y odd) R_j(y) t^y dt/t`, where the
+power series has denominator `1 - t^(2 * 3^j)`. A second test is to solve
+(7) by summing signed contributions at common images before taking
+absolute values.
+
+**Stop test.** Stop after two attempts if the only
+estimate charges each source term its entire forward lifetime, or if the
+only gain comes from dropping all but one word. The bound must be uniform
+in the number of periods summed. No extension of the table of `Q_m`
+counts as a step.
+
 ## What this page does not give
 
-No lead here is a proof, and none has been checked by anyone but its
-author. The statements are transcribed from working texts that the
+No lead here is a proof, and none has had a full independent attack; the
+partial checks are the three stated under the standing words. The statements are transcribed from working texts that the
 repository does not hold; their computations were run with programs the
 repository does not hold. A lead that survives a second reader's attack
 belongs on a page of its own with its derivation, and a lead that fails

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-11T21:01:45Z
+updated: 2026-12-11T21:49:40Z
 ---
 
 # research/frontiers
@@ -36,8 +36,10 @@ divergent orbit, of tower type and of bounded depth). Every route on file ends
 at one statement.
 [[research/kills_and_linear_floor/common_wall|The common wall: for the parity words a counterexample needs, the least positive integer start must be shown to grow]].
 Its smallest forms are the two-block problem at 9/8 (L9960), no pure tower, and
-no second cycle. On all three forms, counts of sums of orbit states land exactly
-on the rate their integer range allows.
+no second cycle. On the first two, counts of sums of orbit states land exactly
+on the rate their integer range allows; on cycles the count of near-critical
+words falls short of the determinant by a fixed rate, and neither count decides
+whether a cycle exists.
 [[research/kills_and_linear_floor/critical_rate_tie|The critical-rate page says what is proved at 9/8 and where each route stops]].
 [[research/kills_and_linear_floor/tower_and_cycle_ties|The page on towers and cycles says the same for towers and cycles]].
 [[research/kills_and_linear_floor/open_leads|The page of open leads gives each lead's statement, standing, first step and stop test, ranked by what is known about each]]:
@@ -50,6 +52,10 @@ on the rate their integer range allows.
 6. Cycles: a diagonal family of rows with a prescribed label.
 7. Towers: the staircase determinant with interior rows.
 8. The positivity test on faces.
+9. No divergent orbit: a density test over all components.
+10. A base-9 phase estimate at the small integers.
+
+Leads 9 and 10 are not ranked against leads 1 to 8.
 
 The rest of this page is the older, longer map; where it ranks routes
 differently, the page of open leads governs.

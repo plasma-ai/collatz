@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T21:09:04Z
+updated: 2026-12-11T21:49:40Z
 ---
 
 # research/kills_and_linear_floor
@@ -55,7 +55,7 @@ and its standing. Every row bounds a number of solutions or of
 subspaces, or gives finiteness only; none bounds a height or the
 length of a window. Nothing was built.
 
-[[research/kills_and_linear_floor/open_leads|open_leads]]: The leads on file for the three smallest forms of the common wall, each
+[[research/kills_and_linear_floor/open_leads|open_leads]]: The leads on file at the common wall and for the set of all orbits, each
 with its statement, its standing, its first step and the test that stops
 it, ranked by what is known about each.
 
@@ -149,9 +149,9 @@ describes which arcs force repetitions and why quadratic sums can separate
 ties even on the orbit from 8, where every scalar entrance tie survives.
 
 [[research/kills_and_linear_floor/open_leads|Open leads at the common wall]]
-is the ranked list of the leads on file for the three smallest forms of
-the common wall: the two-block problem at 9/8, no pure tower and no
-second cycle. It gives each lead's statement, standing, first step and
+is the ranked list of the leads on file for three forms of the common
+wall (the two-block problem at 9/8, no pure tower and no second cycle)
+and for the set of all orbits. It gives each lead's statement, standing, first step and
 the test that stops it, and ranks the leads by what is known about
 each. Where the next steps or another page rank routes differently,
 that list governs.

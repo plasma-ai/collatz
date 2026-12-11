@@ -26,8 +26,10 @@ Every route on file ends at one statement, the
 [common wall](wiki/research/kills_and_linear_floor/common_wall.md): for the
 parity words a counterexample needs, the least positive integer start must be
 shown to grow. Its smallest forms are the two-block problem at 9/8 (L9960), no
-pure tower, and no second cycle. On all three forms, counts of sums of orbit
-states land exactly on the rate their integer range allows. The pages on
+pure tower, and no second cycle. On the first two, counts of sums of orbit
+states land exactly on the rate their integer range allows; on cycles the count
+of near-critical words falls short of the determinant by a fixed rate, and
+neither count decides whether a cycle exists. The pages on
 [the rate at 9/8](wiki/research/kills_and_linear_floor/critical_rate_tie.md) and
 [towers and cycles](wiki/research/kills_and_linear_floor/tower_and_cycle_ties.md)
 say what is proved and where each route stops. Start with the
