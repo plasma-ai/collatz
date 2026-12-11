@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-10T07:15:48Z
-updated: 2026-12-10T07:15:48Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # theory/g1_tower/L13768_two_hop_differencing_wall_bridge_through_three_fifths/_proof
@@ -114,7 +114,7 @@ while $m_0, m_2$ are odd, $X = 2^l m_1^2$ is **even** and
 $Y = 3^{k'} m_0 m_2$ is **odd**; therefore **$J$ is odd**, guaranteeing
 $J \ne 0$ (and $|J| \ge 1$) automatically regardless of sign!
 
-Using $\log X = l + 2 H_1$, $\log Y = \log X + e_0 - e_1$ (with $|e_0 - e_1| < 1$),
+Using $\log X = l + 2 H_1$, $\log Y = \log X - e_0 + e_1$ (with $|e_0 - e_1| < 1$),
 $H_1 \le a d_1 < a d_0$, and $\rho_i < 2^{-d_{i+1}} \le 2^{-d_2} \le 2^{-p^2 d_0}$
 (as $d_1 \ge d_2 \ge p^2 d_0$), we obtain
 

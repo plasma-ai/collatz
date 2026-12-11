@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # theory/g2_divergence
@@ -1093,6 +1093,14 @@ forcing max(u, q) >= 2^777 (min 777 at N = 1560, max 827); lifted
 degree-1 Farkas negative certificate for K_v <= -0.55594969... plus
 Pade/envelope obstructions; sharp [1/4, 1) true-trough correction,
 depth-7 separation floor (3/2)^6 < 16, and 3-carry zero-det controls.
+
+[[theory/g2_divergence/L13773_block_collision_reduction_of_the_two_block_problem/_index|L13773_block_collision_reduction_of_the_two_block_problem/]]: Reduces the two-block problem (L9960) to a finite property F_k of binary
+words of length 2k - 1: a collision of overlapping block values modulo
+9^k - 8^k with |J| >= 9 H. F_k for an unbounded set of k would give the
+two-block statement; F_k fails for k = 1, 2 and holds for 3 <= k <= 6 by
+exhaustive computation. F_k implies an exponential lower bound for the
+least integer that follows n binary digits, so it is no easier than that
+bound. Proves no F_k beyond k = 6 and moves no open kill.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

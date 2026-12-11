@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # research/kills_and_linear_floor
@@ -25,6 +25,14 @@ plus proved ceilings and dead-end kill-gates: negative and Z[1/p] controls,
 (L13711-L13741; L13739 tier 1), L13744-L13759 and L13763-L13771 barriers
 (Cheeger, CRT, upper-relaxation, Pade, Farkas, Syracuse, Dirichlet), and
 kill-gates. Derives nothing.
+
+[[research/kills_and_linear_floor/common_wall|common_wall]]: Every route tested to the open kills ends at one statement: for the
+words a counterexample needs, the least positive integer start grows
+with the length. Its forms, smallest first: the two-block problem
+(L9960), no pure tower, the occupation estimate of L13772, the linear
+floor, cycles. Twenty-six mechanisms, each with the statement that
+stopped it and its argument, their standing, what is open and what
+would reopen each. Reports; proves nothing about an orbit.
 
 [[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Highest-leverage live open doors across
 L526-L529, pillar priority ranking, six prioritized post-barrier routes
@@ -96,6 +104,17 @@ which holds most of the reports that the pages here cite.
 The sections below give the content of each in a few lines. A sixth
 page is a table that the last of the next steps points to:
 [[research/kills_and_linear_floor/number_of_terms_in_formalized_statements|what the formalized theorems on unit equations and subspaces bound, with their constants in the number of terms]].
+
+**Before choosing a route.** A seventh page,
+[[research/kills_and_linear_floor/common_wall|the page on the common wall]],
+is to be read before a route to a kill or to the floor is chosen. It
+records that the routes tested end at one statement: for a word of
+the kind a counterexample needs, the least positive integer start
+grows with the length. It gives that statement in its smallest forms
+and, for twenty-six mechanisms, the statement at which each stopped,
+with the argument and with what would reopen it. It is a page of
+reports that holds its arguments, and each entry says what stands
+behind it.
 
 **Standing.** Every statement in the folder has one of four
 standings.
@@ -595,8 +614,10 @@ quantitative all-moduli physical transport lifting `L13707`/`L13741`/
 [[research/kills_and_linear_floor/next_steps|The last page]] opens with the
 six highest-leverage live open doors across all four kills (`L526`–`L529` and
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315 (tier 2)]]),
-ranks the open kills (`L527` first, `L526` second, `L528` / global `L529`
-reductions and `(LF_c)` third), proposes six concrete post-barrier routes
+lists the open kills in a proposed order (`L527` first, `L526` second,
+`L528` / global `L529` reductions and `(LF_c)` third) and says where
+[[research/kills_and_linear_floor/common_wall|the page on the common wall]]
+found that the order does not stand, proposes six concrete post-barrier routes
 with verifiable milestones and fast falsification checks, tabulates proved
 structural ceilings and the dead-end kill-gates not to re-tune, and
 records seventeen rules for an argument. Negative scans of two outside

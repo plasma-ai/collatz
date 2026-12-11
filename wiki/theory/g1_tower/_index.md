@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # theory/g1_tower
@@ -1016,6 +1016,14 @@ hops with d_0 >= 10^12, H_j <= 10^(-4) d_j, and clearance in [0.46, c_*]
 divisibility alone (zero-import), (b) c_* = 0.58 by prime-free Pade
 (zero-import), and (c) c_* = 0.60 using only BKLNW Cor 2.1 + Sch 76 Thm 6*
 (no RS 75). No single-hop conclusion follows.
+
+[[theory/g1_tower/L13772_weighted_deep_run_bound_and_tower_share/_index|L13772_weighted_deep_run_bound_and_tower_share/]]: Conditional on Evertse (1984), Theorem 2. On every positive orbit of
+the shortcut map the odd runs of depth d >= D and d >= eta h, h the
+height at the start, carry at most (p + zeta) O_t + B b(n) odd steps,
+p = 1 - log_3 2. So on a tower, the orbit L527 excludes, the pd runs
+with D <= d < eta h carry a share above 1/40 of the time along pd
+exits. A uniform bound t/40 + B b(n) on that mass would give L527,
+and it implies a linear floor: it is not easier. Moves no kill.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

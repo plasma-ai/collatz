@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -166,17 +166,34 @@ sections they rest on):
 
 ## Pillar priority ranking and diagnosis
 
-With exact ceilings now proved across separated Base-2 and Base-3
+**The order below is not a ranking by distance.**
+[[research/kills_and_linear_floor/common_wall|The page on the common wall]]
+records a test of every route to the open kills, and what it found
+does not support `L527` as the narrowest unblocked gap. `L527`
+contains the case of no pure tower: no orbit is made of runs of odd
+steps, each followed by exactly one even step, with run lengths
+tending to infinity. That case also follows from `L984` and from
+every linear floor, and it is open for slowly growing lengths. The
+two prongs listed under `L527` stop at it. Prong A cannot exclude a
+pure tower, which meets every bound on residence (entry 13 of that
+page, with the argument). Prong B stops where the bank of a tower
+outgrows its depth: one hop then constrains only a residue class, a
+fixed number of hops cannot overshoot the bank, and
+[[theory/g1_tower/L13772_weighted_deep_run_bound_and_tower_share/_index|clause (3) of L13772 (tier 0, conditional on a theorem in print) shows that the uniform estimate which the grouping of hops leaves contains a linear floor]].
+Nothing on file ranks the kills by their distance; the three items
+below keep their order as a list of what is on file for each.
+
+With exact ceilings proved across separated Base-2 and Base-3
 moment architectures, width-8 separate-moment counts, simultaneous
 Dirichlet grids, gridless degree-1 Padé approximations, and Terras
-typical-descent horizons, further effort should follow a strict
-priority order aimed only at mechanisms that leave those saturated
+typical-descent horizons, the order below is a proposed order for
+further effort, aimed only at mechanisms that leave those saturated
 regimes.
 
-1. **`L527` (tower horn — priority 1, narrowest unblocked gap).**
+1. **`L527` (tower horn — listed first).**
    [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]
-   presents the shortest remaining distance to an open kill, backed by
-   two independent active prongs.
+   has two active prongs; by the paragraph above, neither is known to
+   reach the kill.
    - *Prong A (`H1` band residence past `1/2` at `a_0 = 2/5`).*
      Separated single-group norm schemes are saturated
      ([[theory/g2_divergence/L13590_width8_separate_moment_lp_wall/_index|L13590 (tier 0)]]
@@ -234,7 +251,7 @@ regimes.
      oscillating non-tube plateau words and sub-exponential short-gap irregular
      `H1` tapes form the concrete residual.
 
-2. **`L526` (no nontrivial cycles — priority 2, one sharp high-leverage kill condition).**
+2. **`L526` (no nontrivial cycles — listed second, one sharp high-leverage kill condition).**
    [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]
    has one direct kill condition: a coprime denominator floor
    `DEN(c, C)` on primitive window words (`0 < n - K log_2 3 < 1/4`,
@@ -264,7 +281,7 @@ regimes.
    real-height kill-gates via genuinely inhomogeneous integrality detectors
    that separate `3x + 1` from `3x + d` and fail on `Z[1/p]` (`p >= 5`).
 
-3. **`L528` (bounded-depth horn), global `L529` reductions, and `(LF_c)` (priority 3, deepest structural barriers alongside sharp global equivalences).**
+3. **`L528` (bounded-depth horn), global `L529` reductions, and `(LF_c)` (listed third, deepest structural barriers alongside sharp global equivalences).**
    Under
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683 (tier 0)]],
    [[theory/spine_potential/L13595_face_freeze_collapse_and_l528_equivalences/_index|L13595 (tier 0)]]

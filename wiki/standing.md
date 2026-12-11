@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # standing
@@ -6957,3 +6957,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13769 | [full horizon ballot counting and all moduli physical transport](theory/g2_divergence/L13769_full_horizon_ballot_counting_and_all_moduli_physical_transport/_index.md) | g2_divergence | proved | 0 |  |
 | L13770 | [all moduli l529 synthesis uac sinks and dirichlet transfer](theory/models_computation/tao_power_rate/L13770_all_moduli_l529_synthesis_uac_sinks_and_dirichlet_transfer/_index.md) | models_computation | proved | 0 |  |
 | L13771 | [bounded depth plateau period 6 7 8 cone and farkas obstructions](theory/g2_divergence/L13771_bounded_depth_plateau_period_6_7_8_cone_and_farkas_obstructions/_index.md) | g2_divergence | proved | 0 |  |
+| L13772 | [weighted deep run bound and tower share](theory/g1_tower/L13772_weighted_deep_run_bound_and_tower_share/_index.md) | g1_tower | proved | 0 |  |
+| L13773 | [block collision reduction of the two block problem](theory/g2_divergence/L13773_block_collision_reduction_of_the_two_block_problem/_index.md) | g2_divergence | proved | 0 |  |
+| L13774 | [mantissa rank structure of a cycle](theory/g0_cycles/L13774_mantissa_rank_structure_of_a_cycle/_index.md) | g0_cycles | proved | 0 |  |

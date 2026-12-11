@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T00:57:59Z
 ---
 
 # theory/g0_cycles
@@ -1096,6 +1096,14 @@ ell)) (3,426 at n = 114208327604) and zero-import log_2 q = n - (7/6 + o(1))
 n^(2/3) under the 1.46 and L13760 envelopes; plus L13740 unit-valuation DEN
 spine (first cell (20511, 12941), unconditional floor 756.1656) and (27, 17)
 Pade controls.
+
+[[theory/g0_cycles/L13774_mantissa_rank_structure_of_a_cycle/_index|L13774_mantissa_rank_structure_of_a_cycle/]]: On a cycle of the odd 3x + 1 map sorted by mantissa, the corrections are
+nested or disjoint dyadic cells, the lift of the rank permutation is
+P(i) = i + A + d_i - h_i, and the number N of nests is at least
+gcd(K, A) - 1 with the same parity; N = 1 puts states half a period apart
+at adjacent ranks. The natural forcing estimate on relaxed lists is false
+at K = 17, and at record pairs (K, A) the structure is the same for every
+word. Excludes no cycle.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}
