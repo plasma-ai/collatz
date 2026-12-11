@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T17:13:09Z
+updated: 2026-12-11T19:42:05Z
 ---
 
 # research/kills_and_linear_floor
@@ -78,6 +78,11 @@ it no kill is known to follow. Then statements equivalent to the
 floor, reported forms, and statements that imply it. Nothing is
 derived here.
 
+[[research/kills_and_linear_floor/tower_and_cycle_ties|tower_and_cycle_ties]]: A count of tower sums measures the least entrance. A proper window
+detects a nonintegral cycle word, and acyclicity on one sequence of
+rows is equivalent to L526. Repetitions, carries and quadratic sums
+at 9/8 still leave the prescribed integer entrance to be tested.
+
 ***
 
 **This folder is a map of the work on the three open kills and on the
@@ -130,6 +135,13 @@ word at its prescribed integer start. Exponential thinning of those ties
 is equivalent to exponential growth of the least integer follower. The
 Fourier and compact-certificate dichotomy measures the least rational
 follower outside a fixed interval.
+
+[[research/kills_and_linear_floor/tower_and_cycle_ties|Counting tower entrances and testing cycles on a proper window]]
+gives the exact critical mean for tower sums and the entrance bound for
+86 free-ramp runs. For cycles it gives a proper-window test and a sequence
+of overlap graphs whose acyclicity is equivalent to L526. At 9/8 it
+describes which arcs force repetitions and why quadratic sums can separate
+ties even on the orbit from 8, where every scalar entrance tie survives.
 
 **Standing.** Every statement in the folder has one of four
 standings.

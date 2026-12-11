@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T00:54:19Z
-updated: 2026-12-11T17:13:09Z
+updated: 2026-12-11T19:42:05Z
 ---
 
 # The common wall: the least positive start of a word
@@ -749,9 +749,15 @@ whether it was rerun.
   conditional on Theorem 2 of Evertse (1984), read and not derived here:* a
   pure tower with `a_j = o(j)` changes its depth more than `C log j` times
   before hop j, for every C, so none has nondecreasing depths with
-  `a_j = O(log j)`. *Smallest cases not on file,* by the working texts: the
-  single word `a_j = 2 + floor(sqrt j)`, and the ramp with a free bit,
-  `a_j = D + j + eps_j` with `eps_j` in `{0, 1}` arbitrary.
+  `a_j = O(log j)`. NPT is equivalent to the following on each schedule
+  with depths at least two tending to infinity: on the least follower of
+  the first n runs, the mean multiplicity of the ternary sums of odd-time
+  states is `o(2^(J+n))`, where J counts the odd steps in those runs. Every 86-run prefix of the free ramp
+  `a_j=2+j+eps_j` needs `x>2^1594`. The free ramp with arbitrary bits
+  and the single word `a_j=2+floor(sqrt(j))` still lack an exclusion
+  for all starting heights. On a nondecreasing schedule all depth
+  changes can cost zero while the least entrances grow on the plateaus.
+  [[research/kills_and_linear_floor/tower_and_cycle_ties|The tower count, the cut calculation and the cost at a change are derived together]].
 - **The count of entry 26.** Is `D_n < binom(floor(n/2) + 6, 6)` for infinitely
   many n? A yes proves L9960. *Smallest case not on file:* any bound
   `D_n = O(n^5)`; the working text proposes to bound by `O(n^4)` the integers
@@ -769,7 +775,14 @@ whether it was rerun.
   between odd states after dyadic alignment, have such a collision with
   `Y != X` at some `2N/5 <= t <= N/2`? A yes excludes long cycles. Above
   `(1/2 + eta) N` rational cycles on which every such collision is pinned are
-  reported. *Smallest case not on file:* any one family of words.
+  reported. The unpinned collision remains open, and no family of words
+  with one is on file. A different proper-window
+  test detects every nonintegral strict-strip word of length at least 200.
+  On `(N,K)=(5t+2,3t+1)`, acyclicity of the overlap graph for unboundedly
+  many t is equivalent to L526. The finite acyclic range bounds auxiliary
+  rows. A hypothetical second cycle could enter at a later row with a
+  different period and weight.
+  [[research/kills_and_linear_floor/tower_and_cycle_ties|The cycle criteria give the window, the lift of every circuit and the limits of both tests]].
 - **(U) and (LF_c)**, as stated under W1 and W2; for (LF_c) the smallest case
   is any `c > 0`.
 
