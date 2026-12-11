@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T16:32:32Z
-updated: 2026-12-11T16:32:32Z
+updated: 2026-12-11T21:04:30Z
 ---
 
 # The critical rate for sums of states at 9/8
@@ -337,12 +337,16 @@ The entries specify the information allowed to the argument and a witness
 for its limit. The arguments are *Derived here* except for the extensions
 explicitly marked below. Some witnesses are genuine binary integer
 segments. Others answer just the observations the proposed test makes.
+Each witness answers one restricted test. Nothing here shows that one
+tape answers two of these tests at once, and no entry bounds an argument
+that combines several observations at the prescribed integer start.
 
 **1. Propagating a carry below a mass cutoff.** With only the bound
 `|D_t|<=Rs`, divisibility forces propagation through `Rs<=7`. The
 octal equality at 30 and the three-letter equality at 2880 above split
-at their respective thresholds. Iterating the same divisibility gives no
-new test for pairs of linear reduced mass.
+at their respective thresholds. Iterating the same divisibility with only
+this bound gives no new test for pairs of linear reduced mass. Carrying
+that uses more of the word is not covered.
 
 **2. Separating pairs by their real trajectories.** The negative-weight
 construction in the preceding section ties every sufficiently close pair

@@ -18,6 +18,22 @@ on explicit provisional premises; sharing or reusing a result does not trigger
 an independent audit. Commission review when pivotal uncertainty threatens
 substantial wasted effort. See the [research conventions](docs/anatomy.md).
 
+## Where the problem stands and where to start
+
+The corpus reduces the conjecture to three open claims: L526 (no second cycle),
+and L527 and L528 (no divergent orbit, of tower type and of bounded depth).
+Every route on file ends at one statement, the
+[common wall](wiki/research/kills_and_linear_floor/common_wall.md): for the
+parity words a counterexample needs, the least positive integer start must be
+shown to grow. Its smallest forms are the two-block problem at 9/8 (L9960), no
+pure tower, and no second cycle. On all three forms, counts of sums of orbit
+states land exactly on the rate their integer range allows. The pages on
+[the rate at 9/8](wiki/research/kills_and_linear_floor/critical_rate_tie.md) and
+[towers and cycles](wiki/research/kills_and_linear_floor/tower_and_cycle_ties.md)
+say what is proved and where each route stops. Start with the
+[open leads at the common wall](wiki/research/kills_and_linear_floor/open_leads.md),
+ranked by what is known about each, each with its first step and stop test.
+
 ## Reading the corpus
 
 Start with [the corpus anatomy](docs/anatomy.md), the conventions every page

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-11T21:01:45Z
 ---
 
 # research/frontiers
@@ -25,6 +25,34 @@ unverified mathematics and incomplete statement audits from established results.
 [[research/leads|The leads index]] lists every leads shelf of the research
 collections, grouped by area, by collection, and by the shell or door folder
 that holds it.
+
+## Where the problem stands and where to start
+
+The corpus reduces the conjecture to three open claims:
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no second
+cycle), and [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] (no
+divergent orbit, of tower type and of bounded depth). Every route on file ends
+at one statement.
+[[research/kills_and_linear_floor/common_wall|The common wall: for the parity words a counterexample needs, the least positive integer start must be shown to grow]].
+Its smallest forms are the two-block problem at 9/8 (L9960), no pure tower, and
+no second cycle. On all three forms, counts of sums of orbit states land exactly
+on the rate their integer range allows.
+[[research/kills_and_linear_floor/critical_rate_tie|The critical-rate page says what is proved at 9/8 and where each route stops]].
+[[research/kills_and_linear_floor/tower_and_cycle_ties|The page on towers and cycles says the same for towers and cycles]].
+[[research/kills_and_linear_floor/open_leads|The page of open leads gives each lead's statement, standing, first step and stop test, ranked by what is known about each]]:
+
+1. Small sections on the variety of binary orbits (three tests).
+2. A power series over F_2 and a six-column amplification.
+3. The reference-sum Fourier calculation with a square-root tolerance.
+4. Thinning of ties by a two-generator test.
+5. Cycles on a single ray: a simultaneous count at one exit.
+6. Cycles: a diagonal family of rows with a prescribed label.
+7. Towers: the staircase determinant with interior rows.
+8. The positivity test on faces.
+
+The rest of this page is the older, longer map; where it ranks routes
+differently, the page of open leads governs.
 
 ## Six-weight phases and original-source matching
 

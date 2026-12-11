@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-11T00:54:19Z
-updated: 2026-12-11T19:42:05Z
+updated: 2026-12-11T21:09:04Z
 ---
 
 # The common wall: the least positive start of a word
@@ -716,6 +716,8 @@ whether it was rerun.
 | 26 | Sums of shifted copies | G | derived | An upper bound for `D_n` at the origin |
 
 ## What is open at the wall
+
+[[research/kills_and_linear_floor/open_leads|The leads page lists the open leads for these statements in ranked order, each with its first step and the test that stops it]].
 
 - **The quantitative form of W0.** Do there exist `c > 0` and `a > 1`
   with `E(n) >= c a^n` for every n, where `E(n)` is the least integer

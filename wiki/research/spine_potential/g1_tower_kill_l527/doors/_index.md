@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-11T21:01:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors
@@ -68,6 +68,9 @@ never pushed past their first tests. Each entry names a
 mechanism, its wall answer, and a concrete first test.
 
 ***
+
+[[research/kills_and_linear_floor/open_leads|The ranked list of open leads is on the page of open leads at the common wall]];
+where the ranking below differs from it, that list governs.
 
 The open doors ride the repaired H1 form -- depths TENDING to
 infinity along pd times, the shell's do-not-weaken warning -- so

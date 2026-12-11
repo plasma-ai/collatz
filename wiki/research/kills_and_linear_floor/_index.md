@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T19:42:05Z
+updated: 2026-12-11T21:09:04Z
 ---
 
 # research/kills_and_linear_floor
@@ -39,7 +39,8 @@ The first carry changes with the digit alphabet. Thinning ties from
 the orbit of 8 at the prescribed integer start is equivalent to an
 exponential bound for the least binary follower. That bound is open.
 
-[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results. Highest-leverage live open doors across
+[[research/kills_and_linear_floor/next_steps|next_steps]]: Proposals, not results, older than the ranked list on the open-leads
+page, which governs. Highest-leverage live open doors across
 L526-L529, pillar priority ranking, six prioritized post-barrier routes
 with milestones and falsification checks, proved structural ceilings and
 dead-end kill-gates not to re-tune, seventeen argument rules, provisional
@@ -53,6 +54,10 @@ its constant depends on the number of terms, its hypothesis on subsums
 and its standing. Every row bounds a number of solutions or of
 subspaces, or gives finiteness only; none bounds a height or the
 length of a window. Nothing was built.
+
+[[research/kills_and_linear_floor/open_leads|open_leads]]: The leads on file for the three smallest forms of the common wall, each
+with its statement, its standing, its first step and the test that stops
+it, ranked by what is known about each.
 
 [[research/kills_and_linear_floor/open_statements|open_statements]]: Open statements near L526-L529 (outside linear floor) with standing:
 orbit growth (L13632) and L528 plateau/determinant/Hankel bounds
@@ -142,6 +147,14 @@ gives the exact critical mean for tower sums and the entrance bound for
 of overlap graphs whose acyclicity is equivalent to L526. At 9/8 it
 describes which arcs force repetitions and why quadratic sums can separate
 ties even on the orbit from 8, where every scalar entrance tie survives.
+
+[[research/kills_and_linear_floor/open_leads|Open leads at the common wall]]
+is the ranked list of the leads on file for the three smallest forms of
+the common wall: the two-block problem at 9/8, no pure tower and no
+second cycle. It gives each lead's statement, standing, first step and
+the test that stops it, and ranks the leads by what is known about
+each. Where the next steps or another page rank routes differently,
+that list governs.
 
 **Standing.** Every statement in the folder has one of four
 standings.

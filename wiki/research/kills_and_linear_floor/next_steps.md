@@ -2,7 +2,8 @@
 name: research/kills_and_linear_floor/next_steps
 title: Proposed next steps and rules for an argument on the floor and the kills
 desc: |
-  Proposals, not results. Highest-leverage live open doors across
+  Proposals, not results, older than the ranked list on the open-leads
+  page, which governs. Highest-leverage live open doors across
   L526-L529, pillar priority ranking, six prioritized post-barrier routes
   with milestones and falsification checks, proved structural ceilings and
   dead-end kill-gates not to re-tune, seventeen argument rules, provisional
@@ -11,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-12-04T03:05:49Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-11T21:01:45Z
 ---
 
 # Proposed next steps and rules for an argument on the floor and the kills
@@ -19,6 +20,9 @@ updated: 2026-12-11T00:57:59Z
 [[research/kills_and_linear_floor/_index|..]]
 
 ***
+
+[[research/kills_and_linear_floor/open_leads|The current ranked list of open leads is on the page of open leads at the common wall]];
+where this page ranks routes differently, that list governs.
 
 **Everything on this page is a proposal. Nothing here is a result,
 and none of the routes below gives the linear floor or a kill on its

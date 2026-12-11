@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-11T21:01:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -89,6 +89,9 @@ full-family leg -- with the balanced-word kill proved beneath it
 and the fence sentence carried separately.
 
 ***
+
+[[research/kills_and_linear_floor/open_leads|The ranked list of open leads is on the page of open leads at the common wall]];
+where the ranking below differs from it, that list governs.
 
 The proposed ranking is read through the working
 decomposition G2' <=> kill(DIV) AND kill(CARRY) (working advice,

@@ -9,12 +9,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-22T04:07:51Z
-updated: 2026-12-05T09:07:46Z
+updated: 2026-12-11T21:01:45Z
 ---
 
 # research/leads
 
 ***
+
+[[research/kills_and_linear_floor/open_leads|The current ranked list of open leads is on the page of open leads at the common wall]];
+this page indexes shelves and ranks nothing.
 
 This page indexes every `leads/` shelf under the research collections. The
 corpus keeps its problem-specific leads on those collections: a collection, and
