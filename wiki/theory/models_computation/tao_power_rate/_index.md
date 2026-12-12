@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T00:20:07Z
+updated: 2026-12-12T01:04:27Z
 ---
 
 # Power rates in the density frame
@@ -163,6 +163,11 @@ distribution. Its mass on each fertile head z is comparable to 1/z.
 Every invariant set has natural density. For an enumerable invariant
 set, the density to b plus a constant bits decides membership through
 2^b. The density of the basin of 1 is not evaluated.
+
+[[theory/models_computation/tao_power_rate/L13779_sharp_ternary_density_tails_and_collision_growth/_index|L13779_sharp_ternary_density_tails_and_collision_growth/]]: The stationary ternary density has an inverse square tail with an
+exact constant. The normalized probability of collision grows
+linearly and its increments converge. The same constant determines
+both limits. The finite densities satisfy sharp moment bounds.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
