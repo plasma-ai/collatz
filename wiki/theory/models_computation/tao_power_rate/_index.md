@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T08:42:03Z
+updated: 2026-12-12T10:39:08Z
 ---
 
 # Power rates in the density frame
@@ -215,6 +215,17 @@ to half the density entering cycles. At any fixed positive
 number of fair binomial standard deviations below half the
 limit detects all exceptions.
 A coupling gives the count process throughout the transition.
+
+[[theory/models_computation/tao_power_rate/L13791_critical_gap_intervals/_index|L13791_critical_gap_intervals/]]: Count positive odd representatives of finite gap sums on
+two translated intervals. One limiting profile is constant
+exactly when there are no extra positive cycles. Boundedness
+at zero detects finiteness. The other profile tests full
+convergence at a single point.
+
+[[theory/models_computation/tao_power_rate/L13793_extra_ternary_digits/_index|L13793_extra_ternary_digits/]]: Extra high ternary digits of a sum with independent geometric
+gaps become uniform up to the entropy threshold, jointly with
+the gap total. This gives a sharp threshold for comparing
+a pair of observations on individual progressions.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

@@ -2,12 +2,16 @@
 name: theory/models_computation/relational_induction
 desc: "Guarded unequal-clock co-orbit clauses, exact inverse-word obstructions, and positive refilling families for ordinary size induction."
 created: 2026-10-27T17:33:05Z
-updated: 2026-10-29T13:27:12Z
+updated: 2026-12-12T10:20:25Z
 ---
 
 # theory/models_computation/relational_induction
 
 [[theory/models_computation/_index|..]]
+
+[[theory/models_computation/relational_induction/L13792_binary_suffix_closure/_index|L13792_binary_suffix_closure/]]: Every nonconstant invariant coloring changes in both
+directions under a fixed three-bit extension on each
+sufficiently large interval from M to 2^110 M^(log_2 3).
 
 [[theory/models_computation/relational_induction/L8230_bounded_word_cover_obstruction/_index|L8230_bounded_word_cover_obstruction/]]: An integer all-odd prefix excludes smaller ancestors with bounded odd inverse work and arbitrarily many doublings; hence no finite fixed-word catalogue covers size induction.
 
