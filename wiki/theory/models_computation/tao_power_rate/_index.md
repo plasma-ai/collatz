@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T15:40:19Z
+updated: 2026-12-12T16:37:40Z
 ---
 
 # Power rates in the density frame
@@ -256,6 +256,11 @@ cycles from escape.
 starting with two binary ones converges exactly when no
 orbit escapes. Its lower limit is zero exactly when every
 orbit reaches one.
+
+[[theory/models_computation/tao_power_rate/L13802_leading_trits_at_a_fixed_time/_index|L13802_leading_trits_at_a_fixed_time/]]: The leading ternary digit at time 5b on a fixed relative
+interval tests convergence to one. The first three digits
+one step earlier recover the densities of convergence,
+other cycles and escape.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

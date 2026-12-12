@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T15:40:19Z
+updated: 2026-12-12T17:06:36Z
 ---
 
 # standing
@@ -6987,3 +6987,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13799 | [occupation at future minima](theory/g2_divergence/L13799_occupation_at_future_minima/_index.md) | g2_divergence | proved | 0 |  |
 | L13800 | [first passage at an odd return](theory/models_computation/tao_power_rate/L13800_first_passage_at_an_odd_return/_index.md) | models_computation | proved | 0 |  |
 | L13801 | [second binary digit at an odd return](theory/models_computation/tao_power_rate/L13801_second_binary_digit_at_an_odd_return/_index.md) | models_computation | proved | 0 |  |
+| L13802 | [leading trits at a fixed time](theory/models_computation/tao_power_rate/L13802_leading_trits_at_a_fixed_time/_index.md) | models_computation | proved | 0 |  |
+| L13803 | [digit sums on distinct segments](theory/g2_divergence/L13803_digit_sums_on_distinct_segments/_index.md) | g2_divergence | proved | 0 |  |
