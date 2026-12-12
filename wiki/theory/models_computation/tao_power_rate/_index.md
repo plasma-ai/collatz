@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T16:37:40Z
+updated: 2026-12-12T18:43:28Z
 ---
 
 # Power rates in the density frame
@@ -261,6 +261,14 @@ orbit reaches one.
 interval tests convergence to one. The first three digits
 one step earlier recover the densities of convergence,
 other cycles and escape.
+
+[[theory/models_computation/tao_power_rate/L13804_simultaneous_first_visits/_index|L13804_simultaneous_first_visits/]]: A block of polynomial length and its counterparts at
+successive powers of three first reach a prescribed odd
+target together, within both logarithmic time limits.
+
+[[theory/models_computation/tao_power_rate/L13805_intervals_of_exact_first_visits/_index|L13805_intervals_of_exact_first_visits/]]: On many intervals of length at least X^(1-epsilon),
+almost every start first visits a prescribed target
+at two prescribed times. The error saves a power of X.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
