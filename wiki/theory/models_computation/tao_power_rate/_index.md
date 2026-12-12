@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T13:11:07Z
+updated: 2026-12-12T14:02:06Z
 ---
 
 # Power rates in the density frame
@@ -241,6 +241,11 @@ in the iterated exponential convention has K equal to five.
 with a summable weight detects escape. A single positive
 increment or a sum over compositions measures the whole
 density reaching one.
+
+[[theory/models_computation/tao_power_rate/L13798_survival_of_the_odd_count_walk/_index|L13798_survival_of_the_odd_count_walk/]]: The odd count stays at least half the elapsed time
+forever on an explicit fraction of starts of order
+one over the square root of the bit length. Their
+component distribution is unchanged in the limit.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

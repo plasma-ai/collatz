@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-12T12:45:07Z
+updated: 2026-12-12T14:30:46Z
 ---
 
 # theory/g2_divergence
@@ -1127,6 +1127,11 @@ that least height. The growth bound and the two-block exclusion remain open.
 by m tends to infinity on every escaping shortcut orbit.
 There are also square root bounds for finite observations
 and for cycles. The results allow odd denominators.
+
+[[theory/g2_divergence/L13799_occupation_at_future_minima/_index|L13799_occupation_at_future_minima/]]: The number of distinct images after a sufficiently long
+multiple of the input length has exponent below 0.9083.
+The same bound controls all cycles together and visits
+on a segment of distinct states.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
