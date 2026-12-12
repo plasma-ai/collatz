@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T10:39:08Z
+updated: 2026-12-12T11:59:41Z
 ---
 
 # Power rates in the density frame
@@ -226,6 +226,16 @@ convergence at a single point.
 gaps become uniform up to the entropy threshold, jointly with
 the gap total. This gives a sharp threshold for comparing
 a pair of observations on individual progressions.
+
+[[theory/models_computation/tao_power_rate/L13794_progression_forgetting_time/_index|L13794_progression_forgetting_time/]]: The joint law of the odd count and shortcut endpoint
+loses the initial residue class at a sharp time. The
+conclusion holds on every translated interval for odd
+moduli supported on a fixed finite set of primes.
+
+[[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795_explicit_first_visit_bound/]]: An explicit count in each prescribed ternary class gives a
+first visit to any odd positive target prime to three within
+both logarithmic time bounds. For target one the denominator
+in the iterated exponential convention has K equal to five.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

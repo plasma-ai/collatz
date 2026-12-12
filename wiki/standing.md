@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T10:39:08Z
+updated: 2026-12-12T11:59:41Z
 ---
 
 # standing
@@ -6979,3 +6979,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13791 | [critical gap intervals](theory/models_computation/tao_power_rate/L13791_critical_gap_intervals/_index.md) | models_computation | proved | 0 |  |
 | L13792 | [binary suffix closure](theory/models_computation/relational_induction/L13792_binary_suffix_closure/_index.md) | models_computation | proved | 0 |  |
 | L13793 | [extra ternary digits](theory/models_computation/tao_power_rate/L13793_extra_ternary_digits/_index.md) | models_computation | proved | 0 |  |
+| L13794 | [progression forgetting time](theory/models_computation/tao_power_rate/L13794_progression_forgetting_time/_index.md) | models_computation | proved | 0 |  |
+| L13795 | [explicit first visit bound](theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index.md) | models_computation | proved | 0 |  |
