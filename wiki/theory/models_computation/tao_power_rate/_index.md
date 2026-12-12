@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T05:46:14Z
+updated: 2026-12-12T07:01:14Z
 ---
 
 # Power rates in the density frame
@@ -186,6 +186,18 @@ bit tends to ln(4/3)/2 times the density missing 1.
 [[theory/models_computation/tao_power_rate/L13784_balanced_first_visits/_index|L13784_balanced_first_visits/]]: The reciprocal sum for first arrivals at 1 in 2m shortcut
 steps with m odd departures, multiplied by sqrt(pi m),
 tends to ln(4/3)/2 times the density reaching 1.
+
+[[theory/models_computation/tao_power_rate/L13785_shorter_congruences/_index|L13785_shorter_congruences/]]: In the balanced count, sqrt(m) ln m ternary digits suffice
+up to an error smaller than every inverse power. For a
+bounded weight any growing number of digits suffices.
+
+[[theory/models_computation/tao_power_rate/L13786_real_offset_density/_index|L13786_real_offset_density/]]: The real series of fair affine offsets has a positive density.
+Its values on the odd integers give the limiting distribution
+after clearing powers of three from a rational input.
+
+[[theory/models_computation/tao_power_rate/L13787_sparse_unit_classes/_index|L13787_sparse_unit_classes/]]: Full convergence is equivalent to the existence of limits
+of unweighted word frequencies at every fixed precision.
+A single sparse residue class at growing precision also suffices.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
