@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-12T02:21:00Z
 ---
 
 # theory/models_computation
@@ -576,6 +576,11 @@ only finite orbits on Z exactly when the Dubickas-Mossinghoff 4/3 map
 terminates on every positive integer, an open question. An instance
 equivalence, not an undecidability reduction. Proved; author-recorded;
 tier 0.
+
+[[theory/models_computation/L13780_rational_products_and_injective_orbits/_index|L13780_rational_products_and_injective_orbits/]]: A decreasing rational sequence has limit one exactly for full
+convergence. Its logarithmic limit is both a maximum over injective
+selections and a minimum over functions tending to zero. Supplied
+digits give one meeting test for every prescribed lag.
 
 [[theory/models_computation/L137_macro_step_cone/_index|L137_macro_step_cone/]]: L137 (macro-step cone): the MS certificate class restricted to per-shape
 affine measures keyed mod M on the a-count and/or mod M' on the pair-count

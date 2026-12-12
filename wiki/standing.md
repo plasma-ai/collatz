@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T01:04:27Z
+updated: 2026-12-12T02:21:00Z
 ---
 
 # standing
@@ -6965,3 +6965,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13777 | [compact certificates and least rational followers](theory/g2_divergence/L13777_compact_certificates_and_least_rational_followers/_index.md) | g2_divergence | proved | 0 |  |
 | L13778 | [the law of tilted minima](theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index.md) | models_computation | proved | 0 |  |
 | L13779 | [sharp ternary density tails and collision growth](theory/models_computation/tao_power_rate/L13779_sharp_ternary_density_tails_and_collision_growth/_index.md) | models_computation | proved | 0 |  |
+| L13780 | [rational products and injective orbits](theory/models_computation/L13780_rational_products_and_injective_orbits/_index.md) | models_computation | proved | 0 |  |
