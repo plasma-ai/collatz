@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T11:59:41Z
+updated: 2026-12-12T13:11:07Z
 ---
 
 # Power rates in the density frame
@@ -236,6 +236,11 @@ moduli supported on a fixed finite set of primes.
 first visit to any odd positive target prime to three within
 both logarithmic time bounds. For target one the denominator
 in the iterated exponential convention has K equal to five.
+
+[[theory/models_computation/tao_power_rate/L13797_positive_sampling_of_ternary_densities/_index|L13797_positive_sampling_of_ternary_densities/]]: Sampling the ternary densities on positive odd integers
+with a summable weight detects escape. A single positive
+increment or a sum over compositions measures the whole
+density reaching one.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

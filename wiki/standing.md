@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T11:59:41Z
+updated: 2026-12-12T13:11:07Z
 ---
 
 # standing
@@ -6981,3 +6981,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13793 | [extra ternary digits](theory/models_computation/tao_power_rate/L13793_extra_ternary_digits/_index.md) | models_computation | proved | 0 |  |
 | L13794 | [progression forgetting time](theory/models_computation/tao_power_rate/L13794_progression_forgetting_time/_index.md) | models_computation | proved | 0 |  |
 | L13795 | [explicit first visit bound](theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index.md) | models_computation | proved | 0 |  |
+| L13796 | [superlinear parity complexity](theory/g2_divergence/L13796_superlinear_parity_complexity/_index.md) | g2_divergence | proved | 0 |  |
+| L13797 | [positive sampling of ternary densities](theory/models_computation/tao_power_rate/L13797_positive_sampling_of_ternary_densities/_index.md) | models_computation | proved | 0 |  |

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-11T17:13:09Z
+updated: 2026-12-12T12:45:07Z
 ---
 
 # theory/g2_divergence
@@ -1122,6 +1122,11 @@ in [-2,1] measures the least exterior rational follower within a factor of
 three. A dichotomy between few large Fourier coefficients and a compact
 certificate of exponential gain is equivalent to exponential growth of
 that least height. The growth bound and the two-block exclusion remain open.
+
+[[theory/g2_divergence/L13796_superlinear_parity_complexity/_index|L13796_superlinear_parity_complexity/]]: The number of different parity words of length m divided
+by m tends to infinity on every escaping shortcut orbit.
+There are also square root bounds for finite observations
+and for cycles. The results allow odd denominators.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
