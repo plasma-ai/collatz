@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T14:30:46Z
+updated: 2026-12-12T15:40:19Z
 ---
 
 # standing
@@ -6985,3 +6985,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13797 | [positive sampling of ternary densities](theory/models_computation/tao_power_rate/L13797_positive_sampling_of_ternary_densities/_index.md) | models_computation | proved | 0 |  |
 | L13798 | [survival of the odd count walk](theory/models_computation/tao_power_rate/L13798_survival_of_the_odd_count_walk/_index.md) | models_computation | proved | 0 |  |
 | L13799 | [occupation at future minima](theory/g2_divergence/L13799_occupation_at_future_minima/_index.md) | g2_divergence | proved | 0 |  |
+| L13800 | [first passage at an odd return](theory/models_computation/tao_power_rate/L13800_first_passage_at_an_odd_return/_index.md) | models_computation | proved | 0 |  |
+| L13801 | [second binary digit at an odd return](theory/models_computation/tao_power_rate/L13801_second_binary_digit_at_an_odd_return/_index.md) | models_computation | proved | 0 |  |

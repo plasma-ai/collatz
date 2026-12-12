@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T14:02:06Z
+updated: 2026-12-12T15:40:19Z
 ---
 
 # Power rates in the density frame
@@ -246,6 +246,16 @@ density reaching one.
 forever on an explicit fraction of starts of order
 one over the square root of the bit length. Their
 component distribution is unchanged in the limit.
+
+[[theory/models_computation/tao_power_rate/L13800_first_passage_at_an_odd_return/_index|L13800_first_passage_at_an_odd_return/]]: At one prescribed odd step the reciprocal mass of
+first passages to a high excess measures the density
+missing one. The terminal size separates nontrivial
+cycles from escape.
+
+[[theory/models_computation/tao_power_rate/L13801_second_binary_digit_at_an_odd_return/_index|L13801_second_binary_digit_at_an_odd_return/]]: At three odd steps per input bit, the fraction of outputs
+starting with two binary ones converges exactly when no
+orbit escapes. Its lower limit is zero exactly when every
+orbit reaches one.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
