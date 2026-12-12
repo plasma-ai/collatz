@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-12T17:06:36Z
+updated: 2026-12-12T22:09:57Z
 ---
 
 # theory/g2_divergence
@@ -1136,6 +1136,12 @@ on a segment of distinct states.
 [[theory/g2_divergence/L13803_digit_sums_on_distinct_segments/_index|L13803_digit_sums_on_distinct_segments/]]: On every segment of N distinct states the sum of about
 1.1 log_B N leading digits has a Gaussian limit. Use
 base three at shortcut steps or base two at odd returns.
+
+[[theory/g2_divergence/L13809_interruptions_of_periodic_parity/_index|L13809_interruptions_of_periodic_parity/]]: A parity prediction can change its periodic word between
+stretches and make arbitrary errors on short intervals.
+For a common fraction of odd steps above the growth threshold,
+the number of interruptions grows at least quadratically
+in a logarithm. The coefficient grows near the threshold.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

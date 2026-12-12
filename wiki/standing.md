@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T20:39:16Z
+updated: 2026-12-12T22:09:57Z
 ---
 
 # standing
@@ -6993,3 +6993,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13805 | [intervals of exact first visits](theory/models_computation/tao_power_rate/L13805_intervals_of_exact_first_visits/_index.md) | models_computation | proved | 0 |  |
 | L13806 | [sharp threshold for defects](theory/models_computation/tao_power_rate/L13806_sharp_threshold_for_defects/_index.md) | models_computation | proved | 0 |  |
 | L13807 | [sharp joint first arrivals](theory/models_computation/tao_power_rate/L13807_sharp_joint_first_arrivals/_index.md) | models_computation | proved | 0 |  |
+| L13808 | [losses on ternary lifts](theory/models_computation/tao_power_rate/L13808_losses_on_ternary_lifts/_index.md) | models_computation | proved | 0 |  |
+| L13809 | [interruptions of periodic parity](theory/g2_divergence/L13809_interruptions_of_periodic_parity/_index.md) | g2_divergence | proved | 0 |  |

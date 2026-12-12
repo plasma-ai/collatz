@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T20:39:16Z
+updated: 2026-12-12T21:30:14Z
 ---
 
 # Power rates in the density frame
@@ -276,6 +276,11 @@ of changes along one step.
 
 [[theory/models_computation/tao_power_rate/L13807_sharp_joint_first_arrivals/_index|L13807_sharp_joint_first_arrivals/]]: An exact sparsity threshold for a joint local limit at
 first arrival. Each target can use its own pair of times.
+
+[[theory/models_computation/tao_power_rate/L13808_losses_on_ternary_lifts/_index|L13808_losses_on_ternary_lifts/]]: The largest drop in ternary density over higher lifts has
+a positive limiting second moment. Its reciprocal sum on
+positive odd targets tends to zero exactly in the absence
+of escape.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
