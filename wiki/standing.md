@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-11T17:13:09Z
+updated: 2026-12-12T00:20:07Z
 ---
 
 # standing
@@ -6963,3 +6963,4 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13775 | [packing of sums of states of a low follower](theory/g2_divergence/L13775_packing_of_sums_of_states_of_a_low_follower/_index.md) | g2_divergence | proved | 0 |  |
 | L13776 | [descent for words with a copied stretch](theory/g2_divergence/L13776_descent_for_words_with_a_copied_stretch/_index.md) | g2_divergence | proved | 0 |  |
 | L13777 | [compact certificates and least rational followers](theory/g2_divergence/L13777_compact_certificates_and_least_rational_followers/_index.md) | g2_divergence | proved | 0 |  |
+| L13778 | [the law of tilted minima](theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index.md) | models_computation | proved | 0 |  |

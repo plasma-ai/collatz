@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-10T07:47:07Z
+updated: 2026-12-12T00:20:07Z
 ---
 
 # Power rates in the density frame
@@ -157,6 +157,12 @@ L13758 AP sink loads (P_A >> X^1.726, c < 3.0315417658..., same-box
 P_A = o(X^2) <=> P_sink = o(X^2), clocked endpoints); L13759 odd-level
 Dirichlet rank, balance, and 3^n phase decay; and L13741 AP moments plus
 unconditional CRT escaping singletons.
+
+[[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778_the_law_of_tilted_minima/]]: The state minimizing the tilted orbit has a computable limiting
+distribution. Its mass on each fertile head z is comparable to 1/z.
+Every invariant set has natural density. For an enumerable invariant
+set, the density to b plus a constant bits decides membership through
+2^b. The density of the basin of 1 is not evaluated.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
