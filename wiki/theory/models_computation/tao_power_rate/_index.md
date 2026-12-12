@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T18:43:28Z
+updated: 2026-12-12T20:39:16Z
 ---
 
 # Power rates in the density frame
@@ -269,6 +269,13 @@ target together, within both logarithmic time limits.
 [[theory/models_computation/tao_power_rate/L13805_intervals_of_exact_first_visits/_index|L13805_intervals_of_exact_first_visits/]]: On many intervals of length at least X^(1-epsilon),
 almost every start first visits a prescribed target
 at two prescribed times. The error saves a power of X.
+
+[[theory/models_computation/tao_power_rate/L13806_sharp_threshold_for_defects/_index|L13806_sharp_threshold_for_defects/]]: An exact threshold for convergence of label frequencies
+when each dyadic interval has its own bound on the number
+of changes along one step.
+
+[[theory/models_computation/tao_power_rate/L13807_sharp_joint_first_arrivals/_index|L13807_sharp_joint_first_arrivals/]]: An exact sparsity threshold for a joint local limit at
+first arrival. Each target can use its own pair of times.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
