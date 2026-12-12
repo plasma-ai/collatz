@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T04:37:32Z
+updated: 2026-12-12T05:46:14Z
 ---
 
 # standing
@@ -6968,3 +6968,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13780 | [rational products and injective orbits](theory/models_computation/L13780_rational_products_and_injective_orbits/_index.md) | models_computation | proved | 0 |  |
 | L13781 | [polynomial bit length inverse classes](theory/models_computation/tao_power_rate/L13781_polynomial_bit_length_inverse_classes/_index.md) | models_computation | proved | 0 |  |
 | L13782 | [first visits in ternary classes](theory/models_computation/tao_power_rate/L13782_first_visits_in_ternary_classes/_index.md) | models_computation | proved | 0 |  |
+| L13783 | [one more parity bit](theory/models_computation/tao_power_rate/L13783_one_more_parity_bit/_index.md) | models_computation | proved | 0 |  |
+| L13784 | [balanced first visits](theory/models_computation/tao_power_rate/L13784_balanced_first_visits/_index.md) | models_computation | proved | 0 |  |

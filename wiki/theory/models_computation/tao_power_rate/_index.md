@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T04:37:32Z
+updated: 2026-12-12T05:46:14Z
 ---
 
 # Power rates in the density frame
@@ -178,6 +178,14 @@ least 2^40 the logarithm of the height ratio is below 250000q^5.
 to three, in every ternary class up to a growing precision.
 The odd and ordinary times are bounded by log(x/z)/log(4/3)
 and three times that value. The bounds allow multiple components.
+
+[[theory/models_computation/tao_power_rate/L13783_one_more_parity_bit/_index|L13783_one_more_parity_bit/]]: Among odd inputs below 2^(9n) with 5n odd departures in 9n
+shortcut steps, the signed reciprocal sum for the next parity
+bit tends to ln(4/3)/2 times the density missing 1.
+
+[[theory/models_computation/tao_power_rate/L13784_balanced_first_visits/_index|L13784_balanced_first_visits/]]: The reciprocal sum for first arrivals at 1 in 2m shortcut
+steps with m odd departures, multiplied by sqrt(pi m),
+tends to ln(4/3)/2 times the density reaching 1.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
