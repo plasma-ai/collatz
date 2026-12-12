@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T22:09:57Z
+updated: 2026-12-12T23:08:59Z
 ---
 
 # standing
@@ -6995,3 +6995,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13807 | [sharp joint first arrivals](theory/models_computation/tao_power_rate/L13807_sharp_joint_first_arrivals/_index.md) | models_computation | proved | 0 |  |
 | L13808 | [losses on ternary lifts](theory/models_computation/tao_power_rate/L13808_losses_on_ternary_lifts/_index.md) | models_computation | proved | 0 |  |
 | L13809 | [interruptions of periodic parity](theory/g2_divergence/L13809_interruptions_of_periodic_parity/_index.md) | g2_divergence | proved | 0 |  |
+| L13810 | [entry times from one parity bit](theory/models_computation/tao_power_rate/L13810_entry_times_from_one_parity_bit/_index.md) | models_computation | proved | 0 |  |
+| L13811 | [harmonic sum over binary words](theory/models_computation/tao_power_rate/L13811_harmonic_sum_over_binary_words/_index.md) | models_computation | proved | 0 |  |

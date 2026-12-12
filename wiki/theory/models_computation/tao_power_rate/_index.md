@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T21:30:14Z
+updated: 2026-12-12T23:08:59Z
 ---
 
 # Power rates in the density frame
@@ -281,6 +281,15 @@ first arrival. Each target can use its own pair of times.
 a positive limiting second moment. Its reciprocal sum on
 positive odd targets tends to zero exactly in the absence
 of escape.
+
+[[theory/models_computation/tao_power_rate/L13810_entry_times_from_one_parity_bit/_index|L13810_entry_times_from_one_parity_bit/]]: One parity bit on odd numerators, with a weight determined
+by divisibility by three, measures the truncated time to
+enter the cycle of one. Its growth tests convergence and
+the finiteness of fractional moments of the entry time.
+
+[[theory/models_computation/tao_power_rate/L13811_harmonic_sum_over_binary_words/_index|L13811_harmonic_sum_over_binary_words/]]: A harmonic sum over all binary words measures truncated
+entry times. Full convergence is equivalent to matching
+the uniform main term on one sequence of scales.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
