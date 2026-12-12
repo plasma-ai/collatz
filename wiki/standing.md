@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T07:01:14Z
+updated: 2026-12-12T08:42:03Z
 ---
 
 # standing
@@ -6973,3 +6973,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13785 | [shorter congruences](theory/models_computation/tao_power_rate/L13785_shorter_congruences/_index.md) | models_computation | proved | 0 |  |
 | L13786 | [real offset density](theory/models_computation/tao_power_rate/L13786_real_offset_density/_index.md) | models_computation | proved | 0 |  |
 | L13787 | [sparse unit classes](theory/models_computation/tao_power_rate/L13787_sparse_unit_classes/_index.md) | models_computation | proved | 0 |  |
+| L13788 | [zero trits](theory/models_computation/tao_power_rate/L13788_zero_trits/_index.md) | models_computation | proved | 0 |  |
+| L13789 | [terminal bits](theory/models_computation/tao_power_rate/L13789_terminal_bits/_index.md) | models_computation | proved | 0 |  |
+| L13790 | [critical odd count](theory/models_computation/tao_power_rate/L13790_critical_odd_count/_index.md) | models_computation | proved | 0 |  |

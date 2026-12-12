@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T07:01:14Z
+updated: 2026-12-12T08:42:03Z
 ---
 
 # Power rates in the density frame
@@ -198,6 +198,23 @@ after clearing powers of three from a rational input.
 [[theory/models_computation/tao_power_rate/L13787_sparse_unit_classes/_index|L13787_sparse_unit_classes/]]: Full convergence is equivalent to the existence of limits
 of unweighted word frequencies at every fixed precision.
 A single sparse residue class at growing precision also suffices.
+
+[[theory/models_computation/tao_power_rate/L13788_zero_trits/_index|L13788_zero_trits/]]: On balanced words a run of high zero trits has at least
+its uniform frequency asymptotically. An escaping orbit
+would force a strict excess at every sufficiently large scale.
+
+[[theory/models_computation/tao_power_rate/L13789_terminal_bits/_index|L13789_terminal_bits/]]: On the full range of b-bit inputs, test the parity after
+floor(b/(1-log_2(3)/2)) steps, or test for two odd steps
+there. A single exception forces both proportions strictly
+above their respective thresholds of 1/2 and 1/8 in the limit
+inferior. The matching upper estimates are open.
+
+[[theory/models_computation/tao_power_rate/L13790_critical_odd_count/_index|L13790_critical_odd_count/]]: At floor(b/(1-log_2(3)/2)) steps the fraction of the first
+2^b positive integers with at most half odd departures tends
+to half the density entering cycles. At any fixed positive
+number of fair binomial standard deviations below half the
+limit detects all exceptions.
+A coupling gives the count process throughout the transition.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
