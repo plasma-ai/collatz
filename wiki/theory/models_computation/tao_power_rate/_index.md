@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T01:04:27Z
+updated: 2026-12-12T04:37:32Z
 ---
 
 # Power rates in the density frame
@@ -168,6 +168,16 @@ set, the density to b plus a constant bits decides membership through
 exact constant. The normalized probability of collision grows
 linearly and its increments converge. The same constant determines
 both limits. The finite densities satisfy sharp moment bounds.
+
+[[theory/models_computation/tao_power_rate/L13781_polynomial_bit_length_inverse_classes/_index|L13781_polynomial_bit_length_inverse_classes/]]: Every residue modulo 3^q contains an odd predecessor of any
+positive odd target prime to three. The first r+1 gaps are
+all at least four, with r the ceiling of q^(5/2). For q at
+least 2^40 the logarithm of the height ratio is below 250000q^5.
+
+[[theory/models_computation/tao_power_rate/L13782_first_visits_in_ternary_classes/_index|L13782_first_visits_in_ternary_classes/]]: Uniform lower counts for first visits to any odd target prime
+to three, in every ternary class up to a growing precision.
+The odd and ordinary times are bounded by log(x/z)/log(4/3)
+and three times that value. The bounds allow multiple components.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
