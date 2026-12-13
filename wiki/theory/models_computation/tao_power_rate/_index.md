@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T01:25:22Z
+updated: 2026-12-13T02:03:20Z
 ---
 
 # Power rates in the density frame
@@ -314,6 +314,11 @@ a larger excess than their separate bounds give.
 Exactly the positive periodic points retain positive mass
 in their classes. The time spent near several cycles obeys
 a joint bound from the even departures on escape.
+
+[[theory/models_computation/tao_power_rate/L13817_local_times_at_sparse_targets/_index|L13817_local_times_at_sparse_targets/]]: The first visit to a sparse set has a Gaussian time
+law shifted by the remaining shortcut steps. The error
+is summable over sites and dates. The largest first-visit
+mass over single sites tests convergence.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T01:25:22Z
+updated: 2026-12-13T02:23:55Z
 ---
 
 # standing
@@ -7002,3 +7002,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13814 | [strict arrivals in progressions](theory/models_computation/tao_power_rate/L13814_strict_arrivals_in_progressions/_index.md) | models_computation | proved | 0 |  |
 | L13815 | [excess in four terminal tests](theory/models_computation/tao_power_rate/L13815_excess_in_four_terminal_tests/_index.md) | models_computation | proved | 0 |  |
 | L13816 | [terminal residues at growing moduli](theory/models_computation/tao_power_rate/L13816_terminal_residues_at_growing_moduli/_index.md) | models_computation | proved | 0 |  |
+| L13817 | [local times at sparse targets](theory/models_computation/tao_power_rate/L13817_local_times_at_sparse_targets/_index.md) | models_computation | proved | 0 |  |
+| L13818 | [sharp descent from the odd count](theory/models_computation/relational_induction/L13818_sharp_descent_from_the_odd_count/_index.md) | models_computation | proved | 0 |  |
