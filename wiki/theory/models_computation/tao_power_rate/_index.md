@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T17:31:03Z
+updated: 2026-12-13T18:46:49Z
 ---
 
 # Power rates in the density frame
@@ -484,6 +484,21 @@ positive odd targets prime to three has the
 exponential rate of the mean without the
 strictness test. This determines the largest
 minimum duration to first order.
+
+[[theory/models_computation/tao_power_rate/L13849_gap_differences_at_a_first_meeting/_index|L13849_gap_differences_at_a_first_meeting/]]: For two paths meeting after the same number
+of odd returns, count the positions at which
+the gaps differ. From one fixed input, at
+bounded difference of durations the count grows
+faster than the logarithm of the first meeting
+date. A local estimate allows a nonzero final
+difference.
+
+[[theory/models_computation/tao_power_rate/L13850_a_square_root_of_the_odd_lift/_index|L13850_a_square_root_of_the_odd_lift/]]: The lift x to 4x+1 has a positive square
+root on odd integers. It gives a partner
+using exactly one more shortcut at the
+same odd date. Its first meeting time and
+the trits preserved by its odd powers obey
+a sharp joint bound.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
