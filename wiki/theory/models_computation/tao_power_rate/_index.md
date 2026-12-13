@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T10:10:33Z
+updated: 2026-12-13T10:56:39Z
 ---
 
 # Power rates in the density frame
@@ -387,6 +387,18 @@ variation of its logarithm is exponentially small.
 escape and counts the total period of extra odd cycles.
 A lower bound allows depth and frequency cutoff to
 increase independently.
+
+[[theory/models_computation/tao_power_rate/L13832_odd_threshold_crossings/_index|L13832_odd_threshold_crossings/]]: The largest inverse offset over a ternary
+residue has a finite moment at every order
+below two. Its first crossings of odd positive
+thresholds have exponentially small total mass
+at large depths.
+
+[[theory/models_computation/tao_power_rate/L13833_rates_of_ternary_residuals/_index|L13833_rates_of_ternary_residuals/]]: In a finite row of ternary residues the excess
+of the largest inverse offset above the least
+odd lift has a limiting distribution of logarithmic
+rates. It assigns positive mass to each class
+of inputs meeting at equal odd dates.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
