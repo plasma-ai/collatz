@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T06:33:08Z
+updated: 2026-12-13T08:36:36Z
 ---
 
 # standing
@@ -7011,3 +7011,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13823 | [fourier entropy at every time](theory/models_computation/tao_power_rate/L13823_fourier_entropy_at_every_time/_index.md) | models_computation | proved | 0 |  |
 | L13824 | [reciprocal minima at a cut](theory/models_computation/tao_power_rate/L13824_reciprocal_minima_at_a_cut/_index.md) | models_computation | proved | 0 |  |
 | L13825 | [entropy of cut components](theory/models_computation/tao_power_rate/L13825_entropy_of_cut_components/_index.md) | models_computation | proved | 0 |  |
+| L13826 | [null inverse sections](theory/models_computation/tao_power_rate/L13826_null_inverse_sections/_index.md) | models_computation | proved | 0 |  |
+| L13827 | [product of meeting ratios](theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index.md) | models_computation | proved | 0 |  |

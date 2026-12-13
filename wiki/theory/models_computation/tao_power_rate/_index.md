@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T06:35:09Z
+updated: 2026-12-13T08:48:32Z
 ---
 
 # Power rates in the density frame
@@ -356,6 +356,17 @@ under reciprocal sampling has two limiting terms.
 A maximum of a fair walk accounts for first exits.
 The remaining term vanishes precisely under full
 convergence.
+
+[[theory/models_computation/tao_power_rate/L13826_null_inverse_sections/_index|L13826_null_inverse_sections/]]: For every ordinary odd target the closure of the real
+offsets of inverse words with geometrically decreasing
+prefix weights has length zero. The same holds for the
+accumulated corrections over all components together.
+
+[[theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index|L13827_product_of_meeting_ratios/]]: A product of least rational ratios at meetings has a
+finite iterated limit. Each cycle contributes its
+multiplier. Each escaping component contributes the
+exponential of the supremum of its logarithmic
+corrections over units.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
