@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T03:37:09Z
+updated: 2026-12-13T05:40:25Z
 ---
 
 # Power rates in the density frame
@@ -332,6 +332,18 @@ uniform sampling of numerators.
 [[theory/models_computation/tao_power_rate/L13821_two_membership_tests/_index|L13821_two_membership_tests/]]: Two tests for membership in the same set of word
 numerators have the same asymptotic size. Their
 intersection detects every failure of convergence.
+
+[[theory/models_computation/tao_power_rate/L13822_parities_at_first_entrance/_index|L13822_parities_at_first_entrance/]]: At first entrance below a moving height, almost a full
+binary address of subsequent parities has the fair law
+in total variation. Shorter words have relative estimates
+even given one tilted minimum. The trajectory beyond the
+minimum need not be typical.
+
+[[theory/models_computation/tao_power_rate/L13823_fourier_entropy_at_every_time/_index|L13823_fourier_entropy_at_every_time/]]: An upper bound on the Fourier entropy of any unit-vector
+observation of the endpoint and odd count has a square
+root error in the bit length. Ordinary entropy has a
+binomial formula through the transition. Concentration
+permits an exceptional component.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

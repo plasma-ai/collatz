@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T03:38:53Z
+updated: 2026-12-13T05:27:16Z
 ---
 
 # standing
@@ -7007,3 +7007,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13819 | [roots near one and entry times](theory/models_computation/tao_power_rate/L13819_roots_near_one_and_entry_times/_index.md) | models_computation | proved | 0 |  |
 | L13820 | [distinct word numerators](theory/models_computation/tao_power_rate/L13820_distinct_word_numerators/_index.md) | models_computation | proved | 0 |  |
 | L13821 | [two membership tests](theory/models_computation/tao_power_rate/L13821_two_membership_tests/_index.md) | models_computation | proved | 0 |  |
+| L13822 | [parities at first entrance](theory/models_computation/tao_power_rate/L13822_parities_at_first_entrance/_index.md) | models_computation | proved | 0 |  |
+| L13823 | [fourier entropy at every time](theory/models_computation/tao_power_rate/L13823_fourier_entropy_at_every_time/_index.md) | models_computation | proved | 0 |  |
