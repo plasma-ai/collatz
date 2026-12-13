@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T05:40:25Z
+updated: 2026-12-13T06:35:09Z
 ---
 
 # Power rates in the density frame
@@ -344,6 +344,18 @@ observation of the endpoint and odd count has a square
 root error in the bit length. Ordinary entropy has a
 binomial formula through the transition. Concentration
 permits an exceptional component.
+
+[[theory/models_computation/tao_power_rate/L13824_reciprocal_minima_at_a_cut/_index|L13824_reciprocal_minima_at_a_cut/]]: Cut the shortcut graph at a finite height and sum
+the reciprocals of the least sites in its components.
+The limit is the full sum plus a fixed contribution
+from first exits. The same separation holds for
+the component norms of order greater than one.
+
+[[theory/models_computation/tao_power_rate/L13825_entropy_of_cut_components/_index|L13825_entropy_of_cut_components/]]: The entropy of the component at a finite cut
+under reciprocal sampling has two limiting terms.
+A maximum of a fair walk accounts for first exits.
+The remaining term vanishes precisely under full
+convergence.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
