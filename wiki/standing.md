@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T13:38:13Z
+updated: 2026-12-13T14:28:37Z
 ---
 
 # standing
@@ -7028,3 +7028,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13840 | [binary windows of a shortcut endpoint](theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint/_index.md) | models_computation | proved | 0 |  |
 | L13841 | [entropy of future parities](theory/models_computation/tao_power_rate/L13841_entropy_of_future_parities/_index.md) | models_computation | proved | 0 |  |
 | L13842 | [high binary digits and survival](theory/models_computation/tao_power_rate/L13842_high_binary_digits_and_survival/_index.md) | models_computation | proved | 0 |  |
+| L13843 | [entropy with prescribed parity intervals](theory/models_computation/tao_power_rate/L13843_entropy_with_prescribed_parity_intervals/_index.md) | models_computation | proved | 0 |  |
+| L13844 | [conditioning on initial parities](theory/models_computation/tao_power_rate/L13844_conditioning_on_initial_parities/_index.md) | models_computation | proved | 0 |  |

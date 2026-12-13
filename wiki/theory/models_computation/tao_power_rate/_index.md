@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T13:38:13Z
+updated: 2026-12-13T14:28:37Z
 ---
 
 # Power rates in the density frame
@@ -448,6 +448,16 @@ height, subject to the initial entropy cap.
 of the high input bits. Among inputs surviving
 one bit length, a further positive fraction of
 that length costs an exponential factor.
+
+[[theory/models_computation/tao_power_rate/L13843_entropy_with_prescribed_parity_intervals/_index|L13843_entropy_with_prescribed_parity_intervals/]]: A parity word can alternate between prescribed
+strings and intervals of different biases.
+The possible loss of terminal entropy is
+determined by the suffix counts and entropies.
+
+[[theory/models_computation/tao_power_rate/L13844_conditioning_on_initial_parities/_index|L13844_conditioning_on_initial_parities/]]: The joint entropy of future parity intervals
+after revealing some initial letters is given
+by their lengths, the remaining heights and
+a minimum over the cuts of the initial word.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
