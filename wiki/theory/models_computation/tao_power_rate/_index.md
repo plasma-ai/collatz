@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T09:28:07Z
+updated: 2026-12-13T10:10:33Z
 ---
 
 # Power rates in the density frame
@@ -377,6 +377,16 @@ meeting product divided by the factor at one.
 sources must have direct transitions with positive
 upper frequency. A skipped record increases the
 ordinary source by more than a factor of nine fourths.
+
+[[theory/models_computation/tao_power_rate/L13830_product_on_one_ternary_period/_index|L13830_product_on_one_ternary_period/]]: The ratios at adjacent inverse depths over one
+period of terminal classes have product tending
+to the meeting product. The remaining positive
+variation of its logarithm is exponentially small.
+
+[[theory/models_computation/tao_power_rate/L13831_arc_counts_at_binary_frequencies/_index|L13831_arc_counts_at_binary_frequencies/]]: A finite mean square at binary frequencies detects
+escape and counts the total period of extra odd cycles.
+A lower bound allows depth and frequency cutoff to
+increase independently.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

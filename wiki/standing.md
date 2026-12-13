@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T09:28:07Z
+updated: 2026-12-13T10:10:33Z
 ---
 
 # standing
@@ -7015,3 +7015,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13827 | [product of meeting ratios](theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index.md) | models_computation | proved | 0 |  |
 | L13828 | [adjacent inverse maxima](theory/models_computation/tao_power_rate/L13828_adjacent_inverse_maxima/_index.md) | models_computation | proved | 0 |  |
 | L13829 | [shortcut records of optimal sources](theory/models_computation/tao_power_rate/L13829_shortcut_records_of_optimal_sources/_index.md) | models_computation | proved | 0 |  |
+| L13830 | [product on one ternary period](theory/models_computation/tao_power_rate/L13830_product_on_one_ternary_period/_index.md) | models_computation | proved | 0 |  |
+| L13831 | [arc counts at binary frequencies](theory/models_computation/tao_power_rate/L13831_arc_counts_at_binary_frequencies/_index.md) | models_computation | proved | 0 |  |
