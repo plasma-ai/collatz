@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T16:16:14Z
+updated: 2026-12-13T17:31:03Z
 ---
 
 # Power rates in the density frame
@@ -471,6 +471,19 @@ representative of the ternary offset. Weight by
 the reciprocal real error. Its logarithmic rate
 distinguishes the cycle of one, and an interior
 moment of the relative error tests escape.
+
+[[theory/models_computation/tao_power_rate/L13847_entropy_weights_on_inverse_words/_index|L13847_entropy_weights_on_inverse_words/]]: For finite lists of inverse blocks the
+smallest optimized score per block has the
+same limit as its ternary mean. The score
+can include any nonnegative weight on the
+entropy of the chosen words.
+
+[[theory/models_computation/tao_power_rate/L13848_strict_arrivals_at_a_prescribed_duration/_index|L13848_strict_arrivals_at_a_prescribed_duration/]]: At every duration above the entropy threshold
+the minimum count of strict arrivals over
+positive odd targets prime to three has the
+exponential rate of the mean without the
+strictness test. This determines the largest
+minimum duration to first order.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
