@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T02:03:20Z
+updated: 2026-12-13T03:37:09Z
 ---
 
 # Power rates in the density frame
@@ -319,6 +319,19 @@ a joint bound from the even departures on escape.
 law shifted by the remaining shortcut steps. The error
 is summable over sites and dates. The largest first-visit
 mass over single sites tests convergence.
+
+[[theory/models_computation/tao_power_rate/L13819_roots_near_one_and_entry_times/_index|L13819_roots_near_one_and_entry_times/]]: The nearest root of a binary word polynomial measures
+the time to reach one. A single exception forces
+roots on every sufficiently large scale near one.
+
+[[theory/models_computation/tao_power_rate/L13820_distinct_word_numerators/_index|L13820_distinct_word_numerators/]]: The number of distinct numerators of binary words of
+length n is asymptotic to 2^(n+1)/sqrt(pi n).
+Their multiplicities have a Rayleigh limit under
+uniform sampling of numerators.
+
+[[theory/models_computation/tao_power_rate/L13821_two_membership_tests/_index|L13821_two_membership_tests/]]: Two tests for membership in the same set of word
+numerators have the same asymptotic size. Their
+intersection detects every failure of convergence.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
