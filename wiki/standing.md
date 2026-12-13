@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T10:58:33Z
+updated: 2026-12-13T11:38:45Z
 ---
 
 # standing
@@ -7019,3 +7019,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13831 | [arc counts at binary frequencies](theory/models_computation/tao_power_rate/L13831_arc_counts_at_binary_frequencies/_index.md) | models_computation | proved | 0 |  |
 | L13832 | [odd threshold crossings](theory/models_computation/tao_power_rate/L13832_odd_threshold_crossings/_index.md) | models_computation | proved | 0 |  |
 | L13833 | [rates of ternary residuals](theory/models_computation/tao_power_rate/L13833_rates_of_ternary_residuals/_index.md) | models_computation | proved | 0 |  |
+| L13834 | [tail of the greatest offset](theory/models_computation/tao_power_rate/L13834_tail_of_the_greatest_offset/_index.md) | models_computation | proved | 0 |  |
+| L13835 | [depth of large ternary residuals](theory/models_computation/tao_power_rate/L13835_depth_of_large_ternary_residuals/_index.md) | models_computation | proved | 0 |  |

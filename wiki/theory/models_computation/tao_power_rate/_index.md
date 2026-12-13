@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T10:56:39Z
+updated: 2026-12-13T11:38:45Z
 ---
 
 # Power rates in the density frame
@@ -399,6 +399,18 @@ of the largest inverse offset above the least
 odd lift has a limiting distribution of logarithmic
 rates. It assigns positive mass to each class
 of inputs meeting at equal odd dates.
+
+[[theory/models_computation/tao_power_rate/L13834_tail_of_the_greatest_offset/_index|L13834_tail_of_the_greatest_offset/]]: The largest inverse offset has an inverse square
+tail. Its constant is determined by the limiting
+increment of the second moment at finite depth.
+Distinct inverse words of equal length have
+integrable overlap at the critical exponent.
+
+[[theory/models_computation/tao_power_rate/L13835_depth_of_large_ternary_residuals/_index|L13835_depth_of_large_ternary_residuals/]]: A large offset first appears in a window of
+width comparable to the square root of the
+log threshold. The same Gaussian transition
+on an ordinary row has coefficient zero exactly
+when there is no escape.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
