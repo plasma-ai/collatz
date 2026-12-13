@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T18:46:49Z
+updated: 2026-12-13T20:30:55Z
 ---
 
 # Power rates in the density frame
@@ -499,6 +499,17 @@ using exactly one more shortcut at the
 same odd date. Its first meeting time and
 the trits preserved by its odd powers obey
 a sharp joint bound.
+
+[[theory/models_computation/tao_power_rate/L13851_precision_at_distinct_displacements/_index|L13851_precision_at_distinct_displacements/]]: Along odd returns, charge simultaneous divisibility
+at any fixed finite set of primes to rises in log
+height. For distinct nonzero integers a corresponding
+bound uses the gaps between them and zero.
+
+[[theory/models_computation/tao_power_rate/L13852_two_positive_sparse_residues/_index|L13852_two_positive_sparse_residues/]]: The frequency of two consecutive sparse positive
+residues at linear trit precision detects a visit
+to one. A bound on the sum of precisions controls
+this frequency at a fixed start.
+Forcing any of the required frequencies is open.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

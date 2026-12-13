@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T18:46:49Z
+updated: 2026-12-13T20:11:13Z
 ---
 
 # standing
@@ -7036,3 +7036,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13848 | [strict arrivals at a prescribed duration](theory/models_computation/tao_power_rate/L13848_strict_arrivals_at_a_prescribed_duration/_index.md) | models_computation | proved | 0 |  |
 | L13849 | [gap differences at a first meeting](theory/models_computation/tao_power_rate/L13849_gap_differences_at_a_first_meeting/_index.md) | models_computation | proved | 0 |  |
 | L13850 | [a square root of the odd lift](theory/models_computation/tao_power_rate/L13850_a_square_root_of_the_odd_lift/_index.md) | models_computation | proved | 0 |  |
+| L13851 | [precision at distinct displacements](theory/models_computation/tao_power_rate/L13851_precision_at_distinct_displacements/_index.md) | models_computation | proved | 0 |  |
+| L13852 | [two positive sparse residues](theory/models_computation/tao_power_rate/L13852_two_positive_sparse_residues/_index.md) | models_computation | proved | 0 |  |
