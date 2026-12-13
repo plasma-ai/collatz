@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T12:44:18Z
+updated: 2026-12-13T13:38:13Z
 ---
 
 # Power rates in the density frame
@@ -427,6 +427,27 @@ optimal first inverse gap at every date.
 on the same numerator give a criterion for
 convergence. Imposing no lower bound gives
 a uniform estimate at nonperiodic sites.
+
+[[theory/models_computation/tao_power_rate/L13839_entropy_from_block_numerators/_index|L13839_entropy_from_block_numerators/]]: A block of parity bits supplies entropy even
+after addition to an independent variable.
+The estimate allows replacing whole numerator
+blocks by a random selection of uniform digits.
+
+[[theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint/_index|L13840_binary_windows_of_a_shortcut_endpoint/]]: A finite collection of disjoint binary
+intervals can be read from different odd
+multiples of the same shortcut endpoint.
+The entropy attains the simultaneous bounds
+from their lengths and the available heights.
+
+[[theory/models_computation/tao_power_rate/L13841_entropy_of_future_parities/_index|L13841_entropy_of_future_parities/]]: After the first parity word, the leading
+entropy of every fixed number of disjoint
+future parity intervals follows the remaining
+height, subject to the initial entropy cap.
+
+[[theory/models_computation/tao_power_rate/L13842_high_binary_digits_and_survival/_index|L13842_high_binary_digits_and_survival/]]: A parity bias determines the leading entropy
+of the high input bits. Among inputs surviving
+one bit length, a further positive fraction of
+that length costs an exponential factor.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

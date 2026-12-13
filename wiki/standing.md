@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T12:44:18Z
+updated: 2026-12-13T13:38:13Z
 ---
 
 # standing
@@ -7024,3 +7024,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13836 | [tail of the sampled maximum](theory/models_computation/tao_power_rate/L13836_tail_of_the_sampled_maximum/_index.md) | models_computation | proved | 0 |  |
 | L13837 | [density of the sampled fraction](theory/models_computation/tao_power_rate/L13837_density_of_the_sampled_fraction/_index.md) | models_computation | proved | 0 |  |
 | L13838 | [one cutoff on balanced numerators](theory/models_computation/tao_power_rate/L13838_one_cutoff_on_balanced_numerators/_index.md) | models_computation | proved | 0 |  |
+| L13839 | [entropy from block numerators](theory/models_computation/tao_power_rate/L13839_entropy_from_block_numerators/_index.md) | models_computation | proved | 0 |  |
+| L13840 | [binary windows of a shortcut endpoint](theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint/_index.md) | models_computation | proved | 0 |  |
+| L13841 | [entropy of future parities](theory/models_computation/tao_power_rate/L13841_entropy_of_future_parities/_index.md) | models_computation | proved | 0 |  |
+| L13842 | [high binary digits and survival](theory/models_computation/tao_power_rate/L13842_high_binary_digits_and_survival/_index.md) | models_computation | proved | 0 |  |
