@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T08:36:36Z
+updated: 2026-12-13T09:28:07Z
 ---
 
 # standing
@@ -7013,3 +7013,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13825 | [entropy of cut components](theory/models_computation/tao_power_rate/L13825_entropy_of_cut_components/_index.md) | models_computation | proved | 0 |  |
 | L13826 | [null inverse sections](theory/models_computation/tao_power_rate/L13826_null_inverse_sections/_index.md) | models_computation | proved | 0 |  |
 | L13827 | [product of meeting ratios](theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index.md) | models_computation | proved | 0 |  |
+| L13828 | [adjacent inverse maxima](theory/models_computation/tao_power_rate/L13828_adjacent_inverse_maxima/_index.md) | models_computation | proved | 0 |  |
+| L13829 | [shortcut records of optimal sources](theory/models_computation/tao_power_rate/L13829_shortcut_records_of_optimal_sources/_index.md) | models_computation | proved | 0 |  |
