@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T14:28:37Z
+updated: 2026-12-13T16:16:14Z
 ---
 
 # standing
@@ -7030,3 +7030,5 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13842 | [high binary digits and survival](theory/models_computation/tao_power_rate/L13842_high_binary_digits_and_survival/_index.md) | models_computation | proved | 0 |  |
 | L13843 | [entropy with prescribed parity intervals](theory/models_computation/tao_power_rate/L13843_entropy_with_prescribed_parity_intervals/_index.md) | models_computation | proved | 0 |  |
 | L13844 | [conditioning on initial parities](theory/models_computation/tao_power_rate/L13844_conditioning_on_initial_parities/_index.md) | models_computation | proved | 0 |  |
+| L13845 | [common inverse offsets](theory/models_computation/tao_power_rate/L13845_common_inverse_offsets/_index.md) | models_computation | proved | 0 |  |
+| L13846 | [harmonic law of ternary representatives](theory/models_computation/tao_power_rate/L13846_harmonic_law_of_ternary_representatives/_index.md) | models_computation | proved | 0 |  |

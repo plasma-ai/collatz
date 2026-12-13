@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T14:28:37Z
+updated: 2026-12-13T16:16:14Z
 ---
 
 # Power rates in the density frame
@@ -458,6 +458,19 @@ determined by the suffix counts and entropies.
 after revealing some initial letters is given
 by their lengths, the remaining heights and
 a minimum over the cuts of the initial word.
+
+[[theory/models_computation/tao_power_rate/L13845_common_inverse_offsets/_index|L13845_common_inverse_offsets/]]: At each prescribed real number the chance of
+membership in a closed inverse section is given
+by the shortest finite representation. Intersecting
+sections at all large lifts of k trits keeps exactly
+the offsets through depth k, even for lifts making
+a strict arrival at one fixed unit.
+
+[[theory/models_computation/tao_power_rate/L13846_harmonic_law_of_ternary_representatives/_index|L13846_harmonic_law_of_ternary_representatives/]]: For fair inverse gaps use the least positive odd
+representative of the ternary offset. Weight by
+the reciprocal real error. Its logarithmic rate
+distinguishes the cycle of one, and an interior
+moment of the relative error tests escape.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
