@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-12T23:08:59Z
+updated: 2026-12-13T00:25:30Z
 ---
 
 # standing
@@ -6997,3 +6997,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13809 | [interruptions of periodic parity](theory/g2_divergence/L13809_interruptions_of_periodic_parity/_index.md) | g2_divergence | proved | 0 |  |
 | L13810 | [entry times from one parity bit](theory/models_computation/tao_power_rate/L13810_entry_times_from_one_parity_bit/_index.md) | models_computation | proved | 0 |  |
 | L13811 | [harmonic sum over binary words](theory/models_computation/tao_power_rate/L13811_harmonic_sum_over_binary_words/_index.md) | models_computation | proved | 0 |  |
+| L13812 | [first visits to several targets](theory/models_computation/tao_power_rate/L13812_first_visits_to_several_targets/_index.md) | models_computation | proved | 0 |  |
+| L13813 | [one pattern of leading bits](theory/models_computation/tao_power_rate/L13813_one_pattern_of_leading_bits/_index.md) | models_computation | proved | 0 |  |
+| L13814 | [strict arrivals in progressions](theory/models_computation/tao_power_rate/L13814_strict_arrivals_in_progressions/_index.md) | models_computation | proved | 0 |  |

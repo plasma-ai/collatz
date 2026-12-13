@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-12T23:08:59Z
+updated: 2026-12-13T00:25:30Z
 ---
 
 # Power rates in the density frame
@@ -290,6 +290,20 @@ the finiteness of fractional moments of the entry time.
 [[theory/models_computation/tao_power_rate/L13811_harmonic_sum_over_binary_words/_index|L13811_harmonic_sum_over_binary_words/]]: A harmonic sum over all binary words measures truncated
 entry times. Full convergence is equivalent to matching
 the uniform main term on one sequence of scales.
+
+[[theory/models_computation/tao_power_rate/L13812_first_visits_to_several_targets/_index|L13812_first_visits_to_several_targets/]]: Marking overlaps among three predecessors per target
+gives a disjoint count of first visits.
+At each possible future minimum the upper cutoff for
+measuring its frequency can be chosen separately.
+
+[[theory/models_computation/tao_power_rate/L13813_one_pattern_of_leading_bits/_index|L13813_one_pattern_of_leading_bits/]]: Counting one leading bit followed by zeros detects
+every miss of one. A shorter string detects escape.
+The length of the string selects an entry time scale.
+
+[[theory/models_computation/tao_power_rate/L13814_strict_arrivals_in_progressions/_index|L13814_strict_arrivals_in_progressions/]]: The number of strict arrivals at one odd target has a
+uniform asymptotic even with binary and ternary digits
+of the start prescribed. This gives relative estimates
+for rare invariant sets.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
