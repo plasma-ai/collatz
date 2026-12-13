@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T00:25:30Z
+updated: 2026-12-13T01:25:22Z
 ---
 
 # Power rates in the density frame
@@ -304,6 +304,16 @@ The length of the string selects an entry time scale.
 uniform asymptotic even with binary and ternary digits
 of the start prescribed. This gives relative estimates
 for rare invariant sets.
+
+[[theory/models_computation/tao_power_rate/L13815_excess_in_four_terminal_tests/_index|L13815_excess_in_four_terminal_tests/]]: Four terminal digit tests have a common lower bound
+for their excess in terms of the squared masses of
+tilted minima. Two of the tests taken together force
+a larger excess than their separate bounds give.
+
+[[theory/models_computation/tao_power_rate/L13816_terminal_residues_at_growing_moduli/_index|L13816_terminal_residues_at_growing_moduli/]]: A single residue at any growing modulus tests convergence.
+Exactly the positive periodic points retain positive mass
+in their classes. The time spent near several cycles obeys
+a joint bound from the even departures on escape.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
