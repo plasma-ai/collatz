@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T11:38:45Z
+updated: 2026-12-13T12:44:18Z
 ---
 
 # Power rates in the density frame
@@ -411,6 +411,22 @@ width comparable to the square root of the
 log threshold. The same Gaussian transition
 on an ordinary row has coefficient zero exactly
 when there is no escape.
+
+[[theory/models_computation/tao_power_rate/L13836_tail_of_the_sampled_maximum/_index|L13836_tail_of_the_sampled_maximum/]]: Sampling the trits from an inverse path
+changes the greatest offset tail from inverse
+square to inverse first power. The fraction
+realized by that path has a limiting law
+independent of the depth transition.
+
+[[theory/models_computation/tao_power_rate/L13837_density_of_the_sampled_fraction/_index|L13837_density_of_the_sampled_fraction/]]: The sampled fraction at a large maximum has
+a density. Independent forward gaps under
+the tilted law eventually give the unique
+optimal first inverse gap at every date.
+
+[[theory/models_computation/tao_power_rate/L13838_one_cutoff_on_balanced_numerators/_index|L13838_one_cutoff_on_balanced_numerators/]]: A trit congruence and one lower bound
+on the same numerator give a criterion for
+convergence. Imposing no lower bound gives
+a uniform estimate at nonperiodic sites.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

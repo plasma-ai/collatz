@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-13T11:38:45Z
+updated: 2026-12-13T12:44:18Z
 ---
 
 # standing
@@ -7021,3 +7021,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13833 | [rates of ternary residuals](theory/models_computation/tao_power_rate/L13833_rates_of_ternary_residuals/_index.md) | models_computation | proved | 0 |  |
 | L13834 | [tail of the greatest offset](theory/models_computation/tao_power_rate/L13834_tail_of_the_greatest_offset/_index.md) | models_computation | proved | 0 |  |
 | L13835 | [depth of large ternary residuals](theory/models_computation/tao_power_rate/L13835_depth_of_large_ternary_residuals/_index.md) | models_computation | proved | 0 |  |
+| L13836 | [tail of the sampled maximum](theory/models_computation/tao_power_rate/L13836_tail_of_the_sampled_maximum/_index.md) | models_computation | proved | 0 |  |
+| L13837 | [density of the sampled fraction](theory/models_computation/tao_power_rate/L13837_density_of_the_sampled_fraction/_index.md) | models_computation | proved | 0 |  |
+| L13838 | [one cutoff on balanced numerators](theory/models_computation/tao_power_rate/L13838_one_cutoff_on_balanced_numerators/_index.md) | models_computation | proved | 0 |  |
