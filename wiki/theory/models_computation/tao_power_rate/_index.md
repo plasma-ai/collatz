@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T05:25:53Z
+updated: 2026-12-14T08:49:05Z
 ---
 
 # Power rates in the density frame
@@ -549,6 +549,34 @@ grows as o(sqrt(word length)) the limit
 is twice ln(4/3) times the density visiting one.
 Reflecting the starts removes this term. The
 lower bound for full convergence remains open.
+
+[[theory/models_computation/tao_power_rate/L13859_forgetting_on_a_rational_grid/_index|L13859_forgetting_on_a_rational_grid/]]: Compare a grid of 3^D points with any consecutive
+M points, where log_3 M is at least a fixed positive
+fraction of D. The odd count and state lose the
+distinction at time 2(D-log_3 M) up to any fixed
+linear margin. The late comparison includes every
+odd date and site from count D onward.
+
+[[theory/models_computation/tao_power_rate/L13860_simultaneous_forgetting_on_a_rational_grid/_index|L13860_simultaneous_forgetting_on_a_rational_grid/]]: The late counts, states and odd dates on a fixed
+list of translated grids jointly forget a restriction
+of their common index to an interval. For all small
+integer shifts and powers of three of one input, the
+comparison also keeps a linear number of low bits
+of the index. The error is absolute.
+
+[[theory/models_computation/tao_power_rate/L13861_forgetting_a_polynomial_sample/_index|L13861_forgetting_a_polynomial_sample/]]: Compare a polynomial at a uniform integer with its
+floor at a uniform real in the same interval. The
+odd count and endpoint lose the distinction at a
+sharp time up to fixed proportional margins. Each
+component has its ordinary density on the polynomial
+values. The density of visits to one remains unknown.
+
+[[theory/models_computation/tao_power_rate/L13862_polynomial_pairs_with_equal_leading_terms/_index|L13862_polynomial_pairs_with_equal_leading_terms/]]: At two polynomial values of one integer, compare
+the late odd counts and states with those from
+one rounded real sample and a random translate.
+The degree of the difference sets the scale of
+the translation. The comparison includes the
+joint law of any two invariant marks.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

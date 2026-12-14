@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-14T05:25:53Z
+updated: 2026-12-14T08:49:05Z
 ---
 
 # standing
@@ -7044,3 +7044,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13856 | [the mean terminal valuation](theory/models_computation/tao_power_rate/L13856_the_mean_terminal_valuation/_index.md) | models_computation | proved | 0 |  |
 | L13857 | [the reciprocal mass of one power](theory/models_computation/tao_power_rate/L13857_the_reciprocal_mass_of_one_power/_index.md) | models_computation | proved | 0 |  |
 | L13858 | [positive ballot sums](theory/models_computation/tao_power_rate/L13858_positive_ballot_sums/_index.md) | models_computation | proved | 0 |  |
+| L13859 | [forgetting on a rational grid](theory/models_computation/tao_power_rate/L13859_forgetting_on_a_rational_grid/_index.md) | models_computation | proved | 0 |  |
+| L13860 | [simultaneous forgetting on a rational grid](theory/models_computation/tao_power_rate/L13860_simultaneous_forgetting_on_a_rational_grid/_index.md) | models_computation | proved | 0 |  |
+| L13861 | [forgetting a polynomial sample](theory/models_computation/tao_power_rate/L13861_forgetting_a_polynomial_sample/_index.md) | models_computation | proved | 0 |  |
+| L13862 | [polynomial pairs with equal leading terms](theory/models_computation/tao_power_rate/L13862_polynomial_pairs_with_equal_leading_terms/_index.md) | models_computation | proved | 0 |  |
