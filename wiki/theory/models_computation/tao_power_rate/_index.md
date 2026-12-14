@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T12:48:44Z
+updated: 2026-12-14T13:53:53Z
 ---
 
 # Power rates in the density frame
@@ -620,6 +620,28 @@ at one denominator by a power of the odd numerator.
 Two divisibility tests recover the mass reaching
 one and the mass missing it. The limiting law of
 the jump locations separates escape from cycles.
+
+[[theory/models_computation/tao_power_rate/L13869_sum_at_a_cut_of_the_inverse_tree/_index|L13869_sum_at_a_cut_of_the_inverse_tree/]]: Grow the inverse tree from one until the sum of
+costs on each branch reaches a threshold. The sum
+of reciprocal labels at the cut tends to half
+the natural logarithm of 4/3 times the density
+reaching one. Each class modulo a fixed odd
+number gets an equal share. The sharp lower
+bound remains open.
+
+[[theory/models_computation/tao_power_rate/L13870_least_miss_from_one_ternary_class/_index|L13870_least_miss_from_one_ternary_class/]]: Two finite minima tend to the least positive integer
+missing one, with infinity for full convergence. Each
+objective uses just one prescribed unit class of
+growing ternary precision. With sums in both branch
+inequalities one linear program gives each minimum.
+
+[[theory/models_computation/tao_power_rate/L13871_two_permutations_and_a_leading_pair/_index|L13871_two_permutations_and_a_leading_pair/]]: Represent all residues by binary words of odd
+length, using all ones for zero. Use two
+permutations and charge words beginning in 11.
+Divergence of the scaled minimum tests for full
+convergence or for absence of escape, according
+to one constant coefficient. Both divergence
+questions remain open.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

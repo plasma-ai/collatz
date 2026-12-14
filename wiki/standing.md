@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-14T12:48:44Z
+updated: 2026-12-14T13:53:53Z
 ---
 
 # standing
@@ -7054,3 +7054,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13866 | [two minima and two means of a subset count](theory/models_computation/tao_power_rate/L13866_two_minima_and_two_means_of_a_subset_count/_index.md) | models_computation | proved | 0 |  |
 | L13867 | [dyadic jumps of the offset density](theory/models_computation/tao_power_rate/L13867_dyadic_jumps_of_the_offset_density/_index.md) | models_computation | proved | 0 |  |
 | L13868 | [weighted jumps at one denominator](theory/models_computation/tao_power_rate/L13868_weighted_jumps_at_one_denominator/_index.md) | models_computation | proved | 0 |  |
+| L13869 | [sum at a cut of the inverse tree](theory/models_computation/tao_power_rate/L13869_sum_at_a_cut_of_the_inverse_tree/_index.md) | models_computation | proved | 0 |  |
+| L13870 | [least miss from one ternary class](theory/models_computation/tao_power_rate/L13870_least_miss_from_one_ternary_class/_index.md) | models_computation | proved | 0 |  |
+| L13871 | [two permutations and a leading pair](theory/models_computation/tao_power_rate/L13871_two_permutations_and_a_leading_pair/_index.md) | models_computation | proved | 0 |  |
