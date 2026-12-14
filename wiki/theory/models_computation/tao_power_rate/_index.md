@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T08:49:05Z
+updated: 2026-12-14T10:58:20Z
 ---
 
 # Power rates in the density frame
@@ -577,6 +577,26 @@ one rounded real sample and a random translate.
 The degree of the difference sets the scale of
 the translation. The comparison includes the
 joint law of any two invariant marks.
+
+[[theory/models_computation/tao_power_rate/L13863_first_visit_products_at_fixed_odd_count/_index|L13863_first_visit_products_at_fixed_odd_count/]]: The product up to the first visit to one has an
+atomless limiting measure on a compact null set.
+At a fixed odd count, reciprocal weights give the
+same measure up to a constant, jointly with an
+independent normal fluctuation of the input size.
+
+[[theory/models_computation/tao_power_rate/L13864_subsets_in_moving_intervals/_index|L13864_subsets_in_moving_intervals/]]: A count of subsets in intervals of length 2n
+divided by n has limiting logarithmic mean one.
+Its minimum and almost every value tend to the
+density missing one. At fixed width the count
+eventually gives the exact number of odd misses
+in a finite range, off a compact null set.
+
+[[theory/models_computation/tao_power_rate/L13865_a_floor_test_on_two_values_of_one_series/_index|L13865_a_floor_test_on_two_values_of_one_series/]]: Test whether the floor of a random real series is
+odd and agrees with its 3-adic value modulo 3^q.
+The scaled probability tends to the mass of escape.
+Restricting the fractional part to a short interval
+gives the mass of all starts missing one. Both
+masses use the real density sampled at odd integers.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

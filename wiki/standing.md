@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-14T08:49:05Z
+updated: 2026-12-14T10:58:20Z
 ---
 
 # standing
@@ -7048,3 +7048,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13860 | [simultaneous forgetting on a rational grid](theory/models_computation/tao_power_rate/L13860_simultaneous_forgetting_on_a_rational_grid/_index.md) | models_computation | proved | 0 |  |
 | L13861 | [forgetting a polynomial sample](theory/models_computation/tao_power_rate/L13861_forgetting_a_polynomial_sample/_index.md) | models_computation | proved | 0 |  |
 | L13862 | [polynomial pairs with equal leading terms](theory/models_computation/tao_power_rate/L13862_polynomial_pairs_with_equal_leading_terms/_index.md) | models_computation | proved | 0 |  |
+| L13863 | [first visit products at fixed odd count](theory/models_computation/tao_power_rate/L13863_first_visit_products_at_fixed_odd_count/_index.md) | models_computation | proved | 0 |  |
+| L13864 | [subsets in moving intervals](theory/models_computation/tao_power_rate/L13864_subsets_in_moving_intervals/_index.md) | models_computation | proved | 0 |  |
+| L13865 | [a floor test on two values of one series](theory/models_computation/tao_power_rate/L13865_a_floor_test_on_two_values_of_one_series/_index.md) | models_computation | proved | 0 |  |
