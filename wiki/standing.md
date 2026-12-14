@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-14T00:06:10Z
+updated: 2026-12-14T05:25:53Z
 ---
 
 # standing
@@ -7041,3 +7041,6 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13853 | [high excursions in odd progressions](theory/models_computation/tao_power_rate/L13853_high_excursions_in_odd_progressions/_index.md) | models_computation | proved | 0 |  |
 | L13854 | [delayed binary reading](theory/models_computation/tao_power_rate/L13854_delayed_binary_reading/_index.md) | models_computation | proved | 0 |  |
 | L13855 | [two coupled parity blocks](theory/models_computation/tao_power_rate/L13855_two_coupled_parity_blocks/_index.md) | models_computation | proved | 0 |  |
+| L13856 | [the mean terminal valuation](theory/models_computation/tao_power_rate/L13856_the_mean_terminal_valuation/_index.md) | models_computation | proved | 0 |  |
+| L13857 | [the reciprocal mass of one power](theory/models_computation/tao_power_rate/L13857_the_reciprocal_mass_of_one_power/_index.md) | models_computation | proved | 0 |  |
+| L13858 | [positive ballot sums](theory/models_computation/tao_power_rate/L13858_positive_ballot_sums/_index.md) | models_computation | proved | 0 |  |

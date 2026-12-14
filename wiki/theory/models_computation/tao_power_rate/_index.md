@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T00:06:10Z
+updated: 2026-12-14T05:25:53Z
 ---
 
 # Power rates in the density frame
@@ -528,6 +528,27 @@ starts that stay above their initial value. In every
 large octave, exponentially many distinct outputs
 exceed the initial value to the power 1.59556625
 at one common time. The starts grow with the octave.
+
+[[theory/models_computation/tao_power_rate/L13856_the_mean_terminal_valuation/_index|L13856_the_mean_terminal_valuation/]]: Iterate a decreasing map to an odd number or a
+power of two. The mean final exponent of two tends
+to the density of starts reaching one. The value
+one remains open. For either sign in the shortcut,
+the endpoint, odd excess and its maximum together
+give little information about one input trit.
+
+[[theory/models_computation/tao_power_rate/L13857_the_reciprocal_mass_of_one_power/_index|L13857_the_reciprocal_mass_of_one_power/]]: Sum the reciprocals of the inputs ending at one
+prescribed power of two under a decreasing map.
+These sums have finite total variation in the
+exponent. Taking the log cutoff proportional to
+the square of the exponent recovers a fixed
+fraction of the limiting mass.
+
+[[theory/models_computation/tao_power_rate/L13858_positive_ballot_sums/_index|L13858_positive_ballot_sums/]]: Sum the reciprocals of the least positive starts
+of all ballot words at one height. When the height
+grows as o(sqrt(word length)) the limit
+is twice ln(4/3) times the density visiting one.
+Reflecting the starts removes this term. The
+lower bound for full convergence remains open.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
