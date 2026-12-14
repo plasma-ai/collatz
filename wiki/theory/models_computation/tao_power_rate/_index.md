@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T10:58:20Z
+updated: 2026-12-14T12:48:44Z
 ---
 
 # Power rates in the density frame
@@ -597,6 +597,29 @@ The scaled probability tends to the mass of escape.
 Restricting the fractional part to a short interval
 gives the mass of all starts missing one. Both
 masses use the real density sampled at odd integers.
+
+[[theory/models_computation/tao_power_rate/L13866_two_minima_and_two_means_of_a_subset_count/_index|L13866_two_minima_and_two_means_of_a_subset_count/]]: The minimum of one subset count divided by n
+tends to the density missing one on a short
+interval and to the escaping density on a longer
+one. The logarithmic means tend to one and to
+one plus a positive contribution from each other
+cycle. An integer test recovers the density
+missing one without minimizing over locations.
+
+[[theory/models_computation/tao_power_rate/L13867_dyadic_jumps_of_the_offset_density/_index|L13867_dyadic_jumps_of_the_offset_density/]]: Each ternary digit of a normalized jump of the real
+offset density tests for a binary word of a given
+count. Appending q ordinary odd returns multiplies
+the dyadic displacement numerator by 3^q and adds
+their duration to the denominator exponent.
+Equality of two sums of jumps for every positive
+odd numerator is equivalent to every positive
+integer reaching one.
+
+[[theory/models_computation/tao_power_rate/L13868_weighted_jumps_at_one_denominator/_index|L13868_weighted_jumps_at_one_denominator/]]: Weight the dyadic jumps of the real offset density
+at one denominator by a power of the odd numerator.
+Two divisibility tests recover the mass reaching
+one and the mass missing it. The limiting law of
+the jump locations separates escape from cycles.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
