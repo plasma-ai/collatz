@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-13T20:30:55Z
+updated: 2026-12-14T00:06:10Z
 ---
 
 # Power rates in the density frame
@@ -510,6 +510,24 @@ residues at linear trit precision detects a visit
 to one. A bound on the sum of precisions controls
 this frequency at a fixed start.
 Forcing any of the required frequencies is open.
+
+[[theory/models_computation/tao_power_rate/L13853_high_excursions_in_odd_progressions/_index|L13853_high_excursions_in_odd_progressions/]]: In a progression of odd step, many starts approximate
+a run of odd departures followed by any prescribed
+word. One time gives heights above the all-odd
+exponent in every long progression in an octave.
+The starts can change with the octave.
+
+[[theory/models_computation/tao_power_rate/L13854_delayed_binary_reading/_index|L13854_delayed_binary_reading/]]: Divide the shortcut numerator by an extra power
+of two modulo an odd integer. Even with a linear
+delay, the low bits of the least residue retain
+the full entropy allowed by their number and
+the bias of the word.
+
+[[theory/models_computation/tao_power_rate/L13855_two_coupled_parity_blocks/_index|L13855_two_coupled_parity_blocks/]]: Two parity blocks with the same index give ordinary
+starts that stay above their initial value. In every
+large octave, exponentially many distinct outputs
+exceed the initial value to the power 1.59556625
+at one common time. The starts grow with the octave.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
