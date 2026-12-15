@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-15T07:05:45Z
+updated: 2026-12-15T13:02:34Z
 ---
 
 # standing
@@ -7072,3 +7072,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13884 | [joint images of affine inputs](theory/g2_divergence/L13884_joint_images_of_affine_inputs/_index.md) | g2_divergence | proved | 0 |  |
 | L13885 | [synchronized meetings at cycle sites](theory/g0_cycles/L13885_synchronized_meetings_at_cycle_sites/_index.md) | g0_cycles | proved | 0 |  |
 | L13886 | [descent with adaptive corrections](theory/g2_divergence/L13886_descent_with_adaptive_corrections/_index.md) | g2_divergence | proved | 0 |  |
+| L13887 | [zero infimum of the connection modulus](theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index.md) | wall | proved | 0 |  |
+| L13888 | [paired unit criterion](theory/models_computation/tao_power_rate/L13888_paired_unit_criterion/_index.md) | models_computation | proved | 0 |  |
+| L13889 | [distinct odd product](theory/g0_cycles/L13889_distinct_odd_product/_index.md) | g0_cycles | proved | 0 |  |
+| L13890 | [odd return prime kernel](theory/models_computation/tao_power_rate/L13890_odd_return_prime_kernel/_index.md) | models_computation | proved | 0 |  |
+| L13891 | [simple primes at a common odd date](theory/models_computation/tao_power_rate/L13891_simple_primes_at_a_common_odd_date/_index.md) | models_computation | proved | 0 |  |

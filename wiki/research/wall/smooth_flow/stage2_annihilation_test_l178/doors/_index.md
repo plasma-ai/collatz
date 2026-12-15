@@ -1,26 +1,22 @@
 ---
 name: research/wall/smooth_flow/stage2_annihilation_test_l178/doors
 desc: |
-  Doors of L178: the family's open door, the continuity-lemma
-  strengthening (inf over the slope-faithful deformation family of
-  osc(E[f_h]) = 0 -- stated on the claim page, never claimed).
+  The infimum problem for L178 and the remaining question of
+  exact attainment.
 tags: []
 sources: []
 created: 2026-07-23T22:59:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-15T07:15:39Z
 ---
 
 # research/wall/smooth_flow/stage2_annihilation_test_l178/doors
 
 [[research/wall/smooth_flow/stage2_annihilation_test_l178/_index|..]]
 
-[[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|continuity_lemma_strengthening/]]: Open door: the continuity-lemma strengthening -- prove that the
-infimum of osc(E[f_h]) over the slope-faithful deformation family
-is exactly 0. Stated on the claim page and never claimed; the
-kill theorem needs only one certified point below the floor.
+[[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|continuity_lemma_strengthening/]]: Weighted continuity of the two clocks gives zero infimum
+of the connection modulus. Exact attainment remains open.
 
 ***
 
-One recorded approach: the open continuity-lemma strengthening,
-the family's open door (drive the infimum of osc(E[f_h]) over the
-slope-faithful deformation family to exactly 0).
+The [[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|continuity estimate]]
+gives zero infimum. It leaves exact attainment open.

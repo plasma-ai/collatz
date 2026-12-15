@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-15T06:14:48Z
+updated: 2026-12-15T13:02:34Z
 ---
 
 # Power rates in the density frame
@@ -660,6 +660,24 @@ One prescribed inverse depth per peak suffices to test convergence.
 [[theory/models_computation/tao_power_rate/L13883_synchronized_meetings_on_one_progression/_index|L13883_synchronized_meetings_on_one_progression/]]: Every positive start reaches one exactly when each forward sequence
 of indices in a single progression has a synchronized meeting with
 a partner less than half as large.
+
+[[theory/models_computation/tao_power_rate/L13888_paired_unit_criterion/_index|L13888_paired_unit_criterion/]]: Every component missing one contains two adjacent optimal units
+with a prescribed arithmetic form. For convergence it suffices
+that every positive start congruent to 13 or 25 modulo 36 have
+a smaller positive synchronized partner prime to three.
+
+[[theory/models_computation/tao_power_rate/L13890_odd_return_prime_kernel/_index|L13890_odd_return_prime_kernel/]]: For almost all odd starts between X and 2X a product of
+primes stays above X divided by any prescribed growing
+function until the first visit to one. It then equals one.
+One exceptional set covers all odd returns.
+
+[[theory/models_computation/tao_power_rate/L13891_simple_primes_at_a_common_odd_date/_index|L13891_simple_primes_at_a_common_odd_date/]]: At one common odd return the primes occurring once
+in the shifted correction give the full exponent
+at every small shift except the endpoint, for almost
+all starts. At shift one their product distinguishes
+visits, other cycles and escape. A short prime range
+gives a Poisson test. Neither test evaluates the
+density of visits.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

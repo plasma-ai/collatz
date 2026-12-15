@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-15T07:02:12Z
+updated: 2026-12-15T10:17:09Z
 ---
 
 # theory/g0_cycles
@@ -1113,6 +1113,10 @@ exclusions.
 [[theory/g0_cycles/L13885_synchronized_meetings_at_cycle_sites/_index|L13885_synchronized_meetings_at_cycle_sites/]]: A synchronized meeting with starting ratio at least two
 characterizes cycle sites. Before a repeat, the product over
 distinct odd departures greater than one is below 39/20.
+
+[[theory/g0_cycles/L13889_distinct_odd_product/_index|L13889_distinct_odd_product/]]: A meeting at equal time with starting ratio between 3/2 and 2
+characterizes cycle sites without fixing the odd counts.
+The product over distinct odd departures above one is below 29/20.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

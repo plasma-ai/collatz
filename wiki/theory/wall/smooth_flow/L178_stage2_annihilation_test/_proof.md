@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T20:06:53Z
+updated: 2026-12-15T09:04:58Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test/_proof
@@ -25,9 +25,9 @@ Notation as on the claim page; f = f_C, and f_h = f_C + h sin^2(pi
 x) for entire h. The clock machinery, tail lemmas, and mirror
 conventions are those of
 [[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_proof|L171's proof]],
-instantiated parametrically per map; everything quantitative is
-certified by `evidence/main.py` in exact rational interval
-arithmetic.
+instantiated parametrically per map. The interval bounds come from
+`evidence/main.py` and L171. The comparison for arbitrary anchors
+uses the two signed bounds of L171(iii).
 
 ## (0) Admissibility
 
@@ -35,8 +35,8 @@ sin^2(pi x) has zeros of order exactly 2 at every integer, so for
 any entire h the deformation f_h fixes every integer value AND
 every integer slope of f_C: f_h(n) = f_C(n) and f_h'(n) = f_C'(n)
 exactly. In particular f_h*(0) = 0, f_h*(-1) = -1, f_h*'(0) = 1/2,
-f_h*'(-1) = 3/2, all exact -- the deformed map carries the SAME
-connection data as f_C, for every h in the class. The two open
+f_h*'(-1) = 3/2, all exact. Every h in the class preserves these
+endpoint values and multipliers of f_C. The two open
 preconditions are specific to h* and are certified by subdivided
 interval bounds exactly as for f_C: inf f_h*' > 0 on [-1, 0]
 (mean-value subdivided bound; the certified constant is on the
@@ -82,14 +82,29 @@ s_X(x) = integral dx / X(x) up to additive constants (partial
 fractions give s_X explicitly). Hence E[f_flow] is exactly
 constant: the flow map has connection modulus zero.
 
-**Mode profile.** h_target := (f_flow - f_C)/sin^2(pi x) is
-analytic on a neighborhood of [-1, 0]: the numerator vanishes to
-order >= 2 at both endpoints (equal values and slopes), the
-denominator has order-2 zeros exactly there. By construction
-f_C + h_target sin^2(pi x) = f_flow exactly -- h_target is an
-exact annihilating deformation within the slope-faithful class,
-and its shifted-Chebyshev coefficients decay super-geometrically
-(analyticity on a neighborhood of the interval).
+**Mode profile.** The quotient
+$h_{\rm target}=(f_{\rm flow}-f_C)/\sin^2(\pi x)$
+is analytic near $[-1,0]$. The numerator has double
+zeros or higher at both endpoints, and the denominator has double
+zeros there. This gives geometric decay of the shifted Chebyshev
+coefficients, as in [[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_proof|L13887]].
+
+The target gives the flow map on the interval but is not entire.
+To continue the same flow through zero, let $a=X'(0)=-\log 2$ and put
+$$
+ \psi(x)=x\exp\left(\int_0^x
+          \left(\frac{a}{X(t)}-\frac1t\right)dt\right).
+$$
+The singularity of the integrand at zero is removable. Since
+$X<0$ on $(0,1]$, the relation $X\psi'=a\psi$ and $\psi'(0)=1$
+give $\psi'>0$ on a neighborhood of $[0,1]$. The time-one map
+$\psi^{-1}(\psi(x)/2)$ agrees with the flow on the negative side
+near zero. Thus $0<f_{\rm flow}(1)<1$ while
+$f_C(1)=2$, giving the quotient a double pole at one. In particular
+supergeometric decay is impossible, since it would make the Chebyshev
+series converge locally uniformly on the whole plane by the
+three-term recurrence. Only the polynomial approximation is used
+to choose the quadratic below.
 
 **Truncation and freeze.** Truncating h_target at degree J gives a
 polynomial deformation whose modulus (float estimates) decays
@@ -107,8 +122,10 @@ certificate: the floats only chose WHICH exact object to certify.
 
 **Period reduction.** E_h* is f_h*-invariant and continuous on
 (-1, 0) (L171's preliminaries, applied to f_h* via (0)), and the
-fundamental intervals [f^k(x_b), f^(k+1)(x_b)) of any basepoint
-x_b partition (-1, 0); so sup and inf of E_h* over
+fundamental intervals [F^k(x_b), F^(k+1)(x_b)) for F = f_h* and
+any basepoint x_b partition (-1, 0) as k runs over the integers.
+Indeed F is increasing and onto with no interior fixed point, so
+the two ends of the orbit tend to -1 and 0. Thus sup and inf of E_h* over
 [x_b, f_h*(x_b)] are its global sup and inf, and any interval
 CONTAINING one full fundamental interval yields upper enclosures
 of osc. The cover interval is [-1/2, up(f_h*(-1/2))], where
@@ -182,11 +199,25 @@ quotable, certified <= osc(E) in L171); for (b),
 log(3/2) U <= 0.000101183 < 0.00159649715182 (the anchored-unit
 comparison, through outward interval multiplication by an
 enclosure of log(3/2), against L171's certified positive pin
-E_A(X_LO) -- a lower bound for sup |E_A| under the anchored
-convention); and sup |E_A[h*]| <= log(3/2) osc(E_h*) holds for
-EVERY basepoint convention because (E_A[h])(x) =
-log(3/2)(E_h(base) - E_h(x)) is log(3/2) times a difference of two
-values of E_h, at most osc(E_h) in absolute value. A regression leg runs the identical parametric machinery
+E_A,-1/2(X_LO)). For every deformed anchor $b$, the value
+at $x$ is $\log(3/2)(E_{h^*}(b) - E_{h^*}(x))$. This gives
+sup |E_A,b[h*]| <= log(3/2) osc(E_h*).
+
+**Independent anchors.** Changing the undeformed anchor a adds
+a constant. For any a in (-1, 0) the triangle inequality and
+L171(iii) therefore give
+$$
+\begin{aligned}
+2\sup_x |E_{A,a}(x)|
+ &\ge E_{A,a}(X_{\rm LO})-E_{A,a}(X_{\rm HI})\\
+ &= E_{A,-1/2}(X_{\rm LO})-E_{A,-1/2}(X_{\rm HI})\\
+ &\ge 0.00159649715182+0.0000191996202040.
+\end{aligned}
+$$
+Half this sum is 0.000807848386012. This exceeds the deformed
+upper bound 0.000101183 even when the anchors differ.
+
+A regression leg runs the identical parametric machinery
 at h = 0 and reproduces L171's certified pin enclosures
 (consistency of the parametrization; the floor itself is CITED
 from L171, not re-established by the regression).
@@ -216,21 +247,18 @@ dichotomy on the L177 page). A route mining smooth rigidity for
 MORE than the sign cannot work, because the only candidate carrier
 of "more" is deformable decoration.
 
-The natural strengthening -- inf over the slope-faithful family of osc(E[f_h])
-is exactly 0 -- is suggested by the truncation ladder (every positive threshold
-falls, in float) and would follow from continuity of osc(E[.]) on the family in
-a suitable topology together with the exact annihilator; it is deliberately NOT
-claimed, and nothing above consumes it: one certified point below the floor
-decides the kill criterion. It is recorded as the family's open door
-([[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|continuity_lemma_strengthening]]).
+[[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|L13887]]
+proves the zero infimum separately by weighted continuity.
+The quadratic certificate here needs only one deformation below
+the undeformed floor.
 
 ## What is and is not claimed
 
 - Not claimed: osc(E_h*) = 0, or that f_h* embeds in any flow or
   semiflow (the L177 fence: a positive upper bound leaves the sign
   of osc undecided).
-- Not claimed: optimality of h* within the family, or the inf = 0
-  strengthening (open door).
+- Optimality of the quadratic and attainment of the infimum by
+  an entire multiplier remain undecided here.
 - Unchanged: L171's floor and L177's corollary for f_C itself --
   the UNDEFORMED map retains its certified nonzero modulus and
   admits no interpolating semiflow.

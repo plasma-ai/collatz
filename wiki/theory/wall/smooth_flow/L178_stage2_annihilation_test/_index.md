@@ -27,20 +27,23 @@ statement: |
   (0) ADMISSIBILITY: f_h*(0) = 0, f_h*(-1) = -1, f_h*'(0) = 1/2,
   f_h*'(-1) = 3/2 exactly (symbolic double zeros), and, certified
   by interval arithmetic with exact rational endpoints, f_h*' > 0
-  on [-1, 0] and f_h* > id on (-1, 0); so f_h* has the SAME exact
-  connection data as f_C, its Koenigs clocks s0, s1 and cocycle
+  on [-1, 0] and f_h* > id on (-1, 0). Thus f_h* has the same
+  endpoint values and multipliers as f_C. Its clocks s0, s1 and cocycle
   E_h* = s0 - s1 are defined as in L171, and osc(E_h*) is its
   connection modulus. (a) ANNIHILATION BOUND, certified:
   osc(E_h*) <= 0.000249547 < 0.00398479854300 <= osc(E), the
   right-hand quantities being L171's certified floor for the
   undeformed cocycle E of f_C -- the deformed modulus sits below
   1/15 of the certified undeformed floor. (b) BOTH UNIT
-  CONVENTIONS: in anchored repelling log-multiplier units, for
-  every basepoint choice, sup |E_A[h*]| <= log(3/2) osc(E_h*)
-  <= 0.000101183 < 0.00159649715182 <= sup |E_A|, the right-hand
-  bound being L171's certified positive pin for the undeformed map;
-  and independently of any anchoring convention the comparison (a)
-  reads the same canonical invariant osc across the two maps.
+  CONVENTIONS: in repelling log-multiplier units, write E_A,b[h*]
+  for the deformed form anchored at b and E_A,a for the undeformed
+  form anchored at a. For every b in (-1, 0),
+  sup |E_A,b[h*]| <= log(3/2) osc(E_h*) <= 0.000101183
+  < 0.00159649715182 <= sup |E_A,-1/2|, using L171(iii) at -1/2.
+  For every a in (-1, 0), the two signed pins in L171(iii) give
+  sup |E_A,a| >= 0.000807848386012 > 0.000101183.
+  The anchors may be chosen independently. Comparison (a) uses
+  the oscillation and requires no anchor.
   (c) VERDICT: a slope-faithful deformation drives the connection
   modulus strictly below the certified floor, so the modulus is
   ANNIHILABLE within the slope-faithful class -- interpolation
@@ -68,7 +71,7 @@ depends_on:
   - L171
   - L177
 created: 2026-07-23T22:50:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-15T09:04:58Z
 ---
 
 # theory/wall/smooth_flow/L178_stage2_annihilation_test
@@ -127,7 +130,11 @@ form E_A as on the
 [[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171]]
 page, applied verbatim to f_h* (admissibility (0) puts f_h* in the
 same hypothesis class, with the same exact endpoint and multiplier
-data). The shifted Chebyshev basis is T_k(2x + 1), the Chebyshev
+data). Here $E_{A,a}(x) = \log(3/2)(E(a) - E(x))$ and the
+deformed form at $x$ is $\log(3/2)(E_{h^*}(b) - E_{h^*}(x))$.
+The unindexed E_A
+in L171 uses a = -1/2. All suprema in (b) range over -1 < x < 0.
+The shifted Chebyshev basis is T_k(2x + 1), the Chebyshev
 polynomials of the first kind in the affine variable t = 2x + 1
 carrying [-1, 0] onto [-1, 1]; h* is the exact dyadic polynomial
 h*(x) = (n_0 - n_2)/2^40 + (n_1/2^40) t + (2 n_2 / 2^40) t^2 in
@@ -140,11 +147,10 @@ ONE certified point of the slope-faithful family below the certified stage-1
 floor, and h* is that point. The bound (a) is an upper enclosure of the deformed
 modulus, not its value; no claim is made that osc(E_h*) is small-optimal within
 the family, and none is needed. The fence of L177 applies: (a) does not decide
-whether f_h* itself embeds in a flow (osc = 0 is not claimed). The natural
-strengthening -- that the infimum of osc(E[f_h]) over the slope-faithful
-deformation family is exactly 0 -- is stated and deliberately not claimed; it is
-the family's open door
-([[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|continuity_lemma_strengthening]]).
+whether f_h* itself embeds in a flow (osc = 0 is not claimed).
+[[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|L13887]]
+proves the zero infimum separately. The proof here uses only
+the single certified quadratic.
 Nothing on this page is leverage on the Collatz question itself: it is the
 definitive closure of what smooth flow-rigidity of slope-faithful extensions can
 see, recorded for the family by the chapter
@@ -161,11 +167,12 @@ functional-equation smokes for f_h*, and the kill itself: an
 adaptive interval box cover of one full s0-period
 [-1/2, f_h*(-1/2)] with per-box mean-value enclosures of E_h*
 (certified clock-derivative enclosures via explicit multiplicative
-tail-factor lemmas, _proof.md), the cover bound U computed as an
-exact Fraction max/min over boxes, the statement's frozen quotable
-0.000249547 PROVEN >= U by exact comparison, and the floor and
-anchored-unit comparisons (a), (b) as exact endpoint comparisons
-against L171's frozen quotables. Both modes run the complete
+tail-factor lemmas, _proof.md). The certificate computes the cover
+bound U from exact Fraction extrema over boxes, checks
+U <= 0.000249547 and compares the floor and the anchored bound
+at a = -1/2 against L171's frozen quotables by exact endpoint
+comparisons. The proof derives the bound for all a from the two
+signed pins in L171(iii). Both modes run the complete
 certificate including the cover; full mode re-runs it at raised
 working precision and tighter stop radii.
 
@@ -176,7 +183,8 @@ interpretation, not certified) as smooth rigidity of slope-faithful
 extensions seeing exactly sign(2^A - 3^m)]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is the
-certificate, plus the exact algebra of (0) and the framing of (c).
+certificate, the exact algebra of (0), the change of anchor in (b)
+and the framing of (c).
 Machine evidence green in quick and full modes (runtimes on the
 evidence page). The constructive protocol that CHOSE h* (projection
 of an exact annihilating vector field onto quadratic truncations)
@@ -195,16 +203,12 @@ exact dyadic coefficients.
   the certificate, with the h = 0 regression reproducing L171's pin
   enclosures.
 - [x] Recorded at tier 0 by the author.
-- [ ]
-  [[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|continuity_lemma_strengthening]]
-  -- the family's open door: inf over the slope-faithful deformation family of
-  osc(E[f_h]) = 0, stated and deliberately not claimed.
+- [x] The [[research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening/_index|infimum question]]
+  follows from the weighted continuity estimate in L13887.
 
 **Next:**
 
-1. The strengthening door: certify higher-degree Chebyshev
-   truncations of the exact annihilator (the door records their
-   moduli decaying geometrically in the degree) toward inf = 0.
+1. Decide whether an entire multiplier attains zero modulus.
 2. Independent fresh-context verification of the family trio -- the
    kill is the smooth-flow chapter's closing verdict and stands at
    author grade.

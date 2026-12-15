@@ -1,15 +1,13 @@
 ---
 name: research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening
 desc: |
-  Open door: the continuity-lemma strengthening -- prove that the
-  infimum of osc(E[f_h]) over the slope-faithful deformation family
-  is exactly 0. Stated on the claim page and never claimed; the
-  kill theorem needs only one certified point below the floor.
+  Weighted continuity of the two clocks gives zero infimum
+  of the connection modulus. Exact attainment remains open.
 tags: []
 sources: []
-status: open
+status: complete
 created: 2026-07-23T22:50:00Z
-updated: 2026-10-07T20:56:42Z
+updated: 2026-12-15T07:15:39Z
 ---
 
 # research/wall/smooth_flow/stage2_annihilation_test_l178/doors/continuity_lemma_strengthening
@@ -18,38 +16,20 @@ updated: 2026-10-07T20:56:42Z
 
 ***
 
-**The problem.** Prove that inf over entire h of osc(E[f_h]) = 0,
-where f_h = f_C + h sin^2(pi x) ranges over the slope-faithful
-deformation class with certified preconditions (f_h' > 0 on
-[-1, 0], f_h > id inside).
+**Question.** Is the infimum of the connection modulus zero over
+entire multipliers preserving the endpoint and monotonicity
+conditions of [[theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178]]?
 
-**Why it is plausible.** The exact annihilator of the proof
-(_proof.md): h_target = (f_flow - f_C)/sin^2(pi x) is an analytic
-profile with f_C + h_target sin^2(pi x) = f_flow, whose modulus is
-exactly 0, and the Chebyshev truncations f_hJ of h_target have
-float moduli decaying geometrically in the degree J (about 7.5e-8
-at J = 2 down to order 1e-24 at J = 32) -- every positive
-threshold falls in float. What is missing is a proof that
-osc(E[.]) is continuous on the family in a topology in which
-h_J -> h_target, which together with osc(E[f_flow]) = 0 would give
-inf = 0 (indeed lim along the ladder = 0). Alternatively, a
-certified-per-rung ladder (a kill certificate at a sequence of J
-with bounds -> 0) would give inf = 0 without any continuity lemma,
-at the cost of one adaptive-cover certificate per rung with
-tolerance shrinking alongside the target.
+**Answer.** Yes. [[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|L13887]]
+proves a weighted continuity estimate and applies it to polynomial
+approximations of a local analytic profile. The one-step clock
+error is bounded by a constant times the forward displacement
+times the weighted approximation error. Summing over an orbit
+gives uniform control of the two normalized clocks. The degree
+bounds allow dyadic coefficients.
 
-**What it would give.** Sharpening of the family verdict from "the
-modulus is deformable below the certified floor" to "the modulus
-is deformable to arbitrarily small size": the annihilability
-reading of the kill (interpolation decoration, not integer-data
-content) in its cleanest limit form. Nothing in the family
-consumes the strengthening: the kill criterion is decided by the
-one certified point of the claim page.
-
-**Status note.** Open. The obstruction is genuinely analytic
-(uniform control of the Koenigs linearizers along a deforming
-family, e.g. joint continuity of (h, x) -> E_h(x) on a compact
-sub-family in a norm controlling the certified preconditions), not
-arithmetic; no integer-data content rides on it either way -- the
-door is about the sharpness of a closure verdict, not about
-reopening the family.
+**What remains.** The time-one map of the reference field has
+constant clock difference, but its multiplier has a pole at one.
+A zero infimum does not give a single entire multiplier attaining
+zero. The certified quadratic in L178 requires only one strict
+improvement over the undeformed modulus.

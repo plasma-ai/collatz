@@ -10,12 +10,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:45:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-15T07:15:39Z
 ---
 
 # theory/wall/smooth_flow
 
 [[theory/wall/_index|..]]
+
+[[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|L13887_zero_infimum_of_the_connection_modulus/]]: The connection modulus on the negative unit interval has
+infimum zero for polynomial deformations preserving all integer
+values and slopes. The bound decreases geometrically in degree.
 
 [[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171_connection_cocycle_nonconstant/]]: L171 (connection cocycle non-constant): on Chamberland's extension
 f_C of the shortcut map T, on the heteroclinic interval [-1, 0]

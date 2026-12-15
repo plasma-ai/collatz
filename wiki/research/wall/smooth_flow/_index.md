@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-15T07:15:39Z
 ---
 
 # research/wall/smooth_flow
@@ -27,21 +27,17 @@ the adaptive interval cover that certifies L178's upper bound. The
 machinery exists; no consumer yet needs the upper side for the
 undeformed map.
 
-[[research/wall/smooth_flow/stage2_annihilation_test_l178/_index|stage2_annihilation_test_l178/]]: L178 exhibits slope-faithful deformation f_h* with connection modulus
-osc(E_h*) <= 0.000249547, below L171's certified floor, proving modulus
-annihilable (interpolation decoration, not integer data). One door asks
-whether inf osc(E[f_h]) over slope-faithful family is 0: exact
-annihilator's Chebyshev truncations show float-estimated geometric
-decay; missing is continuity of Koenigs linearizers along the family or
-a certified rung ladder -> 0.
+[[research/wall/smooth_flow/stage2_annihilation_test_l178/_index|stage2_annihilation_test_l178/]]: L178 certifies one quadratic deformation with modulus at most
+0.000249547. L13887 gives zero infimum while preserving the
+values and slopes at all integers.
 
 ***
 
 The smooth_flow family records the analytic-rigidity kill on Chamberland's real
 extension: the Koenigs connection cocycle is non-constant, so the map embeds in
 no multiplier-faithful flow and admits no interpolating semiflow. What survives
-of any smooth-rigidity route is exactly the sign of 2^A - 3^m. The family keeps
-one open door, L178's continuity-lemma strengthening (that the infimum of the
-connection modulus over the slope-faithful deformation family is exactly 0,
-stated and not claimed), and one dormant door, L171's two-sided enclosure of
-osc(E).
+of any smooth-rigidity route is exactly the sign of 2^A - 3^m.
+[[theory/wall/smooth_flow/L13887_zero_infimum_of_the_connection_modulus/_index|L13887]]
+settles the zero-infimum question for L178. Exact attainment
+remains open. The two-sided enclosure of osc(E) in L171 remains
+dormant.
