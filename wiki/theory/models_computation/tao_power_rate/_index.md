@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-15T04:29:43Z
+updated: 2026-12-15T06:14:48Z
 ---
 
 # Power rates in the density frame
@@ -652,6 +652,14 @@ test. Arbitrarily slow extra loss permits a modified escape.
 the law of two unequal shortcut states at fixed initial spacing
 agrees to leading order with a multiple of the adjacent law.
 This does not determine the mass left at that date.
+
+[[theory/models_computation/tao_power_rate/L13876_uniform_odd_meetings/_index|L13876_uniform_odd_meetings/]]: Meetings with one fixed odd orbit above a sharp score
+cutoff all pass one terminal, uniformly in the starting lag.
+One prescribed inverse depth per peak suffices to test convergence.
+
+[[theory/models_computation/tao_power_rate/L13883_synchronized_meetings_on_one_progression/_index|L13883_synchronized_meetings_on_one_progression/]]: Every positive start reaches one exactly when each forward sequence
+of indices in a single progression has a synchronized meeting with
+a partner less than half as large.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

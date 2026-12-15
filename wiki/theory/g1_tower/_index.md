@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-15T06:20:11Z
 ---
 
 # theory/g1_tower
@@ -1024,6 +1024,14 @@ p = 1 - log_3 2. So on a tower, the orbit L527 excludes, the pd runs
 with D <= d < eta h carry a share above 1/40 of the time along pd
 exits. A uniform bound t/40 + B b(n) on that mass would give L527,
 and it implies a linear floor: it is not easier. Moves no kill.
+
+[[theory/g1_tower/L13877_formal_dilations_at_radius_one/_index|L13877_formal_dilations_at_radius_one/]]: The series of even times on an orbit that is not eventually
+periodic has algebraically independent dilations. A coefficient
+argument gives the case of radius one.
+
+[[theory/g1_tower/L13880_differential_independence_of_dilations/_index|L13880_differential_independence_of_dilations/]]: If even inputs on a positive shortcut orbit have lower
+frequency zero, the formal derivatives of all positive
+integer dilations are jointly algebraically independent.
 
 [[theory/g1_tower/L1450_unequal_toll_pair_exclusion/_index|L1450_unequal_toll_pair_exclusion/]]: The fixed-gap schedule d_next = ceil(6d/5), g = ceil(3d/10)
 has no nonnegative integer realizer. An unequal-toll determinant

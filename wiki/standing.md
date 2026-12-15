@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-15T04:29:43Z
+updated: 2026-12-15T07:05:45Z
 ---
 
 # standing
@@ -7061,3 +7061,14 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13873 | [exact depth predecessors](theory/models_computation/tao_power_rate/L13873_exact_depth_predecessors/_index.md) | models_computation | proved | 0 |  |
 | L13874 | [several moving intervals](theory/g2_divergence/div/L13874_several_moving_intervals/_index.md) | g2_divergence | proved | 0 |  |
 | L13875 | [ordered pair comparison](theory/models_computation/tao_power_rate/L13875_ordered_pair_comparison/_index.md) | models_computation | proved | 0 |  |
+| L13876 | [uniform odd meetings](theory/models_computation/tao_power_rate/L13876_uniform_odd_meetings/_index.md) | models_computation | proved | 0 |  |
+| L13877 | [formal dilations at radius one](theory/g1_tower/L13877_formal_dilations_at_radius_one/_index.md) | g1_tower | proved | 0 |  |
+| L13878 | [first contact after a rise](theory/g2_divergence/L13878_first_contact_after_a_rise/_index.md) | g2_divergence | proved | 0 |  |
+| L13879 | [smaller units on successive rises](theory/g2_divergence/L13879_smaller_units_on_successive_rises/_index.md) | g2_divergence | proved | 0 |  |
+| L13880 | [differential independence of dilations](theory/g1_tower/L13880_differential_independence_of_dilations/_index.md) | g1_tower | proved | 0 |  |
+| L13881 | [concentration of inverse branch weights](theory/g0_cycles/L13881_concentration_of_inverse_branch_weights/_index.md) | g0_cycles | proved | 0 |  |
+| L13882 | [sums and products along sparse orbits](theory/wall/L13882_sums_and_products_along_sparse_orbits/_index.md) | wall | proved | 0 |  |
+| L13883 | [synchronized meetings on one progression](theory/models_computation/tao_power_rate/L13883_synchronized_meetings_on_one_progression/_index.md) | models_computation | proved | 0 |  |
+| L13884 | [joint images of affine inputs](theory/g2_divergence/L13884_joint_images_of_affine_inputs/_index.md) | g2_divergence | proved | 0 |  |
+| L13885 | [synchronized meetings at cycle sites](theory/g0_cycles/L13885_synchronized_meetings_at_cycle_sites/_index.md) | g0_cycles | proved | 0 |  |
+| L13886 | [descent with adaptive corrections](theory/g2_divergence/L13886_descent_with_adaptive_corrections/_index.md) | g2_divergence | proved | 0 |  |

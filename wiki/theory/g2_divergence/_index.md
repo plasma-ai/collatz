@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-12T22:09:57Z
+updated: 2026-12-15T07:05:45Z
 ---
 
 # theory/g2_divergence
@@ -1142,6 +1142,22 @@ stretches and make arbitrary errors on short intervals.
 For a common fraction of odd steps above the growth threshold,
 the number of interruptions grows at least quadratically
 in a logarithm. The coefficient grows near the threshold.
+
+[[theory/g2_divergence/L13878_first_contact_after_a_rise/_index|L13878_first_contact_after_a_rise/]]: In every specified binary class with an initial rise, a
+majority avoid all smaller positive orbits through the first
+halving. A second halving gives the exact first contact.
+
+[[theory/g2_divergence/L13879_smaller_units_on_successive_rises/_index|L13879_smaller_units_on_successive_rises/]]: In a fixed class modulo 27, most starts avoid all smaller
+sources prime to three through successive rising runs. A
+smaller multiple of three always reaches the start.
+
+[[theory/g2_divergence/L13884_joint_images_of_affine_inputs/_index|L13884_joint_images_of_affine_inputs/]]: Count joint records from affine functions of one parameter.
+The exponent for one interval suffices for a growing number of
+coordinates with separate dates and finitely many edits per map.
+
+[[theory/g2_divergence/L13886_descent_with_adaptive_corrections/_index|L13886_descent_with_adaptive_corrections/]]: Except for a set of power-saving size, a positive shortcut path
+falls below a fixed power of its start in logarithmic time even
+with adaptive corrections of small total logarithmic cost.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

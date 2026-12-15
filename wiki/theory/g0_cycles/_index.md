@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-11T00:57:59Z
+updated: 2026-12-15T07:02:12Z
 ---
 
 # theory/g0_cycles
@@ -1104,6 +1104,15 @@ gcd(K, A) - 1 with the same parity; N = 1 puts states half a period apart
 at adjacent ranks. The natural forcing estimate on relaxed lists is false
 at K = 17, and at record pairs (K, A) the structure is the same for every
 word. Excludes no cycle.
+
+[[theory/g0_cycles/L13881_concentration_of_inverse_branch_weights/_index|L13881_concentration_of_inverse_branch_weights/]]: The largest inverse branch fraction for the full odd
+return weights approaches one on ordinary positive integers.
+This rules out a uniform bound below one even after finite
+exclusions.
+
+[[theory/g0_cycles/L13885_synchronized_meetings_at_cycle_sites/_index|L13885_synchronized_meetings_at_cycle_sites/]]: A synchronized meeting with starting ratio at least two
+characterizes cycle sites. Before a repeat, the product over
+distinct odd departures greater than one is below 39/20.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

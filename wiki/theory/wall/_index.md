@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:50:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-15T06:11:13Z
 ---
 
 # theory/wall
@@ -32,6 +32,10 @@ unconditional L13533(a) (0.2) boundary witnesses and 1-hop H1 stretch
 realizations, five-wall L526 obstruction synthesis with g0_cycles inventory,
 and six-wall / L528 / L529 / (LF) and four-invariant-wall synthesis showing
 L526-L529 and (LF) stay unresolved.
+
+[[theory/wall/L13882_sums_and_products_along_sparse_orbits/_index|L13882_sums_and_products_along_sparse_orbits/]]: A geometric subsequence gives many distinct sums when few
+inputs are even. Averaging the lengths of the geometric
+pieces bounds the number of products.
 
 [[theory/wall/adelic/_index|adelic/]]: The adelic family: the rigidity substrate in adelic coordinates —
 the dichotomy theorem with its certified void, the halo law tying
