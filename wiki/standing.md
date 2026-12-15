@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-15T13:02:34Z
+updated: 2026-12-15T15:40:15Z
 ---
 
 # standing
@@ -7077,3 +7077,10 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13889 | [distinct odd product](theory/g0_cycles/L13889_distinct_odd_product/_index.md) | g0_cycles | proved | 0 |  |
 | L13890 | [odd return prime kernel](theory/models_computation/tao_power_rate/L13890_odd_return_prime_kernel/_index.md) | models_computation | proved | 0 |  |
 | L13891 | [simple primes at a common odd date](theory/models_computation/tao_power_rate/L13891_simple_primes_at_a_common_odd_date/_index.md) | models_computation | proved | 0 |  |
+| L13892 | [odd return prime profile](theory/models_computation/tao_power_rate/L13892_odd_return_prime_profile/_index.md) | models_computation | proved | 0 |  |
+| L13893 | [common divisors on odd arcs](theory/g2_divergence/L13893_common_divisors_on_odd_arcs/_index.md) | g2_divergence | proved | 0 |  |
+| L13894 | [prime kernels before arrival](theory/models_computation/tao_power_rate/L13894_prime_kernels_before_arrival/_index.md) | models_computation | proved | 0 |  |
+| L13895 | [odd return square classes](theory/g2_divergence/L13895_odd_return_square_classes/_index.md) | g2_divergence | proved | 0 |  |
+| L13896 | [two odd dates](theory/models_computation/tao_power_rate/L13896_two_odd_dates/_index.md) | models_computation | proved | 0 |  |
+| L13897 | [odd residues after a shortcut block](theory/models_computation/tao_power_rate/L13897_odd_residues_after_a_shortcut_block/_index.md) | models_computation | proved | 0 |  |
+| L13898 | [adjacent prime products](theory/g2_divergence/L13898_adjacent_prime_products/_index.md) | g2_divergence | proved | 0 |  |

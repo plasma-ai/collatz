@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-15T13:02:34Z
+updated: 2026-12-15T15:40:15Z
 ---
 
 # Power rates in the density frame
@@ -678,6 +678,30 @@ all starts. At shift one their product distinguishes
 visits, other cycles and escape. A short prime range
 gives a Poisson test. Neither test evaluates the
 density of visits.
+
+[[theory/models_computation/tao_power_rate/L13892_odd_return_prime_profile/_index|L13892_odd_return_prime_profile/]]: Through the typical descent time, distinct primes
+account for three quarters of the logarithm of a
+product of odd-return corrections for almost all
+starts. Each fixed positive multiplicity has an
+explicit share. The prime lower bounds persist
+simultaneously to a longer time.
+
+[[theory/models_computation/tao_power_rate/L13894_prime_kernels_before_arrival/_index|L13894_prime_kernels_before_arrival/]]: Two prime products stay large before arrival at one for
+almost all odd starts of a given size. After the transition
+the lower bound gains a logarithmic factor. One exceptional
+set covers all odd returns. The bounds do not force arrival.
+
+[[theory/models_computation/tao_power_rate/L13896_two_odd_dates/_index|L13896_two_odd_dates/]]: At two fixed odd returns the prime exponents modulo
+two of a product of corrections have entropy per
+input bit tending to the density missing one. On a
+common missed path compare two fixed arrivals over
+a growing interval of return dates.
+
+[[theory/models_computation/tao_power_rate/L13897_odd_residues_after_a_shortcut_block/_index|L13897_odd_residues_after_a_shortcut_block/]]: On every interval of positive progression indices, fixing
+a class modulo an odd number changes the joint law of the
+endpoint and count by at most a prescribed inverse log power.
+The modulus times the step may be a small power of the
+length. An entropy bound limits the possible range.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

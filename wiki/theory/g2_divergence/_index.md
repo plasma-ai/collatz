@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-15T07:05:45Z
+updated: 2026-12-15T15:33:59Z
 ---
 
 # theory/g2_divergence
@@ -1158,6 +1158,25 @@ coordinates with separate dates and finitely many edits per map.
 [[theory/g2_divergence/L13886_descent_with_adaptive_corrections/_index|L13886_descent_with_adaptive_corrections/]]: Except for a set of power-saving size, a positive shortcut path
 falls below a fixed power of its start in logarithmic time even
 with adaptive corrections of small total logarithmic cost.
+
+[[theory/g2_divergence/L13893_common_divisors_on_odd_arcs/_index|L13893_common_divisors_on_odd_arcs/]]: Bound the common divisor of two odd sites in terms of
+the initial value and the later date. For a bounded list
+of shifted sites a common divisor outside any fixed set
+of primes counts once per entry against the sum of rises.
+A separate elementary bound allows arbitrarily many sites
+sharing different factors of one modulus.
+
+[[theory/g2_divergence/L13895_odd_return_square_classes/_index|L13895_odd_return_square_classes/]]: On one positive orbit missing one, the prime kernels of
+the shifted corrections through odd date N have binary
+rank at least (2/5-o(1)) sqrt(N). Products of any fixed
+number of them have the full order of distinct square
+classes. No upper bound contradicting this is known here.
+
+[[theory/g2_divergence/L13898_adjacent_prime_products/_index|L13898_adjacent_prime_products/]]: For one positive odd start, each square class away from
+three occurs only a bounded number of times among late
+products of consecutive shifted corrections with gap
+other than two. For a prescribed gap the bound can
+include all starts prime to six together.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally
