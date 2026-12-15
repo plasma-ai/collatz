@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-14T13:53:53Z
+updated: 2026-12-15T04:29:43Z
 ---
 
 # Power rates in the density frame
@@ -642,6 +642,16 @@ Divergence of the scaled minimum tests for full
 convergence or for absence of escape, according
 to one constant coefficient. Both divergence
 questions remain open.
+
+[[theory/models_computation/tao_power_rate/L13873_exact_depth_predecessors/_index|L13873_exact_depth_predecessors/]]: Exact-depth predecessor counts recover the odd rule under the
+lift identity, even with sublogarithmically many errors.
+A displacement bound and bounded parity loss give a sharp finite
+test. Arbitrarily slow extra loss permits a modified escape.
+
+[[theory/models_computation/tao_power_rate/L13875_ordered_pair_comparison/_index|L13875_ordered_pair_comparison/]]: At a common date proportional to the input length or later,
+the law of two unequal shortcut states at fixed initial spacing
+agrees to leading order with a multiple of the adjacent law.
+This does not determine the mass left at that date.
 
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 

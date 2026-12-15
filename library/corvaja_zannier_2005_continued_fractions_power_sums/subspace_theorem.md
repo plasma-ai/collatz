@@ -5,7 +5,7 @@ desc: "Rational independent linear forms at finitely many places confine suffici
 tags: []
 sources: []
 created: 2026-10-24T10:51:30Z
-updated: 2026-12-04T03:28:21Z
+updated: 2026-12-15T04:19:42Z
 ---
 
 # Finite-place rational Subspace Theorem
@@ -60,6 +60,17 @@ That application treats its threshold as not effective and leaves the
 source theorem's imported status unchanged.
 [[../wiki/theory/g2_divergence/L13504_wide_band_endpoint_count/_index|L13504's count in bands of width five and eight]]
 uses the theorem in the same way, with the same forms.
+
+[[../wiki/theory/g2_divergence/div/L13872_threefold_residence/_index|L13872's upper bound for a closed threefold interval]]
+uses the places infinity, two and three. One proof changes a single
+form at two after ordering the starts. The other uses a bounded
+number of monomials in the multipliers at the cuts of the word.
+Both fix the forms on a subsequence and give ineffective thresholds.
+
+[[../wiki/theory/g2_divergence/div/L13874_several_moving_intervals/_index|L13874's bound for several moving threefold intervals]]
+uses the same places. The leading coordinate dominates all the
+corrections together, so projection preserves the basis at two.
+The number of marked intervals is fixed.
 
 [[../wiki/research/spine_potential/g1_tower_kill_l527/log_depth_case/excluded_word_classes|Reports 1 and 2 of the page on word classes excluded in the logarithmic-depth family apply the theorem at the places infinity, two and three]],
 to vectors with a bounded number of coordinates at a change of depth,

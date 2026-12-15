@@ -7,12 +7,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-13T13:01:07Z
+updated: 2026-12-15T04:19:09Z
 ---
 
 # theory/g2_divergence/div
 
 [[theory/g2_divergence/_index|..]]
+
+[[theory/g2_divergence/div/L13872_threefold_residence/_index|L13872_threefold_residence/]]: In the closed interval from M to 3M the longest stay has
+leading term log base two of M. The upper bound assumes
+the finite-place Subspace Theorem and allows exit above 3M.
+
+[[theory/g2_divergence/div/L13874_several_moving_intervals/_index|L13874_several_moving_intervals/]]: A fixed number of moving threefold intervals can cover at
+most a fraction 1 - 1/log_2 3 of a fixed escape in the limit.
+Each interval can have its own growth or decay rate. The proof
+assumes the finite-place rational Subspace Theorem.
 
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169_index_fixed_record_identity/]]: L169 (index-fixed record identity): for the odd-step map with
 q = p an odd prime (3x+1, 3n-1: p = 3; 5x+1: p = 5), the record

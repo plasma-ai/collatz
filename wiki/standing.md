@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-07T06:00:46Z
-updated: 2026-12-14T13:53:53Z
+updated: 2026-12-15T04:29:43Z
 ---
 
 # standing
@@ -7057,3 +7057,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L13869 | [sum at a cut of the inverse tree](theory/models_computation/tao_power_rate/L13869_sum_at_a_cut_of_the_inverse_tree/_index.md) | models_computation | proved | 0 |  |
 | L13870 | [least miss from one ternary class](theory/models_computation/tao_power_rate/L13870_least_miss_from_one_ternary_class/_index.md) | models_computation | proved | 0 |  |
 | L13871 | [two permutations and a leading pair](theory/models_computation/tao_power_rate/L13871_two_permutations_and_a_leading_pair/_index.md) | models_computation | proved | 0 |  |
+| L13872 | [threefold residence](theory/g2_divergence/div/L13872_threefold_residence/_index.md) | g2_divergence | proved | 0 |  |
+| L13873 | [exact depth predecessors](theory/models_computation/tao_power_rate/L13873_exact_depth_predecessors/_index.md) | models_computation | proved | 0 |  |
+| L13874 | [several moving intervals](theory/g2_divergence/div/L13874_several_moving_intervals/_index.md) | g2_divergence | proved | 0 |  |
+| L13875 | [ordered pair comparison](theory/models_computation/tao_power_rate/L13875_ordered_pair_comparison/_index.md) | models_computation | proved | 0 |  |

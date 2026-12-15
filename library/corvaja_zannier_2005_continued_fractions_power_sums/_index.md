@@ -6,7 +6,7 @@ tags: []
 sources: []
 license: "unstated"
 created: 2026-10-24T10:51:30Z
-updated: 2026-10-29T14:25:02Z
+updated: 2026-12-15T04:19:42Z
 ---
 
 # Corvaja–Zannier (2005): continued fractions of power sums
@@ -55,6 +55,15 @@ none assumes uniformity in growing dimension.
 It also supplies [[../wiki/theory/models_computation/burst_compression/L4460_distinguished_subsum_budget/_index|L4460's subspace descent with a distinguished coordinate]],
 which retains one fixed rational form at all selected finite places and
 separately handles every exceptional subspace.
+
+The two proofs of
+[[../wiki/theory/g2_divergence/div/L13872_threefold_residence/_index|L13872's threefold residence bound]]
+use the same theorem for sparse corrections and for repeated
+pieces of a parity word. Both fix the dimension before taking limits.
+
+[[../wiki/theory/g2_divergence/div/L13874_several_moving_intervals/_index|L13874's joint bound for moving intervals]]
+uses a fixed product of shifts and charges each preceding gap
+its largest suffix gain.
 
 It also supplies the imported theorem for
 [[../wiki/theory/g2_divergence/L4864_fixed_expanding_phase_budget/_index|L4864's original-source expanding-phase budget]].
