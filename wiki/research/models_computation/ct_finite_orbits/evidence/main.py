@@ -28,6 +28,7 @@ from seven_restoration import main as check_seven_restoration
 from two_generators import main as check_two_generators
 from two_sheet_program import main as check_two_sheet_program
 from uniform_generators import main as check_uniform_generators
+from util.six_generators import main as check_six_generators
 
 from tools import Checker, evidence_parser
 
@@ -37,6 +38,7 @@ def main() -> int:
     evidence_parser(__doc__, quick=False).parse_args()
     checker = Checker()
     for name, run in (
+        ('geometric search, carry contraction and six swaps', check_six_generators),
         ('plus-one mask identities and shadow carries', check_seven_mask),
         (
             'finite carry quotient and its exact coordinate identities',

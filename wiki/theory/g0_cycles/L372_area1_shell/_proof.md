@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-12-09T06:46:49Z
+updated: 2026-12-19T06:00:21Z
 ---
 
 # theory/g0_cycles/L372_area1_shell/_proof
@@ -302,16 +302,26 @@ convention is pinned; see the two-defect frontier door).
 Positive-side corollaries of the transfer (floor-conditional
 statements) are NOT part of this claim.
 
-**Theorem CG (conductor growth; Baker-free).** Write R_j for the
-old-prime part of D_j (the product of prime powers of D_j whose
-primes divide some D_i, i < j). Then
-log2 R_j <= 8 sqrt(alpha q_j) + j. Proof skeleton, re-derived: a
-prime ell dividing D_i and D_j
-has its rank-of-apparition dividing both index gaps, and the
-determinant bound d_ij < q_j/q_{i+1} + 1 with the adjugate/lattice
-recap confines shared mass; splitting the index range at i* and
-using the maximality product trick bounds both blocks by
-4 sqrt(alpha q_j). Through j = 16 the unique nontrivial cross-level
+**Theorem CG (conductor growth, Baker-free).** Let R_j be the
+product of the distinct primes dividing D_j that divide some
+D_i with i < j. Then log2 R_j <= 8 sqrt(alpha q_j) + j.
+
+Indeed R_j divides the product over i < j of G_i = gcd(D_i, D_j).
+Put d = |p_i q_j - p_j q_i| > 0. Raising the two congruences
+2^{p_i} == 3^{q_i} and 2^{p_j} == 3^{q_j} modulo G_i to the
+powers q_j and q_i gives G_i | 2^d - 1 since G_i is odd.
+The convergent bounds |theta_i| < 1/q_{i+1} give
+d < q_j/q_{i+1} + 1 and |D_i| < 3^{q_i}. Thus log2 G_i
+is at most min(alpha q_i, q_j/q_{i+1} + 1).
+
+Split at X = sqrt(q_j/alpha). Since q_{i+2} >= 2q_i,
+summing separately at even and odd indices gives
+SUM_{q_i <= X} q_i <= 4X and SUM_{q_i > X} 1/q_{i+1} <= 4/X.
+For j >= 1 omit i = 0 since |D_0| = 1. At most j - 1 terms
+then contribute the additive one. Thus
+log2 R_j <= 4 alpha X + 4 q_j/X + j - 1, allowing one bit
+for rounding. At j = 0 the empty product is 1.
+Through j = 16 the unique nontrivial cross-level
 gcd is gcd(D_4, D_11) = 23 (machine, from scratch).
 
 **Theorem M (exchange law).** Lemma 2 (surplus identity): for every

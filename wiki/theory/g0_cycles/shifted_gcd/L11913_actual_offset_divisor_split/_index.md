@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-29T13:25:00Z
-updated: 2026-10-29T13:27:53Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11913: The exact fixed-offset divisor split
@@ -68,8 +68,7 @@ There are 32 positive divisors of C. Excluding d0=d for all of them is
 exactly the target, without a stronger uniform denominator floor.
 On the subset gcd(D,C)=1, closure reduces to D dividing S.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) establishes the stated result. It is
 author-recorded, tier 0; it does not prove the general ordinary-cycle

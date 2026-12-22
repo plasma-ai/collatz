@@ -1,0 +1,783 @@
+\section{Factor complexity}\label{sec:factor_complexity}
+
+For a positive integer $x$ write $x_j=T^jx$, $h_j=\log_2 x_j$.
+Recall that $\theta=\log_2 3$.
+The word $w=w_n(x)$ records the parities of the $n=N+1$ inputs
+$x_0,\ldots,x_N$ in order. A factor is a contiguous subword.
+We count distinct factors of length $m\ge1$ by $\fc_w(m)$, with
+$\fc_w(m)=0$ for $m>n$. Positions start at zero.
+
+Suppose the inputs are pairwise distinct. If $\fc_w(m)\le cm$ at
+every length with $c$ fixed, then
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)} gives
+$h_0\ge n-o(n)$ uniformly in $x$. The leading coefficient is sharp
+even for $c=1$. Starting at $2^n$ gives distinct inputs
+$2^n,2^{n-1},\ldots,2$ and just one factor $0^m$ at each length
+$m\le n$. The output $x_n$ need not be distinct from the inputs.
+Indeed for $n\ge2$ the start $2^{n-1}$ gives the distinct inputs
+$2^{n-1},\ldots,2,1$ and the output $2$. Its word $0^{n-1}1$ has
+at most two factors at each length, yet $h_0=n-1$. Thus one cannot
+drop the error altogether for $c=2$. Without distinctness even the
+leading bound fails, since the orbit of $1$ reads $1010\cdots$.
+
+We first test a single length $m$ proportional to $n$. A graph
+built from the word alone describes its first $n-m+1$ letters
+in a bounded number of pieces. On a path at large heights the
+affine maps of these pieces give a sum to which we apply the
+Subspace Theorem via \cref{prop_repeated_summands}. Distinctness
+enters when we remove the height restriction. This last step
+depends on whether we can test every length or just one.
+
+\subsection{The graph of a finite word}
+
+Let $w$ be any binary word of length $n$. Fix $2\le m\le n$ and
+write $t=n-m+1$. For $1\le j\le m$ let $p(j)$ count distinct
+length-$j$ factors at the \emph{same} $t$ starts $0,\ldots,t-1$.
+Every shorter factor counted here extends to the right at its
+given start. Thus $p(j)$ is nondecreasing and $p(m)=\fc_w(m)$.
+
+For $1\le\ell<m$ take as vertices the length-$\ell$ factors at
+starts $0,\ldots,t$, identifying equal words. Each distinct
+length-$(\ell+1)$ word at the first $t$ starts gives one directed
+edge from its prefix to its suffix of length $\ell$. The edge
+emits its first letter. The extra start $t$ supplies the terminal
+vertex of the observed walk, which traverses every edge and emits
+the first $t$ letters of $w$. Mark the initial and terminal vertices
+and all vertices of indegree or outdegree different from one.
+Call each distinct chain between successive marks an \emph{arc}.
+Its length counts edges and its word consists of their emitted
+letters. For the use of a factor graph and periodic pieces in a
+descent argument see \texttt{u/lyapunov\_weaver}
+\cite[version~1, \S\S2--8]{lyapunovweaver2026complexity}.
+
+For example, take $k\ge2$ and
+\[
+  w=(1^{2k}0^{2k})^2 1^{2k-1},\qquad
+  n=10k-1,\quad m=2k,\quad t=8k,\quad\ell=k .
+\]
+For $k=2$ this is the word $1111000011110000111$.
+At each length $1\le j\le2k$ there are two constant factors,
+$j-1$ with a single change from one to zero and $j-1$ with the
+reverse change. All occur among the chosen starts, and two
+changes would require at least $2k+2$ positions.
+Thus $p(j)=2j$. Both ends of the walk are $A=1^k$.
+Only $A$ and $B=0^k$ branch, since every mixed vertex has its
+preceding and following bit forced. The arcs, labeled by the words
+they emit, are
+\[
+  A\xrightarrow{1}A,\qquad A\xrightarrow{1^k}B,\qquad
+  B\xrightarrow{0}B,\qquad B\xrightarrow{0^k}A .
+\]
+Indeed after $k$ turns on the first loop the next $k$ shifts
+replace all the ones by zeros. The same description with the
+bits exchanged returns to $A$. The walk makes this circuit twice.
+Its length is $8k$, whereas the four arc lengths sum to $2k+2$.
+
+\begin{lemma}[Decomposition of a prefix]\label{factor_complexity_graph}
+Fix $c\ge1$ and $0<\beta<1$. Along a sequence of binary words of
+length $n\to\infty$, suppose $\beta n\le m\le n$ and
+$\fc_w(m)\le cm$. On a subsequence the first $t=n-m+1$ letters
+are a concatenation of a bounded number of pieces. Each piece is
+either a word from a list of total length at most $cm$ or a
+positive power of a word of length $o(n)$. The list may vary
+with $n$, and a word from it may be used more than once.
+\end{lemma}
+
+\begin{proof}
+We choose $\ell$ to bound the number of arcs. After passing to a
+subsequence, only arcs of length $o(n)$ can occur unboundedly
+often. We show that within their graph all repeated visits to a
+vertex must follow a single cycle.
+
+\emph{Branching.}
+Since $p(m)\le cm$, summing the successive differences from
+$\lfloor m/2\rfloor$ to $m$ gives some
+$\lfloor m/2\rfloor\le\ell<m$ with
+$p(\ell+1)-p(\ell)\le2c$. Here $m\ge2$ eventually.
+The graph has $p(\ell+1)$ edges and at least $p(\ell)$ vertices.
+Thus $\sum_v(\deg^+(v)-1)\le2c$, where $\deg^+(v)$ is the
+outdegree of vertex $v$. Only the terminal vertex can have outdegree zero,
+so at most $2c+1$ vertices have outdegree two. The same bound
+holds for indegrees, with only the initial vertex possibly lacking
+an incoming edge.
+
+The arcs partition the edges. At an unmarked vertex both
+continuations, forward and backward, are unique. A separate cycle
+of unmarked vertices could never be reached from the marked start.
+There are boundedly many arcs since there are boundedly many marks
+and each has outdegree at most two. The list of their words has
+total length $p(\ell+1)\le cm$.
+
+\emph{Short arcs.}
+Pass to a subsequence fixing the directed graph of arcs without
+their words and taking limits of the arc lengths divided by $n$.
+Call an arc short if this limit is zero. Each other arc is traversed
+boundedly often, since the walk has length $t\le n$.
+
+In the graph containing only short arcs, every strongly connected
+component that contains a cycle is a simple directed cycle.
+Indeed, each vertex of such a component has an incoming and an
+outgoing arc within it. Unless it is a simple cycle some vertex
+has two incoming arcs within the component. From this vertex take
+two closed walks ending in the respective arcs, each using boundedly
+many short arcs. Their words $U,W$ end in different bits. The last
+edges are distinct and enter the same suffix, so they differ in
+their first bit.
+
+But the walks with words $UW$ and $WU$ start at the same vertex and
+have length $o(n)<\ell$ for large $n$. On \emph{any} graph path
+of at most $\ell$ edges, each shift emits the next letter of the
+initial vertex. This holds even if the whole path does not occur
+in the observed walk. Hence $UW=WU$, contrary to their last bits.
+
+\emph{Pieces.}
+The traversals of the other arcs leave boundedly many stretches
+of short arcs. In each stretch, once the walk leaves a strongly
+connected component it cannot return. In a cyclic component the
+walk makes full laps from its entry vertex, followed by at most
+one partial lap. Group the full laps as one power when present.
+Its period word has length $o(n)$ since it uses boundedly many
+short arcs. Use individual arcs for the partial lap, the passages
+between components and the traversals of arcs of positive limiting
+length ratio. This gives the required bounded number of pieces.
+\end{proof}
+
+\subsection{Affine increments at large heights}
+
+Return to the parity word of $x$. Put $B_j=2^j3^{-J_j(x)}$,
+so $B_0=1$. For a word $W$ of length $d\ge1$ with $v$ ones,
+the affine formula of \cref{def_cycle_words_and_christoffel_words}
+gives $2^d x_{a+d}=3^v x_a+N(W)$ when $W$ starts at time $a$.
+Consequently
+\begin{equation}\label{factor_complexity_arc}
+   B_{a+d}x_{a+d}-B_ax_a=B_a\,\frac{N(W)}{3^v}.
+\end{equation}
+For a whole power of $W$ from time $a$ to time $b$ we can instead
+use the fixed point $z=N(W)/D(W)$ of its affine map, where
+$D(W)=2^d-3^v\ne0$. The power fixes $z$ too and has slope
+$B_a/B_b$. Thus $x_b-z=(B_a/B_b)(x_a-z)$ gives
+\[
+   B_bx_b-B_ax_a=(B_b-B_a)z .
+\]
+
+In the example with $t=8k$, the loop at $A$ has fixed point $-1$,
+since $(3y+1)/2+1=3(y+1)/2$. Iteration gives
+$N(1^k)=3^k-2^k$. Both arcs emitting only zeros have zero
+increment. Hence for any start with this word,
+\[
+ B_{8k}x_{8k}
+  =x+\sum_{a\in\{0,4k\}}
+    \left((B_{a+k}-B_a)(-1)+B_{a+k}\frac{3^k-2^k}{3^k}\right).
+\]
+The first term in parentheses accounts for $k$ turns on the loop.
+The second uses the same rational number on both traversals from
+$A$ to $B$. Such starts exist in a full residue class modulo
+$2^n$ by \cref{lemma_parity_bijection}. Taking $x\ge2^{2n}$ in
+this class ensures $h_j\ge n$ throughout, since $T^jx\ge2^{-j}x$.
+
+In \cref{prop_repeated_summands}, a generator $z\ne0$ contributes
+only once to the height bound over all its occurrences, through
+\[
+   \omega(z)=\log_2^+\bigl(|z|\,|z|_2\,|z|_3\bigr).
+\]
+Removing powers of two and three from the numerator and denominator
+shows that $\omega(z)\le\Wh(z)$, where
+$\Wh(a/b)=\log_2\max(|a|,b)$ in lowest terms with $b>0$.
+The proposition requires each multiple of a generator to be
+exponentially small relative to $x$ in real absolute value.
+For this we need lower bounds on the heights of the sites.
+
+\begin{lemma}[A sum for a parity prefix]
+\label{factor_complexity_parity_sum}
+Fix $c\ge1$, $0<\beta<1$ and $\delta>0$. Along any sequence of
+positive starts $x$ and lengths $n\to\infty$, suppose
+\[
+   \beta n\le m\le n,\qquad \fc_w(m)\le cm,\qquad
+   h_j\ge\delta n\quad(0\le j\le t),\qquad t=n-m+1.
+\]
+On a subsequence there are nonzero rationals $z_1,\ldots,z_q$ and
+times $0\le t_i\le t$ such that
+\[
+   B_tx_t=x+\sum_{i=1}^r a_i B_{t_i}z_{j_i},\qquad
+   \sum_{j=1}^q\omega(z_j)\le\theta cm+o(n).
+\]
+The nonnegative counts $r,q$, signs $a_i\in\{-1,1\}$ and indices
+$j_i\in\{1,\ldots,q\}$ are fixed. The $t_i$ and $z_j$ may vary.
+The multipliers $B_{t_i}$ and generators $z_j$ have logarithmic
+heights $O(n)$, and the part prime to six of their least common
+denominator is $2^{o(n)}$. For each $i$ we have
+$|B_{t_i}z_{j_i}|\le x2^{-\delta n/2}$.
+\end{lemma}
+
+\begin{proof}
+Apply \cref{factor_complexity_graph} and use the two increment
+formulas on its pieces. We must control the two terms of a
+fixed-point difference separately, before cancellation.
+
+The product formula following \cref{def_state_offset_correction}
+gives, uniformly for $0\le j\le t$,
+\begin{equation}\label{factor_complexity_product}
+ \begin{aligned}
+   B_jx_j
+    &=x\prod_{\substack{i<j\\ e_i(x)=1}}
+                 \left(1+\frac1{3x_i}\right)
+      =x\bigl(1+O(n2^{-\delta n})\bigr),\\
+   B_j&\le 2^{1-\delta n}x
+ \end{aligned}
+\end{equation}
+for large $n$. Indeed the product is at most
+$(1+2^{-\delta n}/3)^n$ and $x_j\ge2^{\delta n}$.
+
+For a word $W$ of length $d$ with $v$ ones, the summand of
+$N(W)$ at a one in position $i$ is at most
+$2^i3^{d-1-i}\le3^{d-1}$. Thus
+$N(W)\le d3^{d-1}$. Omit zero increments. For each individual
+arc use $z=N(W)/3^v$ in \eqref{factor_complexity_arc}, with the
+same generator index on every traversal. Its denominator is a
+power of three and $\Wh(z)\le\theta d+\log_2 d$.
+The product in \eqref{factor_complexity_product} makes $B_jx_j$
+nondecreasing. Thus every piece has nonnegative increment, and
+each arc increment is at most $B_tx_t-x=O(xn2^{-\delta n})$.
+
+For a power of a word of length $d=o(n)$ use the two terms
+$B_bz,-B_az$ with $z=N(W)/D(W)$. As $|D(W)|\le3^d$, we have
+$\Wh(z)=o(n)$. Thus both terms have absolute value at most
+$2^{1-\delta n+o(n)}x$ by \eqref{factor_complexity_product}.
+For either kind of piece the required bound $x2^{-\delta n/2}$
+holds for all large $n$.
+
+Sum over the pieces. The individual arcs contribute at most
+$\theta cm+o(n)$ to the sum of heights, by the total length
+bound for the list and the bounded number of pieces. The fixed
+points contribute $o(n)$ both to this sum and to the logarithm
+of the common denominator. Each $B_j$ has height $O(n)$ and
+denominator a power of three. A further subsequence fixes the
+numbers of terms and generators, the signs and the generator
+index of every term. The times, words and numbers of laps may
+still vary.
+\end{proof}
+
+\begin{proposition}[Segments at large heights, one length]
+\label{prop_complexity_high_segments}
+Fix $c\ge1$, $\delta>0$ and $0<\alpha<1$. For every $\epsilon>0$
+there is $n_0\ge\lceil1/\alpha\rceil$ such that the following holds
+for all $n\ge n_0$ and all positive integers $x$.
+If $m=\lfloor\alpha n\rfloor$, $\fc_w(m)\le cm$ and $h_j\ge\delta n$
+for $0\le j\le n$, then
+\[
+   n\le h_0+\bigl((1+\theta c)\alpha+\epsilon\bigr)n .
+\]
+The inputs need not be distinct. The proof gives no effective $n_0$.
+\end{proposition}
+
+\begin{proof}
+We assume the height bound through time $n$ for convenience.
+Only the heights through $t=n-m+1$ enter the prefix sum.
+If the uniform bound fails, choose one violation at each of an
+unbounded increasing sequence of lengths $n$. Then $h_0\le n$.
+For large $n$ we have $m\ge\alpha n/2$, so apply
+\cref{factor_complexity_parity_sum} with $\beta=\alpha/2$.
+On its subsequence the identity has the form required by
+\cref{prop_repeated_summands}, with
+\[
+ y=x_t,\qquad u=J_t(x),\qquad D_i=B_{t_i},\qquad c_j=z_j .
+\]
+In particular each $D_i$ is a product of integer powers of two
+and three. The signs and indices are fixed, the height and
+denominator bounds hold, and the exponent in the real smallness
+condition is $\delta/2$. The proposition counts each generator
+index once, giving
+\[
+   n-m+1=t\le h_0+\sum_{j=1}^q\omega(z_j)+o(n)
+          \le h_0+\theta cm+o(n).
+\]
+Since $m\le\alpha n$, this contradicts the fixed excess $\epsilon n$.
+The use of the Subspace Theorem in the repeated summands estimate
+leaves the threshold ineffective.
+\end{proof}
+
+\subsection{The starting height}
+
+\begin{proof}[Proof of \cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)}]
+With a bound at every factor length we can shorten the segment and
+choose a new test length at each drop in height. With only one test
+length we instead count the starts below a fixed height using the
+parity bijection. In each case we assume that the $n$ inputs
+$x_0,\ldots,x_{n-1}$ are pairwise distinct.
+
+\emph{All lengths.}
+Fix $c\ge1$ and suppose $\fc_w(m)\le cm$ for every $1\le m\le n$.
+Every subword inherits these bounds through its own length.
+For fixed $\delta>0$, \cref{prop_complexity_high_segments} gives
+$n\le h_0+o(n)$ uniformly if all heights through time $n$ are at
+least $\delta n$. Indeed we may make $(1+\theta c)\alpha+\epsilon$
+arbitrarily small before choosing the threshold.
+
+Fix $0<\xi<1/4$ and put $\delta=\xi/(1+2\xi)$. Choose
+$0<\alpha<1$ and $\epsilon>0$ so small that
+$\epsilon_0=(1+\theta c)\alpha+\epsilon<\xi/(1+\xi)$.
+Take $h_*=h_*(c,\xi)$ larger than both $1/\xi$ and the threshold
+$n_0$ of \cref{prop_complexity_high_segments} for these parameters.
+
+From any height $h>h_*$ we must reach height at most $\xi h$
+within $\ell=\lceil(1+\xi)h\rceil$ steps if those steps are
+available. Otherwise, since $n_0<\ell\le(1+2\xi)h$, all $\ell+1$
+heights are at least $\delta\ell$. Applying the proposition to
+the $\ell$ departures gives $\ell\le h+\epsilon_0\ell$, contrary
+to $h\le\ell/(1+\xi)$.
+
+Consider a maximal stretch of inputs of height above $h_*$,
+starting at height $h$. Cut just before the first height at most
+$\xi h$ or at the end of the stretch, whichever comes first.
+This uses at most $(1+2\xi)h$ inputs. Repeat from the cut if the
+stretch continues. The successive starting heights decrease
+geometrically, so the stretch contains at most
+$(1+2\xi)h/(1-\xi)$ inputs.
+
+By distinctness at most $2^{h_*}$ inputs have height at most $h_*$.
+Each stretch following such an input starts at height at most
+$h_*+1$, since $Tz\le2z$. Only the initial stretch can contribute
+an unbounded number of inputs. Hence
+\[
+   n\le\frac{1+2\xi}{1-\xi}h_0+O_{c,\xi}(1).
+\]
+For every $\epsilon>0$ we can therefore take $\xi$ small enough to
+obtain $n\le(1+\epsilon)h_0+C(c,\epsilon)$. Equivalently,
+$h_0\ge n-o(n)$ uniformly in the segment, as claimed.
+
+\emph{One length.}
+Fix $c\ge1$ and $c'\ge0$. We may take
+\[
+   c''=c+4(2c+3)(1+c'+\theta c)+1 .
+\]
+Choose the length $n'$ of a subword so that the proposition tests
+precisely the given $m$. Put
+\[
+   \alpha=\min\left\{\frac{1}{4(1+\theta c)},\frac{1}{4(1+c')}\right\},
+   \qquad n'=\lceil m/\alpha\rceil .
+\]
+Then $\lfloor\alpha n'\rfloor=m$ since $m\le\alpha n'<m+\alpha$.
+Choose $m_0$ large enough that $n'>4$ and
+\cref{prop_complexity_high_segments} applies at length $n'$ with
+$\delta=\alpha/4$ and $\epsilon=1/8$ whenever $m\ge m_0$.
+Fix such an $m$ and suppose $h_0\le c'm$ and $\fc_w(m)\le cm$.
+If $n<m$ then $N<c''m$ immediately.
+
+There are $q=n-m+1$ starts of complete length-$m$ factors when
+$n\ge m$. At most $cm$ of them have $h_j<m$. Indeed a factor
+determines $x_j$ modulo $2^m$ by \cref{lemma_parity_bijection}.
+Distinct inputs below $2^m$ must therefore give different factors.
+
+Call time $j$ low if $h_j<m/2$. Start at $i=0$ or just after any
+low time. We claim that $[i,i+n']$ contains a low time whenever
+$i+n'\le n-1$. In either case $h_i\le(c'+1/2)m+1$ by $Tz\le2z$.
+If no time in the interval were low, every height there would be
+at least $m/2\ge\alpha n'/4$, since $\alpha n'<m+\alpha\le2m$.
+The first $n'$ parities in the interval form a subword with at
+most $cm$ factors of length $m$.
+The proposition would give
+\[
+   n'\le h_i+\tfrac38 n'\le\tfrac34 n'+1,
+\]
+since $(1+\theta c)\alpha\le1/4$ and $(c'+1/2)\alpha\le3/8$.
+This contradicts $n'>4$.
+
+Partition the starts $[0,q)$ at their low times. The initial stretch
+without a low time has length at most $n'$, even if it fills $[0,q)$.
+Each remaining interval $[a,b)$ begins at a low time $a$ and ends
+at the next low time $b$ or at $b=q$. Its length is at most $n'+1$,
+since otherwise $[a+1,a+1+n']$ would contain another low time.
+
+If the height reaches $m$ or more in such an interval, at least
+$m/2$ starts before the first such time in the interval have
+height below $m$, since the height increases by at most one per
+step. There are at most $2c$ such intervals. The others have total
+length at most $cm$. Consequently
+\[
+   n=q+m-1\le n'+2c(n'+1)+cm+m-1\le c''m ,
+\]
+using $n'<4(1+c'+\theta c)m+1$ and
+$4c\le8(1+c'+\theta c)m$. This proves $N<c''m$. The coefficient
+$c''$ is explicit, but the proof gives neither an effective $m_0$
+nor an effective $C(c,\epsilon)$ in the all-length bound.
+For instance $c=c'=1$ gives $c''=42+20\theta<74$, since
+$3^5<2^8$. This does not tell us whether a given $m$ exceeds
+the threshold.
+
+\emph{The infinite word.}
+If the orbit is eventually periodic, so is its parity word. Its
+factor count is bounded by the preperiod plus the period at every
+length. Otherwise the iterates are pairwise distinct by
+\cref{lemma_trichotomy}. For arbitrary $c\ge1$ take $c'=1$ and
+$m\ge\max\{m_0,h_0\}$. Apply the one-length assertion to the first
+$\lceil c''m\rceil+1$ inputs. Since $N=\lceil c''m\rceil$, this
+segment must have more than $cm$ parity factors of length $m$.
+This holds at every sufficiently large $m$, so
+$\fc_{w_\infty(x)}(m)/m\to\infty$.
+\end{proof}
+
+\subsection{Repeated digits at the two endpoints}
+
+How much of the ternary expansion of the start and the binary
+expansion of the output can repeat? Measured in bits, the sum of
+the two repeat lengths is at most the excess $h_0-n$ up to an
+error $o(n)$ under the hypotheses below. For integers $b\ge2$ and
+$y\ge1$ let $\operatorname{rep}_b(y)$ be the greatest length of
+a factor occurring at two different positions in the ordinary
+base-$b$ digits of $y$, with no leading zeros. The copies may
+overlap. Set the length equal to zero if there is no repetition.
+Reversing the digit string preserves the length. We will read
+from the units digit.
+
+\begin{theorem}[Repeated digits at the two endpoints]
+\label{factor_complexity_repetitions}
+Fix $A>0$ and $c\ge1$. Uniformly for positive integers $x$ with
+$h_0\le An$, pairwise distinct $x_0,\ldots,x_{n-1}$ and
+$\fc_{w_n(x)}(m)\le cm$ for every $1\le m\le n$, we have
+\[
+   \theta\operatorname{rep}_3(x)+\operatorname{rep}_2(x_n)
+     \le h_0-n+o(n)\qquad(n\to\infty).
+\]
+In particular, if $h_0=n+o(n)$, both repeat lengths are $o(n)$.
+\end{theorem}
+
+\begin{proof}
+Removing the low digits at each endpoint gives an expression
+divisible by a large power of the corresponding prime. To apply
+\cref{separation_lemmas_several_primes} we express both remainders
+in terms of $x$ and one list of generators. Reusing a digit block
+reduces the upper bound on the sum of generator heights. We can
+also reuse the parity generators across expressions.
+
+\emph{The valuations.}
+Suppose the claimed bound fails by at least $\epsilon n$ on a
+sequence with $n\to\infty$, for some fixed $\epsilon>0$. Choose
+$0<\beta<1/8$ so small that
+\[
+  \bigl(1+\theta(c+1)+4(1+\theta)\bigr)\beta<\epsilon .
+\]
+Put $s=\lceil\beta n\rceil$ and $t=n-s$. Write $i_3=0$, $i_2=n$,
+$y_b=x_{i_b}$, and let $\ell_b$ be the number of base-$b$ digits
+of $y_b$ for $b=2,3$. These lengths are $O(n)$ since
+$x_j\le2^jx$ and $h_0\le An$. Retain just the bases with
+$\ell_b\ge4s$ in a set $\mathcal B$, fixed on a subsequence.
+An omitted repeat length is less than $4s$.
+
+For $b\in\mathcal B$ put $K_b=\ell_b-s$ and
+$u_b=[y_b]_{b^{K_b}}$. The difference $y_b-u_b$ is positive since
+$K_b<\ell_b$. We use the expressions
+\begin{equation}\label{factor_complexity_remainders}
+   x,\qquad B_tx_t,\qquad B_{i_b}(y_b-u_b)\quad(b\in\mathcal B).
+\end{equation}
+As $\nu_2(B_j)=j$, the maximum valuation at two is at least $t$
+and at least $n+K_2$ if two is retained. At three the maximum is
+nonnegative because $x$ is present, and at least $K_3$ if three is
+retained since $B_0=1$. Thus the left side of
+\eqref{separation_lemmas_height} for $\mathcal P=\{2,3\}$ is at
+least
+\[
+   t+\sum_{b\in\mathcal B}K_b\log_2 b .
+\]
+Here the two valuations may come from different expressions.
+
+\emph{Parity contributions.}
+By \cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)} we have
+$h_0\ge n-o(n)$. Since $Tz\ge z/2$, for $0\le j\le t$ we have
+$h_j\ge h_0-j\ge s-o(n)\ge\beta n/2$ eventually.
+Use \cref{factor_complexity_parity_sum} with $m=s+1$ and
+$\delta=\beta/2$ to represent $B_tx_t$ on a subsequence.
+
+If two is retained, then $h_n\ge\ell_2-1\ge4s-1$.
+Since $Tz\le2z$,
+$h_j\ge h_n-(n-j)\ge3s-1$ for $t\le j\le n$.
+Thus \eqref{factor_complexity_product} holds through $n$ in this
+case. Use the same prefix sum for $B_nx_n$ and add the increment
+of the last $s$ steps as one word in \eqref{factor_complexity_arc}.
+This increment is at most $B_nx_n-x=O(xn2^{-\delta n})$. If nonzero,
+its generator has height at most $\theta s+\log_2 s$ and denominator
+a power of three. If two is omitted, we need no estimate on the
+final $s$ steps. In all cases the parity generators satisfy
+\[
+   \sum_j\omega(z_j)\le\theta\bigl(c(s+1)+s\bigr)+o(n).
+\]
+
+\emph{Digit contributions.}
+Fix a retained base and abbreviate $K=K_b$ and
+$r=\max\{0,\operatorname{rep}_b(y_b)-s\}$. Read the low $K$ digits
+of $y_b$ from the units digit, keeping zeros in all these positions.
+If $r>0$, this word still contains two copies of length $r$,
+since removing the top $s$ digits shortens either copy by at most
+$s$ digits at the same end. We express $u_b$ as a sum of boundedly
+many signed powers of $b$ times generators. For this base the sum
+of the $\omega$ values of the generators will be at most
+\begin{equation}\label{factor_complexity_digit_cost}
+   (K-r)\log_2 b+o(n).
+\end{equation}
+
+Pass to a subsequence fixing which of the following cases occurs.
+A piece $W$ starting at position $a$ contributes $b^a A_b(W)$,
+where $A_b(W)=\sum_{j=0}^{|W|-1}W_j b^j$. Its integer generator
+has height at most $|W|\log_2 b$. Omit empty pieces and zero
+generators. This suffices if $r=0$. For disjoint copies, use the
+same generator twice and divide the remaining digits into the
+pieces before, between and after them. Counting the common piece
+once gives total length $K-r$.
+
+If the copies overlap with start difference $0<d<r$, their union
+has length $r+d$ and period $d$. The pieces outside it have total
+length $K-r-d$. Pass to a subsequence on which $d/n$ has a limit.
+For a positive limit, the union contains a bounded number of
+periods. Split one period at the length of the final incomplete
+period. Reuse the two pieces for each full period and the first
+piece for the remainder. The lengths counted once sum to $d$.
+
+If $d=o(n)$, let $W$ be the period. The full periods, starting at
+$a$ and ending just before $k$, give the geometric sum
+\[
+  \sum_{j=0}^{(k-a)/d-1} b^{a+jd}A_b(W)
+       =(b^k-b^a)\frac{A_b(W)}{b^d-1}.
+\]
+The fraction has height $o(n)$ and is at most one. The remaining
+piece has length less than $d$. This proves
+\eqref{factor_complexity_digit_cost} in the last case too.
+
+\emph{A common list.}
+Each individual digit term, including either term of the geometric
+difference, has absolute value at most $b^K$. After multiplication
+by $B_{i_b}$ it is at most $2xb^{1-s}$, since
+$b^K/y_b\le b^{1-s}$ and $B_{i_b}y_b\le2x$. Thus in expanding
+\eqref{factor_complexity_remainders} every term added to $x$ has
+absolute value at most $x2^{-\beta n/4}$ for large $n$.
+All multipliers are products of integer powers of two and three.
+Multipliers and generators have height $O(n)$. The boundedly
+many denominators from short periods have logarithm $o(n)$ in
+total. Along with the parity bounds, this gives the required
+$2^{o(n)}$ bound on the part prime to six of the common denominator.
+
+The number of retained bases is at most two, so the decompositions
+hold together on a subsequence with boundedly many terms.
+Restrict further to fix the numbers of terms and generators,
+the generator indices and every coefficient in
+$\{0,1,-1\}$, using zero for absent terms. In particular $B_tx_t$
+and the binary remainder, when present, use the same indices for
+the prefix contributions. Now apply
+\cref{separation_lemmas_several_primes}. Writing $r_b$ for the
+length $r$ at base $b$, we obtain
+\[
+ \begin{aligned}
+   t+\sum_{b\in\mathcal B}K_b\log_2 b
+     &\le h_0+\theta\bigl(c(s+1)+s\bigr)\\
+     &\quad+\sum_{b\in\mathcal B}(K_b-r_b)\log_2 b+o(n).
+ \end{aligned}
+\]
+Cancel the $K_b$ terms and use $t=n-s$. Restoring the shortened
+and omitted repeats adds at most $4s(1+\theta)$, so
+\[
+ \begin{aligned}
+  &\theta\operatorname{rep}_3(x)+\operatorname{rep}_2(x_n)\\
+  &\qquad\le h_0-n+\bigl(1+\theta(c+1)+4(1+\theta)\bigr)s+o(n).
+ \end{aligned}
+\]
+This contradicts the choice of $\beta$. The proof gives no
+effective rate for the error.
+\end{proof}
+
+The bound is sharp. For any fixed $A>1$ take $x=2^{n+u}3^v$ with
+positive integers $u,v$ proportional to $n$ and
+$u+\theta v\le(A-1)n$. The inputs are distinct and the word is
+$0^n$, so $x_n=2^u3^v$. The last $v$ ternary digits of $x$ and
+the last $u$ binary digits of $x_n$ are zeros in the usual order.
+Overlapping copies one place apart give repetitions of lengths
+at least $v-1$ and $u-1$. Their weighted sum is at least
+$h_0-n-(1+\theta)$.
+
+\subsection{Structured words}
+
+We call an infinite binary word \emph{Sturmian} if it has $m+1$
+factors of each length $m\ge1$. For this characterization see
+\cite[Theorem~10.5.8 and notes on \S10.5]{allouche2003}.
+For two-sided trajectories see Morse and Hedlund
+\cite[Lemmas~3.2--3.3 and Theorem~3.7]{morse1940}.
+For an integer $k\ge2$, a word $(u_i)_{i\ge0}$ is
+\emph{$k$-automatic} if a deterministic
+finite automaton with output gives $u_i$ on reading the base-$k$
+expansion of $i$, most significant digit first, without leading zeros
+(writing $0$ for zero)
+\cite[Theorem~5.2.1]{allouche2003}. Part~(b) below gives a direct
+version of Cobham's linear bound \cite{cobham1972} for this convention.
+See also \cite[Theorem~10.3.1 and notes, pp.~341--342]{allouche2003}.
+
+\begin{lemma}[Complexity of named words]\label{lem_complexity_named_words}
+For each integer $m\ge1$ the following bounds hold.
+\begin{enumerate}
+\item[(a)] If $u$ is Sturmian from position $a\ge0$ on, then
+$\fc_u(m)\le m+1+a$ and $u$ is not eventually periodic.
+\item[(b)] If $u$ is generated by a $k$-automaton with $q$ states,
+then $\fc_u(m)\le(q^2+1)km$.
+\item[(c)] For an infinite binary code $u$ and two words $W_0,W_1$
+of common length $\ell\ge1$, the word $v=W_{u_0}W_{u_1}\cdots$
+satisfies $\fc_v(m)\le\ell\,\fc_u(\lceil m/\ell\rceil+1)$.
+\item[(d)] If a nonempty binary word $u$ has $r$ maximal constant
+runs, then $\fc_u(m)\le(r-1)(m-1)+2\le(r+1)m$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+In (a) at most $a$ starting positions precede the tail. The unbounded
+complexity of the tail rules out eventual periodicity, which bounds
+the factor count by the preperiod plus the period.
+
+For (b) take the least $K\ge0$ with $k^K\ge m$. For $j\ge1$ the
+block at positions $[jk^K,(j+1)k^K)$ is determined by the state after
+reading $j$. Indeed the remaining input consists of the $K$ digits of
+the offset, padded with zeros. A factor starting at or beyond $k^K$
+is determined by its offset and the two states for $j$ and $j+1$,
+since it meets at most two blocks. This gives at most $q^2k^K$
+factors, with at most $k^K$ earlier starts. Now $k^K<km$.
+
+In (c) a start at $\ell j+i$, $0\le i<\ell$, needs just $i$ and the
+$\lceil m/\ell\rceil+1$ code letters starting at $j$. In (d) there
+are at most two constant factors. Each boundary between runs lies
+strictly inside at most $m-1$ windows.
+\end{proof}
+
+The dichotomy for infinite words in
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)} applies to
+the first three bounds of \cref{lem_complexity_named_words}.
+For runs we need the finite estimate at successive starting
+positions.
+
+\begin{corollary}[Structured words]\label{cor_structured_words}
+Let $x$ be a positive integer and $v=w_\infty(x)$.
+\begin{enumerate}
+\item[(a)] No tail of $v$ is Sturmian.
+\item[(b)] For each integer $k\ge2$, the word $v$ is $k$-automatic
+if and only if the orbit of $x$ is eventually periodic. If the orbit
+is not eventually periodic and a tail of $v$ has the form
+$W_{u_0}W_{u_1}\cdots$ for two words of equal positive length, then
+the binary code $u$ satisfies $\fc_u(m)/m\to\infty$ and hence
+cannot be $k$-automatic. For either pair
+\[
+ (W_0,W_1)=(110,101)
+    \quad\text{or}\quad (11110111000,11110110100),
+\]
+such a tail would force the orbit to escape. We do not know whether
+either tail occurs for a positive integer.
+\item[(c)] The maximal runs of ones in $v$ have infinitely many
+starting positions $r_0<r_1<\cdots$. Write $d_i$ for the length of
+the run starting at $r_i$. For every integer $j_0\ge1$ and every
+$\epsilon>0$,
+\begin{gather*}
+   \limsup_{k\to\infty}\frac{r_{k+j_0}}{r_k}\le\theta,\\
+   \sup_{k\ge0}\bigl(r_{k+j_0}-r_k+d_{k+j_0}
+                        -(1+\epsilon)h_{r_k}\bigr)<\infty .
+\end{gather*}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\emph{Sturmian and automatic words.}
+If $\fc_v(m)=O(m)$, the dichotomy forces eventual periodicity of
+the orbit and hence of $v$. A Sturmian tail would give this bound
+and preclude eventual periodicity by
+\cref{lem_complexity_named_words}\textup{(a)}. Part~\textup{(b)}
+of the lemma gives the linear bound for a $k$-automatic word.
+Conversely, a word with preperiod $a$ and period $b$ is
+$k$-automatic for every $k\ge2$. If the input read so far
+represents $i$, store $\min(i,a)$ and $i\bmod b$. Both can be
+updated on replacing $i$ by $ki+d$ for the next digit $d$.
+These finitely many states determine the letter at the end of
+the input.
+
+\emph{Equal-length blocks.}
+For a concatenation beginning at position $a$ with block length
+$\ell$, part~\textup{(c)} of the lemma gives
+$\fc_v(\ell m)\le a+\ell\,\fc_u(m+1)$. If the orbit is not
+eventually periodic, dividing by $\ell m$ shows that
+$\fc_u(m+1)/(m+1)\to\infty$, excluding an automatic code.
+
+For the two indicated pairs put $y_i=x_{a+i\ell}$. The affine formula in
+\cref{def_cycle_words_and_christoffel_words} gives, respectively,
+\begin{equation}\label{factor_complexity_block_maps}
+   8y_{i+1}=9y_i+5+2u_i,\qquad
+   2048y_{i+1}=2187y_i+2363+128u_i.
+\end{equation}
+Indeed $N(110)=3+2=5$ and $N(101)=3+4=7$. The longer words
+share the prefix $11110$ of numerator $3^4-2^4=65$. Their suffixes
+$111000$ and $110100$ have three ones each and numerators
+$9+6+4=19$ and $9+6+8=23$. Thus the two full numerators are
+$27\cdot65+32\cdot19=2363$ and $27\cdot65+32\cdot23=2491$.
+Both recurrences in \eqref{factor_complexity_block_maps} make the
+block starts increase strictly, so the orbit escapes by
+\cref{lemma_trichotomy}.
+
+\emph{Runs of ones.}
+A positive integer cannot be halved indefinitely, and
+$d$ consecutive odd steps from $y$ force $2^d\mid y+1$ by
+\cref{lemma_parity_bijection}, since $T(-1)=-1$. Hence both bits
+occur infinitely often. On an eventually periodic orbit the runs
+and gaps are bounded, which gives both claims.
+
+Otherwise all inputs are distinct. Put
+$\ell_k=r_{k+j_0}-r_k+d_{k+j_0}$. The $\ell_k$ letters beginning at
+$r_k$ have $2j_0+1$ runs, so \cref{lem_complexity_named_words}\textup{(d)}
+bounds their factor count by $(2j_0+2)m$ at every length $m$.
+By the all-length estimate in the proof of
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)},
+\[
+   \ell_k\le(1+\epsilon)h_{r_k}+O_{j_0,\epsilon}(1),
+\]
+which proves the supremum bound. For $t\ge1$ use $J_t(x)\le t$
+in the product formula following \cref{def_state_offset_correction}
+to get
+\begin{align*}
+   h_t&\le h_0+(\theta-1)t+\frac{1}{3\ln 2}\sum_{i<t}\frac1{x_i}\\
+      &\le h_0+(\theta-1)t+\frac{1+\ln t}{3\ln 2}.
+\end{align*}
+The second inequality uses that the $t$ inputs are distinct
+positive integers, so their reciprocal sum is at most the $t$th
+harmonic sum.
+Since $r_{k+j_0}-r_k\le\ell_k$, division by $r_k$ and passage to the
+upper limit give at most $1+(1+\epsilon)(\theta-1)$ for the ratio.
+Let $\epsilon$ decrease to zero. We do not claim that the resulting
+bound $\theta$ is sharp.
+\end{proof}
+
+\begin{remark}[Prior work and scope]\label{rem_complexity_prior_work}
+Lagarias proved injectivity of the full parity encoding
+\cite[Theorem~L]{lagarias1985} and excluded eventually periodic
+parity words on divergent orbits \cite[Corollary~2.1b]{lagarias1990}.
+Dubickas \cite[Theorem~5]{dubickas2009b} showed that the parity
+word of an escaping positive integer has more than $1.70951129m$
+factors of length $m$ for all sufficiently large $m$. This already
+excludes Sturmian tails on escaping orbits.
+
+For positive rationals of odd denominator, the preprint of
+\texttt{u/lyapunov\_weaver}
+\cite[version~3, Theorem~1]{lyapunovweaver2026automatic}
+shows that automaticity forces eventual periodicity of the orbit.
+The same author's preprint
+\cite[version~1, \S1 and \S9]{lyapunovweaver2026complexity}
+gives the full superlinear limit for every non-repeating orbit
+of a signed rational of odd denominator. Its finite theorem
+\cite[version~1, \S1]{lyapunovweaver2026complexity}
+takes $m=\lfloor\log_2|x|\rfloor$. For fixed $c\ge1$,
+$0<\delta\le1$ and $b\ge0$ it gives $K$ such that, for sufficiently
+large $|x|$ with odd reduced denominator at most $|x|^b$,
+the inequalities $|T^t x|\ge|x|^\delta$ for $0\le t\le Km$
+force more than $cm$ factors of length $m$ in the first $Km$
+parities. This test requires no distinctness.
+
+Our finite bounds in
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)} allow any
+test length with $\log_2 x=O(m)$ on a segment of distinct positive
+integer inputs, with no restriction on the intermediate heights.
+When the complexity is at most linear at every length, the lower
+bound for $\log_2 x$ has leading coefficient one.
+See also \cref{sec:related_work}. For a use of the Subspace Theorem
+in bounding the complexity of ordinary digit expansions, see
+Adamczewski and Bugeaud \cite[Theorem~1]{adamczewski2007} on
+algebraic irrationals. The parity word here enters through its
+affine increments in \eqref{factor_complexity_arc}. The restrictions
+on that word leave open whether any positive integer escapes.
+\end{remark}

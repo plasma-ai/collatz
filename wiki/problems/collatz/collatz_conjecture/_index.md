@@ -13,7 +13,7 @@ tags:
 status: claimed
 claim: proved
 created: 2026-10-07T04:31:28Z
-updated: 2026-12-04T02:15:00Z
+updated: 2026-12-20T20:10:44Z
 ---
 
 # The Collatz conjecture (the 3x+1 problem)
@@ -127,16 +127,24 @@ forms it separates are tracked as
 problem]] and
 [[problems/collatz/no_divergent_orbit/_index|the no-divergent-orbit problem]],
 with [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] as the
-divergence shell that the two horns assemble. The project's only theorem on
-the conjecture itself is the reduction; the kills are open claim cards, never
-claim pages.
+divergence shell that the two horns assemble. The kills are open claim cards, never claim pages.
+At tier 0, [[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778]] gives natural density
+for the basin of one. By [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]],
+an exception would give positive density outside the basin by taking
+predecessors of an odd iterate prime to three.
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715
 (tier 2) is the project's native adaptation of Mazur's positive-density
 logarithmic-time convergence, a kernel proof of its declared statement]]; it
 settles a positive-density part of the problem and nothing more.
 [[research/g2_divergence/positive_density_constant/_index|The explicit-constant
-attack works on the size of that density constant]], where the literature's
-record is still a triple tower.
+attack compares bounds for that density constant]]. For every positive
+integer $N$, L13795 (tier 0) gives at least $\lfloor N/2^{2^{32}}\rfloor$ odd
+starts $x$ in $(N/4,N)$ reaching one in at most $3\ln x/\ln(4/3)$ ordinary
+steps. Under its explicit receiver, expansion and counting hypotheses,
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0) gives density above $2^{-42608}$ for visits
+to one and at least $\lfloor N/2^{42802}\rfloor$ odd starts in
+$(N/3,N)$ reaching one within $10.42818\ln x$ ordinary steps and
+$3.47606\ln x$ Syracuse steps.
 [[research/frontiers|The research frontiers page maps the three open kills,
 their held reductions, approaches and obstructions]], and
 [[research/wall/_index|the wall collection records the methods that cannot

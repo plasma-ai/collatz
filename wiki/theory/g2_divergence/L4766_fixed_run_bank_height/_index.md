@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: ["L4762"]
 created: 2026-10-27T19:15:26Z
-updated: 2026-10-27T19:19:58Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Fixed-run full-bank height with one ordinary coefficient
@@ -43,7 +43,7 @@ The [proof](_proof.md) retains every bank term, coefficient and exception.
 [[../library/corvaja_zannier_2005_height_sunit_points/subspace_theorem|The precise classical Subspace-Theorem interface and read scope]]
 explain the only external theorem used here.
 
-## Roadmap and verification
+## Roadmap
 
 [[theory/g2_divergence/L4769_uniform_run_cost/_index|The uniform run-cost input]] is open: a fixed-K constant
 does not give a useful bound when K grows. The

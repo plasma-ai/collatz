@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T01:20:00Z
-updated: 2026-10-28T01:28:24Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Paid matching of the original switch bank
@@ -72,7 +72,7 @@ The [proof](_proof.md) supplies every coefficient and normalization.
 used by the conditional consumer. In particular, finite fixture checks
 do not estimate its constant.
 
-## Roadmap and verification
+## Roadmap
 
 The stated construction and implication have no remaining proof gap
 at author level. Proving W6 needs a uniform global argument for this

@@ -1,0 +1,1468 @@
+\section{The exceptional fraction of a short interval}
+\label{sec:short_intervals}
+
+How often do all the integers in $[x,x+2^L)$ coalesce with $x$?
+When some fail, what fraction do they make up? The pair estimate
+in \cref{theorem_c_pair_law} gives a bound on the mean fraction
+by summing over shifts. Even when this bound tends to zero, almost
+every interval can contain an exception. We determine the threshold
+for this to happen and the distribution of the logarithm of the
+exceptional fraction.
+
+\subsection{Whole intervals and exceptional classes}
+
+We compare the states $Z_s(y)=(T^sy,J_s(y))$ at a common shortcut
+time $s$. Write $Z_\infty(y)$ for the class of $y$ under equality
+of these states at some common finite time. Equality persists, so
+this is an equivalence relation. For positive integers $x,L$ put
+\[
+ \mathcal W_L(x)=[x,x+2^L)\cap\Z,\qquad
+ D_s(x,L)=2^{-L}\#\{y\in\mathcal W_L(x):Z_s(y)\ne Z_s(x)\}.
+\]
+In particular $D_\infty(x,L)=2^{-L}S_L(x)$ in
+\cref{neighbours_coalesce}(ii). We make no assumption that the
+starts reach one.
+
+For example, take $x=4$ and $L=2$. The four paths up to their
+first visits to one are
+\[
+ \begin{array}{r|l}
+ y & y,Ty,\ldots,1\\ \hline
+ 4 & 4,2,1\\
+ 5 & 5,8,4,2,1\\
+ 6 & 6,3,5,8,4,2,1\\
+ 7 & 7,11,17,26,13,20,10,5,8,4,2,1 .
+ \end{array}
+\]
+At time two the sites are distinct. At time three, $4$ and $5$
+have state $(2,1)$. At time six, $4,5,6$ all have state $(1,2)$.
+The first three paths visit one at even times and the last at odd
+times. Since they alternate between one and two thereafter, the
+last path can never coalesce with the others. Thus
+\[
+ D_2(4,2)=3/4,\qquad D_3(4,2)=1/2,\qquad
+ D_6(4,2)=D_\infty(4,2)=1/4 .
+\]
+The count requirement matters even on the cycle. At time two,
+$1$ and $4$ are both at one with counts one and zero respectively.
+The difference persists.
+
+For $D\ge2$ consecutive translates of one input with fair bits,
+\texttt{u/functor\_vector}
+\cite[version~1, Theorems~1 and~2]{functorvector2026tails} studies
+the probability that more than one class remains at a finite time
+$t$. Theorem~1 gives its order $\min(1,\ln D/\sqrt{t+1})$.
+For starts through $X$, taking $t=\lfloor\log_2 X\rfloor$ allows
+a cover by two complete periods. This gives an upper bound for
+eventual failure. To obtain a matching lower bound and prove that
+the proportion tends to one when $L/\sqrt{\log_2 X}\to\infty$,
+we follow two integer orbits beyond the deadline.
+This step uses the landing law and landing time of
+\cref{theorem_a_typical_orbit}(2)--(3) through
+\cref{pair_law_continuation}. The estimate at the deadline uses
+only the finite experiment on the low bits.
+
+\begin{theorem}[Coalescence of the whole interval]
+\label{short_intervals_window}
+For real $X\ge2$ put $n_X=\lfloor\log_2 X\rfloor$ and
+\[
+ F_L(X)=\#\{1\le x\le X:D_\infty(x,L)>0\}.
+\]
+Only the left endpoint is restricted by $X$. Uniformly for integers
+$L\ge1$, as $X\to\infty$,
+\[
+ F_L(X)\asymp\#\{1\le x\le X:D_{n_X}(x,L)>0\}
+       \asymp X\min(1,L/\sqrt{n_X}).
+\]
+For any choice $L=L(X)$,
+\begin{align*}
+ F_L(X)/X\to0&\quad\Longleftrightarrow\quad L=o(\sqrt{n_X}),\\
+ F_L(X)/X\to1&\quad\Longleftrightarrow\quad L/\sqrt{n_X}\to\infty .
+\end{align*}
+\end{theorem}
+
+To measure the fraction itself, take $x$ uniform on the integers of
+$\mathcal I_b=[2^b,2^{b+1})$. Let $b,L,u$ be positive integers with
+\begin{equation}\label{short_intervals_scales}
+ b\to\infty,\qquad \sqrt b=o(L),\qquad L=o(b),\qquad u=o(\sqrt b).
+\end{equation}
+Write $\mathcal W=\mathcal W_L(x)$ and $D_s=D_s(x,L)$. The mean
+bound of \cref{neighbours_coalesce}(ii) gives
+$\E D_\infty\ll\sqrt{L/b}$ by restriction from $x\le2^{b+1}$.
+We will see how much of $D_s$ can come from one class, even if
+we count only whole blocks that coalesce early.
+
+Starting at $x$, partition $\mathcal W$ into $2^{L-u}$ consecutive
+blocks of size $2^u$. A block is \emph{counted} if $Z_m$ is constant
+on it, where
+\[
+ m=\lfloor(L-1)/2\rfloor .
+\]
+This test is made once. At every $s\ge m$, including infinity,
+each counted block belongs to a single class. For each class other
+than that of $x$, divide the number of its counted blocks by the
+total number $2^{L-u}$ of blocks. Let $G_s$ be the largest such
+fraction, with an empty maximum equal to zero. Thus $0\le G_s\le D_s$.
+With $-\ln 0=+\infty$, define the logarithmic cost by
+\[
+ \mathcal C(q)=-\frac Lb\ln q\quad(0<q\le1),\qquad
+ \mathcal C(0)=+\infty .
+\]
+
+\begin{theorem}[The exceptional fraction]\label{short_intervals_law}
+Assume \eqref{short_intervals_scales}. Take deterministic finite dates
+$s$ with $s/b\to\alpha\in(0,\infty]$, or take $s=\infty$ and set
+$\alpha=\infty$. For a standard normal $Z$, on $[0,\infty]^2$ we have
+\begin{equation}\label{short_intervals_joint}
+ \bigl(\mathcal C(D_s),\mathcal C(G_s)\bigr)
+ \ \Rightarrow\ \frac{\min(\gamma\alpha,1)}4\,(Z^2,Z^2).
+\end{equation}
+\end{theorem}
+
+Through the cutoff $n_*(b)=\lfloor(b-b^{0.90})/\gamma\rfloor$
+of \cref{pair_law_cutoff} the proof uses no landing law. At later
+dates, including infinity, we use \cref{pair_law_continuation}
+to bound the probability of late coalescence in
+\eqref{short_intervals_no_late}. The same bound enters the proof
+of \cref{short_intervals_stable}.
+
+The coefficient in \eqref{short_intervals_joint} reaches its eventual
+value $1/4$ at the arrival scale $b/\gamma$. In particular, for every
+fixed $A>0$,
+\[
+ \Pr\{0<G_s\le D_s<(L/b)^A\}\longrightarrow1 .
+\]
+Indeed the limiting cost is finite, so $\Pr(G_s=0)\to0$. It has no
+atom at zero, and $\mathcal C((L/b)^A)=A(L/b)\ln(b/L)\to0$.
+For example, take $L=\lfloor b^{3/4}\rfloor$ and
+$u=\lfloor b^{1/4}\rfloor$. Then $L/\sqrt b\to\infty$ while
+$L/b,u/\sqrt b\to0$. Since $b/L\sim b^{1/4}$,
+\[
+ b^{-1/4}\bigl(-\ln D_\infty,-\ln G_\infty\bigr)
+     \ \Rightarrow\ (Z^2/4,Z^2/4).
+\]
+Even blocks of $2^u$ sites supply the same limiting cost in a single
+other class. This comparison gives neither a limit for $G_s/D_s$
+nor an asymptotic formula for the mean of $D_s$.
+
+For a fixed mark $f$, the fraction of $y\in\mathcal W$ with
+$f(y)\ne f(x)$ is at most $D_{\lfloor b/2\rfloor}$ for all large
+$b$. Indeed $T^iy\ge 2^{-i}y\ge2^{b/2}$ through that date, so every
+path avoids the finite set where $f(Ty)\ne f(y)$. The same upper
+bound $(L/b)^A$ therefore holds with probability tending to one.
+A constant mark precludes a general positive lower bound.
+
+\subsection{The number of distinct states}
+
+To bound the probability of at least one exception, a sum over the
+$2^L-1$ nonzero shifts would lose an exponential factor in $L$.
+We keep one representative of each distinct state and compare
+neighbors in order of odd count. This works also when different
+paths start with different counts.
+
+For signed initial counts write
+\[
+ \mathcal S=\Z_{>0}\times\Z,\qquad
+ \mathcal T_i(y,j)=(T^iy,j+J_i(y))\qquad ((y,j)\in\mathcal S).
+\]
+Call this pair the adjusted state. Let $\mathcal T_\infty$ assign
+the class under equality of adjusted states at some common finite
+date. We identify $Z_s(y)$ with $\mathcal T_s(y,0)$, including at
+infinity. Adding the same integer to all initial counts preserves
+every comparison.
+
+Take a finite nonempty family of starts $3^a v+c$ with initial
+counts $a$, where $a\ge0$ and $c$ are integers. Read independent
+fair bits of $v$ from the low end. At any finite horizon we can
+use positive representatives large enough to make every start
+positive. By \cref{lemma_parity_bijection}, given the first $i$
+bits each site is affine in the unread quotient with slope $3^p$,
+where $p$ is its adjusted count. Equal counts give equal slopes,
+so these bits determine all comparisons.
+
+For a fixed $0\le\zeta<1$ write each current site as
+\[
+                   3^p2^{-i}(v+\zeta)+w .
+\]
+The offset $w$ starts at $c-3^a\zeta$ and is determined by the bits
+read. Retain one representative of each distinct adjusted state.
+Let $N_i$ be their number, $\Sigma_i$ the sum of $\sqrt{|w|}$ over
+them and $R_i$ the largest adjusted count minus the smallest.
+Recall $\kappa_0=(1+\sqrt3)/(2\sqrt2)<1$ from \cref{eng_pair_chain}.
+
+\begin{lemma}[Bounds for a family]\label{short_intervals_family}
+Write $N,\Sigma,R$ for the current quantities and use primes for
+their values after $j\ge1$ fresh bits. In conditional expectation
+given the current bits, for absolute constants $c_0,c_1$,
+\begin{equation}\label{short_intervals_step}
+ \E\Sigma'\le\kappa_0^j\Sigma+c_0 N,\qquad
+ \E(N'-1)\le c_1(N+\Sigma+R)/\sqrt j .
+\end{equation}
+There is a deterministic $i_0=O(\ln(2+N_0+\Sigma_0))$ such that,
+with $A_0=1+R_0+i_0$, we have
+\begin{align}
+ \E(N_{i_0}+\Sigma_{i_0})&\ll A_0,\label{short_intervals_initial}\\
+ \E N_{i_0+j}&\le1+O(A_0/\sqrt j),\qquad
+ \E\Sigma_{i_0+j}\ll A_0,\label{short_intervals_number}\\
+ \E R_{i_0+j}&\le R_0+i_0+
+         O(\sqrt j+\sqrt{A_0}\,j^{1/4})\qquad(j\ge1).
+ \label{short_intervals_range}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+On each track the next parity $e$ is fair and sends $w$ to
+$(3^ew+e)/2$. The conditional mean of the new square root is at
+most $\kappa_0\sqrt{|w|}+1$. Iterate for $j$ steps and sum over
+the $N$ representatives. Removing repetitions only decreases the
+sum, giving the first estimate of \eqref{short_intervals_step}.
+
+Sort the representatives by increasing count, breaking ties in
+any fixed order. For an adjacent pair with gap $g$ and offsets
+$w_1,w_2$, subtract $3^g$ times the first site from the second.
+The terms in $v+\zeta$ cancel, leaving the integer
+$I=w_2-3^g w_1$. Thus the quantity of \cref{def_pair_chain} satisfies
+\[
+ \Gamma=\sqrt{|I|/(1+3^g)}\le\sqrt{|w_1|}+\sqrt{|w_2|}.
+\]
+The first site has uniform low $j$ bits by its odd slope. By
+\cref{eng_pair_lemma} the conditional probability of remaining
+distinct is $O((1+g+\Gamma)/\sqrt j)$, using
+$\sqrt{\ln(2+\Gamma^2)}\ll 1+\Gamma$. The adjacent gaps sum to $R$,
+and the sum of their $\Gamma$ values is at most $2\Sigma$. Keep
+this order for the next $j$ steps. The final list has at most
+one more distinct state than the number of unequal adjacent pairs.
+Summing proves \eqref{short_intervals_step}.
+
+Choose $c>0$ so that $cc_0<1/4$, then fix an integer $j_0$ with
+$c_1/\sqrt{j_0}<\min(1,c)/4$ and $\kappa_0^{j_0}<1/4$. After $j_0$
+fresh bits,
+\[
+ \E(N'+c\Sigma')\le (N+c\Sigma)/2+O(1+R).
+\]
+Put $i_0=j_0\lceil\log_2(2+N_0+\Sigma_0)\rceil$. Since
+$R_i\le R_0+i$, iteration to date $i_0$ bounds the initial term
+by a constant and the sum of the other terms by $O(1+R_0+i_0)$.
+This proves \eqref{short_intervals_initial}. Apply
+\eqref{short_intervals_step} at $i_0$ for \eqref{short_intervals_number}.
+
+For the range, the first step after $i_0$ adds at most one.
+For powers of two $l<j$ use the intervals from $i_0+l$ to
+$i_0+\min(2l,j)$. Continue all $N_{i_0+l}$ representatives on each
+such interval. The increase in range is at most twice the largest
+absolute deviation of their new odd counts from half the interval
+length. Given the past, \cref{lem_binomial_estimates} and a union
+bound give tail at most $\min(1,2N_{i_0+l}\exp(-2z^2/l))$ for this
+maximum at $z\ge0$. Integration bounds its conditional mean by
+$O(\sqrt{l\ln(2N_{i_0+l})})$. By Jensen's inequality the mean is
+\[
+ \ll\sqrt{l\ln(2\E N_{i_0+l})}
+ \ll\sqrt l+\sqrt{A_0}\,l^{1/4}
+\]
+by \eqref{short_intervals_number} and $\ln(1+x)\le x$ for $x\ge0$.
+Summing the geometric series gives \eqref{short_intervals_range}.
+\end{proof}
+
+\subsection{A common state throughout a block}
+
+The family bound forces a whole block of $2^u$ sites to coalesce
+with high probability when $u=o(\sqrt r)$ and $r$ steps are
+available. At $u=O(\sqrt r)$ we need a positive lower bound for
+coalescence even when the implied constant is large. Later we will
+also need the cost for larger $u$, with a constraint on the common
+count.
+
+\begin{lemma}[Coalescence with a central count]
+\label{short_intervals_block}
+Let $r\to\infty$ through even integers and let $1\le u=o(r)$ be
+integral. For at least a fraction
+\begin{equation}\label{short_intervals_block_mass}
+                 \exp\bigl(-c(1+u^2/r)\bigr)
+\end{equation}
+of the residues of $v$ modulo $2^r$, the state $Z_r(v+z)$ is constant
+over integers $|z|\le2^u$ and $|J_r(v)-r/2|\le\sqrt r$. Here $c$ is
+absolute and the assertion holds for every lift with $v>2^u$.
+\end{lemma}
+
+\begin{proof}
+We use the first quarter of the bits to reduce the number of
+representatives. We then bias some bits in favor of a smaller
+count range, leaving the last half of the bits fair to obtain the
+required count.
+
+\emph{The first quarter.}
+Apply \cref{short_intervals_family} with $\zeta=0$ to these shifts.
+Write $\chi=1+u^2/r$ and $l=\lfloor r/4\rfloor$. We have
+$N_0+\Sigma_0\ll2^{3u/2}$ and $R_0=0$, so $i_0,A_0=O(u)$.
+Since $i_0=o(r)$, the bounds at $l$ give
+\[
+ \E N_l\ll\sqrt\chi,\qquad \E\Sigma_l\ll u,\qquad
+ \E R_l\ll\sqrt{\chi r}.
+\]
+Here $1+u/\sqrt r\asymp\sqrt\chi$ and
+$\sqrt u\,r^{1/4}\le (u+\sqrt r)/2$. Also
+$\Pr(\max|w|>r^4)\le\E\Sigma_l/r^2=o(1)$.
+By Markov's inequality, with probability at least $1/2$,
+\begin{equation}\label{short_intervals_list}
+ N_l\le c_2\sqrt\chi,\qquad R_l\le c_2\sqrt{\chi r},\qquad
+ \max|w|\le r^4
+\end{equation}
+for an absolute $c_2$. Condition on such a history. For all other
+histories keep the bits fair.
+
+\emph{Trials and moves of the extreme counts.}
+Fix a large constant $A$ and put
+\[
+ \delta=A\sqrt{\chi/r},\qquad p_+=1/2+\delta,\qquad p_-=1/2-\delta .
+\]
+Since $u=o(r)$, $\delta\to0$. Use the following operations until
+date $r/2$. Stop when only one state remains or an offset exceeds
+$r^{12}$ in absolute value, checking these conditions between
+operations. Truncate the last operation at $r/2$. Use fair bits
+after stopping.
+
+If distinct representatives have the same count, choose such a
+pair by a fixed rule and run a trial of $j_1=\lceil c_3\ln r\rceil$
+fair steps. The intercept has magnitude at most $2r^{12}$.
+For $c_3$ large,
+\cref{eng_pair_lemma} gives conditional probability at least $1/2$
+that a full trial makes this pair coalesce. The number of states
+never increases, so summing these conditional probabilities bounds
+the expected number of trials, including a possible truncated one,
+by $2c_2\sqrt\chi+1$.
+
+If all counts are distinct, follow the tracks with the least and
+greatest counts until any two counts tie or the extreme parities
+first differ. Test for ties before removing repetitions, so a tie
+includes coalescence. By \cref{eng_pair_chain} we know whether the
+extreme parities differ before reading the next bit.
+On agreements use a fair bit. On a disagreement choose the bit that
+decreases the range with probability $p_+$ and the other with
+probability $p_-$. Call this a move, including when a tie occurs on
+the same step. Each count increases by zero or one, so no interior
+count can pass an extreme without a tie. The range stays fixed
+until a move and then changes by the chosen sign. From range $d>0$
+the mean duration of this operation is at most
+$w_d=4+\nu_2(d)$ by \cref{eng_pair_chain}, since all bits before
+the move are fair. For this wait estimate one can extend the bits
+beyond the deadline independently.
+
+If an operation on the extremes ends without a move, either a
+tie has occurred or the deadline has been reached. A tie removes
+a representative or leaves a pair for a trial, unless we stop.
+Consequently, on each path,
+\[
+ \#\{\text{operations on the extremes without a move}\}
+ \le (N_l-1)+\#\{\text{trials}\}+1 .
+\]
+
+Each track has conditional probability of an odd step in $[p_-,p_+]$.
+The contraction for the square root of its absolute offset still
+holds with $\kappa_0$ replaced by
+$\kappa_0+\delta(\sqrt3-1)/\sqrt2$, bounded away from one.
+Continuing the representatives of \eqref{short_intervals_list} even
+after coalescence, each such square root has mean at most $r^2+O(1)$
+throughout. A union bound over the representatives and times gives
+probability $O(r\sqrt\chi(r^2+1)/r^6)=o(1)$ of any excessive offset.
+
+\emph{A potential for the waiting time.}
+A bound using the longest mean wait would lose a factor of $\ln r$.
+To use the mean wait $w_d$ at the current range $d$, choose a
+function $F$ whose expected decrease on a move is $w_d$. Set
+\[
+ b_d=p_+^{-1}\sum_{i\ge0}(p_-/p_+)^i w_{d+i}\quad(d\ge1),\qquad
+ F(d)=\sum_{j=1}^d b_j,\quad F(0)=0 .
+\]
+Indeed the bias gives
+$p_+b_d-p_-b_{d+1}=w_d$ by cancellation in the series. For
+$1\le d\le r$ we have
+\[
+ F(d)\ll(d+\ln r)/\delta,\qquad b_d\ll(\ln r)/\delta .
+\]
+To see this, count multiples of $2^k$ among $i+1,\ldots,i+d$.
+There are at most $d/2^k+1$ for $k\le\log_2(i+d)$ and none
+above that limit. Hence $\sum_{j=1}^d w_{i+j}\ll d+\ln(2+i+d)$.
+The weights in $b_d$ have sum $1/(2\delta)$ and normalized mean index
+$O(1/\delta)=O(\sqrt r)$. Average this bound and the single bound
+$w_{d+i}\ll\ln(2+d+i)$, using concavity of the logarithm.
+
+Condition at the beginning of an operation following the extremes.
+The occurrence of a move is decided before its sign is chosen, even
+when a tie occurs on that step. Thus if $P$ is the conditional
+probability of a move, the expected decrease of $F$ is $Pw_d$.
+The expected duration is at most $w_d=Pw_d+(1-P)w_d$. Summing the
+second terms in expectation costs $O((1+c_2\sqrt\chi)\ln r)$ by the
+count of operations without a move and $w_d=O(\ln r)$.
+During a trial $F$ can increase by at most
+$O(j_1\ln r/\delta)$, since the range changes by at most one per step
+and never exceeds $r$. Sum the expected decreases over the operations
+and use $F\ge0$. Including the trials, the mean number of steps used
+after $l$ is at most
+\[
+ O\left(\frac{c_2\sqrt{\chi r}+\ln r}{\delta}
+       +\frac{(1+c_2\sqrt\chi)\ln^2 r}{\delta}\right)
+                  =O(c_2r/A)+o(r).
+\]
+Choose $A$ sufficiently large. By Markov's inequality the probability
+of using all $r/2-l$ steps is at most $1/4$ for large $r$. Together
+with the offset bound this gives a conditional probability bounded
+below of coalescence throughout the block by $r/2$.
+
+\emph{Returning to fair bits.}
+Let $W$ be the likelihood ratio of the modified law relative to the
+fair law. Under fair bits its next factor is either one or takes the
+values $1\pm2\delta$ with equal probabilities given the past. Hence
+$\E W^2\le(1+4\delta^2)^r\le\exp(O(\chi))$. For the event $E$ of
+coalescence by $r/2$, the first quarter and the conditional bound
+give $\E(W\ind_E)\gg1$. Cauchy--Schwarz yields
+\[
+ \Pr(E)\ge\frac{\bigl(\E(W\ind_E)\bigr)^2}{\E W^2}\ge\exp(-O(\chi)).
+\]
+By \cref{lem_binomial_estimates} we may also require
+\[
+               |J_{r/2}(v)-r/4|\le c_4(u+\sqrt r),
+\]
+since the omitted probability is at most
+$2\exp(-4c_4^2\chi)$, less than half the lower bound for $c_4$ large.
+On the remaining $r/2$ bits the count at $v$ has an independent
+fair binomial law.
+The desired interval for this count contains $\asymp\sqrt r$ integers
+within $O(u+\sqrt r)$ of $r/4$. As $u=o(r)$, Stirling's inequalities
+give mass at least $r^{-1/2}\exp(-O(\chi))$ at each. Summing proves
+\eqref{short_intervals_block_mass}. The lift assertion follows from
+\cref{lemma_parity_bijection} since the final counts agree.
+\end{proof}
+
+\begin{proof}[Proof of \cref{short_intervals_window}]
+We bound failure by a deadline using the whole family. For the
+reverse estimate at infinity we select two sites whose first $l$
+steps give the largest possible count difference $l$.
+
+\emph{Upper bounds.}
+Write $n=n_X$. Apply \cref{short_intervals_family} with $\zeta=0$
+to $x+j$ for $0\le j<2^L$ on $n$ fair bits of $x$.
+Here $R_0=0$ and $N_0+\Sigma_0\ll2^{3L/2}$, so $i_0,A_0=O(L)$.
+If $i_0\le n/2$, then
+\[
+ \Pr(D_n>0)=\Pr(N_n>1)\le\E(N_n-1)\ll L/\sqrt n .
+\]
+Otherwise $L/\sqrt n$ is bounded below by an absolute constant and
+the probability bound is immediate. By \cref{pair_low_digits}
+this test is periodic modulo $2^n$. Cover $[1,X]$ by two periods.
+This proves both upper bounds since $D_\infty\le D_n$.
+
+\emph{A pair with opposite parities.}
+For $1\le l\le L$ write $x=2^lv+z$ with $0\le z<2^l$ and put
+$\delta=\ind_{\{z>0\}}$.
+Among the first $2^l$ sites the multiple of $2^l$ and the integer
+congruent to $-1$ modulo $2^l$ are $2^l(v+\delta)$ and $2^l(v+1)-1$.
+The first takes $l$ even steps. The second takes $l$ odd steps,
+since $T(2z-1)=3z-1$. Their states at $l$ are
+\[
+               (v+\delta,0),\qquad (3^l(v+1)-1,l).
+\]
+Relative to the first site the second has
+\[
+ d=l,\qquad I=3^l(1-\delta)-1,\qquad \Gamma\le1 .
+\]
+If the two states still differ at a later date $s$, at least one
+differs from $Z_s(x)$. This applies also at infinity.
+
+For the finite lower bound take $l=\min(L,\lfloor\sqrt n\rfloor)$
+and $x$ uniform on $1,\ldots,2^n$. Given $z$, the low $n-l$ bits
+of $v+\delta$ are uniform. Hence \cref{eng_pair_lemma} gives
+$\Pr(D_n>0)\gg l/\sqrt n$ for large $n$. This full period accounts
+for $2^n\asymp X$ starts.
+
+\emph{Permanent disagreement.}
+Take $x$ uniform on the integers in $\mathcal I_a$ for large
+integral $a$ and $1\le l\le\min(L,\lfloor a^{0.51}\rfloor)$.
+Given $z$, $v$ is uniform on the integers in $\mathcal I_b$,
+$b=a-l$. Shifting by $\delta$ changes this law by at most $2^{-b}$
+in total variation. Since $b\sim a$, we have $d=l\le2b^{0.51}$.
+First take $l=\min(L,\lfloor\sqrt a\rfloor)$ and put
+\[
+ n_*(b)=\lfloor(b-b^{0.90})/\gamma\rfloor .
+\]
+By \cref{pair_law_large_gap} the fair gap at $n_*(b)$ exceeds
+$b^{0.48}$ with probability $\gg l/\sqrt a$, since
+$\lfloor\sqrt{n_*(b)}/8\rfloor/2>b^{0.48}$ eventually. Apply
+\cref{pair_law_continuation} with error parameter $1/8$. Its additive
+error $O(b^{-0.68})$ and the endpoint error $2^{-b}$ are
+$o(a^{-1/2})$, small enough even for $l=1$. Hence
+\[
+ \Pr(D_\infty>0)\gg l/\sqrt a\asymp\min(1,L/\sqrt a).
+\]
+Taking $a=n-1$ gives a whole interval of $2^{n-1}\asymp X$ starts
+below $X$. This proves the lower bound and the equivalence for the
+zero limit.
+
+\emph{When failure has limiting probability one.}
+If $L/\sqrt n\to\infty$, take $l=\min(L,\lfloor a^{0.51}\rfloor)$
+on each $\mathcal I_a$ with $\lfloor n/2\rfloor\le a\le n$.
+Uniformly there $l/\sqrt a\to\infty$. By \cref{eng_pair_chain}
+the signed gap on fair bits starts at $l$ and has variance at most
+$j$ after $j$ steps. By Chebyshev's inequality the probability of
+an absolute gap below $l/2$ at $n_*(b)$ is at most
+$4n_*(b)/l^2=O(b/l^2)=o(1)$. Since $l/2>b^{0.48}$ eventually,
+\cref{pair_law_continuation} gives a lower limit of at least
+$1-2\eta$ for the failure probability for every fixed $0<\eta<1/2$.
+Let $\eta$ decrease to zero. The fraction of starts with $D_\infty=0$
+is $o(1)$ uniformly on these intervals. Summing the
+exceptional counts over the full intervals bounds the partial last
+one as well. The smaller starts contribute $o(X)$.
+
+Conversely, along any sequence with $L=O(\sqrt n)$ take
+$r=2\lfloor n/2\rfloor$ and $u=L$ in \cref{short_intervals_block}.
+A positive fraction of residues modulo $2^r$ give coalescence by
+$r$ for all $0\le z<2^L$. For these nonnegative shifts
+\cref{lemma_parity_bijection} transfers the comparison to every
+positive lift of the center. One complete period below $X$ has
+$2^r\asymp X$ starts. Thus $F_L(X)/X$ stays bounded away from one
+along this sequence.
+\end{proof}
+
+\subsection{A comparison for all classes}
+
+Return to \eqref{short_intervals_scales} and the uniform choice of
+$x$ in $\mathcal I_b$. To prove \cref{short_intervals_law} we use
+the excess of the odd count over half the elapsed time. In an even
+number $t$ of steps with $t/2+h$ odd departures,
+the linear part of the iterate multiplies the start by
+\[
+                3^{t/2+h}2^{-t}=2^{-\gamma t}3^h .
+\]
+For $h=0$ this contracts a displacement $2^L$ to order one when
+$t=L/\gamma+O(1)$. The factor $3^h$ suggests comparing a path of
+excess $h$ with a path from $3^hx$ of excess zero, giving the latter
+an initial count $h$.
+
+Accordingly, for integers $h$ put
+\[
+ y_h=\lfloor3^h x\rfloor,\qquad M_s(h)=\mathcal T_s(y_h,h)
+                \quad\text{when } y_h>0 .
+\]
+We have $M_s(0)=Z_s(x)$. The comparison sites may lie outside
+$\mathcal W$. For instance, with $x=4$ as above, $y_{-1}=1$ and
+$y_1=12$. The adjustment by $-1$ gives
+$M_2(-1)=(1,0)=Z_2(4)$. From $12$ the first step goes to $6$,
+so the first visit to one takes seven steps with two odd departures.
+Two further turns around the cycle give
+$M_{11}(1)=(1,1+2+2)=(1,5)=Z_{11}(7)$.
+
+Let $\mathcal S_s=\mathcal S$ for finite $s$ and let
+$\mathcal S_\infty$ be the set of classes of adjusted states.
+For $s\ge m$ and $\mathcal A\subseteq\mathcal S_s$ put
+\begin{align*}
+ D_{s,\mathcal A}&=2^{-L}\#\{y\in\mathcal W:Z_s(y)\in\mathcal A\},\\
+ G_{s,\mathcal A}&=2^{u-L}\max_{\mu\in\mathcal A}
+     \#\{B:B\text{ is a counted block with }Z_s|_B=\mu\},\\
+ r_{s,\mathcal A}&=b^{-1/2}
+       \min\{|h|:y_h>0,\ M_s(h)\in\mathcal A\}.
+\end{align*}
+Use zero for an empty maximum and infinity for an empty minimum.
+Taking the complement of $\{Z_s(x)\}$ recovers $D_s,G_s$.
+The radius $r_{s,\mathcal A}$ measures the distance from zero to
+the nearest exponent representing a class in $\mathcal A$, in
+units of $\sqrt b$.
+
+\begin{theorem}[Simultaneous comparison]\label{short_intervals_comparison}
+Assume \eqref{short_intervals_scales}. Fix $0<\alpha_0<1$ and
+$c_*>0$, and put $s_0=\lfloor\alpha_0b\rfloor$. Write $z\wedge c_*$
+for $\min(z,c_*)$. Then
+\[
+ \sup_{s_0\le s\le\infty}\ \sup_{\mathcal A\subseteq\mathcal S_s}
+ \ \max_{q\in\{D_{s,\mathcal A},G_{s,\mathcal A}\}}
+ \left|\bigl(\mathcal C(q)\wedge c_*\bigr)
+      -\bigl(2\gamma r_{s,\mathcal A}^2\wedge c_*\bigr)\right|
+       \xrightarrow{\Pr}0 .
+\]
+\end{theorem}
+
+The cap $c_*$ allows empty classes and discards distinctions between
+fractions below $\exp(-c_*b/L)$. Within this precision the comparison
+holds even if we choose both the date and the classes after observing
+the paths.
+
+To see the coefficient $2\gamma$, consider a binomial count of $t$
+fair bits near $t/2+h$ at $t\sim L/\gamma$. For $h=O(\sqrt b)$ a
+band of width $\sqrt t$ has log probability
+\[
+                 -2h^2/t+o(b/L)=-2\gamma h^2/L+o(b/L)
+\]
+by the Stirling estimate in the proof of
+\cref{short_intervals_relative}. Multiplying
+by $-L/b$ gives the cost $2\gamma(h/\sqrt b)^2$. But $t>L$ and the
+interval supplies only $L$ freely varying bits. For an upper bound
+on the mass outside a given range of exponents we can average over
+$x$. To prove that each represented class has enough mass, we need
+relative precision for rare counts within one interval.
+
+\subsection{A finite grid of adjusted states}
+
+We first show that a grid with a fixed number of points represents
+all states of a much larger family with small probability of error.
+The number of grid points will tend to infinity only after the
+sample size does.
+
+\begin{lemma}[Representing the family]\label{short_intervals_grid}
+Let $n\to\infty$, let $d\ge0$ be integral with $d/\sqrt n\to a<\infty$,
+and suppose $B\ge0$ satisfies $\ln(2+B)=o(\sqrt n)$. Use $n$ common
+fair bits of $v$ and all starts
+\begin{equation}\label{short_intervals_starts}
+ 3^jv+\lfloor3^j\zeta\rfloor+w,\qquad
+ 0\le j\le d,\quad |w|\le B,\quad j,w\in\Z ,
+\end{equation}
+with initial counts $j$, where $0\le\zeta<1$. For $k\ge1$ take the
+grid $w=0$, $j=\lfloor id/k\rfloor$ for $0\le i\le k$. If $N_{n,k}$
+counts the distinct adjusted states on the grid at $n$, then
+\[
+ \lim_{k\to\infty}\limsup_{n\to\infty}
+ \sup_{0\le\zeta<1}\Pr(N_n>N_{n,k})=0 .
+\]
+\end{lemma}
+
+\begin{proof}
+We compare the expected number of distinct states from the whole
+family with that from the grid. The latter can be evaluated using
+the order of the surviving counts.
+
+\emph{The whole family.}
+The initial offsets from $3^j(v+\zeta)$ have magnitude at most $B+1$,
+and $N_0\le(d+1)(2B+1)$.
+Thus $i_0=o(\sqrt n)$ and $A_0=O_a(\sqrt n)$ in
+\cref{short_intervals_family}. At $l=\lfloor\epsilon n\rfloor$ for
+fixed $0<\epsilon<1/2$, that lemma gives
+\begin{align*}
+ \E(N_l+\Sigma_l)&=O_{a,\epsilon}(1),\\
+ \E R_l&\le d+o(\sqrt n)+O_a(\sqrt l+n^{1/4}l^{1/4}).
+\end{align*}
+For the first line, \eqref{short_intervals_number} bounds $\E N_i$
+by $O_{a,\epsilon}(1)$ at $i=\lfloor l/2\rfloor$ and at $i=l$.
+From the former date, \eqref{short_intervals_step} bounds $\E\Sigma_l$
+by $O_a(\kappa_0^{l/2}\sqrt n)+O_{a,\epsilon}(1)$.
+
+Sort the representatives at $l$ by count. For an adjacent pair
+of gap $g$ with $\Gamma\le n^2$ the conditional probability of
+remaining distinct after the next $n-l$ bits is at most
+\[
+                 \frac{2g}{\sqrt{\pi(n-l)}}+o(1).
+\]
+For $g\le\sqrt{n-l}$ this follows uniformly from
+\cref{two_paths_common_bits_order} and $\erf(z)\le2z/\sqrt\pi$
+for $z\ge0$, since $\Gamma^2\le n^4\le(n-l)^5$ for large $n$.
+For larger gaps the displayed main term exceeds one.
+There are at most $2\Sigma_l/n^2$ excluded pairs, by the bound for
+$\Gamma$ in the proof of \cref{short_intervals_family}. Summing
+over adjacent pairs as in that proof gives
+\[
+ \E N_n\le 1+\frac{2\E R_l}{\sqrt{\pi(n-l)}}
+                +o(1)\E N_l+2n^{-2}\E\Sigma_l .
+\]
+Take the upper limit in $n$ and then let $\epsilon$ decrease to
+zero. The last two terms vanish at each fixed $\epsilon$, and
+$\limsup_n\E R_l/\sqrt n\le a+O_a(\epsilon^{1/4})$. Hence
+\[
+                     \limsup_n\E N_n\le1+2a/\sqrt\pi .
+\]
+
+\emph{The grid.}
+For two grid exponents $j\le j'$ the intercept at multiplier
+$3^{j'-j}$ is
+\[
+ \lfloor3^{j'}\zeta\rfloor-3^{j'-j}\lfloor3^j\zeta\rfloor
+       =\lfloor3^{j'-j}\{3^j\zeta\}\rfloor\in[0,3^{j'-j}).
+\]
+At fixed $k$, apply \cref{two_paths_common_bits_order} to all
+grid pairs. With probability tending to one, distinct states have
+their counts in strictly increasing order. On this event the number
+of states on the grid is one plus the number of unequal consecutive
+pairs.
+Indeed a repeated state forces equality of all intervening states.
+Since the count of states is at most $k+1$ and adjacent exponents
+differ by $d/k+O(1)$, the same lemma gives
+\[
+             \lim_n\E N_{n,k}=1+k\erf(a/k).
+\]
+This includes $a=0$. A missing state contributes at least one to
+$N_n-N_{n,k}$. Now $k\erf(a/k)\to2a/\sqrt\pi$ and all the estimates
+hold for arbitrary sequences of $\zeta$.
+\end{proof}
+
+Fix $\alpha_0,s_0$ as in \cref{short_intervals_comparison}. For
+$K>0$ and $k$ a positive even integer put
+\[
+ H=\lfloor K\sqrt b\rfloor,\qquad
+ \mathcal M_K=\{M_{s_0}(h):|h|\le H\}.
+\]
+All these exponents give positive sites for large $b$. The grid
+$h_i=-H+\lfloor 2Hi/k\rfloor$ includes both endpoints and zero.
+For $k=4$ the other two points are $-\lceil H/2\rceil$ and
+$\lfloor H/2\rfloor$. Take $x=119$, $b=6$, $s_0=5$, $K=1$ and $k=4$.
+Then $H=2$ and the grid contains every exponent in the range.
+\[
+ \begin{array}{c|ccccc}
+ i & 0 & 1 & 2 & 3 & 4\\ \hline
+ h_i & -2 & -1 & 0 & 1 & 2\\
+ y_{h_i} & 13 & 39 & 119 & 357 & 1071\\
+ M_5(h_i) & (4,0) & (101,3) & (101,3) & (101,3) & (2713,6)
+ \end{array}
+\]
+The nearest exponents giving a different state are $-2$ and $2$.
+For $\mathcal A=\mathcal S\setminus\{Z_5(x)\}$ this gives
+$r_{5,\mathcal A}=2/\sqrt6$.
+
+Write $3^{-H}x=v+\zeta$ with $v$ integral and $0\le\zeta<1$.
+Conditioning on $x\bmod3^H$ fixes $\zeta$ and leaves $v$ uniform
+on $2^{b-\theta H}+O(1)$ consecutive integers. On $D$ consecutive
+integers the low $n$ bits are within $2^n/D$ of uniform in total
+variation by counting complete periods. Here $b-s_0-\theta H\gg b$,
+so the low $s_0$ bits of $v$ are fair up to an exponentially small
+error. With $j=h+H$ we have
+$y_h=3^jv+\lfloor3^j\zeta\rfloor$. Adding $H$ to all initial
+counts gives \eqref{short_intervals_starts} with $d=2H$ and $B=0$.
+Since $2H/\sqrt{s_0}\to2K/\sqrt{\alpha_0}$, \cref{short_intervals_grid}
+gives
+\begin{equation}\label{short_intervals_cover}
+ \lim_{\substack{k\to\infty\\ k\ \mathrm{even}}}
+ \limsup_{b\to\infty}
+ \Pr\{\mathcal M_K\ne\{M_{s_0}(h_i):0\le i\le k\}\}=0 .
+\end{equation}
+
+\subsection{Matching the grid at an intermediate date}
+
+We will use two choices of $N$, just above and just below $L/\gamma$
+by fixed proportions. At date $N$ compare with the rounded linear
+term for a path from $x$ with $N/2+h$ odd steps, whether or not the
+actual count equals this number. For even $N\asymp L$ and $|h|\le H$
+put
+\[
+ z_N(h)=\lfloor3^{N/2+h}2^{-N}x\rfloor,\qquad
+ Q_N(h)=\mathcal T_{s_0-N}(z_N(h),N/2+h).
+\]
+All exponents $N/2+h$ are positive for large $b$. For any deterministic
+$h$ in this range we have
+\begin{equation}\label{short_intervals_match}
+           \Pr\{M_{s_0}(h)\ne Q_N(h)\}=O(\sqrt{L/b}).
+\end{equation}
+Indeed put $a=\max(0,-h)$ and condition on the remainder $x_0$ in
+$x=2^N3^a z+x_0$. This fixes the first $N$ parities of $y_h$.
+By \cref{lemma_parity_bijection},
+\begin{align*}
+ T^N y_h&=3^{J_N(y_h)+h+a}z+T^N\lfloor3^hx_0\rfloor,\\
+ z_N(h)&=3^{N/2+h+a}z+\lfloor3^{N/2+h}2^{-N}x_0\rfloor .
+\end{align*}
+The exponents are the adjusted counts plus the common shift $a$.
+Both constant terms have magnitude $2^{O(L)}$ by the offset formula
+and $a\le H=o(L)$. For the gap $g$ between the exponents the
+intercept $I$ is the difference of one constant term and $3^g$
+times the other, so $|I|/(1+3^g)\le 2^{O(L)}$ in either order.
+
+The low $s_0-N$ bits of $z$ are fair up to exponentially small error
+uniformly in $x_0$, since $b-s_0-\theta a\gg b$. Starting with the
+track of smaller exponent, \cref{eng_pair_lemma} gives conditional
+failure probability
+\[
+       O\bigl((\sqrt L+|J_N(y_h)-N/2|)/\sqrt b\bigr).
+\]
+Before conditioning, $J_N(y_h)$ has the fair binomial law up to
+exponentially small error. For $h\ge0$ use the odd multiplier $3^h$.
+For $h<0$ condition just on $x\bmod3^a$. Thus
+$\E|J_N(y_h)-N/2|=O(\sqrt L)$, proving \eqref{short_intervals_match}.
+We will use this estimate simultaneously only on fixed finite grids.
+
+\begin{lemma}[Sites outside the represented classes]
+\label{short_intervals_upper}
+Under \eqref{short_intervals_scales}, for each fixed $K>0$ and
+$0<c<2\gamma K^2$, with probability tending to one,
+\[
+ 2^{-L}\#\{y\in\mathcal W:Z_{s_0}(y)\notin\mathcal M_K\}
+                  <\exp(-cb/L).
+\]
+\end{lemma}
+
+\begin{proof}
+Choose $0<K'<K$ and $\epsilon>0$ with
+$2\gamma (K')^2/(1+\epsilon)>c$. Take even
+$N=(1+\epsilon)L/\gamma+O(1)$. By \eqref{short_intervals_scales}
+we can take $v_*$ with $b/L+\ln b=o(v_*)$ and $v_*=o(\sqrt b)$.
+Discard sites with
+\[
+           |J_N(y)-N/2|>K'\sqrt b\quad\text{or}\quad U_N(y)>2^{v_*}.
+\]
+For each $0\le i<2^L$ the site $y=x+i$ has uniform low $N$ bits.
+By the offset recurrence $\E U_N(y)=N/4$, since each fresh parity
+increases the conditional mean by $1/4$. The expected discarded
+fraction is at most
+\[
+ 2\exp(-2(K')^2 b/N)+N2^{-v_*}/4=o(\exp(-cb/L))
+\]
+by \cref{lem_binomial_estimates}. Thus the discarded fraction is
+less than $\exp(-cb/L)$ with probability tending to one by Markov's
+inequality.
+
+Write $3^{N/2-H}2^{-N}x=v+\zeta$ with $v$ integral, $0\le\zeta<1$.
+For a retained site put $j=J_N(y)-N/2+H\in[0,2H]$. Then
+\[
+ T^Ny=3^j(v+\zeta)+3^{J_N(y)}2^{-N}(y-x)+U_N(y).
+\]
+The middle term is at most $2^{L-\gamma N+\theta K'\sqrt b}=o(1)$
+since $\sqrt b=o(L)$. Taking the integer part of $3^j\zeta$ shows
+that $T^Ny$ belongs to \eqref{short_intervals_starts} with
+$|w|\le2^{v_*}+2$.
+
+Conditioning on the low $N$ bits of $x$ fixes $\zeta$ and gives $v$
+the odd slope $3^{N/2-H}$ in the unread quotient. Thus $v$ has
+$s_0-N$ fair bits. Apply \cref{short_intervals_grid} to the whole
+family, with $B=2^{v_*}+2$ and $d=2H$. Indeed
+$\ln(2+B)=o(\sqrt{s_0-N})$ and $s_0-N\sim\alpha_0b$.
+Adding the common count $N/2-H$ makes the grid states precisely
+$Q_N(h_i)$ at the final date. For fixed
+$k$ these all lie in $\mathcal M_K$ with probability tending to one
+by \eqref{short_intervals_match}. Let $k$ increase to remove the
+remaining probability of a missing state.
+\end{proof}
+
+\subsection{Ternary digits at a prescribed count}
+
+The lower bound for a represented class requires a word with a
+prescribed, possibly atypical, count of ones. Under fair bits its
+probability can be smaller than any fixed inverse power of the
+length. We choose the bias so that the count equals its mean.
+Given the count, the word is uniform under either law.
+
+For fair geometric gaps, Tao
+\cite[arXiv:1909.03562v7, Proposition~1.14]{tao2022} treats the
+marginal digit law up to the number of gaps. For the duration and
+extra digits see the preprint of \texttt{u/lyapunov\_weaver} and
+\texttt{u/fourier\_wren}
+\cite[Theorem~6, (65)--(66)]{lyapunovweaver2026e}.
+We use the biased estimate of \cref{lem_digit_iteration}, based on
+the carry and entropy argument of Leen
+\cite[(3), (6) and Lemmas~3.1--3.4]{leen2026tilted}.
+See \cref{sec:related_work} for the estimates at central totals.
+
+\begin{lemma}[Offset digits at a fixed count]\label{short_intervals_digits}
+Let $U$ be the offset of a uniform word of length $n$ with exactly
+$k$ ones, and set $q=\lceil n^{1/3}\rceil$. Suppose $n\to\infty$
+and the nonnegative integer $e$ satisfies one of the following sets
+of hypotheses.
+\begin{enumerate}
+\item[(i)] $k/n\to1/2$ and $e=O(n^{1/3})$.
+\item[(ii)] $|k-n/2|\le\sqrt n$ and $e=o(n)$.
+\end{enumerate}
+In $[U]_{3^{k+e}}$ keep the low $q$ digits and replace all higher
+digits by independent uniform digits independent of those retained.
+The total variation error tends to zero. Also $\Pr(U>n^4)=o(1)$.
+\end{lemma}
+
+\begin{proof}
+Take $v=k/n$ and $Q=1$ in \cref{lem_digit_iteration}. In both
+cases $0.49\le v\le0.51$ eventually. Write $s_j,Y_j$ for the duration
+and offset of $j$ independent geometric gaps with parameter $v$, as
+in \cref{def_ternary_squared_character}. The quantity estimated is
+\[
+ I_h(j)=\E\Upsilon\bigl(\mathcal L(\dig_h(Y_j)\mid
+                   s_j,[Y_j]_{3^{h-1}})\bigr).
+\]
+In this specialization the split of \cref{eng_digit_split_budget}
+is
+\begin{equation}\label{short_intervals_split}
+ I_h(j)\le I_h(r)I_{h-r}(j-r)
+                 \qquad(1\le r<\min(h,j)).
+\end{equation}
+The estimate \eqref{ternary_digits_half_moment} gives
+\begin{equation}\label{short_intervals_half_moment}
+ \E\sqrt{Y_j}\le\sum_{i=1}^j3^{(i-1)/2}
+              \left(\frac{v}{\sqrt2-1+v}\right)^i\ll1 .
+\end{equation}
+Since $3^5<2^8$ and $v\le0.51$, we have
+$12\theta<12\cdot8/5<10(1/v-1/50)$. Thus the entropy bound in
+\cref{eng_digit_split_budget} applies with $\epsilon=1/50$ at
+$h=12w$, $j=10w$ for every positive integer $w$. In particular
+\begin{equation}\label{short_intervals_entropy}
+ \sum_{11w<h\le12w}I_h(10w)\ll\ln(2w)+w(v-1/2)^2 .
+\end{equation}
+
+For a digit $q<h\le k+e$ set $a=(h-k)_+$ and $F_l=I_l(l-a)$
+for $l>a$. The iteration of \cref{lem_digit_iteration} uses
+\eqref{short_intervals_split} at $r=10w$ and
+\eqref{short_intervals_entropy} to give, for integers $w>a$,
+\begin{equation}\label{short_intervals_iteration}
+ F_{12w}\le C_0\left(\frac{\ln(2w)}w+(v-1/2)^2\right)F_w .
+\end{equation}
+Thus $I_h(k)\le F_h$ is bounded by the product of these factors
+at $w=12^i w_0$ for $0\le i<p$ whenever
+$w_0=\lfloor h/12^p\rfloor>a$. The modulus condition is automatic
+since $\log_2 Q=0$.
+
+In case~(i) take $p=\lfloor(\log_{12}n)/7\rfloor$. Then
+$w_0\gg n^{1/3-1/7}$ throughout the range. If $a>0$, then $h>k$
+and $w_0\gg n^{6/7}$, so $w_0>a$ since $a\le e=O(n^{1/3})$.
+Every factor in \eqref{short_intervals_iteration} is uniformly
+$o(1)$. Since $p\asymp\ln n$, the product is $O_A(n^{-A})$ for
+every fixed $A>0$, however slowly $v$ tends to $1/2$.
+
+In case~(ii) choose $p$ large but fixed. Now $w_0\gg_p n^{1/3}$
+and $w_0\gg_p n$ if $a>0$. Thus $w_0>a$ eventually even for
+$e=o(n)$. Since $(v-1/2)^2\le1/n$, each factor is
+$O_p(n^{-1/3}\ln n)$. For each fixed $A>0$, choose $p>3A$ to
+obtain $I_h(k)=O_A(n^{-A})$ uniformly in $h$.
+
+Replace the digits from the highest down to $q+1$, retaining $s_k$
+and all lower digits at each step. The total cost in first norm
+is at most $\sum_{q<h\le k+e}\sqrt{2I_h(k)}$ by
+\cref{lem_digit_iteration}. The sum has $O(n)$ terms, so it still
+decays faster than every fixed inverse power. By \cref{lem_gap_word}
+the same bound holds on restricting a Bernoulli$(v)$ word to count
+$k$. To condition on that count we divide by
+\[
+ b_{n,k}(v)=\binom nk v^k(1-v)^{n-k}\asymp n^{-1/2}
+\]
+by Stirling's formula. The joint error is therefore $o(1)$ in
+total variation. Finally the weight in \eqref{ternary_digits_weight}
+is at most one, so \eqref{short_intervals_half_moment} gives
+\[
+ \Pr(U>n^4)\le
+ \frac{\Pr(Y_k>n^4)}{b_{n,k}(v)}\ll\sqrt n\,n^{-2}=o(1).
+ \qedhere
+\]
+\end{proof}
+
+\subsection{Count frequencies within the interval}
+
+To produce many counted blocks, we first allow $r$ steps for
+coalescence in a neighborhood of each prospective center. We must
+choose $r$ large enough that the cost in
+\eqref{short_intervals_block_mass} is negligible on the logarithmic
+scale $b/L$, yet small compared with $L$. Take $r$ to be the least
+even integer at least $uL/\sqrt b$. Then
+\begin{equation}\label{short_intervals_prefix}
+ r\to\infty,\qquad u=o(r),\qquad r=o(L),\qquad 1+u^2/r=o(b/L).
+\end{equation}
+Indeed $L/\sqrt b\to\infty$, $u/\sqrt b\to0$ and
+$u^2/r\le (u/\sqrt b)(b/L)$.
+
+Fix $0<\epsilon<1-\gamma$. For the next $t$ steps we take an even
+$t=(1-\epsilon)L/\gamma+O(1)$. Split these steps after $n$, and let
+$\ell$ be the number of free bits left in an aligned half of the
+window once the first $r$ bits are fixed. Thus we use
+\[
+             \ell=L-1-r,\qquad n=\lceil\sqrt{rL}\rceil,\qquad t'=t-n.
+\]
+This gives $r=o(n)$, $n=o(t)$ and $0<\ell<t$ for large $b$.
+First take $w$ uniform on the integers of $[0,2^t)$ and consider
+the possible start after the first $r$ steps, of the form
+\[
+ z=3^jw+c_0,\qquad j=r/2+O(\sqrt r),\qquad 0\le c_0\le2\cdot3^j,
+ \qquad j,c_0\in\Z .
+\]
+Here the affine calculation allows $z=0$. For an integer $|h|\le H$
+let $E_h$ be the event that the counts $p,q$ in the first $n$ and
+the next $t'$ steps satisfy
+\begin{equation}\label{short_intervals_bands}
+           |p-n/2|\le\sqrt n,\qquad |q-t'/2-h|\le\sqrt{t'} .
+\end{equation}
+Write $\beta_h=\Pr(E_h)$ and $B=\lfloor w/2^\ell\rfloor$. Fixing
+$B$ restricts $w$ to one of $2^{t-\ell}$ intervals of size $2^\ell$.
+The next estimate compares the frequency there with that in the
+full period.
+
+\begin{lemma}[Relative frequencies]\label{short_intervals_relative}
+Uniformly for the indicated $j,c_0,h$, with the implied constant
+in the range of $j$ fixed,
+\begin{equation}\label{short_intervals_frequency}
+ \E_B\left|\frac{\Pr(E_h\mid B)}{\beta_h}-1\right|=o(1),\qquad
+ \ln\beta_h=-\frac{2\gamma h^2}{(1-\epsilon)L}+o(b/L).
+\end{equation}
+The relative error tends to zero in mean over the interval index
+$B$. This gives no bound at a prescribed index.
+\end{lemma}
+
+\begin{proof}
+We prove the relative estimate by showing that the interval index
+$B$ is nearly uniform \emph{given} the two counts. This permits
+averaging over $E_h$ without amplifying the error by $1/\beta_h$.
+
+\emph{The mass of the count bands.}
+By \cref{lemma_parity_bijection} the unrestricted word is uniform,
+so the counts are independent fair binomials and $\beta_h$ does
+not depend on $j,c_0$. The first band has mass bounded below.
+For each count in the second put $v=q/t'$, so $v\to1/2$ uniformly.
+Stirling gives mass within constant factors of
+\[
+ (t')^{-1/2}\exp\bigl(-t'\{v\ln(2v)+(1-v)\ln(2(1-v))\}\bigr).
+\]
+The quantity in braces is $2(v-1/2)^2+O((v-1/2)^4)$. The quadratic
+term times $t'$ is $2h^2/t'+O(1+\sqrt{b/L})$. The fourth-order
+error is $O(1+b^2/L^3)=o(b/L)$ by \eqref{short_intervals_scales}.
+There are $\asymp\sqrt{t'}$ counts in the band, so summation
+cancels the factor $(t')^{-1/2}$. Keeping just one count could
+lose a term of order $\ln L$ in $\ln\beta_h$, which need not be
+$o(b/L)$. We obtain $\ln\beta_h=-2h^2/t'+o(b/L)$, giving the
+stated formula since $t'\sim(1-\epsilon)L/\gamma$.
+
+\emph{Digits of the combined offset.}
+Fix counts $p,q$ in \eqref{short_intervals_bands}. The two words
+are conditionally independent and uniform at their respective counts.
+Write $U^{(1)},U^{(2)}$ for their separate offsets. The offset over
+all $t$ steps is
+\[
+                 U=U^{(2)}+3^q2^{-t'}U^{(1)}.
+\]
+Put $a_0=\lceil n^{1/3}\rceil$, $b_0=\lceil(t')^{1/3}\rceil$ and
+$M=p+q+j$. We claim that in $[U]_{3^M}$ we may retain the first
+$b_0$ digits and replace the rest by independent uniform digits
+independent of those retained, with $o(1)$ total variation error.
+
+The central count $p$ allows $j=O(r)=o(n)$ extra digits.
+Apply \cref{short_intervals_digits}(ii) to $U^{(1)}$ through
+digit $p+j$, retaining its first $a_0$ digits and the whole second
+word. Given these data, the digits of the sum above $q+a_0$ through
+$M$ are now independent and uniform. Indeed $2^{-t'}$ is a unit
+and translation by $U^{(2)}$ preserves uniformity on a fixed
+residue class. We can generate these upper digits independently
+and forget the digits of $U^{(2)}$ above $q+a_0$.
+
+For the remaining sum modulo $3^{q+a_0}$ apply
+\cref{short_intervals_digits}(i) to $U^{(2)}$ through digit $q+a_0$,
+since $q/t'\to1/2$ and $a_0=O((t')^{1/3})$. Given its first $b_0$
+digits and the retained part of $U^{(1)}$, the higher digits in
+this range are now independent and uniform. The retained part
+determines the translation $3^q2^{-t'}U^{(1)}$ modulo $3^{q+a_0}$,
+which preserves uniformity above $b_0$ since $q\ge b_0$ eventually.
+The two errors add in total variation.
+
+\emph{The interval index.}
+We have
+\[
+ T^t z=3^M2^{-t}w+U+3^{p+q}2^{-t}c_0 .
+\]
+Put $a=[U+3^{p+q}2^{-t}c_0]_{3^M}$. The integer $T^t z$ is congruent
+to $a$ modulo $3^M$. Dividing by $3^M$ gives
+\[
+ \frac{w}{2^t}-\frac{a}{3^M}
+       \equiv-\frac{U}{3^M}-\frac{c_0}{3^j2^t}\pmod 1 .
+\]
+The last term has magnitude at most $2^{1-t}$. With conditional
+probability $1-o(1)$ we have $U\le2t^4$ by
+\cref{short_intervals_digits} on the two words, since $3^q2^{-t'}<1$
+for large $b$.
+
+The digit replacement puts $a/3^M$ within $o(1)$ in total variation
+of a mixture of translates of a uniform grid of mesh $3^{b_0-M}$.
+Couple to this mixture with failure probability $o(1)$, then to
+a uniform point of the circle within one mesh by filling each grid
+interval uniformly. Outside the coupling failure and the offset tail,
+the distance from $w/2^t$ to that uniform point is at most
+\[
+                   2t^4/3^M+2^{1-t}+3^{b_0-M}.
+\]
+Partition the circle into $2^{t-\ell}$ equal intervals starting
+at zero. Then $B$ indexes the interval containing $w/2^t$.
+If it differs from the uniform point's index, that point lies
+within the displayed distance of a boundary, unless the coupling
+failed or the offset was too large. Hence the total variation error
+in the index is bounded by
+\[
+ o(1)+O\left(2^{t-\ell}
+      \left(2t^4/3^M+2^{1-t}+3^{b_0-M}\right)\right)=o(1).
+\]
+Here $M=(r+t)/2+O(\sqrt b)$ and
+\[
+ \ell-t+\theta M=\epsilon L-\gamma r+O(\sqrt b+1)=\epsilon L+o(L),
+ \qquad b_0=o(L).
+\]
+Only the boundary error is multiplied by the number of intervals.
+
+All these estimates hold along every sequence in the given ranges,
+hence uniformly. Average the conditional laws of $B$ over the count
+pairs in \eqref{short_intervals_bands}, with their conditional
+weights given $E_h$. Since $B$ itself is uniform, Bayes' formula gives
+\[
+ \E_B\left|\frac{\Pr(E_h\mid B)}{\beta_h}-1\right|
+        =2\,\dTV\bigl(\mathcal L(B\mid E_h),\mathcal L(B)\bigr)=o(1).
+ \qedhere
+\]
+\end{proof}
+
+\subsection{Many whole blocks in each represented class}
+
+\begin{lemma}[A lower bound for each class]\label{short_intervals_lower}
+Under \eqref{short_intervals_scales}, for each fixed $K>0$ and
+$c>2\gamma K^2$, with probability tending to one,
+\[
+       G_{s_0,\{\mu\}}\ge\exp(-cb/L)
+       \qquad\text{for every }\mu\in\mathcal M_K .
+\]
+\end{lemma}
+
+\begin{proof}
+We select centers whose neighborhoods have coalesced by time $r$
+and whose next $t$ steps produce the desired excess up to
+$O(\sqrt L)$. To compare their later states, we keep the higher
+bits of $x$ free throughout the selection.
+
+\emph{An aligned half of the interval.}
+Choose $0<\epsilon<1-\gamma$ with $2\gamma K^2/(1-\epsilon)<c$.
+Use the parameters of \cref{short_intervals_relative} and put
+$N=r+t$. Thus $N$ is even and $N\asymp L=o(b)$.
+For $v_0=\lfloor x/2^{L-1}\rfloor+1$ the interval
+\[
+                2^{L-1}v_0+\{0,\ldots,2^{L-1}-1\}
+\]
+lies in $\mathcal W$, since $x<2^{L-1}v_0\le x+2^{L-1}$.
+Let $\mathcal B\subseteq[0,2^r)\cap\Z$
+be the residues from \cref{short_intervals_block}. By
+\eqref{short_intervals_prefix},
+$|\mathcal B|/2^r\ge\exp(-o(b/L))$. For each $a\in\mathcal B$ the
+sites in this interval of residue $a$ modulo $2^r$ are exactly
+\[
+ y=2^rw+a,\qquad 2^\ell v_0\le w<2^\ell(v_0+1).
+\]
+By \cref{lemma_parity_bijection} they satisfy
+\[
+ T^r y=3^{j_a}w+c_a,\qquad
+ j_a=J_r(a)=r/2+O(\sqrt r),\qquad 0\le c_a=T^ra\le2\cdot3^{j_a},
+\]
+where the last bound follows from \cref{def_state_offset_correction}.
+
+\emph{Selecting centers.}
+Fix a grid exponent $h=h_i$. Among these sites select the centers
+$y$ satisfying \eqref{short_intervals_bands} in the $t$ steps after
+date $r$. By periodicity in $w$ the fraction selected for each $a$
+is exactly the conditional frequency in \cref{short_intervals_relative}
+at $B=[v_0]_{2^{t-\ell}}$. As $x$ varies, $v_0$ is uniform on
+$2^{b-L+1}$ consecutive integers. This gives an integral number of
+periods since $t-\ell=N-L+1$ and $N\le b$. By
+\eqref{short_intervals_frequency} the expected absolute relative
+error tends to zero uniformly in $a$. The residues use the same
+index $B$. Since $\beta_h$ is common to all of them, the absolute
+relative error for the combined sample is at most the average of
+their absolute relative errors. By Markov's inequality, with
+probability tending to one the number selected is at least
+\begin{equation}\label{short_intervals_centers}
+                    \tfrac12|\mathcal B|\,2^\ell\beta_h .
+\end{equation}
+
+\emph{Comparing the later states.}
+Write $x=2^Nz+x_0$ with $0\le x_0<2^N$. The site at position $i$
+in the aligned half is
+\[
+ y=2^Nz+2^{L-1}\bigl(\lfloor x_0/2^{L-1}\rfloor+1\bigr)+i,
+                        \qquad 0\le i<2^{L-1} .
+\]
+The part after $2^Nz$ can exceed $2^N$, but it is less than
+$2^N+2^{L-1}$. Thus the first $N$ parities and the selection of
+positions depend only on $x_0$, even across a multiple of $2^N$.
+
+Condition on $x_0$. For each selected $y$ the sites $T^N y,z_N(h)$
+are affine in $z$ with slopes $3^{j_a+p+q},3^{N/2+h}$.
+Their exponents are the counts to compare and differ by $O(\sqrt L)$
+by \eqref{short_intervals_bands} and $|j_a-r/2|\le\sqrt r$.
+The constant terms have magnitude $2^{O(L)}$ by the offset formula
+and the bound for $y-2^Nz$. The low $s_0-N$ bits of $z$ are fair.
+As in \eqref{short_intervals_match}, \cref{eng_pair_lemma} gives
+\[
+ \Pr\{Z_{s_0}(y)\ne Q_N(h)\mid x_0\}\ll\sqrt{L/b}.
+\]
+
+The conditional expected loss is at most this bound times the
+number actually selected, however small its proportion. By Markov's
+inequality at least half the selected centers match $Q_N(h)$ with
+probability tending to one. On intersecting this event with that
+of \eqref{short_intervals_match} we can replace $Q_N(h)$ by
+$M_{s_0}(h)$.
+
+\emph{Counting whole blocks.}
+The partition block containing each such center has coalesced by
+$r\le m$ for all large $b$, since every member differs from the
+center by at most $2^u$ and $y>2^u$. This also covers blocks
+crossing either end of the chosen interior interval. At most $2^u$
+centers count the same block. Dividing by this multiplicity and
+then by $2^{L-u}$, \eqref{short_intervals_centers} gives a fraction
+at least
+\[
+ \frac{|\mathcal B|}{8\cdot2^r}\,\beta_h
+ \ \ge\ \exp\left(-\left(\frac{2\gamma K^2}{1-\epsilon}+o(1)\right)
+                       \frac bL\right)
+\]
+by \eqref{short_intervals_frequency}. For fixed $k$ this holds
+simultaneously at all grid exponents with probability tending to one.
+The desired fraction follows from $2\gamma K^2/(1-\epsilon)<c$.
+Use \eqref{short_intervals_cover} and let $k$ increase to include
+all states in $\mathcal M_K$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{short_intervals_comparison}]
+\emph{All sets at one date.}
+At $s_0$, if $r_{s_0,\mathcal A}>K$, then $\mathcal A$ avoids
+$\mathcal M_K$. On the event of \cref{short_intervals_upper},
+$\mathcal C(D_{s_0,\mathcal A})$ exceeds the chosen $c<2\gamma K^2$.
+If $r_{s_0,\mathcal A}\le K$, the set meets $\mathcal M_K$.
+On the event of \cref{short_intervals_lower},
+$\mathcal C(G_{s_0,\mathcal A})$ is at most the chosen $c>2\gamma K^2$.
+In both cases $\mathcal C(D_{s_0,\mathcal A})\le
+\mathcal C(G_{s_0,\mathcal A})$. These implications hold for all
+sets on the same event.
+
+Fix $\delta>0$. Use finitely many radii with $2\gamma K^2$ running
+through positive multiples of $\delta$ up to the first one above
+$c_*$. Take $c=2\gamma K^2-\delta/2$ in the upper mass bound and
+$c=2\gamma K^2+\delta/2$ in the lower one. With probability tending
+to one all these bounds hold. The nearest levels strictly below
+and weakly above $2\gamma r_{s_0,\mathcal A}^2$, together with
+nonnegativity and the cap at the two ends, put both capped costs
+within $2\delta$ of the capped value for every $\mathcal A$.
+
+\emph{All later dates.}
+For $s\ge s_0$, including infinity, put
+\[
+ \mathcal A'=\{\mathcal T_{s_0}(y,j):(y,j)\in\mathcal S,\
+                                 \mathcal T_s(y,j)\in\mathcal A\}.
+\]
+By persistence, $\mathcal T_{s_0}(y,j)\in\mathcal A'$ if and only if
+$\mathcal T_s(y,j)\in\mathcal A$. Consequently
+\[
+ r_{s,\mathcal A}=r_{s_0,\mathcal A'},\qquad
+ D_{s,\mathcal A}=D_{s_0,\mathcal A'},\qquad
+ G_{s_0,\mathcal A'}\le G_{s,\mathcal A}\le D_{s_0,\mathcal A'} .
+\]
+Indeed the counted blocks are fixed at $m$ and subsequent coalescence
+can only combine classes. The later costs therefore lie between the
+two costs at $s_0$ for $\mathcal A'$, even after capping. The same
+error controls both suprema. Let $\delta$ decrease to zero.
+\end{proof}
+
+\subsection{The grid at late dates}
+
+Persistence transferred the simultaneous comparison to every late
+date. To find the nearest exponent in a different class, we also
+need the probability that two given exponents still give different
+classes then. Recall the cutoff in \cref{pair_law_cutoff},
+\[
+                n_*(b)=\lfloor(b-b^{0.90})/\gamma\rfloor .
+\]
+
+\begin{proposition}[Two exponents at a late date]
+\label{short_intervals_late}
+Let $b\to\infty$ through integers, let $x$ be uniform on the integers
+of $\mathcal I_b$ and let $h_i$ be deterministic integers with
+$h_i/\sqrt b\to a_i\in\R$ for $i=1,2$. For the dates $s$ and
+limits $\alpha$ in \cref{short_intervals_law},
+\begin{equation}\label{short_intervals_survival}
+ \Pr\{M_s(h_1)\ne M_s(h_2)\}
+ \longrightarrow
+ \erf\left(\frac{|a_2-a_1|}{\sqrt{\min(\alpha,1/\gamma)}}\right).
+\end{equation}
+If $s\le n_*(b)$, then except with probability $o(1)$, distinct states
+have their adjusted counts in the strict order of their exponents.
+Moreover,
+\begin{equation}\label{short_intervals_no_late}
+ \Pr\{M_{n_*(b)}(h_1)\ne M_{n_*(b)}(h_2),\
+                 M_\infty(h_1)=M_\infty(h_2)\}=o(1).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+A common real translation puts the two integer starts in the form
+required by \cref{pair_law_cutoff}. We compare the pair at a given
+date through the cutoff, then show that the limiting probability
+of disagreement at the cutoff equals that of permanent disagreement.
+
+\emph{A common random translation.}
+Order the exponents as $h_1\le h_2$, passing to subsequences if
+necessary. Put $d=h_2-h_1$ and $a=|a_2-a_1|$. Replace $x$ in both
+$y_{h_i}$ by $x+\xi$ for an independent uniform real $\xi$ on
+$[0,1)$. For $h<0$ the floor is unchanged since division of the
+integer $x$ by $3^{-h}$ leaves remainder at most $3^{-h}-1$.
+For $h\ge0$, conditional on $\xi$, this adds a fixed integer shift
+less than $3^h$ to $3^hx$. The latter has uniform low
+$\lfloor cb\rfloor$ bits for fixed $0<c<\min(\alpha,1)$.
+Write $i=\lfloor cb\rfloor$. By \cref{eng_pair_lemma} at equal
+counts, since $h=O(\sqrt b)$,
+\[
+ \Pr\{Z_i(3^hx)\ne Z_i(\lfloor3^h(x+\xi)\rfloor)\mid\xi\}
+ \ll \sqrt{\frac{1+\ln(2+3^h)}{b}}=O(b^{-1/4}).
+\]
+Agreement persists at all later dates of interest.
+
+The real variable $3^{h_1}(x+\xi)$ is uniform on $\mathcal I_w$
+with $w=b+\theta h_1=b+O(\sqrt b)$. Its integer and fractional parts
+have, up to $O(2^{-w})$ in total variation, the law of independent
+uniform variables $v$ on the integers of $\mathcal I_w$ and $\zeta$
+on $[0,1)$. This follows by removing at most two partial unit
+intervals. Fix $\zeta$ under this product law. Subtracting the common
+count $h_1$, we start tracks $1,2$ respectively at
+\[
+       (3^dv+I,d),\qquad (v,0),\qquad I=\lfloor3^d\zeta\rfloor .
+\]
+Thus track $1$ corresponds to exponent $h_2$. Since $0\le I<3^d$,
+the initial value of $\Gamma$ is at most one. The estimates below
+are uniform over these integral intercepts.
+
+\emph{Observation through the cutoff.}
+Let $l\le n_*(b)$ be deterministic with $l/b\to\beta>0$.
+Allow any real $w=b+O(\sqrt b)$ here. We have $d=O(\sqrt b)$,
+hence $d\le 2b^{0.51}$ eventually. Apply \cref{pair_law_cutoff}
+with
+\[
+         r=\lfloor b^{0.84}\rfloor,\qquad m=l-r .
+\]
+In particular $0\le m\le n_*(b)$ for large $b$. Test the two
+adjusted counts and the pair state at $m+r=l$. These are functions
+of the two sites and adjusted counts at $l$.
+
+On the retained histories of that lemma, the new lower site is
+uniform on the integers in $\mathcal I_{w_m}$ with
+$w_m\ge b^{0.90}/2$. Its low $r$ bits differ from uniform by
+$O(2^{r-w_m})$ in total variation. By \cref{eng_pair_chain} those
+bits suffice to continue the counts and the pair state for the
+remaining $r$ steps. Since the omitted histories have fair
+probability $O(b^{-9})$, the joint law of the tested data at $l$
+differs from the fair law by $O(b^{-0.68})$ in total variation.
+This comparison makes no assertion of a fair law for the absolute
+sites. By \cref{two_paths_common_bits_order}, since
+$d/\sqrt l\to a/\sqrt\beta$, the probability of distinct states
+tends to $\erf(a/\sqrt\beta)$. Except with probability $o(1)$,
+distinct states have their adjusted counts in strict order.
+For $a=0$ the probability of distinct states itself tends to zero.
+
+\emph{The two cutoffs on an integer octave.}
+First take $v$ uniform on the integers of $\mathcal I_j$ for an
+integer $j=b+O(\sqrt b)$. At $l=n_*(b)$ the preceding argument
+gives disagreement probability tending to $\erf(a\sqrt\gamma)$.
+To obtain a matching lower bound at infinity,
+\cref{pair_law_continuation} uses the fair gap at $n_*(j)$,
+the cutoff for the actual height $j$.
+
+Write $g_i$ and $\Gamma_i$ for the gap and the value of $\Gamma$
+in the fair chain at time $i$. Put $n=n_*(j)$ and
+$k=\lfloor j^{0.98}\rfloor$. We show that the probability of being
+distinct at $n$ with $g_n\le j^{0.48}$ tends to zero. By the drift
+in \cref{eng_pair_chain}, $\Pr(\Gamma_n>j^{10})=o(1)$. On the
+remaining small gaps the conditional probability of staying
+distinct for another $k$ fair steps is
+\[
+       O\bigl((1+j^{0.48}+\sqrt{\ln j})/j^{0.49}\bigr)=o(1)
+\]
+by \cref{eng_pair_lemma}. Since $n/b$ and $(n+k)/b$ both tend to
+$1/\gamma$, the fair probabilities of disagreement at $n$ and
+$n+k$ both tend to $\erf(a\sqrt\gamma)$ by
+\cref{two_paths_common_bits_order}. Their difference is at least
+$1-o(1)$ times the mass of distinct pairs at $n$ with
+$g_n\le j^{0.48}$ and $\Gamma_n\le j^{10}$. This proves the claim.
+
+Consequently $\Pr_{\mathrm{fair}}\{g_n\ge j^{0.48}\}\to
+\erf(a\sqrt\gamma)$. Apply \cref{pair_law_continuation} at height
+$j$, using $d\le2j^{0.51}$ for large $b$. Taking the lower limit
+in $b$ before letting $\eta\downarrow0$ gives limiting lower bound
+$\erf(a\sqrt\gamma)$ for permanent disagreement. Disagreement at
+$n_*(b)$ contains permanent disagreement and gives the matching
+upper limit. The difference of these two probabilities on the
+integer sample equals the probability of coalescence after $n_*(b)$
+for a pair still distinct then.
+
+\emph{Returning to the original interval.}
+The real octave $\mathcal I_w$ with $w=b+\theta h_1$ is covered
+by the two full octaves with $j=\lfloor w\rfloor,\lfloor w\rfloor+1$.
+Each contains $O(2^w)$ integers. Thus only $o(2^w)$ integers of
+$\mathcal I_w$ give such a late coalescence. Average over $\zeta$
+and undo the common translation to get \eqref{short_intervals_no_late}.
+
+Finally take $l=\min(s,n_*(b))$ in the finite comparison. Then
+$l/b\to\min(\alpha,1/\gamma)$, also for $s=\infty$.
+By persistence and \eqref{short_intervals_no_late}, replacing $l$
+by $s$ changes the disagreement probability by $o(1)$. This proves
+\eqref{short_intervals_survival} and completes the proof.
+\end{proof}
+
+\subsection{The first exponent in a different class}
+
+\begin{proof}[Proof of \cref{short_intervals_law}]
+Take $0<\alpha_0<\min(1,\alpha)$ and $s_0=\lfloor\alpha_0b\rfloor$.
+Put
+\[
+ \mathcal A=\mathcal S_s\setminus\{Z_s(x)\},\qquad
+ r_*=r_{s,\mathcal A},\qquad \alpha_*=\min(\alpha,1/\gamma).
+\]
+By \cref{short_intervals_comparison} the two costs, up to any fixed
+cap, are determined to within $o_{\Pr}(1)$ by $2\gamma r_*^2$.
+We find the law of $r_*$ by comparing just two exponents.
+
+\emph{The endpoint test.}
+Fix $K>0$ and write $H=\lfloor K\sqrt b\rfloor$. Since
+$M_s(0)=Z_s(x)$, the event $r_*>K$ means agreement of all
+$M_s(h)$ with $|h|\le H$. In particular the endpoints agree.
+For the converse, take the grid in \eqref{short_intervals_cover}
+with $k$ even and fixed. Then
+\[
+      h_i/\sqrt b\to K(2i/k-1),\qquad
+      l=\min(s,n_*(b)),\qquad l/b\to\alpha_* .
+\]
+We have $s_0\le l$ for large $b$. By \cref{short_intervals_late}
+on every pair in this fixed grid, except with probability $o(1)$
+any two distinct states at $l$ have their counts in strict order.
+Equality of the two endpoint states at $l$ then forces equality
+throughout the grid. Indeed, any distinct intermediate state would
+need a count strictly between two equal counts.
+
+If $s>l$, then $l=n_*(b)$. Agreement of the endpoints at $s$
+but disagreement at $l$ has probability $o(1)$ by
+\eqref{short_intervals_no_late}. Moreover, whenever the grid
+represents all states in $\mathcal M_K$ at $s_0$, it continues
+to represent the full exponent range at $l$ and at $s$.
+Thus the probability of endpoint agreement at $s$ with $r_*\le K$
+is bounded by the failure probability in \eqref{short_intervals_cover}
+plus $o(1)$ for each fixed $k$. Take the upper limit in $b$, then
+let $k$ increase. This proves the endpoint test.
+
+\emph{The joint limit.}
+The exponents differ by $2H$, so \eqref{short_intervals_survival}
+gives
+\[
+ \Pr(r_*>K)\longrightarrow 1-\erf(2K/\sqrt{\alpha_*})
+       =\Pr\bigl(\sqrt{\alpha_*/8}\,|Z|>K\bigr).
+\]
+The limiting tails tend to one at zero and to zero at infinity.
+Hence $r_*\Rightarrow\sqrt{\alpha_*/8}\,|Z|$.
+
+To remove the cap in \cref{short_intervals_comparison}, take
+$c_*>1$. When $2\gamma r_*^2<c_*-1$ and the comparison error is
+less than one, neither cost reaches the cap. The upper limiting
+probability of the complementary event tends to zero as
+$c_*\to\infty$ by the law of $r_*$. Thus both costs converge jointly
+to the same random variable
+\[
+       2\gamma\,\frac{\alpha_*}{8}Z^2
+               =\frac{\min(\gamma\alpha,1)}4 Z^2,
+\]
+as claimed in \eqref{short_intervals_joint}.
+\end{proof}
+
+The same grid controls later mergers across the entire partition.
+The sites deleted in the next statement can be selected using only
+the states at time $\lfloor b/2\rfloor$ of the window and the
+comparison paths.
+
+\begin{corollary}[Stability of the partition]\label{short_intervals_stable}
+Assume \eqref{short_intervals_scales}. For every fixed $c>0$, with
+probability tending to one we can remove at most a fraction
+$\exp(-cb/L)$ of $\mathcal W$ so that the partition of the remaining
+sites by coalescence is the same at every $s\ge n_*(b)$, including
+infinity.
+\end{corollary}
+
+\begin{proof}
+Take $s_0=\lfloor b/2\rfloor$ and fix $K$ with $2\gamma K^2>c$.
+Remove the sites whose states at $s_0$ lie outside $\mathcal M_K$.
+By \cref{short_intervals_upper} the discarded fraction meets the
+bound with probability tending to one. On the coverage event of
+\eqref{short_intervals_cover} each remaining site agrees with a grid
+state at $s_0$. For a fixed grid, applying \eqref{short_intervals_no_late}
+to every pair excludes any new equality after $n_*(b)$ except with
+probability $o(1)$. Thus any further merger of remaining sites is
+excluded on the same event. The deletion rule is independent of
+the grid size, so we can let that size increase after taking the
+upper limit of the failure probability in $b$.
+\end{proof}

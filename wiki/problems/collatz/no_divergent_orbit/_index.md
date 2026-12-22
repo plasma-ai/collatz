@@ -12,7 +12,7 @@ tags:
 status: open
 claim: none
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-30T04:06:03Z
+updated: 2026-12-19T21:43:09Z
 ---
 
 # No divergent orbit of the 3x+1 map
@@ -33,7 +33,8 @@ Terras 1976, Everett 1977, Krasikov–Lagarias 2003, Tao 2019 and Mazur 2026
 are recorded as partial claims on
 [[problems/collatz/collatz_conjecture/_index|the conjecture]]. Only the
 counts of starts that reach 1 exclude divergence for the starts they cover:
-at least x^{0.84} starts up to x by Krasikov–Lagarias, a set of density zero,
+at least x^{0.84} starts up to x for all sufficiently large x by
+Krasikov–Lagarias,
 and a positive lower natural density c by Mazur, so the divergent starts have
 upper natural density at most 1 − c. Terras's and Everett's iterate below the
 start and Tao's orbit minimum below a slowly growing threshold are properties
@@ -57,6 +58,16 @@ later value of the run or the even value that follows it are infinite in
 number. It has no claim page.
 
 ## Project claims and leads
+
+The set of divergent starts is invariant, so
+[[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778]] gives its natural density.
+If one start diverges, take an odd iterate $z$ prime to three.
+Such an iterate exists since the odd part of $3x+1$ is prime to three.
+Every start visiting $z$ diverges. Taking $e=0$ in
+[[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|the first-visit count of L13795]]
+therefore gives density at least $1/(2^{3750000000}z)$.
+Both results are tier 0. The bound depends on the witness and
+does not settle whether one exists.
 
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529, the project's
 kill shell for this problem, open: no positive T-orbit tends to infinity, the

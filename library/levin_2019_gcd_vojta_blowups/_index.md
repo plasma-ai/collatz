@@ -13,12 +13,15 @@ tags: []
 sources: []
 license: reserved
 created: 2026-07-25T02:26:23Z
-updated: 2026-10-24T11:18:18Z
+updated: 2026-12-16T21:07:39Z
 ---
 
 # Levin (2019): Greatest common divisors and Vojta's conjecture for blowups of algebraic tori
 
 [[_index|..]]
+
+[[levin_2019_gcd_vojta_blowups/outside_s|outside_s]]: Theorem 3.2 bounds the gcd away from S for two coprime
+polynomials evaluated at S-units.
 
 ***
 
@@ -226,7 +229,7 @@ computation (pages 525–526). Page 505 attributes the n = 2 cases to
 Corvaja–Zannier's Theorem 1.5 and names Yasufuku's and McKinnon's
 related results.
 
-**Corpus hooks and how the print compares.** Two claims consume statements
+**Corpus hooks and how the print compares.** Three claims consume statements
 from this source.
 [[../wiki/theory/g2_divergence/L887_farey_source_linear_window_escape/_index|L887]]
 consumes the statement of Theorem 3.2 (page 513), whose proof (pages
@@ -244,40 +247,33 @@ constant, not a bound for the full cycle numerator. The specialization
 has author standing, tier 0, and retains this card's source standing:
 claims checked, proof unverified.
 
-The other consumers below use the name and shape of the gcd theorems.
-The comparisons are between each consumer's description of the paper's
-hypotheses and the print; no separate source result page is extracted.
+[[../wiki/theory/g0_cycles/L14023_denominators_at_fixed_circuit_count/_index|L14023]]
+uses [[levin_2019_gcd_vojta_blowups/outside_s|Theorem 3.2]]
+on the coprime cofactors on each connected translate over the
+rationals with places infinity, 2 and 3. The fixed number of
+circuits bounds the initial dimension. No uniformity in that
+dimension follows.
 
-[[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's
-bcz_gcd_upper_bound door]] reads gcd(2^A − 3^K, ρ(w)), with ρ(w) a sum
-of products of powers of 2 and 3, as "the moving-target form of the
-Bugeaud–Corvaja–Zannier / Levin gcd problem", recording that Theorem
-1.1 (page 494) fixes f and g and varies only u in Γ and that neither
-print has a moving-target theorem, plans "fixed run-rank via Levin
-as-is" as the first step of its staircase, and sets as its first test
-the exact quantifier gap between "Levin's strongest theorem (Theorem
-1.1, p. 494, fixed f and g)" and the staircase-sum statement. The print
-agrees: the phrase "moving target" does not occur in the text layer,
-and in every gcd theorem of the paper the two polynomials are fixed
-before the point varies — u moves in Γ, f and g do not. The gcd theorem
-of widest scope is Theorem 1.1 (equivalently
-Theorem 3.1); the statement nearest a two-index object like 2^A − 3^K is
-Theorem 1.11(b), whose recurrences F(m) and G(n) are each single-index,
-with the two indices coupled through the exceptional translates in
-G_m^{2r}. The moving-target descriptor fits Grieve–Wang (Trans. AMS 373
-(2020)), which the frontier lead's citation audit below records as a
-separate row. What the door's memo has to fit Theorem 1.1 to is fixed by
-the print: a number n of variables and polynomials f, g that do not
-change with the word; coprimality as polynomials, not Laurent
-polynomials (page 529 shows monomial factors can be cleared when the sum
-is taken outside S, as in Theorem 3.2); not both zero at the origin
-(with f = x_1 − x_2 vanishing there, g needs a nonzero constant term);
-an exceptional set of finitely many translates of proper algebraic
-subgroups that may depend on ε (Remark 1.15); and the right side ε max_i
-h(u_i), which for u_i = 2^a or 3^b is ε times a log 2 or b log 3 — the
-door's "eps * A" up to that constant and the choice of the largest
-coordinate. Whether the staircase sum at bounded run-rank meets these
-hypotheses is the memo the door owes, not decided here.
+The [[../wiki/research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|gcd question for L372]]
+compares $2^A-3^K$ with the full affine numerator. The
+[[../wiki/research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/parse_collapse/source_comparison|quantifier comparison]]
+specializes Theorem 1.1 to fixed $K$. It checks polynomial
+coprimality and nonvanishing of at least one polynomial at the
+origin. A finite exceptional union depending on the data remains.
+L14023 instead fixes the number of circuits, allows the odd
+count to vary, and applies Theorem 3.2 after removing polynomial
+common factors on each translate. Monomials are units away from
+the designated places. Theorem 3.2 has no condition at the origin.
+
+In both applications the number of variables and the polynomials
+are fixed before the point varies. Theorem 1.11(b) treats two
+single-index recurrences with their exceptional translates in
+a fixed torus. None of these applications provides a uniform
+effective threshold when the circuit count grows. The moving-target
+result of Grieve and Wang is listed separately in the citation audit
+below. The denominator obstruction in
+[[../wiki/theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520(b)]]
+also limits the proposed small-gcd conclusion on primitive words.
 
 [[../wiki/research/g0_cycles/area1_shell_l372/leads/demand_set_published_frontier/_index|L372's
 demand_set_published_frontier lead]], through its
@@ -320,9 +316,8 @@ moving target; bases and exponents are free within a finitely generated
 the polynomials f, g and the number of variables fixed, so a target
 coupled to the argument — the route's own mantissa — falls outside the
 statement for that reason, not because of a shared exponent or an o(h)
-hypothesis. Whether Theorem 1.1
-can be fitted to the route's object is the same fixed-shape question the
-L372 door owes; this digest does not decide it.
+hypothesis. The fixed-odd-count comparison on L372 does not
+decide whether Theorem 1.1 can be fitted to this route's object.
 
 [[../wiki/research/spine_potential/g1_tower_kill_l527/routes/band_return_seed_floors/_index|L527's
 band_return_seed_floors route]] names "Levin's generalizations" beside
@@ -341,4 +336,4 @@ links the slug without a statement. The "Levin-Wang" almost-unit gcd
 bounds named on L527's unexplored_leads_tower door are a different,
 joint paper, not this one; that door is not a consumer of this card.
 
-Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemma 5.1 (page 526), Lemma 5.2 (pages 526–527) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). Apart from L887's use of Theorem 3.2 and L1055's specialization of Theorem 1.1 with Definition 1.4, the other consumers use only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.
+Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemma 5.1 (page 526), Lemma 5.2 (pages 526–527) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). L887 and L14023 use Theorem 3.2. L1055 specializes Theorem 1.1 with Definition 1.4. The quantifier comparison linked from L372 specializes Theorem 1.1 at fixed odd count and retains the exceptional translates. The L526 and L527 routes above compare the shape of the gcd bounds. The citation audit on L372 keeps its Levin row quarantined. The result page covers Theorem 3.2. Proofs are unverified.

@@ -1,0 +1,65 @@
+% Omit the build date and the trailer ID from the PDF.
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1 \pdftrailerid{}\fi
+\documentclass[10pt]{amsart}
+
+\input{preamble}
+\input{macros}
+
+\hypersetup{pdftitle={Limit laws, the backward tree and orbit constraints for the
+Collatz map},pdfauthor={Plasma AI}}
+
+\begin{document}
+
+\title[Limit laws for the Collatz map]{Limit laws, the backward tree\\
+and orbit constraints for the Collatz map}
+
+\author{Plasma AI}
+
+\subjclass[2020]{Primary 11B83; Secondary 11K31, 11K65, 11J87, 37A44, 60F05,
+60J10, 68Q45}
+
+\keywords{Collatz problem, $3x+1$ problem, natural density, stopping times,
+coalescence, arcsine law, predecessor trees, Subspace Theorem, automatic
+relations}
+
+\begin{abstract}
+The shortcut Collatz map halves even integers and takes odd $x$
+to $(3x+1)/2$. For a uniform start $x$ through $X$ and a fixed
+target $y$ prime to three we give the probability of a first visit
+at time $H$ with error $o((\log X)^{-1/2})$ uniform in $H$.
+A periodic factor multiplies the Gaussian main term. Given one
+central time, $x/X$ has a limit law exactly when the phase
+$H-\log_2(X/y)$ converges modulo $\log_2 3$. The law is singular
+with respect to length and has exact dimension one. A growing
+window gives the uniform law. The logarithmic correction modulo any
+fixed period almost surely determines the entire inverse path.
+Allow coprime nonnegative integer costs for even and odd steps.
+The closed support of a single limit law identifies these costs,
+the phase and the odd part of the target. At a fixed target we
+characterize the moment bounds with weight $2^P g(P)$, $P$ the
+clock period and $g$ positive nonincreasing, that identify countable
+mixtures of clocks and phases against arbitrary competitors.
+Bounds on both mixtures give a different threshold.
+On a common phase scale
+the shortcut profiles are linearly independent. Adjoining
+their translates by four steps enlarges their span by one dimension
+per site on cycles other than $1,2$. We give sharp bounds in
+terms of rational approximation for the rate of convergence of
+first entrance laws. We also count predecessors in prescribed
+classes, derive joint laws for related starts, and give restrictions
+on parity words, individual orbits and finite-state proofs.
+The Collatz conjecture remains open.
+\end{abstract}
+
+\maketitle
+
+\input{parts/contents}
+
+\clearpage
+\renewcommand{\partheading}{References}
+\markboth{References}{References}
+\bookmarksetup{startatroot}
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

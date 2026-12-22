@@ -66,7 +66,7 @@ status: proved
 tier: 0
 depends_on: [L328]
 created: 2026-07-23T18:20:00Z
-updated: 2026-10-07T22:50:25Z
+updated: 2026-12-19T06:00:21Z
 ---
 
 # theory/g0_cycles/L372_area1_shell
@@ -134,8 +134,9 @@ on the two_defect_frontier door, which consumes no "area 4 exactly"
 fence). Theorem U kills
 multiplicity at area 1 for all cell sizes; Theorem K removes entire
 defect sides at 491 levels by quadratic reciprocity alone;
-Theorem CG bounds how much old-prime mass any conductor can carry,
-Baker-free. The saturation law prices the alternative certificate
+Theorem CG bounds the product of the distinct old primes in
+each conductor without a logarithmic forms estimate.
+The saturation law prices the alternative certificate
 route: a prime ell | D_j cuts survivors by only its 2-3
 multiplicative rank T_ell, so closing a level by certificates alone
 needs T_ell comparable to q_j -- a Stewart-grade input. The prime
@@ -226,9 +227,8 @@ corner/straddle family]].
 - [x] Overshoot bank proved (Theorems U/K/S/CG/M) with the certificate
   saturation law; 17218217 | D_43, the first known prime of the
   fence-cell conductor, verified with full rank.
-- [x] The gcd table: 90 of the 91 pairs are trivial beside the
-  unique nontrivial pair, matching the recomputation and the claim's
-  own passing CG leg.
+- [x] Among the 91 pairs with 3 <= i < j <= 16, the gcd is 1
+  for 90 pairs and 23 for (4, 11). Levels 0, 1, 2 have |D| = 1.
 - [ ] Extend the exclusion to area 2 -- the two-unit-defect component
   holds a candidate proof at every convergent level j >= 4 (letter-valid
   words at j = 3),

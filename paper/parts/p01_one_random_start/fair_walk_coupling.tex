@@ -1,0 +1,645 @@
+\section{The coupling with a fair walk}\label{sec:fair_walk_coupling}
+
+For a uniform start on a block of $2^m$ consecutive positive
+integers the first $m$ parities are independent fair bits. They also
+specify the start within the block, hence every subsequent parity.
+Both facts follow from \cref{lemma_parity_bijection}, due to Terras
+\cite[Theorem~1.2 and Corollary~1.3]{terras1976} and Everett
+\cite[Theorem~1]{everett1977}. How can we still use a fair walk
+to follow a uniform start in $[1,2^m]$ for much longer than $m$ steps?
+
+The two quantities we follow are the position and the cumulative
+odd count, $Z_n(x)=(T^nx,J_n(x))$. Different parity words can give
+the same pair. For instance, take one odd step from $3$ and compare
+the continuation from $5$ with a new start at $4$. Add one to
+the second path's count for the odd step already taken.
+\[
+ \begin{array}{c|rrrr}
+ n & 1 & 2 & 3 & 4\\ \hline
+ T^n3 &5&8&4&2\\
+ J_n(3)&1&2&2&2\\ \hline
+ T^{n-1}4 &4&2&1&2\\
+ 1+J_{n-1}(4)&1&1&1&2
+ \end{array}
+\]
+From time four on, both coordinates agree with these shifts.
+The first visit to $1$ need not agree under the time shift.
+Indeed $1+t_1(4)=3$, while one more halving gives $t_1(3)=5$.
+
+For a random start we can replace a succession of initial steps by
+fair bits, controlling the discrepancy in the count until both
+coordinates agree. This gives \cref{theorem_a_typical_orbit}\textup{(1)}.
+For part~(3) we will also have to show that the times of interest
+lie after agreement with high probability. The error of the coupling
+depends on the height $r$ at which we stop the walk. Sending the
+initial height $v$ to infinity at fixed $r$ does not make this
+error bound vanish.
+
+\subsection{A uniform start after a delay}
+
+On the ordinary clock Inselmann's preprint
+\cite[Theorem~3.7]{inselmann2024} places $\Col^k(x)$ within factors
+$x^{\pm\epsilon}$ of $x(3/4)^{k/3}$ simultaneously for
+$0\le k\le3\ln x/\ln(4/3)$, with a power saving in the exceptional
+count for each fixed $\epsilon>0$. Here we use the shortcut clock.
+For real $w\ge0$, the height $w$ specifies the sampling interval.
+Under $\Pr_w$ the start is uniform on the integers in $[1,2^w]$
+and its own logarithm can be smaller than $w$.
+
+\begin{theorem}[Coupling with a fair walk]\label{fair_walk_coupling}
+Let $v>r\ge2$ be real. For independent fair bits $\xi_1,\xi_2,\ldots$
+put
+\begin{equation*}
+ A_i=\sum_{j=1}^i\xi_j,\qquad
+ v_i=v-i+\theta A_i,\qquad
+ \tau=\min\{i\ge0:v_i\le r\}.
+\end{equation*}
+Then $\tau<\infty$ almost surely and $r-1<v_\tau\le r$.
+We can couple a start $x$ of law $\Pr_v$, the bits and positive
+integers $x'_s$ indexed by $s\in\N$, with $x'_0=x$ and
+$x'_s=x'_\tau$ for $s\ge\tau$. Write $x'=x'_\tau$.
+
+\begin{enumerate}
+\item[(a)] For each $s\ge0$, given the stopped prefix
+$(\xi_1,\ldots,\xi_h)$ of length $h=s\wedge\tau$, the law of
+$x'_s$ is $\Pr_{v_h}$. Given the entire bit sequence, the law of
+$x'$ is $\Pr_{v_\tau}$. These laws hold before restricting to
+success in \textup{(b)}.
+
+\item[(b)] For some absolute $c>0$ all the following bounds hold
+simultaneously outside a single event of probability $O_A(r^{-A})$
+for every $A>0$, uniformly in $v>r$. Write
+$K_n=A_{n\wedge\tau}+J_{(n-\tau)_+}(x')$. Then
+\begin{align}
+ |J_n(x)-K_n|&\le c(1+v_{n\wedge\tau})^{1/4}
+       &&(n\ge0),\label{fair_walk_coupling_count}\\
+ Z_n(x)&=(T^{n-\tau}x',K_n)
+       &&(n\ge\tau+cr^{1/8}).\label{fair_walk_coupling_tail}
+\end{align}
+For every $s\ge0$ and $h=s\wedge\tau$ we also have
+\begin{equation}\label{fair_walk_coupling_stage}
+ Z_n(x)=(T^{n-h}x'_s,A_h+J_{n-h}(x'_s))
+ \qquad(n\ge s+c(1+v+s)^{1/8}).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+Put $d_r=\lceil cr^{1/8}\rceil$. The table compares the walk and
+the two orbits for $j\ge d_r$.
+\[
+ \begin{array}{l|ccc}
+  \text{time from }x & 0 & \tau & \tau+j \\ \hline
+  \text{stopped walk} &(v,0)&(v_\tau,A_\tau)&(v_\tau,A_\tau)\\
+  \text{original state} &(x,0)&Z_\tau(x)&Z_{\tau+j}(x)\\
+  \text{restart with count shift} &-&(x',A_\tau)&
+         (T^jx',A_\tau+J_j(x'))
+ \end{array}
+\]
+On success the last two entries of the right column agree.
+We do not assert $x'=T^\tau x$. The bits after $\tau$ play no role
+in the continuation, which is the actual orbit of $x'$. After a
+visit to $1$, for instance, its parities alternate forever. The
+error bound concerns a uniform start. Conditioning on one prescribed
+integer could multiply that bound by $\lfloor 2^v\rfloor$.
+
+\begin{proof}
+We compare consecutive stages at a time when the residue restriction
+from one odd step has little effect on the law of the pair. Since
+several such delays can overlap, we must bound the total discrepancy
+at every intervening time.
+
+The height increments have mean $-\gamma<0$ and are at least $-1$.
+The strong law gives finite passage and the last step gives the
+bound on $v_\tau$.
+
+\smallskip
+\noindent\emph{One replacement.}
+At height $w>2$, compare an integer $y$ of law $\Pr_w$ with a fair
+bit $\xi$ followed by an integer $u$ of conditional law
+$\Pr_{w-1+\theta\xi}$. Put $d=\lfloor w^{1/8}\rfloor$. We claim
+that we can couple the two experiments so that
+\[
+ Z_{1+d}(y)=(T^du,\xi+J_d(u))
+\]
+except with probability $O_A(w^{-A-2})$ for every $A>0$.
+
+As in \cref{one_step_averaging}, the two parities of $y$ have
+probabilities $1/2+O(2^{-w})$.
+Given even parity, $Ty$ has exactly the law $\Pr_{w-1}$.
+Given odd parity, write $y=2k+1$. Then $Ty=3k+2$ runs uniformly
+over the positive integers in the class $2\bmod3$ through
+$2^{w-1+\theta}+1/2$. Dropping the half unit changes this law by
+$O(2^{-w})$ in total variation, since it removes at most one point.
+The class restriction remains.
+
+Take $D=\lfloor2^{w-1+\theta}\rfloor$. Since $w>2$ and $d\le w$,
+we have $D\ge 3\cdot 2^{w-1}-1\ge2^w\ge\max(3,2^d)$.
+By \cref{eng_residue_lemma}\textup{(iii)},
+if $U$ is uniform on $\{1,\ldots,D\}$, then
+\[
+ \dTV\bigl(\mathcal L(Z_d(U)\mid U\equiv2\bmod3),
+                 \mathcal L(Z_d(U))\bigr)
+ \ll_A d^{-8(A+2)}\ll_A w^{-A-2}.
+\]
+This is the only residue estimate needed here. For related mixing
+estimates for the Syracuse offset at a prescribed central total
+valuation, see the preprints of Allikvere
+\cite[version~2, Theorem~4.1]{allikvere2026} and Leen
+\cite[version~1, Proposition~3.2]{leen2026gaussian}.
+
+Adding one to the count in both laws preserves the bound. Combining
+the two parity cases gives the claimed error in total variation
+between the laws of the two pairs, after enlarging the constant for
+bounded $w$. Match the common mass at each pair, couple the residual
+masses arbitrarily and sample the inputs conditionally on the pairs.
+This choice is independent of the exponent $A$. After equality, both
+pairs evolve by $(z,j)\mapsto(Tz,j+e_0(z))$, so equality persists.
+
+\smallskip
+\noindent\emph{The conditional laws.}
+Begin with $x'_0=x$. Suppose we have generated the prefix of $s$
+bits and $\tau>s$, an event determined by this prefix. At $w=v_s$
+use the coupling just constructed with
+\[
+       y=x'_s,\qquad \xi=\xi_{s+1},\qquad u=x'_{s+1}.
+\]
+The old start $y$ has already been drawn. Draw $(\xi,u)$ from the
+conditional law given $y$ in that coupling. Inductively $y$ has law
+$\Pr_{v_s}$ given the prefix, so averaging over $y$ gives the desired
+joint law of the two experiments. Thus $\xi_{s+1}$ is fair given
+the prefix and $x'_{s+1}$ has law $\Pr_{v_{s+1}}$ given the extended
+prefix. This proves the induction. At $\tau$ keep the start fixed
+and append independent fair bits. These unused bits give no further
+information about $x'_\tau$, proving \textup{(a)}.
+
+The failure estimate for each replacement holds given the prefix.
+We never condition on success at the previous stages. By the union
+bound and \cref{walk_averaging}\textup{(a)} applied to the intervals
+$(r+j,r+j+1]$,
+\[
+ \Pr(\text{some replacement fails})
+ \ll_A \E\sum_{s<\tau}v_s^{-A-2}
+ \ll_A \sum_{j\ge0}(r+j)^{-A-2}\ll_A r^{-A}.
+\]
+
+\smallskip
+\noindent\emph{All observation times on the same event.}
+Suppose every replacement succeeds. At stage $s\le\tau$ the count
+at time $n$ is
+\[
+ K_n^{(s)}=A_{n\wedge s}+J_{(n-s)_+}(x'_s).
+\]
+This interpolates between $J_n(x)$ and $K_n$. In going from stage
+$s$ to $s+1$ the count stays fixed for $n\le s$, and for
+$n\ge s+1+\lfloor v_s^{1/8}\rfloor$ both coordinates agree by
+the one-step comparison. In between, the two counts share the
+first $s$ bits, so their difference is at most $n-s$ in absolute
+value.
+
+Write $m=n\wedge\tau$. A stage that can change the count has
+$s<m$, and $q=n-s$ satisfies
+\[
+  1\le q,\qquad q^8\le v_s\le v_m+m-s\le v_m+q,
+\]
+since the walk falls by at most one per step. For $q\ge2$ we have
+$q^8-q\ge q^8/2$. Hence $q\ll(1+v_m)^{1/8}$ in all cases.
+There is at most one stage for each $q$. Summing the bounds $q$
+gives \eqref{fair_walk_coupling_count}.
+
+For $s<\tau$ put $k=\tau-s$. Since $v_s\le v_\tau+k\le r+k$,
+the delay satisfies
+$1+v_s^{1/8}\le1+r^{1/8}+k^{1/8}\le k+2r^{1/8}$.
+Thus for $n\ge\tau+2r^{1/8}$ every comparison is past its delay
+in both coordinates. This proves \eqref{fair_walk_coupling_tail}
+with any $c\ge2$. To compare instead with
+stage $h=s\wedge\tau$, use only replacements at $i<h$. Their
+heights satisfy $v_i\le v+s$ since $\theta-1<1$. Thus
+$n\ge s+c(1+v+s)^{1/8}$ suffices for all of them, proving
+\eqref{fair_walk_coupling_stage}. These deductions are deterministic
+on the one event of success. Part~(1) of
+\cref{theorem_a_typical_orbit} follows from \textup{(a)} and
+\eqref{fair_walk_coupling_tail}.
+\end{proof}
+
+In this coupling one can replace $1/8$ by any fixed
+$0<\epsilon<1$ and $1/4$ by $2\epsilon$, with constants depending
+also on $\epsilon$. The residue estimate allows any inverse power
+of the delay, and $q^{1/\epsilon}\le v_m+q$ gives
+$q\ll_\epsilon(1+v_m)^\epsilon$. For the landing time below we
+want the count error to be sublinear in the height.
+
+\subsection{The passage time of the walk}
+
+The walk has downward drift $\gamma$ and standard deviation
+$\theta/2$ per step. Thus the fluctuation in height after
+$v/\gamma$ steps has scale $(\theta/2)\sqrt{v/\gamma}$. Dividing
+by $\gamma$ gives the time scale $b_v=\sigma\sqrt{v/\gamma}$.
+To use the height at one time to test for passage we must account
+for paths that have since risen above the threshold.
+
+\begin{lemma}[The passage time of the fair walk]
+\label{fair_walk_passage_time}
+For the walk in \cref{fair_walk_coupling}, let $v\to\infty$.
+For any $\epsilon_v\to0$, uniformly for $2\le r\le\epsilon_v\sqrt v$,
+we have $\tau/v\to1/\gamma$ in probability and
+\[
+ \sup_{s\in\R}
+ \left|\Pr\left(\tau\le\frac v\gamma+s b_v\right)-\Phi(s)\right|
+ \longrightarrow0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Put $D_i=v-v_i$ and $M_n=\max_{0\le i\le n}D_i$. Then
+$\{\tau\le n\}=\{M_n\ge v-r\}$. Reversing the order of the first
+$n$ increments gives
+\[
+ M_n-D_n=\max_{0\le j\le n}(D_{n-j}-D_n)
+       \ \overset{\mathrm{law}}{=}\ \max_{0\le j\le n}(-D_j).
+\]
+The last maximum is bounded by $\sup_{j\ge0}(-D_j)$, finite
+almost surely by the strong law and with distribution independent
+of $v,r$. Thus $M_n-D_n=O_{\Pr}(1)$ uniformly. By the central
+limit theorem for $D_n$, both variables have the standard normal
+limit after centering by $\gamma n$ and dividing by $(\theta/2)\sqrt n$.
+
+For fixed $s\in\R$ take $n=\lfloor v/\gamma+s b_v\rfloor$.
+Since $\gamma\sigma=\theta/2$,
+\[
+ \frac{v-r-\gamma n}{(\theta/2)\sqrt n}\longrightarrow -s
+\]
+uniformly in the given range of $r$. The limit for $M_n$ now gives
+$\Pr(\tau\le n)\to1-\Phi(-s)=\Phi(s)$ with the same uniformity.
+Choose a finite grid in $s$ so that the increments of $\Phi$
+between grid points and both tail masses are arbitrarily small.
+Monotonicity extends the convergence to the supremum over $s$.
+Since $b_v=o(v)$, the assertion about $\tau/v$ follows.
+\end{proof}
+
+\subsection{Two times on the common tail}
+
+Recall the two times in \cref{theorem_a_typical_orbit}\textup{(3)}.
+For a finite set $F$ we record the first visit $t_F$ and its site
+$\Lambda_F$, with the pair $(\infty,\mathrm{none})$ on a miss.
+For every start $x$ the landing time $\tlab(x)$ is the first
+minimizer of $2^{t/16}T^tx$, and $\Lambda(x)=T^{\tlab(x)}x$.
+Both times include time zero.
+
+\begin{lemma}[Landing after agreement]\label{fair_walk_landing}
+Fix a finite set $F$ of positive integers. Use the coupling of
+\cref{fair_walk_coupling} and put $d_r=\lceil cr^{1/8}\rceil$.
+For all sufficiently large $r$ in terms of $F$, uniformly in $v>r$,
+the following hold together outside a set of probability
+$O_A(r^{-A})$ for every $A>0$.
+
+The paths agree in position at times $\tau+j$ from $x$ and $j$
+from $x'$ for every $j\ge d_r$. Neither path visits $F$ up to
+and including the respective times $\tau+d_r$ and $d_r$. Thus
+\[
+ \Lambda_F(x)=\Lambda_F(x'),\qquad
+ t_F(x)=\tau+t_F(x')\quad\text{on a hit}.
+\]
+The site equality includes $\mathrm{none}$. For the tilted minimum,
+\[
+ \Lambda(x)=\Lambda(x'),\qquad
+ \tlab(x)=\tau+\tlab(x'),\qquad d_r\le\tlab(x')\le16r .
+\]
+\end{lemma}
+
+\begin{proof}
+To rule out an early visit to $F$ it suffices to bound the heights
+from below. For the tilted minimum an early time has a smaller
+penalty. We estimate how much higher the path was at such a time,
+then exhibit a smaller tilted value on the common tail.
+
+\smallskip
+\noindent\emph{Avoiding a finite set.}
+For $\Delta\ge1$ impose $\log_2 x\ge v-\Delta$ and $\log_2 x'\ge3r/4$.
+The respective failure probabilities are at most $2^{1-\Delta}$ and
+$2^{2-r/4}$. For the second, use the conditional law of $x'$ at
+height $v_\tau>r-1$ before any exclusions. Require also success in
+\cref{fair_walk_coupling}.
+For $t\le\tau$, the nonnegative offset in
+\cref{def_state_offset_correction} and \eqref{fair_walk_coupling_count}
+give, with $f(u)=u-\theta c(1+u)^{1/4}$,
+\begin{equation}\label{fair_walk_coupling_height}
+ \log_2 T^t x
+ \ge \log_2 x-t+\theta J_t(x)
+ \ge f(v_t)-\Delta.
+\end{equation}
+For large $r$, $1/2\le f'(u)\le1$ on $[r-1,\infty)$.
+In particular $f(v_t)\ge f(r)-1$ through $\tau$. Each further
+step can lower the logarithm by at most one. Hence
+\begin{equation}\label{fair_walk_coupling_avoid}
+ \begin{aligned}
+  \min_{0\le t\le\tau+d_r}\log_2 T^t x
+    &\ge f(r)-1-\Delta-d_r,\\
+  \min_{0\le j\le d_r}\log_2 T^j x'
+    &\ge 3r/4-d_r .
+ \end{aligned}
+\end{equation}
+Both bounds tend to infinity uniformly for $\Delta\le r/2$. Thus
+the paths avoid $F$ over these times for large enough $r$ in terms
+of $F$.
+The site and time assertions for $F$ follow from
+\eqref{fair_walk_coupling_tail}.
+
+\smallskip
+\noindent\emph{The tilt before agreement.}
+Put $g_y(t)=t/16+\log_2 T^ty$. For $\eta\ge1$ we claim that except
+with probability $O(e^{-c'\eta})$, uniformly in $v>r$,
+\begin{equation}\label{fair_walk_coupling_dip}
+ v_t-r\ge(\tau-t)/8-2\eta\qquad(0\le t\le\tau).
+\end{equation}
+Indeed $v_\tau>r-1$ gives the bound at $\tau$. Failure at $t<\tau$
+would give $k=\tau-t>16\eta$ with
+\[
+  r<v_t<r+k/8-2\eta,\qquad v_{t+k}-v_t>-k/8 .
+\]
+Drop the condition $t+k=\tau$ and sum over deterministic $t,k$.
+Now the increment over the next $k$ steps is independent of $v_t$
+and has mean $-\gamma k$. Since $\gamma>1/8$, the probability
+of the second inequality is at most $e^{-a k}$, where
+$a=2(\gamma-1/8)^2/\theta^2$, by
+\cref{lem_binomial_estimates}\textup{(iii)}. Consequently the
+probability of failure in \eqref{fair_walk_coupling_dip} is at most
+\[
+ \sum_{k>16\eta} e^{-a k}
+       \E\,\#\{t\ge0:r<v_t\le r+k/8\}
+ \ll \sum_{k>16\eta}(1+k)e^{-a k}\ll e^{-c'\eta}
+\]
+by the unit interval bound in \cref{walk_averaging}\textup{(a)}.
+
+For $t<\tau$ we have $f(v_t)\ge f(r)+(v_t-r)/2$ since $f'\ge1/2$.
+Combining \eqref{fair_walk_coupling_height} and
+\eqref{fair_walk_coupling_dip} gives
+\[
+ \begin{aligned}
+ g_x(t)&\ge t/16+f(r)+(v_t-r)/2-\Delta\\
+       &\ge \tau/16+f(r)-\Delta-\eta .
+ \end{aligned}
+\]
+Take $\Delta=\eta=r/8$. Then $f(r)-\Delta-\eta=3r/4-O(r^{1/4})$.
+For $\tau\le t<\tau+d_r$ use \eqref{fair_walk_coupling_avoid}
+and $t/16\ge\tau/16$. The second line of the same bound treats
+the restart. Thus for large $r$,
+\[
+ \min_{t<\tau+d_r}g_x(t)>\tau/16+r/2,\qquad
+ \min_{j<d_r}g_{x'}(j)>r/2.
+\]
+
+\smallskip
+\noindent\emph{A smaller value on the common tail.}
+For $y$ of law $\Pr_w$ we show that
+\[
+ \sup_{r-1<w\le r}\Pr_w\left\{\min_{j\ge0}g_y(j)>r/2\right\}
+       \ll_A r^{-A}.
+\]
+Apply \cref{fair_walk_coupling} again, now from $w$ to $r/8$.
+Write $\tau'$ for this passage time and
+$d'=\lceil c(r/8)^{1/8}\rceil$.
+If $\tau'>5r$, the walk at $\lfloor5r\rfloor$ is above $r/8$.
+Its mean is at most $r-\gamma\lfloor5r\rfloor$, below $r/8$ by
+at least a positive multiple of $r$ since $3^5<2^8$ gives
+$\gamma>1/5$. This costs $O(e^{-c'r})$ by
+\cref{lem_binomial_estimates}\textup{(iii)}. On success with
+$\tau'\le5r$, the new start is at most $2^{r/8}$. Since $Tz\le2z$,
+agreement after $d'$ further steps gives
+\[
+ g_y(\tau'+d')\le\frac{5r+d'}{16}+\frac r8+d'
+     =\frac{7r}{16}+O(r^{1/8})<\frac r2
+\]
+for large $r$. The second coupling fails with probability
+$O_A((r/8)^{-A})$, proving the estimate.
+
+Apply this estimate to $x'$ given all the original bits, before
+excluding any paths. The union of the exceptions in the three steps
+has probability $O_A(r^{-A})$. Elsewhere $\min_j g_{x'}(j)\le r/2$
+and for every $j\ge d_r$,
+\[
+       g_x(\tau+j)=\tau/16+g_{x'}(j).
+\]
+The strict lower bounds before these times put both first minimizers
+on the common tail. The constant shift in the display preserves the
+first minimizer there. Finally
+$\tlab(x')\le16\log_2x'\le16r$ by \cref{label_facts}\textup{(a)}.
+\end{proof}
+
+\subsection{The joint law of time and site}
+
+\begin{proof}[Proof of \cref{theorem_a_typical_orbit}\textup{(3)}]
+We first compare the walk time with the site from the restart
+without imposing agreement. Then we bound the additional time on
+the common tail. In the two cases use
+\[
+ \begin{array}{c|c}
+ (t,L,\nu) &\text{allowed sets of sites}\\ \hline
+ (\tlab,\Lambda,\varpi)& B\subseteq\Z_{>0}\\
+ (t_F,\Lambda_F,\varpi_F)& B\subseteq F .
+ \end{array}
+\]
+In particular the second row counts only hits. By
+\cref{landing_law}\textup{(b), (c)}, as $r\to\infty$,
+\[
+ \delta_r=
+ \sup_{r-1<w\le r}\dTV\bigl(\mathcal L_{\Pr_w}(L),\nu\bigr)
+ \longrightarrow0 .
+\]
+Since $\tau$ is determined by the bits, the conditional law in
+\cref{fair_walk_coupling}\textup{(a)} gives, for every $u\in\R$,
+\[
+ \Pr(\tau\le u,\ L(x')\in B)
+   =\E\bigl[\ind_{\{\tau\le u\}}\Pr_{v_\tau}(L\in B)\bigr].
+\]
+The right side differs from $\Pr(\tau\le u)\nu(B)$ by at most
+$\delta_r$ since $r-1<v_\tau\le r$. This is where independence
+in the limit enters. At finite $r$ the range of $x'$ still depends
+on the bits.
+
+In the first row set $m_r=16r$. In the second set
+\[
+ m_r=\max\bigl(\{0\}\cup
+   \{t_F(y):1\le y\le2^r,\ t_F(y)<\infty\}\bigr).
+\]
+Both bounds are finite at fixed $r$. Now discard the exceptional
+event of \cref{fair_walk_landing}, of probability $p_{v,r}\ll_A r^{-A}$.
+Elsewhere $L(x)=L(x')$ and, on $L(x)\in B$,
+$\tau\le t(x)=\tau+t(x')\le\tau+m_r$. Thus
+\[
+ \begin{aligned}
+ \Pr(\tau\le u-m_r)\nu(B)-\delta_r-p_{v,r}
+ &\le \Pr_v(t(x)\le u,\ L(x)\in B)\\
+ &\le \Pr(\tau\le u)\nu(B)+\delta_r+p_{v,r} .
+ \end{aligned}
+\]
+Set $u=v/\gamma+s b_v$. First hold $r$ fixed and let $v$ tend to
+infinity. Then $m_r/b_v\to0$, even though we have no estimate here
+for how the finite hitting times in the second row grow with $r$.
+By \cref{fair_walk_passage_time} and uniform continuity of $\Phi$,
+both passage probabilities tend to $\Phi(s)$ uniformly in $s$.
+This leaves an upper limit of at most $\delta_r+O_A(r^{-A})$
+for the absolute error, also uniform in $B$. Letting $r$ tend to
+infinity proves the two joint laws.
+\end{proof}
+
+For the tilted minimum we can quantify the convergence. With $D$
+as in \cref{theorem_entrance_rate}, the supremum in
+\cref{theorem_a_typical_orbit}\textup{(3)} is
+$O(D(r)+r/\sqrt v)$ uniformly for $2\le r\le\sqrt v$.
+Indeed $\delta_r\ll D(r-1)\ll D(r)$ by
+\cref{landing_law_uses,entrance_series}. Taking $F=\varnothing$
+in \cref{fair_walk_landing} gives $p_{v,r}\ll r^{-1}$ for large
+$r$, and $D(r)\gg r^{-1/2}$ covers this and the bounded range.
+
+To estimate the passage probabilities use $D_n,M_n$ from
+\cref{fair_walk_passage_time}. By reversal and
+\cref{lem_binomial_estimates}\textup{(iii)},
+\[
+ \Pr(M_n-D_n>r)
+ \le\sum_{j\ge1}\exp\left(-\frac{2(r+\gamma j)^2}{\theta^2 j}\right)
+ \ll e^{-c'r}.
+\]
+For $|s|\le\sqrt r$ put $n=\lfloor v/\gamma+s b_v\rfloor$.
+Outside this exception,
+$\{D_n\ge v-r\}\subseteq\{\tau\le n\}\subseteq\{D_n\ge v-2r\}$.
+For $i=1,2$,
+\[
+ \frac{v-ir-\gamma n}{(\theta/2)\sqrt n}
+ =-s+O\bigl((1+s^2+r)/\sqrt v\bigr)=-s+O(r/\sqrt v)
+\]
+since $n=v/\gamma+O(1+|s|\sqrt v)\asymp v$. The fair binomial bound in
+\cref{lem_binomial_estimates}\textup{(ii)} gives
+$\Pr(\tau\le n)=\Phi(s)+O(r/\sqrt v+e^{-c'r})$.
+Monotonicity and the Gaussian tails at $\pm\sqrt r$ extend the
+estimate to all $s$, decreasing $c'$ if necessary.
+Moving the time cut by $m_r=16r$ costs another $O(r/\sqrt v)$
+in the normal law. This proves the bound for the first row.
+Taking $r=v^{103/231}$ and using $D(r)\ll r^{-25/206}$ from
+\cref{entrance_powers} gives $O(v^{-25/462})$.
+For the finite-set row we lack a comparable bound on $m_r$.
+
+For comparison, Leen's preprint
+\cite[version~2, Theorems~1 and~4]{leen2026brownian} gives a Brownian
+limit for passage times capped at the time of the ordinary minimum.
+In the limit the Brownian motion is independent of the pair formed
+by that minimum and any fixed countable label unchanged by $\Col$
+above a fixed threshold.
+His Corollary~1.3 gives a Gaussian law at a single shortcut target.
+
+To deduce the finite-set conclusion from his Theorem~2, fix an
+integer $R\ge1$ with $F\subseteq[1,R]$. For each $j\in[1,R]$, the
+set of starts that first enter $[1,R]$ at $j$ is invariant under
+$\Col$ above $R$. Any extra site inserted after an odd departure
+above $R$ still exceeds $R$. Every start in this set enters the
+interval, so the Gaussian entrance law has the density of the set
+as its prefactor. The site $j$ determines whether we hit $F$, and
+on a hit
+\[
+ \Lambda_F(x)=\Lambda_F(j),\qquad
+ t_F(x)=t_{[1,R]}(x)+t_F(j).
+\]
+The finite delays $t_F(j)$ are bounded for fixed $R$. To replace
+$\ln x$ by $\ln X$ in the normalization, discard
+$x<X\exp(-(\ln X)^{1/4})$ at cost $o(1)$. The centers then differ
+by $o(\sqrt{\ln X})$ and the scales have ratio $1+o(1)$. Squeezing
+at each fixed threshold and using continuity and monotonicity gives
+uniform convergence of the distribution functions. Summing over
+the relevant $j$ preserves uniformity since $R$ is fixed.
+
+On $\{\Lambda(x)\le R\}$ the entrance precedes or coincides with
+landing. Thus \cref{label_facts}\textup{(c)} gives the same two
+identities with $\Lambda$ and $\tlab$ in place of $\Lambda_F$ and
+$t_F$. Using these identities on every entrance and ignoring misses
+costs at most $\Pr_v(\Lambda(x)>R)$, arbitrarily small for large
+$R,v$ by \cref{landing_law}. This explains why tightness suffices
+also for the tilted minimum. For the relative passage estimates
+and the tail of the ordinary minimum see
+\cite[Corollaries~10.1 and~10.2]{leen2026brownian} and
+\cref{sec:related_work}.
+
+\begin{remark}[Conditioning on a hit]\label{landing_time_order}
+Taking all labels in \cref{theorem_a_typical_orbit}\textup{(3)} gives
+$\tlab(x)=v/\gamma+O_{\Pr}(\sqrt v)$. For a fixed finite $F$ with
+$\varpi_F(F)>0$, take $B=F$ and divide by
+$\Pr_v(t_F(x)<\infty)\to\varpi_F(F)$. This gives the same normal
+limit and hence $t_F(x)=v/\gamma+O_{\Pr}(\sqrt v)$ conditional
+on a hit. The mass at $\mathrm{none}$ can be positive. For example
+with $F=\{5\}$ it is at least $d(32)>0$ by \cref{mark_five_mean}.
+\end{remark}
+
+\subsection{Deadlines}
+
+On hits of a fixed finite set, the difference between the two times
+is tight even without division by $\sqrt v$. Here we keep the
+original probability of the hits, which may tend to zero.
+
+\begin{lemma}[Visits near the landing time]\label{visit_time_near_landing}
+For each finite set $F$ and each $\epsilon>0$ there is $L<\infty$
+such that for all sufficiently large $v$,
+\begin{equation*}
+ \Pr_v\bigl(t_F(x)<\infty,\ |t_F(x)-\tlab(x)|>L\bigr)<\epsilon.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+If $t_F(x)\le\tlab(x)$ then \cref{label_facts}\textup{(c)} gives
+$\tlab(x)-t_F(x)=\tlab(\Lambda_F(x))$, bounded on the finite
+set of possible first sites. If $\tlab(x)<t_F(x)<\infty$, then
+$t_F(x)-\tlab(x)=t_F(\Lambda(x))$. By \cref{landing_law} the label
+lies in a fixed finite set except with probability less than
+$\epsilon$ for all large $v$. On that set the finite values of
+$t_F$ are bounded.
+\end{proof}
+
+\begin{proposition}[Deadlines]\label{visit_deadlines}
+Let $x$ have law $\Pr_v$, with $v\to\infty$ through the reals.
+\begin{enumerate}
+\item[(a)] For every fixed finite $F$ and every $\omega(v)\to\infty$,
+\begin{equation*}
+ \Pr_v\bigl(v/\gamma+\omega(v)\sqrt v<t_F(x)<\infty\bigr)
+ \longrightarrow0 .
+\end{equation*}
+In particular $\Pr_v(\lfloor5v\rfloor<t_F(x)<\infty)\to0$.
+\item[(b)] The probability that $C(x)$ is cyclic and
+$T^{\lfloor5v\rfloor}x$ is not periodic tends to zero.
+\item[(c)] For every fixed $r\ge2$ and every $A>0$,
+\begin{equation*}
+ \limsup_{v\to\infty}
+ \Pr_v\bigl(t_{[1,2^r]}(x)>\lfloor5v\rfloor\bigr)\ll_A r^{-A}.
+\end{equation*}
+\end{enumerate}
+\end{proposition}
+
+Part~\textup{(a)} counts late visits only. Part~\textup{(c)}
+includes paths that never enter the interval.
+
+\begin{proof}
+For \textup{(a)} put $u=v/\gamma+\omega(v)\sqrt v$. With $L$
+from \cref{visit_time_near_landing}, for large $v$ we have
+\[
+ \Pr_v(u<t_F(x)<\infty)
+       \le\epsilon+\Pr_v(\tlab(x)>u-L).
+\]
+The last probability tends to zero by \cref{landing_time_order}
+since $\omega(v)-L/\sqrt v\to\infty$. Let $\epsilon\downarrow0$.
+We may take the deadline $\lfloor5v\rfloor$ since $1/\gamma<5$.
+
+For \textup{(b)}, restrict $\Lambda(x)$ to a fixed finite set
+at arbitrarily small cost by \cref{landing_law}\textup{(b)}.
+The members of this set in cyclic components enter their cycles
+within a common bounded time, say $L$. Since $C(x)=C(\Lambda(x))$,
+the event in question then requires $\tlab(x)>\lfloor5v\rfloor-L$.
+Its probability on the restricted set tends to zero as above.
+
+For \textup{(c)}, take $r$ sufficiently large and use
+\cref{fair_walk_coupling} with cutoff $r/2$ and delay
+$d=\lceil c(r/2)^{1/8}\rceil$. On success we have
+\[
+ T^{\tau+d}x=T^dx'\le 2^d x'\le2^{r/2+d}\le2^r.
+\]
+For each fixed $r$ the probability
+of $\tau+d>\lfloor5v\rfloor$ tends to zero by
+\cref{fair_walk_passage_time}. The coupling failure costs
+$O_A(r^{-A})$ with a constant independent of $v,r$. Enlarging it
+covers the remaining bounded range of $r$.
+\end{proof}

@@ -34,7 +34,7 @@ status: proved
 tier: 0
 depends_on: [L13840, L13847]
 created: 2026-12-13T17:29:40Z
-updated: 2026-12-13T17:31:03Z
+updated: 2026-12-17T10:56:32Z
 ---
 
 # theory/models_computation/tao_power_rate/L13848_strict_arrivals_at_a_prescribed_duration
@@ -125,6 +125,12 @@ on a progression. This is where the arithmetic
 hypothesis enters. [[theory/models_computation/tao_power_rate/L13847_entropy_weights_on_inverse_words/_index|L13847]] transfers a mean
 over unit classes to the worst terminal for a finite
 list of inverse blocks.
+
+For $20/11\le s\le19/4$, the
+[[theory/models_computation/tao_power_rate/L14048_geometric_gaps_by_entropy/_index|comparison of digit errors at two depths]]
+gives an elementary proof of equivalence to Haar measure
+for geometric gaps of mean $s$. It replaces the entropy
+argument in Sections 2–3 for those auxiliary means.
 
 ## How to verify
 

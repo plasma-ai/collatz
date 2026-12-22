@@ -31,7 +31,7 @@ status: proved
 tier: 0
 depends_on: [L13841, L13843]
 created: 2026-12-13T14:27:49Z
-updated: 2026-12-13T14:28:37Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13844_conditioning_on_initial_parities
@@ -113,3 +113,8 @@ letters. For a particular prescription of those letters,
 use the reference product with that prescription if the
 remaining relative entropy condition holds. In that case
 the prescribed counts enter $L_s$ at their actual values.
+
+## Roadmap
+
+The conditional entropy formula is proved under the stated
+relative entropy assumption.

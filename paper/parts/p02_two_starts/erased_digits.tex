@@ -1,0 +1,1807 @@
+\section{Variance after erasing digits}
+\label{sec:erased_digits}
+
+Choose $x$ uniformly from the integers in $[0,2^n)$, including zero,
+and let $f$ indicate a visit to $5$. Suppose $n$ is even. How much
+of the variance of $f(x)$ can we explain from the high half of the
+binary digits? What if we keep the low half instead?
+
+At $n=4$ the two halves give the same answer. Indeed, the paths
+\[
+\begin{aligned}
+ 3&\to5,\\
+ 9&\to14\to7\to11\to17\to26\to13\to20\to10\to5,\\
+ 15&\to23\to35\to53\to80\to40\to20
+\end{aligned}
+\]
+account for every odd start above one in the sample, including $5$
+at time zero. Halving the even starts shows that only $0,1,2,4,8$
+fail to visit $5$. Their counts by quotient on division by four
+are $3,1,1,0$, and so are their counts by remainder. Either half
+therefore gives conditional means $1/4,3/4,3/4,1$, with variance
+$35/64-(11/16)^2=19/256$. The full variance is $55/256$.
+
+As $n$ tends to infinity the high half explains half the variance,
+and the fraction explained by the low half tends to zero. We prove
+the first assertion directly, for any proportion of leading digits.
+The second will follow from the law for a fixed union of erased
+intervals in \cref{theorem_d_mark_at_related_starts}\textup{(1)}.
+
+\subsection{The arcsine law for leading digits}
+
+Let $f$ now be any mark, a bounded real function invariant under
+$T$ except at finitely many positive integers, with $f(0)=0$.
+Put $p=d(f)$ and $V_f=\Vard(f)=d(f^2)-p^2$. Recall from
+\cref{tracks_rows_and_cells} that for real $b$ we use
+\[
+ F_b(u)=f(\lfloor2^bu\rfloor),\qquad
+ \mathcal V_b(j)=\Var(\mathcal P_jF_b)
+\]
+on $[0,1)$ with Lebesgue probability. Here $\mathcal P_j$ averages
+over each dyadic cell of length $2^{-j}$. By \cref{landing_law}
+\textup{(d)} applied to $f$ and $f^2$, the first two moments of
+$F_b$ tend to $p$ and $d(f^2)$ as $b\to\infty$. The change from
+sampling the integers $1,\ldots,\lfloor2^b\rfloor$ costs
+$O_f(2^{-b})$ at the endpoints.
+
+\begin{theorem}[Leading digits]\label{thm_arcsine_leading_digits}
+For every fixed mark $f$, as $b\to\infty$ through the reals,
+\[
+ \max_{\substack{j\in\Z\\0\le j\le b}}
+ \left|\mathcal V_b(j)-V_f\,\frac2\pi\arcsin\sqrt{j/b}\right|
+                    \longrightarrow0 .
+\]
+At $b=n$ integral the means are those on the $2^j$ consecutive
+blocks of $2^{n-j}$ integers starting at zero. They condition on
+the $j$ leading digits of the $n$-bit string.
+\end{theorem}
+
+If $j/b\to1/2$, the limiting variance is $V_f/2$ since
+$\arcsin(1/\sqrt2)=\pi/4$. For passage through $5$ we have
+$V_f=d(5)(1-d(5))>0$ by \cref{mark_five_mean}. Division by the
+full variance thus gives the asserted fraction in the limit.
+The theorem itself also applies when $V_f=0$.
+
+The proof compares two samples from one cell. After the independent
+part of the comparison we evaluate the marks at two heights on a
+common real argument. We will also need this second experiment on
+its own.
+
+\begin{proposition}[Two marks on one real argument]
+\label{prop_two_marks_one_argument}
+For each fixed $c'>0$, uniformly in integers $0\le m\le c'\sqrt b$,
+as $b\to\infty$ through the reals,
+\[
+ \tfrac12\|F_{b+\theta m}-F_b\|_2^2
+   =V_f\bigl(2\Phi(m\sqrt{2\gamma/b})-1\bigr)+o(1).
+\]
+\end{proposition}
+
+The two cases of \cref{tracks_two_sample_coupling} give a common
+proof using the ternary digit estimates and the pair lemma,
+without the Subspace Theorem. For this proof $n$ counts shortcut
+steps, while $b$ denotes the starting height.
+Let $\beta_1(v),\beta_2(v)$ count ones in the first $v$ terms of
+two independent sequences of fair bits. For even $n$ put
+\[
+ r=b-\gamma n,\qquad Z_i=\beta_i(n)-n/2,\qquad H_z=F_{r+\theta z}.
+\]
+Averaging over the random change of height will remove the
+dependence of the mean mark on the common argument.
+
+\begin{lemma}[Averaging over the final height]\label{lem_height_smoothing}
+Fix a compact subinterval $K$ of $(0,\infty)$. Uniformly for even
+$n$ with $r/b^{0.98}\in K$, as $b\to\infty$,
+\begin{equation}\label{erased_digits_smoothing}
+           \|\E H_{Z_1}-p\|_2\longrightarrow0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use \cref{tracks_two_sample_coupling}\textup{(1)} at
+$j=\lceil b^{0.99}\rceil$, with $\eta=1/2$. Here
+$\Var(F_b)-\mathcal V_b(j)\to V_f$ by \cref{tracks_short_prefixes}.
+The interval on which the two counts must avoid equality starts
+at $t\sim b/\gamma$ and has length $n-t=O(j)$. Dropping the
+avoidance condition costs $O_f(\sqrt{(n-t)/t})=o(1)$ by
+\cref{tracks_short_hit}. Independence now gives
+\[
+\begin{aligned}
+ V_f+o(1)
+   &=\tfrac12\E\|H_{Z_1}-H_{Z_2}\|_2^2\\
+   &=\E\|H_{Z_1}-p\|_2^2-\|\E H_{Z_1}-p\|_2^2 .
+\end{aligned}
+\]
+Since $r\ge(\min K)b^{0.98}$ and $\Var Z_1=n/4=O(b)$,
+$r+\theta Z_1$ tends to infinity in probability uniformly.
+The moment limits and boundedness give
+$\E\|H_{Z_1}-p\|_2^2\to V_f$, proving the claim.
+\end{proof}
+
+\begin{lemma}[The loss of variance and the last tie]
+\label{lem_erased_last_tie}
+Take $n$ even with $r\sim b^{0.98}$, so $n\sim b/\gamma$. Write
+$D(v)=\beta_1(v)-\beta_2(v)$. Take either of the following choices.
+\begin{enumerate}
+\item For $j/b\to u\in(0,1)$ put
+$\Delta=\Var(F_b)-\mathcal V_b(j)$ and $m=0$. Take $t$ nearest
+even to $(b-j-b^{0.65})/\gamma$, so $t/n\to1-u$.
+\item Put $\Delta=\tfrac12\|F_{b+\theta m}-F_b\|_2^2$ with
+$0\le m\le c'\sqrt b$ integral for fixed $c'>0$ and $t=0$.
+\end{enumerate}
+For $A_s=\{m+D(v)\ne0\text{ for every integer }t\le v\le s\}$,
+\begin{align*}
+ \Delta&=V_f\Pr(A_n)+o(1),\\
+ \Pr(A_n)&=\E[\operatorname{sgn}(m+D(t))\operatorname{sgn}(m+D(n))],
+\end{align*}
+where $\operatorname{sgn}(0)=0$. In case~(2) the error is uniform in $m$.
+\end{lemma}
+
+\begin{proof}
+To average the two terminal rows independently we stop testing
+for ties a little before the end. In case~(1) the loss $\Delta$
+is half the expected squared difference of the marks at two points
+drawn independently in a common uniform $j$-cell, by conditioning
+on the cell. For fixed $0<\eta<1-u$ we have
+$b^{0.99}\le j\le(1-\eta)b$ eventually. Thus in either case
+\cref{tracks_two_sample_coupling} gives
+\[
+ \Delta=\tfrac12\E\bigl[\|H_{m+Z_1}-H_{Z_2}\|_2^2\ind_{A_n}\bigr]+o(1).
+\]
+
+\emph{Averaging the last steps.}
+Fix $0<\epsilon<1/2$, also $\epsilon<u/2$ in case~(1), and take
+even $l\sim\epsilon n$. Then $t\le n-l$ eventually. Replacing
+$A_n$ by $A_{n-l}$ costs $O_f(\sqrt\epsilon)$ by
+\cref{tracks_short_hit} at level $-m$ on $[n-l,n]$.
+
+Given both sequences through $n-l$, put
+\[
+ m_i=\beta_i(n-l)-(n-l)/2+m\ind_{\{i=1\}},\qquad
+ b_i=r+\gamma l+\theta m_i .
+\]
+Discard $|m_i|>2b^{0.54}$ at cost $o(1)$ by binomial tails.
+For fixed $\epsilon$, uniformly over the remaining shifts,
+\[
+ b_i\sim\epsilon b,\qquad
+ \frac{b_i-\gamma l}{b_i^{0.98}}\longrightarrow\epsilon^{-0.98}.
+\]
+Apply \eqref{erased_digits_smoothing} at height $b_i$ with $l$
+steps, taking a fixed compact interval in $(0,\infty)$ around
+$\epsilon^{-0.98}$. The residual height is $r+\theta m_i$ and
+the centered count is $\beta_i(n)-\beta_i(n-l)-l/2$.
+Even for integral $b$ the heights $b_i$ need not be integers.
+The conditional means of $H_{m+Z_1}$ and $H_{Z_2}$ both
+tend to $p$ in $L^2$. The conditional expectations of
+$\|H_{m+Z_1}\|_2^2$ and $\|H_{Z_2}\|_2^2$ tend to $d(f^2)$ by
+the same height bound as in \cref{lem_height_smoothing}. The last
+increments are independent given the two prefixes. Hence the
+conditional mean of the inner product is the inner product of the
+two conditional mean rows, which tends to $p^2$. Conditioning on
+$A_n$ would have restricted these last increments.
+
+The truncated event $A_{n-l}$ is known from the prefixes. The
+conditional calculation therefore gives
+$\Delta=V_f\Pr(A_{n-l})+O_f(\sqrt\epsilon)+o(1)$.
+Restore $\Pr(A_n)$ at the same cost and take $b\to\infty$ before
+$\epsilon\downarrow0$. This proves the estimate for $\Delta$.
+
+\emph{Reflection.}
+The walk $m+D$ cannot skip zero. On a hit, reflection after the
+first zero in $[t,n]$ cancels the two signs of the final value.
+The product of signs is one on $A_n$ and integrates to zero off
+it, giving the identity.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop_two_marks_one_argument}]
+In \cref{lem_erased_last_tie}\textup{(2)} the expectation of the
+sign product equals $\Pr(-m<D(n)\le m)$ by symmetry, including
+$m=0$. Since $\Var D(n)=n/2$, the central limit theorem gives
+$2\Phi(m\sqrt{2\gamma/b})-1+o(1)$. This holds along every sequence
+with $m/\sqrt b$ converging, proving uniformity by compactness.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm_arcsine_leading_digits}]
+For $j/b\to u\in(0,1)$ use \cref{lem_erased_last_tie}\textup{(1)}.
+The central limit theorem on the two independent portions gives
+\[
+          \frac{(D(t),D(n))}{\sqrt{n/2}}
+                \ \Rightarrow\ (W_{1-u},W_1)
+\]
+for standard Brownian motion $W$ from zero. Neither limiting
+coordinate has an atom at zero. By \cref{lem_reflection_zeros}
+\textup{(ii)}, the limiting sign product has expectation
+$(2/\pi)\arcsin\sqrt{1-u}$. Thus the variance lost tends to
+$V_f(2/\pi)\arcsin\sqrt{1-u}$. For the retained variance, subtract
+the loss from $\Var(F_b)\to V_f$ and use
+$\arcsin\sqrt{1-u}+\arcsin\sqrt u=\pi/2$.
+
+\emph{The endpoints.}
+The cells refine as $j$ increases, so $\mathcal V_b(j)$ is
+nondecreasing between zero and $\Var(F_b)$. Comparison with
+fixed interior proportions proves the limit when $j/b\to0$ or
+$1$. At nonintegral $b$ the cells at level $\lfloor b\rfloor$
+need not recover $F_b$ exactly.
+Any failure of uniformity would give maximizing ranks along a
+subsequence with $j/b$ converging and the error bounded away
+from zero, contrary to these limits.
+\end{proof}
+
+\subsection{Erasing intervals of positions}
+
+Number the binary digits from zero at the low end. Suppose we
+replace the digits from position $t=\lfloor an\rfloor$ through
+$\lfloor bn\rfloor-1$ by fresh fair bits, where $0\le a<b\le1$.
+Write $x=x_0+2^ty$, $0\le x_0<2^t$, and let $x'=x_0+2^ty'$ be
+the new start. The two paths have the same first $t$ parities.
+More precisely, with $k=J_t(x_0)$ and $c=T^t x_0$,
+\[
+                 T^t x=3^k y+c,\qquad T^t x'=3^k y'+c
+\]
+by \cref{lemma_parity_bijection}. The first possible difference
+in the counts is at step $t+1$, with $\gamma(t+1)/n\to\gamma a$.
+
+The other endpoint comes from the central multiplier
+$3^{v/2}2^{-v}=2^{-\gamma v}$ after $v$ steps. If $\gamma v$
+exceeds $bn$ by a positive multiple of $n$, changing the erased
+digits has exponentially small effect on $2^{-\gamma v}x$.
+The two counts may still differ. We will show that after this
+time they can use common input words, controlling both the
+rounding of the scaled argument and the effect of the counts
+on the multiplier.
+
+In the limiting comparison the count difference moves as a
+Brownian motion on $(\gamma a,b)$. Outside this interval it
+moves until it hits zero, then stays there until the next
+interval of free motion. Its probability of ending at zero has
+a second description, using a single Brownian motion observed
+in reverse order of the intervals.
+
+\begin{definition}[Erased positions and the functional $\Psi$]
+\label{def_erased_positions}
+Let $E$ be a fixed finite union of intervals $[a,b)$ with
+$0\le a<b\le1$. Merge overlapping or touching intervals and denote
+the resulting list by $\mathcal I(E)$. Put
+\[
+ E_n=\bigcup_{[a,b)\in\mathcal I(E)}
+       [\lfloor an\rfloor,\lfloor bn\rfloor)\cap\Z,\qquad
+ E^{\mathrm{act}}=\bigcup_{[a,b)\in\mathcal I(E)}(\gamma a,b).
+\]
+For $x$ uniform on the integers in $[0,2^n)$, form $x'$ by replacing
+the digits in $E_n$ by independent fair bits, independent of $x$.
+Write $\mathcal P_E f=\E[f(x)\mid b_i(x),\ i\notin E_n]$.
+For standard Brownian motion $W$ from zero define
+\[
+ \Psi(E)=\Pr\{W_s\ne0\text{ whenever }0\le s\le1,\
+                                      1-s\in E^{\mathrm{act}}\}.
+\]
+In particular $\Psi(\varnothing)=1$.
+\end{definition}
+
+\begin{lemma}[Properties of $\Psi$]\label{lem_psi_properties}
+For $0\le a<b\le1$,
+\[
+ \Psi([a,b))=\frac2\pi\arcsin\sqrt{\frac{1-b}{1-\gamma a}}.
+\]
+The value of $\Psi$ decreases weakly under inclusion. It varies
+continuously with the endpoints of a fixed finite list of intervals
+as long as each limiting length is positive.
+\end{lemma}
+
+\begin{proof}
+The interval to test is $(1-b,1-\gamma a)$. For $b<1$ the formula
+is L\'evy's last-zero law, as shown in \cref{lem_reflection_zeros}.
+See also \cite[p.~319, (44)]{levy1940} for the time since the last zero.
+Brownian motion has zeros arbitrarily close to zero from the right
+almost surely, giving the value zero at $b=1$. Inclusion of the
+erased sets implies inclusion of the active sets. Merging touching
+erased intervals leaves the active union unchanged. At each fixed
+positive time the Brownian value is almost surely nonzero, hence
+nonzero throughout some neighborhood by continuity. This proves
+stability of the test at all positive limiting endpoints. At an
+endpoint zero, immediate recurrence gives a zero in the interior
+of the limiting interval almost surely. Bounded convergence proves
+the continuity assertion.
+\end{proof}
+
+For example, take $E=[0,1/4)\cup[1/2,3/4)$. The active intervals
+$(0,1/4)$ and $(\gamma/2,3/4)$ overlap, since $\gamma<1/2$.
+Their union is $(0,3/4)$, so $\Psi(E)=(2/\pi)\arcsin(1/2)=1/3$.
+Positive limiting lengths matter. For $0<a<1$,
+\[
+ \lim_{\epsilon\downarrow0}\Psi([a,a+\epsilon))
+     =\frac2\pi\arcsin\sqrt{\frac{1-a}{1-\gamma a}}<1,
+\]
+whereas erasing no positions gives one.
+
+\begin{lemma}[Erasure is a projection]\label{lem_erasure_monotone}
+With the Walsh coefficients of \cref{def_digits_and_walsh},
+\[
+ \Cov(f(x),f(x'))=\Var(\mathcal P_E f)
+   =\sum_{\substack{A\ne\varnothing\\A\cap E_n=\varnothing}}
+                                  |\widehat f_n(A)|^2 .
+\]
+This holds for any subset of the positions in place of $E_n$.
+Erasing more positions can only decrease the variance.
+\end{lemma}
+
+\begin{proof}
+Given the outside digits, $x,x'$ are independent and identically
+distributed. Thus the product of the marks has conditional mean
+$(\mathcal P_E f)^2$. Conditional expectation keeps precisely the
+characters disjoint from the erased set. Parseval gives the sum
+and hence monotonicity. This is the projection identity of Garban,
+Pete and Schramm~\cite[(2.9)]{garban2010} applied to $f-\E f$.
+\end{proof}
+
+\begin{theorem}[Erased digits]\label{thm_erased_digits}
+Let $f$ be a mark. In the setting of \cref{def_erased_positions}
+the following assertions hold as $n\to\infty$.
+\begin{enumerate}
+\item We have
+\[
+ \Cov(f(x),f(x'))=\Var(\mathcal P_E f)\longrightarrow\Vard(f)\Psi(E).
+\]
+\item For every fixed integer $k\ge1$,
+\[
+       \sum_{A:\,1\le |A\cap E_n|\le k}|\widehat f_n(A)|^2
+                           \longrightarrow0 .
+\]
+There is no restriction on $A$ outside $E_n$.
+\item Fix $0<\zeta\le1$. Form $x''$ by refreshing each $i\in E_n$
+with probability $\zeta_i\in[\zeta,1]$, independently across positions
+and independently of $x$, leaving all other digits fixed. Then
+\[
+ \|\E[f(x'')\mid x]-\mathcal P_E f\|_2\longrightarrow0,\qquad
+ \Cov(f(x),f(x''))\longrightarrow\Vard(f)\Psi(E).
+\]
+\end{enumerate}
+For any fixed finite vector $\mathbf f$ of marks with natural law
+$\mu$, let $\Delta_\mu$ be the law of $(s,s)$ for $s$ of law $\mu$.
+For $y=x'$ or $x''$,
+\[
+ \mathcal L(\mathbf f(x),\mathbf f(y))
+       \ \longrightarrow\ \Psi(E)\Delta_\mu+
+                         (1-\Psi(E))\mu\otimes\mu
+             \quad\text{in total variation}.
+\]
+\end{theorem}
+
+In particular, at $E=[0,1)$ the Walsh mass on degrees $1$ through
+any fixed $k$ vanishes in the limit. Refreshing each digit with
+any fixed positive probability makes the covariance tend to zero.
+For indicators this is noise sensitivity in the sense of Benjamini,
+Kalai and Schramm \cite[Theorem~1.9]{benjamini1999}. For a partial
+erasure, the mixture in the theorem describes when we use one draw
+for both copies. Two independent draws can also give equal marks.
+
+We first record the passage from the covariance to the joint law.
+It will also apply to sampling in residue classes.
+
+\begin{lemma}[Joint law from scalar covariances]
+\label{erased_digits_joint_law}
+Let $(x,y)$ be a sequence of exchangeable pairs of nonnegative
+integers with $\Pr(x=0)=o(1)$. Suppose that for every mark $f$
+\[
+  \E f(x)=d(f)+o(1),\qquad
+  \Cov(f(x),f(y))=w_n\Vard(f)+o(1)
+\]
+with the same $w_n\in[0,1]$ for all marks. Then for each fixed
+finite vector $\mathbf f$ as above,
+\[
+ \dTV\bigl(\mathcal L(\mathbf f(x),\mathbf f(y)),
+            w_n\Delta_\mu+(1-w_n)\mu\otimes\mu\bigr)=o(1).
+\]
+\end{lemma}
+
+\begin{proof}
+By \cref{tracks_labels_and_marks,tracks_label_densities}, the
+countable set of values on positive integers has natural masses
+$\mu(s)$ summing to one. The indicator $g_s$ of a given value on
+positive integers, extended by zero, is a mark. Apply the covariance
+formula to $g_s,g_t$ and $g_s+g_t$. By exchangeability the two cross
+terms are equal. Since $d(g_sg_t)=\ind_{\{s=t\}}\mu(s)$, we obtain
+\[
+ \E[g_s(x)g_t(y)]=w_n\ind_{\{s=t\}}\mu(s)
+                 +(1-w_n)\mu(s)\mu(t)+o(1).
+\]
+Either argument being zero costs $o(1)$. Sum on a fixed finite
+square, and bound the mass off it by the two marginal tails.
+The hypotheses on the means make these tails arbitrarily small in
+the limit as the square increases.
+\end{proof}
+
+It remains to prove the scalar assertions. By rescaling we may take
+$|f|\le1$. Suppose first that $E$ is nonempty and ends below one.
+The proof of \cref{prop_two_sample_limit} compares a pair of marks
+with an experiment in which the two counts use independent words on
+active intervals and common words on the complementary intervals.
+We call the latter intervals \emph{shared}. On the final shared
+stretch we can use \cref{prop_two_marks_one_argument}.
+
+The main restriction is on how much of a word we can observe at
+once. The Subspace Theorem enters in \cref{lem_sparse_input_words},
+which compares only short selections of words. To use it, we
+approximate each mark by a sum of products involving few words
+apiece. On a shared interval, \cref{lem_shared_words} will let us
+read those words from the unerased digits alone. Only after this
+comparison do we pass to Brownian motion and reverse time.
+
+\subsection{The count difference on common bits}
+
+We first identify the limit on a single shared interval. A gap
+near zero can still increase again before the two tracks coalesce.
+We need to bound the entire displacement in this period.
+
+\begin{lemma}[Shared bits give stopped Brownian motion]
+\label{lem_stopped_brownian_pair}
+Use the pair of \cref{def_pair_chain} on $l$ common fair bits with
+integer initial intercept and $\Gamma(s_0)\le1$. Write
+$D_i=p_1(i)-p_2(i)$ for the signed difference of adjusted counts.
+Suppose
+\[
+          \sqrt{2\gamma/n}\,D_0\to z,\qquad \gamma l/n\to L>0 .
+\]
+Linearly interpolate $\sqrt{2\gamma/n}\,D_i$ at $i/l$, $0\le i\le l$.
+In $C([0,1])$ with the uniform norm the resulting path converges in
+law to Brownian motion from $z$ run for time $L$ and stopped on
+first hitting zero, parametrized on $[0,1]$. For $z=0$ the limiting
+path is identically zero.
+\end{lemma}
+
+\begin{proof}
+By symmetry we may take $D_0\ge0$, passing to subsequences if
+necessary. Put $a_n=\sqrt{2\gamma/n}$ and
+\[
+ \tau_*=\inf\{0\le i\le l:|D_i|\le n^{0.3}\},\qquad
+ h_n=(\tau_*\wedge l)/l .
+\]
+Write $X_n$ for the interpolated path. By \cref{tracks_clock},
+using $b=n$ and $c$ large enough to cover $l/n$ and $D_0/n^{0.54}$,
+there is a simple symmetric walk $\varsigma$ from zero such that
+with probability tending to one
+\[
+ D_i=D_0+\varsigma_{\lfloor i/2\rfloor}+O(n^{0.48})
+                   \qquad(0\le i\le\tau_*\wedge l).
+\]
+Indeed the number of moves differs from $\lfloor i/2\rfloor$
+by $O(n^{0.95})$ and the oscillation bound holds on all such
+intervals at once. Let $B_n$ interpolate
+$a_n(D_0+\varsigma_{\lfloor i/2\rfloor})$ on the same grid.
+Thus $X_n-B_n$ tends to zero in probability uniformly up to $h_n$.
+
+\emph{After the first small gap.}
+By the drift bound in \cref{eng_pair_chain}\textup{(v)},
+$\sup_{i\le l}\E\Gamma(s_i)\ll1$. Hence the event
+$\tau_*\le l$, $\Gamma(s_{\tau_*})>n^{10}$ has probability $o(1)$
+by a union bound. At the stop use only the state there. The
+intercept is still integral and the remaining bits are fresh by
+\cref{eng_pair_chain}\textup{(ii), (iii)}. Fix $\epsilon>0$ and
+put $r=\lfloor\epsilon n\rfloor$. If at least $r$ steps remain
+and $\Gamma(s_{\tau_*})\le n^{10}$, the conditional probability
+of failing to coalesce within $r$ steps is
+\[
+              O\bigl((1+n^{0.3}+\sqrt{\ln n})/\sqrt r\bigr)
+\]
+by \cref{eng_pair_lemma}. After coalescence the gap stays zero.
+
+For the first $r$ steps after the stop, or all remaining steps if
+fewer, the gap has martingale increments of magnitude at most one
+by \cref{eng_pair_chain}\textup{(iv)}. Its conditional mean square
+displacement at the end of this stretch is at most $r$. Thus for
+each $a>0$, by \cref{lem_probability_stopping}, on $\tau_*\le l$,
+\[
+ \Pr\left(\max_{\tau_*\le i\le(\tau_*+r)\wedge l}
+     |D_i-D_{\tau_*}|>a\sqrt n/2\ \middle|\ \mathcal F_{\tau_*}\right)
+                          \le 4\epsilon/a^2 .
+\]
+Take $n\to\infty$ and then $\epsilon\downarrow0$. Since
+$|D_{\tau_*}|\le n^{0.3}$ at a stop, we conclude that
+\[
+          \|X_n-B_n(\,\cdot\,\wedge h_n)\|_\infty
+                           \longrightarrow0
+                 \quad\text{in probability}.
+\]
+
+\emph{Identifying the stop.}
+By \cref{lem_probability_limits}, $B_n$ converges in law to
+$B(u)=z+W_{Lu}$, since $a_n^2\lfloor l/2\rfloor\to L$.
+Repeating each walk value for two consecutive grid points changes
+the usual linear interpolation on $\lfloor l/2\rfloor$ steps by
+at most $2a_n$. By \cref{lem_probability_compactness}, from any
+subsequence we may extract a joint limit $(B,h)$ of $(B_n,h_n)$
+and realize convergence almost surely. Stopping continuous paths
+at converging times is continuous in the uniform norm. The joint
+limit with $X_n$ therefore has third coordinate $B(\,\cdot\,\wedge h)$.
+
+Before $h$ the path $B$ is nonnegative, since $D_i$ cannot change
+sign before $\tau_*$. If $h<1$, then $B(h)=0$ by the small gap at
+$\tau_*$. These assertions follow by realizing the joint convergence
+with $X_n$ and looking first at rational times before $h$ and then
+at $h_n$. Almost surely Brownian motion takes negative values
+arbitrarily soon after its first zero, by reflection and the
+strong Markov property as in \cref{lem_reflection_zeros}. Hence
+$h$ is the first zero capped at one, including $h=0$ if $z=0$.
+This identifies every subsequential limit.
+\end{proof}
+
+\subsection{Reading words from a scaled input}
+
+Suppose that at even time $t$ the odd count exceeds $t/2$ by $j$.
+Apart from the offset, the current site for a start $Y$ is then
+$3^{t/2+j}2^{-t}Y$. For several possible values of $j$ we want
+to read the next parities from a single word of the input.
+We give the construction for a real random variable $Y$, so that
+we can also use it for the polynomial samples in
+\cref{sec:polynomial_samples}.
+
+\begin{definition}[Count maps]\label{def_input_count_map}
+Let $N$ be a real parameter tending to infinity. A quantity
+proportional to $N$ has ratio to $N$ in a fixed compact subinterval
+of $(0,\infty)$. For $t\ge0$ even and $j\in\Z$ put
+\[
+ R=r_0=\lceil N^{2/3}\rceil,\qquad
+ d_0=0,\quad d_t=-R\ (t>0).
+\]
+Our approximation to the site is
+$A_Y(t,j)=\lfloor3^{t/2+j}2^{-t}Y\rfloor$.
+For a run $[t,t+L)$ of $L$ consecutive shortcut steps write
+\[
+ 3^{t/2+d_t}2^{-t}Y=w+v,\qquad
+ w\in\Z,\quad 0\le v<1,\qquad W_{t,L}=[w]_{2^L}.
+\]
+For even $l\le L$ the count map on $[t,t+l)$ is
+\begin{equation}\label{erased_digits_map}
+             M_{t,l}(j)=j+J_l(3^{j-d_t}W_{t,l})-l/2 .
+\end{equation}
+For $t>0$ use the formula at $|j|\le R$ and extend the map by
+the identity elsewhere. At $t=0$ take $Y$ integral and use only
+$j=0$. One may use any representative of the word. With a fair
+word, meaning one uniform modulo $2^l$, the increment in range is
+a centered binomial by \cref{lemma_parity_bijection}.
+
+For a positive starting time the \emph{comparison law} on one run
+takes the word uniform modulo $2^L$ and the fraction $v$ independent
+and uniform on $[0,1)$. We observe the word and the index of $v$
+in a partition into $2^{o(N)}$ intervals, allowed to depend on
+the word. We will require that for every such choice the observed
+law be within $o(1)$ in total variation of the same observations
+under the comparison law. This condition concerns one run only.
+At time zero we use an exactly fair word and $v=0$.
+\end{definition}
+
+Subdivide a run starting at $t>0$ into cells with even endpoints.
+For a cell of length $h$ beginning $u$ steps into the run its word
+is
+\begin{equation}\label{erased_digits_permutation}
+          \bigl[\lfloor3^{u/2}2^{-u}(W_{t,L}+v)\rfloor\bigr]_{2^h}.
+\end{equation}
+Indeed the omitted multiple of $2^L$ contributes a multiple of
+$2^{L-u}$. For example, for $W_{t,4}=9$ the cell of length two
+starting at $u=2$ has word $2$ for $v<1/3$ and $3$ otherwise.
+In general, since $3^{u/2}2^{-u}<1$ for $u>0$, each interior
+boundary needs at most one more cut of the fraction per run word.
+
+For fixed $v$ the map from the run word to the list of cell words
+is a permutation. Given the first $u$ low bits, the next word is
+the remaining quotient multiplied by the odd number $3^{u/2}$ plus
+a fixed offset modulo $2^h$. We can therefore recover the original
+bits successively. In particular, the comparison law gives
+independent fair cell words. This argument requires a common value
+of $d_t$ throughout the run. We use a run starting at zero only
+for a single update or to hold the exponent fixed.
+
+\subsection{Sparse observations of the input digits}
+
+Take $N=n$, $Y=x$ on the binary cube and write $x(t,j)=A_x(t,j)$.
+Select a fixed number of disjoint cells with even endpoints.
+Join touching cells into runs $[t_i,t_i+l_i)$ in time order.
+Their starting times, the cell lengths and the gaps between runs
+are positive and proportional to $n$. In particular
+$t_i/2-r_0\ge0$ for large $n$. Fix nonnegative integers $q_n=o(n)$.
+In each run observe $W_{t_i,l_i}$ and the fraction as above, with
+at most $2^{q_n}$ intervals per word. Write $\E_*$ for expectation
+with the runs independent, each under its comparison law.
+
+\begin{lemma}[Sparse words of the input]\label{lem_sparse_input_words}
+Let $\sum_i l_i\le\xi n$ for fixed $\xi>0$. Fix the digits outside
+the following blocks of positions arbitrarily and take independent
+fair bits inside. For every test $F$ of the observations with
+$|F|\le1$ the following estimates hold uniformly in the test,
+the partitions and the outside assignment. The numbers of cells
+and blocks, the compact ranges for the positive proportions and
+the sequence $q_n$ are fixed before $n$ tends to infinity.
+\begin{enumerate}
+\item For one block $[0,g)$ with $g-\gamma t_i\ge20\xi n$ for
+every run, $\E F=\E_* F+o(1)$.
+\item Take a fixed number of disjoint blocks $[a_0,a_0+g)$, where
+$a_0,g$ may vary from block to block and $g\ge20\xi n$ for each.
+For each run and each block suppose that
+either $t_i+l_i\le a_0$ or $t_i-a_0\ge20\xi n$. For each run
+require at least one block with
+\begin{equation}\label{erased_digits_margin}
+       t_i-a_0\ge20\xi n,\qquad a_0+g-\gamma t_i\ge20\xi n .
+\end{equation}
+For fixed $k\ge0$, uniformly over sets $A$ of at most $k$ positions
+inside the blocks,
+\begin{equation}\label{erased_digits_signed}
+ \E[\chi_A F]=\ind_{\{A=\varnothing\}}\E_* F+o(n^{-k}).
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We smooth the observed coordinates on circles. To make the error
+small even after summing the Fourier series, we need a lower bound
+for the distance of each nonconstant frequency from an integer
+on at least one block of free bits. In the signed estimate we must
+keep this bound after adding several dyadic frequencies. With no
+runs the assertions follow at once by averaging the sign.
+
+\emph{Separation of frequencies.}
+Take circle coordinates
+\[
+                   c_i(x)=3^{t_i/2-r_0}2^{-t_i-l_i}x\bmod1 .
+\]
+Then $\lfloor2^{l_i}c_i(x)\rfloor=W_{t_i,l_i}$ and the fractional
+part of $2^{l_i}c_i(x)$ is the fraction observed in this run.
+The cuts in coordinate $i$ number at most $2^{l_i+o(n)}$. Choose
+$0<\alpha<\xi$ so small that $\alpha n$ is less than half each gap
+and each starting time and $\sum_i(l_i+2\alpha n)<2\xi n$.
+Take integers $|h_i|\le2^{l_i+\alpha n}$, at least one nonzero.
+In case \textup{(1)} use $a_0=0$. Here $g-\gamma t_i\ge20\xi n$
+implies $g\ge20\xi n$. In case \textup{(2)} choose a block
+satisfying \eqref{erased_digits_margin} for the last nonzero
+frequency. The integer in this block contributes $2^{a_0}$ times
+its value to $x$. The outside assignment contributes only a
+constant phase. Terms with $t_i+l_i\le a_0$ have integral slopes
+in the block integer. Delete these terms and the zero terms.
+The last nonzero frequency remains. The remaining slopes satisfy
+\[
+ P_i=h_i3^{t_i/2-r_0}2^{a_0-t_i-l_i},\qquad
+ |P_i|\ge2^{-g+18\xi n}.
+\]
+Here $\gamma t_i\le a_0+g-20\xi n$ by the last time,
+$l_i\le\xi n$ and $r_0=o(n)$. Put $t_0$ equal to the earliest
+starting time among \emph{all} these remaining terms.
+
+In case \textup{(2)} allow up to $k$ perturbations $u_j2^{-p_j}$
+with $p_j,u_j\in\Z$, $1\le p_j\le g$ and $|u_j|\le n^D$ for
+any fixed $D>0$. Use none in case \textup{(1)}.
+We claim that for all large $n$,
+\begin{equation}\label{erased_digits_separation}
+ \left\|\sum_i P_i+\sum_j u_j2^{-p_j}\right\|_{\R/\Z}
+                                   >2^{-g+5\xi n},
+\end{equation}
+where the norm denotes distance to the nearest integer.
+
+Suppose this fails infinitely often. Pass to a subsequence with
+fixed supports, chosen block index and maximizing index for
+$P_{\max}=\max_i|P_i|$. Adjoin minus the nearest integer $M$ to
+the dyadic perturbations if $M\ne0$. Reduce this dyadic list alone
+by fixed rational relations. Whenever such a relation holds along an
+infinite subsequence, pass to it and solve for one coordinate in
+the discrepancy. Drop terms with zero coefficient. This terminates
+with a sublist with fixed rational coefficients, admitting no fixed
+relation on any infinite subsequence. The discrepancy is now
+$\sum_i P_i+\sum_j\beta_jY_j$, with $Y_j$ the surviving dyadic
+terms and $\beta_j$ fixed rationals.
+
+Use \cref{eng_separation} with places $\infty,2,3$. All coordinates
+can be cleared simultaneously by a power of two to give integers of
+size $2^{O(n)}$. The product of the three absolute values of the
+clearing factor is one. On the list of the $P_i$ and the reduced
+dyadic list, take coordinate forms everywhere, replacing the form at
+infinity for the maximizing index by the discrepancy. Its coefficient
+there is one, so these fixed rational forms are independent at each
+place. The product of the absolute values is bounded by
+\begin{equation}\label{erased_digits_first_product}
+       \frac{2^{-g+5\xi n}}{P_{\max}}
+         \max(1,|M|)\,n^{Dk}\prod_i|h_i| .
+\end{equation}
+Indeed the powers of two and three cancel in the coordinate products.
+Each remaining numerator costs at most its ordinary absolute value.
+We have $\prod_i|h_i|\le2^{2\xi n}$ and
+$|M|\ll1+P_{\max}+n^D$. Fix $D$ before taking $n$ large.
+For $P_{\max}\ge1$ the bound $g\ge20\xi n$ gives at most
+$2^{-13\xi n+o(n)}$ in \eqref{erased_digits_first_product}.
+For $P_{\max}<1$ the bound $P_{\max}\ge2^{-g+18\xi n}$ gives
+at most $2^{-11\xi n+o(n)}$.
+By \cref{eng_separation}\textup{(a)} this is impossible in
+dimension one, and otherwise gives a fixed nontrivial relation
+on a further infinite subsequence.
+
+The relation must use some $P_i$. Their binary valuations lie in
+the intervals
+\[
+         [a_0-t_i-l_i,\ a_0-t_i+\alpha n].
+\]
+These are separated by linear gaps. By
+\cref{eng_separation}\textup{(b)} no fixed relation among the $P_i$
+alone is possible. In case \textup{(1)} the valuations are all
+negative by a linear margin, so including the integer $M$ gives
+the same contradiction.
+
+In case \textup{(2)} the relation therefore involves a nonempty
+part of the reduced dyadic list. Clear the denominators of the
+fixed coefficients. Since $\nu_3(P_i)\ge t_0/2-r_0$, the dyadic
+part of the relation has $3$-adic absolute value at most
+$3^{-t_0/2+r_0}$. If this combination vanished infinitely often,
+it would give a recurring fixed relation on the reduced list,
+excluded by construction. On that list alone, replace a participating
+coordinate form at $3$ by this combination, keeping all other
+forms equal to coordinates. The coefficient of the
+replaced coordinate is nonzero, and even the product over just
+$\infty,2$ for this coordinate costs at most its absolute numerator
+before cancellation. This includes $-M$ since
+$|M|\,|M|_2\le |M|$. Thus the product is at most
+\[
+                     3^{-t_0/2+r_0}\max(1,|M|)\,n^{Dk}.
+\]
+The choice of $t_0$ before selecting the relation gives
+$|M|\ll1+n^D+2^{a_0-\gamma t_0+\alpha n}$. Multiplication
+of the last term by $3^{-t_0/2+r_0}$ gives
+$2^{a_0-t_0+\alpha n+\theta r_0}$, exponentially small since
+$t_0-a_0\ge20\xi n$ and $\alpha<\xi$. The other terms also give
+an exponential saving. This contradicts
+\cref{eng_separation}\textup{(a)} on the nonempty reduced list,
+using its constant lower bound in dimension one. This proves
+\eqref{erased_digits_separation}. The threshold here is ineffective.
+
+\emph{Smoothing the observations.}
+Write $\mathrm e(u)=\exp(2\pi\mathrm i u)$. Add independent circle
+noises to the coordinates with Fej\'er densities
+\[
+ \frac1{N_i}\left|\sum_{r=0}^{N_i-1}\mathrm e(ru)\right|^2,
+ \qquad N_i=\lfloor2^{l_i+\alpha n}\rfloor .
+\]
+Without any sign, the smoothed law has all nonconstant Fourier
+coefficients $O(2^{-5\xi n})$. Indeed, for slope $\beta$ in the
+chosen block, geometric summation gives
+\[
+ \left|2^{-g}\sum_{v=0}^{2^g-1}\mathrm e(v\beta)\right|
+ \le\min\left(1,\frac{2^{-g}}{2\|\beta\|_{\R/\Z}}\right).
+\]
+Use \eqref{erased_digits_separation} without perturbations and bound
+the factors from the other blocks by one. There are at most
+$2^{2\xi n}$ frequencies for large $n$. Hence the smoothed density
+is uniformly exponentially close to one.
+
+The noise in coordinate $i$ exceeds $2^{-l_i-\alpha n/2}$ in circle
+distance with exponentially small probability. Integrate the density
+bound $O(1/(N_i\|u\|_{\R/\Z}^2))$ from the geometric sum. The cut
+count and the density estimate show that the smoothed point is within
+this distance of any cut with exponentially small probability as
+well. Thus smoothing changes the observations with exponentially small
+probability, a bound valid also in the presence of any sign. Since
+independent uniform circle coordinates give exactly the comparison
+law, this proves \textup{(1)}.
+
+\emph{The Walsh sign.}
+Average the test over the noises first. This gives a trigonometric
+polynomial bounded by one with the same frequency restrictions,
+coefficients bounded by one, and constant term $\E_*F$. A sign for
+bit $p-1$ within a block is periodic of period $2^p$ in the block
+integer. At signed indices $d$ of least absolute value modulo $2^p$
+its Fourier coefficients are $O(1/(1+|d|))$, by summing on each
+half period. Truncate at $|d|\le n^D$ for fixed $D>4k+10$.
+By Parseval the error in $L^2$ is $O(n^{-D/2})$. The sum of
+absolute retained coefficients is $O_D(1+\ln n)$.
+
+Truncate all signs once against the whole bounded smoothed test.
+Telescoping, using uniformity of each block integer, gives an
+$L^1$ cost $O_{D,k}(n^{-D/2}(1+\ln n)^k)$. The retained product
+has absolute coefficient sum $O_{D,k}((1+\ln n)^k)$. For each
+nonconstant circle frequency choose its block as above. In that
+block each term of the truncated product contributes only the
+allowed perturbations in \eqref{erased_digits_separation}. The
+geometric bound $O(2^{-5\xi n})$ suffices after summation over
+the circle frequencies and the retained coefficients. Integrate
+the constant term against the original sign at the same truncation
+cost. Its contribution is $\ind_{\{A=\varnothing\}}\E_*F$, proving
+\eqref{erased_digits_signed}.
+\end{proof}
+
+\subsection{Comparison and composition of count maps}
+
+We return to the real source $Y$ of \cref{def_input_count_map}.
+The next three lemmas use only the comparison on a single run.
+For the cube this will come from \cref{lem_sparse_input_words}
+\textup{(1)}. We will need the signed estimate separately when
+comparing two copies.
+
+\begin{lemma}[Comparison of a count map with the trajectory]
+\label{lem_count_map_comparison}
+Let $t=0$ or let $t$ be positive and proportional to $N$. Take
+$t,l$ even and $r$ integral, with $l,r$ positive and proportional
+to $N$. Assume the comparison for observations on the single run
+$[t,t+l+r)$, with the exact fair law at time zero. Take a
+deterministic input $j=O(\sqrt N)$ allowed by
+\cref{def_input_count_map}. Put $y=M_{t,l}(j)$ and $z=A_Y(t,j)$.
+Then $[z]_{2^{l+r}}$ has law within $o(1)$ of uniform in total
+variation, and
+\begin{equation}\label{erased_digits_actual}
+         y=j+J_l(z)-l/2\quad\text{except with probability }o(1).
+\end{equation}
+On a specified range of $y$, called the covered range, round $y$
+deterministically to an integer $j'$ with $|j'-y|\le a=O(\sqrt N)$.
+Alternatively, hold the exponent fixed by taking $j'=j$ for all $y$
+and set $a=\sqrt l$. Put $z'=A_Y(t+l,j')$. The probability that
+$y$ is covered and at least one of
+\begin{equation}\label{erased_digits_delay}
+   T^{l+r}z=T^rz',\qquad
+   j+J_{l+r}(z)=l/2+j'+J_r(z')
+\end{equation}
+fails is $O((1+a)/\sqrt r)+o(1)$, with absolute implied constant.
+This is an unconditional bound. On success, if $z>2^{l+r}M_F$ and
+$z'>2^rM_F$, the two initial sites have the same completed label
+for the finite set $F$, where $M_F=\max(F\cup\{0\})$.
+\end{lemma}
+
+\begin{proof}
+We first make both comparisons on a fair word. Removing the
+fractional contribution gives \eqref{erased_digits_actual}.
+The delay $r$ then supplies fresh bits on which two trajectories
+started with different exponents can coalesce.
+
+\emph{The first floor.}
+Take $w$ uniform modulo $2^{l+r}$ with an independent uniform
+fraction $v$, setting $v=0$ at time zero. Use an integer
+representative of $w$ and write
+\[
+ z=3^{j-d_t}w+I,\qquad I=\lfloor 3^{j-d_t}v\rfloor,\qquad
+ v_1=3^{j-d_t}v-I .
+\]
+Given $v$, the odd multiplier permutes the residues, so the low
+$l+r$ bits of $z$ are fair. Compare $z$ with $3^{j-d_t}w$.
+The initial gap is zero and $0\le I<3^{2R}$, with $I=0$ if $t=0$.
+By \cref{pair_low_digits,eng_pair_lemma} the probability that the
+two counts differ after $l$ steps is
+$O(\sqrt{(1+R)/l})=o(1)$. This proves \eqref{erased_digits_actual}
+on the fair run. Also discard $|p-l/2|>R$, where $p=J_l(z)$,
+at cost $o(1)$ by binomial tails.
+
+\emph{The delay.}
+On count agreement and coverage we have $j'=O(R)$. Put
+\[
+   h=p-l/2+j-j',\qquad P=3^{l/2+j'-j}2^{-l}.
+\]
+Then $P<1$ for large $N$ since $\log_2 P=-\gamma l+O(R)$.
+By \cref{def_state_offset_correction} and the definition of $z'$,
+\[
+   T^lz=3^p2^{-l}z+U_l(z),\qquad z'=P(z+v_1)-v_2,
+\]
+where $0\le v_2<1$ is the fraction discarded in the second floor.
+Given $v$ and the first $l$ bits of $w$, the count, the rounding
+decision and the two fractions are fixed. The sites $T^lz,z'$ are
+integer affine functions of the remaining quotient of $w$, with
+respective odd slopes
+\[
+                       3^{p+j-d_t},\qquad 3^{l/2+j'-d_t}.
+\]
+Indeed adding $2^l$ to $w$ changes the arguments by these integers.
+The ratio of the slopes is $3^h$, and
+\[
+ \frac{|T^lz-3^hz'|}{1+3^h}
+   =\frac{|U_l(z)+3^h(v_2-Pv_1)|}{1+3^h}\le U_l(z)+1 .
+\]
+Reverse the order for $h<0$. This leaves the normalized bound
+unchanged and gives an integer intercept with ratio $3^{|h|}$.
+The lower site has $r$ fresh fair bits. Coalescence under
+\cref{eng_pair_lemma} gives exactly \eqref{erased_digits_delay}.
+
+For rounding, $|h|=|y-j'|\le a$ on the retained event. For a hold
+the full expectation of $|h|=|p-l/2|$ is at most $\sqrt l/2$.
+Moreover on fair bits
+\[
+                         \sup_{u\le l}\E\sqrt{U_u(z)}\ll1 .
+\]
+Indeed the recursion $U\mapsto(3^eU+e)/2$ with a fresh fair parity
+$e$ gives conditional mean square root at most $\kappa_0\sqrt U+1$
+with $\kappa_0=(1+\sqrt3)/(2\sqrt2)<1$. Thus averaging the pair
+bound, with $\sqrt{\ln(3+U)}\ll1+\sqrt U$, gives the stated cost.
+
+\emph{Transfer to the source.}
+The first floor requires at most $3^{2R}$ pieces of the fraction.
+On each such piece the first counts and the rounding are fixed
+for a given word. On a retained piece the second floor needs at
+most one further cut since $P<1$ and $v_1$ ranges over $[0,1)$.
+These are $2^{o(N)}$ intervals in total. Changing $w$ by a multiple
+of $2^{l+r}$ preserves both parity words. When the adjusted counts
+agree it changes the two final sites by the same amount, so the
+joint success test uses no higher bits. Thus both the low-bit law
+and the event estimates transfer under the hypothesis. The moment
+bounds were needed only for the fair run. The assertion about
+labels follows from \cref{tracks_avoiding_finite_sets}.
+\end{proof}
+
+\begin{lemma}[Composition of cell maps]\label{lem_count_map_composition}
+Let $t,L$ be even, positive and proportional to $N$. Divide
+$[t,t+L)$ into a fixed number of cells with even endpoints and
+lengths proportional to $N$. Use one fair $L$-bit word and one
+independent uniform fraction to obtain the cell words by
+\eqref{erased_digits_permutation}. Uniformly for deterministic
+$|j|\le R/4$, composition of the cell maps at $j$ agrees with
+$M_{t,L}(j)$ except with probability $o(1)$. The same holds on
+a source satisfying the comparison for observations of this run.
+In particular, at positive $t$ we may use the composed output
+before the rounding decision in \cref{lem_count_map_comparison}.
+
+For independent fair cell words, let $\psi$ be the composition on
+any consecutive group of cells of total length $L'$. Then
+\begin{equation}\label{erased_digits_group}
+ \Pr\{\psi(j_1)\ne\psi(j_2)\}
+           \ll\frac{1+|j_1-j_2|}{\sqrt{L'}}+o(1)
+             \qquad(|j_1|,|j_2|\le R/4).
+\end{equation}
+The implied constant is absolute. The vanishing error is uniform
+in the inputs for each fixed subdivision.
+\end{lemma}
+
+\begin{proof}
+Write $w,v$ for the whole word and fraction. Follow the integer
+$3^{j+R}w$. At the boundary after $u$ steps write $p$ for its odd
+count, $U$ for its offset and $j_u=j+p-u/2$. At the finitely many
+boundaries $|j_u|\le R/2$ and $U\le N^4$ except with probability
+$o(1)$, by binomial tails and the square root bound just proved.
+
+Given $v$ and the first $u$ bits of $w$, compare the current site
+with the next cell input
+\[
+                 3^{j_u+R}\lfloor3^{u/2}2^{-u}(w+v)\rfloor .
+\]
+Both have slope $3^{j+R+p}$ on the unread quotient. Their
+difference has magnitude at most $U+3^{j_u+R}$, since the
+multiplier of $v$ inside the floor is at most one. On the bounds
+at this boundary, \cref{eng_pair_lemma} on the fresh bits of the
+next cell of length $q$ gives probability
+$O(\sqrt{(1+R)/q})=o(1)$ of unequal counts across that cell.
+If all previous comparisons succeeded, the composition enters
+this cell at $j_u$. Sum over the finitely many boundaries without
+conditioning on previous successes. Induction gives agreement.
+The test uses just the run word and at most one further cut of
+the fraction at each boundary by \eqref{erased_digits_permutation},
+so it transfers. A comparison on a longer run including the delay
+also covers the initial subrun by forgetting the extra bits.
+
+For \eqref{erased_digits_group}, generate the independent cell words
+from a single fair word and fraction for the group. Compare both
+compositions with their maps on this same word. The two slopes
+are powers of three with ratio $3^{|j_1-j_2|}$ in decreasing
+order, and the intercept is zero. Apply \cref{eng_pair_lemma}
+on $L'$ bits. Equality of adjusted counts gives equality of outputs.
+\end{proof}
+
+\subsection{Approximating one test by functions of few groups}
+
+We can now quantify how much of the input to a count map is needed
+to test its output. A change early in the run may be lost when
+the two count paths meet on the remaining common words.
+
+\begin{lemma}[Projection of an output test]\label{lem_count_map_projection}
+In the positive-time setting of \cref{lem_count_map_composition}
+take independent fair cell words. Divide the run into $m$ groups
+of nearly equal even lengths $L/m+O(1)$, allowing any further
+fixed subdivision of each group into cells as above. Let $G$ be
+a function of the composed output from a deterministic $O(\sqrt N)$
+input, with $|G|\le1$. The test may depend on $N$. Write $G^{(h)}$
+for the result of resampling group $h$ independently. Then
+\begin{equation}\label{erased_digits_resample}
+                 \sum_{h=1}^m\E_*|G-G^{(h)}|^2
+                                    \le C\sqrt m+o(1)
+\end{equation}
+with absolute $C$. There is a sum $H$ of functions of at most
+$m^{3/4}$ groups each such that
+\[
+ \|H\|_{2,*}\le1,\qquad \|H\|_\infty\le3^m,\qquad
+ \|G-H\|_{2,*}^2\le (C/2)m^{-1/4}+o(1).
+\]
+Here the star denotes product law. All errors tend to zero as
+$N\to\infty$ at fixed $m$ and fixed subdivision. The squared
+error estimate transfers to one observed run under the comparison
+hypothesis.
+\end{lemma}
+
+\begin{proof}
+At the start of each cell the input depends only on previous
+words. The increment is centered with conditional variance at
+most one quarter of the cell length, including the identity
+extension. Thus the inputs form a martingale. By
+\cref{lem_probability_stopping} the probability of ever leaving
+$[-R/4,R/4]$ is $O(L/R^2)=o(1)$ for either copy. Immediately after
+the resampled group their expected absolute gap is
+$O(\sqrt{L/m})$ by the second moment bound on its increments.
+
+For $h<m$, condition on the two outputs at this point. The
+remaining common words are independent of both, with total length
+comparable to $(m-h)L/m$. By \eqref{erased_digits_group} and
+$|G-G^{(h)}|\le2$,
+\[
+                 \E_*|G-G^{(h)}|^2
+                          \ll (m-h)^{-1/2}+o(1).
+\]
+For the last group use the bound four. Summing gives
+\eqref{erased_digits_resample}. The leading constant is independent
+of the further subdivisions because \eqref{erased_digits_group}
+has this property.
+
+Let $E_h$ average over group $h$ alone. The commuting orthogonal
+projections give the Hoeffding decomposition
+\[
+ G=\sum_{D\subseteq\{1,\ldots,m\}}G_D,\qquad
+ G_D=\prod_{h\in D}(1-E_h)\prod_{h\notin D}E_h\,G .
+\]
+Indeed expanding $\prod_h((1-E_h)+E_h)$ gives the sum, and two
+distinct terms are orthogonal in a coordinate where their choices
+differ. Given the other groups, the two copies used for resampling
+are independent and identically distributed. Thus
+\[
+ \sum_h\E_*|G-G^{(h)}|^2
+   =2\sum_h\|(1-E_h)G\|_{2,*}^2
+   =2\sum_D|D|\|G_D\|_{2,*}^2 .
+\]
+Taking $H=\sum_{|D|\le m^{3/4}}G_D$ gives the two second moment
+bounds. Each $G_D$ uses only the groups in $D$. Expanding the
+factors $1-E_h$ writes it as a signed sum of $2^{|D|}$ averages
+of $G$ with the other groups filled by independent fair words.
+Hence $\|H\|_\infty\le\sum_D2^{|D|}=3^m$.
+For fixed $m$ the squared error is a bounded test of the cell
+words. By \eqref{erased_digits_permutation} its expectation
+transfers on one run. We used orthogonality only on the product law.
+\end{proof}
+
+\subsection{Rounding the counts on the binary cube}
+
+Return to $N=n$, $Y=x$. Let $E$ be nonempty with last right
+endpoint below one. Fix $\delta>0$ so small that this endpoint
+is below $1-2\delta$. Let $t_*$ be the even integer nearest to
+$(1-\delta)n/\gamma$, breaking ties down. On the full cube,
+\cref{lem_sparse_input_words}\textup{(1)} applies for the stated
+positive lengths and gaps if every run starts by $t_*$ and the
+total length is at most $\delta n/32$. Indeed take $g=n$ and
+$\xi=\delta/32$, so $g-\gamma t_*\ge\delta n-O(1)>20\xi n$ for
+large $n$. A run including the delay may end after $t_*$.
+A run starting at zero of length at most $n$ has an exactly fair
+word and fraction zero.
+
+Split $[0,t_*]$ at every interior time $an,bn/\gamma$ for
+$[a,b)\in\mathcal I(E)$, using coincident times once. Subdivide
+further into a fixed number of pieces of lengths below
+$\delta n/256$ with positive limiting lengths in units of $n$.
+Round all boundaries to even integers with bounded error. At each
+end of each piece omit a strip of length $\epsilon n+O(1)$ for
+small fixed $\epsilon>0$, keeping even endpoints. Call the remaining
+intervals \emph{active} or \emph{shared} according as $\gamma t/n$
+there lies inside or outside $E^{\mathrm{act}}$. Each length stays
+bounded below by a positive multiple of $n$ for all sufficiently
+small $\epsilon$.
+
+\begin{lemma}[A rounded terminal mark]\label{lem_rounded_terminal_mark}
+Start at $j=0$. On each retained interval update $j$ by
+\eqref{erased_digits_map}, then round to a finite grid of integers
+$\lfloor v\sqrt n\rfloor$ for fixed real $v$. Use a fixed default
+grid point outside the covered range. Keep $j$ unchanged on the
+omitted strips and denote its final value by $j_*$. For every
+$\varsigma>0$ the grids and $\epsilon$ can be chosen so that
+\[
+      \limsup_{n\to\infty}\Pr\{f(x(t_*,j_*))\ne f(x)\}<\varsigma .
+\]
+As $\varsigma\downarrow0$ one can take $\epsilon\to0$, the largest
+mesh divided by $\sqrt n$ tending to zero, and all covered ranges
+in units of $\sqrt n$ increasing to the whole line.
+\end{lemma}
+
+\begin{proof}
+Apply \cref{lem_count_map_comparison} at every update and omission,
+combining adjacent strips, with even $r=\delta n/512+O(1)$. Take
+$\epsilon$ small enough for $l+r<\delta n/32$. Except on mass
+at most $2^{-\sqrt n}+2^{-n}$ we have $x\ge2^{n-\sqrt n}$. Then
+every possible grid site in these comparisons is at least
+$2^{\delta n-o(n)}$. Each step loses at most one bit of size.
+By \cref{tracks_avoiding_finite_sets} the two paths stay above
+every exception to mark invariance through their comparison.
+On success the two sites at the ends of the update have the same
+mark. The extra $r$ steps certify equality without advancing the
+next update. Equality of the marks at each consecutive pair of
+sites then gives $f(x(t_*,j_*))=f(x(0,0))=f(x)$.
+
+For each deterministic input, rounding with mesh at most
+$\alpha\sqrt n+1$ costs $O(\alpha/\sqrt\delta)+o(1)$ on the
+covered range. The cost of an omission is
+$O(\sqrt{\epsilon/\delta})+o(1)$. The probability of falling outside
+the grid range is controlled by binomial tails on each individual
+word and \cref{lem_sparse_input_words}\textup{(1)}. Choose the
+grids in time order. For each new grid sum the error bounds over
+the preceding finite list of possible inputs, choosing its mesh
+small and range large enough to meet the prescribed tolerance.
+The upper limits of these bounds hold for every sufficiently small
+fixed strip width. Now decrease $\epsilon$ to control all omissions
+for the resulting finite lists. This uses unconditional estimates
+for deterministic inputs throughout, even though the actual grid
+inputs are chosen using the same integer.
+\end{proof}
+
+\subsection{Transferring the two inputs}
+
+Divide each retained interval into $m$ cells of nearly equal even
+lengths, one per group in \cref{lem_count_map_projection}.
+Use the same subdivision whenever the interval is tested.
+At fixed $\delta$, grids and strips we first let $n\to\infty$ with
+$m$ fixed, writing $o_m(1)$ for an error vanishing in this limit.
+We then let $m\to\infty$. Only after these two limits do we let the
+rounding and omission errors in \cref{lem_rounded_terminal_mark}
+tend to zero.
+
+\begin{lemma}[Expansion of the rounded mark]\label{lem_low_degree_expansion}
+For sufficiently large fixed $m$ the rounded mark of
+\cref{lem_rounded_terminal_mark} admits an approximation in $L^2$
+with error $O(m^{-1/8})+o_m(1)$ of the form
+\begin{equation}\label{erased_digits_expansion}
+       \sum_{\mathbf j} f(x(t_*,j_*))
+                   \prod_i G_{i,\mathbf j}^{\mathrm{low}}.
+\end{equation}
+Here $\mathbf j$ ranges over the finite grid histories with terminal
+entry $j_*$. Each factor $G_{i,\mathbf j}^{\mathrm{low}}$ is a sum of
+functions, each using at most $m^{3/4}$ cell words of retained
+interval $i$. Their number and bounds may depend on $m$ and the
+history list. The implied constant in $O(m^{-1/8})$ may depend on
+the list of grid histories and the number of retained intervals
+but is independent of $m$.
+The same approximation holds when the intervals use independent
+uniform words and the terminal factor for each history is any
+random variable bounded in absolute value by one.
+\end{lemma}
+
+\begin{proof}
+Expand first over the possible histories. For each history the
+exact product contains the terminal factor and the indicators
+that the prescribed input on each interval gives the prescribed
+rounded output there. By \cref{lem_count_map_composition} we may
+use the composed cell maps in each indicator at cost $o_m(1)$
+in $L^2$. Write $G$ for such an indicator on one interval of
+length $L$.
+
+Apply \cref{lem_count_map_projection} with one group per cell.
+Write $G^{\mathrm{low}}$ for its approximant $H$. In particular,
+\[
+ \|G^{\mathrm{low}}\|_{2,*}\le1,\qquad
+ \|G-G^{\mathrm{low}}\|_{2,*}\ll m^{-1/8}+o_m(1).
+\]
+Each summand is bounded by $2^m$ and uses at most $m^{3/4}$
+words. It remains to justify these replacements together, since
+the product law for all the intervals at once is unavailable on
+the cube.
+
+To pass from the product law to the integer, replace the factors in
+each history in time order. Now index the retained intervals by
+$i$. For replacement at interval $j$, bound the terminal factor
+and the later unchanged indicators in absolute value by one.
+The squared error is at most
+\begin{equation}\label{erased_digits_product_error}
+       \E\left[\prod_{i<j}|G_i^{\mathrm{low}}|^2
+                           |G_j-G_j^{\mathrm{low}}|^2\right].
+\end{equation}
+Expand just the preceding factors. Each term uses the entire current
+interval of length below $\delta n/256$ and two selections of
+earlier cells of total length $O(m^{-1/4}n)$. For large fixed $m$
+the sum is below $\delta n/32$. By
+\cref{lem_sparse_input_words}\textup{(1)} on the cube and
+\eqref{erased_digits_permutation}, each term agrees in expectation
+with its product-law counterpart up to $o_m(1)$. The number of
+terms and their bounds are fixed at fixed $m$. On the product law
+\eqref{erased_digits_product_error} factors into second moments
+and is bounded by the current squared error. Take square roots
+and sum over the fixed list of factors and histories. This
+argument also proves the assertion on independent words, where
+the comparison step is unnecessary.
+\end{proof}
+
+\begin{lemma}[Shared words and the terminal bin]\label{lem_shared_words}
+In each expanded term of \eqref{erased_digits_expansion}, evaluate
+the shared cell words after setting the digits in $E_n$ to zero.
+Replace the terminal factor by its value at the left end of the
+aligned bin of length $2^g$ containing $x$, where
+\[
+                 g=\lfloor(1-\delta-\gamma\epsilon/4)n\rfloor .
+\]
+For small enough $\epsilon$ these are functions of the outside
+digits. The changes cost $o_m(1)$ in $L^2$ for fixed $m$.
+For sufficiently large fixed $m$ the selections from any two
+expanded terms meet the hypotheses of \cref{lem_sparse_input_words}
+with a common $\xi>0$ independent of $m$. Use case \textup{(2)}
+on active intervals with the erased blocks free, and case
+\textup{(1)} on shared intervals of a uniform input with its
+terminal bin fixed.
+\end{lemma}
+
+\begin{proof}
+Write the erased blocks as $[a_0,a_0+g')$. For a shared cell
+$[t,t+l)$ every block is later, with $a_0>t+l$, or earlier,
+with $a_0+g'<\gamma t$, in both cases by a linear margin because
+of the strips. Changing the later digits changes the scaled
+argument by an integer multiple of $2^l$, since $t/2-r_0\ge0$.
+Changing all earlier digits together moves it by $O(2^{-cn})$
+for some $c>0$. On the uniform input this argument has step
+$s=2^{-\gamma t-\theta r_0}$ and range of length
+$2^ns-O(s)\ge2^{\delta n-o(n)}$. In each unit interval only
+$O(1+2^{-cn}/s)$ points lie within $O(2^{-cn})$ of an integer.
+Their total probability is $O(s+2^{-cn})=o(1)$.
+Thus the word replacement holds with an unconditional error of
+probability $o(1)$.
+
+Decrease $\epsilon$ if necessary so that $g$ exceeds every
+erased position. For a fixed final exponent $j=O(\sqrt n)$
+the proportion of bins meeting a jump of $x(t_*,j)$ is at most
+\begin{equation}\label{erased_digits_bin}
+             O(2^{g-\gamma t_*+\theta j}+2^{g-n})=o(1),
+\end{equation}
+by counting the jumps on the full input range, also for real
+inputs. The finite expansions and bounds at fixed $m$ give the
+claimed $L^2$ errors.
+
+On an active run each block begins after the run or has $t_i-a_0$
+bounded below by a positive multiple of $n$. At least one of the
+latter blocks also has $a_0+g'-\gamma t_i$ bounded below by a
+positive multiple of $n$. These margins hold throughout each
+retained interval since we split at every constituent boundary
+on both scales. Choose $\xi>0$ small enough for
+\eqref{erased_digits_margin}, the other margins and the lengths
+of all erased blocks. Require also $\xi\le\gamma\epsilon/40$.
+For a shared run the last omitted strip gives
+\[
+                   g-\gamma t_i\ge3\gamma\epsilon n/4-O(1).
+\]
+Thus the margins for case \textup{(1)} hold with the high bin
+fixed. Finally choose $m$ large enough for the total selected
+length in two terms to be at most $\xi n$. After removing
+duplicates and joining touching cells all positive gaps are
+proportional to $n$ at fixed $m$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm_erased_digits}\textup{(2)}
+for $E$ ending below one]
+For a function $H$ on the cube and $D\subseteq E_n$ put
+$H_D=\E[H\chi_D\mid b_i(x),\ i\notin E_n]$. Parseval on the
+outside digits gives
+\[
+              \sum_{A:\,A\cap E_n=D}|\widehat H_n(A)|^2
+                                      =\|H_D\|_2^2 .
+\]
+Apply this to the expansion in \cref{lem_low_degree_expansion}
+after the replacements of \cref{lem_shared_words}. Conditional on
+the outside digits only the active selections remain random.
+For $1\le|D|\le k$, \eqref{erased_digits_signed} gives
+$o_m(n^{-k})$ uniformly in $D$ and the outside assignment,
+also after summing the boundedly many terms at fixed $m$. Summing
+squared norms over $O_k(n^k)$ choices gives a vanishing sum.
+The orthogonal projection onto all the indicated characters is
+a contraction, so all unconditional $L^2$ errors still suffice.
+Take $n\to\infty$, then $m\to\infty$ at fixed grids and strips,
+then let the error in \cref{lem_rounded_terminal_mark} tend to
+zero. This proves the assertion.
+\end{proof}
+
+\begin{proposition}[The two-sample limit]\label{prop_two_sample_limit}
+Let $E$ be nonempty with last right endpoint below one. Start
+$Y$ at zero and split $[0,1]$ at the endpoints of $E^{\mathrm{act}}$.
+On each successive interval of positive length use a fresh Brownian
+motion from the previous endpoint value. Run it freely on active
+intervals. On complementary intervals stop it on first reaching
+zero, stopping immediately if it starts at zero. Start freely again
+at the next active interval.
+Then
+\begin{equation}\label{erased_digits_loss}
+ \Var f(x)-\Var(\mathcal P_E f)
+    =\tfrac12\E|f(x)-f(x')|^2
+    \ \longrightarrow\ \Vard(f)\Pr(Y_1\ne0).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The equality follows by expanding the square and using
+\cref{lem_erasure_monotone}. We first compare the two rounded marks
+with an experiment on fair words. We then pass to the limit in the
+count paths in this experiment, keeping the final shared interval
+for a separate calculation.
+
+\emph{The experiment.}
+Use independent uniform words for the two copies on each active
+interval, and one uniform word in common on each shared interval.
+Use independence across intervals. Each copy updates its exponent
+according to \eqref{erased_digits_map} with the same grids and
+omissions as before. For final exponent $j$ the original mark is
+\[
+            f(x(t_*,j))=F_{n-\gamma t_*+\theta j}(x/2^n).
+\]
+In the experiment evaluate this row at a single independent
+uniform $u\in[0,1)$ common to both copies.
+
+\emph{Products of marks.}
+To compare the product expectations, expand both rounded marks
+on the cube by \cref{lem_low_degree_expansion}. Cauchy--Schwarz
+bounds the cost in terms of the two marginal $L^2$ errors, since
+the approximating norms are at most one plus the error. At fixed
+$m$ use \cref{lem_shared_words} to give the two copies the same
+outside functions for shared words and the same terminal bin.
+Given the outside digits, the erased digits are independent
+between the copies. Apply \eqref{erased_digits_signed} with empty
+sign separately to each active selection in each product. This
+replaces those words by independent fair ones up to $o_m(1)$.
+
+The shared selections still use the outside digits with zeros
+in the erased positions. Fill those positions once with fresh
+fair bits, common to both copies. The resulting integer is uniform.
+Restoring its shared words costs $o_m(1)$ by
+\cref{lem_shared_words}, averaged over the outside digits. The
+terminal bin is unchanged. With this bin fixed, apply
+\cref{lem_sparse_input_words}\textup{(1)} to the union of the two
+shared selections. A cell used twice supplies the same word. The
+resulting independent cell words are independent of the bin.
+Choose a uniform real point in this bin and divide it by $2^n$.
+Since the bin was uniform this gives the desired common $u$.
+Restoring both terminal floors from this argument costs $o_m(1)$
+by \eqref{erased_digits_bin}.
+
+All these changes were made on the sparse products. Reverse the
+$L^2$ approximations under the comparison law on each marginal.
+In a shared interval both copies use the same whole word and
+fraction in \eqref{erased_digits_permutation}. By
+\cref{lem_count_map_composition} a union bound over the finitely
+many prescribed inputs replaces the compositions by the whole
+interval maps. Do the same separately for the active intervals.
+Thus the difference of the rounded product expectations vanishes
+on taking an upper limit in $n$ and then increasing $m$. For
+the second moment on either marginal, use that track twice,
+applying the active comparison just once to the union of the
+two active selections. This proves the comparison for the half
+squared difference up to the prescribed rounding error.
+
+\emph{The transitions in the experiment.}
+Put $a_n=\sqrt{2\gamma/n}$. At incoming exponents $j_1,j_2$ the
+scaled gap is $z=a_n(j_1-j_2)$. Consider one retained interval of
+length $l$ with $\gamma l/n\to L>0$. Before rounding, interpolate
+the scaled gap after $v$ steps at times $v/l$, $0\le v\le l$.
+For deterministic inputs for which $(a_nj_1,a_nj_2)$ converges,
+both exponents are in range for large $n$.
+
+On an active interval the words are independent. By the parity
+bijection each adds a fair count centered at $v/2$ to its input
+exponent. The difference has independent increments of variance
+$1/2$. Since $a_n^2l/2\to L$, \cref{lem_probability_limits} gives
+free Brownian motion from the limiting gap run for time $L$.
+On a shared interval the two inputs to $T$ are
+$3^{R+j_1}w,3^{R+j_2}w$ with the same fair word $w$. Their
+initial intercept is zero and their adjusted count difference
+after $v$ steps is exactly the unscaled gap. Thus
+\cref{lem_stopped_brownian_pair} gives Brownian motion absorbed
+at zero. Both conclusions concern paths in $C([0,1])$.
+
+\emph{Removing the grids and strips.}
+In this experiment alone let $n$ grow while the scaled meshes
+and $\epsilon$ tend to zero and the scaled covered ranges expand
+to the line. Take $n\epsilon\to\infty$ so every retained interval
+starts at positive time. The number of intervals is fixed. Both scaled
+exponents stay tight. Indeed, given the past, each unrounded
+increment has mean zero and scaled variance at most $a_n^2l/4$.
+Starting at zero, induction shows that the next unrounded output
+is tight and misses its covered range with probability tending
+to zero. Rounding a covered value changes it by at most the
+scaled mesh. Hence rounding changes the gap by $o_{\Pr}(1)$,
+including at a tie, which the common grid preserves.
+
+We justify concatenation since the two incoming exponents need
+not be determined by their gap. Suppose the list of preceding
+gap paths has a limit in law in the product of the uniform
+topologies. From any subsequence extract a joint limit with
+the incoming pair of scaled exponents, using tightness and
+\cref{lem_probability_compactness}. Realize this joint convergence
+almost surely. The limiting pair has gap equal to the final
+value of the preceding path. Given the pair, the next segment
+uses fresh words. Along every convergent sequence of pairs the
+conditional law of the segment has the limit just proved, which
+depends only on the limiting gap. For a bounded continuous test
+of the enlarged list, integrate first over this segment and then
+use bounded convergence. This gives the same joint law of the
+gap paths for every subsequence. Induction starts with the pair
+$(0,0)$.
+
+The scaled durations converge to those of the original subdivision,
+since each strip has scaled length $O(\epsilon)+O(1/n)$ and holds
+the exponents fixed. Concatenating the limiting paths over these
+durations gives the stated process through $1-\delta$. Successive
+intervals of the same type combine by the Markov property.
+This argument applies in particular to the iterated limits above,
+by choosing $n$ arbitrarily large at each fixed grid and strip
+width. Only the mark expectations have been transferred from the
+cube to this experiment.
+
+\emph{The last shared interval.}
+At the final pair $j_1,j_2$ the lower height is
+$b_*=n-\gamma t_*+\theta\min(j_1,j_2)$ and the count gap is
+$m_*=|j_1-j_2|$. On compact sets of the scaled pair
+$b_*\sim\delta n$ and $m_*=O(\sqrt{b_*})$.
+Averaging over the common $u$ by
+\cref{prop_two_marks_one_argument} gives the conditional half
+squared difference
+\begin{equation}\label{erased_digits_remaining}
+            \Vard(f)\bigl(2\Phi(|z|/\sqrt\delta)-1\bigr)+o(1),
+            \qquad z=a_n(j_1-j_2),
+\end{equation}
+uniformly there. By \cref{lem_reflection_zeros}\textup{(ii)}
+the factor multiplying $\Vard(f)$ in \eqref{erased_digits_remaining}
+is the probability of avoiding zero for a further time $\delta$
+from $z$. This test is continuous even at zero. Thus tightness
+and the preceding convergence suffice despite the possible atom
+at zero. The last interval is shared, so the limiting mean is
+$\Vard(f)\Pr(Y_1\ne0)$. Sending the rounding and omission errors
+to zero proves \eqref{erased_digits_loss}.
+\end{proof}
+
+For one interval $[a,b)$ with $b<1$, this forward process stays
+at zero for time $\gamma a$, moves freely for $u=b-\gamma a$ and
+is subject to absorption for $v=1-b$. The probability of ending
+at zero is therefore
+\[
+ \Pr(\sqrt u\,|N_1|\le\sqrt v\,|N_2|)
+       =\frac2\pi\arcsin\sqrt{\frac{1-b}{1-\gamma a}}
+\]
+for independent standard normals $N_1,N_2$, by reflection and
+\cref{lem_reflection_zeros}\textup{(iii)}. For several intervals
+we have to account for the possibility of moving away from zero
+again after absorption.
+
+\subsection{Reversing the Brownian transitions}
+
+\begin{lemma}[Reflection, absorption and killing]\label{lem_kernel_duality}
+For the process of \cref{prop_two_sample_limit},
+$\Pr(Y_1=0)=\Psi(E)$.
+\end{lemma}
+
+\begin{proof}
+We use the Brownian case of the duality of Warren and Watanabe
+\cite[arXiv version, Lemma~3.1]{warren2004}.
+On taking absolute values, free motion becomes reflected Brownian
+motion on $[0,\infty)$, with transition $\varrho_t$, and stopped
+motion becomes Brownian motion absorbed at zero, with transition
+$\alpha_t$. For the reverse transitions use live states $y>0$
+and a cemetery state $\partial$. Write $\varrho'_t$ for reflection
+from a live state, $\zeta_t$ for killing at the first zero. Both
+fix $\partial$. At each fixed positive time the reflected motion
+from a live state is positive almost surely. Put
+\[
+ H(x,y)=\ind_{\{x\ge y\}}\quad(y>0),\qquad H(x,\partial)=1.
+\]
+For $t>0$ and $x\ge0$ we have
+\begin{align*}
+ \int H(v,y)\,\varrho_t(x,dv)&=\int H(x,w)\,\zeta_t(y,dw),\\
+ \int H(v,y)\,\alpha_t(x,dv)&=\int H(x,w)\,\varrho'_t(y,dw).
+\end{align*}
+For $y>0$ the two lines equal, respectively,
+\[
+                 \Phi((x-y)/\sqrt t)\ \pm\ \Phi((-x-y)/\sqrt t).
+\]
+Indeed reflection gives the sum of the Gaussian densities on the
+positive ray and killing gives their difference. On the first
+right side one includes the entire probability $2\Phi(-y/\sqrt t)$
+of death. On the second left side the atom at zero contributes
+nothing. Both identities also hold at $\partial$.
+
+Number the successive intervals $1,\ldots,k$. Write $\widehat P_i$
+for the reverse transition on interval $i$, namely $\zeta_t$ for
+free motion and $\varrho'_t$ for stopped motion, with $t$ the
+interval length. Starting with the last transition and using
+$Y_0=0$, we get for $y>0$
+\[
+ \Pr(|Y_1|\ge y)=\E H(|Y_1|,y)
+  =\int \widehat P_k(y,dw_k)\cdots\widehat P_1(w_2,dw_1)\,H(0,w_1).
+\]
+Since $H(0,w)=0$ on live states and $H(0,\partial)=1$, this
+is the probability of death in the reversed process from $y$.
+By the Markov property and symmetry this process is $|y+W_s|$
+killed on a zero during the intervals with $1-s\in E^{\mathrm{act}}$.
+After a killing it stays at $\partial$.
+
+Take complements and let $y\downarrow0$. On the left the limit is
+$\Pr(Y_1=0)$. On any fixed interval of positive length the extrema
+of $W$ have no atom at zero, by conditioning on the starting value
+and using reflection. Also $W$ is nonzero at each fixed positive
+endpoint almost surely. Thus for this finite list of intervals,
+testing for a hit of $-y$ tends almost surely to testing for a hit
+of zero. The limiting survival probability is $\Psi(E)$.
+\end{proof}
+
+\begin{proof}[Completion of the proof of \cref{thm_erased_digits}]
+Suppose $E$ is nonempty and ends below one. Then
+\eqref{erased_digits_loss} and
+\cref{lem_kernel_duality} give \textup{(1)} since
+$\Var f(x)\to\Vard(f)$. We have already proved \textup{(2)} in
+this case. If $E$ contains $[a,1)$, put $E'=[a,1-\epsilon)$ for
+$0<\epsilon<1-a$. Then
+\[
+ \sum_{\substack{A\ne\varnothing\\ |A\cap E_n|\le k}}
+                 |\widehat f_n(A)|^2
+ \le \Var(\mathcal P_{E'}f)
+       +\sum_{A:\,1\le |A\cap E'_n|\le k}|\widehat f_n(A)|^2 .
+\]
+Indeed $E'_n\subseteq E_n$ and the first term counts sets of degree
+zero on $E'_n$ by \cref{lem_erasure_monotone}. The right side tends
+to $\Vard(f)\Psi(E')$, which tends to zero as $\epsilon\downarrow0$
+by \cref{lem_psi_properties}. Since $\Psi(E)=0$, this proves both
+assertions. For the empty union they follow directly.
+
+On $\chi_A$ the conditional expectation operator for $x''$ has
+multiplier $\prod_{i\in A\cap E_n}(1-\zeta_i)$. Thus
+\[
+ \|\E[f(x'')\mid x]-\mathcal P_E f\|_2^2
+ \le\sum_{A:\,1\le|A\cap E_n|\le k}|\widehat f_n(A)|^2
+                +(1-\zeta)^{2k}\Var f(x).
+\]
+Let $n\to\infty$ and then $k\to\infty$. Taking the inner product
+with the centered mark gives the covariance assertion in
+\textup{(3)}. Both pairs are exchangeable, since this holds
+independently at each bit. The zero input has mass $2^{-n}$.
+Apply \cref{erased_digits_joint_law} with $w_n=\Psi(E)$.
+\end{proof}
+
+\begin{proof}[Conclusion of \cref{theorem_d_mark_at_related_starts}\textup{(1)}]
+The joint law follows from \cref{thm_erased_digits}, and
+\cref{lem_psi_properties} gives the one-interval probability.
+The uniform statement for leading digits is
+\cref{thm_arcsine_leading_digits} at $b=n$. As a check, for
+$0<u<1$ erasing $[0,1-u)$ keeps exactly
+$n-\lfloor(1-u)n\rfloor=\lceil un\rceil$ high digits. The
+one-interval formula gives the same limit
+$V_f(2/\pi)\arcsin\sqrt u$ for their block variance.
+
+For even $n$ keeping the low half erases $[1/2,1)$, whose active
+interval is $(\gamma/2,1)$. The reversed test starts immediately
+to the right of zero, so $\Psi([1/2,1))=0$. Thus on the same
+cube the variance explained by the low half tends to zero,
+although these digits fix the first $n/2$ parities.
+\end{proof}
+
+\begin{remark}[Scope of the law]\label{rem_erasure_scope}
+For the indicator $f$ of passing through $5$, the natural variance
+$\Vard(f)$ is positive by \cref{mark_five_mean}. For the indicator
+of reaching $1$ the natural variance is $\rho(1-\rho)$. By
+\cref{landing_law_lower_bound,misses_dichotomy} this is positive
+exactly when some positive integer misses $1$. Whether this
+variance is positive remains open.
+A mark for any map differing from $T$ at finitely many sites is
+also a mark for $T$. The digit law applies to all these marks and
+averages over the random displacement $x'-x$.
+\end{remark}
+
+\subsection{Erasing successive parities}
+
+There is a second way to record a start with $m$ bits. By
+\cref{lemma_parity_bijection}, the first $m$ parities determine
+one integer in $[1,2^m]$. Changing a parity while fixing the other
+parities can change several digits of the start. For instance the
+first three parities of $4$ are $001$. Changing its lowest binary
+digit gives $5$ with parities $100$. Changing just the first parity
+gives $101$, the word of $1$. In the next observation we may even
+reveal the total number of ones.
+
+\begin{proposition}[Hidden parities with the odd count given]
+\label{erased_digits_hidden_parities}
+Let $x$ be uniform on $1,\ldots,2^m$. Fix $x_0\ge0$ and let $f$ be
+real on the positive integers with $|f|\le1$ and $f(Ty)=f(y)$ for
+$y>x_0$. Write
+\[
+ k=J_m(x),\qquad p_k=3^{-k}\sum_{y=1}^{3^k}f(y).
+\]
+For a fixed set $H\subseteq\{0,\ldots,m-1\}$ let $\mathcal O_H$
+record $k$ and the parities $e_i(x)$ for $i\notin H$. For every
+$A>0$ there is $0<\lambda_A<1$ such that if each window of
+$\lceil\lambda_A m\rceil$ consecutive positions contains at least
+$q$ elements of $H$, with $q$ a nonnegative integer, then
+\begin{equation}\label{erased_digits_parity_bound}
+      \E\big|\E[f(x)\mid\mathcal O_H]-p_k\big|
+                                     \ll_A(1+q)^{-A}.
+\end{equation}
+The estimate is uniform in $H$ and $f$ for $m$ sufficiently large
+in terms of $A,x_0$.
+\end{proposition}
+
+\begin{proof}
+We read the mark from the offset of the parity word modulo $3^k$.
+Low ternary digits alone give nearly the mean $p_k$. To handle
+higher digits we pair two windows of hidden positions around a
+longer word. With the combined count fixed, a different split of
+that count changes the coefficient of the intervening word. One
+uniform ternary digit of its offset then cancels a character.
+Several pairs make repeated equal splits sufficiently unlikely.
+
+\emph{Two estimates.}
+Fix $B>2A+6$ depending only on $A$. Recall that the offset of a
+word $w$ is $U(w)=2^{-|w|}N(w)$ and that we read dyadic rationals
+modulo powers of three by inverting two.
+
+First let $w$ be a fair word of length $l$ and restrict its law
+to $|w|_1=j$, with $l/3\le j\le2l/3$. For some $\epsilon>0$
+depending only on $B$, and $j\le h\le j+\epsilon l$, we may
+replace digits $j,\dots,h$ of $U(w)$ by independent uniform
+ternary digits independent of the lower ones, at cost
+$O_B(l^{1-B})$ in first norm of the restricted law. Indeed take
+$\epsilon\le\min(10^{-3},\epsilon_B/3)$, so that
+$h\le(1+\epsilon_B)j$. Apply \cref{eng_digit_lemma}\textup{(a)}
+with $Q=1$ and $h_0=j-1$ for $l$ large. The estimate retains the
+duration $s_j$ and therefore transfers by \cref{lem_gap_word}
+without division by the probability of the count. For $h>j$ we
+can instead take $h_0=j$, keeping the first $j$ digits intact.
+
+Second, regard $f_k$ as $f$ on the representatives $1,\ldots,3^k$
+of $\Z/3^k\Z$, and let $P_r f_k$ average it on each class modulo
+$3^r$ for $0\le r\le k$. By \cref{odd_residue_classes}, for some
+$0<\epsilon_0<1/3$ depending only on $B$, when $k\ge m/3$ we have
+\begin{equation}\label{erased_digits_low_classes}
+       \sup_{0\le r\le\epsilon_0 m}\|P_r f_k-p_k\|_\infty
+                                     \ll_B m^{-B}.
+\end{equation}
+Use that result with exponent $B+1$ and
+$\epsilon_0\le\kappa_{B+1}/3$, so $3^r$ is in its range at
+length $3^k$. The factor from the number of exceptions is at most
+$1+x_0$, absorbed for large $m$.
+
+\emph{Reading the mark.}
+By \cref{lemma_parity_bijection} the word $e=w_m(x)$ is uniform.
+Except with exponentially small probability,
+$k\ge m/3$ and $2^{5m/6}<x\le(1-2^{-m/3})2^m$.
+Since $U(e)\le(3/2)^k-1$ by \eqref{ternary_digits_word} and
+$2^{-k}\le2^{-m/3}$, we have $T^mx=3^k2^{-m}x+U(e)\le3^k$.
+For $i\le m$ the remaining $m-i$ positions contain $k-J_i(x)$
+ones, so $m-i+\theta J_i(x)\ge k$. Every intermediate site is
+therefore at least $3^{J_i(x)}2^{-i}x>2^{k-m/6}$.
+For large $m$ these sites exceed $x_0$. Thus
+\[
+                   f(x)=f_k(U(e)\bmod 3^k).
+\]
+It suffices to bound $\E[g\,(f_k(U(e))-p_k)]$ for all
+$\mathcal O_H$-measurable $|g|\le1$, with the argument of $f_k$
+read modulo $3^k$.
+
+\emph{Pairs of windows.}
+Put $M=\lceil4A\rceil$ and choose the lengths in descending order.
+Take $w_M=\epsilon\epsilon_0/20$, $w_i=(\epsilon/20)w_{i+1}$ for
+$i<M$, and then $\alpha,\lambda_A>0$ with
+$\alpha+2M\lambda_A<\epsilon w_1/10$.
+Partition the first $m-\lfloor\epsilon_0m\rfloor$ positions into
+a bounded number of consecutive words $\mathsf D$ of length at
+most $\alpha m$. For each such word write
+\[
+ e=\mathsf P\mathsf L\mathsf S,\qquad
+ \mathsf L=\mathsf D
+   \mathsf A_1\mathsf W_1\mathsf B_1\cdots
+   \mathsf A_M\mathsf W_M\mathsf B_M .
+\]
+Here $\mathsf P$ is the prefix before $\mathsf D$. Give each
+$\mathsf A_i,\mathsf B_i$ length $\lceil\lambda_A m\rceil$ and
+each $\mathsf W_i$ length $\lfloor w_i m\rfloor$. Since
+$\sum_{s<i}w_s\le\epsilon w_i/(20-\epsilon)$, for large $m$
+$|\mathsf S|\ge\epsilon_0m/2$, $|\mathsf L|\le\epsilon|\mathsf S|$,
+and the length through $\mathsf B_i$ in $\mathsf L$, excluding
+$\mathsf W_i$, is at most $\epsilon|\mathsf W_i|$. The words fit
+even for the last $\mathsf D$.
+
+Put $v=|\mathsf D|_1$, $j=|\mathsf S|_1$, $\ell=|\mathsf L|_1$
+and $r=\ell+j$. We bound
+\begin{equation}\label{erased_digits_band}
+               \E[g\,(P_r-P_{r-v})f_k(U(e))].
+\end{equation}
+These differences telescope as $\mathsf D$ varies, from $r=k$ to
+the count in the last $\lfloor\epsilon_0m\rfloor$ positions.
+The last average is covered by \eqref{erased_digits_low_classes},
+discarding $k<m/3$ at exponentially small cost.
+
+\emph{Conditioning.}
+Choose in advance $q$ hidden positions in each
+$\mathsf A_i,\mathsf B_i$. Reveal all letters except those chosen
+and give the combined number of ones on the $2q$ chosen positions
+for each $i$. These data include $\mathcal O_H$ and determine
+$g,k,r,v$. The remaining orders
+are independent across $i$, uniform at their respective combined
+counts. Write $\E_*$ for their conditional average. Cauchy--Schwarz
+bounds the square of \eqref{erased_digits_band} by
+\[
+              \E|\E_* (P_r-P_{r-v})f_k(U(e))|^2 .
+\]
+This removes $g$ before we average the visible words. Composition
+multiplies the contribution from $\mathsf P$ by $3^r$ times a
+power of two. Hence
+\[
+ U(e)\equiv U(\mathsf S)+3^j2^{-|\mathsf S|}U(\mathsf L)
+                                                   \pmod{3^r}.
+\]
+
+Fix the revealed data in $\mathsf P,\mathsf D,\mathsf A_i,\mathsf B_i$
+and the combined counts. Sum over $h_i=|\mathsf W_i|_1$ and $j$
+with their original masses, discarding counts outside the middle
+third of their respective ranges at exponentially small cost.
+For the suffix $\mathsf S$ make the top $\ell$ digits of
+$U(\mathsf S)\bmod3^{j+\ell}$ uniform independently of the lower
+$j$ digits. For $\ell>0$ this uses $h_0=j$ and
+$\ell\le|\mathsf L|\le\epsilon|\mathsf S|$ in the first estimate.
+The squared test is bounded by four. Summing the restricted errors
+over $j$ costs $O_A(m^{2-B})$ with the other count masses intact.
+Write the result as $b+3^jz$ with $0\le b<3^j$
+and $z$ uniform modulo $3^\ell$. For fixed $b$ set
+\[
+             G(z)=(P_r-P_{r-v})f_k(b+3^jz).
+\]
+\emph{Cancellation.}
+Once the counts and $b$ are fixed, $G$ is independent of the
+arrangements in the $\mathsf W_i$. Its absolute value is at most
+two. Averaging it on a class modulo $3^{\ell-v}$ amounts to
+applying $P_{r-v}$, so this average vanishes.
+If $v=0$ the term is zero. Otherwise write
+$\widehat G(\xi)=\E_z[G(z)\,\mathrm e(-\xi z/3^\ell)]$.
+The class averages show that $\widehat G(\xi)=0$ if $3^v\mid\xi$.
+By Parseval the second moment in $z$ of the average over hidden
+orders equals
+\begin{equation}\label{erased_digits_orders}
+ \sum_{\nu_3(\xi)<v}|\widehat G(\xi)|^2
+   \left|\E_*\,\mathrm e\left(
+     \frac{[\xi 2^{-|\mathsf S|}U(\mathsf L)]_{3^\ell}}{3^\ell}
+                     \right)\right|^2 .
+\end{equation}
+
+Expand the square using two independent hidden orders. Write
+$k_i,k_i'$ for their counts in $\mathsf B_i$. If these counts
+differ, use them to choose any $i$ with $k_i\ne k_i'$.
+The part of $\mathsf L$ strictly after
+$\mathsf B_i$ has the same count $t$ in both orders since all
+combined counts are fixed. Write $d$ for its length. The only
+dependence of the offset difference on the arrangement in
+$\mathsf W_i$ is the term
+\[
+             3^t2^{-d-|\mathsf B_i|}
+                 (3^{k_i}-3^{k_i'})U(\mathsf W_i).
+\]
+Indeed earlier offsets use just the count of $\mathsf W_i$.
+Since $\nu_3(3^{k_i}-3^{k_i'})=\min(k_i,k_i')$, the character
+in $U(\mathsf W_i)$ has reduced denominator $3^h$, with
+\[
+ h_i\ \le\ h=\ell-\nu_3(\xi)-t-\min(k_i,k_i')\
+                  \le\ h_i+\epsilon|\mathsf W_i|.
+\]
+The lower bound uses the $v$ ones of $\mathsf D$ and
+$\nu_3(\xi)<v$. The upper bound uses the length through
+$\mathsf B_i$ excluding $\mathsf W_i$. Averaging digit $h$ uniformly
+with all lower digits fixed gives zero since the reduced numerator
+is prime to three. Thus the first digit estimate bounds the
+character average by $O_A(m^{1-B})$ on the unnormalized law at
+count $h_i$. By Parseval the weights $|\widehat G(\xi)|^2$ in
+\eqref{erased_digits_orders} sum to at most four. Summing over at
+most $m+1$ choices of $h_i$ now costs $O_A(m^{2-B})$, since all
+other counts and the lower suffix residue retain their probability
+weights.
+
+\emph{Equal splits.}
+It remains to bound the chance that $k_i=k_i'$ for every $i$.
+Given $z_0$ ones on the $2q$ chosen positions in one pair of
+windows, the number in the last $q$ has masses
+\[
+             \binom{q}{a}\binom{q}{z_0-a}\Big/\binom{2q}{z_0}.
+\]
+The ratio of successive masses is
+$(q-a)(z_0-a)/((a+1)(q-z_0+a+1))$, so a maximum occurs at
+$a=\lfloor z_0/2\rfloor$. For $q/2\le z_0\le3q/2$ Stirling's
+formula there gives $O((1+q)^{-1/2})$. This also bounds the chance
+of equality for two independent splits. The other totals
+have exponentially small probability in $q$. Independence across
+the $M$ pairs gives an averaged cost $O_A((1+q)^{-M/2})$.
+Taking square roots gives $O_A(m^{1-B/2}+(1+q)^{-M/4})$ per
+word $\mathsf D$. Using $q\le m$, $M\ge4A$ and $B>2A+6$,
+and summing over the bounded number of words $\mathsf D$ gives
+$O_A((1+q)^{-A})$. Choose $g$ to be the sign of the conditional
+discrepancy to obtain \eqref{erased_digits_parity_bound}.
+\end{proof}
+
+For a fixed mark, suppose the window condition of
+\cref{erased_digits_hidden_parities} holds for one fixed $A>0$
+with $q\to\infty$. Then the conditional mean tends to $d(f)$ in
+$L^1$. Indeed $k\to\infty$ in probability, and $p_k\to d(f)$ by
+\cref{landing_law}, so boundedness gives $\E|p_k-d(f)|\to0$.
+The power bound in \eqref{erased_digits_parity_bound} compares
+with the finite mean $p_k$ only.

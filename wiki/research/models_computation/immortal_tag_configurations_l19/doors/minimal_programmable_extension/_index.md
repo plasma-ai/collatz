@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T03:20:00Z
-updated: 2026-10-07T20:47:08Z
+updated: 2026-12-17T20:40:35Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/doors/minimal_programmable_extension
@@ -55,12 +55,36 @@ published construction, is neither.
 carries the first pass at bar (a): the axis card, the itemized bridge, a green
 first probe, and three fences. An independent verifier ruled it refuted as
 originally stated (ruling of 2026-07-30); the lead is a tier-0 candidate
-repair. What it does not do is settle the boundary -- Kaščák's modulus-396
-universal one-state linear operator algorithm (1992) is still the standing
-published record, a partial operator algorithm that the lead compares only
-cross-format with its total-positive GCF class, and nothing filed here beats
-it. The door stays open until either a construction lands strictly inside the
-lead's residual window below 396 or a decidability fence closes part of it.
+repair.
+
+[[theory/models_computation/L14001_small_universal_maps/_index|L14001]] now supplies the construction
+below 396 at tier 0. A fixed total map at each of 10, 12, 14, 15, 18, 35 and 36 has
+c.e.-complete reachability of 1. Stopping before the reset gives
+universal computation with output decoding. At 10 both decision
+questions stay undecidable on [[theory/models_computation/L14001_small_universal_maps/derivation/reset10/powers|powers of 2 and powers of 5]]
+separately. At 12 one map
+works on [[theory/models_computation/L14001_small_universal_maps/derivation/reset12/powers|powers of 2 and powers of 3]] for the two
+decision questions. The
+[[theory/models_computation/L14001_small_universal_maps/derivation/reset14/_index|reset at 14]] uses a rotating binary program and one
+transfer loop. Both this map and the
+[[theory/models_computation/L14001_small_universal_maps/derivation/reset15/_index|reset at 15]]
+strictly increase every input outside the reset class. In each case
+the only cycle is 1. The
+[[theory/models_computation/L14001_small_universal_maps/derivation/reach_one|reset at 18]]
+shares row 15 between two controls to reserve row 1 for halting.
+The modulus 36 map also works at 396 by subdividing each class
+into eleven classes. At 15, 18, 22 and 28, tables with positive
+slopes give co-c.e.-complete divergence. The
+[[theory/models_computation/L14001_small_universal_maps/derivation/inverse_pair|cyclic map at 15]]
+has infinitely many halt cycles. Exactly the powers of 15 reach 1.
+In the cyclic versions at 18 the first visit to \(131\bmod162\) or \(115\bmod162\), according
+to the table, exposes the output. At 22 the test is \(235\bmod242\).
+These constructions use several scalar steps for one instruction.
+For the full sets of seeds of the reset maps at 10, 12 and 14, the
+[[theory/models_computation/L14001_small_universal_maps/derivation/reset14/separation|separation argument]] forces divisibility by 10,
+6 and 14 respectively. The remaining question is which smaller extensions
+are impossible when one can change the encoding freely.
+
 Inside the lead's fixed step-exact offset discipline the below-side
 obstruction is exact at tier 0: one branch prime is impossible,
 modulo-\(Q\) state-label compression is precisely bisimulation reduction
@@ -73,10 +97,10 @@ against \(6b(P)=12\)), so an exact below-side one grade down must be
 re-derived from scratch — and orbit-grade single-completion entry, Fence 1's
 named gap, is settled **enterable at toy grade** on the lead (an explicit
 modulus-3 GCF reproducing a designated finite orbit), with the
-unbounded-universal orbit-grade case open. Its other next pushes: nonseparable,
-phase-varying, or microcoded encodings; \(\mathrm{GCF}(3)\) reachability;
-and an actual universal construction below modulus 396 — where the explicit
-published route is decided against: Ivanov's 278-state weakly universal
+unbounded-universal orbit-grade case open. One can still ask about
+\(\mathrm{GCF}(3)\) reachability and about varying the phase of a
+counter encoding. The older comparison with 396 remains useful
+within the restricted compiler. Ivanov's 278-state weakly universal
 two-counter machine quotients to exactly 270 bisimulation classes, so this
 route puts it at \(6\cdot270=1620>396\) (tier 0, conditional on the exact
 floor; comparison-currency qualifier on the lead), and the residual is
@@ -105,7 +129,7 @@ carries its \(+1\) on its own unit class, the odd numbers, and it is not
 of relatively prime type. Its non-halting
 is proved from the hypothesis through the encoded arithmetic, never from
 the map. It is one fixed program, not a universal construction, so it is
-no candidate for the residual window below 396, and it decides one
+no candidate for a smaller universal construction, and it decides one
 orbit, not a class, so it is no decidability fence. Neither closing
 condition of the door moves.
 

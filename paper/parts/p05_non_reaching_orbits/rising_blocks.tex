@@ -1,0 +1,1465 @@
+\section{Rising blocks}\label{sec:rising_blocks}
+
+How often must a single orbit have a block of steps with affine
+multiplier greater than three? In
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(3)} we count
+disjoint minimal blocks of this kind on a non-repeating segment.
+The bound applies even to a segment of an orbit that reaches $1$.
+We treat periodic paths separately in \cref{lem_rising_cycles}.
+
+\subsection{Which blocks to count}
+
+Write $x_i=T^ix_0$, $e_i=e_i(x_0)$ and $J_i=J_i(x_0)$, the number
+of odd departures before time $i$. Put
+\[
+               s_i=J_i-\lambda i,\qquad \lambda=\log_3 2.
+\]
+We call $s_i$ the score at $i$. On the block $[u,v)$ the affine
+map has slope $3^{J_v-J_u}2^{u-v}=3^{s_v-s_u}$. For $h=v-u>0$
+we have
+\[
+ 3^{s_v-s_u}>3
+ \quad\Longleftrightarrow\quad s_v-s_u>1
+ \quad\Longleftrightarrow\quad J_v-J_u>\lceil\lambda h\rceil .
+\]
+Indeed $\lambda$ is irrational by unique factorization, so
+$\lceil\lambda h\rceil<\lambda h+1<\lceil\lambda h\rceil+1$.
+A \emph{rising block} is a minimal such interval under inclusion, as in
+\cref{def_segments_complexity_rising_blocks}. We denote fractional
+parts by braces.
+
+For instance, the first eight steps from $27$ give
+\[
+ \begin{array}{c|rrrrrrrrr}
+ i&0&1&2&3&4&5&6&7&8\\ \hline
+ x_i&27&41&62&31&47&71&107&161&242\\
+ J_i&0&1&2&2&3&4&5&6&7
+ \end{array}
+\]
+The parity word is $11011111$. Each of the three occurrences of
+$111$ is rising, since the ceilings for lengths $1,2,3$ are
+$1,2,2$. All three contain the step at time $5$. The next lemma
+shows that these are the only rising blocks in this segment, so
+the largest disjoint family has one member.
+
+\begin{lemma}[Shape of rising blocks]\label{lem_rising_block_shape}
+A rising block of length $h$ has exactly $\lceil\lambda h\rceil+1$
+odd steps. Its prefix and suffix of length $j$ each have
+$\lceil\lambda j\rceil$ odd steps for every $0<j<h$. In particular
+its parity word is a palindrome.
+
+There is no rising block of length one. For $h\ge2$ a rising block
+of length $h$ occurs on some non-repeating segment if and only if
+\[
+             \{\lambda h\}>\{\lambda j\}\qquad(0<j<h).
+\]
+Its parity word is then unique. The two shortest words are $111$
+and $11011011011$.
+\end{lemma}
+
+\begin{proof}
+One step cannot exceed its ceiling. At a proper cut of a rising
+block both counts are at most their respective ceilings. The two
+ceilings sum to at most $\lceil\lambda h\rceil+1$, so both are
+attained and their sum equals this upper bound. Taking successive
+differences of the counts from the two ends gives the same bits,
+in reverse order.
+
+At the cut after $j$ steps we have
+\[
+ \lceil\lambda j\rceil+\lceil\lambda(h-j)\rceil
+   =\lceil\lambda h\rceil+1
+ \quad\Longleftrightarrow\quad
+ \{\lambda h\}>\{\lambda j\}.
+\]
+Indeed the extra unit occurs when the two fractional parts on
+the left sum to less than one. If all these inequalities hold,
+take the word with prefix counts $\lceil\lambda j\rceil$ through
+$h-1$ and append a one. The cut at $1$ gives
+$\lceil\lambda(h-1)\rceil=\lceil\lambda h\rceil$, so this gives
+the required total. The other cuts give the proper suffix counts.
+Within the first $h-1$ steps, subtraction of two prefix counts
+bounds every block by its own ceiling. Thus the word is rising,
+and the counts determine it uniquely.
+
+By \cref{lemma_parity_bijection} the word occurs on a residue class.
+On this class the first $h+1$ sites are affine functions of
+the start. Their slopes $3^{J_i}2^{-i}$ are distinct, so only
+finitely many starts can repeat a site during the segment.
+Finally, $\lceil\lambda j\rceil$ is the least $r$ with $3^r\ge2^j$.
+For $1\le j\le11$ these ceilings are
+$1,2,2,3,4,4,5,6,6,7,7$. Among $2\le h\le11$ only $3,11$ satisfy
+all the cut identities, giving the two words stated.
+\end{proof}
+
+\subsection{A moving strip of width one}
+
+For a segment $x_0,\ldots,x_N$ define its \emph{strip variation} by
+\[
+ \Upsilon=\min_{\psi\in\R^{N+1}}
+ \left\{\sum_{i=0}^{N-1}|\psi_{i+1}-\psi_i|:
+                  0\le s_i-\psi_i\le1\ \ (0\le i\le N)\right\}.
+\]
+The feasible set is a nonempty compact box. The interval
+$[\psi_i,\psi_i+1]$ must contain the score at time $i$, so between
+$u$ and $v$ its lower endpoint must increase by at least
+$s_v-s_u-1$. In the example from $27$, the scores lie in
+$[0,s_8]$. In fact $s_1,s_2,s_3$ lie between zero and one,
+and the scores increase from time $3$ through time $8$.
+Thus $\psi_i=\max(0,s_i-1)$ is admissible and nondecreasing.
+Its variation $s_8-1=6-8\lambda$ attains the lower bound from
+the two endpoints.
+
+For an integer $q\ge1$ let $M_q$ be the largest number of pairwise
+disjoint rising blocks of lengths at most $q$ among the $N$ steps.
+Adjacent blocks are allowed, both here and in the unrestricted
+count $M$. We will bound $\Upsilon$ in terms of $M_q$ and a
+rational upper approximation to $\lambda$.
+
+The key is a lower bound on the variation needed to keep a path
+below $2^B$ for about $B(\ln B)^{4.01}$ steps. Its proof follows
+the estimate for two logarithms.
+
+\begin{proposition}[Local strip motion]\label{prop_rising_strip_motion}
+For an integer $B\ge3$ put
+\[
+ b=\ln B,\qquad \mu=b^{4.01},\qquad
+ \varepsilon_B=b^{-30},\qquad \ell_B=\lfloor B\mu\rfloor .
+\]
+For all sufficiently large $B$, every path of $\ell_B$ steps of $T$
+with $\ell_B+1$ distinct positive terms below $2^B$ has strip
+variation $\Upsilon>\mu\varepsilon_B$, measured from its own start.
+\end{proposition}
+
+\begin{proposition}[Strip variation and short rising blocks]
+\label{prop_rising_strip_variation}
+For every non-repeating segment $x_0,\ldots,x_N$ we have
+\[
+ N\ll L^2(\ln L)^{30}
+\]
+with either choice
+\[
+ L=2+\log_2x_0+\Upsilon,\qquad
+ L=2+\log_2x_0+M_q+N(r/q-\lambda).
+\]
+The constant is absolute, uniformly over integers $q\ge1$ and $r$
+with $r/q\ge\lambda$.
+\end{proposition}
+
+\begin{proof}
+A bound on strip variation bounds the height of the whole
+segment. We can then apply \cref{prop_rising_strip_motion} on
+consecutive intervals of the same length. Indeed, by
+\cref{def_state_offset_correction,lemma_reciprocal_bound_distinct_sites},
+\[
+ \log_2 x_t=\log_2 x_0+\theta s_t+\mathcal E_t(x_0),\qquad
+ 0\le\mathcal E_t(x_0)\ll1\quad(0\le t\le N).
+\]
+Here distinctness suffices for the uniform correction bound.
+For a minimizing $\psi$ we have $\psi_0\le0$, so
+$s_t\le1+\Upsilon$. Choose an integer
+$B\asymp 2+\log_2 x_0+\Upsilon$ large enough that all sites
+are below $2^B$ and the local proposition applies.
+
+Restricting $\psi$ to a block starting at time $u$ and subtracting
+$s_u$ gives an admissible sequence for its scores $s_{u+i}-s_u$.
+Each full block of $\ell_B$ steps therefore requires more than
+$\mu\varepsilon_B$ in variation. Consecutive blocks share an
+endpoint and use disjoint increments. Including a possible
+remainder gives
+\begin{equation}\label{rising_blocks_partition}
+ N\le\ell_B\left(1+\frac{\Upsilon}{\mu\varepsilon_B}\right)
+      \ll B\mu+B\Upsilon b^{30}
+      \ll B^2(\ln B)^{30}.
+\end{equation}
+This proves the first bound.
+
+For the second bound select a rising block of length at most $q$
+with earliest end, delete its final step and repeat on the steps
+to its right. Every short rising block meets a deleted step.
+Indeed at each stage none ends earlier than the selected block,
+so any that avoids the deletion lies wholly to its right.
+The selected blocks are disjoint, and each disjoint family needs
+at least one deletion per member. Thus there are $M_q$ deletions.
+
+In each remaining piece every block of length $h\le q$ has at
+most $\lceil\lambda h\rceil$ odd steps, since any excess gives
+a rising sub-block. For any length $h=aq+t$ with $0\le t<q$
+the count is at most
+\[
+   a\lceil\lambda q\rceil+\lceil\lambda t\rceil
+   \le ar+\lceil rt/q\rceil=\lceil rh/q\rceil .
+\]
+Here we use both $r/q\ge\lambda$ and the integrality of $r$.
+
+Put $\beta=r/q-\lambda$. On each remaining piece, including an
+isolated site, let $u$ be its first index and set
+\[
+        \psi_i=\beta i+\min_{u\le j\le i}(s_j-\beta j).
+\]
+Then $s_i-\psi_i$ is the maximum of
+$J_i-J_j-r(i-j)/q$ over these $j$. It lies in $[0,1]$ by the
+count bound and the choice $j=i$. Within a piece the running
+minimum never increases, so each upward increment is at most
+$\beta$. At a deleted step $i$ we restart at $s_{i+1}$, so the
+increase is at most $1+s_{i+1}-s_i\le2-\lambda$.
+
+Since $x_N\ge1$ and the correction is bounded, we have
+$-\psi_N\le1-s_N\le C(1+\log_2 x_0)$ for an absolute $C$.
+Now $\psi_0=0$ and total variation equals
+twice the sum of positive increments minus the net change.
+Consequently
+\[
+ \Upsilon\le 2N\beta+2(2-\lambda)M_q+O(1+\log_2x_0).
+\]
+This gives $B\ll 2+\log_2x_0+M_q+N\beta$ in
+\eqref{rising_blocks_partition}, uniformly in $r,q$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_g_orbits_that_do_not_repeat}\textup{(3)}]
+For $N\ge1$ take $q=N$ and $r=\lceil N\lambda\rceil$ in
+\cref{prop_rising_strip_variation}. Then $M_q=M$ and
+$0<N(r/q-\lambda)<1$. The case $N=0$ is immediate.
+\end{proof}
+
+The dependence on the starting size is necessary. From $x_0=2^N$
+the first $N$ steps are halvings at distinct sites, so $M=0$ and
+$N=L-2$. We make no claim that the exponent two is sharp.
+
+\subsection{A lower bound for two logarithms}
+
+Two nearby scores give a small value of $j-\lambda h$, where
+$h$ is the time difference and $j$ the difference of odd counts.
+The next lemma forces such scores to be far apart in time.
+It also bounds the growth of successive convergent denominators.
+The proof uses the seven factors and weights of Wu and Wang
+\cite[p.~267]{wu2014} with the adjacent intervals of Bondareva,
+Luchin and Salikhov \cite[(10) and Lemma~4]{bondareva2018}.
+
+For the even exponents below the integrand is positive except
+at finitely many points. Of the two integrals over $[35,40]$
+and $[35,42]$ in \cite[p.~268]{wu2014}, the second is therefore
+larger. We prove the separation we need for $[35,40]$ and
+$[40,42]$. With the common multiplier in \cite[p.~271]{wu2014}
+the rates on these adjacent intervals agree with both printed
+values through six decimal places. The nested intervals give
+equal rates.
+
+\begin{lemma}[Irrationality measure of $\log_3 2$]
+\label{lem_irrationality_log3_2}
+There is an absolute $c>0$ such that for all integers $h\ne0$ and $j$,
+\[
+                     |j-\lambda h|\ge c|h|^{-4.12}.
+\]
+\end{lemma}
+
+\begin{proof}
+We construct two small positive integrals $I_1,I_2$ whose
+multiples $D_nI_1,D_nI_2$ agree modulo $\Z$ with $r\ln(4/3)$ and
+$r\ln(9/8)$ for the same integers $D_n,r$. The strict separation
+$I_2/I_1\to0$ prevents cancellation when we combine them to
+estimate $j\ln3-h\ln2$.
+
+Take $n$ a positive multiple of $2\,000\,000$.
+Put $z=x(70-x)$ and
+$y=(x-35)^2=1225-z$. The table gives the data for the
+factors $a_i y-b_i=c_i-a_i z$, where $c_i=1225a_i-b_i$. Its last
+row gives $g_i=\gcd(c_i,58800)$ for use in clearing denominators.
+\[
+ \begin{array}{c|rrrrrrr}
+ i&1&2&3&4&5&6&7\\ \hline
+ 10^6u_i&499461&499698&497517&604&473&841&1406\\
+ a_i&1&1&1&3&71&121&113\\
+ b_i&49&25&0&35&735&1225&1225\\
+ g_i&1176&1200&1225&280&3920&29400&19600
+ \end{array}
+\]
+We have $\sum_i u_i=3/2$ and all $m_i=nu_i$ are even integers. Set
+\[
+ R(x)=\frac{\prod_i(c_i-a_i z)^{m_i}}{z^{n+1}},\qquad
+ I_1=\int_{35}^{40} R(x)\,dx,\qquad I_2=\int_{40}^{42} R(x)\,dx .
+\]
+
+\smallskip
+\noindent\emph{The common coefficient.}
+Symmetry about $35$ gives the partial fractions
+\[
+ R(x)=P_0(x)+\sum_{\ell=1}^{n+1}A_\ell
+             \big(x^{-\ell}+(70-x)^{-\ell}\big).
+\]
+Here $P_0\in\Z[x]$ has degree $n-2$, since the numerator has degree
+$3n$ and the leading coefficient of the denominator is $\pm1$.
+Put $K_0=70\cdot840=58800$ and $Q_n=2^{0.490974n}$.
+Substitution of $x=840t$ gives
+\[
+ K_0Q_n R(840t)=
+ \frac{Q_n\prod_i(c_i-a_i K_0t(1-12t))^{m_i}}
+      {K_0^n t^{n+1}(1-12t)^{n+1}} .
+\]
+Each factor before taking powers is divisible in $\Z[t]$ by $g_i$,
+and we have $Q_n\prod_i g_i^{m_i}/K_0^n=5^{n/10^6}$. Indeed, for
+$p=2,3,5,7$ in order, the numbers
+\[
+         \sum_i(10^6 u_i)\nu_p(g_i)-10^6\nu_p(K_0)
+\]
+are $-490974,0,1,0$, and no other primes divide $K_0$.
+Since $(1-12t)^{-n-1}$ has integer Taylor coefficients, the Laurent
+expansion of $K_0Q_n R(840t)$ at zero has integer coefficients.
+Reading off the coefficient of $t^{-\ell}$ gives
+\[
+                  70 Q_n A_\ell/840^{\ell-1}\in\Z
+                  \qquad(1\le\ell\le n+1).
+\]
+Set $D_n=70Q_n\operatorname{lcm}(1,\ldots,n)$. The polynomial part
+integrates to an integer after multiplication by $D_n$. For $\ell>1$
+the primitive of the paired powers is
+\[
+       \frac{(70-x)^{1-\ell}-x^{1-\ell}}{\ell-1}.
+\]
+At each endpoint both $x$ and $70-x$ divide $840$, and
+$1\le\ell-1\le n$. Hence these terms also contribute integers after
+multiplication by $D_n$. The simple poles give $A_1\ln(x/(70-x))$.
+The successive values of $x/(70-x)$ at the three endpoints are
+$1,4/3,3/2$. Thus with $r=D_nA_1\in\Z$ we obtain
+\[
+          D_nI_1-r\ln(4/3)\in\Z,\qquad D_nI_2-r\ln(9/8)\in\Z .
+\]
+
+\smallskip
+\noindent\emph{Bounds on the intervals.}
+Write
+\[
+ F(y)=\sum_i u_i\ln|a_i y-b_i|-\ln|1225-y|.
+\]
+Off the zeros on $[35,42]$ we have $R(x)=e^{nF(y)}/z$.
+The successive zeros of the numerator in the $y$ coordinate are
+\[
+ 0,\quad 1225/121,\quad 735/71,\quad 1225/113,\quad
+ 35/3,\quad 25,\quad 49 .
+\]
+In each gap $F''(y)\le -u_3/y^2+(1225-y)^{-2}<0$. Thus at any
+point $t$ of the gap the tangent gives the upper bound
+$F(t)+49|F'(t)|$ throughout that gap. The first column gives exact
+rational test points in gap order. The second gives the tangent
+bounds rounded toward $+\infty$ to seven decimal places.
+\[
+ \begin{array}{c|r}
+ t & \text{upper bound for }F(t)+49|F'(t)|\\ \hline
+  9.842169 & -2.7623707\\
+ 10.266232 & -2.7630050\\
+ 10.535428 & -2.7623707\\
+ 11.190122 & -2.7623695\\
+ 11.771721 & -2.7648446\\
+ 38.931791 & -2.7623897
+ \end{array}
+\]
+For the integral estimates we only need the first five upper
+bounds to be below $-2.762368$, the sixth below $-2.762389$,
+and $F(11.190122)>-2.762370$. For comparison of rates we also
+use $F(38.931791)>-2.762390$, and for the residue we need
+$F(3624.04)<4.513285$.
+
+To check these entries and the point estimates, use
+$F'(t)=\sum_i u_i a_i/(a_i t-b_i)+1/(1225-t)$. Write each positive
+logarithm argument as $2^k q$ with $1\le q<2$. For $\ln q$ and
+$\ln2$ use
+\[
+ 0\le\ln v-2\sum_{d=0}^{12}
+       \frac{1}{2d+1}\left(\frac{v-1}{v+1}\right)^{2d+1}
+ \le \frac{2\cdot3^{-27}}{27(1-1/9)}
+ \qquad(1\le v\le2).
+\]
+The right side bounds the tail by a geometric series. In
+$k\ln2+\ln q$ reverse the endpoints for the first term if $k<0$.
+Also reverse them when subtracting the last logarithm in $F$.
+Since $|k|\le18$ in these tests, the interval for $F$ has width at most
+$(1+\sum_i u_i)(1+18)$ times the tail bound, less than $10^{-12}$.
+Adding the exact rational $49|F'(t)|$ gives an interval strictly
+between $C-10^{-7}$ and $C$ for each displayed entry $C$.
+The program \texttt{elementary\_checks.py} reproduces the
+denominator and tangent calculations by rational arithmetic.
+
+For $11.190122\le y\le11.190122+10^{-8}$ each zero is at distance
+greater than $0.3$, so $|F'(y)|<6$ and $F(y)>-2.762371$.
+Here $dx/dy=1/(2\sqrt y)>1/8$ and $z\le1225$. For upper bounds
+use $z\ge1176$ and the first five gaps for $I_1$ and the last for
+$I_2$. We get
+\[
+ 10^{-12}e^{-2.762371n}< I_1< e^{-2.762368n},\qquad
+ 0<I_2< e^{-2.762389n}.
+\]
+In particular $I_2/I_1<10^{12}e^{-0.000018n}$.
+
+For comparison with \cite[p.~271]{wu2014}, let $F_1^*,F_2^*$
+be the suprema of $F$ over the first five gaps together and the
+last gap, respectively. The point and tangent bounds give
+\[
+ -2.762370<F_1^*<-2.7623695,\qquad
+ -2.762390<F_2^*<-2.7623897.
+\]
+For any $\eta>0$, continuity gives an interval of positive length
+in the range of integration for $I_i$ on which $F(y)>F_i^*-\eta$.
+Since $1/z$ is bounded above and below by positive constants,
+$n^{-1}\ln I_i\to F_i^*$. In particular $I_1+I_2$ has the same
+rate as $I_1$.
+
+\smallskip
+\noindent\emph{The residue.}
+The $3n$ roots of the numerator, counted with multiplicity, lie
+in $[28,42]$. For any such root $v$ and $|x|=s=25.2$ we have
+\[
+ \frac{|x-v|^2}{(s+v)^2}
+ =1-\frac{2v(s+\operatorname{Re}x)}{(s+v)^2}
+ \le \frac{|x-70|^2}{(s+70)^2}.
+\]
+Indeed $v/(s+v)^2$ decreases for $v>s$. Since $3n\ge n+1$ and
+$|x-70|\le s+70$, multiplication gives $|R(x)|\le |R(-s)|$.
+The circle encloses just the pole at zero. At $-s$ we have
+$y=3624.04$. Integration around the circle yields
+\[
+            |A_1|\le s|R(-s)|=\frac{e^{nF(3624.04)}}{70+s}
+                          < e^{4.513285n}.
+\]
+
+\smallskip
+\noindent\emph{The linear form.}
+By the prime number theorem,
+$\ln\operatorname{lcm}(1,\ldots,n)=\sum_{p^k\le n}\ln p\sim n$,
+where the sum runs over prime powers. Hence
+$(\ln D_n)/n\to\kappa=1+0.490974\ln2$. The same logarithm
+bounds give $1.340317<\kappa<1.3403175$. The rates
+$F_i^*+\kappa$ of $D_nI_i$, truncated toward zero to six
+decimal places, are therefore $-1.422052$ and $-1.422072$
+in order. For the proof we only need $\kappa<1.34035$.
+
+Put $H=|h|$ and suppose $|j-\lambda h|<1$ with $H$ large.
+The identity
+\[
+ \Lambda=j\ln3-h\ln2=U\ln(4/3)+V\ln(9/8),\qquad
+ U=3j-2h,\quad V=2j-h
+\]
+follows from $2U-3V=-h$ and $-U+2V=j$. Since $3\lambda\ne2$,
+we have $|U|\asymp H$ and $|V|\ll H$. Thus
+$|UI_1+VI_2|\asymp H I_1$ for all sufficiently large $n$ and $H$.
+
+Take the least allowed $n\ge(\ln H)/1.422$, that is,
+$n=2\,000\,000\lceil(\ln H)/2\,844\,000\rceil$.
+Set $X=D_n(UI_1+VI_2)$. The upper bound for $D_n$ gives, for some
+absolute $C$ and large $H$,
+\[
+ 0<|X|\le C H e^{-(2.762368-1.34035)n}
+       \le C e^{-0.000018n}<1/2.
+\]
+Since $r\Lambda-X\in\Z$, the distance of $r\Lambda$ to the
+nearest integer is $|X|$. In particular $r\ne0$.
+Canceling $D_n$ gives
+\[
+ |\Lambda|\ge\frac{|UI_1+VI_2|}{|A_1|}
+       \gg H e^{-7.275656n}
+       \gg H^{1-7.275656/1.422},
+\]
+where $n<(\ln H)/1.422+2\,000\,000$. Thus the rounding costs
+only an absolute factor. Now $7.275656/1.422-1=731707/177750<4.12$.
+Divide by $\ln3$. For the finitely many remaining pairs with
+$|j-\lambda h|<1$, the distinct integers $3^{|j|}$ and $2^H$
+are at most $3\cdot2^H$. The mean value theorem gives
+$|\Lambda|\ge\bigl|\,|j|\ln3-H\ln2\bigr|\ge1/(3\cdot2^H)$.
+The case $|j-\lambda h|\ge1$ is immediate.
+\end{proof}
+
+The proof of \cref{entrance_powers} gives $(\ln D_n)/n<1.34035$
+for $n\ge10^{18}$. This makes the constant in
+\cref{lem_irrationality_log3_2} effectively computable. Indeed
+$1/2<\lambda<16/25$ by $3<4$ and $2^{25}<3^{16}$. For $H\ge100$
+and $|j-\lambda h|<1$ this gives $H/20<|U|<H$ and $|V|<H$.
+When the chosen $n$ is at least $10^{18}$ the two exponential
+margins of $0.000018$ give $I_2/I_1<1/100$ and
+$|X|<2e^{-0.000018n}<1/2$. Thus
+$|UI_1+VI_2|>H I_1/25$. For smaller $H$ the integer comparison
+above suffices.
+
+\subsection{Local strip motion}
+
+We prove \cref{prop_rising_strip_motion} by contradiction. If the
+strip moves very little, many windows of $2B$ steps have the same
+prefix counts except at a small set of positions. This makes the
+column of their affine offsets a linear combination of relatively
+few binary columns. Relations among the rows then give polynomials
+with exponentially small values at a rational point. We will use
+these polynomials as rows of an integer determinant. The main
+difficulty is that they may share factors.
+
+\subsubsection{Small values from windows of steps}
+
+Retain $b,\mu,\varepsilon_B,\ell_B$ from
+\cref{prop_rising_strip_motion}. For $z=(h,j)\in\Z^2$ write
+$\boldsymbol X^z=X_1^hX_2^j$ and set
+\[
+             W=(1/2,3),\qquad W^z=2^{-h}3^j=3^{j-\lambda h}.
+\]
+
+\begin{lemma}[Relations between windows]\label{lem_rising_windows}
+If \cref{prop_rising_strip_motion} fails, the following data exist
+for arbitrarily large $B$. There is a binary matrix $\mathcal A$
+with $m\asymp B\mu\varepsilon_B$ rows and rank
+$1\le d\ll B\varepsilon_B$ over $\Q$. Its rows are indexed by
+distinct pairs $(h_i,j_i)$ of nonnegative integers satisfying
+\begin{equation}\label{rising_blocks_thin}
+ 0\le h_i\le B\mu,\qquad
+ |j_i-\lambda h_i|\le(1+\mu)\varepsilon_B\le2\mu\varepsilon_B .
+\end{equation}
+For an integer column $u$ put
+$P_u=\sum_i u_i X_1^{h_i}X_2^{j_i}$. If $u\ne0$,
+$u^{\mathsf T}\mathcal A=0$ and $\max_i|u_i|\le B^2$ then,
+for an absolute $c>0$,
+\begin{equation}\label{rising_blocks_tiny}
+                    0<|P_u(W)|\le e^{-cB}.
+\end{equation}
+For each fixed $a>0$ and sufficiently large $B$, the nonvanishing
+holds for every nonzero integer column with $\max_i|u_i|\le B^a$,
+even without the relation $u^{\mathsf T}\mathcal A=0$.
+\end{lemma}
+
+\begin{proof}
+We use two lengths. The windows of $2B$ steps give divisibility by
+$2^{2B}$, large enough to force an exact integer relation between
+their starting sites. The longer path of $\ell_B$ steps supplies
+many windows with nearly the same counts.
+
+\smallskip
+\noindent\emph{Normalizing the height.}
+Take counterexamples with $B\to\infty$. We can suppose some site is
+at least $2^{B-1}$. Indeed, let $B'$ be the least integer with all
+sites below $2^{B'}$. Distinctness gives $B'\to\infty$. Take a
+sub-block of $\ell_{B'}$ steps containing a largest site. The
+variation bound persists under restriction and subtraction of the
+initial score, since $\mu\varepsilon_B=(\ln B)^{-25.99}$ decreases
+with $B$. Relabel the block from zero and write $B$ for $B'$.
+
+Fix an admissible $\psi$ of variation at most $\mu\varepsilon_B$.
+The scores have range at most $1+\mu\varepsilon_B<2$. For $u<v$
+the affine formula gives
+\[
+ \frac{x_u}{9}\le x_v
+   =3^{s_v-s_u}x_u+\frac12\sum_{j=u}^{v-1}e_j3^{s_v-s_{j+1}}
+   \le 9x_u+\frac92\ell_B .
+\]
+Comparing each site with the largest and using $\ell_B=o(2^B)$
+gives $x_i\asymp2^B$ for $0\le i\le\ell_B$.
+
+\smallskip
+\noindent\emph{Selecting windows.}
+Among the $\ell_B-2B+1$ windows of $2B$ steps, at least half have
+variation of $\psi$ at most $C\varepsilon_B$ for an absolute $C$.
+In fact each increment occurs at most $2B$ times, so the sum of
+the variations is at most $2B\mu\varepsilon_B$.
+Group their starts $i$ by intervals of length $\varepsilon_B$ for
+$s_i-\psi_i\in[0,1]$. One such interval $[a,a+\varepsilon_B]$
+contains $\gg B\mu\varepsilon_B$ starts. At these starts put
+$k_{i,t}=J_{i+t}-J_i$. Subtracting the initial score gives
+\[
+ k_{i,t}-\lambda t\in
+ [-a-(C+1)\varepsilon_B,1-a+C\varepsilon_B]
+                            \qquad(0\le t\le 2B).
+\]
+This interval has length $1+O(\varepsilon_B)$. There are at most
+two possible integer counts at each $t$. For two to be possible,
+$\lambda t-a$ must be within $(C+1)\varepsilon_B$ of an integer.
+
+Let $p_*/s_*$ be the last convergent to $\lambda$ with
+$s_*\le B$. Its successor has denominator greater than $B$,
+so $|s_*\lambda-p_*|<1/B$. By \cref{lem_irrationality_log3_2},
+$s_*\gg B^{1/4.12}$. Replacing $\lambda t$ by $p_*t/s_*$
+enlarges the permitted arc modulo one by $O(1/s_*)$. Each run
+of $s_*$ consecutive positions visits the complete grid of mesh
+$1/s_*$. Since $s_*\varepsilon_B\to\infty$, the number of
+positions with two possible counts is
+\[
+       O\big((1+B/s_*)(1+s_*\varepsilon_B)\big)
+                 =O(B\varepsilon_B).
+\]
+
+\smallskip
+\noindent\emph{Exact cancellation of offsets.}
+Fix the final count $k_{i,2B}=k_*$ at a loss of at most a factor
+two and retain $m\asymp B\mu\varepsilon_B$ starts. By
+\cref{def_cycle_words_and_christoffel_words},
+\[
+ 2^{2B}x_{i+2B}=3^{k_*}x_i+
+ \sum_{t=0}^{2B-1}(k_{i,t+1}-k_{i,t})2^t3^{k_*-k_{i,t+1}}.
+\]
+Only $O(B\varepsilon_B)$ summands can vary with $i$. Each takes
+at most four values according to the two adjacent counts. Use
+a column of ones and the indicator columns of these choices to
+form $\mathcal A$, one row per start. Its rank is
+$d\ll B\varepsilon_B$, and its column span contains the column
+of sums on the right.
+
+If $u$ satisfies the hypotheses of \eqref{rising_blocks_tiny},
+summing with coefficients $u_i$ cancels the offsets. Since
+$3^{k_*}$ is odd, we get
+\[
+ 2^{2B}\mid\sum_i u_i x_i,\qquad
+ \left|\sum_i u_i x_i\right|\le mB^2 2^B<2^{2B}.
+\]
+Thus $\sum_i u_i x_i=0$. Let $i_0$ be the earliest retained start
+and set $(h_i,j_i)=(i-i_0,J_i-J_{i_0})$. We have
+$j_i-\lambda h_i=s_i-s_{i_0}$. The variation of $\psi$ and the
+interval of length $\varepsilon_B$ used to select starts give
+\eqref{rising_blocks_thin}. By the affine formula and the size of
+$x_{i_0}$,
+\[
+      x_i/x_{i_0}=2^{-h_i}3^{j_i}+O(\ell_B2^{-B}).
+\]
+The exact relation gives $|P_u(W)|\ll mB^2\ell_B2^{-B}$,
+which proves the upper bound.
+
+\smallskip
+\noindent\emph{Nonvanishing.}
+For distinct starts $i,i'$, \cref{lem_irrationality_log3_2}
+and \eqref{rising_blocks_thin} give
+\[
+  |h_i-h_{i'}|\gg(\mu\varepsilon_B)^{-1/4.12}
+                   =b^{25.99/4.12}\gg b^6.
+\]
+For nonzero integer coefficients bounded by $B^a$ we have
+$\nu_2(u_i)=O_a(b)$. Hence the valuations $\nu_2(u_i)-h_i$ of
+the nonzero terms at $W$ are distinct for large $B$. In each
+nonempty subsum the term of least valuation prevents cancellation.
+\end{proof}
+
+\subsection{Common factors after projection}
+
+Fix data as in \cref{lem_rising_windows} and a positive integer $t$.
+A relation supported on a single residue class of $h_i+t j_i$
+modulo a prime $\ell$ gives a useful symmetry. Under the
+substitution $(X_1,X_2)=(Z,Z^t)$, multiplying
+$Z$ by any $\ell$th root of unity multiplies the polynomial by
+a scalar. We will vary $\ell$ to control the factors shared by
+the resulting polynomials.
+
+We work up to units in $\Q[X_1^{\pm1},X_2^{\pm1}]$. A torsion
+point is a pair of roots of unity. Its order is the least common
+multiple of their orders.
+
+\begin{lemma}[One-dimensional projection]\label{lem_rising_projection}
+Let $k$ be a sufficiently large integer and put $t=k^{13}$.
+Suppose $f$ is irreducible in the rational Laurent polynomial ring
+and its support lies in a translate of $[0,k]^2$. If every nonzero
+root of $f(Z,Z^t)$ is a root of unity, then, up to a scalar and a
+monomial, $f$ is a cyclotomic polynomial in $\boldsymbol X^v$ for
+some primitive vector $v\in\Z^2$.
+\end{lemma}
+
+\begin{proof}
+For collinear support, removing a monomial factor leaves an
+irreducible univariate polynomial in a primitive monomial.
+The projection is injective on the support since $t>k$, and
+substitutes a nonzero power of $Z$ for this monomial. Each nonzero
+root of the univariate polynomial is therefore a root of unity,
+so the polynomial is cyclotomic up to a scalar.
+
+For noncollinear support the projected degree will exceed the
+number of torsion points on the curve, even allowing for
+multiplicities. We first change coordinates so that the curve
+admits no nontrivial sign symmetry.
+
+Two independent support differences span a lattice of index at
+most $2k^2$. The lattice generated by all the differences has
+at most this index. It has a triangular basis with entries
+$O(k^2)$, obtained by reducing the off-diagonal
+entry modulo the corresponding diagonal entry. The differences
+then have coordinates $O(k^3)$ by the inverse matrix formula.
+Writing $f$ in the two basis monomials and removing monomial
+factors gives an ordinary polynomial $f_0$ of degree $O(k^3)$
+with no coordinate factor. Its support differences generate
+$\Z^2$. It is irreducible over $\Q$, since a factorization would
+pull back to one of $f$. Every complex irreducible factor of
+$f_0$ has noncollinear support. Indeed, the factors are conjugate
+up to scalars, so if one had collinear support all would have
+the same direction.
+
+For a torsion point of $f_0=0$ of order $n$, raising both
+coordinates to the power
+\[
+ \begin{cases}
+ 2 & \text{if $n$ is odd},\\
+ 2+n/2 & \text{if $n\equiv2\pmod 4$},\\
+ 1+n/2 & \text{if $4\mid n$}
+ \end{cases}
+\]
+preserves the equation by Galois conjugation, since each indicated
+power is coprime to $n$. In the first two cases the original
+point lies on one of the four curves $f_0(\pm X_1^2,\pm X_2^2)=0$.
+In the last case it lies on $f_0(\pm X_1,\pm X_2)=0$ with at
+least one minus sign, since the pair has order $n$.
+
+None of these seven polynomials shares a component with $f_0$.
+By conjugacy a shared component would give divisibility by $f_0$.
+For a sign change this would preserve $f_0$ up to a scalar, which
+is impossible since the support differences generate $\Z^2$.
+For a signed squaring map, iteration would give
+\[
+          f_0\mid f_0(\pm X_1^{2^l},\pm X_2^{2^l})
+                                  \qquad(l\ge1).
+\]
+Fix one complex irreducible factor of $f_0$. Only finitely many
+coordinate scalings preserve it up to a scalar, since the scalings
+must be one on two independent exponent differences. Scaling by
+arbitrary pairs of $2^l$th roots of unity would give
+$\gg_{f_0}4^l$ distinct factors of the polynomial on the right,
+whose degree is $O_{f_0}(2^l)$.
+
+Plane B\'ezout now bounds the number of torsion points of $f_0=0$
+by $O(k^6)$. The triangular monomial map has fibers in $(\C^\times)^2$
+of size at most the lattice index, by solving for the coordinates
+in turn. It maps torsion points to torsion points, so $f=0$ has
+$O(k^8)$ of them.
+
+After removal of an initial power of $Z$, the specialization
+$f(Z,Z^t)$ has degree at least $t-k$ since its second exponent
+varies. A nonzero root has multiplicity strictly less than the
+number of terms. Indeed, applying successive powers of $Z\,d/dZ$
+gives a Vandermonde matrix on the distinct projected exponents.
+There are at most $(k+1)^2$ terms, and each root of unity gives
+a distinct torsion point $(Z,Z^t)$. Thus roots of unity account
+for only $O(k^{10})$ roots with multiplicities, contradicting
+the hypothesis.
+\end{proof}
+
+For a polynomial $f(Z)=c\prod_j(Z-\alpha_j)$ define its Mahler
+measure by
+\[
+          \mathcal M(f)=|c|\prod_j\max(1,|\alpha_j|).
+\]
+It is multiplicative, at least one on nonzero integral polynomials,
+and at most the sum of absolute coefficients by Jensen's formula.
+For the projections we need the following weak form of
+Dobrowolski's bound \cite[Theorem~1]{dobrowolski1979}. We give
+the argument together with the count of exceptional primes
+needed to apply it.
+
+\begin{lemma}[Conjugate powers and Mahler measure]
+\label{lem_rising_measure}
+Suppose $\alpha\ne0$ is algebraic of degree $s$ and is not a root
+of unity. Let $F$ be its primitive integral minimal polynomial with
+positive leading coefficient. At most $O(\ln(2s))$ primes $\ell$
+give equal $\ell$th powers of two distinct conjugates of $\alpha$.
+Moreover
+\begin{equation}\label{rising_blocks_measure}
+                  \ln\mathcal M(F)\gg(\ln(2s))^{-3}.
+\end{equation}
+The constants are absolute.
+\end{lemma}
+
+\begin{proof}
+We compare a determinant on the conjugates and their prime
+powers with its lower bound from resultants. For this we need
+primes for which taking powers preserves the degree.
+
+\smallskip
+\noindent\emph{Exceptional primes.}
+Discard $2$ and the primes dividing $s$, at most $O(\ln(2s))$
+primes. A collision among the $\ell$th powers implies that
+$\alpha^\ell$ has degree less than $s$. Hence
+\[
+ e=[\Q(\alpha):\Q(\alpha^\ell)]>1,\qquad \gcd(e,\ell)=1,
+\]
+since $e\mid s$. The relative norm $v$ of $\alpha$ satisfies
+$v^\ell=(\alpha^\ell)^e$. Taking $a,b$ with $ae+b\ell=1$ gives
+an $\ell$th root $v^a(\alpha^\ell)^b$ of $\alpha^\ell$ in the
+smaller field. It differs from $\alpha$, so their quotient is a
+primitive $\ell$th root of unity in $\Q(\alpha)$. For any finite
+set of these primes $\Q(\alpha)$ therefore contains a primitive
+root of unity of order their product. The degree of the cyclotomic
+field gives $\prod_\ell(\ell-1)\le s$, proving the count.
+
+\smallskip
+\noindent\emph{The measure estimate.}
+For nonmonic $F$ the leading coefficient suffices. For monic
+$F$ we have $\mathcal M(F)>1$. Otherwise the monic polynomials
+whose roots are the successive powers of all the conjugates
+would have integral coefficients bounded in terms of $s$, forcing
+repetition among the powers of $\alpha$. For bounded $s$, only
+finitely many monic integral polynomials have measure at most two,
+by the coefficient bounds from their roots.
+
+For large $s$ write $l=\ln(2s)$ and $u_*=\lceil l\rceil$.
+Use the primes $4l^2<p\le8l^2$ without collisions among the
+$p$th powers of the conjugates $\alpha_1,\ldots,\alpha_s$.
+Removing $O(l)$ primes costs only $O(l\ln l)$ in the sum
+of their logarithms. By the prime number theorem the remaining
+number $t_*$ is $O(l^2/\ln l)$ and $\sum_p\ln p=(4+o(1))l^2$.
+The polynomials $F_p(Z)=\prod_i(Z-\alpha_i^p)$ are monic integral
+and irreducible of degree $s$, since the $s$ conjugate powers are
+distinct. They and $F$ are pairwise distinct by comparison of the
+largest root moduli, as $\max_i|\alpha_i|>1$. Moreover
+$F_p\equiv F\pmod p$ by the Frobenius congruence on the elementary
+symmetric functions. Thus $\prod_i F_p(\alpha_i)$ is a nonzero
+integer divisible by $p^s$, by writing $F_p=F+pH_p$ over $\Z$.
+
+Put $n=s(u_*+t_*)$. Form the matrix on the monomials of degrees
+$0,\ldots,n-1$ whose rows are evaluation at $\alpha_i^p$ for all
+$i,p$ and evaluation of $1/h!$ times the $h$th derivative at
+$\alpha_i$ for $0\le h<u_*$. Its determinant is, up to sign,
+the product of the differences of distinct nodes raised to the
+products of their multiplicities. To see this, replace a node $z$
+of multiplicity $u_*$ by $z+j\epsilon$ for $0\le j<u_*$ in
+the ordinary Vandermonde determinant. Divide by the Vandermonde
+product within each such group and let $\epsilon\to0$. In the
+Taylor expansions of the rows, a repeated derivative order within
+a group gives zero. The orders $0,\ldots,u_*-1$ give the leading
+term, with the divided differences contributing the factors $1/h!$.
+
+In absolute value the factors within each root set are powers
+of square roots of absolute discriminants. Those between sets
+are powers of absolute resultants. All are at least one. The pairs
+$F,F_p$ therefore give a lower bound $s u_*\sum_p\ln p$ for the
+logarithm of the absolute determinant. Hadamard's inequality gives
+\[
+ s u_*\sum_p\ln p
+ \le \left(\frac n2+\frac{s u_*(u_*-1)}2\right)\ln n
+       +n\left(u_*+\sum_p p\right)\ln\mathcal M(F).
+\]
+Here each row at a node $z$ of derivative order $h$ has norm at
+most $n^{h+1/2}\max(1,|z|)^n$. The left side is
+$(4+o(1))s l^3$, the first term on the right is
+$(1/2+o(1))s l^3$, and $n(u_*+\sum_p p)=O(s l^6)$.
+This proves \eqref{rising_blocks_measure}.
+\end{proof}
+
+\begin{lemma}[A family with only cyclotomic common factors]
+\label{lem_rising_family}
+For data as in \cref{lem_rising_windows} and sufficiently large
+$B$, there is a nonempty family $\mathcal P$ of at most $B^2$
+polynomials $P_u$ in \eqref{rising_blocks_tiny} whose common
+irreducible Laurent factors over $\Q$ all have the form in
+\cref{lem_rising_projection}.
+\end{lemma}
+
+\begin{proof}
+We select one relation for each of many primes. A common factor
+with a projected root of infinite order would force one of the
+projections to have too large a Mahler measure.
+
+Take $k=B^2$ and $t=k^{13}$. By \eqref{rising_blocks_thin}
+all exponents lie in $[0,k]^2$ for large $B$. For each prime
+$\ell$ with
+\begin{equation}\label{rising_blocks_primes}
+                    b^{4.001}<\ell\le b^{4.005},
+\end{equation}
+choose a largest class of $h_i+tj_i$ modulo $\ell$. Its size $m'$
+satisfies
+\[
+             \frac{m'}d\ge\frac{m}{\ell d}\gg b^{0.005}.
+\]
+Here the upper exponent $4.005$ is strictly below the exponent
+$4.01$ of $\mu$, so the ratio tends to infinity even after
+restricting to a single class. On these $m'$ rows take weights
+in $\{0,\ldots,B^2\}$. Their sums against a basis of columns of
+$\mathcal A$ have at most
+$(1+m'B^2)^d$ possible values since the columns are binary.
+This is less than $(1+B^2)^{m'}$ for large $B$ since $m'\le B^2$
+and $m'/d\to\infty$.
+Subtract two distinct weight vectors with equal sums and extend
+by zero. This gives a nonzero $u$ as in \eqref{rising_blocks_tiny}.
+Choose one such $P_u$ for each prime. Its projection $P_u(Z,Z^t)$
+is nonzero since $t>k$, and replacing $Z$
+by $\zeta Z$ for $\zeta^\ell=1$ multiplies it by a scalar.
+By the prime number theorem \eqref{rising_blocks_primes} contains
+$\gg b^{4.005}/\ln b$ primes. Thus the family is nonempty and
+has at most $b^{4.005}\le B^2$ members.
+
+Suppose a common irreducible factor fails the conclusion. Its
+widths in both coordinates are at most $k$, since widths add in a
+product by multiplication of extreme terms. By
+\cref{lem_rising_projection} its projection has a nonzero root
+$\alpha$ which is not a root of unity. All the projected polynomials
+then vanish at $\alpha$. Write $F$ for the primitive integral minimal
+polynomial with positive leading coefficient and $s$ for its degree.
+We have $s\le k(1+t)$.
+
+Since $\ln(2s)=O(b)$, \cref{lem_rising_measure} excludes only
+$O(b)$ primes. Choose a prime $\ell$ in
+\eqref{rising_blocks_primes} for which all $\ell$th powers of
+the conjugates are distinct.
+For this $\ell$ the projection selected above is divisible by
+\[
+                         \prod_{\zeta^\ell=1}F(\zeta Z).
+\]
+Indeed $F$ divides the projection, so each rotated factor divides
+it by the scalar transformation. The root sets are disjoint by
+the choice of $\ell$. The product has algebraic integer coefficients
+fixed by Galois, hence integer coefficients. It is primitive,
+since modulo any prime ideal over a rational prime every factor
+remains nonzero. The divisibility thus holds over $\Z$ by Gauss's
+lemma.
+
+By \eqref{rising_blocks_measure}, the product has logarithmic measure
+\[
+ \ell\ln\mathcal M(F)\gg \ell b^{-3}>b^{1.001}.
+\]
+Here the lower exponent $4.001$ in \eqref{rising_blocks_primes}
+must exceed four to give a power greater than one. Yet the
+projection has sum of absolute coefficients at most $mB^2$, so
+its logarithmic measure is $O(b)$. The integral quotient has
+measure at least one, a contradiction.
+\end{proof}
+
+\subsection{A determinant with a prescribed divisor}
+
+\begin{proof}[Proof of \cref{prop_rising_strip_motion}]
+Suppose the proposition fails and take $B\to\infty$ with the data
+of \cref{lem_rising_windows} and the family $\mathcal P$ of
+\cref{lem_rising_family}. We will form a nonzero integer determinant
+from monomial multiples of the polynomials and rows vanishing at
+$W$. Replacing one column by evaluation at $W$ gives a column of
+size $e^{-cB}$, up to a change in $c>0$.
+
+If the polynomials are coprime, the product of row norms will be
+at most $e^{o(B)}$, contradicting integrality. A common factor
+$f$ requires more rows vanishing at $W$ to obtain full rank.
+We will show that the resulting increase in the product of norms
+is offset, up to $e^{o(B)}$, by the size of an integer divisor
+of the determinant coming from $f(W)$.
+
+\smallskip
+\noindent\emph{A common Newton polygon.}
+For a nonzero Laurent polynomial $F$ let $\mathcal N(F)$ be its
+Newton polygon, the convex hull of its exponents. This includes
+points and segments.
+Then $\mathcal N(F_1F_2)=\mathcal N(F_1)+\mathcal N(F_2)$ under
+Minkowski addition, since the sums of terms maximizing a linear
+functional multiply without vanishing. Inclusions of convex
+polygons can be tested by the maxima of linear functionals, so
+a common Minkowski summand can be canceled from an inclusion.
+
+Let $K$ be the convex hull of the union of the supports of
+$\mathcal P$. Take the Laurent greatest common divisor $f$ of
+the family over $\Q$, with primitive integer coefficients.
+Move the leftmost vertex of $G=\mathcal N(f)$ to zero by a
+monomial translation. After this normalization both coordinates
+of every lattice point of $G$ are nonnegative. Indeed the widths
+of $G$ in $h$ and in $j-\lambda h$ are at most $B\mu$ and
+$4\mu\varepsilon_B$ by \eqref{rising_blocks_thin} and additivity
+of widths. For lattice points of $G$ an increase in $h$ forces
+an increase in $j$, since $4\mu\varepsilon_B=o(1)$, and equal
+$h$ forces equal $j$. If the divisor is a unit take $f=1$.
+
+Choose integer linear combinations $H_1,H_2$ of the family,
+with multipliers bounded by a fixed power of $B$, such that
+\[
+   \mathcal N(H_1)=\mathcal N(H_2)=K,\qquad
+   H_i=fF_i,\qquad F_1,F_2\ \text{coprime}.
+\]
+For $H_1$ keep a nonzero coefficient at each vertex of $K$.
+For $H_2$ do the same and after division by $f$ avoid each
+irreducible Laurent factor of $F_1$. Each condition excludes a
+proper rational linear subspace by the definition of $K$ or of
+$f$. There are polynomially many conditions in $B$, since the
+sum of the two coordinate widths of $F_1$ bounds its number
+of irreducible factors with multiplicity. For $n$ conditions, the grid
+$\{0,\ldots,n\}$ in each coordinate suffices. Each subspace
+contains at most a fraction $1/(n+1)$ of the grid.
+The quotients $F_i$ are integral by Gauss's lemma and have the
+same polygon $P$ by cancellation. Thus
+\[
+                         G+P=K,\qquad P\subseteq K,
+\]
+where the inclusion uses $0\in G$. Each $H_i$ has polynomially
+bounded sum of absolute coefficients. Both satisfy
+\eqref{rising_blocks_tiny} with possibly smaller $c$, and all
+nonempty subsums of nonzero terms still have nonzero value at
+$W$ by the spacing of the $h_i$.
+
+\smallskip
+\noindent\emph{Lattice points and the divisor.}
+For a polygon $U$ put $n(U)=\#(U\cap\Z^2)$ and set
+$A_B=B\mu^2\varepsilon_B=Bb^{-21.98}$. We have
+\begin{equation}\label{rising_blocks_count}
+            n(G)+n(P)+n(2P)+n(G+2P)\ll A_B .
+\end{equation}
+All four polygons lie in $|h|\ll B\mu$,
+$|j-\lambda h|\ll\mu\varepsilon_B$. Use the last convergent
+$p_*/s_*$ with $s_*\le B$ as in \cref{lem_rising_windows}. Then
+\[
+  |j-p_*h/s_*|\ll\mu\varepsilon_B+\mu/s_*\ll\mu\varepsilon_B,
+\]
+since $s_*\gg B^{1/4.12}$. Thus there is at most one integer
+$j$ per $h$, and $p_*h\bmod s_*$ lies in
+$O(1+s_*\mu\varepsilon_B)$ classes. The count is
+$O((1+B\mu/s_*)(1+s_*\mu\varepsilon_B))=O(A_B)$.
+
+Let $L_G$ be the horizontal width of $G$. The desired
+integer divisor is
+\begin{equation}\label{rising_blocks_divisor}
+ d_f=2^{L_G}f(W),\qquad
+ \gcd(d_f,6)=1,\qquad \ln|d_f|\ge L_G\ln2-o(B).
+\end{equation}
+By \cref{lem_rising_family} the factors of $f$ are cyclotomic
+polynomials in primitive monomials, up to units. Each primitive
+direction is the difference of two lattice points of $G$, since
+the segment for its factor is a Minkowski summand of $G$ up to
+translation. Orient it toward increasing $h$. Its $j$ coordinate
+is then also positive. Reversing a direction only changes a
+cyclotomic factor by a unit, by reciprocity up to sign. With these
+orientations the product has constant term $\pm1$ and leftmost
+vertex zero. Thus the normalization and primitivity of $f$ make
+it this product up to sign.
+
+Both extreme coefficients are units. The integer
+$2^{L_G}f(W)$ has only the rightmost term surviving modulo two
+and only the constant term surviving modulo three. Over $\C$
+the product splits into binomials $\boldsymbol X^z-\zeta$ with
+$|\zeta|=1$. There are at most $n(G)-1$ with multiplicities,
+since successive partial sums of their directions give distinct
+lattice points of the sum of their segments. For each
+$z=(h,j)$, \cref{lem_irrationality_log3_2} and the widths of
+$G$ give
+\[
+       |W^z-\zeta|\ge |3^{j-\lambda h}-1|\gg(B\mu)^{-4.12}.
+\]
+It follows from \eqref{rising_blocks_count} that
+$\ln|f(W)|\ge-c A_B b=-o(B)$ for an absolute $c$, proving
+\eqref{rising_blocks_divisor}.
+
+\smallskip
+\noindent\emph{Two directions of translation.}
+To add rows vanishing at $W$ we will use two exact identities
+$2^{q_i}W^{v_i}=3^{r_i}$ with $v_i=(q_i,r_i)$. Small
+$|r_i-\lambda q_i|$ keeps the number of columns small, while
+small $q_i$ keeps the row norms small. We need both, and also
+need $v_1,v_2$ to form an integer basis.
+
+Put $Q=b^{5.02}$. Let $r_1/q_1$ be the first convergent to
+$\lambda$ with denominator at least $Q$, and $r_2/q_2$ its
+predecessor. Then $v_1,v_2$ form a lattice basis. The errors
+$\epsilon_i=r_i-\lambda q_i$ have opposite signs and satisfy
+\[
+ \max_i|\epsilon_i|\le1/Q,\qquad
+ q_1|\epsilon_2|+q_2|\epsilon_1|=1,\qquad q_1\ll Q^{4.12}.
+\]
+The equality follows from the determinant of the basis. The
+last bound follows from \cref{lem_irrationality_log3_2} at $q_2$
+since $|\epsilon_2|<1/q_1$ and $q_2<Q$.
+
+We chose the exponent $5.02$ just above $1+4.01$ to have
+$B\mu/Q=o(B/b)$ in the column count. For the row norms we
+need both $q_1A_B$ and $q_1q_2\mu\varepsilon_B$ to be $o(B)$.
+Substitution of $Q^{4.12}=b^{20.6824}$,
+$A_B=Bb^{-21.98}$ and $\mu\varepsilon_B=b^{-25.99}$ gives
+\begin{equation}\label{rising_blocks_costs}
+ \begin{aligned}
+   B\mu/Q&=Bb^{-1.01},\\
+   q_1A_B&\ll Bb^{-1.2976},\\
+   q_1q_2\mu\varepsilon_B&\ll b^{-0.2876}.
+ \end{aligned}
+\end{equation}
+The program \texttt{elementary\_checks.py} also checks these
+comparisons of exponents.
+
+Write $w_i(U)$ for the width in coordinate $i$ of this basis,
+and put $\Pi=[0,v_1]+[0,v_2]$. For any lattice polygon $U$ and
+integer $t\ge0$,
+\begin{equation}\label{rising_blocks_square}
+ n(U+t\Pi)=n(U)+t\big(w_1(U)+w_2(U)+2\big)+t^2 .
+\end{equation}
+Adding $[0,tv_2]$ gives exactly $t$ new lattice points on each
+nonempty real vertical slice at an integer abscissa, even if
+the slice contained no lattice point initially. There are
+$w_1(U)+1$ such slices. Adding $[0,tv_1]$ then gives $t$ new
+points on each of $w_2(U)+t+1$ horizontal slices.
+
+Our determinant has one column for each lattice point of
+$U=G+2P+\Pi$. The two coordinate widths of $G+2P$ in this basis
+are $O(B\mu/Q+q_1\mu\varepsilon_B)$. Indeed, up to signs the two
+coordinates of $(h,j)$ are
+$\epsilon_2 h-q_2(j-\lambda h)$ and
+$\epsilon_1 h-q_1(j-\lambda h)$. By \eqref{rising_blocks_count},
+\eqref{rising_blocks_costs} and \eqref{rising_blocks_square},
+\begin{equation}\label{rising_blocks_size}
+           n(U)\ll A_B+B\mu/Q+q_1\mu\varepsilon_B=o(B/b).
+\end{equation}
+
+\smallskip
+\noindent\emph{Rank of the polynomial rows.}
+In the monomial basis indexed by $U\cap\Z^2$ start with the
+coefficient rows
+\begin{equation}\label{rising_blocks_rows}
+       \boldsymbol X^z H_i,\qquad
+            z\in(P+\Pi)\cap\Z^2,\qquad i=1,2.
+\end{equation}
+Their supports lie in $P+\Pi+K=U$. A relation has the form
+$A_1 H_1+A_2 H_2=0$ with both multipliers supported in $P+\Pi$.
+After canceling $f$, coprimality gives
+$(A_1,A_2)=(AF_2,-AF_1)$ for some Laurent polynomial $A$.
+For $A\ne0$ the support restriction becomes
+$\mathcal N(A)+P\subseteq P+\Pi$, equivalent to
+$\mathcal N(A)\subseteq\Pi$ by cancellation. Thus the relations
+form a space of dimension $n(\Pi)$, and the rank over $\Q$ is
+$2n(P+\Pi)-n(\Pi)$.
+Hence by \eqref{rising_blocks_square} and \eqref{rising_blocks_count}
+the codimension of the row span is
+\begin{align*}
+ c_0&=n(U)-2n(P+\Pi)+n(\Pi)\\
+    &=w_1(G)+w_2(G)+n(G+2P)-2n(P)+1\\
+    &=w_1(G)+w_2(G)+O(A_B).
+\end{align*}
+We will also need the dimension of the quotient after removing
+$f$. The same calculation gives
+\begin{equation}\label{rising_blocks_quotient}
+ \dim_{\Q}\big(\Q[X_1^{\pm1},X_2^{\pm1}]/(F_1,F_2)\big)
+                    \le n(2P)-2n(P)+1\ll A_B .
+\end{equation}
+Indeed, take a lattice translate $\Pi'$ of $t\Pi$. Use the
+translates of $F_1,F_2$ by lattice points in $P+\Pi'$ in the
+space on $2P+\Pi'$. Their codimension is
+\[
+ n(2P+\Pi')-2n(P+\Pi')+n(\Pi')=n(2P)-2n(P)+1
+\]
+by \eqref{rising_blocks_square}. All these rows vanish in the
+quotient. Taking expanding squares centered at zero with even
+$t$ exhausts the Laurent ring, proving \eqref{rising_blocks_quotient}.
+
+\smallskip
+\noindent\emph{Completing the basis.}
+For every pair $z,z+v_i$ of lattice points of $U$ use the row
+of type $i$ given by
+\begin{equation}\label{rising_blocks_edges}
+        \boldsymbol X^z(2^{q_i}\boldsymbol X^{v_i}-3^{r_i}).
+\end{equation}
+It vanishes at $W$. These edges connect the lattice points of
+$U$. Indeed, adding the unit square in basis coordinates to a
+lattice polygon gives a nonempty interval of integer ordinates
+at each integer abscissa of the enlarged polygon. For consecutive
+abscissas $k,k+1$ in this projection, the original polygon has
+a point $(k,y)$. Then $\lceil y\rceil$ lies in both intervals.
+Scaling the columns by their monomial values at $W$ makes
+\eqref{rising_blocks_edges} nonzero multiples of differences
+along edges. By connectivity, before scaling these rows span
+the kernel of evaluation at $W$. Since a row of
+\eqref{rising_blocks_rows} is nonzero at $W$, the two lists
+together span the full space.
+
+The two row types can have very different norms since $q_1$
+can be much larger than $q_2$. Retain a basis of the polynomial
+rows, extend it maximally by rows of type two, then complete it
+by rows of type one. Of the $c_0$ added rows let $c_1$ be the
+number of type one. It equals the codimension of the span of
+\eqref{rising_blocks_rows} and all rows of type two.
+
+\smallskip
+\noindent\emph{Counting rows of type one.}
+Express the Laurent polynomials in the basis monomials
+$Y_i=\boldsymbol X^{v_i}$ and set $\xi=W^{v_2}\in\Q^\times$.
+Quotienting by all rows of type two amounts to substituting
+$Y_2=\xi$. Indeed, within each vertical fiber the edges connect
+all its lattice points, and the substitution leaves exactly one
+dimension. After removing a common power of $Y_1$, the image
+consists of all polynomials in $Y_1$ of degree at most
+$w_1(G)+2d_1+1$, where $d_1=w_1(P)$.
+
+The shifts of each $H_i$ in \eqref{rising_blocks_rows} use all
+first coordinates between the two extremes of $P+\Pi$, by the
+same unit square property. Both extreme powers of $Y_1$ in $H_i$
+survive the substitution. In fact the terms with any given first
+coordinate have nonzero sum at $W$ by \cref{lem_rising_windows},
+provided that the sum is nonempty. Thus both extremes survive
+for each factor $f,F_i$ as well. After removing the respective
+lowest powers, write $\widetilde f,\widetilde F_i$ for these
+specializations. The $\widetilde F_i$ have degree $d_1$ and
+nonzero constant terms. The images of the polynomial rows are,
+up to nonzero scalars, the shifts
+\[
+       Y_1^j\widetilde f\,\widetilde F_i,\qquad
+       0\le j\le d_1+1,\quad i=1,2.
+\]
+
+The univariate greatest common divisor of
+$\widetilde F_1,\widetilde F_2$ has degree $d_0\ll A_B$.
+Indeed, imposing $Y_2=\xi$ on the quotient in
+\eqref{rising_blocks_quotient} leaves the Laurent ring in $Y_1$
+modulo those two polynomials. Its dimension is $d_0$, since the
+greatest common divisor has nonzero constant term. This counts
+multiplicities.
+
+Dividing the shifts by $\widetilde f$ and this common divisor
+preserves their rank. The remaining coprime polynomials have
+degree $d_1-d_0$. As before, relations with multipliers of degree
+at most $d_1+1$ are given by a single polynomial of degree at
+most $d_0+1$ multiplying the pair in reverse order with one sign
+changed. The rank is $2(d_1+2)-(d_0+2)$. Subtracting from the
+image dimension $w_1(G)+2d_1+2$ gives
+\[
+                    c_1=w_1(G)+d_0=w_1(G)+O(A_B).
+\]
+
+\smallskip
+\noindent\emph{Comparing the determinant bounds.}
+Let $\Delta_U$ be the determinant of the chosen basis in the
+monomial coordinates of $U$. It is a nonzero integer and
+\begin{equation}\label{rising_blocks_forced}
+                          d_f\mid\Delta_U .
+\end{equation}
+For $|d_f|>1$, two and three are units modulo $|d_f|$ by
+\eqref{rising_blocks_divisor}. Every polynomial row is divisible
+by $f$ in the integer Laurent ring, and the added rows vanish at
+$W$. Replacing any column by the vector of evaluations at $W$
+therefore gives a zero column modulo $|d_f|$. This replacement
+multiplies the determinant by the corresponding monomial value,
+a unit modulo $|d_f|$. The case $|d_f|=1$ is immediate.
+
+For the upper bound use the sum of absolute coefficients as the
+row norm. By \eqref{rising_blocks_size} the sum of logarithms of the
+norms of the retained polynomial rows is $O(b\,n(U))=o(B)$.
+A row of type $i$ in \eqref{rising_blocks_edges} has norm
+$2^{q_i}+3^{r_i}=2^{q_i}(1+3^{\epsilon_i})$.
+Since $|\epsilon_i|\le1/Q$, the sum of logarithms of the norms
+of the added rows is
+\begin{align*}
+ &\big(q_2c_0+(q_1-q_2)c_1\big)\ln2+O(c_0)\\
+ &\qquad=\big(q_1w_1(G)+q_2w_2(G)\big)\ln2+o(B)\\
+ &\qquad\le L_G\ln2+o(B).
+\end{align*}
+The equality uses the two rank calculations and $q_1A_B=o(B)$.
+For the inequality the inverse basis matrix gives
+\[
+ w_1(G)\le|\epsilon_2|L_G+O(q_2\mu\varepsilon_B),\qquad
+ w_2(G)\le|\epsilon_1|L_G+O(q_1\mu\varepsilon_B).
+\]
+Now use $q_1|\epsilon_2|+q_2|\epsilon_1|=1$ and
+$q_1q_2\mu\varepsilon_B=o(B)$ from \eqref{rising_blocks_costs}.
+The separate counts of the two kinds of added rows give the
+coefficient one on $L_G$.
+
+Replace the same column by the evaluations over $\R$. For every
+exponent $z$ in $U$ or $P+\Pi$,
+$\ln|W^z|=O(\mu\varepsilon_B+1/Q)=o(1)$ by the bounds on $G,P$
+and the two translation errors. Thus the determinant changes by
+a factor $\exp(o(1))$. The new column vanishes on the added rows.
+Its other entries have size at most $e^{-c'B}$ for some $c'>0$
+by \eqref{rising_blocks_tiny} for $H_1,H_2$. Expanding in this
+column, we bound each minor by the product of its row norms
+by Hadamard's inequality. The sum over $n(U)$ entries contributes
+at most $\ln n(U)=o(B)$ to the logarithm. Hence
+\[
+                  \ln|\Delta_U|\le L_G\ln2-c'B+o(B).
+\]
+By \eqref{rising_blocks_forced} and \eqref{rising_blocks_divisor}
+we also have $\ln|\Delta_U|\ge L_G\ln2-o(B)$. Canceling
+$L_G\ln2$ gives the desired contradiction.
+\end{proof}
+
+\subsection{Rising blocks on a cycle}
+
+On a cycle the length bound for non-repeating segments stops
+before the first return. To force even one rising block, we
+start at the minimum and compare the actual odd counts
+with their ceilings up to the first deficit.
+
+\begin{lemma}[Rising blocks on cycles]\label{lem_rising_cycles}
+The periodic parity word of every cycle of $T$ in the positive
+integers other than $\{1,2\}$ contains a rising block. Every rising
+block in it is shorter than one lap.
+\end{lemma}
+
+\begin{proof}
+Let $C$ be the component of such a cycle, of least period $\ell_C$.
+A lap has negative score change since $p_C<\lambda$ by
+\cref{lemma_odd_frequency}\textup{(2)}. By
+\cref{lem_rising_block_shape}, every nonempty prefix of a rising
+block has positive score change. Hence any rising block has
+length less than $\ell_C$.
+
+To prove existence, suppose there is no rising block. Then
+every block obeys its ceiling. We will show that the first prefix
+from the minimum that falls short of its ceiling must be a full
+lap. Its word then differs from a word with prescribed floor
+counts by just two bits, which is incompatible with an integral
+return.
+
+\smallskip
+\noindent\emph{The first deficit.}
+Start at the minimum $x=x_0\ge3$ of the cycle. Since a lap has
+negative score change, there is a first $1\le i\le\ell_C$ with
+$J_i<\lceil\lambda i\rceil$. All earlier counts attain their
+ceilings. The ceiling increases by at most one per step, so the
+last bit is zero and $m=J_i=\lfloor\lambda i\rfloor$.
+
+Dividing the affine recurrence by $3^{s_t}$ and summing gives
+\[
+       x_t=3^{s_t}\left(x+\frac13
+                         \sum_{\substack{0\le j<t\\e_j=1}}3^{-s_j}\right).
+\]
+We have $0\le s_j<1$ for $j<i$ and $s_i<0$. Thus
+\[
+          x_t<3x+i\quad(0\le t<i),\qquad
+          0\le d=x_i-x<i/3 .
+\]
+The lower bound on $d$ uses the minimum. For the word
+$w=w_i(x)$ we have $D(w)=2^i-3^m>0$, so by
+\cref{def_cycle_words_and_christoffel_words}
+\begin{equation}\label{rising_blocks_cycle_numerator}
+               D(w)x=N(w)-2^i d\ge3D(w).
+\end{equation}
+For $i<24$ the table lists every case with $0<3D(w)\le N(w)$.
+The last column gives $N(w)-2^i d$ modulo $D(w)$ for
+$d=0,\ldots,\lfloor(N(w)-3D(w))/2^i\rfloor$ in order.
+No residue is zero, ruling out \eqref{rising_blocks_cycle_numerator}.
+\[
+\begin{array}{r r r r l}
+ i&m&D(w)&N(w)&\text{residues}\\ \hline
+ 5&3&5&23&3\\
+ 8&5&13&319&7,11\\
+ 10&6&295&1085&200\\
+ 13&8&1631&13349&301,264\\
+ 15&9&13085&44143&4888\\
+ 16&10&6487&148813&6099,5433\\
+ 18&11&84997&479207&54222\\
+ 20&12&517135&1568693&17288\\
+ 21&13&502829&5230367&202077,116241\\
+ 23&14&3605639&16739677&2317121
+\end{array}
+\]
+For instance $i=8$ gives $w=11011010$ with
+$N(w)=81+54+72+48+64=319$ and $D(w)=256-243=13$.
+The candidates $d=0,1$ give $319$ and $63$, with residues
+$7$ and $11$ modulo $13$.
+
+To reproduce the whole table, initialize $m=c=0$. At each
+$i=1,\ldots,23$ test $0<3(2^i-3^m)\le c$ before updating.
+This tests a final zero with $N(w)=c$. Then if $3^m<2^i$,
+replace $(m,c)$ by $(m+1,3c+2^{i-1})$, otherwise leave it
+unchanged. This appends the bit attaining the ceiling at $i$
+for the next test. The program \texttt{elementary\_checks.py}
+also checks the shortest rising words and reproduces the table
+by summing the numerator directly over odd positions.
+
+\smallskip
+\noindent\emph{A large minimum forces a return.}
+We now have $i\ge24$. Put $r=\lceil\log_2(3x+i)\rceil$.
+The first $i-1$ bits have at most $r+1$ different blocks of
+length $r$. Indeed, in a block starting at $a$ the count through
+its first $t$ steps is
+\[
+ J_{a+t}-J_a=\lceil\lambda t+u\rceil,\qquad
+ u=\lambda a-\lceil\lambda a\rceil\in(-1,0],\qquad 1\le t\le r.
+\]
+Each of the $r$ counts changes at most once as $u$ increases,
+and each takes the lower value at its cut point. Equal blocks
+force equal starts modulo $2^r$ by \cref{lemma_parity_bijection}.
+But the starting sites are distinct since $i\le\ell_C$, and all
+are below $2^r$. Hence $i-r\le r+1$, also true if $r\ge i$.
+As $3x+i>2^{r-1}$, this gives
+\begin{equation}\label{rising_blocks_minimum}
+                x>(2^{(i-3)/2}-i)/3>i^2/2 .
+\end{equation}
+For the last inequality, $888^2<2^{21}$ proves it at $i=24$,
+and $i+3i^2/2$ increases by a factor at most
+$(1+1/i)^2\le(25/24)^2<\sqrt2$ thereafter.
+
+Put $l=\lceil\log_2(i/3)\rceil<i$. The first $l$ counts from
+$x_i$ must also attain their ceilings. Indeed, at a first deficit
+$t\le l$ with count $k$ one has $3^k\le2^t-1$. The earlier counts
+from $x_i$ attain their ceilings, so the sum with factor $1/3$
+in the affine formula from this site is at most $t/3$.
+Minimality of $x$ gives
+\[
+ x\le x_{i+t}\le (1-2^{-t})(x+d+t/3),
+\]
+and therefore
+\[
+ x\le(2^t-1)(d+t/3)
+        <2^l(i+l)/3<4i^2/9 .
+\]
+Here $2^l<2i/3$. This contradicts
+\eqref{rising_blocks_minimum}. Thus the length-$l$ words from
+$x$ and $x_i$ agree. By \cref{lemma_parity_bijection},
+$2^l\mid d$. Since $0\le d<i/3\le2^l$, we have
+$d=0$ and $i=\ell_C$.
+
+\smallskip
+\noindent\emph{An exchange of two bits.}
+The affine formula at time $i$ and \eqref{rising_blocks_minimum}
+now give
+\[
+       0<\lambda i-m\le\log_3(1+i/(3x))
+                      <\frac{2}{3i\ln3}<\frac1i .
+\]
+For $0<j<i$, $0<\lambda j-jm/i<1/i$. Since $jm/i$ is a
+multiple of $1/i$, this gives
+$J_j=\lceil\lambda j\rceil=\lfloor jm/i\rfloor+1$.
+Compare $w$ with the word $v$ whose prefix counts are
+$\lfloor jm/i\rfloor$ for $0\le j\le i$. The counts differ by
+one at every proper nonempty prefix and agree at the two ends.
+Thus the only differences are the first and last bits, $0,1$
+in $v$ and $1,0$ in $w$.
+
+For a word $u$ of length $i$ and count $m$, moving its first
+bit $e$ to the end gives a word $u'$ with
+\[
+                   2N(u')=3^e N(u)+eD(w)
+\]
+by composition. Since $\gcd(D(w),6)=1$, divisibility of the
+numerator by any divisor of $D(w)$ is invariant under rotation.
+In particular, write $w=1A0$ and $v=0A1$. Rotating both once
+gives $A01$ and $A10$. The maps for $01$ and $10$ are
+$(3y+2)/4$ and $(3y+1)/4$, so
+\[
+           N(A01)-N(A10)=2^{i-2}.
+\]
+Any common divisor of $D(w),N(w),N(v)$ must therefore be one.
+
+We obtain a contradiction in both cases for $\gcd(i,m)$.
+We already have $D(w)\mid N(w)$ by
+\eqref{rising_blocks_cycle_numerator} with $d=0$.
+
+If $\gcd(i,m)=1$, rotate $v$ by $a$ positions with
+$am\equiv-1\bmod i$. The new prefix counts are
+$\lfloor(jm+i-1)/i\rfloor$, which agree with $J_j$ since
+$i\nmid jm$ for $0<j<i$. Thus $D(w)\mid N(v)$ by rotation,
+and $D(w)>1$ because $2^i=3^m+1$ is impossible modulo eight.
+
+If $g=\gcd(i,m)>1$, the word $v$ consists of $g$ copies of a
+word of length $i/g$ and count $m/g$. Composing the affine maps
+shows that $N(v)$ is divisible by
+\[
+  \sum_{a=0}^{g-1}2^{ai/g}3^{(g-1-a)m/g}
+      =\frac{D(w)}{2^{i/g}-3^{m/g}}>1 .
+\]
+This also divides $D(w)$. In either case we have the excluded
+common divisor greater than one. This proves existence.
+\end{proof}
+
+\begin{remark}[Rising blocks on the three kinds of orbit]
+\label{rem_rising_three_kinds}
+Let $M=M(N)$ be the maximum number of disjoint rising blocks
+among the first $N$ steps from $x_0$, now allowing repetitions.
+For the three cases of \cref{lemma_trichotomy} the bounds are
+as follows, with $N\ge2$ and an absolute $c>0$.
+\[
+ \begin{array}{l|l}
+ \text{Orbit from }x_0&\text{Bound on }M\\ \hline
+ \text{Reaches }1 & M=O_{x_0}(1)\\
+ \text{Enters another cycle in }C & M\ge N/\ell_C-O_{x_0}(1)\\
+ \text{Escapes} & M\ge c\sqrt N(\ln N)^{-15}-\log_2x_0-2
+ \end{array}
+\]
+
+On $\{1,2\}$ the bits alternate, so any $h$ consecutive steps
+include at most $\lceil h/2\rceil\le\lceil\lambda h\rceil$ odd
+steps. Thus $M=0$ on this cycle for every $N$, showing why
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(3)} requires
+distinct sites. Every rising block of a visitor starts before
+arrival at one. On a different cycle, \cref{lem_rising_cycles}
+gives a block whose copies one lap apart are disjoint. This gives
+the second bound after allowing for the initial path and incomplete
+laps.
+
+On escape every prefix is non-repeating. Apply
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(3)} with
+$L=2+\log_2 x_0+M$. If $L\le N$ use $\ln L\le\ln N$, and if
+$L>N$ decrease $c$ to obtain the stated bound. Thus for each
+fixed start $M(N)$ stays bounded exactly when the orbit reaches
+$1$. This gives no finite stopping rule for all starts.
+\end{remark}

@@ -1,0 +1,844 @@
+\section{Rates for first entrance}\label{sec:entrance_rates}
+
+A first entrance into $[1,R]$ from above must be a halving.
+It therefore lands in $(R/2,R]$. For example, among the starts
+$1,\ldots,10$ only $1$ and $2$ first enter $[1,5]$ in its lower
+half. Both enter at time zero. Their combined probability is $1/5$,
+whereas the limiting law for this cutoff gives them mass zero.
+
+Write $Y_R=\Lambda_{[1,R]}$ for the first site visited in this
+interval by the shortcut orbit, retaining $\mathrm{none}$ on
+failure. For integer $R\ge1$ and real $h\ge1$ we use
+\[
+ X=R2^h,\qquad x\text{ of law }\Pr_{\log_2 R+h},\qquad
+ \alpha_{R,h}=\mathcal L(Y_R(x)),\qquad \pi_R=\varpi_{[1,R]} .
+\]
+Here $\pi_R$ is the fixed-cutoff limit by
+\cref{landing_law}\textup{(c)}. Put
+\[
+ m(h)=\liminf_{R\to\infty}\dTV(\alpha_{R,h},\pi_R),\qquad
+ \Delta(h)=\sup_{R\ge1}\dTV(\alpha_{R,h},\pi_R).
+\]
+The lower half of the interval gives
+\begin{equation}\label{entrance_half}
+ \dTV(\alpha_{R,h},\pi_R)
+ \ge\frac{\lfloor R/2\rfloor}{\lfloor R2^h\rfloor},
+ \qquad m(h)\ge 2^{-h-1}.
+\end{equation}
+Thus it is the gap $h$ between the two logarithmic heights that
+must grow for a uniform estimate.
+
+At large $h$ the mass in \eqref{entrance_half} is too small to
+give the lower bound of \cref{theorem_entrance_rate}. We will
+look at the location of the entrance within the upper half.
+In logarithmic coordinates the fair walk has displacement
+$-n+\theta j$ after $n$ steps with $j$ upward steps, where
+$\theta=\log_2 3$. Summing over $n$ leaves a rotation by $\theta$
+for each increase of $j$ by one.
+For the upper bound we approximate the weights of these rotations
+by a Gaussian. Its Fourier transform gives the exponential in the
+series below. Interpolating the counts for uniform sampling gives
+the derivative bound that supplies the factor $1/k$ at frequency $k$.
+For the lower bound we choose a single bounded function of the
+entrance site that detects many of these frequencies at once.
+
+Tao \cite[arXiv:1909.03562v7, Proposition~1.11]{tao2022} compares
+first passage locations for the odd map at two scales of
+logarithmically distributed odd starts. Here the sampling is
+uniform on the integers and we compare with the limit at the
+same cutoff. The lower bound concerns this choice of sampling.
+
+\subsection{The series of rotation frequencies}
+
+Recall $\gamma=1-\theta/2$. For $k\in\Z$
+let $\delta_k=k\theta-\lfloor k\theta+1/2\rfloor$, so that
+$|\delta_k|=\|k\theta\|$ is the distance to the nearest integer.
+Write the series of \cref{theorem_entrance_rate} as
+\[
+ a=\frac{\pi^2}{2\gamma^3},\qquad
+ d_k(h)=\frac{\exp(-ah\delta_k^2)}{k}\quad(k\ge1),\qquad
+ D(h)^2=\sum_{k\ge1}d_k(h)^2 .
+\]
+We first estimate how much the series changes when $h$ decreases
+and how many frequencies suffice to recover its order of magnitude.
+
+\begin{lemma}[Size and concentration of the series]\label{entrance_series}
+For $h\ge1$ we have $D(h)\gg h^{-1/2}$ and $D(h)\to0$ as
+$h\to\infty$. For $1\le x\le h$,
+\[
+ 0\le D(x)-D(h)\le\frac{\pi}{\sqrt6}\frac{h-x}{e x}.
+\]
+In particular $D(h-\sqrt h)\ll D(h)$ for $h\ge4$.
+
+Let $q$ be the least positive integer with
+$|\delta_q|\le(ah)^{-1/2}$. Then $q\le\lceil\sqrt{ah}\rceil$ and
+\[
+ D(h)^2\asymp\sum_{0\le j\le\lfloor\log_2 q\rfloor}
+       \max_{k\in I_j}d_k(h)^2,\qquad
+ I_j=\{k:2^j\le k<2^{j+1},\ k\le q\}.
+\]
+\end{lemma}
+
+\begin{proof}
+Partition the circle into $N=\lceil\sqrt{ah}\rceil$ equal arcs.
+Two of $0,\theta,\ldots,N\theta$ lie in the same arc. Their
+difference gives the bound on $q$, so
+$D(h)\ge d_q(h)\ge e^{-1}/q\gg h^{-1/2}$.
+Irrationality and dominated convergence give $D(h)\to0$.
+For $t\ge x$ the derivative of $d_k(t)$ has modulus at most
+$1/(e kx)$ since $s e^{-s}\le1/e$ for $s\ge0$. The triangle
+inequality in $\ell^2$ gives the stated change of height.
+
+Among any $q$ consecutive indices the points $k\theta$ modulo one
+are separated by more than $(ah)^{-1/2}$ by minimality of $q$.
+For any nonempty subset $I$ of such a block, order the distances
+$|\delta_k|$ on each side of zero separately. After the first
+distance $b$ on that side, the $l$th subsequent one is at least
+$b+l/\sqrt{ah}$. Consequently
+\[
+ \sum_{k\in I}e^{-2ah\delta_k^2}
+ \le 2\left(\sum_{l\ge0}e^{-2l^2}\right)
+              \max_{k\in I}e^{-2ah\delta_k^2}.
+\]
+Applying this on $[lq,(l+1)q)$ for $l\ge1$ bounds the sum of
+$d_k(h)^2$ over $k\ge q$ by $O(q^{-2})=O(d_q(h)^2)$.
+On each $I_j$ the factor $k^{-2}$ varies by at most four, so the
+sum there is bounded by a constant times its largest term. The
+last block includes $q$ even when $q$ is a power of two. This
+also accounts for the tail, proving the comparison.
+\end{proof}
+
+\subsection{A quantitative renewal estimate}
+
+For a function of logarithmic height put
+\[
+ (\mathcal P f)(t)=\tfrac12\bigl(f(t-1)+f(t+\theta-1)\bigr).
+\]
+The renewal sum in \cref{first_arrivals_uniform_renewal} gives a
+limit for compactly supported tests. To obtain the rate we group
+the sum by the number of upward steps and use one derivative of
+the test. Control of that derivative in mean square will suffice
+also for the lower bound.
+
+\begin{proposition}[Renewal with a summable error]\label{entrance_renewal}
+Suppose $f:[2,\infty)\to\C$ is locally absolutely continuous and
+\begin{align*}
+ |f(t)|+\|f'\|_{L^2([t,t+1])}&\le B &&(t\ge2),\\
+ |(I-\mathcal P)f(t)|&\le Bt^{-2} &&(t\ge3).
+\end{align*}
+Then $f(\infty)=\lim_{t\to\infty}f(t)$ exists and
+\[
+ |f(h)-f(\infty)|\ll B D(h)\qquad(h\ge2).
+\]
+\end{proposition}
+
+\begin{proof}
+We cut off $f$ below a height $r$. Only the terms near the cut
+need an accurate renewal estimate. Their periodization has a
+square-integrable derivative, which gives the weight $1/k$ in
+$d_k$ after Fourier expansion.
+
+\paragraph{The cutoff.}
+Extend $f$ by its value at $2$ to the left. For $r\ge4$ let
+$F(x)=f(r+x)$ and $\chi(x)=\min(1,\max(0,x))$. Then
+\[
+ (I-\mathcal P)(\chi F)=b_r+\chi(I-\mathcal P)F,\qquad
+ b_r=\chi\mathcal P F-\mathcal P(\chi F).
+\]
+The function $b_r$ is an average of
+$(\chi(x)-\chi(x+s))F(x+s)$ for $s=-1,\theta-1$. It vanishes
+outside $[1-\theta,2]\subset[-1,2]$. The product rule gives
+$\|b_r\|_\infty+\|b_r'\|_2\ll B$ uniformly in $r$.
+
+The walk has mean increment $-\gamma<0$, so
+$\mathcal P^n(\chi F)(x)\to0$ by bounded convergence. Sum the
+identity after applying $\mathcal P^n$ for $n\ge0$.
+Both sums on the right converge absolutely by
+\cref{walk_averaging}\textup{(a)}. Indeed the first uses only
+a bounded interval. For the second, the expected number of visits
+to each $[l,l+1)$ is $O(1)$, and on that interval for $l\ge0$
+the summand before averaging is $O(B(r+l)^{-2})$. Telescoping gives
+\begin{equation}\label{entrance_cutoff}
+ f(r+x)=\sum_{n\ge0}\mathcal P^n b_r(x)+O(B/r)\qquad(x\ge1).
+\end{equation}
+
+\paragraph{Grouping by the upward count.}
+Put $H(u)=\sum_{n\in\Z} b_r(u-n)$. This function has period one,
+is absolutely continuous on $[0,1]$ and satisfies
+$\|H\|_\infty+\|H'\|_{L^2([0,1])}\ll B$. For $x>2$ define
+\[
+ W_x(t)=\sqrt{\frac{2\gamma}{\pi x}}\,
+        \exp\left(-\frac{2\gamma^3}{x}
+                       \left(t-\frac{x}{2\gamma}\right)^2\right).
+\]
+We claim that, uniformly in $r$ as $x\to\infty$,
+\begin{equation}\label{entrance_gaussian}
+ \sum_{n\ge0}\mathcal P^n b_r(x)
+   =\sum_{j\in\Z}W_x(j)H(x+j\theta)+O(B/\sqrt x).
+\end{equation}
+
+The weight at $u=x-n+j\theta$ on the left is
+$p_n(j)=2^{-n}\binom nj$ for $0\le j\le n$. For fixed $j\ge0$
+at most four integers $n$ give $u\in[-1,2]$, and all satisfy
+$n\ge j$ since $x>2$ and $\theta>1$. Write
+\[
+ z=\frac{j-x/(2\gamma)}{\sqrt x},\qquad
+ n=\frac{x}{\gamma}+\theta z\sqrt x-u,\qquad
+ d=j-\frac n2=\gamma z\sqrt x+\frac u2 .
+\]
+For $|z|\le x^{1/12}$ we have $n\asymp x$ and
+$|d|\ll x^{7/12}=o(n^{3/5})$. The fair case of
+Stirling's estimate in the proof of
+\cref{lem_binomial_estimates}\textup{(ii)} gives
+\begin{align*}
+ \ln p_n(j)
+ &=\tfrac12\ln\frac{2}{\pi n}-\frac{2d^2}{n}
+       +O\left(\frac1n+\frac{d^2}{n^2}+\frac{d^4}{n^3}\right)\\
+ &=\ln W_x(j)+O\left(\frac{1+|z|^3}{\sqrt x}\right).
+\end{align*}
+Indeed the entropy term is even about $1/2$, and the prefactor
+involves $j(n-j)=n^2/4-d^2$. In the second line,
+$n/(x/\gamma)=1+O(|z|/\sqrt x+1/x)$ and
+$d^2=\gamma^2z^2x+O(|z|\sqrt x+1)$. The error is uniformly $o(1)$,
+so it also bounds the relative error up to an absolute factor.
+Summing costs $O(B/\sqrt x)$ since
+$\sum_j W_x(j)(1+|z|^3)\ll1$ by comparison on unit intervals of $z$.
+
+For $|z|>x^{1/12}$ and $0\le j\le4x/\gamma$ we have
+$n\asymp x$ and $|d|\gg |z|\sqrt x$. For larger $j$ we have
+$n\ll j$ and $d\gg j$. By \cref{lem_binomial_estimates}\textup{(iii)}
+the respective bounds for $p_n(j)$ are $O(e^{-c z^2})$ and
+$O(e^{-c j})$. Their sums and the corresponding Gaussian tails
+are $O(xe^{-c' x^{1/6}})$. Extending $W_x(j)$ to negative $j$
+costs exponentially little. Summing $b_r(u)$ over $n$ at fixed
+$j$ now gives $H(x+j\theta)$, proving \eqref{entrance_gaussian}.
+
+\paragraph{The Fourier coefficients.}
+Use $\mathrm e(t)=\exp(2\pi\mathrm i t)$ and
+$\widehat H(k)=\int_0^1 H(u)\mathrm e(-ku)\,du$.
+Parseval gives
+$\sum_k 4\pi^2 k^2|\widehat H(k)|^2=\|H'\|_2^2$.
+Thus the Fourier series of $H$ converges absolutely by
+Cauchy--Schwarz and represents $H$ everywhere by continuity.
+In \eqref{entrance_gaussian} the multiplier of $\widehat H(k)$ is
+\begin{align*}
+ M_k&=\sum_{j\in\Z} W_x(j)\mathrm e(kx+kj\theta)\\
+    &=\frac1\gamma\sum_{m\in\Z} e^{-ax(k\theta-m)^2}
+       \mathrm e\left(kx+\frac{(k\theta-m)x}{2\gamma}\right).
+\end{align*}
+The second equality is Poisson summation for the Gaussian.
+Indeed $W_x$ has integral $1/\gamma$ and after normalization
+has mean $x/(2\gamma)$ and variance $x/(4\gamma^3)$.
+Its Fourier transform at $\xi$ therefore has modulus
+$\gamma^{-1}e^{-ax\xi^2}$, giving the constant $a$ above.
+
+We have $M_0=1/\gamma+O(e^{-ax})$. On each side of $k\theta$
+the distances to the integers are at least $|\delta_k|+l$,
+in order from $l=0$. Hence $|M_k|\ll e^{-ax\delta_k^2}$, and
+\[
+ \sum_{k\ne0}|M_k\widehat H(k)|
+ \le \left(\sum_{k\ne0}\frac{|M_k|^2}{4\pi^2k^2}\right)^{1/2}
+        \|H'\|_2
+ \ll B D(x).
+\]
+Since $\widehat H(0)=\int_\R b_r$, \cref{entrance_series} and
+\eqref{entrance_cutoff} now give
+\[
+ \left|f(r+x)-\frac1\gamma\int_\R b_r(u)\,du\right|
+       \ll B\bigl(D(x)+1/r\bigr)
+\]
+for large $x$, uniformly in $r\ge4$. For fixed $r$ the limiting
+oscillation is $O(B/r)$ since $D(x)\to0$. Letting $r$ grow gives
+the Cauchy criterion. Finally take $r=\sqrt h$ and $x=h-r$ for
+large $h$. Compare $f(h)$ and its limit with the same integral.
+Both $D(h-r)$ and $1/r$ are $O(D(h))$ by \cref{entrance_series}.
+Bounded $h\ge2$ follows from $|f|\le B$ and the lower bound on $D$.
+\end{proof}
+
+\subsection{Uniformity in the stopping set}
+
+The error in \cref{one_step_averaging} decays faster than any
+inverse power of the gap in height. The renewal estimate thus
+sets the rate even when the stopping set extends far above the
+sampling interval.
+
+\begin{proposition}[Upper bound for sparse defects]\label{entrance_upper}
+Let $u\ge0$, $K\ge1$, $0<\epsilon\le1$ and let $G$ have countable
+range on the positive integers. Suppose $G(Tx)=G(x)$ off a set
+$E$ satisfying
+\[
+ \#(E\cap[1,N])\le K2^{\epsilon u}N^{1-\epsilon}
+ \qquad(N\ge1).
+\]
+Write $\xi_h$ for the law of $G$ under $\Pr_{u+h}$. With $G$ and
+$u$ fixed, there is a probability limit $\xi_\infty$ with
+\[
+ \dTV(\xi_h,\xi_\infty)\ll_{K,\epsilon} D(h)
+ \qquad(h\ge1).
+\]
+In particular, for every finite set $F$ with $\#F\le2^u$ and
+$x$ of law $\Pr_{u+h}$,
+\[
+ \dTV\bigl(\mathcal L(\Lambda_F(x)),\varpi_F\bigr)
+ +\dTV\bigl(\mathcal L(\Lambda_F^*(x)),\varpi_F^*\bigr)
+ \ll D(h)
+\]
+with an absolute constant.
+\end{proposition}
+
+\begin{proof}
+For an event $A$ in the range of $G$ the probability $\xi_t(A)$
+is a step function of $t$. To apply \cref{entrance_renewal} put
+$X_t=2^{u+t}$ and take
+\[
+ f(t)=\frac1{X_t}\int_0^{X_t}\ind_A(G(\lceil y\rceil))\,dy .
+\]
+Conditioning on $y\le\lfloor X_t\rfloor$ changes this probability
+by at most $1/X_t$ and gives $\xi_t(A)$. The function $f$ is
+locally absolutely continuous with
+\[
+ f'(t)=(\ln2)\bigl(\ind_A(G(\lceil X_t\rceil))-f(t)\bigr)
+ \quad\text{almost everywhere}.
+\]
+In particular $|f'|\le\ln2$ almost everywhere, uniformly in $A$.
+
+By \cref{one_step_averaging}\textup{(c)} with exponent two at
+height $u+t$, the error in averaging $\xi_t(A)$ at the two
+shifted heights is $O_{K,\epsilon}(t^{-2})$. Rounding at all three
+heights costs $O(2^{-u-t})$. Thus \cref{entrance_renewal} applies
+with $B\ll_{K,\epsilon}1$, and for $t\ge h\ge2$,
+\[
+ |\xi_t(A)-\xi_h(A)|\ll_{K,\epsilon}D(h)
+\]
+by monotonicity of $D$ and \cref{entrance_series}. Taking the
+supremum over $A$ gives a Cauchy family in the first norm. Its
+limit is a probability by completeness of $\ell^1$. Let $t$ tend
+to infinity and use boundedness for $1\le h<2$.
+
+The function $\Lambda_F$ is unchanged by the first step outside
+$F$, including on paths avoiding $F$. Use $K=\epsilon=1$.
+For $\Lambda_F^*$ use $E=\heads_0\cup F$ by
+\cref{stopped_label,label_facts}. For the absolute $\epsilon_0$
+of \cref{label_facts}\textup{(e)},
+\[
+ \#(E\cap[1,N])\ll N^{1-\epsilon_0}+\min(N,2^u)
+                  \ll 2^{\epsilon_0u}N^{1-\epsilon_0}.
+\]
+This also proves convergence in \cref{landing_law}\textup{(a), (c)}
+and gives the same limits by uniqueness.
+\end{proof}
+
+In particular $\Delta(h)\ll D(h)$ by taking $u=\log_2 R$.
+Applying functions to the stopped label contracts total variation.
+Thus the laws in \cref{landing_law} and the joint law in
+\cref{landing_law_uses} have error $O(D(h))$ for $\#F\le2^u$.
+
+\begin{corollary}[Rates for densities]\label{entrance_densities}
+Let $u\ge0$ and $h\ge1$. Every mark $f$ with $\#F_f\le2^u$
+satisfies $|\E_{u+h} f(x)-d(f)|\ll\|f\|_\infty D(h)$.
+In particular, for every real $X\ge2$,
+\[
+ \sup_{y\ge1}\left|\frac{\#(P(y)\cap[1,X])}{X}-d(y)\right|
+ +\sup_{A\ \mathrm{invariant}}
+      \left|\frac{\#(A\cap[1,X])}{X}-d(A)\right|
+ \ll D(\log_2 X).
+\]
+The implied constants are absolute.
+\end{corollary}
+
+\begin{proof}
+Take $F=F_f$. By \cref{landing_law}\textup{(d)} the mean error
+is at most $2\|f\|_\infty$ times the stopped label distance in
+\cref{entrance_upper}. For the densities take $u=0$ and $h=\log_2 X$.
+The only possible defect of $\ind_{P(y)}$ is $y$, and the indicator
+of an invariant set has no defects. Replacing $\lfloor X\rfloor$
+by $X$ in either denominator costs at most $1/X\ll D(h)$ by
+\cref{entrance_series}.
+\end{proof}
+
+These absolute errors give no bound on the time needed to visit
+$y$. In particular they do not decide whether $d(1)=1$.
+
+\begin{corollary}[Growing cutoffs]\label{entrance_cutoffs}
+Let $x$ be uniform on the positive integers through $X$, and let
+$R=R(X)$ be a positive integer. As $X\to\infty$,
+\[
+ \sup_{\#F\le R}\dTV\bigl(\mathcal L(\Lambda_F(x)),\varpi_F\bigr)
+     \longrightarrow0
+ \quad\Longleftrightarrow\quad R=o(X).
+\]
+The criterion is the same for $F=[1,R]$ alone, and in both cases
+for the stopped labels and their own limits.
+\end{corollary}
+
+\begin{proof}
+For $R=o(X)$ use \cref{entrance_upper} with $h=\log_2(X/R)\to\infty$.
+Conversely for $F=[1,R]$ the lower half in \eqref{entrance_half}
+has mass $\lfloor\min(X,R/2)\rfloor/\lfloor X\rfloor$ against
+zero in the limit law for that $R$. This mass can tend to zero
+only if $R=o(X)$. Since
+$\Lambda_F(x)=\Lambda_F(\Lambda_F^*(x))$ by \cref{landing_law},
+the stopped label distance is at least the entrance distance.
+\end{proof}
+
+There is no positive lower bound for every set of a given size.
+For each $X$ take $R$ distinct multiples of three above $X$. Each can be
+reached only from its doublings by \cref{label_facts}\textup{(d)}.
+Their union of predecessor sets misses the entire sample and
+has density zero. Both entrance laws put all mass at
+$\mathrm{none}$.
+
+\subsection{The correction at a first visit}
+
+The first entrance into a small interval can lose the information
+that a path visits a larger target. For example, the starts
+$5$ and $1$ both reach $1$, since $5\to8\to4\to2\to1$. Only the
+first passes through $5$, as $1\to2\to1$. Stopping on $\{1,5\}$
+preserves this distinction. In general we insert the target $y$
+in the stopping set and estimate the correction incurred before
+the stop.
+
+\begin{proposition}[Uniform interval error]\label{entrance_marks}
+For $X\ge2$ let $x$ be uniform on the positive integers up to $X$.
+Let $\mu_y^{\log}$ be the image of the measure $\mu_y$ of
+\cref{first_visit_series} under $u\mapsto-\log_2 u$. Then
+\[
+ \sup_{y\ge1}\sup_I
+ \left|\Pr\{x\in P(y),\ \mathcal E_{t_y(x)}(x)\in I\}
+           -\mu_y^{\log}(I)\right|
+ \ll D(\log_2 X).
+\]
+The suprema are over all positive integer targets and all real
+intervals with either endpoint convention. Equivalently, the same
+bound holds for $D_x^{(y)}=x3^{J_t(x)}/(2^ty)=2^{-\mathcal E_t(x)}$
+with the measure $\mu_y$, where $t=t_y(x)$ on $x\in P(y)$.
+\end{proposition}
+
+\begin{proof}
+Let $v=\log_2 X$ be large and set
+\[
+ r=\sqrt v,\qquad R=\lfloor2^r\rfloor-1,\qquad
+ F=\{1,\ldots,R\}\cup\{y\}.
+\]
+In all cases $\#F\le2^r$, even for $y>X$. Put $z=\Lambda_F(x)$
+and interpret $z\in P(y)$ as false for $z=\mathrm{none}$.
+Since $y\in F$, we have $x\in P(y)$ exactly when $z\in P(y)$.
+On these paths $t_y(x)=t_F(x)+t_y(z)$, so the product formula
+in \cref{def_state_offset_correction} gives
+$D_x^{(y)}=D_x^{(z)}D_z^{(y)}$.
+
+For $x\in P(y)$ the departures before the stop exceed $R$ and
+are distinct. A repetition would trap the orbit in a cycle
+disjoint from $F$. Thus
+\cref{lemma_reciprocal_bound_distinct_sites} gives, for absolute
+$C,\beta>0$,
+\[
+ 0\le D_z^{(y)}-D_x^{(y)}
+ \le 1-D_x^{(z)}
+ \le\sum_{i<t_F(x)}\frac1{3T^ix}\le C R^{-\beta}=:\delta .
+\]
+Indeed each odd departure at $w$ contributes a factor $3w/(3w+1)$
+to $D_x^{(z)}$. The empty prefix is allowed.
+
+Keep $F$ and $y$ fixed for the moment. For a uniform start up to
+an auxiliary cutoff $Y$ write
+\begin{align*}
+ A_Y(s)&=\Pr\{x\in P(y),\ D_x^{(y)}\le s\},\\
+ \widetilde A_Y(s)&=\Pr\{z\in P(y),\ D_z^{(y)}\le s\}.
+\end{align*}
+Then $\widetilde A_Y(s)\le A_Y(s)\le\widetilde A_Y(s+\delta)$.
+As $Y\to\infty$,
+$A_Y(s)\to A(s)=\mu_y((-\infty,s])$ at every $s$ by
+\cref{first_visit_series}, since $\mu_y$ is atomless and the
+normalization by $\lfloor Y\rfloor$ costs at most $1/Y$.
+Also $\widetilde A_Y(s)$ tends to the corresponding probability
+$\widetilde A(s)$ under $\varpi_F$. Thus
+$\widetilde A(s)\le A(s)\le\widetilde A(s+\delta)$.
+
+At the original $X$, \cref{entrance_upper} with $u=r$ gives
+$\sup_s|\widetilde A_X(s)-\widetilde A(s)|\ll D(v-r)$.
+Combining both pairs of inequalities yields
+\[
+ A(s-\delta)-O(D(v-r))\le A_X(s)
+       \le A(s+\delta)+O(D(v-r)).
+\]
+The uniform interval bound $\mu_y(I)\ll |I|^\eta$ of
+\cref{first_visit_series} uses the reciprocal tail in
+\cref{first_visit_minima} and the offset estimate in
+\cref{strict_bands_measure}. It holds also for $3\mid y$, when
+$\mu_y=0$. Therefore, uniformly in $s,y$,
+\[
+ |A_X(s)-A(s)|\ll D(v-r)+\delta^\eta\ll D(v)
+\]
+by \cref{entrance_series} and $R\asymp2^{\sqrt v}$. Subtraction
+and left limits give every interval, including singletons.
+The logarithmic change of variable is monotone. Bounded $v\ge1$
+follows from \cref{entrance_series}.
+\end{proof}
+
+The estimate sums over all dates and precedes any normalization
+by the probability of a visit. When $d(y)>0$, the finite samples
+are atomic and their limit is atomless, so convergence on intervals
+cannot be strengthened to total variation.
+
+\subsection{A limit as the cutoff grows}
+
+We turn to the lower bound. Keep $h$ fixed and let $R$ tend to
+infinity. After division by $R$, any fixed number of shortcut
+steps from a uniform start has a limit given by independent fair
+multipliers $1/2$ and $3/2$. In this model we can calculate the
+expectation of certain powers at first entrance exactly.
+
+Let $L_0=0$ and let $L_n$ have independent increments taking the
+values $-1,\theta-1$ with equal probabilities. For a logarithmic
+starting height $u$ put
+\[
+ \tau_u=\min\{n\ge0:u+L_n\le0\}.
+\]
+Negative drift makes this time finite almost surely. For
+$\psi\in C([-1,0],\C)$ extend $\psi$ by zero off $[-1,0]$ and put
+\[
+ \psi^{(R)}(y)=\psi(\log_2(y/R)),\qquad
+ \psi^{(R)}(\mathrm{none})=0 .
+\]
+For the model define
+\[
+ G_\psi(u)=\E\psi(u+L_{\tau_u}),\qquad
+ f_\psi(t)=(\ln2)\int_{-\infty}^t2^{u-t}G_\psi(u)\,du .
+\]
+The second expression averages over a starting point $2^u$
+uniform on $(0,2^t]$. For a law $\xi$ write $\xi(\psi^{(R)})$ for the
+expectation of the test.
+
+\begin{lemma}[Two bounds on the limiting difference]\label{entrance_walk}
+For every such $\psi$ the limit $f_\psi(\infty)$ exists. At each
+fixed $h\ge1$,
+\[
+ \lim_{R\to\infty}\alpha_{R,h}(\psi^{(R)})=f_\psi(h),\qquad
+ \lim_{R\to\infty}\pi_R(\psi^{(R)})=f_\psi(\infty).
+\]
+The linear functional $\beta_h(\psi)=f_\psi(h)-f_\psi(\infty)$
+satisfies
+\[
+ |\beta_h(\psi)|\ll D(h)\|\psi\|_2,\qquad
+ |\beta_h(\psi)|\le2m(h)\|\psi\|_\infty ,
+\]
+where the norms are on $[-1,0]$.
+\end{lemma}
+
+\begin{proof}
+Fix a horizon $n$. By \cref{lemma_parity_bijection}, each parity
+word of length $n$ occurs on one residue class modulo $2^n$.
+As $R\to\infty$ each class has share tending to $2^{-n}$, and
+within each class $x/R$ tends in law to the same uniform input on
+$(0,2^h]$. By \cref{def_state_offset_correction} the scaled offset
+at every step through $n$ is at most $(3/2)^n/R$. The limiting
+path thus has positions $2^{u+L_j}$ for $0\le j\le n$, with $2^u$
+independent of the increments. Hitting either endpoint $1/2,1$
+at any of these times has probability zero in the limit. Hence
+both the expected score with zero assigned to paths still above
+the cutoff at every time through $n$, and the probability of
+such paths, converge to their model values. The error of this
+truncation is bounded by $\|\psi\|_\infty$ times the latter
+probability. In the model this tends to zero as $n\to\infty$.
+This proves the first limit, allowing nonentrance for integer
+orbits.
+
+To apply \cref{entrance_renewal}, let $I$ be any unit interval.
+Jensen's inequality followed by counting all visits gives
+\begin{align*}
+ \int_I |G_\psi(u)|^2\,du
+ &\le\sum_{n\ge0}\int_I \E|\psi(u+L_n)|^2\,du\\
+ &=\int_{-1}^0|\psi(y)|^2\sum_{n\ge0}\Pr\{L_n\in y-I\}\,dy
+ \ll\|\psi\|_2^2
+\end{align*}
+by \cref{walk_averaging}\textup{(a)}. Splitting the integral for
+$f_\psi$ into unit intervals and summing the geometric bounds
+gives $\|f_\psi\|_\infty\ll\|\psi\|_2$. This function is locally
+absolutely continuous with $f_\psi'=(\ln2)(G_\psi-f_\psi)$ almost
+everywhere. Thus the derivative has second norm $O(\|\psi\|_2)$
+on each unit interval.
+
+Above zero the first step gives $G_\psi=\mathcal P G_\psi$.
+At and below zero, $G_\psi=\psi$, so $G_\psi-\mathcal P G_\psi$
+is supported in $[-\theta,0]$ and has first norm $O(\|\psi\|_2)$.
+The convolution defining $f_\psi$ commutes with $\mathcal P$.
+Consequently
+\[
+ |(I-\mathcal P)f_\psi(t)|\ll 2^{-t}\|\psi\|_2\qquad(t>0).
+\]
+This proves existence of the limit and the first bound on
+$\beta_h$ by \cref{entrance_renewal}, using the supremum bound
+for $1\le h<2$.
+
+Finally, for each fixed auxiliary height $H\ge1$, comparison
+through $\alpha_{R,H}$ gives
+\[
+ \limsup_{R\to\infty}|\pi_R(\psi^{(R)})-f_\psi(\infty)|
+ \le 2\|\psi\|_\infty\Delta(H)+|\beta_H(\psi)|.
+\]
+The right side tends to zero as $H\to\infty$ by
+\cref{entrance_upper,entrance_series}. This is where we need
+uniformity of the upper bound in $R$. Taking the lower limit in
+\[
+ |\alpha_{R,h}(\psi^{(R)})-\pi_R(\psi^{(R)})|
+ \le2\|\psi\|_\infty\dTV(\alpha_{R,h},\pi_R)
+\]
+proves the second bound. Both comparisons use the sum of absolute
+masses and hence apply to complex tests.
+\end{proof}
+
+\subsection{Harmonic powers and a bounded test}
+
+The equation for a power preserved in expectation by one step
+is
+\begin{equation}\label{entrance_equation}
+ \tfrac12\bigl(2^{-s}+(3/2)^s\bigr)=1 .
+\end{equation}
+For the relation between Diophantine conditions and the zeros of
+one minus a Fourier--Laplace transform in renewal theory see
+Boyer \cite[Proposition~2.18]{boyer2015}. Here a local calculation
+at the two possible steps recovers the constant $a$ in the
+Gaussian multiplier.
+
+\begin{lemma}[Harmonic powers]\label{entrance_harmonics}
+For all sufficiently large $h$ and all $k\ge1$ with
+$|\delta_k|\le h^{-1/4}$ there is a solution $s_k$ of
+\eqref{entrance_equation} such that
+\[
+ s_k\ln2=2\pi\mathrm i k+w_k,\qquad
+ |w_k|\ll|\delta_k|,\qquad
+ \Re w_k=-a\delta_k^2+O(\delta_k^4).
+\]
+For $\psi_k(u)=2^{s_k u}$ on $[-1,0]$ we have
+$|\beta_h(\psi_k)|\asymp d_k(h)$ uniformly in these indices.
+\end{lemma}
+
+\begin{proof}
+Write $s\ln2=2\pi\mathrm i k+w$. With $\delta=\delta_k$, the
+left side of \eqref{entrance_equation} becomes
+\[
+ e^{-\gamma w+\pi\mathrm i\delta}
+       \cosh(\theta w/2+\pi\mathrm i\delta).
+\]
+Taking the analytic logarithm near one gives the equation
+\[
+ -\gamma w+\pi\mathrm i\delta
+      +\ln\cosh(\theta w/2+\pi\mathrm i\delta)=0 .
+\]
+Its derivative in $w$ at $(0,0)$ is $-\gamma$. The implicit
+function $w(\delta)$ through zero is analytic on a neighborhood
+independent of $k$. Its linear term is $\pi\mathrm i\delta/\gamma$.
+Since $1+\theta/(2\gamma)=1/\gamma$, the quadratic term from
+$\ln\cosh$ is $-\pi^2\delta^2/(2\gamma^2)$. Hence
+\[
+ w(\delta)=\pi\mathrm i\delta/\gamma-a\delta^2+O(|\delta|^3).
+\]
+For real $\delta$, uniqueness gives
+$w(-\delta)=\overline{w(\delta)}$, so the real remainder is
+$O(\delta^4)$.
+
+These bounds are effective. For $|\delta|\le\gamma^2/(32\pi)$
+and $|w|\le\gamma/8$, put $z=\theta w/2+\pi\mathrm i\delta$.
+Then $|z|\le\gamma/8$. On $|z|\le1/4$ the power series give
+$|\tanh z|\le2|z|$, since
+$|\sinh z|\le |z|\cosh(1/4)$ and
+$|\cosh z|\ge2-\cosh(1/4)$. Integration yields
+$|\ln\cosh z|\le |z|^2$. Thus
+$w\mapsto(\pi\mathrm i\delta+\ln\cosh z)/\gamma$ maps the
+indicated disk into itself with derivative of modulus at most
+$1/4$. Iteration gives the analytic branch on the open disk in
+$\delta$, and Cauchy's estimates bound the Taylor remainder on
+the disk of half the radius.
+
+Take $w_k=w(\delta_k)$. For large $h$ the retained indices have
+$-1/2<\Re s_k<0$ and $|1+s_k|\asymp k$, since $\delta_k\ne0$.
+
+Put $s=s_k$. Starting from $b=2^u>1$, the process
+$(b2^{L_{n\wedge\tau_u}})^s$ is a martingale by
+\eqref{entrance_equation}. Its modulus is at most one before
+the stop and at most $\sqrt2$ there, since the final position
+lies in $(1/2,1]$. Thus bounded convergence gives $G_{\psi_k}(u)=b^s$.
+For $b\le1$ the immediate score is $b^s$ on $[1/2,1]$ and zero
+below. For $t\ge1$ we obtain
+\[
+ f_{\psi_k}(t)=2^{-t}\int_{1/2}^{2^t} b^s\,db
+       =\frac{2^{ts}-2^{-t-s-1}}{1+s},\qquad
+ f_{\psi_k}(\infty)=0.
+\]
+The ratio of the second numerator term to the first has modulus
+$2^{-(t+1)(1+\Re s)}\le1/2$. At $t=h$ the first has modulus
+$\exp(-ah\delta_k^2+O(h\delta_k^4))$, and $h\delta_k^4\le1$.
+Division by $|1+s|$ proves the claim.
+\end{proof}
+
+A single power detects one summand. Using only the largest would
+leave a possible factor $O(\sqrt{\ln(2+h)})$ by
+\cref{entrance_series}. We combine frequencies from distinct
+dyadic blocks. A fourth moment bound lets us truncate the sum at
+an absolute height.
+
+\begin{proposition}[Lower bound for intervals]\label{entrance_lower}
+For every real $h\ge1$ we have $m(h)\gg D(h)$.
+\end{proposition}
+
+\begin{proof}
+For large $h$, choose one maximizer of $d_k(h)$ from each $I_j$
+in \cref{entrance_series}. Discard any chosen $k$ with
+$|\delta_k|>h^{-1/4}$. Even over all positive integers the
+discarded squared sum is at most
+$(\pi^2/6)e^{-2a\sqrt h}=o(D(h)^2)$. Thus the remaining set
+$\mathcal K$ satisfies
+\[
+ \#\mathcal K\ll\ln h,\qquad \sum_{k\in\mathcal K}d_k(h)^2\gg D(h)^2 .
+\]
+Using \cref{entrance_harmonics}, put
+\[
+ b=\left(\sum_{k\in\mathcal K}|\beta_h(\psi_k)|^2\right)^{1/2},\qquad
+ c_k=\frac{\overline{\beta_h(\psi_k)}}b,\qquad
+ Q=\sum_{k\in\mathcal K}c_k\psi_k .
+\]
+Then $\sum_{k\in\mathcal K}|c_k|^2=1$ and $\beta_h(Q)=b\gg D(h)$.
+
+On $[-1,0]$ compare $Q$ with
+$Q_0(u)=\sum_{k\in\mathcal K}c_k\mathrm e(ku)$.
+Since $\psi_k(u)=\mathrm e(ku)e^{w_ku}$, Cauchy--Schwarz gives
+\[
+ \|Q-Q_0\|_\infty\ll h^{-1/4}\sqrt{\#\mathcal K}\ll1 .
+\]
+For each frequency $n$ in $Q_0^2$ the larger summand of $n=k+l$
+lies in $[n/2,n)$. This meets at most two dyadic blocks, each
+containing at most one index of $\mathcal K$. There are at most four
+ordered pairs. By Parseval and Cauchy--Schwarz,
+\[
+ \|Q_0\|_4^4
+   =\sum_n\left|\sum_{\substack{k,l\in\mathcal K\\k+l=n}}c_k c_l\right|^2
+   \le4\sum_{k,l\in\mathcal K}|c_k c_l|^2=4.
+\]
+Hence $\|Q\|_4\ll1$.
+
+For $A>0$ let $Q_A=Q$ where $|Q|\le A$ and $Q_A=AQ/|Q|$
+elsewhere. This is a continuous test on $[-1,0]$, and
+\[
+ \|Q-Q_A\|_2^2\le\int_{\{|Q|>A\}}|Q|^2
+               \le A^{-2}\|Q\|_4^4 .
+\]
+The first estimate of \cref{entrance_walk} gives
+$|\beta_h(Q-Q_A)|\ll D(h)/A$. Fix an absolute $A$ large enough
+to make this at most $b/2$. By the second estimate,
+\[
+ D(h)\ll b/2\le|\beta_h(Q_A)|\le2A m(h).
+\]
+The test depends on $h$ but is fixed before $R$ tends to infinity.
+For bounded $h\ge1$ use \eqref{entrance_half} and $D(h)\le\pi/\sqrt6$.
+\end{proof}
+
+For each fixed $h\ge1$ this gives $\dTV(\alpha_{R,h},\pi_R)\gg D(h)$
+for all $R\ge R_0(h)$, with an absolute implied constant.
+We do not estimate $R_0(h)$. The argument uses the whole entrance
+law and gives no matching lower bound for any fixed target, for
+the component law or for the interval error in \cref{entrance_marks}.
+
+\subsection{Power bounds}
+
+For random walks on a circle, Berkes and Borda
+\cite[p.~2]{berkesborda2022} review the exponent $1/(2\tau)$
+in Kolmogorov distance under a Diophantine condition and a finite
+second moment. Here the error is in total variation for the
+entire entrance law, uniformly over integer cutoffs.
+
+\begin{corollary}[Arithmetic criterion for a power bound]
+\label{entrance_powers}
+For every real $\tau\ge1$ we have
+\begin{align*}
+ \Delta(h)\ll_\tau h^{-1/(2\tau)}
+ &\quad\Longleftrightarrow\quad
+      \inf_{k\ge1} k^\tau\|k\theta\|>0,\\
+ \Delta(h)=o(h^{-1/(2\tau)})
+ &\quad\Longleftrightarrow\quad
+      k^\tau\|k\theta\|\longrightarrow\infty .
+\end{align*}
+In particular $h^{-1/2}\ll\Delta(h)\ll h^{-25/206}$ for $h\ge1$.
+The absolute constants are effective in principle.
+\end{corollary}
+
+\begin{proof}
+By \cref{entrance_upper,entrance_lower} it suffices to use $D(h)$
+in both tests. Suppose $k^\tau|\delta_k|\ge c>0$ for all $k\ge1$.
+Group the indices into sets
+\[
+ E_j(h)=\{k\ge1:j\le\sqrt h\,|\delta_k|<j+1\},
+       \qquad j=0,1,\ldots .
+\]
+If $l$ belongs to $E_j(h)$ or is a positive difference of members,
+then $\|l\theta\|\le 2(j+1)/\sqrt h$. It follows that
+$l\ge L_j=(c\sqrt h/(2j+2))^{1/\tau}$. The $i$th index in increasing
+order is at least $iL_j$, starting with $i=1$. Hence
+\[
+ h^{1/\tau}\sum_{k\in E_j(h)}d_k(h)^2
+ \le\frac{\pi^2}{6}
+       \left(\frac{2j+2}{c}\right)^{2/\tau}e^{-2aj^2}.
+\]
+Summing proves the power bound. If $k^\tau|\delta_k|\to\infty$,
+one positive $c$ still works throughout. For fixed $j$ all
+members and all positive differences tend uniformly to infinity,
+since no fixed positive $l$ has $\|l\theta\|=0$. Thus for that
+$j$ we can eventually take $c$ arbitrarily large in the display.
+Dominated convergence proves the little-oh bound.
+
+Conversely set $h=|\delta_k|^{-2}$, so that $D(h)\ge e^{-a}/k$.
+The power bound gives $1/k\ll_\tau|\delta_k|^{1/\tau}$.
+For the little-oh assertion, any sequence $k\to\infty$ with
+$k^\tau|\delta_k|$ bounded has $h\to\infty$ and
+\[
+ h^{1/(2\tau)}D(h)\ge
+           e^{-a}(k^\tau|\delta_k|)^{-1/\tau},
+\]
+contradicting the asserted decay. This includes $\tau=1$.
+
+The lower power follows from \cref{entrance_series,entrance_lower}.
+The disk in \cref{entrance_harmonics} makes the large-$h$ estimates
+effective, and \eqref{entrance_half} covers the bounded range.
+For the upper power take $p$ nearest to $k\theta$, so $1\le p\le2k$.
+Apply \cref{lem_irrationality_log3_2} to the integer pair $(p,k)$.
+Since $\lambda=\log_3 2=1/\theta$, this gives
+\[
+ \|k\theta\|=\theta|k-\lambda p|\gg k^{-4.12}.
+\]
+Now $1/(2\cdot4.12)=25/206$.
+
+Only this last numerical exponent uses the two-logarithm estimate.
+To see effectivity, the multiplier
+$70\cdot 2^{0.490974n}\operatorname{lcm}(1,\ldots,n)$ in that
+proof has logarithm divided by $n$ at most
+\[
+ \frac{\ln70}{n}+0.490974\ln2+1+
+        \frac{0.15}{(\ln n)^3}+\frac{\ln n}{\sqrt n}<1.34035
+ \qquad(n\ge10^{18}).
+\]
+Indeed Axler \cite[Theorem~1, (1.5)]{axler2018} bounds the sum of
+the logarithms of the primes. Higher powers come only from primes
+at most $\sqrt n$ and cost at most $\ln n$ per prime. The displayed
+bound decreases with $n$ in this range. At $10^{18}$ use
+$\ln70<5$, $2<\ln10<3$ and $\ln2<0.6932$.
+This gives an effective threshold for the prime estimate in
+\cref{lem_irrationality_log3_2}. The integral estimates there
+use fixed rational comparisons. Any remaining finite range of
+denominators admits an effective bound by comparing integer
+powers of two and three.
+
+The other input for the upper bound,
+\cref{one_step_averaging}\textup{(c)}, uses the effective
+estimate modulo three in \cref{eng_residue_lemma}\textup{(iii)}
+with exponent four for the delay $\lfloor\sqrt t\rfloor$ at
+gap $t$. No class comparison using the Subspace Theorem is
+required.
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_entrance_rate}]
+Take $u=\log_2 R$ in \cref{entrance_upper}. This gives the bound
+$C D(h)$ for every set of at most $R$ sites, with the same absolute
+constant, hence also for $\Delta(h)$. For $[1,R]$,
+\cref{entrance_lower} gives $cD(h)\le m(h)$, and
+$m(h)\le\Delta(h)$ by definition.
+\end{proof}

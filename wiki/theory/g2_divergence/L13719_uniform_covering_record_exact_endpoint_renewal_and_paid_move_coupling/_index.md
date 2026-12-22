@@ -1,11 +1,11 @@
 ---
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
 desc: |
-  Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
+  Uniform covering c > 0.04824224714425 and its fixed-start transfer,
   L13506 game bound A < 3.155816165081, cubic-log transform decay B >
   0.004179872198 and pinned B_pin > 0.005573162931 (A^2 B_pin <= (ln 2)^3/3),
   finite-k coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
-  exact b = 1/2 endpoint renewal, quadratic-band obstruction c < 4933/100000,
+  exact b = 1/2 endpoint renewal, quadratic bands with triangular cost c < 4933/100000,
   sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact M_11 =
   3,118,956,667,413,107,126,283.
 tags: []
@@ -20,14 +20,18 @@ statement: |
   wholly zero-import, for v >= 2 let K = floor(log_(3/2) v),
   a_j = round(v (2/3)^(K - j)), A(v) = {0 <= j < K : 2 a_(j+1) != 3 a_j},
   and let C_Delta(A(v)) be the minimum number of intervals of diameter Delta
-  covering A(v) (and identically for positive integers and odd-denominator
-  rationals). As K / (1 + Delta) -> infinity, uniformly over v >= 2 and Delta >= 0,
+  covering A(v). As K / (1 + Delta) -> infinity, uniformly over v >= 2 and Delta >= 0,
     C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2,
-    c > 4824224714425 / 10^14 = 0.04824224714425,
-  yielding A <= (ln 2)/sqrt(c) < 3155816165081 / 10^12 = 3.155816165081 and
+    c > 4824224714425 / 10^14 = 0.04824224714425.
+  For each fixed positive rational start with odd denominator, the same
+  bound with N in place of K holds for the even shortcut input dates
+  before N, uniformly as N / (1 + Delta) -> infinity. Parity is that
+  of the numerator over the fixed odd denominator.
+  The rounded bound gives A <= (ln 2)/sqrt(c) < 3155816165081 / 10^12 = 3.155816165081 and
   B >= c ln 2 / 8 > 4179872198 / 10^12 = 0.004179872198. Conversely, in the
-  continuum termwise budget model every admissible shifted or shortened
-  quadratic band obeys c < 4933/100000 < 1/20, and positive-definite box
+  continuum termwise budget model with triangular cost ln(2 alpha/b(y)),
+  every admissible shifted or shortened quadratic band obeys
+  c < 4933/100000 < 1/20, and positive-definite box
   capacities T(E) = sup { int f / f(0) : f >= 0 pos. def., supp f subset E }
   factor as T(E x D) = T(E) T(D).
   (b) EXACT ENDPOINT LOCAL RENEWAL (b = 1/2, LINEAR HORIZON) AND
@@ -66,35 +70,34 @@ statement: |
   [map: shortcut T]
 status: proved
 tier: 0
-depends_on: [L13506, L13534, L13555]
+depends_on: [L13506]
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-09T05:59:14Z
+updated: 2026-12-17T07:51:18Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof|_proof]]: Complete proof of L13719: jointly retuned Padé + degree-79
-positive-Fourier covering c > 0.04824224714425 and shifted/shortened
-quadratic-band dual wall c < 4933/100000, exact b = 1/2 endpoint local
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof|_proof]]: Proof of L13719 using a Padé profile and grid kernels constructed from
+polynomials of degree at most 79 for c > 0.04824224714425, the
+quadratic-band dual wall for triangular cost c < 4933/100000, exact b = 1/2 endpoint local
 renewal with linear horizon, finite-k coupling (-1/4 k ln k) and
 pinned-bridge B_pin, exceptional-moment bracket (281723/62212, 225/49]
 of width < 0.064, and exhaustive exact M_11 = 3,118,956,667,413,107,126,283.
 
-[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/_index|evidence/]]: Exact rational, 192-bit flint.arb, 140-dps mpmath.iv, and standalone
-zero-float C verification for L13719: live 33,405-kernel degree-79
-covering certificate (c > 0.04824224714425, A < 3.155816165081,
-B > 0.004179872198, B_pin > 0.005573162931), live exact-integer box
-certificate for c < 4933/100000, exact b = 1/2 renewal & CRT checks,
-live 284,842-state Perron + 10,240-cell Frostman + 4-place ternary C
-decoder certificates for (281723/62212, 225/49], and live 438,710,165-node
-exact M_11 search.
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence/_index|evidence/]]: L13719 checks with exact rationals, flint.arb, mpmath.iv and integer C.
+Covering with 33,405 grid kernels from polynomials of degree at most 79
+(c > 0.04824224714425, A < 3.155816165081, B > 0.004179872198,
+B_pin > 0.005573162931), triangular cost c < 4933/100000, b = 1/2
+renewal and CRT checks, Perron, Frostman and ternary decoder
+certificates for (281723/62212, 225/49], and the 438,710,165-node
+M_11 search.
 
 ***
 
 **Delivers the zero-import uniform covering record `c > 0.04824224714425`
-(`19.297x` `L13534`), slashing `L13506` to `A < 3.155816165081` and lifting
+(`19.297x` the `L13534` count coefficient), giving `L13506` the bound `A < 3.155816165081` and lifting
 transform decay to `B > 0.004179872198` and pinned-bridge decay to
 `B_pin > 0.005573162931`, proves exact `b = 1/2` endpoint local renewal
 with linear horizon and the finite-`k` coupling
@@ -107,12 +110,16 @@ exceptional-moment bracket `sigma_*(phi)` below width `0.064` to
 
 - **(a) Uniform covering record, `L13506` bound, and quadratic-band
   wall.** Wholly zero-import, uniformly over `v >= 2` and `Delta >= 0` as
-  `K / (1 + Delta) -> infinity` (and identically for positive integers and
-  odd-denominator rationals), `C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2`
+  `K / (1 + Delta) -> infinity`, the bound
+  `C_Delta(A(v)) >= (c - o(1)) (log_2(K / (1 + Delta)))^2`
   holds with `c > 0.04824224714425`, giving `L13506` bound
   `A < 3.155816165081` and cubic-log transform decay `B > 0.004179872198`.
+  For each fixed positive rational start with odd denominator, the same
+  covering bound holds for even shortcut input dates before `N` with
+  `N` in place of `K`. This includes each positive integer start.
   Conversely, every admissible shifted or shortened quadratic band in the
-  continuum termwise budget model obeys `c < 4933/100000 < 1/20`, and
+  continuum termwise budget model with triangular cost
+  $\ln(2\alpha/b(y))$ obeys `c < 4933/100000 < 1/20`, and
   positive-definite box capacities factor as `T(E x D) = T(E) T(D)`.
 - **(b) Exact endpoint local renewal (`b = 1/2`, linear horizon) and
   game–transform coupling.** Wholly zero-import:
@@ -136,11 +143,11 @@ The complete proof is on [the proof page](_proof.md).
 ## What it says
 
 Clause (a) jointly retunes the column-shortened derivative-contact
-quadratic Padé profile with degree-79 positive-Fourier grid kernels to
-reach `c > 0.04824224714425` (`19.297x` `L13534`'s `1/400`), while
+quadratic Padé profile with positive-Fourier grid kernels constructed
+from polynomials of degree at most 79 to reach `c > 0.04824224714425` (`19.297x` `L13534`'s `1/400`), while
 proving via Jensen variational duality that the shifted/shortened
-quadratic-band architecture is strictly capped below `4933/100000` and
-cannot cross `1/20 = 0.05`.
+quadratic-band model with triangular cost has coefficient below
+`4933/100000`. That ceiling concerns the triangular cost alone.
 
 Clause (b) upgrades local renewal to the exact sharp endpoint `b = 1/2`
 with linear horizon and zero `M^eps` loss, sharpens the
@@ -164,18 +171,19 @@ exhaustive `438,710,165`-node zero-float branch-and-bound search.
   `B_pin > (ln 2)^3 / 27 = 0.012334246369...` suffices to prove `A < 3`
   via `A^2 B_pin <= (ln 2)^3 / 3` (though breaking the leading coupling
   constant `(ln 2)^3 / 3` itself could also reach `A < 3` at smaller
-  `B_pin`); pushing `c > 1/20` requires leaving the shifted/shortened
-  quadratic-band family.
+  `B_pin`). The shifted or shortened quadratic bands with triangular
+  cost cannot give `c > 1/20`.
 
 ## What was on file and what is new
 
 [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]]
 and
 [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]]
-established the `1/400 = 0.0025` squared-log floor, and
+give squared-log counts of even dates with coefficient `1/400 = 0.0025`.
+
 [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
-formulated the paid-move game. This card lifts uniform covering
-`19.297x` to `c > 0.04824224714425`, proves `A < 3.155816165081`,
+formulated the paid-move game. This card gives a uniform interval
+covering bound with `c > 0.04824224714425`, proves `A < 3.155816165081`,
 establishes exact `b = 1/2` renewal and `B_pin > 0.005573162931`,
 collapses `sigma_*(phi)` to `(281723/62212, 225/49]`, and certifies
 exact `M_11`.
@@ -191,12 +199,13 @@ the claim.
 
 **Dependency roles.**
 
-- [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]],
+- [[theory/g2_divergence/L13506_paid_move_game_even_step_floor/_index|L13506]]
+  supplies the paid-move game. The earlier bounds in
   [[theory/g2_divergence/L13534_squared_log_even_step_floor/_index|L13534]],
   and
   [[theory/g2_divergence/L13555_squared_log_floor_two_sided_walks_and_rationals/_index|L13555]]
-  supply the paid-move game, uniform covering, and rational/signed-digit
-  settings.
+  provide comparisons for counts of even dates. The covering proof
+  derives its transfer to fixed rational starts directly.
 - **Explicit journal-only disclosure (Clause (c) upper endpoint):**
   The upper exceptional-moment bound `sigma_*(phi) <= 225/49` invokes
   published **Shmerkin (2019, *Ann. of Math.* 189, Proposition 6.8,
@@ -218,11 +227,12 @@ uv run --no-sync python wiki/theory/g2_divergence/L13719_uniform_covering_record
 ```
 
 The default run compiles and replays every finite certificate live
-(including the 33,405 degree-79 positive-Fourier kernels, 65,536-cell
-192-bit `flint.arb` quadrature, exact-integer `c < 4933/100000` box
-search, 284,842-state Perron expansion, 10,240-cell Frostman contraction,
-4-place ternary C decoder, and 438,710,165-node `M_11` exhaustion) in
-under 35 seconds; `--quick` completes in under three seconds.
+(including 33,405 grid kernels constructed from polynomials of degree
+at most 79, 192-bit `flint.arb` quadrature with 65,536 cells per varying
+piece, the exact-integer `c < 4933/100000` box search for triangular cost, 284,842-state Perron expansion, 10,240-cell Frostman contraction,
+4-place ternary C decoder, and 438,710,165-node `M_11` exhaustion).
+Allow roughly half a minute for the full run and a few seconds for
+`--quick`.
 
 ## Roadmap
 

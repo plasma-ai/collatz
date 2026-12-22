@@ -1,0 +1,122 @@
+% Packages, page layout, theorem environments and cross-references.
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6in,vmargin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{etoolbox}
+\usepackage{xurl}
+\usepackage[hidelinks,linktoc=all,bookmarksdepth=2,bookmarksopen,
+  bookmarksopenlevel=1]{hyperref}
+\usepackage{bookmark}
+\usepackage[capitalize,nameinlink]{cleveref}
+
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+
+% amsart's footnote rule takes 11pt-\footnotesep more space than the page
+% builder reserves, which overfills page 1; reserve it in \skip\footins and
+% raise the rule by the same amount, so that nothing moves.
+\makeatletter
+\AtBeginDocument{\skip\footins=\dimexpr18\p@-\footnotesep\relax plus11\p@\relax}
+\def\footnoterule{\kern-\dimexpr11.4\p@-\footnotesep\relax
+  \hrule\@width5pc\kern\dimexpr11\p@-\footnotesep\relax}
+\makeatother
+
+% With cleveref, hyperref leaves the AMS counter step to cleveref.
+% Defer the destination to the first line of the statement, so a page
+% break before it also moves the link. The aliases below supply the
+% name for each shared counter. Restore ordinary steps at once.
+\makeatletter
+\AddToHook{cmd/@thm/before}{%
+  \let\paper@step\refstepcounter
+  \let\refstepcounter\paper@theoremstep}
+\newcommand{\paper@theoremstep}[2][]{%
+  \let\refstepcounter\paper@step
+  \Hy@theorem@refstepcounter{#2}}
+% Keep the label write on the line that carries the deferred AMS head.
+\AddToHook{cmd/label/before}{\if@inlabel\leavevmode\fi}
+\makeatother
+
+% The main theorems are lettered and stated in the introduction.
+\theoremstyle{definition}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% The environments share the counter of theorem; give each its own cleveref name.
+\AddToHook{env/proposition/begin}{\crefalias{theorem}{proposition}}
+\AddToHook{env/lemma/begin}{\crefalias{theorem}{lemma}}
+\AddToHook{env/corollary/begin}{\crefalias{theorem}{corollary}}
+\AddToHook{env/conjecture/begin}{\crefalias{theorem}{conjecture}}
+\AddToHook{env/definition/begin}{\crefalias{theorem}{definition}}
+\AddToHook{env/example/begin}{\crefalias{theorem}{example}}
+\AddToHook{env/question/begin}{\crefalias{theorem}{question}}
+\AddToHook{env/remark/begin}{\crefalias{theorem}{remark}}
+
+\crefname{maintheorem}{Theorem}{Theorems}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{proposition}{Proposition}{Propositions}
+\crefname{lemma}{Lemma}{Lemmas}
+\crefname{corollary}{Corollary}{Corollaries}
+\crefname{conjecture}{Conjecture}{Conjectures}
+\crefname{definition}{Definition}{Definitions}
+\crefname{example}{Example}{Examples}
+\crefname{question}{Question}{Questions}
+\crefname{remark}{Remark}{Remarks}
+\crefname{part}{Part}{Parts}
+\crefname{section}{Section}{Sections}
+\crefname{subsection}{Section}{Sections}
+\crefname{appendix}{Appendix}{Appendices}
+
+% The printed contents list sections. The PDF outline also lists subsections.
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand{\l@section}[1]{%
+  \@tocline{1}{3pt}{1pc}{}{}{#1\nobreak\kern.6em
+    \leaders\hbox to .75em{\hss\normalfont\scriptsize.\hss}\hfill}}
+\renewcommand{\l@part}{\@tocline{-1}{10pt}{0pt}{}{\bfseries}}
+\makeatother
+
+% The running heads locate the reader in the argument. They link to the
+% contents and to the full statements at the front of the paper.
+\newcommand{\partheading}{Main results and background}
+\NewCommandCopy{\articlepart}{\part}
+\RenewDocumentCommand{\part}{m}{%
+  \articlepart{#1}%
+  \gdef\partheading{Part \thepart.\enspace #1}%
+  \markboth{\partheading}{\partheading}}
+\NewCommandCopy{\articlesection}{\section}
+\RenewDocumentCommand{\section}{s m}{%
+  \IfBooleanTF{#1}{\articlesection*{#2}}{%
+    \articlesection{#2}%
+    \markboth{\partheading}{\thesection.\enspace #2}}}
+\makeatletter
+\def\ps@paper{%
+  \ps@headings
+  \def\@evenhead{\normalfont\footnotesize
+    \rlap{\thepage}\hfil\textsc{\partheading}\hfil
+    \llap{\hyperref[results_by_question]{\textit{Results}}}}%
+  \def\@oddhead{\normalfont\footnotesize
+    \rlap{\hyperlink{papercontents}{\textit{Contents}}}\hfil
+    \textsc{\rightmark}\hfil\llap{\thepage}}}
+\newcommand{\resultbookmark}[1]{%
+  \bookmark[level=3,dest=\@currentHref]{Theorem \@currentlabel. #1}}
+\makeatother
+\pagestyle{paper}

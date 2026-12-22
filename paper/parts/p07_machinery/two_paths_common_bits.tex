@@ -1,0 +1,1106 @@
+\section{Two paths on common bits}\label{sec:two_paths_common_bits}
+
+The starts $5$ and $16$ both go to $8$. If we know only that
+$x=5+2z$ is odd, there are two ways to extend this example.
+Translating $x$ by $11$ gives
+\[
+   Tx=8+3z,\qquad T(x+11)=8+z.
+\]
+The sites coincide at $z=0$. Even then the odd counts are $1$ and
+$0$ and stay one apart, since all later steps agree. Now take
+$3x+1=16+6z$ as the second start. Its first step gives $8+3z$
+for every $z$. Adding one to its odd count accounts for the factor
+of three in its initial slope. The two adjusted counts are both
+one, and the sites agree whatever the unread bits of $x$.
+
+The pair law in \cref{theorem_c_pair_law} asks how often the sites
+or the adjusted counts still differ after $m$ steps on $m$ fair
+input bits. We prove the estimates for signed exponents and
+translations in $\Z[1/3]$ in \cref{eng_pair_lemma}. The transition
+rule in \cref{eng_pair_chain} also gives the two-track digit estimate
+of \cref{eng_digit_lemma}\textup{(b)}. We use this estimate in
+\cref{tracks_restart} to restart the paths on an integer interval
+after a delay.
+
+\subsection{The state of a pair}
+
+\begin{definition}[Two tracks and the pair state]\label{def_pair_chain}
+Let $x$ have Haar law on $\Z_2$, so its bits are independent and
+fair. Alternatively, for a horizon $n$ take an integer $x$ uniform
+modulo $2^n$ and use only its first $n$ bits. Write $\mathcal F_t$
+for the information in the first $t$ low bits. For $i=1,2$ fix
+$a_i\in\Z$, $c_i\in\Z[1/3]$ and start track $i$ at
+$x_i=3^{a_i}x+c_i$. At time $t$ let
+\[
+ p_i(t)=a_i+J_t(x_i),\qquad D_t=p_1(t)-p_2(t),\qquad d(t)=|D_t|.
+\]
+We call the track with larger adjusted count the \emph{upper}
+track, with index $A=A(t)$, taking $A=1$ at a tie. The other
+track is the \emph{lower} track. Define the intercept and state by
+\[
+ I(t)=T^tx_A-3^{d(t)}T^tx_{3-A},\qquad
+ s_t=(A(t),d(t),I(t)).
+\]
+The tracks have \emph{coalesced} if their sites and their adjusted
+counts agree. Write
+\[
+ \tau=\inf\{t\ge0:s_t=(1,0,0)\},\qquad
+ \Gamma(s)=\sqrt{\frac{|I|}{1+3^d}}\quad(s=(A,d,I)).
+\]
+We take the infimum of the empty set to be infinity and write
+$\Gamma_t=\Gamma(s_t)$. The intercept is rational by the next
+lemma. We use its ordinary absolute value.
+\end{definition}
+
+In the example with $x,x+11$ the state after one step is
+$(1,1,-16)$ since $8+3z-3(8+z)=-16$. This state is the same at
+$z=0$ and $z=1$ although the sites coincide only in the first case.
+With $x,3x+1$ the state goes from $(2,1,1)$ to $(1,0,0)$.
+
+We call a step a \emph{move} if $D_t$ changes and a \emph{hold}
+otherwise. For $n$ uniform bits the next lemma applies through
+time $n$, with transitions only for $t<n$. For an estimate on a
+longer wait, we can append independent fair bits. This preserves
+the pair state, the counts and the coalescence test through $n$.
+
+\begin{lemma}[The pair chain, T2]\label{eng_pair_chain}
+In the setting of \cref{def_pair_chain} the following hold.
+\begin{enumerate}
+\item[\textup{(i)}] The first $t$ bits determine both adjusted counts, the
+offsets $U^{(i)}_t\in\Z[1/6]$ in
+\[
+ T^t x_i=3^{p_i(t)}2^{-t}x+U^{(i)}_t\qquad(i=1,2),
+\]
+and the pair state, with $I(t)\in\Z[1/3]$.
+\item[\textup{(ii)}] Given $\mathcal F_t$, the next parity on track
+$3-A(t)$ is fair. The parities differ precisely when $I(t)$ has
+odd numerator. The state $s_{t+1}$ is determined by $s_t$ and these
+parities. Thus $(s_t)$ is a Markov chain with a transition kernel
+independent of $a_i,c_i$. Each track alone has a uniform parity
+word. At every almost surely finite stopping time $\nu$ of
+$(\mathcal F_t)$, conditional on $\mathcal F_\nu$, the chain
+restarts from $s_\nu$ with fresh fair bits. This gives the joint
+law of the subsequent parity pairs as well. With a finite horizon
+this holds for $\nu\le n$ through the remaining $n-\nu$ steps.
+The state $(1,0,0)$ is absorbing.
+\item[\textup{(iii)}] If $I(0)\in\Z$, then $I(t)\in\Z$ at every time.
+\item[\textup{(iv)}] The signed gap $D_t$ is a martingale.
+Its increment is zero for even $I(t)$ and is equally likely to
+be $1$ or $-1$ for odd $I(t)$. The decision to move precedes
+the choice of sign.
+\item[\textup{(v)}] The intercept satisfies the drift bound
+\[
+ \E\bigl(\Gamma(s_{t+1})\mid\mathcal F_t\bigr)
+       \le\kappa_0\Gamma(s_t)+1,\qquad
+ \kappa_0=\frac{1+\sqrt3}{2\sqrt2}<1.
+\]
+\item[\textup{(vi)}] When $d(t)\ge1$, the conditional mean number of steps
+from $t$ through the next move of the gap on a fair continuation
+is at most $4+\nu_2(d(t))$.
+\end{enumerate}
+\end{lemma}
+
+The first tie of the counts can precede coalescence. For integer
+intercepts the preprint of \texttt{u/functor\_vector}
+\cite[Lemmas~3--4]{functorvector2026tails} gives the limiting law
+of the first tie and bounds the intercept there. Leen
+\cite[Theorems~2.11, 7.2 and~7.3]{leen2026rates} gives an upper
+bound uniform in the integer shift at equal initial counts and
+exact asymptotics for fixed admissible states. For the upper bound
+with integer intercept and varying initial gap see also the preprint
+of \texttt{u/lyapunov\_weaver}
+\cite[Lemma~2, (5)]{lyapunovweaver2026blocks}.
+We give proofs for the varying parameters below, including the
+dependence on the denominator.
+
+\begin{theorem}[The pair lemma, T2]\label{eng_pair_lemma}
+Let $d\in\Z$ and $I\in\Z[1/3]$. Put
+\[
+ H=\frac{|I|}{1+3^d},\qquad
+ \beta=\max\{0,\min(0,d)-\nu_3(I)\},
+ \qquad \beta=0\ \text{if } I=0.
+\]
+For an integer $m\ge1$ let $x$ be a random integer uniform modulo
+$2^m$ and put $y=3^dx+I$. With $T$ acting on $\Z_2$, let
+\[
+ E_m=\{(T^mx,J_m(x))\ne(T^my,J_m(y)+d)\}.
+\]
+There are absolute constants $c,c'>0$ such that whenever
+$(d,I)\ne(0,0)$,
+\[
+ c\min\left(1,\frac{1+|d|}{\sqrt m}\right)
+ \le\Pr(E_m)
+ \le c'\,\frac{1+|d|+\sqrt\beta+\sqrt{\ln(2+H)}}{\sqrt m}.
+\]
+For $d=0$ and $I\ne0$ we have the explicit bound
+\[
+ \Pr(E_m)\ge2^{-m}\binom m{\lfloor m/2\rfloor}\ge\frac1{2\sqrt m}.
+\]
+At $(d,I)=(0,0)$ the failure probability is zero.
+Allow $d,I$ to depend on $m$. As $m\to\infty$, if
+$|d|/\sqrt m\to a\in[0,\infty)$,
+$\beta=o(m)$ and $\ln(2+H)=o(m)$, then
+\[
+ \Pr(E_m)\longrightarrow\erf(a).
+\]
+When $y$ is an integer, $\beta=0$. Coalescence by time $m$
+requires $m\ge |d|+\beta$. In particular $\Pr(E_m)=1$ for $\beta>m$,
+and the term $\sqrt\beta$ cannot be omitted. If instead $I$ is rational
+with odd denominator and $I\notin\Z[1/3]$, the sites of the two
+tracks never agree for integer $x$.
+
+Equivalently, from any state $(A,d,I)$ of \cref{def_pair_chain}
+with $d\ge0$ and $I\in\Z[1/3]$, the same bounds and limit hold for
+$\Pr(\tau>m)$ with $\beta=\max(0,-\nu_3(I))$. At the absorbing
+state $\Pr(\tau>m)=0$ and the lower bound is excluded.
+\end{theorem}
+
+For each fixed nonabsorbing state this gives a tail of order
+$m^{-1/2}$ on fair bits. The lower bound tests failure by a
+deadline. Failure at every date for integer starts requires a
+separate argument in \cref{sec:pair_law}.
+
+\subsection{The pair transition and its estimates}
+
+For integral intercepts the transition and the law of the unread
+bits appear in Leen's preprint
+\cite[Proposition~2.1 and Lemmas~2.2--2.4]{leen2026rates}.
+
+\begin{proof}[Proof of \cref{eng_pair_chain}]
+Put $X_i=T^tx_i$, $(A,g,B)=s_t$ and $L=3-A$. In the difference
+$X_A-3^gX_L$ the coefficients of the unread bits of $x$ cancel.
+Given the bits read so far, those remaining make the next parity
+of $X_L$ fair.
+
+\emph{Offsets and slopes.}
+For a word of length $t$ with ones at $0\le t_1<\cdots<t_h<t$,
+the offset $U$ of \cref{def_state_offset_correction} satisfies
+\begin{equation}\label{two_paths_common_bits_offset}
+  2^t U=\sum_{j=1}^h 3^{h-j}2^{t_j},\qquad 0\le U<3^h .
+\end{equation}
+At fixed $h$, the integer $2^tU$ determines the word by
+\cref{lem_word_numerator}. For fair independent letters the next
+letter $e$ changes $U$ to $(3^eU+e)/2$, with conditional mean
+$U+1/4$. Starting at zero gives $\E U=t/4$ for this word offset.
+
+Multiplication by $3^{a_i}$ is a permutation modulo every power of two,
+also when $a_i<0$. By \cref{lemma_parity_bijection}, the first $t$
+bits give both words. With $h_i=J_t(x_i)$ and $U_t(x_i)$ the offset
+of the word on track $i$, we have
+\begin{equation}\label{two_paths_common_bits_affine}
+  X_i=3^{p_i(t)}2^{-t}x+U^{(i)}_t,\qquad
+  U^{(i)}_t=3^{h_i}2^{-t}c_i+U_t(x_i)\in\Z[1/6].
+\end{equation}
+The coefficient of $x$ cancels in the difference
+$B=U^{(A)}_t-3^gU^{(L)}_t$. Thus $B$ is known at time $t$ and lies
+in $\Z[1/6]\cap\Z_2=\Z[1/3]$, proving (i). Changing $x$ to $x+2^tz$
+adds $3^{p_i(t)}z$ to $X_i$. These additions agree when the counts
+tie. If the counts differ, coalescence already fails. The test is
+therefore constant on each residue class modulo $2^t$.
+
+\emph{Transition.}
+Given $\mathcal F_t$, write $x=x_0+2^tz$ with $x_0$ the known
+residue in $[0,2^t)$. The unread quotient $z$ has fresh uniform
+bits. Its coefficient $3^{p_i(t)}$ in $X_i$ is a unit at two.
+Thus either track on its own has uniform remaining
+low bits and, by \cref{lemma_parity_bijection}, a uniform remaining
+parity word. For the next parities $e,f$ on tracks $A,L$ we have
+$e\equiv f+B\pmod 2$, with $f$ fair.
+
+After the step the old upper count minus the old lower count is
+$h=g+e-f$. For $h\ge0$ their new sites satisfy
+\[
+  TX_A=3^h TX_L+C,\qquad C=\frac{3^eB+e-3^h f}{2}.
+\]
+The only negative case is $g=e=0$, $f=1$. Then
+$TX_L=3TX_A+(1-3B)/2$. Putting track $1$ first at every tie gives
+\[
+\begin{array}{c|ccc}
+ & A(t+1) & d(t+1) & I(t+1)\\ \hline
+ h>0       & A & h & C\\
+ h=0,\ A=1 & 1 & 0 & C\\
+ h=0,\ A=2 & 1 & 0 & -C\\
+ h=-1      & L & 1 & (1-3B)/2
+\end{array}
+\]
+The parity relation makes the numerators even in $\Z[1/3]$,
+and even integers for integral $B$, proving (iii).
+The state $(1,0,0)$ persists.
+
+The transition, including the parity pair, depends on the observed
+bits only through $s_t$. Iteration gives the joint law of all
+subsequent pairs. Conditioning on each value of an almost surely
+finite stopping time gives the restart in (ii). With a finite
+horizon there are exactly $n-t$ fair bits left at time $t$.
+Appending more bits affects none of the data in (i) through time $n$.
+
+\emph{Moves and variance.}
+The signed gap holds at even $B$ and takes a fair unit step at odd
+$B$. This proves (iv) since the parity of $B$ is known at time $t$.
+Let $Q_j$ count the moves of $D$ in the first $j$ steps.
+The conditional variance of each increment is the indicator of
+a move. Summing the conditional mean increments of $(D_j-D_0)^2$
+up to a bounded stopping time $v$ gives
+\begin{equation}\label{two_paths_common_bits_variance}
+             \E(D_v-D_0)^2=\E Q_v\le\E v.
+\end{equation}
+
+\emph{Drift.}
+To allow changes of order, keep the original indices and write
+$D=D_t$, $D'=D_{t+1}$. The quantity
+\[
+  W=\frac{X_1-3^D X_2}{1+3^D}
+\]
+is rational by cancellation, and $|W|=\Gamma_t^2$. With parities
+$e_1,e_2$ in index order its next value is
+\[
+ W'=\frac{3^{e_1}(1+3^D)W+e_1-3^{D'}e_2}{2(1+3^{D'})}.
+\]
+The additive term has absolute value at most $1/2$. When the
+parities agree the two possible multipliers are $1/2,3/2$.
+When they differ the multipliers are
+\[
+        \frac{3/2}{1+2z},\qquad \frac{3/2}{3-2z},
+        \qquad z=\frac{3^D}{1+3^D}.
+\]
+The average of their square roots is convex in $z$ and equals
+$\kappa_0=(1+\sqrt3)/(2\sqrt2)$ at both endpoints of $[0,1]$.
+The same average is $\kappa_0$ for agreeing parities. Taking square
+roots and using subadditivity proves
+\begin{equation}\label{two_paths_common_bits_drift}
+   \E(\Gamma_{t+1}\mid\mathcal F_t)\le\kappa_0\Gamma_t+1 .
+\end{equation}
+
+\emph{Waiting time.}
+Let $g>0$ and use a fair continuation. Holding for $j$ consecutive
+steps means the two parity words of length $j$ agree. By
+\cref{lemma_parity_bijection} this is exactly
+\[
+ (3^g-1)X_L+B\equiv0\pmod{2^j}.
+\]
+For odd $u$ we have $3^u\equiv3\pmod 8$. The first squaring gives
+valuation three for the difference from one, and each further
+squaring increases it by one. Thus $\nu_2(3^g-1)\le2+\nu_2(g)$.
+At most $2^{2+\nu_2(g)}$ residues solve the congruence.
+Summing the conditional probabilities of $j$ holds, starting at
+$j=0$, bounds the mean wait through the next move by
+\[
+   \sum_{j\ge0}\min(1,2^{2+\nu_2(g)-j})=4+\nu_2(g).
+\]
+This proves (vi).
+\end{proof}
+
+\subsection{Time spent at equal counts}
+
+Away from a tie we can bound the mean time to the next move
+independently of the intercept. At a tie a nonzero intercept
+divisible by $2^j$ forces at least $j$ holds. We use the drift of
+the intercept to control the total time at ties.
+
+\begin{lemma}[Integer intercepts]\label{two_paths_common_bits_integer}
+From any state with integral intercept and $d(0)=|D_0|$, for $m\ge1$
+fresh bits,
+\begin{equation}\label{two_paths_common_bits_upper}
+ \Pr(\tau>m)\ll
+   \frac{1+d(0)+\sqrt{\ln(2+\Gamma_0^2)}}{\sqrt m}.
+\end{equation}
+In particular, at any almost surely finite stopping time $v$ of
+$(\mathcal F_t)$ with $m$ more fair bits available, on
+$\{D_v=0,\ I(v)\in\Z\}$ we have
+\begin{equation}\label{two_paths_common_bits_equal}
+ \Pr(\tau>v+m\mid\mathcal F_v)
+     \ll\sqrt{\frac{\ln(2+|I(v)|)}{m}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We count moves from each level of the signed gap before a stop.
+The expected count at each level is bounded by the expected count
+at zero plus a term depending on the starting gap.
+At zero, a bounded integral intercept allows a trial of bounded
+length with a positive chance of coalescence.
+
+\emph{Visits to each level.}
+For a bounded stopping time $\nu\le\tau$ let $L_i$ be the expected
+number of steps begun at $D_t=i$ before $\nu$, and $M_i$ the expected
+number of moves from there. The conditional mean gain in $|D_t-i|$
+is one on a move from $i$ and zero otherwise. Hence
+\begin{equation}\label{two_paths_common_bits_occupation}
+ M_i=\E|D_\nu-i|-|D_0-i|
+      \le M_0+2\min(|i|,|D_0|).
+\end{equation}
+Indeed $\E|D_\nu-i|\le |D_0|+M_0+|i|$ and
+$|D_0-i|\ge\bigl||D_0|-|i|\bigr|$. At each entry into $i\ne0$
+before $\nu$ we can count the full wait through the next move,
+extending with fair bits if necessary. The number of entries,
+including a possible initial one, exceeds the number of moves out
+by at most one. Applying \cref{eng_pair_chain}\textup{(ii),(vi)}
+conditionally at each entry gives
+\begin{equation}\label{two_paths_common_bits_visits}
+       L_i\le(4+\nu_2(|i|))(1+M_i)\qquad(i\ne0).
+\end{equation}
+
+\emph{Drift near zero.}
+Fix $\kappa_0<r<1$. Since $|D_t|$ changes by at most one, the
+conditional mean of $r^{|D_{t+1}|}\Gamma_{t+1}$ is at most
+$(\kappa_0/r)r^{|D_t|}\Gamma_t+r^{|D_t|-1}$ by
+\eqref{two_paths_common_bits_drift}. Sum the increments up to $\nu$
+and drop the nonnegative final value. As $\kappa_0/r<1$, this gives
+\begin{equation}\label{two_paths_common_bits_weight}
+ \E\sum_{t<\nu}r^{|D_t|}\Gamma_t
+   \ll \Gamma_0+\sum_i r^{|i|}L_i
+   \ll \Gamma_0+1+L_0 ,
+\end{equation}
+where the last bound uses \eqref{two_paths_common_bits_visits} and
+$M_i\le L_0+2|i|$ from \eqref{two_paths_common_bits_occupation}.
+The exponential weights sum even after multiplication by
+$(4+\nu_2(|i|))(1+2|i|)$ for $i\ne0$.
+
+\emph{Trials at ties.}
+At a tie before $\nu$ with $\Gamma_t\le R$, the difference
+$B=X_1-X_2$ is an integer with $0<|B|\le2R^2$. Each such $B$
+admits a finite parity word on track $1$ forcing coalescence.
+If $B$ is even, take both parities even to halve it. For odd
+$|B|>1$ prescribe $X_1\equiv2\pmod4$ when $B\equiv1\pmod4$, and
+$X_1\equiv1\pmod4$ when $B\equiv-1\pmod4$. The two sites then
+have residues $2,1$ in the first case and $1,2$ in the second.
+The words $01,10$ at residues $2,1$ give the respective maps
+$X\mapsto(3X+2)/4$ and $X\mapsto(3X+1)/4$. The counts tie again
+and the difference becomes $(3B+1)/4$ or $(3B-1)/4$, respectively.
+Either has smaller absolute value.
+
+It remains to treat $|B|=1$. For $B=1$ prescribe
+$X_1=8z+5$, so $X_2=8z+4$. The words are $100$ and $001$, giving
+\[
+   T^3(8z+5)=T^3(8z+4)=3z+2,\qquad
+   J_3(8z+5)=J_3(8z+4)=1 .
+\]
+For $B=-1$ exchange the tracks. For integers $z\ge0$ this is
+Garner's calculation~\cite[pp.~59--60, Table~1]{garner1985}.
+For $z\ge1$ Elia and Tucker~\cite[Theorem~2.1]{eliatucker2015}
+give the ordinary three-step meeting at $6z+4$.
+
+Fix $R\ge1$. Concatenating these words gives a maximum trial length
+$a_R<\infty$ over the finitely many differences. Start a trial at
+the first tie with $\Gamma_t\le R$ before $\nu$. After its end
+repeat the rule. A prescribed word of length $j$ on track $1$ has
+probability $2^{-j}$ given the history at the start of the trial.
+Use the fair continuation even if the trial runs past $\nu$.
+Since $\nu\le\tau$, another trial requires failure of this one.
+Thus for the number $N$ of trials,
+\[
+ \Pr(N\ge l+1)\le (1-2^{-a_R})\Pr(N\ge l)\qquad(l\ge1).
+\]
+This follows by conditioning at the $l$th start, with all earlier
+failures already known. Every tie of this size before $\nu$ occurs
+within a trial, so their expected number is at most
+$a_R\E N\le a_R2^{a_R}$. The remaining ties have $\Gamma_t>R$. By
+\eqref{two_paths_common_bits_weight},
+\[
+ L_0\le O_R(1)+\frac{C}{R}(\Gamma_0+1+L_0)
+\]
+with $C$ independent of $R$. Taking $R$ large gives
+$L_0\ll1+\Gamma_0$.
+
+\emph{Exit and duration.}
+Now take $\nu$ to be the first of coalescence, time $m$ and
+$|D_t|\ge K=\lceil\sqrt m\rceil$. Assume $|D_0|<K$. With
+$F=1+|D_0|+\Gamma_0$, \eqref{two_paths_common_bits_occupation} gives
+$\Pr(|D_\nu|\ge K)\le(|D_0|+M_0)/K\ll F/K$. Also
+$\E\nu=\sum_i L_i\ll KF$ by \eqref{two_paths_common_bits_visits},
+since $M_i\le L_0+2|D_0|$ and
+$\sum_{i=1}^K\nu_2(i)=\sum_{j\ge1}\lfloor K/2^j\rfloor\le K$.
+Survival requires an exit or $\nu=m$. The latter has probability
+at most $\E\nu/m$. Hence
+\begin{equation}\label{two_paths_common_bits_strip}
+         \Pr(\tau>m)\ll\frac{1+|D_0|+\Gamma_0}{\sqrt m},
+\end{equation}
+which also holds if $|D_0|\ge K$.
+
+\emph{Large initial intercepts.}
+To reduce the dependence on $\Gamma_0$, first run
+$k=\lceil\ln(2+\Gamma_0)/\ln(1/\kappa_0)\rceil$ steps.
+Then $\E\Gamma_k\ll1$ by \eqref{two_paths_common_bits_drift}, and
+$\E|D_k-D_0|\le\sqrt k$ by \eqref{two_paths_common_bits_variance}. If
+$k\le m/2$, apply \eqref{two_paths_common_bits_strip} conditionally
+for the remaining steps and average. Since
+$k\ll\ln(2+\Gamma_0^2)$, this proves \eqref{two_paths_common_bits_upper}.
+For $k>m/2$ the bound follows from $\Pr(\tau>m)\le1$.
+At a tie $\Gamma_v^2=|I(v)|/2$. Restarting there proves
+\eqref{two_paths_common_bits_equal}.
+\end{proof}
+
+\subsection{Counting the moves}
+
+At its moves the signed gap follows a simple symmetric walk.
+The time of the next move can depend on the sign just used.
+For instance, from $s_0=(1,0,1)$ the parities $(1,0)$ give
+$s_1=(1,1,2)$, forcing a hold. The parities $(0,1)$ give
+$s_1=(2,1,-1)$, forcing a move. Thus $D_2$ has probabilities
+$1/2,1/4,1/4$ at $1,0,-2$, respectively.
+
+Take a simple symmetric walk $\varsigma$ from zero and, independently,
+a sequence of independent fair bits. At each odd intercept use the
+next walk increment for the signed gap. It determines the two
+parities. At each even intercept use the next bit for their common
+value. The decision to move precedes the fresh sign, so
+\cref{eng_pair_chain} gives a realization with
+\begin{equation}\label{two_paths_common_bits_walks}
+  D_j=D_0+\varsigma_{Q_j}.
+\end{equation}
+Here $Q_j$ is the number of moves in $j$ steps. To obtain the
+constant in the error function we need its rate while the gap
+is large.
+
+\begin{lemma}[Moves before a small gap]\label{two_paths_common_bits_clock}
+Let $b\to\infty$ and fix $C>0$. Suppose $I(0)\in\Z$,
+$|D_0|\le Cb^{0.54}$ and $\Gamma_0^2\le b^C$. With
+$u=\inf\{j\ge0:|D_j|\le b^{0.3}\}$, outside an event of
+probability $O_C(b^{-8})$ one has simultaneously
+\begin{align*}
+ |Q_j-j/2|&\ll_C b^{0.95} &&(0\le j\le\min(u,Cb)),\\
+ \Gamma_l&\le b^{10} &&(\lceil b^{0.7}\rceil\le l\le Cb).
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+At a fixed block start we use one parity word to bound the
+joint probability of a large gap and a prescribed intercept.
+Averaging the next short block over consecutive intercepts then
+lets us compare its move count with that of two independent words.
+
+\emph{Bounds at the block starts.}
+Put $M=\lfloor Cb\rfloor$. Since the state determines the law,
+start the lower track at a uniform integer $x_L$ in $[0,2^M)$
+and the upper one at $3^{|D_0|}x_L+I(0)$. Give them initial counts
+$0,|D_0|$ respectively. Continue for all $M$ steps, even after $u$.
+Write $U_l(x_i)$ for the offset of each word from its own start.
+For every $l$ between $l_0=\lceil b^{0.7}\rceil$ and $Cb$ impose
+\begin{equation}\label{two_paths_common_bits_good}
+ \begin{gathered}
+ |D_l|\le b^{0.6},\qquad \Gamma_l\le b^{10},\\
+ J_l(x_i)\ge b^{0.6},\qquad U_l(x_i)\le b^{10}
+                     \qquad(i=1,2).
+ \end{gathered}
+\end{equation}
+These bounds hold simultaneously except with probability
+$O_C(b^{-8})$. Indeed $|J_l(x_i)-l/2|\le b^{0.6}/4$ on both tracks
+implies the count and gap bounds for large $b$ since
+$|D_0|\le Cb^{0.54}$. Each deviation beyond this range costs at
+most $2\exp(-b^{0.2}/(8C))$ by
+\cref{lem_binomial_estimates}\textup{(iii)}.
+By \eqref{two_paths_common_bits_drift},
+$\E\Gamma_l\le\kappa_0^l b^{C/2}+(1-\kappa_0)^{-1}=O(1)$
+on this range. Also $\E U_l(x_i)=l/4$. Markov's inequality and a
+sum over $l$ give errors $O_C(b^{-9})$ and $O_C(b^{-8})$ respectively.
+
+\emph{Mass at one intercept.}
+Take successive blocks of $k=\lceil b^{1/4}\rceil$ steps after $l_0$.
+At a deterministic start $l$ of a complete block impose only
+\eqref{two_paths_common_bits_good} at $l$ and $g=|D_l|>b^{0.3}$.
+Fix both counts, $A=A(l)$ and $a=\lfloor B/3^g\rfloor$ for
+$B=I(l)$. The counts determine $g$. There are $O_C(b^{22})$
+possible tuples since $|B|/3^g\le2b^{20}$. Let $E$ be the event
+that this tuple occurs and the restrictions at $l$ hold.
+Then for $0\le z<3^g$,
+\begin{equation}\label{two_paths_common_bits_atom}
+ \Pr(E,\ B=a3^g+z)\le 2^{-l}+b^{10}3^{-g}\ll b^{10}3^{-g}.
+\end{equation}
+Indeed $B\equiv T^lx_A\equiv U_l(x_A)\pmod{3^g}$, since the starts
+are integral and $J_l(x_A)\ge b^{0.6}\ge g$. Thus $2^lU_l(x_A)$
+is an integer in $[0,2^l b^{10}]$ in a specified class modulo
+$3^g$. Each possibility gives at most one word on track $A$ by
+\cref{lem_word_numerator}. Its unrestricted probability is $2^{-l}$.
+The last inequality holds for
+large $b$ since $g\le b^{0.6}$ and $l\ge b^{0.7}$.
+
+\emph{Comparison with independent words.}
+Call a block bad if the proportion of moves differs from $1/2$
+by more than $b^{-0.05}$. Let $p(B)$ denote its probability on
+fresh bits from $(A,g,B)$ for the fixed tuple. Given the past
+at $l$ the failure probability on $E$ is $p(B)$. The joint bound
+\eqref{two_paths_common_bits_atom} gives
+\[
+ \Pr(E,\ \text{bad block})\ll
+    b^{10}\frac1{3^g}\sum_{z=0}^{3^g-1} p(a3^g+z).
+\]
+This uses no division by the probability of the tuple or of
+survival to $l$. In this average we can take $B$ uniform on $3^g$
+consecutive integers and the lower site independently uniform
+modulo $2^k$.
+The residue of $B$ modulo $2^k$ is uniform up to total variation
+error at most $2^k/3^g$.
+Thus the two sites modulo $2^k$ have independent uniform laws up
+to that error, since the upper site is $3^g$ times the lower plus
+$B$. By \cref{lemma_parity_bijection} the same holds for the
+two parity words. Under the independent law each step is a move
+with probability $1/2$, independently of the others. Hence the
+average probability of a bad block is at most
+\[
+               2\exp(-2kb^{-0.1})+2^k3^{-g}
+\]
+by \cref{lem_binomial_estimates}\textup{(iii)}. Since $k\ge b^{1/4}$
+and $g>b^{0.3}$, this is smaller than every inverse power of $b$,
+even after the factor $O(b^{10})$ and summation over the tuples
+and blocks.
+
+Every block starting before $u$ has initial gap above $b^{0.3}$.
+Outside the stated exceptional event, complete blocks before a
+date $j\le u\wedge M$ therefore contribute total discrepancy at most
+$M b^{-0.05}$. The initial segment and one partial block cost at
+most $l_0+k$. This gives the simultaneous bound $O_C(b^{0.95})$.
+\end{proof}
+
+\begin{lemma}[Order of the surviving counts]\label{two_paths_common_bits_order}
+Fix $C>0$. Uniformly for integral initial intercepts,
+$0\le D_0\le C\sqrt m$ and $\Gamma_0^2\le m^C$, as $m\to\infty$,
+\[
+  \Pr(\tau>m)=\erf(D_0/\sqrt m)+o(1),\qquad
+  \Pr(\tau>m,\ D_m\le0)=o(1).
+\]
+\end{lemma}
+
+\begin{proof}
+We first compute the chance of staying above a small positive gap.
+Reaching that gap early enough leaves time to coalesce.
+It suffices to consider sequences with $D_0/\sqrt m\to a$.
+Indeed any sequence violating uniformity has such a subsequence.
+For $a=0$ both assertions follow from
+\eqref{two_paths_common_bits_upper}. In this case survival itself
+has probability $o(1)$ and the second bound gives no conditional
+estimate given survival. Assume $a>0$.
+
+\emph{First approach.}
+Let $u$ be the first time $D_j\le h=\lfloor m^{0.3}\rfloor$.
+For large $m$ the gap starts above $h$ and cannot jump over it.
+Thus $u$ is the stopping time of \cref{two_paths_common_bits_clock}
+with $b=m$. Increase the constant there to at least one.
+
+Fix $0<t\le1$ and $0<\epsilon<t/2$. Let $V_l$ be the event that
+$D_0+\varsigma_j>h$ for $0\le j\le l$, using the walk of
+\eqref{two_paths_common_bits_walks}. By the simultaneous estimate of
+\cref{two_paths_common_bits_clock}, off its exceptional event and
+for large $m$,
+\[
+ V_{\lceil m(t/2+\epsilon)\rceil}
+       \subseteq\{u>mt\}
+       \subseteq V_{\lfloor m(t/2-\epsilon)\rfloor}.
+\]
+A hit by step $\lfloor mt\rfloor$ would take at most
+$\lceil m(t/2+\epsilon)\rceil$ moves. Without a hit the gap has
+used at least $\lfloor m(t/2-\epsilon)\rfloor$ moves by that step.
+We can now use deterministic numbers of signs even though $Q_j$
+may depend on them. Since $(D_0-h)/\sqrt m\to a$, reflection and
+the normal limit in \cref{lem_reflection_zeros}\textup{(i)} give
+$\Pr(V_{\lfloor mv\rfloor})\to2\Phi(a/\sqrt v)-1$ for $v>0$,
+also with the ceiling. Letting $\epsilon$ decrease yields
+\begin{equation}\label{two_paths_common_bits_hit}
+ \Pr(u>mt)\longrightarrow
+      2\Phi\bigl(a/\sqrt{t/2}\bigr)-1=\erf(a/\sqrt t).
+\end{equation}
+
+\emph{After the hit.}
+The chance that $u\le l_0=\lceil m^{0.7}\rceil$ is at most
+$l_0/(D_0-h)^2=o(1)$ by \eqref{two_paths_common_bits_variance}
+at $u\wedge l_0$. For $l_0<u\le m$ we have
+$\Gamma_u\le m^{10}$ outside probability $o(1)$ by
+\cref{two_paths_common_bits_clock}. On $u\le(1-\epsilon)m$ and
+$\Gamma_u\le m^{10}$ the data at the stop suffice to apply
+\eqref{two_paths_common_bits_upper} on the remaining bits, giving
+\[
+ \Pr(\tau>m\mid\mathcal F_{u\wedge m})
+    \ll \frac{1+h+\sqrt{\ln(2+m^{20})}}{\sqrt{\epsilon m}}=o(1)
+\]
+for each fixed $\epsilon>0$. By \eqref{two_paths_common_bits_hit}
+the probability of $(1-\epsilon)m<u\le m$ vanishes as first
+$m\to\infty$ and then $\epsilon\downarrow0$. Hence
+$\Pr(u\le m,\tau>m)=o(1)$. On $u>m$ the counts are strictly
+ordered and $\tau>m$. Taking $t=1$ proves both assertions.
+\end{proof}
+
+\subsection{Rational intercepts and the pair lemma}
+
+\begin{proof}[Proof of \cref{eng_pair_lemma}]
+We order the tracks so that the exponent is nonnegative and
+wait for the first integral intercept. This takes at most
+$2\beta$ steps in expectation, so the signed gap changes by at most
+$\sqrt{2\beta}$ in mean absolute value. This gives the denominator
+term in the upper bound.
+
+\emph{The obstruction at other primes.}
+Suppose $I\in\Z_{(2)}\setminus\Z[1/3]$ and $x$ is an integer.
+Some prime other than two and three divides the reduced denominator
+of $I$. At this prime $3^dx$ is integral and $y=3^dx+I$ has
+negative valuation. Both branches preserve this negative valuation,
+whereas the orbit of $x$ stays integral. Hence the sites never agree.
+
+\emph{Ordering the starts.}
+Let $I\in\Z[1/3]$. We may take $x$ Haar on $\Z_2$ since both parity
+words and the coalescence test at $m$ are functions of $x\bmod 2^m$
+by \cref{eng_pair_chain}\textup{(i)}.
+Every interval of $2^m$ consecutive integers gives the same law
+of these data, as does any choice of representatives of the
+uniform residues.
+
+If $d<0$, exchange the tracks. Now $x=3^{-d}y-3^{-d}I$ and
+$y$ has uniform bits. Subtracting $d$ from both adjusted counts
+gives initial counts $0,-d$ in the exchanged order. The new
+exponent $-d$ and intercept $-3^{-d}I$ preserve $H$ and $\beta$,
+since
+\[
+  \frac{3^{-d}|I|}{1+3^{-d}}=H,\qquad
+  \max(0,-\nu_3(-3^{-d}I))=\max(0,d-\nu_3(I))
+\]
+for $I\ne0$. If $x,y$ are integers, the intercept after ordering
+by initial count is integral, so $\beta=0$.
+
+We may therefore assume $d\ge0$. Index the tracks as $y,x$, so
+the initial state is $(1,d,I)$. At $d=0$ the order $x,y$ would
+give intercept $-I$. At time $t$ write $p_y=d+J_t(y)$ and
+$p_x=J_t(x)$, and put
+\[
+ P_t=\max(p_y,p_x),\qquad D_t=p_y-p_x,\qquad g=|D_t|.
+\]
+Since coalescence persists, $E_m=\{\tau>m\}$.
+This also gives the state formulation. Realize any state by taking
+the lower site uniform on $\Z_2$ and the upper one given by its
+affine relation. Relabeling tracks preserves the time of coalescence.
+
+\emph{A necessary deadline.}
+At equality of the two adjusted counts and sites, the affine
+formulas imply
+\[
+  3^{J_m(y)}I=2^m\bigl(U_m(x)-U_m(y)\bigr)\in\Z .
+\]
+This identity precludes such coalescence for any $x\in\Z_2$ if the
+shift has odd denominator and lies outside $\Z[1/3]$. For admissible
+shifts it forces $J_m(y)\ge\beta$, hence $m\ge d+\beta$
+by $J_m(x)=d+J_m(y)$. In the original order this is
+$m\ge |d|+\beta$. Taking $d=0$, $I=3^{-(m+1)}$ gives
+$\beta=m+1$ and $H=3^{-(m+1)}/2$. The failure probability is
+one, whereas dropping $\sqrt\beta$ would give $O(m^{-1/2})$.
+
+\emph{First integral intercept.}
+Let $v$ be the first time $P_t=d+\beta$. This is zero if $\beta=0$.
+In the two possible orders, \eqref{two_paths_common_bits_affine}
+gives
+\begin{equation}\label{two_paths_common_bits_rational}
+ I(t)=
+ \begin{cases}
+   3^{P_t-d}2^{-t}I+U_t(y)-3^gU_t(x),&p_y\ge p_x,\\
+  -3^{P_t-d}2^{-t}I+U_t(x)-3^gU_t(y),&p_x>p_y.
+ \end{cases}
+\end{equation}
+Before $v$ the term containing $I$ has strictly negative valuation
+at three and the other terms are dyadic. At $v$ all terms are
+dyadic and $I(v)$ also belongs to $\Z[1/3]$. Thus $v$ is the first
+time the intercept is integral. At that time, $J_v(y)\le\beta$
+and $J_v(x)\le d+\beta$. Using \eqref{two_paths_common_bits_offset}
+in \eqref{two_paths_common_bits_rational} gives
+\begin{equation}\label{two_paths_common_bits_size}
+    \Gamma_v^2\le 3^{d+\beta}+3^\beta |I|
+                \le 3^{d+\beta}(1+2H).
+\end{equation}
+Indeed the difference of the two nonnegative word offsets, with
+the lower one multiplied by $3^g$, contributes at most $3^{d+\beta}$
+after division by $1+3^g$.
+
+For each integer $j\ge1$ we have $J_{v\wedge j}(y)\le\beta$,
+since $P_t$ increases by at most one per step. Optional stopping
+for $J_t(y)-t/2$ and \eqref{two_paths_common_bits_variance} give
+\[
+  \E(v\wedge j)\le2\beta,\qquad
+  \E(D_{v\wedge j}-d)^2\le \E(v\wedge j).
+\]
+By monotone convergence $v$ is almost surely finite with
+$\E v\le2\beta$. Fatou's lemma gives
+$\E(D_v-d)^2\le2\beta$, hence $\E|D_v|\le d+\sqrt{2\beta}$.
+
+\emph{Upper bound.}
+We have $\Pr(v>m/2)\le4\beta/m$. On $v\le m/2$ restart at $v$ by
+\cref{eng_pair_chain}\textup{(ii)} and apply
+\eqref{two_paths_common_bits_upper} on the remaining bits. Using
+\eqref{two_paths_common_bits_size} yields
+\[
+ \Pr(\tau>m)
+ \le \frac{4\beta}{m}
+     +O\left(\frac{1+d+\sqrt\beta+
+              \sqrt{1+d+\beta+\ln(2+H)}}{\sqrt m}\right).
+\]
+For $\beta\le m$ use $\beta/m\le\sqrt{\beta/m}$ and
+$\sqrt d\le1+d$.
+For $\beta>m$ use the bound one. This proves the upper estimate.
+
+\emph{Lower bound.}
+Exclude $(d,I)=(0,0)$. If $d=0$, a hold at a tie replaces the
+nonzero difference $B$ by $3^eB/2$, where $e$ is the common parity.
+Its valuation at two drops by exactly one. The first move occurs
+at step $1+\nu_2(I)$, with no earlier coalescence. If that step is
+after $m$, survival is certain. Otherwise orient the gap after that
+move to start at one. For $d>0$ start immediately at $d$.
+
+Put $k=\max(1,d)$. From this positive gap use a fresh walk
+$\varsigma$ as in \eqref{two_paths_common_bits_walks}. At most $m$
+move signs are needed. If $k+\varsigma_j>0$ for all $j\le m$,
+survival follows regardless of the holds. Thus
+\cref{lem_reflection_zeros}\textup{(i)} gives
+\begin{equation}\label{two_paths_common_bits_lower}
+ \Pr(\tau>m)\ge \Pr(-k<\varsigma_m\le k)
+            \gg\min(1,k/\sqrt m).
+\end{equation}
+Since $2k\ge1+d$, this gives the stated lower bound. For $d=0$
+the interval $(-1,1]$ contains just one possible value of
+$\varsigma_m$, zero for even $m$ and one for odd $m$. Its mass is
+$2^{-m}\binom m{\lfloor m/2\rfloor}\ge1/(2\sqrt m)$ by
+\cref{lem_binomial_estimates}\textup{(ii)}.
+
+\emph{Moving initial gaps.}
+Suppose $d/\sqrt m\to a<\infty$ and
+$\beta+\ln(2+H)=o(m)$. For $a=0$ the upper bound suffices.
+For $a>0$ the integral intercept at $v$ can still be too large
+for \cref{two_paths_common_bits_order}. Run from $v$ for
+\[
+       k=\left\lceil\frac{\ln(2+\Gamma_v)}{\ln(1/\kappa_0)}
+          \right\rceil
+\]
+more steps. This number is known at $v$, so $w=v+k$ is a stopping
+time. By \eqref{two_paths_common_bits_size},
+$k\ll1+d+\beta+\ln(2+H)=o(m)$ deterministically. Thus
+$\E w=o(m)$, and the stopped variance estimate gives
+$\E(D_w-d)^2\le\E w=o(m)$ by truncation. Also
+$\E(\Gamma_w\mid\mathcal F_v)\le1+(1-\kappa_0)^{-1}$ by
+\eqref{two_paths_common_bits_drift}.
+
+With probability tending to one we have $w\le m/2$,
+$\Gamma_w^2\le m^2\le(m-w)^3$ and $D_w>0$.
+Indeed $w/m\to0$ and $(D_w-d)/\sqrt m\to0$ in probability, and
+$\Pr(\Gamma_w>m)\ll1/m$. On $w\le m/2$ the ratio $D_w/\sqrt{m-w}$
+therefore tends to $a$ in probability. Restrict it to $[0,a+1]$
+at a further cost $o(1)$. The intercept at $w$ is integral. Apply
+\cref{two_paths_common_bits_order} with $C=\max(3,a+1)$ to the
+remaining $m-w$ steps. Uniformly on these data, the conditional
+survival probability is $\erf(D_w/\sqrt{m-w})+o(1)$, since
+$m-w\ge m/2$. Averaging the bounded probabilities gives
+$\Pr(E_m)\to\erf(a)$.
+\end{proof}
+
+\begin{remark}[Scope of the pair lemma]\label{rem_pair_lemma_scope}
+Coalescence tests equality of sites and adjusted counts at a common
+time. It gives no criterion here for reaching one. The allowable
+shifts depend on the odd branch. For example, replace it by
+$(3x+5)/2$ and leave the even branch unchanged. Dividing a start
+by five preserves parity and conjugates this map to $T$ over $\Z_2$.
+A pair of neighbors would then give a pair for $T$ with shift $1/5$
+at equal counts. The denominator obstruction above precludes this
+coalescence. The Collatz conjecture remains open.
+\end{remark}
+
+\subsection{One more digit for two tracks}
+
+The exact restart in \cref{eng_pair_chain}\textup{(ii)} supplies
+future words and pair states. To restart the sites themselves on
+an interval we must also account for the residue imposed by an odd
+step. Indeed $T(2x+1)=3x+2$ lies in one class modulo three.
+The estimate below lets \cref{tracks_erasing_residue} remove such a
+restriction in the joint law of two paths after a delay.
+
+Tao's fine-scale estimate
+\cite[arXiv:1909.03562v7, Proposition~1.14, (1.26)--(1.27)]{tao2022}
+concerns one Syracuse offset. Here we keep the relation between two sites
+as well as both odd counts. We adapt the squared character and
+entropy argument in Leen's preprint
+\cite[(6) and Lemmas~3.1--3.4]{leen2026tilted}.
+
+Use the inputs of \cref{eng_digit_lemma}\textup{(b)}. Fix integers
+$n\ge1$, $d_0,b\ge0$ and $I_0\in\Z$. For $u$ uniform on
+$\{0,\ldots,2^n-1\}$ set $x_1=3^{d_0}u+I_0$, $x_2=u$. The
+counts $p_i(l)$ start at $d_0,0$, respectively. The digit belongs
+to the full affine constant $C_i(l)=U^{(i)}_l$ in
+\eqref{two_paths_common_bits_affine}. Thus
+\[
+ C_1(l)=3^{J_l(x_1)}2^{-l}I_0+U_l(x_1),\qquad C_2(l)=U_l(x_2).
+\]
+These constants are dyadic. Write $\omega=\mathrm e(1/3)$ and
+recall that $\dig_{h+1}$ reads the coefficient of $3^h$ from
+the low end. At step $l$, with $i=A(l)$, define
+\begin{align*}
+ \Xi_l&=\bigl(J_l(x_1),J_l(x_2),s_l,[C_i(l)]_{3^{p_i(l)+b}}\bigr),\\
+ \zeta_l&=\dig_{p_i(l)+b+1}(C_i(l)),\qquad
+ R_l=\big|\E(\omega^{\zeta_l}\mid\Xi_l)\big|^2,\qquad
+ \overline\Upsilon_l=\E R_l .
+\end{align*}
+The estimate concerns the mean over $\Xi_l$. For example, if
+$d_0=I_0=0$, the event $J_l(x_2)=0$ has probability $2^{-l}$
+and forces both offsets to vanish, so $R_l=1$ there.
+
+Either track gives the same information and the same $R_l$.
+To see this fix $s_l=(A,g,B)$ and both counts. Suppress the time
+index and put $L=3-A$, $h_i=p_i+b$ and $r_i=[C_i]_{3^{h_i}}$.
+Since $C_A=3^gC_L+B$ and $h_A=h_L+g$, we can recover $r_A$
+from $r_L$ by reduction, or $r_L$ from $r_A$ by subtracting $B$
+and dividing by $3^g$ before reduction. Further,
+\[
+ \frac{C_A-r_A}{3^{h_A}}=\frac{C_L-r_L}{3^{h_L}}
+                      +\frac{3^g r_L+B-r_A}{3^{h_A}} .
+\]
+The last term is a known integer. Reducing modulo three shows
+that the next digits differ by a known translation, even when
+$h_L=0$. Translation preserves the modulus of the character mean.
+
+\begin{lemma}[One contraction for the two-track digit]
+\label{lem_two_track_digit_round}
+The means $\overline\Upsilon_l$ are nonincreasing for $0\le l\le n$.
+For every $P>0$, if $n$ is sufficiently large and
+\[
+   d_0+\log_2(2+|I_0|)\le n^{3/4},\qquad d_0+b\le n/100,
+\]
+then, with $t=\lfloor n/100\rfloor$,
+\[
+  \overline\Upsilon_n
+      \ll_P n^{-1/16}\overline\Upsilon_t+n^{-P}.
+\]
+\end{lemma}
+
+\begin{proof}
+We split a prefix into three blocks. Once the carries are fixed,
+the character means for the first and last blocks multiply. Varying
+the middle length lets us use a sum of entropy deficits to bound
+the last factor. We first justify passing from the full length
+to a prefix.
+
+\emph{Monotonicity.}
+For $0\le l<n$, given $\Xi_l$, reveal the next parity pair. By
+\cref{eng_pair_chain} its law depends on the past only through $s_l$,
+so this gives no further information about $\zeta_l$. A parity $e$
+on either track changes $(p,C)$ to $(p+e,(3^eC+e)/2)$.
+Thus we know the lower $p+e+b$ digits of the new constant. Its
+next digit is $2^{-1}$ times the old unknown digit plus a known
+carry modulo three. The refined data therefore determine $\Xi_{l+1}$
+and the change of index, if any, only adds a known translation.
+By \cref{lem_ternary_character_facts}\textup{(iii)} the squared
+modulus given the refined data is $R_l$. Forgetting the extra
+information gives $\overline\Upsilon_{l+1}\le\overline\Upsilon_l$
+by part~\textup{(ii)} of that lemma.
+
+\emph{Entropy in the last block.}
+Run $r=\lfloor n/2\rfloor$ fresh steps from a state $s=(A,g,B)$
+with $B\in\Z$, and write $\E_s$ for expectation in this experiment.
+Let $q_i$ and $U_i$ be the counts and word offsets of these steps
+alone. Track $i$ maps its input $X_i$ to $3^{q_i}2^{-r}X_i+U_i$.
+Write $s'=(A',g',B')$ for the final state. For each integer $k\ge0$
+put
+\begin{align*}
+ \mathcal D_{i,k}&=(q_1,q_2,s',[U_i]_{3^{q_i+k}}),\\
+ F_i(s,k)&=\E_s\left[\ind_{\{A'=i\}}
+   \left|\E_s\left(\omega^{\dig_{q_i+k+1}(U_i)}
+                   \mid\mathcal D_{i,k}\right)\right|^2\right].
+\end{align*}
+We claim that for either $i$,
+\begin{equation}\label{two_paths_common_bits_budget}
+ \sum_{0\le k\le r/10}F_i(s,k)\ll\log_2 n
+     \qquad\bigl(g\le4n^{3/4},\quad\Gamma(s)\le n^{1/16}\bigr).
+\end{equation}
+
+Put $N=\lceil r/\theta\rceil$, where $\theta=\log_2 3$, and retain
+\[
+  \mathcal B=(q_1,q_2,A',\lfloor B'/3^{g'}\rfloor),\qquad
+  K_i=\lfloor2^rU_i/3^N\rfloor .
+\]
+These data cost $O(\log_2 n)$ bits of entropy. The counts take
+at most $(r+1)^2$ pairs of values, $A'$ takes two, and
+\cref{lem_probability_entropy} bounds the entropy of either integer
+quotient by $O(\log_2 n)$ once its square-root moment is polynomial.
+Indeed $|\lfloor B'/3^{g'}\rfloor|\le1+2\Gamma(s')^2$, with
+$\E_s\Gamma(s')\ll1$ by \eqref{two_paths_common_bits_drift} since
+$\kappa_0^r n^{1/16}=o(1)$. Also $0\le K_i\le U_i$ since
+$3^N\ge2^r$, and $\E_s U_i=r/4$.
+
+The residue $[U_i]_{3^N}$ gives the remainder of $2^rU_i$ modulo
+$3^N$ by multiplication by $2^r$. With $K_i$ this recovers the
+integer $2^rU_i$, and with $q_i$ it recovers the entire word on
+track $i$ by \cref{lem_word_numerator}. The word has entropy $r$,
+so
+\[
+  N\theta-\Ent([U_i]_{3^N}\mid\mathcal B)
+    \le N\theta-r+\Ent(\mathcal B,K_i)\ll\log_2 n .
+\]
+By the entropy chain rule the left side is
+\[
+ \sum_{j=1}^N
+    \bigl(\theta-\Ent(\dig_j(U_i)\mid\mathcal B,[U_i]_{3^{j-1}})\bigr).
+\]
+Each deficit is an average of nonnegative deficits over the values
+of $\mathcal B$. We can select a subset of positions depending on
+$\mathcal B$ and still use the bound after averaging.
+
+We must recover the full intercept $B'$ in $\mathcal D_{i,k}$.
+On $A'=i$ and $q_{3-i}\ge g$ we have
+$g'\le g+q_i-q_{3-i}\le q_i$. Taking integral representatives for
+the input sites of the block then gives
+\[
+ B'\equiv3^{q_i}2^{-r}X_i+U_i\equiv U_i\pmod{3^{g'}}.
+\]
+The counts and initial state give $g'$. Thus $\mathcal B$ and
+the first $q_i+k$ digits recover $B'$ from its quotient and
+remainder. On this event they give exactly the information in
+$\mathcal D_{i,k}$.
+
+Also impose $q_i\le0.53r$. For $0\le k\le r/10$ we then have
+$q_i+k\le0.63r<r/\theta$, since $3^{63}<2^{100}$. Integrality gives
+$q_i+k+1\le N$. At each fixed $\mathcal B$ the positions so selected
+are distinct, and the count restrictions and $A'=i$ are known.
+Thus \cref{lem_ternary_character_facts}\textup{(iv)} bounds the
+sum in \eqref{two_paths_common_bits_budget} on the retained data
+by $3\ln 2$ times the sum of the mean deficits. The remaining
+counts $q_i>0.53r$ or $q_{3-i}<g$ cost $O(r\exp(-cr))$ in the sum
+for an absolute $c>0$ by \cref{lem_binomial_estimates}\textup{(iii)},
+since $g\le4n^{3/4}=o(r)$. This proves
+\eqref{two_paths_common_bits_budget}.
+
+\emph{Multiplication of the two estimates.}
+Take consecutive blocks of lengths $t,m,r$ with $t\le m\le2t$.
+Write $j_i,U_i^*$ for the middle counts and word offsets and
+keep $q_i,U_i$ for the last block. Its starting state is $s_{t+m}$.
+Put
+\[
+ k_i=p_i(t+m)+b=p_i(t)+j_i+b .
+\]
+We claim
+\begin{equation}\label{two_paths_common_bits_product}
+ \overline\Upsilon_n\le\overline\Upsilon_{t+m+r}
+      \le\sum_{i=1}^2\E\big[R_t F_i(s_{t+m},k_i)\big].
+\end{equation}
+The first inequality follows from monotonicity since $t+m+r\le n$.
+For the second, reveal $\Xi_t$ and both middle words. They fix
+$s_{t+m}$ and both $k_i$. Next reveal $q_1,q_2$ and the final
+state $s'$. For the final upper track $i=A'$, reveal also
+$[U_i]_{3^{q_i+k_i}}$. The full affine constant on that track is
+\[
+ C_i(t+m+r)=3^{q_i+j_i}2^{-(m+r)}C_i(t)
+               +3^{q_i}2^{-r}U_i^*+U_i.
+\]
+The first digit above the retained residue of $C_i(t)$ occurs at
+$3^{p_i(t)+b}$, hence contributes at $3^{q_i+k_i}$ in this sum.
+The middle term is known. Thus the revealed data determine
+$\Xi_{t+m+r}$, and modulo three the digit $\zeta_{t+m+r}$ is
+\[
+    2^{-(m+r)}\dig_{p_i(t)+b+1}(C_i(t))
+       +\dig_{q_i+k_i+1}(U_i)+\text{a known carry}.
+\]
+Indeed the carry is obtained by using the known lower residues
+for $C_i(t)$ and $U_i$ in the preceding expansion.
+
+Given $\Xi_t$, the later words are independent of the first $t$
+bits. Indeed their joint law given those bits depends only on
+$s_t$ by \cref{eng_pair_chain}\textup{(ii)}, and $\Xi_t$ retains
+$s_t$. Once the middle words are fixed, all further revelations,
+including the choice $i=A'$, concern only the last block. On each
+event $A'=i$ they are precisely the data $\mathcal D_{i,k_i}$
+for that block. Thus, conditionally on the revealed data, the
+prefix digit on track $i$ keeps its law given $\Xi_t$ and is
+independent of the last digit.
+
+For either choice of $i$ the prefix factor has squared modulus
+$R_t$, also after multiplication of the digit by the unit
+$2^{-(m+r)}$. By \cref{lem_ternary_character_facts}\textup{(iii)}
+the squared moduli of the conditional character means multiply.
+Averaging the last factor with $\ind_{\{A'=i\}}$ gives
+$F_i(s_{t+m},k_i)$. Sum over $i$ and use part~\textup{(ii)} of that
+lemma to forget the extra information. This proves
+\eqref{two_paths_common_bits_product}.
+
+\emph{Exceptional counts and intercepts.}
+At time $t$ retain the values of $\Xi_t$ with
+$|D_t|\le2n^{3/4}$ and $\Gamma_t\le2^{n^{3/4}}$. The cost is
+$O_P(n^{-P})$. Indeed $D_0\le n^{3/4}$, and a deviation beyond
+$n^{3/4}/2$ from the mean on either track costs
+$O(\exp(-c\sqrt n))$ by \cref{lem_binomial_estimates}\textup{(iii)}.
+Since $\Gamma_0\le2^{n^{3/4}}$, the drift
+\eqref{two_paths_common_bits_drift} gives
+$\E\Gamma_t\le\kappa_0^t2^{n^{3/4}}+(1-\kappa_0)^{-1}=O(1)$.
+Use Markov's inequality for $\Gamma_t$.
+
+Given any retained $\Xi_t$, let $G_m$ be the event
+\[
+  g=|D_{t+m}|\le4n^{3/4},\qquad
+  \Gamma_{t+m}\le n^{1/16},\qquad j_1,j_2\ge m/4 .
+\]
+Each $j_i$ has the fair binomial law for $m$ steps. Since $m\ge t$
+and $\Gamma_t\le2^{n^{3/4}}$, the same drift estimate gives
+$\E(\Gamma_{t+m}\mid\Xi_t)\ll1$. Thus
+$\Pr(G_m^c\mid\Xi_t)\ll n^{-1/16}$ uniformly in $m$.
+As $R_t$ is known at the cut, this error multiplies $R_t$ in
+\eqref{two_paths_common_bits_product}.
+
+\emph{Averaging over the middle length.}
+Throughout $t\le m\le2t$ the hypothesis $d_0+b\le n/100$ gives
+$k_i\le d_0+b+t+m\le0.04n\le r/10$ for large $n$. At fixed
+$\Xi_t$, specifying $i$, $k_i=k$ and $s_{t+m}=s=(A,g,B)$ fixes
+the middle count on track $A$ independently of the choice of $m$,
+since
+\[
+              j_A=k-b+g\ind_{\{i\ne A\}}-p_A(t).
+\]
+On $G_m$ we have $j_A\ge m/4\ge g$ for large $n$. Thus
+$U_A^*\equiv B\pmod{3^g}$ by the same calculation used for
+\eqref{two_paths_common_bits_budget}. Let $\mu_g$ be the fair law
+of $[Y_g]_{3^g}$ in \cref{def_ternary_squared_character}, including
+$Y_0=0$. We obtain
+\[
+   \sum_{m=t}^{2t}\Pr(G_m,\ k_i=k,\ s_{t+m}=s\mid\Xi_t)
+       \le2\mu_g([B]_{3^g}).
+\]
+
+Indeed, unless the prescribed $j_A$ is at least $g$, the left
+side vanishes. Otherwise keep only this count and the residue
+condition on the fair middle word of track $A$. Enlarge the
+sum to all word lengths $m\ge j_A$. By \cref{lem_gap_word}
+the offset is $Y_{j_A}$ with weight $W_{m,j_A}(1/2)$ on the gap
+law. Only the first $g$ reversed gaps contribute modulo $3^g$.
+At each gap list the weights sum over lengths to
+$\sum_{z\ge0}2^{-z}=2$ for the initial zeros. This proves the
+bound also for $g=0$. We used the mass of the prescribed count
+without normalizing by its probability.
+
+For each $g$ and each residue modulo $3^g$ there are $O(n^{1/8})$
+possible $B$ since $|B|\le(1+3^g)n^{1/8}$. Thus, summing over the
+states in \eqref{two_paths_common_bits_budget}, for either $i$,
+\begin{align*}
+ &\frac{1}{t+1}\sum_{m=t}^{2t}
+    \E\big[\ind_{G_m} F_i(s_{t+m},k_i)\mid\Xi_t\big]\\
+ &\qquad\le \frac{2}{t+1}\sum_{s=(A,g,B)}
+      \mu_g([B]_{3^g})\sum_{0\le k\le r/10}F_i(s,k)\\
+ &\qquad\ll n^{-1+3/4+1/8}\log_2 n\ll n^{-1/16}.
+\end{align*}
+We used \eqref{two_paths_common_bits_budget} before summing over
+the lifts of each residue and the gaps. Average
+\eqref{two_paths_common_bits_product} over $m$ and then over
+$\Xi_t$. The retained data and the cost of discarding $G_m^c$
+contribute $O(n^{-1/16}\E R_t)$ together. The exceptional first
+block data cost $O_P(n^{-P})$ since both factors are at most one.
+This proves the contraction.
+\end{proof}
+
+\begin{proof}[Proof of \cref{eng_digit_lemma}\textup{(b)}]
+Fix $B>0$ and put $a=\lfloor32B\rfloor+1$. Apply
+\cref{lem_two_track_digit_round} with $P=2B$ at the lengths
+$n_j=\lfloor n/100^j\rfloor$ for $0\le j<a$. The shorter
+experiments use the low bits of the same input and keep $d_0,I_0,b$
+fixed. Each $n_j\asymp_B n$, so
+$d_0+b+\log_2(2+|I_0|)\le n^{7/10}$ implies both hypotheses at
+each length for all sufficiently large $n$. Iteration gives
+\[
+ \overline\Upsilon_n
+ \ll_B n^{-a/16}\overline\Upsilon_{n_a}+n^{-2B}
+ \ll_B n^{-2B}
+\]
+since $a/16>2B$ and $R_l\le1$. By
+\cref{lem_ternary_character_facts}\textup{(i)} the joint error is
+\[
+ \bigl\|\mathcal L(\zeta_n,\Xi_n)
+       -\mathcal U_3\otimes\mathcal L(\Xi_n)\bigr\|_1
+ \le \sqrt{2\overline\Upsilon_n}\ll_B n^{-B}.
+\]
+For $d_0=I_0=0$ the tracks coincide throughout, giving the stated
+one-track case.
+\end{proof}

@@ -1,0 +1,709 @@
+\section{Separation lemmas}\label{sec:separation_lemmas}
+
+To compare classes of starts in the backward tree we need a lower
+bound for the distance from a sum of rational numbers to the
+nearest integer. In \cref{ll_observations} the nonzero terms have
+widely separated powers of two in their denominators. Thus no
+fixed rational relation among them can persist along an infinite
+subsequence. The Subspace Theorem then limits how close the sum
+can come to an integer. We first give the argument for two powers.
+The last estimate treats sums in which the same rational number
+occurs many times with different multipliers.
+
+\subsection{T3. The Subspace Theorem}
+
+At a prime $p$ use $|a|_p=p^{-\nu_p(a)}$ for $a\in\Q^\times$ and
+$|0|_p=0$. At infinity take $|a|_\infty=|a|$. For a vector $w$ put
+$\lVert w\rVert_v=\max_i|w_i|_v$. If $\mathcal S$ is a finite set
+of places of $\Q$ containing infinity, write
+\[
+ |a|_{\mathcal S}=\prod_{v\in\mathcal S}|a|_v .
+\]
+For a nonzero integer $a$ this is the part of $|a|$ coprime to
+all finite primes in $\mathcal S$, so $|a|_{\mathcal S}\ge1$.
+A nonzero rational $a$ with $\nu_p(a)=0$ for every prime
+$p\notin\mathcal S$ is an $\mathcal S$-unit. For such a number
+$|a|_{\mathcal S}=1$.
+
+We use Schmidt's Subspace Theorem \cite[pp.~535--537]{schmidt1972}
+with Schlickewei's extension to finite places
+\cite[p.~268, Theorem~2.1]{schlickewei1977}.
+For the integer statement below take all $k$ forms at each prime
+in Schlickewei \cite[p.~395, Theorem~4.1, (4.1)]{schlickewei1976}
+and rational coefficients at every place. A nonzero rational
+determinant stays nonzero in each completion.
+
+\begin{theorem}[Subspace Theorem, T3]\label{eng_subspace_theorem}
+Fix a finite set $\mathcal S$ of places of $\Q$ containing $\infty$
+and an integer $k\ge2$. At each $v\in\mathcal S$ fix $k$ linearly
+independent rational linear forms $L_{1,v},\ldots,L_{k,v}$ in $k$
+variables. For every $\delta>0$ the nonzero integer vectors
+$w\in\Z^k$ satisfying
+\[
+ \mathcal F(w):=\prod_{v\in\mathcal S}\prod_{i=1}^k |L_{i,v}(w)|_v
+       \le\lVert w\rVert_\infty^{-\delta}
+\]
+lie in a finite union of proper rational linear subspaces of $\Q^k$.
+\end{theorem}
+
+\begin{example}[Two powers]\label{separation_lemmas_powers}
+For each $\epsilon>0$ and all sufficiently large integers $j$,
+\[
+ \left|1-\frac{3^u}{2^j}\right|>2^{-\epsilon j}
+              \qquad\text{for every integer }u\ge0 .
+\]
+Indeed, if $3^u\ge2^{j+1}$ the left side is at least one.
+Otherwise take $w=(2^j,3^u)$, of norm at most $2^{j+1}$.
+Use the forms $Y_1-Y_2,Y_2$ at infinity and the coordinate forms
+at two and three. Their product is
+\[
+ \mathcal F(w)=|2^j-3^u|\,3^u\,2^{-j}3^{-u}
+              =|1-3^u2^{-j}|.
+\]
+A failure with $j\ge1$ gives
+$\mathcal F(w)\le 2^{-\epsilon j}
+\le\lVert w\rVert_\infty^{-\epsilon/2}$.
+By \cref{eng_subspace_theorem} all failures lie on finitely many
+rational lines. On each such line meeting these vectors the ratio
+$w_1/w_2$ is constant. Its valuation at two is $j$, so only
+finitely many $j$ can occur. For an effective alternative in the
+size test see the paragraph after \cref{lem_stop_size_parity}.
+\end{example}
+
+\begin{remark}[Normalization]\label{rem_subspace_theorem_form}
+We can also deduce \cref{eng_subspace_theorem} from the projective
+form. The height of $w\in\Q^k\setminus\{0\}$ is
+$H(w)=\prod_v\lVert w\rVert_v$, over \emph{all} places.
+In the formulation of Evertse and Ferretti
+\cite[pp.~513--514, (1.1)]{evertse2013}, specialized to $\Q$,
+the finite union conclusion holds for the rational solutions of
+\[
+ \prod_{v\in\mathcal S}\prod_{i=1}^k
+       \frac{|L_{i,v}(w)|_v}{\lVert w\rVert_v}
+       \le H(w)^{-k-\delta}.
+\]
+For a primitive integer vector all finite norms are one. Thus
+$H(w)=\lVert w\rVert_\infty$ and multiplying by
+$\lVert w\rVert_\infty^k$ gives the inequality in
+\cref{eng_subspace_theorem}. To allow an arbitrary common factor,
+use homogeneity. For $a\in\Q^\times$,
+\begin{equation}\label{separation_lemmas_scaling}
+ \mathcal F(aw)=|a|_{\mathcal S}^k\mathcal F(w).
+\end{equation}
+If $w=gw'$ with $w'$ primitive and $g$ a positive integer, then
+$|g|_{\mathcal S}\ge1$. Hence a solution of the integer inequality
+satisfies
+\[
+ \mathcal F(w')\le\mathcal F(w)
+     \le\lVert w\rVert_\infty^{-\delta}
+     \le\lVert w'\rVert_\infty^{-\delta}.
+\]
+Every linear subspace containing $w'$ also contains $w$.
+In dimension one, the identity forms give equality for $w=1$,
+which belongs to no proper linear subspace. In that dimension
+we use the elementary integer bound instead.
+\end{remark}
+
+\subsection{Separation at one place}
+
+In higher dimension a proper rational subspace is contained in
+the kernel of a nonzero rational linear form. Thus to apply the
+argument of \cref{separation_lemmas_powers} it suffices to exclude
+each fixed rational relation on every infinite subsequence.
+We write $A_n\ge 2^{-o(n)}B_n$ for positive quantities if for every
+$\eta>0$ we have $A_n\ge 2^{-\eta n}B_n$ for all sufficiently large
+$n$.
+
+\begin{theorem}[Separation, T3]\label{eng_separation}
+Fix a finite set $\mathcal S$ of places of $\Q$ containing
+$\infty,2,3$. Fix $k\ge1$ and at each $v\in\mathcal S$ fix $k$
+linearly independent rational linear forms $L_{i,v}$ in $k$ variables.
+Put
+\[
+ \mathcal F(z)=\prod_{v\in\mathcal S}\prod_{i=1}^k |L_{i,v}(z)|_v .
+\]
+Let $\mathcal N$ be an infinite set of positive integers. For
+$n\in\mathcal N$ take $z=z^{(n)}\in\Q^k\setminus\{0\}$ and
+$\mu_n\in\Z_{>0}$ with $w=\mu_nz\in\Z^k$. A \emph{fixed relation}
+is an equality $a\cdot z=0$ with $a\in\Q^k\setminus\{0\}$ independent
+of $n$. It recurs if it holds for infinitely many $n$.
+The vectors need not be distinct. All limits are along $\mathcal N$
+and the thresholds for $n$ may depend on the sequence.
+\begin{enumerate}
+\item[(a)] Suppose no fixed relation recurs. If $k\ge2$, then
+for every $\epsilon>0$ and all sufficiently large $n$,
+\[
+ \mathcal F(z)>|\mu_n|_{\mathcal S}^{-k}
+                     \lVert w\rVert_\infty^{-\epsilon}.
+\]
+If $k=1$, then $\mathcal F(z)\ge c|\mu_n|_{\mathcal S}^{-1}$
+for some $c>0$ depending only on the forms. In either case, if
+\[
+ \log_2\lVert w\rVert_\infty=O(n),\qquad
+ \log_2|\mu_n|_{\mathcal S}=o(n),
+\]
+then $\mathcal F(z)\ge2^{-o(n)}$.
+
+\item[(b)] Suppose all coordinates are nonzero and for some
+$v\in\mathcal S$,
+\[
+ \bigl|\log_2|z_i|_v-\log_2|z_j|_v\bigr|\longrightarrow\infty
+       \qquad(i\ne j).
+\]
+Then no fixed relation recurs.
+
+\item[(c)] Let $k\ge3$ and suppose all coordinates are nonzero.
+Assume a fixed relation with every coefficient nonzero holds for
+all $n$, and no fixed relation with at least one zero coefficient
+recurs. Then for every $v\in\mathcal S$, $i\ne j$ and $\epsilon>0$,
+for all sufficiently large $n$,
+\[
+ \frac{|z_i|_v}{|z_j|_v}>
+ \lVert w\rVert_\infty^{-\epsilon}\,|\mu_n|_{\mathcal S}^{-(k-1)}
+                  \prod_{l\ne i}|z_l|_{\mathcal S}^{-1}.
+\]
+
+\item[(d)] Suppose no fixed relation recurs and the two growth
+bounds in \textup{(a)} hold. Fix $v\in\mathcal S$ and a rational
+linear form $\ell$ with all coefficients nonzero. Eventually every
+coordinate is nonzero and
+\[
+ |\ell(z)|_v\ge 2^{-o(n)}\max_i|z_i|_v
+                    \prod_{l=1}^k |z_l|_{\mathcal S}^{-1}.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+We first exclude the exceptional subspaces. To estimate a single
+form we then change just one member of a coordinate basis at one
+place.
+
+\emph{(a) The product.}
+Fix $\epsilon>0$ and suppose $k\ge2$. If
+$\mathcal F(w)\le\lVert w\rVert_\infty^{-\epsilon}$ infinitely often,
+one of the finitely many proper rational subspaces in
+\cref{eng_subspace_theorem} contains $w$ infinitely often. A nonzero
+rational linear form vanishing on that subspace also vanishes on
+the corresponding $z$, contrary to hypothesis. Divide the resulting
+strict lower bound by $|\mu_n|_{\mathcal S}^k$ using
+\eqref{separation_lemmas_scaling}. For $k=1$ put
+$c=\prod_{v\in\mathcal S}|L_{1,v}(1)|_v>0$. Then
+\[
+ \mathcal F(z)=c\,\frac{|w|_{\mathcal S}}{|\mu_n|_{\mathcal S}}
+              \ge \frac{c}{|\mu_n|_{\mathcal S}} .
+\]
+Under the growth bounds, take $C>0$ with
+$\log_2\lVert w\rVert_\infty\le Cn$ eventually. In dimension at
+least two we get
+$\log_2\mathcal F(z)\ge-C\epsilon n-o(n)$ for every fixed
+$\epsilon>0$. This gives the last assertion, which follows
+directly in dimension one.
+
+\emph{(b) Excluding relations.}
+Fix $a\in\Q^k\setminus\{0\}$ and omit the zero coefficients.
+Multiplication by each remaining $a_i$ adds a fixed constant to
+$\log_2|z_i|_v$. The absolute gaps still tend to infinity.
+Eventually every term other than a largest one has norm less
+than $1/(2k)$ times the largest norm. The triangle inequality
+then rules out $a\cdot z=0$. This step is elementary.
+
+\emph{(c) A relation of minimal support.}
+It suffices that the given relation hold for all sufficiently
+large $n$, since we may discard finitely many indices.
+Write the given relation as $a\cdot z=0$. Delete coordinate $i$ to
+obtain $z'=(z_l)_{l\ne i}$. Any fixed relation on $z'$ would extend
+by a zero at $i$, so none recurs. In dimension $k-1\ge2$ take
+coordinate forms at every place except for the following change
+at $v$. Replace $Y_j$ by
+\[
+ -a_i^{-1}\sum_{l\ne i}a_lY_l .
+\]
+The coefficient at $j$ is nonzero, so the new forms are independent.
+The replacement evaluates to $z_i$. Part \textup{(a)} with the same
+multiplier $\mu_n$ gives
+\begin{align*}
+ \frac{|z_i|_v}{|z_j|_v}\prod_{l\ne i}|z_l|_{\mathcal S}
+ &>|\mu_n|_{\mathcal S}^{-(k-1)}
+        \lVert\mu_nz'\rVert_\infty^{-\epsilon}\\
+ &\ge|\mu_n|_{\mathcal S}^{-(k-1)}
+        \lVert w\rVert_\infty^{-\epsilon}
+\end{align*}
+for all sufficiently large $n$, as required.
+
+\emph{(d) A single form.}
+Each coordinate is eventually nonzero since its vanishing is a
+fixed relation. For each $i$ take coordinate forms except at $v$,
+where $\ell$ replaces $Y_i$. Its coefficient at $i$ is nonzero.
+By part \textup{(a)},
+\[
+ \frac{|\ell(z)|_v}{|z_i|_v}\prod_{l=1}^k|z_l|_{\mathcal S}
+       \ge 2^{-o(n)} .
+\]
+There are only $k$ choices of the replacement. Taking the largest
+of their losses allows us to choose $i$ maximizing $|z_i|_v$ at
+each $n$.
+\end{proof}
+
+The inclusion of two and three in $\mathcal S$ is a convention for
+the applications. The proof needs only $\infty\in\mathcal S$.
+The denominator condition in \cref{eng_separation}\textup{(a)}
+matters even when the coordinates separate at two. Take
+$\mathcal S=\{\infty,2,3\}$, coordinate forms everywhere and
+$z=5^{-n}(1,2^n)$. With $\mu_n=5^n$ the cleared vector has norm
+$2^n$ and product one. Yet $|\mu_n|_{\mathcal S}=5^n$ and
+$\mathcal F(z)=5^{-2n}$.
+
+\subsection{Uniformity and applications}
+
+The indices in the applications can include a real height, a target
+and a choice of frequencies. The next corollary gives the uniformity
+argument used in \cref{ll_observations,prop_sparse_polynomial_words}.
+
+\begin{corollary}[Uniform separation]\label{separation_lemmas_uniform}
+Fix $\mathcal S,k$ and the forms defining $\mathcal F$ as in
+\cref{eng_separation}. Fix $v_0,v\in\mathcal S$, a rational linear
+form $\ell$ with all coefficients nonzero, and $C>0$. Let
+$\eta(R)\ge0$ tend to zero and $g(R)$ tend to infinity as the real
+parameter $R\to\infty$. At each $R$ consider all
+$z\in(\Q^\times)^k$ and $\mu\in\Z_{>0}$ satisfying
+\begin{gather*}
+ \mu z\in\Z^k,\qquad \log_2\lVert\mu z\rVert_\infty\le CR,\qquad
+ \log_2|\mu|_{\mathcal S}\le\eta(R)R,\\
+ \bigl|\log_2|z_i|_{v_0}-\log_2|z_j|_{v_0}\bigr|\ge g(R)
+                       \qquad(i\ne j).
+\end{gather*}
+Uniformly over these pairs,
+\[
+ \mathcal F(z)\ge2^{-o(R)},\qquad
+ |\ell(z)|_v\ge 2^{-o(R)}\max_i |z_i|_v
+                           \prod_{l=1}^k|z_l|_{\mathcal S}^{-1}.
+\]
+\end{corollary}
+
+\begin{proof}
+If either bound fails, fix $\epsilon>0$ and choose violations with
+$2^{-\epsilon R}$ in place of $2^{-o(R)}$ at arbitrarily large $R$.
+Pass to strictly increasing $n=\lfloor R\rfloor$ and use one pair
+at each such $n$. Since $R/n\to1$, the growth hypotheses of
+\cref{eng_separation}\textup{(a)} hold and the gaps in
+\textup{(b)} tend to infinity. Thus no fixed relation recurs.
+Parts \textup{(a)} and \textup{(d)} give the two bounds on this
+sequence with losses $2^{-o(n)}$, a contradiction.
+\end{proof}
+
+\begin{remark}[Scope]\label{rem_separation_scope}
+In \cref{separation_lemmas_uniform} one may allow finitely many
+choices of the places, dimension and forms, by fixing a choice on
+a subsequence. In particular, after omitting zero coordinates
+one can apply the corollary to the reduced vector with a fixed
+system for each nonempty support. A one-sided valuation bound
+suffices if it separates the coordinate from all the others.
+This happens for the nearest integer in \cref{ll_observations}
+and for $y_0$ in \cref{lem_cont_separation}. The argument gives no
+uniformity as the dimension grows. An auxiliary parameter that
+increases the number of forms must be held fixed as the height
+tends to infinity.
+
+Even with explicit gaps, \cref{eng_separation}\textup{(b)} excludes
+one given relation at a time. To compute a threshold this way one
+would need to know which relations to exclude. The finite union
+in \cref{eng_subspace_theorem} gives no such list here. A bound
+on the number of subspaces alone would not locate the last
+exception. Thus the proof gives no effective threshold in general.
+The estimates concern rational vectors alone and assume nothing
+about the eventual behavior of an orbit.
+\end{remark}
+
+\begin{remark}[Applications]\label{rem_separation_applications}
+Except in the class comparison we use the places $\infty,2,3$.
+
+\emph{Starting classes.}
+A class $a\bmod 2^jq$ with $q$ odd leaves the modulus
+$Q=3^iq$ after $j$ steps, where $i=J_j(a)$. In
+\cref{ll_observations} we adjoin the fixed set of allowed prime
+divisors of the odd modulus. Each frequency increment is then an
+$\mathcal S$-unit. For the distance to an integer in
+\eqref{predecessor_local_limit_separation}, the vector consists
+of the nonzero frequency terms and the negative of a nearest
+integer if nonzero. Part \textup{(b)} of \cref{eng_separation}
+applies at two and part \textup{(d)} to their sum at infinity.
+A prime factor outside $\mathcal S$ would contribute to
+$|z_l|_{\mathcal S}$ for each term containing it.
+
+This is the ineffective step in the full class comparison for
+\cref{ll_theorem_f1}\textup{(2)}, \cref{strict_bands_classes}
+and \cref{class_supply_completion}. The same comparison uses
+the pair bound \eqref{predecessor_local_limit_pair} directly.
+The lower bound constants in \cref{eng_first_visit_supply} and
+\cref{theorem_b_densities}\textup{(3)} are effective in principle,
+but this argument gives no effective threshold in the full range.
+For a first visit at time $H$ with $n$ odd departures, put
+$L=H-j$ and $k=n-i$. Under the size and balance conditions of
+\cref{eng_first_visit_supply}, the one-path digit estimates give
+effective thresholds at $Q=1$ and throughout the smaller range
+$Q\le2^{\delta_4(L-\theta k)}$ for arbitrary odd $q$, with
+$\delta_4=\epsilon_*(4)/512$ (\cref{fa_trivial_class}). In particular
+\cref{theorem_f_backward_tree}\textup{(2)} needs no separation.
+
+\emph{Separated valuations.}
+The uses for \cref{theorem_d_mark_at_related_starts}\textup{(2)--(4)}
+all involve gaps at two. In \cref{prop_sparse_polynomial_words}
+we test the sum for each monomial at infinity. In
+\cref{lem_occupied_cells} the total replaces the last group sum
+at infinity. Through \cref{prop_low_frequency_mass} this estimate
+also enters the three translates in
+\cref{theorem_m_three_translates}\textup{(2)} and the recovery of
+inverse paths in \cref{decode_bins,decode_path}.
+
+For \cref{theorem_e_long_parity_words}\textup{(1)--(3)} there are
+two further choices of forms. In \cref{lem_cont_separation} we use
+gaps at two to test a sum at three. In \cref{lem_rate_separation}
+the forms at infinity take the first coordinate and successive
+differences of partial sums. The gaps are at two for the binary
+modulus and at three for the ternary modulus.
+
+\emph{Eliminating relations.}
+In \cref{lem_sparse_input_words} we eliminate fixed relations among
+dyadic perturbations. We use \cref{eng_separation}\textup{(a)} to
+test the discrepancy at infinity and part \textup{(b)} at two for
+the run contributions. A relation involving both lists leads to a
+second use of part \textup{(a)} at three on the reduced dyadic
+list. This argument is needed for the general erasure law
+and the spectral sample in
+\cref{theorem_d_mark_at_related_starts}\textup{(1),(5)}. The direct
+proof for leading digits in \cref{sec:erased_digits} avoids it.
+For the improved exponent in
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(1)},
+\cref{thm_sparse_distinct_images} uses \cref{eng_subspace_theorem}
+directly, reducing the dimension after each relation.
+
+\emph{Repeated summands.}
+In \cref{sec:factor_complexity}, which proves
+\cref{theorem_g_orbits_that_do_not_repeat}\textup{(2)}, the same
+parity block may occur at many positions. The next two
+estimates use a single list of rational numbers for all positions.
+We fix the relations among their multiples on a subsequence.
+Part \textup{(c)} of \cref{eng_separation} will be used only to
+prove independence of the distinct monomial classes in this argument.
+\end{remark}
+
+\subsection{Repeated summands at several primes}
+
+Consider a positive integer $x$ and several expressions obtained
+by adding terms to $x$. Each added term must be exponentially
+small compared with $x$ in real absolute value, before cancellation.
+At each prime we may choose a different expression to supply the
+largest valuation. The bound counts each index $j$ of the list
+$c_1,\ldots,c_q$ only once, however often $c_j$ occurs with
+different multipliers. We call the $c_j$ generators.
+
+Recall that $\Wh(a/b)=\log_2\max(|a|,b)$ for a fraction in lowest
+terms with $b>0$, and $\log_2^+u=\max(0,\log_2u)$ for $u>0$.
+
+\begin{proposition}[Several primes]\label{separation_lemmas_several_primes}
+Fix a finite set $\mathcal P$ of primes containing $2$ and $3$,
+and put $\mathcal S=\{\infty\}\cup\mathcal P$. Fix nonnegative
+integers $m,r,q$. For each $1\le i\le r$ fix an index
+$j_i\in\{1,\ldots,q\}$ and rational coefficients $a_{li}$ for
+$1\le l\le m$.
+Along a sequence with $n\to\infty$, take a positive integer $x$,
+nonzero rationals $c_1,\ldots,c_q$ and products $D_1,\ldots,D_r$
+of integer powers of primes in $\mathcal P$. These numbers may
+vary with $n$. Write
+\[
+ F_0=x,\qquad F_l=x+\sum_{i=1}^r a_{li}D_i c_{j_i}
+                         \qquad(1\le l\le m).
+\]
+Let $d_n$ be the least common denominator of the $D_i$ and the
+$c_j$, taking $d_n=1$ for an empty list. Assume
+\begin{gather*}
+ \log_2 x=O(n),\qquad \Wh(D_i),\Wh(c_j)=O(n),\qquad
+ \log_2|d_n|_{\mathcal S}=o(n),\\
+ |D_i c_{j_i}|\le 2^{-\delta n}x\qquad(1\le i\le r)
+\end{gather*}
+for some fixed $\delta>0$. Then every $F_l$ is eventually positive
+and
+\begin{equation}\label{separation_lemmas_height}
+ \sum_{p\in\mathcal P}(\log_2 p)\max_{0\le l\le m}\nu_p(F_l)
+ \le \log_2 x+\sum_{j=1}^q\log_2^+|c_j|_{\mathcal S}+o(n).
+\end{equation}
+\end{proposition}
+
+Set $a_{li}=0$ when term $i$ is absent from expression $l$.
+The maximum at each prime cannot be replaced by a sum. Take
+$\mathcal P=\{2,3\}$, $F_0=x=2^{2n}$ and $F_1=x+2^n$, with
+$D_1=2^n$, $a_{11}=c_1=1$ and $\delta=1$. Since $2^n+1$ is odd,
+$\nu_2(F_0)+\nu_2(F_1)=2n+n$, already larger than $2n+o(n)$.
+
+The specialization to a single sum gives the starting height
+estimate used in \cref{prop_complexity_high_segments}. The full
+version applies at both ends of a segment in
+\cref{factor_complexity_repetitions}.
+
+\begin{proposition}[Repeated summands, T3]\label{prop_repeated_summands}
+Along a sequence with $n\to\infty$, let $x,y$ be positive integers
+with $\log_2 x=O(n)$. Suppose
+\[
+ 2^t3^{-u}y=x+\sum_{i=1}^r a_i D_i c_{j_i},
+       \qquad D_i=2^{\alpha_i}3^{\beta_i},
+\]
+where $t,u$ are nonnegative integers, $\alpha_i,\beta_i\in\Z$,
+and $c_1,\ldots,c_q$ are nonzero rationals. The nonnegative
+integers $r,q$, the rational coefficients $a_i$ and the indices
+$j_i\in\{1,\ldots,q\}$ are fixed. Assume all $D_i$ and $c_j$
+have logarithmic height $O(n)$, the part prime to $6$ of their
+least common denominator is $2^{o(n)}$, and for some fixed
+$\delta>0$,
+\[
+ |D_i c_{j_i}|\le2^{-\delta n}x\qquad(1\le i\le r).
+\]
+Then
+\[
+ t\le\log_2 x+\sum_{j=1}^q\log_2^+|c_j|_{\{\infty,2,3\}}+o(n).
+\]
+\end{proposition}
+
+\begin{proof}
+Apply \cref{separation_lemmas_several_primes} with
+$\mathcal P=\{2,3\}$, $F_0=x$ and $F_1=2^t3^{-u}y$.
+At two, $\nu_2(F_1)=t+\nu_2(y)\ge t$. Even if $\nu_3(F_1)<0$,
+the maximum at three is at least $\nu_3(F_0)\ge0$.
+Thus the left side of \eqref{separation_lemmas_height} is at least
+$t$. No growth bound on $t,u$ or $y$ is required.
+\end{proof}
+
+\subsection{A common basis for all the sums}
+
+We multiply a form by monomials whose exponents lie in a box,
+as in \cite[version~1, \S\S3--8]{lyapunovweaver2026complexity}.
+Here different sums can give the largest valuations at different
+primes, and the additional basis elements must be the same at every
+place.
+
+\begin{proof}[Proof of \cref{separation_lemmas_several_primes}]
+We multiply the expressions by many monomials $M$ in the $D_i$.
+The multiples $Mx$ will be part of a basis. At each prime $p$ we
+will replace them by the corresponding multiples of the expression
+with largest valuation at $p$. The other basis elements will be
+chosen from multiples of the generators $c_j$. Taking the product
+over places will then count each such element only once.
+
+The coefficients and the number of terms are fixed, so
+$F_l=x(1+O(2^{-\delta n}))$ for every $l$. In particular all $F_l$
+are positive for large $n$. Write
+\[
+ L_n=\sum_{p\in\mathcal P}(\log_2 p)\max_{0\le l\le m}\nu_p(F_l),
+ \qquad B_n=\sum_{j=1}^q\log_2^+|c_j|_{\mathcal S}.
+\]
+Suppose that on an infinite subsequence, for some fixed
+$\epsilon>0$,
+\[
+ L_n>\log_2 x+B_n+\epsilon n .
+\]
+There are finitely many choices of a maximizing index at each
+prime. Restrict to a subsequence fixing one such index $l(p)$ for
+each $p\in\mathcal P$. We may also take $\lfloor n\rfloor$ strictly
+increasing and use it as the integer index in \cref{eng_separation}.
+This leaves the $O(n)$ and $o(n)$ bounds unchanged.
+
+\emph{Fixing the rational relations.}
+For every fixed integer vector $(b_1,\ldots,b_r)$ form the monomial
+$M=\prod_i D_i^{b_i}$. Regard it as a sequence in $n$. Consider all
+finite rational linear combinations of the sequences
+\[
+ M,\qquad Mx,\qquad Mc_j\quad(1\le j\le q)
+\]
+as $M$ ranges over these monomials. There are countably many
+combinations. In an enumeration, restrict at each step to an
+infinite subsequence on which the current combination vanishes,
+if one exists. Otherwise the combination is already eventually
+nonzero. Choose one index from each successive subsequence, in
+strictly increasing order. Along this diagonal subsequence every
+fixed combination is either eventually zero or eventually nonzero.
+
+Let $V$ be the rational span of these sequences, identifying two
+sequences when they are eventually equal. By construction every
+nonzero member of $V$ is eventually nonzero. Thus independence in
+$V$ persists on every further subsequence. This is independence of
+sequences over $\Q$, even though their values at any one $n$ are
+rational numbers.
+
+\emph{A product over bases.}
+In a fixed subspace of $V$ of dimension $k\ge1$ choose a basis
+$Y_{1,v},\ldots,Y_{k,v}$ over $\Q$ for each $v\in\mathcal S$.
+We claim that, evaluating the sequences at $n$,
+\begin{equation}\label{separation_lemmas_bases}
+ \prod_{v\in\mathcal S}\prod_{i=1}^k |Y_{i,v}|_v\ge 2^{-o(n)} .
+\end{equation}
+Take one of the bases as the coordinate vector $z$. Each other
+basis is given by an invertible matrix of fixed rational
+coefficients, and no fixed relation on $z$ recurs. The coordinates
+have logarithmic height $O(n)$, since each uses a fixed finite
+number of products, reciprocals of nonzero terms and sums of
+numbers with this bound. Their least common denominator $\mu_n$
+is at most $2^{O(n)}$. At every prime $p\notin\mathcal P$, all
+monomials are units. If the integer $A>0$ clears the fixed
+coefficients in the coordinate expressions, then
+$\nu_p(\mu_n)\le\nu_p(A d_n)$ for these primes. Consequently
+\[
+ \log_2\lVert\mu_n z\rVert_\infty=O(n),\qquad
+ \log_2|\mu_n|_{\mathcal S}\le\log_2|A d_n|_{\mathcal S}=o(n).
+\]
+Now \cref{eng_separation}\textup{(a)} gives
+\eqref{separation_lemmas_bases}, also in dimension one.
+
+\emph{Independence of the monomials.}
+Put two monomials in the same class if their ratio is eventually
+constant. We claim that representatives of distinct classes are
+linearly independent in $V$. Otherwise take a shortest relation
+among such representatives $M_1,\ldots,M_k$. A single monomial
+never vanishes and a two-term relation would give an eventually
+constant ratio, so $k\ge3$. At each $n$ normalize the
+representatives by setting
+\[
+ z_i=M_i\prod_{p\in\mathcal P}p^{-\min_h\nu_p(M_h)} .
+\]
+The $z_i$ are positive integers with $|z_i|_{\mathcal S}=1$ and
+$\min_i\nu_p(z_i)=0$ for every $p\in\mathcal P$. The same relation
+holds on $z$ for all sufficiently large $n$. A fixed relation on
+a proper subset holding infinitely often would, after cancellation
+of the common factor, hold eventually by the diagonal selection.
+This would contradict minimality. Dividing by one term gives an
+$\mathcal S$-unit equation with fixed rational coefficients.
+For large $n$ no nonempty proper subsum of the relation vanishes.
+
+Put $H=\max_i z_i$. We have $H\to\infty$. Otherwise a bounded
+subsequence would contain a constant integer vector infinitely
+often. The ratio of two representatives would then be constant
+there, hence eventually constant by the same selection.
+Take $i$ with $z_i=H$. As $\prod_{p\in\mathcal P}|z_i|_p=1/H$,
+at least one prime $p\in\mathcal P$ satisfies
+$|z_i|_p\le H^{-1/|\mathcal P|}$. For large $H$ some other $z_j$
+has $|z_j|_p=1$. Fix $i,j,p$ on a subsequence. By
+\cref{eng_separation}\textup{(c)} with $\mu_n=1$ and any fixed
+$0<\epsilon'<1/|\mathcal P|$, eventually
+\[
+ H^{-1/|\mathcal P|}\ge\frac{|z_i|_p}{|z_j|_p}>H^{-\epsilon'} .
+\]
+This contradiction proves independence. We needed the estimate
+in terms of $H$ itself since $\log_2 H$ might be $o(n)$.
+
+For any fixed nonempty finite list of representatives $M_h$ of
+distinct classes and fixed nonzero rational $\alpha_h$ we now have
+\begin{equation}\label{separation_lemmas_real}
+ \left|\sum_h\alpha_h M_h\right|
+       \ge 2^{-o(n)}\max_h|M_h|.
+\end{equation}
+Indeed no fixed relation on these sequences recurs, the height and
+denominator bounds above apply, and $|M_h|_{\mathcal S}=1$.
+Use \cref{eng_separation}\textup{(d)} at infinity.
+
+\emph{Choosing the exponent box.}
+For each integer $J\ge0$ let $\mathcal B_J$ be the set of classes
+represented by monomials with $|b_i|\le J$ for every $i$.
+For each class $g$ choose a representative $M_g$ satisfying these
+bounds for the least $J$ with $g\in\mathcal B_J$. Thus whenever
+$g\in\mathcal B_J$, each $M_gD_i$ represents a class in
+$\mathcal B_{J+1}$. Write $s_J=|\mathcal B_J|$. The sets are
+nested and
+\[
+ 1\le s_J\le(2J+1)^r,\qquad
+ \liminf_{J\to\infty}\frac{s_{J+1}}{s_J}=1,
+\]
+since a larger lower limit would force exponential growth.
+
+For a reduced fraction $c_j$, removing the prime factors in
+$\mathcal P$ from its numerator and denominator gives
+$|c_j|_{\mathcal S}$ in absolute value. In particular
+$\log_2^+|c_j|_{\mathcal S}\le\Wh(c_j)$. Choose $C>0$ with
+$B_n\le Cn$ eventually. We can now fix $J$ with
+$s_{J+1}/s_J\le1+\epsilon/(2C)$, so for all sufficiently large $n$
+\begin{equation}\label{separation_lemmas_ratio}
+ \left(\frac{s_{J+1}}{s_J}-1\right)B_n\le\tfrac12\epsilon n .
+\end{equation}
+The dimension of the space we use next can depend on $J$, which
+will stay fixed for the rest of the proof.
+
+\emph{Extending the basis.}
+Form the lists
+\[
+ X_g=M_gx\quad(g\in\mathcal B_J),\qquad
+ Z_{b,j}=M_b c_j\quad(b\in\mathcal B_{J+1},\ 1\le j\le q).
+\]
+Order each list by increasing real absolute value, breaking ties
+by index in a fixed enumeration. Pass to a subsequence on which
+both orders are fixed. The $X_g$ are independent by cancellation
+of $x$. Extend them to a basis of the span of both lists by
+considering the $Z_{b,j}$ in order, retaining each that increases
+the dimension. A skipped element is already in the span of the
+$X_g$ and the previously retained elements. Thus in the basis
+expansion of any $Z_{b,j}$ every retained $Z_{b',j'}$ that occurs
+satisfies $|Z_{b',j'}|\le|Z_{b,j}|$. The constants below may
+depend on this fixed basis and the chosen representatives.
+
+\emph{Replacing the multiples of $x$.}
+For each $l$ we claim that replacing all $X_g$ by $M_gF_l$ and
+keeping all retained $Z_{b,j}$ gives a basis of the same space.
+For $l=0$ there is no change. Otherwise
+\[
+ M_gF_l-X_g=\sum_{i=1}^r a_{li}M_g D_i c_{j_i}.
+\]
+All identities in $V$ used in this replacement hold simultaneously
+for sufficiently large $n$, since the lists are finite.
+For each $i$, the monomial $M_gD_i$ is a fixed nonzero rational
+multiple of some $M_b$ with $b\in\mathcal B_{J+1}$. Hence the
+right side is a fixed rational combination of $Z_{b,j}$, each
+of real size $O_J(2^{-\delta n}|X_g|)$ by the hypothesis on
+$|D_i c_{j_i}|$. Every retained $Z_{b',j'}$ in the basis expansion
+has this same bound by the order of selection. Subtracting their
+contributions with their fixed coefficients leaves a combination
+$\sum_h\alpha_h X_h$ of size $O_J(2^{-\delta n}|X_g|)$.
+
+If its support is nonempty, apply \eqref{separation_lemmas_real}
+to the sum divided by $x$. We obtain
+\[
+ \max_{\alpha_h\ne0}|X_h|
+ \le 2^{o(n)}\left|\sum_h\alpha_h X_h\right|
+ \le 2^{-\delta n+o(n)}|X_g|<|X_g|
+\]
+eventually. The strict inequality puts each such $X_h$ before
+$X_g$ regardless of how ties were broken. Thus modulo the span
+of the retained elements, $M_gF_l$ equals $X_g$ plus a combination
+of strictly earlier $X_h$. The matrix on the quotient is
+triangular with diagonal one. Since the retained elements stay
+fixed, the full change of basis is invertible.
+
+\emph{Multiplying over the places.}
+Keep the original basis at infinity. At each $p\in\mathcal P$ use
+the replacement for $l=l(p)$. All these bases are fixed over
+$\Q$. For each $g\in\mathcal B_J$ their factors give
+\[
+ |X_g|\prod_{p\in\mathcal P}|M_gF_{l(p)}|_p
+   =x\,|M_g|_{\mathcal S}
+        \prod_{p\in\mathcal P}p^{-\nu_p(F_{l(p)})}
+   =x\,2^{-L_n}.
+\]
+Each retained $Z_{b,j}$ contributes $|c_j|_{\mathcal S}$ since
+$|M_b|_{\mathcal S}=1$. If $t_j$ counts the retained elements
+with index $j$, then $0\le t_j\le s_{J+1}$. Taking binary logarithms
+in \eqref{separation_lemmas_bases} gives
+\begin{align*}
+ s_J(L_n-\log_2 x)
+ &\le\sum_{j=1}^q t_j\log_2|c_j|_{\mathcal S}+o_J(n)\\
+ &\le s_{J+1}B_n+o_J(n).
+\end{align*}
+Divide by $s_J$ and apply \eqref{separation_lemmas_ratio}.
+The excess over $\log_2 x+B_n$ is at most
+$\epsilon n/2+o_J(n)$, contradicting our choice of subsequence.
+\end{proof}
+
+The error in \eqref{separation_lemmas_height} is uniform for fixed
+$\mathcal P,m,r,q,\delta$, coefficients and indices, given a common
+bound $Cn$ for the logarithmic heights of $x,D_i,c_j$ and a common
+$o(n)$ bound for $\log_2|d_n|_{\mathcal S}$.
+Indeed one violation by a fixed positive multiple of $n$ at each
+of infinitely many $n$ would give a sequence to which the proof
+applies. The same holds for \cref{prop_repeated_summands}, also
+when the coefficients and indices range over fixed finite lists.
+Neither proof gives an effective threshold in general.

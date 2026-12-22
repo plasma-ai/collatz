@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-12-15T15:33:59Z
+updated: 2026-12-20T04:42:23Z
 ---
 
 # theory/g2_divergence
@@ -992,11 +992,11 @@ floor log_2 H > 0.30005 N outside a ternary projective set of density <
 2^(-0.0003 h) (limit 1/(2 alpha) = 0.31546487678572871854...); and
 exception-free log_2 H > 0.3025 N when v_3(q) >= floor(3N/25).
 
-[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/]]: Zero-import uniform covering record c > 0.04824224714425 (19.297x L13534),
+[[theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_index|L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/]]: Uniform covering c > 0.04824224714425 and its fixed-start transfer,
 L13506 game bound A < 3.155816165081, cubic-log transform decay B >
 0.004179872198 and pinned B_pin > 0.005573162931 (A^2 B_pin <= (ln 2)^3/3),
 finite-k coupling -ln phi(M_k) <= (1/2) sum ln ln M_i - (1/4) k ln k + O(k),
-exact b = 1/2 endpoint renewal, quadratic-band obstruction c < 4933/100000,
+exact b = 1/2 endpoint renewal, quadratic bands with triangular cost c < 4933/100000,
 sigma_*(phi) in (281723/62212, 225/49] (width < 0.064), and exact M_11 =
 3,118,956,667,413,107,126,283.
 
@@ -1177,6 +1177,222 @@ three occurs only a bounded number of times among late
 products of consecutive shifted corrections with gap
 other than two. For a prescribed gap the bound can
 include all starts prime to six together.
+
+[[theory/g2_divergence/L13899_fixed_visitor_records/_index|L13899_fixed_visitor_records/]]: Fix finitely many starts prime to six visiting the same
+odd value that misses one. At all sufficiently late shared
+odd steps with gap other than two, their consecutive
+product classes are independent even after deleting any
+fixed finite set of primes. The onset can depend on the
+visitors. Growing batches can have high rank even on the
+last odd step into one.
+
+[[theory/g2_divergence/L13900_integral_visitor_records/_index|L13900_integral_visitor_records/]]: After fixed visitors meet on a path missing one, prime
+valuations of consecutive products generate the full
+integer lattice at all sufficiently late gaps other
+than two. On escape the same holds for the individual
+factors. One onset works for all moduli.
+
+[[theory/g2_divergence/L13914_first_meetings_on_successive_rises/_index|L13914_first_meetings_on_successive_rises/]]: After a long initial rise one further date has positive
+limiting mass for first contact with a smaller unit.
+The law through the prescribed rises does not determine
+later contacts.
+
+[[theory/g2_divergence/L13915_first_meetings_after_prescribed_words/_index|L13915_first_meetings_after_prescribed_words/]]: Equal signed images determine a first meeting law after
+a long rise. Two continuations give arbitrarily delayed
+meetings and a restriction on visits near a least miss.
+
+[[theory/g2_divergence/L14002_counts_at_one_fixed_start/_index|L14002_counts_at_one_fixed_start/]]: Count starts matching one fixed odd input after k initial
+halvings. One deadline separates the possible fates. At a
+later deadline a minimum controls the exponent on escape.
+The large groups need not supply a smaller start.
+
+[[theory/g2_divergence/L14003_odd_and_shortcut_counts/_index|L14003_odd_and_shortcut_counts/]]: Compare visits to the same odd site at two depths. On any
+escape the difference approaches its limit from below
+outside one exceptional set of clock offsets.
+
+[[theory/g2_divergence/L14004_terminal_even_step_floor/_index|L14004_terminal_even_step_floor/]]: An odd integer within the terminal tolerance forces
+at least (log2 a)^2/100000 even steps for a >= 2^10000,
+uniformly in the start. At offset zero this bounds
+the reciprocal weight of short arrivals.
+
+[[theory/g2_divergence/L14005_signed_crossing_rows/_index|L14005_signed_crossing_rows/]]: One more ternary digit bounds the contribution of short
+suffixes at every height. Binary digits control longer
+suffixes outside a sparse set of height exponents.
+
+[[theory/g2_divergence/L14006_first_entry_clocks/_index|L14006_first_entry_clocks/]]: First visits counted by two clocks agree up to a
+summable error after a shift depending on the site.
+Without the shift, normalized finite sums converge
+to a constant times the escape density.
+
+[[theory/g2_divergence/L14020_middle_minimum/_index|L14020_middle_minimum/]]: The first minimum at the middle of a finite path recovers
+the ordinary minimum law after a periodic subtraction.
+The error tends to zero in total absolute mass.
+
+[[theory/g2_divergence/L14021_first_crossing_curve/_index|L14021_first_crossing_curve/]]: The first crossings of a product give a test at one date
+for both kinds of failure. A moving input cutoff produces
+a normal transition near one.
+
+[[theory/g2_divergence/L14022_cost_of_a_time_shift/_index|L14022_cost_of_a_time_shift/]]: Compare two starting intervals with a growing ratio.
+A time shift aligns the labels. Its gain detects each
+unfinished small input and has an exact limit.
+
+[[theory/g2_divergence/L14025_midpoint_and_crossing_rates/_index|L14025_midpoint_and_crossing_rates/]]: Rates for the largest weight at a middle minimum control
+the time to reach one. Visits give the crossing law on
+escape and a lower mass bound at every support point.
+
+[[theory/g2_divergence/L14026_aligning_shortcut_parities/_index|L14026_aligning_shortcut_parities/]]: Count parity edits when either shortcut path may wait.
+On a least cycle every sufficiently short rotation by d
+has edit distance exactly twice d.
+
+[[theory/g2_divergence/L14029_polynomial_peaks_after_a_low_visit/_index|L14029_polynomial_peaks_after_a_low_visit/]]: Power decay of the largest exit mass after
+a low visit is equivalent to polynomial bounds on all peaks.
+One duration and one odd count work for all labels.
+
+[[theory/g2_divergence/L14037_powers_of_endpoint_losses/_index|L14037_powers_of_endpoint_losses/]]: Fractional powers of the loss at unrestricted shortcut
+endpoints detect escape. Powers above one outside the
+ordinary cycle detect extra cycles. Two conditions
+give the exact boundary at half power.
+
+[[theory/g2_divergence/L14038_counts_for_prescribed_inverse_blocks/_index|L14038_counts_for_prescribed_inverse_blocks/]]: Count odd ancestors in each ternary class at a common time.
+The matrix of word counts has an explicit rank, even past
+the end of exact uniformity.
+
+[[theory/g2_divergence/L14039_signed_sources_and_odd_count_jumps/_index|L14039_signed_sources_and_odd_count_jumps/]]: A signed reciprocal sum at two odd counts separates escape
+from entry into additional cycles. Each fixed start forces
+a positive jump near its own odd count at every late date.
+
+[[theory/g2_divergence/L14040_marked_endpoint_maxima/_index|L14040_marked_endpoint_maxima/]]: A maximum of reciprocal input sums on one interval of
+ratio three separates the contributions of escaping
+components and cycles. The unrestricted sum has the
+same separation with two dates or one lower cutoff.
+The values of the component densities remain open.
+
+[[theory/g2_divergence/L14042_ternary_displacements_at_short_clocks/_index|L14042_ternary_displacements_at_short_clocks/]]: A binomial count bounds the ternary input displacements allowing
+an extra d odd steps at a short lag, uniformly over target dates.
+A first crossing gives a necessary logarithmic delay for coverage.
+The threshold for displacement zero detects escape.
+
+[[theory/g2_divergence/L14043_relative_descent_on_translated_intervals/_index|L14043_relative_descent_on_translated_intervals/]]: On any interval of consecutive starts, the width controls the
+multiplicities of endpoints and the time to a relative drop.
+The estimates allow sparse corrections and arbitrary translations.
+
+[[theory/g2_divergence/L14044_joint_records_with_sparse_corrections/_index|L14044_joint_records_with_sparse_corrections/]]: Joint counts and endpoints of affine inputs use a common
+parameter. Sparse corrections have a support threshold of
+order m/log(2+r) when the magnitudes are unrestricted.
+
+[[theory/g2_divergence/L14045_entropy_of_scheduled_affine_inputs/_index|L14045_entropy_of_scheduled_affine_inputs/]]: The earliest observation date and the number of scheduled
+corrections give the sharp leading Shannon entropy of joint
+affine records. Collision entropy can differ at early dates.
+
+[[theory/g2_divergence/L14049_renyi_entropy_at_all_dates/_index|L14049_renyi_entropy_at_all_dates/]]: The sharp entropy rate of one affine record holds at all
+dates and all orders simultaneously for most translations.
+
+[[theory/g2_divergence/L14050_terminal_measures_of_the_correction_product/_index|L14050_terminal_measures_of_the_correction_product/]]: Harmonic mass weighted by the correction product recovers
+the uniform laws on cycles with their basin densities.
+Long increments converge in total variation at all offsets.
+
+[[theory/g2_divergence/L14052_cycle_densities_from_fixed_differences/_index|L14052_cycle_densities_from_fixed_differences/]]: One fixed scalar series recovers the aggregate basin density
+at each odd fraction. A six-step difference detects extra cycles.
+
+[[theory/g2_divergence/L14053_moving_levels_of_first_crossings/_index|L14053_moving_levels_of_first_crossings/]]: First crossings at moving levels recover the basin densities
+grouped by the proportion of odd departures in one lap.
+
+[[theory/g2_divergence/L14054_summable_errors_of_cycle_profiles/_index|L14054_summable_errors_of_cycle_profiles/]]: Approximate every cycle profile by cumulative entrance mass
+with summable error after weighting by the lap slope.
+
+[[theory/g2_divergence/L14055_rare_heads_and_neighbor_energies/_index|L14055_rare_heads_and_neighbor_energies/]]: A count gap keeps rare head events visible on unequal
+neighbor pairs. Spatial energy has a first difference law.
+
+[[theory/g2_divergence/L14056_short_intervals_for_binary_followers/_index|L14056_short_intervals_for_binary_followers/]]: A short string of jumps identifies the frequency at many
+disjoint positions. This yields a relative interval count.
+
+[[theory/g2_divergence/L14057_product_at_the_shortcut_clock/_index|L14057_product_at_the_shortcut_clock/]]: A product of ratios of integers counts cycles and
+escaping components. Integrating over an interval of
+starting costs gives the same constant.
+
+[[theory/g2_divergence/L14058_sharp_scores_before_descent/_index|L14058_sharp_scores_before_descent/]]: The ceiling word uniquely maximizes a discounted sum of reciprocal
+multipliers before descent. With distinct inputs and a large start
+the same bound holds without discount.
+
+[[theory/g2_divergence/L14059_moving_heights_before_first_contact/_index|L14059_moving_heights_before_first_contact/]]: Count starts that climb before a smaller orbit reaches them.
+Allow arbitrary arrival dates for every smaller start.
+
+[[theory/g2_divergence/L14060_oscillation_of_balanced_counts/_index|L14060_oscillation_of_balanced_counts/]]: At one and every periodic site, both signs of the dyadic
+count difference recur with bounded gaps.
+
+[[theory/g2_divergence/L14061_residue_coverage_in_height_intervals/_index|L14061_residue_coverage_in_height_intervals/]]: For a sample before first contact, count the unit classes
+visited in each interval of logarithmic height.
+
+[[theory/g2_divergence/L14064_local_tests_and_the_excursion_before_first_contact/_index|L14064_local_tests_and_the_excursion_before_first_contact/]]: Detect first contact from bounded observations at the ends
+and identify the limiting path in both survivor samples.
+
+[[theory/g2_divergence/L14065_copied_cuts_before_shorter_arrivals/_index|L14065_copied_cuts_before_shorter_arrivals/]]: At many cuts of a hypothetical escape, sampled extensions
+on copies admit no smaller visitor through a growing lag.
+
+[[theory/g2_divergence/L14067_unrestricted_visitors_on_least_binary_representatives/_index|L14067_unrestricted_visitors_on_least_binary_representatives/]]: Sample least representatives on copies of a minimizing escape
+and allow smaller visitors to arrive at any date.
+
+[[theory/g2_divergence/L14068_first_contact_through_a_copied_prefix/_index|L14068_first_contact_through_a_copied_prefix/]]: Transfer the progression densities of first contact
+to least representatives with a sampled continuation.
+
+[[theory/g2_divergence/L14069_two_paths_along_a_critical_rotation/_index|L14069_two_paths_along_a_critical_rotation/]]: Bound returns of two scaled paths on rotation words.
+Six states exhibit frequent returns with one rotation.
+
+[[theory/g2_divergence/L14072_contact_increments_after_an_initial_run/_index|L14072_contact_increments_after_an_initial_run/]]: Bound the increase in contact probability after an initial
+run of ones, one zero and further ones. Average uniformly
+over the run length at growing trit precision.
+
+[[theory/g2_divergence/L14073_common_arrival_clocks_and_minima/_index|L14073_common_arrival_clocks_and_minima/]]: Find many starts with the same arrival time and odd count
+but different prescribed minima. Bound the number whose
+minimum stays large. For larger moduli the proof allows
+an exceptional set of durations.
+
+[[theory/g2_divergence/L14074_upward_variation_from_individual_states/_index|L14074_upward_variation_from_individual_states/]]: Estimate upward variation by summing a function of individual
+states. Characterize sublinear variation by short triplings
+or by support on specified ternary classes.
+
+[[theory/g2_divergence/L14075_separation_after_near_rotation_words/_index|L14075_separation_after_near_rotation_words/]]: Separate endpoints exponentially after two paths follow
+nearly balanced words and then take arbitrary steps.
+Determine the bits if a short transition occurs.
+
+[[theory/g2_divergence/L14076_merger_mass_and_first_meetings/_index|L14076_merger_mass_and_first_meetings/]]: Sum the mass lost from competing inputs at each date.
+Keep both clocks and the site of a first meeting.
+
+[[theory/g2_divergence/L14089_diffraction_and_upward_variation/_index|L14089_diffraction_and_upward_variation/]]: A single integral detects sublinear upward variation.
+The same limiting spectrum allows different peak heights
+on long records from starts reaching one.
+
+[[theory/g2_divergence/L14094_quadratic_gaps_between_nonzero_hankel_orders/_index|L14094_quadratic_gaps_between_nonzero_hankel_orders/]]: Bound the next nonzero leading Hankel order on one positive
+escape and distinguish valuation from primitive height.
+
+[[theory/g2_divergence/L14098_fewer_images_by_changing_pair_order/_index|L14098_fewer_images_by_changing_pair_order/]]: A change of pair order at a contact and two entropy
+penalties bound the image exponent for a common schedule
+strictly below 0.906311.
+
+[[theory/g2_divergence/L14107_moments_of_inverse_prices/_index|L14107_moments_of_inverse_prices/]]: The inverse price has a sharp moment cutoff for the minus
+sign. For plus, the critical layers are summable. Bounded
+layers at some fixed order above the critical order are
+equivalent to the open uniform linear floor on even steps.
+
+[[theory/g2_divergence/L14110_simultaneous_ranks_of_odd_return_corrections/_index|L14110_simultaneous_ranks_of_odd_return_corrections/]]: Short sets of shifted corrections have nearly full rank
+in every prime field. One family of ratios made from four
+dates at a time works for every power modulus.
+
+[[theory/g2_divergence/L14150_occupation_of_distinct_orbit_segments/_index|L14150_occupation_of_distinct_orbit_segments/]]: Count visits below a given height on any segment of distinct
+shortcut states. The entropy bound has constant ten at every
+height. A smaller exponent comes with an ineffective constant.
+
+[[theory/g2_divergence/L14151_complexity_and_initial_height_of_a_segment/_index|L14151_complexity_and_initial_height_of_a_segment/]]: Linear factor counts at every length force a large start on
+a segment of distinct states. A count at just one large length
+bounds the segment length when the initial height is controlled.
+
+[[theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_index|L14152_segment_length_from_disjoint_rising_blocks/]]: The starting height and the maximum number of disjoint minimal
+excesses over the critical odd count bound the length of a
+segment of distinct states. The blocks may have any length.
+
+[[theory/g2_divergence/L14153_natural_boundary_of_an_escaping_orbit/_index|L14153_natural_boundary_of_an_escaping_orbit/]]: For every escaping positive shortcut orbit, the power series
+whose coefficients are the successive states has a natural
+boundary at its radius of convergence, including radii below one.
 
 [[theory/g2_divergence/L393_exact_factorization/_index|L393_exact_factorization/]]: L393 (exact floor factorization): FLOOR <=> kill(DIV) AND
 kill(FD) by the R_p dichotomy; the fake-DIV cell (cofinally

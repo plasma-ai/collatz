@@ -16,7 +16,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-10-27T19:15:26Z
-updated: 2026-10-27T20:36:00Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Uniform linear cost for the ordered run bank
@@ -29,7 +29,7 @@ updated: 2026-10-27T20:36:00Z
 source, run count and terminal depth. No independent grading of this
 input's strength relative to L528 is claimed.
 
-## Roadmap and verification
+## Roadmap
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/root_potentials/ordered_banks/uniform_cost|The conditional consumer proves this input implies L4764]],
 but unrestricted H2 extraction would remain open. The

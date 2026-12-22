@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-19T21:43:09Z
 ---
 
 # research/g2_divergence
@@ -218,7 +218,7 @@ L13584 and L13585 file effective Fourier/collision bridges; an
 unconditional effective exponent past eta* and eta >= 1/2 stay open.
 
 [[research/g2_divergence/positive_density_constant/_index|positive_density_constant/]]: Attack on the explicit constant of positive-density convergence to 1
-in logarithmic time. Lau's record D_A = 2^(2^(2^163)) spends two of
+in logarithmic time. Lau's bound D_A = 2^(2^(2^163)) spends two of
 its three exponential levels on a seed search over 3^d0 residue
 classes. The sketch replaces that search with a short seed for the
 target 1, which follows from an averaged coverage bound ACB for the

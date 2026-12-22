@@ -8,7 +8,7 @@ license:
   evertse_ferretti_2013_quantitative_subspace.pdf: reserved
   evertse_ferretti_2013_quantitative_subspace_author_preprint.pdf: unstated
 created: "2026-10-27T00:00:00Z"
-updated: 2026-12-09T06:13:11Z
+updated: 2026-12-15T16:44:25Z
 ---
 
 # Evertse–Ferretti (2013): A further improvement of the Quantitative Subspace Theorem
@@ -20,6 +20,8 @@ updated: 2026-12-09T06:13:11Z
 [[evertse_ferretti_2013_quantitative_subspace/corollary_3_2|corollary_3_2]]: The printed product count is available, but the H0 threshold is not a fully resolved numerical premise.
 
 [[evertse_ferretti_2013_quantitative_subspace/definitions|definitions]]: The journal normalizations, extension conventions, determinant invariants and distinct sup and Euclidean heights.
+
+[[evertse_ferretti_2013_quantitative_subspace/equation_1_1|equation_1_1]]: A finite union of proper subspaces over the chosen number field for a fixed system of local forms.
 
 [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4|proposition_4_4]]: The printed single-space claim is separated from the finite-union conclusion supported by its class argument.
 
@@ -88,6 +90,7 @@ clause with journal page images. Printed page $p$ is file page $p-512$.
 | Canonical page | Printed pages (file pages) | Coverage |
 | --- | --- | --- |
 | [[evertse_ferretti_2013_quantitative_subspace/definitions\|Definitions]] | 513 (1), 518–520 (6–8), 523 (11), 534–536 (22–24) | Normalized absolute values, (2.1)–(2.15), sup and Euclidean heights, actual coefficient fields |
+| [[evertse_ferretti_2013_quantitative_subspace/equation_1_1\|Equation (1.1)]] | 513–514 (1–2) | Qualitative Subspace Theorem over a number field for a finite set of places |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_2_1\|Theorem 2.1]] | 520 (8) | Large-Q count, cutoff and quantifiers |
 | [[evertse_ferretti_2013_quantitative_subspace/theorem_2_2\|Theorem 2.2]] | 521 (9), 529–530 (17–18) | Printed count and contradicted single-space conclusion; defective final count simplification; separate author conditional union bound |
 | [[evertse_ferretti_2013_quantitative_subspace/proposition_4_4\|Proposition 4.4]] | 527–528 (15–16) | Printed statement, class argument and qualified finite-union reading |

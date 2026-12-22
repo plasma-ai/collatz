@@ -1,0 +1,774 @@
+\section{Large excursions}\label{sec:excursions}
+
+How high can the orbit of an integer in $[2^m,2^{m+1})$ climb in
+$m$ steps? When $m=3$, the three odd departures in
+\[
+ 15\longmapsto23\longmapsto35\longmapsto53
+\]
+take $15+1=2^4$ to $53+1=2\cdot3^3$ in the shifted coordinate $x+1$.
+An odd step multiplies this coordinate by $3/2$, and an even step
+sends it to $(x+1)/2+1/2$. For $0<x<2^{m+1}$ and $0\le j\le m$,
+\[
+ T^jx+1\le (3/2)^j(x+1)\le 2\cdot3^m.
+\]
+At $x=2^{m+1}-1$ the shifted coordinate is even before each of
+the first $m$ steps, so equality holds at $j=m$. On the given
+octave, $3^m\le x^\theta$ with $\theta=\log_2 3$.
+To exceed $x^{\theta+c}$ for fixed $c>0$ and large $m$, we must
+therefore continue past time $m$.
+
+In \cref{theorem_e_long_parity_words}\textup{(4)} the time is
+$n=m+\lfloor m/k\rfloor$ for an absolute positive integer $k$.
+For some absolute $c>0$ we will find at least $2^{cm}$ starts in
+each sufficiently large octave for which
+\[
+ T^jx>x\quad(1\le j\le n),\qquad T^nx>x^{\theta+c},
+\]
+with the values $T^nx$ pairwise distinct. The parity bijection gives
+each word of length $m$ exactly once in the octave. To control the
+additional steps we allow a few errors in the word.
+
+\subsection{Approximating a long word}
+
+Write $w_h(x)$ for the parities of the departures at times
+$0,\ldots,h-1$ and $J_h(x)$ for the number of ones in this word.
+In the shifted coordinate only the $n_0=h-J_h(x)$ even steps
+contribute additive terms. For $0\le i<n_0$ let $j_i$ count the
+odd steps before even step number $i+1$. Then
+\begin{equation}\label{eq_exc_shifted_affine}
+ \frac{2^h(T^hx+1)}{3^{J_h(x)}}
+ =x+1+\sum_{i=0}^{n_0-1}2^i(2/3)^{j_i}.
+\end{equation}
+Indeed the addition of $1/2$ at time $i+j_i$ is divided by the
+multiplier $3^{j_i}/2^{i+j_i+1}$ through that step. The sum lies
+in $[0,2^{n_0}-1]$. Consequently, for fixed $h$ and $n_0$, any
+two inputs at distance at least $2^{n_0}$ have distinct endpoints.
+The fixed count ensures that both endpoints have the same multiplier
+on the left of \eqref{eq_exc_shifted_affine}.
+
+\begin{theorem}[Approximate prescription of $1^Nw$]%
+\label{thm_exc_prescription}
+For each integer $r\ge2$ there are positive integers $k_r,\ell_r$ with
+the following property. Let $\ell\ge\ell_r$ and $N\ge k_r\ell$ be
+integers, let $x_0,W$ be positive integers with $W$ odd, and let
+$w\in\{0,1\}^\ell$. At least $2^{\ell-\lceil\ell/r\rceil}$ integers
+$0\le u<2^N$ satisfy
+\begin{equation*}
+ \dH\bigl(w_{N+\ell}(x_0+Wu),1^Nw\bigr)\le\lfloor\ell/r\rfloor,
+\end{equation*}
+where $\dH$ counts positions of disagreement and $1^Nw$ consists of
+$N$ ones followed by $w$.
+\end{theorem}
+
+By \cref{lemma_parity_bijection} just one term of this progression
+has prefix $1^N$. The errors allowed in the first $N$ letters let us
+vary the last $\ell$ letters. The bound is uniform in the odd
+difference $W$, which can be large even in the octave application.
+We first deduce the two excursion bounds.
+
+\subsection{The common time and the endpoints}
+
+\begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(4)}]
+We force a short run of odd steps before applying
+\cref{thm_exc_prescription}. This keeps the orbit above its start
+through time $n$ even if all the errors come just after the run.
+It also separates the inputs to the remaining steps.
+
+Put $A=3\theta/4-1$, so $0<A<3/4$ since $2^{4/3}<3<4$.
+Take $k=k_4+1$ with $k_4$ from \cref{thm_exc_prescription} and fix
+$0<c<A/k$. For a large integer $m$ put
+$\ell=\lfloor m/k\rfloor$, $N=m-\ell$ and $n=m+\ell$.
+We have $N\ge k_4\ell$. Take
+\begin{equation*}
+ x=2^m+2^\ell-1+2^\ell u,\qquad 0\le u<2^N.
+\end{equation*}
+The last of these $2^N$ starts is $2^{m+1}-1$. Since
+$2^\ell\mid x+1$, the shifted variable stays even up to and
+including time $\ell-1$. The first $\ell$ departures are odd and
+\begin{equation*}
+ y=T^\ell x=3^\ell(2^N+1+u)-1.
+\end{equation*}
+Apply \cref{thm_exc_prescription} to this progression of odd difference
+$3^\ell$, with $r=4$ and $w=1^\ell$. For at least
+$2^{\ell-\lceil\ell/4\rceil}=2^{\lfloor3\ell/4\rfloor}$ starts
+there are at most $\ell/4$ even steps in the next $N+\ell=m$ steps.
+
+By \cref{def_state_offset_correction},
+$\log_2(T^jx/x)\ge\theta J_j(x)-j$. For $1\le j\le\ell$ this lower
+bound is $(\theta-1)j>0$. For $\ell<j\le n$ it is at least
+\begin{equation*}
+ (\theta-1)j-\theta\ell/4>A\ell>0.
+\end{equation*}
+Hence $T^jx>x$ for every $1\le j\le n$. At the common time $n$,
+\begin{equation*}
+ \log_2(T^nx/x)\ge(\theta-1)m+A\ell.
+\end{equation*}
+Since $\log_2 x<m+1$, this exceeds $(\theta-1+c)\log_2 x$
+by at least $(A/k-c)m-O(1)$, positive for large $m$. This gives
+$T^nx>x^{\theta+c}$.
+
+For each successful start count the even steps among the $m$ steps
+from $y$. Fix a most frequent count $a$ and retain only the starts
+with this count. Distinct inputs $y$ differ
+by at least $3^\ell>2^{\ell/4}\ge 2^a$. By
+\eqref{eq_exc_shifted_affine} their endpoints $T^my=T^nx$ are
+pairwise distinct. The number retained is at least
+\begin{equation*}
+ \frac{2^{\lfloor3\ell/4\rfloor}}{\ell+1}\ge 2^{cm}
+\end{equation*}
+for large $m$, since $\lfloor3\ell/4\rfloor\ge3m/(4k)-2$ and
+$c<A/k<3/(4k)$.
+\end{proof}
+
+\begin{corollary}[One time for all long progressions]%
+\label{cor_exc_progressions}
+There is $c>0$ such that for every sufficiently large real $X$ a single
+time $n$ has the following property. Every arithmetic progression of
+at least $X^{1-3c}$ distinct integers in $[X,2X]$ contains at least
+$X^c$ starts $x$ with $T^nx>x^{\theta+c}$ and pairwise distinct values
+$T^nx$. In particular this holds in the intersection of any interval
+of length at least $X^{1-c}$ in $[X,2X]$ with any residue class modulo
+a positive integer at most $X^c$.
+\end{corollary}
+
+\begin{proof}
+Fix the final time before choosing the progression. With
+$A=3\theta/4-1$ and $k_4$ from \cref{thm_exc_prescription},
+take $c=A/(32k_4)$. For $D=\log_2 X$ put
+\begin{align*}
+ m'&=\lfloor(1-3c)D\rfloor, & N'&=\lfloor D/2\rfloor,\\
+ \ell&=\lfloor N'/k_4\rfloor, & n&=m'+\ell.
+\end{align*}
+The last $N'+\ell$ steps will approximate a word of ones. We use
+the first $m'-N'$ steps to remove the factors of two in the
+difference and then separate the inputs to the last segment.
+
+Write the positive difference as $2^{t_2}W$ with $W$ odd.
+Since the progression lies in $[X,2X]$,
+\[
+ 2^{t_2}W\le X/(X^{1-3c}-1)\le2X^{3c},\qquad t_2\le3cD+1.
+\]
+Take its first $2^{m'}$ terms. They agree modulo $2^{t_2}$ and
+so have the same first $t_2$ parities. If $j$ of these steps are
+odd, \cref{lemma_parity_bijection} gives a progression of odd
+difference $3^jW$ at time $t_2$. We can now force
+\[
+ w'=m'-N'-t_2\ge(1/2-6c)D-2\ge D/4
+\]
+consecutive odd steps for large $X$, since $c<1/32$. Indeed one
+residue class of indices modulo $2^{w'}$ gives precisely this
+prefix $1^{w'}$. Keeping this class gives $2^{m'-w'}=2^{N'+t_2}$
+terms of difference $3^{w'+j}W$ at time $t_2+w'=m'-N'$.
+
+Apply \cref{thm_exc_prescription} with $r=4$ and $w=1^\ell$ to
+the first $2^{N'}$ of these terms. We obtain at least
+$2^{\lfloor3\ell/4\rfloor}$ original starts $x$ with at most
+$\ell/4$ even steps in the last $N'+\ell$ steps. Such a start
+has at most $t_2+\ell/4$ even departures before time $n$, allowing
+every one of the first $t_2$ steps to be even. Since
+$A\ell=16cD+O(1)$, we have
+\begin{align*}
+ \log_2(T^nx/x)
+ &\ge(\theta-1)m'-\theta t_2+A\ell\\
+ &\ge(\theta-1)D+\bigl(16-3(2\theta-1)\bigr)cD-O(1).
+\end{align*}
+This implies $T^nx>x^{\theta+c}$ since $\log_2 x\le D+1$ and
+$16-3(2\theta-1)>1$.
+
+Again retain a most frequent count $a$ of even steps on the last
+segment. Since $\ell\le D/2$ and $w'\ge D/4$, the spacing at time
+$m'-N'$ is at least $3^{w'}>2^{\ell/4}\ge 2^a$. Applying
+\eqref{eq_exc_shifted_affine} with $h=N'+\ell$ gives distinct
+values at time $n$ within this progression. The base-two logarithm
+of the number retained is at least
+\[
+ \lfloor3\ell/4\rfloor-\log_2(\ell+1)
+ \ge 3D/(8k_4)-O(\log_2 D)>cD
+\]
+for large $X$. Finally any interval and class in the statement
+give at least $X^{1-2c}-1\ge X^{1-3c}$ terms, even for open
+intervals.
+\end{proof}
+
+\begin{remark}[The maximum excursion constant]\label{rem_exc_scope}
+The common time in \cref{cor_exc_progressions} works even for
+progressions consisting entirely of even starts, where every first
+step decreases the value. The strict survival assertion above concerns
+the chosen starts in the whole octave.
+
+Choose one of the starts from
+\cref{theorem_e_long_parity_words}\textup{(4)} in each sufficiently
+large octave. Taking the supremum over times gives
+\begin{equation*}
+ \limsup_{x\to\infty}
+ \frac{\log_2\bigl(\sup_{j\ge0}T^jx\bigr)}{\log_2 x}\ge\theta+c.
+\end{equation*}
+Here an unbounded orbit has supremum $+\infty$ and we use
+$\log_2(+\infty)=+\infty$.
+Lagarias and Weiss \cite[(1.5) and Conjecture~3]{lagarias1992}
+deduced the bound $\theta$ from $T^N(2^N-1)=3^N-1$ and conjectured
+the value $2$ on the basis of their random walk model. The proof
+below specifies how to choose the constants without a numerical
+evaluation. It uses neither the Subspace Theorem nor a computer
+estimate.
+
+The construction gives no condition on the orbit after time $n$.
+For example, the path from $15$ above continues from $53$ through
+$80,40,20,10,5,8,4,2,1$. Conversely, if some $y$ misses $1$, so
+does every $2^a y$ with $a\ge1$, although each descends at once.
+Thus an estimate counting starts that stay above their initial
+value need not count all starts that miss $1$. It remains open
+whether the maximum excursion constant is finite and whether every
+orbit reaches $1$.
+\end{remark}
+
+\subsection{Discarding the high bits of the index}
+
+For \cref{thm_exc_prescription} we extend the progression to
+$2^h$ terms, with $h=N+\ell$, and prescribe a reference word of
+length $h$ ending in $\ell$ ones. To return to the original
+progression we keep only the low $N$ bits of its index.
+
+For example, take $x_0=W=1$, $N=3$, $\ell=2$. The reference
+word $11011$ occurs at index $26=2+3\cdot 2^3$. Compare the
+paths at indices $26$ and $2$,
+\[
+ \begin{array}{r r r r r r r r r r r}
+  27&\to&41&\to&62&\to&31&\to&47&\to&71,\\
+   3&\to& 5&\to& 8&\to& 4&\to& 2&\to& 1.
+ \end{array}
+\]
+The first three letters agree. After two odd steps and one even
+step the difference $3\cdot2^3$ has become $3\cdot3^2$. The two
+final ones of the reference word imply $31+1\equiv0\pmod4$.
+Subtracting the difference gives
+$T^3(3)+1\equiv-3\cdot3^2\equiv1\pmod4$, which forces the last
+two letters $00$.
+
+In general fix positive integers $x_0,W$ with $W$ odd. For any
+word of length $h$ let $u_*\in[0,2^h)$ be the unique index giving
+that word at $x_0+Wu_*$. Write $u_*=u+2^N b$ with $0\le u<2^N$.
+For a reference word with $n_0$ zeros, all in the first $N$ letters,
+\cref{lemma_parity_bijection} gives the same first $N$ letters at
+$x_0+Wu$ and
+\[
+ T^N(x_0+Wu)=T^N(x_0+Wu_*)-3^{N-n_0}Wb.
+\]
+The shifted site $T^N(x_0+Wu_*)+1$ is divisible by $2^\ell$,
+since multiplying it by $(3/2)^\ell$ gives an integer. For fixed
+$n_0$ the discarded number $b$ therefore determines the last
+$\ell$ parities at the retained index $u$.
+
+To vary $b$ we move the zeros of the reference word. Write $[z]_q$
+for the least nonnegative residue of a rational $z$ with denominator
+prime to $q$. For every word of length $h$, reducing
+\eqref{eq_exc_shifted_affine} modulo $2^h$ and solving for $u_*$
+gives, in $\R/\Z$,
+\begin{equation}\label{excursions_index}
+ \frac{u_*}{2^h}
+ =\frac{[-(x_0+1)/W]_{2^h}}{2^h}
+   +\sum_{i=0}^{n_0-1}2^i\mu_{j_i},
+ \qquad
+ \mu_j=\frac{[-2^j/(3^jW)]_{2^h}}{2^h}.
+\end{equation}
+In the example $j_0=2$, so the two numerators on the right are
+$[-2]_{32}=30$ and $[-4/9]_{32}=28$. Their sum is $26$ modulo $32$.
+For $A\subseteq\R/\Z$ write $F(A)$ for the number of grid intervals
+$[a2^{-\ell},(a+1)2^{-\ell})$, $0\le a<2^\ell$, meeting $A$.
+The interval containing $u_*/2^h$ has index $b=\lfloor u_*/2^N\rfloor$.
+
+We place the zeros in two disjoint parts of the prefix. Each part
+will contribute a sum whose interval index has at least
+$2^{(1-\delta)\ell}$ possible values. This lets us put a law of
+high entropy on each index and couple the two laws.
+
+\begin{proposition}[Two families of lists of even steps]%
+\label{prop_exc_sums}
+Fix $0<\epsilon,\delta<1$. There is a positive integer $k'$ such that
+for all sufficiently large integers $\ell$, all integers $h\ge k'\ell$
+and every positive odd integer $W$, there are a positive integer $n_1$
+with $2n_1\le\epsilon\ell$ and two families of integer lists
+$(j_i)_{i\in I_1}$ and $(j_i)_{i\in I_2}$, where
+\begin{equation*}
+ I_1=[0,n_1)\cap\Z,\qquad I_2=[n_1,2n_1)\cap\Z.
+\end{equation*}
+Every list of the first family followed by any list of the second
+satisfies
+\begin{equation*}
+ 0\le j_0<j_1<\dots<j_{2n_1-1}<h-2\ell.
+\end{equation*}
+For $g=1,2$ the set $A_g$ of sums $\sum_{i\in I_g}2^i\mu_{j_i}$
+over the lists of family $g$ satisfies $F(A_g)\ge2^{(1-\delta)\ell}$.
+\end{proposition}
+
+\subsection{Coupling the last parities}
+
+\begin{proof}[Proof of \cref{thm_exc_prescription}]
+Once we fix the carry from the low $N$ bits, each desired parity
+requires that the next bits of the two interval indices agree or
+disagree. The entropy of the indices bounds the expected number
+of failures.
+
+\smallskip
+\noindent\emph{A common carry.}
+Apply \cref{prop_exc_sums}, proved below, with
+\begin{equation*}
+ \epsilon=\frac1{8r},\qquad
+ \delta=\frac1{256r^2},\qquad h=N+\ell.
+\end{equation*}
+Take $k_r=k'$ from that proposition and $\ell_r$ sufficiently large
+in terms of $r$. Each pair of lists gives a reference word with even
+steps at the positions $j_i+i$, numbered from zero, and odd steps
+elsewhere. All $2n_1$ even steps occur in the first $N$ positions,
+since $j_i<h-2\ell$ and $i<2n_1\le\epsilon\ell$.
+
+Add the constant in \eqref{excursions_index} to $A_1$.
+Translation reduces the number of occupied intervals by at most a
+factor of two, since the preimage of each interval meets at most two
+grid intervals. In each set keep one list per occupied interval.
+Write the two summands in $[0,1)$ as
+\begin{equation*}
+ (a+y)/2^\ell,\qquad (d+z)/2^\ell,\qquad 0\le y,z<1,
+\end{equation*}
+with $a,d\in\{0,\ldots,2^\ell-1\}$. If the medians of $y$ and $z$ sum to
+less than one, retain the lists with $y$ and $z$ at or below their
+respective medians. Otherwise retain those at or above their medians.
+Each index set has size at least $2^{(1-\delta)\ell-2}$ and the
+carry $\iota=\lfloor y+z\rfloor$ is constant for every retained pair.
+For its reference index $u_*$, \eqref{excursions_index} gives
+\begin{equation*}
+ b=\lfloor u_*/2^N\rfloor\equiv a+d+\iota\pmod{2^\ell}.
+\end{equation*}
+
+\smallskip
+\noindent\emph{One request per letter.}
+Discarding $b$ as above preserves all $N$ initial parities and
+gives, at $u=[u_*]_{2^N}$,
+\begin{equation}\label{excursions_bits}
+ T^N(x_0+Wu)+1\equiv
+ -3^{N-2n_1}W(a+d+\iota)\pmod{2^\ell}.
+\end{equation}
+Read $a,d$ from the least significant bit up. Once the lower
+$i$ bits of each index are fixed, changing the parity of the sum of
+the next two bits changes the right side of \eqref{excursions_bits}
+by $2^i$ modulo $2^{i+1}$, since the multiplier is odd. The two
+lifts give opposite parities at step $i$ from $T^N(x_0+Wu)$ by
+\cref{lemma_parity_bijection}. Thus the letter of $w$ in position
+$i$ calls for equality or inequality of these next bits. This request
+depends only on the lower bits, even if earlier requests failed.
+The retained sets may prevent us from meeting every request.
+
+\smallskip
+\noindent\emph{Coupling the bits.}
+Give each retained index set its uniform law. For either set, of
+size $L$, let $p_i$ be the conditional probability of a one at bit $i$
+given the lower bits of that index. Factoring the probability of each
+string into its conditional bit probabilities and averaging the negative
+base-two logarithm gives $\sum_{i<\ell}\E H_2(p_i)=\log_2 L$, with
+binary entropy as in \cref{def_stopping_time_and_entropy}. Thus
+\begin{equation*}
+ \sum_{i<\ell}\E\bigl(1-H_2(p_i)\bigr)\le\delta\ell+2,\qquad
+ 1-H_2(p)\ge\frac2{\ln 2}(p-1/2)^2.
+\end{equation*}
+The second inequality follows since $1-H_2$ and its first derivative
+vanish at $1/2$ and its second derivative on $(0,1)$ is
+$1/(p(1-p)\ln 2)\ge4/\ln 2$. Continuity gives the endpoints.
+
+At each step let $p,p'$ be the two conditional probabilities given
+the respective lower bits. Draw a fresh uniform $U$ on $[0,1]$.
+Set the first bit to $\ind_{\{U<p\}}$. Set the second to
+$\ind_{\{U<p'\}}$ for a request of equality and to
+$\ind_{\{U\ge1-p'\}}$ for a request of inequality. Conditional on
+both pasts the two probabilities of a one are $p,p'$, so this
+preserves both marginal laws. The conditional failure probability is
+$|p-p'|$ or $|p+p'-1|$, respectively. Both are at most
+$|p-1/2|+|p'-1/2|$. Summed over the two sets of $\ell$ bits, the
+expected squared deviations from $1/2$ total at most
+$(\delta\ell+2)\ln 2$ by the entropy bounds. Cauchy--Schwarz therefore
+bounds the expected number of failures by
+\begin{equation*}
+ \sqrt{2\ell(\delta\ell+2)\ln 2}\le\ell/(4r)
+\end{equation*}
+for large $\ell$.
+
+\smallskip
+\noindent\emph{Counting the successful starts.}
+By Markov's inequality, with probability at least $1/2$ the number
+of failures is at most $\ell/(2r)$. Each failure contributes one
+wrong letter after the first $N$ positions. The total Hamming
+distance from $1^Nw$ is an integer bounded by
+\[
+ 2n_1+\ell/(2r)\le 5\ell/(8r)<\ell/r.
+\]
+In particular it is at most $\lfloor\ell/r\rfloor$.
+
+Distinct retained pairs give distinct $u$, since the first $N$
+parities recover the positions $j_i+i$, hence both lists and both
+indices. Each pair has probability at most $2^{-(1-\delta)\ell+2}$
+by the uniform first marginal alone. The number of successful starts
+is therefore at least $2^{(1-\delta)\ell-3}\ge2^{\ell-\lceil\ell/r\rceil}$
+for large $\ell$, since $\delta<1/r$.
+\end{proof}
+
+\subsection{Cancellation on short intervals}
+
+It remains to prove \cref{prop_exc_sums}. We construct the lists in
+stages. Suppose $i_0$ even steps have already been placed. We seek
+an interval $[t,t+M)$ in which to vary the next counts $j_i$ of
+earlier odd steps. To count occupied grid intervals we will estimate
+Fourier coefficients at frequencies $1\le f<2^\ell$. We choose
+$t$ so that a string of $M$ ternary digits determines $f$. A lack
+of cancellation will restrict the possible strings.
+
+\begin{lemma}[Separation of frequencies]%
+\label{lem_exc_separate}
+Let $W$ be a positive odd integer and let $\ell\ge2$, $M\ge2\ell$,
+$h\ge1$ and $i_0\ge0$ be integers. Put $D_t=h-t-i_0$ for integers
+$t\ge0$ and, when $D_t\ge0$, set
+\begin{equation*}
+ y_f^{(t)}=\left[\frac{-f}{3^t W}\right]_{2^{D_t}}
+ \qquad(1\le f<2^\ell).
+\end{equation*}
+If $t_*\ge0$ is an integer and $D_{t_*}\ge100\ell$, there is an integer
+$t$ between $t_*$ and $t_*+\lceil2D_{t_*}/3\rceil$, inclusive, for
+which the $y_f^{(t)}$ are pairwise distinct modulo $3^M$.
+\end{lemma}
+
+\begin{proof}
+Write $D_*=D_{t_*}$ and $b=\lceil2D_*/3\rceil$. Throughout the
+search $D_t\ge D_*/3-1>\ell$. Suppose separation fails at every
+$t$ in the search. At each $t$ choose two colliding frequencies and
+let $f_t,n_t$ be the differences of the frequencies and of their
+residues $y_f^{(t)}$, in the same order. Then
+\begin{equation*}
+ 0<|f_t|<2^\ell,\quad 0<|n_t|<2^{D_t},\quad
+ 3^M\mid n_t,\quad 3^t W n_t\equiv-f_t\pmod{2^{D_t}}.
+\end{equation*}
+Indeed $n_t=0$ would force $2^{D_t}\mid f_t$.
+At two successive failures, eliminate $3^tW$ from the congruences.
+Since $D_{t+1}=D_t-1$, this gives
+\[
+ f_{t+1}n_t-3f_tn_{t+1}\equiv0\pmod{2^{D_t-1}}.
+\]
+The left side is also divisible by $3^M$. Its magnitude is less
+than $5\cdot 2^{D_t-1+\ell}$, so it vanishes by
+$3^M\ge3^{2\ell}>5\cdot2^\ell$. Thus $n_t/f_t=3n_{t+1}/f_{t+1}$
+even though the colliding pair can change at each step. Iterating,
+\begin{equation*}
+ 2^{D_*}>\left|\frac{n_{t_*}}{f_{t_*}}\right|
+ =3^b\left|\frac{n_{t_*+b}}{f_{t_*+b}}\right|
+ >3^{M+b}2^{-\ell},
+\end{equation*}
+which contradicts $3^{2/3}>2$ and $M\ge2\ell$.
+\end{proof}
+
+All indices, frequencies and shifts below are integers. We choose one
+count $t+j$ in each block of length $B$ in $[t,t+M)$. A shift $n$
+places $n$ additional even steps before the blocks. The weight in
+\eqref{excursions_index} for $t+j$ is then
+$2^{i_0+\lfloor j/B\rfloor+n}$. Within each block we average over
+shorter windows, using $\mathrm e(y)=\exp(2\pi\mathrm i y)$.
+
+\begin{lemma}[Most frequencies have many windows with cancellation]%
+\label{lem_exc_windows}
+Fix $0<\varsigma,\psi<1$ and put $\varsigma'=\varsigma/(4\theta)$.
+Take an integer $s$ sufficiently large in terms of $\varsigma,\psi$,
+then fix integers $B\ge2$, $K'\ge1$ with $s\mid B$ and
+$2\cdot3^{2s-1}\mid K'$. In the setting of \cref{lem_exc_separate}
+take $M=B\lceil2\ell/B\rceil$ and a $t$ supplied by the lemma.
+Partition $[0,M)$ into consecutive blocks of length $B$ and each
+block into consecutive windows $\mathcal J$ of length $s$. For each
+$1\le f<2^\ell$ and $0\le n<K'$ put
+\begin{equation*}
+ z_{j,n}=f\,2^{i_0+\lfloor j/B\rfloor+n}\mu_{t+j},\qquad
+ \beta_f(\mathcal J,n)=
+ \left|\frac1s\sum_{j\in\mathcal J}\mathrm e(z_{j,n})\right|.
+\end{equation*}
+For all sufficiently large $\ell$, all but at most $2^{\varsigma\ell}$
+frequencies $f$ have at least $\varsigma'M/s$ windows satisfying
+\begin{equation*}
+ \frac1{K'}\sum_{n=0}^{K'-1}\beta_f(\mathcal J,n)\le\psi.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+Call a window good for $f$ if this inequality holds and bad otherwise.
+We encode the frequency in ternary. A bad window will leave few
+choices for the $s$ digits immediately preceding it once the lower
+digits are fixed.
+
+\smallskip
+\noindent\emph{The ternary expansion.}
+Write $D=D_t$, $y_f=y_f^{(t)}$ and
+$\mathfrak d=[2^{-D}y_f]_{3^M}$. By \cref{lem_exc_separate} the $M$
+ternary digits of $\mathfrak d$ determine $f$. Put
+$a_j=j+\lfloor j/B\rfloor$. In $\R/\Z$ we have
+\begin{equation*}
+ z_{j,n}=\frac{2^{a_j+n}}{2^D}
+               \left[\frac{-f}{3^{t+j}W}\right]_{2^D}
+        =\frac{2^{a_j+n}}{3^j}
+               \left(\frac{y_f}{2^D}-\mathfrak d\right).
+\end{equation*}
+The first equality cancels $2^{t+i_0}$ in the expression from
+\eqref{excursions_index}. For the second,
+$3^M\mid y_f-2^D\mathfrak d$ and $0\le j<M$, so
+$(y_f-2^D\mathfrak d)/3^j$ is an integer congruent to
+$-f/(3^{t+j}W)$ modulo $2^D$. Set
+$z'_{j,n}=-2^{a_j+n}\mathfrak d/3^j$. Since $B\ge2$ gives
+$a_j\le3j/2$ and $y_f<2^D$,
+\begin{equation*}
+ |\mathrm e(z_{j,n})-\mathrm e(z'_{j,n})|
+ \le 2\pi\,2^{K'}(2\sqrt2/3)^j.
+\end{equation*}
+This is at most $\psi/2$ outside a bounded number of initial windows,
+uniformly in $f,n$.
+
+\smallskip
+\noindent\emph{Counting the choices before a bad window.}
+Consider a later window $\mathcal J=[p+s,p+2s)$ with $p\ge0$.
+Fix the lower $p$ digits $\mathfrak d_0=[\mathfrak d]_{3^p}$.
+We claim that at most $b_\psi=\lceil128/\psi^4\rceil$ strings in
+positions $p,\ldots,p+s-1$ can extend to a frequency for which this
+window is bad. We count a string if even one choice of higher
+digits works. Choose one completion per string and write
+$\mathfrak d=\mathfrak d_0+3^p u$. The resulting $q$ values of $u$
+are distinct modulo $3^s$. Assume $q>0$ and average uniformly over
+these values and independently over $0\le n<K'$.
+
+For $i<j$ in $\mathcal J$,
+\begin{equation*}
+ \mathrm e(z'_{j,n}-z'_{i,n})
+ =\mathrm e(2^n A\mathfrak d_0/3^j)\,\mathrm e(2^n A u/Q),
+\end{equation*}
+where $A=2^{a_i}3^{j-i}-2^{a_j}$ and $Q=3^{j-p}$. In particular
+$3\nmid A$ and $3^s\mid Q\mid 3^{2s}$. The powers of $2$ run
+through the units modulo $3^v$ with period $2\cdot3^{v-1}$ for $v\ge1$.
+Indeed $2$ has order two modulo three, and cubing a number of the form
+$1+3^a b$ with $a\ge1$ and $3\nmid b$ increases by one the valuation
+of its difference from $1$. Thus $\nu_3(4^{3^w}-1)=w+1$ for $w\ge0$,
+giving the asserted order. The divisibility condition on $K'$ now makes
+$2^n A$ uniform on the units modulo $Q$. Orthogonality and distinctness
+of the $u$ modulo $Q$ give
+\begin{equation*}
+ \E_n\left|\E_u\mathrm e(2^n A u/Q)\right|^2
+ \le\frac{3}{2Q}\sum_{v\bmod Q}\left|\E_u\mathrm e(vu/Q)\right|^2
+ =\frac{3}{2q}.
+\end{equation*}
+
+For each chosen frequency the mean over $n$ of the absolute window
+average with $z'$ in place of $z$ exceeds $\psi/2$. Its mean square
+is therefore at least $\psi^2/4$. In the square expansion the
+diagonal contributes $1/s$. For each off-diagonal term, the first
+factor in the character above is independent of $u$. Average
+over $u$ first and apply Cauchy--Schwarz in $n$ to obtain
+\begin{equation*}
+ \frac{\psi^2}{4}
+ \le \E_{u,n}\left|\frac1s\sum_{j\in\mathcal J}
+                  \mathrm e(z'_{j,n})\right|^2
+ \le\frac1s+\sqrt{\frac{3}{2q}}.
+\end{equation*}
+For $s\ge8/\psi^2$ this yields $q\le96/\psi^4$, proving the claim.
+
+\smallskip
+\noindent\emph{Counting the exceptional frequencies.}
+For a frequency with fewer than $\varsigma'M/s$ good windows, record
+their locations in $M/s$ bits. Read the ternary digits in groups of
+$s$ from low to high. If the next window is bad and past the initial
+exceptions, there are at most $b_\psi$ choices for the current group.
+Allow $3^s$ choices otherwise, including for the last group.
+At most $\varsigma'M/s+O_{s,K',\psi}(1)$ groups need this full
+allowance. The base-two logarithm of the number of possible records
+and strings is at most
+\begin{equation*}
+ (1+\log_2 b_\psi)M/s+\theta\varsigma'M+O_{s,K',\psi}(1).
+\end{equation*}
+Choose $s$ so large that $(1+\log_2 b_\psi)/s<\varsigma/8$ as well.
+Since $\theta\varsigma'=\varsigma/4$ and $M=2\ell+O(B)$, this bound
+is less than $\varsigma\ell$ for large $\ell$.
+\end{proof}
+
+\subsection{From many shifts to one list}
+
+At one stage let $G$ consist of the possible contributions of a
+single list. The cancellation estimate averages over $K'$ shifts.
+It will bound $F(K'G)$ from below, where $K'G$ is the sum of $K'$
+copies of $G$. A single list uses only one shift. If $A$ contains
+the sums from earlier stages, we need a lower bound for $F(A+G)$.
+The following inequality gives the passage between these bounds.
+
+\begin{lemma}[A Pl\"unnecke-type inequality for occupied intervals]%
+\label{lem_exc_growth}
+For nonempty finite $A,G\subset\R/\Z$ and any positive integer $K'$,
+\begin{equation*}
+ F(K'G)\le K'F(A)\left(\frac{2F(A+G)}{F(A)}\right)^{K'}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+Write $A',G'$ for the sets of occupied interval indices in
+$\Z/2^\ell\Z$. The carry in adding $K'$ fractional parts takes at most
+$K'$ values. In adding two points the carry is zero or one, so each
+occupied index for $A+G$ accounts for at most two indices in $A'+G'$.
+Thus
+\begin{equation*}
+ F(K'G)\le K'|K'G'|,\qquad |A'+G'|\le 2F(A+G).
+\end{equation*}
+
+For the growth bound and its iteration we follow Petridis
+\cite[arXiv v3, Proposition~2.1 and Theorem~3.1]{petridis2012}.
+Choose a nonempty $X\subseteq A'$ minimizing
+$\alpha=|X+G'|/|X|$. For a finite set $Y$ of indices add the
+translates $X+y$, $y\in Y$, one at a time. At each $y$ let $U$
+consist of those $x\in X$ for which $x+y$ is new. In the corresponding
+union of the translates $X+G'+y$, the set $(X\setminus U)+G'+y$
+is already covered. The increase in size is at most
+\begin{equation*}
+ |X+G'|-|(X\setminus U)+G'|\le\alpha |U|
+\end{equation*}
+by the choice of $X$. Summing gives $|X+G'+Y|\le\alpha|X+Y|$.
+Iterating from $Y=\{0\}$ gives
+$|K'G'|\le |X+K'G'|\le\alpha^{K'}|X|$. The result follows from
+$|X|\le F(A)$ and $\alpha\le |A'+G'|/|A'|$.
+\end{proof}
+
+\subsection{Constructing the two families}
+
+\begin{proof}[Proof of \cref{prop_exc_sums}]
+We give each stage the same number of even steps for every choice
+of shift. Consequently a choice at one stage leaves the weights
+$2^i$ at all later stages unchanged. We can then add the sets of
+possible contributions and apply \cref{lem_exc_growth} repeatedly.
+
+\smallskip
+\noindent\emph{Parameters.}
+Set $\varsigma=\delta/4$, $\varsigma'=\varsigma/(4\theta)$ and
+$t_1=\ln(4/\delta)$. Choose an integer $a>8(t_1+1)/\epsilon$ and
+then $0<\psi<1$ so small that
+\begin{equation*}
+ \exp(1)\psi^{\varsigma'}\le2^{-a}.
+\end{equation*}
+Choose $s$ as in \cref{lem_exc_windows}, taking it divisible by $a$.
+Fix a positive integer $K'$ divisible by both $s/a$ and
+$2\cdot3^{2s-1}$. Put
+\begin{equation*}
+ B=aK',\qquad n'=\lceil2\ell/B\rceil,\qquad M=n'B,\qquad
+ d=\lceil t_1K'\rceil.
+\end{equation*}
+In particular $s\mid B$. Each family uses $d$ stages of $n'$ blocks
+each. The numbers $a,s,K',B,d$ are fixed before $\ell$ grows.
+
+\smallskip
+\noindent\emph{One stage.}
+Suppose $i_0$ even steps precede this stage. Starting the search at
+$t_*$, fix one $t$ from \cref{lem_exc_separate} for all lists at this
+stage. Reserve the counts in $[t-K',t)$ and $[t+M,t+M+K')$.
+For each shift $0\le n<K'$ use the first $n$ counts of the left
+reserve, one freely chosen count in each block of length $B$, and
+the first $K'-1-n$ counts of the right reserve, in order. This
+places $n'+K'-1$ even steps for every shift.
+Let $G$ be the set of sums $\sum_i 2^i\mu_{j_i}$ over all
+these lists with $i$ starting at $i_0$. The term from a choice $t+j$
+has weight $2^{i_0+\lfloor j/B\rfloor+n}$ as in \cref{lem_exc_windows}.
+
+\smallskip
+\noindent\emph{Fitting the stages.}
+Take $k'=4^{2d+5}$, so $h\ge 4^{2d+5}\ell$. Start with $t_*=K'$
+and $i_0=0$. After each stage set $t_*=t+M+2K'$ for the next search
+and increase $i_0$ by $n'+K'-1$. Continue across the boundary between
+the families. The next left reserve starts at or after $t+M+K'$,
+where the current right reserve ends. Whenever $D_*=h-t_*-i_0\ge100\ell$,
+the search and these updates leave a new value satisfying
+\begin{align*}
+ D_{\mathrm{new}}
+ &\ge D_*-\lceil2D_*/3\rceil-M-3K'-n'+1\\
+ &\ge D_*/3-M-3K'-n'\ge D_*/4
+\end{align*}
+for large $\ell$, since $M=2\ell+O(B)$ and $n'\le\ell+1$.
+Even after $2d$ stages the lower bound $(h-K')/4^{2d}$ exceeds
+$100\ell$. Thus all chosen counts are below $h-2\ell$, and any
+choices concatenate in increasing order. Each family uses
+$n_1=d(n'+K'-1)$ even steps. Since $d\le(t_1+1)K'$ and $B=aK'$,
+\begin{equation*}
+ 2n_1\le4(t_1+1)\ell/a+O_{K',d}(1)<\epsilon\ell
+\end{equation*}
+for large $\ell$.
+
+\smallskip
+\noindent\emph{All shifts in one stage.}
+Form a random sum $Z$ in $K'G$, taking one list for each shift.
+In each block give each window $s/a$ slots, making
+$(B/s)(s/a)=K'$ slots per block. Assign the $K'$ shifts to these
+slots by a uniform random permutation, independently in each block.
+At each slot choose a count uniformly in its window, independently
+given the assignments. This gives each shift exactly one choice per
+block. There are $n_{\mathrm{sl}}=n'K'=M/a$ slots in all. We only
+use this sum to count intervals in $K'G$. The $K'$ lists need
+not concatenate to form an allowed list.
+
+Given the assignments, the absolute value of the conditional Fourier
+coefficient at $f$ is the product of the $n_{\mathrm{sl}}$ factors
+$\beta_f(\mathcal J,n)$ for the assigned windows and shifts. The
+reserved counts give only a translation. The triangle inequality
+bounds $|\E\mathrm e(fZ)|$ by the expectation of this product.
+
+To estimate it, first assign shifts to slots independently and
+uniformly. Outside the exceptional frequencies of
+\cref{lem_exc_windows}, at least $\varsigma'n_{\mathrm{sl}}$ slots
+lie in good windows, since the multiplicity $s/a$ is constant.
+Each of these factors has mean at most $\psi$ and the others are
+bounded by one. Independence gives a bound
+$\psi^{\varsigma'n_{\mathrm{sl}}}$ for the expected product.
+Conditioning on a permutation in each block recovers the required
+assignment law. For a nonnegative product the cost is at most the
+reciprocal probability of the conditioning event,
+\begin{equation*}
+ \left(\frac{(K')^{K'}}{K'!}\right)^{n'}\le\exp(n_{\mathrm{sl}}),
+\end{equation*}
+using $\ln(K'!)\ge\int_1^{K'}\ln v\,dv$. Hence for each such $f$,
+\begin{equation*}
+ |\E\mathrm e(fZ)|
+ \le\bigl(\exp(1)\psi^{\varsigma'}\bigr)^{n_{\mathrm{sl}}}
+ \le 2^{-M}\le 2^{-2\ell}.
+\end{equation*}
+
+\smallskip
+\noindent\emph{Counting occupied intervals.}
+For $Q=2^\ell$ the Fej\'er kernel is
+\begin{equation*}
+ \Phi_Q(y)=\frac1Q\left|\sum_{j=0}^{Q-1}\mathrm e(jy)\right|^2
+ =\sum_{|f|<Q}(1-|f|/Q)\mathrm e(fy).
+\end{equation*}
+It is at least $4Q/\pi^2$ for $|y|\le 1/(2Q)$, by the sine formula
+for a geometric sum and $|\sin(\pi Qy)|\ge2Q|y|$ on this interval.
+For any grid interval $I$ with midpoint $v$, nonnegativity and
+the bounds for both signs of $f$ give
+\begin{equation*}
+ \frac{4Q}{\pi^2}\Pr(Z\in I)
+ \le\E\Phi_Q(Z-v)\le 1+2\cdot2^{\varsigma\ell}+2Q\,2^{-2\ell}.
+\end{equation*}
+Here the middle term of the upper bound uses only the count of the
+exceptional frequencies. Each interval has probability
+$O(2^{-(1-\varsigma)\ell})$. Since $Z$ lies in $K'G$, we have
+\begin{equation*}
+ \log_2 F(K'G)\ge (1-\varsigma)\ell-O(1).
+\end{equation*}
+
+\smallskip
+\noindent\emph{Successive stages.}
+In each family start with $A=\{0\}$ and replace it by $A+G$ for the
+set $G$ of the current stage. Each sum corresponds to an allowed
+list. Only $A$ is reset for the second family, whose weights thus
+begin at $2^{n_1}$. Write $\Delta(A)=\ell-\log_2 F(A)$. The
+bound on $F(K'G)$ and \cref{lem_exc_growth} give
+\begin{equation*}
+ \Delta(A+G)\le (1-1/K')\Delta(A)+\varsigma\ell/K'+O_{K'}(1).
+\end{equation*}
+Initially $\Delta(\{0\})=\ell$. Since $(1-1/K')^d\le\exp(-t_1)$,
+after $d$ stages the deficit is at most
+\begin{equation*}
+ \bigl(\exp(-t_1)+\varsigma\bigr)\ell+O_{K',d}(1)
+ =\delta\ell/2+O_{K',d}(1)<\delta\ell
+\end{equation*}
+for large $\ell$. Thus both families satisfy
+$F(A_g)\ge 2^{(1-\delta)\ell}$ as required.
+\end{proof}

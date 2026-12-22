@@ -27,7 +27,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-13T13:27:10Z
-updated: 2026-12-13T13:44:48Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13839_entropy_from_block_numerators
@@ -110,3 +110,8 @@ For a least residue modulo an odd integer, a known translation
 requires one wrap choice. Reading $k$ binary intervals of
 different multiples of that residue requires at most one
 additional carry per interval. Thus (2) applies for fixed $k$.
+
+## Roadmap
+
+The entropy estimate is proved. The application above keeps the
+number of intervals fixed.

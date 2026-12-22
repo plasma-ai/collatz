@@ -1,0 +1,700 @@
+\section{Index of notation}\label{sec:index_of_notation}
+
+The last column points to a section defining or using each symbol.
+Time counts steps of $T$ unless specified. A target $y$ as a subscript
+usually indicates a first visit. In the inverse sums, an index $n$
+counts returns to odd sites. In particular $d(y)$ is a density, while
+$d_n(t)$ is a difference of two vectors. The operator $R$ below acts on
+profiles. In the critical-time law $R$ acts on positive integers.
+
+\subsection{The map, its clocks and counts}\leavevmode\par
+\smallskip
+\begingroup
+\footnotesize
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.66\linewidth}r@{}}
+\emph{Symbol} & \emph{Meaning} & \emph{Source}\\
+\hline
+\noalign{\vskip 3pt}
+$\Col, T$ &
+  Both halve even $x$. For odd $x$ they give $3x+1$ and $(3x+1)/2$ &
+  \cref{sec:introduction}\\
+$T^n, x_i$ &
+  Iterate after $n$ steps and site $x_i=T^ix$ &
+  \cref{sec:introduction}\\
+$e_i(x)$ &
+  $T^ix\bmod 2$, equal to $1$ for an odd departure &
+  \cref{sec:introduction}\\
+$w_n(x), w_\infty(x)$ &
+  $e_0(x)\cdots e_{n-1}(x)$ and the infinite parity word &
+  \cref{sec:introduction}\\
+$J_n(x)$ &
+  $\sum_{0\le i<n}e_i(x)$, the number of odd departures &
+  \cref{sec:introduction}\\
+$\theta, \lambda$ &
+  $\log_2 3$ and the ballot slope $1/\theta=\log_3 2$ &
+  \cref{sec:introduction}\\
+$\gamma, \sigma$ &
+  Mean descent $1-\theta/2$ per fair step and arrival time scale
+  $\theta/(2\gamma)$ &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$V$ &
+  Starts reaching $1$, including $1$ itself &
+  \cref{sec:introduction}\\
+$C, C(x)$ &
+  A component and the starts whose orbits meet that of $x$ &
+  \cref{sec:introduction}\\
+$m_C$ &
+  Least positive integer in $C$ &
+  \cref{sec:introduction}\\
+$U_3$ &
+  Positive integers prime to $3$. The odd ones are units &
+  \cref{sec:introduction}\\
+$P(z)$ &
+  $\{x\ge1:T^ix=z\text{ for some }i\ge0\}$ &
+  \cref{sec:introduction}\\
+$\tlab(x), \Lambda(x)$ &
+  First minimizer of $2^{t/16}T^tx$ over $t\ge0$ and label $T^{\tlab(x)}x$ &
+  \cref{sec:introduction}\\
+$t_F(x), t_z(x), t_1(x)$ &
+  First $t\ge0$ with $T^tx$ in $F$, $\{z\}$ or $\{1\}$ respectively, or
+  $\infty$ &
+  \cref{sec:introduction}\\
+$\Lambda_F(x)$ &
+  First site in $F$, or ``none'' if $t_F(x)=\infty$ &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$\xi_i, v, v_i$ &
+  Independent fair bits, $\log_2 X$ and height
+  $v-i+\theta\sum_{j=1}^i\xi_j$ &
+  \cref{sec:introduction}\\
+$r, x'$ &
+  Cutoff and restart, with conditional law $\Pr_{v_\tau}$ given the bits &
+  \cref{sec:introduction}\\
+$\tau$ &
+  First $i$ with $v_i\le r$ in the coupling &
+  \cref{sec:introduction}\\
+$d, I$ &
+  Offset and intercept in $y=3^dx+I$, with counts $J_t(x),d+J_t(y)$ &
+  \cref{sec:introduction}\\
+$\tdown(x)$ &
+  $\inf\{j\ge1:T^jx<x\}$, with $\inf\varnothing=\infty$ &
+  \cref{sec:introduction}\\
+$H, n, y$ &
+  Depth in steps of $T$, odd count and target of the backward count &
+  \cref{sec:introduction}\\
+$P_H(y)$ &
+  $\{x\ge1:T^Hx=y\}$, allowing earlier visits &
+  \cref{sec:introduction}\\
+$P_{H,n}(y)$ &
+  $\{x\in P_H(y):J_H(x)=n\}$ &
+  \cref{sec:introduction}\\
+$P^\flat_H(y)$ &
+  $\{x\ge1:t_y(x)=H\}$, the first arrivals &
+  \cref{sec:introduction}\\
+$\mathcal X_y$ &
+  Unit starts chosen to realize a prescribed profile at $y$ &
+  \cref{sec:introduction}\\
+$\hat T(a)$ &
+  First site after $a$ with parity different from that of $a$ &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$\nu_p, S$ &
+  $p$-adic valuation ($\nu_p(0)=\infty$) and odd return
+  $(3x+1)/2^{\nu_2(3x+1)}$ &
+  \cref{sec:conventions_and_engines}\\
+$Z_n(x), \Delta_n(x)$ &
+  State $(T^nx,J_n(x))$ and parity walk $2J_n(x)-n$ &
+  \cref{sec:conventions_and_engines}\\
+$U_n(x)$ &
+  Affine offset $T^nx-3^{J_n(x)}2^{-n}x$ &
+  \cref{sec:conventions_and_engines}\\
+$U(w)$ &
+  Word offset $2^{-|w|}N(w)$, with $U(w_n(x))=U_n(x)$ &
+  \cref{sec:inverse_words}\\
+$\mathcal E_n(x)$ &
+  Logarithmic correction $\log_2(T^nx/x)+n-\theta J_n(x)$ &
+  \cref{sec:conventions_and_engines}\\
+$\epsilon_*(B)$ &
+  Exponent in T1 for odd moduli $q\le 2^{\epsilon_*(B)\min(t,\log_2 D)}$ &
+  \cref{sec:ternary_digits}\\
+$p_i(t)$ &
+  Adjusted count $a_i+J_t(x_i)$ for $x_i=3^{a_i}x+c_i$ &
+  \cref{sec:two_paths_common_bits}\\
+$U^{(i)}_t$ &
+  Offset $U_t(x_i)+3^{J_t(x_i)}2^{-t}c_i$ relative to the common input $x$ &
+  \cref{sec:two_paths_common_bits}\\
+$s_t=(A,d,I)$ &
+  T2 pair state. $A$ maximizes $p_i(t)$ ($1$ at ties), $d=|p_1(t)-p_2(t)|$ &
+  \cref{sec:two_paths_common_bits}\\
+$I(t)$ &
+  Pair intercept $T^tx_A-3^{d(t)}T^tx_{3-A}$ &
+  \cref{sec:two_paths_common_bits}\\
+$\Gamma(s),\Gamma_t$ &
+  Normalized intercept $\sqrt{|I|/(1+3^d)}$, with $\Gamma_t=\Gamma(s_t)$ &
+  \cref{sec:two_paths_common_bits}\\
+$\kappa_0$ &
+  $\cos(\pi/12)$ in $\E(\Gamma_{t+1}\mid\mathcal
+  F_t)\le\kappa_0\Gamma_t+1$ &
+  \cref{sec:two_paths_common_bits}\\
+$\mathcal F_t,\tau$ &
+  Information in the $t$ low bits and first $t$ with $s_t=(1,0,0)$ in T2 &
+  \cref{sec:two_paths_common_bits}\\
+\noalign{\vskip 4pt}
+$R$ &
+  $R(x)=3x+2^{\nu_2(x)}$, one step per odd departure &
+  \cref{sec:critical_time}\\
+$\ell_j(x)$ &
+  $\nu_2(R^jx)$, time of the $(j+1)$st odd departure &
+  \cref{sec:critical_time}\\
+$\langle n\rangle_b,\ell_b(n)$ &
+  Base-$b$ numeral, low digit first, and its length $|\langle n\rangle_b|$ &
+  \cref{sec:automatic_relations}\\
+$L_m(x)$ &
+  $\lfloor\log_2 R^mx\rfloor-2m$ &
+  \cref{sec:critical_time}\\
+$\mathcal G_b, \kappa_{\mathrm{rise}}$ &
+  Largest rise $\max_{0\le i<j\le6b}T^jx/T^ix$ and constant
+  $D_{\mathrm{rise}}/(\gamma\mu_-)$ &
+  \cref{sec:largest_rise}\\
+$D_{\mathrm{rise}},\mu_-$ &
+  Excursion constant and mean time to the next descending record &
+  \cref{sec:largest_rise}\\
+\noalign{\vskip 4pt}
+$F_j(x)$ &
+  Scaled iterate $4^{-j}R^jx$ on the odd-return clock &
+  \cref{sec:critical_time}\\
+$F_k(x)$ &
+  Parity sign $(-1)^{e_k(x)}$ &
+  \cref{sec:late_parities}\\
+$F_b(u)$ &
+  Row $f(\lfloor 2^bu\rfloor)$ at height $b$ &
+  \cref{sec:several_tracks}\\
+$F_L(X)$ &
+  Count $\#\{1\le x\le X:D_\infty(x,L)>0\}$ &
+  \cref{sec:short_intervals}\\
+\end{tabular*}\par
+\endgroup
+
+\newpage
+
+\subsection{Densities and weights}\leavevmode\par
+\smallskip
+\begingroup
+\footnotesize
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.66\linewidth}r@{}}
+\emph{Symbol} & \emph{Meaning} & \emph{Source}\\
+\hline
+\noalign{\vskip 3pt}
+$B$ &
+  Invariant set, with $x\in B\iff Tx\in B$ &
+  \cref{sec:introduction}\\
+$f$ &
+  Bounded mark with $f(Tx)=f(x)$ off a finite set and $f=0$ on $x\le0$ &
+  \cref{sec:introduction}\\
+$d(B)$ &
+  Natural density $\lim_{X\to\infty}\#(B\cap[1,X])/X$ &
+  \cref{sec:introduction}\\
+$d(f)$ &
+  Natural mean $\lim_{X\to\infty}X^{-1}\sum_{1\le x\le X}f(x)$ &
+  \cref{sec:introduction}\\
+$d(z), d_C, \rho$ &
+  Densities $d(P(z))$, $d(C)$ and $d(V)$, respectively &
+  \cref{sec:introduction}\\
+$\delta_e$ &
+  Density of starts with unbounded orbit &
+  \cref{sec:introduction}\\
+$\Vard(f)$ &
+  $d(f^2)-d(f)^2$, the natural variance &
+  \cref{sec:introduction}\\
+$\varpi,\varpi(z),\varpi(B)$ &
+  Landing law, its mass at $z$ and its mass on $B$ &
+  \cref{sec:introduction}\\
+$\varpi_F$ &
+  Limiting law of $\Lambda_F$, including ``none'' &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$x,b_i(x)$ &
+  Walsh sample uniform on $[0,2^n)\cap\Z$, with $b_0$ the lowest bit &
+  \cref{sec:introduction}\\
+$A, \chi_A, \widehat f_n(A)$ &
+  Bit set, Walsh sign $(-1)^{\sum_{i\in A}b_i(x)}$ and $\E[f(x)\chi_A(x)]$ &
+  \cref{sec:introduction}\\
+$\mu,\mathcal B,\mu_{\mathcal B}$ &
+  Limiting law of a mark vector, block of indices and block marginal &
+  \cref{sec:introduction}\\
+$\Delta_\mu$ &
+  Law of $(s,s)$ for $s\sim\mu$ &
+  \cref{sec:erased_digits}\\
+$M(w)$ &
+  Pair law $w\Delta_\mu+(1-w)\mu\otimes\mu$ &
+  \cref{sec:introduction}\\
+$W, W_s$ &
+  Standard Brownian motion from $0$ and its value at $s$ &
+  \cref{sec:introduction}\\
+$B_N$ &
+  $N^{-1}\sum_{i=1}^N f(\lfloor t(4/3)^{k_i}\rfloor)$ &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$\Pr_v, \E_v$ &
+  Uniform law and expectation on positive integers up to $2^v$ &
+  \cref{sec:conventions_and_engines}\\
+$\mathcal I_w$ &
+  Octave $[2^w,2^{w+1})$ sampled on integers &
+  \cref{sec:conventions_and_engines}\\
+$\Prh_I$ &
+  Harmonic law on $I$ with masses $x^{-1}/\sum_{y\in I}y^{-1}$ &
+  \cref{sec:conventions_and_engines}\\
+$\Pr, \E, \Var, \Cov$ &
+  Probability, expectation, variance and covariance &
+  \cref{sec:conventions_and_engines}\\
+$\mathcal U_q$ &
+  Uniform law on residues modulo $q$ &
+  \cref{sec:conventions_and_engines}\\
+$\mathcal L,\boldsymbol\delta_z$ &
+  Law of a variable and unit mass at $z$ &
+  \cref{sec:conventions_and_engines}\\
+$\dTV$ &
+  Total variation distance, $\tfrac12\|\mu-\nu\|_1$ on a countable set &
+  \cref{sec:conventions_and_engines}\\
+$\Rightarrow, O_{\Pr}, o_{\Pr}$ &
+  Convergence in law, tightness and convergence to zero in probability &
+  \cref{sec:conventions_and_engines}\\
+$N(0,1), \Phi, \varphi$ &
+  Standard normal law, its distribution function and density &
+  \cref{sec:conventions_and_engines}\\
+$\erf, \erfc$ &
+  $2\Phi(\sqrt2\,a)-1$ and $1-\erf(a)$ at argument $a$ &
+  \cref{sec:conventions_and_engines}\\
+\noalign{\vskip 4pt}
+$[u]_q,[u]_q^\pm$ &
+  Residues in $[0,q)$ and $[-q/2,q/2)$, respectively &
+  \cref{sec:conventions_and_engines}\\
+$\dig_k(u)$ &
+  Coefficient of $3^{k-1}$ in $[u]_{3^k}$ &
+  \cref{sec:ternary_digits}\\
+$\omega$ &
+  $e^{2\pi\mathrm i/3}$ &
+  \cref{sec:ternary_digits}\\
+$g_i$ &
+  Inverse gaps, independent in T1 with $\Pr(g_i=l)=2^{-l}$ for $l\ge1$ &
+  \cref{sec:ternary_digits}\\
+$s_j, Y_j$ &
+  Duration $\sum_{i=1}^j g_i$ and sum $\sum_{i=1}^j3^{i-1}2^{-s_i}$, with
+  $s_0=Y_0=0$ &
+  \cref{sec:ternary_digits}\\
+$M_j$ &
+  Integer numerator $2^{s_j}Y_j$ of the inverse word &
+  \cref{sec:ternary_digits}\\
+$\mathcal Y_a$ &
+  Law of $[Y_a]_{3^a}$ for independent gaps,
+  $\Pr(g_i=l)=\lambda(1-\lambda)^{l-1}$ &
+  \cref{sec:stopping_times_rates}\\
+$\Pi_j(y)$ &
+  Residue weight $3^j\Pr([Y_j]_{3^j}=[y]_{3^j})$ under the T1 law &
+  \cref{sec:ternary_digits}\\
+$c_y$ &
+  $\lim_{n\to\infty}\Pi_n(y)$ for $y\in U_3$ &
+  \cref{sec:inverse_words}\\
+$\Pi_H(n,y)$ &
+  Fixed-time weight $3^n2^{-H}\#P_{H,n}(y)$ &
+  \cref{sec:inverse_words}\\
+$\Upsilon(p)$ &
+  $|p_0+p_1\omega+p_2\omega^2|^2$ for a ternary law $p$ &
+  \cref{sec:ternary_digits}\\
+$\Upsilon_h(j;Q)$ &
+  $\E\Upsilon(\mathcal L(\dig_h(Y_j)\mid s_j,[Y_j]_Q,[Y_j]_{3^{h-1}}))$ &
+  \cref{sec:ternary_digits}\\
+\noalign{\vskip 4pt}
+$\heads$ &
+  Set of heads, the units $z$ with $\Lambda(z)=z$ &
+  \cref{sec:landing_law_and_densities}\\
+$t_F^*,\Lambda_F^*,\varpi_F^*$ &
+  $\min(t_F,\tlab)$, the site at this time and its limiting law &
+  \cref{sec:landing_law_and_densities}\\
+$\delta_c$ &
+  $1-\rho-\delta_e$, density reaching cycles other than $\{1,2\}$ &
+  \cref{sec:landing_law_and_densities}\\
+$\mathcal P_j, \mathcal V_b(j)$ &
+  Mean on dyadic cells of length $2^{-j}$ and $\Var(\mathcal P_j F_b)$ &
+  \cref{sec:several_tracks}\\
+$\mathbb L_F,\partial$ &
+  Disjoint union of $F$ and the components. For $x\le0$ use
+  $\partial\notin\mathbb L_F$ &
+  \cref{sec:several_tracks}\\
+$\Lambda_F^{\mathcal C},\varpi_F^{\mathcal C}$ &
+  For $x>0$, first site in $F$ or else $C(x)$, and the limiting law &
+  \cref{sec:several_tracks}\\
+$E, x'$ &
+  Finite union of $[a,b)$, $0\le a<b\le1$, and start with bits in $E_n$
+  refreshed &
+  \cref{sec:erased_digits}\\
+$E_n,E^{\rm act}$ &
+  Unions of $[\lfloor an\rfloor,\lfloor bn\rfloor)\cap\Z$ and $(\gamma
+  a,b)$ &
+  \cref{sec:erased_digits}\\
+$\Psi(E)$ &
+  $\Pr\{W_s\ne0\text{ whenever }0\le s\le1,\ 1-s\in E^{\rm act}\}$ &
+  \cref{sec:erased_digits}\\
+$p$ &
+  Natural mean $d(f)$ of the mark &
+  \cref{sec:erased_digits}\\
+$K$ &
+  $\bigcup_{0\le s\le1,\,W_s=0}[1-s,\min(1,(1-s)/\gamma)]$ &
+  \cref{sec:spectral_sample}\\
+$p_\gamma,q_\gamma$ &
+  $\sqrt{1-\gamma}$ and $1-p_\gamma$ for the geometric component count of
+  $K$ &
+  \cref{sec:spectral_sample}\\
+$\mathfrak P$ &
+  Partition formed by coalescing Brownian motions in stages &
+  \cref{sec:polynomial_samples}\\
+$\bar f_N(t)$ &
+  $N^{-1}\sum_{k=1}^N f(\lfloor tq^k\rfloor)$ &
+  \cref{sec:geometric_progressions}\\
+\end{tabular*}\par
+\endgroup
+
+\newpage
+
+\subsection{Arrival laws, components and odd inverse paths}\leavevmode\par
+\smallskip
+\begingroup
+\footnotesize
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.66\linewidth}r@{}}
+\emph{Symbol} & \emph{Meaning} & \emph{Source}\\
+\hline
+\noalign{\vskip 3pt}
+$t_y(x),J_{t_y(x)}(x)$ &
+  First visit to $y$ and number of odd steps before the visit &
+  \cref{sec:introduction}\\
+$D_x^{(y)}$ &
+  Correction $x3^{J_t(x)}/(2^ty)$ at $t=t_y(x)<\infty$ &
+  \cref{sec:first_arrivals_uniform}\\
+$\mu_y$ &
+  First-visit correction measure of mass $d(y)$ &
+  \cref{sec:first_arrivals_uniform}\\
+$\kappa$ &
+  $\gamma\ln 2$, the mean drop in natural logarithm per fair step &
+  \cref{sec:first_arrivals_uniform}\\
+$e,j,N$ &
+  Numbers of even and odd steps, and their cost $ae+bj$ &
+  \cref{sec:arrival_profiles}\\
+$P,Q$ &
+  Period $b+a(\theta-1)$ and scale ratio $2^P$ &
+  \cref{sec:arrival_profiles}\\
+$\omega$ &
+  Phase increment $r+(1-\theta)s$ for $ar+bs=1$ &
+  \cref{sec:arrival_profiles}\\
+$[u]_P$ &
+  $u-P\lfloor u/P\rfloor$ for a real $u$ &
+  \cref{sec:arrival_profiles}\\
+$\nu_{y,P}$ &
+  Law of $[-\log_2 u]_P$ for $u$ drawn from $\mu_y/d(y)$ &
+  \cref{sec:arrival_profiles}\\
+$\Omega_{y,P}$ &
+  Periodic factor in the probability of a visit at a given cost &
+  \cref{sec:arrival_profiles}\\
+$v,A,B_v$ &
+  $\log_2(X/y)$, $(a+b)/(2\gamma)$ and $P\sqrt{v/\gamma}/(2\gamma)$ &
+  \cref{sec:arrival_profiles}\\
+\noalign{\vskip 4pt}
+$F_\eta,F_z$ &
+  Distribution function of $x/X$ for phase law $\eta$ or phase $z$ &
+  \cref{sec:conditional_starts}\\
+$A_{c,N},A_N$ &
+  Shifted visit sum for clock $c$ at date $N$, and sum over clocks &
+  \cref{sec:conditional_starts}\\
+$G_y,\mathcal V,R$ &
+  $d(y)\Omega_y(z+\log_2 y)$, their span and shift by one &
+  \cref{sec:conditional_starts}\\
+\noalign{\vskip 4pt}
+$D_*,\lambda_y$ &
+  Lower bound for the correction and its law $\mu_y/d(y)$ &
+  \cref{sec:decoding_first_visits}\\
+$E_y,S_r$ &
+  Full set for the correction law and scaling by $r$ &
+  \cref{sec:decoding_first_visits}\\
+$F_{P,z},M_w,I_\alpha$ &
+  Start law given a phase, mixture and moment of $2^P/P^\alpha$ &
+  \cref{sec:clock_mixtures}\\
+$J_g(w),g_*(t)$ &
+  Moment of $2^P g(P)$ and $2^{-t}\inf_{u\ge t}2^u g(u)$ &
+  \cref{sec:clock_mixtures}\\
+\noalign{\vskip 4pt}
+$R,h$ &
+  Entrance cutoff and relative height $\log_2(X/R)$ &
+  \cref{sec:entrance_rates}\\
+$\alpha_{R,h},\pi_R$ &
+  Law of the first site at most $R$ or a miss, and limit in $h$ &
+  \cref{sec:entrance_rates}\\
+$\Delta(h),D(h)$ &
+  Uniform error in total variation and its Gaussian estimate &
+  \cref{sec:entrance_rates}\\
+\noalign{\vskip 4pt}
+$\ell_C, k_C, p_C$ &
+  Length, odd count and odd fraction $k_C/\ell_C$ of the cycle in $C$ &
+  \cref{sec:conventions_and_engines}\\
+$\mathcal E_C, 2\gamma$ &
+  Lap correction $\ell_C-\theta k_C$ and its value $\log_2(4/3)$ on
+  $\{1,2\}$ &
+  \cref{sec:conventions_and_engines}\\
+$\theta-1$ &
+  $\log_2(3/2)$, the fair walk's upward increment &
+  \cref{sec:landing_law_and_densities}\\
+$1/(\gamma\ln2)$ &
+  Coefficient of $\ln X$ in the centering of $t_1$ &
+  \cref{sec:arrival_time}\\
+$a_C$ &
+  $(1/p_C-\theta)/(2\gamma)$ for cyclic $C$, zero for escaping $C$ &
+  \cref{sec:critical_time}\\
+$\mathcal C, Z$ &
+  Random component with law $(d_C)$ and independent $N(0,2)$ &
+  \cref{sec:critical_time}\\
+$h_t(x)$ &
+  $\max_{0\le i\le t}(i-qJ_i(x))$ for $\theta\le q<2$ &
+  \cref{sec:component_spectrum}\\
+$G(q)$ &
+  $2-q-2\sum_{C\text{ cyclic}}d_C(1-qp_C)_+$ &
+  \cref{sec:component_spectrum}\\
+\noalign{\vskip 4pt}
+$C_n,N_n$ &
+  Two largest values of $2^n\Pr(Y_n\equiv y\bmod 3^n)$ &
+  \cref{sec:two_largest_classes}\\
+$p_l(k)$ &
+  $2^{-l}\binom lk$ for $0\le k\le l$, zero otherwise &
+  \cref{sec:inverse_words}\\
+$G_l$ &
+  Length-$l$ words with at most $0.55b+32$ ones per suffix of length $b$ &
+  \cref{sec:inverse_words}\\
+$\Pi_l^G(k,y),\beta(y)$ &
+  $\Pi_l(k,y)$ restricted to $G_l$ and the limit
+  $\lim_{l\to\infty}\sum_k\Pi_l^G(k,y)$ &
+  \cref{sec:inverse_words}\\
+$P^\flat_{H,n}(y)$ &
+  $P^\flat_H(y)\cap P_{H,n}(y)$ &
+  \cref{sec:first_arrivals_uniform}\\
+\noalign{\vskip 4pt}
+$U$ &
+  Positive integers prime to six &
+  \cref{sec:inverse_duration}\\
+$Sx$ &
+  Next odd site $(3x+1)/2^{g(x)}$ for odd $x$ &
+  \cref{sec:inverse_duration}\\
+$g(x),H_n(x)$ &
+  Shortcut duration $\nu_2(3x+1)$ of one odd return and duration of $n$
+  returns &
+  \cref{sec:inverse_duration}\\
+$Q_n(x)$ &
+  Product of $1+1/(3z)$ over $z=x,Sx,\ldots,S^{n-1}x$ &
+  \cref{sec:inverse_duration}\\
+$M_n^*(y),a_n(y)$ &
+  Maximum of $Q_n$ on $S^nx=y$, $x\in U$, and its reciprocal &
+  \cref{sec:inverse_duration}\\
+$z_n(y)$ &
+  Unique maximizing unit at depth $n$ &
+  \cref{sec:inverse_duration}\\
+$m(y)$ &
+  Left endpoint of the support of $\mu_y$ &
+  \cref{sec:profile_endpoints}\\
+$F_n(y)$ &
+  Sum of $1/x$ over odd starts first hitting $y$ after $n$ odd returns &
+  \cref{sec:odd_first_visits}\\
+$r_n(y),P_n$ &
+  $M^*_{n+1}(y)/M^*_n(y)$ and product over units $y<6\cdot3^{n+1}$ &
+  \cref{sec:profile_endpoints}\\
+$W_n$ &
+  Maximum of $r_n(y)$ over $y\in U$ above one &
+  \cref{sec:profile_endpoints}\\
+\noalign{\vskip 4pt}
+$\tau_y(x),\eta_{n,y}$ &
+  First $S$-visit, and mass $1/x$ at $1/Q_n(x)$ if $\tau_y(x)=n$ &
+  \cref{sec:odd_first_visits}\\
+$D_\infty(x)$ &
+  Limit of $1/Q_n(x)$ on escape, after initial halvings &
+  \cref{sec:odd_first_visits}\\
+$\sigma_C,b_C$ &
+  Limiting measure of $D_\infty$ on an escaping component, of mass $d_C$,
+  and left endpoint of its support &
+  \cref{sec:odd_first_visits}\\
+$L(x),a_{C,j}$ &
+  Level of $x$ on escape and sum of $1/x$ over odd sites in $C$ at level
+  $j$ &
+  \cref{sec:odd_first_visits}\\
+$M_n(y),m_n(t)(y)$ &
+  Reciprocal mass of all odd starts reaching $y$ after $n$ returns, and
+  its sum with factors $Q_n(x)^{-\mathrm i t}$ &
+  \cref{sec:inverse_mass}\\
+$d_n(t),\mathcal D_p(t)$ &
+  Difference $m_{n+1}(t)-m_n(t)$ and limiting $\ell^p$ norm on odd sites
+  above one for $p>1$ &
+  \cref{sec:inverse_mass}\\
+$E_n(t),B(\xi)$ &
+  Squared $\ell^2$ norm of $d_n(t)$ and limiting Fourier coefficient at
+  frequency $\xi$ &
+  \cref{sec:inverse_frequencies}\\
+\end{tabular*}\par
+\endgroup
+
+\newpage
+
+\subsection{Words, cycles and entropy}\leavevmode\par
+\smallskip
+\begingroup
+\footnotesize
+\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lp{.66\linewidth}r@{}}
+\emph{Symbol} & \emph{Meaning} & \emph{Source}\\
+\hline
+\noalign{\vskip 3pt}
+$w(b)$ &
+  Image of $b$ under the branches chosen by $w$, ignoring parity &
+  \cref{sec:word_values}\\
+$D_{k,m}(x)$ &
+  Fraction of distinct values at $x+2^k$ with reduced denominator dividing
+  $2^m$ among words of length $k+m$ with that condition &
+  \cref{sec:word_values}\\
+$f_n(u,v)$ &
+  Frequency of two blocks at the same position in paired words &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$Q_i,Q_i^{[a]}$ &
+  Polynomial and sum of terms with $w\cdot\alpha\ge a$ ($w_j=1$ in D(3)) &
+  \cref{sec:polynomial_samples}\\
+$q_n$ &
+  $\Pr\{\sum_{i=1}^j\xi_i\ge\lambda j\text{ for all }1\le j\le n\}$ &
+  \cref{sec:introduction}\\
+$H_2(p)$ &
+  $-p\log_2p-(1-p)\log_2(1-p)$, with $0\log_2 0=0$ &
+  \cref{sec:introduction}\\
+$\eta, p_*$ &
+  Deficit $1-H_2(\lambda)$ and root of $H_2(p)=\theta p$ in $(1/2,1)$ &
+  \cref{sec:introduction}\\
+$\fc_w(m)$ &
+  Number of distinct length-$m$ factors of $w$ &
+  \cref{sec:introduction}\\
+$\lvert w\rvert, \lvert w\rvert_1$ &
+  Length of $w$ and number of ones &
+  \cref{sec:introduction}\\
+$N(w)$ &
+  Integer offset $\sum_{i:w_i=1}2^i3^{\#\{j>i:w_j=1\}}$, indexed from $0$ &
+  \cref{sec:introduction}\\
+$D(w)$ &
+  $2^{|w|}-3^{|w|_1}$, with $D(w)x=N(w)$ for a return along $w$ &
+  \cref{sec:introduction}\\
+$\mathcal R$ &
+  Relation on positive integers &
+  \cref{sec:introduction}\\
+$s_0$ &
+  Sparse exponent in G(1),
+  $\tfrac{12}{13}\log_2\tfrac{2307770049}{625000000}
+  -\tfrac{24}{13}\log_3\tfrac{41}{25}$ &
+  \cref{sec:introduction}\\
+$M,L$ &
+  Maximum number of disjoint rising blocks and $2+\log_2x_0+M$ &
+  \cref{sec:introduction}\\
+$\Upsilon$ &
+  Strip variation, the least variation of a path staying between $s_i-1$
+  and $s_i$ &
+  \cref{sec:rising_blocks}\\
+$E$ &
+  Exceptional starts $\{x:\exists y\in U_3,\ (x,y)\notin\mathcal R\}$ in
+  Theorem~I &
+  \cref{sec:introduction}\\
+\noalign{\vskip 4pt}
+$\Wh$ &
+  $\Wh(a/b)=\log_2\max(|a|,b)$ in lowest terms with $b>0$ &
+  \cref{sec:conventions_and_engines}\\
+$\mathrm e(t)$ &
+  $\exp(2\pi\mathrm i t)$ &
+  \cref{sec:conventions_and_engines}\\
+$\mathcal S,|z|_{\mathcal S}$ &
+  Finite set of places and product $\prod_{v\in\mathcal S}|z|_v$ &
+  \cref{sec:separation_lemmas}\\
+$\mathcal S,\mathcal S'$ &
+  Sparse sets $\mathcal S'\subseteq\mathcal S\subseteq\Z_{>0}$,
+  $T:\mathcal S'\hookrightarrow\mathcal S$, $\#(\mathcal
+  S\setminus\mathcal S')\le1$ &
+  \cref{sec:sparse_values}\\
+\noalign{\vskip 4pt}
+$S_L(x)$ &
+  Count of $0\le j<2^L$ for which $x,x+j$ never coalesce &
+  \cref{sec:pair_law}\\
+$\mathcal W$ &
+  Interval $(a,b]$ for the one-lap comparison &
+  \cref{sec:pair_law}\\
+$Y$ &
+  Haar sample on $\Z_2$, uniform modulo every power of two &
+  \cref{sec:late_parities}\\
+$\Cor_k(a,b),\Cor_k(a)$ &
+  $\E[F_k(Y)F_k(aY+b)]$ and its maximum absolute value over $b$ &
+  \cref{sec:late_parities}\\
+$\lVert d\rVert_k$ &
+  Distance from $d$ to $2^{k-1}\Z$ &
+  \cref{sec:late_parities}\\
+$\mathcal W_L(x),D_s(x,L)$ &
+  $[x,x+2^L)\cap\Z$ and its fraction with $Z_s(y)\ne Z_s(x)$ &
+  \cref{sec:short_intervals}\\
+$Z_\infty(x),D_\infty(x,L)$ &
+  Class under equality of $Z_t$ at some common finite $t$, and
+  $2^{-L}S_L(x)$ &
+  \cref{sec:short_intervals}\\
+$\Pr^{(\alpha)}$ &
+  Independent bits with probability $\alpha$ of a one &
+  \cref{sec:ballot_continuations}\\
+$a_*,d_*$ &
+  $87/59$ for stopping times and $28/87$ for continuations &
+  \cref{sec:stopping_times_rates}\\
+$\dH$ &
+  Hamming distance, the number of unequal positions &
+  \cref{sec:excursions}\\
+\noalign{\vskip 4pt}
+$s,p_s$ &
+  Strict arrival exponent and $\min\{p_*,(1-s)/\theta\}$ &
+  \cref{sec:prescribed_histories}\\
+$a_i, \mathcal A_i$ &
+  Target odd probability at time $i$ and block alphabet $i$ &
+  \cref{sec:prescribed_histories}\\
+$E$ &
+  $\sum_iH_2(a_i)-\theta n$ or $\sum_i\log_2|\mathcal A_i|-\theta n$ &
+  \cref{sec:prescribed_histories}\\
+$\Ent(\cdot), \Bern(a)$ &
+  Shannon entropy in bits and law on $\{0,1\}$ giving mass $a$ to $1$ &
+  \cref{sec:prescribed_histories}\\
+$\Omega,r(\Omega)$ &
+  Schedule of $N$ inverse rules and their total number of gaps &
+  \cref{sec:prescribed_histories}\\
+$L_\Omega(y,a)$ &
+  $\max_\mu(\E_\mu\sum_i f_i+a\Ent(\mu))$ over laws on permitted paths
+  from $y$ &
+  \cref{sec:prescribed_histories}\\
+$L^-_N(a),\bar L_N(a)$ &
+  $\min_{\Omega,y}L_\Omega(y,a)$ and $\min_\Omega\E_y L_\Omega(y,a)$ over
+  $N$ rules, with $y$ a unit and the mean uniform on invertible classes
+  modulo $3^{1+r(\Omega)}$ &
+  \cref{sec:prescribed_histories}\\
+$T^{(\epsilon)}_{a,b}$ &
+  $v/2$ or $(av+b)/2^\epsilon$ by parity, $a,b$ odd, $a\ge3$,
+  $\epsilon=0,1$ &
+  \cref{sec:natural_boundaries}\\
+$\vartheta, \lVert\cdot\rVert$ &
+  Real parameter and distance to the nearest integer &
+  \cref{sec:two_block_words}\\
+$Z_{9/8}$ &
+  A number $\vartheta>0$ with $\{\vartheta(9/8)^n\}<1/8$ for every $n\ge0$ &
+  \cref{sec:two_block_words}\\
+$\mathfrak w_{l,k},\mathfrak w'_{l,k}$ &
+  Lower and upper Christoffel words of length $l$ with $k$ ones &
+  \cref{sec:cycles}\\
+$V_2(x)$ &
+  $2^{\nu_2(x)}$ for $x>0$, with $V_2(0)=1$ &
+  \cref{sec:automatic_relations}\\
+$\mathcal D$ &
+  $\varnothing\ne\mathcal D\subseteq U_3$, with $n\in\mathcal D$ if $n>1$,
+  $n\in U_3$, $Tn\in\mathcal D$ &
+  \cref{sec:automatic_relations}\\
+\end{tabular*}\par
+\endgroup

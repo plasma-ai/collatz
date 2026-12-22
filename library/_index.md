@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-12-10T07:47:02Z
+updated: 2026-12-21T20:57:18Z
 ---
 
 # library
@@ -4442,6 +4442,10 @@ rationals for q the reciprocal of an integer at least 2, by simultaneous
 Hermite-Padé approximation with multiple little q-Jacobi polynomials.
 Integer-base q-series context for the 2-adic tower's Tschakaloff and
 q-difference leads.
+
+[[pratiher_2016_residue_automata/_index|pratiher_2016_residue_automata/]]: Pratiher's Conjecture 4.8 in version 9 asks which residue has the
+largest mass in the Syracuse law and how large the second mass is
+in the limit. It concerns the law of a random sum modulo 3^k.
 
 [[pratt_2024_irrationality_prime_factor_series_under_prime/_index|pratt_2024_irrationality_prime_factor_series_under_prime/]]: Under a uniform quantitative prime K-tuples conjecture, the sum of
 omega(n)/t^n over n ≥ 1 is irrational for every integer t ≥ 2, by showing

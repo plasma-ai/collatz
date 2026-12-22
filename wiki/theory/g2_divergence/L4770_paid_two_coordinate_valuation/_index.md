@@ -16,7 +16,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T20:36:00Z
-updated: 2026-10-27T20:36:00Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # A paid two-coordinate valuation bound
@@ -40,7 +40,7 @@ every exceptional line. The
 [[../library/corvaja_zannier_2005_height_sunit_points/subspace_theorem|imported rational Subspace-Theorem interface]]
 is the only external premise; no higher-dimensional bank induction is used.
 
-## Roadmap and verification
+## Roadmap
 
 The stated conditional inequality has a complete author argument.
 [[theory/g2_divergence/L4771_charged_periodic_power_bound/_index|The exact-power application]] retains its moving target

@@ -134,7 +134,7 @@ depends_on:
   - L13709
   - L13757
 created: 2026-12-10T01:28:00Z
-updated: 2026-12-10T20:15:39Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13758_sink_pair_exponent_168_small_boundary_and_cheeger_wall
@@ -432,6 +432,14 @@ uv run --no-sync python -O \
 
 ## Roadmap
 
+- [ ] Clarify the clock in (b3) before using its exit count.
+  The counting argument needs the next $k$ shortcuts **after**
+  the last in-box site to stay above $X$. A budget of $B$ runs
+  measured from the source does not itself provide that window.
+  For a path charged through its last paid run, prove the
+  required bound on exits near the end of the budget or specify
+  a separate observation window at the exit. Clause (a) uses
+  only the strict graph.
 - [ ] Commission independent adversarial verification of Clauses (a)–(c) for
   tier-1 promotion.
 - [ ] Bound the common-suffix mass $A_X(v)$ at a single last small vertex in

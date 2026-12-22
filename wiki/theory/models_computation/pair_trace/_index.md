@@ -4,7 +4,7 @@ desc: "Positive integer witnesses and scoped obstructions for adjacent odd-count
 tags: []
 sources: []
 created: 2026-10-24T14:56:03Z
-updated: 2026-12-04T03:10:46Z
+updated: 2026-12-19T03:54:20Z
 ---
 
 # theory/models_computation/pair_trace
@@ -134,6 +134,11 @@ updated: 2026-12-04T03:10:46Z
 [[theory/models_computation/pair_trace/L1408_maximum_clock_payment/_index|L1408_maximum_clock_payment/]]: Open bounded-drift payment for a finite future maximum whose horizon follows the larger positive endpoint.
 
 [[theory/models_computation/pair_trace/L1409_first_descent_obstruction/_index|L1409_first_descent_obstruction/]]: First-descent odd-count surplus defeats every quadratic logarithm with an arbitrary finite-valued correction of the two endpoint valuations.
+
+[[theory/models_computation/pair_trace/L14109_ordinary_intervals_for_inverse_maxima/_index|L14109_ordinary_intervals_for_inverse_maxima/]]: Compare the mean of four or five raised to the maximum
+incoming odd count on every sufficiently long interval
+with its mean on a complete period. The smaller initial
+windows in L7785 remain open.
 
 [[theory/models_computation/pair_trace/L1410_near_return_chains/_index|L1410_near_return_chains/]]: Near-return chains exclude locally controlled subcubic-log landing corrections even with arbitrary valuation and fixed-modulus dependence.
 

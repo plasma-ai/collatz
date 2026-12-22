@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11906"]
 created: 2026-10-29T15:40:00Z
-updated: 2026-10-29T16:10:22Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11919: Primitive rays for complete same-radius paths
@@ -74,8 +74,7 @@ transport. It is a primitive offset, not the full cycle's closing denominator.
 In particular, none of the ordinary q=1 closing cases is removed. No finite
 or uniform upper bound on path lifetime is asserted.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) is author-recorded, tier 0. The statement is
 closed at that standing; it does not exclude the ordinary common-coast cycle

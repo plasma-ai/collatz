@@ -1,16 +1,16 @@
 ---
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof
 desc: |
-  Complete proof of L13719: jointly retuned Padé + degree-79
-  positive-Fourier covering c > 0.04824224714425 and shifted/shortened
-  quadratic-band dual wall c < 4933/100000, exact b = 1/2 endpoint local
+  Proof of L13719 using a Padé profile and grid kernels constructed from
+  polynomials of degree at most 79 for c > 0.04824224714425, the
+  quadratic-band dual wall for triangular cost c < 4933/100000, exact b = 1/2 endpoint local
   renewal with linear horizon, finite-k coupling (-1/4 k ln k) and
   pinned-bridge B_pin, exceptional-moment bracket (281723/62212, 225/49]
   of width < 0.064, and exhaustive exact M_11 = 3,118,956,667,413,107,126,283.
 tags: []
 sources: []
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-17T07:48:43Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/_proof
@@ -65,19 +65,23 @@ shows that the input integral minus the output integral equals $\eta > 0$.
 
 For $v \ge 2$, $K := \lfloor \log_{3/2} v \rfloor$, and
 $a_j := \operatorname{round}(v q_0^{K - j})$, the defects
-$d_j := 2 a_{j+1} - 3 a_j \in \{-1, 0, 1\}$ on any shell of length $n$
-starting at $j_0 = D n + O(1)$ satisfy the exact telescope
+$d_j := 2 a_{j+1} - 3 a_j$ are integers of magnitude at most
+$\lfloor(2+3)/2\rfloor=2$ by the two rounding errors. The adjacent
+values $8/5,12/5,18/5$ round to $2,2,4$, giving defects $-2,2$.
+On any shell of length $n$ starting at $j_0 = D n + O(1)$ we have
 
-$$Z + \sum_{i < n} d_i q_0^i \;=\; V_*, \qquad Z := 3 a_{j_0}, \quad V_* := 3 q_0^n a_{j_0 + n},$$
+$$Z + \sum_{i < n} d_{j_0+i} q_0^i \;=\; V_*, \qquad Z := 3 a_{j_0}, \quad V_* := 3 q_0^n a_{j_0 + n},$$
 
-with $Z, V_* = 2^{\delta D n + O(1)}$ and $v_2(V_*) \ge n$. (Positive
-integers and odd-denominator rationals obey the identical shell identity
-via `L13534` and `L13555`.) Grouping events at nearest grid indices of
+with $Z, V_* = 2^{\delta D n + O(1)}$ and $v_2(V_*) \ge n$. Grouping
+events at nearest grid indices of
 order $m_0$ and stride $H = n / m_0$ into $S(X)$ ($S(1) = V_* - Z$),
 index $j$ of budget $k$ carries weight
 $q_0^{\lfloor H j \rfloor} 6^{-\lfloor H k / (2\alpha) \rfloor}$ times an
 integer of $\le H k + O(1)$ bits, clearing displacements of either sign
-up to $H k / (2\alpha)$. Form free $L$ on $[\theta, s] m_0$ (budget $K_1$)
+up to $H k / (2\alpha)$. Indeed, for displacements $|u|\le R$
+each date occurs once, so the cleared coefficient has magnitude at most
+$2\sum_{u=-R}^R 2^{R+u}3^{R-u}\le6\cdot9^R$.
+Form free $L$ on $[\theta, s] m_0$ (budget $K_1$)
 and $P_2 = \sum_j A_j X^j$ on $[0, s] m_0$ (budget $K_2$); set
 $d_r := \min((r - 1 + V)_+, w - a)$,
 $S_j := S_{\le \lfloor m_0(r - d_r) \rfloor}$,
@@ -109,9 +113,12 @@ To select the grid multiplier $m_0$, for coprime $2 \le m \le 80$ and
 $18 m \le q \le 35 m$, let $P(\cos 2\pi x) = \sum p_j e^{2\pi i j x}$ be
 the monic polynomial with roots $\cos(2\pi h / q)$ at paired floor/ceiling
 indices $h \in \{\lfloor q j / m \rfloor, \lceil q j / m \rceil\}$
-($1 \le j < (m + 1)/2$) plus $\cos(2\pi \lfloor q/2 \rfloor / q)$ when
-$m$ is even. No grid point lies strictly inside any root pair, so
-$P(\cos(2\pi k / q)) \ge 0$ for all $k$. Tent-interpolating $p_j / p_0$ at
+($1 \le j < m/2$) plus the single root $\cos(2\pi \lfloor q/2 \rfloor / q)$
+when $m$ is even. Coprimality makes the two indices in each pair
+distinct. No grid point of order $q$ lies strictly inside a root pair
+or below the single root when present. Thus $P(\cos(2\pi k/q))\ge0$
+for all $k$ and $P(1)>0$. The degree is $m-1$, so both grid averages
+of orders $q$ and $m$ equal $p_0>0$. Tent-interpolating $p_j / p_0$ at
 $j / q$ produces a kernel of value $1$ at $0$, support radius $m / q$,
 nonnegative Fourier coefficients
 $\frac{\operatorname{sinc}^2(\pi k / q)}{q p_0} P(\cos(2\pi k / q)) \ge 0$,
@@ -136,11 +143,56 @@ with $c = (\ln 2)^2 / (2 I)$.
 
 Live 192-bit `flint.arb` certification in [evidence/main.py](evidence/main.py)
 verifies all 17 positivity gates, all 33,405 coprime kernels
-($2 \le m \le 80$, $18 m \le q \le 35 m$), and the 65,536-cell
-outward-rounded lower-mean quadrature with exact logarithmic weights
+($2 \le m \le 80$, $18 m \le q \le 35 m$), and the outward-rounded lower-mean
+quadrature with 65,536 cells per varying piece and exact logarithmic weights
 $\ln((D + v)/(D + u))$, proving
 
 $$c \;>\; \frac{4824224714425}{10^{14}} \;=\; 0.04824224714425.$$
+
+### Even dates on a fixed positive shortcut orbit
+
+For coprime positive integers $p,d$ with $d$ odd and $x=p/d$,
+write $\mathcal E_N(x)$ for the even input dates of the shortcut
+orbit in $[0,N)$. We claim that as $N/(1+\Delta)\to\infty$,
+$$
+C_\Delta(\mathcal E_N(x))\ge
+(c-o_x(1))\left(\log_2\frac{N}{1+\Delta}\right)^2.
+$$
+
+Keep the odd denominator $d$ fixed. Reduction by an odd factor preserves
+numerator parity. Write $p_0=p$,
+$2p_{t+1}=p_t$ for even $p_t$ and $2p_{t+1}=3p_t+d$ otherwise.
+Let $E_t=\#\mathcal E_t(x)$ and $w_t=3^{E_t}(p_t+d)$. Then
+$q_0 w_{t+1}-w_t=d\,3^{E_t}\mathbf1_{2\mid p_t}$.
+With $v=w_N$ this gives
+$$
+q_0^{N-t}v-w_t
+=d\sum_{\substack{t\le j<N\\2\mid p_j}}3^{E_j}q_0^{j-t}.
+$$
+The exponents $E_j$ in the sum run once through
+$E_t,\ldots,E_N-1$. Hence $p+d\le q_0^N v\le(p+d)3^{E_N}$.
+Put $h=\lceil\log_{3/2}((p+d)3^{E_N})\rceil$. Then $0\le J:=K-N\le h$.
+
+If $0\le t<N$ and $[t,t+h]$ contains no date of $\mathcal E_N(x)$,
+the error above at both $t$ and $t+1$ is at most
+$d q_0^h(3^{E_N}-1)/2<1/2$. Thus $a_{J+t}=w_t$ and
+$a_{J+t+1}=w_{t+1}$, giving zero defect. Extend each interval
+covering $\mathcal E_N(x)$ by $h$ to the left and translate by $J$.
+One more interval covers the prefix $[0,J)$. Consequently
+$$
+C_{\Delta+h}(\mathcal A(v))\le 1+F,\qquad
+F=C_\Delta(\mathcal E_N(x)).
+$$
+Write $L=\log_2(N/(1+\Delta))$. It suffices to consider
+$F\le(c+1)L^2$. Then $E_N\le(1+\lfloor\Delta\rfloor)F$, so
+$1+\Delta+h=O_x((1+\Delta)(1+L)^2)$. Since $K\ge N$,
+$$
+\log_2\frac{K}{1+\Delta+h}\ge L-2\log_2(1+L)-O_x(1).
+$$
+Applying the uniform rounded bound proves the claim.
+
+Fixing the start matters. For $p=2^N-1$, $d=1$, we have
+$p_t+1=3^t2^{N-t}$ up to $N$, so the first $N$ inputs are all odd.
 
 ### Transfers to `A` and `B`
 
@@ -172,20 +224,45 @@ $$c \;>\; \frac{4824224714425}{10^{14}} \;=\; 0.04824224714425.$$
 
 ### Shifted/shortened quadratic-band obstruction (`c < 4933/100000`) and box factorization
 
-In the continuum termwise budget model, any constraint
+Here the continuum termwise budget model uses the triangular mean
+$b(y)/(2\alpha)$ and cost $\ln(2\alpha/b(y))$. In this subsection $I$
+denotes the integral of this cost against $dy/(D+y)$ and
+$c=(\ln 2)^2/(2I)$. Allowing a larger mean $\mu(y)$ decreases the
+cost, so a lower bound on this $I$ need not hold for the integral
+using the best available kernels.
+
+In this model any constraint
 $\int_0^1 k(y) b(y)\,dy < A$ ($k > 0$ a.e., $L := \ln(1 + 1/D)$) obeys
 Jensen's inequality under the probability measure $dy / (L(D + y))$
-applied to $b(y) k(y) L(D + y)$:
+applied to $b(y) k(y) L(D + y)$ in the form
 
 $$I \;=\; \int_0^1 \frac{\ln(2\alpha / b(y))}{D + y}\,dy \;>\; L\ln\frac{2\alpha L}{A} + \frac{L}{2}\ln(D(1 + D)) + \int_0^1 \frac{\ln k(y)}{D + y}\,dy.$$
 
-For a shifted/shortened quadratic band $[l, u]$ paired with linear band
-$[s - w, s]$ ($T = 1 + s - w$, $R := s - u$, $h := u - l$, $U := 1 - 2 w$),
-the standard specialization and dominance gates impose $s \le 1 + w$,
-$R \ge (w - D)_+$, $R + h \le (1 - w)/\delta - 2 D$, and
-$\alpha w < \delta(1 + D)$ (forcing $w < 1/2$). Every quadratic column
-at $s - r$ charges $2 b((r + t)/2)$ in row $s + t$ since both copies of
-an event lie on the same side of its column cutoff. If $h \le U$,
+Pair a quadratic band $[l,u]$ with a linear band $[s-w,s]$. Take
+$D>0$, $0\le w\le s$, $0\le l<u\le s$, and $0<b(y)\le2\alpha$ on
+$[0,1]$. Put $R=s-u$, $h=u-l$ and $U=1-2w$. We assume
+$$
+ s\le1+w,\qquad R\ge(w-D)_+,\qquad
+ R+h\le(1-w)/\delta-2D,\qquad \alpha w<\delta(1+D).
+$$
+In particular $w<1/2$. Let the nonnegative integrable input budgets
+$L_1(r),L_2(r)$ at $s-r$ have domains $[0,w]$ and $[R,R+h]$,
+respectively, with $L_2\le\delta$. Require an integrable output budget
+$G(t)$ at $s+t$, $0\le t\le1-w$, satisfying pointwise
+$$
+ G(t)\ge L_1(r)+b(r+t),\qquad
+ G(t)\ge L_2(r)+2b((r+t)/2)
+$$
+on the respective column ranges, and require
+$$
+ \int_0^{1-w}G(t)\,dt<
+ \int_0^w L_1(r)\,dr+\int_R^{R+h} L_2(r)\,dr .
+$$
+The second inequality on $G$ uses just the diagonal term. Both copies of
+an event lie on the same side of its column cutoff, giving coefficient
+$+1$ or $-1$. Additional row constraints only restrict this model.
+
+If $h\le U$,
 matching linear columns to $t = U + r$ and averaging quadratic columns
 over $[R, R + h] \times [0, U]$ leaves unused quadratic coefficient
 $1 - U/h \le 0$, precluding positive surplus. For $h > U$, matching
@@ -204,11 +281,12 @@ the weight at $3/100$ with $D = 0$ width, valid since $\ln(2\alpha/b) \ge 0$)
 certifies $2 \cdot 4933 \cdot I > 100000 (\ln 2)^2$ on every admissible
 box, proving $c < 4933/100000 < 1/20$.
 
-Finally, for any continuous positive-definite $F$ supported on
+Finally, for any continuous positive-definite $F\ge0$ supported on
 $E \times D$, $g(x) := \int F(x, y)\,dy$ is positive definite on $E$ and
 $h(y) := F(0, y)$ is positive definite on $D$, giving
 $\iint F = \int g \le T(E) g(0) = T(E)\int h \le T(E) T(D) F(0, 0)$,
-while product kernels attain equality; hence $T(E \times D) = T(E) T(D)$.
+and products of nonnegative kernels approaching the two suprema give
+the reverse bound. Thus $T(E \times D) = T(E) T(D)$.
 
 ---
 

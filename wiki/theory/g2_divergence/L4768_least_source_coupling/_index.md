@@ -22,7 +22,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T19:15:26Z
-updated: 2026-10-27T19:19:58Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Least ordinary sources coupled to a complete future word
@@ -37,7 +37,7 @@ updated: 2026-10-27T19:19:58Z
 [proof](_proof.md) distinguishes compatible refinements of one source
 class from unrelated independent minima.
 
-## Roadmap and verification
+## Roadmap
 
 The least source is an exact reduction, not a lower bound uniform in
 word length. [[theory/g2_divergence/L4769_uniform_run_cost/_index|The run-cost input]] is a concrete sufficient

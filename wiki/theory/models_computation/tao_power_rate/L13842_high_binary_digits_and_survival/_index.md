@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L13840, L13841]
 created: 2026-12-13T13:36:23Z
-updated: 2026-12-13T13:44:48Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13842_high_binary_digits_and_survival
@@ -81,7 +81,7 @@ $\eta'>0$ and all sufficiently large $N$.
 
 Assume the finite-place rational Subspace Theorem.
 
-## Scope
+## Roadmap
 
 At $p=3/4$ formula (1) is $(L-vN)_++o(N)$. At $p=1/2$
 it is $L+o(N)$. The error does not give an estimate at a

@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: ["L4770"]
 created: 2026-10-27T20:36:00Z
-updated: 2026-10-27T20:36:00Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Charged periodic comparison for an original power
@@ -60,7 +60,7 @@ many accepted triples (a,W,U), with integral Z_a in Dset, satisfy
 T_W<=T_U/3 and (3a+2)log_2(3)<=T_W+3T_U+C0 for a prefix W U^3.
 The period can have arbitrarily many internal switches.
 
-## Roadmap and verification
+## Roadmap
 
 The restricted cube conclusion does not force a cube in an arbitrary
 future. [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/root_potentials/ordered_banks/periodic_targets/_index|The continuation sketch]] keeps the unpaid

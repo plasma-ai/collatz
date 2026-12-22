@@ -1,0 +1,1973 @@
+\section{Prescribed histories and the menu threshold}
+\label{sec:prescribed_histories}
+
+Among the starts that first reach $1$ in ten steps with two odd
+departures, consider
+\[
+ 113\longmapsto170\longmapsto85\longmapsto128
+    \longmapsto64\longmapsto32
+    \longmapsto\cdots\longmapsto2\longmapsto1 .
+\]
+The word $1010000000$ begins with a one because $113$ is odd.
+It ends with a zero because the step into $1$ is a halving.
+For a general target, how much choice do we have for the second
+odd departure? Among length-ten words beginning with one, there
+are nine possible positions. Each of the nine words with just
+these two ones reaches a single class of targets modulo nine,
+by \cref{ll_words_progressions}.
+
+We ask how much freedom remains when the target is given. In
+\cref{theorem_f_backward_tree}\textup{(3)} we prescribe a probability
+of an odd departure at each time. The uniform law on a selected set
+of starts will realize these probabilities, up to small errors.
+In fact the parities at any bounded number of undeleted times
+will have approximately the prescribed product law.
+We also use the size of the selected set to prove the lower bound
+in \cref{corollary_f1_rootwise_growth}.
+
+\subsection{Which probabilities can be prescribed?}
+
+A unit is a positive odd integer prime to three. Recall that
+$P_{H,n}(y)$ consists of all positive starts reaching $y$ in $H$
+shortcut steps with $n$ odd departures, allowing earlier visits.
+In \cref{sec:strict_arrivals} the exponent in the height test
+is $1/16$ and all positive starts are allowed. Here we vary the
+exponent and require both ends of the path to be units.
+
+\begin{definition}[Strict arrivals]\label{ph_strict_arrival}
+Let $H\ge n\ge0$ be integers and $0\le s<1$. A \emph{strict arrival}
+of exponent $s$ at a unit $y$, of time $H$ and odd count $n$, is a
+unit $x$ with
+\[
+ T^Hx=y,\qquad J_H(x)=n,\qquad T^ix>2^{s(H-i)}y\quad(0\le i<H).
+\]
+Write $\mathcal W_{H,n}(y)$ for the set of their parity words,
+with $s$ understood. Put
+\[
+ f(p)=H_2(p)-\theta p,\qquad
+ p_s=\min\{p_*,(1-s)/\theta\},
+\]
+where $\theta=\log_2 3$ and $p_*$ is the unique positive root
+of $f$ on $[0,1]$.
+\end{definition}
+
+Each strict arrival is a first visit. Its word and the target
+determine its start. We use $0\log_2 0=0$ in the binary entropy
+$H_2$. Since $f(0)=0$, $f(1/2)>0$ and $f(1)<0$, strict concavity
+gives $f>0$ on $(0,p_*)$ and $f<0$ on $(p_*,1]$. In particular
+$f(5/8)<0$ since $2^{24}<5^5 3^8$. Thus $p_*<5/8$ and
+$\theta p_*<127/128$ since $3^{80}<2^{127}$. We have
+$p_s=p_*$ at both $s=0$ and $s=1/128$.
+
+\begin{theorem}[Prescribed profiles]\label{ph_profiles}
+Fix $0\le s<1$. Let $H,n$ be integers with $n/H$ in a fixed compact
+subinterval of $(0,p_s)$ as $H\to\infty$. Prescribe real numbers
+\[
+ 0\le a_i\le p_s\quad(0\le i<H),\qquad
+ \sum_{i<H}a_i=n,\qquad E=\sum_{i<H}H_2(a_i)-\theta n.
+\]
+At every unit $y$ there is a set $\mathcal X_y$ of $2^{E+o(H)}$
+strict arrivals of exponent $s$ at $y$ of time $H$ and odd count $n$.
+Its size tends to infinity. For $x$ uniform on $\mathcal X_y$ one
+can delete $o(H)$ times so that, for every fixed $\ell$,
+\[
+ \max_I \dTV\left(\mathcal L((e_i(x))_{i\in I}),
+                    \bigotimes_{i\in I}\Bern(a_i)\right)=o(1),
+\]
+where $I$ ranges over sets of at most $\ell$ undeleted times. The set
+of starts and the deletions may depend on $y$ and the profile, and
+serve all fixed $\ell$ simultaneously. All errors are uniform in
+$y$ and the profile.
+
+Conversely, let $\mathcal X_y\subseteq P_{H,n}(y)$ be any nonempty
+sets at all unit targets. Suppose only that, for the uniform law at
+each target, $\Pr(e_i(x)=1)=a_i+o(1)$ outside $o(H)$ times, with
+both errors uniform in the target. Then
+\[
+                \min_{y\ \mathrm{unit}}\log_2\#\mathcal X_y
+                    \le E+o(H).
+\]
+
+For every $p_s<a\le1$ there are profiles with $0\le a_i\le a$,
+$\sum_i a_i=n$ and the same restriction on $n/H$ for which no
+family of nonempty sets of strict arrivals of exponent $s$ at
+all unit targets satisfies these single-time estimates uniformly.
+If $a>p_*$, the same obstruction holds even when each
+$\mathcal X_y$ can be any nonempty subset of $P_{H,n}(y)$.
+\end{theorem}
+
+\Cref{theorem_f_backward_tree}\textup{(3)} is the case $s=0$ with
+single-time marginals. Every strict arrival of positive length has
+$e_0(x)=1$ and $e_{H-1}(x)=0$. Indeed an odd departure increases
+the site, so it cannot be the last step from above $y$. This
+explains the need for deletions. We may always delete both ends,
+and we may keep the last time if $a_{H-1}=o(1)$, at cost at most
+$a_{H-1}$ in total variation.
+
+At $s=0$ the following two examples illustrate the range of
+$E=\sum_i f(a_i)$. For $4\mid H$ and $a_i=1/4$ throughout, we get
+$E=H(2-\theta)=H\log_2(4/3)$. For $H=2m$ set
+$n=\lfloor m p_*\rfloor$. Take $a_i=n/m$ on the first half and
+zero on the second. Then $n/H\to p_*/2$ and $E=mf(n/m)=O(1)$
+since $f$ has bounded derivative near $p_*$. Even here the theorem
+gives a set of diverging size at every unit. The converse bounds
+the minimum size of any such family by $2^{o(H)}$.
+
+The same $p_*$ occurs in the entropy dimension formula stated in
+Leen's preprint on tilted $3$-adic Syracuse laws
+\cite[Theorem~C]{leen2026tilted}. A geometric gap of parameter
+$0<p<1$ has probabilities $p(1-p)^{j-1}$ for $j\ge1$ and mean
+$1/p$. Its entropy in bits is therefore
+$-\log_2p-(1/p-1)\log_2(1-p)=H_2(p)/p$. This is at least
+$\theta$, the entropy of a uniform trit, exactly for $p\le p_*$.
+In the inhomogeneous problem we must account for the trits fixed
+by each suffix separately.
+
+\begin{proof}[Proof of the converse and sharpness in \cref{ph_profiles}]
+Take any $a_i\in[0,1]$ of sum $n$ and assume the stated single-time
+estimates on nonempty subsets $\mathcal X_y\subseteq P_{H,n}(y)$
+at all units. Draw $Y$ uniformly from the least positive odd lifts
+of the $2\cdot3^{n-1}$ invertible classes modulo $3^n$, then draw
+$x$ uniformly from $\mathcal X_Y$ and put $W=w_H(x)$. For the
+unconditional means $q_i=\Pr(W_i=1)$ we have
+\[
+ \sum_{i<H}|q_i-a_i|
+ \le \E\sum_{i<H}\bigl|\Pr(W_i=1\mid Y)-a_i\bigr|=o(H).
+\]
+Indeed the deleted times contribute at most their number at each
+target, even if they vary with $Y$.
+
+For any suffix $I$ let $r$ count its ones. The affine formula on
+the suffix determines $Y\bmod3^r$ from $W_I$, even with initial
+zeros. This leaves at most $3^{n-r}$ choices for $Y$, so
+$\Ent(Y\mid W_I)\le\theta(n-\E r)$. Since
+$\Ent(Y)=\theta n+1-\theta$, the entropy chain rule and
+subadditivity (\cref{lem_probability_entropy}) give
+\begin{equation}\label{prescribed_histories_suffix}
+ \begin{aligned}
+ \Ent(W_I\mid Y)
+   &\le\Ent(W_I)-\theta\E r+\theta-1\\
+   &\le\sum_{i\in I}f(q_i)+\theta-1
+    =\sum_{i\in I}f(a_i)+o(H).
+ \end{aligned}
+\end{equation}
+The last estimate follows from uniform continuity of $f$ on
+$[0,1]$ and the summed marginal error. For the whole word, $Y,W$
+determine $x$, so the left side equals
+$\E\log_2\#\mathcal X_Y$. The minimum over units is at most this
+mean, giving the size bound.
+
+Nonnegativity of conditional entropy also requires
+$\sum_{i\in I}f(a_i)\ge-o(H)$ uniformly over all suffixes $I$.
+This allows probabilities above $p_*$ near the beginning.
+For example, at $s=0$ and $H=5m$, take $a_i=1$ for the first
+$m$ times and $a_i=1/4$ thereafter. Then $n=2m$ and
+$E=(8-5\theta)m>0$. Every suffix meeting the first $m$ times
+has sum at least $E$, and every remaining suffix has nonnegative
+sum. We do not address whether the suffix condition suffices
+at $s=0$.
+
+For $p_s<a\le1$, prescribe $a$ on the last
+$L=\lfloor\alpha H\rfloor$ times and $(n-aL)/(H-L)$ elsewhere.
+The compact restriction on $n/H$ lets us fix $\alpha>0$ small
+enough that the second probability stays in a compact subinterval
+of $(0,p_s)$. We can even keep $E$ positive and of order $H$.
+Indeed $E/H$ approaches $f(n/H)$ uniformly as $\alpha\downarrow0$,
+and $f(n/H)$ is bounded below by a positive constant.
+If $a>p_*$, the right side of \eqref{prescribed_histories_suffix}
+on this suffix is $Lf(a)+o(H)<0$, impossible for any such family.
+
+Otherwise $a>(1-s)/\theta$. For a strict arrival the affine formula
+and the height at time $H-L$ give
+\[
+                  y\ge 3^r2^{-L}T^{H-L}x>3^r2^{-(1-s)L}y.
+\]
+Thus $r<(1-s)L/\theta$ for every word, contradicting
+$\E r=aL+o(H)$. This last obstruction applies at each unit separately.
+\end{proof}
+
+\begin{remark}[Dense suffixes at selected targets]\label{ph_dense_suffix}
+The entropy obstruction uses uniformity over targets. For $L\ge1$
+put $u=6\cdot2^L-1$ and $y=6\cdot3^L-1$, both units. We have
+\[
+ T^i u=6\cdot 2^{L-i}3^i-1\qquad(0\le i\le L)
+\]
+by induction, since each departure is odd. Starting at $2^L u$
+puts $L$ halvings before these $L$ odd steps. The first $L$ sites
+are even and the next $L$ are below $y$, so this is a first visit
+at time $2L$ with count $L$. The singleton realizes the profile
+of $L$ zeros followed by $L$ ones at this target. Its even start
+is allowed for the converse. The path fails strictness at $u$.
+
+Even a strict arrival at exponent zero can have a suffix denser
+than $p_*$. Take the word
+\[
+             1\,0^{2L+1}(11111000)^L .
+\]
+Its total proportion of ones is $1/2$. The last $8L$ letters have
+proportion $5/8>p_*$. Every suffix of length $b\ge1$ has count
+$r\le5b/8$. Indeed every terminal part of $11111000$ has
+proportion at most $5/8$, and the initial run of zeros only
+decreases this proportion until the full word is reached.
+Thus $2^b/3^r>1$ since $\theta<8/5$.
+By \cref{ll_words_progressions} the word reaches one invertible
+class modulo $3^{5L+1}$. Of the three lifts to one more trit,
+two give unit starts, since increasing $y$ by $3^{5L+1}$ adds
+$2^{10L+2}$ to the odd start. Choose arbitrarily large odd $y$
+in either lift. For each suffix $v$ the site at its start is
+$2^b3^{-r}(y-U(v))$, which exceeds $y$ for all sufficiently
+large $y$. For the finitely many suffixes these inequalities
+therefore hold simultaneously.
+\end{remark}
+
+\subsection{Prescribing blocks}
+
+To construct the sets in \cref{ph_profiles} we first prescribe
+whole blocks of the word. Once the later letters are given, a
+block with $k$ ones specifies $k$ further trits of the target.
+This accounts for the factor $3^k$ in the following threshold.
+
+\begin{definition}[Menus, lists and wrong entries]
+\label{ph_menu_definition}
+An \emph{alphabet} $\mathcal A$ is a nonempty set of binary words of
+some common length $b$, all beginning with one and all with $k$ ones.
+A \emph{menu} is a nonempty finite set of alphabets. Both $b$ and $k$
+may vary with the alphabet. For a list $\mathcal A_1,\ldots,\mathcal A_m$
+from the menu, with repetitions allowed, put
+\[
+ H=\sum_{i=1}^m b_i,\qquad n=\sum_{i=1}^m k_i,\qquad
+ E=\sum_{i=1}^m\log_2|\mathcal A_i|-\theta n.
+\]
+Cut a parity word of length $H$ into consecutive intervals of lengths
+$b_1,\ldots,b_m$. Entry $i$ is \emph{wrong} if the word on that
+interval lies outside $\mathcal A_i$. The boundaries are fixed, and
+we require the totals $H,n$ exactly even when some entries are wrong.
+\end{definition}
+
+In the example at the start of the section the alphabet of all
+length-ten words beginning with one and having two ones has
+exactly $9=3^2$ elements. The threshold includes equality.
+
+\begin{theorem}[The menu threshold]\label{ph_menu_threshold}
+For a fixed menu the following are equivalent.
+\begin{enumerate}
+\item Every alphabet in the menu satisfies $|\mathcal A|\ge3^k$.
+\item There is an allowance $a_m^*=o(m)$ such that for every sufficiently
+  long list and every unit $y$ there is a strict arrival of exponent
+  $1/128$ at $y$ with the given totals and at most $a_m^*$ wrong entries.
+\end{enumerate}
+Under the first condition put $p_{\max}=\max_{\mathcal A}k/b$.
+For every fixed $0\le s<1-\theta p_{\max}$ one can choose
+$a_m^*=o(m)$ so that, uniformly in the list,
+\[
+ \min_{y\ \mathrm{unit}}
+ \log_2\#\{w\in\mathcal W_{H,n}(y):
+           w\text{ has at most }a_m^*\text{ wrong entries}\}
+       =E+o(m).
+\]
+The upper endpoint fails for some lists. The lower bound holds even
+at exponent $1-\theta p_{\max}-c/H$ for a constant $c$ depending
+only on the menu. For any prescribed $u(H)=o(H)$ one may choose
+the allowance $a_m^*$ depending also on $u$ to require simultaneously
+\[
+                 0<y-3^n2^{-H}x<2^{-u(H)}.
+\]
+\end{theorem}
+
+For $b=31$ and $k=16$ one may prescribe the second bit separately
+in each block. If it is one, we must place $14$ more ones in $29$
+positions. If it is zero, we must place $15$. Either way there are
+$\binom{29}{14}=77\,558\,760>3^{16}$ choices.
+The allowance for wrong entries matters. At $b=24$, $k=12$,
+fixing the first and last bits to one leaves
+$\binom{22}{10}=646\,646>3^{12}$ words. If we repeat this
+alphabet, the final entry of every strict arrival must be wrong.
+For the related use of selected blocks to bound the mass of
+every invertible residue under the Syracuse law, see El Jaouhari's
+preprint \cite[\S4]{eljaouhari2026}.
+
+Independent choices of blocks give almost maximal entropy in the
+target residue. To reach most target classes with both counts
+exact, we use the pair comparison T2 and the unrestricted
+first-visit estimate T4. A separate entropy
+argument then removes the exceptional classes. Finally we count
+the words at each target by randomly restricting the alphabets.
+The Subspace Theorem is not needed. The compactness arguments
+give no rate for the errors in the menu and profile theorems.
+
+\subsection{Entropy of inverse words}
+
+Read the ones of a word beginning with one from right to left.
+Their distances from the end are $s_i=\sum_{j\le i}g_j$,
+$1\le i\le r$, with $g_i$ the inverse gaps. In the word at the
+start of the section the distances are $8,10$ and the gaps $8,2$.
+The offset $Y_r=\sum_{i=1}^r3^{i-1}2^{-s_i}$ has odd numerator
+\begin{equation}\label{prescribed_histories_numerator}
+ M_r=2^{s_r}Y_r=\sum_{i=1}^r3^{i-1}2^{s_r-s_i}<3^{s_r}.
+\end{equation}
+Given $r,s_r$, this integer recovers the gaps by
+\cref{lem_word_numerator,lem_gap_word}. See also
+Leen \cite[Lemma~3.3]{leen2026tilted}. Since each block starts
+with one, the inverse gap list of a concatenation consists of the
+individual lists in reverse block order.
+
+We use Shannon entropy $\Ent$ in bits as in
+\cref{lem_probability_entropy}. The next lemma detects an entropy
+increase from addition even when the digits within each summand
+are dependent.
+
+\begin{lemma}[Addition in consecutive blocks]\label{ph_entropy_addition}
+Group the trits from low to high into $Q$ digits, each comprising
+between one and a fixed number of consecutive trits. Let $A,W$
+be residues modulo the resulting power of three, independent given
+finite data $D$ which may vary with $Q$. For each integer $b\ge1$ take
+$p=\lfloor Q/b\rfloor$ consecutive blocks of $b$ digits, followed
+by a possible remainder. Let $q_i$ be three raised to the total
+width of block $i$. All sums of residues use the given modulus.
+Write $A_i,W_i$ for the blocks and $A_{<i},W_{<i}$ for their pasts.
+With $\Ent_d$ denoting entropy given $D=d$, put
+\[
+ u_i(d)=\Ent_d(W_i\mid W_{<i}),\qquad
+ v_i(d)=\log_2 q_i-\Ent_d(A_i\mid A_{<i}).
+\]
+Suppose $\Ent(A+W\mid D)-\Ent(A\mid D)=o(Q)$ as $Q\to\infty$
+and, for some $\xi>0$,
+\begin{equation}\label{prescribed_histories_deficit}
+ \lim_{b\to\infty}\limsup_{Q\to\infty}
+       \frac1p\sum_{i=1}^p\Pr\{v_i(D)<\xi b\}=0.
+\end{equation}
+Then $\Ent(W\mid D)=o(Q)$.
+\end{lemma}
+
+\begin{proof}
+We compare two neighboring blocks at a time. Randomness of $W$
+in the lower block gives a positive gain if the upper block of $A$
+has a deficit in conditional entropy.
+
+First take independent residues $B,Z$ modulo $uv$, with $u,v$
+powers of three. Write $B=B_0+uB_1$ with $0\le B_0<u$, and
+likewise for $Z$. The law of $B+Z$ is a mixture of translates
+of the law of $B$, so the entropy gain is nonnegative. For fixed
+$u,v$ it is bounded away from zero if both
+\[
+          \Ent(Z_0),\qquad \log_2 v-\Ent(B_1\mid B_0)
+\]
+have fixed positive lower bounds. Indeed equality in concavity
+would make the translates by all points of the support of $Z$
+identical. Positive entropy of $Z_0$ gives two such points differing
+modulo $u$. The greatest common divisor of their difference with
+$uv$ divides $u$ since both moduli are powers of three. Thus the
+difference generates a subgroup containing all multiples of $u$,
+so $B_1$ would be uniform given $B_0$. Compactness of the two probability
+simplices gives the positive bound.
+
+Suppose $\Ent(W\mid D)\ge\delta Q$ on a subsequence for some
+$\delta>0$. Take $i$ uniform on $1,\ldots,p-1$, independently.
+For fixed $b$ the chain rule gives $\E u_i(D)\ge\delta b-o(1)$,
+since the last full block and remainder cost $O(b)$ bits.
+Each block costs at most $c_0 b$ bits for a fixed $c_0$. Thus
+$u_i(D)\ge\delta b/2$ with probability at least $\delta/(3c_0)$
+for large $Q$. By~\eqref{prescribed_histories_deficit} fix $b$
+large enough that this and $v_{i+1}(D)\ge\xi b$ occur together
+with probability bounded below.
+
+Condition on $i,D$ and both pasts $A_{<i},W_{<i}$. The carry is
+known, and the next pair of blocks of $A$ is independent of the
+next pair of $W$. Apply the preceding calculation with these two
+pairs as $B,Z$ and with $u=q_i$, $v=q_{i+1}$. At fixed $i,D$ the
+two quantities in the display depend on separate independent pasts.
+Their means over the pasts are $u_i(D)$ and $v_{i+1}(D)$, and
+both are bounded by $c_0b$. On the indicated event they exceed
+$\delta b/4$ and $\xi b/2$, respectively, with probabilities at
+least $\delta/(4c_0)$ and $\xi/(2c_0)$. Independence gives the
+product as a lower bound for the joint probability. Only finitely
+many $u,v$ occur for fixed $b$. Thus the mean gain on a pair is
+bounded below by a positive constant.
+
+For disjoint pairs these gains add as lower bounds for the full
+gain. In the chain rule for the sum, giving both pasts can only
+decrease each entropy. For $A$, giving the past of $W$ costs
+nothing. Unpaired blocks and the remainder give nonnegative gains
+by the same argument. Taking pairs starting at odd indices and then
+at even indices bounds the full gain below by half the sum over all
+pairs. This contradicts $o(Q)$ since $b$ is fixed.
+\end{proof}
+
+For a fixed count $k$ per entry and fixed alphabet size $N>3^k$,
+the largest-mass estimate of \texttt{singletaps}
+\cite[Proposition~4, (11)]{singletaps2026trees} gives the following
+entropy conclusion, since entropy is at least the negative logarithm
+of the largest mass. We allow the counts and sizes to vary and
+include the equality case.
+
+\begin{lemma}[Residues of a random concatenation]
+\label{ph_random_concatenation}
+Take a list as in \cref{ph_menu_definition} with
+$|\mathcal A_i|\ge3^{k_i}$ at every entry. Choose the words
+independently and uniformly and read the inverse gaps of their
+concatenation. Then
+\[
+                 \Ent([Y_n]_{3^n})=\theta n-o(m)
+\]
+uniformly over the lists from the fixed menu.
+\end{lemma}
+
+\begin{proof}
+Suppose the deficit from uniform entropy modulo $3^n$ can grow
+linearly. Take a list with maximal deficit and split off a short
+initial segment in inverse order. We will show that its higher
+trits carry substantial entropy. Adding them to the remaining sum
+will contradict maximality by \cref{ph_entropy_addition}.
+
+Read the list in inverse order. Call the difference between $\theta n$
+and the displayed entropy the deficit of the list. Let $d_m$ be its
+maximum over eligible lists of length $m$. Split after $j$ entries
+containing $r$ gaps of total duration $l$. Write $Y'$ for the sum from
+the remaining $Q=m-j$ entries, starting the gap count afresh. Then
+\[
+             Y_n=Y_r+3^r2^{-l}Y',\qquad D=[Y_r]_{3^r}.
+\]
+Above $D$ the remaining trits are $A+W$ modulo $q=3^{n-r}$, where
+\[
+        A=[2^{-l}Y']_q,\qquad W=[(Y_r-D)/3^r]_q.
+\]
+Here $l$ is fixed by the list, so $A$ is independent of $(D,W)$.
+Multiplication by $2^{-l}$ permutes the residues modulo $q$.
+The deficit is the sum of the two deficits minus the nonnegative
+gain $\Ent(A+W\mid D)-\Ent(A\mid D)$. In particular $d_m$ is
+subadditive, so $d_m/m\to d=\inf_m d_m/m$ by division into pieces
+of any fixed length and a remainder.
+
+Suppose $d>0$ and take maximizing lists. Fix $\alpha>0$ small
+enough that $j=\lfloor\alpha m\rfloor$ gives $l<Q$, using the
+bound on entry lengths. The two deficits are at most $dj+o(m)$
+and $dQ+o(m)$. Since their sum is at least $d_m$, both bounds
+hold with equality up to $o(m)$ and the gain is $o(m)$. Now
+$D,W$ determine $M_r$ modulo $3^n$ and hence exactly by
+\eqref{prescribed_histories_numerator}, since $l<Q\le n-r$.
+This recovers the prefix words, whose boundaries are fixed.
+Their entropy is at least $\theta r$ by hypothesis. Consequently
+\[
+             \Ent(W\mid D)\ge\theta r-\Ent(D)=dj+o(m).
+\]
+
+Apply \cref{ph_entropy_addition} with one digit per remaining
+entry, of width its number of ones. The deficits $v_i(D)$ are
+deterministic since $A$ is independent of $D$. Each is at most
+$d_b$. Indeed multiplication by $2^{-l}$ permutes every prefix
+of trits and preserves the entropy differences in the chain rule.
+For $Y'$ give the whole words of the preceding entries. This can only lower
+the next block entropy and leaves a translate of an invertible
+multiple of the independent sum for that block. At fixed $b$ the
+deficits sum to $dQ+o(Q)$ by the chain rule, since the remainder
+costs $O(b)$ bits. Thus the upper limiting fraction below $db/2$
+is at most
+\[
+                        \frac{d_b-db}{d_b-db/2},
+\]
+which tends to zero as $b\to\infty$. Thus
+\eqref{prescribed_histories_deficit} holds with $\xi=d/2$.
+The lemma gives $\Ent(W\mid D)=o(Q)$, contradicting $j\asymp Q$
+and the lower bound on this entropy.
+\end{proof}
+
+\subsection{Exact counts at most targets}
+
+An entropy deficit of $o(m)$ still permits the target classes
+reached to have vanishing proportion. We now use the allowance
+for wrong entries to reach a proportion tending to one.
+At the source we reserve two odd departures so that we can
+choose its residue after finding the terminal class.
+
+\begin{lemma}[Repairing the source residue]\label{ph_trit_repair}
+Let $z$ be a unit, $a\in\{1,2\}$ and $\tau_0\ge19$ an integer.
+Choose $1\le i\le18$ with
+\begin{equation}\label{prescribed_histories_repair}
+                 2^i\equiv 2^{\tau_0}z-3-9a\pmod{27}.
+\end{equation}
+The inverse gaps $\tau_0-i,i$ from $z$ give integral sites and
+a unit source $(2^{\tau_0}z-2^i-3)/9\equiv a\pmod3$. In forward
+order the two odd departures are at times $0,i$ and the path
+reaches $z$ in $\tau_0$ steps.
+\end{lemma}
+
+\begin{proof}
+The right side of \eqref{prescribed_histories_repair} is prime to
+three, and two has order $18$ modulo $27$ since $2^9\equiv-1$ and
+$2^6\equiv10$. Reduction modulo three makes the intermediate site
+$(2^{\tau_0-i}z-1)/3$ integral. The second inverse gap gives the
+stated source, with integrality and trit as in
+\eqref{prescribed_histories_repair}. Both gaps are positive.
+\end{proof}
+
+\begin{proposition}[Most targets]\label{ph_most_targets}
+For a list as in \cref{ph_menu_definition} suppose
+$|\mathcal A_i|\ge3^{k_i}$ at every entry. For all but a fraction
+$o(1)$ of the invertible classes modulo $3^{n+1}$ there is a word
+of length $H$ with $n$ ones and $o(m)$ wrong entries such that,
+for every unit $y$ in the class, the word is the parity word of a
+unit $x$ with $T^Hx=y$. Both errors are uniform over the lists
+of length $m$ from the fixed menu.
+\end{proposition}
+
+\begin{proof}
+We construct an input with a long string of uniform high bits,
+while keeping its parities close to independent choices from the
+list. The high bits will make the upper trits of a comparison
+target uniform. We obtain a lower bound on each class of its
+remaining trits from T4. The pair lemma T2 ensures that with high
+probability the actual path reaches this same target, with the
+required odd count. We do not impose the height condition yet.
+The list has $m$ entries and $H$ steps. We group initial entries
+in blocks of $q$, reserve the last $D_0$ steps and match the
+first $M$ parities of a reference word exactly.
+
+\emph{A reference word.}
+Let $B_0$ bound the lengths in the menu. All the ratios $k/b$
+of the eligible alphabets lie
+in a compact subinterval of $(0,p_*)$. Indeed $k=b$ is impossible
+under the size condition, and
+\[
+               3^k\le\binom{b-1}{k-1}<2^{bH_2(k/b)}.
+\]
+Fix a sufficiently large integer $q$. In any group of $q$ entries
+of total length $b'$ we may change the total count by at most one
+and allow all words of this new count $k'$ with their first three
+ones at $0,1,20$. This makes time $20$ an odd site reached in
+two odd departures, where \cref{ph_trit_repair} can be used.
+The original ratio lies in the same compact interval, where $f$
+has a positive minimum. By Stirling's formula,
+\[
+ \log_2\binom{b'-21}{k'-3}-\theta k'
+     = b'f(k'/b')+O(\log_2 b')>0
+\]
+for large $q$, uniformly in the group and the change.
+
+Fix $\epsilon>0$ small and reserve the last $\lfloor\epsilon m\rfloor$
+entries, of total length $D_0$. We want count $n-\lfloor D_0/2\rfloor$
+in the first $N_0=H-D_0$ steps. The adjustment needed is at most
+$D_0$, so use the preceding construction on the first $D_0$ groups of
+$q$ entries each, changing the count by one in as many groups
+as needed. They fit since $D_0\le B_0\epsilon m$ and we take
+$(qB_0+1)\epsilon<1$. Keep the intervening entries unchanged.
+This gives a list up to time $N_0$ from a fixed finite menu to which
+\cref{ph_random_concatenation} applies. Choose its words independently
+and uniformly as reference.
+
+Interpolate the prescribed cumulative counts $j_u$ linearly between
+the new entry boundaries. The slopes lie in $(0,p_*)$ and
+$\theta p_*<1$, so $d_u=u-\theta j_u$ increases at a rate
+bounded below by $1-\theta p_*>0$. Put
+$L=\lfloor\epsilon^2 D_0\rfloor$ and round $d_{N_0}+L$ up to
+an entry boundary $M$. Thus
+\[
+             M=d_{N_0}+L+O(1)<N_0,
+\]
+since $j_{N_0}\gg m$ and $\epsilon$ is small. This choice gives
+$M\gg m$ and $M-d_u\ge L$ for every $u\le N_0$. We take
+$m\to\infty$ at fixed $\epsilon$.
+
+\emph{Entropy of an intermediate site.}
+At successive boundaries $M\le u\le N_0$ we draw an integer
+$0<x<2^u$ with $Z=\lfloor x/2^M\rfloor$ uniform on the integers
+in $[0,2^{u-M})$. We couple the parity word $W=w_u(x)$ to the
+reference through $u$ with expected Hamming distance $o(m)$.
+At $M$ use \cref{lemma_parity_bijection} to realize the reference
+exactly. Its first bit is one, so the representative is positive.
+At later boundaries the first $M$ parities will still agree with
+the corresponding reference letters.
+
+Suppose we have this coupling through $u$. Write $Y=T^u x$ and
+$a=J_u(x)$. We claim
+\begin{equation}\label{prescribed_histories_endpoint_entropy}
+                         \Ent(Y)\ge\theta j_u-o(m).
+\end{equation}
+Give a word $w$ with $k$ ones the label
+$\mathcal B(w)=(k,[U(w)]_{3^k})$.
+Partition $W$ into pieces $w$ of $d$ entries, allowing a short
+last piece. Given $Y$, disclose all piece counts and read the
+pieces from the end. For the next piece to be read, the current
+endpoint and the count reveal its label. Disclosing the piece
+itself then recovers the preceding endpoint by
+\cref{ll_words_progressions}. This also works with initial zeros
+or $k=0$. The chain rule therefore gives
+\[
+ \Ent(W\mid Y)\le\sum_{\text{pieces }w}\Ent(w\mid\mathcal B(w))
+                         +O((1+m/d)\log_2(2d)).
+\]
+At fixed $d$ the mean variation distance of the pieces from their
+respective reference laws is $o(1)$ since every differing piece
+costs at least one error. Hence replacing the piece laws in the
+sum costs $o(m)$ by continuity on finite alphabets. For the
+independent reference pieces the sum is the reference word entropy
+minus the sum of the label entropies. The latter is
+$\theta j_u+o(m)$ by \cref{ph_random_concatenation}, taking $d$
+to infinity after $m$. Indeed the full pieces have deterministic
+counts, so their label entropies are the entropies of their inverse
+residues. The last short piece costs $O(d)$ bits.
+
+If the mean number of differing bits is $u\delta$, the error vector
+has entropy at most $uH_2(\delta)=o(m)$ by concavity, since
+$u\ge M\gg m$. Each word can be recovered from the other and
+this vector. Thus $\Ent(W)$ differs from the reference entropy by
+$o(m)$. Using $\Ent(Y)\ge\Ent(W)-\Ent(W\mid Y)$ proves
+\eqref{prescribed_histories_endpoint_entropy}.
+
+\emph{Keeping the high bits uniform.}
+With probability $1-o(1)$ all prefix counts are within $o(m)$
+of their respective $j_v$, by the Hamming bound and bounded entry
+lengths. On this event $U_u(x)\le2^{o(m)}$. Indeed a one at time
+$v$ contributes $3^{a-J_v(x)-1}2^{v-u}$, at most
+$2^{d_v-d_u+o(m)}\le2^{o(m)}$. For $l\le L\le M-d_u$ put
+$B=[Y]_{2^l}$. Given $Z,a,B$, on the same event there are at most
+$2^{M-d_u-l+o(m)}$ possible endpoints. To see this, the input
+interval left by $Z$ has length $2^M$, so the identity
+$Y=3^a2^{-u}x+U_u(x)$ puts $Y$ in an interval of length at most
+$2^{M-d_u+o(m)}$ before specifying $B$. The exceptional event
+costs at most one indicator bit and $o(m)$ further bits in
+expectation since $Y$ has at most $2^u$ values. Thus
+\[
+ \Ent(Y)\le\Ent(Z,a)+\Ent(B\mid Z,a)+M-d_u-l+o(m).
+\]
+Subtracting $u-M$ bits for $Z$ and $O(\log_2 m)$ for $a$ in
+\eqref{prescribed_histories_endpoint_entropy} gives
+\begin{equation}\label{prescribed_histories_bits}
+ \Ent(B\mid Z,a)\ge\theta j_u-(M-d_u-l)-(u-M)-o(m)
+                        =l-o(m).
+\end{equation}
+
+To extend the coupling, replace $x$ by $x+2^u A$ with $l$
+new high bits $A$. The new parities start at $Y+3^a A$.
+We construct the joint law by drawing $Z,a$ from their old law
+and taking fresh independent reference words of total length $l$.
+Given these data, draw the bits of $B,A$ in pairs from low to high.
+Given the earlier pairs, the requested parity at step $i$ requires
+$A_i$ to be $B_i$ or its complement.
+In fact toggling either input bit changes $Y+3^a A$ by $2^i$
+times an odd integer modulo $2^{i+1}$, toggling parity at step $i$
+by \cref{lemma_parity_bijection}. Give $B_i$ its old law conditional
+only on $Z,a,B_{<i}$. Couple the required bit maximally to a fair
+$A_i$. Complete $x$ and its old reference jointly from their old
+law given $Z,a,B$. This preserves their joint law even given the
+fresh reference, since the conditional law used for $B_i$ ignores
+the fresh letters and the previous $A$ bits. Each $A_i$ is fair
+given the earlier pairs and $Z,a$, so $Z+2^{u-M}A$ is uniform
+on $[0,2^{u+l-M})$ as required.
+
+At each step the mismatch probability is the absolute bias of the
+conditional bit. By $(p-1/2)^2\ll1-H_2(p)$, the chain rule,
+Cauchy--Schwarz and \eqref{prescribed_histories_bits}, the expected
+number of errors is
+\[
+               O\bigl(\sqrt{l(l-\Ent(B\mid Z,a))}\bigr)=o(m).
+\]
+Take as many whole entries as fit in $L$ at each extension.
+Since $L\gg_\epsilon m$ and entry lengths are bounded, boundedly
+many extensions reach $N_0$.
+
+\emph{Fixing the count.}
+Extend once more by $L$ bits. At time $u$ request a one precisely
+when $J_u<f_{u+1}$, where $J_u$ denotes the actual count and
+\[
+                      f_u=n-\lfloor(H-u)/2\rfloor.
+\]
+This uses only the count at $N_0$ and the parities already drawn.
+Thus the same coupling gives $o(m)$ missed requests in expectation.
+Also $\E|J_{N_0}-f_{N_0}|=o(m)$ since $j_{N_0}=f_{N_0}$.
+On fulfilled requests an excess decreases by one at each rise of
+$f_u$, and a deficit decreases in magnitude at each flat step.
+Once zero, the error stays zero until a miss. As rises alternate
+with flat steps, in a run without misses the number of times with
+nonzero error is at most twice the decrease in absolute error plus
+two. Each miss increases the absolute error by at most one.
+Summing over runs gives $o(m)$ times of nonzero error in expectation.
+By averaging there is a deterministic $N\in[N_0,N_0+L]$ with
+$\Pr(J_N=f_N)=1-o(1)$.
+
+Truncate the input to its low $N$ bits, still calling it $x$.
+This preserves the first $N$ parities by
+\cref{lemma_parity_bijection}. The new $Z=\lfloor x/2^M\rfloor$
+remains exactly uniform because $N$ is deterministic. Put
+\[
+           D=H-N,\qquad t=\lfloor D/2\rfloor,\qquad j=n-t.
+\]
+With probability $1-o(1)$ we have $J_N(x)=j$, Hamming distance
+$o(m)$ through $N_0$ and $U_N(x)\le2^{O(L)+o(m)}$. For the last
+bound use $U_{N_0}(x)\le2^{o(m)}$ as above and at most $L$ further
+steps of the recursion in \cref{def_state_offset_correction}.
+
+\emph{Meeting on the last $D$ steps.}
+Draw fresh independent integers $u_0,v_0$ uniform on $[0,3^j)$
+and $[1,2^{D+1}]$, respectively. Put
+\[
+ v=3^j v_0+\left\lfloor\frac{3^j Z+u_0}{2^{N-M}}\right\rfloor,
+ \qquad Y=T^D v.
+\]
+Given the past and $u_0$, the first $D+1$ parities of $v$ are
+fair independent bits since $3^j$ is odd. Condition on $J_D(v)=t$
+and $Y$ odd. This event has conditional probability
+$2^{-D-1}\binom Dt$ for every past and $u_0$, leaving them
+unchanged in law.
+For $r=\lfloor D/8\rfloor$ the first $r$ parities under this
+conditioning have bounded density relative to fair bits. Indeed at
+any prefix with $h$ ones the ratio is
+\[
+             2^r\binom{D-r}{t-h}\Big/\binom Dt\ll1
+\]
+by the central bounds of \cref{lem_binomial_estimates}. The same
+holds for $v\bmod2^r$ by the parity bijection, still at each
+fixed past and $u_0$.
+
+On the good event for $x$ above,
+$T^N(x+2^N v_0)=T^N x+3^j v_0=v+I$, where $I$ is fixed given the
+past and $u_0$. Since $0\le x-2^M Z<2^M$,
+\[
+       |I|\le1+3^j2^{M-N}+2^{O(L)+o(m)}\le2^{O(L)+o(m)},
+\]
+using $M-N_0+\theta j_{N_0}=L+O(1)$ and $j-j_{N_0}\le L$.
+For $I\ne0$ and a uniform input modulo $2^r$, \cref{eng_pair_lemma}
+at $d=0$ bounds the probability of $Z_r(v)\ne Z_r(v+I)$ by
+$O(\sqrt{\log_2(2+|I|)/r})$ for either sign of $I$. For $I=0$
+the probability is zero. The event depends only on $v\bmod2^r$,
+since equal counts give equal slopes in the unread bits. Thus under
+our conditioning the failure probability is $O(\epsilon)+o(1)$,
+using the bounded density, $L\le\epsilon^2D_0$ and $D\ge D_0-L$.
+On success both the sites and the counts agree after $r$ steps
+and hence also after $D$ steps. Therefore $x+2^N v_0$ reaches
+$Y$ at time $H$ with count $j+t=n$.
+
+\emph{Terminal classes.}
+Before conditioning, $v$ is uniform on the integers in
+$[3^j,3^j(2^{D+1}+1))$ since $3^j Z+u_0$ is uniform on
+$[0,3^j2^{N-M})$. This is a full residue system modulo
+$3^j2^{D+1}$ for $v$. Thus $v\bmod3^j$ is uniform independently
+of the $D+1$ parities, which are determined by $v\bmod2^{D+1}$.
+Under the conditioning the first $D$ parities form a uniform
+word of count $t$. Its offset fixes $Y\bmod3^t$, and the term
+$3^t2^{-D}v$ makes the next $j$ trits uniform given the word.
+
+For each invertible class modulo $3^t$ take its least positive
+odd representative $a$. Apply \cref{eng_first_visit_supply} at
+target $a$ with no restriction on the starting class, binary
+length zero, odd modulus one and $\zeta=1/4$. This is the case
+$Q=1$ of \cref{fa_trivial_class}, giving uniformly
+\[
+                 \#P_{D,t}(a)\gg\frac{2^D}{3^t\sqrt D}.
+\]
+Here $D-2t$ is zero or one and we drop the height and interval
+conditions on the starts. These starts give distinct words at $a$.
+Dividing by $\binom Dt$ gives probability $\gg3^{-t}$ to the
+class of $a$.
+Consequently every invertible class modulo $3^n$ has probability
+$\gg3^{-n}$ under the conditioning on the count and parity.
+
+If a class has no successful endpoint, all its probability
+contributes to the failure bound. Thus all but a fraction
+$O(\epsilon)+o(1)$ of the classes contain a successful endpoint.
+The corresponding word of length $H$ starts with ones at
+$0,1,20$ and no others through time $20$, since the initial word
+through $M$ stayed fixed. The number of wrong entries is at most
+$O(\epsilon m)+o(m)$, counting the initial groups, the reserved
+entries and one entry per Hamming error. By
+\cref{ll_words_progressions} the same word works at every positive
+odd lift, with an odd source that may be divisible by three.
+
+For any such lift let $z$ be the site at time $20$. Its parity
+bit is one, and the earlier odd departures make it prime to three.
+Replace the first $20$ steps using \cref{ph_trit_repair} at
+duration $20$. This gives either prescribed unit trit at the
+source and changes only the first group, preserving both counts.
+The choice is common to all lifts in each class modulo $3^{n+1}$,
+since the last $n-2$ inverse gaps then fix $z\bmod27$. The same
+exceptional fraction therefore suffices at this precision.
+All bounds are uniform in the list. Letting $\epsilon$ decrease to
+zero sufficiently slowly gives both vanishing fractions.
+\end{proof}
+
+\subsection{Comparing the worst target with the mean}
+
+The preceding argument may leave exceptional classes at each
+length. We need a conclusion for every target, even when the next
+class in a backward path depends on all the words chosen so far.
+To do this we attach a score to each choice. In the application,
+a block with the desired properties scores zero and a substitute
+scores $-1$. The comparison below bounds the number of substitutes
+needed in the worst case.
+
+Consider first a single inverse gap at a unit $y$. For either
+$a\in\{1,2\}$ we can choose $1\le g\le6$ with
+$2^gy\equiv1+3a\pmod9$, since two generates the invertible classes
+modulo nine. The resulting unit $(2^gy-1)/3$ has trit $a$.
+At $y=1$, for instance, $g=2,4$ give $1,5$ respectively. We will
+allow more general choices that retain this freedom in the low
+trit. We use the comparison at entropy weight zero. Varying the
+weight gives enough randomness to apply \cref{ph_entropy_addition}.
+
+\begin{proposition}[The worst target and the mean target]
+\label{ph_worst_equals_mean}
+A rule specifies a positive integer $r$ and a finite set of distinct
+words of $r$ inverse gaps. At a unit $y$ it permits certain words and
+assigns them real scores. Both permission and score depend only on the
+word and $y\bmod 3^{r+1}$. Each permitted word is integral from $y$
+and ends at a unit. From every $y$ both residues $1,2$ modulo three
+must be attainable at the end.
+
+Fix a nonempty finite set of rules. A schedule $\Omega$ lists $N$
+of them in inverse order, fixed in advance. Let $r(\Omega)$ be the sum
+of their gap counts. For $a\ge0$ put
+\[
+ L_\Omega(y,a)=\max_\mu\left(\E_\mu\sum_{i=1}^N f_i+a\Ent(\mu)\right),
+\]
+where $\mu$ ranges over laws on permitted paths from $y$ and $f_i$
+is the score at the current site under rule $i$. Put
+\[
+ L^-_N(a)=\min_{|\Omega|=N,\,y}L_\Omega(y,a),\qquad
+ \bar L_N(a)=\min_{|\Omega|=N}\E_y L_\Omega(y,a),
+\]
+where the minimum in $y$ is over units and the mean uses uniform
+invertible classes modulo $3^{1+r(\Omega)}$. Then for every $a\ge0$
+both limits exist and
+\[
+             \lim_{N\to\infty}\frac{L^-_N(a)}N
+                =\lim_{N\to\infty}\frac{\bar L_N(a)}N.
+\]
+\end{proposition}
+
+\begin{proof}
+Suppose that the mean gives a strictly better limiting score
+than the worst target. Then nearly uniform trits should also give
+a better score. We take a law of nearly worst targets with as
+much entropy as possible. By varying the weight, we can choose
+a random initial path with substantial entropy at little cost in
+score. Its effect on the remaining trits will be an addition as
+in \cref{ph_entropy_addition}. We use the better scores on nearly
+uniform trits to verify the deficit hypothesis of that lemma.
+
+\emph{Reading the target trits.}
+Consider a prefix with $r$ gaps. Two unit inputs differing by
+$3^{r+1}u$ admit the same choices with the same scores through
+this prefix. Indeed each inverse gap divides the difference by
+three and multiplies it by a power of two. At the end of a path
+of duration $l$ the sites differ by $3\cdot2^l u$. Thus a schedule
+uses a low unit trit and $r(\Omega)$ free trits, grouped into
+digits of width $r$ for rules of $r$ gaps. For fixed trits read
+and choices made through any prefix, the next free digits at the
+current site are a permutation of the corresponding original digits.
+Indeed after removing the low trit, the change is multiplication
+of the increment by $2^l$, invertible modulo every power of three.
+
+Concatenate laws on successive pieces, choosing each law at the
+site reached. At fixed input the chain rule gives the expected
+sum of the piece values as the value of the concatenated law.
+Hence $L^-_N$ is superadditive in $N$. Its quotient by $N$ is
+bounded by finiteness of the rule set. Taking successive pieces
+of a fixed length and a remainder gives the first limit below.
+Put
+\[
+ G(a)=\lim_N L^-_N(a)/N=\sup_N L^-_N(a)/N,\qquad
+ \bar G(a)=\limsup_N \bar L_N(a)/N.
+\]
+Both are nondecreasing and Lipschitz, since entropy per rule is
+bounded by the log of the largest number of words in a rule.
+If $F$ bounds absolute scores, $G(a)\ge a-F$ by choosing with
+equal probabilities between two words reaching different unit trits.
+
+\emph{Choosing the weight.}
+Suppose $G(a_0)<\bar G(a_0)$. Since $G$ is continuous and unbounded,
+choose $a_1>a_0$ with $G(a_0)<G(a_1)<\bar G(a_0)$. Take
+$0<\beta<(G(a_1)-G(a_0))/(a_1-a_0)$. Then $G(t)-\beta t$
+has a minimum on $[a_0,a_1]$ at some $a<a_1$. By monotonicity,
+$G(a)<\bar G(a)$. For all sufficiently small $h>0$,
+\begin{equation}\label{prescribed_histories_slope}
+                      G(a+h)\ge G(a)+\beta h.
+\end{equation}
+Fix this $a$ and suppress it unless the weight changes.
+
+\emph{Values on nearly uniform trits.}
+Choose $\epsilon>0$ and a positive integer $k$ with
+$\bar L_k-F>(G+3\epsilon)(k+1)$, possible by the strict gap in
+the limits. For a schedule $\Psi$ of $b$ rules let $Y$ have a fixed
+low unit trit and arbitrary free digits $B$. We claim that for a
+fixed $c_1>0$,
+\begin{equation}\label{prescribed_histories_mean}
+ \E L_\Psi(Y)\ge (G+2\epsilon)b
+              -c_1\bigl(1+\theta r(\Psi)-\Ent(B)\bigr).
+\end{equation}
+First take $b=k+1$ with $B$ uniform. Use the first rule to reach
+the low trit giving the larger conditional mean for the remaining
+schedule, reading only the first digit besides the low trit. The
+unused digits remain uniform by the permutation above. The larger
+of the two means is at least their average and hence at least
+$\bar L_k$. The first rule costs at most $F$, so the mean value
+is at least $\bar L_k-F$. There are only finitely
+many such schedules and initial trits. By compactness and uniqueness
+of the uniform entropy maximizer, the mean remains at least
+$(G+2\epsilon)(k+1)$ whenever $\theta r(\Psi)-\Ent(B)$ is
+sufficiently small. For deficits bounded away from zero choose
+$c_1$ large enough that subtracting $c_1$ times the deficit leaves
+at most $-F(k+1)$. This proves \eqref{prescribed_histories_mean}
+at $b=k+1$ even without the one in parentheses.
+
+For general $b$ optimize on successive pieces of $k+1$ rules,
+reading only the digits needed by the current piece and using
+fresh randomness. Give the original digits up to each cut and
+the preceding choices. This fixes the current low trit. Given
+the disclosed digits the choices are independent of all later
+digits, and the next digits are permuted. The mean conditional
+deficits on the pieces therefore sum to at most
+$\theta r(\Psi)-\Ent(B)$ by the chain rule. Add the bounds and
+increase $c_1$ to absorb the bounded remainder.
+
+\emph{Entropy at small values.}
+For $u>0$ let $d_N(u)$ be the largest $\Ent(Y)/N$ over schedules
+$\Omega$ of length $N$ and laws of invertible residues $Y$ at
+their required precision such that $\E L_\Omega(Y)\le(G+u)N$.
+Each law uses a single schedule. The maximum exists by compactness,
+since $L^-_N\le GN$. Set
+$d=\inf_{u>0}\limsup_N d_N(u)$. Every sequence satisfying
+$\E L_\Omega(Y)\le GN+o(N)$ has $\Ent(Y)\le dN+o(N)$, by first
+fixing $u$. Conversely, taking $u$ to zero along a diagonal
+sequence of maximizing laws and using $L^-_N=GN+o(N)$ gives
+\[
+          \E L_\Omega(Y)=GN+o(N),\qquad \Ent(Y)=dN+o(N).
+\]
+
+Split $\Omega$ into $\Omega',\Omega''$ of lengths
+$j=\lfloor\alpha N\rfloor$ and $Q=N-j$. Fix $\alpha>0$ so small
+that every duration $l$ through the first $j$ rules is less than
+$Q$. This is possible since the rules and their words form finite
+sets. With least nonnegative residues write
+\[
+ r=r(\Omega'),\qquad q=3^{r(\Omega'')},\qquad
+ Y=B_0+3^{r+1}B,\qquad B_0=[Y]_{3^{r+1}}.
+\]
+An optimal prefix followed by a continuation worth at least
+$L^-_Q$ gives
+$\E L_{\Omega'}(B_0)\le\E L_\Omega(Y)-L^-_Q=Gj+o(N)$.
+Hence $\Ent(B_0)\le dj+o(N)$ by the defining bound for $d$,
+and subtraction gives $\Ent(B\mid B_0)\ge dQ-o(N)$.
+
+\emph{Adding the contribution of the prefix.}
+Draw a prefix path $\Pi$ optimally at weight $a+h$ using only $B_0$.
+Then $\Pi$ and $B$ are independent given $B_0$. Comparing the values
+of this law at the two weights gives
+\[
+ h\Ent(\Pi\mid B_0)
+ \ge L^-_j(a+h)-\E L_{\Omega'}(B_0)\ge \beta hj/2
+\]
+if $h\downarrow0$ sufficiently slowly. Indeed the last inequality
+holds eventually for each fixed small $h$ by
+\eqref{prescribed_histories_slope} and convergence at $a+h$.
+Since the entropy is $O(j)$, reducing the weight to $a$ costs
+$o(N)$, leaving a prefix value at least $Gj-o(N)$ on average.
+Write $Y'$ for the site reached modulo $3q$. Continuing optimally
+at weight $a$ and using the definition of $d$ gives
+\[
+       \E L_{\Omega''}(Y')\le GQ+o(N),\qquad
+       \Ent(Y')\le dQ+o(N).
+\]
+
+For the inverse gaps of $\Pi$ of total duration $l$ put
+\[
+    Z=(2^l B_0-M_r)/3^r,\qquad z=[Z]_3,\qquad D=(B_0,l,z).
+\]
+The inverse formula gives $Z$ integral and
+\[
+   Y'=z+3[A+W]_q,\qquad
+   A=[2^l B]_q,\qquad W=[(Z-z)/3]_q.
+\]
+The variables $l,z,W$ are determined by $B_0,\Pi$. Conditional
+on $B_0$, revealing $l,z$ therefore leaves $B$ independent of
+$\Pi$ with the same law. Multiplication by $2^l$ is now a fixed
+permutation, so $A,W$ are independent given $D$ and
+$\Ent(A\mid D)=\Ent(B\mid B_0)$.
+Also $D,W$ determine $Z$ modulo $3q$, hence $M_r$ modulo
+$3^{r+1}q$. By \eqref{prescribed_histories_numerator},
+$M_r<3^l<3^Q\le q$. This recovers the gaps, hence $\Pi$ since
+the rules fix the cuts between words. Disclosing $l,z$ costs
+$O(\log_2 N)$ bits since $l=O(N)$. The sum $[A+W]_q$ is
+determined by $Y'$. Consequently
+\[
+ \begin{aligned}
+  \Ent(W\mid D)&\ge \beta j/2-O(\log_2 N),\\
+  0\le\Ent(A+W\mid D)-\Ent(A\mid D)
+       &\le \Ent(Y')-\Ent(B\mid B_0)\le o(Q).
+ \end{aligned}
+\]
+
+\emph{Deficits in the remaining schedule.}
+To check \eqref{prescribed_histories_deficit}, start at $Y'$ and
+optimize on consecutive blocks of $b$ rules, reading only the digits
+needed for each block. At block $i$ give $D,W,A_{<i}$ and the
+preceding choices. This fixes the low trit at the current site.
+The carry in $A+W$ is known, so $A_i$ is permuted into the next
+free digits. Given $D,A_{<i}$, the variable $W$ gives no further
+information on $A_i$. The preceding choices depend only on those
+disclosed variables and fresh randomness, so they too give no
+further information. Hence at $D=d'$ the
+conditional deficit in \eqref{prescribed_histories_mean}, averaged
+over these histories, is exactly $v_i(d')$ in
+\cref{ph_entropy_addition}.
+
+Take $\xi=\epsilon/(2c_1)$. For large fixed $b$, whenever
+$v_i(d')<\xi b$, the mean block value at $D=d'$ is at least
+$(G+\epsilon)b\ge L^-_b+\epsilon b$, since $c_1(1+\xi b)\le
+\epsilon b$ for $b\ge2c_1/\epsilon$. It is always at least $L^-_b$.
+With $p=\lfloor Q/b\rfloor$, concatenation gives
+\[
+ GQ+o(N)\ge\E L_{\Omega''}(Y')
+ \ge pL^-_b+\epsilon b\sum_{i=1}^p\Pr\{v_i(D)<\xi b\}-Fb.
+\]
+The upper limiting mean probability is at most
+$(G-L^-_b/b)/\epsilon$, which tends to zero with $b\to\infty$.
+Now \cref{ph_entropy_addition} contradicts the lower bound on
+$\Ent(W\mid D)$. Thus $G=\bar G$ at every weight, and
+$L^-_N\le\bar L_N$ gives the asserted limits.
+\end{proof}
+
+\begin{corollary}[One-step lower bounds]\label{ph_one_step_bounds}
+Fix $a\ge0$ in \cref{ph_worst_equals_mean}. Suppose each rule
+$\varsigma$ satisfies $\E_y L_\varsigma(y,a)\ge c_\varsigma$
+for uniform free trits given either low unit trit. Then uniformly
+in schedules $\Omega=(\varsigma_1,\ldots,\varsigma_N)$ and units $y$,
+\[
+               L_\Omega(y,a)\ge\sum_{i=1}^N c_{\varsigma_i}-o(N).
+\]
+\end{corollary}
+
+\begin{proof}
+Subtract $c_\varsigma$ from every score under rule $\varsigma$.
+At uniform input use successive optimizing laws for single rules.
+Given the digits used and choices made, the unused digits at the
+current site are still uniform. Thus the adjusted value has
+nonnegative mean for every schedule. By
+\cref{ph_worst_equals_mean} its minimum is at least $-o(N)$.
+Restoring the scores adds exactly $\sum_i c_{\varsigma_i}$.
+\end{proof}
+
+\subsection{Exact counts at every target}
+
+We first remove the exceptional classes when only the two counts
+and the source trit are prescribed. We can then require the exact
+counts on groups of entries even at classes where the prescribed
+alphabets cannot be followed.
+
+\begin{lemma}[Unrestricted words at every target]\label{ph_free_clocks}
+Let $h,r$ be positive integers with $h/r$ in a fixed compact
+subinterval of $(1/p_*,\infty)$. For all sufficiently large $r$,
+every unit $y$ and each $a\in\{1,2\}$, some unit $x\equiv a\pmod3$
+satisfies $T^hx=y$ and $J_h(x)=r$.
+\end{lemma}
+
+\begin{proof}
+We first find paths using slightly less time than prescribed
+and then spend the remaining time in two gaps. Choose a rational
+$u=b/k$ strictly between $1/p_*$ and the left
+endpoint. Scale $b,k$ together until
+$\binom{b-1}{k-1}>3^k$, possible by Stirling's formula.
+Use the entire alphabet counted by this binomial coefficient.
+Fix $\delta>0$ so small that $u+12\delta$ is still below the left
+endpoint. By \cref{ph_most_targets}, for a sufficiently large fixed
+multiple $r_0$ of $k$, a word from a unit with $r_0$ ones in
+$ur_0$ steps exists at all but a fraction $\delta/2$ of the
+invertible classes modulo $3^{r_0+1}$. The fraction is at most
+$\delta$ given either low trit.
+
+At each such class retain one word with these counts and give it
+score zero. At every class also allow two words of $r_0$ inverse
+gaps at most six reaching the two unit trits, with score $-1$
+unless already retained. The choice of one gap modulo nine
+before \cref{ph_worst_equals_mean} can be repeated $r_0$ times,
+prescribing the last trit. The inverse formula lets us fix each
+choice for the whole target class. This gives a rule of mean value at least
+$-\delta$ at weight zero, given either low trit.
+
+Apply the rule $l=\lfloor(r-2)/r_0\rfloor$ times. By
+\cref{ph_one_step_bounds}, at every target some path has at most
+$2\delta l$ penalties for large $r$, since at weight zero the
+optimal value is the best score of a single path. Each penalty
+uses at most $6r_0$ steps. The total duration is at most
+$ulr_0+12\delta lr_0$. Take fewer than $r_0$ additional gaps of
+length at most six to units, leaving exactly two gaps. The time
+remaining tends to infinity since it is at least
+$h-(u+12\delta)r-6r_0$. Apply \cref{ph_trit_repair} with this
+duration to obtain the prescribed source trit.
+\end{proof}
+
+\subsection{The height condition and the number of paths}
+
+\begin{proof}[Proof of \cref{ph_menu_threshold}]
+We first obtain one path per target. On most groups of consecutive
+entries we follow the given alphabets up to small errors. On every
+group we keep the prescribed duration and count. At the two ends
+of the path we redistribute the ones to obtain the strict height
+inequalities. We then use the existence result for smaller
+alphabets to count paths.
+
+Assume the cardinality condition. Let $B$ bound all entry lengths.
+As in the proof of \cref{ph_most_targets}, $p_{\max}<p_*$.
+Let $\alpha(t)$ be the sum of the prescribed counts up to time
+$t$, interpolated linearly on each interval. Its slopes lie in
+$[1/B,p_{\max}]$.
+
+\emph{A path at each target.}
+Fix a small $\epsilon>0$. Group $l$ successive entries, where
+$l$ is large and fixed. For each possible group let $r$ denote
+its total count. At each invertible class modulo $3^{r+1}$ where
+possible, retain one word from a unit with the group's exact time
+and count and at most $\epsilon l$ wrong entries. Give it score
+zero. By \cref{ph_most_targets} take $l$ so large that the failure
+fraction is at most $\epsilon/2$ overall, hence at most $\epsilon$
+given either low trit. At all classes allow two additional choices
+with the same totals reaching the two unit trits, scoring $-1$
+unless retained. They exist by \cref{ph_free_clocks} since ratios
+of time to count are in $[1/p_{\max},B]$. They can again be fixed
+for a whole class. These rules form a finite set. Applying
+\cref{ph_one_step_bounds} at weight zero to a long sequence of
+groups read backwards gives a path at every unit target with the
+totals of every group correct and at most a fraction $2\epsilon$
+of groups penalized.
+
+\emph{The two ends of the list.}
+We use these groups in the middle of the list. Moving odd departures
+from the final intervals to the initial ones decreases the count
+of every suffix crossing the middle. This will force the earlier
+sites to lie high enough above the target.
+Choose a rational $q$ with $p_{\max}<q<p_*$. Fix an integer $r_0$
+large enough that $r_0/q$ is integral and the pair of counts
+$(r_0/q,r_0)$ works at every unit by \cref{ph_free_clocks}.
+Choose an integer $c_0$ so large that $p_{\max}+B/c_0<q$.
+These choices are independent of $\epsilon$.
+
+Reserve the last $d=\lfloor\epsilon m\rfloor$ entries, of total
+length $D$ and prescribed count $k'$. Use just two odd departures
+there, by \cref{ph_trit_repair} at duration $D$. The two ones
+in forward order are at times $H-D$ and $H-D+i$ with $1\le i\le18$.
+Thus the final $D-19$ letters are all zero.
+Reserve also the first $c_0d$ entries, increasing their number by
+less than $l$ to leave complete groups in the middle. Take
+$\epsilon$ small enough that at least half the list remains in the
+middle for large $m$. Starting at the unit supplied by the final
+part, apply the group construction to this middle part.
+
+Let the initial part have length $h$. It must contain
+$r=\alpha(h)+k'-2$ ones. Since $k'\le Bd$ and $h\ge c_0d$,
+\[
+                   r/h\le p_{\max}+B/c_0<q.
+\]
+From the unit just reached in the inverse construction take one
+long inverse gap, then $b'=\lfloor(r-3)/r_0\rfloor$ blocks of
+counts $(r_0/q,r_0)$, then a bounded remainder. Choose the long
+gap in
+\[
+     [h-b'r_0/q-6r_0-30,\ h-b'r_0/q-6r_0-25]
+\]
+to a unit. This interval contains six consecutive integers and its
+lower end is bounded below by a positive multiple of $h$ for large
+$h$. After the blocks, $r-1-b'r_0$ gaps remain, between two and
+$r_0+1$, with between $6r_0+25$ and $6r_0+30$ steps. Fill all
+but two gaps by single gaps of length at most six to units.
+At least $6r_0+25-6(r_0-1)=31$ steps remain, so we can finish
+by \cref{ph_trit_repair}.
+This gives the exact totals at a unit source. Counting both reserved
+parts, the penalized groups and at most $\epsilon l$ errors per
+other group, we have $O(\epsilon m)+O(l)$ wrong entries with
+constants independent of $\epsilon$.
+
+\emph{The height throughout the path.}
+Write $J_t=J_t(x)$ for the actual count. In forward order the
+initial part consists of the bounded remainder, the blocks of
+proportion $q$, then the long gap. Before that gap we have
+$J_t\ge qt-O_{r_0,q}(1)$ since only the remainder and one partial
+block can affect the estimate. Across that gap $J_t\ge r-1$, so
+$J_t-\alpha(t)\ge k'-3$. At every group boundary in the middle
+$J_t-\alpha(t)=k'-2$, and this difference varies by at most $Bl$
+inside a group. In the last $D$ steps,
+$J_t-\alpha(t)\ge(H-t)/B-2$. Since $k'\ge d$, these bounds give
+constants $c_2,c_3>0$ depending only on the menu such that, for
+large $m$ at fixed $\epsilon$,
+\begin{equation}\label{prescribed_histories_height_margin}
+             J_t-\alpha(t)\ge c_2\min(t,d,H-t)-c_3.
+\end{equation}
+In fact $J_t-\alpha(t)\ge1/B$ for $c_4\le t<H$ with $c_4$ fixed
+by the menu. Before the gap use $q>p_{\max}$, and in the middle
+use $d-Bl\to\infty$. In the final part the bound follows since
+after its first $19$ steps every remaining bit is zero.
+
+The last one is at time at most $H-D+18$. Thus every inverse
+duration $s_i$ is at least $D-18$. At $t=H-s_i$ the
+suffix contains $i$ ones, so \eqref{prescribed_histories_height_margin}
+gives $i=n-J_t\le p_{\max}s_i+c_3$. Consequently
+\[
+              0<Y_n\le n3^{c_3}2^{-(1-\theta p_{\max})(D-18)}.
+\]
+This tends to zero exponentially at fixed $\epsilon$. By the forward
+affine formula and $x=(y-Y_n)2^H/3^n$,
+\[
+ \log_2(T^tx/y)\ge (H-t)-\theta(n-\alpha(t))
+                 +\theta(J_t-\alpha(t))+\log_2(1-Y_n/y).
+\]
+For $c_4\le t<H$ the term $\theta(J_t-\alpha(t))\ge\theta/B$
+exceeds the loss $-\log_2(1-Y_n/y)=o(1)$ uniformly in $y$.
+Thus the right side strictly exceeds
+$(H-t)-\theta(n-\alpha(t))\ge(1-\theta p_{\max})(H-t)$.
+For $t<c_4$ the loss is at most $\theta c_3+1$ and $H-t>H/2$.
+Thus a menu constant $c>2(\theta c_3+1)$ suffices for strictness
+at exponent $1-\theta p_{\max}-c/H$. Given $u(H)=o(H)$ we
+can also require $Y_n<2^{-u(H)}$ by taking $m$ sufficiently
+large at fixed $\epsilon$, since $m\le H\le Bm$. Let $\epsilon$
+decrease to zero sufficiently slowly to obtain existence with a
+uniform $o(m)$ allowance. This exponent eventually exceeds every
+fixed $s<1-\theta p_{\max}$, including $1/128$.
+
+\emph{Counting the paths.}
+At each occurrence independently restrict the alphabet to a
+uniformly chosen subset of exactly $3^{k_i}$ words. The menu of
+all possible subsets is still finite. The existence proof applies
+to all restrictions with the same height and offset guarantees and
+a common allowance $a_m^*=o(m)$. A fixed word can serve only if
+outside some set of at most $a_m^*$ entries its subwords are
+selected. For fixed exceptional set $F$ this has probability at most
+\[
+              \prod_{i\notin F}\frac{3^{k_i}}{|\mathcal A_i|}
+                         \le 2^{-E+B a_m^*}.
+\]
+There are $2^{o(m)}$ possible sets $F$, by the binomial bound.
+Since every restriction has a witness, the union bound over
+possible words gives at least $2^{E-o(m)}$ distinct witnesses
+at each unit, all with at most $a_m^*$ wrong entries in the
+original list. This works at equality $E=0$ as well, since
+existence was proved first.
+
+Conversely, even allowing arbitrary bits on any $o(m)$ erroneous
+entries gives at most $2^{o(m)}\prod_i|\mathcal A_i|$ words.
+Each word with $n$ ones fixes one class modulo $3^n$ by
+\cref{ll_words_progressions}. Averaging over the $2\cdot3^{n-1}$
+invertible classes bounds the minimum count above by $2^{E+o(m)}$.
+If one alphabet is deficient, repeating it alone covers an
+exponentially small fraction of classes. Finally, repeating an
+alphabet of proportion $p_{\max}$ gives
+$x<2^{(1-\theta p_{\max})H}y$ by $Y_n>0$, excluding the endpoint
+exponent even with wrong entries.
+\end{proof}
+
+The dependence of $a_m^*$ on $u$ is necessary. Repeat one eligible
+alphabet of length $b$. For any proposed common allowance, at
+least one of the last $j=\lfloor a_m^*\rfloor+1$ entries must
+be correct. Its initial one contributes at least $2^{-bj}$ to
+the offset. Taking $u(bm)=bj$ and $u(H)=0$ off these lengths
+gives a sublinear request that this allowance cannot meet.
+
+\subsection{From blocks to prescribed probabilities}
+
+For a word $w$ let $w_I$ be its restriction to the times in $I$,
+and write $\Bern^{\otimes I}(a)=\bigotimes_{i\in I}\Bern(a_i)$.
+We first match the law of a window of fixed length on average
+over its starting time. Combining several lengths will then give
+a single law for arbitrary bounded sets of times.
+
+\begin{lemma}[Window laws on average]\label{ph_window_laws}
+Fix $0\le s<1$, a compact interval $\mathcal J\subset(0,p_s)$,
+an integer $l\ge1$ and $\epsilon>0$. Let $a_i\in\mathcal J$
+for $0\le i<H$, with integral sum $n$, and put
+\[
+ I_i=\{i,\ldots,\min(i+l,H)-1\},\qquad
+ E=\sum_{i<H} H_2(a_i)-\theta n.
+\]
+For all sufficiently large integers $H$ and every unit $y$ there
+is a law $\mu$ on $\mathcal W_{H,n}(y)$ such that, for $W$ of
+law $\mu$,
+\[
+ \max_w\mu(w)\le2^{-E+\epsilon H},\qquad
+ \sum_{i<H}\dTV\bigl(\mathcal L_\mu(W_{I_i}),\Bern^{\otimes I_i}(a)\bigr)
+              \le\epsilon H.
+\]
+The threshold depends only on $\mathcal J,l,\epsilon,s$.
+\end{lemma}
+
+\begin{proof}
+First choose one test per window. We construct many words that
+give a large sum of the tests by using typical blocks for the
+product law. A convexity argument will then give one law with
+small total variation errors.
+
+\emph{A prescribed sum of tests.}
+Let $f_i$ be arbitrary real functions on the respective windows
+with $|f_i|\le1$. Write $\mu_i^0=\Bern^{\otimes I_i}(a)$.
+For any $\delta>0$ we claim that at least $2^{E-\delta H}$
+distinct words $w\in\mathcal W_{H,n}(y)$ satisfy
+\begin{equation}\label{prescribed_histories_tests}
+             \sum_{i<H}f_i(w_{I_i})
+                \ge\sum_{i<H}\mu_i^0(f_i)-\delta H
+\end{equation}
+for all sufficiently large $H$, uniformly in the functions,
+probabilities and target. The set of words may depend on all
+the tests.
+
+Fix a large integer $b$. Divide the times into intervals of
+lengths $b,b+1$, possible for $H\ge b^2$ by distributing the
+remainder. Round the cumulative sums of the $a_i$ down at the
+boundaries. Their differences give counts $r_B$ on the intervals
+$B$ with total $n$ and $|r_B-\sum_{i\in B}a_i|<1$.
+
+Under the product law $\mu_B^0=\Bern^{\otimes B}(a)$ consider
+the number of ones, the sum of the tests with $I_i\subseteq B$
+and $-\log_2\mu_B^0(W_B)$. Each has variance $O_{\mathcal J,l}(b)$
+since disjoint windows are independent and each window overlaps
+at most $2l-2$ others. All summands are bounded, including the
+individual log probabilities since $\mathcal J\subset(0,1)$ is
+compact. By Chebyshev's inequality, for large $b$ all three
+quantities are within $b^{2/3}$ of their means with probability
+at least $1/2$. The last mean is $h_B=\sum_{i\in B}H_2(a_i)$, so
+each such word has mass at most $2^{-h_B+b^{2/3}}$. This gives at
+least $2^{h_B-b^{2/3}-1}$ words. Set the first bit to one and
+adjust other bits to give $r_B$ ones. This takes $O(b^{2/3})$
+changes since $1\le r_B<|B|$ for large $b$. Each change affects
+at most $l$ tests. Each resulting word has at most
+$2^{O(b^{2/3}\log_2 b)}$ preimages by listing the changed positions.
+Thus the alphabet $\mathcal A_B$ of resulting words satisfies
+\[
+          \log_2|\mathcal A_B|\ge h_B-O(b^{2/3}\log_2 b)
+                              \ge\theta r_B,
+\]
+since $h_B-\theta r_B\ge b\min_{p\in\mathcal J}f(p)-\theta$
+and this minimum is positive.
+
+At fixed $b$ these sets belong to one finite menu, even as the
+functions and probabilities vary. Since
+$r_B/|B|\le\max\mathcal J+1/b<p_s$ for large $b$, we have
+$s<1-\theta r_B/|B|$ for every entry. By
+\cref{ph_menu_threshold} there are at least
+$2^{E-O(Hb^{-1/3}\log_2 b)-o(H)}$ strict words at $y$ with the
+specified totals. They meet the prescriptions except on $o(H/b)$
+intervals as $H\to\infty$. These exceptions cost $o(H)$ in the sum
+of tests. Windows crossing boundaries cost $O(lH/b)$ and the
+remaining tests lose at most $O(l b^{2/3})$ per interval.
+Choosing $b$ large and then $H$ large proves
+\eqref{prescribed_histories_tests} with the claimed count.
+
+\emph{Choosing a common law.}
+For a law $\mu$ on $\mathcal W_{H,n}(y)$ write $\mu_i$ for its
+marginal on $I_i$. Among such laws with atoms at most
+$2^{-E+\delta H}$ minimize $\sum_i\|\mu_i-\mu_i^0\|_2^2$.
+The feasible set is compact and convex. The uniform law on any
+set of at least $2^{E-\delta H}$ words in the claim is feasible.
+At a minimizer $\mu$ take $f_i(v)=\mu_i^0(v)-\mu_i(v)$. The
+uniform law $\mu'$ on the words supplied by
+\eqref{prescribed_histories_tests} for these tests meets the same
+atom bound. The derivative at $\mu$ towards $\mu'$ is nonnegative,
+so
+\[
+ \sum_i\|\mu_i-\mu_i^0\|_2^2
+    =\sum_i(\mu_i^0-\mu_i)(f_i)
+    \le\sum_i(\mu_i^0-\mu'_i)(f_i)\le\delta H.
+\]
+By Cauchy--Schwarz the sum of the variation distances is at most
+$H\sqrt{2^l\delta}/2$. Take $\delta\le\epsilon$ small enough
+that this is at most $\epsilon H$.
+\end{proof}
+
+The dependence on $s$ cannot in general be dropped. Take
+$\mathcal J=[1/5,1/4]$, $a_i=1/4$, $4\mid H$ and $y=1$.
+For every $0\le s<1-\theta/4$ we have $\mathcal J\subset(0,p_s)$.
+For fixed $H$ each $x$ in the finite set $P_{H,H/4}(1)$ satisfies
+$x<2^{(1-\theta/4)H}$ by positivity of the offset. Thus strictness
+at time zero fails for every start when $s$ is sufficiently close
+to $1-\theta/4$ from below.
+
+\begin{proof}[Proof of \cref{ph_profiles}]
+It remains to construct the sets of starts and the common deletions.
+We need simultaneous estimates for times that can be arbitrarily
+far apart. For a given number of times we mix several laws, each
+using a different window length. At most a few lengths can fail
+to put the requested times of each block in one window. We then
+replace the mixture by the uniform law on a subset.
+
+\emph{Moving the probabilities into the interior.}
+Fix the compact subinterval of $(0,p_s)$ containing $n/H$.
+For a fixed integer $k\ge2$ set $M=k^2$ and $\xi=k^{-2}$.
+Replace the probabilities by
+\[
+         a'_i=(1-\xi)a_i+\xi n/H,\qquad
+         E'=\sum_{i<H}H_2(a'_i)-\theta n.
+\]
+The total stays $n$. Coupling individual bits bounds the variation
+distance between the new and old product laws on $I$ by $|I|\xi$.
+Also $|E'-E|\le H H_2(\xi)$ by the modulus of continuity in the
+proof of \cref{lem_binomial_estimates}.
+Choose $c>0$ so that $2c\le a'_i\le p_s-2c$ uniformly. Put
+$\mathcal J=[c,p_s-c]$ and $d=\min_{p\in\mathcal J}f(p)>0$.
+Thus $E'\ge dH$ even when $E$ stays bounded. Fix
+$0<\epsilon\le\min(d/4,k^{-4})$.
+
+\emph{Combining window lengths.}
+Starting with $l_1=1$, choose integers $b_j$ successively for
+$1\le j\le M$. After choosing $b_j$ take $l_{j+1}>k b_j$ if
+$j<M$.
+Require \cref{ph_window_laws} with $\mathcal J,l_j,\epsilon$ at
+lengths $b_j,b_j+1$. Also require $1/b_j\le c$,
+$l_j/b_j\le\epsilon$ and that changing a probability in
+$\mathcal J$ by at most $1/b_j$ within $\mathcal J$ changes its
+entropy by at most $\epsilon$. Only now take $H$ sufficiently large.
+
+At scale $j$ divide the times into intervals of lengths $b_j,b_j+1$
+and round the cumulative sums of the $a'_i$ down at the boundaries.
+Within each interval add the same correction to each $a'_i$ to give
+the assigned total. This changes each probability by at most $1/b_j$
+and keeps it in $\mathcal J$. In particular each interval now
+has an integral sum, as required by \cref{ph_window_laws}.
+
+Starting at $y$, draw words on successive intervals from right to
+left by \cref{ph_window_laws} with the corrected probabilities.
+Given all later words, the new target is their source, a unit.
+The counts add to $n$ and the strict inequalities concatenate by
+multiplication. Indeed if $u$ is the site at the cut, a site
+$z$ at distance $h$ before it satisfies $z>2^{sh}u$. For a cut
+at distance $h'$ from $y$ this gives $z>2^{s(h+h')}y$.
+Multiplying the conditional atom bounds gives a law
+$\mu_j$ with atoms at most $2^{-E'+2\epsilon H}$, allowing
+$\epsilon H$ for the entropy change.
+
+Let $d_{j,i}$ be the expected variation distance between the
+conditional law of the window of length $l_j$ starting at $i$ and
+its product law under $a'$. Truncate the window at the end of
+its interval and condition on all later intervals. The lemma and
+the coupling cost $l_j/b_j$ per window give
+$\sum_{i<H}d_{j,i}\le2\epsilon H$.
+
+\emph{An arbitrary set of times.}
+Take $|I|\le k$. Suppose that at scale $j$, in each interval
+meeting $I$, the queried times in that interval lie in the window
+starting at the first of them. Then
+\[
+      \dTV\bigl(\mathcal L_{\mu_j}(W_I),\Bern^{\otimes I}(a')\bigr)
+                        \le\sum_{i\in I}d_{j,i}.
+\]
+Indeed replace the queried bits one interval at a time from left
+to right by independent product samples. At each step the earlier
+samples are independent and the later intervals still have their
+original law. For the first queried time $i$ in the current interval,
+condition on all later intervals and project its window onto the
+queried bits. Averaging bounds the cost of this replacement by
+$d_{j,i}$.
+
+If the condition fails, two queried times in one interval span
+at least $l_j$ steps. Some gap between consecutive times of $I$
+must therefore lie in $[l_j/k,b_j]$, since the interval has
+length at most $b_j+1$. These ranges are disjoint by
+the choice of $l_{j+1}$, so at most $k-1$ scales fail. Mix the
+$M$ laws uniformly to give $\mu$ and delete times with
+$M^{-1}\sum_j d_{j,i}>\sqrt\epsilon$. This deletes at most
+$2\sqrt\epsilon H$ times. For every $I$ of size at most $k$
+avoiding them, convexity and the initial coupling give
+\[
+       \dTV\bigl(\mathcal L_\mu(W_I),\Bern^{\otimes I}(a)\bigr)
+                 \le (k-1)/M+k\sqrt\epsilon+k\xi\le 3/k.
+\]
+
+\emph{A uniform set of words.}
+The mixture retains the atom bound. Put
+$K=\lfloor2^{E'-2\epsilon H}\rfloor$ and include each word $w$
+independently with probability $K\mu(w)$. For each assignment
+on at most $k$ times the count has mean $K$ times its probability
+under $\mu$ and variance at most $K$. This includes the total
+count. By Chebyshev's inequality, the probability that any of
+the $O_k(H^k)$ counts differs from its mean by more than $K^{2/3}$
+is $O_k(H^kK^{-1/3})=o(1)$, since $K\ge 2^{dH/2}-1$. Choose an
+outcome satisfying all these bounds. Add or remove at most
+$K^{2/3}$ words to obtain size $K$, possible since the support
+has at least $K$ words. Each assignment probability then differs
+from that under $\mu$ by at most $2K^{-1/3}$. Thus the uniform
+law on this set changes each
+joint law on at most $k$ times by at most $2^k K^{-1/3}$ in
+variation.
+
+Choose strictly increasing integers $H_k$ so that for $H\ge H_k$
+all preceding steps apply, $K\ge k$ and $2^kK^{-1/3}\le1/k$,
+uniformly in profile and target. Use the largest $k$ with
+$H_k\le H$. Then
+\[
+ |\log_2 K-E|\le H H_2(\xi)+2\epsilon H+1=o(H).
+\]
+The deleted fraction is at most $2\sqrt\epsilon$, and the variation
+error at any set of at most $k$ undeleted times is at most $4/k$.
+As $k\to\infty$, the same sets and deletions therefore serve each
+fixed number of times. By \cref{ll_words_progressions} the uniform
+set of words gives a uniform set of distinct starts. This finishes
+\cref{ph_profiles} and hence \cref{theorem_f_backward_tree}\textup{(3)}.
+\end{proof}
+
+\begin{remark}[Hamming radius]\label{ph_hamming_radius}
+Write $\dH$ for the number of positions at which two words
+differ. Under the hypotheses on $H,n,s$ in \cref{ph_profiles},
+\[
+ \max_{\substack{y\ \mathrm{unit}\\v\in\{0,1\}^H,\ |v|_1=n}}
+       \min_{w\in\mathcal W_{H,n}(y)}
+          \frac{\dH(v,w)}{2n}=1-p_s+o(1).
+\]
+The same holds if $v$ must have all its ones at the end.
+Indeed prescribe $p_s$ on the ones of $v$ and
+$n(1-p_s)/(H-n)$ elsewhere, which is at most $p_s$ since
+$n/H<p_s$. By \cref{ph_profiles} some word preserves at least
+$p_s n-o(n)$ ones, since the average does. Every lost one costs
+two changes.
+
+Conversely take the last $n$ times. If they contain $j$ ones,
+strictness gives $j<(1-s)n/\theta$ by the suffix height bound.
+For $\delta>0$ the fraction of invertible classes modulo $3^n$
+compatible with any suffix with $j\ge(p_*+\delta)n$ ones is at most
+\[
+              \frac32\sum_{j\ge(p_*+\delta)n}\binom nj3^{-j}=o(1).
+\]
+Indeed each suffix determines one class modulo $3^j$ by
+\cref{ll_words_progressions}, and $f$ has strictly negative maximum
+on $[p_*+\delta,1]$ when this interval is nonempty. Take a unit
+outside these classes. Every strict word overlaps the final $n$
+ones in at most $(p_s+\delta)n$ places. Letting $\delta$ decrease
+gives the lower bound.
+\end{remark}
+
+\subsection{Mean counts over the roots}
+
+We now allow every positive root $y$. Recall that $U_3$ consists
+of the positive integers prime to three, including even integers.
+We write $P_H(y)$ for all starts reaching $y$ at time $H$ and
+$P^\flat_H(y)$ for those reaching it then for the first time.
+
+Lagarias and Weiss \cite[Theorem~3.1 and p.~244]{lagarias1992}
+give the same mean $(4/3)^H$ for the pruned tree over roots prime
+to three and for the full tree over all roots. Pruning retains
+the starts prime to three, since $T$ preserves $U_3$. See also
+Applegate and Lagarias \cite[(2.8)]{applegate1995a}.
+
+For the full tree over roots prime to three, the value printed in
+\cite[p.~244]{lagarias1992} and \cite[p.~412, after (1.4)]{applegate1995a}
+is $\tfrac32(4/3)^H$. To condition on these roots we must first
+subtract the contribution of roots divisible by three. Each has
+one predecessor at depth $H$, so the conditional mean is
+$\tfrac32((4/3)^H-\tfrac13)=\tfrac32(4/3)^H-\tfrac12$.
+In the word count below the term $-1/2$ comes from treating the
+zero word separately.
+
+\begin{proposition}[The average number of predecessors]
+\label{ph_average_count}
+For every integer $H\ge0$ and real $Y\ge1$,
+\[
+          \left|\sum_{y\le Y}\#P_H(y)-(4/3)^H Y\right|<2^{H+1}.
+\]
+For fixed $H$, the mean of $\#P_H(y)$ over $y\le Y$ in $U_3$,
+and also over units $y\le Y$, tends as $Y\to\infty$ to
+$\frac32(4/3)^H-\frac12$. In particular
+\[
+      \min_{y\in U_3}\#P_H(y)
+        =\min_{y\ \mathrm{unit}}\#P_H(y)
+        \le \tfrac32(4/3)^H-\tfrac12.
+\]
+The mean of $\#(P_H(y)\cap U_3)$ over $y\le Y$ in $U_3$ tends
+to $(4/3)^H$.
+\end{proposition}
+
+\begin{proof}
+By \cref{ll_words_progressions}, each word of length $H$ with
+$n$ ones gives exactly one start at each positive root of a
+single class modulo $3^n$. The number of such roots up to $Y$
+differs from $Y/3^n$ by less than one. Summing over the $2^H$
+words and using $\sum_n\binom Hn3^{-n}=(4/3)^H$ gives the first
+bound, even with $2^H$ in place of $2^{H+1}$.
+
+For $n\ge1$ the class is invertible, since an odd step takes
+every input to $2\bmod3$ and a halving preserves $U_3$. Thus
+$\#P_{H,n}(y)$ has period $3^n$ in $y$, vanishes at multiples of
+three and has mean
+\begin{equation}\label{prescribed_histories_count_mean}
+                 \frac{\binom Hn}{2\cdot3^{n-1}}
+                       =\frac32\binom Hn3^{-n}
+\end{equation}
+over the invertible classes. This is the fixed-count mean in
+Wirsching's predecessor problem
+\cite[preliminary version, (1.4)]{wirsching2003}. The zero word
+gives $x=2^Hy$ at every root.
+All invertible classes of any fixed power of three occur with
+equal frequency among units and among elements of $U_3$.
+Accordingly both limiting means for the full count are
+\[
+                1+\frac32\sum_{n=1}^H\binom Hn3^{-n}
+                     =\frac32(4/3)^H-\frac12.
+\]
+The full count has period $3^H$ and every invertible class
+contains units, so the two minima agree and are bounded by this
+mean. At $H=0$ the count is identically one.
+
+Finally, for $n\ge1$ take the three lifts of the class of a word
+modulo $3^{n+1}$. Increasing $y$ by $3^n$ increases the source
+by $2^H$, so exactly two lifts have source prime to three. This
+multiplies each nonzero-word contribution by $2/3$ while the
+zero word still contributes one. The pruned mean follows.
+\end{proof}
+
+\subsection{An upper bound at every root}
+
+Lagarias and Weiss \cite[Conjecture~2]{lagarias1992} conjectured
+the rate $4/3$ for first arrivals at one. Applegate and Lagarias
+\cite[Conjecture~B and Theorem~1.1]{applegate1995a} attribute to
+Lagarias and Weiss the conjecture for the full count at each root
+prime to three and give uniform exponential bounds.
+Their Conjecture~C concerns both extremes of the pruned count
+\cite[p.~197]{applegate1995c}. We first bound the largest level,
+then use the profile construction to count first visits from below.
+
+The next lemma is the case $z=3/4$ of Garcia-Labiad's preprint
+\cite[Theorem~1.5]{garcialabiad2026trees}. We use his change of
+measure for convolution \cite[Proposition~4.1]{garcialabiad2026trees}.
+For the entropy comparison on blocks of consecutive trits see
+\cite[\S\S4.2--4.4]{garcialabiad2026trees}. For this comparison and
+the passage to the full tree see also the preprint of \texttt{singletaps}
+\cite[Lemma~3 and \S4.3]{singletaps2026trees}. We give the proof
+for unrestricted geometric gaps. The choice of
+success probability $1/4$ makes the mass of any word of length
+$H$ with $j$ ones equal to $(3/4)^H3^{-j}$. Thus a probability
+bound of $3^{-j+o(j)}$ on the required class will give the
+growth bound after summing over $j$. Our lower bound follows from
+\cref{ph_profiles}.
+
+\begin{lemma}[The largest offset mass]
+\label{prescribed_histories_maximum_atom}
+Form $s_j,Y_j$ as in \cref{def_ternary_squared_character}, here with
+independent gaps of law $\Pr(g_i=r)=\frac14(3/4)^{r-1}$ for $r\ge1$.
+Locally let $\mu_j$ be the law of $[Y_j]_{3^j}$, summing over
+all durations. For each fixed $1<p<\infty$,
+\[
+     3^{j(p-1)}\sum_u\mu_j(u)^p=2^{o(j)},\qquad
+     \|\mu_j\|_\infty=3^{-j+o(j)}.
+\]
+\end{lemma}
+
+\begin{proof}
+If the normalized power sum grew exponentially, conditioning on
+an initial set of gaps would give exponentially many translations
+whose average barely decreases the norm on a logarithmic scale.
+A change of measure converts this into two near equalities for
+entropy. We compare consecutive trits to show that these equalities
+preclude exponential growth.
+
+\emph{Splitting the trits.}
+Use counting measure norms and put
+$L_j=\log_2(3^{j(p-1)}\|\mu_j\|_p^p)\ge0$. Given the first $i$
+gaps, the next $b$ trits of $Y_{i+b}$ have law $\mu_b$ up to a
+permutation, since
+\[
+                Y_{i+b}=Y_i+3^i2^{-s_i}Y'_b
+\]
+with an independent copy $Y'_b$. Given only the lower $i$ trits
+$u$, the law $Q$ of the next $b$ is a mixture of these copies. Thus
+$1\le3^{b(p-1)}\|Q\|_p^p\le 2^{L_b}$ by convexity. The lower
+trits have law $\mu_i$, so summing the conditional bounds with
+weights $3^{i(p-1)}\mu_i(u)^p$ gives $L_i\le L_{i+b}\le L_i+L_b$.
+Hence
+$L_j/j\to\beta=\inf_{j\ge1}L_j/j$ by division into equal blocks
+and a remainder. Suppose $\beta>0$.
+
+\emph{Many translations.}
+Take $k=Cn$ with $C=16$. Since $\E(6/5)^{g_i}=3$ by the
+geometric series and $(6/5)^{16}>9$, Markov's inequality gives
+$3^n\Pr(s_n>k)\le(9(5/6)^{16})^n=o(1)$. In $\mu_{n+k}$ discard
+the prefixes with $s_n>k$. By the split above and the triangle
+inequality, the discarded part has $p$-norm at most
+$\Pr(s_n>k)\|\mu_k\|_p$. Since $L_{n+k}\ge L_k$,
+\[
+ \|\mu_{n+k}\|_p\ge3^{-n(1-1/p)}\|\mu_k\|_p.
+\]
+Thus at least half the norm remains for large $n$.
+
+Group the remaining prefixes by $u=[Y_n]_{3^n}$ and $h=s_n$.
+Write $w$ for a group's original mass and $N$ for its size.
+Each prefix has mass $3^{-n}(3/4)^h$. Within the group the upper
+$k$ trits, multiplied by $2^h$ modulo $3^k$, have law
+$\psi=\nu*\mu_k$, where $\nu$ is uniform on the $N$ shifts
+\[
+                 (M_n-2^hu)/3^n\bmod 3^k.
+\]
+Indeed \eqref{prescribed_histories_numerator} gives
+$0<M_n<3^h\le3^k$ and $M_n$ recovers the gaps at fixed $h$.
+Two coinciding shifts would force the numerators to agree
+modulo $3^{n+k}$ and therefore to agree exactly. Thus the shifts
+are distinct.
+
+Put $W=3^{n(p-1)}w^p$ and $a=\|\psi\|_p^p/\|\mu_k\|_p^p\le1$.
+Each group contributes a measure with $p$-norm
+$w\|\psi\|_p$, since its change of coordinates is a permutation.
+Different $u$ give disjoint supports. At each $u$ at most $k$
+durations contribute, so H\"older gives
+\[
+ 2^{-p}\|\mu_{n+k}\|_p^p
+     \le k^{p-1}\sum w^p\|\psi\|_p^p,
+\]
+where the sum runs over the groups. For each $u$ the sum of
+the $w$ is at most $\mu_n(u)$. Multiplying the bound by
+$3^{n(p-1)}/\|\mu_k\|_p^p$ and rearranging yields
+\[
+     \frac{2^{L_{n+k}-L_k}}{2^p k^{p-1}}
+       \le \sum W a\le\sum W\le 2^{L_n}.
+\]
+Both outer bounds are
+$2^{\beta n+o(n)}$. Fix $0<\delta<\beta/(C(p-1))$. Groups with
+$N<2^{\delta k}$ have $3^n w=N(3/4)^h<2^{\delta k}$ and hence
+$W\le w2^{(p-1)\delta k}$. Their total weight is exponentially
+smaller since $\sum w\le1$. On the remaining groups the weighted
+average of $a$ is at least $2^{-o(k)}$. We can therefore choose a
+group with $N\ge2^{\delta k}$ and $\log_2 a=-o(k)$.
+
+\emph{The change of measure.}
+Write $\mu=\mu_k$. On residues modulo $3^k$ take
+\[
+  \Pr(X=x,Z=z)=\frac{\nu(x)\mu(z)\psi(x+z)^{p-1}}{\|\psi\|_p^p},
+  \qquad V=X+Z.
+\]
+The law of $V$ has masses $\psi(v)^p/\|\psi\|_p^p$. Given
+$V=v$, the mass of $X=x$ is $\nu(x)\mu(v-x)/\psi(v)$, as for
+independent summands with laws $\nu,\mu$. Hence
+\[
+ \Ent(X\mid V)=\log_2 N-\E\log_2\mu(Z)+\E\log_2\psi(V).
+\]
+Expanding $\Ent(X,Z)=\Ent(Z)+\Ent(X\mid Z)$ under the new law
+and eliminating $\E\log_2\psi(V)$ gives
+\begin{align*}
+ \log_2\|\psi\|_p^p
+    &=\Ent(Z)+p\E\log_2\mu(Z)-(\log_2 N-\Ent(X\mid Z))\\
+    &\quad -(p-1)(\log_2 N-\Ent(X\mid V)).
+\end{align*}
+Write $P_Z$ for the new marginal law of $Z$. By Jensen's
+inequality applied to $\mu(Z)^p/P_Z(Z)$ the first two terms
+sum to at most $\log_2\|\mu\|_p^p$. Both parentheses are
+nonnegative since $X$ has at most $N$ values. Thus each is
+$o(k)$ by the bound on $\log_2 a$. In particular the mutual
+informations $I(X;Z)=\Ent(X)-\Ent(X\mid Z)$ and $I(X;V)$
+are $o(k)$, and
+\begin{equation}\label{prescribed_histories_tilt}
+ (p-1)k\theta+\Ent(Z\mid X)+p\E\log_2\mu(Z)=L_k+o(k).
+\end{equation}
+
+\emph{Consecutive trits.}
+For a block of $b$ trits let $A,B,F$ be the blocks of $X,Z,V$
+and $G$ the lower trits of $X,Z$. Equivalently $G$ gives the lower
+trits of $X,V$. Given $G$ we have $F=A+B+c\bmod 3^b$ with fixed
+carry $c$. Write $\Ent_G,I_G$ for entropy and mutual information
+at that value of $G$. Let $P$ be the law of $B$ given $G$, and
+$Q$ the block law under $\mu$ given the lower trits of $Z$ alone.
+On the support of $P$ we have $Q>0$. Put
+\[
+ d=(p-1)b\theta+\Ent_G(B)+p\sum_z P(z)\log_2 Q(z).
+\]
+Jensen's inequality applied to $Q^p/P$ and to $Q/P$ gives
+\[
+       d\le L_b,\qquad d\le(p-1)(b\theta-\Ent_G(B)),
+\]
+using $\|Q\|_p\le\|\mu_b\|_p$ for the first bound.
+
+For any partition into consecutive blocks, $\sum\E d\ge L_k-o(k)$
+by \eqref{prescribed_histories_tilt}. Indeed the conditional $Q$
+factors multiply to $\mu(Z)$ and the block entropies sum on
+average to at least $\Ent(Z\mid X)$. Also
+$\sum\E I_G(A;B)\le I(X;Z)$ by the chain rule. The joint block
+entropies sum to the joint entropy, and giving both pasts only
+decreases the marginal entropies on average. The same holds for
+$I_G(A;F)$ and $I(X;V)$.
+
+\emph{Averaging over block starts.}
+Now fix $b$ and choose the block start independently and uniformly
+among the $k-b+1$ positions, including this choice in $G$. Sum the bounds
+over the $b$ possible offsets of blocks of length $b$. Each full
+block occurs once. The total contribution of the end pieces is bounded
+above by $(p-1)\theta b(b-1)$, since $d\le L_j\le(p-1)j\theta$ for
+a piece of length $j$ and each length $1,\ldots,b-1$ occurs twice. Thus
+\[
+  \E d\ge b\beta-o(1),\qquad
+  \E\bigl(I_G(A;B)+I_G(A;F)\bigr)=o(1).
+\]
+Put $t=\Ent_G([A]_3)/\theta$. Then $\E t\ge\delta/\theta-o(1)$,
+since summing the first-trit entropies gives at least
+$\Ent(X\mid Z)-O(b)\ge\delta k-o(k)$.
+
+At fixed $G$, if both mutual informations vanish and $t>0$, then
+$B$ is uniform. Indeed strict concavity of entropy gives independence
+of $A$ from each of $B,F$. Thus the translates of the law of $B$
+by possible values of $A$ coincide, and two such values differ by
+a generator modulo $3^b$. On the compact set of joint block laws
+and carries where $t(b\theta-\Ent_G(B))\ge\epsilon>0$, the sum
+of the mutual informations is therefore bounded away from zero.
+Thus the probability of this event tends to zero. Since the product
+lies between zero and $b\theta$, we get
+$\E[t(b\theta-\Ent_G(B))]=o(1)$ for fixed $b$.
+Applying the two bounds for $d$
+to $(1-t)d$ and $td$ respectively now gives
+\[
+              b\beta\le(1-\delta/\theta)L_b
+\]
+on letting $k\to\infty$. Letting $b\to\infty$ contradicts
+$\beta>0$. This proves the first assertion. Since
+$3^{-j}\le\|\mu_j\|_\infty\le\|\mu_j\|_p=3^{-j(1-1/p)+o(j)}$,
+the second follows by taking $j\to\infty$ first and then $p\to\infty$.
+\end{proof}
+
+\begin{proposition}[An upper bound at every root]
+\label{prescribed_histories_maximum_growth}
+Uniformly in positive integers $y$ as $H\to\infty$,
+\[
+                        \#P_H(y)\le(4/3)^{H+o(H)}.
+\]
+\end{proposition}
+
+\begin{proof}
+Give the letters of a word of length $H$ independent law
+$\Bern(1/4)$. Each word with $j$ ones has mass $(3/4)^H3^{-j}$.
+By \cref{ll_words_progressions}, it gives one start at $y$ if
+its offset is $y$ modulo $3^j$ and none otherwise. Apply
+\cref{lem_gap_word} at bias $1/4$ to get
+\[
+ (3/4)^H3^{-j}\#P_{H,j}(y)
+   =\E\bigl[W_{H,j}(1/4)\ind_{\{Y_j\equiv y\bmod3^j\}}\bigr]
+   \le\mu_j([y]_{3^j}).
+\]
+Here the initial zeros of the forward word supply the factor
+$W_{H,j}(1/4)\le1$. Dropping this weight gives the unrestricted
+gap law of \cref{prescribed_histories_maximum_atom}. Thus
+\[
+     (3/4)^H\#P_H(y)\le\sum_{j=0}^H 3^j\|\mu_j\|_\infty=2^{o(H)}.
+\]
+The term at zero is one. For each $\epsilon>0$ the summands are
+at most $2^{\epsilon j}$ beyond a fixed index, independently of $H,y$.
+\end{proof}
+
+\subsection{First visits and uniform growth}
+
+\begin{proof}[Proof of \cref{corollary_f1_rootwise_growth}]
+We use the constant profile maximizing the size exponent at a
+unit. To reach a general root prime to three, we append a short
+path from a unit strictly above the root. Strictness of the
+initial path rules out an earlier visit even at a periodic root.
+
+We have $f'(p)=\log_2((1-p)/p)-\theta$, so $f$ takes its maximum
+at $1/4$, where $f(1/4)=2-\theta=\log_2(4/3)$. For
+$n=\lfloor H/4\rfloor$ we have $n/H\in[1/5,1/4]$ for large $H$.
+Taylor's formula on this interval gives
+\[
+                    Hf(n/H)=H\log_2(4/3)+O(1/H).
+\]
+Apply \cref{ph_profiles} at $s=0$ with $a_i=n/H$ for every $i$.
+At every unit $z$ this gives at least $2^{H\log_2(4/3)-o(H)}$
+unit starts reaching $z$ in exactly $H$ steps with every earlier
+site strictly above $z$, uniformly in $z$.
+
+For any $y\in U_3$ choose $2\le g\le5$ so that
+\begin{equation}\label{prescribed_histories_last_path}
+     2^gy\equiv4\ \text{or}\ 7\pmod9,\qquad z=(2^gy-1)/3>y.
+\end{equation}
+Indeed try $g=2,4$ if $y\equiv1\pmod3$ and $g=3,5$ otherwise.
+The two candidate residues of $2^gy$ differ by multiplication
+by four, which cycles $1,4,7$ modulo nine. For $y>1$ we have
+$(4y-1)/3>y$, and for $y=1$ take $g=4$, $z=5$. In each case
+$z$ is a unit. Append the path
+\[
+                 T^iz=2^{g-i}y\qquad(1\le i\le g)
+\]
+to each strict arrival at $z$ of length $H-g$. All sites before
+$z$ exceed $z>y$, and every site of the appended path before $y$
+exceeds $y$. Thus the resulting starts are units making their
+first visit to $y$ at time $H$, even when $y$ lies on a cycle.
+The loss of at most five steps leaves at least
+$(4/3)^{(1-\epsilon)H}$ such starts for every fixed $\epsilon>0$
+and all sufficiently large $H$, uniformly in $y$. The upper bound
+in \cref{prescribed_histories_maximum_growth} holds for the full
+level, so both rates are uniform.
+
+For $3\mid y$ the only predecessor is $2y$, again a multiple of
+three. Thus $P_H(y)=P^\flat_H(y)=\{2^Hy\}$. Over $U_3$ we have
+\[
+ \min_{y\in U_3}\#P^\flat_H(y)
+       \le\min_{y\in U_3}\#P_H(y)
+       \le\tfrac32(4/3)^H-\tfrac12
+\]
+by \cref{ph_average_count}. Thus the lower bound and the mean alone
+give the rates of the two minima. The bound on the full level gives
+the corresponding rates of the maxima. Since the constructed starts
+are units, the lower bound also gives
+the same limit $\log_2(4/3)$ for
+$H^{-1}\log_2\min_{y\in U_3}\#(P_H(y)\cap U_3)$.
+\end{proof}
+
+We can compute a threshold for the lower bound in principle for
+rational $\epsilon>0$. Fix a rational $0<\delta<\min(\epsilon,1)$ and
+search for two consecutive lengths $b,b+1$ at which every unit
+has at least $(4/3)^{(1-\delta)h}$ strict arrivals of exponent zero
+at length $h$, summing over odd counts. The proof guarantees
+termination. At each length $h$ check all words at the least
+positive odd lifts of the invertible classes modulo $3^{h+1}$.
+Within each such class the word preserves integrality and the
+source trit. Each preceding site has the form $A(y-u)$, with
+$A>0$, $u\ge0$ determined by its suffix. If it exceeds $y$ at
+the least lift, then $A>1$, so the inequality persists at every
+higher lift. The test is finite, with rational powers compared
+by raising to a common denominator.
+
+Every integer at least $b(b-1)$ is a sum of $b$'s and $(b+1)$'s,
+by division by $b$ and distribution of the remainder. Strict paths
+between units concatenate, and their counts multiply as lower bounds
+since the word fixes each piece at the chosen cuts. Allowing also
+the last $g\le5$ steps of \eqref{prescribed_histories_last_path},
+we may take
+\[
+ H_-(\epsilon)=\max\left\{b(b-1)+5,\
+         \left\lceil\frac{5(1-\delta)}{\epsilon-\delta}\right\rceil
+                         \right\}.
+\]
+Indeed $(1-\delta)(H-5)\ge(1-\epsilon)H$ in this range.
+
+For the upper bound let $M_h=\max_{y\ge1}\#P_h(y)$. Each word
+with $j$ odd steps contributes on one class modulo $3^j$ by
+\cref{ll_words_progressions}, so one can compute $M_h$ by testing
+all positive representatives up to $3^h$. Cutting a path into
+two pieces gives $M_{h+k}\le M_hM_k$. By
+\cref{prescribed_histories_maximum_growth} a search finds $h\ge1$
+with $M_h\le(4/3)^{(1+\delta)h}$. For $H=ah+r$, $0\le r<h$, we
+then have $M_H\le(4/3)^{(1+\delta)H}2^h$. Increasing $H_-(\epsilon)$
+until $2^h\le(4/3)^{(\epsilon-\delta)H_-(\epsilon)}$ gives a
+threshold $H_0(\epsilon)$ for both bounds.
+
+\begin{remark}[Fixed targets away from the central ratio]
+\label{ph_off_center}
+Put $E(H,n)=Hf(n/H)$ for integers $H\ge1$, $0\le n\le H$.
+By \cref{lem_binomial_estimates},
+$\binom Hn3^{-n}=2^{E(H,n)+O(\log_2(2H))}$, and at
+$H=2n+O(\sqrt n)$ the normalizing factor in
+\cref{theorem_f_backward_tree}\textup{(1)} is asymptotic to
+$\binom Hn3^{-n}$. For $n/H$ in any compact subset of $(0,p_*)$
+we have, uniformly in $y\in U_3$,
+\[
+          \#(P_{H,n}(y)\cap P^\flat_H(y))\ge2^{E(H,n)-o(H)}.
+\]
+Indeed apply \cref{ph_profiles} at $s=0$ with constant profile
+$(n-1)/(H-g)$ at the unit $z$ of
+\eqref{prescribed_histories_last_path}. The final path adds one
+odd departure and preserves first arrival by strictness. The new
+ratio stays in a compact subinterval of $(0,p_*)$, on which $f$
+is Lipschitz, so $E(H-g,n-1)=E(H,n)+O(1)$. The mean
+\eqref{prescribed_histories_count_mean} supplies the matching
+exponent for the minimum over $y\in U_3$, with or without the
+first-visit restriction.
+
+Whenever $\binom Hn3^{-n}\to0$, integrality precludes an asymptotic
+$\#P_{H,n}(y)\sim c'\binom Hn3^{-n}$ with $c'>0$ at any target.
+This happens if $n/H$ tends to a value above $p_*$, and also along
+$n=\lfloor p_*H\rfloor$, where $E(H,n)=O(1)$ and Stirling's
+prefactor is of order $H^{-1/2}$. Convergence of $n/H$ to $p_*$
+alone does not force this normalizing factor to vanish. For
+$n=\lfloor p_*H-\sqrt H\rfloor$ we have
+$E(H,n)=-f'(p_*)\sqrt H+O(1)$ with $f'(p_*)<0$, so the factor
+tends to infinity. For a fixed $y\in U_3$ and a limiting ratio
+in $(0,p_*)$ other than $1/2$, we do not obtain a relative
+asymptotic for $\#P_{H,n}(y)$. Extending the argument of
+\cref{sec:inverse_words} to such a ratio would require relative
+error estimates for the corresponding biased parity law.
+All the counts here stop at the given target. They impose no
+condition on its subsequent orbit.
+\end{remark}

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-04T00:00:00Z
-updated: 2026-11-04T00:00:00Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # Routes toward three class transpositions
@@ -18,13 +18,13 @@ updated: 2026-11-04T00:00:00Z
 The target is the three-generator finite-orbit question in
 [[problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka
 18.47(a)]]. The
-[[research/models_computation/ct_finite_orbits/eight_generators|eight-generator
+[[research/models_computation/ct_finite_orbits/five_generators/_index|five-generator
 construction]] supplies an upper bound; the
 [[research/models_computation/ct_finite_orbits/two_generators|two-generator
 procedure]] supplies the lower cases. The constructions and limitations below
 are author-recorded. They do not decide any intervening generator count.
 
-The nearer
+A separate
 [[research/models_computation/ct_finite_orbits/seven_generators|seven-generator
 attack]] changes the floor-mask interpreter itself. Its finite carry quotient
 and modified reset retain precise guard obligations; explicit counterexamples
@@ -220,7 +220,7 @@ finite rectangles. Their exact quotient formulas and growth argument
 remove several graph-interface obligations. The attempted word encodings
 fail at explicit offset or marker equations, and the universal forward
 simulation remains open. These small-generator constructions do not improve
-the eight-generator uniform-halting bound.
+the five-generator uniform-halting bound.
 
 Two further constructions attack that word-encoding step. The
 [[research/models_computation/ct_finite_orbits/coupled_headers|four-generator

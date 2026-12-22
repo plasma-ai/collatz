@@ -1,0 +1,1010 @@
+\section{The largest rise in a time window}\label{sec:largest_rise}
+
+Choose $x$ uniformly from $1,\ldots,2^b$ for an integer $b\ge2$.
+Write $\Pr_b,\E_b$ for this law and its expectation, and put
+$x_i=T^ix$ on the shortcut clock. We study
+\[
+ \mathcal G_b(x)=\max_{0\le i<j\le6b}\frac{x_j}{x_i}
+               =\max_{1\le j\le6b}\frac{x_j}{\min_{0\le i<j}x_i}.
+\]
+The denominator can be much smaller than the starting integer.
+For instance, the path from $24$ begins
+$24,12,6,3,5,8,4,2,1$ and then alternates between $2$ and $1$.
+The largest rise is $8/3$ even though every later site is below $24$.
+
+The deadline matters too. At $b=5$ the path from $27$ through
+time $30$ is
+\[
+ \begin{array}{r|l}
+  \text{times}&\text{sites}\\ \hline
+   0\text{--}9   & 27,41,62,31,47,71,107,161,242,121\\
+  10\text{--}19 & 182,91,137,206,103,155,233,350,175,263\\
+  20\text{--}30 & 395,593,890,445,668,334,167,251,377,566,283 .
+ \end{array}
+\]
+The minimum occurs at time zero and the maximum at time $22$.
+Thus $\mathcal G_5(27)=890/27$.
+
+\subsection{Thresholds and the largest rise}
+
+We allow the required ratio to depend on the height of the later
+site. In particular, we can ask how far a path rises while descending
+toward a prescribed interval, and still record where it enters.
+
+\begin{definition}[Rises and the rise constant]\label{rise_constant}
+Let $M\ge2$ be an integer and $W$ a positive function on the positive
+integers. Write $P_b(W,M)$ for the probability of finding a pair with
+\begin{equation}\label{largest_rise_pair}
+ 0\le i<j\le6b,\qquad x_j\ge M,\qquad
+ \frac{x_j}{x_i}\ge W(\lceil\log_2 x_j\rceil).
+\end{equation}
+Let $\mathcal A$ be the event that no such pair exists and
+$\mathcal B$ the event that the orbit is bounded, equivalently
+that it eventually enters a cycle. The complement of $\mathcal B$
+consists of the escaping starts, of density $\delta_e$.
+
+For independent bits $\xi_1,\xi_2,\ldots$ let
+$\varsigma_i=\theta\sum_{j=1}^i\xi_j-i$, with $\theta=\log_2 3$
+and $\varsigma_0=0$. Use $\Pr,\E$ for fair bits and $\Pr_+,\E_+$
+for bits with probability $3/4$ of a one. The respective drifts are
+$-\gamma=\theta/2-1$ and $\gamma_+=3\theta/4-1>0$. Put
+\[
+ \tau_-=\inf\{i\ge1:\varsigma_i<0\},\qquad
+ \tau_\uparrow=\inf\{i\ge1:\varsigma_i>0\}.
+\]
+Under $\Pr_+$ the first ascent has height
+$\zeta_+=\varsigma_{\tau_\uparrow}$. Define
+\[
+ \mu_-=\E\tau_-,\qquad
+ D_{\mathrm{rise}}=\frac{\Pr_+(\tau_-=\infty)(1-\E_+2^{-\zeta_+})}
+               {(\ln 2)\E_+\zeta_+},\qquad
+ \kappa_{\mathrm{rise}}=\frac{D_{\mathrm{rise}}}{\gamma\mu_-}.
+\]
+\end{definition}
+
+These constants are finite and positive by \cref{rise_survival}.
+We give a separate numerical bound in \cref{rise_numerical}.
+
+\begin{theorem}[The law of rises]\label{rise_law}
+Let $M=M_b$ be an integer with $2\le M_b\le b$ and $M_b\to\infty$.
+Suppose $W=W_b$ is nondecreasing on the positive integers and
+\[
+ W_b(m)\ge cm\quad(m\ge1),\qquad
+ W_b(m)\le c'b+\varepsilon_b2^m\quad(m\ge\log_2 b)
+\]
+for constants $c>0$, $c'\ge0$ and $0\le\varepsilon_b\to0$. Put
+$\Sigma_b=\sum_{m=\lceil\log_2 M_b\rceil}^b1/W_b(m)$. Then
+\[
+ 1-P_b(W_b,M_b)=(1-\delta_e)e^{-\kappa_{\mathrm{rise}}\Sigma_b}
+                  +o(1)\qquad(b\to\infty).
+\]
+More precisely, uniformly for functions $0\le f\le1$ on the positive
+integers satisfying $f(Tx)=f(x)$ for $x>M_b$,
+\begin{equation}\label{largest_rise_weighted}
+ \E_b[f(x)\ind_{\mathcal A}]
+  =\E_b[f(x)\ind_{\mathcal B}]e^{-\kappa_{\mathrm{rise}}\Sigma_b}+o(1).
+\end{equation}
+\end{theorem}
+
+For example, $f$ can test whether the first site visited in $[1,M_b]$
+belongs to any chosen subset, with a fixed value on a miss. Deleting
+a first step from above $M_b$ preserves this test. Both the subset and
+the cutoff may vary with $b$. The error is additive, so conditioning on
+an entrance of vanishing probability would require a further estimate.
+
+The upper bound on $W_b$ is used only to show that escaping starts
+produce a qualifying rise by time $6b$ except on a set of probability
+$o(1)$.
+
+\begin{corollary}[The largest rise]\label{largest_rise_law}
+For each fixed $t>0$,
+\[
+ \Pr_b\bigl(\mathcal G_b(x)<tb\bigr)
+       \longrightarrow A(t):=(1-\delta_e)e^{-\kappa_{\mathrm{rise}}/t}.
+\]
+In particular
+\[
+ 0<A(1)<A(2)<1,\qquad A(2)^2/A(1)=1-\delta_e.
+\]
+Equality $A(2)^2=A(1)$ holds exactly when no positive
+integer escapes. Given $\mathcal G_b(x)<tb$, the law of the component
+$C(x)$ converges in total variation to the law assigning mass
+$d_C/(1-\delta_e)$ to each cyclic component $C$ and zero to the rest.
+\end{corollary}
+
+\begin{proof}
+A constant threshold $tb$ would violate $W_b(m)\ge cm$ at arbitrarily
+large heights. But $T(y)\le2y$ gives $x_j\le2^{7b}$ through time $6b$.
+Take
+\[
+ M=\lfloor\sqrt b\rfloor,\qquad W_b(m)=\max(tb,tm/8).
+\]
+$W_b$ agrees with $tb$ at every eligible height. Every rise of factor
+at least $tb$ ends at $x_j\ge tb>M$ for large $b$, so $\mathcal A$
+is precisely $\{\mathcal G_b(x)<tb\}$. The hypotheses of \cref{rise_law}
+hold with $c=t/8$, $c'=t$ and
+$\varepsilon_b=(t/8)\sup_{m\ge\log_2 b}m2^{-m}$. We have
+$\Sigma_b=(b-\lceil\log_2 M\rceil+1)/(tb)\to1/t$, proving the limit.
+
+The escape set and its complement are invariant. Each has a density,
+positive whenever the set is nonempty, by \cref{landing_law}\textup{(e)}
+and \cref{theorem_b_densities}\textup{(2)}. In particular
+$1-\delta_e\ge\rho>0$ since the component of $1$ lies in $\mathcal B$.
+Substitution gives the assertions about $A(1)$ and $A(2)$.
+For any set $\mathcal D$ of components apply
+\eqref{largest_rise_weighted} to $\ind_{\{C(x)\in\mathcal D\}}$.
+By \cref{landing_law}\textup{(e)}, uniformly in $\mathcal D$,
+\[
+ \Pr_b(C(x)\in\mathcal D,\ \mathcal A)
+  = e^{-\kappa_{\mathrm{rise}}/t}
+     \sum_{\substack{C\in\mathcal D\\ C\ \mathrm{cyclic}}}d_C+o(1).
+\]
+Divide by $\Pr_b(\mathcal A)$, whose limit is positive.
+\end{proof}
+
+The finite part of the limiting distribution function increases
+from zero to $1-\delta_e$. Thus $\mathcal G_b/b$ has a weak limit
+on $[0,\infty]$ with no mass at zero and mass $\delta_e$ at infinity.
+Whether $\delta_e=0$ is open. Even then there could be cycles other
+than $\{1,2\}$.
+Conditionally on $\mathcal B$, the limiting distribution function
+is $e^{-\kappa_{\mathrm{rise}}/t}$ for $t>0$, by
+\eqref{largest_rise_weighted} with $f=\ind_{\mathcal B}$.
+This Fr\'echet law has median $\kappa_{\mathrm{rise}}/\ln2$ and
+infinite mean, since its tail is asymptotic to
+$\kappa_{\mathrm{rise}}/t$. Applying weak convergence to
+$\min(\mathcal G_b/b,R)$ for fixed $R$ and then letting $R\to\infty$
+shows that the conditional means of $\mathcal G_b/b$ tend to infinity.
+
+\begin{corollary}[The integral test for rises]\label{rise_integral_test}
+Suppose $W$ is fixed and nondecreasing, $W(m)\ge cm$ for some $c>0$,
+and $W(m)=o(2^m)$. Then
+\[
+  \lim_{M\to\infty}\liminf_{b\to\infty}P_b(W,M)
+  =\lim_{M\to\infty}\limsup_{b\to\infty}P_b(W,M)
+  =\begin{cases}
+    1,&\sum_{m\ge1}1/W(m)=\infty,\\
+    \delta_e,&\sum_{m\ge1}1/W(m)<\infty.
+   \end{cases}
+\]
+\end{corollary}
+
+\begin{proof}
+Take $c'=0$ and $\varepsilon_b=\sup_{m\ge\log_2 b}2^{-m}W(m)\to0$.
+Let $L_M$ denote either of the two inner limits. Choose the integers
+$b_M\ge M$ strictly increasing, with
+\[
+  |P_{b_M}(W,M)-L_M|\le 1/M.
+\]
+In the divergent case also require
+$\sum_{m=\lceil\log_2 M\rceil}^{b_M}1/W(m)\ge M$. For each fixed $M$
+the approximation holds at arbitrarily large indices, and the sum
+condition then holds at all sufficiently large indices. Set $M_b=M$
+for $b_M\le b<b_{M+1}$ and $M_b=2$ for $2\le b<b_2$. This gives
+$2\le M_b\le b$ and $M_b\to\infty$. Apply \cref{rise_law} along
+$b=b_M$. In the divergent case $\Sigma_{b_M}\ge M$, so $L_M\to1$.
+In the convergent case $\Sigma_{b_M}$ is bounded by the tail starting
+at $\lceil\log_2 M\rceil$, so $L_M\to\delta_e$.
+\end{proof}
+
+At $M=b$, taking $W(m)=m^p$ in \cref{rise_law} gives $P_b(W,b)\to1$
+for $p=1$ and $P_b(W,b)\to\delta_e$ for fixed $p>1$, since the
+corresponding sums diverge and tend to zero, respectively.
+For $W_b(m)=tm\log_2 b$ with fixed $t>0$, harmonic summation gives
+\[
+ \Sigma_b=\frac{\ln b-\ln\ln b+O(1)}{t\log_2 b}
+           \longrightarrow\frac{\ln2}{t}.
+\]
+Hence $1-P_b(W_b,b)\to(1-\delta_e)e^{-\kappa_{\mathrm{rise}}(\ln2)/t}$.
+In each example $\sup_{m\ge\log_2 b}2^{-m}W_b(m)\to0$.
+
+\subsection{Gains in the fair walk}
+
+For comparison, Iglehart~\cite[pp.~627--635]{iglehart1972} studies
+extreme values in a queue, and Karlin and
+Dembo~\cite[pp.~113--140]{karlin1992} study maximal segmental scores
+for Markov-dependent sums. We need a window estimate that holds even
+after fixing the number of ones. This will let us test an early part
+of the parity word while keeping the state at a later time.
+
+The three factors in $\kappa_{\mathrm{rise}}$ have a simple
+interpretation. With drift $-\gamma$, a drop of $s$ units in log
+height takes about $s/\gamma$ steps for large $s$. Successive new
+minima are separated by $\mu_-$ steps on average. From a new minimum
+the chance of a gain by a large factor $K$ before the next minimum
+is asymptotic to $D_{\mathrm{rise}}/K$.
+
+\begin{lemma}[Survival on either side of zero]\label{rise_survival}
+Let $\pi_f=\Pr(\tau_\uparrow=\infty)$ and
+$\pi_3=\Pr_+(\tau_-=\infty)$. Both are positive, and
+\[
+ \mu_-=\frac1{\pi_f},\qquad
+ D_{\mathrm{rise}}=\frac{\pi_f\pi_3^2}{\gamma_+\ln2},\qquad
+ \kappa_{\mathrm{rise}}
+   =\frac{(\pi_f\pi_3)^2}{\gamma\gamma_+\ln2}.
+\]
+\end{lemma}
+
+\begin{proof}
+The signs of the drifts and
+\cref{lem_binomial_estimates}\textup{(iii)} give, for some $\alpha>0$,
+\[
+ \begin{aligned}
+ \Pr(\tau_->n)&\le\Pr(\varsigma_n\ge0)\ll e^{-\alpha n},\\
+ \Pr_+(\tau_\uparrow>n)&\le\Pr_+(\varsigma_n\le0)\ll e^{-\alpha n}.
+ \end{aligned}
+\]
+In particular $\mu_-$ and $\E_+\tau_\uparrow$ are finite.
+There are no ties in the walk since $3^k\ne2^n$ for $n>0$.
+For the minimum on $[0,n]$ to occur at $n-t$, the increments
+through $n-t$ read backwards must have strictly negative partial
+sums. The last $t$ increments must have strictly positive partial
+sums. Reverse the signs for the maximum. Independence gives
+\[
+ \begin{aligned}
+ 1&=\sum_{t=0}^n\Pr(\tau_\uparrow>n-t)\Pr(\tau_->t),\\
+ 1&=\sum_{t=0}^n\Pr_+(\tau_->n-t)\Pr_+(\tau_\uparrow>t).
+ \end{aligned}
+\]
+With the empty tests counted as successes, dominated convergence
+gives $1=\pi_f\mu_-=\pi_3\E_+\tau_\uparrow$.
+
+Under $\Pr_+$ the ascent height is in $(0,\theta-1]$. Summing
+increments through $\tau_\uparrow$ gives
+$\E_+\zeta_+=\gamma_+\E_+\tau_\uparrow=\gamma_+/\pi_3$.
+Indeed $\{\tau_\uparrow\ge i\}$ is independent of increment $i$,
+and the stopped sum is absolutely summable in expectation.
+On any word of length $n$ the likelihood ratio of $\Pr_+$ to $\Pr$
+is $2^{\varsigma_n}$, with factors $3/2$ and $1/2$ on ones and
+zeros. Summing over the disjoint words stopped at first ascent gives
+\[
+ \E_+2^{-\zeta_+}=\Pr(\tau_\uparrow<\infty)=1-\pi_f .
+\]
+Substituting in \cref{rise_constant} proves the formulas.
+\end{proof}
+
+For each fixed $i\ge0$, the process $2^{\varsigma_j-\varsigma_i}$,
+$j\ge i$, is a nonnegative martingale under the fair law. For $K\ge1$
+we have
+\begin{equation}\label{largest_rise_maximal}
+ \Pr\{\exists j>i:2^{\varsigma_j-\varsigma_i}\ge K\}\le 1/K.
+\end{equation}
+Stop at the first such $j$ or at a fixed horizon and then increase
+the horizon. For two fixed starting times $i<i'$ and gains $K,K'\ge1$
+the bound is $1/(KK')$ if the first gain must finish by $i'$.
+The two tests then use disjoint increments.
+
+\begin{lemma}[The excursion tail of the fair log gain]
+\label{excursion_tail}
+For $z>0$ let $\tau_+(z)=\inf\{i\ge1:\varsigma_i\ge z\}$. Then
+\[
+ \Pr(\tau_+(z)<\tau_-)\sim D_{\mathrm{rise}}2^{-z}\qquad(z\to\infty).
+\]
+\end{lemma}
+
+\begin{proof}
+Under $\Pr_+$ the walk crosses every positive level almost surely.
+We first compute the effect of the overshoot on changing back to
+the fair law. We then subtract the paths that descend before crossing.
+
+\emph{Upper records.}
+Under $\Pr_+$ the successive increases of the strict record height
+are independent copies of $\zeta_+$. Let $\nu$ be its law. The measure
+$\mathcal U=\sum_{n\ge0}\nu^{*n}$ counts record heights in expectation,
+including zero. Its mass on every unit interval is at most
+$\mathcal U([0,1])$ by restarting at the first record there. This is
+finite since $\nu^{*n}([0,1])\le e(\E_+e^{-\zeta_+})^n$.
+
+Along any sequence $z\to\infty$ the uniform local bound gives a
+subsequence on which $\mathcal U(z+\cdot)$ converges vaguely to a
+measure $\mathcal V$. Indeed one can select diagonally on countable
+dense families of continuous tests supported in $[-m,m]$ for each
+positive integer $m$. Since
+$\mathcal U=\boldsymbol\delta_0+\mathcal U*\nu$ and $\nu$ has bounded
+support, $\mathcal V=\mathcal V*\nu$.
+
+Take two distinct atoms $p,q$ of $\nu$. The distance in first norm
+between $\nu^{*n}$ and its translate by $p-q$ tends to zero. To see
+this, condition on the positions taking one of these two values and
+on all other increments. The remaining sum is a translated binomial
+scaled by $p-q$. By unimodality, the distance for a shift of one
+count is twice the largest binomial mass. The number of selected
+positions tends to infinity almost surely, so this distance tends to
+zero in mean by \cref{lem_binomial_estimates}\textup{(ii)}.
+
+Test $\mathcal V=\mathcal V*\nu^{*n}$ against a continuous function
+of compact support and its translate by $p-q$. All translates of the
+function have uniformly bounded integrals against $\mathcal V$ by the
+local mass bound. The first norm estimate therefore gives invariance
+under $p-q$. The law $\nu$ is purely atomic since a finite word
+determines each possible first ascent. Hence all translates of
+$\mathcal V$ by atoms of $\nu$ agree and their average
+$\mathcal V*\nu$ equals $\mathcal V$. In particular $\mathcal V$ is
+invariant under $\theta-1$ and $2\theta-3$, from the words $1$ and
+$011$. These shifts generate a dense subgroup, since twice the first
+minus the second is one and $\theta$ is irrational. Continuity of
+translation gives invariance under every real shift. Thus
+$\mathcal V$ is a constant multiple of Lebesgue measure.
+
+\emph{Crossings.}
+For the first crossing strictly above $z$ the previous record may
+equal $z$. For the first crossing at or above $z$ it must be smaller.
+Summing over the previous record $y$ gives
+\[
+ \begin{aligned}
+  1&=\int_{y\le z}\Pr_+(\zeta_+>z-y)\,\mathcal U(dy),\\
+  A_+(z)&:=\E_+2^{z-\varsigma_{\tau_+(z)}}\\
+      &=\int_{y<z}\E_+
+         \bigl[2^{z-y-\zeta_+}\ind_{\{\zeta_+\ge z-y\}}\bigr]\,
+           \mathcal U(dy).
+ \end{aligned}
+\]
+Both kernels in $y-z$ are bounded with compact support and at most
+countably many discontinuities, so we may pass to the diffuse limit.
+The first kernel integrates against Lebesgue measure to
+$\int_0^\infty\Pr_+(\zeta_+>t)\,dt=\E_+\zeta_+$, fixing
+$\mathcal V(dy)=dy/\E_+\zeta_+$. From the second we obtain
+\[
+ A_+(z)\longrightarrow
+ \frac{\E_+\int_0^{\zeta_+}2^{t-\zeta_+}\,dt}{\E_+\zeta_+}
+ =\frac{1-\E_+2^{-\zeta_+}}{(\ln2)\E_+\zeta_+}.
+\]
+Every sequence has such a subsequence with the same limit, so this
+is the full limit for real $z\to\infty$.
+
+\emph{Descent before crossing.}
+Change law on each word stopped at $\tau_+(z)$ and restart at the
+first descent on paths that descend first. We get
+\[
+ \begin{aligned}
+  2^z\Pr(\tau_+(z)<\tau_-)
+    &=\E_+\bigl[
+       2^{z-\varsigma_{\tau_+(z)}}\ind_{\{\tau_+(z)<\tau_-\}}\bigr]\\
+    &= A_+(z)-\int_{\{\tau_-<\tau_+(z)\}}
+            A_+(z-\varsigma_{\tau_-})\,d\Pr_+ .
+ \end{aligned}
+\]
+On $\{\tau_-<\infty\}$ we eventually have $\tau_-<\tau_+(z)$.
+Since $0\le A_+\le1$, bounded convergence multiplies the limit of
+$A_+(z)$ by $\Pr_+(\tau_-=\infty)$, giving $D_{\mathrm{rise}}$.
+\end{proof}
+
+One excursion can supply many pairs witnessing the same rise. To
+estimate the chance of any rise we count possible starting minima.
+We keep these tests short enough to condition on the total count.
+
+\begin{lemma}[Gains in a fair window]\label{window_gains}
+In a fair word of length $h$, fix an interval $[u,u+l]$ of integer
+times in $[0,h]$. Uniformly in the interval and $K\ge h$, the
+probability of a gain $2^{\varsigma_j-\varsigma_i}\ge K$ for some
+$u\le i<j\le u+l$ is
+\[
+ \frac{D_{\mathrm{rise}}l}{\mu_-K}+o(h/K)+O(h^2/K^2+h^{-3})
+     \qquad(h\to\infty).
+\]
+The same estimate holds uniformly conditional on the word having
+$k$ ones, for $|k-h/2|\le\sqrt{10h\ln h}$.
+\end{lemma}
+
+\begin{proof}
+\emph{Local tests.}
+Take $r=\lceil c_2\log_2 h\rceil$ with $c_2$ large enough that
+$h^{24}e^{-\alpha r}=O(h^{-3})$, using $\alpha$ from the proof of
+\cref{rise_survival}. Mark a time $u\le i<u+l$ if both tests hold.
+\begin{enumerate}
+\item The height $\varsigma_i$ is strictly below the preceding $r$
+heights in the interval, or all preceding heights there if fewer.
+\item Starting at $i$ there is a gain of at least $K$ before falling
+below $\varsigma_i$, by time $\min(i+r,u+l)$.
+\end{enumerate}
+Each mark gives a gain. Conversely, if a gain ends at $j$, take the
+minimum on $[u,j]$. It gives a mark unless it precedes $j$ by more
+than $r$ steps. In that case some interval of length greater than
+$r$ has nonnegative increment, with probability
+$O(h^2e^{-\alpha r})$ by the binomial bound. To condition on $k$
+ones we divide this bound by the probability of that count. By
+\cref{lem_binomial_estimates}\textup{(ii)}, since
+$\sqrt{10h\ln h}\le h^{3/5}$ eventually,
+\[
+ \Pr\Bigl(\sum_{i=1}^h\xi_i=k\Bigr)
+   \gg h^{-1/2}\exp\bigl(-2(k-h/2)^2/h\bigr)\gg h^{-22}.
+\]
+The conditional error is therefore $O(h^{24}e^{-\alpha r})=O(h^{-3})$.
+
+\emph{Counting marks.}
+Away from the first and last $r$ positions, reversing the $r$
+increments before $i$ gives the first test probability
+$q_r=\Pr(\tau_\uparrow>r)$. By \cref{rise_survival},
+\[
+ 0\le q_r-1/\mu_-=q_r-\pi_f
+      \le\sum_{j>r}\Pr(\varsigma_j\ge0)\ll e^{-\alpha r}.
+\]
+The second test uses independent increments. Truncating it after $r$
+steps costs at most $\Pr(\tau_->r)$. Hence the mark probability is
+\[
+ q_r\Pr(\tau_+(\log_2 K)<\tau_-)+O(e^{-\alpha r}).
+\]
+Every mark, including at a boundary, has probability at most $1/K$
+by \eqref{largest_rise_maximal}. The $O(r)$ boundary positions thus
+cost $o(h/K)$, including when $l\le2r$. By \cref{excursion_tail}
+the expected number of marks is
+$D_{\mathrm{rise}}l/(\mu_-K)+o(h/K)+O(h^{-3})$, uniformly since $K\ge h$.
+For two marks at $i<i'$ the first gain must finish by $i'$. Indeed,
+either $i'>i+r$ or the first test at $i'$ forces
+$\varsigma_{i'}<\varsigma_i$. Their joint probability is at most
+$1/K^2$ by the disjoint increment bound after \eqref{largest_rise_maximal}.
+
+\emph{Conditioning on the count.}
+Each pattern on at most $4r$ fixed positions has conditional
+probability $1+o(1)$ times its fair probability, uniformly.
+In sampling without replacement each successive prescribed bit
+has probability $1/2+O(\sqrt{\ln h/h}+r/h)$, and $r$ times this
+error tends to zero. Summing over patterns gives the same relative
+comparison for each mark and each pair of marks. In either law the
+difference between the expected number of marks and the probability
+of at least one mark is bounded by the sum of the pair probabilities,
+which is $O(h^2/K^2)$. Adding the error for long intervals proves
+the estimate.
+\end{proof}
+
+\subsection{Testing a prefix while keeping the later state}
+
+An initial word affects the later state both through its count and
+through its offset. We will keep the count exactly. After enough
+further steps we can make the effect of the offset small in the joint
+law by using the upper ternary digits of the remaining word.
+
+\begin{lemma}[Resampling an initial word]\label{prefix_resampling}
+Let $x$ be uniform on the integers in $(2^{v-1},2^v]$ with $v\ge4$
+real, and let $1\le d\le v/4$ be an integer. There is an absolute
+$0<c_1\le1/20$ such that the following holds for every integer
+$0\le h\le c_1d$. Given $J_h(x)$, draw $w'$ independently of $x$,
+uniformly among the words of length $h$ with $J_h(x)$ ones. For
+$Z_d(x)=(T^dx,J_d(x))$ we have
+\[
+ \bigl\lVert\mathcal L(w_h(x),Z_d(x))-
+             \mathcal L(w',Z_d(x))\bigr\rVert_1\ll d^{-3}.
+\]
+\end{lemma}
+
+\begin{proof}
+Take $\epsilon_6$ from \cref{eng_digit_lemma}\textup{(a)} and
+choose $c_1$ so that $h\le\epsilon_6 m/3$ for $m=d-h$. First take
+a block of $2^d$ consecutive starts beginning at $a$. By the parity
+bijection of Terras~\cite[Corollary~1.3]{terras1976} and
+Everett~\cite[Theorem~1]{everett1977}, in the form of
+\cref{lemma_parity_bijection}, $w_d(x)$ is uniform.
+Fix a prefix with $k$ ones and offset $U=U_h(x)$. The remaining
+$m$ bits are fair. Discard suffixes with count $j<m/3$ at
+exponentially small cost.
+
+Read the suffix ones from the end, at distances
+$s_1<\dots<s_j$ as in \cref{def_ternary_squared_character,lem_gap_word}.
+The suffix offset is $Y_j=\sum_{\ell=1}^j3^{\ell-1}2^{-s_\ell}$.
+With $p=j+k$, the affine formula of \cref{def_state_offset_correction}
+gives
+\[
+ T^dx=3^p2^{-d}x+U_d(x),\qquad U_d(x)=Y_j+3^j2^{-m}U.
+\]
+Replace $T^dx$ by the unique integer congruent to $U_d(x)$ modulo
+$3^p$ in $3^p2^{-d}a+[0,3^p)$. The true value has this congruence
+and can only cross the right endpoint. Since
+$0\le U_d(x)/3^p\le2^{-p}$, crossing requires
+$(x-a)/2^d\ge1-2^{-m/3}$. We charge this error over the whole block,
+where its probability is exponentially small.
+
+For each $j\ge m/3$ we have $k\le h\le\epsilon_6 j$.
+By \cref{eng_digit_lemma}\textup{(a)} with $Q=1$, $B=6$ and $h_0=j$,
+the digits $j+1,\dots,j+k$ of $Y_j$ under the fair gap law can be
+replaced by independent uniform digits while retaining $s_j$ and
+$[Y_j]_{3^j}$. The cost is $O(kj^{-6})$ in first norm, zero for
+$k=0$. By \cref{lem_gap_word}, restricting the suffix law to count
+$j$ gives the gap law weighted by $2^{s_j-m}\ind_{\{s_j\le m\}}$. This
+weight is bounded by one and uses only retained data. We sum over
+$j$ without normalizing at any count, at total cost $O(d^{-4})$.
+
+Adding $3^j2^{-m}U$ now translates the uniform upper digits modulo
+$3^k$, leaving the lower digits unchanged. Thus the modified joint
+law of the representative and $p$ depends on the prefix only through
+$k$. It is unchanged by resampling the prefix at that count.
+Since resampling contracts the first norm, the triangle inequality
+bounds the resampling error by twice the cost of the modifications.
+Tiling the octave by complete blocks leaves a remainder of relative
+size $O(2^{d-v})$, proving the claim.
+\end{proof}
+
+\subsection{Rises between entrances}
+
+We divide the descent at first entrances below decreasing heights.
+A step before the first entrance of a segment does not affect the
+rise test within it, provided we impose no deadline yet. This lets
+us estimate its probability by starting just above that height.
+
+\begin{lemma}[Reduction to octaves above a height]\label{octave_strip}
+Let $F$ be real with $|F|\le1$ and $F(Tx)=F(x)$ for $x>2^s$. Write
+$M_F(v)$ for its mean on the integers in $(2^{v-1},2^v]$ and put
+$I_s=[s+\sqrt s-1,s+\sqrt s]$. For $s$ large and $b\ge s+2\sqrt s$,
+\[
+ \inf_{v\in I_s}M_F(v)-O(1/s)
+     \le\E_b F(x)\le\sup_{v\in I_s}M_F(v)+O(1/s).
+\]
+\end{lemma}
+
+\begin{proof}
+Apply \cref{one_step_averaging}\textup{(a)} to the octave laws
+of $(1\pm F)/2$ with $w=v-1$, $u=s$ and exponent three. The
+exceptional set is contained in $[1,2^s]$. Replacing
+$\mathcal I_{v-1}$ by $(2^{v-1},2^v]$ costs $O(2^{-v})$ at the
+endpoints. Thus for $v>s+\sqrt s$ the means $m(v)=(1\pm M_F(v))/2$
+satisfy
+\[
+ m(v)\le\tfrac12\bigl(m(v-1)+m(v+\theta-1)\bigr)+O((v-s)^{-3}).
+\]
+Apply \cref{walk_averaging}\textup{(b)} with lower stop $s+\sqrt s$.
+The total error is $O(\sum_{i\ge0}(\sqrt s+i)^{-3})=O(1/s)$.
+Averaging over octaves of heights $b,b-1,\dots$ above the stop
+leaves mass at most $2^{s+\sqrt s-b}$. The two signs give the
+two bounds.
+\end{proof}
+
+Assume the hypotheses of \cref{rise_law} and write $u=\log_2 M$.
+We will compare a rise in one segment with events beginning $k_0$
+segments later. First fix an integer $k_0>9/(\gamma c_1)$, with
+$c_1$ from \cref{prefix_resampling}. Then take
+\[
+ 0<\epsilon<\min\left(\frac1{12},\frac{\gamma}{16k_0},
+              \frac{c\gamma}{16},\frac c{4\kappa_{\mathrm{rise}}}\right).
+\]
+Use the decreasing heights and first entrance times
+\[
+  b_j=b(1-\epsilon)^{j+1},\qquad
+  t_j=\inf\{i\ge0:x_i\le2^{b_j}\}\qquad(j\ge0).
+\]
+Let $j_*$ be the last index with $b_{j_*}\ge u$. We have
+$j_*\to\infty$ since $u\le\log_2 b$. For $0\le j<j_*$ let $E_j$ be
+the event that both $t_j,t_{j+1}$ are finite and some
+$t_j\le i<q<t_{j+1}$ satisfy
+\[
+  x_q\ge M,\qquad x_q/x_i\ge W(\lceil\log_2 x_q\rceil).
+\]
+The cutoff is automatic since $b_{j+1}\ge u$. The event $E_j$
+has no time limit. We bound its probability using $W$ at two
+heights on either side of $b_j$. This allows jumps in $W$. Put
+\[
+  p_j^-=\frac{\kappa_{\mathrm{rise}}\epsilon b_j}
+                   {W(\lceil(1+3\epsilon)b_j\rceil)},\qquad
+  p_j^+=\frac{\kappa_{\mathrm{rise}}\epsilon b_j}
+                   {W(\lceil(1-3\epsilon)b_j\rceil)}.
+\]
+
+\begin{lemma}[Rises between successive entrances]\label{segment_rises}
+For $0\le j<j_*$ and every $0\le f\le1$ satisfying $f(Tx)=f(x)$
+for $x>2^{b_{j+k_0}}$,
+\[
+  p_j^-\E_b f-\delta_j\le\E_b[\ind_{E_j}f]
+                       \le p_j^+\E_b f+\delta_j.
+\]
+Also $\Pr_b(E_j\cap E_k)\le\delta_j$ for
+$j<k<\min(j+k_0,j_*)$. Here the errors are nonnegative and
+\[
+  \delta_j=\bigl(O_{k_0,c}(\epsilon)+o_\epsilon(1)\bigr)p_j^+
+                                   +O_\epsilon(1/b_j),
+\]
+with $o_\epsilon(1)\to0$ uniformly as $u\to\infty$ for fixed $\epsilon$.
+\end{lemma}
+
+\begin{proof}
+We enclose the random segment between two deterministic time
+intervals and apply the fixed-count window estimate to each. The
+delay in \cref{prefix_resampling} must be short enough that the
+weight $f$ still has its original value.
+
+\emph{Choice of times.}
+Write $s=b_j$. Above $2^s$ a step shifts all finite entrance times
+from index $j$ onward one step earlier and preserves every miss. Thus
+$(\ind_{E_j}-p_j^\pm)f$ and $\ind_{E_j\cap E_k}$ are invariant there.
+Both functions have absolute value at most one since
+$0\le p_j^-\le p_j^+\le\kappa_{\mathrm{rise}}\epsilon/(c(1-3\epsilon))<1$.
+For large $u$ at fixed $\epsilon$ we have $b\ge s+2\sqrt s$.
+By \cref{octave_strip} it suffices to prove the bounds with $x$
+uniform on the integers in $(2^{v-1},2^v]$, $v\in I_s$.
+
+The walk takes about $L=\epsilon s/\gamma$ steps to lose $\epsilon s$
+in height. Use $h$ steps to test the rise, retain the state at $d$
+and allow $n$ steps to cover all $k_0$ segments, where
+\[
+ h=\lceil2L\rceil,\qquad d=\lfloor k_0\epsilon s/3\rfloor,\qquad
+ n=\lceil2k_0L\rceil .
+\]
+For large $s$ we have $d\le n\le s/4$ by the choice of $\epsilon$,
+and $h\le c_1d$ since $h/d\to6/(\gamma k_0)<c_1$. Also
+\[
+ 1-k_0\epsilon\le(1-\epsilon)^{k_0}
+ \le e^{-k_0\epsilon}\le1-k_0\epsilon/2.
+\]
+Even $d$ halvings leave the height above
+$s-d\ge(1-k_0\epsilon/3)s>b_{j+k_0}$. Thus $f(x)=f(T^dx)$
+throughout this octave.
+
+\emph{Locating the segment.}
+By \cref{lemma_parity_bijection} the first $n$ parities have the fair
+law up to error $O(2^{n-v})$, from the incomplete block. Evaluate
+$\varsigma_i$ on these parities, so $\varsigma_i=\theta J_i(x)-i$.
+Throughout this window $x_i\ge2^{3s/4}$, since $v-1>s$ and $n\le s/4$.
+By \cref{def_state_offset_correction} each odd step from $y$ adds
+$\log_2(1+1/(3y))$ to the log gain. Hence
+\begin{equation}\label{largest_rise_ratio}
+  \log_2(x_q/x_i)=\varsigma_q-\varsigma_i+O(2^{-s/2})
+           \qquad(0\le i<q\le n).
+\end{equation}
+By \cref{lem_binomial_estimates}\textup{(iii)}, except with probability
+$O_\epsilon(e^{-c_\epsilon s})$ for some $c_\epsilon>0$,
+$|\varsigma_i+\gamma i|\le\epsilon^2s/3$ simultaneously for $i\le n$.
+Indeed, for each $i\ge1$ the fair probability of failure is at most
+$2\exp(-2\epsilon^4s^2/(9\theta^2i))$. Since
+$\log_2 x=s+\sqrt s+O(1)$, off this exceptional set
+\[
+  |\log_2 x_i-(s-\gamma i)|\le\epsilon^2s/2\qquad(0\le i\le n).
+\]
+At time $n$ the height is at most $(1-k_0\epsilon)s\le b_{j+k_0}$.
+Thus $t_{j+k_0}\le n$. The height is at most $s$ at
+$\lceil\epsilon L\rceil$, stays above $(1-\epsilon)s$ through
+$\lfloor(1-\epsilon)L\rfloor$, and is at most $(1-\epsilon)s$ at
+$\lceil(1+\epsilon)L\rceil$. Thus on integer times
+\[
+ [\lceil\epsilon L\rceil,\lfloor(1-\epsilon)L\rfloor]
+ \subset[t_j,t_{j+1})\subset[0,\lceil(1+\epsilon)L\rceil]\subset[0,h].
+\]
+Through $h$ the heights lie between $(1-3\epsilon)s$ and
+$(1+3\epsilon)s$.
+
+\emph{One rise with a weight.}
+Write $W_\pm=W(\lceil(1\pm3\epsilon)s\rceil)$ and
+$K_\pm=(1\pm\epsilon)W_\pm$. Let $G_+$ test for a gain
+$2^{\varsigma_q-\varsigma_i}\ge K_+$ within the inner deterministic
+interval, and $G_-$ for a gain of at least $K_-$ within the outer
+interval ending at $\lceil(1+\epsilon)L\rceil$. Monotonicity of $W$
+and \eqref{largest_rise_ratio} give
+$G_+\subseteq E_j\subseteq G_-$ off the exceptional set.
+
+Let $a_\pm(k)$ be the probability of $G_\pm$ for a uniform word
+of length $h$ with $k$ ones. On the entire octave, before excluding
+any exceptional starts, apply \cref{prefix_resampling} to the first
+$h$ parities with the weight $f(T^dx)=f(x)$. The resampled word
+is independent of $x$ given $J_h(x)$, so
+\[
+ M_{\ind_{G_\pm}f}(v)
+  =M_{a_\pm(J_h)f}(v)+O(d^{-3}).
+\]
+The counts outside
+$|J_h(x)-h/2|\le\sqrt{10h\ln h}$ cost $O(h^{-3})$ by the fair
+comparison and the binomial tail bound. At every remaining count
+the resampled word has the conditional law in \cref{window_gains}.
+Both intervals have length $(1+O(\epsilon))L$ for large $s$,
+and $K_+\ge K_-\ge(1-\epsilon)(1-3\epsilon)cs\ge h$.
+Consequently
+\[
+ M_{\ind_{G_\pm}f}(v)
+   =p_j^\mp M_f(v)+
+     \bigl(O_c(\epsilon)+o_\epsilon(1)\bigr)p_j^+
+     +O_\epsilon(s^{-3}).
+\]
+Indeed $D_{\mathrm{rise}}L/(\mu_-W_\pm)=p_j^\mp$ by \cref{rise_constant},
+and $h/K_\pm\ll p_j^+\ll_c\epsilon$ controls the quadratic error.
+The two inclusions now prove the weighted bounds on the octave.
+
+\emph{Two nearby rises.}
+Both rises finish by $n$ off the exceptional set, since
+$k+1\le j+k_0$. They require disjoint gains
+$2^{\varsigma_q-\varsigma_i}$ of factors at least $W_-/2$ and
+$cs/4$, respectively.
+Here we used \eqref{largest_rise_ratio} and the lower height bound
+$s/2$ through $n$. For fixed ordered starts the first gain must
+finish by the second start. Under the fair law the joint probability
+is at most $8/(csW_-)$ by \eqref{largest_rise_maximal} and independence.
+Summing over starts costs
+$O(n^2/(csW_-))=O_{k_0,c}(\epsilon p_j^+)$. The incomplete block
+and exceptional set have exponentially small mass. Adding the
+$O(1/s)$ error of \cref{octave_strip} proves the lemma.
+\end{proof}
+
+\subsection{The probability of avoiding a rise}
+
+\begin{proof}[Proof of \cref{rise_law}]
+For a product estimate we must separate the test in segment $j$
+from those in the following segments. We temporarily omit the next
+$k_0-1$ tests and use the bound for two nearby rises to control the
+error. We then compare segment avoidance on $\mathcal B$ with
+$\mathcal A$, including the deadline. Throughout, $k_0,c$ are fixed
+and implied constants may depend on them. We take $b\to\infty$ first
+for fixed $\epsilon$.
+
+\emph{Removing the adjacent tests.}
+For $0\le n\le j_*-k_0$ put
+\[
+  F_j=f\ind_{\mathcal B}\prod_{j\le k<n}(1-\ind_{E_k}),
+  \qquad q_j=\E_b F_j\qquad(j\ge0).
+\]
+In particular $F_j=f\ind_{\mathcal B}$ if $j\ge n$. For $0\le j<n$,
+$F_{j+k_0}$ is invariant above $2^{b_{j+k_0}}$. Indeed
+$b_{j+k_0}\ge u$, and deleting the first step there shifts all
+relevant entrance times without changing the tests. By the pair
+estimate of \cref{segment_rises},
+\[
+ \begin{aligned}
+  q_{j+1}-q_j
+    &=\E_b[\ind_{E_j}F_{j+1}]\\
+    &=\E_b[\ind_{E_j}F_{j+k_0}]+O(k_0\delta_j).
+ \end{aligned}
+\]
+Indeed the removed factors matter here only on
+$E_j\cap E_k$ for some $j<k<\min(j+k_0,n)$. With weight one the
+same lemma gives
+$0\le q_{j+k_0}-q_{j+1}\ll\epsilon+o_\epsilon(1)$ by a union bound,
+since $p_k^+\ll\epsilon$ and $b_k\ge u$ for the omitted indices.
+In the weighted estimate with $F_{j+k_0}$ this error is multiplied
+by at most $p_j^+$ when we replace $q_{j+k_0}$ by $q_{j+1}$. Hence
+\begin{equation}\label{largest_rise_squeeze}
+  (1-p_j^+)q_{j+1}-\delta'_j\le q_j
+       \le(1-p_j^-)q_{j+1}+\delta'_j,
+\end{equation}
+where $\delta'_j\ge0$ and
+$\delta'_j=(O(\epsilon)+o_\epsilon(1))p_j^++O_\epsilon(1/b_j)$
+uniformly in $j$ and $f$.
+
+\emph{Summing over heights.}
+To iterate \eqref{largest_rise_squeeze} even when the thresholds
+jump, put
+\[
+  S_n=\int_{b_n}^{b_0}\frac{dy}{W(\lceil y\rceil)}.
+\]
+For $\alpha=1\pm3\epsilon$ and $b_{j+1}\le y\le b_j$ we have
+\[
+  \frac{1}{W(\lceil\alpha y/(1-\epsilon)\rceil)}
+  \le\frac{1}{W(\lceil\alpha b_j\rceil)}
+  \le\frac{1}{W(\lceil\alpha y\rceil)}.
+\]
+Integrate over these intervals of lengths $\epsilon b_j$ and sum
+over $j<n$. In the outer integrals change variables by the indicated
+factors $a=1+O(\epsilon)$. Each endpoint moves at a cost at most
+$|\ln a|/c$ because $1/W(\lceil y\rceil)\le1/(cy)$. Thus
+\[
+  \sum_{j<n}p_j^\pm=\kappa_{\mathrm{rise}} S_n+O(\epsilon(1+S_n)),
+  \qquad
+  \sum_{j<n}\frac{1}{b_j}\ll\frac{1}{\epsilon u},
+\]
+the second bound by geometric summation. For bounded $S_n$, iterate
+\eqref{largest_rise_squeeze}. The factors $1-p_j^\pm$ lie in $[0,1]$,
+so the accumulated errors on either side are at most
+\[
+ \begin{aligned}
+ \sum_{j<n}\delta'_j
+   &\le \bigl(O(\epsilon)+o_\epsilon(1)\bigr)\sum_{j<n}p_j^+
+        +O_\epsilon(1/u)\\
+   &=O(\epsilon(1+S_n))+o_\epsilon(1).
+ \end{aligned}
+\]
+Since $\sum_{j<n}(p_j^\pm)^2\ll\epsilon\sum_{j<n}p_j^\pm$,
+expanding $\ln(1-p)=-p+O(p^2)$ and using
+$q_n=\E_b[f\ind_{\mathcal B}]$ gives
+\begin{equation}\label{largest_rise_product}
+  q_0=\E_b[f\ind_{\mathcal B}]e^{-\kappa_{\mathrm{rise}} S_n}
+                  +O(\epsilon(1+S_n))+o_\epsilon(1).
+\end{equation}
+
+\emph{Escaping starts.}
+The deadline allows $5b$ steps to enter a fixed small interval and
+$b$ further steps to produce a rise. By
+\cref{visit_deadlines}\textup{(c)},
+\begin{equation}\label{largest_rise_deadline}
+  \limsup_{b\to\infty}\Pr_b\Bigl(\min_{0\le i\le5b}x_i>2^H\Bigr)
+                  \ll_A H^{-A}\qquad(H\ge2,\ A>0).
+\end{equation}
+The set of sites of any one escaping orbit has natural density zero,
+even though its entire component would have positive density.
+For fixed $H\ge2$ only finitely many of its sites can ever
+visit $[1,2^H]$, since the orbit tends to infinity by
+\cref{lemma_trichotomy}. From any of its other sites the orbit stays
+above $2^H$ forever. By \eqref{largest_rise_deadline} the upper
+limiting proportion of orbit sites through $2^b$ is therefore $O(1/H)$.
+For arbitrary cutoffs this costs at most a factor of two. Let $H$
+tend to infinity.
+
+Consequently, from each fixed escaping site $z$ the maximum
+$y=\max_{1\le i\le b}T^iz$ satisfies $y/b\to\infty$. Indeed, the
+$b$ values are distinct and lie in a set with only $o(y)$ elements
+through $y$. For an escaping start visiting $[1,2^H]$ by step $5b$,
+take $z$ at that visit. For fixed $H$ the estimate is uniform over
+the finitely many possible $z$. Here we need the upper hypothesis
+on $W_b$. For all large $b$,
+\[
+  y\ge b\ge M,\qquad W(\lceil\log_2 y\rceil)
+         \le c'b+2\varepsilon_b y\le 2^{-H}y\le y/z.
+\]
+These two sites witness \eqref{largest_rise_pair}. Applying
+\eqref{largest_rise_deadline} again and then letting $H\to\infty$
+proves $\Pr_b(\mathcal A\setminus\mathcal B)=o(1)$.
+
+\emph{Rises across entrances.}
+Take $n=j_*-k_0$. Each first entrance at a positive time is a new
+strict minimum. For an endpoint strictly inside a segment we can
+therefore replace a start in an earlier segment by the current
+entrance, increasing the ratio. The required factor depends only on
+the unchanged endpoint. An entrance itself cannot end a qualifying
+rise since $cu>1$ for large $b$. Equal successive entrance times
+give empty segments.
+
+\emph{Before the first segment.}
+Before $t_0$ the required gain is at least $cb_0$. Let
+$h_0=\lceil2\epsilon b/\gamma\rceil$. The first $h_0$ parities are
+exactly fair by \cref{lemma_parity_bijection}, since $h_0\le b$.
+Except with probability $O(2^{-\sqrt b})$ we have
+$\log_2 x\ge b-\sqrt b$. Then every site through $h_0$ is at least
+$2^{b/2}$, so the corrections to all log gains on this window
+are exponentially small. The walk has mean change at most
+$-2\epsilon b$ and variance $O(b)$ at $h_0$. Since $\log_2 x\le b$,
+Chebyshev's inequality gives $t_0\le h_0$ except with probability
+$o_\epsilon(1)$.
+For any fixed starting time a qualifying rise in this window before
+$t_0$ requires a fair gain of at least $cb_0/2$. By
+\eqref{largest_rise_maximal}, summing over starting times costs at
+most $2h_0/(cb_0)=O(\epsilon)+O(1/b)$.
+
+\emph{Near and below the cutoff.}
+The last $k_0$ omitted segments before $t_{j_*}$ cost
+$O(k_0\epsilon)+o_\epsilon(1)$ by \cref{segment_rises} with weight one.
+Fix a large height $H$ and continue the geometric sequence to the
+last index $j_H$ with $b_{j_H}\ge H$. For large $b$ we have
+$j_H>j_*$. By \eqref{largest_rise_deadline}, $t_{j_H}\le5b$ except
+on a set of upper limiting probability $O(1/H)$. On this event of
+timely entrance all preceding segments are complete by $5b$, so a
+rise counted in them respects the $6b$ deadline. On $\mathcal B$
+all sites from $t_{j_H}$ onward are bounded in terms of $H,\epsilon$
+alone, since $b_{j_H}<H/(1-\epsilon)$ and the finitely many
+nonescaping continuations are bounded. For large $b$ no such
+endpoint reaches $M$.
+
+It remains to consider $j_*\le j<j_H$. Put $s=b_j$. The indicator
+of a qualifying pair within $[t_j,t_{j+1})$, requiring both entrances
+finite and retaining the cutoff $x_q\ge M$ at the later time $q$,
+is invariant above $2^s$. As before we impose no time limit on the
+pair. Apply \cref{octave_strip}. For $v\in I_s$ a window of
+$h_s=\lceil2\epsilon s/\gamma\rceil$ steps reaches the next threshold
+except with probability $O_\epsilon(e^{-c_\epsilon s})$. Indeed the
+initial height is at most $s+\sqrt s$, the fair mean change is at
+most $-2\epsilon s$, and for large $H$ the incomplete block and
+logarithmic corrections are exponentially small as in
+\eqref{largest_rise_ratio}. The binomial tail bound now applies.
+
+For $j=j_*,j_*+1$ the cutoff requires a factor at least $cu$. Since
+$s\le b_{j_*}<u/(1-\epsilon)$, summing \eqref{largest_rise_maximal}
+over starting times costs at most $2h_s/(cu)=O(\epsilon)+O(1/s)$.
+For $j\ge j_*+2$ we have $s\le(1-\epsilon)u$. To reach $M$ anywhere
+in the window from $x\le2^{s+\sqrt s}$ requires a fair gain from
+time zero of at least $2^{u-s-\sqrt s}/2$. Its probability is
+$O(2^{s+\sqrt s-u})=O_\epsilon(1/s)$ for $H$ large enough, since
+$u-s\ge\epsilon s/(1-\epsilon)$. Including the octave errors, the
+total cost over these lower segments is
+$O(\epsilon)+O_\epsilon(1/H)$, since $\sum_{j<j_H}1/b_j\ll1/(\epsilon H)$.
+
+Thus, except on the sets just bounded, avoidance on $\mathcal B$
+agrees with avoidance of $E_0,\dots,E_{n-1}$ on $\mathcal B$.
+Using $0\le f\le1$ and the estimate on escaping starts, and taking
+$H\to\infty$ after $b\to\infty$ at fixed $\epsilon$, we obtain
+\begin{equation}\label{largest_rise_ends}
+  \bigl|\E_b[f\ind_{\mathcal A}]-q_0\bigr|
+      \le O(\epsilon)+o_\epsilon(1)\qquad(n=j_*-k_0).
+\end{equation}
+
+\emph{Bounded and divergent sums.}
+The sum $\Sigma_b$ is the integral of $1/W(\lceil y\rceil)$ from
+$\lceil u\rceil-1$ to $b$. We have $b_0=(1-\epsilon)b$ and
+$u\le b_{j_*-k_0}<u(1-\epsilon)^{-k_0-1}$. The bound $1/(cy)$
+for the integrand gives
+$\Sigma_b=S_{j_*-k_0}+O(\epsilon+1/u)$.
+On any subsequence with $\Sigma_b$ bounded, apply
+\eqref{largest_rise_product} with $n=j_*-k_0$ and
+\eqref{largest_rise_ends}, then let $\epsilon\downarrow0$ to obtain
+\eqref{largest_rise_weighted}.
+
+If $\Sigma_b\to\infty$, fix $B_0>0$ and stop at the first $n$ with
+$S_n\ge B_0$. For large $b$ this gives $n\le j_*-k_0$ and
+$S_n\le B_0+O(\epsilon)$, by integrating $1/(cy)$ over one segment.
+Avoidance on the full sequence of $j_*-k_0$ segments implies
+avoidance on this shorter prefix. Thus \eqref{largest_rise_ends}
+bounds $\E_b[f\ind_{\mathcal A}]$ by the shorter prefix mean plus
+$O(\epsilon)+o_\epsilon(1)$. By \eqref{largest_rise_product},
+letting $\epsilon\downarrow0$ bounds its upper limit by
+$e^{-\kappa_{\mathrm{rise}} B_0}$. Let $B_0\to\infty$. This proves
+\eqref{largest_rise_weighted} in this case too. Every subsequence
+has a further subsequence of one of these two types. All estimates
+are uniform in $f$. Taking $f=1$ and using
+$\Pr_b(\mathcal B)\to1-\delta_e$ from \cref{landing_law}\textup{(e)}
+completes the proof.
+\end{proof}
+
+\subsection{Numerical value of the rise constant}
+
+The calculation uses finite words under both biases. The probability
+of a late crossing under one law is bounded by the probability of
+survival up to the cutoff under the other.
+
+\begin{proposition}[The rise constant]\label{rise_numerical}
+The constant in \cref{rise_law} satisfies
+\[
+ 0.436181683<\kappa_{\mathrm{rise}}<0.436181684 .
+\]
+\end{proposition}
+
+\begin{proof}
+For each sign let $C^\pm_{n,k}$ count words with $k$ ones in $n$
+steps for which $\pm\varsigma_i>0$ at every $1\le i\le n$.
+Start with $C^\pm_{0,0}=1$ and use zero outside $0\le k\le n$.
+Appending a zero or a one and testing the new height gives
+\[
+ C^\pm_{n,k}=\ind_{\{\pm(3^k-2^n)>0\}}
+             (C^\pm_{n-1,k}+C^\pm_{n-1,k-1})\qquad(n\ge1).
+\]
+The survival probabilities through time $N$ under the fair and
+tilted laws are respectively
+\[
+ F^\pm=2^{-N}\sum_k C^\pm_{N,k},\qquad
+ B^\pm=4^{-N}\sum_k3^k C^\pm_{N,k}.
+\]
+For example $F^-=\Pr(\tau_\uparrow>N)$ and
+$B^-=\Pr_+(\tau_\uparrow>N)$. Change law on the words stopped at
+the first crossing after survival through $N$. Since the first ascent
+is finite almost surely under $\Pr_+$ and the first descent under
+$\Pr$, we obtain
+\[
+ \begin{aligned}
+ F^--\pi_f
+  &=\E_+\bigl[2^{-\varsigma_{\tau_\uparrow}}
+        \ind_{\{\tau_\uparrow>N\}}\bigr]\le B^-,\\
+ B^+-\pi_3
+  &=\E\bigl[2^{\varsigma_{\tau_-}}\ind_{\{\tau_->N\}}\bigr]\le F^+ .
+ \end{aligned}
+\]
+Both errors are nonnegative. In fact the step sizes give lower
+bounds $2B^-/3$ and $F^+/2$, which we will not need.
+
+Put $a=\ln(4/3)$, $r=\ln(27/16)$ and $s=\ln2$. For each logarithm
+set $u=(x-1)/(x+1)$ and integrate the geometric series for
+$2/(1-u^2)$ to obtain
+\[
+ 0<\ln x-2\sum_{j=0}^{19}\frac{u^{2j+1}}{2j+1}
+   \le\frac{2u^{41}}{41(1-u^2)} .
+\]
+At $N=512$ the recurrence and these rational bounds give the following
+table. An entry $m$ places the indicated number in
+$[m,m+1]\cdot10^{-12}$. The program \texttt{rise\_value.py}
+reproduces these comparisons using integer and rational arithmetic.
+\[
+ \begin{array}{c|r@{\qquad}c|r}
+ F^- & 286315396539 & a & 287682072451\\
+ B^- & 12           & r & 523248143764\\
+ F^+ & 16           & s & 693147180559\\
+ B^+ & 380050696654 &   &
+ \end{array}
+\]
+Subtracting the upper error bounds from the lower survival bounds
+gives the left endpoints in
+\[
+ \begin{aligned}
+ 10^{12}\pi_f&\in[286315396526,286315396540],\\
+ 10^{12}\pi_3&\in[380050696637,380050696655].
+ \end{aligned}
+\]
+Since $\gamma=a/(2s)$ and $\gamma_+=r/(4s)$, \cref{rise_survival}
+gives $D_{\mathrm{rise}}=4\pi_f\pi_3^2/r$ and
+$\kappa_{\mathrm{rise}}=8s(\pi_f\pi_3)^2/(ar)$. Using lower
+numerators and upper denominators for the lower bounds, and
+reversing the choices for the upper bounds, gives
+\[
+ \begin{aligned}
+ 10^{12}D_{\mathrm{rise}}&\in[316140447396,316140447443],\\
+ 10^{12}\kappa_{\mathrm{rise}}&\in[436181683396,436181683484].
+ \end{aligned}
+\]
+This proves the claimed enclosure.
+\end{proof}

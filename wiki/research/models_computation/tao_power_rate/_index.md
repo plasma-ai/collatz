@@ -5,7 +5,7 @@ desc: Conditional power density through joint mixing; positive weighted phases a
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-11-25T08:44:18Z
+updated: 2026-12-21T20:56:10Z
 ---
 
 # A power rate in the density frame
@@ -14,13 +14,19 @@ updated: 2026-11-25T08:44:18Z
 
 [[research/models_computation/tao_power_rate/arithmetic_limits|arithmetic_limits]]: An effective pairwise depth bound, a fixed-description count and exact staircase witnesses leave the growing common-frequency budget open.
 
+[[research/models_computation/tao_power_rate/component_minimum|component_minimum]]: The least member coprime to three determines the minimum odd count in each sufficiently high dyadic interval. A bound on arithmetic progressions measures how rarely a unit fails to save one odd step.
+
 [[research/models_computation/tao_power_rate/conditional_entropy|conditional_entropy]]: Exact-size digit entropy gives a positive equivalent mixing interface; coherent posterior packets and tilted composition fibers isolate the remaining actual-law estimate.
 
 [[research/models_computation/tao_power_rate/evidence/_index|evidence/]]: Exact binomial and cyclic identities, complex phase compositions and finite integer passage diagnostics; no asymptotic certificate.
 
 [[research/models_computation/tao_power_rate/fixed_height_fourier|fixed_height_fourier]]: Exact composition windows retain the mixing target; polynomially probable overlapping long triangles rule out a local exponential overlap charge.
 
+[[research/models_computation/tao_power_rate/meeting_time_densities|meeting_time_densities]]: Two midpoints share one endpoint. Counting their meetings with a bounded time difference recovers each cycle length's share of the positive integers.
+
 [[research/models_computation/tao_power_rate/overlap_continuation|overlap_continuation]]: An exact central-fiber restart retains an exponentially growing quotient core; finite counts locate later white marks but leave uniform decay open.
+
+[[research/models_computation/tao_power_rate/paired_delay|paired_delay]]: At each sufficiently large binary length, exponentially many pairs in each branch resist every smaller synchronized partner coprime to three for a linear number of steps beyond their length.
 
 [[research/models_computation/tao_power_rate/phase_and_passage_tests|phase_and_passage_tests]]: Finite head-phase and integer-passage tests distinguish actual joint mixing from height-only countermodels and generic operator contraction.
 
@@ -30,14 +36,31 @@ updated: 2026-11-25T08:44:18Z
 
 [[research/models_computation/tao_power_rate/tree_and_pinning|tree_and_pinning]]: Exact permutation and pinning mechanisms retain their narrower scopes; the missing step is a uniform common-frequency lower tail or weighted description bound.
 
+[[research/models_computation/tao_power_rate/two_syracuse_atoms|two_syracuse_atoms]]: A report on two ways to bound the first-visit tree at minus one.
+Keeping the displacement of each word in the tree locates the second
+largest atom, including its changes of address at small depths.
+
 ***
 
 ## Target and route
 
 The target is $\overline d_{\log}\{N\text{ odd}:
 \operatorname{Syr}_{\min}(N)>K\}\leq CK^{-\theta}$ for some
-$\theta>0$. The frame is logarithmic density and first passage. This remains
-open. A power density bound alone does not prove convergence of every orbit.
+$\theta>0$. The estimate holds with $\theta=781/10000$ by
+[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708(a)(iii)]]
+at tier 0, using L13632 and L13707(a) with ineffective onset.
+Indeed, the shortcut and Syracuse minima agree on odd starts. Between
+successive odd sites the values after the first step decrease to the
+next odd site. The count $A(X)$ of these exceptional odd starts through
+$X$ is thus at most $E_1(X,K)\ll XK^{-\theta}$. Partial summation gives
+$$
+ \sum_{\substack{x\le X,\ x\ {\rm odd}\\ \operatorname{Syr}_{\min}(x)>K}}
+ \frac1x=\frac{A(X)}X+\int_1^X\frac{A(t)}{t^2}\,dt
+ \ll (1+\log X)K^{-\theta}.
+$$
+
+A power bound alone does not prove convergence of every orbit.
+The joint mixing route to such a bound remains open.
 
 1. [[theory/models_computation/tao_power_rate/notation|Define the joint offset-size law and the stopped black-triangle exploration]].
 2. Obtain a uniform estimate using one frequency at all encountered conductors. Alternatives are [[theory/models_computation/tao_power_rate/L1154_entry_budget_recurrence/_index|an entry-potential bound below 2n]], [[theory/models_computation/tao_power_rate/L1157_white_mark_kernel/_index|exponential decay of the exact weighted white-point expectation]], [[theory/models_computation/tao_power_rate/L1162_uniform_odd_core_decay/_index|a twisted odd-core estimate with uniform core growth]], and [[theory/models_computation/tao_power_rate/L1168_reached_energy_observation/_index|a late phase observation on actual reached energy]]. **Gap:** none of these uniform inputs is proved.
@@ -405,7 +428,7 @@ least nonconvergent start and choose an iterate $a\leq3b+1$ prime to three.
 Predecessors of $a$ have minimum at least $b$; use the strict threshold
 $K=b-1$ when applying the bad-set bound. A sufficiently strong, effective
 polynomial lower bound for their density could then conflict with the upper
-bound. No such predecessor theorem or favorable exponent comparison is
-proved here, and no unrefereed predecessor result is a premise. The random
-scale near $1/a$ explains why an arbitrary positive upper exponent does not
-complete that stronger route.
+bound. For an odd such $a$, [[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795 at tier 0]]
+gives a lower bound of order $1/a$ for the lower density.
+For $a$ comparable to $b$ this is too small to contradict the upper
+bound of order $(b-1)^{-781/10000}$.

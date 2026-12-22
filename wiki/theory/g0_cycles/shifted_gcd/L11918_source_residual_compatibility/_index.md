@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11906"]
 created: 2026-10-29T15:40:00Z
-updated: 2026-10-29T16:10:22Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11918: Compatibility of complete source residuals
@@ -58,8 +58,7 @@ same positive ordinary source is zero at a coarse radius, it remains zero
 at a finer compatible radius. The converse is not asserted. Equations
 (1)-(3) alone supply no independent second divisor or height-range bound.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) is author-recorded, tier 0. The statement is
 closed at that standing; it does not exclude the ordinary common-coast cycle

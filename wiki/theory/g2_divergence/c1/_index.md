@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:36:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-19T01:57:34Z
 ---
 
 # theory/g2_divergence/c1
@@ -52,6 +52,11 @@ node 8); above any multiple of 3 the backward tree is exactly the
 doubling ray, with an exact ancestor count -- the first
 equality-grade subsystem, exact but density zero; and 3 in Anc(1).
 Proved; map: C.
+
+[[theory/g2_divergence/c1/L14104_many_collisions_at_one_cutoff/_index|L14104_many_collisions_at_one_cutoff/]]: One cutoff gives many keys with more than one inverse
+transition. This holds both for the affine key with two
+generations of data and, at any fixed lattice depth,
+for the pure lattice key with one generation.
 
 [[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14_odd_children_rotation/]]: L14 (odd children rotation): the odd children of an odd non-3-multiple
 u form the single affine orbit of sigma(x) = 4x+1; sigma is a full

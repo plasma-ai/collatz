@@ -14,7 +14,7 @@ sources: []
 research_state: ready
 review_status: unreviewed
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-08T01:53:28Z
+updated: 2026-12-15T22:58:41Z
 ---
 
 # research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object
@@ -37,7 +37,10 @@ boundary (orbit-only witness, profile grid, census).
 Everything below is tier 0, author-recorded: the compiler theorem and the fence are
 candidate arguments (the independent audit folded below is itself a
 candidate record and awards no tier), the sign-site counts are computations, and the published-boundary statements are cited literature, not
-results of this tree. Nothing here beats Kaščák's modulus-396 record.
+results of this tree. The
+[[theory/models_computation/L14001_small_universal_maps/_index|construction in L14001]]
+uses a different encoding and goes below 396 with several steps per
+instruction.
 
 ## Independent verification fold
 
@@ -58,8 +61,8 @@ discipline; both grade witnesses, \(b(P)\ge6\), \(b(U_2)=270\), and the
 qualified comparison \(1620>396\) survived. Fence 2's displayed modulus-1
 identity was false by one omitted nonnegative term, and its total-positive
 `GCF(396)` endpoint was not entailed by the cited partial-OLOA construction.
-The corrected identity and the missing model-preserving totalization
-obligation are stated below. The lead is therefore refuted as originally
+The corrected identity and a separate construction for the endpoint
+are given below. The lead is therefore refuted as originally
 stated; this page is a candidate repair, not a tier promotion. L19 supplies
 the setting and L315 context only; the proofs here are self-contained apart
 from the published literature imports named at their use sites.
@@ -182,27 +185,18 @@ decider for the total-positive GCF class at any even \(m\) would decide exact
 Collatz-map reachability uniformly. This is an obstruction to a lower-side
 decidability proof, not an undecidability theorem.
 
-Kaščák's modulus-396 object remains a useful **qualified cross-format
-benchmark**, but the cited accessible descriptions give a partial one-state
-linear operator algorithm: branches may halt and values may be undefined
-when not nonnegative integers. The GCF class defined on this page is instead
-a total map \(\mathbb Z_{>0}\to\mathbb Z_{>0}\), integral and positive on
-every member of every residue class. No construction here totalizes the
-partial object at modulus 396 while preserving reachability. Consequently
-“total-positive `GCF(396)` reachability is undecidable” and any
-open-band/no-floor theorem resting on it are **unproved**. Their precise missing bridge is:
-
-> construct, at the same branch modulus 396, a total-positive GCF and a
-> computable encoding that preserves and reflects the partial OLOA's halting
-> reachability.
-
-Until that bridge is proved, the established axis inventory is only:
-\(m=1\) is decidable; every even-\(m\) decider would settle exact-map
-reachability; \(m=3\) is the smallest modulus **greater than 1** not
-containing the modulus-2 class; and 396 is a qualified partial-OLOA
-comparison currency. Statements
-about what is “open between” these values are literature-status statements,
-not consequences of the displayed mathematics.
+Kaščák's modulus-396 construction is a partial one-state linear
+operator algorithm. The partial convention by itself gives no
+total-positive reachability theorem. An independent route now gives
+the endpoint at tier 0. The
+[[theory/models_computation/L14001_small_universal_maps/derivation/reset|reset construction of L14001]]
+has a fixed total-positive map modulo 36 with c.e.-complete
+reachability of 1. Since \(396=11\cdot36\), restrict each affine rule
+to the eleven classes modulo 396 that it contains. This gives undecidable
+reachability even with one fixed map in \(\mathrm{GCF}(396)\).
+Its least modulus remains 36. The same argument applies to every
+multiple of 35 or 36. No conversion of the particular partial algorithm
+is needed.
 
 For the noncontainment at \(m=3\), the exact map itself is a witness:
 \(4,7,10\equiv1\pmod3\). Its values at the two even inputs are \(2,5\),
@@ -484,7 +478,7 @@ class that placement opens, and the price.
 
 | Axis | Anchor | Where the \(+1\) sits | Tool class | Price / finding |
 |---|---|---|---|---|
-| **M — branch modulus and completion** | Conway 1972 (rational-game denominators fix the period); Kaščák 1992 (modulus-396 universal one-state benchmark); the [[research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index\|L417/L566 complexity_transfer_ledger]] for placement discipline. Sub-axis **M2**: prime-power moduli = single-completion branch selection. | At the exact point, the odd-residue affine term. Conway's multiplicative compiler has no \(+1\) at all. In the offset compiler it dissolves into a table of target-label corrections plus baselines \((1-p)Q\) — an incidental coefficient \(+1\) there is not a distinguished Collatz carry. | Mixed-modulus residue arithmetic, CRT, rational games; on M2, \(p\)-adic dynamics and automata. | The toys compile at \(m=24,36\); at power-of-two state stride, \(m=24=3\cdot8\) and \(48=3\cdot16\), isolating 3 as the sole odd factor — spent exactly on the second counter's zero test. Fence 1′ prices the axis exactly inside the discipline: the modulus must carry one prime from each base beyond its valuation in \(Q\), so no prime-power modulus works and \(m\ge6\) with \(6\) forcing bases split across \(\{2,3\}\). Fence 2 proves modulus 1 decidable and the even-modulus exact-map obstruction; 396 is only a qualified partial-OLOA benchmark until the stated totalization bridge is supplied. |
+| **M — branch modulus and completion** | Conway 1972 (rational-game denominators fix the period); Kaščák 1992 (modulus-396 universal one-state benchmark); the [[research/g2_divergence/carry_four_gap_reduction_l417/leads/complexity_transfer_ledger/_index\|L417/L566 complexity_transfer_ledger]] for placement discipline. Sub-axis **M2**: prime-power moduli = single-completion branch selection. | At the exact point, the odd-residue affine term. Conway's multiplicative compiler has no \(+1\) at all. In the offset compiler it dissolves into a table of target-label corrections plus baselines \((1-p)Q\) — an incidental coefficient \(+1\) there is not a distinguished Collatz carry. | Mixed-modulus residue arithmetic, CRT, rational games; on M2, \(p\)-adic dynamics and automata. | The toys compile at \(m=24,36\); at power-of-two state stride, \(m=24=3\cdot8\) and \(48=3\cdot16\), isolating 3 as the sole odd factor — spent exactly on the second counter's zero test. Fence 1′ prices the axis exactly inside the discipline: the modulus must carry one prime from each base beyond its valuation in \(Q\), so no prime-power modulus works and \(m\ge6\) with \(6\) forcing bases split across \(\{2,3\}\). Fence 2 proves modulus 1 decidable and the even-modulus exact-map obstruction; L14001 gives complete reachability of 1 at 35, 36 and hence 396 outside this encoding discipline. |
 | **B — additive constants** | Conway 1972 obtains unpredictability with every \(b_r=0\); the exact map has one \(b_{\rm odd}=+1\); the L417 costume table requires the defect's placement to stay visible. | Conway: nowhere — sign-site idle, and this is structural (every \(b_r=0\) by construction). Offset compiler: arbitrary signed label and baseline corrections on many branches. Exact map: one fixed \(+1\), consumed on every odd step. | Affine conjugacies, Diophantine congruences, finite-control compression. | On the four-state toy the multiplicative compiler costs modulus 770 where arbitrary offsets cost 24 — a toy axis price, not a universal-modulus comparison. Restricting the whole correction table to the exact singleton \(+1\) destroys the state-update invariant; no repair is known. **The offset tables' zero count of intercept-exactly-\(+1\) branches is a labeling artifact, not evidence of \(+1\)-idleness**: a machine whose `DECJZ` zero target is its source label plus one produces such branches immediately (checked). The structural \(+1\)-idleness claim rests on the multiplicative compiler alone. |
 | **S — state and register coupling** | Conway encodes control as an exponent coordinate; Kaščák shows one state already suffices at the benchmark. | An external finite state merely relocates the \(+1\) to a selected transition; the offset compiler folds the state into \(n\bmod Q\), but its corrections still carry control. | Minsky machines, FRACTRAN, finite-control transducers. | Extra named states are not where the power lives — they arithmetize. The price is paid instead in residue labels, state primes, or additive corrections, so a multi-state simulation alone supplies no family-to-instance bridge. Inside the offset discipline the labels must be distinct, so \(Q\ge q\) and \(m=6Q\ge6q\). Allowing labels outside \([0,Q)\) does not lower the behavioral price: cross-status residue overlap makes congruence modulo \(Q\) itself a bisimulation. Hence \(Q\) is at least the number of behavioral bisimulation classes and \(m=6Q\) is at least six times that number, with no DEC-edge exception. The six-state division-cascade control shows that literal residue sharing can occur, but only between bisimilar copies. |
 | **D — branching geometry** | GCFs branch on congruences; Koiran--Cosnard--Garzon 1994 make 2-D piecewise-affine reachability undecidable while the general 1-D interval problem stays open; De Mol 2008/2009 locate tag simulation and the small-system frontier; [[theory/models_computation/L17_tag_system_equivalence/_index\|L17]]--[[theory/models_computation/L19_immortal_tag_configurations/_index\|L19]] carry the in-tree tag costume; Stérin--Woods give string presentations of the instance. | Congruence costume: an affine branch constant. Interval costume: an interval-selected translation. Word costume: the carry, output, or extra production symbols. A construction that forgets the marked translation is sign-blind. | CRT and rational games; polyhedral reachability; rewriting, automata, transducers. | Changing geometry is not a reduction. It earns ground only with an effective simulation back to the exact parity branches where the marked \(+1\) is actually read. |
@@ -506,7 +500,7 @@ against the row: the costume's \(+1\) sits nowhere distinguished, since the
 instance would enter only as one compiled machine's data; the row's finding
 already prices it, since changing geometry is not a reduction; and it says
 nothing about the open one-dimensional interval problem the row names or
-about Kaščák's modulus-396 record. No fence, grade or window on this page
+about Kaščák's modulus-396 construction. No fence, grade or window on this page
 changes.
 
 ## The itemized bridge obligation
@@ -604,7 +598,7 @@ sharpens to a 65-**class** threshold — this route beats 396, in the
 qualified cross-format currency of Fence 2, exactly when a
 compatible universal two-counter machine with at most 65 bisimulation
 classes exists (66 ties). No value for that minimum is claimed here, and no
-unqualified comparison to Kaščák's 396 follows — that record is for a partial OLOA
+unqualified comparison to Kaščák's 396 follows — that construction is a partial OLOA
 construction and this total-positive discipline's floor is not known to be comparable to
 it. The exhaustive check (all 169 two-state and all 15,625 three-state
 programs compile at \(Q=b(P)\), labels equal to the bisimulation class) is
@@ -718,7 +712,7 @@ necessary is not sufficient, and the 6-class shape space (one observation's
 class doubled) is the next finite question, sized at \(6^6\), \(6^7\) or
 \(6^8\) shapes as the doubled observation carries zero, one or two
 targets, but not run — and whether any compatible
-universal machine exists in the window. Nothing filed here beats 396.
+universal machine exists in the window. L14001 works outside this restricted compiler.
 
 ## Anchors
 
@@ -751,8 +745,7 @@ universal machine exists in the window. Nothing filed here beats 396.
   costume table, and the [[theory/models_computation/_index|area index]]'s ISLAND-23
   record.
 
-"396 is still the smallest published partial-OLOA universal branch modulus"
-rests on a literature survey plus accessible secondary descriptions, not
-on an exhaustive bibliographic proof, and must not be upgraded to a theorem
-about the total-positive GCF class. Ivanov's primary thesis was read and its
+For a comparison of the stopped machines with the total maps see
+the [[research/models_computation/small_residue_machines|report on small residue machines]].
+Ivanov's primary thesis was read and its
 \(U_2\) instruction inventory checked; the comparison remains cross-format.

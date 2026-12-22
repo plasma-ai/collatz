@@ -5,7 +5,7 @@ desc: Power density conditional on joint mixing; positive and odd-core recurrenc
 tags: []
 sources: []
 created: 2026-10-24T10:51:25Z
-updated: 2026-12-15T15:40:15Z
+updated: 2026-12-22T07:43:19Z
 ---
 
 # Power rates in the density frame
@@ -703,12 +703,487 @@ endpoint and count by at most a prescribed inverse log power.
 The modulus times the step may be a small power of the
 length. An entropy bound limits the possible range.
 
+[[theory/models_computation/tao_power_rate/L13901_harmonic_endpoint_sources/_index|L13901_harmonic_endpoint_sources/]]: At a fixed shortcut time the reciprocal endpoint weights split
+into a periodic numerator cut off by height and a sum of paths
+from signed masses with all logarithmic moments. Through input
+exp(cn) the normalized endpoint law approaches the mixture of
+the first n sites on one path per component in total variation.
+The law leaves the number of components open.
+
+[[theory/models_computation/tao_power_rate/L13902_powers_of_endpoint_weights/_index|L13902_powers_of_endpoint_weights/]]: Counting returns lets a single sum recover the power sums
+of all component densities, including those of escaping
+paths. Subtracting the zeta function gives convergence
+through every derivative at exponent one. The first
+derivative gives a criterion by entropy.
+Whether the entropy vanishes remains open.
+
+[[theory/models_computation/tao_power_rate/L13903_harmonic_weights_at_one_depth/_index|L13903_harmonic_weights_at_one_depth/]]: Weight each positive odd start by its reciprocal at the
+first visit to one in an odd map with three branches.
+The mass at depth n tends to a constant times the
+ordinary visiting density and has summable variation.
+The three branch counts approach a multinomial law.
+A series in three variables gives the limiting mass
+after multiplication by an explicit linear factor.
+
+[[theory/models_computation/tao_power_rate/L13904_matching_two_intervals/_index|L13904_matching_two_intervals/]]: Every positive start reaches one exactly when one can
+match almost all of the first 3N integers to three copies
+of the next N, at equal time, site and odd count, along
+some sequence. Two other criteria allow reuse of partners
+near a prescribed ratio or even different meeting times.
+The proof does not construct the required partners
+without assuming convergence.
+
+[[theory/models_computation/tao_power_rate/L13905_first_entries_and_competing_parents/_index|L13905_first_entries_and_competing_parents/]]: First entries into a set with injective iterates have a
+summable power below one even with separate choices of
+clocks. Over all odd endpoints one can retain one parent
+per endpoint and bound the weight through the others.
+
+[[theory/models_computation/tao_power_rate/L13906_remaining_times_at_a_first_meeting/_index|L13906_remaining_times_at_a_first_meeting/]]: If two paths first meet after n odd returns at a record
+height on one simple path, the number of dates with
+unequal remaining shortcut times grows faster than
+the square root of n. A finite inequality also applies
+when the meeting is below earlier heights.
+
+[[theory/models_computation/tao_power_rate/L13907_conditional_bounds_for_unequal_times/_index|L13907_conditional_bounds_for_unequal_times/]]: Assuming the effective Subspace Theorem in L13653, a
+first meeting at a strict record on one path requires unequal
+remaining times on at least a constant times
+sqrt(n ln ln n / ln ln ln n) rows.
+
+[[theory/models_computation/tao_power_rate/L13908_scales_of_first_meetings/_index|L13908_scales_of_first_meetings/]]: At a strict record, the number of unequal remaining
+times before a first meeting grows at least as fast as
+the square root of n ln ln n outside a set of lengths of
+logarithmic density zero. Small starts give a bound at
+all lengths.
+
+[[theory/models_computation/tao_power_rate/L13909_reciprocal_cost_of_a_first_entry_tree/_index|L13909_reciprocal_cost_of_a_first_entry_tree/]]: The sum of the reciprocals of the nonroot sites of
+a first-entry tree is at most a constant times the
+entry density times one plus the logarithm of the
+leaf count. The logarithmic order is sharp.
+
+[[theory/models_computation/tao_power_rate/L13912_two_leading_digit_observations/_index|L13912_two_leading_digit_observations/]]: Read the second leading digit at two consecutive odd
+returns chosen from the first seven input bits. Their
+frequency difference gives the escape density at late
+dates and a normal transition at earlier dates.
+
+[[theory/models_computation/tao_power_rate/L13913_cube_root_gauges_for_inverse_sections/_index|L13913_cube_root_gauges_for_inverse_sections/]]: At each fixed gap slope above two, the inverse sections
+at almost every ternary unit have a cube-root correction
+to the dimension gauge. The finite estimate holds inside
+strict arrivals even to a moving target.
+
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009_variable_inversion_density/]]: Under the stated hypotheses the natural density of visits to one
+exceeds 2^(-42608). With the shorter visit pack at least
+floor(N/2^42802) odd starts in (N/3,N) meet both logarithmic
+deadlines for every positive N.
+
+[[theory/models_computation/tao_power_rate/L14024_three_bits_and_the_odd_count/_index|L14024_three_bits_and_the_odd_count/]]: The odd count at a hidden date gives information about
+three leading input bits beyond the endpoint. The lower
+limit in bits is at least the density of escape. The
+upper limit is at most three times that density.
+
+[[theory/models_computation/tao_power_rate/L14027_overlap_of_shortcut_parity_words/_index|L14027_overlap_of_shortcut_parity_words/]]: For two affinely related binary inputs the overlap of their
+parity word weights at bias 3/4 falls faster than any power
+outside exact agreement of the final maps.
+
+[[theory/models_computation/tao_power_rate/L14028_joint_tails_of_parent_weights/_index|L14028_joint_tails_of_parent_weights/]]: A large value of the ternary density rarely comes from
+two large parent weights. The product admits a positive power
+moment bound and the collision count has a constant term.
+
+[[theory/models_computation/tao_power_rate/L14030_one_measure_for_critical_inverse_sections/_index|L14030_one_measure_for_critical_inverse_sections/]]: At gap slope two each ternary unit admits one probability
+on the inverse offsets with interval mass at most the length
+times a logarithm to any fixed power greater than one.
+
+[[theory/models_computation/tao_power_rate/L14031_the_critical_logarithmic_gauge/_index|L14031_the_critical_logarithmic_gauge/]]: At gap slope two the real inverse section at every ternary unit
+has zero Hausdorff measure for length times one logarithm.
+A further iterated logarithm suffices for an interval bound.
+
+[[theory/models_computation/tao_power_rate/L14035_meetings_at_positive_odd_count_differences/_index|L14035_meetings_at_positive_odd_count_differences/]]: Sum powers of reciprocal square mass by equal odd return
+classes. A two-sided bound transfers this to smaller visitors
+in prescribed progressions on escaping components. The
+estimate includes a finite stop at arbitrary reference starts.
+
+[[theory/models_computation/tao_power_rate/L14046_power_sums_of_ternary_offsets/_index|L14046_power_sums_of_ternary_offsets/]]: The ternary offset retains the smaller of the input entropy
+rate and the trit capacity at every order from one to infinity.
+At a fixed odd count two transitions govern the power sums.
+
+[[theory/models_computation/tao_power_rate/L14047_uniform_growth_of_inverse_levels/_index|L14047_uniform_growth_of_inverse_levels/]]: The least weighted predecessor count and the count at a typical
+root have the same exponential rate at each positive weight.
+
+[[theory/models_computation/tao_power_rate/L14048_geometric_gaps_by_entropy/_index|L14048_geometric_gaps_by_entropy/]]: The ternary law for geometric gaps of mean between
+20/11 and 19/4 is equivalent to Haar measure on units
+by an elementary entropy estimate. The estimate also
+compares conditional digit errors at any two depths.
+
+[[theory/models_computation/tao_power_rate/L14051_moments_and_deviations_of_inverse_levels/_index|L14051_moments_and_deviations_of_inverse_levels/]]: Positive moments and a large deviation principle for weighted
+predecessor counts, including first visits from unit sources.
+
+[[theory/models_computation/tao_power_rate/L14066_input_residues_of_biased_parity_words/_index|L14066_input_residues_of_biased_parity_words/]]: Bound concentration of the input modulo odd numbers
+under biased parities, also on positive bridges.
+
+[[theory/models_computation/tao_power_rate/L14078_common_peaks_from_critical_odd_counts/_index|L14078_common_peaks_from_critical_odd_counts/]]: The lower excess above a normal tail measures running peaks
+at common deadlines. The upper excess measures the greatest
+individual upper growth rate. Neither rate is determined here.
+
+[[theory/models_computation/tao_power_rate/L14079_two_ranks_of_the_endpoint_histogram/_index|L14079_two_ranks_of_the_endpoint_histogram/]]: Two sorted endpoint masses at one date detect extra cycles
+and escape separately. The larger rank has a limit after
+scaling even with infinitely many cycles.
+
+[[theory/models_computation/tao_power_rate/L14080_deciding_orbits_from_a_gap_sum/_index|L14080_deciding_orbits_from_a_gap_sum/]]: One real number decides escape when given to arbitrary
+precision. The total log meeting product does the same
+for membership in any specified cycle basin.
+
+[[theory/models_computation/tao_power_rate/L14081_escape_gaps_from_short_intervals/_index|L14081_escape_gaps_from_short_intervals/]]: Compare histograms for short intervals. Their limits give
+the lengths of gaps between log corrections on escape.
+A separate mixture pairs correction widths with densities.
+
+[[theory/models_computation/tao_power_rate/L14082_one_histogram_for_repetitions_and_meetings/_index|L14082_one_histogram_for_repetitions_and_meetings/]]: A clipped power of the late endpoint masses gives one number
+for two decision tables. A power rate is equivalent to
+polynomial bounds for the positive witnesses.
+
+[[theory/models_computation/tao_power_rate/L14083_hitting_times_from_the_third_endpoint_mass/_index|L14083_hitting_times_from_the_third_endpoint_mass/]]: Rates for the third most common endpoint at one late
+date test individual hitting times, even on samples
+conditioned to avoid early descent.
+
+[[theory/models_computation/tao_power_rate/L14084_endpoint_information_and_moving_powers/_index|L14084_endpoint_information_and_moving_powers/]]: Sample the information of an endpoint throughout the path.
+Three nearby powers at the central date separate escape
+from an arbitrary collection of cycles.
+
+[[theory/models_computation/tao_power_rate/L14086_exact_windows_for_preserving_mergers/_index|L14086_exact_windows_for_preserving_mergers/]]: A sparse change preserves equal-date meetings and both
+parity histories up to an exact cutoff while giving
+escape positive density.
+
+[[theory/models_computation/tao_power_rate/L14088_full_entropy_for_changed_cycles/_index|L14088_full_entropy_for_changed_cycles/]]: At half the input length the largest possible number
+of cycle minima has the parity entropy exponent, even
+with changes at every departure.
+
+[[theory/models_computation/tao_power_rate/L14091_partially_revealed_syracuse_clock/_index|L14091_partially_revealed_syracuse_clock/]]: A Gaussian transition for dependence between initial and final
+residues at odd returns. One bit of timing information can
+change the limit.
+
+[[theory/models_computation/tao_power_rate/L14092_integer_endpoints_at_hidden_return_counts/_index|L14092_integer_endpoints_at_hidden_return_counts/]]: A test for loss of the initial ternary residue in a positive
+integer endpoint when the number of odd returns is hidden.
+
+[[theory/models_computation/tao_power_rate/L14093_recovering_the_two_fixed_count_laws/_index|L14093_recovering_the_two_fixed_count_laws/]]: Recover two fixed-count laws by a common randomization of
+the integer endpoint.
+
+[[theory/models_computation/tao_power_rate/L14095_finite_measure_at_the_critical_gauge/_index|L14095_finite_measure_at_the_critical_gauge/]]: The critical inverse sections have finite positive Hausdorff
+measure at the gauge given by the interval bound in L14031.
+
+[[theory/models_computation/tao_power_rate/L14097_error_on_requested_inverse_bits/_index|L14097_error_on_requested_inverse_bits/]]: For the two fair offsets, the chance of any mistake on bits
+requested from the true past has order the expected number
+of requests divided by the smaller precision. One offset
+can be known exactly.
+
+[[theory/models_computation/tao_power_rate/L14099_strict_arrivals_skipping_a_height_band/_index|L14099_strict_arrivals_skipping_a_height_band/]]: For strict arrivals at a prescribed time and odd count,
+the fraction skipping an intermediate band has a uniform
+limit. A fair walk gives the whole width function.
+
+[[theory/models_computation/tao_power_rate/L14100_relative_avoidance_of_a_height_band/_index|L14100_relative_avoidance_of_a_height_band/]]: The relative error near full width depends on approximation
+to log base two of three. At a fixed terminal the product
+correction cancels frequencies that can persist at growing
+terminals.
+
+[[theory/models_computation/tao_power_rate/L14101_relative_error_at_first_entrance/_index|L14101_relative_error_at_first_entrance/]]: At a prescribed odd count, one tail of the first
+entrance time detects the full order of the largest
+relative error on the record of visits.
+
+[[theory/models_computation/tao_power_rate/L14102_affine_correlations_of_one_parity_bit/_index|L14102_affine_correlations_of_one_parity_bit/]]: On a complete binary period, classify the odd slopes
+admitting an affine comparison with nonvanishing correlation
+at one prescribed parity bit. Give the limiting profile
+and separate the two types of adjacent pairs.
+
+[[theory/models_computation/tao_power_rate/L14103_terminal_words_on_a_common_input/_index|L14103_terminal_words_on_a_common_input/]]: Determine when the empirical distribution of terminal
+parity words on consecutive powers of three applied to
+one uniform input approaches uniformity or has vanishing
+overlap with it. Give a weighted sufficient condition
+allowing arbitrary intercepts.
+
+[[theory/models_computation/tao_power_rate/L14106_finite_classes_at_the_critical_count/_index|L14106_finite_classes_at_the_critical_count/]]: At the critical odd fraction a random forward word
+almost surely gains its last equivalent source in finite
+time. A short prefix approximates the entire class,
+including for layers approaching from below.
+
+[[theory/models_computation/tao_power_rate/L14108_finite_classes_below_the_critical_count/_index|L14108_finite_classes_below_the_critical_count/]]: A random parity word with bias between .62498 and .631
+acquires its last competing source in finite time.
+The complete sum of maximum weights at five, divided by
+eight to the word length, tends to a positive constant.
+This leaves the maximum at a given integer open.
+
+[[theory/models_computation/tao_power_rate/L14113_changes_in_prescribed_binary_classes/_index|L14113_changes_in_prescribed_binary_classes/]]: In each dyadic interval choose one odd residue modulo a
+power of two and a bound on the number of changes there.
+A series in the two choices decides whether every label
+has a limiting law. On divergence even a binary frequency
+can oscillate from zero to one.
+
+[[theory/models_computation/tao_power_rate/L14114_joint_arrivals_in_prescribed_classes/_index|L14114_joint_arrivals_in_prescribed_classes/]]: A sharp local limit for first arrivals when each dyadic
+interval has a quota and prescribed low bits. The cost
+of a target divisible by three comes from halvings alone.
+
+[[theory/models_computation/tao_power_rate/L14115_discovery_in_two_blocks_and_polynomial_peaks/_index|L14115_discovery_in_two_blocks_and_polynomial_peaks/]]: Two consecutive blocks of a reversible walk both discover
+some of the same high vertices. At a power saving in block
+length their overlap tests a polynomial bound on peaks.
+
+[[theory/models_computation/tao_power_rate/L14116_threshold_for_unlabeled_inverse_records/_index|L14116_threshold_for_unlabeled_inverse_records/]]: A list of unordered inverse trees along a forward path
+loses the meeting component below a linear depth and
+identifies a sampled integer above it. At the square
+threshold exact guessing has summably small success
+over dyadic scales despite full entropy to first order.
+
+[[theory/models_computation/tao_power_rate/L14118_discovery_from_ordered_observations/_index|L14118_discovery_from_ordered_observations/]]: Six symbols per position of the reflected walk recover
+its common high sites up to vanishing mean fractional
+error. At fixed depth even the full tree records leave
+a positive error at each fixed positive time scale.
+
+[[theory/models_computation/tao_power_rate/L14120_occupation_from_one_observed_bit/_index|L14120_occupation_from_one_observed_bit/]]: One bit of the reflected walk identifies the sampled
+component. A sign test with three short words detects
+membership in the component of one.
+
+[[theory/models_computation/tao_power_rate/L14121_three_sites_at_prescribed_shifts/_index|L14121_three_sites_at_prescribed_shifts/]]: Under normal smoothing and a cube estimate, one component
+label separates from two prescribed translates jointly.
+Three samples from one residue class give a third moment
+for every modulus.
+
+[[theory/models_computation/tao_power_rate/L14122_fixed_lists_of_prescribed_shifts/_index|L14122_fixed_lists_of_prescribed_shifts/]]: A product law at every fixed number of prescribed separated
+shifts gives the conditional entropy of the component label
+for every modulus, under smoothing and higher cube estimates.
+
+[[theory/models_computation/tao_power_rate/L14123_mixing_at_a_fixed_reflected_level/_index|L14123_mixing_at_a_fixed_reflected_level/]]: The level and integer intercept of two reflected shortcut
+trajectories mix at a sharp linear time, uniformly over
+the allowed starting intercepts.
+
+[[theory/models_computation/tao_power_rate/L14124_visitor_fractions_after_a_reflected_cut/_index|L14124_visitor_fractions_after_a_reflected_cut/]]: At one reflected level the component fractions and the signed
+count at a hit have uniform limits on long enough cut prefixes,
+even from an intercept chosen using the past.
+
+[[theory/models_computation/tao_power_rate/L14125_joint_progression_comparison_for_translated_inputs/_index|L14125_joint_progression_comparison_for_translated_inputs/]]: A prescribed residue class disappears from a joint list of
+shortcut counts and endpoints at the one-input threshold.
+The comparison also keeps the first entries below a cutoff.
+
+[[theory/models_computation/tao_power_rate/L14126_first_hit_histories_at_reflected_cuts/_index|L14126_first_hit_histories_at_reflected_cuts/]]: At reflected cuts the last steps before first reaching one
+have the ordinary law below a fixed slope in a joint measure.
+For one random rank the exact range is sublinear in the level.
+The hit density itself remains unknown.
+
+[[theory/models_computation/tao_power_rate/L14127_lower_bounds_on_thin_intervals_at_reflected_cuts/_index|L14127_lower_bounds_on_thin_intervals_at_reflected_cuts/]]: At an early reflected cut the low ternary digits can select
+a real interval of inverse polynomial width. The lower estimate
+for the mass of misses holds separately at each date.
+
+[[theory/models_computation/tao_power_rate/L14128_local_counts_on_two_reflected_parity_streams/_index|L14128_local_counts_on_two_reflected_parity_streams/]]: Count both parity words locally at an early fixed date.
+The two-sided interval estimate allows a separate choice
+of starting intercept for each low ternary residue.
+
+[[theory/models_computation/tao_power_rate/L14129_orbit_restart_below_a_moving_height/_index|L14129_orbit_restart_below_a_moving_height/]]: A fair walk stopped at a real height gives a uniform restart.
+After a short delay its orbit agrees with the original orbit
+in both position and cumulative odd count, with the stopped
+count added. The walk need not give the actual parities.
+
+[[theory/models_computation/tao_power_rate/L14130_first_hits_and_masses_of_tilted_minima/_index|L14130_first_hits_and_masses_of_tilted_minima/]]: The first hit of a fixed finite set and the site of the first
+tilted minimum have limiting laws in total variation. The
+latter gives each head mass of order 1/z and measures every
+invariant set. A finite target can be missed.
+
+[[theory/models_computation/tao_power_rate/L14131_joint_landing_time_and_label/_index|L14131_joint_landing_time_and_label/]]: The time of the first tilted minimum has a Gaussian limit
+jointly with its label. The same law for first hits of a
+fixed finite set retains the mass of hits. Among visitors
+to one it gives a conditional Gaussian law.
+
+[[theory/models_computation/tao_power_rate/L14132_predecessors_in_every_dyadic_interval/_index|L14132_predecessors_in_every_dyadic_interval/]]: Every interval (X/2,X] with X at least the target y contains
+at least cX/y predecessors when y is prime to three.
+A multiple of three has only its successive doubles and itself.
+
+[[theory/models_computation/tao_power_rate/L14133_density_from_the_least_invariant_element/_index|L14133_density_from_the_least_invariant_element/]]: The least member of any nonempty invariant set gives a
+reciprocal lower bound for its natural density, using the
+predecessor constant. This includes every component.
+
+[[theory/models_computation/tao_power_rate/L14134_first_visits_in_growing_residue_classes/_index|L14134_first_visits_in_growing_residue_classes/]]: Count first visits in a prescribed time window and starting
+interval, with a strict lower bound at every earlier step.
+The class modulus can grow almost as fast as the ratio X/y
+subject to fixed odd prime support and a parity condition.
+
+[[theory/models_computation/tao_power_rate/L14135_coalescence_with_a_moving_count_offset/_index|L14135_coalescence_with_a_moving_count_offset/]]: Bound the chance that two affine starts fail to agree
+in both site and adjusted odd count by a given time.
+An initial count gap on the square root scale gives an
+error-function limit.
+
+[[theory/models_computation/tao_power_rate/L14136_joint_mark_law_after_binary_erasure/_index|L14136_joint_mark_law_after_binary_erasure/]]: Resampling fixed intervals of binary digits gives a mixture of
+one common draw and two independent draws of a vector of marks.
+Brownian zeros determine the weights. The variance of the block
+means follows the arcsine law uniformly in the number of high
+digits retained.
+
+[[theory/models_computation/tao_power_rate/L14137_marks_at_macroscopic_translates/_index|L14137_marks_at_macroscopic_translates/]]: A vector of marks at a uniform start in [X,2X) and at a
+prescribed positive translate has a product limit in total
+variation, uniformly for shifts comparable to X. The limit
+retains all dependence within each vector.
+
+[[theory/models_computation/tao_power_rate/L14138_marks_at_polynomial_arguments/_index|L14138_marks_at_polynomial_arguments/]]: The limiting joint law of marks at finitely many polynomial
+arguments is a mixture over a partition formed by coalescing
+Brownian motions. Proportional truncations determine which
+particles can meet. A block takes its joint law at one start.
+
+[[theory/models_computation/tao_power_rate/L14139_marks_in_a_redrawn_residue_class/_index|L14139_marks_in_a_redrawn_residue_class/]]: Redrawing a uniform integer in its observed residue class gives
+a mixture of one common mark vector and two independent ones.
+The common weight is min(1,Q/X) up to vanishing error, uniformly
+over all moduli. The class is sampled in proportion to its size.
+
+[[theory/models_computation/tao_power_rate/L14140_limiting_walsh_sample_of_a_mark/_index|L14140_limiting_walsh_sample_of_a_mark/]]: Sample a nonconstant Walsh character by its share of the
+variance of a mark. Its rescaled digit positions converge in
+law to a union of intervals determined by Brownian zeros.
+The limit has a geometric number of connected components.
+
+[[theory/models_computation/tao_power_rate/L14141_simultaneous_geometric_orbit_sampling/_index|L14141_simultaneous_geometric_orbit_sampling/]]: For almost every multiplier, geometric samples of a mark
+recover its mean at the stated ratios. At ratio 4/3 both
+extremes occur along any prescribed unbounded set of lengths,
+simultaneously for all nondegenerate binary marks and all
+increasing index sequences of positive lower density.
+
+[[theory/models_computation/tao_power_rate/L14142_relative_counts_past_the_free_parities/_index|L14142_relative_counts_past_the_free_parities/]]: Through (1+b) log_2 X steps for some absolute b>0, both counts
+of starts staying above their initial value, with or without
+equality, agree with the fair ballot prediction to relative
+error smaller than every fixed inverse power of log X.
+
+[[theory/models_computation/tao_power_rate/L14143_stopping_exponent_through_the_extended_deadline/_index|L14143_stopping_exponent_through_the_extended_deadline/]]: The logarithm of either finite survival count has the ballot
+exponent through (87/59) log_2 X steps. This gives an upper
+bound on the number of starts with infinite stopping time.
+
+[[theory/models_computation/tao_power_rate/L14144_continuation_of_a_ballot_prefix/_index|L14144_continuation_of_a_ballot_prefix/]]: After a ballot prefix ending at its least allowed odd count,
+each prescribed continuation of length up to a fixed fraction
+of the prefix length has the fair probability to relative
+error smaller than any fixed inverse power of that length.
+
+[[theory/models_computation/tao_power_rate/L14145_continuation_at_a_fixed_odd_count/_index|L14145_continuation_at_a_fixed_odd_count/]]: On each allowed slice of the odd count, every continuation
+through length 28m/87 has probability 2^(-ell+o(m)). The
+two-sided estimate allows progressions of step 3^K for bounded K.
+
+[[theory/models_computation/tao_power_rate/L14146_local_predecessor_counts_at_a_fixed_target/_index|L14146_local_predecessor_counts_at_a_fixed_target/]]: For a fixed positive target prime to three, the predecessor
+count at a prescribed time and odd count has a Gaussian local
+limit in the central window. Its positive coefficient is
+unbounded over targets. Earlier visits are allowed.
+
+[[theory/models_computation/tao_power_rate/L14147_uniform_counts_of_strict_first_arrivals/_index|L14147_uniform_counts_of_strict_first_arrivals/]]: A lower bound for first arrivals with prescribed time and
+odd count holds uniformly over all positive targets prime
+to three in the central window. Each counted path satisfies
+a strict height bound at every earlier step.
+
+[[theory/models_computation/tao_power_rate/L14148_prescribing_the_odd_departure_profile/_index|L14148_prescribing_the_odd_departure_profile/]]: Prescribe odd departure probabilities at all but a vanishing
+fraction of times, with exact length and count. Strict arrivals
+at every odd target prime to three attain the best exponent
+for the minimum size. The converse needs only the marginals.
+
+[[theory/models_computation/tao_power_rate/L14149_minimum_exponential_growth_of_first_arrivals/_index|L14149_minimum_exponential_growth_of_first_arrivals/]]: The first-arrival count and the full predecessor count have
+exponential base 4/3 uniformly over positive roots prime to
+three. The full count also has an exact limiting mean at
+fixed depth. The bounds leave subexponential factors open.
+
+[[theory/models_computation/tao_power_rate/L14157_two_largest_syracuse_atoms/_index|L14157_two_largest_syracuse_atoms/]]: For independent geometric gaps, the most likely ternary Syracuse
+residue at every positive depth is minus one. The runner-up is
+unique and its probability divided by the largest tends to a number
+strictly between 0.752706 and 0.752801. This concerns a random word.
+
+[[theory/models_computation/tao_power_rate/L14158_first_visit_at_an_exact_time/_index|L14158_first_visit_at_an_exact_time/]]: At every fixed target prime to three a periodic factor
+modulates the Gaussian first-visit probabilities. Along
+central dates the conditional law of the scaled start converges
+exactly when the phase converges. Each limit is singular continuous.
+Growing consecutive central intervals give the uniform law.
+
+[[theory/models_computation/tao_power_rate/L14159_rate_of_first_entrance_into_a_finite_set/_index|L14159_rate_of_first_entrance_into_a_finite_set/]]: A series in the distances of multiples of log_2 3 to the
+integers gives the order of the uniform error for first
+entrance into an interval. The upper bound holds for any
+finite target of the same or smaller size. The lower bound
+uses growing intervals.
+
+[[theory/models_computation/tao_power_rate/L14160_distinct_values_of_rational_words/_index|L14160_distinct_values_of_rational_words/]]: At any integer input, apply both shortcut branches freely.
+The fraction of distinct rational values has a Gaussian
+transition in the logarithm of the absolute input, with
+uniform absolute error of order at most n^(-1/6).
+
+[[theory/models_computation/tao_power_rate/L14161_two_lengths_for_denominator_restricted_words/_index|L14161_two_lengths_for_denominator_restricted_words/]]: At x+2^k a divisibility condition on the reduced denominator
+fixes the first k branches. For each positive integer x the limiting
+fractions of distinct values at two suffix lengths
+distinguish reaching one, another cycle and escape.
+
+[[theory/models_computation/tao_power_rate/L14162_joint_blocks_of_binary_digits_and_parities/_index|L14162_joint_blocks_of_binary_digits_and_parities/]]: Sample either the low digits of an integer or the parities of an
+affine function of it from one stationary ergodic binary process
+of positive entropy rate. The joint block frequencies converge
+almost surely to the sampled law times fair bits. The coefficients
+must be fixed before sampling.
+
+[[theory/models_computation/tao_power_rate/L14163_reflection_of_parity_words/_index|L14163_reflection_of_parity_words/]]: For the parities of X and a-X, sample the first row by independent
+bits of bias p. The joint block frequencies differ from the product
+of the sampled law and the fair bit law by more than a fixed
+tolerance with exponentially small probability, uniformly in a
+and on compact bias intervals inside (0,1).
+
+[[theory/models_computation/tao_power_rate/L14164_cube_averages_of_marks/_index|L14164_cube_averages_of_marks/]]: The mean product of a centered mark over the vertices of
+a uniform integer cube in [1,N] tends to zero at every
+fixed order at least two. The increments may have either
+sign and vertices may coincide.
+
+[[theory/models_computation/tao_power_rate/L14165_three_macroscopic_translates/_index|L14165_three_macroscopic_translates/]]: At three prescribed sites with both gaps comparable to the
+sampling scale, completed labels converge jointly to three
+independent draws in total variation. The same holds for
+finite vectors of marks, with each vector drawn as a whole.
+
+[[theory/models_computation/tao_power_rate/L14166_duration_of_an_optimal_inverse_path/_index|L14166_duration_of_an_optimal_inverse_path/]]: Fix a unit target and a number n of odd returns. The unique
+unit source maximizing the correction takes at most 5n/2+6
+shortcut steps. Equality occurs in one target class at each
+even depth from eight onward.
+
+[[theory/models_computation/tao_power_rate/L14167_limits_of_minimum_inverse_corrections/_index|L14167_limits_of_minimum_inverse_corrections/]]: At a fixed unit target the minimum reciprocal correction
+tends to the left endpoint of the first-visit law off cycles
+and to zero on cycles. The two extreme ratios over targets
+above one distinguish escape from an additional cycle.
+
+[[theory/models_computation/tao_power_rate/L14168_product_of_adjacent_inverse_optima/_index|L14168_product_of_adjacent_inverse_optima/]]: Multiply the ratios of consecutive inverse maxima on
+a finite list of units to recover one factor per component
+in the limit. Removing one from the list gives the exact
+maximum over all unit targets above one at every depth.
+
+[[theory/models_computation/tao_power_rate/L14169_first_visit_mass_at_fixed_odd_depth/_index|L14169_first_visit_mass_at_fixed_odd_depth/]]: At a fixed unit target the reciprocal weights of odd first
+visitors recover the correction measure on intervals and its
+closed support, even on a cycle. Convergence on intervals is
+uniform over unit targets exactly when no orbit escapes.
+
+[[theory/models_computation/tao_power_rate/L14170_norms_of_inverse_mass_differences/_index|L14170_norms_of_inverse_mass_differences/]]: Differences of reciprocal masses at successive odd returns
+have limiting norms for every p above one, including infinity.
+The supremum norm at zero frequency tends to zero exactly
+when every positive integer reaches one. This remains open.
+
+[[theory/models_computation/tao_power_rate/L14171_frequencies_of_inverse_mass_differences/_index|L14171_frequencies_of_inverse_mass_differences/]]: The squared l^2 norms have the same frequency means in the
+limit and as depth and averaging length grow together.
+Bounded frequencies detect the absence of extra cycles.
+One coefficient tests whether a given unit reaches one.
+The test gives no deadline.
+
+[[theory/models_computation/tao_power_rate/L14172_rigidity_of_first_visit_counts/_index|L14172_rigidity_of_first_visit_counts/]]: A finite sum of shifted, marked first-visit counts either
+cancels on individual starts outside a logarithmic exceptional
+set or has many large values in every fixed date class near
+one of the Gaussian centers.
+
+[[theory/models_computation/tao_power_rate/L14173_translation_of_first_visit_profiles/_index|L14173_translation_of_first_visit_profiles/]]: Translates of the first-visit profile at one give the rows
+of its inverse tree. Translation by four adds one independent
+direction for each site on an extra cycle. Intersecting the
+span with its translates tests escape. The conjecture remains open.
+
+[[theory/models_computation/tao_power_rate/L14174_reading_a_first_visit_backwards/_index|L14174_reading_a_first_visit_backwards/]]: The first-visit correction measure is mutually singular
+with each of its nonidentity positive dilates. Under the
+limiting law of inverse paths, the logarithm of the correction
+modulo any fixed positive period determines the entire path
+almost surely.
+
+[[theory/models_computation/tao_power_rate/L14175_identifying_mixtures_of_clocks/_index|L14175_identifying_mixtures_of_clocks/]]: Distinct phases at one clock give mutually singular laws.
+A finite moment of 2^P/P identifies a countable mixture of
+clocks and phases. Two mixtures on disjoint clocks can agree
+even with finite moments of 2^P/P^sigma for every sigma > 1.
+
 [[theory/models_computation/tao_power_rate/notation|notation]]: Definitions of the joint Fourier hypothesis, black triangles, and the stopped crossing depths used in the power-rate argument.
 
 ***
 
-The target is a power upper bound in $K$ for the logarithmic density of odd
-starts with Syracuse minimum above $K$. The
+For odd starts with Syracuse minimum above $K$, the upper logarithmic
+density is $O(K^{-781/10000})$ by
+[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|the tier-0 all-height count in L13708(a)(iii)]]
+and [[research/models_computation/tao_power_rate/_index|partial summation]].
+The joint mixing question remains open. The
 [[theory/models_computation/tao_power_rate/L1150_twisted_mixing_power_density/_index|conditional density theorem]] removes the logarithmic-window loss
 under exponential joint mixing. The
 [[theory/models_computation/tao_power_rate/L1153_sparse_crossing_mixing_bridge/_index|probabilistic bridge]] reduces that mixing to the

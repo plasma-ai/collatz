@@ -23,7 +23,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-11-10T23:06:18Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # theory/models_computation/L13481_two_transposition_finite_orbit_decision
@@ -37,10 +37,9 @@ updated: 2026-11-26T21:53:56Z
 This is the two-generator variant of
 [[problems/class_transposition_groups/kourovka_18_47_three_class_transpositions/_index|Kourovka
 18.47(a)]], whose target is three generators; it does not settle that target.
-With [[theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index|L13480]],
-which makes the question Pi^0_2-complete for eight or more generators, it
-brackets the generator counts at which the question changes character. This
-page makes no claim of priority.
+Together with [[theory/models_computation/L14008_five_transposition_finite_orbits/_index|the reduction for five or more generators]],
+the two-generator procedure puts the least undecidable count between
+three and five. This page makes no claim of priority.
 
 ## Proof
 

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-04T00:00:00Z
-updated: 2026-11-04T00:00:00Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # Four-transposition families with finite helper components
@@ -19,8 +19,8 @@ The target is an undecidability reduction using four individual canonical
 class transpositions. The constructions below give exact arithmetic families
 in which to seek that reduction. They account for every integer orbit, but
 neither supplies a universal interpreter. The
-[[research/models_computation/ct_finite_orbits/eight_generators|uniform-halting
-upper bound is eight]]. These are author-recorded arguments, with finite
+[[research/models_computation/ct_finite_orbits/five_generators/_index|uniform-halting
+upper bound is five]]. These are author-recorded arguments, with finite
 checks of their formulas and no independent examination of this page.
 
 Write tau_{a(d),b(e)} for the transposition swapping a+dt with b+et for every

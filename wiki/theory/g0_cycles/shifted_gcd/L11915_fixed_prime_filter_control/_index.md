@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11913"]
 created: 2026-10-29T13:25:00Z
-updated: 2026-10-29T13:27:53Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11915: A complete word passing every fixed-offset prime filter
@@ -60,8 +60,7 @@ while its phase after the A block is less than 317C<2^422.
 That phase is not an integer. This is a rational control, not an
 ordinary source or a physical return at the actual K.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) establishes the stated result. It is
 author-recorded, tier 0; it does not prove the general ordinary-cycle

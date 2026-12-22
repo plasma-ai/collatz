@@ -6,18 +6,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:16:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-12-16T02:15:24Z
 ---
 
 # research/g1_tower/sqrt_recycling_cost_l426/doors
 
 [[research/g1_tower/sqrt_recycling_cost_l426/_index|..]]
 
-[[research/g1_tower/sqrt_recycling_cost_l426/doors/c_pin_and_join/_index|c_pin_and_join/]]: The one route to proving L426: pin the constant c to a single
-named hyperbola form (E-form 0.2205 vs N+2-form ~0.11 — a naming
-ruling plus one-line arithmetic, not new mathematics) and write
-the AM-GM join as one auditable composition, then submit the
-joined statement to a hostile pass.
+[[research/g1_tower/sqrt_recycling_cost_l426/doors/c_pin_and_join/_index|c_pin_and_join/]]: A proposed proof of L426 using the strict product bound and
+retaining the exact drift. Counting the initial even departures
+separately sharpens the SQ estimate at floor 2^88.
 
 ***
 

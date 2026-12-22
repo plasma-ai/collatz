@@ -4,7 +4,7 @@ desc: "Exact integer cylinders, band covers, and first-contraction descent in th
 tags: []
 sources: []
 created: 2026-10-30T05:20:00Z
-updated: 2026-10-30T13:05:27Z
+updated: 2026-12-17T06:17:52Z
 ---
 
 # research/g0_cycles/paired_input_cylinders
@@ -115,6 +115,14 @@ long finite minimum-rooted integer windows in a ratio-$8/3$ band.
 Their inputs grow with their lengths. Thus increasing a fixed-depth
 band cover to the wider band cannot give a height-independent dwell cap.
 
+For every fixed $2<R<2048/729$,
+[[theory/g2_divergence/div/L14033_odd_stays_below_2048_over_729/_index|L14033]]
+bounds the number of consecutive odd states in $[X,RX]$ by
+$X^{a(R)+o(1)}$ with $a(R)<1/11$, assuming Wu and Wang's
+linear form estimate. This also applies to the finite windows
+at $R=8/3$. The exponent controls the duration of a stay.
+A paired trajectory can leave the band and return.
+
 [[theory/g0_cycles/L13057_paired_subcritical_height/_index|L13057 supplies
 an analytic height bound for every fixed cycle band below 8/3]]. In
 $u=(x+1)/2$, a complete block is
@@ -144,8 +152,8 @@ Certified continued fractions turn that into a growing oscillation
 lower bound over their specified finite range. A wide-cycle return
 estimate remains missing.
 
-For a wider-band estimate, the missing quantity is its dependence on
-the input height. A proposed climbing price
+For bands of growing width, the dependence on the input height
+is still needed. A proposed climbing price
 $\log_2q_u\ge\theta\max_j\log_2(3^j/2^{A_j})-c$ controls homogeneous
 multipliers only. The actual values also contain
 

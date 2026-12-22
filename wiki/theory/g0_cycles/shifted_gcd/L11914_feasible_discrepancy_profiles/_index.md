@@ -11,7 +11,7 @@ tier: 0
 lean: Collatz.L11914.claim
 depends_on: []
 created: 2026-10-29T13:25:00Z
-updated: 2026-11-25T01:24:40Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11914: Feasible discrepancy profiles with few jumps
@@ -75,8 +75,7 @@ is divisible by gcd(D,S) and satisfies abs(R)<5^m. In particular,
 the additional hypothesis D>C*5^m would exclude ordinary closure
 in that class. No estimate of D is a premise of the gcd conclusion.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) establishes the stated result. It is
 author-recorded, tier 0; it does not prove the general ordinary-cycle

@@ -10,7 +10,7 @@ tags:
 sources: []
 license: reserved
 created: 2026-11-04T00:00:00Z
-updated: 2026-11-10T23:09:28Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # Endrullis--Grabmayer--Hendriks (2009): uniform FRACTRAN halting
@@ -34,6 +34,12 @@ the intended simulation encodings. Definition 2.1 uses the first fraction
 whose product is integral and halts when none applies. The hard instances
 use strictly positive fractions; their list length is unrestricted.
 
+The [[../wiki/research/models_computation/ct_finite_orbits/five_generators/_index|five-generator proof]]
+uses the same uniform halting theorem, including in the
+[[../wiki/research/models_computation/ct_finite_orbits/five_generators/coefficient|single-coefficient program]].
+The [[../wiki/research/models_computation/ct_finite_orbits/six_generators|six-generator reduction]]
+uses Theorem 2.2 to obtain uniform halting for unit counter changes,
+then implements these changes through a geometric sum.
 The [[../wiki/research/models_computation/ct_finite_orbits/eight_generators|eight-generator
 reduction]] imports this theorem and proves its two-phase preprocessing,
 suffix-mask synchronization and seven-row counter interpreter.

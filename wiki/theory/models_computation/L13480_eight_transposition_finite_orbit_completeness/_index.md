@@ -22,7 +22,7 @@ tier: 0
 lean: Collatz.L13480.claim
 depends_on: []
 created: 2026-11-10T23:06:18Z
-updated: 2026-11-26T21:53:56Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # theory/models_computation/L13480_eight_transposition_finite_orbit_completeness
@@ -116,6 +116,8 @@ so the tier stays as recorded.
 - [x] Pi^0_2-completeness for every fixed k >= 8, from the two external premises
 - [x] Kernel: the whole statement and the parts of both premises it uses
 - [ ] Independent fresh-context adversarial verification with a grade (tier 1)
-- [ ] Three to seven generators: open;
-      [[research/models_computation/ct_finite_orbits/_index|the bounded-generator
-      finite-orbit research]] records the routes tried below eight
+- [x] [[theory/models_computation/L14007_six_transposition_finite_orbits/_index|A separate reduction covers six and seven generators]].
+- [x] [[theory/models_computation/L14008_five_transposition_finite_orbits/_index|Five suffice using four affine charts]].
+- [ ] Determine the cases of three and four. The
+      [[research/models_computation/ct_finite_orbits/_index|bounded-generator research]]
+      records the smaller families.

@@ -13,7 +13,7 @@ parts:
 - finite_orbits
 - transitivity
 created: 2026-10-07T04:31:28Z
-updated: 2026-11-25T05:07:12Z
+updated: 2026-12-16T17:05:30Z
 ---
 
 # Kourovka 18.47: finite orbits and transitivity of three class transpositions
@@ -73,18 +73,23 @@ lead]] names 18.47's three-generator form as the cousin of its own
 two-involution reduction target.
 
 [[research/models_computation/ct_finite_orbits/_index|The bounded-generator
-finite-orbit research]] develops two neighboring results, recorded as claim
-cards: a complete arithmetic decision procedure for two individual class
-transpositions,
+finite-orbit research]] gives a complete arithmetic decision procedure
+for two individual class transpositions,
 [[theory/models_computation/L13481_two_transposition_finite_orbit_decision/_index|L13481]],
 whose routing bound also appears, in residue form, as
 [[../library/iskra_2026_finite_orders_products_two_class_transpositions_divide_840/lemma_6_1|Lemma
-6.1 of Iskra's preprint]], and an undecidability reduction for exactly 8 such
-generators using uniform FRACTRAN halting, a two-phase source, a seven-branch
-interpreter, a reserve and a clock,
-[[theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index|L13480]].
-The mathematical arguments and their review scope are recorded there. Neither
-result settles the three-generator question on this page.
+6.1 of Iskra's preprint]].
+
+For each fixed count at least five,
+[[theory/models_computation/L14008_five_transposition_finite_orbits/_index|L14008]]
+gives completeness even at five with only the fifth target varying.
+Its proof uses four affine charts. For every fixed count at least six,
+[[theory/models_computation/L14007_six_transposition_finite_orbits/_index|L14007]]
+reduces uniform halting to finite orbits using five translations and
+one parity swap. The separate
+[[theory/models_computation/L13480_eight_transposition_finite_orbit_completeness/_index|eight-generator construction]]
+uses a two-phase source and a seven-branch interpreter. None of these arguments
+settles the three-generator question on this page.
 
 The same research contains an
 [[research/models_computation/ct_finite_orbits/four_thirds|explicit triple]]

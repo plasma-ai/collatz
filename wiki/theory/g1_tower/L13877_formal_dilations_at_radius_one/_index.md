@@ -30,7 +30,7 @@ status: proved
 tier: 0
 depends_on: [L13534, L13726]
 created: 2026-12-15T05:25:31Z
-updated: 2026-12-15T05:25:31Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/g1_tower/L13877_formal_dilations_at_radius_one
@@ -71,3 +71,8 @@ For $T(2x)=x$ and $T(2x+1)=3x+2$, let $x_i=T^i x_0$ with $x_0$ a positive intege
 For each orbit that is not eventually periodic, fix a finite nonempty set $I$ of positive integers and a nonnegative integer $d$. There is a constant $c>0$ depending only on $x_0,I,d$ such that for all sufficiently large integers $L$, every nonzero polynomial of total degree at most $d$ with integer coefficients vanishing at $(F((2/3)^{Lk}))_{k\in I}$ has largest absolute coefficient at least $c(3/2)^L$.
 
 These statements concern formal series and arguments tending to zero. They give no algebraic independence at the fixed argument $2/3$ and exclude no escaping orbit.
+
+## Roadmap
+
+The series conclusions concern an orbit assumed to be aperiodic.
+They do not produce such an orbit.

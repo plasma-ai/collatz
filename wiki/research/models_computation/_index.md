@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-17T20:40:35Z
 ---
 
 # research/models_computation
@@ -116,6 +116,9 @@ growth rate (a Lyapunov-type quantity); routes are slope continuity,
 Sturmian renormalization, and common window refinement. Second dormant
 door seeks certified characteristic-polynomial factorizations.
 
+[[research/models_computation/compact_guard_program|compact_guard_program]]: A concrete program with 3,968 occupied addresses fits in a
+78,875-bit integer. The scalar coefficients remain much larger.
+
 [[research/models_computation/congruence_covering_partition_l68/_index|congruence_covering_partition_l68/]]: Approaches around L68's certified mod-2^k partition into first-dip
 classes and never-dipped set ND_k with exact minimal automaton sizes.
 Open: growth law for minimal ND_k automaton sizes, whose m = 3, k <= 22
@@ -140,8 +143,8 @@ re-verification program (independent inventories, both cycles, the
 bridge-identity sweep).
 
 [[research/models_computation/ct_finite_orbits/_index|ct_finite_orbits/]]: Arithmetic decidability for two individual class transpositions and
-Pi^0_2-completeness for every fixed count at least eight. Smaller-generator
-arithmetic families retain an unresolved universal-simulation step.
+Pi^0_2-completeness for each fixed count at least five. These results
+leave a gap at three and four generators.
 
 [[research/models_computation/denominator_realization_l108/_index|denominator_realization_l108/]]: Approaches around L108's realization of denominator residues
 d(j, a) = 2^j - 3^a mod M by infinitely many valid certificate pairs
@@ -323,6 +326,10 @@ trajectory LP, hostile re-derivation), reported UNSAT with verified
 Farkas duals (no sweep records retained; machine leg is claim's evidence
 grid).
 
+[[research/models_computation/polynomial_escape_plane|polynomial_escape_plane]]: A working note constructs an escaping orbit for a polynomial
+Matthews–Watts map in odd characteristic. A quartic identity
+specifies every digit on the orbit. This report has no tier.
+
 [[research/models_computation/polynomial_trajectory_impossibility_l90/_index|polynomial_trajectory_impossibility_l90/]]: Around polynomial trajectory kill: residual gap outside killed class
 (non-integer/super-polynomial growth, unbounded 2-adic keying,
 lexicographic/ordinal targets, non-factoring measures) where survivors
@@ -351,6 +358,10 @@ and the boundary beyond chi <= 30 -- the bounded agreement is
 published to chi <= 2592 and proved to 5754 at author standing,
 while Terras's full conjecture needs a margin lower bound uniform in
 the class that no known method gives.
+
+[[research/models_computation/small_residue_machines|small_residue_machines]]: Ten classes suffice for undecidable reachability of 1 and
+divergence on one map. Powers of 2 and powers of 5 each suffice
+as inputs. At 12 the corresponding bases are 2 and 3.
 
 [[research/models_computation/source_arithmetic_tools/_index|source_arithmetic_tools/]]: Constructions seeking nonzero integer forms with complete coefficient, denominator, content and original-source prices.
 

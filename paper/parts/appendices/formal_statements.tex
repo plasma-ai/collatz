@@ -1,0 +1,292 @@
+\clearpage
+\section{Proofs, arithmetic checks and formal statements}\label{sec:formal_statements}
+
+The first column refers to the statements in \cref{sec:introduction}.
+The second column locates the proofs, including the reductions from
+stronger results in the body. The third states their scope.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lll@{}}
+\hline
+Result & Proof & Scope\\
+\hline
+A(1) & \cref{fair_walk_coupling} & Conditional law of the restart\\
+A(2) & \cref{sec:landing_law_and_densities} & Finite hits and individual head masses\\
+A(3) & \cref{sec:fair_walk_coupling} & Time jointly with the label\\
+\Cref{corollary_a1_arrival_time} & \cref{sec:arrival_time} & Conditional on reaching one\\
+B(1)--(2) & \cref{sec:landing_law_and_densities} & All $X\ge y$ in the interval count\\
+B(3) & \cref{predecessor_density_bound} & Position, clock, class and path together\\
+C & \cref{sec:pair_law} & Equality of sites and offset counts\\
+D(1) & \cref{sec:erased_digits} & General erasure uses T3\\
+ & \cref{thm_arcsine_leading_digits} & Leading digits without T3\\
+D(2), D(4) & \cref{sec:shifts_and_residues} & Translation and residue conditioning\\
+D(3) & \cref{sec:polynomial_samples} & One draw per limiting block\\
+D(5) & \cref{sec:spectral_sample} & Random closed set and its components\\
+D(6) & \cref{sec:geometric_progressions} & Lengths fixed before the null set\\
+E(1) & \cref{sec:stopping_times_sharp} & Relative error in the ballot count\\
+E(2) & \cref{sec:stopping_times_rates} & Exponential rate, both barriers\\
+E(3)(a) & \cref{sec:ballot_continuations} & Short continuations, relative error\\
+E(3)(b) & \cref{sec:stopping_times_rates} & Longer words at a fixed count\\
+E(4) & \cref{sec:excursions} & A common time in each octave\\
+F(1) & \cref{ll_theorem_f1} & Fixed target, earlier visits allowed\\
+F(2) & \cref{sec:first_arrivals_uniform} & Uniform strict first visits\\
+F(3) & \cref{ph_profiles} & Exponent zero in the path condition\\
+\Cref{corollary_f1_rootwise_growth} & \cref{sec:prescribed_histories} & Uniform rate at every root prime to three\\
+G(1) & \cref{sec:sparse_values} & Explicit count and improved exponent\\
+G(2) & \cref{sec:factor_complexity} & Distinct inputs, arbitrary final output\\
+G(3) & \cref{sec:rising_blocks} & Disjoint minimal blocks\\
+G(4) & \cref{sec:natural_boundaries} & The actual circle of convergence\\
+H & \cref{thm_christoffel_pairs} & Return of the prescribed length\\
+I(1)--(2) & \cref{sec:automatic_relations} & Independent heads and aligned digits\\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Further results.}
+For the density criterion see \cref{misses_dichotomy}.
+For two binary lengths see \cref{critical_time_plateau,critical_time_atom}.
+Changing one digit and taking the largest rise are treated in
+\cref{spectrum_one_digit} and \cref{largest_rise_law,rise_numerical}.
+For testing a single start with late parities see
+\cref{lifts_parity_criterion}. The criteria using powers of $4/3$
+and one-sided changes of inverse masses are in
+\cref{geometric_progressions_visitors,mass_one_sided}, respectively.
+
+\begin{remark}[Scope of the computations]\label{machine_checked_scope}
+Seven programs reproduce the longer finite calculations. They use
+Python~3.9 or later with its standard library and assertions enabled.
+\end{remark}
+
+\smallskip
+\noindent\texttt{check\_rates.py} computes the six residue sums for
+\cref{lem_hypercontractive_digits} with bounds on rounding and
+truncation losses. It also checks the numerical margins for the
+lengths and entropy exponent in E(2) and E(3)(b).
+
+\smallskip
+\noindent\texttt{moment.py} constructs the array for G(1) in
+\cref{lem_sparse_certificate}. It uses floating point to find a
+candidate and integers to check positivity and the $2^{21}$
+inequalities in \eqref{sparse_values_integer_test}.
+
+\smallskip
+\noindent\texttt{elementary\_checks.py} counts the late visits in
+\cref{arrival_time_centring} and checks the correction in
+\cref{endpoint_graph}. It uses rational bounds on logarithms for G(1)
+and G(3). The estimate in \cref{lem_irrationality_log3_2} enters both
+the power bound on the entrance error and the two-sided mixture tests.
+
+\smallskip
+The separate orbit table in \cref{scope_and_open_problems_strict}
+can be checked directly by the displayed runs of steps.
+
+\clearpage
+\noindent\textbf{First visits and Theorems J--O.}
+The first-visit law uses first visits even on cycles.
+The optimization in N and the sums in O(2)--(3) allow repeated visits.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lll@{}}
+\hline
+Result & Proof & Scope\\
+\hline
+\Cref{theorem_arrival_profile} & \cref{first_visit_series} & Limiting first-visit measure\\
+ & \cref{arrival_profile,arrival_support} & Dates and closed support\\
+ & \cref{conditional_start_law} & Law of the starting point\\
+ & \cref{conditional_least_period} & Least period\\
+\Cref{single_date_convergence} & Proof in the introduction & Necessity of phase convergence\\
+\Cref{theorem_inverse_reading} & \cref{decode_separation,decode_path} & Positive scales and recovery\\
+\Cref{theorem_phase_mixtures} & \cref{decode_phases,decode_weights} & Fixed phases and identification\\
+ & \cref{decode_target,decode_odd_list} & Unknown targets and finite lists\\
+ & \cref{decode_one_sided} & Integral test for one mixture\\
+ & \cref{decode_two_sided,decode_failure} & Moment bounds on both mixtures\\
+ & \cref{decode_slope_limit} & Common direction of large clocks\\
+\Cref{theorem_date_rigidity} & \cref{conditional_disjoint,conditional_rigidity} & All clocks and date classes\\
+\Cref{theorem_profile_shifts} & \cref{conditional_shift} & Finite span, cycles and escape\\
+\Cref{theorem_entrance_rate} & \cref{sec:entrance_rates} & Order of the uniform error\\
+ & \cref{entrance_marks,entrance_powers} & Marked and power bounds\\
+J & \cref{atom_leaders} & First two classes at every depth\\
+K(1) & \cref{word_value_window} & Gaussian window\\
+K(2) & \cref{word_value_prefix,word_value_lengths} & Threshold and two lengths\\
+L(1) & \cref{entropy_affine} & Either row prescribed\\
+L(2) & \cref{reflection_law} & Two parity rows\\
+M(1) & \cref{cube_uniformity} & All fixed cube orders\\
+M(2) & \cref{triple_independence} & Three specified translates\\
+N(1) & \cref{rank_ordering,rank_duration} & Unit sources, unrestricted visits\\
+ & \cref{rank_rigidity,rank_equality} & Every equality case\\
+ & \cref{rank_classes} & Finite ranks and residue classes\\
+N(2) & \cref{endpoint_fixed,endpoint_test} & Fixed limits and extreme ratios\\
+N(3) & \cref{endpoint_adjacent,endpoint_product} & The maximum excludes one\\
+ & \cref{endpoint_maximum,endpoint_graph} & Maximum and first-return graph\\
+O(1) & \cref{sec:odd_first_visits} & First arrivals from odd sites\\
+O(2) & \cref{mass_norm_limit,mass_criterion} & Norms and zero frequency\\
+O(3) & \cref{frequency_mean,frequency_recovery} & Frequencies and individual starts\\
+ & \cref{frequency_cycles} & Cycle criterion\\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Further computations.}
+
+\smallskip
+\noindent\texttt{half\_arc.py} checks the two estimates of
+\cref{conditional_high,conditional_product_bound}. The bound for
+large sites uses the elementary count of \cref{lem_sparse_counting}.
+The estimates give the joint bounds of \cref{cor_sparse_joint},
+the upper bound in \eqref{endpoint_total_bound}, the separation
+of counts in \eqref{conditional_read_counts}, the half-period formula
+\eqref{conditional_exponential}, the values at $1/\sqrt3$ and the
+comparison with $c_y^\flat$ in the introduction, the bound in \cref{ex_first_date},
+the constant threshold one in \cref{critical_time_unit,opening_measurements}, the
+frequency bounds in \cref{frequency_range} and the recovery
+formula in \cref{endpoint_recovery}. They also give the gap
+in \eqref{conditional_start_gap} and the uniform comparison in
+\eqref{endpoint_uniform_clock}. The least period,
+phase criterion and translation theorem have analytic proofs.
+
+\smallskip
+\noindent\texttt{atoms.py} checks integer and rational inequalities
+for J. It bounds the discarded mass in the inverse tree, compares
+rival classes and gives the bounds on the two limiting constants.
+
+\smallskip
+\noindent\texttt{rise\_value.py} evaluates the finite recurrence in
+\cref{rise_numerical} through depth $512$. The proof there bounds
+the infinite tail and gives the resulting interval for the constant.
+
+\smallskip
+\noindent\texttt{duration\_equality.py} checks the finite comparison
+in \cref{rank_equality} for N(1). It enumerates the possible
+numerators and computes the optimal offsets of the last six gaps.
+
+\clearpage
+\subsection{Formal statements}
+
+For each result the tables give the corresponding claim in the
+mathematical ledger and its definition as a proposition in Lean.
+Type checking these definitions does not prove the propositions
+or verify that they agree with the printed assertions.
+
+The shared definitions are in \texttt{Common.lean}. We omit the
+prefix \texttt{Collatz.Paper} throughout the tables. For example,
+\texttt{Orbit.TheoremA1} is defined in \texttt{Orbit.lean}.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lll@{}}
+\hline
+Result & Claim & Proposition\\
+\hline
+A(1) & L14129 & \texttt{Orbit.TheoremA1}\\
+A(2) & L14130 & \texttt{Orbit.TheoremA2}\\
+A(3) and arrival at $1$ & L14131 & \texttt{Orbit.TheoremA3}, \texttt{Orbit.VisitorCorollary}\\
+B(1) & L14132 & \texttt{Starts.TheoremB1}\\
+B(2) & L14133 & \texttt{Starts.TheoremB2}\\
+B(3) & L14134 & \texttt{Starts.TheoremB3}\\
+C & L14135 & \texttt{Starts.TheoremC}\\
+D(1) & L14136 & \texttt{Marks.ErasedDigits}\\
+D(2) & L14137 & \texttt{Marks.MacroscopicShifts}\\
+D(3) & L14138 & \texttt{Polynomials.PolynomialSamples}\\
+D(4) & L14139 & \texttt{Marks.Residues}\\
+D(5) & L14140 & \texttt{Spectral.SpectralSample}\\
+D(6) & L14141 & \texttt{Marks.GeometricProgressions}\\
+E(1) & L14142 & \texttt{Parity.StoppingTimes}\\
+E(2) & L14143 & \texttt{Parity.Rates}, \texttt{Parity.InfiniteStopping}\\
+E(3)(a) & L14144 & \texttt{Parity.BallotContinuations}\\
+E(3)(b) & L14145 & \texttt{Parity.CountContinuations}\\
+E(4) & L13853(3) & \texttt{Parity.Excursions}\\
+F(1) & L14146 & \texttt{Tree.LocalLimit}\\
+F(2) & L14147 & \texttt{Tree.UniformFirstVisits}\\
+F(3) & L14148 & \texttt{Tree.PrescribedHistories}\\
+Tree corollary & L14149 & \texttt{Tree.RootwiseGrowth}\\
+G(1) & L14150 & \texttt{Segments.SparseValues}\\
+G(2) & L14151 & \texttt{Segments.LowComplexity}\\
+G(3) & L14152 & \texttt{Segments.FewRisingBlocks}\\
+G(4) & L14153 & \texttt{Segments.NaturalBoundary}\\
+H & L14154 & \texttt{Comparisons.Cycles}\\
+I(1) & L14155 & \texttt{Comparisons.RationalComparisons}\\
+     &        & \texttt{Comparisons.EveryLogDegree}\\
+I(2) & L14156 & \texttt{Comparisons.SynchronousComparisons}\\
+\hline
+\end{tabular}
+\end{center}
+
+For A(2)--(3) the definitions cover the limiting laws and the
+bounds on limiting head masses. The finite counts, tail estimate
+and error bound following A are further results of the proofs.
+In B(1)--(2), \texttt{Starts.TheoremB} uses a single lower bound
+constant. In the tree corollary the uniform lower and upper bounds
+imply the rates of both maxima. Indeed, at a fixed depth $H$ each
+count takes values in $\{0,\ldots,2^H\}$. For H, \texttt{Comparisons.Cycles}
+also appears as a conjunct in \texttt{Comparisons.ChristoffelPairs}.
+
+\clearpage
+\noindent\textbf{First visits and Theorems J--O.}
+For the first-visit statements, \texttt{Arrival.CorrectionLaw}
+fixes the measure using the limit of weighted point masses.
+The claim for J below uses the assertions about the two leading
+classes in L14157.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lll@{}}
+\hline
+Result & Claim & Proposition\\
+\hline
+\Cref{theorem_arrival_profile} & L14158 & \texttt{Arrival.ExactDateLaw}\\
+\Cref{single_date_convergence} & L14158 & \texttt{Arrival.PhaseCriterion}\\
+\Cref{theorem_inverse_reading} & L14174 & \texttt{Decoding.InverseReading}\\
+\Cref{theorem_phase_mixtures} & L14175 & \texttt{Mixture.PhaseMixtures}\\
+\Cref{theorem_date_rigidity} & L14172 & \texttt{Rigidity.DateCounts}\\
+\Cref{theorem_profile_shifts} & L14173 & \texttt{Translation.ProfileShifts}\\
+\Cref{theorem_entrance_rate} & L14159 & \texttt{Entrance.EntranceRate}\\
+Power bound & L14159 & \texttt{Entrance.PowerCriterion}\\
+J & L14157 & \texttt{Residues.TwoLargestClasses}\\
+K(1) & L14160 & \texttt{Values.DistinctValues}\\
+K(2) & L14161 & \texttt{Values.TwoLengths}\\
+L(1) & L14162 & \texttt{Digits.JointDigits}\\
+L(2) & L14163 & \texttt{Digits.Reflection}\\
+M(1) & L14164 & \texttt{Translates.CubeAverages}\\
+M(2) & L14165 & \texttt{Translates.ThreeTranslates}\\
+N(1) & L14166 & \texttt{Duration.InverseDuration}\\
+N(2) & L14167 & \texttt{Duration.EndpointLimits}\\
+N(3) & L14168 & \texttt{Duration.ComponentProduct}\\
+O(1) & L14169 & \texttt{Mass.FirstVisits}\\
+O(2) & L14170 & \texttt{Mass.NormLimit}\\
+O(3) & L14171 & \texttt{Mass.FrequencyTest}\\
+\hline
+\end{tabular}
+\end{center}
+
+\texttt{Decoding.InverseReading} states mutual singularity and
+measurable recovery for each fixed positive real period. The
+separation on closed supports, uniqueness among all paths and
+recovery with noise go further
+(\cref{decode_separation,decode_path,decode_nearest}).
+\texttt{Mixture.PhaseMixtures} concerns countably supported
+probabilities. Only one needs the $I_1$ bound for identification.
+The results on unknown targets, integral tests, two-sided
+bounds and common slopes in \cref{sec:clock_mixtures} go beyond
+this statement.
+
+In \texttt{Rigidity.DateCounts} a single threshold on the starting
+point works for every clock and date in the cancellation alternative.
+The other alternative gives a lower bound on the number of dates
+with a specified discrepancy, for every fixed window and congruence class.
+In \texttt{Translation.ProfileShifts} the quotient in part~(2) is
+represented by the image of the sum of the two spaces under the
+quotient map. The coefficients in part~(3) have finite support.
+
+In N and O a unit is a positive integer prime to six. N optimizes
+over unit sources. The maximum over forward orbits and the graph
+of first returns in \cref{endpoint_maximum,endpoint_graph} are
+additional results in the paper. The reciprocal sums in O include all odd
+sources. Part~(1) of O uses first visits, whereas parts~(2) and~(3)
+include repeated visits. In part~(3) the averaging range and the
+depth tend to infinity independently.

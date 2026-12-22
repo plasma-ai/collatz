@@ -1,0 +1,19 @@
+r,source,target,u,v,c,m,dx,dy
+0,divide by 18,,,,,,,
+1,H,H,-5,16*alpha,I+1,pad,-5,16*alpha
+2,E,E,1,-alpha,I,pad,1,-alpha
+3,C,C,5,-16*alpha,16*alpha,pad,5,-16*alpha
+4,U,D,-b,hD,I,pad,0,0
+5,C,J,-3,hJ,I,pad,0,0
+6,U,U,1,-beta,16*alpha,pad,1,-beta
+7,F,C,3,-2,0,1,0,0
+8,E,H,-a-1,hH-1,I,pad,-1,0
+9,0,B,k-217,-434,0,217,,
+10,H,C,4,-hH,I,pad,1,0
+11,C,F,-3,2,0,3,0,0
+12,J,J,-341,341*W,I,pad,-341,341*W
+13,C,H,-4,hH,I,pad,-1,0
+14,E,D,-a,hD-1,I,pad,0,0
+15,D,D,-2*R,R*alpha,I,pad,-2*R,R*alpha
+16,F,F,-1296,16*alpha,I,pad,-1296,16*alpha
+17,C,J,-223,220*W+hJ,I,pad,-220,220*W

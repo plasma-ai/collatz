@@ -1,18 +1,17 @@
 ---
 name: theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence
 desc: |
-  Exact rational, 192-bit flint.arb, 140-dps mpmath.iv, and standalone
-  zero-float C verification for L13719: live 33,405-kernel degree-79
-  covering certificate (c > 0.04824224714425, A < 3.155816165081,
-  B > 0.004179872198, B_pin > 0.005573162931), live exact-integer box
-  certificate for c < 4933/100000, exact b = 1/2 renewal & CRT checks,
-  live 284,842-state Perron + 10,240-cell Frostman + 4-place ternary C
-  decoder certificates for (281723/62212, 225/49], and live 438,710,165-node
-  exact M_11 search.
+  L13719 checks with exact rationals, flint.arb, mpmath.iv and integer C.
+  Covering with 33,405 grid kernels from polynomials of degree at most 79
+  (c > 0.04824224714425, A < 3.155816165081, B > 0.004179872198,
+  B_pin > 0.005573162931), triangular cost c < 4933/100000, b = 1/2
+  renewal and CRT checks, Perron, Frostman and ternary decoder
+  certificates for (281723/62212, 225/49], and the 438,710,165-node
+  M_11 search.
 tags: []
 sources: []
 created: 2026-12-08T15:10:00Z
-updated: 2026-12-08T22:53:40Z
+updated: 2026-12-17T07:48:43Z
 ---
 
 # theory/g2_divergence/L13719_uniform_covering_record_exact_endpoint_renewal_and_paid_move_coupling/evidence
@@ -30,12 +29,14 @@ certifiers under `util/` (`perron_carry_cert.c`, `ternary_decoder_cert.c`,
 `m11_exact_cert.c`) to verify every finite certificate in L13719 live:
 
 1. **Clause (a):** 192-bit `flint.arb` check of all 17 Padé positivity
-   gates, zero-slack surplus check, live 33,405 degree-79 positive-Fourier
-   kernel certification and 65,536-cell outward-rounded quadrature proving
+   gates, zero-slack surplus check, 33,405 positive-Fourier grid kernels
+   from polynomials of degree at most 79, and outward-rounded quadrature
+   with 65,536 cells per varying piece proving
    `c > 4824224714425 / 10^14`, `A < 3155816165081 / 10^12`,
    `B > 4179872198 / 10^12`, and `B_pin > 0.005573162931`, plus exact
    integer branch-and-bound box enclosure (`616,885 + 43` boxes) proving
-   `c < 4933/100000` across all shifted/shortened quadratic bands.
+   `c < 4933/100000` for shifted or shortened quadratic bands with
+   triangular cost.
 2. **Clause (b):** Exact `b = 1/2` endpoint renewal arithmetic
    (`4^25 > 3^30`, `3^19 > 8^10`, `q(1 + 1/50) - 1 = 49/5000 > 0`,
    exact $\operatorname{ord}_{3^m}(8) = 2 \cdot 3^{m - 2}$ for
@@ -60,11 +61,12 @@ certifiers under `util/` (`perron_carry_cert.c`, `ternary_decoder_cert.c`,
 ## What the run cannot show
 
 The default run replays every finite numerical and combinatorial
-certificate live from scratch; `--quick` skips the four multi-second
+certificate in roughly half a minute. The `--quick` option takes a few
+seconds and skips the four multi-second
 replays (full 33,405-kernel sweep and the three compiled C certifiers)
 while keeping the 17-gate Padé check, Fourier nonnegativity spot checks,
-the `c < 4933/100000` box search, Frostman contraction, and all algebraic
-and witness checks under three seconds. The analytic transfer proofs
+the `c < 4933/100000` box search for triangular cost, Frostman contraction,
+and all algebraic and witness checks. The analytic transfer proofs
 (shell averaging, renewal stopping induction, pinned-bridge lifting, and
 Shmerkin 2019 Proposition 6.8 deduction) are verified by reading
 [the proof page](../_proof.md).

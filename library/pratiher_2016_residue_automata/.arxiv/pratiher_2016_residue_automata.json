@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Sawon Pratiher"
+  ],
+  "category": "math.GM",
+  "date": "2026-12-17",
+  "fetched": "2026-12-21",
+  "html": {
+    "bytes": 835502,
+    "files": 1,
+    "sha256": "7fc9d933d330cca764f98777b4129fe9c3a3d22bf1c93d51c199016168eb3939",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1608.03600v9"
+  },
+  "id": "1608.03600",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 469868,
+    "previous": [],
+    "sha256": "c96aa575b72d8b5b981729c3983b54b61c56ff93adf92d4f849f60805caae599",
+    "url": "https://arxiv.org/pdf/1608.03600v9"
+  },
+  "schema": 1,
+  "stamp": null,
+  "tex": {
+    "archive": {
+      "bytes": 33116,
+      "name": "arXiv-1608.03600v9.tar.gz",
+      "sha256": "f3677dfebcd6cebb8ac724afc2cdb2def3ab47f234dfb0db56a2542b2682c563"
+    },
+    "bytes": 92552,
+    "files": 2,
+    "sha256": "5e11cb887fb4e33eb7fccdb10c5279ad7f4711b80c823c7f1419e8ce0e24e2d8",
+    "url": "https://arxiv.org/src/1608.03600v9"
+  },
+  "title": "Residue Automata Modulo $3^k$, Syracuse Random Variables, and Terminal-Branch Bias in Collatz Trajectories",
+  "version": 9
+}

@@ -1,0 +1,1029 @@
+\section{Continuations of ballot prefixes}\label{sec:ballot_continuations}
+
+On a block of $2^m$ consecutive starts, the first $m$ parities
+identify the start and hence determine all later parities. Consider
+the words of length three on two blocks of four starts. We read
+the parities from left to right in time order, starting with the
+parity of $x$.
+\[
+ \begin{array}{c|rrrr}
+ x           &1&2&3&4\\ \hline
+ Tx          &2&1&5&2\\
+ T^2x        &1&2&8&1\\
+ w_3(x)      &101&010&110&001\\
+ w_3(x+4)    &100&011&111&000
+ \end{array}
+\]
+Adding four preserves the first two letters and adds the odd number
+$3^{J_2(x)}$ to $T^2x$ by \cref{lemma_parity_bijection}. Thus each
+two-letter prefix occurs once in each block, with opposite third
+letters.
+
+In \cref{theorem_e_long_parity_words}\textup{(3)(a)} we retain only
+two facts about the prefix. Its first $j$ letters contain at least
+$\alpha j$ ones for each $1\le j\le m$, and it ends at the least
+allowed count $\lceil\alpha m\rceil$. We call the first condition
+the \emph{ballot condition} of slope $\alpha$. For
+$1/2\le\alpha\le\lambda=\log_3 2$, among the starts meeting both
+conditions the fraction with any prescribed continuation of length
+$\ell\le b_0m$ is $2^{-\ell}(1+O_A(m^{-A}))$ for every $A>0$.
+Here $b_0>0$ is absolute. The estimate as $m\to\infty$ is uniform
+in the translation of the block, the slope and the prescribed word.
+
+We prove a joint estimate for the continuation and the position of
+the start on a progression of step $3^K$. We first bound an absolute
+error for restrictions on the individual counts. This gives the
+conditional law above and will let us sum even over rare final counts
+in \cref{sec:stopping_times_sharp}.
+
+\subsection{Progressions, biased letters and profiles}
+
+\begin{definition}[Progressions and letter laws]
+\label{def_cont_progressions}
+Fix $c\ge0$. For integers $m\ge1$, $x_0\ge1$ and $0\le K\le cm$ put
+\[
+ \mathcal P=\mathcal P(x_0,K,m)
+   =\{x_0+3^Ku: u\in\Z,\ 0\le u<2^m\}.
+\]
+For $x=x_0+3^Ku$ put $e_j=e_j(x)=T^jx\bmod 2$ and
+$J_j=J_j(x)=\sum_{i<j}e_i$. The first $m$ parities give a bijection
+between indices $u$ and binary words of length $m$.
+For $\tfrac12\le\alpha\le\lambda$ give $u$ mass
+$\alpha^{J_m}(1-\alpha)^{m-J_m}$ under $\Pr^{(\alpha)}$.
+The first $m$ parities are then independent with probability $\alpha$
+of a one. In particular $\Pr=\Pr^{(1/2)}$ is uniform on $\mathcal P$.
+We also use $\Pr^{(\alpha)}$ for the product law on words of a
+specified length.
+
+A \emph{count event} has the form
+\[
+ \mathcal A=\bigcap_{j=1}^m\{J_j\in\mathcal B_j\},
+ \qquad \mathcal B_j\subseteq\{0,\ldots,j\}.
+\]
+For an integer $\ell\ge0$ the continuation is the word $w_\ell(T^mx)$.
+For every $w\in\{0,1\}^\ell$ there is a unique residue $a_w$ such that
+$w_\ell(y)=w$ if and only if $y\equiv a_w\pmod{2^\ell}$ for every
+positive integer $y$. We will apply this with $y=T^mx$.
+\end{definition}
+
+Both correspondences follow from the classical parity bijection of
+Terras~\cite[Theorem~1.2 and Corollary~1.3]{terras1976} and
+Everett~\cite[Theorem~1]{everett1977}, also given by
+Lagarias~\cite[Theorem~B]{lagarias1985}. Since $3^K$ is odd,
+$u\mapsto x_0+3^Ku$ permutes the residues modulo $2^m$.
+Adding $2^j$ to $u$ preserves the first $j$ letters and adds
+$3^{K+J_j}$ to $T^jx$ by \cref{lemma_parity_bijection}.
+
+\begin{definition}[Pairings and profiles]\label{def_cont_profile}
+Let $\mathcal I$ be an interval of positions in $\{0,\ldots,m-1\}$.
+For an integer $r\ge3$, a \emph{pairing of spacing $r$} consists of
+disjoint pairs $\{j,j+1\}\subseteq\mathcal I$, fixed in advance,
+such that every $r$ consecutive positions in $\mathcal I$ contain
+the start of a pair. The \emph{profile} $\Pi=\Pi(x)$ records
+$e_j+e_{j+1}$ for each pair and $e_i$ at every unpaired position
+$i<m$. A pair is \emph{mixed} if its sum is one.
+\end{definition}
+
+The profile determines $J_m$ and the count entering each pair.
+Pairing consecutive positions from zero preserves all the counts
+at even times. For instance, this pairing gives
+$1101$ and $1110$ the same profile $(2,1)$. We know $J_2=2$ and
+$J_4=3$, while $J_3$ can be either $2$ or $3$. Both orders meet
+the ballot condition at $\lambda$, since $1/2<\lambda<2/3$.
+The finer record of u/lyapunov\_weaver and u/fourier\_wren
+\cite[\S1 and (43)]{rstation_collatz_91_v1} also identifies these
+two words in a block of four. Their discrepancy estimate averages
+over records of words satisfying a ballot condition. Here we allow
+different biases and arbitrary sets of counts at each time.
+
+\subsection{The profile theorem}
+
+For a residue $a$ modulo $2^\ell$ and an interval $I\subseteq[0,1)$ put
+\[
+ E_{\ell,a,I}=\{T^mx\equiv a\pmod{2^\ell},\ u/2^m\in I\}.
+\]
+
+\begin{theorem}[Equidistribution summed over profiles]
+\label{thm_cont_profile}
+Fix $0<\zeta\le1$, an integer $r\ge3$ and $c\ge0$. Let
+the interval $\mathcal I$ have $M\ge\zeta m$ positions and a
+pairing of spacing $r$ as in \cref{def_cont_profile}.
+Prescribe the letters outside $\mathcal I$. Inside $\mathcal I$
+choose independent letters with probabilities
+$\alpha_j\in[\tfrac12,\lambda]$ of a one. Write $\mathbb P$ for the
+resulting law on $\mathcal P$. There is a $b=b(\zeta,r)>0$ such that,
+for every $A>0$ and every count event $\mathcal A$,
+\begin{equation}\label{ballot_continuations_profiles}
+ \sum_{\mathfrak p}\sup_{\ell,a,I}
+ \left|\frac{2^\ell}{|I|}
+    \mathbb P(\mathcal A,\Pi=\mathfrak p,E_{\ell,a,I})
+    -\mathbb P(\mathcal A,\Pi=\mathfrak p)\right|
+ \ll_{\zeta,r,c,A}m^{-A}.
+\end{equation}
+The sum is over all profiles. The supremum is over integers
+$0\le\ell\le bm$, residues $a$ modulo $2^\ell$ and intervals
+$I\subseteq[0,1)$ with $|I|\ge2^{\ell-bm}$. The estimate is uniform
+in $x_0\ge1$, $0\le K\le cm$, $\mathcal I$, the pairing, the prescribed
+letters, the biases and the sets $\mathcal B_j$.
+\end{theorem}
+
+\begin{remark}[A fixed extension]\label{rem_cont_fixed_extension}
+The count restrictions are fixed before sampling. The length,
+residue and interval may be chosen after seeing the profile. The
+sum in \eqref{ballot_continuations_profiles} controls the resulting
+total error. It can give little information after conditioning on
+one rare profile. For example, if all the pair sums are zero or two,
+the profile determines every letter. The theorem gives one extension
+by a fixed fraction of the input length. It gives no rule for
+iterating the estimate on the same starts.
+\end{remark}
+
+Write $b_0=b(1,3)$. The proof of \cref{thm_cont_profile} turns the
+two tests into one interval test on the circle. In its Fourier
+expansion we can average over the orders of mixed pairs. When most
+exchanges barely change the phase, our bound may give little
+cancellation. For typical words we show that a list of corrections
+to the phase in a short part of the word determines the frequency.
+This limits how many frequencies we need to consider on the rest
+of the word.
+
+\subsection{Exchanges and Fourier phases}
+
+We invert powers of three modulo powers of two. As in
+\cref{sec:conventions_and_engines}, $[y]_q$ and $[y]^\pm_q$
+denote representatives in $[0,q)$ and $[-q/2,q/2)$, respectively,
+and $\mathrm e(t)=\exp(2\pi\mathrm i t)$.
+
+\begin{lemma}[Index formula]\label{lem_cont_index}
+Let $e_0\cdots e_{N-1}$ be a binary word of length $N\ge1$, with
+$J_j=\sum_{i<j}e_i$. The unique index $v\in\Z\cap[0,2^N)$ giving
+this word from $x_0+3^Kv$ satisfies
+\begin{equation}\label{ballot_continuations_index}
+ v\equiv-3^{-K}x_0-\sum_{j<N}e_j2^j3^{-K-J_{j+1}}\pmod{2^N}.
+\end{equation}
+In particular, for $N=m+\ell$ the word occurs on $\mathcal P$
+exactly when $v<2^m$. Given only the first $m$ letters, put
+\begin{equation}\label{ballot_continuations_residue}
+ F_a\equiv-3^{-K}x_0-\sum_{j<m}e_j2^j3^{-K-J_{j+1}}
+                     +2^m3^{-K-J_m}a\pmod{2^N}.
+\end{equation}
+For the start in $\mathcal P$ with these letters, $E_{\ell,a,I}$
+holds exactly when $F_a/2^N$ modulo one lies in $2^{-\ell}I$.
+For fixed profile, changing $a$ translates $F_a$ by a fixed residue.
+\end{lemma}
+
+\begin{proof}
+By \cref{lemma_parity_bijection} the index exists and is unique.
+The affine identity following \cref{def_state_offset_correction} gives
+\[
+ 2^NT^N(x_0+3^Kv)
+   =3^{J_N}(x_0+3^Kv)+\sum_{j<N}e_j2^j3^{J_N-J_{j+1}}.
+\]
+Reduce modulo $2^N$ and divide by the odd factor $3^{K+J_N}$
+to get \eqref{ballot_continuations_index}. Apply the same identity
+at $m$ with the left side congruent to $2^ma$ modulo $2^N$.
+The index realizing the first word followed by the word of residue
+$a$ is therefore $[F_a]_{2^N}$. It reduces to $u$ modulo $2^m$.
+The tests require exactly that this index belong to $2^m I$.
+Finally, the coefficient of $a$ in \eqref{ballot_continuations_residue}
+depends on the letters only through $J_m$.
+\end{proof}
+
+For example, take the prefix $11$ in the opening table, so $m=2$,
+$K=0$, and ask for a third bit $a$. Modulo eight,
+$3^{-1}\equiv3$ and $3^{-2}\equiv1$, whence
+\[
+ F_a\equiv-x_0-3-2+4a\pmod 8.
+\]
+At $x_0=1$ the two indices are $2$ and $6$, in the order $a=0,1$.
+Only $2$ lies in $[0,4)$, giving the start $3$ and the word $110$.
+At $x_0=5$ the indices are reversed. The index $2$ now gives $7$
+and the word $111$. In either block the position test requires
+$1/2\in I$.
+
+For the proof of the profile theorem we take $0\le\ell\le m$ and
+$N=m+\ell$. Unless otherwise stated, expectations are under
+$\mathbb P$. For an integer $h$ set
+\[
+ L_h=\sum_{\mathfrak p}
+  \left|\E\left[\ind_{\mathcal A,\Pi=\mathfrak p}
+                     \,\mathrm e(hF_0/2^N)\right]\right|.
+\]
+Both $F_0$ and $L_h$ depend on $\ell$ through the modulus $2^N$.
+
+\begin{lemma}[Reduction to exponential sums]\label{lem_cont_fourier}
+Suppose that for some $0<\beta=\beta(\zeta,r)\le1$ and every $A>0$
+\begin{equation}\label{ballot_continuations_sum}
+ \sum_{1\le |h|\le2^{\beta m}} L_h\ll_{\zeta,r,c,A}m^{-A}
+\end{equation}
+uniformly in $0\le\ell\le m$ and the data of \cref{thm_cont_profile}.
+Then \cref{thm_cont_profile} holds with $b=\beta/4$.
+\end{lemma}
+
+\begin{proof}
+By \cref{lem_cont_index} the test for each profile is membership
+of $F_0/2^N$ modulo one in an arc of length
+$d=2^{-\ell}|I|\ge2^{-bm}$. Changing $a$ moves the arc by a
+translation depending on $J_m$ alone for fixed $K,m,\ell$.
+Set $\Delta=2^{-\beta m/2}$. For large $m$ we have $2\Delta<d$.
+Bound the indicator above by a function equal to one on the arc,
+decreasing linearly to zero over distance $\Delta$ at each end
+and zero elsewhere. Use the constant one if the complementary arc
+has length less than $2\Delta$. For the lower bound put the two
+linear pieces inside the arc, with value zero at the endpoints.
+These continuous periodic bounds work for either endpoint convention.
+
+The means are $d+O(\Delta)$. For $h\ne0$ the Fourier coefficients
+are $O(\min(d,1/(\Delta h^2)))$, by the integral bound and integration
+on the linear pieces. Thus both Fourier series converge absolutely,
+and the sum of the absolute coefficients for $|h|>2^{\beta m}$
+is $O(\Delta)$. After division by $d$ the error at a profile
+$\mathfrak p$ is at most a constant times
+\[
+ \frac{\Delta}{d}\,\mathbb P(\mathcal A,\Pi=\mathfrak p)
+  +\sum_{1\le |h|\le2^{\beta m}}
+     \left|\E\left[\ind_{\mathcal A,\Pi=\mathfrak p}
+                   \,\mathrm e(hF_0/2^N)\right]\right|.
+\]
+Bound $\Delta/d$ by $2^{-bm}$. The result holds simultaneously
+for all $a,I$, since translating an arc preserves the moduli of
+the Fourier coefficients. To take the supremum over $\ell$, sum
+over the at most $m+1$ lengths. Now sum over profiles and use
+\eqref{ballot_continuations_sum} with exponent $A+1$.
+\end{proof}
+
+To estimate $L_h$, consider exchanging $01$ with $10$ at positions
+$j,j+1$. The one in the pair has rank $J_j+1$ in either order.
+Including $K$ in this rank gives the exponent of three in the
+denominator in \eqref{ballot_continuations_residue}. We use the
+representative of the phase change nearest zero.
+
+\begin{lemma}[Carries and exchanges]\label{lem_cont_carries}
+For $0\le j\le m$ put
+\[
+ \operatorname{rk}_j=K+J_j+1,\qquad
+ \mu_j=\frac{[h3^{-\operatorname{rk}_j}]^\pm_{2^{N-j}}}{2^{N-j}},
+ \qquad z_j=3^{\operatorname{rk}_j}\mu_j-h2^{j-N}.
+\]
+Then $z_j\in\Z$ and for $0\le j<m$ the corrections $d_j$ satisfy
+\begin{equation}\label{ballot_continuations_carry}
+ d_j=3^{e_j}\mu_{j+1}-2\mu_j\in\{0,\pm1,\pm2\},\qquad
+ z_{j+1}=2z_j+d_j3^{\operatorname{rk}_j}.
+\end{equation}
+Exchanging $01$ and $10$ at a pair starting at $j$ changes $hF_0/2^N$
+by $\pm\mu_j$ modulo one. The only count it changes is $J_{j+1}$.
+If $0\le s<t\le m$, $t-s\le r$ and $|\mu_s|,|\mu_t|<4^{-r-2}$,
+then $d_j=0$ for $s\le j<t$.
+\end{lemma}
+
+\begin{proof}
+Integrality of $z_j$ follows by reduction modulo $2^{N-j}$.
+Reducing the numerator of $\mu_j$ modulo $2^{N-j-1}$ gives the
+numerator of $\mu_{j+1}$ times $3^{e_j}$ modulo this smaller
+modulus. Thus $d_j$ is integral, and $|d_j|\le 3/2+1$.
+Substitution gives the recursion for $z_j$.
+In \eqref{ballot_continuations_residue} the one in a mixed pair
+contributes either $-2^j3^{-\operatorname{rk}_j}$ or twice that
+amount. All later summands agree, giving the asserted change.
+
+Iteration shows that $3^{J_t-J_s}\mu_t-2^{t-s}\mu_s$ is integral.
+Under the smallness assumptions its modulus is at most
+$(3^r+2^r)4^{-r-2}<1$, so it vanishes. The difference
+\[
+ \mu_j-2^{j-s}3^{J_s-J_j}\mu_s
+\]
+is therefore zero at both endpoints. By \eqref{ballot_continuations_carry}
+its denominator divides a power of three by iteration from $s$ and a
+power of two by iteration from $t$. Hence it is integral. Both terms
+are in $[-1/2,1/2)$ since $2^r4^{-r-2}<1/2$, so they agree at
+every intermediate position. This gives the last assertion.
+\end{proof}
+
+Fix a positive integer $R$, the number of windows, and take $m$
+sufficiently large for $R,\zeta$. If $\mathcal I$ starts at $v$,
+place $R$ disjoint intervals $W^+$ of $\lfloor M/(10R)\rfloor$
+positions each in
+\[
+ [v+\lceil 3M/4\rceil,\ v+\lfloor 7M/8\rfloor).
+\]
+Make these choices before sampling. Between $M/8$ and $M/4$ letters
+of $\mathcal I$ remain from any position here, including that
+position. The upper bound will keep ranks positive when we read
+backwards. The lower bound will separate powers of two.
+From each $W^+$ discard $\lceil2\log_2(m+2)\rceil+4$
+positions at each end to obtain a window $W$. The discarded margins
+will allow us to read past an endpoint of $W$.
+
+Use only pairs wholly in an outer interval $W^+$.
+A pair starting at $j$ is \emph{useful} if $|\mu_j|\ge4^{-r-2}$
+and \emph{safe} if both $J_j$ and $J_j+1$ belong to
+$\mathcal B_{j+1}$. Write $M_W$ for the number of mixed, useful,
+safe pairs in $W^+$.
+
+\begin{lemma}[Exchange bound]\label{lem_cont_exchange}
+There is a $\psi=\psi(r)\in(0,1)$ such that for every $h$
+\begin{equation}\label{ballot_continuations_exchange}
+ L_h\le \E\left[\ind_{\mathcal A}\,\psi^{\sum_W M_W}\right].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Conditional on the profile, the orders of the mixed pairs are
+independent. Their two probabilities are proportional to
+$\alpha_j(1-\alpha_{j+1})$ and $(1-\alpha_j)\alpha_{j+1}$,
+so each is bounded below by an absolute positive constant.
+The profile determines which pairs contribute to $M_W$.
+Fix all other orders. By \cref{lem_cont_carries}, swapping a
+contributing pair leaves $\ind_{\mathcal A}$ unchanged. The phase
+is a constant plus one term for each contributing pair, since
+the entering counts are fixed. The two values of that term differ
+by $\mu_j$ modulo one, up to sign.
+If one order has probability $p$, averaging the character over
+that pair gives a factor of squared modulus
+\[
+ 1-4p(1-p)\sin^2(\pi\mu_j)\le\psi^2<1
+\]
+by usefulness and $|\mu_j|\le1/2$. Multiply the factors and sum
+the absolute bounds over profiles. The corrections $d_j$ themselves
+may change in an exchange.
+\end{proof}
+
+\subsection{The cost of a long gap}
+
+Consecutive pair starts in $W^+$ are at most $r$ positions apart.
+If neither is useful, all corrections between them vanish by
+\cref{lem_cont_carries}. To count frequencies from the remaining
+nonzero corrections we need their positions as well as their values.
+List the positions $j_1<\cdots<j_v$ in $W$ with $d_j\ne0$ and put
+\[
+ \operatorname{cost}(W)=
+    \sum_{i=2}^v\log_2(1+j_i-j_{i-1}).
+\]
+The cost is zero for an empty list or a single correction. The
+number of lists grows at most exponentially with the cost, apart
+from the choice of the first position. We will bound that number
+in one window and use the factors from \cref{lem_cont_exchange}
+in all the others. This requires the following moment bound.
+
+Write $k_{\mathrm{out}}$ for the prescribed number of ones outside
+$\mathcal I$. The probability that $J_m-k_{\mathrm{out}}<M/3$ is at most
+$2\exp(-M/18)$ by \cref{lem_binomial_estimates}(iii).
+
+\begin{lemma}[Exponential moment of the correction cost]
+\label{lem_cont_cost}
+Fix an integer $h$, $0\le\ell\le m$ and an integer $0\le k\le m$
+with $k-k_{\mathrm{out}}\ge M/3$. There is an $a_0=a_0(r)>0$ such that
+for every subfamily $\mathcal F$ of the windows,
+\begin{equation}\label{ballot_continuations_cost}
+ \E\left[\ind_{\mathcal A,J_m=k}\,
+   2^{a_0\sum_{W\in\mathcal F}\operatorname{cost}(W)}
+   \psi^{\sum_{W\in\mathcal F} M_W}\right]\ll_{R,r}1 .
+\end{equation}
+This bound is uniform in $h,\ell,k,x_0,K$, all prescribed letters,
+biases and count restrictions. It still holds after arbitrarily
+fixing the letters of any of the outer intervals $W^+$ with
+$W\notin\mathcal F$.
+\end{lemma}
+
+\begin{proof}
+We first allow a small discount for every nonzero correction.
+Consider a gap from a correction at $s-1$ to the next one at $j$,
+both in $W$. If $|\mu_s|\ge1/10$, then reading forwards through a
+long gap forces a walk to stay below a fixed level. If
+$|\mu_s|<1/10$, then a backward wait ending at $s-1$ has only
+one possible length given the suffix. A congruence restricts the
+number of ones read during that wait. Assign the cost
+$\log_2(j-s+2)$ to the respective direction.
+At the end we obtain the required discounts from the exchanges
+and the count restrictions.
+
+\smallskip
+\noindent\emph{The two orders of reading.}
+Conditioning on $J_m=k$ would generally destroy independence.
+Instead we keep $\ind_{\{J_m=k\}}$ in the expectation and make two
+calculations on the original product space. In the forward direction
+we use the actual counts. In the backward direction we replace the
+ranks in \cref{lem_cont_carries} by
+\[
+ \operatorname{rk}_i=K+k+1-\sum_{i\le t<m}e_t
+\]
+using the proposed total $k$. Thus on reaching $i$ from the right
+we know $\operatorname{rk}_i,\mu_i,z_i$ from the suffix alone.
+Even off $\{J_m=k\}$ these ranks in $W^+$ are at least
+$K+1+k-k_{\mathrm{out}}-M/4\ge K+1+M/12$.
+They satisfy the same recursion
+$\operatorname{rk}_{i+1}=\operatorname{rk}_i+e_i$, so
+\eqref{ballot_continuations_carry} still holds.
+
+For one window let $D_+$ sum the forward costs computed from the
+actual counts and $D_-$ the backward costs computed from the suffixes.
+Let $B_+$ and $B_-$ count the respective nonzero corrections in $W^+$
+except at its last position. We include the margins because a
+backward inspection may extend to the left of $W$. Omitting the
+last position keeps both indices $j,j+1$ of each correction in $W^+$
+and excludes no position used in a wait or inspection.
+
+On $\{J_m=k\}$ the ranks and corrections agree in both readings,
+so $B_+=B_-$. For a gap starting at $s-1$ the two readings also
+give the same $|\mu_s|$. The tests $|\mu_s|\ge1/10$ and
+$|\mu_s|<1/10$ therefore assign each gap to exactly one direction,
+giving $D_++D_-=\operatorname{cost}(W)$. We show that
+for every $\varepsilon>0$ there is a $\varsigma=\varsigma(\varepsilon)>0$
+such that
+\begin{equation}\label{ballot_continuations_directions}
+ \E\,2^{\varsigma D_+-\varepsilon B_+}\ll_\varepsilon 1,
+ \qquad
+ \E\,2^{\varsigma D_--\varepsilon B_-}\ll_\varepsilon 1 .
+\end{equation}
+Each bound holds uniformly given the letters preceding $W^+$ in
+its own order of reading. We may decrease $\varsigma$ to make it
+the same in both estimates.
+
+\smallskip
+\noindent\emph{Forward reading.}
+After a correction at $s-1$ in $W$ wait for the next one within $W$.
+If it occurs at $j$, the wait has length $t=j-s+1$, including the
+letter at $j$. The test $|\mu_s|\ge1/10$ is already decided.
+When it holds, a completed wait of length at least $Q$ requires
+\[
+ i-\theta\sum_{v=s}^{s+i-1}e_v\le\log_2 5
+ \qquad(0\le i<Q).
+\]
+Indeed $\mu_{s+i}=2^i3^{J_s-J_{s+i}}\mu_s$ before the next
+correction, and $|\mu_{s+i}|\le1/2$.
+
+For an integer $Q\ge1$ the conditional probability of these
+inequalities is $O(Q^{-1/2})$ if at least $Q$ letters remain.
+Otherwise no such wait can be completed. The event is increasing in
+the letters, so raising each bias to $\lambda$ can only increase
+its probability. For that common bias the left side is a walk
+$\Xi_i$ starting at zero. Since $\theta\lambda=1$, its independent
+increments have mean zero, variance
+$v_*=\theta^2\lambda(1-\lambda)>0$ and absolute value at most one.
+Extend the walk indefinitely and let
+$\tau_Q$ be its first exit from $[-\sqrt Q,\log_2 5]$. For any integer
+$D\ge1$, summing the conditional first and second moment identities
+under this common bias up to $\tau_Q\wedge D$ gives
+\[
+ \E \Xi_{\tau_Q\wedge D}=0,\qquad
+ \E \Xi_{\tau_Q\wedge D}^2=v_*\,\E(\tau_Q\wedge D).
+\]
+The stopped positions are bounded for fixed $Q$, so the second
+identity gives finite mean exit time. Both identities pass to the
+limit. At a lower exit $\Xi_{\tau_Q}<-\sqrt Q$, while at an upper exit
+$\Xi_{\tau_Q}\le\log_2 5+1$. Hence the probability of a lower exit is
+$O(Q^{-1/2})$. The overshoot at the lower exit is at most one,
+so $\E \Xi_{\tau_Q}^2=O(\sqrt Q)$ and $\E\tau_Q=O(\sqrt Q)$.
+The required event implies a lower exit or $\tau_Q\ge Q$,
+proving the bound by Markov's inequality.
+
+On completion give the wait a factor $2^{-\varepsilon}$ and
+multiply this by $(1+t)^\varsigma$ if $|\mu_s|\ge1/10$.
+The conditional expectation of this factor times the completion
+indicator is at most some $\psi_+<1$ for small enough $\varsigma>0$.
+Indeed at $\varsigma=0$ it is at most $2^{-\varepsilon}$, and the
+extra expectation tends uniformly to zero. To see uniformity sum
+over $2^a\le t<2^{a+1}$ using the bound $O(2^{-a/2})$ and
+$0<\varsigma\le1/4$. Ignore the discount at the first correction
+and any unfinished wait. By successive conditioning, the expected
+product of the first $n$ factors times the indicator of at least
+$n$ completions is at most $\psi_+^n$. This also bounds the
+contribution from exactly $n$ completed waits. Summing over $n\ge0$
+proves the first estimate in \eqref{ballot_continuations_directions}.
+
+\smallskip
+\noindent\emph{Backward reading.}
+Start at the exclusive right endpoint $i$ of $W$. At the start of
+each wait the letters from $i$ onwards are known. Read to the left
+up to the first nonzero correction in $W$, say at $j=s-1$. If
+there is none, stop. Put $t=i-j$. We charge $\log_2(1+t)$ when
+$|\mu_s|<1/10$. The key is that the suffix already specifies the
+only possible length of a charged wait. Indeed, in this case
+$|d_j|\le3/10+1<2$ and hence $d_j=\pm1$. It follows from
+\eqref{ballot_continuations_carry} that $z_s$ is odd. Thus
+\begin{equation}\label{ballot_continuations_valuation}
+ z_i=2^{t-1}z_s,\qquad t=1+\nu_2(z_i).
+\end{equation}
+There is no such completion if $z_i=0$ or the proposed $j=i-t$
+lies outside the remaining window.
+
+For such a completion inspect a further
+$D'=\lfloor(\log_2 t)/8\rfloor$ letters to the left of $j$.
+The margin of $W^+$ supplies them even if $j$ begins $W$.
+Write $B'$ for the number of nonzero corrections at $j$ and
+in the inspection. If $\mathcal D_t$ denotes completion at this candidate
+length with $|\mu_s|<1/10$, we claim, conditionally on the history
+from $i$ onwards, that
+\begin{equation}\label{ballot_continuations_discount}
+ \E\left[\ind_{\mathcal D_t}\,2^{-\varepsilon B'}\right]
+   \ll_\varepsilon t^{-\xi}
+ \qquad\text{for some }\xi=\xi(\varepsilon)>0 .
+\end{equation}
+
+To estimate this one expectation for large $t$, fix the letters
+$e_{j-D'},\ldots,e_{j-1}$ first. Their positions were determined
+by \eqref{ballot_continuations_valuation} before any of the $t$
+letters $e_j,\ldots,e_{i-1}$ were read. We have yet to impose
+$\mathcal D_t$, so these $t$ letters are still independent with
+their original biases. On $\mathcal D_t$, iteration of
+\eqref{ballot_continuations_carry} gives
+\[
+ \frac{z_i}{2^{t-1}}\equiv
+  3^{\operatorname{rk}_j}
+  \left(d_j+\sum_{a=1}^{D'}2^a d_{j-a}
+        3^{\operatorname{rk}_{j-a}-\operatorname{rk}_j}\right)
+        \pmod{2^{D'+1}} .
+\]
+The rank differences are fixed by the inspection letters. For
+each proposed list of corrections $d_j,\ldots,d_{j-D'}$ with
+$d_j=\pm1$ the parenthesis is a known odd unit. The order of three
+modulo $2^{D'+1}$ is $2^{D'-1}$ for $D'\ge2$. Indeed
+$\nu_2(3^{2^a}-1)=a+2$ for $a\ge1$ by squaring from $3^2=1+8$,
+and the order is a power of two. Hence the congruence allows
+at most one class of $\operatorname{rk}_j$ modulo $2^{D'-1}$.
+
+Now $\operatorname{rk}_i-\operatorname{rk}_j$ counts the ones in
+the $t$ unexposed letters. Before requiring any completion, the
+probability of any one class of this sum modulo $q$ is at most
+\[
+ \frac1q\sum_{a=0}^{q-1}
+  \prod_{v=j}^{i-1}|1-\alpha_v+\alpha_v\mathrm e(a/q)|
+ \le \frac1q\sum_{a=0}^{q-1}\exp(-c't\|a/q\|^2)
+ \ll q^{-1}+t^{-1/2}.
+\]
+Here $\|y\|$ denotes distance to the nearest integer. The first
+bound is Fourier inversion. The second follows by squaring each
+modulus and using the uniform lower bound on $\alpha_v(1-\alpha_v)$,
+and the last by comparison with a Gaussian integral.
+
+For a sufficiently small fixed $\delta_0>0$ there are at most
+$2^{D'/2}$ lists with $B'\le\delta_0 D'$ for large $D'$. Indeed
+the number is at most
+$\sum_{0\le a\le\delta_0 D'}\binom{D'+1}{a}4^a$ and
+$H_2(\delta_0)+2\delta_0<1/2$ suffices by
+\cref{lem_binomial_estimates}(i). For each list the probability
+of realizing it together with $\mathcal D_t$ is $O(2^{-D'}+t^{-1/2})$
+by the residue bound with $q=2^{D'-1}$. The sum over these lists
+is $O(t^{-1/16})$ since $2^{D'}\asymp t^{1/8}$. All other lists
+have discount at most $2^{-\varepsilon\delta_0 D'}$ and their
+probabilities sum to at most one. Averaging over the inspection
+letters proves \eqref{ballot_continuations_discount} with
+$\xi=\min(1/16,\varepsilon\delta_0/8)$, enlarging the constant for
+bounded $t$.
+
+In the actual reading we inspect these extra letters only after a
+charged completion and resume at $i=j-D'$ if any of $W$ remains.
+For a completion with $|\mu_s|\ge1/10$ take $B'=1$ and resume
+at $i=j$ without inspection or cost. Thus all letters still to
+the left retain their product law. Give every completion the
+factor $2^{-\varepsilon B'}$ and those in $\mathcal D_t$ the
+additional factor $(1+t)^{2\varsigma}$.
+For the first wait from the right endpoint of $W$ there is no
+corresponding gap in $D_-$. Including the extra factor even then
+can only increase the upper bound.
+At $\varsigma=0$ the expectation including the completion indicator
+is at most $2^{-\varepsilon}$. The increase is bounded by
+\[
+ O_\varepsilon\left(
+   \sup_{t\ge1}t^{-\xi}\big((1+t)^{2\varsigma}-1\big)\right)=o(1)
+ \qquad(\varsigma\downarrow0).
+\]
+Indeed the tail tends uniformly to zero for $4\varsigma\le\xi$, and
+each bounded range gives the limit directly. The supremum suffices
+because there is just one candidate length. Choose $\varsigma>0$ small
+enough that the conditional expectation is always at most
+$\psi_-<1$.
+
+The inspections are disjoint and the sum of the $B'$ is at most
+$B_-$. To compare costs, view a gap from $a$ to $b$ as the set of
+positions $[a,b)$, where $d_a,d_b\ne0$ with no intervening correction.
+Reading from the right, an inspection may use part or all of this
+set. Any remaining part is a wait ending at $a$. If the gap
+contributes to $D_-$, this wait is charged, since its test is
+$|\mu_{a+1}|<1/10$ regardless of its length. For $d'$ positions
+used in inspections and $d''$ remaining,
+\[
+ \log_2(1+d'+d'')\le d'+\log_2(1+d'').
+\]
+Summed over gaps, the first term is at most the total inspection
+length, which is at most the sum of the charged logarithms. Thus
+twice that sum covers $D_-$. The same geometric summation as in
+the forward direction proves the second estimate in
+\eqref{ballot_continuations_directions}.
+
+\smallskip
+\noindent\emph{Combining the estimates.}
+Sum $D_\pm,B_\pm$ over $\mathcal F$, keeping the same notation.
+Successive conditioning on the intervals in the appropriate order
+gives \eqref{ballot_continuations_directions} for these sums with
+constants depending also on $R$. In the corresponding outer intervals
+let $M_{\mathrm{us}}$ count useful safe pairs, $M_{\mathrm{un}}$ all unsafe
+pairs, and $M_1=\sum_{W\in\mathcal F}M_W$. For sufficiently small
+$\varepsilon>0$ depending only on $r$,
+\begin{equation}\label{ballot_continuations_pairs}
+ \E\big[\psi^{4M_1}2^{4\varepsilon M_{\mathrm{us}}}\big]\le1,\qquad
+ \E\big[\ind_{\mathcal A}2^{4\varepsilon M_{\mathrm{un}}}\big]\le1.
+\end{equation}
+Indeed usefulness and safety are decided before the pair is read
+from the left. At a useful safe pair the conditional probability
+of a mixed pair is
+\[
+ \alpha_j+\alpha_{j+1}-2\alpha_j\alpha_{j+1}
+     \ge 2\lambda(1-\lambda)\ge1-\lambda ,
+\]
+since this expression decreases in each bias on $[1/2,\lambda]$.
+Its expected factor in the first bound is at most
+$2^{4\varepsilon}(1-(1-\lambda)(1-\psi^4))$. At an unsafe pair at
+most one value of $e_j$ passes the test on $J_{j+1}$. Its probability
+is at most $\lambda$. Retaining just these tests in the second
+bound gives an expected factor at most $2^{4\varepsilon}\lambda$
+there. Choose $\varepsilon$ so both bounds are at most one and
+iterate over the disjoint pairs.
+
+On $J_m=k$, let $B=B_+=B_-$. By \cref{lem_cont_carries},
+a correction between successive pair starts requires at least
+one useful endpoint. Each useful start accounts for at most $r$
+positions on each side, with $O(r)$ positions left at the ends
+of each $W^+$. Therefore
+\[
+ B\le2r(M_{\mathrm{us}}+M_{\mathrm{un}})+O(rR).
+\]
+Use \eqref{ballot_continuations_directions} with discount
+$\varepsilon/(2r)$ and the corresponding $\varsigma$.
+On $\mathcal A\cap\{J_m=k\}$ the product of the fourth roots of
+the four integrands in \eqref{ballot_continuations_pairs} and
+\eqref{ballot_continuations_directions} is
+\[
+ \psi^{M_1}
+ 2^{(\varsigma/4)\sum_{W\in\mathcal F}\operatorname{cost}(W)
+       +\varepsilon(M_{\mathrm{us}}+M_{\mathrm{un}})-\varepsilon B/(4r)}.
+\]
+The last two terms in the exponent are bounded below by
+$-O(\varepsilon R)$. H\"older's inequality proves
+\eqref{ballot_continuations_cost} with $a_0=\varsigma/4$.
+Every step used independence only for letters in the selected
+outer intervals. Fixing the letters in any other outer intervals
+therefore preserves the bound.
+\end{proof}
+
+\subsection{Recovering the frequency}
+
+We now show that one window suffices to recover $h$ except on a
+set of small probability. This is where we use separation. A short
+list of corrections with small gaps would give a sum divisible by
+a large power of three whose terms have widely separated valuations
+at two.
+
+Let $G$ require at least $M/3$ ones in $\mathcal I$ and at least
+$\delta m/R$ ones in the last third of every $W$, where
+$\delta=\zeta/160$. Take the last $\lfloor |W|/3\rfloor$ letters
+for this third. For large $m$ it has at least $M/(40R)$ letters.
+The required count there is at most a quarter of the length.
+For a third of length $D$ the mean count is at least $D/2$, so
+the probability of failure is at most $\exp(-D/8)$ by
+\cref{lem_binomial_estimates}(iii). Including the test on
+$\mathcal I$ and summing gives
+\begin{equation}\label{ballot_continuations_typical}
+ \mathbb P(G^c)\ll_R 2^{-\delta'm/R},\qquad \delta'=\zeta/320 .
+\end{equation}
+On $G$ the rank at the start of each window is at least
+$M/3-M/4=M/12$.
+
+\begin{lemma}[Corrections determine the frequency]
+\label{lem_cont_separation}
+Fix $R$ and
+\[
+ 0<\beta<\min\{\zeta/16,\theta\delta/(2R)\}.
+\]
+Suppose $G$ holds and $m$ is sufficiently large. For given $N,K$
+and window $W$, its letters, its entering count and the positions
+and values of its nonzero $d_j$ determine $h$ among $|h|\le2^{\beta m}$.
+Moreover
+\[
+ \frac{\operatorname{cost}(W)}{\log_2 m}\longrightarrow\infty
+\]
+uniformly for $0<|h|\le2^{\beta m}$, $0\le\ell\le m$, all windows
+and all words in $G$, with $0\le K\le cm$.
+\end{lemma}
+
+\begin{proof}
+Fix $N,K$, the letters of $W$ and its entering count. Compare two
+distinct frequencies in the stated range. In this proof write
+$h,\mu_j,z_j,d_j$ for the differences of the corresponding
+quantities. They satisfy the recursions in
+\eqref{ballot_continuations_carry} with the same ranks, now with
+$|\mu_j|\le1$, $|d_j|\le4$ and $0<|h|\le2^{\beta m+1}$.
+Both $z_j$ and $2^{N-j}\mu_j$ are still integers.
+We claim that the cost formed with these differences divided by
+$\log_2 m$ tends uniformly to infinity. This implies uniqueness,
+since identical lists give cost zero. Comparison with frequency
+zero then gives the second assertion.
+
+\emph{Grouping the corrections.}
+Suppose instead that the cost is $O(\log_2 m)$ along a sequence
+with $m\to\infty$. There are $O(\log_2 m)$ nonzero differences,
+since each gap costs at least one. Only boundedly many gaps exceed
+$\sqrt m$. Join positions separated by successive gaps at most
+$\sqrt m$. Each resulting group has span $O(\sqrt m\log_2m)=o(m)$.
+Pass to a subsequence on which the number of groups is fixed
+and their locations and the endpoints of $W$, divided by $m$,
+converge. Merge groups with the same limiting location. The
+resulting clusters have span $o(m)$ and mutual distances $\gg m$.
+
+\emph{The sum at three.}
+Choose $j_0$ in the first third of $W$ at distance $\gg m$
+from every cluster. This is possible because there are only finitely
+many limiting locations and $|W|/m$ is bounded away from zero. Let $j_*$
+be the exclusive right endpoint of $W$. We start the recursion at
+$j_0$, so discard all clusters to its left. For each remaining
+cluster $[s_i,t_i]$ put
+\[
+ n_i=\sum_{j=s_i}^{t_i}d_j2^{t_i-j}
+              3^{\operatorname{rk}_j-\operatorname{rk}_{s_i}},\qquad
+ y_i=2^{N-t_i-1}3^{\operatorname{rk}_{s_i}}n_i.
+\]
+The rank increases by at most one per position. Hence the $n_i$
+are integers of modulus at most $2^{o(m)}$. Drop zero $n_i$ and
+pass to a subsequence with a fixed number of remaining terms,
+possibly none.
+
+Put $y_0=2^{N-j_0}z_{j_0}$. As $\operatorname{rk}_{j_0}\ge M/12$ and
+$\beta<\zeta/16$, we have $3^{\operatorname{rk}_{j_0}}>|h|$ for
+large $m$. If $z_{j_0}=0$, then $3^{\operatorname{rk}_{j_0}}$
+divides $h$ since $2^{N-j_0}\mu_{j_0}$ is integral. Thus
+$0<|z_{j_0}|\le2\cdot3^{\operatorname{rk}_{j_0}}$.
+
+In the recursion for $2^{N-j}z_j$, the increment at $j$ is
+$2^{N-j-1}3^{\operatorname{rk}_j}d_j$. Its sum over the $i$th
+cluster is $y_i$. Telescoping from $j_0$ to $j_*$ gives
+\[
+ h+y_0+\sum_i y_i=h+2^{N-j_*}z_{j_*}
+     \equiv0\pmod{3^{\operatorname{rk}_{j_*}}}.
+\]
+Indeed the right side before reduction is
+$3^{\operatorname{rk}_{j_*}}(2^{N-j_*}\mu_{j_*})$.
+
+\emph{Separation at two.}
+Apply \cref{eng_separation}\textup{(a),(b)}, based on
+Schlickewei's extension of the Subspace Theorem
+\cite[p.~395, Theorem~4.1, (4.1)]{schlickewei1976}, to the integer vector
+$(h,y_0,(y_i)_i)$ at $\{\infty,2,3\}$.
+Take coordinate forms except at three, where the sum of the
+coordinates replaces the first coordinate. The dimension is now
+fixed and at least two, even if no clusters remain. At each place
+the forms are fixed, rational and linearly independent.
+The product of their absolute values is at most
+\[
+ 2|h|\,3^{\operatorname{rk}_{j_0}-\operatorname{rk}_{j_*}}
+       \prod_i |n_i|
+ \le 2^{(\beta-\theta\delta/R)m+o(m)} .
+\]
+Indeed the sum at three contributes at most
+$3^{-\operatorname{rk}_{j_*}}$. The contribution of $y_0$ is at
+most $|z_{j_0}|$, and the powers of two and three in each $y_i$
+for $i\ge1$ cancel across the places. The rank increases by at least
+$\delta m/R$ in the last third alone.
+
+The maximum absolute coordinate is $2^{O_c(m)}$ since $N\le2m$
+and $K\le cm$. The valuations at two satisfy
+\[
+ \nu_2(h)\le\beta m+1,\qquad
+ \nu_2(y_i)=N-t_i-1+o(m),\qquad
+ \nu_2(y_0)\ge N-j_0 .
+\]
+Indeed $0\le\nu_2(n_i)\le\log_2|n_i|=o(m)$ for each retained term.
+The cluster distances and the choice of $j_0$ give gaps $\gg m$
+among the valuations of the $y_i$, including $y_0$. They are all
+at least $N-j_*\ge M/8$, whereas $\beta<\zeta/16$. Thus the
+valuation of $h$ is also separated from all the others by $\gg m$.
+Part (b) excludes any fixed nonzero rational relation on an infinite
+subsequence. Part (a), with denominator multiplier one, bounds the
+product below by $2^{-o(m)}$. Since $\beta<\theta\delta/(2R)$,
+this contradicts the upper bound. The argument applies to any
+sequence violating uniformity, as required.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm_cont_profile}]
+We count candidate frequencies using the window of least cost.
+Each other window has at least that cost, so the joint moment in
+\cref{lem_cont_cost} will suffice once we have enough windows.
+
+\emph{Counting lists and choosing the parameters.}
+For an integer $t\ge0$ there are $O(m2^{a_1t})$ lists of nonzero
+corrections in one window with cost less than $t+1$, for an absolute
+$a_1$. Indeed there are at most $4m$ choices of first position and
+value for a nonempty list. Each subsequent gap $d\ge1$ has four
+possible nonzero values for the next correction. Choose $a_1$ with
+$4\sum_{d\ge1}(1+d)^{-a_1}<1$. Summing
+$2^{-a_1\operatorname{cost}(W)}$ over lists now gives $O(m)$
+by a geometric series, proving the count.
+
+The exponent $a_0$ from \cref{lem_cont_cost} depends only on $r$.
+Choose $R$ so that $a_0(R-1)>a_1+1$. With $\delta=\zeta/160$ and
+$\delta'=\zeta/320$, choose
+\[
+ 0<\beta<\min\{\zeta/16,\theta\delta/(2R),\delta'/(2R)\}.
+\]
+Sum \eqref{ballot_continuations_exchange} over $1\le|h|\le2^{\beta m}$.
+By \eqref{ballot_continuations_typical} the contribution of $G^c$
+on the right is $O_R(2^{-\delta'm/(2R)})$.
+
+\emph{Conditioning on one window.}
+On $G$, for each word and frequency choose a window $W_0$ of least
+cost, breaking ties from the left, and let
+$t=\lfloor\operatorname{cost}(W_0)\rfloor$.
+By \cref{lem_cont_separation} we have $t\ge t_m$ for a uniform
+lower bound with $t_m/\log_2 m\to\infty$. Sum over the choices of
+$W_0$ and $t$. For each term condition only on the letters of $W_0^+$,
+keeping the choice of $W_0$ and $t$ as a restriction inside the
+expectation. Allow every possible entering count at $W_0$. For each of
+these at most $m+1$ guesses, every list of cost below $t+1$
+accounts for at most one frequency by \cref{lem_cont_separation}.
+Include a candidate if some completion of the fixed letters lies
+in $G$ and realizes the guessed count and list. This gives a set
+of $O(m^2\,2^{a_1t})$ frequencies determined before sampling the
+remaining letters.
+
+For a fixed candidate discard the factor $\psi^{M_{W_0}}$.
+On the event being counted, every other window has cost at
+least $t$, so we can multiply the integrand by
+\[
+ 2^{-a_0(R-1)t}\,2^{a_0\sum_{W\ne W_0}\operatorname{cost}(W)}
+ \ge1 .
+\]
+Split according to $J_m=k$ with $k-k_{\mathrm{out}}\ge M/3$.
+Now drop every restriction except $\mathcal A$ and $J_m=k$,
+including the requirement that the entering count was guessed
+correctly. By \cref{lem_cont_cost}, conditionally on the fixed
+letters of $W_0^+$, the resulting bound for each $k$ is
+$O_{R,r}(2^{-a_0(R-1)t})$. Sum over counts and candidates and
+average the fixed letters. This gives
+\[
+ \sum_{1\le|h|\le2^{\beta m}} L_h
+ \ll_{R,r} 2^{-\delta'm/(2R)}
+       + m^3\sum_{t\ge t_m}2^{(a_1-a_0(R-1))t}.
+\]
+The right side is $O_{\zeta,r,c,A}(m^{-A})$ for every $A>0$.
+By \cref{lem_cont_fourier} this proves the theorem with
+$b=\beta/4$. The choices of $R$ and $\beta$ use only elementary
+bounds and depend only on $\zeta,r$. We have not evaluated $b$.
+The use of separation in the lower bound for $t_m$ leaves the
+thresholds for the error estimates ineffective.
+\end{proof}
+
+\subsection{Continuations after count restrictions}
+
+We return to the uniform law on $\mathcal P$ from
+\cref{def_cont_progressions}. To condition on a rare count we first
+choose a bias for which it has appreciable mass.
+The following elementary bounds will also be used for the stopping
+time estimates.
+
+\begin{lemma}[Ballot words]\label{lem_ballot_words}
+For a word $w$ let $J_j(w)$ count the ones in its first $j$ positions.
+For $\tfrac12\le\alpha\le\lambda$ write $q_n(\alpha)$ for the fair
+probability that $J_j\ge\alpha j$ for all $1\le j\le n$.
+Thus $q_0(\alpha)=1$ and $q_n(\lambda)=q_n$ as in
+\cref{def_stopping_time_and_entropy}.
+\begin{enumerate}
+\item For integers $n\ge1$ and $0\le k\le n$, at least a fraction
+$1/n$ of the words with length $n$ and $k$ ones satisfy
+$J_j\ge kj/n$ for all $1\le j\le n$.
+\item Uniformly for $n\ge1$ and $\tfrac12\le\alpha\le\lambda$,
+\[
+ \begin{aligned}
+ n^{-3/2}2^{-n(1-H_2(\alpha))}\ll q_n(\alpha)
+     &\le 2^{-n(1-H_2(\alpha))},\\
+ \Pr^{(\alpha)}\bigl(J_j\ge\alpha j\ (1\le j\le n),\
+                  J_n=\lceil\alpha n\rceil\bigr)&\gg n^{-3/2}.
+ \end{aligned}
+\]
+In particular $q_n=2^{-\eta n+O(\log_2(n+1))}$.
+\item For any product law of bias $0<\alpha<1$, a word of length
+$d\ge0$ with $j$ ones satisfies
+\begin{equation}\label{ballot_continuations_ratio}
+ \frac{2^{-d}}{\alpha^j(1-\alpha)^{d-j}}
+   =2^{-d(1-H_2(\alpha))}
+       \left(\frac{1-\alpha}{\alpha}\right)^{j-\alpha d}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Cut a word of length $n$ with $k$ ones at the first minimum of
+$J_i-ki/n$ over $0\le i<n$. Read it cyclically starting at this
+cut. Since the centered sum over a full turn is zero, every centered
+prefix sum is nonnegative. Each resulting word has at most $n$
+preimages, all rotations, proving (1).
+
+For $k=\lceil\alpha n\rceil$, \cref{lem_binomial_estimates}(ii)
+gives $\Pr^{(\alpha)}(J_n=k)\gg n^{-1/2}$ uniformly for large $n$.
+For bounded $n$ each word has mass at least $(1-\lambda)^n$.
+On this slice all words have the same mass and $k/n\ge\alpha$,
+giving the biased lower bound by (1). Identity
+\eqref{ballot_continuations_ratio} follows by collecting powers
+of $\alpha$ and $1-\alpha$ in the entropy factor. At $d=n$ and
+$j=k$ the last factor is at least $(1-\lambda)/\lambda$.
+This gives the fair lower bound. On the whole ballot event we
+have $J_n\ge\alpha n$, so the same factor with $j=J_n$ is at
+most one. Summing the biased masses proves the upper bound.
+\end{proof}
+
+\begin{definition}[Admissible events]\label{def_cont_admissible}
+Fix $s\ge0$. A count event $\mathcal A$ is \emph{admissible with
+exponent $s$} if $\mathcal B_m=\{k\}$ for some $k$ and
+$\Pr^{(\alpha)}(\mathcal A)\ge m^{-s}$ for some
+$\tfrac12\le\alpha\le\lambda$.
+\end{definition}
+
+\begin{lemma}[Slices and ballot events]\label{lem_cont_admissible_examples}
+\begin{enumerate}
+\item For every nonempty $\mathcal A\subseteq\{J_m=k\}$,
+$\Pr^{(\alpha)}(\,\cdot\mid\mathcal A)$ is the uniform law on
+$\mathcal A$ for every $\alpha\in[\tfrac12,\lambda]$.
+\item For all sufficiently large $m$, the slices $\{J_m=k\}$ with
+$\lfloor m/2\rfloor\le k\le\lceil\lambda m\rceil$ are admissible
+with $s=1$. The ballot events
+\[
+ \{J_j\ge\alpha j\ (1\le j\le m),\ J_m=\lceil\alpha m\rceil\},
+ \qquad \tfrac12\le\alpha\le\lambda,
+\]
+are admissible with $s=2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Each index on the slice has mass $\alpha^k(1-\alpha)^{m-k}$,
+proving (1). For the slices in (2) choose
+$\alpha=\min(\lambda,\max(\tfrac12,k/m))$. Then
+$|k-\alpha m|\le1$, so the mass is $\gg m^{-1/2}$ by
+\cref{lem_binomial_estimates}(ii). For the ballot event use
+its given bias and \cref{lem_ballot_words}(2) to get a mass
+$\gg m^{-3/2}$. These bounds exceed $m^{-1}$ and $m^{-2}$,
+respectively, for all sufficiently large $m$, uniformly in the
+indicated parameters.
+\end{proof}
+
+\begin{theorem}[Continuations after admissible events]
+\label{thm_cont_e3_clause1}
+Fix $c,s\ge0$. Let $x=x_0+3^Ku$ be uniform on $\mathcal P(x_0,K,m)$
+with $x_0\ge1$ and $0\le K\le cm$. For every $A>0$,
+\[
+ \Pr\bigl(w_\ell(T^mx)=w,\ u/2^m\in I\mid\mathcal A\bigr)
+  =2^{-\ell}|I|\bigl(1+O_{c,s,A}(m^{-A})\bigr)
+\]
+uniformly in $x_0,K$, count events $\mathcal A$ admissible with
+exponent $s$, integers $0\le\ell\le b_0m$, words
+$w\in\{0,1\}^\ell$ and intervals $I\subseteq[0,1)$ with
+$|I|\ge2^{\ell-b_0m}$. Here $b_0=b(1,3)>0$ is absolute.
+\end{theorem}
+
+\begin{proof}
+Choose a bias $\alpha$ as in \cref{def_cont_admissible}. In
+\cref{thm_cont_profile} take $\mathcal I$ to be the whole word,
+$\alpha_j=\alpha$ and the consecutive pairs $(0,1),(2,3),\ldots$
+contained in it. Every three successive positions contain a pair
+start, even when the last letter is unpaired. Thus $\zeta=1$,
+$r=3$ and $\mathbb P=\Pr^{(\alpha)}$. Take the residue $a_w$
+and the given interval. The triangle inequality after summing
+over profiles gives
+\[
+ \left|\frac{2^\ell}{|I|}
+   \Pr^{(\alpha)}(\mathcal A,E_{\ell,a_w,I})
+        -\Pr^{(\alpha)}(\mathcal A)\right|
+   \ll_{c,s,A} m^{-A-s}
+\]
+using \eqref{ballot_continuations_profiles} with exponent $A+s$.
+Divide by $\Pr^{(\alpha)}(\mathcal A)\ge m^{-s}$ and use
+\cref{lem_cont_admissible_examples}(1) to return to the uniform law.
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(3)(a)}]
+The ballot events are admissible with $s=2$ by
+\cref{lem_cont_admissible_examples}(2). Take $I=[0,1)$ in
+\cref{thm_cont_e3_clause1}. Each word then has conditional probability
+$2^{-\ell}(1+O_{c,A}(m^{-A}))$ for $0\le K\le cm$ with $b'=b_0$.
+Taking $c=0$ gives every translated block of $2^m$ consecutive
+positive integers.
+\end{proof}
+
+Taking every $\mathcal B_j$ unrestricted in \cref{thm_cont_profile}
+gives the joint estimate of \cref{thm_cont_e3_clause1} without
+conditioning under $\Pr^{(\alpha)}$, uniformly in
+$\tfrac12\le\alpha\le\lambda$.
+
+\begin{remark}[Why count events are needed]
+\label{rem_cont_count_events_needed}
+The whole count history determines each letter
+$e_j=J_{j+1}-J_j$ for $0\le j<m$ and hence the start. An arbitrary
+subset of these histories can force the next bit. Indeed, on the
+slice $J_m=\lfloor m/2\rfloor$ retain a most frequent value of
+$e_m$. The retained set contains at least half the slice, so its
+fair mass is $\gg m^{-1/2}$ by \cref{lem_binomial_estimates}(ii).
+Yet the selected bit has conditional probability one.
+
+Even for count events the exponent $s$ cannot vary arbitrarily with
+$m$. The restrictions $J_j=j$ for all $1\le j\le m$ select the
+all-ones word. It has fair mass $2^{-m}\ge m^{-m}$ for $m\ge2$
+and fixes every continuation.
+\end{remark}

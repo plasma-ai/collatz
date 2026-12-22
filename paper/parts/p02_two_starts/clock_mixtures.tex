@@ -1,0 +1,1313 @@
+\section{Clocks, phases and unknown targets}\label{sec:clock_mixtures}
+
+\subsection{Which phases can one distinguish?}\label{decode_phases}
+
+We now prove \cref{theorem_phase_mixtures}. A single date law
+is a sum over scales. We can read off the contribution at any
+one scale, even in a mixture. The scales lie in a geometric
+progression for each clock. Thus, on taking logarithms, the
+remaining question is whether one can reconstruct a collection
+of arithmetic progressions from the total weights at their points.
+We use this representation first to identify an unknown target,
+then to find the moment bounds for recovering a mixing law.
+
+Fix $y\in U_3$. As above let $\lambda_y=\mu_y/d(y)$ and take
+$E_y=K'_y$ from \cref{decode_carrier}. For $t\in\R$ put
+\[
+ \beta_t(dx)=x\mathbf1_{(0,1)}(x)(S_{2^{-t}}\lambda_y)(dx),
+ \qquad m=\int u\,d\lambda_y(u).
+\]
+By \cref{first_visit_series}, $\lambda_y$ is atomless. In particular
+for $t\ge0$ the mass is $2^{-t}m$ even at the cutoff $t=0$.
+With $Q=2^P$ and $\Omega=\Omega_{y,P}$ we claim
+\begin{equation}\label{decode_scales}
+ F_{P,z}=\frac{\ln Q}{\Omega(z)}
+             \sum_{t\in -z+P\Z}\beta_t .
+\end{equation}
+Indeed for a given correction $u$, sum $2^{-t}u$ over the scales
+with $2^{-t}u\le c$, where $0<c\le1$. Except at a countable set of
+$u$, of measure zero by \cref{first_visit_series}, this sum is
+\[
+          \frac{c}{Q-1}\,2^{[z+\log_2 u-\log_2 c]_P}.
+\]
+Integration gives the stated distribution function, by
+\cref{conditional_start_law}. This also proves measurability in
+the phase. Negative $t$ can contribute when $u$ is small.
+
+\begin{proof}[Proof of \cref{theorem_phase_mixtures}(1)]
+For a proposed phase $z$ use the Borel set
+\[
+       A_z=(0,1)\cap\bigcup_{t\in -z+P\Z}2^{-t}E_y .
+\]
+By \cref{decode_carrier}, $\beta_s$ is carried by $2^{-s}E_y$
+and gives zero mass to every $2^{-t}E_y$ with $t\ne s$.
+The lattices for distinct phases are disjoint. Thus at this clock
+$F_{P,z'}(A_z)=\mathbf1_{\{z=z'\}}$ for every $z'$.
+\end{proof}
+
+This argument gives more than pairwise singularity. For every
+Borel probability $w$ on the phases of this clock,
+\[
+           M_w|_{A_z}=w\{z\} F_{P,z},
+        \qquad M_w=\int F_{P,z'}\,dw(z').
+\]
+The same test works against every competitor. For example the
+total variation distance, taken as a supremum over events, from
+$F_{P,z}$ to $M_w$ is exactly $1-w\{z\}$. For the selection law
+in \eqref{conditional_distribution}, $dw=\Omega\,d\eta/Z_\eta$.
+One can recover the original atom masses as well, since
+\[
+ \frac1{Z_\eta}=\frac1P\int_0^P2^tF_\eta(2^{-t})\,dt .
+\]
+Here we used that $\Omega$ has mean one over a period.
+
+Can one read the unknown phase from one exact draw? This is
+possible for any given countable list of phases, by testing the
+sets $A_z$. It is impossible to have one Borel rule correct almost
+surely for each of the uncountably many phases. To see why, take
+$\eta$ uniform. Start with independent $z\sim\eta$, $u\sim\lambda_y$
+and put $q=[z+\log_2 u]_P$. Then $q$ is uniform independently of
+$u$. Weight this experiment by $(\ln Q)2^q/(Q-1)$ and independently
+take $j\ge1$ with probability $(Q-1)Q^{-j}$. By \eqref{decode_scales}
+the law of $z$ is now $\Omega\,d\eta$ and that of $x=2^q Q^{-j}$
+given $z$ is $F_{P,z}$. Yet $u$ is still independent of $x$, so
+given $x$ the phase $[\log_2 x-\log_2 u]_P$ has no atoms
+by \cref{first_visit_series}. Every
+such rule has success probability zero in this experiment.
+
+\subsection{When the target is unknown}
+
+Until now the target has been given. Consider, for example,
+$1,2,4,8$. Apart from a finite set, the same starts reach these
+four targets and the marks agree. The four laws at the same
+clock and phase are therefore identical. The next doubling to
+$16$ makes a difference. It loses the branch coming from $5$.
+
+Use $F_{y,P,z}$ when the target varies, always in $U_3$.
+Join $v$ to $2v$ by a link when
+\begin{equation}\label{decode_link}
+            v\not\equiv2,8\pmod9\qquad\text{or}\qquad v=2 .
+\end{equation}
+Say that two targets are linked if one can get from one to the
+other by finitely many of these steps in either direction.
+Each class has at most four members, by the doubling residues
+$1,2,4,8,7,5$ modulo nine and the exception at $2$. It contains
+at most one odd member.
+
+\begin{theorem}[Identifying a target]\label{decode_target}
+Consider mixtures of clock and phase pairs, each mixture at
+one target. The mixing probabilities may be arbitrary Borel
+probabilities on the disjoint union of the phase circles.
+\begin{enumerate}
+\item If one mixture is finite, equality of the closed supports
+in $(0,1)$ is equivalent to the targets being linked and the
+same finite set of pairs having full weight on each side, with
+positive weight on each pair.
+\item If one mixing probability has an atom and the two observed
+laws agree, the targets are linked.
+\end{enumerate}
+At linked targets, the laws $F_{y,P,z}$ agree for every choice
+of $P,z$.
+\end{theorem}
+
+In particular the closed support of a single law gives the
+clock, the phase and the class of its target. Among odd targets
+it gives $y$ itself. Under (2) we may use a common target and
+apply \cref{theorem_phase_mixtures} when its hypotheses hold.
+An atom by itself need not identify the remaining weights.
+The atom assumption for identifying the target class is essential. At every target the continuous phase
+density $\Omega_{y,P}/P$ at any one clock gives the uniform law.
+For the support test in (1), a countable dense set of phases
+with positive weights gives full support at every target, by
+\eqref{conditional_support_formula}.
+
+\smallskip
+\noindent\emph{The finite set of branches.}
+Use the cut in \cref{decode_overlap} with a finite list of targets.
+Take the sites on their forward paths which can still reach
+a listed target, including at time zero. They form a finite set
+$\mathcal D$. Each path contributes only up to its last visit to
+the list or has finite range. Put
+\[
+ \mathcal U=\{u\in U_3\setminus\mathcal D:Tu\in\mathcal D\},
+ \qquad \mathcal U_y=\mathcal U\cap P(y),\qquad
+ l_y(u)=\log_2D_u^{(y)}\quad(u\in\mathcal U_y).
+\]
+No member of $\mathcal D$ can reach $\mathcal U$, by the definition
+of $\mathcal D$. The sets $P(u)$ are disjoint. Apart from finitely
+many starts and finitely many doubling chains of multiples of three,
+the starts reaching $y$ are just those in the branches indexed by
+$\mathcal U_y$. In particular \emph{every} sufficiently large start
+prime to three reaching $y$ belongs to one of these branches.
+
+Write $\Lambda(P,z)=-z+P\Z$, and use $m_u,\beta_{u,t}$ for
+$m,\beta_t$ at target $u$ in \eqref{decode_scales}. For each
+$u\in\mathcal U_y$ put $z_u=[z+l_y(u)]_P$. Substituting
+$\mu_y=\sum_{u\in\mathcal U_y} S_{2^{l_y(u)}}\mu_u$ in the
+profile and then in the law gives
+\begin{equation}\label{decode_branch_law}
+ \begin{aligned}
+ F_{y,P,z}
+  &=\sum_{u\in\mathcal U_y}
+       \frac{d(u)\Omega_{u,P}(z_u)}{d(y)\Omega_{y,P}(z)}
+          F_{u,P,z_u}\\
+  &=\frac{P\ln2}{d(y)\Omega_{y,P}(z)}
+       \sum_{u\in\mathcal U_y}d(u)
+          \sum_{t\in\Lambda(P,z_u)}\beta_{u,t}.
+ \end{aligned}
+\end{equation}
+All weights in the first sum are positive by
+\cref{theorem_b_densities}.
+
+\begin{lemma}[A finite list of targets]\label{decode_branch_support}
+Expand each term of a finite positive mixture by the first
+line of \eqref{decode_branch_law} and combine equal triples
+$(u,P,z_u)$. Inclusion of the supports of two such mixtures
+is equivalent to inclusion of the resulting sets of triples,
+using a common cut. Equality of laws is equivalent to equality
+of the resulting triples with their weights.
+\end{lemma}
+
+\begin{proof}
+The support of $F_{u,P,z_u}$ in $(0,1)$ is the union there
+of the sets $2^{-t}K'_u$ for $t\in\Lambda(P,z_u)$. Indeed
+$\beta_{u,t}$ has precisely this relative support. The union
+is locally finite since $K'_u\subseteq[D_*,1]$. By
+\cref{decode_separation}, $\beta_{u,t}$ gives zero mass to
+$2^{-t'}K'_{u'}$ for any other pair $(u',t')$. For $t>0$ the
+mass of $\beta_{u,t}$ is $2^{-t}m_u>0$.
+
+For any one triple choose a large positive $t$ on its lattice
+avoiding every other lattice at that branch. Distinct phases
+of one clock give disjoint lattices. Different clocks have
+irrational period ratio by irrationality of $\theta$ and
+coprimality of the costs, so their lattices intersect at most
+once. Thus $\beta_{u,t}$ gives zero mass to the supports of
+all the other triples but is carried by the chosen one. This
+proves the inclusion test. Evaluating the observed law on
+$2^{-t}K'_u$ gives the combined weight of that triple times
+$(P\ln2)2^{-t}m_u/\Omega_{u,P}(z_u)$, proving the second test.
+\end{proof}
+
+\begin{proof}[Proof of \cref{decode_target}]
+\emph{Branches in the support test.}
+Suppose the first mixture is finite and the supports agree.
+Almost every constituent of the second is supported in the
+first support, by integrating over its open complement.
+Fix any $u\in\mathcal U_{y_2}$, a nonempty set since $d(y_2)>0$.
+By \cref{decode_branch_support} each such constituent contributes
+at $u$ a triple from the finite list for the first mixture.
+Since $z_u$ determines $z$ given $y_2,u,P$, there are only
+finitely many possible pairs. The second mixture is finite.
+
+Apply the inclusion test both ways. We obtain
+$\mathcal U_{y_1}=\mathcal U_{y_2}$ and identical sets of clocks.
+For any common clock let $Z_i$ be the finite nonempty set of
+phases at $y_i$. For each common branch $u$,
+\begin{equation}\label{decode_target_sets}
+             Z_1+l_{y_1}(u)=Z_2+l_{y_2}(u)\pmod P .
+\end{equation}
+
+\smallskip
+\noindent\emph{Branches in the mass test.}
+For (2), let $w_i$ be the mixing probabilities and $M_i$ the
+observed laws. For $s>0$ set
+\[
+ C_i(s)=\frac1{d(y_i)}
+       \sum_{P,z:\ s\in\Lambda(P,z)}
+       \frac{P\ln2}{\Omega_{y_i,P}(z)}w_i\{(P,z)\}.
+\]
+Only countably many positive $s$ give nonzero terms. They are
+locally summable, since \eqref{decode_scales} at $y_i$ gives
+\[
+       \sum_{0<s\le R} C_i(s)
+            \le\frac{2^R}{d(y_i)m_{y_i}}\qquad(R>0)
+\]
+by counting the masses at those scales. For $u\in\mathcal U$
+and all sufficiently large $t$, \eqref{decode_branch_law} gives
+\begin{equation}\label{decode_branch_test}
+ \frac{M_i(2^{-t}K'_u)}{d(u)2^{-t}m_u}
+   =\begin{cases}
+        C_i(t+l_{y_i}(u))&u\in\mathcal U_{y_i},\\
+        0&u\notin\mathcal U_{y_i}.
+     \end{cases}
+\end{equation}
+Indeed \cref{decode_separation} leaves only the indicated branch
+and scale. At most one phase per clock can contribute, so the
+diffuse part contributes nothing. Taking $t$ large keeps all
+arguments of $C_i$ positive.
+
+An atom of $w_1$ gives a positive lower bound for $C_1$ on a
+rightward progression of step $P$. Testing its large points at
+each $u\in\mathcal U_{y_1}$ shows that $w_2$ has an atom and
+$\mathcal U_{y_1}\subseteq\mathcal U_{y_2}$. Interchanging
+sides gives equality of the branch sets. At each common branch,
+$C_1(t+l_{y_1}(u))=C_2(t+l_{y_2}(u))$ for all large $t$.
+
+\smallskip
+\noindent\emph{The order of the two visits.}
+If the targets are equal, (1) follows at once from
+\eqref{decode_target_sets} and (2) is immediate. Otherwise
+suppose both orders occur on the common branches. Then the
+targets lie on the same cycle. Write $p$ and $q$ for the
+negative logarithms in base two of the two corrections between
+the targets, from $y_1$ to $y_2$ and back. On a branch visiting
+$y_1$ first the difference $l_{y_2}(u)-l_{y_1}(u)$ is $-p$.
+In the other order it is $q$. The sum
+\[
+                H=p+q=e-(\theta-1)j>0
+\]
+is the logarithm of the reciprocal correction for one lap, with
+$e$ even and $j>0$ odd steps. For every clock,
+$H/P$ is irrational. A positive rational multiple of
+$b+a(\theta-1)$ cannot have coefficient $-j$ at $\theta-1$.
+
+In (1) the two differences in \eqref{decode_target_sets} force
+a finite nonempty phase set to be invariant under rotation by
+$H$. This is impossible. In (2) they give
+$C_2(s-p)=C_1(s)=C_2(s+q)$ for every sufficiently large $s$.
+Thus $C_2$ has period $H$ on a right half-line. Reduce the large
+points of an atom's progression modulo $H$ into a fixed interval
+of length $H$ on that half-line. They give distinct points with
+a common positive lower bound on $C_2$, contradicting local
+summability.
+
+\smallskip
+\noindent\emph{The doubling links.}
+Relabel so that $y_1$ is always visited first. Large $2^n y_2$
+are prime to three, hence must reach $y_1$ before $y_2$ during
+their initial halvings. Thus $y_1=2^k y_2$ with $k>0$.
+The correction on the connecting path is one, so in (1) the
+phase sets are identical.
+
+Take $v=2^i y_2$, $0\le i<k$. It has an odd parent
+$m=(2v-1)/3$ prime to three precisely when $v\equiv2,8\bmod9$.
+If so, a large $2^n m$ must pass through $y_1$ before $y_2$.
+The steps from $m$ via $v$ down to $y_2$ miss $y_1$, so this
+must happen during the halvings to $m$. Thus $m$ is the odd
+part of $y_1$ and $v=2^h m$ for some $h\ge0$. The identity
+$(2^{h+1}-3)m=1$ forces $m=1,v=2$. This proves the necessity
+of every link.
+
+Conversely, on an allowed link a start reaching $v$ first enters
+it through $2v$, except for $v$ itself and possible arrivals
+through the odd parent. A parent divisible by three contributes
+only a doubling chain. The parent $1$ at $v=2$ contributes
+only the start $1$, since the unique parent of $1$ is $2$.
+The exceptions have density zero, and every start reaching $2v$
+reaches $v$. The marks agree outside the exceptions, giving
+$\mu_v=\mu_{2v}$ by \cref{first_visit_series}. This proves
+equality of the single laws and completes (1).
+\end{proof}
+
+\subsection{How many targets may be mixed?}
+
+Allowing several targets in the same mixture can destroy
+identification. For instance, the decomposition in
+\cref{conditional_five} gives, at any clock,
+\[
+ F_{1,P,z}=w F_{5,P,[z+\log_2(15/16)]_P}+(1-w)F_{32,P,z},
+ \qquad
+ w=\frac{d(5)\Omega_{5,P}(z+\log_2(15/16))}
+         {d(1)\Omega_{1,P}(z)}\in(0,1).
+\]
+Restricting the targets to odd numbers changes the answer.
+
+\begin{theorem}[Finite mixtures at odd targets]\label{decode_odd_list}
+The laws $F_{y,P,z}$ as $y$ ranges over the units and $(P,z)$
+over the clocks and their phases are linearly independent over
+$\mathbb C$. A finite positive mixture determines its triples
+and weights even among Borel mixtures using finitely many odd
+targets prime to three. This last assertion fails if countably
+many odd targets are allowed, even with one fixed clock.
+\end{theorem}
+
+\begin{proof}
+Suppose a finite complex linear combination on distinct triples
+vanishes. For each listed unit $y$ let $C_y$ be the function
+$C_i$ of the preceding proof with the coefficients at $y$ in
+place of the atom masses. For a listed $v$ take the branch of
+the common cut containing $2^n v$ for large $n$. It comes to
+$v$ by halvings. No other listed target can occur before $v$,
+by oddness. Thus \eqref{decode_branch_test} gives for all large $t$
+\begin{equation}\label{decode_list_test}
+         0=\sum_{y:\,v\in P(y)}
+              C_y\bigl(t+\log_2 D_v^{(y)}\bigr).
+\end{equation}
+Only listed targets enter the sum.
+
+First take $v$ periodic. If it is the only listed site on its
+cycle, $C_v$ vanishes for large arguments. Otherwise let $v'$
+be the next listed site on the cycle and $p=-\log_2D_v^{(v')}$.
+Subtract \eqref{decode_list_test} for $v'$ at $t-p$ from the
+same equation for $v$ at $t$. All terms cancel except the two
+at $v$, so $C_v(t)=C_v(t-H)$, where $H$ is the logarithm of the
+reciprocal lap correction as above.
+
+A nonzero value far to the right would repeat on a progression
+of step $H$. Each of the finitely many lattices at $v$ meets
+this progression at most once. Thus $C_v$ vanishes on a right
+half-line. Taking an isolated large lattice point for each
+pair as in \cref{decode_branch_support} forces every coefficient
+at $v$ to vanish.
+
+Remove all periodic targets. Among the rest, some $v$ reaches
+no other remaining target, by finiteness and absence of cycles
+among them. Now \eqref{decode_list_test} gives $C_v(t)=0$ for
+all large $t$. Remove its coefficients and repeat. This proves
+linear independence.
+
+For an arbitrary Borel competitor on finitely many units, form
+one cut using all targets on both sides. At each competitor
+target the support inclusion argument in \cref{decode_target}
+allows only finitely many pairs up to a null set. Linear
+independence then identifies all the weights.
+
+Finally split the paths to $1$ at the first odd predecessor
+along the chain of doublings. For $r\ge2$ with $2^r\equiv2,8\bmod9$
+put $v_r=(2^{r+1}-1)/3$. These are distinct units above one.
+Using $\mu_1=\mu_4$ and splitting successively at $2^r$, we get
+for $n\ge2$
+\[
+ \mu_1=\mu_{2^n}+
+       \sum_{\substack{2\le r<n\\2^r\equiv2,8\bmod9}}
+                    S_{1-2^{-r-1}}\mu_{v_r}.
+\]
+Indeed at $2^r$ the branch through $v_r$ has correction
+$3v_r/2^{r+1}=1-2^{-r-1}$. Other odd parents contribute only
+doubling chains of multiples of three.
+
+On the inverse path at $1$, the events $x_n=2^n$ decrease.
+Their probabilities are $d(2^n)/d(1)$ for $n\ge2$ by
+\eqref{decode_row}. Their intersection forces $D=1$, which
+has probability zero. Thus the remainder $\mu_{2^n}$ tends to
+zero in mass. Substituting the resulting countable identity
+in the profile at any fixed $P,z$ gives $F_{1,P,z}$ as a
+countable positive mixture at the $v_r$, with the same clock
+and the phase shifts and weights of \eqref{decode_branch_law}.
+The kernel is bounded at fixed $P$, so the remainder contributes
+nothing in the limit.
+\end{proof}
+
+For a list of odd targets the law matters. The example through
+$5$ shows that one can add a positive proportion of the indicated
+law at $5$ to the law at $1$ and renormalize without changing
+the support.
+
+\subsection{Identifying a mixture of clocks}\label{decode_weights}
+
+We return to a single fixed $y\in U_3$. At phase zero, two distinct clocks share the term $\beta_0$
+in \eqref{decode_scales}, with possibly different coefficients.
+So there is genuine overlap. Still, most scales of a clock with
+positive weight in a mixture allow us to measure that weight
+to high accuracy, under the moment bound in the theorem.
+
+\begin{proof}[Proof of \cref{theorem_phase_mixtures}(2)]
+Allow any Borel mixing probability $w$ and write
+$M_w=\int F_{P,z}\,dw(P,z)$. For $t>0$ the observed law gives
+\begin{equation}\label{decode_lattice}
+ \frac{M_w(2^{-t}E_y)}{2^{-t}m}
+ =\sum_{\substack{P,z\\t\in -z+P\Z}}c(P,z),\qquad
+ c(P,z)=w\{(P,z)\}\frac{P\ln 2}{\Omega_{y,P}(z)}.
+\end{equation}
+Indeed, for each clock only the phase $[-t]_P$ contributes,
+by \cref{decode_carrier} and \eqref{decode_scales}. There are
+countably many clocks. Thus only atoms occur on the right.
+
+Fix a pair $(P_0,z_0)$, present or absent. Average the left
+side over $0<t\le T$ in $-z_0+P_0\Z$. The desired $c(P_0,z_0)$
+occurs at all $T/P_0+O(1)$ points. Every other coefficient occurs
+at most once. Different phases of one clock give disjoint
+lattices, and different clocks have irrational period ratio
+by coprimality and the irrationality of $\theta$. For each term
+that occurs,
+\[
+ \frac{P\ln2}{\Omega_{y,P}(z)}\le\min(2^P,2^t/m).
+\]
+The first bound follows from the minimum of the profile kernel,
+the second from the mass of $\beta_t$ in \eqref{decode_scales}.
+
+Consequently the excess in the average is at most
+\[
+      \frac{O_{P_0,y}(1)}{T}
+        \sum_{P,z} 2^{\min(P,T)} w\{(P,z)\}.
+\]
+Here and below sums of atom masses omit the diffuse part.
+If $\sum_{P,z}2^P w\{(P,z)\}/P<\infty$, the bound tends to
+zero by dominated convergence. Indeed, for $T\ge2$ the function
+$2^s/s$ is increasing for $s\ge T$. Thus the average recovers
+$c(P_0,z_0)$ exactly in the limit.
+
+For any competing probability giving the same observed law
+its coefficient at this pair is at most that limit, by positivity.
+As this holds at every pair, the two coefficient families agree.
+Otherwise \eqref{decode_lattice} would differ at a positive $t$ on
+a lattice with strict inequality. Hence the atomic parts agree.
+When $w$ is carried by its atoms this proves uniqueness even among
+all Borel probabilities.
+\end{proof}
+
+There are two ways to weaken the assumption on $w$. First, the
+same average works if
+$\sum_{P\le T,z} 2^P w\{(P,z)\}=o(T)$. In fact the contribution of
+$P>T$ before division by $T$ is bounded by
+\[
+     \sum_{j\ge0}2^{-j}\sum_{P\le T+j+1,z}2^P w\{(P,z)\}
+     =o(T).
+\]
+The second method reweights the observations. We give the exact
+test against unrestricted competitors in \cref{decode_criterion},
+then study what changes if we impose the same bound on the
+competitor in \cref{decode_both}. The construction proving part
+\textup{(3)} of the theorem appears in \cref{decode_counterexample}.
+
+\subsection{Imposing a moment bound on one mixture}\label{decode_criterion}
+
+In the identification problem, a restriction on the mixture we
+wish to recover need not hold for its competitors. We give an
+integral test for this version of the problem. In the next
+subsection we will see why imposing the same bound on both mixtures
+changes the answer.
+
+For a finite positive nonincreasing function $g$ on $(0,\infty)$
+write
+\[
+ \begin{aligned}
+       J_g(w)&=\sum_{P,z}2^P g(P)w\{(P,z)\},\\
+       g_*(t)&=2^{-t}\inf_{u\ge t} 2^u g(u) \qquad(t>0).
+ \end{aligned}
+\]
+Thus $2^tg_*(t)$ is the largest nondecreasing minorant of
+$2^tg(t)$. In particular $g_*=g$ wherever the latter weight has
+reached its minimum on the remaining half-line. We allow $g_*$
+to vanish. Since
+\[
+             g_*(t)=\inf_{u>0}2^{\max(0,u-t)}g(u),
+\]
+it is nonincreasing.
+
+\begin{theorem}[A one-sided integral test]\label{decode_one_sided}
+Fix $y\in U_3$. We have
+\begin{equation}\label{decode_divergent}
+                       \int_1^\infty g_*(t)\,dt=\infty
+\end{equation}
+if and only if every countably supported probability $w$ with
+$J_g(w)<\infty$ is determined by $M_w$ among all Borel probabilities
+on the pairs $(P,z)$.
+
+If the integral is finite, for each prescribed pair $(P_0,z_0)$
+there exist countably supported probabilities $w,w'$ on disjoint
+sets of clocks with
+\[
+       J_g(w)<\infty,\qquad M_w=M_{w'},\qquad w'\{(P_0,z_0)\}>0 .
+\]
+\end{theorem}
+
+For example let $g(t)=1/(t\ln^\beta(2+t))$, $\beta\ge0$.
+Then $2^tg(t)$ is eventually increasing, so $g_*(t)=g(t)$ for
+all large $t$. The guarantee holds exactly for $\beta\le1$. For $\beta>1$
+some individual mixtures, including every finite one, are still
+identified by \cref{theorem_phase_mixtures}\textup{(2)}.
+
+\begin{proof}
+\emph{Divergence.}
+Write $C(t)$ for the left side of \eqref{decode_lattice} and take
+any proposed pair $(P_0,z_0)$. If another pair contributes at $t>0$,
+the two bounds for its coefficient give
+\[
+     g_*(t)c(P,z)\le m^{-1}2^Pg(P)w\{(P,z)\}.
+\]
+Indeed $m\le1$, and the infimum defining $g_*(t)$ in the second
+formula can be tested at $u=P$. Since each other pair meets this
+lattice at most once,
+\[
+ \sum_{\substack{t\in-z_0+P_0\Z\\t>0}}
+       g_*(t)\bigl(C(t)-c(P_0,z_0)\bigr)
+       \le m^{-1}J_g(w).
+\]
+By integral comparison the sum of the weights on this lattice
+is infinite. Thus $c(P_0,z_0)$ is the infimum of $C$ over its
+positive points. As in \cref{decode_weights}, positivity gives
+the same atomic part for every competitor, hence the same
+probability when $w$ is countably supported.
+
+\emph{Convergence.}
+We construct a signed sum of laws in which the coefficient at
+each contributing scale is zero. Put
+\[
+   B_{P,z}=\sum_{t\in-z+P\Z}\beta_t
+          =\frac{\Omega_{y,P}(z)}{P\ln2}F_{P,z}
+\]
+by \eqref{decode_scales}. Choose $L>2$ with $2^{-L}<D_*$, so
+$\beta_t=0$ for $t<-L$. Begin with $-B_{P_0,z_0}$ at the prescribed
+pair. For each of its points $s\ge-L$ add a positive term
+$B_{P,[-s]_P}$ with
+\[
+                         P>P_0+2L+\max(s,0).
+\]
+This adds $\beta_s$ and then $\beta_{s+kP}$ for $k\ge1$.
+All earlier terms vanish. Continue with each of these later
+points separately, adding a term of the opposite sign under
+the same restriction on its period. We count with multiplicity
+even when points agree.
+
+All new periods have the form $b+\theta-1$, with $b$ a positive
+even integer for a positive term and a positive odd integer for
+a negative term. Thus the sets of clocks are disjoint. We can
+number the new terms with parents before children, for instance
+by increasing starting point $s$. There are finitely many below
+any fixed height. Indeed the later points are positive and
+greater than $2s+2$, and only finitely many children of a given
+term start below a given height.
+
+For the $j$th new negative term require also $P\ge2^j$.
+For a positive term at $s\ge1$ take $u\ge s$ with
+$2^{u-s}g(u)\le g_*(s)+2^{-s}$. Take the least permitted period
+that also exceeds $u$. Then $P-u\le P_0+2L+2$ and
+\[
+                 2^{P-s}g(P)\ll_{P_0,L} g_*(s)+2^{-s}.
+\]
+At $s<1$ take any permitted period.
+
+The number of positive terms starting through $T\ge1$ is
+$O_{P_0,L}(T)$. The original lattice accounts for $O_{P_0,L}(T)$
+of them, and the $j$th new negative term starts at a positive
+point and contributes at most $T2^{-j}$ children. For $s\ge1$
+the mass of $B_{P,[-s]_P}$ is $m2^{-s}/(1-2^{-P})$. The positive
+sum therefore has finite mass and finite moment $J_g$ on its
+coefficients of $F_{P,z}$. Indeed summing over $2^i\le s<2^{i+1}$
+costs $O(2^i(g_*(2^i)+2^{-2^i}))$ for the moment, a summable
+bound by monotonicity and integrability.
+
+Each scale on one side occurs with equal multiplicity on the
+other by construction, ignoring scales below $-L$. Thus the sums
+of positive measures on the two sides agree by Tonelli's theorem.
+Their common mass is finite and positive. Normalizing gives the
+two probabilities with all the required properties.
+\end{proof}
+
+\subsection{Imposing a moment bound on both mixtures}\label{decode_both}
+
+When both mixtures obey the bound we can examine successive
+cancellations. To compensate for a change in the weight of one
+clock and phase, other pairs must contribute at all its scales.
+Each of those pairs must in turn be compensated at its other
+scales. The danger is that one new pair might account for many
+such cancellations. We use the arithmetic of the periods to
+limit the number of times this can happen.
+
+\begin{theorem}[A two-sided bound]\label{decode_two_sided}
+Fix $0<\delta<1/(2\ln100)$ and put
+\[
+                  G(u)=\exp\bigl(\delta(\ln\ln(3+u))^2\bigr).
+\]
+At a fixed $y\in U_3$,
+if two Borel probabilities on the pairs give the same law and
+each satisfies
+\begin{equation}\label{decode_both_moment}
+           \sum_{P,z}\frac{2^P w\{(P,z)\}}{P G(P)}<\infty ,
+\end{equation}
+their atomic parts agree. If either probability is countably
+supported, they agree.
+\end{theorem}
+
+In particular $G(P)$ can be replaced by $\ln^\beta(2+P)$ for
+\emph{any} fixed $\beta>0$, since $G$ eventually exceeds every
+such power. For $\beta>1$ there is no such conclusion from
+a bound on only one mixture. We will see that the square on the
+iterated logarithm has the right order. Its coefficient is more
+delicate.
+
+\noindent\emph{Directions.}
+Write $\vartheta=\theta-1$. The pair $(P,z)$ will be represented
+by the progression of its positive points
+\[
+        t=kP-z,\qquad k=1,2,\ldots,\qquad 0\le z<P.
+\]
+For $P=b+a\vartheta$ write $h=a/P$. The costs $a,b$ are
+relatively prime nonnegative integers. Thus $0\le h\le1/\vartheta$
+and distinct periods give distinct $h$. We first quantify a
+restriction on triples of directions.
+
+\begin{lemma}\label{decode_three_slopes}
+Let $R$ be large. Consider a list of periods $P_i\le2R$ with
+slopes $h_i$ and integers $1\le l_i\le R^5$. If for common real
+$A,B$ either
+\[
+     |h_i-A-B l_i|\le R^{-80}\quad\text{for all }i,
+    \qquad\text{or}\qquad
+     |l_i h_i-A-B l_i|\le R^{-80}\quad\text{for all }i,
+\]
+the list contains at most two distinct periods.
+\end{lemma}
+
+\begin{proof}
+Two different slopes differ by at least $1/(4R^2)$, since
+$h_i-h_j=(a_i b_j-a_j b_i)/(P_iP_j)$. Thus equal indices
+give equal slopes. Take three distinct periods, if possible,
+and multiply the three approximations by
+$l_2-l_3,l_3-l_1,l_1-l_2$, respectively, and sum. In either case
+\[
+          \left|\sum_i r_i h_i\right|\ll R^{-75}
+\]
+for nonzero integers $r_i$ of sum zero and size at most $R^{10}$.
+In the second case $r_i$ includes the factor $l_i$.
+Multiplying the sum by $P_1P_2P_3$ gives
+\[
+          r_1(a_1b_3-a_3b_1)P_2+r_2(a_2b_3-a_3b_2)P_1.
+\]
+It is nonzero by irrationality of $P_1/P_2$. Write this as
+$u+v\vartheta$ with integers $u,v$ of size $O(R^{13})$.
+Divide by $\theta$ to obtain $v+(u-v)\log_3 2$. If $u=v$
+this is a nonzero integer. Otherwise
+\cref{lem_irrationality_log3_2} gives an absolute value
+$\gg R^{-65}$, using exponent five. Dividing out the three
+periods gives a lower bound $\gg R^{-68}$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of \cref{decode_two_sided}]
+Subtract \eqref{decode_lattice} for the two probabilities.
+Write $A_i$ for the difference of the coefficients $c(P,z)$
+at pair $i$, listing only nonzero differences. We have
+\begin{equation}\label{decode_meetings}
+ \sum_{i:\, t\in-z_i+P_i\Z} A_i=0 \quad(t>0),\qquad
+ M=\sum_i\frac{|A_i|2^{z_i}}{P_iG(P_i)}<\infty .
+\end{equation}
+Indeed the bound for $c$ at $t=P_i-z_i$ gives the second
+assertion. All sums at a point converge absolutely by
+\eqref{decode_lattice}. We prove that the list is empty.
+
+\smallskip
+\noindent\emph{Successive families.}
+Fix any one pair on the list as a root and put it alone in
+$\mathcal F_0$. For a large integer $n$ take
+\[
+ D=n^3,\qquad K=e^D,\qquad R_j=K^{100^j}\quad(0\le j\le n).
+\]
+At step $j<n$ put $R=R_j$ and $I=[R^{90},R^{100}]$.
+Choose one positive integer $q\le K$ for this step. Form
+$\mathcal F_{j+1}$ from all pairs $i$ of opposite sign to
+$\mathcal F_j$ such that $z_i\le D$ and the point $qP_i-z_i$
+lies in $I$ and on some progression in $\mathcal F_j$.
+Thus signs alternate. Every incoming progression uses the same
+index $q$. Count each pair once even if several parents meet it
+there. With earlier choices fixed we will choose $q$ to maximize
+\[
+                   S_{j+1}=\sum_{i\in\mathcal F_{j+1}}
+                                      \frac{|A_i|}{P_i}.
+\]
+First we give bounds that hold for every choice at each step.
+
+Every point of every selected progression belongs to the
+coset $-z_0+\Z+\vartheta\Z$, where $z_0$ is the phase of the
+root. Give each point $-z_0+b+a\vartheta$ the ordinate $a$,
+unique for integers $a,b$. Write $v_i$ for the ordinate of
+$-z_i$. For $0\le u\le1/\vartheta$ put
+\[
+               H_i(u)=v_i+u z_i.
+\]
+The ordinate at $t=kP_i-z_i$ is $H_i(u)+t u+kP_i(h_i-u)$.
+In particular, for $u=h_i$ this reads $H_i(h_i)+t h_i$.
+At a meeting $qP_i-z_i=mP_l-z_l$ of a new progression $i$
+with a parent $l$ we have
+\begin{equation}\label{decode_intercept}
+ H_i(u)=H_l(u)+mP_l(h_l-u)-qP_i(h_i-u).
+\end{equation}
+
+For $i\in\mathcal F_j$ we have $P_i\le2R$,
+$z_i\le D$ and $|v_i|\ll R$. This holds at the root for
+large $n$. In each preceding step both multiples at the meeting
+are at most the upper endpoint of that interval plus $D$.
+The bound follows by summing \eqref{decode_intercept} at $u=0$
+since those endpoints grow at least geometrically. Thus the two
+integer coordinates of $-z_i$ and the two costs of the period
+are all $O(R)$. In particular $|\mathcal F_j|\ll R^4$.
+
+\smallskip
+\noindent\emph{Many phases at one period.}
+To bound the number of meetings on a new progression we need to
+control how the intercepts of the earlier progressions are spaced.
+Let $N_j$ be the supremum, over $0\le u\le1/\vartheta$, a period
+$P$ and real $A,B$ with $B\ne0$, of
+\[
+ \sum_{\substack{k>K:\ H_i(u)=A+Bk\ \text{for some}\\
+                         i\in\mathcal F_j,\ P_i=P}}\frac1k .
+\]
+Here $k$ runs over integers and is counted once. We claim that
+for an absolute constant $C$,
+\begin{equation}\label{decode_intercept_bound}
+                     N_j\le (CD)^j/K.
+\end{equation}
+Certainly $N_0\le1/K$. In estimating $N_{j+1}$, fix the new
+period $P$. For each parent $l$ the inequality
+$|mP_l-qP|\le D$ allows $O(D)$ integers $m$ since
+$P_l\ge\vartheta$. Each determines the new phase.
+As each such phase gives at most one $k$, the indices $k>R^5$
+contribute $O(D/R)$ by the family size bound.
+
+For $k\le R^5$, \eqref{decode_intercept} gives
+\[
+   A+Bk=qP(h_l-h_i)+H_l(u)+(mP_l-qP)(h_l-u).
+\]
+The last two terms total $O(R)$. Here $h_i$ is fixed and
+$qP\ge R^{90}$. Dividing by $qP$ and
+using the first alternative in \cref{decode_three_slopes}, we
+find at most two parent periods. Fix such a period and one of
+the $O(D)$ choices of $m$. Now \eqref{decode_intercept} gives
+$H_l(u)=A'+Bk$ \emph{exactly}, for a common $A'$. Thus
+$N_{j+1}\ll D/R+DN_j$, which proves \eqref{decode_intercept_bound}
+by induction since $R\ge K$.
+
+\smallskip
+\noindent\emph{Meetings at large indices.}
+Take any pair $w$ on the list of opposite sign to $\mathcal F_j$,
+with $z_w\le D$. Sum $1/k$ over indices $k>K$ at which
+$kP_w-z_w$ belongs to $I$ and meets at least one progression
+in $\mathcal F_j$. We claim this sum is at most
+\begin{equation}\label{decode_meeting_cost}
+                         2N_j+O(1/R).
+\end{equation}
+Indeed, $k>R^5$ costs $O(1/R)$ since each of the $O(R^4)$
+progressions can meet this one at most once.
+A meeting at $K<k\le R^5$ requires $P_w\ge R^{85}$.
+Subtract $kP_w$ at this point to see that $-z_w$ lies in
+the root coset and has an ordinate $v_w$. Equating ordinates
+at the meeting with $i\in\mathcal F_j$ gives
+\[
+ H_i(h_i)=v_w+z_w h_i+kP_w(h_w-h_i),
+ \qquad k h_i=v_w/P_w+k h_w+O(R^{-84}).
+\]
+By the second alternative in \cref{decode_three_slopes}, at
+most two periods $P_i$ occur. For each the first equality has
+nonzero slope in $k$, since different phases at the same
+period cannot meet. Thus each costs at most $N_j$.
+
+\smallskip
+\noindent\emph{Growth.}
+Put $S_j=\sum_{i\in\mathcal F_j}|A_i|/P_i$, including at the
+root. Sum \eqref{decode_meetings} with weight $1/t$ over
+the union of all points of the family in $I$. Its contributions
+have one sign and add even at coincidences. Their absolute sum
+is at least
+\[
+ \sum_{i\in\mathcal F_j}\frac{|A_i|}{P_i}
+           \int_{R^{90}+P_i}^{R^{100}}\frac{dt}{t}
+                   \gg S_j\ln R .
+\]
+We bound the contributions of the opposite sign in three groups.
+
+First, for $t=kP-z$ in $I$ with $z>D$, we use
+$1/t\le(1+z)/(kP)$, $k\le1+R_n/\vartheta$ and $P\le R_n+z$.
+We have $G(P)\ll G(2R_n)(1+z)$ by splitting at $z=R_n$
+and using $G(v)\ll1+v$. Thus the total from these pairs is
+\[
+     \ll M\ln R_n\,G(2R_n)
+                    \sup_{z>D}(1+z)^2\,2^{-z}=o(1).
+\]
+Indeed $\ln R_n=\exp(O(n))$, $G(2R_n)=\exp(O(n^2))$
+and $D=n^3$. Next let $z\le D$. Now $1/t\le2/(kP)$ and
+$P\le2R_n$. By \eqref{decode_intercept_bound} and
+\eqref{decode_meeting_cost}, the total at indices $k>K$ is
+\[
+                     \ll M G(2R_n)(CD)^n/K=o(1).
+\]
+Both estimates hold uniformly in the step.
+
+Finally write $S_{j+1}(q)$ for the sum obtained by choosing
+index $q$. At any one index each pair has just one point. Thus
+the remaining contribution is at most
+\[
+        2\sum_{q\le K}\frac{S_{j+1}(q)}q
+                     \ll (\ln K)\max_{q\le K}S_{j+1}(q).
+\]
+Choose a maximizing $q$. It follows that
+\[
+       S_j\ln R_j\ll S_{j+1}\ln K+o(1),\qquad
+       S_n\ge S_0 c^n 100^{n(n-1)/2}
+\]
+for some absolute $c>0$ and all sufficiently large $n$.
+Indeed $\ln R_j/\ln K=100^j$, and the proposed lower bounds
+$S_0 c^j100^{j(j-1)/2}$ have a positive minimum independent of
+$n$. We can therefore absorb the uniform error at each step
+of the induction.
+But $S_n\le M G(2R_n)$ and
+\[
+                \ln G(2R_n)=\delta(n\ln100+O(\ln n))^2 .
+\]
+For any $0<\delta<1/(2\ln100)$ this is a contradiction.
+\end{proof}
+
+\subsection{Different clocks giving the same mixture}\label{decode_counterexample}
+
+We now build two mixtures which cannot be distinguished even
+if we can observe their laws at \emph{all} targets prime to three.
+One mixture uses only slopes below $1/2$ and the other only slopes
+above $1/2$. Recall that the slope of the clock with even cost $a$
+and odd cost $b$ is $a/P$, where $P=b+a\vartheta$ and
+$\vartheta=\log_2 3-1$.
+
+\begin{theorem}[Failure of identification]\label{decode_failure}
+There are two countably supported probabilities on pairs $(P,z)$,
+one with $a/P<1/2$ and the other with $a/P>1/2$, whose mixtures
+agree for every $y\in U_3$. Both satisfy \eqref{decode_both_moment}
+with
+\[
+                       \delta=\frac{3}{2\ln(3/2)} .
+\]
+\end{theorem}
+
+Together with \cref{decode_two_sided}, this settles the power of
+$\ln\ln(3+P)$ in the exponent. If
+$G(P)=\exp((\ln\ln(3+P))^\nu)$ with $\nu>0$, the bound on both
+countable mixtures guarantees uniqueness for $\nu<2$ and fails
+to do so for $\nu>2$. We leave open the optimal coefficient at
+$\nu=2$, including the case of coefficient one.
+
+\smallskip
+\noindent\emph{How to cancel progressions.}
+For a period $P$ and first point $s$ put
+\[
+                    R_{P,s}=\sum_{\ell\ge1}\delta_{s+(\ell-1)P}.
+\]
+If $q$ and all its multiples were allowed as periods, we could
+isolate the point $t$ by M\"obius inversion,
+\begin{equation}\label{decode_ideal}
+        \delta_t=\sum_{k\ge1}\mu(k)R_{kq,\,t+(k-1)q}.
+\end{equation}
+Here $\mu(k)$ is the arithmetic M\"obius function. At the point
+$t+(d-1)q$ the total coefficient is $\sum_{k\mid d}\mu(k)$.
+But $kq$ for $k>1$ would multiply both costs by $k$, and we need
+the costs to be coprime.
+
+We use two averages. The first represents $\delta_t$ by the
+initial points of progressions with nearby periods. It leaves
+a family of unwanted points for each index $m\ge2$. Before the selection for coprimality, each such family is
+evenly spaced. On these families we can apply a second
+average, this time of \eqref{decode_ideal} with small changes to
+the periods to make the costs coprime. The shifts of the unwanted
+points caused by these changes now cost us only the ends of the
+averages. The precise reason is a congruence in
+\eqref{decode_block_point} below.
+
+Take $L>2$ with $2^{-L}<D_*$. With $\delta$ as in
+\cref{decode_failure} put, for $t>3$,
+\[
+     g(t)=\frac{\exp(-\delta(\ln\ln t)^2)}{t},\qquad
+     W(t)=(\ln t)^3g(t).
+\]
+We read signed identities on bounded intervals. For a locally
+finite sum of atoms $\xi$ on $(3,\infty)$ write
+$\|\xi\|_g=\sum_x g(x)|\xi\{x\}|$ after combining coincident
+points, and similarly for $W$.
+
+\begin{lemma}\label{decode_progressions}
+There is a countable family of progressions $R_{P_i,s_i}$ of
+allowed periods with $s_i>3$, $L<P_i-s_i<L+10$ and nonzero
+real coefficients $A_i$ such that
+\begin{equation}\label{decode_cancellation}
+       \sum_i A_i R_{P_i,s_i}=0,\qquad
+       \sum_i |A_i|\|R_{P_i,s_i}\|_g<\infty .
+\end{equation}
+Both signs occur and $A_i$ has the sign of $a_i/P_i-1/2$,
+where $a_i$ is the even cost.
+\end{lemma}
+
+\begin{proof}
+For any sufficiently large $t$ and $e=\pm1$ we give a finite
+family of progressions with the stated sign and spacing rules
+such that
+\begin{equation}\label{decode_one_step}
+    e\delta_t=\sum_i A_i R_{P_i,s_i}+\xi,\qquad
+    \operatorname{supp}\xi\subseteq[2t,\infty).
+\end{equation}
+The two estimates that will let us iterate are
+\begin{equation}\label{decode_contraction}
+       \sum_i |A_i|\|R_{P_i,s_i}\|_g\ll W(t),\qquad
+                         \|\xi\|_W=o(W(t)).
+\end{equation}
+
+\smallskip
+\noindent\emph{Choosing the periods.}
+Write $h(v)=v_1+\vartheta v_2$ for $v\in\Z^2$, listing
+the odd cost before the even cost. Thus a primitive positive
+vector $v$ gives the period $h(v)$. Set
+\[
+ A=\ln t,\quad T=\lfloor\sqrt t\rfloor,\quad
+ H=\lceil\exp(\sqrt A)\rceil,\quad
+ N=\lfloor T/H\rfloor,\quad Y=\lfloor N/H^2\rfloor .
+\]
+We will use $N$ shifts by a vector of size $O(T)$ and projection
+under $h$ of size $O(1/T)$. They change the costs by $o(t)$ and
+the period by $o(1)$. The factor $H$ leaves room for the selection
+of primitive vectors and for the ends of the averages.
+
+By Dirichlet approximation take a primitive $w$ with
+$0<w_2\le T$ and $|h(w)|\le1/T$. Then $w_2\gg T^{1/5}$
+by \cref{lem_irrationality_log3_2}, applied to
+$h(w)/\theta=w_2+(w_1-w_2)\log_3 2$.
+Complete to a basis with $\det(w,u)=1$ and $|u_2|\le w_2/2$
+by adding multiples of $w$ to the second vector. Since
+$h(w)u_2-h(u)w_2=1$ we have $|h(u)|\ll1/w_2$.
+
+Each interval of $H$ consecutive integers contains an integer
+with no prime divisor at most $X=A^5$. To see this, count the
+survivors by inclusion-exclusion up to an odd order
+$r\sim(\ln X)^2$, giving a lower bound. The full density product
+is at least
+$\prod_{j=2}^{\lfloor X\rfloor}(1-1/j)\ge1/X$.
+The absolute error in truncating the product is at most
+$\sum_{j>r}(\ln X)^j/j!=o(1/X)$ since $\sum_{p\le X}1/p\le\ln X$
+for primes $p$. The error in counting multiples is
+$O(X^{r+1})=o(H/X)$.
+
+For any $t\le s\le2Yt$ take $q_2=\lfloor s/2\rfloor$ and
+choose $q_1$ with $s+L+4\le h(q)<s+L+5$. Add fewer than $H$
+nonnegative multiples of $u$ to make $M=\det(w,q)$ free of
+prime divisors up to $A^5$. This is possible since each addition
+increases the determinant by one. The projection changes by
+$O(H/w_2)=o(1)$. Write $q(s)$ for the result. Then
+\[
+   s+L+3<h(q(s))<s+L+6,\qquad
+   |q(s)_2-h(q(s))/2|\le H w_2 .
+\]
+
+For coprime integers $k,b$ with $k\ge1$, consider
+\begin{equation}\label{decode_primitive}
+                      k(q(s)+jw)+b w
+\end{equation}
+as $j$ runs through any interval of at least $H$ consecutive
+integers. All but a proportion $O(A^{-4})$ are primitive.
+Indeed a common prime divisor of the two coordinates divides
+$kM$ by taking the determinant with $w$. It cannot divide $k$
+since $w$ is primitive and $(k,b)=1$. Each prime divisor of
+$M$ excludes at most one class of $j$ and hence a proportion
+at most $A^{-5}+H^{-1}$. There are $O(A)$ such primes since
+$0<|M|\ll Ts$. Thus in any average over these indices, restricting
+to primitive choices and renormalizing costs $O(A^{-4})$ in
+total variation of the index law.
+
+\smallskip
+\noindent\emph{First average.}
+Average $e R_{h(q(t)+jw),t}$ over primitive choices of $q(t)+jw$
+with $2H<ej\le2H+N$. Their first points give $e\delta_t$.
+At each index $2\le m\le Y$ we want to cancel the average of
+the points
+\[
+                  t+D h(q(t)+jw),\qquad D=m-1 .
+\]
+Restore all $N$ indices at cost $O(A^{-4})$ in total variation
+by \eqref{decode_primitive} with $k=1$, $b=0$. Split them in
+increasing order into $D$ consecutive blocks of lengths differing
+by at most one. Each block gives a uniform average on
+\[
+        s_n=s+nD h(w),\quad 0\le n<N',\qquad N'\asymp N/D.
+\]
+Here $s$ is the first point in index order. We have
+$mt\le s_n\le2Yt$ and $|s_n-s|\le N/T\le1/H$. The weights $N'/N$ of the blocks sum to one.
+
+\smallskip
+\noindent\emph{Second average.}
+Choose $q(s)$ once for this block, independently of $k$.
+For each $1\le k\le Y/m$ with $\mu(k)\ne0$, let $b_k$ be
+the largest divisor of $D$ coprime to $k$. Put
+\[
+       \epsilon=-e\mu(k),\qquad Q_j=q(s)+jw,\qquad
+       v_j=kQ_j+b_k w .
+\]
+With the block weight $N'/N$ add the average of
+\begin{equation}\label{decode_second}
+                     \epsilon R_{h(v_j),\,s_n+(k-1)h(Q_j)}
+\end{equation}
+over $0\le n<N'$ and, independently, the primitive choices of
+$v_j$ with $2DH<\epsilon j\le3DH$.
+
+In both averages the periods have positive costs. Indeed
+$|j|\le2N$ for large $t$, and the changes to the coordinates
+before scaling by $k$ are $O(NT)=o(t)$. To check the sign in
+\eqref{decode_second}, write
+\[
+ \frac{(v_j)_2-h(v_j)/2}{k}
+   = q(s)_2-h(q(s))/2+(j+b_k/k)(w_2-h(w)/2).
+\]
+The first term has absolute value at most $H w_2$. Since
+$|j|>2DH$, $0<b_k\le D$ and $|h(w)|\le1/T$, the second
+dominates and has sign $\epsilon$. The first average satisfies
+the same sign rule with $b=0$ and $|j|>2H$. In the second,
+the period minus the start is
+$h(Q_j)-s_n+b_k h(w)$, between $L$ and $L+10$ as required.
+The same bounds follow directly for the first.
+
+\smallskip
+\noindent\emph{Cancellation.}
+At $d=k\ell$ the $\ell$th point of \eqref{decode_second} is
+\begin{equation}\label{decode_block_point}
+ s+(d-1)h(q(s))+
+            \big(nD+(d-1)j+(\ell-1)b_k\big)h(w).
+\end{equation}
+It is at least $mdt$, since $s_n,h(Q_j)\ge mt$ and
+$h(v_j)\ge kmt$. At $d=1$ this cancels the whole block.
+For $2\le d\le Y/m$ compare the point distributions for all
+divisors $k$ of $d$ with $\mu(k)\ne0$. First restore all $j$
+at cost $O(A^{-4})$ by \eqref{decode_primitive}. Next reduce
+$(d-1)j+(\ell-1)b_k$ modulo $D$ to its least nonnegative residue.
+This shifts the $n$-interval by $O(dH)$ places and so costs
+\[
+               O(dH/N')=O(YH/N)=O(1/H)
+\]
+in total variation. Now $j\bmod D$ is exactly uniform. With
+$r=\gcd(d-1,D)$ we have $r\mid b_k$, since $(d-1,k)=1$.
+The resulting residue is uniform on multiples of $r$ modulo $D$,
+independently of $k$. The comparison distributions therefore
+cancel by $\sum_{k\mid d}\mu(k)=0$.
+
+These replacements only estimate the errors. The remainder $\xi$
+in \eqref{decode_one_step} uses the original points. It is supported
+on $[2t,\infty)$, and each group at height at least $mdt$ costs
+$O(A^{-4}+H^{-1})$ in variation per divisor before applying the
+block weight, for $2\le d\le Y/m$. For $d=1$ we have only
+the error $O(A^{-4})$ for the first average.
+
+\smallskip
+\noindent\emph{The tails.}
+We chose $Y$ so that $\ln Y=A/2+O(\sqrt A)$.
+Each tail sum has a logarithm from the progression itself,
+and we can lose two further logarithms in the choices of
+$m$ and $k$. We now check that $g$ decays fast enough for
+all three.
+
+Set $p=2\delta\ln A-3$ and $\psi(x)=(1+\ln x/A)^{-p}$.
+For $x\ge1$ we have
+\[
+       \frac{g(xt)}{g(t)}\le\frac{W(xt)}{W(t)}
+       = \frac{\psi(x)}{x}
+          \exp\!\left(-\delta\big(\ln(1+\ln x/A)\big)^2\right)
+       \le \frac{\psi(x)}{x}.
+\]
+In particular, for $1\le a\le Y$ integral comparison gives
+\begin{equation}\label{decode_tail_sum}
+ \sum_{\ell>Y/a}\frac{\psi(a\ell)}{\ell}
+ \le\psi(Y)\left(1+\frac{A+\ln Y}{p-1}\right)
+ \ll\frac{A^{-2}}{\ln A}.
+\end{equation}
+Indeed the first term costs at most $\psi(Y)$. For the integral
+from $Y/a$ substitute $1+\ln(ax)/A$. Now
+\[
+ \ln\psi(Y)=-p\big(\ln(3/2)+O(A^{-1/2})\big)
+           =-3\ln A+O(1).
+\]
+The factor $1/(p-1)$ in \eqref{decode_tail_sum} is important
+for convergence at this value of $\delta$.
+
+The first tail $m>Y$ costs $O(A^{-2}/\ln A)$ relative to $W(t)$
+by \eqref{decode_tail_sum} with $a=1$. For the second tail
+$mk\ell>Y$ use $a=mk$ and sum over $m,k$ with weights $1/(mk)$.
+This costs $O(1/\ln A)$ relatively. Below the cutoff the errors
+in variation cost at most a constant times
+\[
+     (A^{-4}+H^{-1})\sum_{mk\ell\le Y}\frac1{mk\ell}
+     \ll (A^{-4}+H^{-1})A^3=o(1)
+\]
+relatively, since the actual points are at least $mk\ell t$.
+In making this estimate one first combines each group of actual
+points at fixed $m,d$ in a block and then takes the variation.
+This proves the bound on $\xi$. For the cost of all the
+progressions use $\sum_{\ell\ge1}\psi(\ell)/\ell\ll A$ by the
+same integral estimate from one. The sum of their $g$ norms
+with absolute coefficients is $O(A^3g(t))$, proving
+\eqref{decode_contraction}.
+
+\smallskip
+\noindent\emph{Iteration.}
+Start at a height so large that $\|\xi\|_W\le W(t)/2$ there
+and at all larger heights. Expand $\delta_t$ and $-\delta_t$
+separately. Keep all the progressions and expand each remaining
+atom using its own sign and multiplying by its absolute mass.
+Combine coincident remainder points before expanding them.
+Every bounded interval meets only finitely many terms at each
+generation, and heights at least double. Thus the identity in
+\eqref{decode_cancellation} holds pointwise. The incoming $W$ norms
+sum geometrically, giving the asserted absolute convergence by
+\eqref{decode_contraction}. Both signs occur already in the
+initial averages, and no two terms of opposite signs use the
+same period.
+\end{proof}
+
+\begin{proof}[Proof of \cref{decode_failure} and
+\cref{theorem_phase_mixtures}\textup{(3)}]
+Apply $\delta_t\mapsto\beta_t$ to \eqref{decode_cancellation}.
+This is justified in total variation since $2^{-t}\ll g(t)$
+for $t>3$. At any target $y\in U_3$, for $3<s<P-L$ the preceding
+scale $s-P$ and all earlier ones contribute nothing, since
+$2^{P-s}D_*>1$. By \eqref{decode_scales} and normalization,
+\[
+    \sum_{\ell\ge0}\beta_{s+\ell P}
+        =\frac{m2^{-s}}{1-2^{-P}}\,F_{P,[-s]_P},
+         \qquad m=\int u\,d\lambda_y(u).
+\]
+Thus the signed weights $A_i2^{-s_i}/(1-2^{-P_i})$ on the pairs
+$(P_i,[-s_i]_{P_i})$ give zero mixture. Their absolute
+$2^P g(P)$ moment is finite, since $P_i-s_i$ is bounded and
+\[
+      \sum_i |A_i|g(P_i)\le\sum_i |A_i|g(s_i)<\infty
+\]
+by the first points in \eqref{decode_cancellation}. Replacing
+$\ln\ln P$ by $\ln\ln(3+P)$ only decreases this weight.
+The positive and negative parts have equal positive mass
+and lie on opposite sides of the slope $1/2$. Dividing both
+by this mass gives the required probabilities. Only the
+common factor $m$ depends on the target, and $P^{-\alpha}\ll_\alpha
+g(P)$ for every $\alpha>1$ and $P>3$.
+\end{proof}
+
+\subsection{How close must the clock directions be?}\label{decode_directions}
+
+In \cref{decode_failure} all slopes of one sign are below $1/2$
+and all of the other sign above $1/2$. The two sets must approach
+one another. The distinction here is between a bound at each
+power and a bound at one fixed power.
+
+\begin{proposition}\label{decode_slope_limit}
+Fix $y\in U_3$. Let $w,w'$ be distinct countably supported
+probabilities on the pairs with $M_w=M_{w'}$.
+\begin{enumerate}
+\item If both have finite $I_\alpha$ for every $\alpha>1$, then
+there are pairs with $w>w'$ and pairs with $w<w'$ whose periods
+tend to infinity and whose slopes tend to a common limit.
+They can be chosen in twos with a positive point shared by the
+two progressions in each choice.
+\item For every fixed $\alpha>1$ there are examples with both
+$I_\alpha$ finite and a positive distance between the two sets
+of slopes. The mixtures agree simultaneously at all $y\in U_3$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Common limit.}
+Use the signed coefficients $A_i$ and the pointwise identity
+in \eqref{decode_meetings}. The moment bound there is now
+\[
+ M_\epsilon=\sum_i |A_i|\,2^{z_i}P_i^{-1-\epsilon}<\infty
+                                  \qquad(\epsilon>0).
+\]
+Work in a single coset of $\Z+\vartheta\Z$ containing a nonzero
+progression, as in the proof of \cref{decode_two_sided}. In
+this coset $\sum_i |A_i|/P_i=\infty$. Indeed a finite sum would
+contradict the averaging argument in \cref{decode_one_sided}
+with $g(t)=1/t$, as we now check directly.
+
+Fix one contributing pair and sum $|A_i|/t$ over its points
+$t\ge1$. This sum diverges. Every other pair can meet it at
+most once. At points with $t\ge P_j/2$ the total available
+from other pairs $j$ is at most $2\sum_j |A_j|/P_j$. For
+$t<P_j/2$ we have $z_j>P_j/2$, so the total there is
+$O(M_1)$. This proves divergence.
+
+If $v(t)$ is the ordinate of $t$ in this coset, on the $i$th
+progression we have
+\[
+               v(t)/t=h_i+B_i/t,\qquad 0\le h_i<2
+\]
+where $B_i=v(-z_i)+z_i h_i$. Take $0<\epsilon\le1$. At all points $t\ge1$
+with $-1\le v(t)/t\le3$, give each incident progression mass
+$|A_i|t^{-1-\epsilon}$. The two signs have equal total mass
+at each point. Put
+\[
+       T_i=\max(1,P_i/2,|B_i|/3),\qquad
+       S=\sum_i |A_i|T_i^{-\epsilon}/P_i.
+\]
+Then $S\le2M_\epsilon$ and $S\to\infty$ as $\epsilon\downarrow0$
+by monotone convergence. The total mass is at most
+\begin{equation}\label{decode_all_ends}
+                    (1+2\epsilon)S/\epsilon+O(M_1).
+\end{equation}
+Indeed for $t\ge P_i/2$ the ordinate condition implies
+$t\ge T_i$. Use the first term and the integral from $T_i$,
+with $P_i\le2T_i$. The exceptional first points cost
+$O(M_1)$ as before.
+
+Given $0<d<2$, every point with $t>6T_i/d$ on progression
+$i$ is counted, with $|v(t)/t-h_i|<d/2$. These terms alone
+have total mass at least
+\[
+                   (6/d+2)^{-\epsilon}S/\epsilon ,
+\]
+by integrating from $6T_i/d+P_i$ for each $i$. For any fixed
+bound on $P_i$, the progressions below that bound contribute
+$O(1/\epsilon)$ in all, by \eqref{decode_all_ends} applied to
+them alone. Indeed the part of $S$ with $P_i\le R$ is at most
+$RM_1$. Thus even after excluding
+these small periods, more than half the total mass is on terms
+within $d/2$ of the observed ratio, for $\epsilon$ sufficiently
+small. At some point these terms must include both signs by
+the equal totals there. We have found a meeting with slope
+difference less than $d$. Increase the period bound, let $d$
+decrease to zero and use compactness.
+
+\smallskip
+\noindent\emph{Fixed power.}
+We adapt the two averages in \cref{decode_progressions} with
+a large \emph{fixed} integer $Y$, taking $N=Y^2$, $H=1$
+and $g(t)=W(t)=t^{-\alpha}$. We want the change in slope
+due to a shift by $w$ to stay bounded below as $t$ increases.
+We will choose $w_2$ proportional to $t/N$, keeping $h(w)$
+small. Since only finitely many shifts are used at a step,
+we can now insist that every vector giving a period is primitive.
+
+First repeat the choice of vectors through \eqref{decode_primitive}
+with auxiliary parameters $T_0=\lfloor t^{9/10}\rfloor$ and
+$H_0=\lceil\exp(\sqrt{\ln t})\rceil$ in place of $T,H$, keeping
+$N,Y$ fixed. Write
+$w_0,q_0(s)$ for the resulting vectors. Indeed we still have
+\[
+ T_0^{1/5}\ll (w_0)_2\le T_0,\qquad |h(w_0)|\le1/T_0,\qquad
+ H_0/(w_0)_2=o(1),\qquad H_0T_0=o(t),
+\]
+and the determinant is still of polynomial size in $t$.
+Choose an integer $B\equiv1\pmod{Y!}$ with
+\[
+                \frac{t}{100N}<B(w_0)_2<\frac{t}{50N}.
+\]
+This is possible since $Y$ is fixed and $T_0=o(t)$. Put
+$w=B w_0$. Then $|h(w)|\ll t/T_0^{6/5}=o(1)$.
+
+For each $s$ take $q(s)=q_0(s)+xw_0$ for a single choice of
+$1\le x\le H_0$ making every required vector primitive. Indeed
+\[
+    v=k(q(s)+jw)+bw=k\big(q_0(s)+(x+Bj)w_0\big)+bB w_0 .
+\]
+Here $(k,bB)=1$ since $k\le Y$, including $k=1,b=0$ in
+the first average. As $x$ varies, \eqref{decode_primitive}
+excludes a proportion $O((\ln t)^{-4})$ for each fixed form,
+uniformly in $bB$ and the shift $Bj$. There are only boundedly
+many forms for fixed $Y$, so such an $x$ exists. These shifts
+change the base coordinates by $o(t)$ and their projection by
+$o(1)$. Thus $q(s)_2-h(q(s))/2=o(t)=o(w_2)$.
+
+For these choices $|j+b/k|\ge2$ with the required sign and
+$|j+b/k|\le2N$ for large $Y$. The sign calculation for
+\eqref{decode_second} now gives, for all large $t$,
+\[
+           w_2\le |v_2-h(v)/2|/k\le 3Nw_2 .
+\]
+Since $t\le h(v)/k\le3Yt$, the slopes lie between zero and one,
+on the prescribed side of $1/2$ and at distance at least
+$1/(300NY)$ from it. Both costs are positive. The projection
+bounds keep the same spacing $L<P_i-s_i<L+10$ for each
+progression. In particular $|s_n-s|\le N|h(w)|$ in each block.
+
+There is no loss from restricting to primitive vectors. The
+second average uses $D$ consecutive indices $j$, so reduction
+modulo $D$ still gives the cancellation in
+\eqref{decode_block_point}. Shifting the ends costs
+$O(dD/N)=O(1/Y)$ in variation when $md\le Y$. Thus the remainder
+cost relative to $t^{-\alpha}$ is at most
+\[
+ O\big(\zeta(\alpha)^3/Y\big)
+        +\sum_{m>Y}m^{-\alpha}
+        +\sum_{mk\ell>Y}(mk\ell)^{-\alpha}.
+\]
+For large enough fixed $Y$ this is below $1/2$, and the full
+cost of the progressions is at most
+$(\zeta(\alpha)+\zeta(\alpha)^3)t^{-\alpha}$. Iteration and
+normalization as in \cref{decode_failure} give \textup{(2)}.
+\end{proof}

@@ -20,16 +20,28 @@ substantial wasted effort. See the [research conventions](docs/anatomy.md).
 
 ## Where the problem stands and where to start
 
-The corpus reduces the conjecture to three open claims: L526 (no second cycle),
-and L527 and L528 (no divergent orbit, of tower type and of bounded depth).
-Every route on file ends at one statement, the
-[common wall](wiki/research/kills_and_linear_floor/common_wall.md): for the
-parity words a counterexample needs, the least positive integer start must be
-shown to grow. Its smallest forms are the two-block problem at 9/8 (L9960), no
-pure tower, and no second cycle. On the first two, counts of sums of orbit
-states land exactly on the rate their integer range allows; on cycles the count
-of near-critical words falls short of the determinant by a fixed rate, and
-neither count decides whether a cycle exists. The pages on
+The corpus reduces the conjecture to three open claims. L526 excludes a second
+cycle. L527 and L528 exclude divergent orbits according to whether the relevant
+checkpoint depths tend to infinity or have a bounded subsequence.
+
+Two other criteria use tier-0 results. Call a set invariant if membership is the
+same for $x$ and its shortcut iterate $T(x)$. Every invariant set
+[has a natural density](wiki/theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index.md).
+[First-visit bounds](wiki/theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index.md)
+make this density positive for every nonempty invariant set. Thus density one
+for the basin of one would suffice. Alternatively, the
+[product of meeting ratios](wiki/theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index.md)
+must tend to $4/3$, taking the meeting cutoff to infinity before the cutoff on
+starts. Both criteria remain open.
+
+The routes compared in the
+[common wall analysis](wiki/research/kills_and_linear_floor/common_wall.md) ask
+how fast the least positive start grows for the parity words a counterexample
+would need. Three forms of this question are the two-block problem at 9/8
+(L9960), no pure tower, and no second cycle. On the first two, counts of sums of
+orbit states reach the rate their integer range allows. On cycles the count of
+near-critical words falls short of the determinant by a fixed rate, and neither
+count decides whether a cycle exists. The pages on
 [the rate at 9/8](wiki/research/kills_and_linear_floor/critical_rate_tie.md) and
 [towers and cycles](wiki/research/kills_and_linear_floor/tower_and_cycle_ties.md)
 say what is proved and where each route stops. Start with the
@@ -73,6 +85,8 @@ to read, contribute to, and verify the corpus.
   [the corpus anatomy](docs/anatomy.md)
 - `lean/` — the Lean project and its universal axiom audit; start with
   [lean/README.md](lean/README.md)
+- `paper/` — the LaTeX source of one paper collecting the project's results on
+  the Collatz map; start with [paper/README.md](paper/README.md)
 - `tools/` — the shared Python package (`import tools`), mathematical code,
   evidence harness, and repository checks behind the `collatz` command; start
   with [tools/README.md](tools/README.md)

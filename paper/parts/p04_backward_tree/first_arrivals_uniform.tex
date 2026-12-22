@@ -1,0 +1,1443 @@
+\section{Strict arrivals and the first-visit measure}
+\label{sec:first_arrivals_uniform}
+
+Consider the two paths
+\[
+ 12\longmapsto6\longmapsto3\longmapsto5,\qquad
+ 13\longmapsto20\longmapsto10\longmapsto5 .
+\]
+Both first reach $5$ at time three, with one odd departure.
+Only the second stays strictly above $2^{b/16}5$ at each distance
+$b=1,2,3$ before arrival. In the first path the minimum of
+$2^{i/16}T^i x$ through the visit to $5$ occurs at $3$. Extending
+the path gives the global minimum at $1$. The two steps leading to
+$3$ satisfy the strict inequalities with target $3$, since
+$6>2^{1/16}3$ and $12>2^{2/16}3$.
+
+Such a cut lets us count all first visits in terms of arrivals
+satisfying the strict inequalities. We need to retain the starting
+position even when the time and odd count are given. For example,
+a cutoff at $12$ separates the two paths above. We use the
+following normalization throughout this section.
+
+For a positive integer $y$ write
+\[
+ P(y)=\{x\ge1:t_y(x)<\infty\},\qquad
+ t_y(x)=\min\{t\ge0:T^tx=y\},
+\]
+with $\min\varnothing=\infty$. For $x\in P(y)$ put
+$n_x=J_{t_y(x)}(x)$ and write
+\[
+ w(t,j)=t-\theta j,\qquad
+ D_x^{(y)}=\frac{x}{y}\,2^{-w(t_y(x),n_x)}
+           =1-\frac{U_{t_y(x)}(x)}y .
+\]
+We call $D_x^{(y)}$ the terminal mark and abbreviate it to $D_x$
+when $y$ is understood. The two marks in the example are
+$12\cdot3/40=9/10$ and $13\cdot3/40=39/40$.
+All sites through the first visit are distinct, since a repetition
+would give an earlier visit. The product in
+\cref{def_state_offset_correction} and
+\cref{lemma_reciprocal_bound_distinct_sites} give an absolute
+$D_*>0$ with
+\begin{equation}\label{first_arrivals_uniform_size}
+ D_*\le D_x=2^{-\mathcal E_{t_y(x)}(x)}\le1,\qquad
+ x=y2^{w(t_y(x),n_x)}D_x .
+\end{equation}
+In particular $D_y^{(y)}=1$. Recall $\theta=\log_2 3$ and
+$\gamma=1-\theta/2$. We put $\kappa=\gamma\ln2=\tfrac12\ln(4/3)$.
+The distribution of the terminal mark gives the periodic factor in
+\cref{theorem_arrival_profile}. Cutting at a minimum turns the
+strict arrival counts into the joint estimate of
+\cref{first_arrivals_uniform_row}.
+The limiting measure in \cref{first_visit_series} has positive mass
+for $3\nmid y$ by \cref{ll_fixed_target,first_arrivals_at_one}.
+The proof of \cref{arrival_profile} needs no lower bound from T4.
+We use the unrestricted case of T4 to locate the support in
+\cref{arrival_support}(a).
+
+\subsection{T4. A lower bound for strict first visits}
+
+Fixing a class of starts modulo $2^jq$ fixes the first $j$
+parities. Increasing the start by $2^jq$ adds $3^iq$ to the
+site at time $j$, where $i$ is the number of fixed odd departures
+(\cref{lemma_parity_bijection}). The following form of
+\cref{theorem_f_backward_tree}\textup{(2)} allows both a growing
+modulus and a shrinking interval for the offset.
+
+\begin{theorem}[First-visit supply, T4]\label{eng_first_visit_supply}
+Fix $0<\epsilon<1$, a finite set of odd primes and constants
+$A,c'>0$. There are $c>0$ and $n_0\ge1$ depending only on these data
+with the following property. Let $n\ge n_0$, $H,j\ge0$ and $q\ge1$
+be integers, with all prime factors of $q$ in the given set. Let
+$y\in U_3$, so $y$ is any positive integer prime to three.
+Take a class $a\bmod 2^jq$ and put $i=J_j(a)$, using any positive
+representative. Assume
+\[
+ |H-2n|\le A\sqrt n,\qquad |2i-j|\le A\sqrt n,\qquad
+ 2^jq\le(2^H/3^n)^{1-\epsilon}.
+\]
+For every $2^{-c'\sqrt n}\le\zeta\le1/4$ at least
+\[
+ c\,\frac{\zeta\,2^H}{3^n2^jq\sqrt n}
+\]
+positive integers $x\equiv a\pmod{2^jq}$ satisfy
+\begin{align*}
+ T^Hx&=y,\qquad J_H(x)=n,\\
+ (y-\zeta)\frac{2^H}{3^n}&<x<y\frac{2^H}{3^n},\\
+ T^{H-b}x&>2^{b/16}y\qquad(1\le b\le H).
+\end{align*}
+Each such $x$ reaches $y$ for the first time at $H$. The last
+condition is equivalent to
+\[
+ 2^{t/16}T^tx>2^{H/16}y\qquad(0\le t<H).
+\]
+The constant $c$ is effective in principle. The proof gives an
+effective threshold $n_0$ in the unrestricted case $j=0$, $q=1$
+and in the small range of moduli in \cref{fa_trivial_class}.
+It gives no effective threshold in the full range.
+\end{theorem}
+
+The inequalities make the arrival the earliest minimum of
+$2^{t/16}T^tx$ through time $H$. Whether this minimum persists
+depends on the orbit after arrival.
+
+The preprint of \texttt{u/fourier\_wren}
+\cite[version~3, Theorem~2]{fourierwren2026a} gives a lower bound
+for the joint law of the Syracuse offset and the total valuation.
+El Jaouhari's preprint \cite[Theorem~A]{eljaouhari2026} treats
+the marginal law of the offset. For the first odd visit to an
+initial interval see the preprint of \texttt{u/lyapunov\_weaver}
+\cite[version~1, Lemma~13 and Theorem~14]{lyapunovweaver2026d}.
+The first-landing bound sums over a window. Lemma~13 gives a
+lower bound at each fixed time and odd count in its central range
+on one invertible ternary class. See \cref{sec:related_work} for
+the comparison with \cref{theorem_f_backward_tree}(2).
+Above one fixed invertible ternary class, the preprint of
+\texttt{u/lyapunov\_weaver} and \texttt{u/fourier\_wren}
+\cite[version~2, Lemma~7, (76)]{lyapunovweaver2026e} gives a joint
+lower bound with a bounded offset and a small linear number of extra
+ternary digits. Here we control the starting interval and every
+earlier height uniformly in a growing modulus.
+
+\subsection{Choosing the final segment}
+
+We reduce the lower bound to one count with the guard of
+\cref{ll_guarded_words}. The unrestricted count follows immediately
+from \cref{ll_guarded_counts}. Only the large moduli will require
+the comparison of classes in \cref{class_supply_completion}.
+
+Take $D,M,\mu_0$ from \cref{ll_guarded_words}. Thus the guard
+$G_l$ on a word of length $l$ requires at most $0.55b+D$ ones
+in every suffix of length $b$, and implies $U_l\le M$.
+Here $D=32$ and $\mu_0=1-0.55\theta>1/16$. Write
+$p_l(h)=2^{-l}\binom lh$, zero outside $0\le h\le l$.
+Use the fixed class $r_\beta\bmod3^{m_\beta}$ of
+\cref{ll_guarded_counts}, where $\beta\ge1/4$.
+In the notation of \cref{eng_first_visit_supply} put
+\[
+ N=H-\theta n,\qquad L=H-j,\qquad k=n-i,\qquad Q=3^iq.
+\]
+We use the predecessor selection of Mazur's preprint
+\cite[Lemma~2.3]{mazur2026c}, choosing the length of the last
+segment to suit $\zeta$. For a sufficiently large absolute $K$,
+take the least integer $g\ge\log_2(1/\zeta)+K$ with
+\[
+ 2^gy\equiv1+3r_\beta\pmod{3^{m_\beta+1}},\qquad
+ y'=(2^gy-1)/3 .
+\]
+As proved in \cref{ll_fixed_target}, two generates the units modulo
+$3^{m_\beta+1}$. The congruence selects one class of $g$
+modulo $2\cdot3^{m_\beta}$. Thus $g=\log_2(1/\zeta)+O(1)$, and $y'$ is an odd
+integer in the chosen class. We choose $K$ large enough that
+\[
+ y'>M+1,\qquad 2^{-g}(1+3M)<\zeta/4,\qquad
+ \frac{15}{16}2^{15g/16}>3^{D+1}.
+\]
+From $y'$ the path to $y$ takes one odd step to $2^{g-1}y$
+and then $g-1$ halvings, also when $y$ is even.
+
+\begin{lemma}[Reduction to a guarded count]
+\label{first_visit_guard_reduction}
+Use the data of \cref{eng_first_visit_supply}, allowing any odd
+$q$ subject to the size bound. Put $l=L-g$ and
+$N'=l-\theta(k-1)$. We have $l\asymp n$,
+$|l-2(k-1)|=O(\sqrt n)$ and $N'-\log_2 Q\gg n$.
+On any family of such data the conclusion of the theorem follows
+if, uniformly as $n\to\infty$,
+\begin{equation}\label{first_arrivals_uniform_guard}
+ \begin{split}
+ &\#\{z\in P_{l,k-1}(y'):z\equiv T^ja\pmod Q,\ w_l(z)\in G_l\}\\
+ &\qquad=\frac{2^{N'}}{Q}
+      \left(\beta(y')p_l(k-1)+o(l^{-1/2})\right).
+ \end{split}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The final $g$ steps make the offset small. We estimate the length
+left for the guarded path and then verify the height inequalities
+back through the entire prefix.
+
+\emph{The available length.}
+By \cref{ll_words_progressions}, $T^j$ maps the prescribed class of
+positive $x$ bijectively onto the positive class $T^ja\bmod Q$,
+even if $3\mid q$. Since $N=2\gamma n+O(\sqrt n)$,
+$j\le (1-\epsilon)N$ and $2i-j=O(\sqrt n)$, we have
+\[
+ k\ge(1-\gamma)n-O(\sqrt n),\qquad
+ L-2k=H-2n+2i-j=O(\sqrt n).
+\]
+Thus $L\asymp k\asymp n$. The remaining exponent satisfies
+\begin{equation}\label{first_arrivals_uniform_margin}
+ L-\theta k-\log_2 Q=N-\log_2(2^jq)\ge\epsilon N .
+\end{equation}
+As $g=O(\sqrt n)$ we have the asserted central range for $l,k-1$,
+and
+\begin{align*}
+ N'-\log_2 Q&\ge\epsilon N-g+\theta\gg n,\\
+ \frac{2^{N'}}Q&=\frac{3\cdot 2^{-g}2^N}{2^jq}
+               \asymp\frac{\zeta\,2^N}{2^jq}.
+\end{align*}
+In particular $N'\asymp n$ and $Q\le 2^{(1-\epsilon')N'}$
+for a fixed $\epsilon'>0$.
+
+By \cref{lem_binomial_estimates}, $p_l(k-1)\gg l^{-1/2}$.
+Since $\beta(y')\ge1/4$, the count in
+\eqref{first_arrivals_uniform_guard} supplies
+$\gg\zeta\,2^N/(2^jq\sqrt n)$ distinct starts $x$ with
+$T^jx=z$, $T^Hx=y$ and $J_H(x)=n$. One can use half the lower
+bound for the main term as soon as the error is sufficiently
+small. Thus only the threshold depends on how soon the error
+bound holds.
+
+\emph{The starting interval.}
+The affine formula gives
+\[
+ 0<U_L(z)=2^{-g}\bigl(1+3U_l(z)\bigr)<\zeta/4,\qquad
+ U_H(x)=U_L(z)+3^k2^{-L}U_j(x).
+\]
+Here $U_l(z)\le M$ by the guard. Since $0\le U_j(x)<3^i$, the
+last summand is less than $2^{j-N}\le2^{-\epsilon N}=o(\zeta)$.
+Thus $x=2^N(y-U_H(x))$ is strictly between $(y-\zeta)2^N$
+and $y2^N$.
+
+\emph{The earlier heights.}
+Let $k_b$ count the odd departures in the final $b$ steps and
+write $u_b$ for their offset. Then
+\[
+ T^{H-b}x=2^b3^{-k_b}(y-u_b).
+\]
+Prepending a step to a suffix adds a nonnegative term to its
+offset. Thus $u_b$ is nondecreasing in $b$.
+For $1\le b<g$ the site is $2^by$. For $g\le b\le L$ we have
+$u_b\le U_L(z)<\zeta/4$ and $k_b\le1+0.55(b-g)+D$. Hence
+\[
+ \frac{T^{H-b}x}{2^{b/16}y}
+ \ge \frac{15}{16}\frac{2^{15g/16}}{3^{D+1}}\,
+     2^{(\mu_0-1/16)(b-g)}>1 .
+\]
+For $L<b\le H$ we have $u_b\le U_H(x)<\zeta$ and
+$k_b\le k+\min(b-L,i)$. Since $L>k$, the ratio
+$b/(k+\min(b-L,i))$ decreases up to $L+i$ and increases thereafter.
+Its minimum on $[L,H]$ is
+\[
+ \frac{L+i}{n}=\frac{H-j+i}{n}
+ \ge 2-\gamma-O(n^{-1/2})>\frac74 .
+\]
+Thus $T^{H-b}x/(2^{b/16}y)\ge
+\tfrac12\,2^{(15/16-4\theta/7)b}>1$ for large $n$, since
+$15/16>4\theta/7$ and $b\gg n$. All bounds are independent of $y$.
+
+This proves all the height inequalities. Multiplication by
+$2^{(H-b)/16}$ gives the asserted comparison of tilted values.
+\end{proof}
+
+\begin{corollary}[The unrestricted class and small moduli]
+\label{fa_trivial_class}
+The conclusion of \cref{eng_first_visit_supply} holds for $Q=1$,
+giving \cref{theorem_f_backward_tree}\textup{(2)}.
+More generally, it holds for arbitrary odd $q$ under the size and
+balance assumptions there if
+\[
+ Q\le2^{\delta_4 N_L},\qquad N_L=L-\theta k,\qquad
+ \delta_4=\epsilon_*(4)/512
+\]
+with $\epsilon_*$ from \cref{eng_residue_lemma}. In these cases
+only T1 is needed among the shared estimates T1--T3.
+\end{corollary}
+
+\begin{proof}
+For $Q=1$ the count in \eqref{first_arrivals_uniform_guard}
+is $2^{N'}\Pi_l^G(k-1,y')$ by \cref{ll_words_progressions}.
+Apply \cref{ll_guarded_counts,first_visit_guard_reduction}.
+This covers $q=1$ and $i=0$. Taking $j=0$, $q=1$, $\epsilon=1/2$,
+any fixed $c'>0$ and $\zeta=1/4$ for sufficiently large $n$ proves
+\cref{theorem_f_backward_tree}\textup{(2)} in every fixed central
+window. In particular for $n=\lfloor H/2\rfloor$ we get
+$\#P_{H,n}(y)\gg 2^H/(3^n\sqrt H)$ uniformly in $y\in U_3$.
+
+Even a purely binary restriction can give $Q>1$ when $i>0$.
+For small $Q$ take the interval of positive integers $z$ satisfying
+\[
+ 0\le y'-2^{-N'}z<M+1.
+\]
+Its size is $D'=(M+1)2^{N'}+O(1)$ since $y'>M+1$.
+It contains every start of a guarded path in question. Put
+$t=\lfloor l/256\rfloor$. On this interval the endpoint, total
+count and guard are jointly testable from $Z_t(z)=(T^tz,J_t(z))$.
+Indeed once the count is $k-1\le0.51l$, all guard inequalities
+at lengths greater than $l-t$ hold automatically.
+
+For large $n$ we have $N'=\gamma l+O(\sqrt l)$, so
+$\log_2D'\ge t$, and $t\ge L/512$ since $g=O(\sqrt L)$.
+Thus $Q\le2^{\epsilon_*(4)t}$. By \cref{eng_residue_lemma},
+restricting to the prescribed class changes the probability of
+the test by $O(l^{-4})$. There are $D'/Q+O(1)$ integers in the
+class, so after multiplication by $Q2^{-N'}$ the count differs
+from the normalized unrestricted one by
+$O((M+1)l^{-4}+Q2^{-N'})=o(l^{-1/2})$.
+This proves \eqref{first_arrivals_uniform_guard} in the stated
+range.
+\end{proof}
+
+\begin{proof}[Proof of \cref{eng_first_visit_supply}]
+The reduction in \cref{first_visit_guard_reduction} needs only
+\eqref{first_arrivals_uniform_guard}. For the unrestricted count
+and the small moduli, \cref{fa_trivial_class} proves the inequality
+with effective constants. The entropy bound and the truncation in
+\cref{ll_extra_digits,ll_guarded_counts} bound the period used
+to choose $g$ and the error in the unrestricted count.
+The small-modulus argument uses the effective bounds in
+\cref{eng_residue_lemma}. We do not compute numerical values.
+For the full range on a fixed set of primes, the remaining step
+is precisely \eqref{first_arrivals_uniform_guard} with three
+adjoined to that set. Its proof in \cref{class_supply_completion}
+uses T2 and the separation estimate T3.
+\end{proof}
+
+The rest of this section needs only the unrestricted count.
+
+\subsection{Removing repeated visits}
+
+For $P_{H,n}(y)=\{x\ge1:T^Hx=y,\ J_H(x)=n\}$ write
+\[
+ P^\flat_{H,n}(y)=\{x\in P_{H,n}(y):t_y(x)=H\}.
+\]
+Both $P_{H,n}(y)$ and $P^\flat_{H,n}(y)$ are empty if $H<0$
+or $n\notin[0,H]$. To remove repeated visits it suffices to
+subtract one complete lap, even for starts making many laps.
+
+\begin{corollary}[First arrivals at a fixed target]
+\label{first_arrivals_at_one}
+For integers $H\ge2$ and $n\ge0$,
+\[
+ P^\flat_{H,n}(1)=P_{H-2,n}(4),\qquad c_4=c_1.
+\]
+More generally, fix $y\in U_3$ and $A>0$. As $n\to\infty$,
+uniformly for integers $H$ with $|H-2n|\le A\sqrt n$,
+\[
+ \#P^\flat_{H,n}(y)
+   =\bigl(c_y^\flat+o(1)\bigr)
+     \frac{2^H}{3^n\sqrt{\pi n}}
+       \exp\left(-\frac{(H-2n)^2}{4n}\right).
+\]
+Here $c_y$ is the constant of \cref{ll_fixed_target} and
+$c_y^\flat=c_y$ if $y$ lies on no cycle. If $y$ lies on
+the cycle of the component $C$, of length $\ell_C$ with
+$k_C$ odd departures, then
+$c_y^\flat=c_y(1-3^{k_C}2^{-\ell_C})>0$.
+In particular $c_1^\flat=c_1/4$.
+\end{corollary}
+
+\begin{proof}
+A return to $y$ requires $y$ to lie on a cycle. In that case
+every positive return time is a multiple of its least period
+$\ell_C$. Exactly the starts already at $y$ one lap earlier
+give a repeated visit at time $H$. Consequently
+\[
+ \#P^\flat_{H,n}(y)
+ =\#P_{H,n}(y)-\#P_{H-\ell_C,n-k_C}(y).
+\]
+Apply \cref{ll_fixed_target} to both terms, using
+$\#P_{H,n}(y)=2^H3^{-n}\Pi_H(n,y)$. Put $h=H-2n$,
+$\ell=\ell_C$ and $k=k_C$. The shifted indices are still in
+a fixed central window. The ratio of the shifted main term
+to the original one is
+\[
+ \frac{3^k}{2^\ell}\sqrt{\frac n{n-k}}\,
+ \exp\left(\frac{h^2}{4n}
+           -\frac{(h-\ell+2k)^2}{4(n-k)}\right)
+ =\frac{3^k}{2^\ell}\left(1+O_{A,y}(n^{-1/2})\right).
+\]
+A cycle must contain an odd site, since halving strictly decreases
+the site. Thus $U_\ell(y)>0$, and $y=3^k2^{-\ell}y+U_\ell(y)$
+gives $3^k2^{-\ell}<1$. This proves the formula on cycles.
+Off cycles it is \cref{ll_fixed_target} itself.
+
+The cycle through $1$ has length two and one odd departure.
+Also $T^{-1}(1)=\{2\}$ and $T^{-1}(2)=\{1,4\}$. A first visit
+at time $H\ge2$ must therefore pass through $4$ at time $H-2$.
+Conversely, reaching $4$ rules out an earlier visit to $1$ since
+$\{1,2\}$ is closed. The last two steps are even. This proves the
+set identity. At $H=2n$ the formula just proved gives the constant
+$c_1/4$ on the left. On the right \cref{ll_fixed_target} at $4$
+gives $c_4/4$, since the exponent in the Gaussian is $-1/n$.
+Thus $c_4=c_1$.
+\end{proof}
+
+\subsection{Strict arrival and its offset}
+
+Put
+\[
+ s=\frac1{16},\qquad \alpha_s=\frac{1-s}{\theta}>\frac12,\qquad
+ M_s=\frac13\sum_{b\ge1}2^{-sb}=\frac1{3(2^s-1)}<8,
+\]
+where the last inequality follows from $25^{16}<2\cdot24^{16}$.
+For a positive integer $y$, an integer $l\ge0$ and a real interval $I$
+with either choice at each endpoint, define the row
+\begin{equation}\label{strict_bands_rows}
+ D_l^I(h;y)=3^h2^{-l}\#
+ \left\{x\in P_{l,h}(y):
+ \begin{array}{l}
+ U_l(x)\in I,\\
+ T^{l-b}x>2^{sb}y\quad(1\le b\le l)
+ \end{array}\right\}.
+\end{equation}
+Call an arrival satisfying these height inequalities \emph{strict}.
+It is a first visit. We include the empty path, so
+$D_0^I(0;y)=\ind_{\{0\in I\}}$. Write $\mathcal A_y$ for the set
+of all starts arriving strictly at $y$ and $D_l(h;y,dU)$ for the
+measure in the offset $U$ defined by \eqref{strict_bands_rows}.
+We often suppress $y$ and write $D_l^I(h\mid c,p)$
+for the part from starts $x\equiv c\pmod p$, with the same weight
+per start. As for $p_l(h)$, we use zero outside $0\le h\le l$.
+
+\smallskip
+\noindent\textit{The first failed inequality.}
+Read the path backwards from $y$. Write $x_b=T^{l-b}x$ and let
+$k_b$ be the number of odd departures in the last $b$ steps.
+Whenever $x_b>2^{sb}y$, nonnegativity of the offset gives
+$k_b<\alpha_s b$. Hence $0\le U_l(x)\le M_s$ on strict arrivals,
+since an odd $x_b$ contributes $3^{k_b-1}2^{-b}$ to the offset.
+The product formula also gives, on these paths,
+\[
+ d_y(U):=1-U/y
+ =\prod_{\substack{1\le i\le l\\ x_i\text{ odd}}}
+        \left(1+\frac1{3x_i}\right)^{-1}
+ \ge \exp(-M_s/y).
+\]
+Indeed $\sum_{i=1}^l 1/(3x_i)\le M_s/y$. This lower bound
+applies even when $y\le M_s$. We also have $d_y(U)\ge D_*$
+by \eqref{first_arrivals_uniform_size}.
+
+At the first failure, say at $b$, the product formula following
+\cref{def_state_offset_correction} gives
+\[
+ \frac{3^{k_b}2^{-b}x_b}{y}
+ =\prod_{\substack{1\le i\le b\\x_i\text{ odd}}}
+       \left(1+\frac{1}{3x_i}\right)^{-1}
+ \ge \frac34\exp(-M_s).
+\]
+Indeed $x_b\ge1$ and the earlier tests give
+$\sum_{1\le i<b}\ln(1+1/(3x_i))\le\sum_{1\le i<b}2^{-si}/3\le M_s$.
+Since $x_b\le2^{sb}y$, we obtain
+\begin{equation}\label{strict_bands_failure}
+ k_b\ge\alpha_s b-O(1).
+\end{equation}
+In particular, for $h\le0.51l$ and large $l$, strict arrival on the
+last $l-r$ steps implies strict arrival on the whole path whenever
+$r\le l/100$. A first failure at $b>l-r$ would contradict
+$k_b\le h$, since $0.99\alpha_s>0.51$.
+
+We shall compare neighboring rows by the signed measures
+\[
+ E_l(h;y,dU)=D_l(h;y,dU)-(p_1*D_{l-1})(h;y,dU)
+\]
+with convolution in the count variable $h$. Rows with negative
+index are zero, so $E_0(0;y,dU)=\boldsymbol\delta_0(dU)$.
+Write $E_l^I(h)$ for the value on an interval $I$. At a fixed
+count both the spacing of the possible offsets and the weight
+per start are $3^h2^{-l}$. We keep this spacing in one of the
+estimates to handle tests that vary rapidly with the offset.
+
+\begin{lemma}[An interval and a small odd modulus]
+\label{strict_bands_estimate}
+Let $I$ be a bounded interval of width $w_I=|I|$, possibly zero.
+For every $P>0$ there is $\delta_P>0$ such that for $l\ge1$,
+$0\le h\le\alpha_s l+1$ and any class modulo an odd integer
+$1\le p\le2^{\delta_P l}$,
+\begin{equation}\label{strict_bands_residue}
+ pD_l^I(h\mid c,p)=D_l^I(h)+O_P(w_I l^{-P}+2^{-l/20}).
+\end{equation}
+For $c_l=l-\theta h$ and $0\le h\le l$ we have
+\begin{equation}\label{strict_bands_spacing}
+ |E_l^I(h)|\ll_P w_I l^{-P}+2^{-7c_l/8}.
+\end{equation}
+Over the whole row,
+\begin{equation}\label{strict_bands_error}
+ \big\|D_l^I-p_1*D_{l-1}^I\big\|_1
+       \ll_P w_I l^{-P}+l2^{-l/20}.
+\end{equation}
+These estimates are uniform in $y$ and $I$, including singletons.
+\end{lemma}
+
+\begin{proof}
+We first compare the classes after dropping the height tests on
+a short initial segment. A binomial upper tail controls the cost
+of restoring them. Prepending one step then gives the recurrence,
+since an odd predecessor exists in one class modulo three.
+
+\emph{Restricting the class.}
+Put $\lambda=3^h2^{-l}$ and $t=\lfloor l/256\rfloor$.
+Take $\epsilon_*(P)$ from \cref{eng_residue_lemma}. For $l$
+sufficiently large in terms of $P$, every $0\le h\le l$ and every
+odd $1\le p\le2^{\epsilon_*(P)t}$, we claim
+\[
+ \bigl|pD_l^I(h\mid c,p)-D_l^I(h)\bigr|
+     \ll_P w_I l^{-P}+\lambda p2^{2t}.
+\]
+At bounded lengths each word gives at most one start for $y$,
+so we may take $l$ large throughout the proof.
+
+The positive integers $x$ with $y-\lambda x\in I$ form an interval
+of $D\le w_I/\lambda+1$ integers, possibly empty. On paths reaching
+$y$ with count $h$ this imposes exactly the offset condition.
+Retain only the height tests $b\le l-t$. On this sample the retained
+tests, endpoint and count are decided by $Z_t(x)=(T^tx,J_t(x))$.
+If $D\ge2^{2t}$, then $\min(t,\log_2D)=t$.
+By \cref{eng_residue_lemma} the probabilities of this event in the
+class and on all $D$ starts differ by $O_P(l^{-P})$.
+The class contains $D/p+O(1)$ starts. After multiplication by
+$\lambda$, the error in comparing $p$ times the class count to the
+total is $O_P(\lambda D l^{-P}+\lambda p)$. For $D<2^{2t}$ we
+bound both weighted counts by $O(\lambda p2^{2t})$.
+
+\emph{Restoring the height tests.}
+A first failure at $b>l-t$ requires
+at least $\alpha_s v-O(1)$ ones in the last $v=b-(l-2t)>t$
+letters of the first $2t$ forward parities. Indeed, subtract
+$k_{l-2t}<\alpha_s(l-2t)$ from \eqref{strict_bands_failure}.
+On each block of $2^{2t}$ consecutive members of the progression
+these bits are fair by \cref{lemma_parity_bijection}. As
+$\alpha_s>1/2$, the binomial tail in \cref{lem_binomial_estimates}
+summed over $t<v\le2t$ costs $O(e^{-c_0t})$ for some $c_0>0$.
+Counting the incomplete block in full gives a loss, including the
+factor $p$, of
+\[
+ O\bigl(\lambda D e^{-c_0t}+\lambda p2^{2t}\bigr)
+   \ll_P w_I l^{-P}+\lambda p2^{2t}.
+\]
+This also holds on the unrestricted sample by taking $p=1$.
+Since $\lambda D\le w_I+\lambda$, this proves the claim.
+For \eqref{strict_bands_residue} we use $h\le\alpha_s l+1$
+to get $\lambda\le3\cdot2^{-sl}$. Take
+$\delta_P=\epsilon_*(P)/512$. Then $p\le2^{\delta_P l}$ gives
+$p\le2^{\epsilon_*(P)t}$ and
+\[
+ \lambda p2^{2t}\le3\cdot2^{(-1/16+1/512+2/256)l}\ll2^{-l/20}.
+\]
+
+\emph{Prepending a step.}
+For \eqref{strict_bands_spacing} we keep the spacing $\lambda$ in
+the error. Prepend one forward step to a strict arrival of length
+$l-1$, initially omitting the new height test. Any resulting count
+satisfies $h\le\alpha_s(l-1)+1$. Restoring this test costs
+$O_P(w_I l^{-P}+\lambda 2^{2t})$ by the loss bound at $p=1$,
+since the first failure would occur at $b=l$.
+A prepended zero gives half the old weight with unchanged
+offset. For $h\ge1$ we can prepend a one at old
+count $h-1$ exactly when the old start $x$ is $2\bmod3$, by taking
+$(2x-1)/3$. This multiplies the weight by $3/2$ and increases the
+offset by $3^{h-1}2^{-l}$, half the spacing of the old offset
+lattice at that count. Apply the claim at $(l-1,h-1)$ with
+$p=3$ on $I-3^{h-1}2^{-l}$. Replacing this shifted interval by
+$I$ in the unrestricted old row changes membership for at most one
+start at each end, each of weight $2\lambda/3$. Thus the
+contribution from a one is
+\[
+ \tfrac12D_{l-1}^I(h-1)+O_P(w_I l^{-P}+\lambda 2^{2t}).
+\]
+This proves \eqref{strict_bands_spacing}, since
+$\lambda=2^{-c_l}$ and $2t\le l/128\le(c_l+\theta)/8$ on the support.
+For larger $h$ all terms vanish. Taking exponent $P+1$ and
+summing over $l+1$ counts proves \eqref{strict_bands_error},
+since $7/128>1/20$.
+\end{proof}
+
+\begin{proposition}[The offset measure]\label{strict_bands_measure}
+For every positive integer $y$ the limits
+\[
+ B_y(I)=\lim_{l\to\infty}\sum_h D_l^I(h;y)
+\]
+are the interval masses of a finite atomless measure on $[0,M_s]$.
+On its support $d_y(U)\ge\max(D_*,\exp(-M_s/y))$. Uniformly in $y$,
+\[
+ B_y(\R)\ll1,\qquad
+ B_y(I)\ll w_I(1+\log_2(1/w_I))\quad(0<w_I=|I|\le1).
+\]
+For $3\nmid y$ and $0<z\le1/4$ we have $B_y((0,z))\gg z$ with
+an absolute constant. For $3\mid y$ the measure vanishes.
+\end{proposition}
+
+\begin{proof}
+We first sum the errors over lengths, using the offset spacing
+at one finite length to bound short intervals. For positivity
+we then compare a central count with the total mass.
+
+\emph{Convergence.}
+For bounded intervals of positive width the row sums converge by
+\cref{strict_bands_estimate}, since convolution by $p_1$ preserves
+mass and the errors in \eqref{strict_bands_error} with $P=2$ are
+summable. Put
+$u=\max(0,\log_2(1/w_I))$. For every $P>0$ and integers
+$l\ge m\ge\max(1,24u)$ we have
+\begin{equation}\label{strict_bands_convolution}
+ \big\|D_l^I-p_{l-m}*D_m^I\big\|_1+
+ \left|\sum_h D_m^I(h)-B_y(I)\right|
+ \ll_P w_I m^{-P}.
+\end{equation}
+Indeed, iterating the recurrence convolves each error at time $v$
+with $p_{l-v}$, which contracts the first norm. Sum the error bounds
+over $v>m$ with exponent $P+2$. The exponential tail
+$O(m2^{-m/20})$ is $O_P(w_I m^{-P})$ since $w_I\ge2^{-m/24}$.
+
+Taking $I=(-1,9)$ bounds the total masses uniformly. At each
+nonempty count of a strict row at time $m$, both the lattice spacing
+and the weight per start equal $3^h2^{-m}\le2^{-sm}$.
+Hence the row mass on an interval of width $w_I$ is at most
+$(m+1)(w_I+2^{-sm})$. This tends to zero for a singleton, and for
+$0<w_I\le1$ taking $m=\lceil24(1+u)\rceil$ in
+\eqref{strict_bands_convolution} gives the asserted interval bound.
+By the common support we can intersect any interval with $(-1,9)$.
+The limits on $(-\infty,z]$ thus form a bounded nondecreasing
+continuous function, by the interval bound. Its measure gives all
+the limits by subtraction and the singleton estimate. The closed
+support restrictions on every row persist in the limit.
+
+\emph{Positivity.}
+We record the binomial comparison for
+$\Delta_L=2k-L=O(\sqrt L)$ and $m=O(\sqrt L)$. Uniformly in
+$0\le h\le m$, with $\Delta_m=2h-m$,
+\begin{equation}\label{strict_bands_ratio}
+ \frac{p_{L-m}(k-h)}{p_L(k)}
+ =\exp\left(\frac{\Delta_L\Delta_m-\Delta_m^2/2}{L}\right)+O(L^{-1/2}).
+\end{equation}
+In \cref{lem_binomial_estimates}\textup{(ii)} the two deviations
+in twice the count are $\Delta_L-\Delta_m$ and $\Delta_L$.
+Replacing $L-m$ by $L$ in the Gaussian prefactor and exponent
+costs $O(L^{-1/2})$ in the ratio, since $(\Delta_L-\Delta_m)^2=O(L)$.
+
+Fix $0<z\le1/4$. With $I=(0,z)$, $L=2k$ and
+$m=\lceil L^{1/4}\rceil$, equations
+\eqref{strict_bands_convolution} and \eqref{strict_bands_ratio} give
+$D_L^I(k)/p_L(k)\to B_y(I)$, using $P=4$. For $3\nmid y$,
+\cref{fa_trivial_class} with $j=0$, $q=1$, $c'=1$ and
+$\zeta=z$ gives $D_{2k}^I(k)\gg z/\sqrt k$ once
+$2^{-\sqrt k}\le z$ and $k$ is sufficiently large. The constant
+is independent of $z,y$, so the same is true in the limit.
+If $3\mid y$, only the all-zero word is possible and its weight
+is $2^{-l}$.
+\end{proof}
+
+\subsection{Tests of bounded variation}
+
+For a real function $A$ on a compact interval write
+$\operatorname{var} A$ for its total variation there and put
+$\|A\|_{\rm BV}=\|A\|_\infty+\operatorname{var}A$. We allow
+arbitrary values at jump points, so both endpoints of an interval
+test can be treated exactly.
+
+\begin{lemma}[Summable errors on strict arrivals]
+\label{strict_bands_variation}
+Let $l\ge0$, $0\le h\le l$, $c=l-\theta h$ and let $A$ have
+bounded variation on $[0,8]$. For every $P>0$, uniformly in $y$,
+\[
+ \left|\int A(U)\,E_l(h;y,dU)\right|
+ \ll_P (l+1)^{-P}\|A\|_\infty+2^{-3c/4}\operatorname{var}A .
+\]
+The measure vanishes unless $c\ge l/16-\theta$. In particular
+\[
+ \sum_h\sup_{\|A\|_{\rm BV}\le1}
+    \left|\int A(U)\,E_l(h;y,dU)\right|\ll_P(l+1)^{-P}.
+\]
+\end{lemma}
+
+\begin{proof}
+Each of the three positive rows in the difference defining $E_l$
+has $h\le\alpha_s l+1$ at its new index. Thus $c\ge l/16-\theta$.
+The case $c<0$ occurs only for bounded $l$ and follows, as does
+$l=0$, by bounding the row masses. Suppose $c\ge0$ and $l\ge1$.
+Divide $[0,8]$ into $O(1/q)$ disjoint intervals of length at most
+$q=2^{-3c/4}$. Replace $A$ by its value at one point of each
+interval. By \eqref{strict_bands_spacing} these constant parts
+contribute in absolute value at most
+\[
+ O_P\left((l^{-P}+q^{-1}2^{-7c/8})\|A\|_\infty\right).
+\]
+Here $q^{-1}2^{-7c/8}=2^{-c/8}\ll_P(l+1)^{-P}$.
+
+At this count the spacings of the three rows are $\lambda$,
+$2\lambda$ and $2\lambda/3$, with $\lambda=2^{-c}$. Each row before
+the factors $1/2$ gives weight equal to its spacing. Hence the
+total absolute mass of $E_l(h;y,dU)$ on any one interval is
+$O(q+\lambda)=O(q)$. The sum of the oscillations of $A$ on
+the disjoint intervals is at most $\operatorname{var} A$.
+This bounds the error of the constant approximation by
+$O(q\operatorname{var} A)$. Applying the first estimate with
+exponent $P+1$ absorbs the factor $l+1$ from summing separate
+suprema.
+\end{proof}
+
+The last bound concerns integrals against tests of bounded
+variation. It does not assert summability in total variation
+of the signed measures.
+
+\subsection{From length to size}
+
+The exponent $w(l,h)=l-\theta h$ is additive under concatenation
+of paths. At fixed length $l$ its mean under the binomial weights
+$p_l(h)$ is $\gamma l$. We need the total binomial mass from
+all lengths in a bounded interval of exponents.
+
+We use two estimates, uniform in the integer $j$,
+\begin{align}
+ p_l(j)&\ll\frac1{\sqrt{l+1}}
+          \exp\left(-c\frac{(2j-l)^2}{l+1}\right),
+             \label{first_arrivals_uniform_gaussian}\\
+ \sqrt l\,p_l(j)&=2\varphi\left(\frac{2j-l}{\sqrt l}\right)+o(1)
+                \qquad(l\to\infty).
+             \label{first_arrivals_uniform_binomial}
+\end{align}
+For $|j-l/2|\le l^{3/5}$ these follow from
+\cref{lem_binomial_estimates}(ii). Outside that range the tail
+in part~(iii) absorbs even a factor $\sqrt{l+1}$ upon decreasing
+the exponential constant. The bound also holds at $l=0$.
+
+\begin{lemma}[Renewal for the binomial weights]
+\label{first_arrivals_uniform_renewal}
+For every continuous compactly supported $\chi$ on $\R$,
+\[
+ \sum_{l\ge0}\sum_j p_l(j)\chi(l-\theta j-u)
+ \longrightarrow \frac1\gamma\int_{\R}\chi(\tau)\,d\tau
+                    \qquad (u\to\infty).
+\]
+With $|\chi|$ in place of $\chi$ the sum is bounded uniformly in
+$u\in\R$.
+\end{lemma}
+
+\begin{proof}
+At each $l$ only $O_\chi(1)$ integers $j$ can contribute. They
+satisfy
+\[
+ 2j-l=2(\gamma l-u)/\theta+O_\chi(1).
+\]
+By \eqref{first_arrivals_uniform_gaussian} the tail in $l$ decays
+exponentially for $u$ bounded above. For large $u$ put $L=u/\gamma$.
+The sum outside $L/2\le l\le2L$ is exponentially small in $L$.
+Inside this range the sum at $l$ is
+$O_\chi(L^{-1/2}\exp(-c(l-L)^2/L))$. This proves uniform boundedness
+and allows restriction to $|l-L|\le A\sqrt L$ with an error tending
+to zero as $A\to\infty$.
+
+For fixed $A$, \eqref{first_arrivals_uniform_binomial} permits
+replacement of $p_l(j)$ throughout the window by
+\[
+ \frac2{\sqrt L}
+      \varphi\left(\frac{2\gamma(l-L)}{\theta\sqrt L}\right)
+\]
+with total error $o(1)$. Its multiplier after summing over $j$ is
+$f(l-u)$, where $f(\tau)=\sum_{j\in\Z}\chi(\tau-\theta j)$ has period
+$\theta$ and mean $\theta^{-1}\int\chi$. Since $\theta$ is
+irrational, averages of $f$ over consecutive unit steps tend
+uniformly in the starting point to its mean. Indeed each nonconstant
+Fourier mode has bounded geometric sums, and continuous periodic
+functions admit uniform trigonometric approximation.
+Partition $[-A,A]$ in the variable $(l-L)/\sqrt L$ into finitely
+many intervals and approximate the normal density by constants
+there. Each interval of positive length contains a number of steps
+tending to infinity. Taking the limit and then refining the partition
+gives
+\[
+ \frac{1}{\theta}\int\chi\,
+       \int_{-A}^A 2\varphi(2\gamma\tau/\theta)\,d\tau .
+\]
+Letting $A$ tend to infinity proves the assertion.
+\end{proof}
+
+In particular the sum of $p_l(h)$ over all pairs with
+$w(l,h)$ in a given unit interval is bounded by an absolute
+constant. Use a translate of one continuous majorant of
+$\ind_{[0,1]}$ of compact support.
+
+\begin{proposition}[Strict arrivals below a cutoff]
+\label{strict_size_law}
+For every positive integer $y$ and real $X>0$,
+\begin{equation}\label{strict_uniform_upper}
+ \#\{x\le X:x\in\mathcal A_y\}\ll X/y
+\end{equation}
+with an absolute constant. For fixed $y$, as $X\to\infty$,
+\[
+ \frac1X\sum_{\substack{x\le X\\x\in\mathcal A_y}}
+      \boldsymbol\delta_{U_{t_y(x)}(x)}
+ \ \Longrightarrow\ \frac{dB_y(U)}{\kappa(y-U)} .
+\]
+Convergence of the masses is uniform over intervals in $U$.
+\end{proposition}
+
+\begin{proof}
+We first give each arrival its row weight $2^{-w(l,h)}$.
+The renewal estimate makes the resulting mass locally uniform
+in $w(l,h)$. Removing the weight will account for the denominator
+$y-U$.
+
+For an interval $I$ in $[0,8]$ iterate the strict recurrence,
+including the initial row, to obtain
+\[
+ D_l^I(h;y)=\sum_{a=0}^l\sum_i E_a^I(i;y)p_{l-a}(h-i).
+\]
+By \cref{strict_bands_variation} the sum of $|E_a^I(i;y)|$ over
+$a,i$ is bounded uniformly in $y,I$. Summing first over $i$
+and telescoping in $a$ gives the signed sum $B_y(I)$ by
+\cref{strict_bands_measure}.
+
+For $v\in\R$ consider the positive measure on $\R\times[0,8]$
+\[
+ \sum_{l,h}\boldsymbol\delta_{w(l,h)-v}\otimes D_l(h;y,dU).
+\]
+Its mass on each strip of unit width in the first coordinate
+$\tau=w(l,h)-v$ is bounded uniformly in $v,y$. Each translated binomial
+kernel in the convolution has that bound, and we may sum with
+absolute coefficients using $I=[0,8]$. For continuous compactly
+supported $\chi$ and fixed $y$, testing on $\chi(\tau)\ind_I(U)$
+gives the limit
+\[
+ \frac1\gamma\int_{\R}\chi(\tau)\,d\tau\, B_y(I)
+                       \qquad(v\to\infty).
+\]
+For the term $a,i$ the translation in
+\cref{first_arrivals_uniform_renewal} replaces $v$ by
+$v-w(a,i)$, so the uniform bound permits summing the limits.
+Subdivision in $U$ and the strip bound now give convergence
+against continuous compactly supported tests to
+$\gamma^{-1}d\tau\,dB_y(U)$.
+
+Set $v=\log_2(X/y)$. Since $x=2^{w(l,h)}(y-U)$, multiplying by
+\[
+ \frac{2^\tau}y\,\ind_{\{2^\tau d_y(U)\le1\}},
+ \qquad \tau=w(l,h)-v ,
+\]
+gives precisely weight $1/X$ on the desired starts. The upper end
+is $\tau\le-\log_2D_*$ by \eqref{first_arrivals_uniform_size}.
+Summing the strip bounds with the geometric weights gives
+\eqref{strict_uniform_upper} for every real $v$, and the part
+$\tau<-A$ costs $O(2^{-A}/y)$. On any remaining compact strip the
+boundary has zero limiting mass by integration first in $\tau$.
+We can therefore pass to the limit with the indicated multiplier
+and any continuous test of $U$. Integrating out $\tau$ gives
+\[
+ \frac1{\gamma y}\int_{-\infty}^{-\log_2d_y(U)}2^\tau\,d\tau
+ =\frac1{\kappa(y-U)} .
+\]
+The limit is atomless by \cref{strict_bands_measure}. Its
+distribution function is continuous, so convergence is uniform
+over intervals. Indeed partition $[0,8]$ at finitely many points
+so that each piece has arbitrarily small limiting mass, and bound
+an interval from within and without by unions of pieces.
+\end{proof}
+
+\begin{corollary}[Strict arrivals at a given time]\label{strict_date_law}
+For $H\to\infty$ the following two estimates hold uniformly in
+$y\ge1$. First, for every interval $I$ and integer $j$,
+\[
+ \sqrt H\,D_H^I(j;y)
+ =2\varphi\left(\frac{2j-H}{\sqrt H}\right)B_y(I)+o(1)
+\]
+uniformly also in $I,j$. Second, for real $X>0$ put
+$v=\log_2(X/y)$ and $q=(H-v)/\theta$. Uniformly in $X$,
+\begin{align*}
+ &\frac{\sqrt H}{2^v}
+   \#\{x\in\mathcal A_y:x\le X,\ t_y(x)=H\}\\
+ &\qquad=2\varphi\left(\frac{2q-H}{\sqrt H}\right)
+   \sum_{j\in\Z}3^{q-j}
+       B_y\bigl([y(1-3^{j-q}),\infty)\bigr)+o(1).
+\end{align*}
+\end{corollary}
+
+\begin{proof}
+In the strict convolution used in \cref{strict_size_law} the
+terms at $a>H/2$ cost $o(1)$ after multiplication by $\sqrt H$,
+by \cref{strict_bands_variation} with $P=3$. For $a\le H/2$
+the scaled kernels are bounded by
+\eqref{first_arrivals_uniform_gaussian}, so the terms at $a>M$
+cost $O((1+M)^{-2})$ in this range. For $a\le M$, $0\le i\le a$
+we have
+\[
+ \sqrt H\,p_{H-a}(j-i)
+ =2\varphi\left(\frac{2j-H}{\sqrt H}\right)+o(1)
+\]
+uniformly in $j$ for each fixed $M$, by
+\eqref{first_arrivals_uniform_binomial}. Bounded shifts change
+the argument by $O_M(H^{-1/2})$ for $0\le j\le H$, and outside
+this range the kernel vanishes and the Gaussian tends uniformly
+to zero. Now let $M$ increase and use the signed sum $B_y(I)$.
+
+At count $j$ the condition $x\le X$ is $d_y(U)\le3^{j-q}$,
+including equality. Thus the scaled count is exactly the sum
+of $3^{q-j}\sqrt H\,D_H^{I_j}(j;y)$ for
+$I_j=[y(1-3^{j-q}),\infty)$. Only $j\ge q+\log_3 D_*$
+can contribute, also in the limit. Over this range the sum of
+$(1+|j-q|)3^{q-j}$ is bounded independently of $q$. Hence
+we can sum the first estimate and replace $j$ by $q$ in the
+Gaussian, using the bounded derivative of $\varphi$.
+\end{proof}
+
+The lower endpoint of $I_j$ matters when $q$ is just above
+an integer. For instance take $q=m+y^{-2}$ with $m\in\Z$ and
+$3\nmid y$. At $j=m$ the endpoint is between $0$ and
+$(\ln3)/y$. The missing mass of $B_y$ below this endpoint
+is $O((1+\ln y)/y)$ by \cref{strict_bands_measure}.
+Thus this term retains almost the full mass, bounded away
+from zero as $y$ grows. With $H=2m$ and $m\to\infty$ the
+Gaussian factor tends to $\varphi(0)>0$. Replacing the test by
+$j\ge q$ would discard a contribution of order one.
+
+\subsection{The first minimum before a visit}
+
+We now include arrivals that fail one or more strict inequalities.
+If the target lies off a cycle, we cut at the earliest minimum of
+the tilted path through the visit. On a cycle this rule by itself
+does not allow arbitrary strict paths to be attached at the cut.
+At target $2$, for instance, the minimum on $1,2$ is at $1$.
+Attaching the strict path $2,1$ there would give $2,1,2$, which
+has already visited $2$ at time zero.
+
+For any positive integer $y$ put
+\[
+ Z_y=\{z\in P(y):2^{si}T^iz\ge z\quad(0\le i\le t_y(z))\},
+ \qquad s=1/16 .
+\]
+Here $Z_y$ is a set of sites, as distinct from the state
+$Z_i(x)$ of a specified path. For a periodic target let
+$\mathcal C_y$ be its cycle and let
+$\mathcal W_y=\{w\notin\mathcal C_y:Tw\in\mathcal C_y\}$.
+Otherwise put $\mathcal C_y=\varnothing$ and
+$\mathcal W_y=\{y\}$. The set used in the exact partition is
+\[
+ L_y=\bigcup_{w\in\mathcal W_y} Z_w .
+\]
+Thus $L_y=Z_y$ off cycles. For $z\in P(y)$ use the entire suffix
+through $y$ to define
+\[
+ a_z=t_y(z),\qquad k_z=J_{a_z}(z),\qquad
+ \psi_z(U)=D_z^{(y)}(1-U/z).
+\]
+
+\begin{lemma}[The cut and its reciprocal tail]\label{first_visit_minima}
+For every positive integer $y$ we have the disjoint union
+\[
+ P(y)=\mathcal C_y\ \sqcup\ \bigsqcup_{z\in L_y}\mathcal A_z .
+\]
+If $x\in\mathcal A_z$ in this union arrives strictly at $z$ at
+time $l$, with $h$ odd departures and offset $U$, then
+\[
+ (t_y(x),n_x,D_x^{(y)})=(l+a_z,h+k_z,\psi_z(U)).
+\]
+There is an absolute $0<\eta<1$ such that for
+$\mathcal M_y=\mathcal C_y\cup L_y\cup Z_y$ and all $R\ge1$,
+uniformly in $y$,
+\[
+ \#(\mathcal M_y\cap[1,R])\ll R^{1-\eta},\qquad
+ \sum_{\substack{z\in\mathcal M_y\\z>R}}\frac1z\ll R^{-\eta}.
+\]
+For fixed $y$ one can replace $\eta$ by
+$e_s=1-H_2(\alpha_s)>0$, allowing constants depending on $y$.
+\end{lemma}
+
+\begin{proof}
+We first split at entry to a cycle, so each remaining path ends
+at a nonperiodic site. For the tail estimate it will be important
+to bound the number of possible entry sites even on long cycles.
+
+\emph{The partition.}
+If $y$ is periodic, a start outside $\mathcal C_y$ visiting $y$
+has a unique last site $w$ outside the cycle. Thus
+\[
+ P(y)=\mathcal C_y\ \sqcup\
+       \bigsqcup_{w\in\mathcal W_y}P(w).
+\]
+This holds by definition for a nonperiodic $y$ as well.
+Every such $w$ is nonperiodic. For $x\in P(w)$ let $l$ be the
+earliest minimum time of $2^{si}T^ix$ over
+$0\le i\le t_w(x)$, and set $z=T^lx$. Comparing with earlier
+sites gives $x\in\mathcal A_z$. Comparing with later sites
+through $w$ gives $z\in Z_w$.
+
+Conversely, concatenate any strict arrival at $z\in Z_w$ with
+the path from $z$ to $w$. It cannot have visited $w$ earlier,
+since this would give a return to $w$. In the periodic case
+it cannot have entered the cycle before $w$, since it could
+never leave. The strict inequalities before $z$ and the weak
+ones after it select exactly this cut, even in a tie. The empty
+prefix is allowed. Continuing to $y$ now adds $a_z$ steps and
+$k_z$ odd departures to the prefix data. Multiplication of the
+two correction factors gives $\psi_z(U)$.
+
+\emph{Short paths to the entrance sites.}
+Take $0<\beta<1$ from \cref{lemma_reciprocal_bound_distinct_sites},
+decreasing it if needed. One circuit with the repeated endpoint
+omitted consists of distinct sites. In $[2^m,2^{m+1})$ the lemma
+therefore bounds the number of cycle sites by $O(2^{(1-\beta)m})$,
+by using threshold $2^{m-1}$ for $m\ge1$. Summing these bounds
+yields $\#(\mathcal C_y\cap[1,R])\ll R^{1-\beta}$.
+The same bound holds for $\mathcal W_y\cup\{y\}$, since
+$Tw\le2w$ and each site has at most two predecessors.
+
+Consider $2^m\le z<2^{m+1}$ with $z\in Z_w$ for some
+$w\in\mathcal W_y\cup\{y\}$. Set $r=\lfloor\beta m/4\rfloor$.
+The number with $t_w(z)<r$ is at most
+\[
+ \sum_{i=0}^{r-1}2^i
+  \#\bigl((\mathcal W_y\cup\{y\})\cap[1,2^{m+1+i}]\bigr)
+ \ll 2^{(1-\beta)m+(2-\beta)r}
+ \le 2^{(1-\beta/2)m}.
+\]
+Indeed at distance $i$ there are at most $2^i$ possible
+predecessors of each such $w$.
+
+\emph{Longer paths.}
+If $t_w(z)\ge r$ then the test defining $Z_w$, the affine
+offset bound and $z\ge2^r$ give
+\[
+ 1\le 2^{sr}T^rz/z
+ \le 2\cdot3^{J_r(z)}2^{-(1-s)r}.
+\]
+Thus $J_r(z)\ge\alpha_s r-1$. On each block of $2^r$ consecutive
+integers all words occur once by \cref{lemma_parity_bijection}.
+The number of qualifying words is $O(2^{rH_2(\alpha_s)})$.
+Indeed weighting the binomial sum by $a^{J_r}$ with
+$a=\alpha_s/(1-\alpha_s)>1$ bounds this number by
+$a^{1-\alpha_s r}(1+a)^r$. The entire interval consists of
+complete blocks, giving $O(2^{m-e_s r})$ sites.
+
+We may take $\eta=\beta e_s/4$. Summing over the intervals
+gives the count and, after multiplication by $2^{-m}$, the
+reciprocal tail. For fixed $y$ the set $\mathcal W_y\cup\{y\}$
+is finite and $t_w(z)\ge16\log_2(z/w)\ge m$ for all sufficiently
+large $m$. We may then take $r=m$ in the last argument.
+\end{proof}
+
+For the path from $12$ to $5$ the cut site is $3$, whose suffix
+has one odd departure and mark $9/10$. The two initial halvings
+give offset zero, hence $\psi_3(0)=9/10$. For the path from
+$13$ the cut site is $5$ itself and the prefix has offset $1/8$,
+giving $\psi_5(1/8)=39/40$. On the cycle $\{1,2\}$ there is
+just one entrance site outside the cycle, namely $4$.
+The paths in $P(4)$ acquire two extra steps at target $1$ and
+one at target $2$, all even, with unchanged marks. The two cycle
+starts contribute separately.
+
+\subsection{The recurrence for all first visits}
+
+The cut gives a candidate for the distribution of the terminal
+mark. For a map $\psi$ write $\psi_*$ for pushforward of measures.
+Define
+\[
+ \mu_y=\sum_{z\in L_y}(\psi_z)_*
+                 \left(\frac{dB_z(U)}{\kappa(z-U)}\right).
+\]
+By \cref{strict_bands_measure} each summand has mass $O(1/z)$,
+since $z-U\ge D_*z$ on the support. Thus the series converges in
+total variation by \cref{first_visit_minima}. It is atomless
+because $B_z$ is atomless and $\psi_z$ is injective. It is carried
+by $[D_*,1]$, since $\psi_z(U)$ lies there for every contributing
+strict path by \eqref{first_arrivals_uniform_size}, and this closed
+restriction persists in the limit. We shall identify $\mu_y$ both
+in a count at specified indices and in a count with a size cutoff.
+
+For real $G$ on $[0,1]$ put
+\begin{align*}
+ F_G(t,j)&=\sum_{x\in P^\flat_{t,j}(y)}
+                           \frac{G(D_x^{(y)})}{x},\\
+ B_G(t,j)&=F_G(t,j)-\tfrac12 F_G(t-1,j)-\tfrac12 F_G(t-1,j-1).
+\end{align*}
+Empty rows are zero. We write $F_1$ for the constant test one.
+The array $B_G(t,j)$ is indexed by time and count. We keep $B_z$
+for the strict offset measure at site $z$.
+
+\begin{lemma}[The reciprocal recurrence]
+\label{first_arrivals_uniform_recurrence}
+For every target $y$,
+\[
+ \sum_{t,j}\sup_{\|G\|_{\rm BV}\le1}|B_G(t,j)|\ll1.
+\]
+For every $A>0$, $r\ge2$ and $G$ of bounded variation,
+\begin{equation}\label{first_arrivals_uniform_tail}
+ \sum_{w(t,j)\ge r}|B_G(t,j)|
+ \ll_A r^{-A}\|G\|_\infty+2^{-r/2}\operatorname{var}G .
+\end{equation}
+Both bounds are uniform in $y$. For Lipschitz tests one may
+replace the variation by the Lipschitz constant. For fixed $y$,
+\begin{equation}\label{first_arrivals_uniform_mass}
+ \lim_{t\to\infty}\sum_j F_G(t,j)
+   =\sum_{a,i}B_G(a,i)=\kappa\int G\,d\mu_y
+\end{equation}
+uniformly for $\|G\|_{\rm BV}\le1$.
+\end{lemma}
+
+\begin{proof}
+We express $F_G$ in strict rows with shifts determined by the
+suffix after the cut. A large value of $w(t,j)$ can come from
+the suffix, in which case we use the reciprocal tail of the cut
+sites, or from the prefix, in which case we use the strict errors.
+This avoids any estimate for the time from a given cut site to $y$.
+
+\emph{Translation of the rows.}
+Write $C_G(t,j)$ for the contribution of the cycle starts
+$\mathcal C_y$ to $F_G(t,j)$. For $z\in L_y$ put
+\[
+ d=\max(D_*,1-U/z),\qquad
+ A_z(U)=\frac{G(D_z^{(y)}d)}d\qquad(0\le U\le8).
+\]
+The maximum only extends the test off the support of the strict
+rows. The function $d$ decreases from one and stays above a fixed
+positive constant. By monotonicity and the product inequality for
+variation,
+\[
+ \|A_z\|_\infty\ll\|G\|_\infty,\qquad
+ \operatorname{var}A_z\ll\|G\|_\infty+\operatorname{var}G .
+\]
+For a strict prefix with indices $l,h$ and offset $U$, its row
+weight is $3^h2^{-l}=(z-U)/x$. Thus \cref{first_visit_minima}
+gives the exact identity
+\begin{equation}\label{first_visit_partition}
+ F_G(t,j)=C_G(t,j)+
+ \sum_{z\in L_y}\frac1z
+   \int A_z(U)\,D_{t-a_z}(j-k_z;z,dU).
+\end{equation}
+At each $t,j$ only finitely many terms are nonzero since each
+site has at most two predecessors. Applying the difference
+defining $B_G$ to \eqref{first_visit_partition} replaces $D$ by
+$E$ and takes the same difference of $C_G$.
+
+Each cycle start $z$ contributes to at most three entries of
+this difference, with absolute weights $1/z,1/(2z),1/(2z)$
+before testing. Thus even with a separate supremum over tests
+of norm at most one in each entry, the sum of absolute values
+is at most $2\sum_{z\in\mathcal C_y}1/z$. For the strict terms
+\cref{strict_bands_variation} gives the bound
+\[
+ \sum_h\sup_{\|G\|_{\rm BV}\le1}
+       \left|\int A_z(U)\,E_l(h;z,dU)\right|
+       \ll_P(l+1)^{-P}.
+\]
+Taking $P>1$ and summing with weight $1/z$ proves the first
+assertion by \cref{first_visit_minima}. In particular this
+allows a different interval test at each pair of indices, up
+to the fixed norm of an interval indicator.
+
+\emph{The tail.}
+Write $w_z=w(a_z,k_z)$. For a cycle start $z$, a term of the
+cycle difference can have $w(t,j)\ge r$ only if $w_z\ge r-1$,
+since the shifts add $0$, $1$ or $1-\theta$ to $w_z$.
+Then $z\ge yD_*2^{r-1}$. The reciprocal tail of
+\cref{first_visit_minima} makes the contribution
+$O_A(r^{-A}\|G\|_\infty)$.
+
+For each strict term we have
+\[
+ w(t,j)=w_z+c,\qquad c=l-\theta h\ge l/16-\theta .
+\]
+If $c<3r/4$ and $w(t,j)\ge r$, then $l=O(r)$ and
+$z\ge yD_*2^{r/4}$. At each $l$ the three positive rows in
+the strict difference have bounded total mass, uniformly in $z$,
+by \eqref{strict_bands_error} summed with $I=[0,8]$.
+Using the reciprocal tail again bounds this part by
+$O(r2^{-\eta r/4}\|G\|_\infty)$, enlarging the constant for
+bounded $r$.
+
+If $c\ge3r/4$, then $l\ge3r/4$.
+By \cref{strict_bands_variation} and the bounds for $A_z$,
+\[
+ \left|\int A_z(U)\,E_l(h;z,dU)\right|
+ \ll_P (l+1)^{-P}\|G\|_\infty+2^{-3c/4}\operatorname{var}G .
+\]
+Here the factor $2^{-3c/4}\|G\|_\infty$ has been absorbed by
+the first term since $c\ge l/16-\theta$. Take $P>A+2$ for
+the sum over $l,h$. In the second term use
+$2^{-3c/4}\le 2^{-r/2}2^{-c/12}$, whose last factor is summable
+over these pairs. Summing over $z$ proves
+\eqref{first_arrivals_uniform_tail}.
+
+\emph{The total signed sum.}
+Iterating $F_G(t,\cdot)=B_G(t,\cdot)+p_1*F_G(t-1,\cdot)$ gives
+\begin{equation}\label{first_arrivals_uniform_convolution}
+ F_G(t,j)=\sum_{a=0}^t\sum_i B_G(a,i)p_{t-a}(j-i).
+\end{equation}
+Summing in $j$ gives the partial sum of $B_G$ through time
+$t$. Its convergence for fixed $y$ is uniform over the unit ball
+by the summable suprema. The difference of the finite cycle array
+sums to zero. For each $z$ the strict differences telescope to
+\begin{align*}
+ \sum_{l,h}\int A_z(U)\,E_l(h;z,dU)
+   &=\lim_{l\to\infty}\sum_h\int A_z(U)\,D_l(h;z,dU)\\
+   &=\int A_z(U)\,dB_z(U).
+\end{align*}
+The last equality follows from \cref{strict_bands_measure}.
+A bounded-variation test has at most countably many discontinuities,
+all null for $B_z$. Finally $A_z(U)/z=G(\psi_z(U))/(z-U)$
+on this support. Summing gives \eqref{first_arrivals_uniform_mass}
+by the defining series for $\mu_y$.
+\end{proof}
+
+\subsection{A time and an odd count together}
+
+For strict arrivals \cref{strict_date_law} gives a local estimate
+uniform in the target. Here the suffix shifts $(a_z,k_z)$ depend
+on $y$. We hold $y$ fixed for the limit and give absolute bounds
+for all targets. The decay in \eqref{first_arrivals_uniform_tail}
+controls short binomial kernels at late times. Absolute summability
+alone would allow a single large term on the scale of the estimate.
+
+\begin{lemma}[Joint estimate for the reciprocal rows]
+\label{first_arrivals_uniform_row}
+For every target $y$ and integers $0\le j\le t$,
+\[
+ \sum_i F_1(t,i)\ll1,\qquad
+ F_1(t,j)\ll(1+\max(w,0))^{-1/2},\qquad w=t-\theta j,
+\]
+with absolute constants. Fix $y$. As $w_0\to\infty$, uniformly
+over all integers $0\le j\le t$ with $w=t-\theta j\ge w_0$ and
+all tests with $\|G\|_{\rm BV}\le1$,
+\[
+ \sqrt w\, F_G(t,j)=
+ 2\kappa\sqrt\gamma\,
+ \varphi\left(\frac{2j-t}{\sqrt{w/\gamma}}\right)
+                  \int G\,d\mu_y+o(1).
+\]
+For every fixed $\delta>0$, uniformly in the same tests and in
+$0\le j\le t$ with $w\ge\delta t$, as $t\to\infty$,
+\[
+ \sqrt t\, F_G(t,j)=
+ 2\kappa\,\varphi\left(\frac{2j-t}{\sqrt t}\right)
+                  \int G\,d\mu_y+o(1).
+\]
+Both limits hold also for each fixed continuous $G$ on $[0,1]$.
+\end{lemma}
+
+\begin{proof}
+Summing \eqref{first_arrivals_uniform_convolution} in $j$ for
+$G=1$ and applying \cref{first_arrivals_uniform_recurrence}
+gives the first bound. Suppose $w\ge4$. A contributing kernel
+of length $t-a<w/2$ has $j-i\ge0$, whence
+\[
+ w(a,i)=w-(t-a)+\theta(j-i)\ge w/2 .
+\]
+These kernels together contribute $o(1)$ even after scaling by
+$\sqrt w$, by \eqref{first_arrivals_uniform_tail}. On all other
+terms $\sqrt w\,p_{t-a}(j-i)$ is bounded by
+\eqref{first_arrivals_uniform_gaussian}. This proves the second
+bound uniformly in $y$.
+
+Now hold $y$ fixed. The summable suprema in
+\cref{first_arrivals_uniform_recurrence} allow us to truncate
+the latter terms to finitely many shifts $a,i$, with arbitrarily
+small error independent of $G$. At each fixed shift the scaled
+kernel equals
+\[
+ 2\sqrt{w/t}\,\varphi\left(\frac{2j-t}{\sqrt t}\right)+o(1)
+\]
+by \eqref{first_arrivals_uniform_binomial}, since $w\le t$
+and the change of argument is $O_{a,i}(t^{-1/2})$ uniformly
+in $0\le j\le t$. Removing the truncation and using
+\eqref{first_arrivals_uniform_mass} gives
+\[
+ \sqrt w\, F_G(t,j)=2\kappa\sqrt{w/t}\,
+       \varphi\left(\frac{2j-t}{\sqrt t}\right)
+                 \int G\,d\mu_y+o(1).
+\]
+This gives the stated $\sqrt t$ estimate if $w\ge\delta t$.
+
+To obtain the first limit use $2j-t=(t-w/\gamma)/\sigma$.
+For $|t-w/\gamma|\le M\sqrt w$ with fixed $M$, we may replace
+$t$ in both square roots on the right by $w/\gamma$, with
+uniform error $o(1)$. Along sequences with
+$|t-w/\gamma|/\sqrt w\to\infty$ both Gaussian factors tend to
+zero. Indeed for $t\le2w/\gamma$ this follows by comparing the
+denominators, and for $t>2w/\gamma$ the numerator is at least
+$t/(2\sigma)$ in absolute value. This proves uniformity even
+when $w/t\to0$. The bounds for $G=1$ control the error of
+uniform approximation of any fixed continuous test by piecewise
+linear functions, giving the last assertion.
+\end{proof}
+
+By homogeneity the estimates for tests hold on any fixed bounded
+set in the bounded-variation norm. For example, taking
+$G(u)=u\ind_I(u)$ gives
+\[
+ F_G(t,j)=\frac1{y2^w}
+       \#\{x\in P^\flat_{t,j}(y):D_x^{(y)}\in I\}
+\]
+for every interval $I$. The upper bound is uniform in both $y$
+and $I$. The asymptotic holds for fixed $y$ with $I$ free to vary.
+
+\subsection{The terminal distribution under a size cutoff}
+
+\begin{theorem}[The first-visit measure]\label{first_visit_series}
+At every positive integer $y$ the empirical measures
+\[
+ M_{y,X}=\frac1X\sum_{\substack{x\le X\\x\in P(y)}}
+                         \boldsymbol\delta_{D_x^{(y)}}
+\]
+converge weakly to the atomless measure on $[D_*,1]$ given by
+\[
+ \mu_y=\sum_{z\in L_y}
+       \bigl(U\mapsto D_z^{(y)}(1-U/z)\bigr)_*
+          \left(\frac{dB_z(U)}{\kappa(z-U)}\right).
+\]
+In fact
+\[
+ \lim_{X\to\infty}\sup_{y\ge1}\sup_{I}
+           |M_{y,X}(I)-\mu_y(I)|=0,
+\]
+where $I$ ranges over all real intervals with either endpoint
+convention. With the exponents of \cref{first_visit_minima},
+\[
+ \mu_y(I)\ll |I|^\eta\quad\text{uniformly in }y,\qquad
+ \mu_y(I)\ll_y |I|^{e_s}.
+\]
+The density $d(y)$ exists and equals $\mu_y(\R)$. If $3\mid y$
+then $\mu_y=0$. For $y\in U_3$ we have
+\[
+ \kappa\int u\,d\mu_y(u)=c_y^\flat/y>0,\qquad
+ c_y^\flat\le\kappa y d(y)\le c_y^\flat/D_* .
+\]
+In particular $\mu_1=\mu_2=\mu_4$ has mass $\rho>0$ and first
+moment $c_1/(4\kappa)$.
+\end{theorem}
+
+\begin{proof}
+We use the strict size law at a common cutoff in the disjoint
+partition. Its uniform bound permits summing even when the
+target varies. The moment will follow by comparing two counts
+at a single pair of indices.
+
+\emph{The size cutoff.}
+Write $M_{z,X}^{\rm str}$ for the empirical measure of the
+strict offsets at $z$ in \cref{strict_size_law}. By
+\cref{first_visit_minima}, for every $X>0$,
+\[
+ M_{y,X}=
+ \frac1X\sum_{\substack{c\in\mathcal C_y\\c\le X}}
+                      \boldsymbol\delta_{D_c^{(y)}}
+     +\sum_{z\in L_y}(\psi_z)_*M_{z,X}^{\rm str}.
+\]
+For $X\ge1$ the first term has mass $O(X^{-\eta})$ uniformly.
+For $R\ge1$ the terms at $z>R$ have total mass $O(R^{-\eta})$
+both here and in the series defining $\mu_y$, by
+\eqref{strict_uniform_upper} and the reciprocal tail.
+Each remaining $z$ uses the same strict law for all targets
+$y$ at which it occurs. The affine map $\psi_z$ depends on $y$,
+but the inverse image of an interval is still an interval.
+Thus \cref{strict_size_law} at the finitely many $z\le R$ proves
+the uniform convergence on intervals on letting $X$ and then
+$R$ increase. This implies weak convergence, as the support lies
+in a fixed compact interval. It proves existence of $d(y)$ on
+taking the whole interval. The uniformity is additive, before
+any division by $d(y)$.
+
+At $3\mid y$ only halvings can lead to $y$, since an odd
+departure gives a site prime to three and halving preserves this
+property. Then $P(y)=\{2^i y:i\ge0\}$ and $d(y)=0$.
+At $y=1,2$ the description of the entrance at $4$ gives
+$\mu_1=\mu_2=\mu_4$.
+
+\emph{Intervals.}
+For an interval $I$ with $0<q=|I|/D_*<1$, the preimage
+$\psi_z^{-1}(I)$ has width at most $qz$. If $z\le1/q$,
+\cref{strict_bands_measure} bounds the corresponding summand by
+\[
+ \frac1{\kappa D_* z}B_z(\psi_z^{-1}(I))
+ \ll q\bigl(1+\log_2(1/(qz))\bigr).
+\]
+Here we can enclose the preimage in an interval of width $qz$.
+In the range $2^{-i-1}<qz\le2^{-i}$ there are
+$O((2^{-i}/q)^{1-\eta})$ possible sites by
+\cref{first_visit_minima}. Thus all $z\le1/q$ together cost
+\[
+ O\left(q^\eta\sum_{i\ge0}(1+i)2^{-(1-\eta)i}\right)=O(q^\eta).
+\]
+The remaining sites cost $O(q^\eta)$ by the reciprocal tail.
+This proves the uniform estimate. The other interval lengths
+follow from atomlessness and bounded mass. For fixed $y$ use
+$e_s$ in the same two bounds.
+
+\emph{The moment.}
+At $y\in U_3$ and for the identity test $G(u)=u$,
+\[
+ F_G(2n,n)=\frac{3^n}{4^ny}\#P^\flat_{2n,n}(y).
+\]
+As $w(2n,n)=2\gamma n$, multiplying by $\sqrt{\pi n}$
+gives limit $\kappa\int u\,d\mu_y$ by
+\cref{first_arrivals_uniform_row}. By \cref{first_arrivals_at_one}
+the right side after scaling tends to $c_y^\flat/y$, including
+$c_1/4$ at one. The inequalities follow from $D_*\le u\le1$
+on the support.
+\end{proof}
+
+The reciprocal weights give another useful form of the limit.
+For fixed $y$, continuous $G$ on $[0,1]$ and continuous compactly
+supported $\chi$ on $\R$, put $w_x=w(t_y(x),n_x)$. Then
+\begin{equation}\label{first_arrivals_uniform_product}
+ \sum_{x\in P(y)}\frac{\chi(w_x-r)G(D_x^{(y)})}x
+ \longrightarrow
+ (\ln2)\int_{\R}\chi(\tau)\,d\tau\int G\,d\mu_y
+                         \qquad(r\to\infty).
+\end{equation}
+Indeed, for $G$ of bounded variation, apply
+\cref{first_arrivals_uniform_renewal} to each translated kernel
+in \eqref{first_arrivals_uniform_convolution}. The translation
+replaces $r$ by $r-w(a,i)$. The uniform bound in the renewal
+lemma and absolute summability permit summing these limits,
+giving \eqref{first_arrivals_uniform_product} by
+\eqref{first_arrivals_uniform_mass} and $\kappa/\gamma=\ln2$.
+Taking $G=1$ and a majorant of a unit interval bounds the
+reciprocal mass on each such strip uniformly. This gives the
+extension to continuous $G$ by approximation, and to continuous
+compactly supported tests in the two variables by sums of products.
+
+The normalization agrees with the size cutoff. At
+$r=\log_2(X/y)$ the multiplier
+$2^\tau u\,\ind_{\{2^\tau u\le1\}}$ with $(\tau,u)=(w_x-r,D_x^{(y)})$
+changes $1/x$ to $X^{-1}\ind_{\{x\le X\}}$. The boundary has
+zero mass for the product limit, and the part $\tau<-A$ after
+multiplication costs at most $2^{-A}$ in mass, since those
+starts are below $2^{-A}X$. The upper end is bounded by
+$-\log_2D_*$. Integration in $\tau$ gives
+\[
+ (\ln2)\int_{-\infty}^{-\log_2 u}2^\tau u\,d\tau=1 .
+\]
+
+\subsection{The periodic factor at a fixed target}
+
+At a fixed date $H$ the possible scales $y2^{H-\theta j}$ of
+the start differ by successive factors of three. As in
+\cref{strict_date_law}, put $v=\log_2(X/y)$ and $q=(H-v)/\theta$.
+The cutoff $x\le X$ at count $j$ is exactly $D_x^{(y)}\le3^{j-q}$.
+We therefore keep the logarithm of the terminal mark modulo
+$\theta$. For $y\in U_3$ let $\nu_y$ be the law of
+$[-\log_2u]_\theta$ under the probability $\mu_y/d(y)$, where
+$[z]_\theta=z-\theta\lfloor z/\theta\rfloor$. Put
+\begin{align*}
+ \Omega_y(z)&=\frac{\ln3}{2}\int 2^{[z-r]_\theta}\,d\nu_y(r),\\
+ W_y(q)&=\kappa\int 3^{-\{-q-\log_3u\}}\,d\mu_y(u),
+\end{align*}
+where $\{z\}=z-\lfloor z\rfloor$. At target $1$ write
+$\mu_{\mathrm v}=\mu_1$, $W=W_1$ and $\Omega=\Omega_1$.
+This $\Omega$ has the normalization of Leen's profile
+\cite[Theorem~A(c)]{leen2026}. In \cref{arrival_profile} we sum the
+joint estimate of \cref{first_arrivals_uniform_row} at fixed cost
+for any pair of relatively prime nonnegative step costs.
+For the shortcut clock,
+\cref{first_arrivals_uniform_local} relates $W_y(q)$ to
+$\Omega_y(H-v)$ and gives the count on the scale $X/\sqrt H$.

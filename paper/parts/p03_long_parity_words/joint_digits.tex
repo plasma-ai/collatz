@@ -1,0 +1,812 @@
+\section{Joint frequencies of digits and parities}\label{sec:joint_digits}
+
+The low digits of $13=1+4+8$ and its first four parities are
+\[
+ \begin{array}{c|cccc}
+  i&0&1&2&3\\ \hline
+  A_i&1&0&1&1\\
+  T^i(13)&13&20&10&5\\
+  E_i&1&0&0&1
+ \end{array}.
+\]
+The block $10$ occurs in both rows at the first of three possible
+positions. Its joint frequency is $1/3$. At the first position
+the two letters always agree, whatever the integer. Yet for a
+uniform $N$-bit integer the joint frequency of these two blocks
+tends in probability to $1/16$. A product rule still holds when
+either row comes from a stationary ergodic source of positive entropy.
+
+For each $N$ fix $c_N\in\Z_2$ and $m_N\in\Z_2^\times$. Given
+$X_N\in\{0,\ldots,2^N-1\}$, take $A$ to be its digits, low end
+first, and $E$ the shortcut parities of
+\[
+                   Y_N=c_N+m_N X_N.
+\]
+Write $A^r$ and $E^r$ for the first $r$ letters, starting at
+position zero, and $[x]_{2^r}$ for the least nonnegative residue of
+$x\in\Z_2$. By \cref{lemma_parity_bijection}, $w_r$ depends only
+on the residue modulo $2^r$ and maps the residues bijectively to
+words. The affine map permutes these residues for every $2$-adic
+offset and unit slope. Hence either prefix determines the other.
+We can sample either row of length $N$ and recover $X_N$.
+
+Write $R$ for the sampled record and $W$ for the other one. For
+binary words $u,v$ of length $\ell\le N$, let $f_N(u,v)$ count
+their simultaneous occurrences in $R,W$, divided by $N-\ell+1$.
+We include overlaps. Write $f_N^R(u),f_N^W(v)$ for the corresponding
+frequencies in one row. Let $\beta_p$ be the law of independent
+bits of bias $p$ toward one and put $\beta=\beta_{1/2}$. We write
+$\nu[u]$ for the mass of the cylinder beginning with $u$ under
+a law $\nu$. For a stationary law $\mu$ on a finite alphabet,
+with record $B$, the entropy rate in bits is
+\[
+       h(\mu)=\lim_{r\to\infty}\frac{\Ent_\mu(B^r)}r
+             =\inf_{r\ge1}\frac{\Ent_\mu(B^r)}r .
+\]
+The chain rule and stationarity give subadditivity. We use
+\cref{lem_probability_entropy} throughout.
+
+\begin{theorem}[One sampled record]\label{entropy_affine}
+Fix the sequence of coefficient pairs in advance. Choose either
+row and fill it at each length $N$ with the first $N$ letters of
+one stationary ergodic binary process of law $\nu$, with $h(\nu)>0$.
+Almost surely, simultaneously for all lengths $\ell\ge1$ and words
+$u,v$ of length $\ell$,
+\[
+                 f_N(u,v)\longrightarrow \nu[u]\,2^{-\ell}.
+\]
+\end{theorem}
+
+Summing over $u$ shows that the other row is normal, in the sense
+that every fixed word $v$ has limiting frequency $2^{-|v|}$.
+The product law describes frequencies along the rows. Each finite
+row still has exactly the entropy of its partner. When $c_N,m_N$
+are fixed across lengths, the bijections are compatible under
+truncation, so we obtain two infinite records of a single experiment.
+For instance, with $c_N=0$, $m_N=1$ and independent digits of
+bias $1/3$, the blocks $11$ and $10$ in digits and parities
+have joint limiting frequency
+$(1/3)^2 2^{-2}=1/36$. If we prescribe the parities with that bias,
+the digits are normal almost surely although the frequency of odd
+steps tends to $1/3$. Thus normality of a given digit sequence
+alone cannot force normality of its parities.
+
+For $Y_N=X_N$ with the parities prescribed, u/gaylord
+\cite[version~1, Theorem~2, (2)--(3)]{rstation393} gives this
+joint conclusion. We prove \cref{entropy_affine}, and hence
+\cref{theorem_l_joint_digits}\textup{(1)}, by bounding the number of
+prefixes that could have any other limiting frequencies. The bound
+comes from a statement for arbitrary laws on finite rows.
+
+\subsection{Entropy of a finite row}
+
+For a record $B$ of single letters or pairs let $\mathsf s$ denote
+the left shift and put
+\[
+       \widehat\mu_N(B)=\frac1N\sum_{i=0}^{N-1}
+                   \boldsymbol\delta_{\mathsf s^i B}.
+\]
+This empirical law gives equal weight to all $N$ starting positions.
+Its mass on any cylinder of length $\ell\le N$ differs from the
+complete-block frequency by at most $(\ell-1)/N$, whatever the
+continuation of the row. We use the digits of $X_N$ padded with
+zeros and the full parity record of $Y_N$. Convergence of laws here
+means convergence on all cylinders.
+
+\begin{proposition}[Entropy bound for arbitrary rows]\label{entropy_rows}
+Give $X_N$ any law on $\{0,\ldots,2^N-1\}$. If
+$\E\widehat\mu_N(A,E)\to\mu$ along a sequence $N\to\infty$, then $\mu$
+is stationary. In terms of its ergodic decomposition
+$\mu=\int\mu_\omega\,d\pi(\omega)$, along the same sequence
+\[
+ \limsup_{N\to\infty}\frac{\Ent(X_N)}N
+       \le \int \big(h(\mu_\omega)-1\big)_+\,d\pi(\omega),
+             \qquad t_+=\max(t,0).
+\]
+\end{proposition}
+
+The positive part must be taken separately on each component,
+as \cref{entropy_mixture} will show. The proof uses the affine
+relation between the unread rows at a typical position.
+The next two lemmas also apply to two parity records. The deduction
+of \cref{entropy_rows} from them uses the digit row. For a
+counterexample with two parity rows see \cref{reflection_blocks}.
+
+For a binary sequence $u$ define $d(u)=\sum_{i\ge0}2^i u_i$.
+Write $q(u)$ for the unique $2$-adic integer with parity record $u$.
+It exists by compatibility of the finite bijections in
+\cref{lemma_parity_bijection}. Thus the parity map of Lagarias
+\cite[Theorem~L]{lagarias1985} sends $q(u)$ to $d(u)$, and the
+inverse map $\Phi$ of Bernstein and Lagarias
+\cite[(1.5)--(1.6)]{bernstein1996} sends $d(u)$ to $q(u)$.
+For a word of length $r$ both decoders give residues modulo $2^r$.
+If two words first differ at $j<r$, the difference of their values
+under either decoder has valuation $\nu_2$ equal to $j$. Indeed
+they agree modulo $2^j$ and differ modulo $2^{j+1}$.
+
+Consider a cut after $i$ letters. Write
+\[
+ C_i=T^i\big(c_N+m_N[X_N]_{2^i}\big),\qquad
+ M_i=m_N3^{J_i(Y_N)}.
+\]
+Both parameters are known from either past of length $i$. By the
+lifting identity in \cref{lemma_parity_bijection},
+\begin{equation}\label{entropy_state}
+ \begin{aligned}
+ q(\mathsf s^i E)&=C_i+M_i d(\mathsf s^i A),\\
+ M_{i+1}&=3^{E_i}M_i,\qquad
+ 2C_{i+1}=3^{E_i}(C_i+M_i A_i)+E_i .
+ \end{aligned}
+\end{equation}
+The second line follows by writing
+$d(\mathsf s^i A)=A_i+2d(\mathsf s^{i+1} A)$ and applying $T$.
+For $13$ in our example the prefix $10$ of digits represents $1$,
+and $T^2(1)=1$. There was one odd step. Thus at the cut after
+two letters the current point is $10=1+3\cdot3$, with the last
+factor given by the unread digits $11$.
+
+\subsection{Entropy of the slope and of a projection}
+
+In \eqref{entropy_state} the slope changes only on odd departures.
+For two parity rows it can change by a factor $3$ or $1/3$.
+The following lemma separates the distribution at changes from
+the information about the slope available in the letters.
+
+\begin{lemma}[Conditioning on the slope]\label{entropy_slope}
+Let $(B_i,M_i)_{i\ge0}$ be stationary, with $B_i$ in a finite
+alphabet and $M_i\in\Z_2^\times$. Suppose
+$M_{i+1}=3^{g(B_i)}M_i$ for an integer-valued function $g$.
+For $U_r=[M_0]_{2^r}$,
+\[
+           \Ent(U_r)-\Ent(U_r\mid B^r)=o(r).
+\]
+If almost surely $g(B_i)\ne0$ at some step and for a fixed $K$ we have
+\[
+                \Pr(g(B_0)\ne0,\ U_r=t)\le K2^{-r}
+                      \qquad(r\ge3,\ 0\le t<2^r),
+\]
+then $\Ent(U_r\mid B^r)=r-o(r)$.
+\end{lemma}
+
+\begin{proof}
+Fix a precision $k$. Given $B^i$, the residues of $M_i$ and $M_0$
+modulo $2^k$ determine each other. Thus the chain rule for
+$\Ent(B^r\mid U_k)$ has summands
+\[
+           \Ent(B_i\mid B^i,[M_i]_{2^k}),\qquad 0\le i<r.
+\]
+Dropping $B_0$ from the conditioning and using stationarity
+bounds each summand for $i\ge1$ by its predecessor. Their mean
+tends to the entropy rate $h$ of $B$, since the total loss from
+conditioning on $U_k$ is at most $k$ bits. Hence every summand
+is at least $h$ for every $k$. We can now take $k=r$ to get
+\[
+ \Ent(U_r)-\Ent(U_r\mid B^r)
+       =\Ent(B^r)-\Ent(B^r\mid U_r)
+       \le \Ent(B^r)-rh=o(r).
+\]
+
+Let $p_L$ be the probability of a change in the first $L$ steps.
+Until the first change the slope is $M_0$. By stationarity
+\[
+ \Pr\big(U_r=t,\ \text{change before }L\big)
+       \le\sum_{i<L}\Pr(g(B_i)\ne0,\ [M_i]_{2^r}=t)
+       \le KL2^{-r}.
+\]
+Given a change before $L$, each mass is at most $KL2^{-r}/p_L$
+when $p_L>0$. Conditioning on the event indicator gives
+$\Ent(U_r)\ge p_L(r-\log_2(KL/p_L))$. Let $r$ tend to infinity
+and then $L$ tend to infinity. Since $p_L\to1$, this proves the
+second assertion.
+\end{proof}
+
+Write $G=\overline{3^\Z}$ in $\Z_2^\times$. For $r\ge3$ the
+order of $3$ modulo $2^r$ is $2^{r-2}$. Indeed
+$\nu_2(3^2-1)=3$ and every further squaring adds one to the
+valuation, since $3^{2^j}+1$ is twice an odd number for $j\ge1$.
+As the powers of $3$ are $1$ or $3$ modulo eight, their number
+exhausts those two classes at each precision. The two cosets
+$G,5G$ thus reduce to the cycles of multiplication by three,
+each of length $2^{r-2}$. A subprobability invariant under this
+multiplication has mass at most $4\cdot2^{-r}$ at any unit residue.
+
+We next estimate how much of a pair of words remains undetermined
+when both the slope and the intercept are given. We first average
+over all residues for the slope, including even residues. The
+conditional entropy of the actual slope controls the cost of
+using this average.
+
+\begin{lemma}[Projection of a pair of words]\label{entropy_projection}
+Let $B=(A,E)$ be a stationary pair of binary records with law
+$\mu=\int\mu_\omega\,d\pi(\omega)$ decomposed into ergodic laws.
+Allow $A$ to be either a digit row or a parity row, with decoder
+$\mathcal D=d$ or $\mathcal D=q$ respectively. Suppose
+\[
+         q(E)=C+M\mathcal D(A),\qquad C\in\Z_2,\quad
+                                      M\in\Z_2^\times .
+\]
+The parameters may depend on the records. Write
+$U_r=[M]_{2^r}$ and $V_r=[C]_{2^r}$. If
+$\Ent(U_r\mid B^r)=r-o(r)$, then
+\[
+ \limsup_{r\to\infty}\frac{\Ent(B^r\mid U_r,V_r)}r
+           \le \int\big(h(\mu_\omega)-1\big)_+\,d\pi(\omega).
+\]
+\end{lemma}
+
+\begin{proof}
+For each pair of words, we count the slopes for which a second
+pair gives the same intercept. We then weight this count by the
+conditional law of the slope.
+
+\emph{Equal intercepts.}
+Let $\mu_j$ be the law of $B^j$. For a pair $w=(u,v)$ of length
+$r$ with positive mass, write $w^j$ for its first $j$ columns and set
+\[
+ I_j(w)=-\log_2\mu_j(w^j),\qquad I_0=0,\qquad
+ K_r(w)=\min_{0\le j\le r}\big(r-j+I_j(w)\big).
+\]
+For every residue $t$ modulo $2^r$, let $Q_t$ be the distribution
+under $\mu_r$ of
+$P_t(u,v)=[q(v)-t\mathcal D(u)]_{2^r}$. We have
+\begin{equation}\label{entropy_collision}
+ 2^{-r}\sum_t Q_t(P_t(w))
+   \le\sum_{j=0}^r 2^{j-r}\mu_j(w^j)
+   \le (r+1)2^{-K_r(w)} .
+\end{equation}
+Indeed, for $w'=(u',v')$ to give the same intercept requires
+\[
+       t\big(\mathcal D(u')-\mathcal D(u)\big)
+                        \equiv q(v')-q(v)\pmod{2^r}.
+\]
+If $u',u$ first differ at position $j<r$, the coefficient of $t$
+has valuation $j$. Thus $v',v$ must agree through $j$ letters,
+so $w'$ shares the prefix $w^j$. There are at most $2^j$ choices
+of $t$ among \emph{all} $2^r$ residues. When $u'=u$, equality
+forces $v'=v$, which gives the term $j=r$.
+
+\emph{The actual slope.}
+On $U_r=t,V_r=z$ the pair lies in the fiber $P_t(w)=z$.
+Compare its conditional law there with the probabilities
+$\mu_r(w)/Q_t(z)$ on the positive-mass part of this fiber.
+The comparison inequality in \cref{lem_probability_entropy} gives
+\[
+       \Ent(B^r\mid U_r,V_r)
+           \le \E\big[I_r(B^r)+\log_2 Q_{U_r}(V_r)\big].
+\]
+Given $B^r=w$ write $p_t=\Pr(U_r=t\mid B^r=w)$. Jensen's inequality
+applied to $Q_t(P_t(w))/p_t$ with weights $p_t>0$ gives
+\begin{align*}
+ \E\big[\log_2 Q_{U_r}(V_r)\mid B^r=w\big]
+ &\le \log_2\sum_t Q_t(P_t(w))-\Ent(U_r\mid B^r=w)\\
+ &\le \log_2(r+1)-K_r(w)+r-\Ent(U_r\mid B^r=w),
+\end{align*}
+where we used \eqref{entropy_collision} in the last line.
+Averaging leaves
+\[
+          \Ent(B^r\mid U_r,V_r)
+               \le \E\big[I_r(B^r)-K_r(B^r)\big]+o(r).
+\]
+
+\emph{Component rates.}
+By the stationary Shannon--McMillan--Breiman theorem
+\cite[Theorem~3.1.1, (3.1)--(3.4)]{gray2023}, for $\pi$-almost
+every $\omega$ we have $I_j(B^j)/j\to s_\omega=h(\mu_\omega)$
+almost surely under $\mu_\omega$, in bits. Consequently
+\[
+              \max_{0\le j\le r}|I_j(B^j)-js_\omega|=o(r)
+                      \quad\text{almost surely}.
+\]
+Indeed the finitely many initial errors stay bounded, and all
+later errors are at most an arbitrarily small multiple of $j$.
+Hence $K_r(B^r)/r\to\min(1,s_\omega)$ almost surely. The difference
+$I_r-K_r$ lies between zero and $I_r$. There are at most $4^r$
+words, so $\Pr(I_r>rt)\le 2^{-r(t-2)}$ for $t>2$. This gives
+uniform integrability after division by $r$ and proves the claim.
+\end{proof}
+
+\subsection{A uniform cut}
+
+For a row of length $N$ take $\iota$ uniform on $\{0,\ldots,N-1\}$
+independently of $X_N$, and keep
+\[
+             \big(\mathsf s^\iota(A,E),C_\iota,M_\iota\big).
+\]
+The first coordinate has law $\E\widehat\mu_N(A,E)$. The space of the
+two records and the parameters in $\Z_2\times\Z_2^\times$ is
+compact, so these laws have weakly convergent subsequences. We
+use $(B,C,M)$ for a limit, writing $B=(A,E)$ in coordinates
+starting at the cut. As before put $U_r=[M]_{2^r}$, $V_r=[C]_{2^r}$.
+
+\begin{lemma}[The slope at a uniform cut]\label{entropy_cut}
+Every such limit is stationary under \eqref{entropy_state}.
+The event $E\ne 0^\infty$ is invariant up to a null set. Under the
+law conditioned on this event, when it has positive probability,
+\[
+                    \Ent(U_r\mid B^r)=r-o(r).
+\]
+\end{lemma}
+
+\begin{proof}
+The relation $q(E)=C+Md(A)$ is closed. The update is continuous
+there, since division by two acts on an even numerator. Applying
+the update inside the average over $\iota$ replaces the initial term
+by the terminal term, changing the expectation of any continuous
+test $F$ by at most $2\|F\|_\infty/N$. This proves stationarity.
+The event $E=0^\infty$ lies in its own inverse image under the
+shift, and stationarity gives both events the same mass.
+
+On the normalized part with some odd step, the slope process
+therefore remains stationary. In the stationarity equation for
+the slope, the contributions with $E_0=0$ cancel. Thus
+\[
+        \Pr(U_r=t,\ E_0=1)=\Pr([3M]_{2^r}=t,\ E_0=1).
+\]
+The two cycles modulo $2^r$ give the upper bound $4\cdot2^{-r}$
+for $r\ge3$. Apply \cref{entropy_slope} with $g(A_i,E_i)=E_i$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{entropy_rows}]
+First take a subsequence attaining the entropy upper limit,
+then a further subsequence giving a limit at the cut. Its pair law
+is $\mu$ and is stationary by \cref{entropy_cut}. We compare the
+information in the row with that in $r$ letters after the cut,
+keeping $r$ fixed as $N$ grows.
+
+Given $\iota$ and the preceding digits $A^\iota$, the conditional entropy
+of the next $r$ digits is
+\[
+ \frac1N\sum_{j=0}^{N-1}\min(r,j+1)\Ent(A_j\mid A^j)
+       \ge \frac rN\Ent(X_N)-\frac{r(r-1)}{2N}.
+\]
+Indeed the chain rule counts the term at $j$ once for each cut
+whose block contains $j$. Digits beyond the row are zero.
+Retaining only the two parameter residues determined by this past
+can only raise the conditional entropy. At fixed $r$ the joint
+table of the residues and the block converges, so
+\[
+       \limsup_N \frac{\Ent(X_N)}N
+           \le \frac1r\Ent(B^r\mid U_r,V_r)
+\]
+in the limiting law, where we have included the parities as well.
+
+Revealing whether $E=0^\infty$ costs at most one bit on the
+right before division by $r$. On this event $C+Md(A)=0$, so
+$U_r,V_r$ fix the entire block and its conditional entropy is zero.
+Since only the digit row can vary, each component here has rate
+at most one and contributes zero to the integral.
+On the complementary part \cref{entropy_cut} gives
+the hypothesis of \cref{entropy_projection} with $\mathcal D=d$.
+The split is by an invariant event of the pair itself, hence
+separates whole ergodic components. Restoring the mass of each
+part and letting $r$ tend to infinity proves the bound.
+\end{proof}
+
+\subsection{From counts of prefixes to almost sure frequencies}
+
+\begin{lemma}[Equality in the entropy bound for a product]
+\label{entropy_product}
+For a stationary pair $B=(R,W)$ of binary records,
+$\Ent(W^r\mid R^r)=r-o(r)$ implies
+$\mathcal L(B)=\mathcal L(R)\otimes\beta$.
+Equivalently this product is the only way for the pair rate to
+exceed the rate of $R$ by one. Also, if the rate of a stationary
+finite-alphabet process equals its one-letter entropy, its letters
+are independent and identically distributed.
+\end{lemma}
+
+\begin{proof}
+The chain rule and stationarity make $\Ent(W^r\mid R^r)$
+subadditive. Thus its ratio to $r$ has infimum one, forcing
+$\Ent(W^r\mid R^r)=r$ for each $r$. Given a block of $R$ of positive mass,
+the other block is uniform. This gives the product on cylinders of
+every length. The assertion about rates follows by subtracting
+block entropies. For the last claim the block entropy at each
+length must equal the sum of the individual entropies, giving
+independence by equality in the conditioning inequality.
+\end{proof}
+
+\begin{proof}[Proof of \cref{entropy_affine}]
+A nonproduct limit with the prescribed marginal would require a
+loss of entropy. We turn this strict loss for one candidate law
+into a bound on the number of prefixes near it.
+
+\emph{Possible limits.}
+Write $h=h(\nu)>0$. By the ergodic theorem for the sampled record,
+almost surely every limit of $\widehat\mu_N(R,W)$ has first marginal $\nu$.
+Here the sampled row may be continued differently at each length,
+since only the last $\ell-1$ positions can be affected in a test
+of length $\ell$. Every limit is stationary by telescoping.
+
+Take a stationary law $\mu$ with this first marginal. Almost every
+ergodic component has the same first marginal, since $\nu$ is
+extreme among stationary laws. Hence $h(\mu_\omega)\le h+1$ almost
+everywhere, with equality only for $\nu\otimes\beta$ by
+\cref{entropy_product}. Since $h>0$, if $\mu\ne\nu\otimes\beta$ then
+\[
+               \int\big(h(\mu_\omega)-1\big)_+\,d\pi(\omega)<h.
+\]
+We can use \cref{entropy_rows} in either order. Swapping coordinates
+preserves the component rates, and the sampled prefix is in
+bijection with $X_N$.
+
+\emph{Counting.}
+For each such nonproduct $\mu$ we claim that there is an open
+convex neighborhood $\mathcal U$ of $\mu$ such that for some
+$0<\eta<h$ and all sufficiently large $N$, at most $2^{(h-\eta)N}$
+sampled prefixes give $\widehat\mu_N(R,W)\in\mathcal U$. This bound holds
+for each choice of coefficients, with the same $\mathcal U$,
+$\eta$ and threshold. Indeed, use a decreasing neighborhood basis
+given by finitely many cylinder inequalities at each stage.
+If the bound failed, take $\eta\downarrow0$ and increasing lengths
+with a violating pair of coefficients and list of prefixes at each
+stage. Give each list the uniform law. Its mean empirical law lies
+in the chosen neighborhood by convexity and so tends to $\mu$.
+But the entropy per letter has lower limit at least $h$, in
+contradiction to \cref{entropy_rows}.
+
+\emph{Sampling.}
+Use a countable subcover of the nonproduct candidates by these
+neighborhoods, possible since the space of laws is second countable.
+For one neighborhood, now with the prescribed coefficients, the
+probability of a listed prefix of mass at most $2^{-(h-\eta/2)N}$
+is at most $2^{-\eta N/2}$ for all large $N$. Almost surely the
+sampled prefix eventually satisfies this mass restriction by
+Shannon--McMillan--Breiman \cite[Theorem~3.1.1]{gray2023}.
+Borel--Cantelli therefore excludes infinitely many visits to this
+neighborhood. This holds simultaneously for the countable cover.
+By compactness the empirical laws tend to $\nu\otimes\beta$, as
+claimed. Taking ordinary integer coefficients gives
+\cref{theorem_l_joint_digits}\textup{(1)}.
+\end{proof}
+
+The exceptional null set can depend on the prescribed sequence of
+coefficients. For instance, choosing $c_N=-m_N X_N$ after seeing
+the digits forces all parities to vanish. Dropping the unit condition
+also allows all-zero parity words, even with the predetermined
+choice $c_N=0$, $m_N=2^N$.
+
+\begin{example}[A mixture of two sources]\label{entropy_mixture}
+Take $Y_N=X_N$. With equal probabilities prescribe either all-zero
+digits or independent fair digits. The input entropy lies between
+$N/2$ and $N/2+1$, by conditioning on the choice. In the first
+case the parities are all zero. In the second case
+\cref{entropy_affine} gives limiting pair law $\beta\otimes\beta$.
+By bounded convergence the mean empirical law therefore tends to
+an equal mixture of two ergodic laws of rates $0$ and $2$.
+The right side of \cref{entropy_rows} is $1/2$, giving equality.
+The mixture itself has rate one by the same one-bit estimate,
+so taking the positive part after averaging the rates would give
+zero. The sampled process is stationary with positive rate but
+fails the normality conclusion with probability $1/2$.
+The zero component by itself also shows why positive entropy is
+needed even for an ergodic source.
+\end{example}
+
+Linear growth of prefix entropy cannot replace stationarity, even
+if the sampled row is almost surely normal. Take $Y_N=X_N$ and
+regard the \emph{digits} as the sampled row. Define their law by
+prescribing independent fair parities at even positions and zeros
+at odd positions. The digit prefix has entropy $\lceil N/2\rceil$
+by the bijection. The digit law is nonstationary. The first digit
+is fair and the second is always zero, since $T(2z)=z$ and
+$T(2z+1)=3z+2$ both have parity $z\bmod2$.
+
+To see normality, average the parity law and its shift with equal
+weights. The shift exchanges the two phases and its square is
+ergodic on each by independence of the fair bits. Thus the average
+is stationary and ergodic, of rate $1/2$ since revealing the phase
+costs at most one bit. Applying \cref{entropy_affine} to this
+parity source gives normal digits almost surely in each phase.
+Yet the frequency of odd steps tends almost surely to $1/4$.
+
+\begin{example}[Resampling at each length]\label{entropy_resampling}
+There is a stationary ergodic digit source of positive rate for
+which the first $N$ digits vanish with probability of order $1/N$.
+Take a chain on $\N$ which at state zero emits a one and jumps to
+a fresh state $K$ with
+\[
+           \Pr(K\ge j)=(j+1)^{-2}\qquad(j\ge0).
+\]
+At a positive state it emits a zero and subtracts one from the state.
+Write $a_j=(j+1)^{-2}$ and $Z=\sum_{j\ge0}a_j$. Start the chain
+with masses $a_j/Z$. These are invariant since the mass arriving at
+$j$ is $(a_{j+1}+\Pr(K=j))/Z=a_j/Z$. The chain is irreducible,
+so its stationary output is ergodic. Indeed an invariant event can
+be tested after the first visit to zero, where it is invariant
+under shifting the independent successive excursions.
+
+Immediately after a one the next digit has probability $3/4$ of
+being one, regardless of earlier digits. Each conditional entropy
+given the past from the second letter on is thus at least
+$H_2(3/4)/Z$. Yet the first $N$ digits vanish if and only if the
+initial state is at least $N$, of probability
+$Z^{-1}\sum_{j\ge N}a_j\sim 1/(ZN)$. With $Y_N=X_N$ these rows
+also have all-zero parities. This excludes a general exponential
+estimate for \cref{entropy_affine}. With independent samples at
+the different lengths, Borel--Cantelli gives such rows infinitely
+often almost surely.
+\end{example}
+
+\subsection{Two tests on finite rows}
+
+A lower bound for both values of each bit given the rest of the
+sampled row permits an exponential estimate, without stationarity.
+For independent biased digits, u/gaylord
+\cite[version~2, Theorems~1--2, spacing one]{rstation301}
+gives normal parity frequencies and an exponential estimate for
+these marginal frequencies uniform in the offset. See also
+\cite[Theorem~8 and Corollary~12]{rstation301} for further independent
+inputs and certain Markov sources.
+
+\begin{theorem}[Conditional bit bounds]\label{entropy_tests}
+Fix $0<\alpha\le1/2$, an integer $\ell\ge1$ and $\epsilon>0$.
+Sample either row $R^N$ under any law such that for each $i<N$,
+given \emph{all} the other $N-1$ letters of $R^N$, each value
+of $R_i$ has conditional probability at least $\alpha$ almost surely.
+There are $b>0$ and $N_0\ge\ell$ depending only on
+$\alpha,\ell,\epsilon$ such that for $N\ge N_0$, except with
+probability at most $e^{-bN}$,
+\[
+ \begin{aligned}
+       |f_N^W(v)-2^{-\ell}|&\le\epsilon,\\
+       |f_N(u,v)-2^{-\ell}f_N^R(u)|&\le\epsilon
+ \end{aligned}
+\]
+simultaneously for all words $u,v$ of length $\ell$. The bounds
+are uniform over $c_N\in\Z_2$ and $m_N\in\Z_2^\times$.
+\end{theorem}
+
+The second test uses the \emph{observed} frequency of $u$. For
+example a mixture with equal weights on independent bits of
+biases $1/3$ and $2/3$ meets the hypothesis with $\alpha=1/3$.
+The frequency of ones in $R$ approaches the chosen bias, whereas
+its expectation is always $1/2$.
+
+The proof has two steps. Changing one letter will show that both
+signed discrepancies have vanishing expectations on long blocks.
+A concentration argument then applies to successive blocks after
+conditioning on the preceding letters. We give it also for the
+convex sets of possible frequencies in \cref{sec:reflected_words}.
+
+\begin{lemma}[Concentration of block averages]\label{entropy_concentration}
+Consider random finite records on a finite alphabet. For each
+record let $F$ map words of length $\ell$ to $\R^d$, each coordinate
+ranging over an interval of length at most one. Write $Z_n$ for
+the average of $F$ over the $n-\ell+1$ complete windows in a
+piece of length $n\ge\ell$. Fix a nonempty closed convex set
+$K\subset\R^d$ and use distance $\operatorname{dist}_\infty$ in
+the maximum norm. The function and the target may vary between
+experiments but are fixed throughout each record.
+
+Fix $0<\epsilon\le1$ and an integer $L\ge8\ell/\epsilon$.
+Suppose that for each full piece of length $L$ starting at a
+multiple of $L$, the conditional expectation of $Z_L$ given all
+earlier letters lies within $\epsilon/4$ of $K$ almost surely.
+Then for every such experiment of length $N\ge8L/\epsilon$,
+\[
+   \Pr\big(\operatorname{dist}_\infty(Z_N,K)>\epsilon\big)
+             \le 2d\exp\big(-N\epsilon^2/(16L)\big).
+\]
+In particular, if for every $\eta>0$ the conditional means lie
+within $\eta$ of $K$ on all sufficiently long pieces uniformly
+over the experiments, we may use any sufficiently large $L$.
+\end{lemma}
+
+\begin{proof}
+Take $k=\lfloor N/L\rfloor$ successive full pieces of length $L$.
+The average of their conditional expectations lies within
+$\epsilon/4$ of $K$ by convexity. Averaging their observed vectors
+gives equal weight to the retained windows. The fraction omitted is
+\[
+       1-\frac{k(L-\ell+1)}{N-\ell+1}
+           \le \frac LN+\frac{\ell-1}{L}\le\epsilon/4.
+\]
+This also bounds the change in each coordinate.
+
+In a given coordinate, subtracting the conditional means gives
+martingale differences bounded in absolute value by one. The
+conditional exponential moment at $t$ is at most $e^{t^2/2}$ by
+the interval bound in the proof of \cref{lem_binomial_estimates}.
+Iterating and taking $t=\pm\epsilon/2$ bounds the chance that their
+average exceeds $\epsilon/2$ in absolute value by
+$2\exp(-k\epsilon^2/8)$. Sum over the $d$ coordinates and use
+$k\ge N/(2L)$.
+\end{proof}
+
+To see what a change of one letter reveals, return to the cut
+after two digits of $13$. Changing the unread digits from $11$
+to $01$ changes their value from $3$ to $2$. With the same
+intercept and slope, the current point changes from $10$ to $7$.
+The next two parities change from $01$ to $11$, since $10$ goes
+to $5$ and $7$ goes to $11$. Their decoded difference is
+$7-10\equiv1\bmod4$. Dividing by the digit difference $2-3$
+recovers the slope $3\bmod4$.
+
+\begin{lemma}[Changing the first letter]\label{entropy_flip}
+Under the hypotheses of \cref{entropy_projection}, write $R,W$
+for the two rows in either order. For each $r\ge1$ flip the first
+letter of $R^r$ and leave its other letters unchanged. Recompute
+the partner by the same congruence with $U_r,V_r$ fixed. Denote
+the resulting words by $R',W'$. If some $a>0$ independent of $r$
+satisfies
+\[
+         \mathcal L(R',W')\ge a\,\mathcal L(R^r,W^r),
+\]
+then $\mathcal L(R,W)=\mathcal L(R)\otimes\beta$.
+\end{lemma}
+
+\begin{proof}
+In the order of the projection write the new words as $A',E'$.
+Oddness of the slope makes both first letters change. Subtraction
+gives
+\[
+    q(E')-q(E^r)
+       \equiv U_r\big(\mathcal D(A')-\mathcal D(A^r)\big)\pmod{2^r}.
+\]
+Both differences are odd. Thus $B^r,W'$ determine $U_r$, since
+$R'$ is known from $B^r$. It follows that
+\[
+      \Ent(W'\mid R')\ge\Ent(W'\mid B^r)
+                    \ge\Ent(U_r\mid B^r)=r-o(r).
+\]
+The new law is a mixture with weight $a$ on the old one.
+Revealing the mixture index costs at most one bit, so
+\[
+      \Ent(W'\mid R')\le 1+a\Ent(W^r\mid R^r)+(1-a)r.
+\]
+Hence $\Ent(W^r\mid R^r)=r-o(r)$ and \cref{entropy_product} applies.
+\end{proof}
+
+\begin{proof}[Proof of \cref{entropy_tests}]
+Take the vector of signed differences in the two tests over all
+words $u,v$ of length $\ell$.
+
+\emph{Bounds at the cut.}
+Fix $\alpha$ and $\ell$. We first show that as $N\to\infty$,
+\[
+  \E f_N^W(v)\longrightarrow 2^{-\ell},\qquad
+  \E\big[f_N(u,v)-2^{-\ell}f_N^R(u)\big]\longrightarrow0 .
+\]
+Both limits are uniform over the words $u,v$, all laws satisfying
+the conditional bit bounds, both choices of sampled row and all
+$c_N\in\Z_2$, $m_N\in\Z_2^\times$.
+
+In any sequence of rows fix the sampling direction by passing to a
+subsequence, and take a further subsequence with a limit as in
+\cref{entropy_cut}. For fixed $r$, consider the next $r$ columns
+given a cut with $\iota\le N-r$ and the past sampled letters. They
+fix the parameters in \eqref{entropy_state}. Each sampled letter
+in this block still has both conditional probabilities at least
+$\alpha$ given the others in the block and the past, by averaging
+over later letters. This holds also given only preceding letters.
+Zero parities in the block prescribe one sampled word, so have
+conditional probability at most $(1-\alpha)^r$.
+
+Furthermore the two possible first letters, given the other
+$r-1$, have probabilities in ratio between
+$a=\alpha/(1-\alpha)$ and $1/a$. Thus flipping the first letter
+gives a law dominating $a$ times the original law. Recomputing the
+partner preserves this domination for the joint law, since both
+parameter residues are fixed by the past. Average over the past
+and the cut. The last $r-1$ cuts have vanishing mass, and the
+transformation depends only on the finite residue and word table.
+Consequently in the limit
+\[
+     \Pr(E^r=0^r)\le(1-\alpha)^r,\qquad
+     \mathcal L(R',W')\ge a\,\mathcal L(R^r,W^r).
+\]
+This holds for every $r$. Some odd step therefore occurs almost
+surely. By \cref{entropy_cut,entropy_flip} the limiting partner is
+fair and independent of the sampled record. This gives both limits
+along the subsequence since the complete-window error is $O(\ell/N)$.
+Any sequence violating uniformity would admit the same argument.
+
+\emph{Concentration.}
+Each signed test averages a function of $\ell$ columns. For the
+joint test it is
+\[
+            \ind_{\{R^\ell=u\}}
+                \big(\ind_{\{W^\ell=v\}}-2^{-\ell}\big)
+\]
+at the start of a window. Its range lies in an interval of length
+one, as does that of the marginal test. Conditional on the past,
+each piece of length $L$ is again an admissible experiment. Indeed
+the updated coefficients are known, the slope is odd and the bit
+bounds persist by averaging. Thus for all sufficiently large $L$
+the conditional mean of each signed test has absolute value at
+most $\epsilon/4$. Use
+\cref{entropy_concentration} with target $\{0\}$ and
+$d=2^\ell+4^\ell$, reducing $\epsilon$ to one if necessary.
+Absorbing the fixed prefactor for sufficiently large $N$ gives the
+claim.
+\end{proof}
+
+The proof leaves the constants unspecified. One can search for a
+sufficient $L$ after reducing $\epsilon,\alpha$ to positive rationals.
+For each $L\ge8\ell/\epsilon$ enumerate the affine parameters
+modulo $2^L$ and both choices of the sampled row.
+The bit bounds are linear inequalities on word masses. For each
+pair of words differing in exactly one letter, each mass must be
+at least $\alpha$ times their sum. Thus the maximum of each signed
+expectation and its negative can be found by rational linear
+programming. Stop when the maxima are all at most $\epsilon/4$.
+Uniform convergence guarantees termination.
+
+\begin{example}[Conditioning only on the past]\label{entropy_past}
+Suppose we required the lower bound for $R_i$ given only $R^i$.
+Generate the \emph{other} row $W^N$ by independent bits of bias
+$p\in(0,1)$ with $p\ne1/2$, and recover $R^N$ by the bijection.
+The two pasts determine one another. Modulo two,
+\eqref{entropy_state} gives $E_i\equiv C_i+A_i$, with $C_i$
+known from the past. Thus in either direction of sampling,
+\[
+                 \Pr(R_i=1\mid R^i)\in\{p,1-p\}.
+\]
+Yet $f_N^W(1)$ tends in probability to $p$. The signed discrepancies
+in the joint test for $u=0,1$ and $v=1$ sum to the marginal
+discrepancy $f_N^W(1)-1/2$, so the joint estimate also fails.
+\end{example}
+
+Neither the bit bound nor the test length can vary freely with
+$N$. For $Y_N=X_N$ and independent digits of bias $1/N$, the
+probability of two zero rows tends to $e^{-1}$. At $\ell=N$
+the observed partner word has frequency one even under fair
+sampling.
+
+\subsection{Rows with a prescribed count}
+
+Conditioning on the number of ones makes each letter known given
+the others. We can nevertheless use \cref{entropy_tests} before
+conditioning.
+
+\begin{corollary}[A fixed number of ones]\label{entropy_count}
+Fix $0<\delta\le1/2$, an integer $\ell\ge1$ and $\epsilon>0$.
+For $N\ge\ell$ and an integer $\delta N\le j\le(1-\delta)N$,
+choose either row uniformly among words with $j$ ones.
+Put $p=j/N$. With probability at least
+$1-Ke^{-bN}$, for all pairs $u,v$ of length $\ell$,
+\[
+ \begin{aligned}
+ |f_N^W(v)-2^{-\ell}|&\le\epsilon,\\
+ |f_N(u,v)-\beta_p[u]\,2^{-\ell}|&\le\epsilon .
+ \end{aligned}
+\]
+The constants $K,b>0$ depend only on $\delta,\ell,\epsilon$.
+\end{corollary}
+
+\begin{proof}
+First use independent bits of bias $p$ for $R^N$. Apply
+\cref{entropy_tests} with $\alpha=\delta$ and tolerance
+$\epsilon/2$. To estimate $f_N^R(u)$, split the starting
+positions modulo $\ell$. Within each class the blocks are
+disjoint, so their indicators are independent with mean
+$\beta_p[u]=p^{|u|_1}(1-p)^{\ell-|u|_1}$. For $N\ge4\ell$
+each class has size at least $N/(2\ell)$. By
+\cref{lem_binomial_estimates}\textup{(iii)} and a union bound,
+all frequencies $f_N^R(u)$ are within $\epsilon/2$ of these
+means except with exponentially small probability. This gives
+both estimates before conditioning.
+
+The count $j$ is a mode at bias $p=j/N$, so has probability
+at least $1/(N+1)$ by \cref{lem_binomial_estimates}\textup{(i)}.
+Conditioning gives the required uniform sample. Reduce the
+exponent to absorb $N+1$ and enlarge the prefactor to cover the
+bounded lengths.
+\end{proof}
+
+For instance, write $s_2(x)$ for the binary digit sum. With
+$Y_N=X_N$ and $\ell=1$ we obtain
+\[
+ \#\{0\le x<2^N:s_2(x)=j,\ |J_N(x)-N/2|>\epsilon N\}
+           \le Ke^{-bN}\binom Nj .
+\]
+The same bound holds with $s_2$ and $J_N$ interchanged. At count
+zero both rows are identically zero.
+
+For a fixed positive integer $x$, take $X_N=[x]_{2^N}$. Its digits
+are eventually zero, so each limiting component of the pair has rate
+at most one and \cref{entropy_rows} reads
+$0\le0$. Even the odd frequency $1/2$ for such a start would
+force a visit to one by \cref{lemma_odd_frequency}\textup{(1)}.
+After a visit the parities alternate, which precludes normality.

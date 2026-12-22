@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:30:28Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-16T21:07:10Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors
@@ -27,13 +27,11 @@ exact demand set HR ∧ WR ∧ CP); finite range decided to j = 117;
 mixed 2+1 rung met at candidate (Theorem M21-X); magnitude-3
 partition cycle-vacuous.
 
-[[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound/]]: Open door: G0 as a gcd UPPER bound. A fibration lemma sends every
-word at cell (K, A) to the unique primitive 3x+d cycle it
-realizes, with d = D/gcd(D, rho); so "no nontrivial cycles"
-becomes "gcd(rho, D) < D off the trivial-necklace powers" — the
-exact object of Bugeaud–Corvaja–Zannier / Levin subspace
-machinery. Sampled decay of log_D(gcd) is BCZ-shaped; the road is
-months-scale theory, unwalked.
+[[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|bcz_gcd_upper_bound/]]: Open question for positive shortcut cycles. Can a primitive
+word for a nontrivial candidate have full conductor gcd?
+Repetitions and even some primitive words rule out a
+uniform small log gcd on the unrestricted cells. Compare
+the reduced-cell target and the fixed-circuit estimate.
 
 [[research/g0_cycles/area1_shell_l372/doors/level_uniform_certificates/_index|level_uniform_certificates/]]: Dormant door: close shell strata at all levels by certificate
 primes alone. The saturation law prices it -- survivors scale as

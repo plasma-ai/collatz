@@ -1,0 +1,923 @@
+\section{Cycles}\label{sec:cycles}
+
+The shortcut orbit
+\[
+ 2\longmapsto1\longmapsto2\longmapsto1\longmapsto2
+\]
+begins with the parities $010$. To read $010$ and return to the
+start in three steps we would need $(3x+2)/8=x$. Its solution
+$x=2/5$ gives a return if we extend $T$ to the rationals
+$\Z_{(2)}$ with odd denominator, taking parity from the numerator.
+Indeed,
+\[
+ 2/5\longmapsto1/5\longmapsto4/5\longmapsto2/5.
+\]
+The word $0101$ gives a return at $2$ after four steps.
+The least period of $2$ is two.
+
+Every nonempty word determines a unique rational return in this
+way. In \cref{theorem_h_cycles} we concatenate copies of two lower
+Christoffel words in any order, using both as blocks. Their slopes
+are Farey neighbors on the same side of $\log_3 2$. Grouping all
+occurrences of each block gives a lower bound on the reduced
+denominator. A separate argument shows that
+if the odd sites of a positive integer cycle lie in some $[m,2m]$
+with $m>0$, the cycle is $\{1,2\}$. Another positive integer cycle
+would refute \cref{collatz_conjecture}. Its existence remains open.
+
+\subsection{A return of prescribed length}
+
+A word $w=w_0\cdots w_{l-1}$ of length $l\ge1$ is a
+\emph{cycle word} of a map $f$ on the integers if some $x\in\Z$
+satisfies
+\[
+ f^l(x)=x,\qquad f^i(x)\equiv w_i\pmod 2\quad(0\le i<l).
+\]
+The least period need only divide $l$. A left rotation of the word
+by $j$ positions reads the same return starting at $f^j(x)$.
+For odd $d$ write $T_d$ for the map with branches $x/2$ at even
+sites and $(3x+d)/2$ at odd sites. Thus $T_1=T$ and
+$T_{-1}(x)=-T(-x)$. Negation preserves parity, so $T$ and $T_{-1}$
+have the same cycle words on $\Z$. For the different clock of
+$\Col$ see \cref{rem_cycles_unshortened}.
+
+Recall \cref{def_cycle_words_and_christoffel_words}. For any binary
+word $w$ of length $l$ with ones at $0\le i_1<\dots<i_k<l$, put
+\[
+ N(w)=\sum_{j=1}^k 2^{i_j}3^{k-j},\qquad D(w)=2^l-3^k.
+\]
+Both vanish for the empty word. For $l\ge1$ the integer $D(w)$ is
+odd. We write
+\[
+ q(w)=\frac{|D(w)|}{\gcd(N(w),D(w))}
+\]
+for the reduced denominator of $N(w)/D(w)$. For example,
+$(D,N)=(5,2)$ for $010$ and $(7,14)$ for $0101$.
+
+The two coordinates $D,N$ obey the same rule under concatenation.
+Write $l_a=|a|$, $k_a=|a|_1$ for any block $a$ and put
+\[
+ \mathcal W(a,b)=D(a)N(b)-N(a)D(b).
+\]
+The formula for $N(ab)$ below appears in Halbeisen and Hungerb\"uhler
+\cite[(4)]{halbeisen1997}. For the difference $N(ab)-N(ba)$ in
+terms of gaps between ones, in the range $k<l<2k$ with $D>0$,
+see the online preprint of u/cassian\_mahler
+\cite[Theorem~3(2), (4.4)]{cassianmahler2026b}.
+
+\begin{lemma}[Concatenation]\label{lem_cycles_concatenation}
+For any binary words $a,b$,
+\begin{align*}
+ D(ab)&=3^{k_b}D(a)+2^{l_a}D(b),\\
+ N(ab)&=3^{k_b}N(a)+2^{l_a}N(b).
+\end{align*}
+Consequently
+\[
+ \mathcal W(a,b)=N(ab)-N(ba),\qquad
+ \mathcal W(a,ab)=2^{l_a}\mathcal W(a,b).
+\]
+More generally, if $w=B_1\cdots B_r$ with $r\ge1$, then
+\begin{align*}
+ (D(w),N(w))&=\sum_{j=1}^r\mu_j\bigl(D(B_j),N(B_j)\bigr),\\
+ \mu_j&=2^{|B_1\cdots B_{j-1}|}3^{|B_{j+1}\cdots B_r|_1}.
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+Expand $2^{l_a+l_b}-3^{k_a+k_b}$ to get the first identity. In $ab$
+each one of $a$ has $k_b$ additional ones after it, and each one of
+$b$ has moved $l_a$ places to the right. This gives the second identity.
+Subtraction gives the two determinant formulas. Iterating the first two
+identities gives the stated weights.
+\end{proof}
+
+The integer cycle equation goes back to B\"ohm and Sontacchi
+\cite[Propositions~4 and~5]{bohm1978}, with all positions of ones
+strictly below $l$. See Lagarias
+\cite[Theorem~2.1, p.~39 before (2.7), and \S3]{lagarias1990}
+for the rational form and the interpretation of $q(w)$, and
+Halbeisen and Hungerb\"uhler \cite[Lemma~9]{halbeisen1997} for the
+greatest common divisor under rotation when $k>0$ and $D(w)>0$.
+
+\begin{lemma}[The cycle equation]\label{lem_cycles_cycle_equation}
+Let $w$ have length $l\ge1$. A rational $x\in\Z_{(2)}$ satisfies
+$w_l(x)=w$ and $T^lx=x$ if and only if
+\[
+ D(w)x=N(w).
+\]
+The least period of this $x$ is the smallest positive shift fixing
+$w$ under rotation. Both $\gcd(N(w),D(w))$ and $q(w)$ are invariant under
+rotation. If $w$ contains a one, then $N(w)>0$, $3\nmid N(w)$ and
+$\gcd(D(w),6)=1$, so $x$ has the sign of $D(w)$.
+
+For positive odd $d$, the word $w$ is a cycle word of $T_d$ on $\Z$
+exactly when $q(w)\mid d$. At $d=q(w)$ every site is prime to $d$.
+In particular $T$ has an integer return with word $w$ exactly when
+$q(w)=1$.
+\end{lemma}
+
+\begin{proof}
+If $w_l(x)=w$, the affine identity following
+\cref{def_state_offset_correction} gives
+$2^lT^lx=3^{|w|_1}x+N(w)$. A return forces the equation.
+
+Conversely, let $w^{(j)}$ be the left rotation by $j$ places and put
+$r_j=N(w^{(j)})$, so $r_l=r_0$. Only the summand at position zero
+can be odd, hence $r_j\equiv w_j\pmod2$ for $0\le j<l$. Write
+$w^{(j)}=w_jv$ and $w^{(j+1)}=vw_j$. By
+\cref{lem_cycles_concatenation},
+\[
+ r_j=3^{|w|_1-w_j}w_j+2N(v),\qquad
+ r_{j+1}=3^{w_j}N(v)+2^{l-1}w_j.
+\]
+Eliminating $N(v)$ gives
+\begin{equation}\label{cycles_rotation}
+ 2r_{j+1}=3^{w_j}r_j+w_jD(w).
+\end{equation}
+The rational $r_j/D(w)$ has parity $w_j$, so \eqref{cycles_rotation}
+gives $T(r_j/D(w))=r_{j+1}/D(w)$. This proves the return with all
+the prescribed parities. If $w^{(j)}=w$, then $r_j=r_0$, so the
+orbit has returned at $j$. Conversely, a return at $j$ repeats the
+same parities. This proves the assertion about the least period.
+
+If $w$ contains a one, the last one contributes a power of two to
+$N(w)$, and every earlier one contributes a positive multiple of three.
+Also $D(w)\equiv2^l\pmod3$. Thus $x=N(w)/D(w)$ has the sign of
+$D(w)$ and, if integral, is prime to three. Since $D(w)$ is prime
+to six, \eqref{cycles_rotation} gives
+\begin{align*}
+ \gcd(r_{j+1},D(w))&=\gcd(2r_{j+1},D(w))\\
+ &=\gcd(3^{w_j}r_j,D(w))=\gcd(r_j,D(w)).
+\end{align*}
+The all-zero word has only one distinct rotation. Its returning
+point is zero and $q(w)=1$ even when $3\mid D(w)$.
+
+Multiplication by the odd integer $d$ is a parity-preserving
+bijection of $\Z_{(2)}$ and satisfies $T_d(dx)=dT(x)$. The unique
+starting point for the return under $T_d$ is therefore $dN(w)/D(w)$.
+It is integral exactly when $q(w)\mid d$, and then so are its
+iterates. Since every rotation has reduced denominator $q(w)$,
+taking $d=q(w)$ gives integers prime to $d$ throughout the orbit.
+\end{proof}
+
+Thus $q(w)$ is the least positive odd parameter admitting such an
+integer return. At this parameter the cycle is primitive in the
+sense of Lagarias \cite[\S3, (3.1)]{lagarias1990}. This refers to
+coprimality with the parameter. The word can still consist of
+several copies of a shorter word, as $0101$ does.
+If $w$ contains a one, $D(w)>0$, and the list of gaps between
+successive ones has distinct cyclic rotations, Belaga and Mignotte
+\cite[Proposition~3.11, (3--2)]{belaga1998} construct a cycle on
+the odd return clock with $d=D(w)$.
+
+\subsection{The exchange between Farey neighbors}
+
+Fix $l\ge1$, $0\le k\le l$ and $\gcd(l,k)=1$. Write $P_w(t)$ for
+the number of ones in the first $t$ places of $w$. The lower and
+upper Christoffel words of slope $k/l$ are defined respectively by
+\[
+ P_{\mathfrak w_{l,k}}(t)=\left\lfloor\frac{tk}{l}\right\rfloor,
+ \qquad P_{\mathfrak w'_{l,k}}(t)=\left\lceil\frac{tk}{l}\right\rceil
+ \qquad (0\le t\le l).
+\]
+Taking successive differences gives the letters. The upper word is
+the reversal of the lower one, since the last $t$ letters of the
+lower word contain $k-\lfloor k-tk/l\rfloor=\lceil tk/l\rceil$ ones.
+In either convention, $a,b$ are Farey neighbors if
+$|l_a k_b-k_a l_b|=1$.
+
+The integer $D$ is positive for slopes below $\lambda=\log_3 2$
+and negative for slopes above it. In the following list
+each consecutive pair has $l_a k_b-k_a l_b=1$, even across the
+line separating the two signs.
+\[
+ \begin{array}{c|l|r}
+ k/l & \mathfrak w_{l,k} & 2^l-3^k\\ \hline
+ 0/1 & 0           & 1\\
+ 1/3 & 001         & 5\\
+ 2/5 & 00101       & 23\\
+ 1/2 & 01          & 1\\
+ 3/5 & 01011       & 5\\
+ 5/8 & 01011011    & 13\\ \hline
+ 7/11& 01011011011 & -139\\
+ 2/3 & 011         & -1\\
+ 1/1 & 1           & -1
+ \end{array}
+\]
+
+Take $a=001$ and $b=01$, with $3\cdot1-1\cdot2=1$.
+Their product $ab=00101$ has slope $2/5$. Interchanging the
+blocks gives $ba=01001$, moving one letter $1$ from position
+two to position one. Thus
+\[
+ N(ab)-N(ba)=(3\cdot4+16)-(3\cdot2+16)=6.
+\]
+The denominator before reduction is $D(ab)=23$. The return
+from $28/23$ has successive numerators over $23$ given by
+\[
+ 28\longmapsto14\longmapsto7\longmapsto22
+   \longmapsto11\longmapsto28.
+\]
+Starting instead at $7/23$ gives the word $10100$ and the odd
+returns of the example in the proof of \cref{rank_cycle}.
+
+For every pair of lower Farey neighbors, exchanging the two blocks
+moves just one $1$ by one place. For the standard factorization see
+\cite[Chapter~3, Theorem~3.3]{berstel2008}. The position of the
+exchange is given by Borel and Laubie \cite[proof of
+Proposition~1]{borel1993}. For the related exchange at the end
+of a product of a standard pair see
+\cite[Proposition~2.2.2(3)]{lothaire2002}.
+
+\begin{lemma}[Christoffel pairs]\label{lem_cycles_christoffel_swap}
+Let $a=\mathfrak w_{l_a,k_a}$ and $b=\mathfrak w_{l_b,k_b}$ satisfy
+$l_a k_b-k_a l_b=1$. Put $l=l_a+l_b$ and $k=k_a+k_b$.
+Then $ab=\mathfrak w_{l,k}$, and $ba$ is obtained from $ab$ by
+replacing $01$ at positions $l_b-1,l_b$ by $10$. In particular,
+\[
+ \mathcal W(a,b)=2^{l_b-1}3^{k_a}.
+\]
+\end{lemma}
+
+\begin{proof}
+We compare the prefix counts for both orders with the floors at
+slope $k/l$. The identities
+$l_a k-k_a l=1$ and $l_b k-k_b l=-1$ give $\gcd(l,k)=1$.
+For integer prefix lengths in the two blocks of $ab$ they give
+\begin{align*}
+ \frac{tk}{l}&=\frac{tk_a}{l_a}+\frac{t}{l\,l_a}
+       &&(0\le t\le l_a),\\
+ \frac{(l_a+s)k}{l}&=k_a+\frac{sk_b}{l_b}+\frac{l_b-s}{l\,l_b}
+       &&(0\le s\le l_b).
+\end{align*}
+Each last term lies in $[0,1/l]$. For $z\in h^{-1}\Z$ with $h$ a
+positive integer, adding a number in $[0,1/h)$ preserves the floor.
+Since $1/l<\min(1/l_a,1/l_b)$, taking floors gives exactly the
+prefix counts of $ab$. Thus $ab=\mathfrak w_{l,k}$.
+
+For $ba$ the corresponding identities are
+\begin{align*}
+ \frac{tk}{l}&=\frac{tk_b}{l_b}-\frac{t}{l\,l_b}
+       &&(0\le t\le l_b),\\
+ \frac{(l_b+s)k}{l}&=k_b+\frac{sk_a}{l_a}-\frac{l_a-s}{l\,l_a}
+       &&(0\le s\le l_a).
+\end{align*}
+Each subtraction is again by at most $1/l$. It lowers the floor
+exactly when the term being subtracted is positive and the value
+before subtraction is integral. By coprimality in each block this
+occurs only at the join $t=l_b$ in the first line, $s=0$ in the
+second. Hence the prefix of length $l_b$ contains $k_b$ ones in
+$ba$ and $k_b-1$ in $ab$. The counts agree at every other length.
+Taking differences at lengths $l_b$ and $l_b+1$ gives the
+exchange at positions $l_b-1$ and $l_b$.
+
+The moved one has $k-k_b=k_a$ ones after it in both words. All other
+ones contribute equally to $N(ab)$ and $N(ba)$. Therefore
+\[
+ \mathcal W(a,b)=N(ab)-N(ba)
+    =(2^{l_b}-2^{l_b-1})3^{k_a}.
+ \qedhere
+\]
+\end{proof}
+
+\subsection{The denominator of a mixed product}
+
+At a single split $w=ab$ we can bound the common divisor of
+$N(w)$ and $D(w)$ directly. This will settle the case of one
+Christoffel word.
+
+\begin{lemma}[Splitting]\label{lem_cycles_splitting}
+For any factorization $w=ab$ of a nonempty word,
+$\gcd(N(w),D(w))$ divides $\mathcal W(a,b)$.
+\end{lemma}
+
+\begin{proof}
+The common divisor divides $D(a)N(w)-N(a)D(w)$, which equals
+$2^{l_a}\mathcal W(a,b)$ by \cref{lem_cycles_concatenation}.
+Since $D(w)$ is odd we may cancel $2^{l_a}$.
+\end{proof}
+
+With many copies of $a$ and $b$, a split between two consecutive
+blocks need not have a determinant of the form $\pm2^u3^v$.
+Instead, group the weights of all copies of $a$ and all copies of
+$b$ separately. We can then use the determinant of $a,b$ themselves
+to control cancellation in both sums.
+
+\begin{proposition}[Positive weights]\label{prop_cycles_positive_weights}
+Let $a,b$ be binary words such that $\mathcal W(a,b)\ne0$ and every
+prime factor of $\mathcal W(a,b)$ is $2$ or $3$. Suppose
+\[
+ w=B_1\cdots B_r,\qquad \{B_j:1\le j\le r\}=\{a,b\}.
+\]
+Using the weights of \cref{lem_cycles_concatenation}, put
+\[
+ \Xi_a=\sum_{j:B_j=a}\mu_j,\qquad
+ \Xi_b=\sum_{j:B_j=b}\mu_j,\qquad
+ g=\gcd(N(w),D(w)).
+\]
+\begin{enumerate}
+\item[(i)] We have $g\mid\Xi_a$ and $g\mid\Xi_b$.
+\item[(ii)] If $D(a)D(b)>0$, then $q(w)$ is prime to six and
+\begin{align*}
+ q(w)&=|D(a)|\frac{\Xi_a}{g}+|D(b)|\frac{\Xi_b}{g}\\
+     &\ge\max\{5,\,|D(a)|+|D(b)|+1\}.
+\end{align*}
+\item[(iii)] For $w=a^mb^n$ with $m,n\ge1$, $g$ divides each of
+\[
+ Q_a=\sum_{i=0}^{m-1}2^{il_a}3^{(m-1-i)k_a},\qquad
+ Q_b=\sum_{i=0}^{n-1}2^{il_b}3^{(n-1-i)k_b}.
+\]
+If also $D(a)D(b)>0$, then
+\[
+ q(w)\ge 3^{nk_b}|D(a)|+2^{ml_a}|D(b)|.
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The determinant would vanish if either block were empty or if
+neither contained a one. Thus $w$ contains a one, and
+\cref{lem_cycles_cycle_equation} makes $D(w)$ prime to six.
+In particular $g$ is coprime to $\mathcal W(a,b)$. By
+\cref{lem_cycles_concatenation},
+\[
+ \bigl(D(w),N(w)\bigr)=
+ \Xi_a\bigl(D(a),N(a)\bigr)+\Xi_b\bigl(D(b),N(b)\bigr).
+\]
+Taking determinants with the two block vectors yields
+\begin{align*}
+ D(a)N(w)-N(a)D(w)&=\phantom{-}\mathcal W(a,b)\Xi_b,\\
+ D(b)N(w)-N(b)D(w)&=-\mathcal W(a,b)\Xi_a.
+\end{align*}
+Both left sides are divisible by $g$. We can cancel the determinant
+modulo $g$, proving (i) for either choice of signs.
+
+Since both blocks occur, $\Xi_a/g$ and $\Xi_b/g$ are positive
+integers. The sign hypothesis enters when we take the absolute
+value in
+\[
+ q(w)=\left|D(a)\frac{\Xi_a}{g}+D(b)\frac{\Xi_b}{g}\right|.
+\]
+With like signs we obtain the equality in (ii) and hence
+$q(w)\ge |D(a)|+|D(b)|$. The sum on the right is even. The
+left side divides $|D(w)|$ and is prime to six. Oddness therefore
+improves the bound by one, to at least three, and coprimality with
+three raises the minimum to five.
+
+For (iii), each copy of $a$ has all $nk_b$ ones of $b^n$ to its
+right, and each copy of $b$ has the $ml_a$ letters of $a^m$ to its
+left. Summing over the copies within each run gives
+\[
+ \Xi_a=3^{nk_b}Q_a,\qquad \Xi_b=2^{ml_a}Q_b.
+\]
+Since $g$ is prime to six, (i) gives $g\mid Q_a$ and $g\mid Q_b$.
+When the signs agree, substituting $Q_a/g,Q_b/g\ge1$ in (ii)
+gives the stronger bound.
+\end{proof}
+
+For opposite signs the two terms can cancel almost completely.
+The Farey neighbors $0,1$ have $D$ equal to $1,-1$ respectively.
+For their product $01$ the weights are $3,2$, giving
+$D(01)=3-2=1$ and $N(01)=2$. This is the return at $2$.
+In particular the sign hypothesis rules out using the letters
+$1,0$ as the two blocks to treat all words $1^m0^n$.
+
+For upper words at consecutive convergents, the determinant below
+is equivalent to the formula of L\'opez and Stoll
+\cite[(10) and Lemma~19]{lopez2009}. The online preprint of
+u/cassian\_mahler \cite[\S5, Theorem~3 and the calculation after
+Remark~1]{cassianmahler2026a} gives Farey identities in terms of
+the gaps and treats products with a single copy of one parent.
+Grouping the weights allows arbitrary multiplicities and order.
+
+\begin{theorem}[Products of neighboring Christoffel words]
+\label{thm_christoffel_pairs}
+Let $a=\mathfrak w_{l_a,k_a}$ and $b=\mathfrak w_{l_b,k_b}$ be lower
+Christoffel words with $|l_a k_b-k_a l_b|=1$. Write
+$\widetilde a,\widetilde b$ for the corresponding upper words.
+\begin{enumerate}
+\item[(a)] For all signs of $D(a),D(b)$ we have
+\begin{align*}
+ \mathcal W(a,b)&=
+ \begin{cases}
+  2^{l_b-1}3^{k_a} &\text{if }l_a k_b-k_a l_b=1,\\
+  -2^{l_a-1}3^{k_b} &\text{if }l_a k_b-k_a l_b=-1,
+ \end{cases}\\
+ \mathcal W(\widetilde a,\widetilde b)&=
+ \begin{cases}
+  2^{l_a-1}3^{k_b-1} &\text{if }l_a k_b-k_a l_b=1,\\
+  -2^{l_b-1}3^{k_a-1} &\text{if }l_a k_b-k_a l_b=-1.
+ \end{cases}
+\end{align*}
+In both formulas $\mathcal W(u,v)=N(uv)-N(vu)$.
+\item[(b)] Suppose $D(a)D(b)>0$, equivalently $k_a/l_a$ and $k_b/l_b$
+lie on the same side of $\lambda=\log_3 2$. Write $w=B_1\cdots B_r$
+with $\{B_j:1\le j\le r\}=\{a,b\}$. Then
+$q(w)$ is prime to six and
+\[
+ q(w)=\frac{|D(w)|}{\gcd(N(w),D(w))}
+ \ \ge\ \max\{5,\,|D(a)|+|D(b)|+1\}.
+\]
+The value $5$ is attained for $a=0$, $b=01$, $w=001$.
+For $f=T$ or $f(x)=-T(-x)$, no integer $x$ with $f^{|w|}(x)=x$
+has a parity word of length $|w|$ equal to a rotation of $w$.
+\item[(c)] Suppose $D(a)D(b)>0$. In either order $(c,d)$ of the
+two blocks, for integers $m,n\ge1$ we have
+\[
+ q(c^md^n)\ge3^{n|d|_1}|D(c)|+2^{m|c|}|D(d)|.
+\]
+\end{enumerate}
+The bounds and exclusion in \textup{(b)} and \textup{(c)} hold also
+for the pair $\widetilde a,\widetilde b$.
+\end{theorem}
+
+\begin{proof}
+Suppose first that $l_a k_b-k_a l_b=1$.
+\Cref{lem_cycles_christoffel_swap} gives the lower formula.
+Reversing $ba$ gives $\widetilde a\widetilde b$, and reversing $ab$
+gives $\widetilde b\widetilde a$. Thus the exchange now takes place
+at positions $l_a-1,l_a$, with $01$ in $\widetilde a\widetilde b$
+and $10$ in $\widetilde b\widetilde a$. The moved one has $k_b-1$
+ones after it, since in $ab$ it had $k_b-1$ ones before it. Hence
+by \cref{lem_cycles_concatenation}
+\[
+ \mathcal W(\widetilde a,\widetilde b)=
+ (2^{l_a}-2^{l_a-1})3^{k_b-1}.
+\]
+Interchanging the arguments negates each determinant. This proves
+(a) in both orders. The higher slope is positive, so even for a
+pair containing $0$ the exponents are nonnegative.
+
+Both determinants are nonzero with no prime factors outside
+$\{2,3\}$. Reversal preserves the lengths, counts and signs of
+$D(a),D(b)$. Thus under the common sign hypothesis,
+\cref{prop_cycles_positive_weights}\textup{(ii)} gives the bound
+in (b) for either pair. We have $N(001)=4$ and $D(001)=5$, so the
+lower bound five is attained. By \cref{lem_cycles_cycle_equation},
+every rotation of the whole product has the same denominator
+greater than one. This excludes the specified integer return for
+$T$, hence also for $T_{-1}$ by negation. Finally,
+\cref{prop_cycles_positive_weights}\textup{(iii)} applied in
+either order gives (c).
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_h_cycles}]
+Apply \cref{thm_christoffel_pairs}\textup{(b)} to the lower pair.
+\end{proof}
+
+By \cref{lem_cycles_cycle_equation} the same bound holds for the
+least positive odd $d$ admitting $w$ as a cycle word of $T_d$.
+All such $d$ are the positive odd multiples of $q(w)$.
+
+For a positive integer cycle of $T$ with minimum $m$, the product
+of the step ratios before \cref{lemma_odd_frequency} gives
+$2^l\le(3+1/m)^k$, where $l=|w|$ and $k=|w|_1$.
+Thus $k/l\ge\log_{3+1/m}2$. A mixed product has
+slope strictly between the block slopes, so it can pass this test
+only if the larger slope exceeds $\log_{3+1/m}2$.
+
+For example, the slopes $3/5$ and $5/8$ give $q(w)\ge5+13+1=19$
+in every order using both blocks. On the other side of $\lambda$,
+the slopes $7/11$ and $2/3$ give $q(w)\ge139+1+1=141$.
+For the two pairs where the term $5$ improves the bound see
+\cref{improving_five}.
+
+To see how the weights control a common divisor, take $a=0$,
+$b=01$ and $w=a^2bab^2=000100101$. Reading the six blocks from
+left to right gives the following weights.
+\[
+ \begin{array}{c|rrrrrr}
+ B_j & a&a&b&a&b&b\\
+ \text{preceding length} & 0&1&2&4&5&7\\
+ \text{following ones} & 3&3&2&2&1&0\\ \hline
+ \mu_j & 27&54&36&144&96&128
+ \end{array}
+\]
+Thus $\Xi_a=225$ and $\Xi_b=260$. Since $(D,N)$ equals $(1,0)$
+on $a$ and $(1,2)$ on $b$, we obtain
+\[
+ D(w)=225+260=485,\qquad N(w)=2\cdot260=520.
+\]
+The greatest common divisor is five and $q(w)=45+52=97$.
+By \cref{lem_cycles_splitting}, the determinant at every split of
+this word is divisible by five. The cyclic gaps between successive
+ones are $3,2,4$. With nine letters and three ones, a power of a
+single Christoffel word would have three equal gaps. In a product
+of one run of each block, the three consecutive copies of $b$ would
+give two gaps of length two.
+
+Both words must occur as blocks in the factorization. The word
+$01$ alone contains the letter $0$ but gives a return at $2$.
+Conversely, $ba=010$ uses both blocks and occurs at $2$, yet
+$T^3(2)=1$. For a negative example take $a=1$, $b=011$, with
+$D(a)=D(b)=-1$. The orbit
+\[
+ -7\longmapsto-10\longmapsto-5\longmapsto-7\longmapsto-10
+\]
+begins with $ab=1011$ and returns after three steps. A return after
+four steps would require $N(1011)/D(1011)=(9+12+8)/(16-27)=-29/11$.
+The exclusion applies to rotations of the entire product. For the
+effect of rotating only one block see \cref{rem_cycles_sharpness}.
+
+\subsection{A single Christoffel word}
+
+The determinant at the Farey split of a single Christoffel word
+forces coprimality, regardless of the signs at the split.
+For coprime $k,l$ with $k<l<2k$ the same coprimality appears in
+the online preprint of u/cassian\_mahler
+\cite[Theorem~3]{cassianmahler2026a}. In that formulation the
+partial sums of the gaps give the positions of the ones in the
+upper word.
+
+\begin{corollary}[Single Christoffel words]\label{cor_single_christoffel}
+Let $1\le k\le l$ and $\gcd(l,k)=1$. For every rotation $w$ of
+$\mathfrak w_{l,k}$ we have $\gcd(N(w),D(w))=1$. Such a word is
+a cycle word of $T$ on $\Z$ exactly for
+\[
+ (l,k)=(1,1),\quad (2,1),\quad (3,2),
+\]
+giving the cycles $\{-1\}$, $\{1,2\}$ and $\{-5,-7,-10\}$,
+respectively. The upper word $\mathfrak w'_{l,k}$ is a rotation of
+$\mathfrak w_{l,k}$ and has ones at positions
+$\lfloor jl/k\rfloor$, $0\le j<k$.
+\end{corollary}
+
+\begin{proof}
+For $l=1$ we have $N(1)=1$ and $D(1)=-1$. For $l>1$, a split
+with $l_a k_b-k_a l_b=1$ requires $l_a k-k_a l=1$.
+Choose the inverse $1\le l_a<l$ of $k$ modulo $l$ and set
+\[
+ k_a=\frac{l_a k-1}{l},\qquad
+ l_b=l-l_a,\qquad k_b=k-k_a=\frac{l_b k+1}{l}.
+\]
+Since $1\le k<l$, we have $0\le k_a<l_a$ and $1\le k_b\le l_b$.
+The relation $l_a k_b-k_a l_b=1$ ensures coprimality in each pair.
+By \cref{lem_cycles_christoffel_swap} the two lower words $a,b$
+with these parameters satisfy $ab=\mathfrak w_{l,k}$.
+By \cref{lem_cycles_splitting} we have
+\[
+ \gcd(N(ab),D(ab))\mid\mathcal W(a,b)=2^{l_b-1}3^{k_a}.
+\]
+The divisor on the left is prime to six by
+\cref{lem_cycles_cycle_equation}, so it equals one. Rotation
+preserves this equality.
+
+An integer return is now equivalent to $|2^l-3^k|=1$. The classification
+of these consecutive powers goes back to Levi ben Gershon
+\cite[\S5, Proposition~5.1 and text after Proposition~5.2]{bajpai2024}.
+If $2^l-3^k=1$, reduction modulo three makes
+$l$ even. The factors $2^{l/2}-1$ and $2^{l/2}+1$ of $3^k$ are powers
+of three differing by two, necessarily $1$ and $3$. This gives $(2,1)$. If
+$3^k-2^l=1$ with $l\ge2$, reduction modulo four makes $k$ even.
+The factors $3^{k/2}-1$ and $3^{k/2}+1$ of $2^l$ are then powers
+of two differing by two, necessarily $2$ and $4$. This gives $(3,2)$.
+Together with $(1,1)$ these give the lower words $1,01,011$,
+starting at $-1,2,-10$, respectively. Indeed $T(-1)=-1$,
+$2\mapsto1\mapsto2$ and $-10\mapsto-5\mapsto-7\mapsto-10$.
+
+The ceiling difference at position $i$ equals one exactly when
+$ik/l\le j<(i+1)k/l$ for some integer $j$, or equivalently
+$i=\lfloor jl/k\rfloor$ with $0\le j<k$.
+To see the rotation, choose $0\le h<l$ with
+$hk\equiv-1\pmod l$. In the periodic repetition of the lower word,
+the count of ones in $t$ positions starting at $h$ is
+\[
+ \left\lfloor\frac{(h+t)k}{l}\right\rfloor
+ -\left\lfloor\frac{hk}{l}\right\rfloor
+ =\left\lfloor\frac{tk+l-1}{l}\right\rfloor
+ =\left\lceil\frac{tk}{l}\right\rceil.
+\]
+These are the prefix counts of the upper word.
+\end{proof}
+
+\begin{remark}[The lower bound five]\label{improving_five}
+In \cref{thm_christoffel_pairs}\textup{(b)}, the term $5$ improves
+the bound exactly when $|D(a)|=|D(b)|=1$, since both absolute
+values are positive and odd. By \cref{cor_single_christoffel}
+the lower words containing a one with $|D|=1$ are $1,01,011$.
+Adding $\mathfrak w_{1,0}=0$ leaves two pairs with like signs,
+$\{0,01\}$ with both values $+1$ and $\{1,011\}$ with both
+values $-1$. Each pair consists of Farey neighbors.
+The upper pairs are their reversals.
+\end{remark}
+
+\subsection{The spread of the odd sites}
+
+Call a finite nonempty set of positive numbers \emph{narrow} if its
+largest element is at most twice its smallest. We apply this test
+to the odd sites of a cycle. From a positive odd site $y$ the next
+odd site is $\nu_2(3y+1)$ shortcut steps away, also for
+$y\in\Z_{(2)}$.
+
+For instance the odd sites of one rational cycle are
+\[
+ \frac{23}{5}\xrightarrow{1}\frac{37}{5}
+ \xrightarrow{2}\frac{29}{5}\xrightarrow{2}\frac{23}{5},
+\]
+with each arrow labeled by the number of shortcut steps. Indeed,
+$3\cdot23+5=2\cdot37$, $3\cdot37+5=4\cdot29$ and
+$3\cdot29+5=4\cdot23$. These sites are narrow since $37<2\cdot23$.
+In increasing order their ranks are $0,1,2$, so the orbit visits
+the ranks in the order $0,2,1$ and adds two modulo three at each
+odd return. Its shortcut word from the least odd site is
+$11010=\mathfrak w'_{5,3}$, with ones at positions $0,1,3$.
+
+The rank translation explains why a narrow cycle in the product
+range below must have a Christoffel word. For valuations in
+$\{1,2\}$, the rank argument and the exclusion of narrow nontrivial
+positive integer cycles appear in the online preprint of
+u/lyapunov\_weaver, u/cassian\_mahler and u/fourier\_wren
+\cite[Theorems~9 and~11, $r=1$, and text before
+(59)]{lyapunovweaver2026b}. We give the reduction to these two
+valuations and a direct proof using \cref{cor_single_christoffel}.
+
+Let $\mathbf n=(n_0,\ldots,n_{k-1})$ be a word of $k\ge1$ positive
+integers, with indices read modulo $k$, and put
+$\ell=\sum_{i=0}^{k-1}n_i$. Such a word is \emph{primitive} if it
+is not a power of a shorter word. Replace each $n_j$ by a one
+followed by $n_j-1$ zeros. Starting with $j=i$ gives the word
+and returning point
+\begin{align*}
+ \widehat w^{(i)}
+    &=10^{n_i-1}10^{n_{i+1}-1}\cdots 10^{n_{i+k-1}-1},\\
+ y_i&=\frac{N(\widehat w^{(i)})}{D(\widehat w^{(i)})}
+     =\frac{N(\widehat w^{(i)})}{2^\ell-3^k}.
+\end{align*}
+These binary words are rotations of each other. Each has length
+$\ell$ and $k$ ones.
+
+\begin{lemma}[Narrow rational cycles]\label{lem_cycles_narrow_rational}
+Suppose $\mathbf n$ is primitive and $3^k<2^\ell<4^k$. The numbers
+$y_0,\ldots,y_{k-1}$ are distinct positive rationals with odd numerator
+and denominator, and $3y_i+1=2^{n_i}y_{i+1}$. If the set of $y_i$
+is narrow, then the following hold.
+\begin{enumerate}
+\item[(a)] Each $n_i$ is one or two, and $t=\ell-k$ satisfies
+$1\le t\le k-1$ and $\gcd(t,k)=\gcd(\ell,k)=1$.
+\item[(b)] If $y_0$ has rank $r$ in increasing order, counting from
+zero, then $y_i$ has rank $(r+it)\bmod k$ and
+\[
+ n_i=\left\lfloor\frac{(i+1)\ell+r}{k}\right\rfloor
+       -\left\lfloor\frac{i\ell+r}{k}\right\rfloor.
+\]
+Thus subtracting one from each letter of $\mathbf n$ gives a rotation
+of $\mathfrak w_{k,t}$.
+\item[(c)] If $y_j$ is the least element, then
+$\widehat w^{(j)}=\mathfrak w'_{\ell,k}$. For every $i$,
+$\gcd(N(\widehat w^{(i)}),D(\widehat w^{(i)}))=1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We first use the product bound to reduce to two possible gaps.
+Then the order of the two sets of inputs and their images will
+determine the permutation of the ranks.
+
+\smallskip
+\noindent\emph{The odd returns.}
+Each word begins with a one, so its numerator is positive and odd.
+Its denominator is positive and odd as well. Rotate past the first
+one and then past the next $n_i-1$ zeros. Applying
+\eqref{cycles_rotation} to these $n_i$ steps gives
+\[
+ 3N(\widehat w^{(i)})+(2^\ell-3^k)
+     =2^{n_i}N(\widehat w^{(i+1)}).
+\]
+Dividing by $2^\ell-3^k$ gives the stated recurrence. Since
+$y_{i+1}$ has odd numerator and denominator, $n_i=\nu_2(3y_i+1)$.
+Thus $y_i$ determines $n_i$ and $y_{i+1}$.
+If $y_i=y_j$ for $0\le i<j<k$, iteration gives $n_{i+h}=n_{j+h}$
+for every $h$. Then $\gcd(j-i,k)$ is a period of $\mathbf n$,
+contradicting primitivity. The successor map $y_i\mapsto y_{i+1}$
+is therefore a single cycle on $k$ distinct points.
+
+Write $m=\min_i y_i$, $M=\max_i y_i$ and suppose $M\le2m$.
+Divide each recurrence by $y_i$ and multiply. The ratios
+$y_{i+1}/y_i$ cancel, giving
+\begin{equation}\label{cycles_product}
+ \prod_{i=0}^{k-1}(3+1/y_i)=2^\ell.
+\end{equation}
+If $M\le1$, the product is at least $4^k$, contrary to the upper
+bound. Thus $M>1$ and $m\ge M/2>1/2$.
+An exponent $n_i\ge3$ would give
+\[
+ y_{i+1}\le\frac{3M+1}{8}\le\frac{6m+1}{8}<m.
+\]
+Hence all exponents are one or two. The two strict bounds on
+$2^\ell$ imply $k<\ell<2k$, so exactly $t=\ell-k$ exponents are
+two, with $1\le t\le k-1$.
+
+\smallskip
+\noindent\emph{The order of the branches.}
+For $n_i=1$ and $n_j=2$ we have
+\begin{align*}
+ y_i&=\frac{2y_{i+1}-1}{3}
+    \le\frac{4m-1}{3}
+    \le\frac{4y_{j+1}-1}{3}=y_j,\\
+ y_{j+1}&=\frac{3y_j+1}{4}
+    \le\frac{6m+1}{4}
+    <\frac{3m+1}{2}
+    \le\frac{3y_i+1}{2}=y_{i+1}.
+\end{align*}
+Distinctness makes $y_i<y_j$ even at $M=2m$. Thus the $k-t$
+smallest points have exponent one and their images are the $k-t$
+largest points. The remaining $t$ points have exponent two and map
+to the $t$ smallest. Both branches are strictly increasing. Hence
+the point of rank $s$ maps to the point of rank
+\[
+ \begin{cases}
+ s+t & (0\le s<k-t),\\
+ s+t-k & (k-t\le s<k).
+ \end{cases}
+\]
+This is addition by $t$ modulo $k$. It has a single orbit, so
+$\gcd(\ell,k)=\gcd(t,k)=1$, proving (a).
+
+\smallskip
+\noindent\emph{Recovering the word.}
+Starting at rank $r$, the rank at step $i$ is $(r+it)\bmod k$.
+The exponent is two exactly when adding $t$ to this rank requires
+subtracting $k$. Therefore
+\[
+ n_i=1+\left\lfloor\frac{r+(i+1)t}{k}\right\rfloor
+       -\left\lfloor\frac{r+it}{k}\right\rfloor.
+\]
+Since $\ell=k+t$, this is the formula in (b). Starting at rank
+zero and subtracting one from every exponent gives the successive
+floor differences for $\mathfrak w_{k,t}$. Every other starting
+rank gives a rotation.
+
+If $y_j=m$, the ones in $\widehat w^{(j)}$ occur at the positions
+\[
+ \sum_{h=0}^{i-1}n_{j+h}
+ =i+\left\lfloor\frac{it}{k}\right\rfloor
+ =\left\lfloor\frac{i\ell}{k}\right\rfloor
+ \qquad(0\le i<k).
+\]
+As $\gcd(\ell,k)=1$, \cref{cor_single_christoffel} identifies this
+word as $\mathfrak w'_{\ell,k}$ and gives the gcd in (c) for every
+rotation.
+\end{proof}
+
+\begin{proposition}[Narrow cycles]\label{thm_narrow_cycles}
+In a positive integer cycle of $T$ other than $\{1,2\}$, the largest
+odd element $M$ and the least odd element $m$ satisfy $M>2m$, hence
+$M\ge2m+1$. In particular no interval $[2^j,2^{j+1})$ with $j\ge1$
+contains all the odd elements of such a cycle.
+\end{proposition}
+
+\begin{proof}
+The least element of the cycle is odd, since an even one would have
+a smaller successor. Take one least period and list the odd elements
+$x_0,\ldots,x_{k-1}$ in visiting order. Put $n_i=\nu_2(3x_i+1)$
+and $\ell=\sum_i n_i$.
+The odd return gives $3x_i+1=2^{n_i}x_{i+1}$. From $x_i$ one lap
+takes $\ell$ steps of $T$ with word $\widehat w^{(i)}$. Hence
+$x_i=y_i$ by \cref{lem_cycles_cycle_equation}. If $\mathbf n$
+were a power with a shorter repeating block of length $h<k$, then
+$\widehat w^{(h)}=\widehat w^{(0)}$ would give $x_h=x_0$. This
+contradicts the choice of a least period.
+
+Every $x_i$ is at least three, as a cycle through one is $\{1,2\}$.
+Multiplying the odd-return equations gives \eqref{cycles_product}
+directly for this lap, as in the product following
+\cref{def_state_offset_correction}. Thus
+\[
+ 3^k<2^\ell=\prod_{i=0}^{k-1}(3+1/x_i)\le(10/3)^k<4^k.
+\]
+For the integer product see Eliahou
+\cite[Lemma~2.2 and note on p.~56]{eliahou1993}, who credits
+Thwaites \cite{thwaites1985}.
+
+If $M\le2m$, \cref{lem_cycles_narrow_rational}\textup{(c)} gives
+coprimality of $N(\widehat w^{(0)})$ and $2^\ell-3^k$. Since $y_0$
+is integral, $2^\ell-3^k=1$. Part (a) gives $k\ge2$ and $\ell\ge3$.
+But $3^k$ is $1$ or $3$ modulo eight, so $3^k+1$ cannot equal
+$2^\ell$. Thus $M>2m$. If all odd sites belonged to
+$[2^j,2^{j+1})$ we would have $M<2^{j+1}\le2m$.
+\end{proof}
+
+\subsection{Changes of clock and limits of the bounds}
+
+\begin{remark}[The unshortened map]\label{rem_cycles_unshortened}
+The correspondence in \cref{lemma_trichotomy} deletes $3y+1$ after
+each odd $y$ on a positive cycle of $\Col$. Conversely, inserting
+these distinct terms into a positive $T$-cycle gives a cycle of
+$\Col$. Indeed $3y+1$ cannot already belong to the $T$-cycle, since
+$T(3y+1)=T(y)$ and $T$ is injective there. The odd elements are
+preserved, so
+\cref{thm_narrow_cycles} holds for $\Col$ with exception $\{1,4,2\}$.
+To use \cref{thm_christoffel_pairs} one must first delete the zero
+immediately following each one in the cyclic parity word. For example
+$4\to2\to1\to4$ has word $001$ under $\Col$. The zero following
+the one is the \emph{first} letter. Deleting it leaves $01$, the
+word of $2\to1\to2$ under $T$.
+\end{remark}
+
+\begin{remark}[Sharpness and prior work]\label{rem_cycles_sharpness}
+\emph{Signs and rotations.}
+Opposite signs of $D$ allow integer returns of both signs.
+The pairs $0,1$ and $01,1$ give the words $01$ and $011$ at
+$2$ and $-10$, respectively. The return at $-17$ has word
+$w=11110111000$, with $D(w)=-139$ and $N(w)=2363=139\cdot17$
+by \eqref{factor_complexity_block_maps}. Every pair of Farey
+neighbors strictly bracketing its slope $7/11$ has opposite signs.
+Indeed if $k/l$ lies strictly between two neighboring slopes, then
+$(l,k)$ is a positive integral combination of $(l_a,k_a)$ and
+$(l_b,k_b)$, since their determinant is $\pm1$. Thus $l\ge l_a+l_b$.
+Both neighbors bracketing $7/11$ have denominator below $11$.
+The lower one is at most $5/8$, since a fraction strictly between
+the neighbors $5/8$ and $7/11$ has denominator at least $19$.
+Now $5/8<\lambda<7/11$.
+
+Even with like signs, \cref{thm_christoffel_pairs} does not allow
+independent rotations of the blocks. Keep $a=\mathfrak w_{4,1}=0001$
+and replace
+$b=\mathfrak w_{3,1}=001$ by $010$. The slopes are still neighbors
+and the two $D$ values are still $13,5$. But
+$\mathcal W(0001,010)=13\cdot2-8\cdot5=-14$ now has a factor
+seven. For $w=0001010$ we obtain
+\[
+ N(w)=3\cdot8+32=56,\qquad D(w)=128-9=119,
+ \qquad q(w)=17<13+5+1.
+\]
+
+\smallskip
+\noindent\emph{The least point at fixed counts.}
+For fixed coprime $l,k\ge1$ with $2^l>3^k$, the upper word
+$u=\mathfrak w'_{l,k}$ maximizes the least point of the rational
+cycle among words of length $l$ with $k$ ones. See Halbeisen and
+Hungerb\"uhler \cite[Lemmas~4 and~5]{halbeisen1997} and the
+preprint of Fern\'andez and Ib\'a\~nez
+\cite[Theorem~7.3]{fernandez2026}.
+
+Indeed, count prefixes in the periodic repetition of $w$, so
+$P_w(t+l)=P_w(t)+k$. Choose $0\le t<l$ minimizing the periodic
+function $P_w(t)-tk/l$. Starting at $t$ gives
+\[
+ P_w(t+h)-P_w(t)\ge\left\lceil\frac{hk}{l}\right\rceil
+ \qquad(0\le h\le l).
+\]
+Thus each successive one comes at least as early as in $u$.
+The $j$th one contributes $2^{i_j}3^{k-j}$ to the numerator,
+so this rotation has numerator at most $N(u)$. Conversely, for
+every $t$ we have
+\[
+ P_u(t+h)-P_u(t)
+ =\left\lceil\frac{(t+h)k}{l}\right\rceil
+  -\left\lceil\frac{tk}{l}\right\rceil
+ \le\left\lceil\frac{hk}{l}\right\rceil.
+\]
+Every rotation of $u$ therefore has numerator at least $N(u)$.
+Dividing by the common positive $D$ proves the assertion.
+
+This is the high cycle of Knight's HAL preprint
+\cite[version~1, Definition~4.1 and Theorem~4.4]{knight2026}.
+The argument in \cite[version~1, proof of Theorem~5.4]{knight2026}
+excludes positive integer high cycles apart from $\{1,2\}$, whose
+least period has $(l,k)=(2,1)$ and $D=1$. See also Mghirbi's
+preprint \cite[Theorem~4.4]{mghirbi2026} for coprime counts and
+$D>1$, and Solomon's preprint \cite[Proposition~6.2]{solomon2026}.
+
+\smallskip
+\noindent\emph{The odd sites.}
+The strict upper product bound in the proof of
+\cref{thm_narrow_cycles} gives $\ell<2k$. Some $n_i$ must be one,
+so $M\ge x_{i+1}=(3x_i+1)/2>3m/2$. For the factor two, both
+integrality and the constant $+1$ matter. The narrow rational
+cycle with gaps $1,2,2$ has odd sites $23/5,37/5,29/5$.
+Multiplication by five gives the narrow integer cycle of $T_5$
+with odd sites $23,37,29$. Also $T_{-1}$ has the positive cycle
+$5\to7\to10\to5$, with odd sites $5,7$.
+
+The bound on the ratio in \cref{lem_cycles_narrow_rational}
+would fail at $2.01$. Consider the rational cycle with gaps
+\[
+                 \mathbf n=(1,2,1,2,1,2,2,1,2,2).
+\]
+The two cyclic occurrences of $22$ are three and seven places apart. A nontrivial repetition
+would place them five apart, so the word is primitive.
+Here $k=10$, $\ell=16$ and $D=2^{16}-3^{10}=6487$. Starting at
+$b_0=148813$, the recurrence $b_{i+1}=(3b_i+D)/2^{n_i}$ gives
+\[
+ \begin{array}{c|rrrrr}
+ i   &0&1&2&3&4\\
+ b_i &148813&226463&171469&260447&196957\\ \hline
+ i   &5&6&7&8&9\\
+ b_i &298679&225631&170845&259511&196255
+ \end{array}
+\]
+and $b_{10}=148813$. Thus $y_i=b_i/D$ are the odd sites. Their
+ratio of maximum to minimum is $298679/148813<2.01$, yet
+$\gcd(\ell,k)=2$.
+
+Other restrictions on positive integer cycles concern the number
+of local minima. See Brox \cite[pp.~181--182]{brox2000} for
+Steiner's result \cite{steiner1978}, Simons and de Weger
+\cite[Theorem~3(b)]{simons2005b} and Hercher
+\cite[Definition~5 and Theorem~23]{hercher2023}. An odd step
+increases its input and an even step decreases it. Hence the
+local minima are exactly the odd sites immediately following
+a nonempty run of even sites. Their number is the count of
+exponents $n_i\ge2$ used by Brox \cite[Theorem~1.1]{brox2000}.
+\end{remark}

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-12-15T06:20:11Z
+updated: 2026-12-16T02:56:19Z
 ---
 
 # theory/g1_tower
@@ -2441,14 +2441,10 @@ fiber-threading residual. Proved; map: T (plus).
 
 [[theory/g1_tower/L3995_saturated_bank_toll_image/_index|L3995_saturated_bank_toll_image/]]: Saturation determines the exact nondegenerate image of a bank-pulled toll kernel and strengthens its height lower bound.
 
-[[theory/g1_tower/L426_sqrt_recycling_cost/_index|L426_sqrt_recycling_cost/]]: L426 (sqrt-height cost law for u = 1 recycling): below the corpus
-fences, every u = 1 mantissa return with window floor X_f
-satisfies both the SQ leg (O above ~sqrt(X_f)/11.4165) and the
-PW leg (O*E > 2^F ln2/57), hence window length N > c*sqrt(X_f)
-with c in [0.11, 0.22] — u = 1 recycling costs a
-square-root-of-height window. Open composition claim on the two
-proved u = 1 rows; the
-AM-GM join and the c pin are the gaps. Map: T.
+[[theory/g1_tower/L426_sqrt_recycling_cost/_index|L426_sqrt_recycling_cost/]]: L426 asks for a lower bound on the length of a mantissa return
+on the shortcut map. Under the odd-count fence the proposed
+E-form gives N > 0.22*sqrt(X_f). Counting the first even
+departures separately sharpens the SQ threshold.
 
 [[theory/g1_tower/L427_recycling_funnel/_index|L427_recycling_funnel/]]: L427 (the no-bounded-recycling funnel): below the corpus fences,
 every bounded-novelty return channel on a divergent shortcut-T

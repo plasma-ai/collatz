@@ -1,18 +1,16 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound
 desc: |
-  Open door: G0 as a gcd UPPER bound. A fibration lemma sends every
-  word at cell (K, A) to the unique primitive 3x+d cycle it
-  realizes, with d = D/gcd(D, rho); so "no nontrivial cycles"
-  becomes "gcd(rho, D) < D off the trivial-necklace powers" — the
-  exact object of Bugeaud–Corvaja–Zannier / Levin subspace
-  machinery. Sampled decay of log_D(gcd) is BCZ-shaped; the road is
-  months-scale theory, unwalked.
+  Open question for positive shortcut cycles. Can a primitive
+  word for a nontrivial candidate have full conductor gcd?
+  Repetitions and even some primitive words rule out a
+  uniform small log gcd on the unrestricted cells. Compare
+  the reduced-cell target and the fixed-circuit estimate.
 tags: []
 sources: []
 status: open
 created: 2026-07-23T23:01:20Z
-updated: 2026-12-04T02:53:16Z
+updated: 2026-12-16T21:07:10Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound
@@ -21,51 +19,77 @@ updated: 2026-12-04T02:53:16Z
 
 ***
 
-**Target.** Prove an effective gcd bound of subspace-theorem shape on
-Bohm–Sontacchi pairs:
-log gcd(rho(w), D) <= eps * A uniformly off the trivial-necklace
-powers, for some eps small enough that (with the effective
-irrationality measure for log2 3) eps * A beats log D on the
-cycle-relevant cells; conclude finiteness of both twins'
-nontrivial cycles, completed below threshold by the verified
-floor.
+**Target.** For a mixed shortcut word $w$ of length $A$ with $K$
+odd departures, let $D=2^A-3^K$ and $\rho$ be the affine
+numerator in [[theory/g0_cycles/L14023_denominators_at_fixed_circuit_count/_index|L14023]].
+The periodic rational point is $\rho/D$. Its reduced denominator
+$q=|D|/\gcd(\rho,|D|)$ is invariant under rotation and repetition.
+Indeed, if $b$ is the first bit, a rotation by one step satisfies
+$2\rho'=3^b\rho+bD$. Both 2 and 3 are units modulo $|D|$.
+Repetition leaves the periodic point unchanged.
+For positive integer cycles it suffices to show $q>1$ on primitive
+words with $D>0$ other than rotations of $10$. One can restrict
+further to cells and words satisfying necessary conditions for a
+nontrivial integer cycle. Indeed, take a least period. A proper
+word power would already return at its shorter period since the
+shorter affine map and its iterate have the same unique fixed
+point. Clearing the denominator gives a cycle for $3x+q$ on the
+positive side. Coprimality after clearing is distinct from the
+least-period condition on a word.
 
-**The reduction.** Every word w at cell (K, A) realizes exactly one
-primitive 3x+d cycle with d_w = D/gcd(D, rho_w), D = 2^A - 3^K (a
-fibration lemma, machine-verified at its original derivation and not
-re-run here). The G0
-question is therefore a gcd upper bound: full gcd = integer 3x+1
-cycle, and gcd(rho, D) is a rotation-class invariant — a statement
-about necklace conductors, which is this claim's frame (the
-conductor D_j and its certificate primes; the Wronskian rigidity
-package). A bound log gcd <= eps * A off the trivial-necklace
-powers, with eps beating log D via the effective irrationality
-measure of log2 3, gives finiteness for both twins at once; the
-verified floor closes the finite remainder only if the bound is
-effective, and neither Levin's Theorem 1.1 nor the
-Bugeaud–Corvaja–Zannier theorem prints an effective form (BCZ's
-Remark (5) says their method does not compute the threshold).
+**Obstructions to a stronger target.** An estimate
+$\log\gcd(\rho,|D|)\le\varepsilon A$ with a fixed
+$\varepsilon<\log 2$ cannot hold uniformly after excluding
+only powers of the ordinary necklace. For $(100)^j$ the
+single-copy point is $1/5$, hence $q=5$ and
+$\gcd(\rho,D)=(8^j-3^j)/5$. Its log divided by $3j$ tends
+to $\log 2$.
+
+Even primitivity and $0<A-K\log_2 3<1/4$ together do not
+suffice. [[theory/g0_cycles/L13520_saturated_words_below_linear_denominator_floor/_index|L13520(b)]]
+gives primitive saturated words in this window with $q>1$ and
+$\log q=o(A)$. By
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
+$\log D=A\log2+O(\log A)$ there. Thus the same limiting log gcd
+ratio occurs without repetition. These rational examples do not
+supply an additional integer cycle.
+
+**A sufficient quantitative version.** With $g=\gcd(A,K)$,
+[[theory/g0_cycles/L13761_unconditional_global_circuit_dominance_277_and_den_3611/_index|L13761(b)]]
+gives $A/g>3611\log_2(2A)$ on any nontrivial positive integer
+cycle in least period. A proved lower bound
+$\log_2 q\ge c A/g-C\log_2(2A)$ with $c>0$ and $C/c\le3611$
+on those candidate words would therefore suffice. The reduced
+length matters. L14023 fixes the number of circuits and has no
+uniform effective error in that number. To finish an eventual
+exclusion by enumeration one needs an effective threshold and
+coverage of the remaining range. For $D<0$, changing sign gives the $3x-1$
+problem with its own known cycles and exclusions. The positive
+criterion above does not apply to that problem.
 
 **Why this is the subspace theorem's shape.** gcd(2^A - 3^K, rho)
 with rho a 2-3-power sum is the moving-target form of the
 Bugeaud–Corvaja–Zannier / Levin gcd problem (Levin, Invent. Math.
 215 (2019), Theorem 1.1, p. 494, fixes f and g and varies only u
-in Gamma; neither print has a moving-target theorem). The
-staircase: fixed run-rank via Levin as-is; a Vojta
-pencil with explicit r(k); GCD bounds via explicit Pade
+in Gamma; neither print has a moving-target theorem). For fixed cyclic run count,
+[[theory/g0_cycles/L14023_denominators_at_fixed_circuit_count/_index|L14023]]
+bounds the common factor on the exceptional translates as well,
+with ineffective constants depending on that count. The
+growing-count question remains. Possible tools include a Vojta
+pencil with explicit r(k), gcd bounds via explicit Pade
 approximants at (2, 3) with geometric coefficients and the subsum
-floor of [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]];
-exceptional families killed by word rigidity.
+floor of [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]],
+and restrictions on exceptional families from word rigidity.
 
-**Recorded calibration (from its original derivation, not re-run here).** A
-census with refutation intent failed to refute the shape: the only
-full-gcd words found are trivial-necklace powers plus the twin
-17-cycle's rotations, and the sampled maximum of log_D(gcd) decays
-0.70 -> 0.21 over K = 20 -> 60 — the BCZ decay shape. This claim's
-retained positive control (the full cell (7, 11), whose exactly seven
-hits are the rotations of the twin 17-cycle word, with the cycle
-elements recomputed from x = c rho / D) is the same fibration read at
-a realized point; the 17-cycle's cell is non-convergent.
+**Recorded calibration.** The original finite census found full gcd
+on powers of the ordinary necklace and on rotations of the twin
+17-cycle word. Its sampled maximum log gcd ratio fell from 0.70
+to 0.21 as K went from 20 to 60. In the retained twin cell
+$(K,A)=(7,11)$ the conductor is $-139$. Seven rotations start
+with an odd departure. Counting every binary cut gives eleven
+distinct rotations, all with full gcd. The fraction $11/7$ is
+not a continued-fraction convergent of $\log_2 3$. The sample
+gives no uniform decay estimate.
 
 **Literal parse instrument and its scope.** The gap this door owns on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path]]
@@ -129,17 +153,19 @@ multiplicative relation modulo the gcd. The next discriminating test is
 whether the K = 3 carry and conductor force an analogous small
 multiplicative group outside explicit exceptional exponent planes. No such
 relation or unbounded-rank theorem is supplied by the literal parse.
-To advance link 7, this test must expose a relation modulo the whole word's
-gcd with nonzero determinant bounded by C A^{2-delta}, for effective C and
-delta > 0 independent of the number of runs, and a controlled exceptional
-class. The elementary group bound would then give a sublinear logarithmic
-gcd bound. A result confined to three-letter subwords does not provide
+For candidate words left by the integer-cycle restrictions above,
+a sufficient test for link 7 would give a relation modulo the
+whole word's gcd with nonzero determinant bounded by C A^{2-delta},
+for effective C and delta > 0 independent of the number of runs,
+and control the exceptional class. The elementary group bound
+would then give a sublinear logarithmic gcd bound on the regular
+class. A result confined to three-letter subwords does not provide
 this interface, since their carries need not share the whole word's gcd.
 
 **A reported form with constants.** In this door's letters, with
-g = gcd(A, K), the floor DEN asks that log2 d_w >= c A / g - C log2(2A)
+g = gcd(A, K), the floor DEN asks that log2 q >= c A / g - C log2(2A)
 for every primitive word of a cell with 0 < A - K log2 3 < 1/4. As
 reported, and not derived, DEN would give L526 when C/c <= 2500, and a
-quadratic form at d_w = 1 would give it for every constant up to
+quadratic form at q = 1 would give it for every constant up to
 183.56;
 [[research/g0_cycles/integer_root_arithmetic/denominator_floor|the page on the denominator floor has both thresholds with their argument, and the one norm lemma reported for the floor]].

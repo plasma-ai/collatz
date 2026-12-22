@@ -1,0 +1,334 @@
+\section{Relative counts before the first descent}
+\label{sec:stopping_times_sharp}
+
+The first descent below $x$ occurs at
+$\tdown(x)=\inf\{j\ge1:T^jx<x\}$, with $\inf\varnothing=\infty$.
+Compare two paths of three shortcut steps,
+\[
+ 3\longmapsto5\longmapsto8\longmapsto4,\qquad
+ 6\longmapsto3\longmapsto5\longmapsto8.
+\]
+The words $110$ and $011$ both have two ones, and both endpoints
+exceed the start. Only the first path stays above its start
+throughout. One more halving gives $\tdown(3)=4$, whereas
+$\tdown(6)=1$. Both paths reach $1$ by further halvings.
+
+\Cref{theorem_e_long_parity_words}\textup{(1)} counts starts whose
+initial excursion lasts beyond step $n$. The condition $\tdown(x)>n$
+allows returns to $x$. For instance, $1\mapsto2\mapsto1$ has
+$\tdown(1)=\infty$ but fails the strict test $T^jx>x$ at $j=2$.
+Both counts will have the same relative estimate. A bound on starts
+that never descend gives no such bound on all starts that miss $1$.
+If $x$ misses $1$, so does $2x$, although $2x$ descends at once.
+
+\subsection{Ballot probabilities and the parity test}
+
+\begin{definition}[Parity test]\label{def_stop_ballot_probability}
+For $\tfrac12\le\alpha\le\lambda$ and integers $n\ge0$ let
+\[
+ \mathcal W_n(\alpha)=
+ \{w\in\{0,1\}^n: J_j(w)\ge\lceil\alpha j\rceil
+                           \text{ for }1\le j\le n\}.
+\]
+A positive integer $x$ passes the \emph{parity test} at slope $\alpha$
+through time $n$ if $w_n(x)\in\mathcal W_n(\alpha)$. In the notation
+of \cref{lem_ballot_words}, $q_n(\alpha)=2^{-n}\#\mathcal W_n(\alpha)$.
+At slope $\lambda$ this is the probability $q_n$ of
+\cref{def_stopping_time_and_entropy}. Since $2^j$ cannot equal a
+power of three for $j\ge1$, the test at this slope requires precisely
+$3^{J_j(x)}>2^j$ for all $1\le j\le n$.
+\end{definition}
+
+Since $3<2^2$ and $3^2>2^3$, we have $1/2<\lambda<2/3$.
+The required counts through time four are therefore $1,2,2,3$.
+The first two letters must be $11$. Either third letter is allowed,
+and the last two cannot both be zero. Reading the parities of the
+four departures in each row gives $1101$, $1110$ and $1111$,
+respectively.
+\[
+ \begin{array}{c|rrr}
+ x & Tx & T^2x & T^3x\\ \hline
+ 11&17&26&13\\
+  7&11&17&26\\
+ 15&23&35&53
+ \end{array}
+\]
+These give the three classes modulo $16$ by
+\cref{lemma_parity_bijection}. Since $3^3<2^5<3^4$, the fifth
+letter must be one in the first two words and is free in the
+third. Thus
+\[
+ (q_1,q_2,q_3,q_4,q_5)=(1/2,1/4,1/4,3/16,1/8).
+\]
+
+The continuation law in
+\cref{theorem_e_long_parity_words}\textup{(3)(a)} conditions on
+the ballot inequalities and the least allowed count at time $m$.
+Here we must include every possible $J_m$ on the ballot event.
+For instance, $J_m=m$ has probability at most $\lambda^m$
+under every bias in $[1/2,\lambda]$, too small for
+\cref{thm_cont_e3_clause1}. We use the absolute error in
+\cref{thm_cont_profile} before changing back to the uniform law.
+
+\begin{proposition}[The parity test past the input length]
+\label{prop_stop_parity_test}
+Let $b_0=b(1,3)$ from \cref{thm_cont_profile}, with
+$0<b_0\le1/4$ as in its proof. Put $b=\min\{1/10,b_0/4\}$.
+The following estimates hold for every $A>0$, uniformly in
+$\tfrac12\le\alpha\le\lambda$, integers $n$ and the other indicated
+parameters.
+\begin{enumerate}
+\item Fix $c\ge0$. Let $x$ be uniform on $\mathcal P(x_0,K,m)$ as in
+  \cref{def_cont_progressions}, with $m,x_0\ge1$ and $0\le K\le cm$.
+  For $0\le n\le(1+b_0)m$, as $m\to\infty$ we have
+  \[
+   \Pr\bigl(w_n(x)\in\mathcal W_n(\alpha)\bigr)
+      =q_n(\alpha)\bigl(1+O_{c,A}(m^{-A})\bigr).
+  \]
+  The probability equals $q_n(\alpha)$ for $n\le m$.
+\item For real $z\ge0$ and $0\le n\le(1+b)\log_2 X$, as
+  $X\to\infty$ we have
+  \[
+   \frac1X\#\{z<x\le z+X:w_n(x)\in\mathcal W_n(\alpha)\}
+      =q_n(\alpha)\bigl(1+O_A((\log_2 X)^{-A})\bigr).
+  \]
+  This includes $[1,X]$ on taking $z=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For $n>m$ we sum the errors at each count using a product law
+on the possible suffixes. The inequality at time $n$ makes the
+weight of each error small enough for a relative estimate.
+
+\emph{Progressions.}
+For (1), \cref{lemma_parity_bijection} gives each word of length
+$n\le m$ exactly $2^{m-n}$ times. Now put $n=m+\ell$, where
+$0<\ell\le b_0m$. For $\lceil\alpha m\rceil\le k\le m$ let
+\[
+ \mathcal A_k=\{w_m(x)\in\mathcal W_m(\alpha),\ J_m(x)=k\}.
+\]
+Choose the first $m$ letters independently, each with probability
+$\alpha$ of being one. They determine the start $x$ in the progression
+and hence the actual continuation $e_m(x)\cdots e_{n-1}(x)$.
+For a word $w$ of length $\ell$, the condition $w_\ell(T^mx)=w$
+specifies one residue of $T^mx$ modulo $2^\ell$.
+Apply \eqref{ballot_continuations_profiles} with the consecutive pairs
+$(0,1),(2,3),\ldots$ contained in these $m$ positions, $I=[0,1)$ and
+exponent $A+4$. Every three consecutive positions contain a pair start, and
+$|I|\ge2^{\ell-b_0m}$. Summing over profiles for the count event
+$\mathcal A_k$ gives
+\begin{equation}\label{stopping_times_sharp_joint}
+ \Pr^{(\alpha)}\bigl(\mathcal A_k,\ w_\ell(T^mx)=w\bigr)
+   =2^{-\ell}\bigl(\Pr^{(\alpha)}(\mathcal A_k)
+                         +O_{c,A}(m^{-A-4})\bigr).
+\end{equation}
+There is no division by $\Pr^{(\alpha)}(\mathcal A_k)$.
+
+Keep the pairs $(k,w)$ satisfying
+\[
+ k+J_i(w)\ge\lceil\alpha(m+i)\rceil\qquad(1\le i\le\ell).
+\]
+The events on the left of \eqref{stopping_times_sharp_joint} for these
+pairs partition the event in (1). Every prefix in $\mathcal A_k$ has
+biased mass $\alpha^k(1-\alpha)^{m-k}$. To return to uniform starts,
+multiply \eqref{stopping_times_sharp_joint} by
+$2^{-m}/(\alpha^k(1-\alpha)^{m-k})$. The main terms become
+$2^{-\ell}\Pr(\mathcal A_k)$. They sum to $q_n(\alpha)$, since these
+are exactly the probabilities of the corresponding events for $n$
+independent fair bits.
+
+\emph{Summing the errors.}
+For the sum over $w$ introduce the product weights
+$p_\alpha(w)=\alpha^{J_\ell(w)}(1-\alpha)^{\ell-J_\ell(w)}$.
+They serve only to bound the sum. Write $r_\alpha=(1-\alpha)/\alpha$.
+Applying \eqref{ballot_continuations_ratio} at lengths $m$ and
+$\ell$ gives
+\[
+ 2^{-\ell}\frac{2^{-m}}{\alpha^k(1-\alpha)^{m-k}}
+    =2^{-n(1-H_2(\alpha))}r_\alpha^{k+J_\ell(w)-\alpha n}p_\alpha(w).
+\]
+Since $r_\alpha\le1$ and $k+J_\ell(w)\ge\alpha n$, the power of
+$r_\alpha$ is at most one. For each $k$ the sum of $p_\alpha(w)$
+over the retained words is at most one. Summing over at most $m+1$
+counts, we obtain a total absolute error of
+\[
+ O_{c,A}\bigl(2^{-n(1-H_2(\alpha))}m^{-A-3}\bigr).
+\]
+By \cref{lem_ballot_words}, rotation on the slice with
+$\lceil\alpha n\rceil$ ones gives
+$q_n(\alpha)\gg n^{-3/2}2^{-n(1-H_2(\alpha))}$.
+Since $n\le(1+b_0)m$, this proves (1).
+
+\emph{Intervals of arbitrary length.}
+For (2), take $L=\lfloor\log_2 X\rfloor$ and
+$m=\lfloor(1-b)L\rfloor$. The choice of $b$ leaves room for
+both roundings, since
+$(1+b_0)(1-b)-(1+b)=b_0(1-b)-2b\ge 2b_0/5$.
+Thus for all large $L$,
+\[
+ n\le(1+b)(L+1)\le(1+b_0)m.
+\]
+There are $\lfloor z+X\rfloor-\lfloor z\rfloor=X+O(1)$ integers
+in $(z,z+X]$. Partition them into consecutive blocks of $2^m$
+and a final remainder. Apply (1) with $c=K=0$ on each full block.
+Their total length is $X+O(2^m)$. Extend the remainder to the
+right to make a full block. By (1) only $O(2^m q_n(\alpha))$
+starts in this block pass the test, so the relative error from
+the remainder is $O(2^m/X)=O(2^{-bL})$. All these estimates are
+uniform in the first start of each block. Since $m\asymp\log_2 X$,
+this proves (2).
+\end{proof}
+
+\subsection{From the parity test to the stopping time}
+
+For fixed $n\ge1$, Terras~\cite[Theorem~1.11 and (6)]{terras1976}
+identified the density of $\tdown(x)>n$ with $q_n$ by taking
+$k=n+1$ in his formula. Lagarias~\cite[Theorems~D and~E]{lagarias1985}
+bounded this density by $2^{-\eta n}$ and gave a comparison on each
+residue class. Suppose the coefficient $3^{J_i(x)}2^{-i}$ first falls
+below one at $i=j$. For sufficiently large $j$, only the least positive
+representative of the class of $x$ modulo $2^j$ can have stopping time
+different from $j$. On $[1,X]$ with $2^j>X$, every start is a
+least representative. We need to bound the size of a possible
+exception.
+
+\begin{lemma}[Size test and parity test]\label{lem_stop_size_parity}
+Let $x,n$ be positive integers. If $w_n(x)\in\mathcal W_n(\lambda)$,
+then $T^jx>x$ for $1\le j\le n$. Conversely, for all sufficiently
+large integers $L$, if $x\ge2^{L/2}$ and $n\le2L$, then
+\[
+ T^jx\ge x\quad(1\le j\le n)
+        \quad\Longrightarrow\quad w_n(x)\in\mathcal W_n(\lambda).
+\]
+\end{lemma}
+
+\begin{proof}
+By \cref{def_stop_ballot_probability} and the nonnegative offset in
+\cref{def_state_offset_correction}, passing the test gives
+$T^jx\ge 3^{J_j(x)}2^{-j}x>x$ at every required time.
+
+For the converse suppose $T^jx\ge x$ through time $n$. Then for
+$1\le j\le n$ we have
+\[
+ \frac{T^jx}{x}
+   =\frac{3^{J_j(x)}}{2^j}
+       \prod_{\substack{0\le i<j\\e_i(x)=1}}
+         \left(1+\frac{1}{3T^ix}\right)
+   =\frac{3^{J_j(x)}}{2^j}\bigl(1+O(L2^{-L/2})\bigr),
+\]
+since $T^ix\ge x\ge2^{L/2}$ for every factor and there are at
+most $2L$ factors. Thus the product lies between one and
+$\exp(2L/(3\cdot 2^{L/2}))$. If the test fails at $j$, put
+$k=J_j(x)$. Then $3^k2^{-j}<1\le T^jx/x$, so
+\begin{equation}\label{stopping_times_sharp_gap}
+ 2^{-j}\le 1-3^k2^{-j}\ll L2^{-L/2}.
+\end{equation}
+The lower bound uses $2^j-3^k\ge1$.
+
+Along any sequence of failures with $L\to\infty$,
+\eqref{stopping_times_sharp_gap} forces $j\to\infty$.
+Apply \cref{separation_lemmas_powers} with $\epsilon=1/8$ to
+$(2^j,3^k)$. Since $j\le2L$, we obtain
+\[
+ 1-3^k2^{-j}>2^{-j/8}\ge2^{-L/4},
+\]
+contrary to \eqref{stopping_times_sharp_gap}.
+\end{proof}
+
+The size comparison alone also has an effective proof.
+Lagarias~\cite[p.~11, proof of Theorem~E]{lagarias1985} records
+$|2^j-3^k|\ge2^{j-1}j^{-a}$ for an effective absolute $a>0$ and
+$j,k$ sufficiently large. In \eqref{stopping_times_sharp_gap}
+both exponents must grow, since $j\to\infty$ and $3^k/2^j\to1$.
+Thus the gap is at least $(2L)^{-a}/2$, again a contradiction.
+This replacement leaves the use of the Subspace Theorem in
+\cref{lem_cont_separation} unchanged.
+
+\begin{corollary}[Stopping times on translated blocks and intervals]
+\label{stop_translated_blocks}
+Let $b_0,b$ be as in \cref{prop_stop_parity_test}. Take either of
+the following sets $\mathcal S$ of positive integers, with the
+indicated range of integer deadlines.
+\begin{enumerate}
+\item For fixed $c\ge0$ take $Y=2^m$ and
+  $\mathcal S=\mathcal P(x_0,K,m)$ with integers $m,x_0\ge1$ and
+  $0\le K\le cm$ as in \cref{def_cont_progressions}.
+  Take $0\le n\le(1+b_0)m$.
+\item For real $z\ge0$ and $Y\ge1$ take
+  $\mathcal S=(z,z+Y]\cap\Z$ and $0\le n\le(1+b)\log_2 Y$.
+\end{enumerate}
+As $Y\to\infty$, uniformly in the indicated ranges, for every $A>0$
+\[
+ \#\{x\in\mathcal S:\tdown(x)>n\}
+   =Yq_n\bigl(1+O_{c,A}((\log_2 Y)^{-A})\bigr).
+\]
+The same estimate holds for the count with $T^jx>x$ for all
+$1\le j\le n$. In \textup{(2)} the implied constant depends only on
+$A$.
+
+If $x_0\ge\sqrt Y$ in \textup{(1)} or $z\ge\sqrt Y$ in \textup{(2)},
+both size tests agree pointwise with the parity test at slope
+$\lambda$ on $\mathcal S$ for all sufficiently large $Y$ and every
+$0\le n\le2\lfloor\log_2Y\rfloor$.
+\end{corollary}
+
+\begin{proof}
+For $n=0$ both counts equal $\#\mathcal S=Y+O(1)$ and $q_0=1$.
+Put $L=\lfloor\log_2 Y\rfloor$ and first take $1\le n\le2L$.
+By \cref{lem_stop_size_parity}, at every positive start
+\[
+ w_n(x)\in\mathcal W_n(\lambda)
+ \ \Longrightarrow\ T^jx>x\ (1\le j\le n)
+ \ \Longrightarrow\ \tdown(x)>n .
+\]
+For $x\ge2^{L/2}$ the last condition implies the first. This gives
+the claimed exact agreement, in particular throughout every short
+interval with $Y\le z$. Without any restriction on the translation,
+each size count differs from the parity count by at most $\sqrt Y$.
+
+In the ranges of \textup{(1)} and \textup{(2)} we have
+$n\le(1+b_0)\log_2 Y\le2L$ for large $Y$. To compare the error
+with the predicted count, use \cref{lem_ballot_words} to obtain
+\[
+ Yq_n\gg Yn^{-3/2}2^{-\eta n}
+       \gg Y^{1-(1+b_0)\eta}(\log_2 Y)^{-3/2}.
+\]
+Here $\eta=1-H_2(\lambda)$ and
+$H_2(\lambda)\ge H_2(2/3)=\theta-2/3>5/6$.
+Since $b_0\le1/4$, we have $(1+b_0)\eta<1/2$. Thus
+$\sqrt Y/(Yq_n)\ll_A(\log_2 Y)^{-A}$ for every $A>0$.
+Apply the corresponding part of \cref{prop_stop_parity_test} at
+$\alpha=\lambda$ to finish.
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_e_long_parity_words}\textup{(1)}]
+Take the interval $(0,X]$ in
+\cref{stop_translated_blocks}\textup{(2)} and divide both counts
+by $X$.
+\end{proof}
+
+\begin{remark}[Range of the estimate]\label{rem_stop_context}
+The parity bijection of Terras~\cite[Theorem~1.2 and
+Corollary~1.3]{terras1976} and Everett~\cite[Theorem~1]{everett1977}
+gives exactly $2^nq_n$ starts passing the test at slope $\lambda$
+in every block of $2^n$ consecutive integers. Thus the relative error
+in the parity count on $[1,X]$ is $O(2^n/X)$. With the size comparison
+this already suffices for $n\le(1-\epsilon)\log_2 X$ with fixed
+$0<\epsilon<1$.
+
+For a growing additive extension past the input length on dyadic
+intervals see u/lyapunov\_weaver and u/fourier\_wren
+\cite[Corollary~2, (3)--(4)]{rstation_collatz_91_v1}. Their condition
+$\tdown(x)\ge N$ tests the first $N-1$ steps. At
+$n=\lfloor(1+b)\log_2 X\rfloor$,
+\cref{theorem_e_long_parity_words}\textup{(1)} and
+\cref{lem_ballot_words} give
+$X^{1-(1+b)\eta+o(1)}$ starts under either size condition.
+The proof gives no numerical value of $b$. The use of the Subspace
+Theorem in \cref{thm_cont_profile} leaves the threshold for $X$ in
+the relative error estimate ineffective. The longer range in
+\cref{theorem_e_long_parity_words}\textup{(2)} concerns the logarithm
+of the count. Whether every $x>1$ eventually descends below $x$
+remains open.
+\end{remark}

@@ -4,7 +4,7 @@ desc: "Summable source transport with exact positive-integer merger obstructions
 tags: []
 sources: []
 created: 2026-10-26T17:30:00Z
-updated: 2026-12-04T02:00:45Z
+updated: 2026-12-19T05:41:25Z
 ---
 
 # theory/models_computation/source_elimination
@@ -276,6 +276,13 @@ updated: 2026-12-04T02:00:45Z
 [[theory/models_computation/source_elimination/L13145_finite_affine_simulation_obstruction/_index|L13145_finite_affine_simulation_obstruction/]]: An infinite right-E path prevents closure of fixed affine modes with nonzero odd-denominator intercept.
 
 [[theory/models_computation/source_elimination/L13146_adjacent_one_block_minimum/_index|L13146_adjacent_one_block_minimum/]]: An exact ordinary root cutoff proves a global one-block minimum while the adjacent state decreases in one native O step.
+
+[[theory/models_computation/source_elimination/L14111_largest_ancestor_at_first_contact/_index|L14111_largest_ancestor_at_first_contact/]]: At many first contacts every smaller visitor uses the
+largest source at a common inverse depth. Keeping the
+smallest in each fixed residue class needs exponential width.
+
+[[theory/models_computation/source_elimination/L14112_first_contact_with_odd_counts_separated/_index|L14112_first_contact_with_odd_counts_separated/]]: Keeping both ends of each inverse group can lose all
+smaller visitors even at exponential width by odd count.
 
 [[theory/models_computation/source_elimination/L5250_finite_source_stages/_index|L5250_finite_source_stages/]]: Canonical-rank source normalization has summable finite-stage corrections and an exact residual limit.
 

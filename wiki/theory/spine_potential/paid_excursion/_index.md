@@ -4,7 +4,7 @@ desc: "Original-source coefficient prices, positive primitive rank, exact carry 
 tags: []
 sources: []
 created: 2026-10-28T02:25:59Z
-updated: 2026-10-30T13:24:50Z
+updated: 2026-12-19T13:28:19Z
 ---
 
 # theory/spine_potential/paid_excursion
@@ -210,6 +210,16 @@ updated: 2026-10-30T13:24:50Z
 [[theory/spine_potential/paid_excursion/L12986_shift_only_width_payment/_index|L12986_shift_only_width_payment/]]: Shift-only payment of a complete width release.
 
 [[theory/spine_potential/paid_excursion/L12987_source_plane_energy_supplier/_index|L12987_source_plane_energy_supplier/]]: Original-source plane energy supplier.
+
+[[theory/spine_potential/paid_excursion/L14117_joint_digit_profiles_and_primitive_rank/_index|L14117_joint_digit_profiles_and_primitive_rank/]]: A score based on binary and ternary word frequencies
+cannot gain one per primitive edge under any logarithmic
+upper bound. This permits growing word widths and
+arbitrary corrections at matched residues and valuations.
+
+[[theory/spine_potential/paid_excursion/L14119_live_words_at_positive_endpoints/_index|L14119_live_words_at_positive_endpoints/]]: The full list of live incoming words at a uniform
+positive endpoint approaches its ternary Haar law in
+total variation. Even this entire count fails to supply
+the uniform bound together with the two payments.
 
 [[theory/spine_potential/paid_excursion/L8983_literal_source_carry_calculus/_index|L8983_literal_source_carry_calculus/]]: Exact literal carry admission, one- and four-step source defects, and a nonbranching carry decoder.
 

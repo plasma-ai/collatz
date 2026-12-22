@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11906"]
 created: 2026-10-29T15:40:00Z
-updated: 2026-10-29T16:10:22Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11920: A conditional same-radius escape criterion
@@ -43,8 +43,7 @@ zero qualification means 5*z_i<M_i, not merely z_i<M_i. A bound on all
 reduced-C zero paths is a stronger sufficient assumption. This conditional
 consumer keeps the ordinary q=1 closing case.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) is author-recorded, tier 0. The statement is
 closed at that standing; it does not exclude the ordinary common-coast cycle

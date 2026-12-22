@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-11-25T08:45:21Z
+updated: 2026-12-21T20:57:18Z
 ---
 
 # collatz
@@ -35,6 +35,14 @@ domain too: positive integers, odd-denominator rationals, and 2-adic integers
 support different conclusions.
 
 ## Source interfaces and bridge questions
+
+**The largest atoms.**
+[[pratiher_2016_residue_automata/conjecture_4_8|Pratiher's Conjecture 4.8]]
+in version 9 asks for the unique mode at every depth and a
+limiting comparison with the second atom. This concerns the
+stationary Syracuse law modulo powers of three. To draw a
+conclusion about any given orbit one must also control which
+residues it samples.
 
 **Density and stopping.**
 [[terras_1976_stopping_time_problem/_index|Terras]],

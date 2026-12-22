@@ -10,7 +10,7 @@ status: proved
 tier: 0
 depends_on: ["L11910"]
 created: 2026-10-29T13:25:00Z
-updated: 2026-10-29T13:27:53Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # L11917: Full denominators after a localized change of a tripled word
@@ -60,8 +60,7 @@ The statement requires V!=U. It excludes this specific class of
 edited words at the actual C; it gives no exclusion for the unmodified
 source word w or its repetition U.
 
-
-## Roadmap and standing
+## Roadmap
 
 The [complete proof](_proof.md) establishes the stated result. It is
 author-recorded, tier 0; it does not prove the general ordinary-cycle

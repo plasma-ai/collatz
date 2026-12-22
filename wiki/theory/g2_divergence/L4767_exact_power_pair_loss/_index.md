@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: ["L1023"]
 created: 2026-10-27T19:15:26Z
-updated: 2026-10-27T19:19:58Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Unbounded pair loss on literal exact-power boundaries
@@ -35,7 +35,7 @@ updated: 2026-10-27T19:19:58Z
 constructs the exact power and retains its full literal word.
 [[theory/g2_divergence/L1023_dense_p5_boundary_family/_index|L1023 supplies the canonical past and first-boundary scope of the admissible Z_a family]].
 
-## Roadmap and verification
+## Roadmap
 
 This disproves the pair-as-small-perturbation step; it does not refute
 the original power-specific separation target. The

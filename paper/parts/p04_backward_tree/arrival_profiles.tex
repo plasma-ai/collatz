@@ -1,0 +1,972 @@
+\section{Arrival profiles}\label{sec:arrival_profiles}
+
+How many starts up to $X$ first reach $y$ on a given date?
+Even after fixing the number of odd steps, the cutoff can divide
+the starts on that date. Consider a first visit to $1$ in six
+shortcut steps with one odd departure. If the odd departure is at
+time $i$, then $64=3x+2^i$ by \cref{def_state_offset_correction}.
+Reduction modulo three leaves $i=0,2,4$, giving $x=21,20,16$.
+The last start reaches $1$ after four steps. The other two paths are
+\[
+ \begin{array}{rrrrrrrrrrrrr}
+  21&\to&32&\to&16&\to&8&\to&4&\to&2&\to&1,\\
+  20&\to&10&\to& 5&\to&8&\to&4&\to&2&\to&1.
+ \end{array}
+\]
+Their terminal marks $3x/64$ are $63/64$ and $15/16$.
+At $X=20$ we retain just the second path, with equality at the cut.
+
+In general the distribution of the terminal mark determines the
+periodic multiplier in \cref{theorem_arrival_profile}. We derive the
+formula for a family of clocks in one calculation. We then show that
+even the closure of all the terminal marks at a given target has
+length zero. This will account for the variation of the multiplier
+over a period.
+
+\subsection{The cost of a first visit}
+
+Fix a positive integer $y$ prime to three. Stop at the first visit
+$t=t_y(x)$ of the shortcut orbit to $y$, including time zero.
+For $x\in P(y)$ let $j=J_t(x)$ and $e=t-j$ be the numbers of odd
+and even departures. Charge nonnegative integers $a,b$ for an even
+and an odd departure, respectively. Put
+\[
+ C_y(x)=ae+bj\quad(x\in P(y)),\qquad C_y(x)=\infty\quad(x\notin P(y)).
+\]
+The first visit is determined before we assign its cost. For example,
+if $(a,b)=(0,1)$, every $2^m y$ has cost zero. When $y$ is odd,
+this clock counts returns to the odd integers after the initial
+halvings.
+
+With $\theta=\log_2 3$ and $\gamma=1-\theta/2$, recall the identities
+\[
+ w=t-\theta j=e-(\theta-1)j,\qquad
+ D_x^{(y)}=\frac{x}{y2^w}=1-\frac{U_t(x)}y
+          =2^{-\mathcal E_t(x)} .
+\]
+The steps before a first visit have distinct departure sites. Thus
+$D_*\le D_x^{(y)}\le1$ with $D_*>0$ absolute by
+\cref{lemma_reciprocal_bound_distinct_sites}. By \cref{first_visit_series},
+\[
+ \frac1X\sum_{\substack{x\le X\\x\in P(y)}}
+        \boldsymbol\delta_{D_x^{(y)}}\ \Longrightarrow\ \mu_y .
+\]
+This atomless measure has mass $d(y)>0$. We use its full mass in
+the counts and divide by $d(y)$ to form a probability.
+
+Suppose $\gcd(a,b)=1$. Choose integers $r,s$ with $ar+bs=1$ and put
+\begin{align*}
+ P&=b+a(\theta-1), & Q&=2^P=2^b(3/2)^a, & \omega&=r-(\theta-1)s,\\
+ v&=\log_2(X/y),  & A&=\frac{a+b}{2\gamma}, &
+ B_v&=\frac{P}{2\gamma}\sqrt{v/\gamma}.
+\end{align*}
+For real $z$ let $[z]_P=z-P\lfloor z/P\rfloor\in[0,P)$.
+At cost $N$ the integer solutions of $ae+bj=N$ give a lattice of
+values of $w$ with spacing $P$ and common phase
+$[w-v]_P=[\omega N-v]_P$. The corresponding
+factor $Q$ between successive scales $y2^w$ depends on the clock.
+Here are four choices.
+\[
+ \begin{array}{lccc}
+ \text{Cost}&(a,b)&Q&\omega\\ \hline
+ \text{Shortcut steps}&(1,1)&3&1\\
+ \text{Odd departures}&(0,1)&2&1-\theta\\
+ \text{Even departures}&(1,0)&3/2&1\\
+ \text{Ordinary steps to the shortcut endpoint}&(1,2)&6&1
+ \end{array}
+\]
+The last row needs an adjustment for a first visit to an even
+target under $\Col$ itself. We give it in \cref{profile_ordinary}.
+
+For $u$ with law $\mu_y/d(y)$, let $\nu_{y,P}$ be the law of
+$[-\log_2u]_P$ on $\R/P\Z$. Define
+\[
+ f_P(z)=\frac{P\ln2}{Q-1}\,2^{[z]_P},\qquad
+ \Omega_{y,P}(z)=\int f_P(z-h)\,d\nu_{y,P}(h).
+\]
+For the shortcut clock $P=\theta$ these definitions give
+$\nu_y,\Omega_y$ from \cref{sec:first_arrivals_uniform}.
+At $y=1$ we recover the profile of Leen's preprint
+\cite[Theorem~A]{leen2026}. For both the shortcut and
+ordinary clocks he gives an approximation with vanishing summed
+absolute error, relative asymptotics outside a vanishing fraction
+of the central dates and a lower bound at every central date
+\cite[Theorem~A.3, Corollary~A.4 and Theorem~A.5]{leen2026}.
+First attainment of the minimum of an orbit is treated in
+\cite[version~2, Theorem~B]{leen2026structure}. Here we prescribe
+the target and estimate the probability at each individual date.
+
+\begin{theorem}[The first visit at each date]\label{arrival_profile}
+Fix $y\in U_3$ and relatively prime nonnegative integers $a,b$.
+For $x$ uniform on the positive integers up to $X$, put
+\[
+ g_v(N)=\frac1{B_v}\varphi\left(\frac{N-Av}{B_v}\right).
+\]
+As $X\to\infty$, for integers $N\ge0$ we have
+\begin{align*}
+ \Pr(C_y(x)=N)&=d(y)g_v(N)\Omega_{y,P}(\omega N-v)+R_X(N),\\
+ \sqrt v\sup_{N\ge0}|R_X(N)|&+\sum_{N\ge0}|R_X(N)|\longrightarrow0.
+\end{align*}
+The profile is continuous with period $P$, has mean one over that
+period and satisfies
+\[
+ \frac{P\ln2}{Q-1}<\Omega_{y,P}(z)<\frac{QP\ln2}{Q-1}.
+\]
+On conditioning on $x\in P(y)$ the same estimates hold with
+$d(y)$ replaced by one. In either case the relative error tends to
+zero uniformly for $|N-Av|\le M B_v$ with $M$ fixed.
+
+More generally, for
+$\E[\ind_{\{C_y(x)=N\}}G(D_x^{(y)})]$, counting zero on nonvisits,
+replace $d(y)\Omega_{y,P}(z)$ in the formula by
+\[
+ \int G(u) f_P(z+\log_2u)\,d\mu_y(u).
+\]
+Both error bounds hold for the supremum of the absolute error at
+each $N$ over all real tests on $[0,1]$ with
+$\|G\|_{\rm BV}=\|G\|_\infty+\operatorname{var}G\le1$.
+Among starts reaching $y$, the pair
+\[
+ \left(\frac{C_y(x)-Av}{B_v},D_x^{(y)}\right)
+\]
+converges in law to the product of the standard normal law and
+$\mu_y/d(y)$.
+\end{theorem}
+
+Here the center and squared scale in natural logarithms are
+\[
+ Av=\frac{(a+b)\ln(X/y)}{\ln(4/3)},\qquad
+ B_v^2=\frac{2(\ln Q)^2\ln(X/y)}{(\ln(4/3))^3}.
+\]
+The result gives no estimate of the mean cost and no relative
+error bound in the tails. The uniformity in $N$ is for a fixed
+target and fixed clock. For odd starts see \cref{profile_odd_sample}.
+
+\begin{proof}
+At each cost we sum the reciprocal rows of
+\cref{first_arrivals_uniform_row} along a line in the two counts.
+The size cutoff makes their weights decay geometrically to one
+side and vanish beyond a bounded distance on the other. This
+allows a uniform approximation even when the date is very late.
+
+\smallskip
+\noindent\emph{The line of constant cost.}
+All integer pairs at cost $N$ are given by
+\[
+ e=rN-bk,\qquad j=sN+ak,\qquad k=rj-se\in\Z.
+\]
+Indeed the matrix taking $(e,j)$ to $(N,k)$ has determinant one.
+Substitution gives
+\begin{equation}\label{profile_lattice}
+ w=\omega N-Pk,\qquad
+ N-Aw=\frac{P}{2\gamma}(j-e).
+\end{equation}
+Changing the B\'ezout pair adds an integer multiple of $P$ to
+$\omega$. Also $\omega/P$ is irrational. Otherwise, writing
+$\omega=qP$ with $q$ rational and comparing the coefficients of
+$1$ and $\theta-1$ gives $r=qb$ and $s=-qa$, contrary to
+$ar+bs=1$. Here $\theta$ is irrational since no positive powers
+of two and three agree.
+
+\smallskip
+\noindent\emph{The moving size cutoff.}
+At $(t,j)$ write $F_L(t,j)$ for the sum of $L(D_x^{(y)})/x$
+over first visits to $y$ with those counts. Use zero for pairs with
+$e<0$ or $j<0$. By \cref{first_arrivals_uniform_row} and
+\eqref{profile_lattice}, uniformly as $w\to\infty$ in the indices
+and in tests $L$ with a common bound on $\|L\|_{\rm BV}$,
+\[
+ \sqrt w\,F_L(e+j,j)=
+ 2\kappa\sqrt\gamma\,\varphi\left(\frac{N-Aw}{B_w}\right)
+                    \int L\,d\mu_y+o(1),
+ \qquad \kappa=\gamma\ln2.
+\]
+Indeed $(N-Aw)/B_w=(j-e)/\sqrt{w/\gamma}$. If $w>0$ and $e<0$,
+then $j<0$ as well, giving $N<0$ since at least one cost is
+positive. Thus an inadmissible pair with $N\ge0$ and $w>0$ has
+$j<0\le e$. Then $e-j=w-(2-\theta)j\ge w$, so the Gaussian
+factor is at most $\varphi(\sqrt{\gamma w})$ and the estimate
+holds with $F_L=0$.
+
+For $G$ in the asserted class put $L_z(u)=uG(u)\ind_{\{u\le z\}}$.
+These tests satisfy the common bound, by the product inequality for
+variation. On the line \eqref{profile_lattice} we have
+$x/X=2^{w-v}D_x^{(y)}$, so exactly
+\[
+ \frac1X\sum_{\substack{x\le X\\C_y(x)=N}} G(D_x^{(y)})
+   =\sum_{k\in\Z}2^{w-v}F_{L_{2^{v-w}}}(e+j,j).
+\]
+Using $X$ in place of $\lfloor X\rfloor$ costs $O(1/X)$ even
+after summing the absolute errors over all dates.
+
+Only $w\le v-\log_2 D_*$ contributes. The terms with $w<v/2$
+together cost at most $2^{-v/2}$, since every such start satisfies
+$x<X2^{-v/2}$. For $G=1$ and $w\ge v/2$ we have
+$F_{L_{2^{v-w}}}(t,j)\le F_1(t,j)\ll(1+v)^{-1/2}$
+by \cref{first_arrivals_uniform_row}. Summing the geometric
+weights and using $X/\lfloor X\rfloor\le2$ gives
+$\Pr(C_y(x)=N)\ll_{a,b}(1+v)^{-1/2}$ uniformly in $1\le y\le X$
+and $N\ge0$, even for $3\mid y$.
+
+For the asymptotic fix $y\in U_3$ again and allow any of the
+tests $G$. On $v/2\le w\le v-\log_2D_*$ use the row estimate and
+\[
+ \sqrt{\frac vw}\,\varphi\left(\frac{N-Aw}{B_w}\right)
+ =\varphi\left(\frac{N-Av}{B_v}\right)
+     +O_{a,b}\left(\frac{|w-v|}{\sqrt v}\right).
+\]
+Indeed $z=(N-Aw)/B_w$ has derivative $-A/B_w-z/(2w)$ in $w$.
+Since $w\asymp v$ and $\varphi(z)$, $\varphi'(z)$ and $z\varphi'(z)$
+are bounded, the derivative of the left side is
+$O_{a,b}(v^{-1/2})$ uniformly in $N$. The sum of
+$(1+|w-v|)2^{w-v}$ over the lattice below the upper cutoff is
+bounded independently of its translate. Thus the two replacements
+cost $o(v^{-1/2})$ in the count divided by $X$. We may now extend
+the main term through $w<v/2$ at cost $O_{a,b}(2^{-v/2}/\sqrt v)$.
+
+\smallskip
+\noindent\emph{The periodic factor.}
+For fixed $u\in[D_*,1]$ put $\xi=\omega N-v+\log_2u$.
+The sum left inside the integral is
+\[
+ \sum_{\substack{k\in\Z\\k\ge \xi/P}}2^{\xi-Pk}
+  =\begin{cases}
+     2^{[\xi]_P}/(Q-1)&\text{if }\xi\notin P\Z,\\
+     Q/(Q-1)&\text{if }\xi\in P\Z.
+   \end{cases}
+\]
+The second line includes the term of size one at equality.
+It is essential in the count. In the integral the finitely many
+ties have $\mu_y$-mass zero. Since
+$2\kappa\sqrt{\gamma/v}=P\ln2/B_v$, we obtain precisely the
+weighted formula with a uniform error $o(v^{-1/2})$.
+
+For each fixed $G$ the integral in the theorem is continuous in
+$z$ by dominated convergence, again by the absence of atoms at
+the cuts. Its period average is $\int G\,d\mu_y$ since
+$\int_0^P f_P(z)\,dz=P$. Taking $G=1$ gives the profile and its
+mean. Its strict bounds follow since $\nu_{y,P}$ has no atoms.
+
+\smallskip
+\noindent\emph{Summing the errors.}
+For a continuous $P$-periodic function $L$ and a fixed bounded
+interval $I$, irrational rotation gives
+\begin{equation}\label{profile_rotation}
+ \sum_{\substack{N\ge0\\(N-Av)/B_v\in I}}
+ g_v(N)L(\omega N-v)
+ \longrightarrow
+ \frac1P\int_0^P L(z)\,dz\int_I\varphi(q)\,dq .
+\end{equation}
+Indeed every nonconstant character has bounded partial sums along
+this rotation, uniformly in the initial phase, by the geometric
+sum. Summation by parts against the unimodal weights $g_v$ gives
+$O(1/B_v)$ for each such character. The constant term gives a
+Riemann sum. Uniform trigonometric approximation proves the formula.
+
+On $|N-Av|\le M B_v$ the absolute errors sum to $o(1)$ for fixed
+$M$, even with a different test at each date. By \eqref{profile_rotation}
+the unweighted main terms there sum to
+$d(y)\int_{-M}^M\varphi(q)\,dq+o(1)$. The total probability of a
+finite cost tends to $d(y)$ by \cref{first_visit_series}. Thus the
+actual tail mass tends to zero as we let $X$ and then $M$ tend to
+infinity. The main terms have the same tail bound in the limit by
+boundedness of the profile and the Gaussian tail. These two
+unweighted tails dominate the sum of the absolute errors for all
+the tests on the remaining dates.
+
+Division by $d(y)+o(1)$ proves the conditional assertion since
+the unweighted main term is $O(1/\sqrt v)$ and its sum is bounded.
+The lower bound on the profile gives the relative estimate in the
+central window. Finally, use \eqref{profile_rotation} for the integral
+with $G$ the indicator of an interval, rescaled to satisfy the norm
+bound. This gives the asserted product on rectangles, which determine
+the weak limit.
+\end{proof}
+
+\subsection{Shortcut and ordinary dates}
+
+For shortcut time $H$ the law can also be written on the scale
+$1/\sqrt H$ using $W_y$ from \cref{sec:first_arrivals_uniform}.
+
+\begin{corollary}[First visits at one date with a size cutoff]
+\label{first_arrivals_uniform_local}
+Fix $y\in U_3$. Recall from \cref{first_visit_series} that the
+atomless limit $\mu_y$ has mass $d(y)>0$ and first moment
+$c_y^\flat/(\kappa y)$. The function $W_y$ is positive and
+continuous, with period one, mean $2\gamma d(y)/(3\theta)$ and
+\[
+ 3W_y(q)=\frac{2\gamma}{\theta}d(y)\Omega_y(\theta q).
+\]
+For integer $H$ and real $X>0$ put
+$v=\log_2(X/y)$ and $q=(H-v)/\theta$. Fix $\epsilon>0$.
+Uniformly as $H,q\to\infty$ with $v\ge\epsilon H$,
+\[
+ \frac{\sqrt H}{X}\#\{1\le x\le X:t_y(x)=H\}
+   =3W_y(q)\varphi\left(\frac{2q-H}{\sqrt H}\right)+o(1).
+\]
+In fact $H\to\infty$ and $v\ge\epsilon H$ suffice.
+\end{corollary}
+
+\begin{proof}
+With weight $1/X$ per start $x\le X$ visiting $y$,
+\cref{first_visit_series} gives the limiting measure of $D_x^{(y)}$
+and $\kappa\int u\,d\mu_y(u)=c_y^\flat/y$. At $y=1$ the right side
+is $c_1/4$ by \cref{first_arrivals_at_one}.
+Take $(a,b)=(1,1)$, $\omega=1$ and $N=H$ in \cref{arrival_profile}.
+Now $P=\theta$, $Av=v/\gamma$ and $B_v=b_v=\sigma\sqrt{v/\gamma}$.
+The exact sum at this date is
+\begin{equation}\label{first_arrivals_uniform_cutoff}
+ \frac1X\#\{x\le X:t_y(x)=H\}
+ =\sum_{j=0}^H3^{q-j}
+     \sum_{\substack{x\in P^\flat_{H,j}(y)\\D_x^{(y)}\le3^{j-q}}}
+             \frac{D_x^{(y)}}x .
+\end{equation}
+For a fixed $u$ the corresponding sum over all integer $j$ is
+\[
+ \sum_{j\ge q+\log_3u}3^{q-j}u
+   =\frac32\,3^{-\{-q-\log_3u\}}.
+\]
+This includes equality as in \eqref{first_arrivals_uniform_cutoff}.
+Except at the null set of ties it equals $2^{[\theta q+\log_2u]_\theta}/2$.
+Consequently
+\[
+ 3W_y(q)=\frac{2\gamma}{\theta}d(y)\Omega_y(\theta q).
+\]
+This gives positivity, continuity, period one and the mean
+$2\gamma d(y)/(3\theta)$ of $W_y$.
+
+Let $H\to\infty$ with $v\ge\epsilon H$. We have
+\[
+ \frac{\sqrt H}{b_v}
+   \varphi\left(\frac{H-v/\gamma}{b_v}\right)
+ =\frac{2\gamma}{\theta}
+   \varphi\left(\frac{2q-H}{\sqrt H}\right)+o(1).
+\]
+Indeed $2q-H=(H-v/\gamma)/\sigma$ and $H\sim v/\gamma$ uniformly
+when $|H-v/\gamma|\le M\sqrt v$ for fixed $M$. Outside this window
+both Gaussian arguments have absolute value $\gg_\epsilon M$,
+since $H\le v/\epsilon$. The prefactor $\sqrt H/b_v$ is bounded,
+so both expressions tend uniformly to zero as $M$ increases.
+Multiplying the probability in \cref{arrival_profile} by
+$\sqrt H\lfloor X\rfloor/X$ therefore gives
+\[
+ \frac{\sqrt H}X\#\{x\le X:t_y(x)=H\}
+ =3W_y(q)\varphi\left(\frac{2q-H}{\sqrt H}\right)+o(1).
+\]
+This proves the estimate on its $\sqrt H$ scale.
+\end{proof}
+
+For $x$ uniform on $P(y)\cap[1,X]$, the formula in this range
+takes the form
+\[
+ \Pr(t_y(x)=H)=
+ \frac{\Omega_y(H-v)}{b_v}\,
+    \varphi\left(\frac{H-v/\gamma}{b_v}\right)+o(H^{-1/2}),
+ \qquad b_v=\sigma\sqrt{v/\gamma}.
+\]
+Indeed the conditioning divides the count by $X(d(y)+o(1))$.
+At $y=1$ one can equivalently sample visitors in $(1,X)$ at
+a cost $O(1/X)$ in probability.
+The additive error $o(v^{-1/2})$ of \cref{arrival_profile} is
+$o(H^{-1/2})$ here since $H\le v/\epsilon$. The relative error
+tends to zero in each fixed central window $|H-v/\gamma|\le M b_v$,
+since $\Omega_y\ge(\ln3)/2$. The estimate concerns a fixed
+target, irrespective of what its orbit does after the visit.
+
+When $H/v\to\infty$ the uniform additive error in
+\cref{arrival_profile} is $o(v^{-1/2})$. The proof gives no
+$o(H^{-1/2})$ bound in that range.
+
+The unshortened map can visit a site that the shortcut orbit omits.
+For example, $\Col$ takes $5$ to $16$ and then to $8$. The shortcut
+takes $5$ straight to $8$ and continues through $4,2,1$ to the
+cycle, missing $16$. Every omitted intermediate site has the form
+$3u+1$ for odd $u$, hence is $4$ modulo six.
+
+\begin{corollary}[First visits under the ordinary map]
+\label{profile_ordinary}
+Let $t_y^{\Col}$ be the first visit to $y$ under $\Col$, allowing
+time zero and using $\infty$ for no visit. For fixed $y\in U_3$
+put $h=\ind_{\{2\mid y\}}$ and $z=y/2^h$. With the parameters of
+$(a,b)=(1,2)$ and $v=\log_2(X/y)$, we have
+\[
+ \Pr(t_y^{\Col}(x)=N)=d(z)g_v(N)\Omega_{z,\theta+1}(N-v)+R_X(N)
+\]
+with both error bounds of \cref{arrival_profile} and the same
+relative estimate on central dates. The density of
+ordinary visitors to $y$ is $d(z)$ and the conditional formula
+omits this factor.
+\end{corollary}
+
+\begin{proof}
+The cost $C_z$ counts ordinary steps up to the first shortcut
+endpoint $z$. For odd $y$ every visit to $y$ is such an endpoint.
+For even $y$, each ordinary occurrence of $y=2z$ is followed one
+step later by a shortcut endpoint $z$. Conversely every shortcut
+endpoint $z$ at positive time is immediately preceded, in ordinary
+time, by $2z$. Thus
+\[
+ t_y^{\Col}(x)=C_z(x)-h
+\]
+including nonvisits, except when $h=1$ and $x=z$. In this case
+use the first \emph{positive} shortcut return to $z$ in place
+of the time-zero visit, with infinite cost if there is no return.
+For instance, starting at $1$ the ordinary path $1,4,2,1$ reaches
+$2$ one step before returning to $1$. The exception changes
+probabilities by at most $1/\lfloor X\rfloor$ and the sum of
+absolute errors by at most twice as much.
+
+At target $z$ apply \cref{arrival_profile} at date $N+h$ and height
+$v+h$. The phase is exactly $N-v$. To compare the Gaussian factors
+put $\Delta_N=g_{v+h}(N+h)-g_v(N)$. Then
+\[
+ \sqrt v\sup_{N\ge0}|\Delta_N|
+                 +\sum_{N\ge0}|\Delta_N|\longrightarrow0 .
+\]
+Indeed, on $|N-Av|\le M B_v$ the standardized arguments differ by
+$O_M(1/\sqrt v)$ and the scales have ratio $1+O(1/v)$. Off that
+interval use the Gaussian tails for the sum and the scaled supremum,
+then let $M$ grow. This proves the formula. The correspondence of
+visitor sets gives the density and hence the conditioning.
+\end{proof}
+
+\begin{corollary}[Sampling odd starts]\label{profile_odd_sample}
+The conclusions of \cref{arrival_profile,profile_ordinary} hold
+unchanged for $x$ uniform on the odd positive integers up to $X$.
+\end{corollary}
+
+\begin{proof}
+For an even start $2u\ne y$ the first step gives
+$C_y(2u)=a+C_y(u)$, and on a visit the two terminal marks agree.
+Thus in the sum through $X$ divided by $X$, the even starts
+contribute half the corresponding expression at $X/2$ and date
+$N-a$, up to the one possible exceptional start. The phase shift
+is $1-a\omega=sP$, so the periodic factors agree. The bounded
+shifts of the normal factor are harmless by the argument in
+\cref{profile_ordinary}. Negative dates in the shifted count have
+zero mass and exponentially small Gaussian terms. Subtracting the
+even starts leaves half the main term. The proportion of odd starts
+tends to $1/2$, giving the stated normalization. This works also
+with the weights $G$. The ordinary result follows as before.
+\end{proof}
+
+If both weights vanish, every visit has cost zero. Otherwise, if
+$d=\gcd(a,b)>1$, divide both weights by $d$ and multiply the
+resulting finite dates by $d$, giving zero probability to all other
+finite dates. If $3\mid y$, the only possible parent
+of $y$ under $T$ is $2y$, also divisible by three. Thus precisely
+the $2^m y$, $m\ge0$, reach $y$, at costs $am$. They have density
+zero and give no normalized profile.
+
+\subsection{The closed set of terminal marks}
+
+The set of marks from individual starts and the support of their
+limiting measure require separate arguments. For any positive
+integer $y$ put
+\[
+ K_y=\overline{\{D_x^{(y)}:x\in P(y)\}},\qquad
+ K'_y=\operatorname{supp}\mu_y\subset K_y .
+\]
+We use the strict offset measure $B_y$ of \cref{strict_bands_measure}.
+Its subscript denotes a site. The scale $B_v$ in the date estimate
+was indexed by the logarithmic height.
+
+For first attainment of an orbit minimum, \texttt{u/lyapunov\_weaver}
+\cite[version~1, Theorem~1 and \S\S8--10]{lyapunovweaver2026terminal}
+gives singular continuous terminal laws of exact dimension one
+and the variation of their profiles, under hypotheses on passage,
+invariant densities, terminal limits, sparsity and synchronization.
+The measures there are carried by sets of zero Hausdorff measure
+for gauges $\delta(\ln(1/\delta))^p$, $0\le p<1/2$. A null
+carrier need not have null closure. The question of the length
+of the closed support at $1$ is raised in
+\cite[version~1, \S\S6 and 12]{lyapunovweaver2026terminal}.
+At $1$ the two stopping rules agree on visitors, and the coordinate
+change $u\mapsto-\log_2u$ is bi-Lipschitz on $[D_*,1]$.
+The following result gives length zero at every prescribed target.
+
+We say that a finite positive measure $\tau$ has \emph{exact
+dimension one} if, for $\tau$-almost every $u$,
+\[
+ \lim_{\delta\downarrow0}
+      \frac{\ln\tau(B(u,\delta))}{\ln\delta}=1,
+\]
+using ordinary distance on the line and arc distance on a circle.
+
+\begin{theorem}[Terminal support and variation]\label{arrival_support}
+For every positive integer $y$, $K_y$ is a compact set of length
+zero in $[D_*,1]$. There is an absolute $0<\eta_0<1$ such that
+for all these targets and all intervals $I$,
+\[
+                  \mu_y(I)\ll |I|^{\eta_0}
+\]
+with an absolute constant. For fixed $y$ the estimate holds with
+exponent $1-H_2(15/(16\theta))$ and a constant depending on $y$.
+If $3\mid y$, then $K_y=\{1\}$ and $\mu_y=B_y=0$.
+For $3\nmid y$ and any clock in \cref{arrival_profile} the
+following hold.
+
+\smallskip
+\noindent\textup{(a)}
+The support $K'_y$ is perfect, contains $1$ and satisfies
+\[
+ K'_y=\overline{\{D_x^{(y)}:x\in P(y),\ x\ge y,\ 3\nmid x\}} .
+\]
+Only finitely many points of $K_y$ lie at distance at least
+$\epsilon$ from $K'_y$ for any $\epsilon>0$.
+If $y$ is odd, including when it is periodic, then
+\[
+ K'_y=\overline{\{D_x^{(y)}:x\in P(y),\ \gcd(x,6)=1\}} .
+\]
+
+\smallskip
+\noindent\textup{(b)}
+The measures $B_y,\mu_y$ and $\nu_{y,P}$ are singular continuous
+with compact null supports and have exact dimension one.
+Their supports and $K_y$ have Hausdorff dimension one.
+Each measure vanishes on sets of zero Hausdorff measure for the
+gauge $\delta(1+\ln(1/\delta))$ near zero.
+
+\smallskip
+\noindent\textup{(c)}
+On $\R/P\Z$ the distributional derivative of the profile is
+\[
+ d\Omega_{y,P}=(\ln2)\Omega_{y,P}(z)\,dz-(P\ln2)\,d\nu_{y,P}(z).
+\]
+The profile is H\"older continuous of exponent $\eta_0$. For
+$d(y)\Omega_{y,P}$ the H\"older constant is uniform in $y$ at
+fixed $P$. Over one period $\Omega_{y,P}$ has variation $2P\ln2$.
+It is nonconstant and fails to be absolutely continuous.
+On the real line $2^{-z}\Omega_{y,P}(z)$ is nonincreasing and
+constant on each gap of the lifted support of $\nu_{y,P}$.
+These gaps form a dense open set of full length.
+For the clocks of \cref{arrival_profile} the sequence
+$N\mapsto\Omega_{y,P}(\omega N-v)$ has no positive integer period.
+\end{theorem}
+
+We bound offsets using both their real size and their residues
+modulo powers of three. A related stationary joint law appears in
+the work of \texttt{u/lyapunov\_weaver}
+\cite[version~2, \S9.2, (F1)--(F3) and (F9)--(F13)]{rstation19}.
+There the conditional law at an odd unit uses Ces\`aro averages of
+unnormalized restrictions followed by normalization. Here we need
+a statement about all admissible offsets at each positive integer.
+An almost-everywhere estimate in the ternary coordinate by itself
+would allow every integer to be exceptional.
+
+\subsection{Offsets along inverse paths}
+
+Read a path in reverse order from a target $z$. Write $\epsilon_i$
+for the parity of the site $i$ steps back. For the two affine maps
+$F_0(u)=u/2$, $F_1(u)=(3u+1)/2$ put
+\begin{align*}
+ F_{\epsilon_1}\circ\cdots\circ F_{\epsilon_i}(u)
+     &=Y_i+w_i u,& Y_0&=0,\qquad w_0=1,\\
+ p_i&=\sum_{k=1}^i\epsilon_k,&
+ w_i&=3^{p_i}2^{-i}.
+\end{align*}
+Appending a letter gives
+\[
+ Y_i-Y_{i-1}=\epsilon_i w_{i-1}/2=\epsilon_i w_i/3 .
+\]
+For example, the path from $5$ to $1$ gives the reverse word
+$0001$. Its first three letters have zero offset and the last
+adds $1/16$, with $w_4=3/16$. Thus $1=1/16+(3/16)5$.
+
+Call a word admissible at $z$ if
+$z\equiv Y_i\pmod{3^{p_i}}$ for every prefix, with powers of
+two inverted. For a finite word the final congruence implies the
+earlier ones by the increment formula. For $z$ a positive integer,
+admissibility says exactly that $x_i=(z-Y_i)/w_i$ are positive
+integer sites with $x_0=z$ and $Tx_i=x_{i-1}$. In fact the two
+possible predecessors are $2x_{i-1}$ and $(2x_{i-1}-1)/3$, the
+second positive and odd whenever integral.
+
+We also use the affine maps without any parity restriction.
+For a finite word $\epsilon$ denote its displayed composition by
+$F_\epsilon$.
+
+\begin{lemma}[Equal affine images]\label{profile_equal_images}
+For integers $d\ge0$ and $c$ with $(d,c)\ne(0,0)$, there are
+distinct words $\epsilon,\epsilon'$ of equal length such that
+\[
+                 F_\epsilon(u)=F_{\epsilon'}(3^d u+c)
+\]
+identically in $u$. The first word has $d$ more ones than the
+second.
+\end{lemma}
+
+\begin{proof}
+Start with two arguments $u,v$ satisfying $v=3^d u+c$. Write $ij$
+for replacing them by $F_i(u),F_j(v)$, and track the exponent and
+translation in the new relation.
+
+While $d>0$, proceed as follows. If $c=0$, first use $11$ to make
+the translation $(1-3^d)/2\ne0$. Use $00$ to halve a nonzero even
+translation until it is odd. Then $10$ sends
+\[
+               (d,c)\longmapsto(d-1,(c-3^{d-1})/2).
+\]
+This reduces the exponent to zero after finitely many repetitions.
+
+At exponent zero, stop at equality. Otherwise exchange sides if
+necessary to make $c>0$, and halve until $c$ is odd. Now $01$
+gives $(1,(3c+1)/2)$. Halve the new translation until odd and use
+$10$. The exponent is again zero and the translation lies between
+zero and $(3c-1)/4<c$. Descent proves termination. At least one
+step used unequal branches. Reading the operations on each original
+argument in reverse order gives the two distinct words. Comparing
+slopes gives the difference in the numbers of ones.
+\end{proof}
+
+For $0<\alpha<1$, $B\ge1$, write $E_{\alpha,B}(z)$ for the set
+of limits $Y_\infty$ along admissible infinite words satisfying
+\[
+                   w_i\le B2^{-\alpha i}\quad(i\ge0).
+\]
+The increments are summable. The set contains the offsets of
+admissible finite words satisfying all the same prefix bounds,
+since we may append zeros.
+
+\begin{lemma}[Offsets at one integer]\label{profile_null_sections}
+For every positive integer $z$, $E_{\alpha,B}(z)$ is a compact
+set of length zero.
+\end{lemma}
+
+\begin{proof}
+We show first that the pairs $(Y_\infty,z)$ form a set of product
+measure zero when $z$ ranges over the $3$-adic integers. We then
+cover each integer section many times by scaled sections at its
+predecessors. The sum of the scales is controlled by reciprocal
+weights.
+
+\smallskip
+\noindent\emph{Product measure.}
+Use $\Z_3$, the space of compatible residues modulo powers of three,
+with Haar probability $m$, so each class modulo $3^j$ has mass
+$3^{-j}$. Write $\operatorname{vol}$ for length times $m$ on
+$\R\times\Z_3$. Act on both coordinates by the same affine map.
+Division by two and integer translations preserve $m$. Multiplication
+by three scales $m$ on images by $1/3$, as seen on residue classes.
+
+For fixed $\alpha,B$ the pairs with first coordinate in
+$E_{\alpha,B}(z)$ form a compact set. Indeed the constraints are
+closed on the compact space of words and ternary digits, and the
+offsets converge uniformly there under the prefix bounds. Fix
+$\alpha$ and let $G$ be the union of these sets over integers
+$B\ge1$. We first check that $\operatorname{vol}(G)<\infty$.
+For each $z$ let $M_i(z)$ be the largest $w_i$ of an admissible
+word of length $i$, without the size bounds. Each word is admitted
+on one class modulo $3^{p_i}$, so for $h>0$,
+\[
+ \int M_i^{1+h}\,dm
+ \le\sum_{\epsilon\in\{0,1\}^i}3^{-p_i}w_i^{1+h}
+ =\left(\frac{1+3^h}{2^{1+h}}\right)^i .
+\]
+The logarithmic derivative of the base at zero is $-\gamma\ln2<0$.
+Choose small $h>0$ so the base is less than one. Since
+$\int M_i\,dm\le(\int M_i^{1+h}\,dm)^{1/(1+h)}$,
+we have $\sum_i\int M_i\,dm<\infty$. The section of $G$ at $z$ lies in
+$[0,\tfrac12\sum_{i\ge0}M_i(z)]$, proving finiteness.
+
+Adding or deleting the first letter changes only the constant
+allowed in the prefix bounds. For first letter $i$, admissibility
+requires $z=F_i(z')$ for some $z'\in\Z_3$ and the remaining word
+to be admissible at $z'$. This follows by canceling $3^i/2$ in
+the successive congruences. Thus $G=F_0G\cup F_1G$.
+Each branch scales product volume by $1/2$. Iterating, all images
+by words of length $n$ cover $G$ and have volumes summing to its
+finite volume. Two distinct words of that length therefore give
+images with null intersection.
+
+\smallskip
+\noindent\emph{Integer translates.}
+For $(d,c)$ as in \cref{profile_equal_images} the map $F_{\epsilon'}$
+sends $G\cap(3^dG+c)$ into $F_{\epsilon'}G\cap F_\epsilon G$.
+Its volume factor is positive, so the original intersection is
+null. In fact the entire family
+\[
+                 3^d G+c\qquad(d\ge0,\ c\in\Z)
+\]
+has pairwise null intersections. If two members meet, the ternary
+coordinate forces the smaller power of three to divide the
+difference of the translations. Canceling that power reduces
+the claim to the intersection just treated.
+
+For fixed $d$, the volumes of the translates inside
+$[0,1)\times\Z_3$ sum over $c$ to $\operatorname{vol}(3^dG)$
+since the translated strips partition the space. This equals
+$\operatorname{vol}(G)$ by the opposite scale factors in the two
+coordinates. Summing this same contribution over every $d\ge0$
+inside a strip of volume one forces $\operatorname{vol}(G)=0$.
+
+\smallskip
+\noindent\emph{A reciprocal average.}
+Apply the result with exponent $\alpha/2$. The section length
+$f(z)=|E_{\alpha/2,1}(z)|$ vanishes $m$-almost everywhere.
+It is bounded and upper semicontinuous. Indeed, cover one section
+by finitely many open intervals of arbitrarily small excess length.
+By compactness of the set of pairs these cover all sufficiently
+nearby sections. Thus the suprema $f_j$ of $f$ on classes modulo
+$3^j$ decrease pointwise to $f$. In each such class the sum of
+$1/x$ over positive integers $x\le X$ is $3^{-j}\ln X+O_j(1)$
+by comparison with the integral. Consequently
+\[
+ \limsup_{X\to\infty}\frac1{\ln X}\sum_{x\le X}\frac{f(x)}x
+ \le\int f_j\,dm\longrightarrow0
+\]
+by bounded convergence as $j\to\infty$.
+
+\smallskip
+\noindent\emph{One integer section.}
+Fix a positive integer $z$. Along a word defining a point of
+$E_{\alpha,B}(z)$ put $r_i=-\log_2 w_i-\alpha i/2$.
+For each integer $1\le k\le M$ take the last $i$ with $r_i\le k$.
+Such an index exists since $r_0=0$ and
+$r_i\ge\alpha i/2-\log_2 B$. The upward increments of $r_i$ are
+at most one. Hence
+\[
+ k-1<r_i\le k,\qquad -\log_2 w_i\le2k+\log_2 B,\qquad
+ \frac{w_{i+j}}{w_i}\le2^{-\alpha j/2}\quad(j\ge1),
+\]
+where the middle bound uses $\alpha i/2\le k+\log_2 B$ and the
+last uses $r_{i+j}>k$. The remaining word is admissible at the
+integer $x_i=(z-Y_i)/w_i$. Thus at each level $k$ the selected
+prefixes give a finite cover by the sets
+\[
+ Y_i+w_i E_{\alpha/2,1}(x_i),\qquad
+                  x_i\le z/w_i\le zB2^{2M}.
+\]
+Count each distinct prefix once. Even over all continuations it
+can serve only one level, since $k-1<r_i\le k$.
+
+At a given $x_i=x$ the forward path fixes one prefix per visit
+to $z$, with $w_i\le z/x$. If visits repeat, each further lap
+multiplies $w_i$ by $3^p2^{-\ell}<1$, where $\ell,p$ are the
+length and odd count of the cycle. The strict inequality follows
+from the positive offset on a lap. Thus the weights at $x$ sum
+to $O_z(1/x)$ even with repetitions. Adding the $M$ cover bounds
+and using the reciprocal average gives
+\[
+ M|E_{\alpha,B}(z)|\ll_z\sum_{x\le zB2^{2M}}\frac{f(x)}x=o(M)
+\]
+for fixed $z,B$, as required.
+\end{proof}
+
+\subsection{Closure, support and dimension}
+
+The minimum of $2^{i/16}T^ix$ from a start $x$ through its first
+visit to $y$ is attained first at a site $z\in Z_y$, where
+\[
+ Z_y=\{z\in P(y):2^{i/16}T^iz\ge z
+                       \text{ for }0\le i\le t_y(z)\}.
+\]
+Write $K_{y,z}$ for the closure of the marks $D_x^{(y)}$ with
+that choice of $z$. We take the minimum through $y$ even on a
+cycle. This differs from the partition of \cref{first_visit_minima}
+at a periodic target.
+
+\begin{lemma}[Closure at a fixed minimum]\label{profile_closure}
+We have
+\[
+ \dim_{\rm H}\left(K_y\setminus\bigcup_{z\in Z_y}K_{y,z}\right)
+                       \le H_2(15/(16\theta))<1 .
+\]
+\end{lemma}
+
+\begin{proof}
+The path up to $z$ is strict. At distance $i\ge1$ before $z$
+its site exceeds $2^{i/16}z$. Hence its offset $U$ satisfies
+\[
+  0\le U\le\frac13\sum_{i\ge1}2^{-i/16}<8,\qquad
+  D_x^{(y)}=D_z^{(y)}(1-U/z).
+\]
+It remains to consider limits in which the minimum site varies.
+
+Except at the countably many right endpoints of complementary
+intervals, each $v\in K_y$ is approached from below by finite
+marks. For $\delta>0$ choose $x$ of least first-visit time with
+$v-\delta<D_x^{(y)}<v$. There is a step to delete since $v\le1$.
+If $D_z^{(y)}\ge v$, the offset bound gives $D_z^{(y)}-v\le8/z$.
+Otherwise $D_z^{(y)}$ belongs to the same interval, so minimality
+forces $z=x$. Deleting the first step now gives $D_{Tx}^{(y)}\ge v$,
+again by minimality. Thus
+\[
+  v-D_z^{(y)}\le D_{Tx}^{(y)}-D_x^{(y)}\le1/(3x+1).
+\]
+In both cases $|v-D_z^{(y)}|\le8/z$.
+
+As $\delta\downarrow0$, either a fixed $z$ recurs along a
+subsequence, putting $v\in K_{y,z}$, or these intervals of radius
+$8/z$ cover $v$ infinitely often with distinct $z$. For every
+$s>H_2(15/(16\theta))$ their diameters have summable $s$-th
+powers. Indeed \cref{first_visit_minima} bounds the number of
+sites $z\le R$ by $O_y(R^{H_2(15/(16\theta))})$. Sum over
+dyadic intervals. Each tail of the cover still covers the
+second set of points, proving the claim.
+\end{proof}
+
+\begin{proof}[Proof of \cref{arrival_support}]
+\emph{Taking the closure.}
+Put $\alpha=1/16$. Read the strict path to $z$ backwards.
+At positive distances its sites $x_i$ satisfy $x_i>2^{\alpha i}z$,
+so $w_i\le z/x_i<2^{-\alpha i}$. Thus $U\in E_{\alpha,1}(z)$.
+Since this set is compact and null by \cref{profile_null_sections},
+\[
+     K_{y,z}\subseteq D_z^{(y)}\bigl(1-E_{\alpha,1}(z)/z\bigr)
+\]
+has length zero. Now \cref{profile_closure} gives $|K_y|=0$.
+Likewise all strict offsets at $y$ belong to $E_{\alpha,1}(y)$.
+Since this set is closed, it carries $B_y$ by
+\cref{strict_bands_measure}.
+The interval bounds on
+$\mu_y$ are those of \cref{first_visit_series}, with $\eta_0$ the
+uniform exponent of \cref{first_visit_minima}. For $3\mid y$
+the doubling description above gives $K_y=\{1\}$ and
+$\mu_y=B_y=0$. Assume henceforth that $3\nmid y$.
+
+\smallskip
+\noindent\emph{Which marks generate the support.}
+Let $S_y$ denote the closure in the first formula of part~(a).
+Take $x\in P(y)$ with $x\ge y$ and $3\nmid x$.
+The strict arrivals at $x$ with offset $0<U<\delta\le1/4$ have
+positive density by \cref{strict_size_law,strict_bands_measure}.
+Every earlier site on such a path is above $x$, hence above $y$.
+Concatenate the path with the first visit from $x$ to $y$.
+This is still a first visit and the resulting mark is
+$D_x^{(y)}(1-U/x)$. In particular
+\[
+ \mu_y\bigl([D_x^{(y)}(1-\delta/x),D_x^{(y)}]\bigr)
+ \ \ge\int_{(0,\delta)}\frac{dB_x(U)}{\kappa(x-U)}
+ \ \gg\frac{\delta}{x}.
+\]
+The first inequality uses weak convergence on a closed interval.
+This proves $S_y\subset K'_y$ and, taking $x=y$, gives
+$\mu_y((1-h,1])\gg h$ for $0<hy\le1/4$ by atomlessness.
+
+For the converse, only finitely many starts lie below $y$.
+Write a start in $P(y)$ divisible by three as $x=2^k m$ with
+$m$ odd. None of the initial halvings can hit $y$. The next site
+$u=(3m+1)/2$ is prime to three, belongs to $P(y)$ and satisfies
+\[
+                 D_x^{(y)}=\frac{3m}{3m+1}D_u^{(y)} .
+\]
+For large $m$ we have $u\ge y$, and the distance to $S_y$ is at
+most $1/(3m+1)$. Thus outside the $\epsilon/2$-neighborhood of
+$S_y$ there are only finitely many possible marks and at most
+$O_{y,\epsilon}(1+\ln X)$ starts through $X$. The open set of
+points at distance greater than $\epsilon/2$ has limiting measure
+zero by weak convergence. Taking closures also leaves only finitely
+many points of $K_y$ at distance at least $\epsilon$. Hence
+$K'_y=S_y$, and every point of $K_y\setminus K'_y$ is isolated
+in $K_y$. The support itself is perfect by atomlessness and
+contains $D_y^{(y)}=1$.
+
+For odd $y$, removing initial halvings from any generator gives a
+unit start with the same mark. Conversely one can double any unit
+start reaching $y$ until the new start exceeds $y$. No intervening
+even site is $y$, so the first-visit mark is unchanged. This gives
+the second formula in~(a), also on cycles. At $y=2$, on the other
+hand, doubling $1$ changes the mark from $3/4$ to $1$. Every
+positive-length path to $1$ has already visited $2$. This prevents
+the same argument. The observation alone cannot exclude a limit
+of other marks at $3/4$.
+
+\smallskip
+\noindent\emph{Dimension.}
+The uniform interval bound alone would give only $\eta_0$ as
+a lower bound on dimension. Instead retain the individual terms
+of \cref{first_visit_series},
+\[
+ \mu_y=\sum_{z\in L_y}\tau_z,\qquad
+ \tau_z=\bigl(U\mapsto D_z^{(y)}(1-U/z)\bigr)_*
+                  \frac{dB_z(U)}{\kappa(z-U)} .
+\]
+Here $L_y$ is the union of the sets $Z_w$ over the entry sites
+$w$ off the cycle when $y$ is periodic, and $L_y=Z_y$ otherwise.
+The proof of the uniform estimate sums these terms using the
+reciprocal tail in \cref{first_visit_minima}, even for unbounded
+cycle lengths. At each fixed $z$ we have the stronger bound
+\[
+             \tau_z(I)\ll_z h(1+\ln(1/h)),\qquad h=|I|\downarrow0 .
+\]
+Indeed $z-U\ge D_*z$ on the support of $B_z$ and the preimage
+of $I$ has width $hz/D_z^{(y)}\le hz/D_*$. Apply the interval
+bound of \cref{strict_bands_measure}, which also gives the same
+estimate for $B_y$ itself.
+The logarithm on $[D_*,1]$ is bi-Lipschitz, and only finitely
+many lifts of a short arc meet $[0,-\log_2D_*]$.
+Consequently each measure $\tau$ in~(b) is a countable sum of
+positive measures with these interval bounds, allowing separate
+constants for the summands. Covering a set of zero Hausdorff
+measure for the stated gauge by intervals of arbitrarily small
+total gauge cost gives measure zero for each summand, hence for
+$\tau$. Since the gauge is $o(h^p)$ for every $0<p<1$, the
+support of each nonzero measure has Hausdorff dimension one.
+So does $K_y$, since it contains $K'_y$.
+
+For the pointwise assertion normalize $\tau$ to a probability and
+rescale the supporting interval or circle to length one. At mesh
+$\delta=2^{-n}$ fix $0<b<1<c$. At most $\delta^{-b}$ cells have
+mass greater than $\delta^b$. These cells and their two neighbors
+have total mass $O(n\delta^{1-b})$ for each fixed summand, with
+its own constant. This is summable in $n$. Thus the set of points
+in these enlarged unions infinitely often is null for every
+summand and hence for $\tau$. The cells of mass below $\delta^c$
+together have $\tau$-mass at most $\delta^{c-1}$, also summable.
+It follows that for $\tau$-almost every $u$, eventually
+\[
+          \delta^c\le\tau(B(u,\delta))\le3\delta^b .
+\]
+Indeed the ball contains the cell of $u$ up to endpoints and
+meets at most its two neighbors in addition. Endpoints have no
+mass. Interpolating between successive dyadic radii and letting
+$b,c$ tend to one proves exact dimension one. The closed null
+sets for $B_y$ and $\mu_y$ found above, and the compact image of
+$K'_y$ under the logarithm and reduction modulo $P$, prove
+singularity. All these measures are atomless.
+
+\smallskip
+\noindent\emph{Variation of the profile.}
+The derivative identity at $1$ is due to Leen
+\cite[Proposition~3.9(b)]{leen2026}. He uses a census for
+nonconstancy \cite[Corollary~6.1]{leen2026}. We use singularity,
+as in \cite[version~1, \S10, (19)]{lyapunovweaver2026terminal}.
+The kernel $f_P$ has derivative $(\ln2)f_P$ off zero and a
+downward jump of size $P\ln2$ at zero on the circle.
+Convolution with $\nu_{y,P}$ therefore gives the derivative
+in~(c). The two positive measures in that difference are mutually
+singular, each with mass $P\ln2$ since the profile has mean one.
+This proves the variation formula and excludes both constancy and
+absolute continuity. In fact $2P\ln2$ is the largest variation
+possible for convolution with any phase probability, attained
+exactly for a singular probability. Indeed, with the right-continuous
+kernel the variation on the circle counts any jump at the origin
+once. Equality in the variation bound requires mutual singularity
+of the two terms, and the first is equivalent to length measure
+because its density is positive.
+
+The estimate on $\mu_y$ and the finite number of lifts give
+$d(y)\nu_{y,P}(I)\ll_P |I|^{\eta_0}$ for short arcs.
+Integrating the derivative identity gives H\"older continuity,
+with a constant uniform in $y$ for $d(y)\Omega_{y,P}$ at fixed $P$.
+Lifting periodically to the real line gives
+\[
+ d\bigl(2^{-z}\Omega_{y,P}(z)\bigr)
+                =-(P\ln2)2^{-z}\,d\nu_{y,P}(z).
+\]
+The right side is nonpositive and vanishes off the lifted support.
+Thus on every gap we have the exact formula
+$\Omega_{y,P}(t)=2^{t-s}\Omega_{y,P}(s)$ for $s,t$ in the gap.
+Their union is open, dense and of full length since the support
+is compact and null on the circle.
+
+Finally a positive integer period $m$ of the sampled sequence
+would make $m\omega$ a period of the continuous profile by density
+of the sampled phases. Since $m\omega/P$ is irrational, this
+would make the profile constant, a contradiction.
+\end{proof}
+
+The least period in the real phase variable is $P$, even when
+one step cost is zero. We prove this in \cref{conditional_least_period}
+using the endpoints of the gaps in the support of $\nu_{y,P}$.

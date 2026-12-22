@@ -2,11 +2,11 @@
 """Exact rational, 192-bit flint.arb, 140-dps mpmath.iv, and C verification for L13719.
 
 Verifies:
-  1. Clause (a): 17-gate Padé check, live 33,405 degree-79 positive-Fourier
-     kernel + 65,536-cell flint.arb quadrature certifying
+  1. Clause (a): 17-gate Padé check, 33,405 grid kernels from polynomials of degree
+     at most 79 and flint.arb quadrature with 65,536 cells per varying piece certifying
      c > 4824224714425 / 10^14, A < 3155816165081 / 10^12,
      B > 4179872198 / 10^12, B_pin > 0.005573162931, plus live exact-integer
-     branch-and-bound box certificate for c < 4933/100000.
+     branch-and-bound box certificate for c < 4933/100000 with triangular cost.
   2. Clause (b): exact b = 1/2 endpoint renewal arithmetic, 1/8 shell integral,
      central binomials, displaced-binomial ratios, and reverse-CRT integrality.
   3. Clause (c): live 10,240-cell Frostman contraction (beta = 28/125),
@@ -77,7 +77,7 @@ def paid_move(x_val: int, mult: int, d_off: int, f_free: int) -> int:
 
 
 def verify_shifted_quadratic_wall() -> tuple[bool, int, int]:
-    """Exact-integer branch-and-bound box proof that c < 4933/100000."""
+    """Exact-integer branch-and-bound box proof that c < 4933/100000 for triangular cost."""
     qbits = 1 << 36
     mlog = 1 << 12
 
@@ -288,7 +288,7 @@ def compile_and_run_c(
 def main(argv: list[str] | None = None) -> int:
     """Run the L13719 verification suite and return the process exit code."""
     parser = evidence_parser(
-        'Check L13719: covering record, quadratic-band wall, b=1/2 renewal, Shmerkin bracket, and M_11.'
+        'Check L13719: covering record, triangular cost, b=1/2 renewal, Shmerkin bracket, and M_11.'
     )
     args = parser.parse_args(argv)
     quick = bool(args.quick)
@@ -444,7 +444,7 @@ def main(argv: list[str] | None = None) -> int:
         b_pin_cert = c_cert * l2_arb / 6
         thresh_a3 = (ln2**3) / 27
         chk.check(
-            f'Clause (a) [full]: 17 gates, {len(entries)} kernels, 65536-cell flint.arb -> c > 0.04824224714425, A < 3.155816165081',
+            f'Clause (a) [full]: 17 gates, {len(entries)} kernels, 65536 cells per varying piece in flint.arb -> c > 0.04824224714425, A < 3.155816165081',
             gates_ok
             and fourier_spot_ok
             and den_ok
@@ -457,10 +457,10 @@ def main(argv: list[str] | None = None) -> int:
             and iv_lt(thresh_a3, iv.mpf('0.012334246370')),
         )
 
-    # 2. Clause (a): shifted/shortened quadratic-band wall c < 4933/100000
+    # 2. Clause (a): shifted/shortened quadratic bands with triangular cost c < 4933/100000
     wall_ok, n_boxes_main, n_boxes_small = verify_shifted_quadratic_wall()
     chk.check(
-        f'Clause (a): exact-integer quadratic-band wall c < 4933/100000 ({n_boxes_main}+{n_boxes_small} boxes)',
+        f'Clause (a): exact-integer triangular cost c < 4933/100000 ({n_boxes_main}+{n_boxes_small} boxes)',
         wall_ok,
     )
 

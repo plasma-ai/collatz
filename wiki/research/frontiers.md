@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:40:29Z
-updated: 2026-12-11T21:49:40Z
+updated: 2026-12-20T20:10:44Z
 ---
 
 # research/frontiers
@@ -28,14 +28,28 @@ that holds it.
 
 ## Where the problem stands and where to start
 
-The corpus reduces the conjecture to three open claims:
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no second
-cycle), and [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and
-[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] (no
-divergent orbit, of tower type and of bounded depth). Every route on file ends
-at one statement.
-[[research/kills_and_linear_floor/common_wall|The common wall: for the parity words a counterexample needs, the least positive integer start must be shown to grow]].
-Its smallest forms are the two-block problem at 9/8 (L9960), no pure tower, and
+The corpus reduces the conjecture to three open claims.
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]
+excludes a second cycle. At present-dominated checkpoints,
+[[theory/spine_potential/L527_g1_tower_kill/_index|L527]] excludes divergence
+with depths tending to infinity and
+[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
+excludes divergence with a bounded subsequence of depths.
+
+Two other reductions use tier-0 results. A set is invariant if membership
+is the same for $x$ and its shortcut iterate $T(x)$. By
+[[theory/models_computation/tao_power_rate/L13778_the_law_of_tilted_minima/_index|L13778]], every invariant set has a natural density.
+[[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]] makes this density positive for any nonempty
+invariant set, by counting visits to an odd iterate prime to three.
+Thus density one for the basin of one would suffice. Also
+[[theory/models_computation/tao_power_rate/L13827_product_of_meeting_ratios/_index|L13827]] gives an equivalent product test.
+Its limit must equal $4/3$ when the meeting cutoff tends to infinity
+first and the cutoff on starts second. Both tests remain open.
+
+The [[research/kills_and_linear_floor/common_wall|common wall comparison]]
+asks how fast the least positive start grows for the parity words a
+counterexample would need on the routes examined there.
+Three forms are the two-block problem at 9/8 (L9960), no pure tower, and
 no second cycle. On the first two, counts of sums of orbit states land exactly
 on the rate their integer range allows; on cycles the count of near-critical
 words falls short of the determinant by a fixed rate, and neither count decides
@@ -839,12 +853,14 @@ one for descent below any f(N) -> infinity within C_Coll log N raw steps,
 C_Coll < 436; it does not reach the fixed target 1, and neither bridge above
 follows from it.
 
-The [[research/models_computation/tao_power_rate/_index|power-rate density route]]
-instead asks for an upper logarithmic-density bound C K^(-theta), theta>0,
-for odd starts whose Syracuse minimum exceeds K.
+For odd starts whose Syracuse minimum exceeds $K$, the upper logarithmic
+density is $O(K^{-781/10000})$ by
+[[theory/spine_potential/L13708_multilevel_arch_occupation_density_and_guarded_counts/_index|L13708(a)(iii)]] at tier 0.
+See the [[research/models_computation/tao_power_rate/_index|partial summation argument and the separate joint mixing question]].
 [[theory/models_computation/tao_power_rate/L1150_twisted_mixing_power_density/_index|L1150's conditional argument]]
-obtains it from exponential joint offset-size mixing through finite CRT
-coarsening and supported Gaussian renewal. The uniform phase estimate
+gives a power bound with an unspecified positive exponent from exponential
+joint offset-size mixing through finite CRT coarsening and supported
+Gaussian renewal. The uniform phase estimate
 remains open; no predecessor-density premise is imported into that argument.
 The retained results are author-recorded, tier 0.
 
@@ -865,8 +881,7 @@ reduces a possible proof to an open late-phase observation and gives a
 necessary actual-state profile if mixing fails. The
 [[theory/models_computation/tao_power_rate/L1169_coherent_early_heads/_index|early-head family]]
 prevents demanding that energy decay too soon. These are author-recorded
-results; no positive uniform mixing exponent or power-density rate follows
-without the missing observation.
+results. This approach still lacks a positive uniform mixing exponent.
 
 The [[research/models_computation/tao_power_rate/conditional_entropy|exact-size entropy formulation]]
 keeps a positive quantity equivalent to joint exponential mixing.
@@ -882,12 +897,21 @@ keeps one inherited frequency after two long entries. An
 reduces its conditional complex estimate to a single remaining-height
 band; finite certificates give no uniform rate. The
 [[theory/models_computation/tao_power_rate/L1180_shadow_return_counterexample/_index|deep shadow-return family]]
-refutes a local positive white-fraction estimate, while leaving whole-chain
-mixing and the density target open. These results remain author-recorded.
+refutes a local positive white-fraction estimate. Whole-chain mixing
+remains open. These results remain author-recorded.
 
-The size of the constant is a separate question.
+The constant for positive-density convergence to one is a separate question.
 [[research/g2_divergence/positive_density_constant/_index|The explicit-constant attack traces each exponential level of the known constants]].
-Lau's record D_A = 2^(2^(2^163)) (claims checked; proof not verified) spends
+[[theory/models_computation/tao_power_rate/L13795_explicit_first_visit_bound/_index|L13795]] gives at least
+$\lfloor N/2^{2^{32}}\rfloor$ odd starts $x$ in $(N/4,N)$ reaching
+one within $3\ln x/\ln(4/3)$ ordinary steps for every positive integer
+$N$ (tier 0). At the slightly longer deadlines of
+$10.42818\ln x$ ordinary steps and $3.47606\ln x$ odd returns,
+[[theory/models_computation/tao_power_rate/L14009_variable_inversion_density/_index|L14009]] (tier 0, conditional on the stated receiver, expansion and counting inputs)
+gives at least $\lfloor N/2^{42802}\rfloor$ odd starts in $(N/3,N)$ for every $N$.
+Its separate limiting argument gives density above $2^{-42608}$
+for visits to one. A separate route via Lau's bound remains of interest.
+Lau's D_A = 2^(2^(2^163)) (claims checked; proof not verified) spends
 two of its three levels on a full residue period of seeds, a cost that Shaik's
 root pool also pays. The attack reduces the seed for the target 1 to an
 averaged coverage bound for the backward tree with letters at most 6. That
@@ -1025,9 +1049,9 @@ kill claims are open and have no tier. Their Lean statement declarations
 provide exact interfaces; they are not proofs of the kills.
 [[research/kills_and_linear_floor/_index|The kills-and-linear-floor synthesis folder]]
 tracks the three kills alongside the linear floor for even steps,
-consolidating `L13575`–`L13741` across
+covering
 [[research/kills_and_linear_floor/barriers|barriers and structural ceilings]],
-[[research/kills_and_linear_floor/routes_tried|the 37 routes tried]],
+[[research/kills_and_linear_floor/routes_tried|the routes tried]],
 [[research/kills_and_linear_floor/open_statements|open statements]],
 and [[research/kills_and_linear_floor/next_steps|ranked post-barrier next steps]].
 

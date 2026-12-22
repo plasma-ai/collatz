@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-12-15T04:19:09Z
+updated: 2026-12-17T18:28:50Z
 ---
 
 # theory/g2_divergence/div
@@ -22,6 +22,31 @@ the finite-place Subspace Theorem and allows exit above 3M.
 most a fraction 1 - 1/log_2 3 of a fixed escape in the limit.
 Each interval can have its own growth or decay rate. The proof
 assumes the finite-place rational Subspace Theorem.
+
+[[theory/g2_divergence/div/L13910_low_visits_and_short_rises/_index|L13910_low_visits_and_short_rises/]]: Many visits below a height require disjoint short rises
+that more than triple the starting value. On an invariant
+set with injective shortcut, bounded rise times recover
+the full upper growth exponent.
+
+[[theory/g2_divergence/div/L13911_short_falls_and_rises_in_translates/_index|L13911_short_falls_and_rises_in_translates/]]: In any interval of X consecutive integers, all but O(X^epsilon)
+visits on a distinct segment have many short falls before the
+visit and many short rises after it, within O(log X) steps.
+
+[[theory/g2_divergence/div/L14032_confinement_and_short_swings/_index|L14032_confinement_and_short_swings/]]: Count positive starts confined over a fraction of their bit length.
+The same rate bounds exceptional visits lacking many short rises
+or falls by a prescribed factor in any translate.
+
+[[theory/g2_divergence/div/L14033_odd_stays_below_2048_over_729/_index|L14033_odd_stays_below_2048_over_729/]]: For each fixed ratio above two and below 2048/729, a stay
+of consecutive odd states has upper exponent below 1/11
+in the floor, even allowing repetitions. This uses Wu and
+Wang's linear form bound. The upper endpoint is excluded.
+
+[[theory/g2_divergence/div/L14034_rational_heights_of_parity_prefixes/_index|L14034_rational_heights_of_parity_prefixes/]]: On a fixed escaping orbit with rare large gains, one estimate
+gives the minimum rational height at every binary precision
+throughout almost every neighborhood of logarithmic length.
+
+[[theory/g2_divergence/div/L14070_affine_tests_of_nearby_states/_index|L14070_affine_tests_of_nearby_states/]]: Bound the part supported on fixed primes of nonzero affine
+combinations of nearby states on finitely many escaping paths.
 
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169_index_fixed_record_identity/]]: L169 (index-fixed record identity): for the odd-step map with
 q = p an odd prime (3x+1, 3n-1: p = 3; 5x+1: p = 5), the record

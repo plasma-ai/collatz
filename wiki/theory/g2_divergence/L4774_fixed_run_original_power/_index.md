@@ -20,7 +20,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-28T01:20:00Z
-updated: 2026-10-28T01:28:24Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Fixed-run separation retaining the original power
@@ -46,7 +46,7 @@ bank. All nonzero exceptional-relation coefficients, including the source
 coefficient, enter its valuation spread. Already merged interiors remain
 fixed by their pattern, and a one-coordinate relation has no guarded point.
 
-## Roadmap and verification
+## Roadmap
 
 The conditional fixed-K statement is proved. The
 [[theory/g2_divergence/L4776_uniform_paid_power_bank/_index|uniform paid-bank estimate]] remains open; fixed-K constants

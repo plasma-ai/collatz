@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-12-12T02:21:00Z
+updated: 2026-12-20T04:42:23Z
 ---
 
 # theory/models_computation
@@ -606,6 +606,25 @@ full-AP-tail instances n == 0 mod 8 carrying flat 2-adic data. No
 3-adic input, no strictness. Corollary S: no strictly T-monotone
 map is eventually per-residue polynomial. Proved; map: shortcut T.
 
+[[theory/models_computation/L14000_escaping_residue_plane/_index|L14000_escaping_residue_plane/]]: Over every odd finite field a polynomial Matthews–Watts orbit
+gains three degrees per step on a plane of residues despite negative
+mean degree drift. The denominator and expanding multiplier have
+no common nonlinear polynomial right factor. No integer escape follows.
+
+[[theory/models_computation/L14001_small_universal_maps/_index|L14001_small_universal_maps/]]: One map modulo 10 has complete reachability of 1 and complete
+divergence even on powers of 2 alone and powers of 5 alone.
+Every orbit hits 1 or grows without bound.
+
+[[theory/models_computation/L14007_six_transposition_finite_orbits/_index|L14007_six_transposition_finite_orbits/]]: Six distinct canonical class transpositions suffice for
+Pi^0_2-completeness of deciding whether every integer orbit is
+finite. Splitting the parity swap gives every fixed count above six.
+This leaves the three-generator question untouched.
+
+[[theory/models_computation/L14008_five_transposition_finite_orbits/_index|L14008_five_transposition_finite_orbits/]]: Finiteness of every integer orbit is Pi^0_2-complete for each fixed
+count of at least five canonical class transpositions. Hardness
+persists with only the fifth target varying. Each proper subfamily
+of the five has only finite orbits.
+
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140_nonaffine_boundary_empty/]]: L140 (nonaffine boundary empty): the two seeded non-affine MS
 boundary shapes are decided empty, unconditionally. (a) No MS
 certificate has a lexicographic-pair boundary (eventually
@@ -614,6 +633,22 @@ function of v_2(n+1) into any well-founded order); the same holds
 for capped-key secondaries g(n mod Q, min(v_2(n+1), K)). (b) No
 MS certificate has a v_2-keyed piecewise-affine boundary, for any
 cutoff K. Proved; map: shortcut T.
+
+[[theory/models_computation/L14105_states_for_the_register_relation/_index|L14105_states_for_the_register_relation/]]: The minimum complete binary automaton at depth r has
+order sqrt(r) times 3^r states, for either sign.
+Nondeterminism saves no live state. One automaton
+cannot handle unbounded depths even with arbitrary
+parameter codes.
+
+[[theory/models_computation/L14155_exceptional_rows_of_a_transitive_rational_relation/_index|L14155_exceptional_rows_of_a_transitive_rational_relation/]]: A transitive rational relation containing all shortcut steps
+above one accepts every target prime to three outside one set
+of starts. Infinite exceptional sets require both bases to be
+powers of two. Every positive logarithmic degree occurs in binary.
+
+[[theory/models_computation/L14156_synchronous_comparisons_along_halted_orbits/_index|L14156_synchronous_comparisons_along_halted_orbits/]]: In any common base a synchronous relation containing all halted
+pairs compares both ways at the first parity change for a positive
+lower density of starts visiting each fixed target prime to three.
+The cycle is in the relation.
 
 [[theory/models_computation/L141_threshold_boundary_resolved/_index|L141_threshold_boundary_resolved/]]: L141 (threshold boundary resolved): the third seeded non-affine
 MS boundary shape — threshold forms built on descent-certificate

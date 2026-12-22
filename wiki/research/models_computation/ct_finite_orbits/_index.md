@@ -3,12 +3,12 @@ name: research/models_computation/ct_finite_orbits
 title: Finite orbits of a bounded number of class transpositions
 desc: |
   Arithmetic decidability for two individual class transpositions and
-  Pi^0_2-completeness for every fixed count at least eight. Smaller-generator
-  arithmetic families retain an unresolved universal-simulation step.
+  Pi^0_2-completeness for each fixed count at least five. These results
+  leave a gap at three and four generators.
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T23:09:19Z
+updated: 2026-12-16T17:05:37Z
 ---
 
 # Finite orbits of a bounded number of class transpositions
@@ -32,6 +32,10 @@ Finite checks supplement the proofs and do not establish undecidability.
 finite-space construction. Two fixed oriented translations cannot provide
 its undecidable endpoint event; four-generator affine alternatives remain.
 
+[[research/models_computation/ct_finite_orbits/five_generators/_index|five_generators/]]: Five individual class transpositions suffice for Pi^0_2-completeness
+of finiteness of every integer orbit. Four swaps and the source of
+the fifth can be fixed.
+
 [[research/models_computation/ct_finite_orbits/fixed_generators|fixed_generators]]: A reduction from FRACTRAN halting to finite orbits for twelve individual
 class transpositions. Nine interpreter branches and three graph letters
 give finite orbits exactly when the prescribed computation halts.
@@ -51,6 +55,10 @@ malformed components while ceiling division removes the failed-bit branch.
 [[research/models_computation/ct_finite_orbits/seven_generators|seven_generators]]: A finite carry quotient and a modified mask reset isolate possible
 seven-generator reductions. Exact counterexamples show why the remaining
 phase guards cannot simply be discarded.
+
+[[research/models_computation/ct_finite_orbits/six_generators|six_generators]]: Five guarded translations search for a divisible geometric sum.
+One parity swap turns them into six class transpositions. Deciding
+finiteness of every orbit is Pi^0_2-complete for each fixed k >= 6.
 
 [[research/models_computation/ct_finite_orbits/two_generators|two_generators]]: A complete arithmetic decision procedure for two individual class
 transpositions. At most two internal routing patterns reduce the orbit
@@ -72,6 +80,20 @@ group all of whose integer orbits are finite]]. The number of individual
 transpositions is essential: two involutions expressed by arbitrarily long
 words do not meet the restriction.
 
+[[research/models_computation/ct_finite_orbits/five_generators/_index|The five-generator proof]]
+uses a single class transposition for a carry and a transfer.
+The [[research/models_computation/ct_finite_orbits/five_generators/fixed_target_family|one-parameter construction]]
+keeps four swaps fixed. Only the target of the fifth changes, and
+removing any one swap leaves only finite orbits. The claim card
+[[theory/models_computation/L14008_five_transposition_finite_orbits/_index|L14008]] records both results.
+
+[[research/models_computation/ct_finite_orbits/six_generators|The six-generator proof]]
+tests divisibility of successive geometric sums. The first successful
+index identifies a counter instruction. Five translations implement the
+search, and one parity swap makes each translation a single canonical
+class transposition. This yields
+[[theory/models_computation/L14007_six_transposition_finite_orbits/_index|completeness for every fixed count at least six]].
+
 [[research/models_computation/ct_finite_orbits/eight_generators|The eight-generator
 argument]] uses seven arithmetic branches and a parity bridge. Two phase
 primes make the retained mask suffix safe: after a finite prefix, every
@@ -86,7 +108,7 @@ statement of the claim card
 attack]] retains a finite carry quotient and a plus-one mask reset. The
 quotient still needs a single-progression guard, while reset and restoration
 shortcuts admit explicit growing paths for halting sources. These results
-identify the remaining compiler obligations; they do not lower the bound.
+explain the limitations of that particular seven-generator approach.
 
 [[research/models_computation/ct_finite_orbits/nine_generators|The nine-generator
 argument]] uses eight arithmetic branches and a parity bridge. Ceiling
@@ -124,11 +146,10 @@ finite cycle lengths may be unbounded. The decision procedure uses the
 arithmetic of the residue classes to distinguish these possibilities.
 
 Together the arguments put the least undecidable fixed input-list length
-between 3 and 8. One generator has orbits of size at most two, and the
-two-generator procedure supplies the other lower case. The bridge-splitting
-construction in the upper-bound proof supplies every fixed length greater
-than 8 as well. The arguments give no decision or undecidability result for
-three through seven generators.
+between 3 and 5. One generator has orbits of size at most two, and the
+two-generator procedure supplies the other lower case. Splitting the
+D swap in the five-generator proof covers every larger count.
+These arguments leave three and four undecided.
 
 The [[research/models_computation/ct_finite_orbits/coupled_headers|four-generator
 coupled-header instruction]] and

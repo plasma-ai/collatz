@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-11-03T00:00:00Z
-updated: 2026-11-10T23:09:19Z
+updated: 2026-12-16T16:32:48Z
 ---
 
 # Evidence for class-transposition finite-orbit arguments
@@ -64,6 +64,17 @@ Use the repository Python environment for the shared evidence harness. Each
 module documents its individual dependencies. The run takes seconds and exits
 nonzero on failure. Every module raises its failures explicitly, so its checks
 stay active under Python optimization (`python -O`).
+
+The [[research/models_computation/ct_finite_orbits/six_generators|six-generator proof]]
+has [finite checks](util/six_generators.py) adapted from the working
+note's checker, which was rerun. They compare the carry quotient
+with every incident edge for $T=3$, $J=2$, $d=2,3,5$, $X,Y,Z<4$,
+$W<16$ and $E=0,1$. They follow searches for $T=2,3$, $2\le d\le8$,
+$1\le J\le3$ and $1\le x\le8$. They also exhaust sample components
+with incorrect invariants, check signed integer swaps with small
+pairwise coprime composite bases satisfying Section 6 and test splitting
+the parity swap. All arithmetic is integral. These examples do not
+check the general choice of primes or prove uniform halting equivalence.
 
 Four modules support the
 [[research/models_computation/ct_finite_orbits/seven_generators|seven-generator

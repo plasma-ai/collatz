@@ -1,0 +1,949 @@
+\section{First visits on the odd clock}\label{sec:odd_first_visits}
+
+Fix an odd positive integer $y$. How much reciprocal weight reaches
+$y$ for the first time after exactly $n$ odd returns? We allow
+\emph{all} positive odd starts, including multiples of three, and
+impose no size cutoff. Recall that one odd return
+$Sx=(3x+1)/2^{g(x)}$ takes $g(x)=\nu_2(3x+1)$ shortcut steps.
+For instance, the odd parents of $1$ satisfy $3x+1=2^g$.
+Reduction modulo three gives $g=2k$, so
+\[
+ x=\frac{4^k-1}{3},\qquad \frac{3x}{2^g}=1-4^{-k}.
+\]
+The parent with $k=1$ is $1$ itself. Its first visit was at depth
+zero. At depth one the odd parents therefore give the measure
+\[
+        \sum_{k\ge2}\frac{3}{4^k-1}\,\boldsymbol\delta_{1-4^{-k}} .
+\]
+Since $(1-4^{-k})/(4^k-1)=4^{-k}$, its first moment is
+$\sum_{k\ge2}3\cdot4^{-k}=1/4$.
+
+For odd $x$ put $\tau_y(x)=\min\{n\ge0:S^nx=y\}$, with
+$\min\varnothing=\infty$. At $n=\tau_y(x)<\infty$ the first
+shortcut date is $t_y(x)=H_n(x)$, and the terminal mark is
+\[
+ D_x^{(y)}=\frac1{Q_n(x)}
+   =\frac{3^nx}{2^{H_n(x)}y}
+   =\prod_{r=0}^{n-1}\frac{3S^rx}{3S^rx+1}.
+\]
+Here $H_n$ is the total duration of the $n$ returns. We keep
+$U$ for the positive integers prime to six and use the product
+also for $3\mid x$. Write
+\[
+ \eta_{n,y}=\sum_{\tau_y(x)=n}\frac{\boldsymbol\delta_{D_x^{(y)}}}{x},
+ \qquad F_n(y)=\eta_{n,y}(\R),\qquad
+ \kappa=\gamma\ln2=\tfrac12\ln(4/3).
+\]
+For $y\in U$ the odd clock $(a,b)=(0,1)$ in \cref{arrival_profile}
+gives the probability of each depth for a uniform start up to $X$.
+Here we fix the depth and sum over every duration. Dividing the
+limiting measure by $\kappa$ recovers $\mu_y$ of mass $d(y)$,
+defined in \cref{first_visit_series} using all positive integers
+up to $X$. We prove
+\cref{theorem_o_inverse_mass}\textup{(1)} and determine the exact
+error that can persist when the target varies.
+
+\subsection{Summing over durations}
+
+For a finite signed measure $\xi$ write $\xi(G)=\int G\,d\xi$ and
+\[
+ \|\xi\|_I=\sup_J|\xi(J)|,\qquad
+ \|\xi\|_{\rm TV}=|\xi|(\R).
+\]
+Allow all intervals $J$, with either convention at each endpoint,
+including singletons and the whole line. The second norm is the
+total absolute mass. For $a>0$ let $P_a\xi$ be the pushforward by
+$u\mapsto au$, which preserves both norms. Write
+$\Delta\eta_{n,y}=\eta_{n+1,y}-\eta_{n,y}$ and use the same
+difference for other sequences in $n$.
+
+\begin{theorem}[Reciprocal weights at odd depth]\label{mass_first_visit}
+For every odd $y$ the measures $\eta_{n,y}$ are finite and
+\[
+ \lim_{n\to\infty}\|\eta_{n,y}-\kappa\mu_y\|_I=0,\qquad
+ \sup_{y\ {\rm odd}}\sum_{n\ge0}\|\Delta\eta_{n,y}\|_I<\infty .
+\]
+In particular $F_n(y)\to\kappa d(y)$ and $F_n(1)\to\kappa\rho$.
+We have $\eta_{0,y}=\boldsymbol\delta_1/y$. If $3\mid y$, then
+$\eta_{n,y}=0$ for $n\ge1$ and $\mu_y=0$.
+
+For $y\in U$ use the weights $\Pi_n(y)$ of \eqref{ll_gap_counts},
+with $\Pi_0(y)=1$ and $\Pi_i(y)=0$ for $i<0$.
+If $y$ is on the cycle of its component $C$, let $k_C$ be the
+number of odd returns and $\ell_C$ the shortcut length of one
+circuit. Then
+\[
+ y\int u\,d\eta_{n,y}(u)=
+ \begin{cases}
+   \Pi_n(y)-3^{k_C}2^{-\ell_C}\Pi_{n-k_C}(y)&
+                                     \text{on a cycle},\\
+   \Pi_n(y)&\text{otherwise}.
+ \end{cases}
+\]
+Consequently
+\[
+ \int u\,d\eta_{n,y}(u)\longrightarrow
+   \kappa\int u\,d\mu_y(u)=\frac{c_y^\flat}{y},\qquad
+ c_y^\flat\le\kappa y d(y)\le\frac{c_y^\flat}{D_*}.
+\]
+The limiting mean after division by $F_n(y)$ is
+$c_y^\flat/(\kappa y d(y))$.
+\end{theorem}
+
+\begin{proof}
+We evaluate one column of the reciprocal recurrence. Recall that
+$F_G(t,j)$ in \cref{first_arrivals_uniform_recurrence} sums
+$G(D_x^{(y)})/x$ over all starts at first shortcut date $t$ and
+odd count $j$. Each odd visitor $x$ comes with all its doublings
+$2^r x$. Their initial halvings add $r$ to the duration and change
+neither the count nor the mark, since $y$ is odd. Thus
+\[
+                 2\eta_{n,y}(G)=\sum_{t\ge0}F_G(t,n).
+\]
+This holds first for nonnegative tests. It includes $n=0$, when
+the starts $2^r y$ give total weight $2/y$ at mark one. These
+exhaust all visitors if $3\mid y$, by \cref{label_facts}\textup{(d)}.
+
+For $p_l(h)=2^{-l}\binom lh$, zero outside $0\le h\le l$, we have
+\[
+                  \sum_{l\ge0}p_l(h)=2\ind_{\{h\ge0\}} .
+\]
+Indeed the generating function in $h$ is
+$\sum_{l\ge0}((1+s)/2)^l=2/(1-s)$ for $|s|<1$. Recall the
+difference $B_G(t,j)=F_G(t,j)-\tfrac12 F_G(t-1,j)
+-\tfrac12 F_G(t-1,j-1)$, with negative rows zero. Summing
+\eqref{first_arrivals_uniform_convolution} gives
+\begin{equation}\label{odd_column}
+ \eta_{n,y}(G)=\frac12\sum_{a,i}B_G(a,i)\sum_{l\ge0}p_l(n-i)
+             =\sum_{a\ge0}\sum_{i=0}^n B_G(a,i).
+\end{equation}
+For $G$ of bounded variation the sum after expansion is absolutely
+convergent by \cref{first_arrivals_uniform_recurrence}. Taking
+$G=1$ first proves finiteness and justifies the identity for signed
+tests as well.
+
+The full sum over $a,i$ is $\kappa\mu_y(G)$ by
+\eqref{first_arrivals_uniform_mass}. The difference in $n$ keeps
+just $i=n+1$. The recurrence bounds
+$\sum_{a,i}\sup_{\|G\|_{\rm BV}\le1}|B_G(a,i)|$ uniformly in $y$.
+Since interval indicators have norm at most three, this proves
+both assertions in interval norm. For fixed $y$ the convergence
+even holds uniformly on the unit ball of bounded variation.
+
+For the first moment, each start contributes $3^n2^{-H_n(x)}$
+after multiplication by $y$. With earlier visits allowed the sum
+is $\Pi_n(y)$ by \eqref{ll_gap_counts}, since the endpoint is odd.
+At depth zero it is one. On a cycle the starts which have already
+visited $y$ are exactly those at $y$ one lap earlier. Appending
+the lap multiplies the weight by $3^{k_C}2^{-\ell_C}$. This gives
+the stated subtraction and, by \cref{ll_fixed_target,first_arrivals_at_one},
+the limit $c_y^\flat$. The inequalities follow from
+$D_*\le D_x^{(y)}\le1$ in \eqref{first_arrivals_uniform_size}.
+\end{proof}
+
+At one the limiting first moment is $c_1/4$. In Valbuena's formula
+for the Ces\`aro and Abel limits of the tree coefficients
+\cite[Theorem~14, (37), pp.~15--16]{valbuena2026basins}, summing
+over repeated laps contributes the reciprocal factor
+$(1-3^{k_C}2^{-\ell_C})^{-1}$.
+
+For $y\in U$ the distinction between the norms is essential.
+Each $\eta_{n,y}$ is atomic and $\mu_y$ is atomless, so
+\[
+ \|\eta_{n,y}-\kappa\mu_y\|_{\rm TV}
+       =F_n(y)+\kappa d(y)\longrightarrow 2\kappa d(y)>0 .
+\]
+For the periodic profiles of \cref{arrival_profile} we have, at
+each fixed unit target and for each fixed clock,
+\[
+  \frac1{F_n(y)}\int f_P(s+\log_2u)\,d\eta_{n,y}(u)
+      \longrightarrow \Omega_{y,P}(s)
+      \quad\text{uniformly in }s .
+\]
+Indeed $F_n(y)\to\kappa d(y)>0$ and
+$u\mapsto f_P(s+\log_2 u)$ has uniformly bounded variation and
+supremum on $[D_*,1]$ as $s$ varies. Extend the tests constantly
+below $D_*$ and apply \eqref{odd_column}.
+
+\subsection{The minimum at a first visit}
+
+The least mark may depend on whether multiples of three are
+retained. At $y=5$ the odd parents are $(5\cdot2^g-1)/3$ with
+$g$ odd, and their marks $1-1/(5\cdot2^g)$ increase with $g$.
+At $g=1$ the parent $3$ gives $9/10$. The first unit parent is
+$13$ at $g=3$, giving $39/40$. The parent $3$ has no odd parent
+of its own. Every other parent $v$ of $5$ satisfies $v\ge13$,
+so a further inverse step contributes a factor at least
+$1-1/(2v)\ge25/26$. Thus the minimum over all odd starts rises
+at depth two to at least $(39/40)(25/26)=15/16$.
+
+\begin{proposition}[Supports at odd depth]\label{odd_depth_support}
+Fix $y\in U$, possibly periodic. Let $\mathcal K_n$ be the set of
+marks of odd first visitors at depth $n$, and $\mathcal K_n^U$
+the subset from unit starts. Write $\eta^U_{n,y}$ for the sum
+defining $\eta_{n,y}$ restricted to unit starts. Then
+\[
+ \operatorname{supp}\eta_{n,y}=\mathcal K_n\cup\bigcup_{r<n}\mathcal K_r^U,\qquad
+ \operatorname{supp}\eta^U_{n,y}=\bigcup_{r\le n}\mathcal K_r^U .
+\]
+Both supports converge in Hausdorff distance to
+$K'_y=\operatorname{supp}\mu_y$. Both $\mathcal K_n$ and
+$\mathcal K_n^U$ have minima, and
+\[
+       \min\mathcal K_n\longrightarrow m(y),\qquad
+       \min\mathcal K_n^U\downarrow m(y)=\min K'_y ,
+\]
+with strict decrease in the unit case.
+\end{proposition}
+
+\begin{proof}
+At a unit $v$ there are arbitrarily large unit parents
+$(2^g v-1)/3$. Indeed $2$ generates the units modulo nine, so we
+may take $2^g v\equiv4\pmod9$. Choose each added parent larger
+than $y$. This extends any unit first visitor to every greater
+depth, still with a first visit to $y$. The added factors are
+strictly below one and can be made arbitrarily close to one.
+Thus each earlier unit mark belongs to both closures.
+
+Conversely, in a convergent sequence of marks at depth $n$, read
+the $n$ inverse gaps from $y$. Pass to a subsequence on which each
+is fixed or tends to infinity. If all are fixed the mark is
+attained. If the first unbounded gap follows $r$ fixed gaps,
+the site reached after those $r$ gaps is a unit, since it has an
+odd parent. The next site tends to infinity, and so do all later
+inverse sites since $Sx\le2x$. The remaining $n-r$ factors tend
+to one. Thus the limit is in $\mathcal K_r^U$. The support of a
+positive atomic sum is the closure of its atoms, proving the two
+formulas.
+
+For $n>0$, extend a unit minimizing at depth $n-1$. Inductively
+from $\mathcal K_0^U=\{1\}$, the extension has a smaller mark than
+any unit at any earlier depth. Thus the minimum of each compact
+support belongs to its depth-$n$ set, and the unit minimum
+decreases strictly.
+
+The increasing unit supports have dense union in $K'_y$ by
+\cref{arrival_support}\textup{(a)}. Compactness gives Hausdorff
+convergence. For any additional start $x$ at depth $n>0$, removing
+the first factor gives a mark in $\mathcal K_{n-1}^U$ within
+$1/(3x+1)$ of the original mark. The least start at depth $n$
+tends to infinity because each bounded start has at most one
+first date.
+This proves convergence for all odd starts as well, hence for
+both minima.
+\end{proof}
+
+At a periodic target, allowing repeated visits lets a backward
+path traverse arbitrarily many laps. Its mark acquires a factor
+$3^{k_C}2^{-\ell_C}<1$ on each lap. Thus the minimum $a_n(y)$
+of \cref{theorem_n_inverse_duration} tends to zero on a cycle,
+as proved in \cref{endpoint_fixed}. The first-visit minimum
+still tends to $m(y)\ge D_*$ there.
+
+\subsection{Levels on an escaping component}
+
+Every escaping component $C$ contains an odd site, and $S$ sends
+every odd site into $U$. Take $z_{C,0}$ to be the least unit in
+$C$. Define the chosen ray and the level of an odd $x\in C$ by
+\begin{equation}\label{odd_ray}
+ z_{C,i}=S^iz_{C,0}\quad(i\ge0),\qquad
+ L(x)=i-a\quad\text{if } S^ax=z_{C,i}.
+\end{equation}
+Put $D_\infty(x)=\prod_{r\ge0}\frac{3S^rx}{3S^rx+1}$. Extend
+both functions to even starts by removing initial halvings.
+
+Every orbit in $C$ meets the ray, and nonrepetition makes $L$
+well defined. Thus $L(z_{C,i})=i$ and $L(Sx)=L(x)+1$ at odd
+sites. For example, an odd site first joining the ray at $z_{C,2}$
+after five returns has level $-3$. It reaches $z_{C,m}$ after
+$m+3$ returns for each $m\ge2$. All results hold for any fixed
+choice of one unit ray per escaping component. Changing the ray
+in a component translates all its levels by the same integer,
+since the two rays eventually meet.
+
+By \cref{lemma_reciprocal_bound_distinct_sites} applied to finite
+segments and then by passage to the limit,
+$D_\infty(x)\in[D_*,1)$. If all future odd departures exceed $R$,
+then $1-D_\infty(x)\ll R^{-\beta}$. In particular
+$D_\infty(z_{C,i})\uparrow1$, strictly. For every $y\in C$ and
+$x\in P(y)$ we have
+\begin{equation}\label{odd_product}
+             D_\infty(x)=D_\infty(y)D_x^{(y)}.
+\end{equation}
+
+\begin{proposition}[The law on a component]\label{odd_component_law}
+There is an atomless measure $\sigma_C$ of mass $d_C>0$ with
+\[
+ \frac1X\sum_{\substack{x\le X\\x\in C}}
+       \boldsymbol\delta_{D_\infty(x)}
+       \ \Longrightarrow\ \sigma_C \qquad (X\to\infty).
+\]
+The sum includes even starts. For any $y\in C$,
+\[
+ P_{D_\infty(y)}\mu_y\le\sigma_C,\qquad
+ \|\sigma_C-P_{D_\infty(y)}\mu_y\|_{\rm TV}=d_C-d(y).
+\]
+Along $y=z_{C,i}$ these submeasures increase to $\sigma_C$ in
+total variation and their supports converge in Hausdorff distance.
+In particular
+\[
+ b_C:=\min\operatorname{supp}\sigma_C
+     =\inf_{x\in C\cap U}D_\infty(x)\in[D_*,1).
+\]
+\end{proposition}
+
+\begin{proof}
+Write $z_i=z_{C,i}$. The sets $P(z_i)$ increase to $C$.
+To pass to densities, use the landing probability $\varpi$ from
+\cref{landing_law}\textup{(b), (e)}. Since $x$ visits its label,
+$\Lambda(x)\in P(z_i)$ implies $x\in P(z_i)$. Consequently
+\[
+ \varpi(P(z_i))\le d(z_i)\le d_C=\varpi(C).
+\]
+Continuity from below for $\varpi$ gives $d(z_i)\to d_C$.
+This step uses no countable additivity of density on predecessor
+sets. Positivity follows already from $d(z_0)>0$.
+
+At a common cutoff $X$, restricting the sum to visitors to $z_i$
+gives the empirical measure in \cref{first_visit_series} with marks
+multiplied by $D_\infty(z_i)$, by \eqref{odd_product}. For each
+fixed $i$ take the limit against nonnegative continuous functions.
+The measures $P_{D_\infty(z_i)}\mu_{z_i}$ therefore increase.
+Their increasing limit $\sigma_C$ has mass $d_C$ and is atomless
+since every term is atomless. The total variation error is the
+missing mass. In the empirical sum the mass omitted by the same
+restriction tends to $d_C-d(z_i)$ as $X\to\infty$. Letting $i$
+increase proves the weak limit, hence independence of the ray.
+The same comparison with the full sum proves the inclusion and
+the norm formula for every $y\in C$. The weak limit is unchanged
+if we restrict to $P(z_{i(X)})$ with $i(X)\to\infty$, since this
+set eventually contains each fixed $P(z_i)$.
+
+The support of the increasing limit is the closure of the union
+of the supports, giving Hausdorff convergence by compactness.
+By \cref{arrival_support}\textup{(a)} and \eqref{odd_product},
+the $i$th support is the closure of the marks $D_\infty(x)$
+for $x\in P(z_i)\cap U$. This proves the formula for $b_C$.
+\end{proof}
+
+At each integer level put
+\[
+ V_{C,j}=\sum_{\substack{x\in C\ {\rm odd}\\L(x)=j}}
+                   \frac{\boldsymbol\delta_{D_\infty(x)}}x,
+ \qquad a_{C,j}=V_{C,j}(\R).
+\]
+Every level contains a unit, by following the ray or prepending
+unit parents. For odd $y\in C$ we have the exact inclusion
+\begin{equation}\label{odd_level_inclusion}
+              P_{D_\infty(y)}\eta_{n,y}\le V_{C,L(y)-n}.
+\end{equation}
+Indeed the left side selects precisely the terms of that level
+which visit $y$. The level fixes the date and \eqref{odd_product}
+gives the mark. To prove finiteness and estimate how much is
+omitted, we express both measures using strict arrivals.
+
+\subsection{A common decomposition by strict arrivals}
+
+Recall that $\mathcal A_z$ consists of the starts whose path to
+$z$ lies strictly above $2^{b/16}z$ at each distance $b\ge1$
+before arrival. It includes $z$ itself. For any positive integer
+$z$, even or odd, define
+\[
+ G_h(z)=\frac12\sum_{\substack{x\in\mathcal A_z\\
+                         J_{t_z(x)}(x)=h}}
+                       \frac{\boldsymbol\delta_{D_x^{(z)}}}x
+ \qquad (h\ge0),\qquad G_h(z)=0\quad(h<0).
+\]
+The half applies to \emph{all} starts. The doubling argument
+applies at the final odd target, which may differ from $z$.
+For instance, if $3\mid z$, only the starts $2^r z$ reach $z$,
+all strictly by halvings. Thus $G_0(z)=\boldsymbol\delta_1/z$
+and $G_h(z)=0$ for $h\ge1$.
+
+\begin{lemma}[Strict columns]\label{odd_strict_columns}
+Uniformly in $z$,
+\[
+       \sum_{h\ge0}\|G_h(z)-G_{h-1}(z)\|_I\ll 1/z .
+\]
+For each fixed $z$ the limit in interval norm is
+\[
+ G_\infty(z)=(d_z)_*\left(\frac{dB_z(v)}{z-v}\right),
+ \qquad d_z(v)=1-v/z ,
+\]
+where $B_z$ is the offset measure of \cref{strict_bands_measure}.
+Thus $G_h(z)$ has mass $O(1/z)$ also at $h=\infty$.
+\end{lemma}
+
+\begin{proof}
+For the strict rows $D_l(i;z,dv)$ of \eqref{strict_bands_rows}
+in the offset $v$, set $E_l=D_l-p_1*D_{l-1}$, including
+$E_0=D_0$. Put
+\[
+ B_{l,i}^{(z)}=(d_z)_*\left(\frac{E_l(i;z,dv)}{z-v}\right).
+\]
+All contributing offsets have $0\le v<8$ and $z-v\ge D_*z$.
+For an interval $J$, the test
+$\ind_{\{d_z(v)\in J\}}/(z-v)$ has bounded variation norm
+$O(1/z)$ there, uniformly in $J$. For instance, extend the
+denominator to $[0,8]$ by replacing it with
+$\max(z-v,D_*z)$. Thus \cref{strict_bands_variation} gives
+\[
+                    \sum_{l,i}\|B_{l,i}^{(z)}\|_I\ll1/z .
+\]
+In particular, we may use a different interval at each count.
+
+A strict row has weight $3^i2^{-l}=(z-v)/x$ per start.
+Dividing by $z-v$ therefore gives the reciprocal weight. Iterating
+the recurrence for $D_l$ and summing the binomial columns as in
+\eqref{odd_column} gives, on every interval,
+\[
+ G_h(z)=\sum_{l\ge0}\sum_{i=0}^h B_{l,i}^{(z)},\qquad
+ G_h(z)-G_{h-1}(z)=\sum_{l\ge h}B_{l,h}^{(z)} .
+\]
+The absolute bound just proved permits the interchange and bounds
+the sum of the norms of the differences, including the jump at
+zero. To identify the limit, sum over all counts first. The
+differences $E_l$ telescope in $l$ after summing over $i$.
+The limiting offset measure is $B_z$ by \cref{strict_bands_measure}.
+The weight is bounded and continuous on the common support, and
+the interval boundaries have zero limiting mass. This gives the
+claimed limit.
+\end{proof}
+
+For a target $y$ recall $\mathcal C_y,L_y$ from
+\cref{first_visit_minima}. Off cycles, $L_y$ consists of the
+possible sites of the earliest minimum of $2^{t/16}T^tx$ through
+the first visit to $y$. On a cycle, separate the cycle starts
+$\mathcal C_y$ and take that minimum only through the last site
+outside the cycle. In both cases put $k_z=J_{t_y(z)}(z)$ for the
+odd count from the cut all the way to $y$. On an escaping
+component use the global minima
+\[
+ \mathcal H_C=C\cap\heads_0
+   =\{z\in C:2^{t/16}T^tz\ge z\text{ for all }t\ge0\}.
+\]
+These sites are odd. We retain multiples of three in
+$\mathcal H_C$ even though $G_\infty$ vanishes there.
+Here and below suprema over $C,j$ refer to escaping components
+and $j\in\Z$, with zero for an empty supremum.
+
+\begin{proposition}[First visits and whole levels]\label{odd_level_law}
+For odd targets and for escaping components, respectively, the
+two decompositions are
+\begin{align}
+ \eta_{n,y}
+   &=\sum_{\substack{c\in\mathcal C_y\\ k_c=n}}
+          \frac{\boldsymbol\delta_{D_c^{(y)}}}{2c}
+      +\sum_{z\in L_y}P_{D_z^{(y)}}G_{n-k_z}(z),
+                    \label{odd_visit_partition}\\
+ V_{C,j}
+   &=\sum_{z\in\mathcal H_C}P_{D_\infty(z)}G_{L(z)-j}(z).
+                    \label{odd_level_partition}
+\end{align}
+Replacing $G$ by $G_\infty$ in both sums over $z$, and omitting
+the cycle starts, gives $\kappa\mu_y$ and $\kappa\sigma_C$,
+respectively. All the displayed series of positive measures
+converge in total variation. Over escaping components $C$ and
+levels $j\in\Z$ we have
+\[
+ \sup_{C,j}a_{C,j}<\infty,\qquad
+ \sum_C\sum_{j\in\Z}\|V_{C,j-1}-V_{C,j}\|_I<\infty .
+\]
+The limits in interval norm are
+\[
+ \lim_{j\to-\infty}V_{C,j}=\kappa\sigma_C,\qquad
+ \lim_{j\to+\infty}V_{C,j}=0 .
+\]
+For each fixed family of rays the errors in both limits tend
+to zero in this norm even after summation over escaping components.
+\end{proposition}
+
+\begin{proof}
+Use half the reciprocal weights on all starts and group doublings
+as in \eqref{odd_column}. At a first visit, \cref{first_visit_minima}
+partitions the starts into the cycle terms and the strict arrivals
+at the sites $z\in L_y$. The suffix adds $k_z$ to the count and
+multiplies the mark by $D_z^{(y)}$, proving
+\eqref{odd_visit_partition}. The series for $\kappa\mu_y$ is then
+exactly \cref{first_visit_series}.
+
+For a whole component, \cref{label_facts}\textup{(a)--(c)} gives
+the strict prefix to $z=\Lambda(x)$. Conversely, any strict
+arrival at $z\in\mathcal H_C$ has this global label, since the
+inequalities on the rest of the path are weak. For a start of
+level $j$ the prefix has $L(z)-j$ odd departures. All doublings
+have the same level and mark, so the half again cancels their
+total factor of two. This proves \eqref{odd_level_partition}.
+At a size cutoff $X$ use the same partition of all starts with
+weight $1/X$. For each $z$ the strict empirical measure of the
+prefix mark tends weakly to $G_\infty(z)/\kappa$ by
+\cref{strict_size_law}, and has mass $O(1/z)$ for every $X$ by
+\eqref{strict_uniform_upper}.
+
+For the summation over cut sites we have, for some $\epsilon>0$
+and all $R\ge1$,
+\begin{equation}\label{odd_cut_tails}
+ \sup_y\sum_{\substack{z\in\mathcal C_y\cup L_y\\z>R}}\frac1z
+   +\sum_C\sum_{\substack{z\in\mathcal H_C\\z>R}}\frac1z
+        \ll R^{-\epsilon}.
+\end{equation}
+The first estimate is \cref{first_visit_minima}, uniform even
+in the period. For the second, sum the counting bound of
+\cref{label_facts}\textup{(e)} over octaves, using disjointness
+of the components. This justifies summing the strict empirical
+limits and identifies the result by \cref{odd_component_law}.
+By \cref{odd_strict_columns} each $z$ contributes $O(1/z)$ both
+to the mass at any index and to the sum of the norms of the
+differences. Thus \eqref{odd_cut_tails} gives convergence of the
+positive series, the uniform mass bound and the variation estimate.
+For each $z\in\mathcal H_C$ the index $L(z)-j$ tends to infinity as
+$j\to-\infty$ and becomes negative as $j\to+\infty$. The mass
+bound $O(1/z)$ gives both conclusions by dominated convergence.
+\end{proof}
+
+At $y=1$, the only site just outside the cycle leading directly
+into it is $4$. At depth zero the terms $c=1,2$ of
+\eqref{odd_visit_partition} give weights $1/2,1/4$. The remaining
+starts $2^r4$ for $r\ge0$ arrive strictly at $4$ with no odd
+departure, giving $G_0(4)=\boldsymbol\delta_1/4$. The sum is
+$\boldsymbol\delta_1$ as required. A second lap subtraction here
+would change the answer.
+
+\begin{corollary}[Restricting the starts to units]\label{odd_unit_sources}
+For $y\in U$,
+\[
+ \sum_{n\ge0}\left\|\eta^U_{n,y}-\tfrac23\eta_{n,y}\right\|_I
+      \ll1
+\]
+with an absolute constant. Thus at fixed $y$ the limit for unit
+starts is $\tfrac23\kappa\mu_y$ in interval norm, again with
+summable differences.
+\end{corollary}
+
+\begin{proof}
+Doubling preserves divisibility by three. In
+\eqref{odd_visit_partition} retain all starts prime to three
+before grouping the doublings. In the strict rows, subtract one
+third of the full row from the part divisible by three. For
+$3\le2^{\delta_P l}$, \eqref{strict_bands_residue} with modulus
+three bounds the discrepancy at each count on offset intervals
+in $[0,8]$ by $O_P((l+1)^{-P})$. Strictness gives the required
+count range. The same bound holds at the finitely many shorter
+lengths, since the row masses are uniformly bounded by summing
+\eqref{strict_bands_error} with exponent two from the initial row.
+Restrict to the inverse image of a mark interval. Multiplication
+by $1/(z-v)$ costs at most $1/(D_*z)$ in the bound, by integrating
+over its superlevel sets, which cut out intervals on $v\le z(1-D_*)$.
+At each length $l$ and count $h$ the suffix selects just one
+depth $n=h+k_z$. Thus summing over the $l+1$ counts and over
+lengths with $P>2$ costs $O(1/z)$ in the sum over all depths.
+The cycle terms cost at most
+$\sum_{c\in\mathcal C_y}1/c$. Now use \eqref{odd_cut_tails}
+and \cref{mass_first_visit}.
+\end{proof}
+
+\subsection{Uniform comparison as the target varies}
+
+The size averages in \cref{first_visit_series} converge uniformly
+over all targets. A fixed start contributes at most $1/X$ there.
+In an escaping component a fixed odd start $x$ of level $j$
+first visits each sufficiently late $z_{C,m}$ at depth $m-j$,
+with weight $1/x$ independent of $m$. We therefore compare the
+row at depth $n$ with level $m-n$. For odd $y$ put
+\[
+ (\zeta_y,\Sigma_y,\mathcal V_{n,y})=
+ \begin{cases}
+ (D_\infty(y),\sigma_C,V_{C,m-n})&y=z_{C,m},\\
+ (1,0,0)&\text{off the chosen rays}.
+ \end{cases}
+\]
+Put $e_{n,y}=P_{\zeta_y}\eta_{n,y}-\mathcal V_{n,y}$. The
+comparison uses the fixed rays of \eqref{odd_ray}. Translating
+the levels in each component leaves the suprema over all
+$j\in\Z$ and the sums over all $j\in\Z$ unchanged.
+
+\begin{theorem}[Uniform comparison with levels]\label{mass_uniform_first}
+As $y\to\infty$ through odd integers,
+\[
+ \|P_{\zeta_y}\mu_y-\Sigma_y\|_{\rm TV}
+       +\sup_{n\ge0}\|e_{n,y}\|_{\rm TV}\longrightarrow0 .
+\]
+For $y=z_{C,m}$ the two norms before taking the supremum are
+exactly $d_C-d(y)$ and $a_{C,m-n}-F_n(y)$. Moreover,
+\begin{equation}\label{odd_uniform_variation}
+ \lim_{R\to\infty}\sup_{y\ {\rm odd}}
+ \sum_{\substack{r\ge0\\\max(r,y)\ge R}}
+              \|\Delta e_{r,y}\|_I=0 .
+\end{equation}
+Uniformly as $\max(n,y)\to\infty$,
+\begin{equation}\label{odd_uniform_error}
+ P_{\zeta_y}(\eta_{n,y}-\kappa\mu_y)
+     =\mathcal V_{n,y}-\kappa\Sigma_y+o(1)
+        \quad\text{in interval norm}.
+\end{equation}
+In particular
+\begin{align}
+ \lim_{n\to\infty}\sup_{y\ {\rm odd}}\|\eta_{n,y}-\kappa\mu_y\|_I
+     &=\sup_{C,j}\|V_{C,j}-\kappa\sigma_C\|_I,\notag\\
+ \lim_{n\to\infty}\sup_{y\ {\rm odd}}
+              \sum_{r\ge n}\|\Delta\eta_{r,y}\|_I
+     &=\sup_C\sum_{j\in\Z}\|V_{C,j-1}-V_{C,j}\|_I .
+                      \label{odd_variation_tail}
+\end{align}
+Both identities hold also with $\|\xi\|_I$ replaced throughout
+by $|\xi(\R)|$.
+\end{theorem}
+
+\begin{proof}
+The key point is that each bounded cut site eventually gives
+exactly the same contribution in the two partitions. The
+reciprocal tails bound the cost of all other sites even after
+summing the differences over depths.
+
+\emph{Comparison at large targets.}
+The formulas for the two norms on a ray follow from the inclusions
+in \cref{odd_component_law} and \eqref{odd_level_inclusion}.
+In \cref{odd_visit_partition,odd_level_partition} and the
+corresponding series for the limits discard $c,z>B$. By
+\cref{odd_strict_columns} and \eqref{odd_cut_tails} the discarded
+mass is $O(B^{-\epsilon})$ uniformly in $y,n$. The same bound
+holds for the sum over $r\ge0$ of the interval norms of the
+discarded differences. Indeed a shifted strict column costs at
+most its full variation, including the jump from zero. A cycle
+term of mass $1/(2c)$ can have two jumps, costing at most $1/c$.
+
+For each $z\le B$ we exclude a finite set of odd targets,
+independent of depth. If $z$ is eventually periodic, exclude all
+odd sites of its forward orbit. This covers the cycle terms as
+well. If $z$ escapes in $C$ and $2^{t/16}T^tz<z$ at some date
+$t$, exclude the targets visited before $t$. For every target
+visited at or after $t$ the failed inequality rules out
+$z\in L_y$, and $z\notin\mathcal H_C$.
+
+It remains to consider $z\in\mathcal H_C$. Let
+$S^{a_0}z=z_{C,i_0}$ be its first meeting with the ray. Exclude
+the targets $S^az$ for $0\le a<a_0$, which lie off the ray.
+Also exclude the ray sites $z_{C,i}$ for $0\le i<i_0$. At these
+sites the level sum includes the term for $z$ even though $z$
+never visits them. Outside these two sets,
+only $y=z_{C,m}$ with $m\ge i_0$ can have a term from $z$ in
+either partition. At every such $y$ we have $z\in L_y$ and
+\[
+        k_z=a_0+m-i_0=m-L(z),\qquad
+        \zeta_y D_z^{(y)}=D_\infty(z).
+\]
+Thus $n-k_z=L(z)-(m-n)$, so the summands coincide for every
+depth after dilation, including negative column indices. They agree
+also for $G_\infty$. For fixed $B$ the union of all excluded
+sets is finite. Beyond it only the discarded tails remain.
+Letting $y$ and then $B$ tend to infinity proves the total
+variation assertion and gives
+$\sum_{r\ge0}\|\Delta e_{r,y}\|_I\to0$ as $y\to\infty$.
+
+\emph{Comparison at large depths.}
+At each of the finitely many smaller targets the series of
+differences is summable by \cref{mass_first_visit,odd_level_law}.
+Letting the depth cutoff increase there proves
+\eqref{odd_uniform_variation}. At fixed $y$,
+$e_{r,y}\to\kappa(P_{\zeta_y}\mu_y-\Sigma_y)$ in interval norm
+by the same two results, since $m-r\to-\infty$ on a ray.
+Summing the differences from $r=n$ proves
+\eqref{odd_uniform_error} with the joint cutoff as stated.
+
+Dilation preserves interval norm. At depth $n$ the available
+indices $j=m-n$ run through $j\ge-n$ on each ray. Their union as
+$n$ increases covers every integer, giving the first supremum.
+For the second, the reverse triangle inequality and
+\eqref{odd_uniform_variation} reduce the tail on a ray to
+\[
+             \sum_{j\le m-n}\|V_{C,j-1}-V_{C,j}\|_I .
+\]
+Its supremum over $m\ge0$ is the full sum at every $n$.
+The same argument applies after testing on the whole line,
+taking absolute values only after that projection.
+\end{proof}
+
+The dilation in \eqref{odd_uniform_error} matters even for
+intervals. Fix an atom $u$ of $V_{C,j}$ and set $y=z_{C,n+j}$
+for large $n$. Then
+\[
+ \eta_{n,y}(\{u\})\le V_{C,j}(\{\zeta_yu\})\longrightarrow0
+\]
+by \eqref{odd_level_inclusion}, since $\zeta_yu$ increases
+strictly to $u$ and $V_{C,j}$ is finite. Both limiting measures
+$\mu_y,\sigma_C$ are atomless. Omitting the dilation would leave
+an error at this singleton tending to $V_{C,j}(\{u\})>0$.
+
+\subsection{Keeping the shortcut duration}
+
+Let $\eta_{n,y,t}$ be the part of $\eta_{n,y}$ with $H_n(x)=t$.
+Write $q_0(t)=\ind_{\{t=0\}}$ and for $n\ge1$ put
+\[
+ q_n(t)=2^{-t}\binom{t-1}{n-1}\quad(t\ge n),\qquad
+ q_n(t)=0\quad(t<n).
+\]
+This is the law of the time of the $n$th success in independent
+fair trials, or the sum of $n$ independent gaps with probabilities
+$2^{-g}$ for $g\ge1$. It has mean $2n$ and variance $2n$.
+
+\begin{theorem}[Joint law of duration and mark]\label{odd_duration_law}
+Put
+\[
+ \mathcal R_n(y)=\sum_{t\ge0}
+             \|\eta_{n,y,t}-\kappa q_n(t)\mu_y\|_I .
+\]
+At every fixed odd $y$ we have $\mathcal R_n(y)\to0$, and
+\[
+       \lim_{n\to\infty}\sup_{y\ {\rm odd}}\mathcal R_n(y)
+                =\sup_{C,j}(a_{C,j}+\kappa d_C).
+\]
+Both statements hold also with $q_n(t)$ replaced for $n\ge1$ by
+\[
+            \frac1{\sqrt{2n}}\varphi\left(\frac{t-2n}{\sqrt{2n}}\right).
+\]
+Thus for $y\in U$ fixed, under the probabilities $1/(xF_n(y))$
+on odd starts with $\tau_y(x)=n$, the pair
+\[
+                  \left(\frac{H_n(x)-2n}{\sqrt{2n}},D_x^{(y)}\right)
+\]
+converges in law to the product of the standard normal law and
+$\mu_y/d(y)$.
+\end{theorem}
+
+\begin{proof}
+We remove the even starts at each duration. This yields an exact
+convolution with $q_n$. For moving targets the mass of a fixed
+level can concentrate on a bounded number of dates, which explains
+the sum of the two masses in the supremum.
+
+\emph{Removing the initial halving.}
+At a single date $t$ the even starts give half the reciprocal
+weight at date $t-1$ with the same odd count and mark. Therefore
+\begin{align*}
+ \eta_{n,y,t}(G)
+    &=F_G(t,n)-\tfrac12 F_G(t-1,n)\\
+    &=\sum_{a=0}^t\sum_{i=0}^n B_G(a,i)q_{n-i}(t-a).
+\end{align*}
+Indeed in \eqref{first_arrivals_uniform_convolution} Pascal's
+identity gives $p_l(h)-p_{l-1}(h)/2=q_h(l)$, including $l=0$
+with $p_{-1}=0$. Each kernel thus has total mass one.
+
+For fixed $a,i$ and $n>i$,
+\[
+ \sum_{t\in\Z}|q_{n-i}(t-a)-q_n(t)|
+     \le 2(a+2i)\max_t q_{n-i}(t)=o(1).
+\]
+To see this, $q_h$ is unimodal since the ratio of consecutive
+positive terms is $t/(2(t+1-h))$ at $t\ge h\ge1$. A shift by
+one therefore costs twice the maximum in first norm. Compare
+with $q_n=q_{n-i}*q_i$ by averaging the shift bound against
+$q_i$, of mean $2i$. The maximum tends to zero by
+$q_h(t)=p_{t-1}(h-1)/2$ for $t\ge h\ge1$ and
+\eqref{first_arrivals_uniform_gaussian}.
+
+Take the supremum over interval tests at each $t$ and sum over
+$t$. For fixed $y$, truncate the sum of the $B_G(a,i)$ to
+finitely many pairs. The omitted terms here and in
+\eqref{first_arrivals_uniform_mass} cost at most twice the
+omitted sum of $\sup_J|B_{\ind_J}(a,i)|$, which is summable by
+\cref{first_arrivals_uniform_recurrence}. The shift bound on
+the retained pairs proves the fixed-target limit.
+
+\emph{Moving targets.}
+The triangle inequality gives
+$\mathcal R_n(y)\le F_n(y)+\kappa d(y)$. At large $y$ the first
+assertion of \cref{mass_uniform_first} bounds this by the stated
+supremum plus $o(1)$ uniformly in $n$. Use the fixed-target limit
+on the remaining finite set.
+
+For the lower bound, fix $C,j$ and take $y=z_{C,n+j}$. Choose
+finitely many odd sites of level $j$ carrying all but $\epsilon$
+of $a_{C,j}$. Each of them eventually reaches $y$ at depth $n$.
+Their shortcut durations form a set $T_n$ of bounded cardinality,
+so $q_n(T_n)=o(1)$. Put $f_n(t)=\eta_{n,y,t}(\R)$. Testing the
+whole line with opposite signs on $T_n$ and its complement gives
+\[
+ \mathcal R_n(y)\ge
+   2\sum_{t\in T_n}f_n(t)-F_n(y)+\kappa d(y)(1-2q_n(T_n)).
+\]
+Here $F_n(y)\to a_{C,j}$ and $d(y)\to d_C$ by
+\cref{mass_uniform_first}. Letting $\epsilon$ decrease to zero
+gives the lower bound for each pair.
+
+\emph{The Gaussian comparison.}
+For $|t-2n|\le A\sqrt{2n}$ with $A$ fixed, apply
+\eqref{first_arrivals_uniform_binomial} to $p_{t-1}(n-1)/2$.
+Since $(2n-1-t)/\sqrt{t-1}=-(t-2n)/\sqrt{2n}+o(1)$ uniformly
+there and $\varphi$ is even, the error in replacing $q_n(t)$ by
+the displayed Gaussian is $o(n^{-1/2})$. Sum on this window.
+Both total masses tend to
+one by normalization and Riemann summation, so letting $A$
+increase gives vanishing summed absolute error. Multiplication
+by $\kappa d(y)\le\kappa$ preserves this uniformly in $y$.
+Summing over duration intervals, testing mark intervals and
+dividing by $F_n(y)\to\kappa d(y)>0$ proves the product law.
+\end{proof}
+
+\subsection{Normalized laws and their supports}
+
+An additive estimate for a small mass need not survive division by
+that mass. We can still compare the normalized laws because first
+visits with all departures large have marks close to one.
+For a nonzero finite positive measure $\xi$ put
+$\widehat\xi=\xi/\xi(\R)$. For probabilities on $[D_*,1]$ let
+$d_{\rm W}$ be the Wasserstein distance of order one, the
+infimum of $\E|X-Y|$ over couplings of the two laws. Let
+$d_{\rm supp}$ be the Hausdorff distance between their supports.
+
+\begin{proposition}[Uniform comparison after normalization]
+\label{odd_normalized}
+On a chosen ray $y=z_{C,m}$ the comparison probabilities are
+$\widehat{\mathcal V}_{n,y}=\widehat V_{C,m-n}$ and
+$\widehat\Sigma_y=\widehat\sigma_C$. Off the rays we have
+$\mathcal V_{n,y}=\Sigma_y=0$. In this case put
+$\widehat{\mathcal V}_{n,y}=\widehat\Sigma_y=\boldsymbol\delta_1$
+by convention.
+For $\mathsf d\in\{d_{\rm W},d_{\rm supp}\}$, as $y\to\infty$
+through $U$,
+\[
+ \sup_{n\ge0}\max\bigl\{
+       \mathsf d(\widehat\eta_{n,y},\widehat{\mathcal V}_{n,y}),
+       \mathsf d(\widehat\mu_y,\widehat\Sigma_y)\bigr\}
+       \longrightarrow0 .
+\]
+In particular, without dilation,
+\begin{equation}\label{odd_normalized_limit}
+ \lim_{n\to\infty}\sup_{y\in U}
+       \mathsf d(\widehat\eta_{n,y},\widehat\mu_y)
+       =\sup_{C,j}\mathsf d(\widehat V_{C,j},\widehat\sigma_C).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+We first locate the supports by considering all future visits to
+a bounded set. We then control normalization separately where
+the masses might be small.
+
+\emph{Avoiding small sites.}
+Fix $B\ge1$. Each start at most $B$ has a finite orbit or
+eventually joins its chosen ray. Thus only finitely many odd
+targets off the rays are visited by any such start. At every
+other target off the rays, all first-visit departures exceed $B$.
+By \cref{lemma_reciprocal_bound_distinct_sites} all the marks
+lie within $O(B^{-\beta})$ of one, uniformly in the depth.
+The same holds for the support of the limiting law. This proves
+the claim off the rays. It also handles both pairs for components
+disjoint from $[1,B]$. Only finitely many components remain, so
+it suffices to prove convergence on one fixed ray.
+
+\emph{On a fixed ray.}
+Write $y=z_{C,m}$ and $j=m-n$. By \cref{odd_component_law}
+the scaled measures $P_{\zeta_y}\mu_y$ converge in total
+variation to $\sigma_C$, with convergence of supports. The mass
+tends to $d_C>0$. Normalization thus gives convergence in both
+distances, since probabilities at small total variation distance
+can be coupled to agree except on that small mass. Undoing the
+scaling moves points by at most $1-\zeta_y=o(1)$.
+
+For the rows, once $m$ exceeds the meeting indices of the finitely
+many sites in $C\cap[1,B]$, each of these sites visits $y$.
+An omitted source in \eqref{odd_level_inclusion} can never pass
+through any of them. Its mark is therefore within $O(B^{-\beta})$
+of one. The scaled row support contains $\zeta_y$ by
+\cref{odd_depth_support}, including at $n=0$. By inclusion, the
+Hausdorff error is at most $O(B^{-\beta})+1-\zeta_y$, uniformly
+in $n$. Let $m$ and then $B$ increase. The same proof works for
+the supports with only unit sources retained on both sides.
+
+To bound $d_{\rm W}$, use \eqref{odd_level_inclusion} to write
+$\widehat V_{C,j}$ as a mixture with weight $F_n(y)/a_{C,j}$
+on $P_{\zeta_y}\widehat\eta_{n,y}$. Coupling that part
+identically gives
+\[
+ d_{\rm W}(P_{\zeta_y}\widehat\eta_{n,y},\widehat V_{C,j})
+          \le\frac{a_{C,j}-F_n(y)}{a_{C,j}} .
+\]
+For $j\le J$ with $J$ fixed, the masses $a_{C,j}$ are bounded
+below by a positive constant depending on $C,J$. Indeed they
+are positive and tend to $\kappa d_C>0$ at $-\infty$ by
+\cref{odd_level_law}. Thus \cref{mass_uniform_first} makes this
+bound tend uniformly to zero on that range.
+
+At the other end, every source of level $j$ avoids $[1,B]$
+forever once $j$ exceeds all levels of
+sites in $C\cap[1,B]$. This follows because the level increases
+at odd departures and stays constant at even ones. Hence
+$\widehat V_{C,j}$ tends to $\boldsymbol\delta_1$ in both
+distances. The included row has the same support bound after
+scaling. Undoing the scaling as above proves the comparison
+uniformly in $n$.
+
+\emph{Taking the supremum.}
+At fixed $y$, \cref{mass_first_visit,odd_depth_support} give
+convergence in both distances. For $d_{\rm W}$, partition
+$[D_*,1]$ into short intervals and couple the common mass in
+each interval. The unmatched mass tends to zero for each fixed
+partition, and the mesh may then tend to zero. Separating any
+bounded set of targets from the large targets proves the upper
+bound in the formula. For the lower bound, each fixed $(C,j)$
+occurs at $y=z_{C,n+j}$ for all large $n$.
+\end{proof}
+
+\begin{corollary}[Uniformity and escape]\label{mass_uniformity}
+The following conditions are equivalent.
+\begin{enumerate}
+\item No positive orbit escapes.
+\item $\eta_{n,y}\to\kappa\mu_y$ in interval norm uniformly in odd
+$y$, or equivalently uniformly in $y\in U$.
+\item $F_n(y)\to\kappa d(y)$ uniformly in odd $y$.
+\item $d(y)\to0$ as $y\to\infty$ through odd integers.
+\item $c_y^\flat=o(y)$ as $y\to\infty$ through $U$.
+\item $m(y)\to1$ as $y\to\infty$ through $U$.
+\item $c_y^\flat/(\kappa y d(y))\to1$ as $y\to\infty$ through $U$.
+\end{enumerate}
+More precisely, with $C$ ranging over escaping components,
+\begin{align*}
+ \limsup_{\substack{y\to\infty\\ y\ {\rm odd}}}d(y)&=\sup_C d_C,\\
+ \lim_{n\to\infty}\sup_{y\ {\rm odd}}|\Delta F_n(y)|
+     &=\sup_{C,j}|a_{C,j-1}-a_{C,j}|.
+\end{align*}
+The second limit vanishes exactly when there is no escape.
+The same criterion holds for the vanishing of the variation
+tail \eqref{odd_variation_tail} in interval norm or for total
+masses, of the uniform duration error in \cref{odd_duration_law},
+or of \eqref{odd_normalized_limit} for either distance.
+\end{corollary}
+
+\begin{proof}
+The density formula follows by taking masses in the large-target
+comparison of \cref{mass_uniform_first} and following each fixed
+ray to infinity. Testing \eqref{odd_uniform_variation} on the
+whole line at $r=n$ gives the second formula, since the sets
+$\{m-n:m\ge0\}$ again exhaust all levels. Without escape the suprema over
+components are empty. The comparison in \cref{odd_normalized}
+gives the support and mean limits. The inequalities of
+\cref{mass_first_visit} make the density and coefficient conditions
+equivalent. Odd multiples of three drop out at all positive depths.
+
+On an escaping component, $a_{C,j}\to0$ as $j\to+\infty$, whereas
+$d_C>0$. Thus even the scalar error has limiting supremum at least
+$\kappa d_C$, and the variation is at least the difference
+$\kappa d_C$ between the two limiting masses. In particular some
+successive level masses differ. The duration error
+also has positive limiting supremum. Along the ray,
+$d(z_{C,m})\to d_C$ and the normalized target law tends in both
+distances to $\widehat\sigma_C$. Its minimum and mean are strictly
+below one since $\sigma_C$ is atomless. As $j\to+\infty$ the
+normalized levels tend to $\boldsymbol\delta_1$ in both distances
+by the proof of \cref{odd_normalized}. Thus each normalized
+supremum is positive as well.
+\end{proof}
+
+Together \cref{mass_first_visit,odd_depth_support,mass_uniformity}
+prove \cref{theorem_o_inverse_mass}\textup{(1)}.
+\Cref{mass_first_errors} expresses the scalar errors in terms of
+changes in level mass. \Cref{endpoint_mean} relates the endpoint
+and mean criteria in \cref{mass_uniformity}\textup{(6), (7)} to
+the periodic profiles. These uniform first-visit tests allow
+additional cycles. Counting repeated visits will give a separate
+test for those cycles.

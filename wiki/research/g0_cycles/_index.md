@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-12-09T05:58:09Z
+updated: 2026-12-16T20:39:35Z
 ---
 
 # research/g0_cycles
@@ -169,6 +169,9 @@ same order); the recursion to drop 4^r is unwritten because elimination
 loses prime-to-6 bits of eliminated coordinates and nothing keeps the
 reduced point off the next exceptional space. States what was read vs
 derived and restart criteria.
+
+[[research/g0_cycles/fixed_circuit_denominators|fixed_circuit_denominators]]: A proposal to control the common factor on exceptional translates.
+Compare the fixed dictionary bound and the two conductor signs.
 
 [[research/g0_cycles/full_u_weighted_selection/_index|full_u_weighted_selection/]]: Same-source S/U half-target sketch, positive-triple and weighted-pair obstructions, surviving mixed repairs, and exact structured S-conductor exclusions.
 

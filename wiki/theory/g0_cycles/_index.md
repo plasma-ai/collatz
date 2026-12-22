@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-12-15T10:17:09Z
+updated: 2026-12-20T04:42:23Z
 ---
 
 # theory/g0_cycles
@@ -1117,6 +1117,17 @@ distinct odd departures greater than one is below 39/20.
 [[theory/g0_cycles/L13889_distinct_odd_product/_index|L13889_distinct_odd_product/]]: A meeting at equal time with starting ratio between 3/2 and 2
 characterizes cycle sites without fixing the odd counts.
 The product over distinct odd departures above one is below 29/20.
+
+[[theory/g0_cycles/L14023_denominators_at_fixed_circuit_count/_index|L14023_denominators_at_fixed_circuit_count/]]: Log denominator bounds for either sign of a cyclic shortcut word.
+Sharp for arbitrary words and through three primitive circuits.
+
+[[theory/g0_cycles/L14096_sharp_denominators_for_four_primitive_circuits/_index|L14096_sharp_denominators_for_four_primitive_circuits/]]: Sharp logarithmic denominator bounds for primitive shortcut
+words with four cyclic runs of ones, for both conductor signs.
+
+[[theory/g0_cycles/L14154_denominator_of_mixed_farey_blocks/_index|L14154_denominator_of_mixed_farey_blocks/]]: Mixing two lower Christoffel words at neighboring Farey slopes
+with the same sign of D gives a reduced denominator at least five.
+No rotation gives an integer return at the word length for either
+sign of the odd step.
 
 [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167_marf_no_decrease_certificate/]]: L167 (MARF no-decrease certificate): the MARF potential class
 R(x) = alpha*log2 x + sum_j beta_j nu2(u_j(x)) + gamma_{x mod 2^m}

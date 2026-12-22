@@ -1,0 +1,635 @@
+\section{Reflected parity words}\label{sec:reflected_words}
+
+Choose an integer $X$ uniformly from $0$ through $2^n-1$ and
+complement all $n$ binary digits. What happens to its first $n$
+parities? For example, at $n=6$ the complement of $38$ is $25$.
+The two paths begin
+\[
+\begin{array}{rrrrrrr@{\qquad}l}
+ 38&19&29&44&22&11&17& w_6(38)=011001,\\
+ 25&38&19&29&44&22&11& w_6(25)=101100.
+\end{array}
+\]
+The parities agree twice. In general each parity word separately
+is uniform by \cref{lemma_parity_bijection}, and either determines
+the other. Yet for large $n$ we will see agreement at about half
+the dates. More generally every pair of prescribed blocks of fixed
+length $\ell$ has frequency close to $4^{-\ell}$, with an exponentially
+small exceptional fraction for any fixed tolerance.
+
+The complement is $-1-X$ modulo $2^n$. Here we complement the
+digits of the start and then read its parities. The autoconjugacy
+of Monks and Yazinski \cite[\S\S1--2 in the authors' preprint]{monks2004}
+complements the parities and then recovers the start with that
+parity record.
+
+Replace $-1$ by any prescribed $a\in\Z_2$. Write $q$ for the
+parity decoder of \cref{sec:joint_digits}, so $q(u)$ is the
+starting residue giving the word $u$ of length $n$. The map
+\[
+                   u\longmapsto w_n\big(a-q(u)\big)
+\]
+is an involution. We call its output the \emph{reflected word}.
+If the letters of $u$ are independent with probability $0<p<1$ of one,
+the reflected word still has exactly $nH_2(p)$ bits of entropy,
+where $H_2$ is binary entropy. For fixed $p$ the frequencies of
+its short blocks converge in probability to those of fair bits.
+
+\subsection{The uniform estimate}
+
+For $X,Y\in\Z_2$ write $E_i,F_i$ for the respective parities of
+$T^iX,T^iY$ and $B_i=(E_i,F_i)$. Superscript $n$ denotes the
+first $n$ letters, starting at date zero. For words $u,v$ of length
+$\ell\le n$ let $f_n(u,v)$ count simultaneous occurrences in $E^n,F^n$,
+including overlaps, divided by $n-\ell+1$. Put
+\[
+             \beta_p[u]=p^{|u|_1}(1-p)^{\ell-|u|_1}.
+\]
+The estimate for $Y=a-X$ holds for a whole class of odd slopes.
+
+\begin{theorem}[Uniform frequencies for reflected words]
+\label{reflection_law}
+Fix an integer $\ell\ge1$, $\epsilon>0$ and a compact interval
+$I\subset(0,1)$. Prescribe $a,M\in\Z_2$ with $M\equiv5$ or $7$
+modulo eight. Set $Y=a+MX$. If $E^n$ has independent letters
+with probability $p\in I$ of one, then
+\[
+ \Pr\left\{\max_{u,v}
+       \big|f_n(u,v)-\beta_p[u]2^{-\ell}\big|>\epsilon\right\}
+     \le K e^{-cn}\qquad(n\ge\ell).
+\]
+The maximum is over all pairs of length $\ell$. The same estimate
+holds for $E^n$ uniform among words with exactly $j$ ones, with
+$p=j/n\in I$. The constants $K,c>0$ depend only on $\ell,\epsilon,I$.
+\end{theorem}
+
+The independent case with $M=-1$ and integral $a$ gives
+\cref{theorem_l_joint_digits}\textup{(2)}. Only $X$ modulo $2^n$
+is needed. For example, when $M=-1$ and
+$j/n\in I$, the counting version at one letter gives
+\[
+ \#\left\{0\le r<2^n:J_n(r)=j,\
+       |J_n(a-r)-n/2|>\epsilon n\right\}
+       \le K e^{-cn}\binom nj .
+\]
+Indeed, sum the two frequencies with $v=1$ and use tolerance
+$\epsilon/2$. At $p=1/2$ in the independent experiment and
+$a=-1$, summing instead over $u=v$ gives the agreement estimate
+for the digit complement.
+
+We prove \cref{reflection_law} by allowing the probability of one
+to depend on whether the two parities agree. We can then ask how
+often they agree even when the common bit is chosen deterministically.
+
+\subsection{Two affine starts}
+
+Keep the relation $T^iY=C_i+M_iT^iX$, starting from $(M_0,C_0)=(M,a)$
+with $M$ any unit in $\Z_2$. Since $M_i$ is odd, the disagreement
+indicator $D_i$ is the low bit of $C_i$. Thus $D_i$ is known before
+we choose $E_i$. Write $\oplus$ for addition modulo two. The branches
+of $T$ give
+\begin{equation}\label{reflection_update}
+\begin{aligned}
+ D_i&=[C_i]_2, & F_i&=E_i\oplus D_i,\\
+ M_{i+1}&=3^{F_i-E_i}M_i, &
+ C_{i+1}&=\frac{3^{F_i}C_i+F_i-M_{i+1}E_i}{2}.
+\end{aligned}
+\end{equation}
+Indeed, substitute $2T^{i+1}X=3^{E_i}T^iX+E_i$ into the
+corresponding equation for $Y$. The numerator for $C_{i+1}$ is
+even, so the update stays in $\Z_2$. Conversely, arbitrary choices
+of the $E_i$ give the true parities of $X=q(E)$ and $Y=a+MX$
+by the same substitution. At finite precision the update loses
+at most one bit per step.
+
+For example, start with $Y=1-X$. The choices $E_0=0,1$
+give respectively
+\[
+   (M_1,C_1)=(-3,2),\qquad (M_1,C_1)=(-1/3,2/3).
+\]
+Both intercepts are even. At the next step the four intercepts
+in order of the prefixes $00,01,10,11$ are $1,5,1/3,5/3$.
+Applying \eqref{reflection_update} once more gives the intercepts
+$2,1,8,3,1,2/9,3,8/9$ in lexicographic order of $E^3$. Taking
+low bits yields
+\[
+              (D_0,D_1,D_2,D_3)=(1,0,1,E_0\oplus E_2).
+\]
+With independent input of bias $p$, the fourth column thus gives
+disagreement with probability $2p(1-p)$. The estimate concerns
+averages over dates.
+
+Fix $\mathbf p=(p_0,p_1)\in[0,1]^2$. At date $i$ choose $E_i=1$ with
+probability $p_{D_i}$ using independent randomness at each step.
+This defines a Markov chain on the lines $(M_i,C_i)$. The slope
+stays in its initial coset of
+\[
+       G=\overline{3^{\Z}}\subset\Z_2^\times .
+\]
+As in \cref{sec:joint_digits}, $G,5G$ consist of residues $1,3$
+and $5,7$ modulo eight, respectively. At precision $2^r$, $r\ge3$,
+each is a single cycle of length $2^{r-2}$ under multiplication
+by three.
+
+We use two laws on sequences of columns. Under $Q_{\mathbf p}$
+the columns are independent with probabilities
+\[
+ \big(Q_{\mathbf p}(00),Q_{\mathbf p}(01),
+       Q_{\mathbf p}(10),Q_{\mathbf p}(11)\big)
+     =\tfrac12(1-p_0,1-p_1,p_1,p_0).
+\]
+Under $\Delta_{p_0}$ the two rows coincide and their common letters are
+independent with probability $p_0$ of one. We also use these symbols
+for their vectors of probabilities on blocks of length $\ell$.
+The first law gives
+\[
+ Q_{\mathbf p}(u,v)=2^{-\ell}\prod_{i=0}^{\ell-1}
+   \begin{cases}
+       1-p_{u_i\oplus v_i}&\text{if }u_i=0,\\
+       p_{u_i\oplus v_i}&\text{if }u_i=1 .
+   \end{cases}
+\]
+The two entries of a column can be dependent. At $p_0=1/2$ and
+$p_1=1/4$, for example, $F_0=1$ has probability $5/8$ under
+$Q_{\mathbf p}$, rising to $(1/4)/(3/8)=2/3$ given $E_0=1$.
+When $p_0=p_1=p$, the product gives $\beta_p[u]2^{-\ell}$.
+
+\begin{theorem}[Block frequencies on a line]\label{reflection_uniform}
+Fix $\ell\ge1$ integral and $\epsilon>0$. For $\mathbf p$ in a
+fixed compact subset of $(0,1)^2$, put
+\[
+ \mathcal S(M,\mathbf p)=
+ \begin{cases}
+   \{Q_{\mathbf p}\},& M\in5G,\\
+   \{(1-t)Q_{\mathbf p}+t\Delta_{p_0}:0\le t\le1\},& M\in G.
+ \end{cases}
+\]
+Uniformly in the initial line and these parameters, the frequency
+vector $f_n=(f_n(u,v))_{u,v}$ satisfies
+\[
+ \Pr\left\{\inf_{z\in\mathcal S(M,\mathbf p)}
+                \|f_n-z\|_\infty>\epsilon\right\}
+       \le K e^{-cn}\qquad(n\ge\ell).
+\]
+Here $K,c>0$ depend only on $\ell,\epsilon$ and the compact set.
+In particular one mixing weight suffices for all pairs of blocks.
+\end{theorem}
+
+For $M\in G$ this estimate allows the weight to vary with $n$.
+It does not decide between eventual agreement and convergence to
+$Q_{\mathbf p}$. At $M=1$ with fair input even the proportion of
+agreements can fail to converge (\cref{reflection_oscillation}).
+
+\begin{proposition}[Agreement with fair choices at disagreements]
+\label{reflection_agreement}
+Take $p_1=1/2$ and allow any $p_0\in[0,1]$. For each
+$\epsilon>0$ there are $K,c>0$ depending only on $\epsilon$
+such that for every initial line and every $n\ge1$,
+\[
+ \Pr\{A_n<1/2-\epsilon\}\le K e^{-cn},
+ \qquad A_n=\frac1n\#\{0\le i<n:E_i=F_i\}.
+\]
+\end{proposition}
+
+We prove the two estimates together. The stationary calculation
+will include the endpoint choices in \cref{reflection_agreement}.
+
+\subsection{Stationary records}
+
+\begin{proposition}[The column law at stationarity]
+\label{reflection_stationary}
+Take $\mathbf p\in(0,1)^2$ or $\mathbf p\in[0,1]\times\{1/2\}$.
+Fix a slope coset and a stationary law of the line in that coset.
+The record has law $(1-t)Q_{\mathbf p}+t\Delta_{p_0}$, where $t$ is
+the mass of the set
+\[
+ \mathcal A=
+ \begin{cases}
+    \{(1,0)\}                       &0<p_0<1,\\
+    \{(M,0):M\in\Z_2^\times\}       &p_0=0,\\
+    \{(M,M-1):M\in\Z_2^\times\}     &p_0=1.
+ \end{cases}
+\]
+Thus for interior parameters and slopes in $5G$ the record always
+has law $Q_{\mathbf p}$. In all cases the agreement probability is
+at least $1/2$.
+\end{proposition}
+
+\begin{proof}
+On the part where disagreements occur, the slope at a disagreement
+is uniform at each precision in its coset. This permits the use of
+\cref{entropy_projection}. We compare the resulting bound with the
+entropy of a single column.
+
+\emph{Permanent agreement.}
+Each line in $\mathcal A$ stays fixed by \eqref{reflection_update}
+and gives law $\Delta_{p_0}$. Stationarity precludes any flow into
+$\mathcal A$ from its complement. Hence we may restrict the
+stationary law to the complement and normalize if it has positive
+mass, keeping the same transition rule.
+
+On a given line, agreement forever implies $X=Y$ by parity recovery,
+and hence
+\[
+                         (M-1)X=-a .
+\]
+Outside $(1,0)$ this specifies at most one input. For $0<p_0<1$
+the chance of following any prescribed $r$ letters in agreement is
+at most $\max(p_0,1-p_0)^r$. For $p_0=0$ permanent agreement would
+give $X=0$, forcing $a=0$. For $p_0=1$ it would give $X=-1$,
+since $T(-1)=-1$, forcing $a=M-1$. Thus on the remaining law
+some $D_i=1$ almost surely.
+
+\emph{Slope at a disagreement.}
+Write $U_r=[M_0]_{2^r}$ and $V_r=[C_0]_{2^r}$. At precision
+$2^r$ with $r\ge3$ put $\xi(t)=\Pr(D_0=1,U_r=t)$. In the
+stationarity equation for $U_r$ the agreement terms cancel, giving
+\[
+               \xi(t)=(1-p_1)\xi(t/3)+p_1\xi(3t)
+\]
+on the coset, with arguments read modulo $2^r$. Both weights are
+positive. A maximum propagates to both neighbors and hence around
+the entire cycle. Thus $\xi(t)\le4\cdot2^{-r}$. By
+\cref{entropy_slope} with $g(B_i)=F_i-E_i$,
+\[
+                     \Ent(U_r\mid B^r)=r-o(r).
+\]
+
+\emph{The cost of choosing the first row.}
+Let $\eta=\Ent(E_0\mid D_0)$. For $0\le i<r$, the residues
+$U_r,V_r$ and $B^i$ determine the current line modulo $2^{r-i}$
+by \eqref{reflection_update}. In particular they determine $D_i$.
+The conditional probability of $E_i=1$ is still $p_{D_i}$, and
+then $F_i$ is fixed. The chain rule and stationarity give exactly
+\[
+        \Ent(B^r\mid U_r,V_r)
+              =\sum_{i=0}^{r-1}\E H_2(p_{D_i})=r\eta .
+\]
+
+Decompose the stationary law of the \emph{columns} as
+$\mu=\int\mu_\omega\,d\pi(\omega)$. Put
+$s_\omega=h(\mu_\omega)$ and
+$\eta_\omega=\Ent_{\mu_\omega}(E_0\mid D_0)$.
+We have $q(F)=C_0+M_0q(E)$, so \cref{entropy_projection}
+applies with the parity decoder for both rows. It gives the first
+inequality in
+\[
+ \eta\le\int(s_\omega-1)_+\,d\pi(\omega)
+      \le\int\eta_\omega\,d\pi(\omega)\le\eta .
+\]
+Indeed $B_0$ and $(D_0,E_0)$ determine each other, so
+\[
+ s_\omega\le\Ent_{\mu_\omega}(B_0)
+       =\Ent_{\mu_\omega}(D_0)+\eta_\omega\le1+\eta_\omega .
+\]
+The last integral inequality follows by concavity of binary entropy.
+For each $d$ with $\Pr(D_0=d)>0$, the mixture of the conditional
+laws given $D_0=d$ uses weights
+$\Pr_{\mu_\omega}(D_0=d)\,d\pi(\omega)/\Pr(D_0=d)$.
+
+\emph{Equality.}
+Strict concavity now implies that for almost every component
+$\Pr_{\mu_\omega}(E_0=1\mid D_0=d)=p_d$ at each $d$ of positive
+component probability. Almost every component gives $D_0=1$
+positive probability, since otherwise stationarity on that component
+would give permanent agreement. Thus $\eta_\omega>0$, even when
+$p_0$ is an endpoint. Equality in the middle inequality forces
+$s_\omega=1+\eta_\omega$. Hence $D_0$ is fair and the rate equals
+the one-column entropy. By \cref{entropy_product} the columns are
+independent. Their common distribution is the same on almost every
+component, giving $Q_{\mathbf p}$ on the entire remaining law.
+\end{proof}
+
+\subsection{Estimates from every initial line}
+
+\begin{lemma}[Uniform means on a finite piece]\label{reflection_means}
+In the setting of \cref{reflection_uniform}, the expectation of
+$f_L$ approaches the segment $\mathcal S(M,\mathbf p)$ as
+$L\to\infty$. In the setting of \cref{reflection_agreement}, the
+expectation of $A_L$ approaches $[1/2,1]$. In both cases the distance
+to the indicated set tends to zero uniformly over the initial line
+and the stated parameters.
+\end{lemma}
+
+\begin{proof}
+Use the indicators of the $4^\ell$ possible blocks in the first
+case and the indicator of agreement with $\ell=1$ in the second.
+Suppose the conclusion fails. Along a sequence with distance bounded away from
+zero, pass to a fixed slope coset and convergent parameters
+$\mathbf p_L\to\mathbf p$ in the relevant compact set. Pass also to
+a weak limit $\nu$ of the mean laws
+\[
+        \nu_L=\frac1L\sum_{i=0}^{L-1}\mathcal L(M_i,C_i),
+\]
+possible by compactness. Let $P_{\mathbf p}$ denote the transition
+operator on lines. For a continuous test $\varphi$,
+$P_{\mathbf p_L}\varphi$ tends uniformly to $P_{\mathbf p}\varphi$
+by \eqref{reflection_update}. Moreover
+\[
+ \left|\int(P_{\mathbf p_L}\varphi-\varphi)\,d\nu_L\right|
+       \le 2\|\varphi\|_\infty/L
+\]
+by cancellation of all but the end terms. Hence $\nu$ is stationary
+for $\mathbf p$.
+
+The probability of a specified block from a line is continuous
+in the parameters and uses the line only modulo $2^\ell$.
+Its integral against $\nu_L$ gives the expected frequency with
+all $L$ starting positions allowed, continuing the chain if needed.
+Restricting to complete windows changes each coordinate by at most
+$(\ell-1)/L$. The limiting expectation therefore belongs to the
+target for $\mathbf p$ by \cref{reflection_stationary}.
+The endpoints of each target segment depend continuously on the
+parameters within the fixed coset. The same mixing weight thus
+gives a point of the target for $\mathbf p_L$ approaching this
+limit, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of \cref{reflection_uniform}]
+Given the preceding columns, each piece starts from a known line
+in the same coset with unchanged parameters. Thus \cref{reflection_means}
+also bounds the distance of the conditional mean to the same
+closed convex set. Apply \cref{entropy_concentration} to the vector
+of block indicators and increase $K$ for bounded lengths.
+\end{proof}
+
+\begin{proof}[Proof of \cref{reflection_agreement}]
+The same conditioning is valid even at $p_0=0,1$. Apply
+\cref{reflection_means,entropy_concentration} with the indicator
+of agreement and target $[1/2,1]$. The distance of $A_n$ to that
+interval is $(1/2-A_n)_+$.
+\end{proof}
+
+The constants are unspecified, but a sufficient block length in
+\cref{entropy_concentration} can be found by finite search.
+Reduce $\epsilon$ to a positive rational at most one. Enclose the
+interior parameters in a closed rational rectangle in $(0,1)^2$,
+or use the full segment $[0,1]\times\{1/2\}$ for agreement.
+For each $L\ge8\ell/\epsilon$, enumerate lines modulo $2^L$ and
+test the expected vectors on a rational grid of mesh
+$\delta<\epsilon/(16(L+\ell))$ in the parameters. The probabilities
+are rational and distance to a segment in maximum norm can be tested
+by linear inequalities in the mixing weight. Using the same uniform
+draws for two rules within $\delta$ of each other, the probability
+of any different choice through $L$ dates is at most $L\delta$.
+Similarly each target endpoint changes by at most $\ell\delta$,
+using common fair disagreement bits for $Q_{\mathbf p}$. Thus
+distance below $\epsilon/8$ throughout the grid suffices for
+distance below $\epsilon/4$ everywhere. Uniform convergence gives
+such an $L$.
+
+\begin{proof}[Proof of \cref{reflection_law}]
+Take $p_0=p_1=p$. Then each $E_i$ has the prescribed bias
+independently of the past. The coset $5G$ permits only
+$Q_{\mathbf p}$ in \cref{reflection_uniform}, giving the stated
+product frequencies. In particular $-1\equiv7\pmod8$ lies in $5G$.
+
+For the count $j$ use $p=j/n$. The count is a mode of the binomial
+law, of mass at least $1/(n+1)$ by
+\cref{lem_binomial_estimates}\textup{(i)}. Conditioning gives equal
+mass to all $\binom nj$ words and increases the bound by a factor
+at most $n+1$. Reduce $c$ and enlarge $K$ to absorb this factor.
+The uniformity in $p$ permits $j/n$ to vary with $n$.
+\end{proof}
+
+For one infinite input of independent letters with fixed bias
+$0<p<1$, summing the bounds of \cref{reflection_law} gives almost
+sure convergence for every block, by Borel--Cantelli applied to
+countably many tolerances. The lines with slopes in $5G$ may vary
+with $n$ if prescribed in advance. There is no simultaneous assertion
+over all such lines on one sample. For instance $a=2X$ gives
+identical records under reflection.
+
+\subsection{The stationary lines}
+
+The proof of the frequency estimates needed only the law of the
+columns. We can also recover the law of the line. Uniformity on
+a coset means uniformity on its cycle at every finite precision.
+
+\begin{proposition}[Stationary lines for interior biases]
+\label{reflection_lines}
+For $\mathbf p\in(0,1)^2$ the stationary laws are exactly the
+mixtures of the point mass at $(1,0)$ and the two laws obtained
+by taking $M_0$ uniform on one coset and $C_0$ independently
+uniform on $\Z_2$. Under each of these latter laws $M_0$ is
+independent of the entire record, which has law $Q_{\mathbf p}$.
+\end{proposition}
+
+\begin{proof}
+The point is fixed. For either uniform law the low bit of $C_0$
+is fair. Given the column $(e,f)$, the slope still has its uniform
+law, independently of the remaining bits of $C_0$. Thus $M_1$
+is uniform on the same coset. In \eqref{reflection_update}, writing
+$C_0=D_0+2z$, the new intercept is $3^f z$ plus a term determined
+by the column and slope. It is uniform given both, proving
+stationarity.
+
+Conversely, restrict a stationary law to a coset and remove the
+atom at $(1,0)$ as in \cref{reflection_stationary}. The remaining
+law, if present and normalized, gives independent columns with law
+$Q_{\mathbf p}$. Extend the stationary process of lines and columns
+to all integer dates by consistency on finite intervals.
+Write $\omega$ for the two-sided column record and $\mathsf s$
+for its shift.
+
+At precision $2^r$ with $r\ge3$, let $m_*=1$ or $5$ represent
+the coset. For a nontrivial character $\chi$ of the image of $G$
+define
+\[
+       \psi(\omega)=\E\big(\chi(M_0/m_*)\mid\omega\big),\qquad
+       Z_j=\chi(3^{F_j-E_j}).
+\]
+By stationarity and the slope update,
+\[
+ \begin{aligned}
+ \psi(\mathsf s^k\omega)&=\psi(\omega)\prod_{j=0}^{k-1}Z_j,\\
+ \E Z_j&=\tfrac12\big(1+(1-p_1)\chi(3)+p_1\overline{\chi(3)}\big).
+ \end{aligned}
+\]
+The last mean has modulus below one since $3$ generates the cycle.
+Multiply the first equality by the conjugate of its right side
+and take expectations. This expresses $\E|\psi|^2$ as
+\[
+       \E\left[\psi(\mathsf s^k\omega)\overline{\psi(\omega)}
+                      \prod_{j=0}^{k-1}\overline{Z_j}\right].
+\]
+Replace both copies of $\psi$ by their conditional means on the
+$2h+1$ columns centered at their respective dates. The error is
+at most twice the $L^2$ approximation error by Cauchy--Schwarz,
+uniformly in $k$. For $k>2h+1$ the intervening $k-2h-1$ factors
+are independent of the rest and of each other. The resulting
+expectation has modulus at most $|\E Z_0|^{k-2h-1}$. Let $k$ tend
+to infinity, then $h$ tend to infinity. The finite-coordinate
+approximations converge in $L^2$, so $\psi=0$ almost surely.
+
+Finite Fourier inversion gives uniform conditional slope on the
+coset at every precision. To recover the intercept, fix the slope
+and a residue $z$ modulo $2^r$. The pairs $(u,v)$ consistent with
+$C_0\equiv z$ are exactly those with
+$q(v)\equiv z+M_0q(u)\pmod{2^r}$. Their probabilities under
+$Q_{\mathbf p}$ are $2^{-r}$ times their probabilities when run
+from that line, since the line fixes each successive disagreement
+given the past. The latter probabilities sum to one. Thus the
+intercept conditional on the slope assigns mass $2^{-r}$ to $z$.
+\end{proof}
+
+\begin{example}[An agreement frequency without a limit]
+\label{reflection_oscillation}
+The segment for $G$ in \cref{reflection_uniform} need not reduce
+to one limiting frequency, even on a fixed line. Take $M=1$ with
+$p_0=p_1=1/2$. For every ordinary integer $a$, the paths from
+$X$ and $X+a$ coalesce almost surely by
+\cref{two_paths_common_bits_integer} at zero initial count gap
+and initial intercept $-a$.
+Indeed $X$ is uniform on $\Z_2$ by parity recovery and the bound
+on the probability of no coalescence tends to zero. Thus
+$A_n\to1$ almost surely. On the other hand, for an independent
+uniform $a\in\Z_2$, $X$ and $X+a$ are independent and uniform.
+The strong law gives $A_n\to1/2$ almost surely, hence also for
+almost every fixed $a$ by Fubini.
+
+Both sets of shifts are dense since each residue class contains
+an integer and has positive uniform mass. Starting with $\Z_2$,
+choose a shift in the current class from the two sets alternately.
+At stage $j\ge1$ choose $n_j$ larger than all previous lengths
+so that $A_{n_j}$ is within $2^{-j}$ of the chosen limit except
+with probability at most $2^{-j}$. Restrict the class to the
+chosen residue modulo $2^{n_j}$. This preserves the estimate by
+\cref{lemma_parity_bijection}. For the single shift in all these
+classes, Borel--Cantelli gives both subsequential limits almost
+surely.
+\end{example}
+
+\subsection{Restrictions on the input law}
+
+\begin{example}[Two blocks exchanged by reflection]
+\label{reflection_blocks}
+The hypothesis of \cref{entropy_affine} on the sampled row would
+be insufficient in \cref{reflection_law}. For every $z\in\Z_2$
+the two paths
+\[
+\begin{aligned}
+ 8z+4&\longmapsto4z+2\longmapsto2z+1\longmapsto3z+2,\\
+ 8z+5&\longmapsto12z+8\longmapsto6z+4\longmapsto3z+2
+\end{aligned}
+\]
+give the words $001$ and $100$. The reflection $X\mapsto1-X$
+exchanges the two classes, replacing $z$ by $-z-1$. Since
+$3(-z-1)+2=1-(3z+2)$, it commutes with $T^3$ on their union.
+Thus if $E$ is a concatenation of these blocks, the parity record
+of $1-X$ exchanges them block by block. For example $T^3(12)=5$
+and $T^3(53)=20\equiv4\pmod8$. Thus $12$ gives $001100$ and
+$1-12\equiv53\pmod{64}$ gives $100001$.
+
+Concatenate independent fair choices of the two blocks and discard
+an independent uniform number of initial letters from $\{0,1,2\}$.
+The resulting law is stationary and ergodic. Indeed the shift cycles
+the three phase laws and its cube is ergodic on each as a factor
+of the independent block shift. A shift-invariant event therefore
+has the same probability, zero or one, in each phase. The entropy
+rate is $1/3$. Given the phase, a word of length $n$ reveals one
+fair choice for each full block and requires at most two additional
+choices. The phase itself costs at most $\log_2 3$ bits.
+With probability $1/3$ we discard nothing. On that event the
+second row has limiting odd frequency $1/3$.
+
+The row bound of \cref{entropy_rows} would also fail for two
+parity records. Take $n=3k$ and use $k$ independent fair blocks
+without discarding letters. The starting residue has entropy $k$.
+The mean empirical pair law tends to the law of the exchanged
+blocks with uniform phase. Each phase occupies one third of the
+starting positions and the error due to continuation tends to zero
+for every fixed block length. This law is ergodic of rate
+$1/3$ by the same argument. The proposed upper bound on the
+entropy per letter would therefore be $(1/3-1)_+=0$. Here
+\eqref{reflection_update} returns the slope to $-1$ after every
+block, so it takes only finitely many values.
+\end{example}
+
+\begin{example}[Exceptions at a fixed count]\label{reflection_count}
+For the digit complement $Y=-1-X$, the input prefix $011$ and
+the output prefix $101$ lead to $T^3Y=1-T^3X$. Indeed $011$
+gives the class $X=8z+6$, for which
+\[
+ T^3(8z+6)=9z+8,\qquad
+ T^3\big(8(-z-1)+1\big)=9(-z-1)+2=-9z-7 .
+\]
+The intermediate values for $8z+6$ are $4z+3,6z+5$, and those
+for $8w+1$ are $12w+2,6w+1$. This accounts for both prefixes.
+Append any $k$ blocks from \cref{reflection_blocks}, as in the
+initial example $011001$. For $n=3k+3$ the resulting $2^k$ inputs
+and their complements all have $j=k+2$ odd departures.
+
+For fixed $0<\epsilon<1/6$ these inputs all satisfy
+$|J_n(Y)-n/2|>\epsilon n$ for large $k$. Their fraction among
+inputs of count $j$ is
+\[
+       \frac{2^k}{\binom nj}\asymp\sqrt n\,(2/3)^n .
+\]
+Indeed $j=n/3+1$ and Stirling's formula gives
+$\binom nj\asymp n^{-1/2}2^{nH_2(1/3)}$ with
+$H_2(1/3)=\log_2 3-2/3$. Thus a bound $K e^{-cn}$ for this
+exceptional fraction requires $c<\ln(3/2)$ when the allowed
+range includes these counts.
+\end{example}
+
+\begin{remark}[The limit at zero bias]\label{reflection_endpoint}
+For the reflection $Y=a-X$ and independent input of bias $p$,
+put $m_n(a,p)=\E(J_n(Y)/n)$. For each fixed $0<p<1$,
+\cref{reflection_law} gives $m_n(a,p)\to1/2$ by boundedness.
+For each fixed $n$ the mean is a polynomial in $p$. At zero bias
+the input is the zero word, so $m_n(a,0)=J_n(a)/n$. Thus for
+a positive integer $a$,
+\[
+\begin{aligned}
+ \lim_{p\downarrow0}\lim_{n\to\infty}m_n(a,p)&=1/2,\\
+ \liminf_{n\to\infty}\lim_{p\downarrow0}m_n(a,p)
+       &=\liminf_{n\to\infty}J_n(a)/n .
+\end{aligned}
+\]
+The second value is $1/2$ if $a$ reaches $1$, by eventual
+alternation. On a miss it is at least $1/\log_2(34/11)$ by
+\cref{lemma_odd_frequency}\textup{(1)}.
+
+For longer blocks the exponential rate must deteriorate even at
+$a=1$. The zero input, of probability $(1-p)^n$, gives the
+alternating output and hence $f_n(00,11)=0$. The comparison
+frequency is $(1-p)^2/4$. At any fixed tolerance below $1/4$,
+for all sufficiently small positive $p$ the exponent $c$ in
+\cref{reflection_law} can therefore be at most $-\ln(1-p)$.
+Likewise the all-one input has probability $p^n$ and gives
+$X\equiv-1$, $Y\equiv2\pmod{2^n}$. Thus $f_n(11,11)=0$ in
+place of $p^2/4$, forcing $c\le-\ln p$ as $p$ approaches one.
+
+For one letter fix $0<\epsilon<1/\log_2(34/11)-1/2$. Put
+\[
+   c_a(p)=\liminf_{n\to\infty}
+      -\frac1n\ln\Pr\left\{\frac{J_n(a-X)}n\ge\frac12+\epsilon\right\},
+\]
+with $-\ln0=+\infty$. For each $0<p<1$, \cref{reflection_law}
+at tolerance $\epsilon/3$ gives $c_a(p)>0$. On a miss the zero
+input belongs to this event for all sufficiently large $n$, giving
+$c_a(p)\le-\ln(1-p)$. Thus a strict lower bound $c_a(p)>-\ln(1-p)$
+at one such $p$ for each positive integer $a$ would suffice to
+prove the Collatz conjecture. The exponential estimate here gives
+no such comparison.
+
+We can restate \cref{q_reflection_rate} in terms of a minimum.
+Let $k_n(a)$ be the fewest ones in an input word $u$ of length $n$ with
+$J_n(a-q(u))\ge(1/2+\epsilon)n$. Such words exist since the
+reflection is a bijection and the output can be all ones.
+Write $P_n$ for the probability in the definition of $c_a(p)$.
+For $1/2\le p<1$ each word has mass at least $(1-p)^n$, ruling
+out the strict inequality. For $0<p<1/2$ put $z=p/(1-p)$.
+The event contains at least one and at most $2^n$ words, with
+largest mass $(1-p)^nz^{k_n(a)}$. Thus
+\[
+      z^{k_n(a)}\le \frac{P_n}{(1-p)^n}
+                    \le 2^nz^{k_n(a)} .
+\]
+It follows that $c_a(p)>-\ln(1-p)$ for some $p$ if and only if
+$\kappa=\liminf_n k_n(a)/n>0$. Indeed the lower bound rules out
+a strict improvement when $\kappa=0$, and the upper bound gives
+one whenever $\kappa\ln(1/z)>\ln2$, hence for every sufficiently
+small $p$ if $\kappa>0$.
+\end{remark}

@@ -17,7 +17,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-30T05:20:00Z
-updated: 2026-10-30T05:22:55Z
+updated: 2026-12-17T06:17:52Z
 ---
 
 # theory/g0_cycles/L13056_paired_band_dwell
@@ -53,6 +53,10 @@ resolve.
 
 ## Roadmap
 
-The stated band theorem is complete at author standing. A quantitative
-input price for the wider bands, or a minimum-rooted replacement covering
-every paired cycle, remains open in the linked argument.
+The stated band theorem is complete at author standing.
+[[theory/g2_divergence/div/L14033_odd_stays_below_2048_over_729/_index|L14033]]
+bounds the number of odd sites in a band of fixed ratio between
+two and $2048/729$ by a power of its floor, assuming Wu and
+Wang's linear form estimate. This includes the ratio $8/3$.
+The linked argument also asks for an estimate at a return
+to the minimum that covers paired cycles of arbitrary spread.

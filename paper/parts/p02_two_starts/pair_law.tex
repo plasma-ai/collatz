@@ -1,0 +1,840 @@
+\section{The pair law, neighbors and one lap}\label{sec:pair_law}
+
+How often do $x$ and $x+1$ coalesce by time three? For the eight
+starts $1\le x\le8$ we need nine paths. Reading the parities of
+the first three departures gives
+\[
+\begin{array}{c|ccccccccc}
+ x      &1&2&3&4&5&6&7&8&9\\ \hline
+ w_3(x) &101&010&110&001&100&011&111&000&101\\
+ T^3x   &2&1&4&2&2&8&26&1&11\\
+ J_3(x) &2&1&2&1&1&2&3&0&2
+\end{array}
+\]
+The only adjacent columns agreeing in both final rows are $4$ and
+$5$. The failure probability is $7/8$. For $2$ and $3$ one further
+step takes the states $(1,1)$ and $(4,2)$ to $(2,2)$, so they
+coalesce by time four. Site agreement alone can also persist
+forever. The paths from $1$ and $4$ meet at $2$ after one step and
+their counts remain one apart.
+
+The fraction $7/8$ is the same on every block of eight consecutive
+positive starts. This periodicity gives the passage from fair bits
+to the deadline in \cref{theorem_c_pair_law}. To count the pairs
+that \emph{never} coalesce we follow the integer paths beyond the
+available bits. For each fixed positive shift $k$, the fraction of
+such pairs $x,x+k$ with $1\le x\le X$ has order $1/\sqrt{\log_2 X}$
+by \cref{pair_law_fixed_shift}. Its lower bound uses the landing
+law and landing time of \cref{theorem_a_typical_orbit}(2)--(3)
+in \cref{pair_law_continuation}.
+
+\subsection{Coalescence on a block of integers}
+
+\begin{definition}[Coalescence of rational starts]
+\label{pair_rational_starts}
+We extend \cref{def_coalescence} to $x,y\in\Z_2$, in particular to
+the rationals $\Z_{(2)}$ with odd denominator. The two starts
+\emph{coalesce by time $m$ with offset $d$}, for $m\ge0$ and $d\in\Z$,
+if
+\[
+ T^mx=T^my,\qquad J_m(x)=J_m(y)+d.
+\]
+The two sites then have the same parity at every later step, so
+both equalities persist. An unspecified offset means zero.
+\end{definition}
+
+\begin{lemma}[Coalescence is read on the low digits]\label{pair_low_digits}
+Let $x\in\Z_2$, $d\in\Z$, $I\in\Z_{(2)}$, $y=3^dx+I$ and $m\ge0$.
+Coalescence by time $m$ with offset $d$ depends only on $x\bmod 2^m$. If
+$I\in\Z[1/3]$ and these bits are uniform, its probability is the
+probability of absorption by time $m$ in \cref{def_pair_chain}, with
+tracks $x,y$ and initial counts $0,d$.
+\end{lemma}
+
+\begin{proof}
+Replacing $x$ by $x+2^mu$, $u\in\Z_2$, adds $2^m3^du$ to $y$.
+Since $3^d$ is a unit at two, \cref{lemma_parity_bijection} gives
+the same parity words and the respective increments of the sites are
+\[
+ 3^{J_m(x)}u,\qquad 3^{d+J_m(y)}u
+\]
+at time $m$. When the adjusted counts agree the increments coincide.
+When they differ, coalescence by $m$ is already impossible.
+
+For $I\in\Z[1/3]$ number the tracks $x,y$ in this order. The initial
+state is
+$(2,d,I)$ for $d>0$ and $(1,-d,-3^{-d}I)$ for $d\le0$, since
+track $1$ is upper at a tie. Absorption is exactly equality of
+sites and adjusted counts. By \cref{eng_pair_chain} the uniform
+bits give the fair chain through time $m$.
+\end{proof}
+
+Thus \cref{eng_pair_lemma} applies also to Haar input. For the
+identical pair $d=I=0$ the upper bound holds with failure probability
+zero. See \cref{sec:related_work} for the uniform upper bound and
+the deduction of the limit from earlier preprints.
+
+\begin{proof}[Proof of \cref{theorem_c_pair_law}]
+Every allowed block contains each residue modulo $2^m$ once. Hence
+by \cref{pair_low_digits} its failure probability $p_m$ equals the
+fair probability $\Pr(\tau>m)$. We have $d\ge0$, $I\in\Z$ and
+$(d,I)\ne(0,0)$. Thus in \cref{eng_pair_lemma} the denominator
+exponent $\beta$ vanishes and the lower bound applies. With
+$H=|I|/(1+3^d)$ we obtain
+\[
+ c\min\left(1,\frac{1+d}{\sqrt m}\right)
+ \le p_m\le c'\frac{1+d+\sqrt{\ln(2+H)}}{\sqrt m}.
+\]
+The same theorem gives $p_m\to\erf(a)$ when $d/\sqrt m\to a<\infty$
+and $\ln(2+H)=o(m)$.
+\end{proof}
+
+The logarithmic term in the upper bound is necessary for varying
+shifts. Take $d=0$ and $I=2^j$ with $j\ge1$. The words agree for
+the first $j$ steps. At each $1\le m\le j$ the sites differ by
+$3^{J_m(x)}2^{j-m}$, so $p_m=1$.
+
+\begin{remark}[Scope of the pair law]\label{pair_law_scope}
+Two visitors coalesce with offset zero exactly when the values of
+\[
+                 t_1(x)-2J_{t_1(x)}(x)
+\]
+agree. Indeed, on the cycle $1,2$ a lap takes two steps with one
+odd departure, so the expression has the same value at every visit
+to $1$. Its parity specifies the parity of the visit times. Equality
+therefore gives common visits at all sufficiently late dates of
+that parity, with equal counts. Conversely, after coalescence there
+is a common visit with equal counts. The values at $1$ and $4$ are
+$0$ and $2$ respectively, counting the visit at time zero.
+
+The sign of the slope matters. For a nonzero integer $x$ the orbits
+of $x$ and $-x$ have opposite signs. For fixed $d\in\Z$, $I\in\Z_2$
+and Haar $x\in\Z_2$, the probability of ever coalescing with
+$y=-3^dx+I$ at offset $d$ is zero. Given $x\bmod 2^m$, at equal
+adjusted counts the two sites have opposite slopes
+$\pm3^{J_m(x)}$ in the unread quotient. Equality fixes at most
+one quotient, a Haar null event. Take the union over all $m$.
+\end{remark}
+
+\subsection{Neighbors}
+
+Gao's dyadic question for consecutive starts
+\cite[pp.~264--265]{gao1993} uses the ordinary clock and requires
+equal halving counts and avoidance of $1$. Said Duran's preprint
+\cite[Theorem~B]{saidduran2026gao} reports a proof of the density-one
+conjecture. On fair bits Leen's preprints give a uniform bound for
+integer shifts from equal counts \cite[Theorem~1.5]{leen2026quantitative}
+and asymptotics for fixed admissible states
+\cite[Theorems~7.2--7.3]{leen2026rates}. Here we use shortcut time
+and allow visits to $1$ before coalescence.
+
+\begin{proposition}[Neighbors coalesce]\label{neighbours_coalesce}
+Let $X\ge2$ be real and $k,L\ge1$ integers. Write
+$Z_t(x)=(T^tx,J_t(x))$. Among positive integers $x\le X$, count
+\begin{align*}
+ N_k(X,t)&=\#\{x:Z_t(x)\ne Z_t(x+k)\},\\
+ N_k^\infty(X)&=\#\{x:Z_t(x)\ne Z_t(x+k)\text{ for every }t\ge0\}.
+\end{align*}
+Only $x$ is bounded by $X$. All implied constants below are absolute.
+\begin{enumerate}
+\item[\textup{(i)}] For every integer $1\le t\le\log_2 X$,
+\begin{align*}
+ \frac{X}{6\sqrt t}\le N_k(X,t)&\ll X\sqrt{\frac{\ln(2+k)}{t}},\\
+ N_k^\infty(X)&\ll X\sqrt{\frac{\ln(2+k)}{\log_2 X}} .
+\end{align*}
+For each fixed $k$ the set of $x$ coalescing with $x+k$ has density one.
+\item[\textup{(ii)}] Let $S_L(x)$ count the $0\le j<2^L$ for which
+$x$ and $x+j$ never coalesce. Then
+\[
+ \frac1X\sum_{1\le x\le X}\frac{S_L(x)}{2^L}
+ \ll\sqrt{\frac{L}{\log_2 X}} .
+\]
+For every $\epsilon>0$ at most $O(\epsilon^{-1}X\sqrt{L/\log_2 X})$
+of the starts have $S_L(x)>\epsilon 2^L$.
+\item[\textup{(iii)}] For a mark $f$ with $f(Ty)=f(y)$ for $y>M_f$
+and $M_f\ge0$,
+\[
+ \#\{1\le x\le X:f(x)\ne f(x+k)\}
+ \le M_f\sqrt X+O\biggl(X\sqrt{\frac{\ln(2+k)}{\log_2 X}}\biggr).
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Write $p_t(k)$ for the failure probability on uniform low $t$ bits.
+Each block of $2^t$ consecutive positive integers contributes exactly
+$2^tp_t(k)$ failures by \cref{pair_low_digits}. The upper bound
+$p_t(k)\ll\sqrt{\ln(2+k)/t}$ follows from \cref{theorem_c_pair_law}.
+
+For the explicit lower constant, take $d=0$, $I=k$ and $m=t$ in
+\cref{eng_pair_lemma}. This gives
+\[
+ p_t(k)\ge2^{-t}\binom{t}{\lfloor t/2\rfloor}\ge\frac1{2\sqrt t}.
+\]
+
+The $\lfloor X/2^t\rfloor$ full blocks account for at least $X/2$
+starts, while $\lceil X/2^t\rceil\le2X/2^t$ blocks cover the interval.
+Thus
+\[
+        \tfrac12 X p_t(k)\le N_k(X,t)\le2X p_t(k),
+\]
+which gives the claimed bounds. Persistence gives
+$N_k^\infty(X)\le N_k(X,\lfloor\log_2 X\rfloor)$, proving
+\textup{(i)}. For \textup{(ii)} sum this upper bound over
+$1\le k<2^L$, using $\ln(2+k)\le2L$. The shift zero contributes
+nothing. Markov's inequality gives the assertion for $\epsilon>0$.
+
+For \textup{(iii)} suppose $X\ge4$ and take
+$t=\lfloor(\log_2 X)/2\rfloor$. If $x>M_f2^t$, then $Ty\ge y/2$
+keeps both orbits above $M_f$ through time $t$. Both marks retain
+their initial values. Disagreements therefore number at most
+$M_f2^t+N_k(X,t)$. Now $2^t\le\sqrt X$ and $t\ge(\log_2 X)/4$.
+For $2\le X<4$ enlarge the absolute constant.
+\end{proof}
+
+For the indicator of passage through $5$, take $M_f=5$. Its mean
+lies strictly between zero and one by \cref{mark_five_mean}. The
+exclusion of early visits to a defect matters even for $k=1$. The
+paths $4,2,1,2$ and $5,8,4,2$ end in the same state $(2,1)$, but
+only the second visits $5$.
+
+The mean bound in \cref{neighbours_coalesce}\textup{(ii)} leaves
+open both the frequency of $S_L(x)>0$ and the distribution of the
+fraction $S_L(x)/2^L$. We treat these in \cref{sec:short_intervals}.
+
+\subsection{A count gap on the square root scale}
+
+The finite lower bound in \cref{neighbours_coalesce} counts pairs
+that can still coalesce later. For permanent disagreement we use
+the pairs that develop a large count gap. We first estimate their
+probability in the fair chain.
+
+\begin{lemma}[A large gap on fair bits]\label{pair_law_large_gap}
+Start the chain of \cref{def_pair_chain} with count gap $d>0$. For
+all sufficiently large integers $n$, put $B=\lfloor\sqrt n/8\rfloor$.
+Uniformly in the initial state,
+\[
+ \Pr\{d(n)\ge B/2\}\gg\min(1,d/\sqrt n).
+\]
+\end{lemma}
+
+\begin{proof}
+Orient the signed gap $D_j$ so that $D_0=d$. Suppose $d<B$ and stop
+at the first hit of $0$ or $B$, or at $n$ if neither has occurred.
+At this bounded stopping time $\nu$ we have $\E D_\nu=d$ and
+$0\le D_\nu\le B$ by \cref{eng_pair_chain,lem_probability_stopping}.
+For $1\le i<B$ the conditional mean gain of $|D_j-i|$ on a move
+is one at $i$ and zero elsewhere. Summing the gains, we see that
+the expected number of moves from $i$ before the stop is
+\[
+ \E|D_\nu-i|-|d-i|\le d+i-|d-i|\le2d.
+\]
+Count the initial level as an entry. Each level has at most one more
+entry than departure. At each entry the conditional mean wait through
+the next move is at most $4+\nu_2(i)$ by \cref{eng_pair_chain}.
+We may append independent fair bits to bound a truncated wait. Thus
+\[
+ \E\nu\le(1+2d)\sum_{i=1}^{B-1}(4+\nu_2(i))\le15Bd,
+\]
+since $\sum_{1\le i<B}\nu_2(i)=\sum_{j\ge1}\lfloor(B-1)/2^j\rfloor
+\le B$. The mean $d$ comes from hits of $B$ and paths stopped at
+$n$ in the interior. Hence
+\[
+ \Pr(D_\nu=B)\ge d/B-\Pr(\nu=n)
+ \ge d/B-15Bd/n\ge d/(2B).
+\]
+Here $15B^2/n\le15/64<1/2$.
+
+From this hit, or from the start if $d\ge B$, supply $n$ independent
+fair signs for successive moves. This gives the right law since the
+decision to move precedes the sign. Require all $n$ partial sums to
+stay above $-\lfloor B/2\rfloor$. By \cref{lem_reflection_zeros}(i)
+the probability tends to $2\Phi(1/16)-1>0$. At most $n$ signs are
+used by date $n$, so this event keeps the gap at least $B/2$
+regardless of the holding times. Multiplying by the lower bound for
+the hit when $d<B$ proves the claim.
+\end{proof}
+
+\subsection{Erasing a residue and restarting two tracks}
+
+One shortcut step can leave the new lower site in a single class
+modulo three. For example, start tracks $1,2$ at $3y+3,y$ with
+adjusted counts $1,0$. If $y=2v+1$, the new sites are
+\[
+             3v+3,\qquad 3v+2 .
+\]
+The counts tie at one. With track $1$ upper at the tie, the lower
+site is $2\bmod3$ and the upper site exceeds it by one. Replacing
+the lower site by a uniform integer in the new interval changes
+this residue law substantially. After a delay, the change in the
+joint law of sites and counts is small.
+
+Let $\mathcal J\subset[0,\infty)$ be a real interval of length $2^w$.
+Uniform sampling on $\mathcal J$ means sampling its integers.
+We allow arbitrary integral translates on the other track, using
+$T$ on all of $\Z$. Taking the floor of a uniform real point changes
+the law by $O(2^{-w})$ in total variation, since only the two end
+cells can be incomplete. This also holds after prescribing one
+residue modulo three for large $w$. The estimates are uniform in
+the location of $\mathcal J$.
+
+\begin{lemma}[Erasing a residue modulo three]\label{tracks_erasing_residue}
+Let $y$ be uniform on $\mathcal J$ and take integers $n\ge1$, $d\ge0$
+and $I$ satisfying
+\[
+       2n\le w,\qquad d+\log_2(2+|I|)\le n^{7/10}.
+\]
+Prescribing any one residue of $y$ modulo three changes the law of
+\[
+               \bigl(Z_n(y),Z_n(3^dy+I)\bigr)
+\]
+by $O_P(n^{-P})$ in total variation for every $P>0$. The estimate
+also holds for floors of uniform real points.
+\end{lemma}
+
+\begin{proof}
+Put $x_1=3^dy+I$, $x_2=y$. We will keep both counts and the final
+pair state. The initial class of $y$ then enters the law of
+$T^ny$ through just one ternary digit.
+
+\emph{The endpoint progression.}
+With or without the prescription $y\equiv a\pmod3$, the law of
+the low $n$ bits is within $O(2^{n-w})$ of uniform by counting
+classes modulo $3\cdot2^n$ or $2^n$. We may take $n$ large, so
+all the classes occur. At this cost replace the distribution of
+the bits in each law by the fair one.
+
+Fix these bits. They determine both words, the counts
+$p_1=d+J_n(x_1)$ and $p_2=J_n(x_2)=k$, and the final pair state
+$(A',d',I')$ by \cref{eng_pair_chain}. Put $U=U_n(y)$. The site
+$T^ny=3^k2^{-n}y+U$ runs uniformly through the integers of
+$3^k2^{-n}\mathcal J+U$ in the class
+\[
+ \begin{cases}
+  U\bmod 3^k &\text{without the prescription},\\
+  U+3^k2^{-n}a\bmod 3^{k+1}&\text{with the prescription}.
+ \end{cases}
+\]
+Indeed the input strides $2^n$ and $3\cdot2^n$ give the respective
+output strides $3^k$ and $3^{k+1}$. Keep the class but remove the
+translation $U$ of the interval. Since $0\le U<3^k$ by
+\cref{def_state_offset_correction}, this changes $O(1)$ terms out
+of $\gg2^{w-n}$, at cost $O(2^{n-w})$. The other site is recovered
+from the pair state. Each change of $3^k$ in $T^ny$ changes that
+site by $3^{p_1}$, so it remains integral in either order.
+
+\emph{The extra digit.}
+After removal of the translation, the unrestricted progression
+is determined by the counts, the pair state and $[U]_{3^k}$. The
+prescribed progression requires in addition $\dig_{k+1}(U)$.
+We now average over the bits. Apply \cref{eng_digit_lemma}(b)
+with auxiliary parameter $b=0$. When $A'=2$ it addresses precisely
+these data and this digit. When $A'=1$ write
+$U^{(1)}=T^nx_1-3^{p_1}2^{-n}y$. We have
+\[
+           U^{(1)}=3^{d'}U+I',\qquad p_1=k+d'.
+\]
+Thus given the counts and pair state the residues
+$[U^{(1)}]_{3^{p_1}}$ and $[U]_{3^k}$ determine each other. The next
+digits differ modulo three by the known carry
+\[
+       \frac{3^{d'}[U]_{3^k}+I'-[U^{(1)}]_{3^{p_1}}}{3^{p_1}} .
+\]
+In both cases we can replace $\dig_{k+1}(U)$ by a uniform digit
+independent of the retained data at cost $O_P(n^{-P})$ in the
+joint law. This estimate averages over the retained data.
+
+The prescribed class uses the digit $\dig_{k+1}(U)+2^{-n}a$
+modulo three, now uniform. The three lifts have sizes differing
+by at most one. Mixing them equally therefore recovers the
+unrestricted law up to $O(2^{n-w})$, which is $O(2^{-n})$ since
+$2n\le w$. This proves the assertion for both sites and counts.
+\end{proof}
+
+Write $s=(A,d,I)$ as in \cref{def_pair_chain}, with nonnegative
+integer $d$ and integer $I$. Thus $A$ indexes the larger adjusted
+count, with $A=1$ at a tie. Write $\bar A=3-A$ and sample
+\[
+      x_{\bar A}=y,\qquad x_A=3^dy+I,\qquad y\text{ uniform on }\mathcal J.
+\]
+Call this the pair on $(s,\mathcal J)$. For a bit $e$ put
+$e_{\bar A}=e$, $e_A=(e+I)\bmod2$, and let $s_e=(A_e,d_e,I_e)$
+be the new state under these parities. We retain the track indices
+through changes of order. Write $h(e)$ for the increase of the
+minimum count and $\mathcal J_e$ for the rescaled interval, of
+log length $w_e$. Thus
+\begin{equation}\label{several_tracks_step}
+ h(e)=\min(e_{\bar A},d+e_A),\qquad
+ \mathcal J_e=\tfrac{3^{h(e)}}2\mathcal J,\qquad
+ w_e=w-1+\theta h(e).
+\end{equation}
+
+\begin{lemma}[One restart step]\label{tracks_restart}
+Suppose $n\ge1$ is an integer, $2n\le w-1$, and
+$d+\log_2(2+|I|)\le n^{7/10}$ holds for $s$ and for each $s_e$
+with its own parameters. From the pair on $(s,\mathcal J)$ consider
+the joint law of both sites and both counts at time $n+1$. It
+differs by
+\begin{equation}\label{several_tracks_restart_cost}
+       O_P(n^{-P})+O\bigl((1+|I|)2^{-w}\bigr)
+\end{equation}
+in total variation, for every $P>0$, from the following law.
+Draw $e$ fairly and sample a fresh pair $(x'_1,x'_2)$ on
+$(s_e,\mathcal J_e)$. Use the two states
+\[
+                 (T^nx'_i,e_i+J_n(x'_i)),\qquad i=1,2 .
+\]
+The bound holds for any test in $[0,1]$ of these data and their
+entire subsequent orbits. For a single track the new interval is
+$3^e\mathcal J/2$ and the count increment is $e$. Floors of uniform
+real points are allowed throughout.
+\end{lemma}
+
+\begin{proof}
+Split by the parity $e$ of $y$, whose weights are
+$1/2+O(2^{-w})$. The new sites in the old order are
+\[
+   \frac{3^e y+e}{2},\qquad
+   \frac{3^{d+e_A}y+3^{e_A}I+e_A}{2}.
+\]
+The exponents of three in the two slopes are precisely the new
+adjusted counts after subtracting their old minimum. The new lower
+track therefore has slope $3^{h(e)}/2$, also at a tie when we take
+track $2$ as lower. As $y$ advances by two, that site runs by steps
+of $3^{h(e)}$ through $\mathcal J_e$ translated by $O(1+|I|)$.
+The upper site is determined by $s_e$. In particular these formulas
+give $d_e\le d+1$ and $|I_e|\ll3^{d+1}(1+|I|)$.
+
+Removing the translation while keeping the residue costs
+$O((1+|I|)2^{-w})$. When $h(e)=0$ the result is already a uniform
+lower site on $\mathcal J_e$. When $h(e)=1$ apply
+\cref{tracks_erasing_residue} with the child parameters, since
+$w_e\ge w-1\ge2n$. In either case restore the increments $e_i$
+to the counts in their original order. All later observations
+are functions of the two states at time $n+1$. Duplicating a track
+proves the single-track assertion. The endpoint errors for floors
+are $O(2^{-w})$ on both sides.
+\end{proof}
+
+\begin{lemma}[Running a pair to the cutoff]\label{pair_law_cutoff}
+Let $b\to\infty$ through integers. Fix $C,K>0$ and put
+\[
+ n_*(b)=\left\lfloor\frac{b-b^{0.90}}{\gamma}\right\rfloor,
+ \qquad r=\lfloor b^{0.84}\rfloor .
+\]
+Take real $w$ and integers $d,I$ satisfying
+\[
+ |w-b|\le C\sqrt b,\qquad 0\le d\le2b^{0.51},\qquad
+ |I|\le K^2(1+3^d).
+\]
+Choose $x$ uniformly among the integers of
+$\mathcal I_w=[2^w,2^{w+1})$. Start tracks $1,2$ at $3^dx+I,x$
+with initial counts $d,0$. Write $p_i(j)$ for the adjusted counts
+and $s_j=(A_j,g_j,I_j)$ for the pair state. Thus
+\[
+ g_j=|p_1(j)-p_2(j)|,\qquad
+ \Gamma(s_j)=\sqrt{|I_j|/(1+3^{g_j})}.
+\]
+
+For any deterministic integer $0\le m\le n_*(b)$, generate $m$
+steps of the fair chain from the same initial state $(1,d,I)$.
+Let $G_m$ require, at every $0\le j\le m$,
+\[
+ |p_i(j)-p_i(0)-j/2|\le b^{0.54}\quad(i=1,2),\qquad
+ \Gamma(s_j)\le b^{10}.
+\]
+On $G_m$ retain the counts at $m$ and draw a fresh uniform integer
+$Y$ in $\mathcal I_{w_m}$, where
+\[
+              w_j=w-j+\theta\min_i p_i(j).
+\]
+At time $m$ give track $3-A_m$ the site $Y$ and track $A_m$ the
+site $3^{g_m}Y+I_m$. Continue both orbits on the integers.
+
+For every $[0,1]$-valued test $H$ of the two sites and adjusted
+counts at time $m+r$ and their subsequent paths,
+\[
+ \E_{\mathrm{original}} H
+   =\E_{\mathrm{fair}}\bigl[\ind_{G_m}\,
+               \E_Y H_{\mathrm{restarted}}\bigr]+O_{C,K}(b^{-0.68}).
+\]
+The contribution on $G_m^c$ is defined to be zero. The error is
+uniform in $m,w,d,I$ and $H$. The comparison concerns unconditional
+means. It gives no uniform law for a site of the original path
+conditional on its past.
+\end{lemma}
+
+\begin{proof}
+At step $j$ we average the remaining test on the interval
+$\mathcal I_{w_j}$ associated with the generated history. The
+delay $r$ lets us use \cref{tracks_restart} even at the last step.
+We first check its hypotheses along these histories.
+
+\emph{Bounds along the fair chain.}
+Each track has a fair parity word by \cref{eng_pair_chain}, and
+its drift estimate gives
+$\E\Gamma(s_j)\le K+(1-\kappa_0)^{-1}$. Since $j\le b/\gamma$,
+\cref{lem_binomial_estimates}(iii) and Markov's inequality give
+\[
+ \Pr_{\mathrm{fair}}(G_m^c)
+ \le 4m e^{-2\gamma b^{0.08}}
+   +(m+1)\bigl(K+(1-\kappa_0)^{-1}\bigr)b^{-10}
+ = O_K(b^{-9}).
+\]
+This uses only the two marginal word laws for the count bounds.
+
+The minimum count starts at zero. At each step it increases by
+$h(e)$ of \eqref{several_tracks_step}, so the new interval is
+$\mathcal I_{w_{j+1}}$ even when the order changes. On $G_j$,
+\begin{align*}
+ w_j&=b-\gamma j+O_C(b^{0.54})\ge b^{0.90}/2,\\
+ g_j&\le d+2b^{0.54},\qquad
+ |I_j|\le(1+3^{g_j})b^{20}.
+\end{align*}
+In particular both sites are positive on the restart interval.
+All intercepts are integral by \cref{eng_pair_chain}. The bounds
+for $d_e,I_e$ in the proof of \cref{tracks_restart} give
+\[
+        g+\log_2(2+|B|)=O(b^{0.54})=o(r^{7/10})
+\]
+for the gap and intercept $(g,B)$ of the parent and of either
+child, since $0.54<0.84\cdot7/10$. Also $2r\le w_j-1$ for large $b$.
+
+\emph{Summing the comparisons.}
+For a retained history at $j$, let $F_j$ be the mean of $H$ obtained
+by starting the pair on $(s_j,\mathcal I_{w_j})$ with counts
+$p_i(j)$ and following it for $m+r-j$ steps and thereafter.
+Set $F_j=0$ on discarded histories. For $j<m$ the first observation
+is at least $r+1$ steps away. Thus \cref{tracks_restart} with
+delay $r$ and $P=2$ compares the mean at a retained parent with
+the fair average of the two child means, before discarding any
+children. The error in \eqref{several_tracks_restart_cost} is
+$O(r^{-2}+2^{-w_j+O(b^{0.54})})=O(r^{-2})$.
+
+Dropping a child costs at most its probability. Averaging over
+the generated histories gives
+\[
+ \bigl|\E_{\mathrm{fair}} F_j-\E_{\mathrm{fair}} F_{j+1}\bigr|
+ \le O(r^{-2})+\Pr_{\mathrm{fair}}(G_j\setminus G_{j+1}).
+\]
+The failure events here are disjoint. Since $F_0$ is the original
+mean and $F_m$ the retained restart mean, summation gives total
+error $O_{C,K}(br^{-2}+b^{-9})=O_{C,K}(b^{-0.68})$.
+\end{proof}
+
+To observe the pair state at a date $r\le l\le n_*(b)$, one may
+take $m=l-r$ as in \cref{short_intervals_late}. For permanent
+disagreement we take $m=n_*(b)$ and start testing $r$ steps later.
+
+\subsection{Continuing the pair on the integers}
+
+\begin{lemma}[Continuation on the integers]\label{pair_law_continuation}
+Let $b$ tend to infinity through the integers. Let $d,I$ be integers
+with $0\le d\le2b^{0.51}$ and $|I|/(1+3^d)\le K^2$ for fixed $K>0$.
+Take $x$ uniform on the integers in $\mathcal I_b$ and put $y=3^dx+I$.
+Let $P_\infty$ be the probability that $x,y$ never coalesce with
+offset $d$. In the fair chain of \cref{pair_law_cutoff} put
+\[
+ n=n_*(b),\qquad P_*=\Pr_{\mathrm{fair}}\{g_n\ge b^{0.48}\}.
+\]
+For each fixed $0<\eta<1/2$, uniformly in $d,I$ as above,
+\[
+ P_\infty\ge (1-2\eta-o(1))P_*-O_K(b^{-0.68}).
+\]
+\end{lemma}
+
+\begin{proof}
+On a large count gap the two restarted sites have different log
+heights. With high probability they reach a bounded set at times
+separated by more than the fluctuations of either arrival time.
+We will use both the time difference and the difference of the
+adjusted counts at these visits to preclude later coalescence.
+
+Take $m=n$ and $w=b$ in \cref{pair_law_cutoff}. Let $H$ test
+disagreement of site or adjusted count at every date from $n+r$
+onward. By persistence $\E_{\mathrm{original}} H=P_\infty$.
+Restrict the generated histories to
+\[
+        G_n\cap\{g_n\ge b^{0.48}\},
+\]
+of fair probability at least $P_*-O_K(b^{-9})$. It suffices to
+bound the restarted mean of $H$ from below on each such history.
+
+\emph{A bounded visit.}
+There are constants $H_\eta,C_\eta$ such that for all sufficiently
+large real $h$, a uniform integer $u$ in $\mathcal I_h$ has probability
+at least $1-\eta$ of a visit satisfying
+\begin{equation}\label{pair_law_visit}
+ T^tu\le H_\eta,\qquad
+ |t-h/\gamma|\le C_\eta\sqrt h,\qquad
+ |J_t(u)-t/2|\le C_\eta\sqrt h.
+\end{equation}
+Indeed, take $t=\tlab(u)$. On $[1,2^{h+1}]$ the landing law and
+time in \cref{theorem_a_typical_orbit}(2)--(3) give the first two
+estimates with failure probability below $\eta/3$, since the center
+$(h+1)/\gamma$ differs from $h/\gamma$ by a constant. Restriction
+to $\mathcal I_h$ multiplies that bound by at most $2+o(1)$.
+For $i<t$, minimality gives $T^iu\ge2^{(t-i)/16}T^tu$. Therefore
+\[
+ \mathcal E_t(u)\le\frac1{3\ln 2}\sum_{j\ge1}2^{-j/16}.
+\]
+The logarithmic identity following \cref{def_state_offset_correction}
+gives $\theta J_t(u)=t-h+O_\eta(1)$. Subtract $\theta t/2$ and
+use $\gamma t-h=O_\eta(\sqrt h)$ to get the last bound, increasing
+$C_\eta$ if necessary.
+
+\emph{Applying the visit estimate to both sites.}
+Fix one of the retained histories with $g=g_n\ge b^{0.48}$.
+Write $A=A_n$, $B=3-A$ and $v=w_n$. At the restart,
+\[
+ X_B=Y,\qquad X_A=3^gY+I_n,\qquad v=b^{0.90}+O(b^{0.54}).
+\]
+The lower site $Y$ is uniform in $\mathcal I_v$, so
+\eqref{pair_law_visit} applies directly. For the upper site,
+take an independent uniform integer $0\le R<3^g$ and put
+$X'=3^gY+R$. The law of $X'$ is uniform on consecutive blocks
+of size $3^g$. At most two end blocks differ from the integers
+in $\mathcal I_{v+\theta g}$, at cost $O(2^{-v})$ in total
+variation. This gives \eqref{pair_law_visit} for $X'$ at height
+$v+\theta g$ outside probability $\eta+O(2^{-v})$.
+
+Now fix $R$ to compare $X'$ and $X_A$ at offset zero. Since $3^g$
+is odd, the low $q=\lfloor v/3\rfloor$ bits of $X'$ are uniform
+up to $O(2^{q-v})$ in total variation. The shift $I_n-R$ satisfies
+$\log_2(2+|I_n-R|)=O(b^{0.54})$ on the retained histories. Hence
+by \cref{pair_low_digits,eng_pair_lemma},
+\[
+ \Pr\{Z_q(X')\ne Z_q(X_A)\mid R\}
+   \ll 2^{q-v}+\sqrt{b^{0.54}/b^{0.90}}
+   \ll b^{-0.18}.
+\]
+The visit window at height $v+\theta g$ starts after $q$. On
+agreement the visit of $X'$ transfers to $X_A$ with its time
+and count, whether or not it minimizes the tilted height on this
+path. Averaging over $R$ and taking a union bound gives both visits
+with probability at least $1-2\eta-o(1)$ on each retained history.
+No independence of the two visits is needed.
+
+\emph{Excluding later agreement.}
+Let $t_A,t_B$ be the elapsed shortcut times to these visits,
+$z_i=T^{t_i}X_i\le H_\eta$ the sites and $j_i=J_{t_i}(X_i)$ the
+odd counts since the restart. Both heights are $O(b^{0.90})$.
+By \eqref{pair_law_visit},
+\[
+ \begin{aligned}
+ \Delta=t_A-t_B&=\theta g/\gamma+O_\eta(b^{0.45}),\\
+ g+j_A-j_B&=g+\Delta/2+O_\eta(b^{0.45})
+             =\Delta/\theta+O_\eta(b^{0.45}).
+ \end{aligned}
+\]
+The last equality uses $\gamma/\theta+1/2=1/\theta$. Since
+$g\ge b^{0.48}$, we have $\Delta\to\infty$ and
+$b^{0.45}=o(\Delta)$. Disjoint forward orbits from $z_A,z_B$
+preclude coalescence. If the tracks coalesce, the sites and
+adjusted counts agree at every sufficiently late common date.
+Their common tail either has no repetitions or enters a cycle.
+
+On a nonrepeating common tail, the delay difference from the pair
+$z_A,z_B$ to any common site is fixed. Indeed if
+$T^u z_A=T^s z_B$ and $T^{u'}z_A=T^{s'}z_B$ with $u'\ge u$,
+absence of repetition forces $s'=s+u'-u$. Meeting at a common
+date would require $\Delta=s-u$. There are only finitely many
+pairs of sites up to $H_\eta$, so $\Delta$ would be bounded.
+
+Otherwise both sites lead to the same cycle in a component $C$.
+Deleting the initial segment and whole laps shows that
+$J_s(z_i)=p_Cs+O_\eta(1)$ for either site and all $s\ge0$.
+At a sufficiently late date $t$ after the restart, equality of
+adjusted counts requires
+\[
+ g+j_A-j_B=J_{t-t_B}(z_B)-J_{t-t_A}(z_A)
+            =p_C\Delta+O_\eta(1).
+\]
+By \cref{lemma_odd_frequency}(2), $p_C<1/\theta$ even on $\{1,2\}$.
+Only finitely many cycles are accessible from sites up to $H_\eta$.
+Thus their rates stay a positive distance below $1/\theta$ for
+fixed $\eta$, contradicting the estimate for $g+j_A-j_B$.
+
+We have proved $H=1$ whenever both visits occur on the retained
+histories. In particular the cost $O(b^{-0.18})$ of transferring
+the upper visit multiplies the retained mass. The unconditional
+comparison in \cref{pair_law_cutoff} now gives
+\[
+ P_\infty\ge (1-2\eta-o(1))(P_*-O_K(b^{-9}))-O_K(b^{-0.68}),
+\]
+as required.
+\end{proof}
+
+\begin{proposition}[A fixed shift]\label{pair_law_fixed_shift}
+For every fixed integer $k\ge1$, as $X\to\infty$,
+\[
+ N_k^\infty(X)\asymp_k\frac{X}{\sqrt{\log_2 X}} .
+\]
+\end{proposition}
+
+\begin{proof}
+The upper bound is in \cref{neighbours_coalesce}. For the lower
+bound take $b=\lfloor\log_2 X\rfloor-1$ and $n=n_*(b)$. In the
+fair chain from $(1,0,k)$, every hold at a tie multiplies the
+intercept by $3^e/2$ for the common parity $e$. It loses one factor
+of two, so the first move occurs at $q=1+\nu_2(k)$ and gives
+absolute gap one.
+
+Apply \cref{pair_law_large_gap} conditionally with $n-q$ steps
+left. Since $q$ is fixed and $n\sim b/\gamma$, the threshold
+$\lfloor\sqrt{n-q}/8\rfloor/2$ exceeds $b^{0.48}$ eventually.
+Thus $P_*\gg b^{-1/2}$. Apply \cref{pair_law_continuation} with
+$d=0$, $I=k$, $K=\sqrt{k/2}$ and $\eta=1/8$. Its additive error
+$O_k(b^{-0.68})$ is $o(b^{-1/2})$. This gives the claimed lower
+bound since the full block $\mathcal I_b$ lies below $X$ and has
+$2^b\asymp X$ integers.
+\end{proof}
+
+\begin{remark}[The constants]\label{neighbours_constants}
+The upper bound of \cref{neighbours_coalesce} is uniform in $k$.
+In \cref{pair_law_fixed_shift} the shift is fixed before taking the
+limit. The lower bound is asymptotic. The gap threshold from
+\cref{pair_law_large_gap} divided by $b^{0.48}$ is asymptotic
+to $b^{0.02}/(16\sqrt\gamma)$. The leading constant in the count
+remains undetermined.
+\end{remark}
+
+\subsection{One lap of the cycle through one}
+
+Two shortcut steps with one odd departure make a lap of the cycle
+through $1$. The multiplier of any such word is $3/4$. This suggests
+comparing a starting interval at time $n$ with its dilate by $4/3$
+at time $n+2$, allowing one extra odd departure.
+
+For a real interval $\mathcal W=(a,b]$ with $0\le a<b$ containing an
+integer, let $\mathcal L_n(\mathcal W)$ be the law of $Z_n(x)$ for a
+uniform integer $x$ in $\mathcal W$. Use a superscript $+$ for the
+shift $(z,j)\mapsto(z,j+1)$ on states and the corresponding shift on
+laws.
+
+\begin{proposition}[One lap]\label{one_lap_comparison}
+As $D=b-a\to\infty$, uniformly in $a$ and integers $n\ge2\log_2 D$,
+\[
+ \dTV\bigl(\mathcal L_{n+2}(\tfrac43\mathcal W),
+               \mathcal L_n(\mathcal W)^+\bigr)\ll\frac1{\log_2 D}.
+\]
+\end{proposition}
+
+\begin{proof}
+We compare short initial words on the two intervals. After erasing
+the residue prescribed by a word, the law of the remaining path
+depends only on the count. The two counts will then be compared
+by a second difference of binomial masses.
+
+\emph{Erasing the initial word except for its count.}
+Take $\epsilon_*$ from \cref{eng_residue_lemma} with error exponent
+two. Choose $\epsilon>0$ with
+$\theta\epsilon<\min(1,\epsilon_*(1-\epsilon))$ and put
+$t=\lfloor\epsilon\log_2 D\rfloor$. Use $r=t$ initial steps on
+$\mathcal U=\mathcal W$ and $r=t+2$ on
+$\mathcal U=\tfrac43\mathcal W$. There remain $n-t$ steps in each case.
+
+By \cref{lemma_parity_bijection,def_state_offset_correction}, a word
+of length $r$ with $k$ ones selects one residue modulo $2^r$ and gives
+$T^rx=3^k2^{-r}x+U$ with $0\le U\le(3/2)^k-1$. Each word has
+$2^{-r}|\mathcal U|+O(1)$ representatives. Replacing the distribution
+of words by the uniform law costs $O(2^r/D)$ in total variation.
+Conditional on the word, the site runs uniformly through one residue
+class modulo $3^k$ in $3^k2^{-r}\mathcal U+U$, with no omissions since
+the stride is $3^k$. Removing the translation while retaining the
+class changes $O(1+U/3^k)=O(1)$ points at the ends, at cost
+$O(2^r/D)$.
+
+The number $D'$ of integers in $3^k2^{-r}\mathcal U$ satisfies
+\[
+ (1-\epsilon)\log_2 D-O(1)\le\log_2 D'
+ \le (1+(\theta-1)\epsilon)\log_2 D+O(1).
+\]
+Since $k\le t+2$ and $\theta\epsilon<\epsilon_*(1-\epsilon)$,
+we have $3^k\le(D')^{\epsilon_*}$ for large $D$. The other
+condition $\theta\epsilon<1$ gives
+$n-t\ge(2-\epsilon)\log_2D\ge\log_2D'$. By \cref{eng_residue_lemma}
+we may take the input to the remaining steps uniform over these
+$D'$ integers, at cost $O((\log_2 D)^{-2})$ in total variation for
+the joint law of the final site and count. Add back the count $k$
+and average the conditional errors.
+
+\emph{Matching the intervals.}
+At counts $k$ on $\mathcal W$ and $k+1$ on $\tfrac43\mathcal W$,
+the intervals for the remaining $n-t$ steps coincide since
+\[
+         3^{k+1}2^{-t-2}\tfrac43\mathcal W=3^k2^{-t}\mathcal W.
+\]
+The shift on the smaller side makes the two counts equal as well.
+Let $b_j$ be the fair binomial law of $j$ trials, with $b_j^+$
+its translate by one. Both approximating laws are obtained by
+the same rule. Draw $q$ from $b_{t+2}$ or $b_t^+$, sample a uniform
+integer from $3^q2^{-t-2}\tfrac43\mathcal W$, run $n-t$ more steps
+and add $q$ to the resulting count. This includes the two extreme
+counts possible only under $b_{t+2}$. Applying this rule cannot
+increase total variation.
+
+Write $h=\lfloor t/2\rfloor$. Convolution with $b_2$ gives
+\[
+ b_{t+2}-b_t^+
+ =\tfrac14(b_h-b_h^+)*(b_{t-h}-b_{t-h}^+).
+\]
+By unimodality each first difference has first norm twice the
+maximum mass. By \cref{lem_binomial_estimates}(ii) the product of
+these norms is $O(1/t)$, which bounds the first norm of the
+convolution. Since $t\asymp\log_2D$ and $2^{t+2}/D\ll D^{\epsilon-1}$,
+the replacement errors also fit the claimed bound.
+\end{proof}
+
+The comparison of laws leaves the pairing of individual starts
+unspecified. Rounding the dilate down gives a criterion for visiting
+$1$ outside an exceptional set.
+
+\begin{proposition}[The partner $\lfloor4x/3\rfloor$]
+\label{one_lap_floor_partner}
+For all but $O(X/\sqrt{\log_2 X})$ positive integers $x\le X$,
+\[
+ x\text{ and }\lfloor4x/3\rfloor\text{ coalesce}
+ \quad\Longleftrightarrow\quad x\in V.
+\]
+There are no exceptions with $3\nmid x$. The proportions coalescing
+eventually and by time $\lceil5\log_2(4X)\rceil$ both tend to $\rho$.
+The same limits hold on $X<x\le2X$.
+\end{proposition}
+
+\begin{proof}
+Put $y=\lfloor4x/3\rfloor$. The first two steps give
+\[
+\begin{array}{c|ccc|c}
+ x & y & Ty & T^2y & J_2(y)\\ \hline
+ 3m+1 & 4m+1 & 6m+2 & 3m+1 & 1\\
+ 3m+2 & 4m+2 & 2m+1 & 3m+2 & 1\\
+ 3m   & 4m   & 2m   & m    & 0
+\end{array}
+\]
+Thus $Z_2(y)=Z_0(x)^+$ whenever $3\nmid x$. For the last row put
+$r=\lceil\log_2(2X)\rceil$. Apply \cref{theorem_c_pair_law} to
+$m,3m$ with offset one on $1\le m\le2^r$. Since $2^r\asymp X$,
+all but $O(X/\sqrt{\log_2 X})$ multiples $x=3m\le2X$ satisfy
+$Z_r(m)=Z_r(3m)^+$. Outside these exceptions we obtain
+\begin{equation}\label{pair_law_lap}
+ Z_{r+2}(y)=Z_r(x)^+ .
+\end{equation}
+For $3\nmid x$ this holds from $r=0$ onward.
+
+Once \eqref{pair_law_lap} holds it persists with $r$ increased.
+At any $n\ge r+2$, coalescence by $n$ is then equivalent to
+$Z_n(x)=Z_{n-2}(x)^+$. Thus $u=T^{n-2}x$ must return to itself in
+two steps with one odd departure. The two orders give
+$u=(3u+1)/4$ or $u=(3u+2)/4$, exactly $u=1$ or $2$, each of which
+works. This proves the equivalence by persistence.
+
+The eventual limit follows from \cref{landing_law}, also on $(X,2X]$
+by subtraction. At $n=\lceil5\log_2(4X)\rceil$ we have $n\ge r+2$
+and $n-2\ge 5\log_2(2X)$ for large $X$. By
+\cref{corollary_a1_arrival_time} only $o(X)$ visitors up to $2X$
+have yet to reach $1$ by $n-2$. This gives the other limit.
+\end{proof}
+
+By \cref{misses_dichotomy}, $\rho=1$ is equivalent to the Collatz
+conjecture, which remains open.

@@ -17,7 +17,7 @@ statement: |
 status: open
 depends_on: ["L4775"]
 created: 2026-10-28T01:20:00Z
-updated: 2026-10-28T04:27:54Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Uniform price for the paid original-power bank
@@ -45,7 +45,7 @@ uniformly in that dimension. Even after a spread estimate, finite-source
 exception branches must be handled without presuming arbitrary-switch
 exclusion of the source.
 
-## Roadmap and verification
+## Roadmap
 
 The [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/power_banks/cost_failures|paid exceptional-merger tests]] preserve an
 ordinary stress source. Its factor 43 fits a six-bit local fee, while

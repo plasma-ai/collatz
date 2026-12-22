@@ -35,7 +35,7 @@ repos:
         language: fail
         exclude: |
           (?x)
-          ^(docs|lean|library|tests|tools|wiki)/
+          ^(docs|lean|library|paper|tests|tools|wiki)/
           |^scripts/(?!(intake|lint|setup|test|validate)\.sh$)
           |^(\.gitattributes|\.gitignore|\.lfsconfig|\.pre-commit-config\.yaml|\.python-version)$
           |^(AGENTS\.md|CLAUDE\.md|README\.md|pyproject\.toml|uv\.lock)$

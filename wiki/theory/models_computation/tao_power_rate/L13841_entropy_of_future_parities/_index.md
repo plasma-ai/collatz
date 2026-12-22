@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L13840]
 created: 2026-12-13T13:34:08Z
-updated: 2026-12-13T13:44:48Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13841_entropy_of_future_parities
@@ -92,7 +92,7 @@ In (2) the maximum absolute errors divided by $N$ tend
 to zero in probability. As in [[theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint/_index|L13840]],
 assume the finite-place rational Subspace Theorem.
 
-## Scope
+## Roadmap
 
 At a single date $j$ the first formula is the second
 capped by the number of parities read. Distinct observations

@@ -25,7 +25,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-12-15T04:47:47Z
-updated: 2026-12-15T04:47:47Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13876_uniform_odd_meetings
@@ -101,6 +101,12 @@ may be divisible by three. The first-entry estimate in section 7
 of the [[theory/models_computation/L13780_rational_products_and_injective_orbits/_proof|incoming cost argument]]
 also gives the upper cutoff on an escaping chain. The proof here
 derives both sides of the threshold directly and includes cycles.
+
+## Roadmap
+
+For the convergence criterion one must still show that $W_n(q)$
+at the prescribed depth loses later for every $q$ congruent to
+five modulo twelve.
 
 ## Standing
 

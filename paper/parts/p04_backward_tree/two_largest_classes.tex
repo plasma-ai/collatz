@@ -1,0 +1,578 @@
+\section{The two largest Syracuse classes}\label{sec:two_largest_classes}
+
+Each list of $n$ gaps in inverse order selects one class of targets
+modulo $3^n$ by \cref{ll_words_progressions}. Which classes are
+most likely under the fair gap law? Take independent gaps
+with $\Pr(g_i=g)=2^{-g}$ for $g=1,2,\ldots$ and put
+\[
+ s_i=g_1+\cdots+g_i,\qquad
+ Y_n=\sum_{i=1}^n 3^{i-1}2^{-s_i}.
+\]
+We fix the number $n$ of odd departures and sum over all durations
+$s_n$, as in \eqref{ll_gap_counts}. The most likely single list has
+every gap equal to one and probability $2^{-n}$. In units of this
+probability the mass at $v\bmod 3^n$ is
+\[
+ D_n(v)=2^n\Pr(Y_n\equiv v\bmod 3^n)=(2/3)^n\Pi_n(v),
+\]
+with $\Pi_n$ as in \cref{def_ternary_squared_character}. Put $D_0=1$.
+To compare $-1$ with all the other classes, write
+\[
+ C_n=D_n(-1),\qquad
+ N_n=\max_{v\not\equiv-1\bmod 3^n}D_n(v)\quad(n\ge1).
+\]
+
+The law $2^{-n}D_n$ is Pratiher's $\pi_n$
+\cite[version~9, Proposition~4.2(b,c), (6)--(7)]{pratiher2026}.
+Pratiher \cite[Proposition~4.7 and subsequent discussion]{pratiher2026}
+computes the masses at $-1/2$ and $-1/4$ relative to the mass at
+$-1$. The two classes belong to the family
+\[
+ x_r=-1+\frac{3^r}{2^{r+1}},\qquad r\ge0,
+\]
+for which Pratiher gives finite comparisons at $0\le r<n$.
+He reports that $-1$ is the unique mode through depth $16$.
+His conjecture \cite[Conjecture~4.8, p.~8, and Q3, p.~23]{pratiher2026}
+asks whether $-1$ is the unique mode at every depth and whether
+$N_n$ tends to $\beta\lim_n C_n$ for some $\beta<1$, estimated
+there at about $0.753$. The following form of
+\cref{theorem_j_two_classes} proves both assertions and identifies
+the unique second class at every depth.
+
+\begin{theorem}[The two largest masses]\label{atom_leaders}
+For every $n\ge1$ the unique maximum of $D_n$ occurs at $-1$.
+The unique class attaining $N_n$ is $x_{r_n}$, where
+\[
+ r_n=n-\min\{3,\lceil n/2\rceil\}.
+\]
+Thus $r_n=0,1,1,2$ at the first four depths and $r_n=n-3$ from
+depth five on. We have $N_n<0.754C_n$ for all $n\ge1$. Both
+$C_n$ and $N_n$ increase strictly to finite limits $C$ and $N$
+with
+\begin{gather*}
+ 1.462192<C<1.462254,\qquad 1.100648<N<1.100739,\\
+ 0.752706<N/C<0.752801.
+\end{gather*}
+\end{theorem}
+
+For $0\le r<n$ the list with a two in position $r+1$ and ones
+elsewhere gives $x_r$. Indeed, writing $f_g(z)=(1+3z)/2^g$, we have
+$Y_n=(f_{g_1}\circ\cdots\circ f_{g_n})(0)$. Replacing zero by $-1$
+changes the value by $-3^n2^{-s_n}$. Now $f_1$ fixes $-1$,
+$f_2(-1)=-1/2$ and $f_1(z)+1=3(z+1)/2$. Many lists give the
+same class. Increasing the last gap by two multiplies the final
+summand by $1/4\equiv1\bmod3$. The summand already contains
+$3^{n-1}$, so the class modulo $3^n$ is unchanged.
+
+The first gap gives strict growth of $C_n$ and $N_n$ directly.
+For the ordering we follow the inverse paths shared with $-1$ up
+to the first ternary digit that differs. A bound on their total
+weight and the contributions of three vertices suffice to prove
+uniqueness of the mode and restrict second place to the family
+$x_r$. Both the weight bound and the comparison within this
+family use finite calculations. We give the inequalities checked
+by the accompanying program \texttt{atoms.py}. All decimals in
+the proof are exact rationals.
+
+\subsection{The first gap}
+
+The identity $Y_n=2^{-g_1}(1+3Y'_{n-1})$, with $Y'_{n-1}$ formed
+from the remaining independent gaps, gives
+\begin{equation}\label{atom_transfer}
+ D_n(v)=\sum_{\substack{g\ge1\\2^g v\equiv1\bmod3}}
+       2^{1-g}D_{n-1}\left(\frac{2^g v-1}{3}\right)
+       \qquad(n\ge1).
+\end{equation}
+The congruence on $g$ makes the argument well defined modulo
+$3^{n-1}$. Separate $g=1$ and put $g'=g-1$ in the rest. This
+gives Pratiher's recurrence \cite[(9)]{pratiher2026} after rescaling,
+\begin{equation}\label{atom_halving}
+ D_n(v)=\tfrac12 D_n(2v)+
+ \ind_{\{v\equiv2\bmod3\}}D_{n-1}\left(\frac{2v-1}{3}\right),
+\end{equation}
+where the last term is evaluated only in the indicated class.
+
+For $n\ge1$ the mass is zero on multiples of three and positive
+on every unit. Indeed, on a unit the admissible gaps have one
+parity. Increasing $g$ by two cycles $2^gv$ through the three lifts
+of $1\bmod3$ modulo nine, since multiplication by four sends $1$
+to $4$, $4$ to $7$ and $7$ to $1$. Thus the argument on the right
+of \eqref{atom_transfer} can be chosen prime to three even if we
+exclude any one gap. Induction from $D_0=1$ gives positivity.
+At $f_1(v)$ the gap $g=1$ contributes $D_n(v)$ and there is at
+least one further positive term. Thus
+\[
+ D_{n+1}(f_1(v))>D_n(v).
+\]
+Since $f_1(v)+1=3(v+1)/2$, we have $f_1(v)\equiv-1\bmod 3^{n+1}$
+exactly when $v\equiv-1\bmod3^n$. Applying the inequality to $-1$
+and to a maximizer away from $-1$ proves strict increase of both
+sequences before we know their order.
+
+\begin{example}[The first two depths]\label{atom_first_rows}
+At $n=1$ the odd gaps contribute $\sum_{j\ge0}4^{-j}=4/3$ at
+$2\bmod3$. The even gaps give half as much at $1\bmod3$.
+For each lift of $2$ modulo nine, the first three terms in
+\eqref{atom_transfer} repeat with weight ratio $2^{-6}$ since
+$2^6\equiv1\pmod9$. Substituting $D_1(0),D_1(1),D_1(2)$ in the
+sum and dividing the subtotal by $1-2^{-6}$ gives
+\[
+ \begin{array}{c|ccc|c}
+ v & g=1 & g=3 & g=5 & D_2(v)\\ \hline
+ 8 & 4/3 & 0   & 1/24 & 88/63\\
+ 2 & 2/3 & 1/3 & 0    & 64/63\\
+ 5 & 0   & 1/6 & 1/12 & 16/63
+ \end{array}
+\]
+The other units $4,1,7$ have half the respective masses by
+\eqref{atom_halving}, giving the row of \cite[(8)]{pratiher2026}
+after rescaling. Thus $N_2=D_2(2)=64/63$. Already the second
+class outweighs the single list of two ones.
+\end{example}
+
+At depth three the same calculation uses nine odd gaps before
+the terms repeat with weight ratio $2^{-18}$. In units of
+$1/(2^{18}-1)$ the masses at $-1,x_1,x_2$ are respectively
+$372560$, $276224$ and $275936$. Thus $x_1=-1/4$ still exceeds
+$x_2$ in mass by $288/(2^{18}-1)$. At depths four and five
+$x_2$ takes second place. Summing periods of $27$ and $81$ terms,
+respectively, gives
+\begin{gather*}
+ 0.00707<D_4(x_2)-D_4(x_1)<0.00708,\\
+ 0.00043<D_5(x_2)-D_5(x_3)<0.00044 .
+\end{gather*}
+
+Why does $x_1$ fail at large depths? By \eqref{atom_halving} we have
+$D_n(-1/2)=C_n/2$, so for $n\ge2$ the same recurrence gives
+\[
+ D_n(-1/4)=\tfrac12 D_n(-1/2)+D_{n-1}(-1/2)
+          =\tfrac14 C_n+\tfrac12 C_{n-1}.
+\]
+Thus as soon as we know that $C_n$ has a finite limit, the ratio
+$D_n(-1/4)/C_n$ tends to $3/4$, as in
+\cite[Proposition~4.7]{pratiher2026}. The limiting ratio in
+\cref{atom_leaders} is strictly larger.
+
+\subsection{The inverse tree at minus one}
+
+Pratiher \cite[Theorem~4.5, Remark~4.6 and reference~27]{pratiher2026}
+credits M.~Winkler with convergence of $C_n$ and the expression
+for its limit as a weighted tree sum. The lower bound
+$1.46222825<C$ quoted there is stronger than our lower bound.
+We derive the finite sums and prove convergence independently,
+keeping track of how each vertex changes when we vary the target.
+
+Starting at $-1$, the arguments in \eqref{atom_transfer} are
+negative odd integers. Write $y$ for the magnitude of such an
+integer. Form a tree $\mathcal T$ rooted at $1$ with all integral
+children
+\[
+ w=\frac{2^g y+1}{3},\qquad g\ge1,
+\]
+omitting the loop $g=1$ at the root. Each child is odd, so
+$3w-1=2^g y$ recovers $g=\nu_2(3w-1)$ and the parent $y$.
+In particular only the deleted edge can lead to $1$. Iterating
+the parent map until the first visit to $1$ therefore recovers
+the unique path to every vertex. This map takes the odd part
+of $3w-1$ because we have negated the inverse states.
+
+Write $k(y)$ for the depth and $e(y)$ for the excess of the
+duration over the depth, the sum of $g-1$ along the path. Both
+are zero at the root. The weight is $2^{-e(y)}$.
+For instance the gaps $3$ and $5$ from the root give $3$ and $11$
+with weights $1/4$ and $1/16$. To reach $-3$ from $-1$ after
+two inverse steps we first take the loop, then the gap $3$.
+Change the initial residue by $3^2 b/2^2$ for an integer $b$.
+The same steps now give
+\[
+ -1+\frac{9b}{4}\longmapsto -1+\frac{3b}{2}
+          \longmapsto -3+4b .
+\]
+The change at the end is $2^{e(3)}b=4b$.
+
+\begin{lemma}[Common inverse paths]\label{atom_displacement}
+For $r\ge1$, $h\ge0$ and $b\bmod 3^h$ we have
+\begin{equation}\label{atom_shift}
+ D_{h+r}\left(-1+\frac{3^rb}{2^r}\right)
+   =\sum_{k(y)\le r}2^{-e(y)}D_h\bigl(2^{e(y)}b-y\bigr).
+\end{equation}
+In particular $C_r=\sum_{k(y)\le r}2^{-e(y)}$.
+\end{lemma}
+
+\begin{proof}
+In $r$ applications of \eqref{atom_transfer}, the tests for
+integrality depend only on the initial class modulo $3^r$. Thus
+the first $r$ gaps are admissible exactly when they are admissible
+at $-1$. Every path there consists of $r-k(y)$ initial loops
+followed by the path to a vertex $y$ of depth at most $r$. Each
+loop has weight one and the total duration is $r+e(y)$. The
+inverse maps multiply the change in the starting value by
+$2^{r+e(y)}/3^r$, so that the final argument changes from $-y$
+to $2^{e(y)}b-y$ modulo $3^h$. Summing the nonnegative terms
+gives \eqref{atom_shift}. Take $h=0$ for the last assertion.
+\end{proof}
+
+\subsection{A finite bound for the tree}
+
+We will prove $D_n(v)<U_*$ for all $v$ by induction on $n$, with
+\[
+ U_*=1.463,\qquad K=64,\qquad E=34,\qquad L=10.
+\]
+First we bound $C_n$ using only the bound at smaller depths.
+Retain the vertices
+\[
+ \mathcal V=\{y\in\mathcal T:k(y)\le K,\ e(y)\le E\},\qquad
+ W_r=\sum_{\substack{y\in\mathcal V\\k(y)\le r}}2^{-e(y)} .
+\]
+Thus $W_r=W_K$ for $r\ge K$. After the first edge taking the
+excess above $E$ we count up to $L$ further gaps before applying
+the inductive bound. Including that first edge requires the
+masses through depth $L+1$.
+
+\emph{Tables of lower bounds.}
+For $0\le h\le L+1$ we construct tables $d_h$ such that
+\begin{equation}\label{atom_tables}
+ 0\le D_h(v)-d_h(v)\le\epsilon_h,\qquad
+ \epsilon_h=2^{-80}a_h,\qquad a_h=3(2^h-1).
+\end{equation}
+Store each value in integer units of $2^{-80}$, starting with
+$d_0=1$. In row $h\ge1$ leave the entries on multiples of three
+zero. Start at $x=1$ with integer estimate $p=0$. At each step
+update $p$ by
+\[
+ p\longleftarrow
+ \lfloor p/2\rfloor+
+ \begin{cases}
+  2^{80}d_{h-1}((x-1)/3),&x\equiv1\pmod3,\\
+  0,&x\equiv2\pmod3 .
+ \end{cases}
+\]
+Then set $x\leftarrow[x/2]_{3^h}$ and store $d_h(x)=2^{-80}p$,
+overwriting any earlier entry. This is \eqref{atom_halving} at
+the new class, with downward rounding. After $82+h$ updates
+perform a further $2\cdot3^{h-1}$ updates. These last updates
+visit each unit once. Indeed $\nu_3(4^{3^i}-1)=i+1$ by cubing,
+since $z^2+z+1\equiv3\bmod9$ for $z\equiv1\bmod3$. Thus four
+has order $3^{h-1}$ modulo $3^h$, and two has twice this order.
+
+All estimates are lower bounds. In integer units the initial
+error is at most $2^{80+h}$ since $D_h\le2^h$. Each update
+halves the error, then adds at most $1/2$ for rounding and at
+most $a_{h-1}$ from the previous row. After $82+h$ updates
+and at every later step the error is at most
+\[
+ \tfrac14+2(\tfrac12+a_{h-1})\le a_h .
+\]
+This proves \eqref{atom_tables} by induction. The calculation
+checks that each row $1\le h\le11$ is positive exactly on the
+units. For $1\le n\le11$ it also checks $x_{r_n}\not\equiv-1$
+modulo $3^n$ and the two inequalities
+\begin{equation}\label{atom_small_rows}
+ \begin{aligned}
+ \max_{v\notin\{-1,x_{r_n}\}}d_n(v)+\epsilon_n
+     &<d_n(x_{r_n}),\\
+ 1000\bigl(d_n(x_{r_n})+\epsilon_n\bigr)&<754d_n(-1).
+ \end{aligned}
+\end{equation}
+The first comparison runs over all classes except the two indicated.
+
+\begin{lemma}[Weight omitted from the tree]\label{atom_omission}
+There is a rational $\Delta<0.000041$ given below such that
+\[
+ 1.462192<W_K,\qquad W_K+\Delta<1.462254 .
+\]
+If $n\ge1$ and $D_m(v)\le U_*$ for all $0\le m<n$ and all $v$,
+then
+\[
+ W_n\le C_n\le W_n+\Delta .
+\]
+\end{lemma}
+
+\begin{proof}
+At depths greater than $K$ we count possible starting magnitudes
+at each duration. At depths up to $K$ we sum over the first edge
+where $e$ exceeds $E$ and estimate the continuations by induction.
+
+\emph{Depths above $K$.}
+For a vertex $y>1$ of depth $k$ set $t=k+e(y)$. Its path to
+$1$ under the parent map has $k$ distinct departing magnitudes
+$y_1,\ldots,y_k$, all odd and at least three. A repetition would
+prevent the first visit to $1$. Multiplying the steps gives
+\[
+ 1=\frac{3^k y}{2^t}\prod_{i=1}^k\left(1-\frac1{3y_i}\right),
+ \qquad y\le(k+1)2^t3^{-k}.
+\]
+Indeed the $i$th smallest magnitude is at least $i$ and
+$1-1/(3i)\ge i/(i+1)$. At fixed $k,t$ the number of odd integers
+at least three up to this bound is at most half the bound.
+Each such vertex has weight $2^{k-t}$. The first edge from the
+root has $g\ge3$, so $t>k$. Summing over the $5k$ integers
+$k<t\le6k$ gives the bound
+\[
+ \tfrac52 k(k+1)(2/3)^k.
+\]
+The ratio of consecutive bounds is $(2/3)(k+2)/k<7/10$ for
+$k\ge K+1$.
+
+For $t>6k$ multiply each weight by $(5/3)^{t-6k}>1$ and sum
+over all lists of $k$ positive gaps. Since
+$\sum_{g\ge1}2^{1-g}(5/3)^g=10$, this gives at most
+$[10(3/5)^6]^k<2^{-k}$. Thus the total weight at depths above
+$K$ is at most
+\[
+ \tau=\frac{10}{3}\cdot\frac52(K+1)(K+2)(2/3)^{K+1}
+           +2^{-K}<0.00000013 .
+\]
+The sum for $C_n$ needs this term only when $n>K$. We include
+it in the uniform bound for all $n$.
+
+\emph{The first omitted edge.}
+Take all children $w$ with $e(w)>E$ of retained parents at depth
+less than $K$. For $j\ge0$ write
+\[
+ F_j=\sum_w 2^{-e(w)}D_j(-w).
+\]
+This counts the weight of descendants exactly $j$ edges beyond
+such children, including the children themselves for $j=0$.
+Indeed \eqref{atom_transfer} at $-w$ follows the tree and cannot
+return to the root. Excess never decreases. Each omitted vertex
+at depth at most $K$ thus occurs at just one first omitted edge
+and one distance $j$ from it.
+
+We can sum the infinitely many omitted children of a given
+parent $y$ in one table entry. Set $q=E-e(y)+1$. The omitted
+gaps satisfy $g\ge q+1$, subject to integrality. Put $g'=g-q$.
+At $-2^q y$ the gap $g'$ in \eqref{atom_transfer} has the same
+integrality test and gives the argument
+$(-2^g y-1)/3=-w$. Its weight satisfies
+\[
+ 2^{-e(w)}=2^{-e(y)}2^{1-g}=2^{-E-1}2^{1-g'}.
+\]
+Thus the parent's entire contribution is
+$2^{-E-1}D_{j+1}(-2^q y)$. For $0\le j\le L$ use
+\begin{equation}\label{atom_crossings}
+ F_j\le\overline F_j=
+ 2^{-E-1}
+ \sum_{\substack{y\in\mathcal V\\ k(y)<K,\ 3\nmid y}}
+ \bigl(d_{j+1}(-2^{E-e(y)+1}y)+\epsilon_{j+1}\bigr).
+\end{equation}
+Parents divisible by three have no children.
+
+For $j<L$ use $\overline F_j$ directly. For $j\ge L$ first
+restrict to children with $k(w)+j\le\min(n,K)$. Keep the first
+$L$ edges after $w$ in \eqref{atom_transfer}. Every remaining
+factor $D_{j-L}$ is at most $U_*$ by hypothesis, since
+$k(w)\ge1$ implies $j-L<n$. Only now remove the restriction
+on $w$. The contribution for this $j$ is at most $U_* F_L$,
+and there are at most $K-L$ indices from $L$ through $K-1$.
+Together with \cref{atom_displacement} this gives the claimed
+bounds on $C_n$ with
+\begin{equation}\label{atom_error}
+ \Delta=\tau+\sum_{j=0}^{L-1}\overline F_j+
+                     (K-L)U_*\overline F_L .
+\end{equation}
+
+\emph{Finite sums.}
+Start with $(y,k,e)=(1,0,0)$. At each triple record weight
+$2^{E-e}$ in units of $2^{-E}$ at depth $k$. Stop this branch
+if $k=K$ or $3\mid y$. Otherwise record the argument
+$[-2^{E-e+1}y]_{3^{L+1}}$ with multiplicity one for
+\eqref{atom_crossings}. Use $g=3,5,\ldots$ at the root.
+Elsewhere start at $g=[y]_3$ and increase by two, since
+$2^g y\equiv-1\bmod3$. In both cases take $g\le E-e+1$ and
+visit each resulting triple
+\[
+ \left((2^g y+1)/3,\ k+1,\ e+g-1\right).
+\]
+This visits exactly $\mathcal V$. The count and weight are
+\[
+ \#\mathcal V=487\,438,\qquad
+ W_K=\frac{1570026883}{1073741824}.
+\]
+Reduce the recorded arguments modulo $3^{j+1}$ for each $j$ in
+\eqref{atom_crossings}. Summing with their multiplicities gives
+$\Delta<0.000041$. Since $1.462201<W_K<1.462202$, we obtain
+\[
+ 1.462201<W_K\le W_K+\Delta<1.462243<U_* .
+\]
+In the comparisons below we use the exact rational $\Delta$
+in \eqref{atom_error}.
+\end{proof}
+
+\subsection{Three vertices and the two largest masses}
+
+\begin{lemma}[Reduction to one family]\label{atom_candidates}
+At every depth $n\ge1$, $D_n(v)\le C_n<U_*$ with equality in
+the first inequality only at $-1$. For $n\ge2$ each class
+attaining $N_n$ is $x_r$ for some $1\le r<n$.
+\end{lemma}
+
+\begin{proof}
+We prove the upper bound and the location of the maximum together
+by induction. The only entry at depth zero is $1<U_*$. Suppose
+that for every $1\le m<n$ we have $D_m(v)\le C_m<U_*$ for all
+$v$, with equality in the first inequality only at $-1$ modulo
+$3^m$. The bounds $D_m(v)<U_*$ at smaller depths allow us to
+apply \cref{atom_omission}, giving
+\[
+ C_n\le W_n+\Delta\le W_K+\Delta<U_* .
+\]
+No class congruent to one modulo three maximizes $D_n$, since
+its mass is positive and half the mass at its double by
+\eqref{atom_halving}. This leaves only the classes congruent to
+two, which for $n=1$ gives the assertion.
+
+For any such class $v$ other than $-1$, let
+\[
+ r=\nu_3(v+1),\qquad h=n-r,\qquad b=2^r(v+1)/3^r\bmod3^h .
+\]
+Here $1\le r<n$ and $b$ is a unit. In \eqref{atom_shift} the
+vertices $1,3,11$ are present even at $r=1$. Their contributions
+are respectively
+\[
+ D_h(b-1),\qquad \tfrac14 D_h(4b-3),\qquad
+ \tfrac1{16}D_h(16b-11).
+\]
+By induction each factor $D_h$ is at most $C_h$. The sum of
+the weights in \eqref{atom_shift} is $C_r$.
+
+If $b\equiv1\bmod3$, the root contributes zero. Thus
+$D_n(v)\le(C_r-1)C_h$. If $b\equiv2\bmod3$, the root contributes
+$D_h(2b-2)/2$ by \eqref{atom_halving} and $16b-11\equiv0\bmod3$.
+This gives $D_n(v)\le(C_r-9/16)C_h$. Both bounds are strictly
+below $C_n$ since $C_r<U_*$, $U_*-9/16<1$ and $C_h<C_n$.
+This completes the induction. For uniqueness of the mode alone
+it would suffice to know $C_r<25/16$ at all positive depths.
+
+For second place let $n\ge2$. By \cref{atom_first_rows} and
+strict increase, $N_n\ge64/63$. This excludes the classes
+congruent to one modulo three and the case $b\equiv1\bmod3$,
+since
+\[
+ \max\{U_*/2,(U_*-1)U_*\}<64/63 .
+\]
+Suppose $b\equiv2\bmod3$ but $2b\not\equiv1\bmod3^h$. Then
+neither $2b-2$ nor $4b-3$ is $-1$ modulo $3^h$. The root and
+$3$ together contribute at most $3N_h/4$, while $11$ contributes
+zero. The three weights sum to $21/16$. The remaining terms
+contribute at most
+\[
+ (U_*-21/16)U_*=0.2201815<16/63\le N_n/4 .
+\]
+Since $N_h\le N_n$, this excludes $v$. Thus $b=1/2\bmod3^h$,
+which gives exactly $x_r$.
+\end{proof}
+
+For this reduction a uniform bound $D_n(v)<U$ with
+$(U-21/16)U<16/63$ suffices. Indeed this implies $U<3/2$, so
+the preceding comparisons with $64/63$ hold as well.
+
+\subsection{Comparing the remaining classes}
+
+The candidates $x_r$ are distinct modulo $3^n$ because
+$\nu_3(x_r+1)=r$. For $h,r\ge1$ write
+\begin{equation}\label{atom_family}
+ \begin{aligned}
+ B(h,r)&=D_{h+r}(x_r)=\tfrac34 C_h+R(h,r),\\
+ R(h,r)&=\sum_{\substack{k(y)\le r\\y>3}}
+              2^{-e(y)}D_h(2^{e(y)-1}-y).
+ \end{aligned}
+\end{equation}
+Indeed at $b=1/2$ the root in \eqref{atom_shift} gives
+$D_h(-1/2)=C_h/2$ by \eqref{atom_halving}, and $3$ gives
+$C_h/4$. Isolating these terms lets us bound the tail in $h$
+by applying $U_*$ only to the remainder.
+
+For $1\le h\le L$ form the lower and upper bounds
+\begin{equation}\label{atom_interval}
+ \begin{aligned}
+ \underline B(h,r)&=\tfrac34 d_h(-1)+
+   \sum_{\substack{y\in\mathcal V,\ y>3\\k(y)\le r}}
+        2^{-e(y)}d_h(2^{e(y)-1}-y),\\
+ \overline B(h,r)&=\underline B(h,r)+(1+U_*)\epsilon_h+U_*\Delta .
+ \end{aligned}
+\end{equation}
+Indeed \eqref{atom_tables} bounds the error in the leading term
+by $3\epsilon_h/4$ and in the retained sum by $W_r\epsilon_h$,
+with $W_r<U_*$. The omitted vertices have total weight
+$C_r-W_r\le\Delta$ by \cref{atom_candidates,atom_omission}, and
+each $D_h$ is at most $U_*$. Thus
+$\underline B(h,r)\le B(h,r)\le\overline B(h,r)$, with interval
+width less than $0.000060$ since $U_*\Delta<0.000059983$ and
+$(1+U_*)\epsilon_{10}<10^{-20}$. Accumulate the sum in
+\eqref{atom_interval} by depth in the same enumeration as $W_r$,
+in units of $2^{-80-E}$.
+
+For $h>L$ apply \eqref{atom_transfer} for $L$ gaps at any class
+$z$. The sum of the prefix weights is $D_L(z)$, and
+\cref{atom_candidates} bounds each continuation by $U_*$.
+Thus $D_h(z)\le U_*D_L(z)$ and $R(h,r)\le U_*R(L,r)$. By
+\eqref{atom_family} and \eqref{atom_interval} we get
+\begin{equation}\label{atom_long}
+ B(h,r)\le \overline B_{>}(r)
+ :=\tfrac34(W_K+\Delta)
+    +U_*\bigl(\overline B(L,r)-\tfrac34 d_L(-1)\bigr).
+\end{equation}
+Here we used $C_h\le W_K+\Delta$ and subtracted a lower bound
+for the leading term of $B(L,r)$.
+
+\begin{proof}[Proof of \cref{atom_leaders}]
+For $1\le n\le11$, \eqref{atom_tables} and \eqref{atom_small_rows}
+give both strict comparisons and the ratio bound. For $n\ge11$
+we need only compare the classes in \cref{atom_candidates}.
+Taking $h=3$ gives $r=n-3$. For $h>L$ the greatest eligible
+$r=n-h$ is $n-11$, provided $n\ge12$. The bound $\overline B_{>}(r)$
+in \eqref{atom_long} is nondecreasing in $r$ since the retained
+summands are nonnegative.
+
+For each $11\le n\le75$ the exact rational comparisons in
+\texttt{atoms.py} are
+\begin{align*}
+ \max_{\substack{1\le h\le10\\h\ne3}}\overline B(h,n-h)
+       &< \underline B(3,n-3),\\
+ \overline B_{>}(n-11)&< \underline B(3,n-3) \qquad(n\ge12),\\
+ 1000\overline B(3,n-3)&<754 W_n.
+\end{align*}
+As a check, subtract the larger available upper bound in the
+first two lines from $\underline B(3,n-3)$. The least difference
+occurs at $n=14$ and its product with $10^9$ rounds down to
+$143220$. The largest $\overline B(3,n-3)/W_n$ occurs at $n=75$
+and its product with $10^9$ rounds up to $752776607$.
+The first two inequalities prove uniqueness at $x_{n-3}$.
+The last proves the ratio bound since $W_n\le C_n$.
+At $n=75$ even $n-11$ has reached $K=64$. All retained sums
+are constant past this cutoff, so the same comparisons apply
+at every later depth.
+
+The actual maxima continue to increase strictly, as shown after
+\eqref{atom_halving}. They are bounded by \cref{atom_candidates},
+so their limits exist. By \cref{atom_omission} and
+\eqref{atom_interval},
+\[
+ W_K\le C\le W_K+\Delta,\qquad
+ \underline B(3,K)\le N\le\overline B(3,K).
+\]
+The first interval gives $1.462201<C<1.462243$, slightly
+sharper than stated. The last checks on the stabilized sums are
+\begin{gather*}
+ 1.100648<\underline B(3,K)\le\overline B(3,K)<1.100739,\\
+ 0.752706<\frac{\underline B(3,K)}{W_K+\Delta},\qquad
+ \frac{\overline B(3,K)}{W_K}<0.752801 .
+\end{gather*}
+These give the bounds for $N$ and $N/C$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{theorem_j_two_classes}]
+By \cref{atom_leaders}, $C_n$ and $N_n$ as defined here are
+the largest and second largest masses in the normalization of
+the theorem. The ratio of the original probabilities is also
+$N_n/C_n$, which tends to $N/C$ since $C>0$.
+\end{proof}
+
+In Pratiher's notation $C_*=C$ and $\beta=N/C$. From depth five
+on the two largest classes agree in exactly $n-3$ low ternary
+digits. The second class varies with $n$. For each fixed positive
+integer $y$ prime to three, \cref{ll_fixed_target} gives a finite
+limit for $\Pi_n(y)$, so $D_n(y)\to0$. For $3\mid y$ the mass
+is already zero. The ordering for random gaps gives no conclusion
+about convergence of an individual positive orbit.

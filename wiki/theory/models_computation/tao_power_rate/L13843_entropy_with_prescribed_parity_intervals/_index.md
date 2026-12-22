@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: [L13839, L13840]
 created: 2026-12-13T14:25:51Z
-updated: 2026-12-13T14:28:37Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13843_entropy_with_prescribed_parity_intervals
@@ -110,3 +110,8 @@ Indeed $H_s-L_s$ is nonincreasing through prescribed
 letters read from the end and affine on each free interval.
 The count $m_1$ can move the most informative binary
 positions without changing the entropy of the whole site.
+
+## Roadmap
+
+The suffix minimum gives the asserted entropy for the prescribed
+and free intervals.

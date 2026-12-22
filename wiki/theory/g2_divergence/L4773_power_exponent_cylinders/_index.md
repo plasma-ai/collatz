@@ -29,7 +29,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-10-27T22:00:00Z
-updated: 2026-10-27T22:06:33Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # Exact exponent cylinders and inverse coding
@@ -46,7 +46,7 @@ distinguishes departure-valid words from accepted words with a final anchor
 in Dset={z>=4:v_2(z) in {2,3}}. The positive original exponent is fixed
 throughout an actual-source certificate.
 
-## Roadmap and verification
+## Roadmap
 
 The stated transfer and conjugacy are proved. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/bounded_depth_returns/power_separation/joint_residue_transfer/exponent_cylinders/zero_lifts|remaining global zero-lift problem]] asks whether an

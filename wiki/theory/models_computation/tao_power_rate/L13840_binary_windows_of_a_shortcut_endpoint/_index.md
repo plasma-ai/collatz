@@ -28,7 +28,7 @@ status: proved
 tier: 0
 depends_on: [L13839]
 created: 2026-12-13T13:30:16Z
-updated: 2026-12-13T13:44:48Z
+updated: 2026-12-19T22:09:17Z
 ---
 
 # theory/models_computation/tao_power_rate/L13840_binary_windows_of_a_shortcut_endpoint
@@ -96,7 +96,7 @@ over all subsets $S$, with empty maximum zero. Given the
 maximum, include every index it allows. This form is
 $1$-Lipschitz in the vector of $L_i$ for the sup norm.
 
-## Scope
+## Roadmap
 
 The word law is allowed to have dependence. The
 [[theory/models_computation/tao_power_rate/L13839_entropy_from_block_numerators/_index|numerator replacement]] transfers
